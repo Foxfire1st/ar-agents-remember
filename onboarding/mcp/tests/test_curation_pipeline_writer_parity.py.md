@@ -1,0 +1,21 @@
+# mcp/tests/test_curation_pipeline_writer_parity.py
+
+## Governing Overview
+
+[Tests overview](overview.md)
+
+## Purpose
+
+Hermetic integration and unit regression suite (5 tests) proving real `leaf_write_report` dry-run parity across all five handoff kinds, prompt-vs-writer schema parity, and `align_unreanchored_moved_rows` canonical invariant-row compliance.
+
+## Code Commentary
+
+Registered in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and declared as an exact consumer of `_user_settings_guard.py`, `curation_pipeline_test_support.py`, and portable Node `package-lock.json` in `mcp/tests/evidence-lifecycle.toml`. Exercises real `leaf_write_report(commit=False)` across invariant, family, dependent, membership, and reconsideration items, guards prompt-vs-writer parity on `author`/`attach`/`reconsider`, and verifies `align_unreanchored_moved_rows` preserves ID covers and passes AR `InvariantRow` validation.
+
+## Relationships
+
+Tests `application/curation_pipeline/{alignments,prompts,stage2_*,stage3_rejudge}.py` against `application/knowledge_write_route.leaf_write_report` using `curation_pipeline_test_support.py`.
+
+## Evidence
+
+- Writer-parity tests prove real `leaf_write_report` dry-run acceptance across all five kinds, prompt-vs-writer schema parity, and AR-valid `align_unreanchored_moved_rows` behavior. [1]

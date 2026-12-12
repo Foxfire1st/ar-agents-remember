@@ -1,0 +1,22 @@
+{
+  "path": "mcp/tests/curation_pipeline_test_support.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`_ScriptedBackend`, `_StubBridge`, `_make_cfg`, `_make_stage0`, and `_real_bundle_fixture` supply deterministic doubles and real temporary Git worktree fixtures for the guided curation test suites.\n\nAnchor: `_ScriptedBackend`; `_StubBridge`; `_make_cfg`; `_make_stage0`; `_real_bundle_fixture`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e34bcbd905a68c305aeb3c80075ad9dde78c41ae",
+            "content": "sha256:e94e5ab81290086d487055f8fd106f28fe12c2bd2444634d3e52dd5af53a7cfc",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a9953c19919757f784f84c4b2e40be98e24abfe1",
-        "content": "sha256:987e3a5247de6a09993ab9bcbaf0b14c3172807475278634582729a73cb2f7ed",
+        "blob": "1a6b4b275ce2ea4432099014a6fcd47868b1e516",
+        "content": "sha256:dc150764cee38e2cb70fd78e0144a400af44d5af7cd5b5d12ffa2834dfc3700e",
         "locator": {
           "kind": "symbol",
           "name": "InProcessARBridge"
@@ -18,19 +18,36 @@
       },
       "rationale": "InProcessARBridge delegates every knowledge read/write, citation_fix, route_index_refresh, memory_quality_check, and curator_coherence call to AR's canonical in-process application routes while recording bridge tool statistics.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "1a6b4b275ce2ea4432099014a6fcd47868b1e516",
+        "content": "sha256:c5c5dbe5de5371529e6a641a8093db7152c618bf6d06f1a95e34da3cb6ccfea5",
+        "locator": {
+          "kind": "symbol",
+          "name": "extract_structured_mqc_findings"
+        }
+      },
+      "id": "RLZ-KH82TC",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Reads structured MQC findings directly from run_memory_quality_request dicts without Markdown table scraping.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`InProcessARBridge` delegates curation bundle, citation fix, route refresh, leaf write, memory quality, and coherence (with lowercase `'curator'` caller) directly to AR's canonical application routes while tracking `_BridgeStats`.",
+      "note": "`InProcessARBridge` delegates curation bundle, citation fix, route refresh, leaf write, memory quality, and coherence (with lowercase `'curator'` caller) directly in-process while tracking `BridgeStats` and extracting structured MQC findings without Markdown scraping.\n\nAnchor: `InProcessARBridge`; `BridgeStats`; `extract_structured_mqc_findings`",
       "targets": [
         {
           "anchor": {
-            "blob": "a9953c19919757f784f84c4b2e40be98e24abfe1",
-            "content": "sha256:987e3a5247de6a09993ab9bcbaf0b14c3172807475278634582729a73cb2f7ed",
+            "blob": "1a6b4b275ce2ea4432099014a6fcd47868b1e516",
+            "content": "sha256:353e99792f06a40076ee1e4fbeda0761bde7da2e5a1ac155dc56b33b79e1c76a",
             "locator": {
-              "kind": "symbol",
-              "name": "InProcessARBridge"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -38,26 +55,14 @@
       ]
     },
     "2": {
-      "note": "`registered_item_kinds` exposes AR's canonical `ITEM_KINDS` registry and `leaf_document_ref` resolves the coordination-relative leaf task JSON path.",
+      "note": "`registered_item_kinds` exposes AR's canonical `ITEM_KINDS` registry and `leaf_document_ref` resolves the coordination-relative leaf task JSON path.\n\nAnchor: `registered_item_kinds`; `leaf_document_ref`",
       "targets": [
         {
           "anchor": {
-            "blob": "a9953c19919757f784f84c4b2e40be98e24abfe1",
-            "content": "sha256:a35e7d610b4fa2dd1aa888aa295c3225558e515500d2a2457d46d70d802d23a9",
+            "blob": "1a6b4b275ce2ea4432099014a6fcd47868b1e516",
+            "content": "sha256:353e99792f06a40076ee1e4fbeda0761bde7da2e5a1ac155dc56b33b79e1c76a",
             "locator": {
-              "kind": "symbol",
-              "name": "registered_item_kinds"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "a9953c19919757f784f84c4b2e40be98e24abfe1",
-            "content": "sha256:e154cdccec6aeca874c4ddd3e00187dce09092e93b3eb5e10b01bb5e0cc47a90",
-            "locator": {
-              "kind": "symbol",
-              "name": "leaf_document_ref"
+              "kind": "file"
             }
           },
           "kind": "code"

@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Package marker for the rank-21 `application.curation_pipeline` subpackage housing the AR-native guided curation pipeline's stateless backends (and future orchestration phases).
+Package marker for the rank-21 `application.curation_pipeline` subpackage housing the AR-native 4-stage guided curation pipeline and its stateless model backends.
 
 ## Code Commentary
 
@@ -14,7 +14,7 @@ Contains only the package docstring; no runtime logic or side effects run at imp
 
 ## Relationships
 
-Parent package of `application/curation_pipeline/backends/`.
+Parent package of the 4-stage guided curation modules (`config.py`, `ar_bridge.py`, `card_editor.py`, `prompts.py`, `batching.py`, `assembler.py`, `alignments.py`, `orchestrator.py`, `stage0_prep.py` through `stage3_rejudge.py`) and `application/curation_pipeline/backends/`.
 
 ## Evidence
 

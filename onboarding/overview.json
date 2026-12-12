@@ -473,12 +473,12 @@
       ]
     },
     "139": {
-      "note": "build_parser requires a subcommand, registers dashboard, and delegates memory, knowledge and runtime/settings command registration to three helpers. main parses the public command arguments and calls the selected handler; its internal leaf-enclosure entry is handled before that public parser.",
+      "note": "`build_parser` requires a subcommand, registers `dashboard`, and delegates memory, knowledge, curation, and runtime/settings command registration to four helpers. `main` parses the public command arguments and calls the selected handler; its internal leaf-enclosure entry is handled before that public parser.\n\nAnchor: `build_parser`; `main`",
       "targets": [
         {
           "anchor": {
-            "blob": "858f7226d7cfed85801d0919672bc809b4fd89fb",
-            "content": "sha256:1883f800c2fd93fa3df09609256a156358fcd21731f87cc5e86b9014c7cf2973",
+            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
+            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
             "locator": {
               "kind": "file"
             },
@@ -4936,7 +4936,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "94a0ba47df3f96981a970bf04b1761269f8e5355",
+            "blob": "fb271aa12a95e5b4050e36fdc81d2059a2d6bb58",
             "content": "sha256:1556b38430b0b91643d0aca13936052e01cf50233bcb7f447833531577dd9011",
             "locator": {
               "end": 15,
@@ -4949,7 +4949,7 @@
         },
         {
           "anchor": {
-            "blob": "94a0ba47df3f96981a970bf04b1761269f8e5355",
+            "blob": "fb271aa12a95e5b4050e36fdc81d2059a2d6bb58",
             "content": "sha256:c50f9e867d6d8ecfd6d01aba46170a274d11249ebb6817911173b74efc6ebea7",
             "locator": {
               "end": 5111,
@@ -4962,7 +4962,7 @@
         },
         {
           "anchor": {
-            "blob": "94a0ba47df3f96981a970bf04b1761269f8e5355",
+            "blob": "fb271aa12a95e5b4050e36fdc81d2059a2d6bb58",
             "content": "sha256:64d7c18f32e28d717e83fb4725458739aa602cf372efabe5206861527a152c6e",
             "locator": {
               "end": 5398,
@@ -4975,7 +4975,7 @@
         },
         {
           "anchor": {
-            "blob": "94a0ba47df3f96981a970bf04b1761269f8e5355",
+            "blob": "fb271aa12a95e5b4050e36fdc81d2059a2d6bb58",
             "content": "sha256:b2be9a0963c3d515736b3fa6c6d0f7787c9991de763d98e82c80b1f1cae1bf90",
             "locator": {
               "end": 6178,
@@ -4988,8 +4988,8 @@
         },
         {
           "anchor": {
-            "blob": "94a0ba47df3f96981a970bf04b1761269f8e5355",
-            "content": "sha256:81cdd89a9a50489864b34e860a0e303f166ddc66067852257703801bfde86f51",
+            "blob": "fb271aa12a95e5b4050e36fdc81d2059a2d6bb58",
+            "content": "sha256:86765904999a89da6ca4a079bb58825eca4db78e3f378b16e76b1c7b1017e4c1",
             "locator": {
               "end": 6275,
               "kind": "line_range",

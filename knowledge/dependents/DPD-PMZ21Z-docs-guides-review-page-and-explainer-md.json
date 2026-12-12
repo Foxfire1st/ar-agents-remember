@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
-    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
+    "codeTree": "b662fa9f47d681fd7208f761419bdbdd3d7c6a7e",
+    "commit": "348aea42a7f7b1a9ea375d5e47fa80231b8c7337",
     "role": "curator",
-    "statement": "Verified docs/guides/review-page-and-explainer.md at candidate tree b0a9c5e7: L1 changes in mcp/src/agents_remember/kernel/_agentic_settings_core.py, mcp/src/agents_remember/kernel/agentic_settings.py (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
-    "task": "261210-GCP-L1",
+    "statement": "Verified docs/guides/review-page-and-explainer.md remains accurate after exporting MOVED_REANCHOR_REQUIREMENT in history.py and adding curatorPipeline defaults in _agentic_settings_core.py.",
+    "task": "261210-GCP-L3",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 31,
+  "revision": 32,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -206,7 +206,7 @@
       "path": "mcp/src/agents_remember/application/master_architect_record.py"
     },
     {
-      "blob": "6b037549ad0e37bf1c7eb6255fbe0d616a7099c1",
+      "blob": "a66a0efb754a042a105cbe00911b5f50228c6e09",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
     },
@@ -266,7 +266,7 @@
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
     {
-      "blob": "6ba6c37faa5d2a7804380148c4cf5a3d851febc2",
+      "blob": "436f12132c6affb9f6bc8f2b0949679d78a31334",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
@@ -350,14 +350,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-10T20:07:18+01:00",
+    "at": "2026-12-12T10:40:25+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L1",
+    "leaf": "261210-GCP-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121003-0001-4000-8000-261210000001",
+    "seat": "26121203-0001-4000-8000-261212000002",
     "task": "261210-GCP"
   }
 }

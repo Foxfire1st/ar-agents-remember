@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "25cc3cc9d710fc58c2e0176c127c1978159d591f",
+        "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
+        "content": "sha256:347fb04fc6eda375d7b2efa4ad5edabc22e7bdcb26ad1afa1f7efa473ee58066",
+        "locator": {
+          "kind": "symbol",
+          "name": "_openai_profile"
+        }
+      },
+      "id": "RLZ-93V47N",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "E-H2CWNN",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Adapts kernel settings to OpenAICompatProfileConfig forwarding max_tokens and max_items_per_batch.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
         "content": "sha256:1fa0b828d6b89f9a7a1437dc4bcfdd7e298b71b05e7499175e49f7a37f8927d8",
         "locator": {
           "kind": "symbol",
@@ -18,6 +36,24 @@
       },
       "rationale": "Populates workspace, coordination, transcript, repository, and memory roots as forbidden scratch locations for production HostSeatBackend construction.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
+        "content": "sha256:c23c94aa3b39edbb03979d0a53f69b0965c17d125bd3835ced7ba1752030473b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_host_seat_profile"
+        }
+      },
+      "id": "RLZ-VY67HM",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "E-H2CWNN",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Adapts kernel settings to HostSeatProfileConfig failing loud if harness or maxContext is missing.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -26,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25cc3cc9d710fc58c2e0176c127c1978159d591f",
+            "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
             "content": "sha256:c6c31a930e07198a4214febfd83f75eb4535a555d38e51a84b95d09b0ff75199",
             "locator": {
               "kind": "symbol",
@@ -37,7 +73,7 @@
         },
         {
           "anchor": {
-            "blob": "25cc3cc9d710fc58c2e0176c127c1978159d591f",
+            "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
             "content": "sha256:1f30c6d8725b9f45ebf296afbe6bd0fc186bf8e6e66bd50f99c406179de4201a",
             "locator": {
               "kind": "symbol",
@@ -53,7 +89,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25cc3cc9d710fc58c2e0176c127c1978159d591f",
+            "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
             "content": "sha256:1fa0b828d6b89f9a7a1437dc4bcfdd7e298b71b05e7499175e49f7a37f8927d8",
             "locator": {
               "kind": "symbol",

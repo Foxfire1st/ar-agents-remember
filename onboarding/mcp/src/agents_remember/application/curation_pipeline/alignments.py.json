@@ -1,0 +1,113 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/alignments.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "140b75d76340487e672f0f9e2a1003c990ed7940",
+        "content": "sha256:6a8609f7e539d92448a409e30d25851f6da235b0eb94b769b11f454c4050a544",
+        "locator": {
+          "kind": "symbol",
+          "name": "sync_family_member_routes"
+        }
+      },
+      "id": "RLZ-1EBFX0",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Extends existing family routes via AR's route_covers while respecting allow_disposition_flip.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "140b75d76340487e672f0f9e2a1003c990ed7940",
+        "content": "sha256:c060b122344dc6ac25b688d4a9e1c76a9f619a99b31a0644cd740a351dab487d",
+        "locator": {
+          "kind": "symbol",
+          "name": "align_kb_revision_kept_rows"
+        }
+      },
+      "id": "RLZ-CSP8G6",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Delegates kept-revision validation to AR's invariant_revision_violation and strips meaning keys.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "140b75d76340487e672f0f9e2a1003c990ed7940",
+        "content": "sha256:31b78568d4c723c985af08a3ba7a862300a58c346d8b79c6155d6b5505d07ec2",
+        "locator": {
+          "kind": "symbol",
+          "name": "sanitize_dependent_record"
+        }
+      },
+      "id": "RLZ-E5CEF6",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Recursively strips writer-owned fields (including nested update/anchor dicts) and emits canonical stands_on_patch descriptors.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "140b75d76340487e672f0f9e2a1003c990ed7940",
+        "content": "sha256:3fc50fd767badcc59ba38b56e252725757f3bcf829673738a21394d610e9b520",
+        "locator": {
+          "kind": "symbol",
+          "name": "align_unreanchored_moved_rows"
+        }
+      },
+      "id": "RLZ-Q544EQ",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Reconciles unreanchored moved rows deterministically when flip ban allows.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "140b75d76340487e672f0f9e2a1003c990ed7940",
+        "content": "sha256:bac3af260370c137e4c16086642fa45b2bb2507bd97d5be6c2e20a27aba74e8d",
+        "locator": {
+          "kind": "symbol",
+          "name": "sync_attached_invariant_covers"
+        }
+      },
+      "id": "RLZ-Q7M3RJ",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Synchronizes attached handoff covers while respecting allow_disposition_flip.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Deterministic closure alignments synchronize attached covers, `K_B` kept-revision rows, family member routes, unreanchored moved rows, dependent patches, and superseded same-file hunks while respecting flip-ban guards.\n\nAnchor: `sync_attached_invariant_covers`; `align_kb_revision_kept_rows`; `sync_family_member_routes`; `align_unreanchored_moved_rows`; `sanitize_dependent_record`; `cleanup_superseded_same_file_hunks`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "140b75d76340487e672f0f9e2a1003c990ed7940",
+            "content": "sha256:b2de9e95f23800007eabff4b6037f772080df7befc0c79a5047033ff4808f2eb",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

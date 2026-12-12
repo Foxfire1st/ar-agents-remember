@@ -10,7 +10,7 @@ Defines the structural `CurationModelBackend` protocol that decouples the guided
 
 ## Code Commentary
 
-`CurationModelBackend` requires `complete_json(request: LLMCallRequest) -> LLMCallResult` (failed exchanges return `LLMCallResult(ok=False, ...)` rather than raising), `verbatim_synth_cap(max_tokens: int) -> int`, `close() -> None`, and context-manager methods `__enter__`/`__exit__`.
+`CurationModelBackend` requires properties `default_max_tokens -> int` and `max_items_per_batch -> int`, plus methods `complete_json(request: LLMCallRequest) -> LLMCallResult` (failed exchanges return `LLMCallResult(ok=False, ...)` rather than raising), `prompt_budget(reserve_output_tokens: int | None = None) -> int`, `profile_fingerprint() -> dict[str, Any]`, `close() -> None`, and context-manager methods `__enter__`/`__exit__`.
 
 ## Relationships
 
@@ -18,4 +18,4 @@ Depends only on `models.curation_pipeline` (`LLMCallRequest`, `LLMCallResult`); 
 
 ## Evidence
 
-- `CurationModelBackend` defines `complete_json`, `verbatim_synth_cap`, `close`, and context-manager methods. [1]
+- `CurationModelBackend` defines `default_max_tokens`, `max_items_per_batch`, `complete_json`, `prompt_budget`, `profile_fingerprint`, `close`, and context-manager methods. [1]

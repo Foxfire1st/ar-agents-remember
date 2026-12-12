@@ -1,38 +1,38 @@
 {
   "confirmed": {
-    "codeTree": "a495389f4bdd824491fc9e798c39a53e24a06f12",
-    "commit": "b8c568711b892fb5627c486afe42362cb680589c",
+    "codeTree": "5b9e7a8ab4dec597ddef3a690f79c27d9094e855",
+    "commit": "348aea42a7f7b1a9ea375d5e47fa80231b8c7337",
     "role": "curator",
-    "statement": "Updated docs/reference/settings-json.md lines 573-576 at Freeze 2 tree a495389f4bdd per Architect M1514 to clarify that featureValues.auto_accept applies to generic ACP harnesses (antigravity-acp, opencode) while Hermes on Paseo 0.17.4+ uses mode full-access; line 933 and Bend2 lines 947-955 remain untouched and DFR-VST56S is re-deferred onto the candidate blob without lifting (owner 261112-KNO preserved).",
-    "task": "261112-BUG-L80",
+    "statement": "Re-confirmed docs/reference/settings-json.md orchestration.curatorPipeline edits (L418, L432, L905-980) against updated host_seat.py at Code Review Round 4 PASS tree 5b9e7a8ab4de; DFR-Z4KX3V remains resolved and DFR-009WHB plus DFR-PTH649 remain preserved.",
+    "task": "261210-GCP-L3",
     "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
         "file": "docs/reference/settings-json.md",
-        "note": "Add optional local-only highlightsQueryPath key to the custom-language keys table at line 933 and optional Bend2 example in docs/reference/settings-json.md, then confirm DPD-W0T9V9."
+        "note": "Update Language Configuration custom table (line 1012) and Bend2 example (lines 1026-1034)."
       },
-      "createdAt": "2026-12-02T22:45:03.581342Z",
-      "createdByLeaf": "261112-BUG-L80",
-      "fileBlob": "85c0e1fd350e39d42a8f8adfd2933de838c14432",
-      "id": "DFR-4K9HBQ",
+      "createdAt": "2026-12-12T09:40:28.790109Z",
+      "createdByLeaf": "261210-GCP-L3",
+      "fileBlob": "59612a97a96508fab4dc72e98c0f92f7f3214e96",
+      "id": "DFR-009WHB",
       "owner": "261112-KNO",
-      "passage": "docs/reference/settings-json.md line 933 (Language Configuration custom table) and lines 947-955 (Bend2 example)",
-      "reason": "BUG-R80@v1 + Architect M1514 (anchored in 261112-BUG-L80 Decision Log) edited only docs/reference/settings-json.md lines 573-576 (generic ACP auto_accept vs Hermes mode full-access) and left the deferred custom language table passage (line 933, lines 947-955) untouched, so DFR-VST56S is re-deferred onto candidate blob 85c0e1fd350e39d42a8f8adfd2933de838c14432 without lifting (owner 261112-KNO and condition unchanged)."
+      "passage": "docs/reference/settings-json.md line 1012 (shifted from 933; Language Configuration custom table) and lines 1026-1034 (shifted from 947-955; Bend2 example)",
+      "reason": "261210-GCP-L3 edited only the null-refusal list, User settings table, and orchestration.curatorPipeline section (resolving DFR-Z4KX3V) and left the deferred Language Configuration custom table and Bend2 example untouched; re-deferring DFR-4K9HBQ onto the candidate blob with owner 261112-KNO unchanged."
     },
     {
       "condition": {
         "file": "docs/reference/settings-json.md",
-        "note": "Document user-layer-only orchestration.curatorPipeline (defaultProfile and host_seat / openai_compatible profiles) in L3 public docs update."
+        "note": "Reconcile L189-196 (cold-Bootstrap/hermes), L486-487 (add consolidator to orchestration.roles.<role>), and L1198-1202 (add Consolidator to archiving and task-documents/), then confirm DPD-W0T9V9."
       },
-      "createdAt": "2026-12-10T19:07:22.676768Z",
-      "createdByLeaf": "261210-GCP-L1",
-      "fileBlob": "85c0e1fd350e39d42a8f8adfd2933de838c14432",
-      "id": "DFR-Z4KX3V",
-      "owner": "261210-GCP-L1",
-      "passage": "docs/reference/settings-json.md ## User settings file (lines 399-432): table of orchestration.* families omits user-layer-only orchestration.curatorPipeline added in 261210-GCP-L1.",
-      "reason": "261210-GCP-L1 non-goals explicitly assign public documentation updates (including orchestration.curatorPipeline) to L3; deferring the docs/reference/settings-json.md update until L3 edits the page."
+      "createdAt": "2026-12-12T10:11:09.396652Z",
+      "createdByLeaf": "261210-GCP-L3",
+      "fileBlob": "59612a97a96508fab4dc72e98c0f92f7f3214e96",
+      "id": "DFR-PTH649",
+      "owner": "261210-GCP-L3",
+      "passage": "docs/reference/settings-json.md lines 189-196 (cold-Bootstrap/hermes setup), lines 486-487 (orchestration.roles.<role> list omitting consolidator), and lines 1198-1202 (archiving & task-documents/ omitting Consolidator)",
+      "reason": "261210-GCP-L3 edited only the null-refusal list, User settings table, and orchestration.curatorPipeline section (resolving DFR-Z4KX3V); whole-document OM-6 audit identified three pre-base contradictions left untouched in this leaf: L486-487 omits consolidator (KNOWN_ROLES has 9), L1198-1202 omits Consolidator from archiving and task-documents/ (LEAF_ROLES has 4), and L189-196 carries pre-base cold-Bootstrap/hermes drift."
     }
   ],
   "document": "docs/reference/settings-json.md",
@@ -45,7 +45,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 27,
+  "revision": 28,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -112,7 +112,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/gate_policy.py"
     },
     {
-      "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
+      "blob": "436f12132c6affb9f6bc8f2b0949679d78a31334",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
@@ -182,7 +182,7 @@
       "path": "mcp/src/agents_remember/worktrees/role_handover_locator.py"
     },
     {
-      "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+      "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
@@ -265,17 +265,41 @@
       "blob": "d66bdc6413aac689653325bead553cd660980db8",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/style/citations/language_config.py"
+    },
+    {
+      "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
+      "heading": "orchestration.curatorPipeline",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/kernel/_agentic_settings_curator.py"
+    },
+    {
+      "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
+      "heading": "orchestration.curatorPipeline",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/curation_pipeline/backends/factory.py"
+    },
+    {
+      "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
+      "heading": "orchestration.curatorPipeline",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/curation_pipeline/backends/openai_compat.py"
+    },
+    {
+      "blob": "297ea10567f18f1c520380e0eca404ff5879ccd8",
+      "heading": "orchestration.curatorPipeline",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
     }
   ],
   "writer": {
-    "at": "2026-12-10T20:07:18+01:00",
+    "at": "2026-12-12T16:52:20+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L1",
+    "leaf": "261210-GCP-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121003-0001-4000-8000-261210000001",
+    "seat": "26121203-0001-4000-8000-261212000002",
     "task": "261210-GCP"
   }
 }

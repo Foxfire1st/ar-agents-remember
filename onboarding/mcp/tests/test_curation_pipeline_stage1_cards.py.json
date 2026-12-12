@@ -1,0 +1,75 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_stage1_cards.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "f476d00070393ebdd1a908225ba7818d1918b0ca",
+        "content": "sha256:7feb29f579e09153b07893768071cd91e9b33e839905a2f082336289816a3501",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_card_editor_targeted_hunks_wrapper_and_r80_7_relocation"
+        }
+      },
+      "facet": "Proves targeted hunks, headerless 3-column citation table wrapping, and fail-closed R80.7 overview relocation.",
+      "id": "PRF-7XN8BH",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f476d00070393ebdd1a908225ba7818d1918b0ca",
+        "content": "sha256:0ab4bfd3caebfd19d5ef2211a88e0ba4a4bf56a06a4b790bdcdbe6ea8971917b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage1_cards_small_batch_pass2_repair_and_onboarding_traces"
+        }
+      },
+      "facet": "Proves small-card dual-bound batching, Pass-2 citation_fix repair, and counted onboarding trace emission.",
+      "id": "PRF-P5ZJVQ",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f476d00070393ebdd1a908225ba7818d1918b0ca",
+        "content": "sha256:c10b8fcd2172880ec6ef207f660b1762cf43f6640764b3e7ac7a14ddf906afe1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_large_card_heading_range_batching_without_card_slicing"
+        }
+      },
+      "facet": "Proves large cards batch by contiguous heading-anchor ranges with whole-card context and zero card slicing.",
+      "id": "PRF-SYA4SN",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Stage 1 card tests prove large-card heading-range batching without slicing, targeted hunks and R80.7 relocation, small-batch Pass-2 repair, untruncated judgment anchors, and duplicate-ref rejection.\n\nAnchor: `test_large_card_heading_range_batching_without_card_slicing`; `test_card_editor_targeted_hunks_wrapper_and_r80_7_relocation`; `test_stage1_cards_small_batch_pass2_repair_and_onboarding_traces`; `test_pass2_failure_scoping_and_duplicate_ref_rejection`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f476d00070393ebdd1a908225ba7818d1918b0ca",
+            "content": "sha256:7eb034535ee55db0eab139f0e82c806350fe967f37e07f71be60cba56178d4b8",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

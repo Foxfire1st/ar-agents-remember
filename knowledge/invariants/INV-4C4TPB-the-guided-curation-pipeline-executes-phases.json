@@ -7,15 +7,13 @@
     ],
     "justification": "Spans InProcessARBridge and run_curation_pipeline, is proven by real-contract integration and orchestrator tests, and anchors the guided-curation core family."
   },
-  "applicability": "Every guided curation run invoked through run_curation_pipeline and InProcessARBridge in application/curation_pipeline/.",
+  "applicability": "Every guided curation run invoked through agents-remember curate, run_curation_pipeline, and InProcessARBridge in cli/curate.py and application/curation_pipeline/.",
   "conditions": [
-    "InProcessARBridge delegates curation_bundle, citation_fix, route_index_refresh, knowledge_write, memory_quality_check, and curator_coherence (with exact lowercase caller.role='curator') directly in-process.",
-    "run_curation_pipeline removes stale handoff.json on run start and flushes llm_calls.jsonl and run_provenance.json (with toolStats.bridge) in a finally block even on HarnessAbort or unexpected exceptions.",
-    "All pipeline outputs are written strictly beneath caller-supplied absolute paths."
+    "InProcessARBridge delegates build_bundle, citation_fix, route_index_refresh, write_handoff, memory_quality_check (extracting structured findings directly via extract_structured_mqc_findings with zero Markdown table scraping), and curator_coherence (lowercase caller.role='curator') directly in-process.",
+    "run_curation_pipeline removes stale handoff.json on start, runs Stages 0-3 via _execute_stages, and isolates backend profile_fingerprint(), client.close(), and _flush_outputs inside _finalize_run so llm_calls.jsonl and run_provenance.json (with contractSha256, profileFingerprint, bridgeStats, and optional hostSeat telemetry) always flush on HarnessAbort or unexpected errors.",
+    "cli/curate.py::run resolves worktrees from the leaf contract, constructs backends from user-layer orchestration.curatorPipeline under _run_finite_command, closes the backend on config refusal, and returns exit codes 0 (closed), 1 (stopped/failed), or 2 (refused)."
   ],
-  "exclusions": [
-    "Runs with skip_phase4_5=True, which stop cleanly after Phase 3 before knowledge_write and Phase 5 gates while still flushing receipts."
-  ],
+  "exclusions": [],
   "id": "INV-4C4TPB",
   "origin": {
     "handoff": {
@@ -28,20 +26,20 @@
     "leaf": "261210-GCP-L2",
     "task": "261210-GCP"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The guided curation pipeline executes Phases 0-5 exclusively in-process through canonical AR application routes and writes only caller-supplied outputs, flushing receipts even on aborts or unexpected errors.",
+  "statement": "The guided curation pipeline executes Stages 0-3 exclusively in-process through canonical AR application routes (reading structured MQC/worklist dicts directly with zero fake MCP shims or Markdown scraping), is wired through agents-remember curate under _run_finite_command, pins hashed profileFingerprint and contractSha256 in run_provenance.json, and unconditionally closes backends and flushes receipts under caller-supplied output paths on every exit.",
   "supersedes": [],
-  "title": "Guided curation runs Phases 0-5 in-process and always flushes receipts",
+  "title": "Guided curation runs Stages 0-3 in-process via CLI and always flushes receipts",
   "writer": {
-    "at": "2026-12-11T00:45:24+01:00",
+    "at": "2026-12-12T11:11:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L2",
+    "leaf": "261210-GCP-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+    "seat": "26121203-0001-4000-8000-261212000002",
     "task": "261210-GCP"
   }
 }

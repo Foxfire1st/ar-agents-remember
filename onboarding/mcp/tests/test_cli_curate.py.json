@@ -1,0 +1,58 @@
+{
+  "path": "mcp/tests/test_cli_curate.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "45e6738966d84b2dcaee7f340d3bbd4c652594eb",
+        "content": "sha256:86bbbfb9f5c2aaa470c62173e01fae976ab7333894e473bc9f0421bacda856f9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_config_refusal_closes_the_built_backend"
+        }
+      },
+      "facet": "Proves cli/curate.py closes a built backend cleanly when PipelineConfig validation refuses.",
+      "id": "PRF-6T0DD7",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "45e6738966d84b2dcaee7f340d3bbd4c652594eb",
+        "content": "sha256:49d457c8bb73669da60d2e46a1c8bfd95c8ee4cb3e236e62e919df090a666769",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_run_passes_the_contract_worktrees_and_prints_the_receipt"
+        }
+      },
+      "facet": "Proves agents-remember curate resolves contract worktrees, runs the pipeline, and emits JSON receipt with exit 0.",
+      "id": "PRF-SBYNWS",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Hermetic CLI tests verify finite-command registration, active-settings `--config` help, contract worktree wiring, exit codes `0`/`1`/`2`, backend cleanup on config refusal, and remedy-only error messages.\n\nAnchor: `test_curate_is_registered_under_the_finite_dispatcher`; `test_run_passes_the_contract_worktrees_and_prints_the_receipt`; `test_a_config_refusal_closes_the_built_backend`; `test_the_command_carries_no_documentation_page_names`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "45e6738966d84b2dcaee7f340d3bbd4c652594eb",
+            "content": "sha256:48f907bd8918d776fe4cebb598f1be79c65ec793d361b1d09ed386c8ea7748a7",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

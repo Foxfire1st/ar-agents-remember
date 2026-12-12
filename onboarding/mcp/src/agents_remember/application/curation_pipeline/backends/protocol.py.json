@@ -3,15 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`CurationModelBackend` defines `complete_json`, `verbatim_synth_cap`, `close`, and context-manager methods.",
+      "note": "`CurationModelBackend` defines `default_max_tokens`, `max_items_per_batch`, `complete_json`, `prompt_budget`, `profile_fingerprint`, `close`, and context-manager methods.\n\nAnchor: `CurationModelBackend`",
       "targets": [
         {
           "anchor": {
-            "blob": "e0ef2b11c02ecbfc0d36372c96e0b8ffbd97d011",
-            "content": "sha256:b226777ffd1f3bcd13024be71272fa8bbf32a5138e3dd26e5abea0591eedfbd4",
+            "blob": "51f6a04f3ac3842e68c454c1aa5f4f7277288294",
+            "content": "sha256:d9e81f1ce26a58377f65e46c9d98160f095270f5bd8dadef5a06645393fea027",
             "locator": {
-              "kind": "symbol",
-              "name": "CurationModelBackend"
+              "kind": "file"
             }
           },
           "kind": "code"

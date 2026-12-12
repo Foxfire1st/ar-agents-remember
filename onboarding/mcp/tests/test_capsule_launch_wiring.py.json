@@ -91,7 +91,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3fb47d1253c2ad5bb4645d2ca8d7b58f5be4c746",
+            "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
             "content": "sha256:4695b329b96163bd351824a2c951c1ce73612c7451dc3dc8f142ecb33d112c19",
             "locator": {
               "end": 87,
@@ -215,11 +215,11 @@
       ]
     },
     "25": {
-      "note": "The lifecycle catalog lists mcp/tests/test_capsule_launch_wiring.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/curator_coherence_test_support.py, and mcp/tests/fixtures/repository_profiles/node/package-lock.json.",
+      "note": "The lifecycle catalog lists mcp/tests/test_capsule_launch_wiring.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/curator_coherence_test_support.py, and mcp/tests/fixtures/repository_profiles/node/package-lock.json.\n\nAnchor: \"test_capsule_launch_wiring.py\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c2d1c925585c91e6d9d57d7736dad25397dde895",
+            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
             "content": "sha256:4695b329b96163bd351824a2c951c1ce73612c7451dc3dc8f142ecb33d112c19",
             "locator": {
               "end": 169,
@@ -232,12 +232,12 @@
         },
         {
           "anchor": {
-            "blob": "c2d1c925585c91e6d9d57d7736dad25397dde895",
+            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
             "content": "sha256:4695b329b96163bd351824a2c951c1ce73612c7451dc3dc8f142ecb33d112c19",
             "locator": {
-              "end": 1328,
+              "end": 1365,
               "kind": "line_range",
-              "start": 1328
+              "start": 1365
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -245,12 +245,12 @@
         },
         {
           "anchor": {
-            "blob": "c2d1c925585c91e6d9d57d7736dad25397dde895",
+            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
             "content": "sha256:4695b329b96163bd351824a2c951c1ce73612c7451dc3dc8f142ecb33d112c19",
             "locator": {
-              "end": 2801,
+              "end": 2837,
               "kind": "line_range",
-              "start": 2801
+              "start": 2837
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

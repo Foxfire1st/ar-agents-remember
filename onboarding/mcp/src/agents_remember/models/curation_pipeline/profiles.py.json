@@ -1,39 +1,53 @@
 {
   "path": "mcp/src/agents_remember/models/curation_pipeline/profiles.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "25e5c7c692193939182c55a19a0bb8f4be4dae61",
+        "content": "sha256:b1627a32baa375e86425afa40ae7fde01c56c764dd329b1f59c5473a94ecb06c",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatProfileConfig"
+        }
+      },
+      "id": "RLZ-0J1HRH",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "E-H2CWNN",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Declares required max_context, reuse_session=True default, max_tokens, and effective_max_items_per_batch from kernel defaults.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "25e5c7c692193939182c55a19a0bb8f4be4dae61",
+        "content": "sha256:f6da9b06033d684ebcf7ea07350b6502ea6a8e1c8e0f713773bcf116aa4a95ef",
+        "locator": {
+          "kind": "symbol",
+          "name": "OpenAICompatProfileConfig"
+        }
+      },
+      "id": "RLZ-7AFM0V",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "E-H2CWNN",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Declares required max_context and effective_max_items_per_batch importing single-owned kernel defaults.",
+      "role": "primary-authority"
+    }
+  ],
   "references": {
     "1": {
-      "note": "`HostSeatProfileConfig` and `OpenAICompatProfileConfig` separate backend-specific fields and import single-owned defaults from `kernel._agentic_settings_core`.",
+      "note": "`HostSeatProfileConfig` and `OpenAICompatProfileConfig` require `max_context`, default `reuse_session=True` on host seats, expose `effective_max_items_per_batch`, and import all five single-owned defaults from `kernel._agentic_settings_core`.\n\nAnchor: `HostSeatProfileConfig`; `OpenAICompatProfileConfig`",
       "targets": [
         {
           "anchor": {
-            "blob": "d461c44c655270825f7be7fcfcf0edd0c29c553b",
-            "content": "sha256:e99749bfef9e1d552bdf44fa0456e121239fbd15c96397e979a84ac455120918",
+            "blob": "25e5c7c692193939182c55a19a0bb8f4be4dae61",
+            "content": "sha256:d9393bee515120b3c100f12662dd9e224f20c2ec5c1a382a7fc1c2f4cb7a02a7",
             "locator": {
-              "kind": "symbol",
-              "name": "HostSeatProfileConfig"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d461c44c655270825f7be7fcfcf0edd0c29c553b",
-            "content": "sha256:c29b25f56e2a2fe13c5ebc0ee44ddb4c510ce79b9ed894aa3cca73ab4d692b33",
-            "locator": {
-              "kind": "symbol",
-              "name": "OpenAICompatProfileConfig"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d461c44c655270825f7be7fcfcf0edd0c29c553b",
-            "content": "sha256:93adefe0de41a77419fe0f420281a3ab81d63ac54d3f999db1549b8389b9af6a",
-            "locator": {
-              "kind": "symbol",
-              "name": "CuratorPipelineSettings"
+              "kind": "file"
             }
           },
           "kind": "code"

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "1d00ac57d621da7585aaeba427ab338f6a7408b8",
-    "commit": "6f905d49114f63e5fb8218618470a040288d1a90",
+    "codeTree": "b662fa9f47d681fd7208f761419bdbdd3d7c6a7e",
+    "commit": "348aea42a7f7b1a9ea375d5e47fa80231b8c7337",
     "role": "curator",
-    "statement": "Verified docs/design/python-pytest-bootstrap.md at candidate tree 1d00ac57: adding mcp/tests/test_curation_pipeline_core.py to unit-regression in mcp/tests/test-evidence-lanes.toml (shifting lines 909-911 to 910-912) alters no documented claim on this page.",
-    "task": "261210-GCP-L2",
+    "statement": "Verified docs/design/python-pytest-bootstrap.md remains accurate after updating unit-regression entries in test-evidence-lanes.toml.",
+    "task": "261210-GCP-L3",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 64,
+  "revision": 65,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "3fb47d1253c2ad5bb4645d2ca8d7b58f5be4c746",
+      "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,8 +103,8 @@
     },
     {
       "anchor": {
-        "blob": "3fb47d1253c2ad5bb4645d2ca8d7b58f5be4c746",
-        "content": "sha256:33b6022c4f9a770ee4e7ca5d64def9ac71d341acc1b3e4f1d0e337b77ddc0472",
+        "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
+        "content": "sha256:1abb5e5bd11f46ed2e5e7a382f372e01b9cbab38f8afa13fb04ee40874613aea",
         "locator": {
           "end": 912,
           "kind": "line_range",
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-11T00:45:24+01:00",
+    "at": "2026-12-12T10:40:25+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L2",
+    "leaf": "261210-GCP-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+    "seat": "26121203-0001-4000-8000-261212000002",
     "task": "261210-GCP"
   }
 }

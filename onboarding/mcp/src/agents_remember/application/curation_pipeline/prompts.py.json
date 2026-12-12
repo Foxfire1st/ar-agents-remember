@@ -3,26 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`build_static_system_prompt`, `resolve_pinned_skill_root`, and `compute_template_sha256` load and fingerprint the pinned curator skill corpus.",
+      "note": "`CANONICAL_VOCABULARIES`, `build_system_contract`, `contract_sha256`, and `sanitize_prompt_value` generate AR-literal contracts and deterministic root-scrubbed prompt inputs.\n\nAnchor: `CANONICAL_VOCABULARIES`; `build_system_contract`; `contract_sha256`; `sanitize_prompt_value`",
       "targets": [
         {
           "anchor": {
-            "blob": "210d28d74396a89af4c69201f5f7778ef1e758da",
-            "content": "sha256:6bcb0c906c234ab3a162e7a27d4d79cd95938da1aa0828470596d86574d2cfbf",
+            "blob": "7783236e752f328c6bfd877dfc015093ff48c30a",
+            "content": "sha256:d8f8899f5ad89b8cf4d7c4072631d4fe286b0a34473467b59e06fdc22375e8e6",
             "locator": {
-              "kind": "symbol",
-              "name": "build_static_system_prompt"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "210d28d74396a89af4c69201f5f7778ef1e758da",
-            "content": "sha256:934fe520dc8c15661f65c1ef1196c3ab77aa66bdd81bd0a6c6bd71a02efb59e7",
-            "locator": {
-              "kind": "symbol",
-              "name": "compute_template_sha256"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -30,37 +18,14 @@
       ]
     },
     "2": {
-      "note": "Structured phase prompt builders render diffs, verified tests, and AR schema rules for Phases 1–5 including Step 3C map-reduce prompts.",
+      "note": "Structured prompt builders render Stage 1 cards, Stage 2A knowledge, Stage 2B relations/dependents, Stage 3 repair, and Stage 3 coherence prompts.\n\nAnchor: `build_stage1_cards_prompt`; `build_stage2a_knowledge_prompt`; `build_stage2b_prompt`; `build_stage3_repair_prompt`; `build_stage3_coherence_prompt`",
       "targets": [
         {
           "anchor": {
-            "blob": "210d28d74396a89af4c69201f5f7778ef1e758da",
-            "content": "sha256:2f69517fc001eda07028955409c3a6b8b27ef93112ba1a4d7b2e3e4a27043327",
+            "blob": "7783236e752f328c6bfd877dfc015093ff48c30a",
+            "content": "sha256:d8f8899f5ad89b8cf4d7c4072631d4fe286b0a34473467b59e06fdc22375e8e6",
             "locator": {
-              "kind": "symbol",
-              "name": "build_phase1_card_prompt"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "210d28d74396a89af4c69201f5f7778ef1e758da",
-            "content": "sha256:4d58f5a2353d9be62664f4dde80fb9567f99555ba1fedc012b5ea3b9fb86480b",
-            "locator": {
-              "kind": "symbol",
-              "name": "build_phase2b_invariant_prompt"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "210d28d74396a89af4c69201f5f7778ef1e758da",
-            "content": "sha256:bb500d7862164b78496bf3ad9dbc13f2a9c6f50dd1106ecaecc0cd05b7bef3ec",
-            "locator": {
-              "kind": "symbol",
-              "name": "build_phase2b_synthesis_prompt"
+              "kind": "file"
             }
           },
           "kind": "code"

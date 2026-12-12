@@ -6,16 +6,16 @@
 
 ## Purpose
 
-Top-level entry point (`run_curation_pipeline`) ordering Phases 0–5, writing only caller-supplied output artifacts (`llm_calls.jsonl`, `run_provenance.json`, `handoff.json`), and flushing receipts even on aborts or unexpected exceptions.
+Top-level entry point (`run_curation_pipeline`) ordering Stages 0–3, writing caller-supplied run receipts (`llm_calls.jsonl`, `run_provenance.json`, `handoff.json`) under `cfg.out_dir`, and always closing the backend and flushing provenance even on aborts or unexpected exceptions.
 
 ## Code Commentary
 
-`run_curation_pipeline` removes any stale `handoff.json` before starting, wires `InProcessARBridge`, `ProvenanceLedger`, and `PipelineModelClient` (passing `cfg.llm.max_tokens` and constructing a backend via `build_backend` when none is supplied), and executes `run_phase0` through `run_phase5` (honoring `cfg.skip_phase4_5`). Its `finally` block always assigns `result.phases`, closes the model client, writes `llm_calls.jsonl` and `run_provenance.json` (including `toolStats.bridge` from `bridge.stats.summary()`), and guards abort-path handoff writes so receipts still flush when an aborted draft fails strict provenance verification.
+`run_curation_pipeline(cfg, *, backend=None, bridge=None, fail_fast=False)` removes any stale `handoff.json` before starting, wires `InProcessARBridge`, `build_backend` (via `load_agentic_settings` when no backend is injected), `build_system_contract()`, `BatchModelClient`, `HandoffDraft`, and `ProvenanceLedger`, and executes `run_stage0` through `run_stage3` via `_execute_stages` (re-raising unexpected exceptions when `fail_fast=True`). Its `finally` block delegates to `_finalize_run`, which isolates `backend.profile_fingerprint()`, `client.close()`, and `_flush_outputs` so `llm_calls.jsonl` and `run_provenance.json` (pinning `contractSha256`, `profileFingerprint`, `telemetry` including optional `hostSeat` session telemetry, and `bridgeStats`) always flush even if a backend close or abort-path handoff write fails.
 
 ## Relationships
 
-Composes `ar_bridge.InProcessARBridge`, `backends.factory.build_backend`, `kernel.agentic_settings.load_agentic_settings`, `assembler.write_strict_handoff`, `provenance.ProvenanceLedger`, and `phases.phase0_prep..phase5_gates`.
+Composes `ar_bridge.InProcessARBridge`, `backends.factory.build_backend`, `kernel.agentic_settings.load_agentic_settings`, `prompts.build_system_contract`, `batching.BatchModelClient`, `assembler.{HandoffDraft,ProvenanceLedger,write_strict_handoff}`, `stage0_prep`, `stage1_cards`, `stage2_knowledge`, and `stage3_publish`. Invoked by `cli/curate.py`.
 
 ## Evidence
 
-- `run_curation_pipeline` removes stale `handoff.json`, executes Phases 0–5, and flushes `llm_calls.jsonl`, `run_provenance.json`, and `toolStats.bridge` in `finally`. [1]
+- `run_curation_pipeline`, `_execute_stages`, `_finalize_run`, and `_build_provenance_document` execute Stages 0–3 and unconditionally close the backend and flush `llm_calls.jsonl` and `run_provenance.json` (with `profileFingerprint`, `contractSha256`, `bridgeStats`, and `hostSeat` telemetry). [1]

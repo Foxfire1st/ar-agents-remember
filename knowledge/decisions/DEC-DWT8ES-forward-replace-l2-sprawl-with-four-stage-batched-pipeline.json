@@ -1,0 +1,75 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed forward replacement against incremental L2 patching and permanently constrains curation_pipeline architecture, module layout, and fail-closed budget enforcement."
+  },
+  "alternatives": [
+    {
+      "option": "Forward-replace the 31-file 64K-era L2 sprawl on the shared branch with a lean 4-stage (Stages 0-3) context-aware coarse-batched AR-native pipeline using whole-card + heading-anchor range batching, dual-bound packing (prompt_budget + 45% output budget + profile maxItemsPerBatch), AR-literal system contracts, and direct structured AR bridge returns.",
+      "reason": "Developer directive ('We replace first and Measure later') and unanimous 3/3 Council Option A GO (2026-12-11): eliminates slice overflows, cuts call count and wall time dramatically across Local and Cloud backends, and keeps every module below the 1,200-line rail.",
+      "status": "chosen"
+    },
+    {
+      "option": "Retain and incrementally patch the 31-file 6-phase L2 micro-slicing architecture (card_slicer.py, phase2_map_reduce.py, 48K-token slices, verbatim_synth_cap).",
+      "reason": "Micro-slicing fought modern 200K-256K context windows, produced 35-135 calls/leaf and recurring slice_overflow aborts, and duplicated AR schemas in 62.5 KB of raw skill prose.",
+      "reconsider_when": "A developer-approved target backend requires sub-64K context windows where coarse single-item whole-card prompts cannot fit even with heading-range output batching.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "All 24 obsolete L2 modules and phases/ are deleted and replaced by lean Stage 0-3, alignments, batching, and CLI modules.",
+    "Backend prompt budgets are single-owned via prompt_budget() with required maxContext and zero 160K cap or silent truncation.",
+    "Oversized single-file diffs in Stage 1 fall back to a compact provenance-logged summary instead of line slicing or silent truncation."
+  ],
+  "context": "261210-GCP-L2 carried forward a 64K-era 48,000-token micro-slicing call graph (11,563 lines across 31 files, 35-135 LLM calls/leaf, card_slicer.py, phase2_map_reduce.py, fake MCP shims, MQC Markdown table scraping, and silent server_max_context=None fallback) that caused hours of slice_overflow failures on a 256K local engine and made Cloud host_seat execution unviable.",
+  "decider": "Developer + 3/3 Council (261210-GCP-L3 Decision Log 2026-12-11T14:31:00Z & 2026-12-12T07:56:00Z)",
+  "id": "DEC-DWT8ES",
+  "links": [
+    {
+      "relation": "motivated_change_to",
+      "target": "FAM-Q20PAQ"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-4C4TPB"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-YAWCR1"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-0GBWN7"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-BP59VR"
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261210-gcp-l3-curation-handoff"
+    },
+    "handoffEntry": "dec-forward-replace-l2",
+    "leaf": "261210-GCP-L3",
+    "task": "261210-GCP"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-12T10:40:25+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121203-0001-4000-8000-261212000002",
+    "task": "261210-GCP"
+  }
+}

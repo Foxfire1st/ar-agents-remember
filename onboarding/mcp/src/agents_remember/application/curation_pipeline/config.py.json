@@ -3,26 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`PipelineConfig` requires absolute caller-supplied paths and non-blank `authorization_ref`; `StopReason` and `MODEL_STOP_WORDS` fix the end-word vocabulary.",
+      "note": "`PipelineConfig` requires absolute caller-supplied paths and non-blank `authorization_ref`; `StopReason` and `MODEL_STOP_WORDS` fix the end-word vocabulary.\n\nAnchor: `PipelineConfig`; `StopReason`; `MODEL_STOP_WORDS`",
       "targets": [
         {
           "anchor": {
-            "blob": "6d8b209ce81d6d2e69552052ee2ad21333684d20",
-            "content": "sha256:9c733b9232a573986e1f0454ae43614fd223a16952a11ca57ce51892c2791c91",
+            "blob": "69fa7070b967671f18ce3c79acc5901dcc4933e9",
+            "content": "sha256:28538fac85eac04c1db15b487931c0910e7c9bca127ed892ddf092fefd070369",
             "locator": {
-              "kind": "symbol",
-              "name": "PipelineConfig"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "6d8b209ce81d6d2e69552052ee2ad21333684d20",
-            "content": "sha256:fd34504eb0f094a767e9929d218ce184ef751fd57ee5afa9b47833cfa09e0597",
-            "locator": {
-              "kind": "symbol",
-              "name": "StopReason"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -30,15 +18,14 @@
       ]
     },
     "2": {
-      "note": "`compute_phase2b_verbatim_synth_cap` scales Phase 2b synthesis headroom against context window and concurrency bounds.",
+      "note": "`SUPPORTED_ITEM_KINDS` maps all 15 AR worklist item kinds to their owning 4-stage pipeline handler.\n\nAnchor: `SUPPORTED_ITEM_KINDS`",
       "targets": [
         {
           "anchor": {
-            "blob": "6d8b209ce81d6d2e69552052ee2ad21333684d20",
-            "content": "sha256:30c60c8fde62eb9b942b29dbc6253503b8302471e39a0ed028a45541b7b95795",
+            "blob": "69fa7070b967671f18ce3c79acc5901dcc4933e9",
+            "content": "sha256:28538fac85eac04c1db15b487931c0910e7c9bca127ed892ddf092fefd070369",
             "locator": {
-              "kind": "symbol",
-              "name": "compute_phase2b_verbatim_synth_cap"
+              "kind": "file"
             }
           },
           "kind": "code"

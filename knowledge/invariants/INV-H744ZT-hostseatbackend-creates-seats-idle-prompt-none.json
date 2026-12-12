@@ -6,10 +6,12 @@
     ],
     "justification": "Spans host_seat.py and host_seat_wait.py, preventing 3,000-code-point read_seat truncation on Turn 1, runaway polling, dropped turn_ids, and silent failure on permission/truncation/error outcomes."
   },
-  "applicability": "Every model call served by HostSeatBackend across Turn 1 and subsequent turns.",
+  "applicability": "Every model call served by HostSeatBackend across Turn 1, reused turns, proactive rotations, and mid-leaf recovery rotations.",
   "conditions": [
-    "HostSeatBackend._launch creates the seat idle with prompt=None so Turn 1 travels via HostPort.send_message.",
-    "await_turn follows every turn in WAIT_SLICE_SECONDS=40 slices clamped to remaining deadline, propagates turn_id on running, fails closed on permission/truncation/failed/cancelled outcomes, and classifies unavailable turns via read_seat."
+    "HostSeatBackend._launch creates seats idle with prompt=None so Turn 1 travels via HostPort.send_message.",
+    "await_turn and _ended follow turns in WAIT_SLICE_SECONDS=40 slices, propagate turn_id on running, classify read.later_turn as turn_later_turn:*, fail closed on permission/truncation/failed/cancelled, and inspect unavailable turns via read_seat.",
+    "With reuse_session=True, _prompt_message sends shared_prefix only on Turn 1 or prefix-hash change; _exchange and _settle count system_prompt once in _retained_tokens and accumulate full retained (including output) + overhead in _billed_tokens.",
+    "_would_hit_rotation_threshold proactively retires and rotates the seat before retained + next-turn tokens reach max_context - harness_overhead_tokens - output_reserve - COMPACTION_SAFETY_MARGIN_TOKENS (24,576), and complete_json performs at most one fresh-seat rotation retry re-sending shared_prefix on recoverable mid-leaf loss."
   ],
   "exclusions": [
     "Direct HTTP exchanges served by OpenAICompatBackend.",
@@ -27,20 +29,20 @@
     "leaf": "261210-GCP-L1",
     "task": "261210-GCP"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "HostSeatBackend creates seats idle (prompt=None) and runs every turn including Turn 1 through HostPort.send_message and bounded 40-second HostPort.read_turn slices that advance turn_id on running, fail explicitly on truncation or failed/cancelled outcomes, classify unavailable turns via read_seat, and record tool_calls_detected and finish_reason.",
+  "statement": "HostSeatBackend creates seats idle (prompt=None), runs every turn including Turn 1 via HostPort.send_message and bounded 40-second HostPort.read_turn slices (propagating turn_id on running, classifying read.later_turn and unavailable seats fail-closed), deduplicates shared_prefix on reused seats (sending only on Turn 1 or hash change), tracks dual retained (Turn-1-only system_prompt) and cumulative billed tokens, rotates seats proactively before compaction margin (24,576 tokens), and retries once on a fresh seat re-sending shared_prefix after recoverable mid-leaf seat loss.",
   "supersedes": [],
-  "title": "Curated host seats run every turn via send_message and read_turn",
+  "title": "Curated host seats run send_message/read_turn with rotation and dual tokens",
   "writer": {
-    "at": "2026-12-10T20:07:18+01:00",
+    "at": "2026-12-12T11:11:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L1",
+    "leaf": "261210-GCP-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121003-0001-4000-8000-261210000001",
+    "seat": "26121203-0001-4000-8000-261212000002",
     "task": "261210-GCP"
   }
 }

@@ -3,8 +3,62 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ae3aad26a634501c48bbb300e9ea6c1fb27b3896",
-        "content": "sha256:cc6dcd7397622016bec08ad0ae2e57005dcaa7207883d9ecf793bff748289e25",
+        "blob": "087af9fe3aac0cddb57b03c79244daeaf2bddb08",
+        "content": "sha256:3750b319b3db587dc3fef3a6a33aa01c15f024643a15144fe71a7d2dc2a9755e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_execute_stages"
+        }
+      },
+      "id": "RLZ-1DY7TM",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Orders deterministic Stage 0 prep, Stage 1 cards, Stage 2 knowledge/relations, and Stage 3 publish/MQC/coherence.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "087af9fe3aac0cddb57b03c79244daeaf2bddb08",
+        "content": "sha256:c028093606e31610ee2c059b901439d9f0bef2988ee34c24290d09271301eb83",
+        "locator": {
+          "kind": "symbol",
+          "name": "_build_provenance_document"
+        }
+      },
+      "id": "RLZ-CNP7YA",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Pins hashed profileFingerprint, contractSha256, bridgeStats, and hostSeat session telemetry into run_provenance.json.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "087af9fe3aac0cddb57b03c79244daeaf2bddb08",
+        "content": "sha256:377a6ca2252ea34be735152ddff5855741b3cf08001adf25a5564ce3f7521d89",
+        "locator": {
+          "kind": "symbol",
+          "name": "_finalize_run"
+        }
+      },
+      "id": "RLZ-CY5W60",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Isolates profile_fingerprint(), client.close(), and receipt flushing in finally so errors in one step never suppress provenance.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "087af9fe3aac0cddb57b03c79244daeaf2bddb08",
+        "content": "sha256:ad5c963417f75425cc53ba78486ba7f5a122e6cacd1dbb283c0cc9ce65fb34a4",
         "locator": {
           "kind": "symbol",
           "name": "run_curation_pipeline"
@@ -16,21 +70,20 @@
         "handoffEntry": "261210-GCP-L2/in-process-bridge-and-orchestrator",
         "leaf": "261210-GCP-L2"
       },
-      "rationale": "run_curation_pipeline orders Phases 0-5, removes stale handoff.json on run start, flushes llm_calls.jsonl and run_provenance.json with bridge toolStats in a finally block, and passes cfg.llm.max_tokens to PipelineModelClient.",
+      "rationale": "run_curation_pipeline removes stale handoff.json on start, orders Stages 0-3 via _execute_stages over BatchModelClient, and delegates backend profile_fingerprint(), client.close(), and llm_calls.jsonl / run_provenance.json flushing (with bridgeStats and optional hostSeat telemetry) to _finalize_run in a finally block.",
       "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`run_curation_pipeline` removes stale `handoff.json`, executes Phases 0–5, and flushes `llm_calls.jsonl`, `run_provenance.json`, and `toolStats.bridge` in `finally`.",
+      "note": "`run_curation_pipeline`, `_execute_stages`, `_finalize_run`, and `_build_provenance_document` execute Stages 0–3 and unconditionally close the backend and flush `llm_calls.jsonl` and `run_provenance.json` (with `profileFingerprint`, `contractSha256`, `bridgeStats`, and `hostSeat` telemetry).\n\nAnchor: `run_curation_pipeline`; `_execute_stages`; `_finalize_run`; `_build_provenance_document`",
       "targets": [
         {
           "anchor": {
-            "blob": "ae3aad26a634501c48bbb300e9ea6c1fb27b3896",
-            "content": "sha256:cc6dcd7397622016bec08ad0ae2e57005dcaa7207883d9ecf793bff748289e25",
+            "blob": "087af9fe3aac0cddb57b03c79244daeaf2bddb08",
+            "content": "sha256:5da7d9a3ba59c80fa814ad8951ac0cce7c4a964c8b41f6efaa93519ff24d26ff",
             "locator": {
-              "kind": "symbol",
-              "name": "run_curation_pipeline"
+              "kind": "file"
             }
           },
           "kind": "code"

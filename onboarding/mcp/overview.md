@@ -312,7 +312,11 @@ Full memory-quality source reading is per check and bounded, with Git owning the
 
 ## Curated-pipeline settings parser
 
-`kernel/_agentic_settings_curator.py` parses user-layer-only `orchestration.curatorPipeline` into kernel-local `KernelCuratorPipelineSettings` and `CuratorProfileSettings` shapes (`host_seat` and `openai_compatible` closed field sets, finite positive `timeoutSeconds`, shell-identifier-only `apiKeyEnv`, and verified `defaultProfile` membership) without importing `models.curation_pipeline`. Repository-authored layers carrying `curatorPipeline` are refused in `kernel/agentic_settings.py` (`_refuse_repository_role_authority`).
+`kernel/_agentic_settings_curator.py` parses user-layer-only `orchestration.curatorPipeline` into kernel-local `KernelCuratorPipelineSettings` and `CuratorProfileSettings` shapes (`host_seat` and `openai_compatible` closed field sets, required positive `maxContext` on both kinds, `reuseSession` defaulting to `true`, optional `maxTokens` and `maxItemsPerBatch`, finite positive `timeoutSeconds`, shell-identifier-only `apiKeyEnv`, and verified `defaultProfile` membership) without importing `models.curation_pipeline`. Repository-authored layers carrying `curatorPipeline` are refused in `kernel/agentic_settings.py` (`_refuse_repository_role_authority`).
+
+## Guided curation CLI adapter
+
+`cli/curate.py` (`add_arguments`, `run`, `EXIT_REFUSED = 2`) is registered by `cli/__main__.py._register_curation_commands` under `_run_finite_command` to run one leaf's 4-stage guided curation in-process against a configured `orchestration.curatorPipeline` profile without starting an MCP server, writing receipts under `--out` and updating the leaf memory worktree (exit `0` closed, `1` stopped/failed, `2` invocation refused).
 
 Superseded card wording retained for custody (not the current source locator or capture account):
 
@@ -497,7 +501,7 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - Retained historical source account — superseded by the current route account:** The subcommand registration. [86]
 - Retained historical source account — superseded by the current route account:** The subcommand registration. [90]
 - Retained historical source account — superseded by the current route account:** The subcommand registration. [95]
-- The current umbrella parser registers converted knowledge authoring and the read-only handoff-check command, and it registers no review-record-comparison command. [103]
+- The current umbrella parser registers converted knowledge authoring, `curate`, and the read-only handoff-check command, and it registers no review-record-comparison command. [103]
 - The composition root's adapters for the review, the entry list, the source-content read, the tree view and the knowledge reader, each bound to this configuration. [193]
 - The repeatable saved launch call contains the agent identity, workspace, first-message state, parent identity and configured task tool-server binding. [229]
 - It supplies the owner's shutdown to the app. [241]
@@ -516,6 +520,7 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - Fresh create checks the reported provider and requested model, effort and features. Create and adoption record the normalized host mode alongside the request. [407]
 - A step-up row contributes its mode on its effective harness. An explicit launcher mode wins, and if no named mode applies the host default requires known modes and an advertised value. Otherwise no mode is sent. [408]
 - Window-scoped provider-limit suppression persists `recordedAt` and suppressions in `provider-limit-suppressions.json` via `serving/paseo/provider_limit_suppressions.py` and `provider_limits.py`, hooks bound live tool calls off-loop in `mcp/server.py`, and exposes `agents-remember provider-limits` (`status`, `suppress`, `unsuppress`) via `cli/__main__.py` and `cli/provider_limit_hold.py`. [431]
+- `cli/curate.py` (`add_arguments`, `run`) is registered via `cli/__main__.py._register_curation_commands` to run one leaf's 4-stage guided curation in-process without starting an MCP server. [451]
 - An eligible settled empty step-up retains its ordinary retryable call. If the recorded native Antigravity agent is absent, Retry settles the refusal and drops the call. [335]
 - **Retained historical source account — superseded by the current route account:** Baseline adoption commits memory content and returns a cache observation. Source caption: `adopt_initial_baseline` `memory_content_commit` [158]
 - The current task registration surface mounts task_reopen through _register_task_reopen_tools and delegates the call to its payload owner. [285]

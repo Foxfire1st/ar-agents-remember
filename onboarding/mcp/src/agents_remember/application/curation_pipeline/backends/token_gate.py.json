@@ -3,45 +3,51 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e58d594032db6d73746b0b1e1f8c64c500e26a2d",
-        "content": "sha256:191b41449f2ea6d5e2459bfd5308518d6bbbdcb9e02ad4a7abbb48915c8c6c14",
+        "blob": "bf1e7fa3b4a60c67b893898835bdcc3d82ea7094",
+        "content": "sha256:3029832e0a510abce93005bdc0c078bd5d800c74865a2df748090a0ffa676a79",
         "locator": {
           "kind": "symbol",
-          "name": "compute_verbatim_synth_cap"
+          "name": "check_request_budget"
         }
       },
-      "id": "RLZ-8445HS",
+      "id": "RLZ-8WPBZ3",
       "invariant": "INV-BP59VR",
       "origin": {
-        "handoffEntry": "261210-GCP-L1 / L1-R1-F06+F07+F09",
-        "leaf": "261210-GCP-L1"
+        "handoffEntry": "E-BP59VR",
+        "leaf": "261210-GCP-L3"
       },
-      "rationale": "Defaults overhead_tokens to 0 so direct HTTP servers pay no harness overhead and clamps known windows smaller than the floor to available room.",
+      "rationale": "Checks system, prefix, and user tokens against prompt budget and returns fail-closed slice_overflow without truncating.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "bf1e7fa3b4a60c67b893898835bdcc3d82ea7094",
+        "content": "sha256:9d0550b4e2493cb690115fc0caec980cd124fa445d5dcb2ad9d5ec9b853496b8",
+        "locator": {
+          "kind": "symbol",
+          "name": "compute_prompt_budget"
+        }
+      },
+      "id": "RLZ-SSM7AT",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "E-BP59VR",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Computes single fail-closed prompt budget from required max_context with 4,096 margin, >=8,192 floor, and no 160K ceiling.",
       "role": "primary-authority"
     }
   ],
   "references": {
     "1": {
-      "note": "`count_tokens` uses vendored `o200k_base` with a deterministic 4-char/token fallback, and `compute_verbatim_synth_cap` defaults overhead to 0 while bounding small known windows to available room.",
+      "note": "`count_tokens`, `compute_prompt_budget`, `check_request_budget`, and `profile_fingerprint_with_digest` enforce offline token counting, fail-closed prompt budgets (`>= 8,192`, `4,096` margin, no 160K ceiling), pre-call `slice_overflow` refusal, and canonical profile fingerprinting.\n\nAnchor: `count_tokens`; `compute_prompt_budget`; `check_request_budget`; `profile_fingerprint_with_digest`",
       "targets": [
         {
           "anchor": {
-            "blob": "e58d594032db6d73746b0b1e1f8c64c500e26a2d",
-            "content": "sha256:bd8e1367af79aa22c082cc3da85e9b6fb164eef4262a70ece919cf3774a662bd",
+            "blob": "bf1e7fa3b4a60c67b893898835bdcc3d82ea7094",
+            "content": "sha256:9f0fb5869a0a8f088d70c3372b2b9105ac913a0bcc416f95c7609542d4e796da",
             "locator": {
-              "kind": "symbol",
-              "name": "count_tokens"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e58d594032db6d73746b0b1e1f8c64c500e26a2d",
-            "content": "sha256:191b41449f2ea6d5e2459bfd5308518d6bbbdcb9e02ad4a7abbb48915c8c6c14",
-            "locator": {
-              "kind": "symbol",
-              "name": "compute_verbatim_synth_cap"
+              "kind": "file"
             }
           },
           "kind": "code"

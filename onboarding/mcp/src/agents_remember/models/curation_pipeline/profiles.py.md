@@ -10,7 +10,7 @@ Defines the immutable rank-2 profile dataclasses (`HostSeatProfileConfig`, `Open
 
 ## Code Commentary
 
-Separates `HostSeatProfileConfig` (`kind="host_seat"`, `reuse_session=False`, `harness_overhead_tokens=DEFAULT_HARNESS_OVERHEAD_TOKENS`, `timeout_seconds=DEFAULT_TIMEOUT_SECONDS`) from `OpenAICompatProfileConfig` (`kind="openai_compatible"`, `max_tokens=DEFAULT_MAX_TOKENS`, `api_key_env=None`, `extra_body={}`, `timeout_seconds=DEFAULT_TIMEOUT_SECONDS`) via frozen slotted dataclasses. Imports the three default constants from rank-1 `kernel._agentic_settings_core` so defaults have one authoritative definition without any `kernel -> models` dependency.
+Separates `HostSeatProfileConfig` (`kind="host_seat"`, required `max_context: int`, `reuse_session=True`, `max_tokens=DEFAULT_MAX_TOKENS`, `max_items_per_batch=None` with `effective_max_items_per_batch` defaulting to `DEFAULT_MAX_ITEMS_PER_BATCH_HOST_SEAT = 16`, `harness_overhead_tokens=DEFAULT_HARNESS_OVERHEAD_TOKENS`, `timeout_seconds=DEFAULT_TIMEOUT_SECONDS`) from `OpenAICompatProfileConfig` (`kind="openai_compatible"`, required `max_context: int`, `max_tokens=DEFAULT_MAX_TOKENS`, `max_items_per_batch=None` with `effective_max_items_per_batch` defaulting to `DEFAULT_MAX_ITEMS_PER_BATCH_OPENAI = 4`, `api_key_env=None`, `extra_body={}`, `timeout_seconds=DEFAULT_TIMEOUT_SECONDS`) via frozen slotted dataclasses. Imports all five default constants from rank-1 `kernel._agentic_settings_core` so defaults have one authoritative definition without any `kernel -> models` dependency.
 
 ## Relationships
 
@@ -18,4 +18,4 @@ Imports default constants from `kernel._agentic_settings_core`; constructed from
 
 ## Evidence
 
-- `HostSeatProfileConfig` and `OpenAICompatProfileConfig` separate backend-specific fields and import single-owned defaults from `kernel._agentic_settings_core`. [1]
+- `HostSeatProfileConfig` and `OpenAICompatProfileConfig` require `max_context`, default `reuse_session=True` on host seats, expose `effective_max_items_per_batch`, and import all five single-owned defaults from `kernel._agentic_settings_core`. [1]

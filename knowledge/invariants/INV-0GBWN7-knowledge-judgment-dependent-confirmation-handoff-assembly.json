@@ -5,18 +5,19 @@
       "guarded_by_test",
       "family_guarantee"
     ],
-    "justification": "Spans assembler_repair.py, phases/phase3_dependents.py, phases/phase4_alignments.py, and phases/phase2_map_reduce.py, is proven by hermetic tests, and enforces AR schema fidelity and flip-ban integrity."
+    "justification": "Spans batching.py, prompts.py, stage2_knowledge.py, stage2_knowledge_validation.py, stage2_relations.py, stage2_relations_validation.py, alignments.py, stage3_publish.py, stage3_mqc.py, and stage3_rejudge.py, is proven by hermetic stage and writer-parity test suites, and enforces AR schema fidelity and flip-ban integrity."
   },
-  "applicability": "Every Phase 2 knowledge judgment, Phase 3 dependent confirmation, Phase 4 handoff commit/alignment, and Phase 5 MQC/coherence repair in application/curation_pipeline/.",
+  "applicability": "Every Stage 2A/2B knowledge, family, membership, dependent, and generic worklist judgment and every Stage 3 alignment, commit, MQC repair, rejudgment, and coherence step in application/curation_pipeline/.",
   "conditions": [
-    "apply_repair_patch_guarded snapshots baseline dispositions and rejects direct, whitespace-padded, or multi-round remove-then-reupsert silent disposition flips while returning requested fresh rejudgments.",
-    "sanitize_dependent_record strips writer-owned fields recursively and emits canonical AR stands_on_patch.remove target descriptors for unresolvable links.",
-    "align_kb_revision_kept_rows delegates kept-revision checks to AR's invariant_revision_violation, strips all clause meaning keys including supersedes, and backfills kept scope fields.",
-    "run_phase2b_map_reduce bounds oversized Phase 2b slices within compute_phase2b_verbatim_synth_cap and aborts fail-closed with SLICE_OVERFLOW if verbatim synthesis still exceeds budget."
+    "batching.pack_batches and execute_batched_items enforce input budget, 45% output cap, and backend.max_items_per_batch (raising SLICE_OVERFLOW fail-closed on single-item overflow) with uniform max_reasks=1 bounded single-item re-ask across Stage 2 (_reask_single_item) and Stage 3 (stage3_writer_repair_reask, stage3_fresh_rejudgment_reask).",
+    "prompts.CANONICAL_VOCABULARIES and Stage 2-3 validators source key sets directly from AR modules (stands_on_patch, history, effect, record_keep) pinned by prompt-vs-writer parity tests, validate per-item entries and patches through AR's read_handoff_shapes (stage2_knowledge_validation, stage3_mqc), and enforce pipeline-owned subject, examined (stored INV-* IDs only), and keep (deterministic keep=['statement'] on unchanged-statement attach/extended plus sanitize_keep_row).",
+    "stage2_knowledge and stage2_knowledge_validation enforce the attach and same_file evidence grounding rule via validate_quote_grounding (requiring verbatim diff_quote and record_quote substrings grounded in the file diff and stored record corpus, deterministically downgrading ungrounded same_file and unexplained-hunk attach decisions).",
+    "alignments.py enforces canonical AR closure invariants: align_kb_revision_kept_rows (via invariant_revision_violation), sanitize_dependent_record (recursive writer-owned field stripping including nested update/anchor dicts), sync_attached_invariant_covers, sync_family_member_routes, and align_unreanchored_moved_rows.",
+    "apply_repair_patch_guarded, flip-ban-guarded post-patch alignments, and stage3_mqc._stage_and_commit_mqc_patch preserve baseline_dispositions precedence, reject silent direct, padded, or multi-round disposition flips while routing authorized changes through bounded _execute_rejudgments (capped at 8 per round), and promote deep-copied MQC patches only after write_handoff(commit=True) succeeds."
   ],
   "exclusions": [
-    "Authorized disposition changes produced by a fresh Phase 2b rejudgment call logged via ProvenanceLedger.record_flip.",
-    "Deterministic alignment flips recorded by align_unreanchored_moved_rows (fresh_call_id='deterministic_alignment') and deterministic existing-family route extensions by sync_family_member_routes."
+    "Authorized disposition changes produced by a fresh Stage 2A single-invariant rejudgment logged via ProvenanceLedger.record_flip.",
+    "Pre-repair deterministic alignment updates recorded in ProvenanceLedger.deterministic_alignments when allow_disposition_flip is enabled before Stage 3 baseline snapshot."
   ],
   "id": "INV-0GBWN7",
   "origin": {
@@ -30,20 +31,20 @@
     "leaf": "261210-GCP-L2",
     "task": "261210-GCP"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Knowledge judgment, dependent confirmation, handoff assembly, and MQC/coherence repair enforce canonical AR effect/cover/stands_on_patch/admission schemas, verbatim quote grounding, multi-round disposition-flip blocking, and fresh rejudgment provenance.",
+  "statement": "Stages 2-3 enforce dual-bound coarse batching (prompt budget, 45% output budget, and profile maxItemsPerBatch with fail-closed SLICE_OVERFLOW and uniform max_reasks=1 bounded single-item re-ask), AR-sourced canonical vocabularies and key sets with prompt-vs-writer parity tests, pipeline-owned subject, examined, and keep normalization, per-item read_handoff_shapes validation, substring-exact quote grounding on same_file and unexplained-hunk attach decisions (downgrading ungrounded claims), deterministic closure alignments, transactional copy-and-promote MQC commits, multi-round baseline-anchored disposition-flip blocking, and bounded fresh rejudgment provenance.",
   "supersedes": [],
-  "title": "Handoff assembly, dependents, and repair enforce AR schemas and flip bans",
+  "title": "Stages 2-3 enforce dual-bound batching, AR schemas, and flip bans",
   "writer": {
-    "at": "2026-12-11T01:08:57+01:00",
+    "at": "2026-12-12T11:11:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L2",
+    "leaf": "261210-GCP-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+    "seat": "26121203-0001-4000-8000-261212000002",
     "task": "261210-GCP"
   }
 }

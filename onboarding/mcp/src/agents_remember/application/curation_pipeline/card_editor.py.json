@@ -3,8 +3,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
-        "content": "sha256:436e885edc22408bedf1e7648229f826a4621e1d2bc71f3999d922be8cc711b5",
+        "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
+        "content": "sha256:2b2bf9b3534e253575b264952982441f3336f7d4b895099e1154bb65afc0a31f",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_preserved_structure"
+        }
+      },
+      "id": "RLZ-4FQRXQ",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Validates marker preservation, H1 preservation, duplicate re-authored refs, citation-cell sources, and table structure via AR parsers.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
+        "content": "sha256:d42cd83dfb3edf47644d55f379dd5422ba45b3d494318ca01071be2c85b1aa3c",
+        "locator": {
+          "kind": "symbol",
+          "name": "index_heading_sections"
+        }
+      },
+      "id": "RLZ-JX1S05",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Indexes ## heading sections via AR overview/fence rules for output-bounded large-card batching without slicing.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
+        "content": "sha256:8ff35551287d9be3db0ac3d3026c89e3c0a0661515515f46f1c19c46cfa24f13",
         "locator": {
           "kind": "symbol",
           "name": "relocate_overview_r80_7_citations"
@@ -18,30 +54,36 @@
       },
       "rationale": "relocate_overview_r80_7_citations uses scan_overview and find_markers, deduplicates multi-marker lines, and returns the original text unchanged unless marker identity and R80.7 checks both pass.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
+        "content": "sha256:53f8eb99621e89d937f7b1d9d6dfc559fba778dcd26b97d5a14ef0a1cce63c68",
+        "locator": {
+          "kind": "symbol",
+          "name": "apply_targeted_hunks"
+        }
+      },
+      "id": "RLZ-YG24QA",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Applies verbatim targeted {find, replace} hunks fail-closed with full-card structure verification.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`extract_citation_markers`, `extract_headings`, `apply_targeted_hunks`, and `apply_full_card_write` enforce marker preservation and table validity using AR parsers.",
+      "note": "`extract_citation_markers`, `index_heading_sections`, `apply_targeted_hunks`, `apply_full_card_write`, and `verify_preserved_structure` enforce marker preservation, citation-source checks, and table validity using AR parsers.\n\nAnchor: `extract_citation_markers`; `index_heading_sections`; `apply_targeted_hunks`; `verify_preserved_structure`",
       "targets": [
         {
           "anchor": {
-            "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
-            "content": "sha256:1d3e6b9901f0ecead96d64bc955e4763b2cf4b497c079369990120815c0d0b38",
+            "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
+            "content": "sha256:84cfc117e90b215de9f5644ab54d3a965fd4e4471f8e86b1dad1654dee6b59f6",
             "locator": {
-              "kind": "symbol",
-              "name": "extract_citation_markers"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
-            "content": "sha256:ad28bd2d80c9ae9a16039df2004e2be18dc5cac39aedbedece1e05da42eedfc2",
-            "locator": {
-              "kind": "symbol",
-              "name": "apply_targeted_hunks"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -49,26 +91,14 @@
       ]
     },
     "2": {
-      "note": "`check_overview_citations_at_end` and `relocate_overview_r80_7_citations` validate and relocate overview citations fail-closed using `scan_overview` and `find_markers`.",
+      "note": "`check_overview_citations_at_end` and `relocate_overview_r80_7_citations` validate and relocate overview citations fail-closed using `scan_overview` and `find_markers`.\n\nAnchor: `check_overview_citations_at_end`; `relocate_overview_r80_7_citations`",
       "targets": [
         {
           "anchor": {
-            "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
-            "content": "sha256:b003682253cdb963068f70fa0f126cf3d65c46f3caaca61013e2cc62263bd039",
+            "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
+            "content": "sha256:84cfc117e90b215de9f5644ab54d3a965fd4e4471f8e86b1dad1654dee6b59f6",
             "locator": {
-              "kind": "symbol",
-              "name": "check_overview_citations_at_end"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
-            "content": "sha256:436e885edc22408bedf1e7648229f826a4621e1d2bc71f3999d922be8cc711b5",
-            "locator": {
-              "kind": "symbol",
-              "name": "relocate_overview_r80_7_citations"
+              "kind": "file"
             }
           },
           "kind": "code"

@@ -1,0 +1,21 @@
+# mcp/src/agents_remember/application/curation_pipeline/stage2_relations_validation.py
+
+## Governing Overview
+
+[Application overview](../overview.md)
+
+## Purpose
+
+Validates Stage 2B family rows, membership assignments, dependent document confirmation/deferral payloads and `stands_on_patch` descriptors, and generic worklist history rows before draft registration.
+
+## Code Commentary
+
+`_validate_family_reply` and `_validate_family_history_row` verify family dispositions, `effect` requirements on `changed` families, complete `examined[]` coverage against stored members (`_stored_family_member_ids`), and valid `membership:<INV-ID>` `no_family` / assignment replies. `_validate_dependent_reply` and `_validate_stands_on_patch` validate dependent actions (`confirm`, `skip_deferred_unedited`, `retire`, `redefer`), require model-chosen `effect` on `changed` record rows (`_validate_record_row_effect`), and check `stands_on_patch` targets via `application.knowledge_writer.stands_on_patch.parse_patch_target`. `_validate_generic_reply` and `_validate_generic_record_row` enforce canonical schemas on reconsiderations, weaknesses, link targets, planned effects, and touched records.
+
+## Relationships
+
+Companion validation module imported and re-exported by `stage2_relations.py`.
+
+## Evidence
+
+- `_validate_family_reply`, `_validate_dependent_reply`, `_validate_stands_on_patch`, and `_validate_generic_reply` enforce AR family, membership, dependent patch, and generic row schemas before draft registration. [1]

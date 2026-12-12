@@ -6,17 +6,17 @@
 
 ## Purpose
 
-Builds model-agnostic structured prompts for Phases 0–5 from AR's shipped curator skill texts (`PINNED_SKILL_FILES`) and computes `templateSha256`.
+Builds the canonical JSON-pipeline system contract (generating closed AR vocabularies directly from AR model/writer literals), scrubs paths/digests/UUIDs/timestamps for deterministic prompts (`sanitize_prompt_text`, `sanitize_prompt_value`), and renders structured prompts for Stages 1–3.
 
 ## Code Commentary
 
-`resolve_pinned_skill_root` locates the shipped `l-01-agent-lifecycles` skill corpus (or caller-pinned override), `load_verbatim_skill_docs` reads the four pinned curator reference docs verbatim into `build_static_system_prompt`, and `compute_template_sha256` hashes the corpus for `run_provenance.json`. Phase prompt builders cover Phase 1 cards, Phase 2a unexplained hunks, Phase 2b same-file/invariant/hunk-map/proof-map/sidecar-map/synthesis prompts (wiring `realization_entries`, `verified_tests`, and `shared_has_verified_tests`), Phase 2c/2d/2e, Phase 3 dependents (requiring `fields.confirmed.task`), Phase 4/5 repair patches, and Phase 5 coherence judgments.
+`CANONICAL_VOCABULARIES` derives closed effect, disposition, locator, `stands_on_patch`, and admission vocabularies directly from `models.knowledge_files` and `application.knowledge_writer.stands_on_patch` instead of loading raw skill Markdown from disk. `build_system_contract` renders the compact JSON-only contract and `contract_sha256` fingerprints it for `run_provenance.json`. `sanitize_prompt_text` and `sanitize_prompt_value` strip host paths, temp roots, hex digests (preserving `hunk:` subjects), UUIDs, and ISO timestamps across all stage and repair prompts so prompts remain byte-identical across worktree roots. Stage builders cover Stage 1 cards (`build_stage1_cards_prompt`), Stage 2A knowledge (`build_stage2a_knowledge_prompt`), Stage 2B relations/dependents/generic (`build_stage2b_prompt`), Stage 3 writer/MQC repair (`build_stage3_repair_prompt`), and Stage 3 coherence (`build_stage3_coherence_prompt`).
 
 ## Relationships
 
-Uses `config.PINNED_SKILL_FILES` and `prompt_requests`. Called by `orchestrator.py` and `phases/*`.
+Imports canonical vocabularies from `models.knowledge.effect`, `models.knowledge_files.{history,history_consolidation,records,shapes}`, and `application.knowledge_writer.{handoff,record_keep,stands_on_patch}`. Called by `orchestrator.py`, `batching.py`, `stage1_cards.py`, `stage1_card_repair.py`, `stage2_knowledge.py`, `stage2_relations.py`, `stage3_publish.py`, `stage3_mqc.py`, `stage3_coherence.py`, and `stage3_rejudge.py`.
 
 ## Evidence
 
-- `build_static_system_prompt`, `resolve_pinned_skill_root`, and `compute_template_sha256` load and fingerprint the pinned curator skill corpus. [1]
-- Structured phase prompt builders render diffs, verified tests, and AR schema rules for Phases 1–5 including Step 3C map-reduce prompts. [2]
+- `CANONICAL_VOCABULARIES`, `build_system_contract`, `contract_sha256`, and `sanitize_prompt_value` generate AR-literal contracts and deterministic root-scrubbed prompt inputs. [1]
+- Structured prompt builders render Stage 1 cards, Stage 2A knowledge, Stage 2B relations/dependents, Stage 3 repair, and Stage 3 coherence prompts. [2]

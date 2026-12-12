@@ -3,7 +3,43 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fec54d0de31162c360fdcf4e95c653a81832aab0",
+        "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
+        "content": "sha256:e6936578dd45b15a8043f01e3fd9217ff8ff15347b070c8e15a0b31474f6dfb3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_parse_host_seat"
+        }
+      },
+      "id": "RLZ-1BXFVY",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "E-H2CWNN",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Requires positive maxContext, defaults reuseSession to True, and parses optional maxTokens and maxItemsPerBatch.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
+        "content": "sha256:5373730898884671e34d279ad588f04bd9d220f4296e6cc2b60ed982b66d3a83",
+        "locator": {
+          "kind": "symbol",
+          "name": "_parse_openai_compatible"
+        }
+      },
+      "id": "RLZ-B5ZGXM",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "E-H2CWNN",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Requires positive maxContext and parses optional maxItemsPerBatch alongside baseUrl, model, and extraBody.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
         "content": "sha256:74b2e219b5799f79ec7794fbfd6baac123b06f85ed6efe4929664b0533471790",
         "locator": {
           "kind": "symbol",
@@ -26,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fec54d0de31162c360fdcf4e95c653a81832aab0",
+            "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
             "content": "sha256:37a542051054cc772afbd2e7670eacd9522841373cd23e283e775356f0e73cdf",
             "locator": {
               "kind": "symbol",
@@ -37,7 +73,7 @@
         },
         {
           "anchor": {
-            "blob": "fec54d0de31162c360fdcf4e95c653a81832aab0",
+            "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
             "content": "sha256:74b2e219b5799f79ec7794fbfd6baac123b06f85ed6efe4929664b0533471790",
             "locator": {
               "kind": "symbol",
@@ -48,7 +84,7 @@
         },
         {
           "anchor": {
-            "blob": "fec54d0de31162c360fdcf4e95c653a81832aab0",
+            "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
             "content": "sha256:9de47ccca7814945435012f33ef2ae7dbc0a32e7b28b3fa1ff2a7e6ce40f3644",
             "locator": {
               "kind": "symbol",

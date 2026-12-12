@@ -24,12 +24,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3fb47d1253c2ad5bb4645d2ca8d7b58f5be4c746",
+            "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
             "content": "sha256:f2f7882c560a46435e5dc6a031595cd7f97f4385083121decc311cfead18b409",
             "locator": {
-              "end": 776,
+              "end": 786,
               "kind": "line_range",
-              "start": 776
+              "start": 786
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -74,16 +74,16 @@
       ]
     },
     "14": {
-      "note": "The lifecycle catalog lists mcp/tests/test_closeout_projection_source_classification.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/curator_coherence_test_support.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, and mcp/tests/writer_worklist_test_support.py.",
+      "note": "The lifecycle catalog lists mcp/tests/test_closeout_projection_source_classification.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/curator_coherence_test_support.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, and mcp/tests/writer_worklist_test_support.py.\n\nAnchor: \"test_closeout_projection_source_classification.py\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c2d1c925585c91e6d9d57d7736dad25397dde895",
+            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
             "content": "sha256:f2f7882c560a46435e5dc6a031595cd7f97f4385083121decc311cfead18b409",
             "locator": {
-              "end": 208,
+              "end": 209,
               "kind": "line_range",
-              "start": 208
+              "start": 209
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -91,12 +91,12 @@
         },
         {
           "anchor": {
-            "blob": "c2d1c925585c91e6d9d57d7736dad25397dde895",
+            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
             "content": "sha256:f2f7882c560a46435e5dc6a031595cd7f97f4385083121decc311cfead18b409",
             "locator": {
-              "end": 1340,
+              "end": 1377,
               "kind": "line_range",
-              "start": 1340
+              "start": 1377
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -104,12 +104,12 @@
         },
         {
           "anchor": {
-            "blob": "c2d1c925585c91e6d9d57d7736dad25397dde895",
+            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
             "content": "sha256:f2f7882c560a46435e5dc6a031595cd7f97f4385083121decc311cfead18b409",
             "locator": {
-              "end": 2840,
+              "end": 2877,
               "kind": "line_range",
-              "start": 2840
+              "start": 2877
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -117,12 +117,12 @@
         },
         {
           "anchor": {
-            "blob": "c2d1c925585c91e6d9d57d7736dad25397dde895",
+            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
             "content": "sha256:f2f7882c560a46435e5dc6a031595cd7f97f4385083121decc311cfead18b409",
             "locator": {
-              "end": 5566,
+              "end": 5612,
               "kind": "line_range",
-              "start": 5566
+              "start": 5612
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

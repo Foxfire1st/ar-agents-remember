@@ -1,28 +1,35 @@
 {
   "path": "mcp/src/agents_remember/application/curation_pipeline/assembler.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "d64ed939a0f7c25637c8d1c32998dc3dc662b31f",
+        "content": "sha256:47736fa04fddffec3ae34a475d73af157940a1e06e477a6a3d3e1109867be275",
+        "locator": {
+          "kind": "symbol",
+          "name": "apply_repair_patch_guarded"
+        }
+      },
+      "id": "RLZ-8MGHSM",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Enforces multi-round baseline-anchored disposition-flip blocking across repair patches.",
+      "role": "primary-authority"
+    }
+  ],
   "references": {
     "1": {
-      "note": "`namespace_call_entries`, `detect_cross_phase_conflicts`, `sanitize_and_validate_strict_handoff`, and `write_strict_handoff` enforce strict three-section handoffs backed by provenance coverage.",
+      "note": "`HandoffDraft`, `ProvenanceLedger`, `namespace_call_entries`, `apply_repair_patch_guarded`, and `write_strict_handoff` enforce strict three-section handoffs, multi-round disposition-flip blocking, and provenance coverage.\n\nAnchor: `HandoffDraft`; `ProvenanceLedger`; `namespace_call_entries`; `apply_repair_patch_guarded`; `write_strict_handoff`",
       "targets": [
         {
           "anchor": {
-            "blob": "0f17ef3d3f6031ce2e75632529311d09ef373cd7",
-            "content": "sha256:4586862c38b820d0c7ee2b19164eb272d0b18df20365b7ba12e9de5b8adc9a71",
+            "blob": "d64ed939a0f7c25637c8d1c32998dc3dc662b31f",
+            "content": "sha256:6ab46c4b734e101c44ccf5dd01c28d8ae3f4d40b3eddb46e4a5b7c9e46f38acb",
             "locator": {
-              "kind": "symbol",
-              "name": "namespace_call_entries"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "0f17ef3d3f6031ce2e75632529311d09ef373cd7",
-            "content": "sha256:8bc683acc8b23e3fa6052c6afb5832e8217a7c3ad0982f5f08172ede4aefe08c",
-            "locator": {
-              "kind": "symbol",
-              "name": "sanitize_and_validate_strict_handoff"
+              "kind": "file"
             }
           },
           "kind": "code"

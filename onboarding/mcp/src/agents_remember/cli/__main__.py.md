@@ -10,7 +10,7 @@
 that dispatches subcommands. Its subcommands include `dashboard`, `memory-citations`,
 `memory-backfill`, `memory-briefs`, `handoff-check`, `knowledge-ingest`, `knowledge-bootstrap`, `knowledge-format`,
 `knowledge-convert`, `knowledge-convert-states`, `knowledge-validate`, `knowledge-index`, `knowledge-worklist`, `knowledge-routes`,
-`knowledge-census`, `knowledge-copies`, `languages`, `explainer-browser`, `tool-log-stats` (MIK-R108 rule 8), `paseo`, `provider-limits`, `upgrade-user-settings` and `removed-stores` — and
+`knowledge-census`, `knowledge-copies`, `curate`, `languages`, `explainer-browser`, `tool-log-stats` (MIK-R108 rule 8), `paseo`, `provider-limits`, `upgrade-user-settings` and `removed-stores` — and
 further CLI adapters slot in as subparsers. Backed by the
 `agents-remember = agents_remember.cli.__main__:main` console script.
 
@@ -33,6 +33,7 @@ each subparser through its adapter's own `add_arguments`. Finite commands dispat
 `knowledge_routes.add_arguments`/`knowledge_routes.run`,
 `knowledge_census.add_arguments`/`knowledge_census.run`,
 `knowledge_copies.add_arguments`/`knowledge_copies.run`,
+`curate.add_arguments`/`curate.run` (registered under `_register_curation_commands` to run one leaf's 4-stage guided curation in-process),
 `languages.add_arguments`/`languages.run` (registered under `_register_memory_commands` to scan repository languages and warm pinned wheels in the external grammar cache),
 `explainer_browser.add_arguments`/`explainer_browser.run`,
 `paseo_runtime.add_arguments`/`paseo_runtime.run`, `provider_limit_hold.add_arguments`/`provider_limit_hold.run` and
@@ -169,9 +170,10 @@ Source: mcp/src/agents_remember/cli/__main__.py
 - **The `knowledge-routes` subparser: the read-only family route report with the mechanical suggestion.** [13]
 - **The `knowledge-census` subparser: the migration census’s inventory and report.** [14]
 
-- Frozen implementation of build_parser supporting the stated file behavior. [16]
+- Frozen implementation of `build_parser` supporting the stated file behavior (delegating to four registration helpers: memory, knowledge, curation, and runtime). [16]
 
 - The `dashboard` subcommand adapter this dispatches to. [1]
-- Frozen implementation of main supporting the stated file behavior. [17]
-- The runtime-command registry registers `provider-limits` and `upgrade-user-settings` with their adapters; `handoff-check` is registered separately in the knowledge-command registry. [18]
+
+- Frozen implementation of `main` supporting the stated file behavior. [17]
+- The runtime-command registry registers `provider-limits` and `upgrade-user-settings` with their adapters; `handoff-check` is registered separately in the knowledge-command registry, and `curate` is registered under `_register_curation_commands`. [18]
 - Registers `memory-briefs` under `_register_memory_commands` to refresh derived `briefs/` in a converted external memory checkout. [26]

@@ -565,12 +565,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92d66d103c5ea915238eb0f36c91fbcb9fa792a2",
+            "blob": "613f80125dc184c289bb2e68884f195b921d25bc",
             "content": "sha256:c9470bbab7b8712d7c1d5dd77965714b9fb53122acf04a784b0677823ced2286",
             "locator": {
-              "end": 365,
+              "end": 372,
               "kind": "line_range",
-              "start": 362
+              "start": 369
             },
             "path": "docs/host.md"
           },

@@ -6,11 +6,11 @@
     ],
     "justification": "Spans agentic_settings.py, _agentic_settings_curator.py, and _agentic_settings_core.py, keeping repository layers from steering pipeline endpoints/keys and preventing NaN/Infinity timeouts or kernel->models layer violations."
   },
-  "applicability": "Parsing and repository-layer validation of orchestration.curatorPipeline and its shared default constants.",
+  "applicability": "User-layer parsing, repository-layer refusal, profile adapter construction, and shared default constants for orchestration.curatorPipeline.",
   "conditions": [
     "Repository-authored settings layers carrying curatorPipeline are refused by _refuse_repository_role_authority.",
-    "timeoutSeconds requires a finite positive number and required strings reject whitespace-only values.",
-    "DEFAULT_HARNESS_OVERHEAD_TOKENS, DEFAULT_MAX_TOKENS, and DEFAULT_TIMEOUT_SECONDS live once in kernel/_agentic_settings_core.py with zero kernel->models edges."
+    "Both host_seat and openai_compatible require positive integer maxContext, accept optional positive integer maxItemsPerBatch, validate finite positive timeoutSeconds, and reject whitespace-only required strings; host_seat defaults reuseSession to True and accepts optional positive maxTokens.",
+    "DEFAULT_HARNESS_OVERHEAD_TOKENS, DEFAULT_MAX_TOKENS (16,384), DEFAULT_TIMEOUT_SECONDS, DEFAULT_MAX_ITEMS_PER_BATCH_OPENAI (4), and DEFAULT_MAX_ITEMS_PER_BATCH_HOST_SEAT (16) live once in kernel/_agentic_settings_core.py with zero kernel->models edges."
   ],
   "exclusions": [
     "KNOWN_ROLE_KNOB_FIELDS and default_agentic_settings_seed(), which remain unchanged by orchestration.curatorPipeline."
@@ -27,20 +27,20 @@
     "leaf": "261210-GCP-L1",
     "task": "261210-GCP"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "orchestration.curatorPipeline is parsed user-layer-only in kernel with finite positive bounds, non-blank required strings, single-owned default constants in kernel/_agentic_settings_core.py, zero new kernel->models edges, and unmodified KNOWN_ROLE_KNOB_FIELDS and default_agentic_settings_seed().",
+  "statement": "orchestration.curatorPipeline is parsed user-layer-only in kernel requiring positive finite maxContext on both host_seat and openai_compatible profiles, defaulting host_seat reuseSession to true, validating optional positive maxItemsPerBatch and finite positive bounds, single-owning all five default constants in kernel/_agentic_settings_core.py with zero kernel->models edges, and leaving KNOWN_ROLE_KNOB_FIELDS and default_agentic_settings_seed() unmodified.",
   "supersedes": [],
   "title": "orchestration.curatorPipeline is user-layer-only with single defaults",
   "writer": {
-    "at": "2026-12-10T20:07:18+01:00",
+    "at": "2026-12-12T10:40:25+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L1",
+    "leaf": "261210-GCP-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121003-0001-4000-8000-261210000001",
+    "seat": "26121203-0001-4000-8000-261212000002",
     "task": "261210-GCP"
   }
 }

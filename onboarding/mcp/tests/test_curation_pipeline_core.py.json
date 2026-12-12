@@ -3,181 +3,152 @@
   "proves": [
     {
       "anchor": {
-        "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-        "content": "sha256:34170f9fae9f819039ac1956dc0fe75d89c27ee2c210c8aedc2f9e0a7b424586",
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:5fba706002e57ede606167f2db890632f6faf2f87414cb5d7a143246dd5c7235",
         "locator": {
           "kind": "symbol",
-          "name": "CardEditorTests.test_overview_relocation_fences_and_table_wrapping"
+          "name": "test_alignments_keep_covers_kb_revision_and_family_routes"
         }
       },
-      "facet": "Proves R80.7 multi-marker deduplication, fenced heading safety, glued citation table separation, and headerless 3-column table wrapping.",
-      "id": "PRF-21YRMY",
-      "invariant": "INV-YAWCR1",
+      "facet": "Proves deterministic keep, attached cover, K_B revision, and family-route alignments.",
+      "id": "PRF-BXZ80F",
+      "invariant": "INV-0GBWN7",
       "origin": {
-        "handoffEntry": "261210-GCP-L2/card-editor-and-phase1-validation",
-        "leaf": "261210-GCP-L2"
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
       }
     },
     {
       "anchor": {
-        "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-        "content": "sha256:c99777545d89a62d8103060072a813c4ab08c77561480e44d75a22d67163d5ab",
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:edcd372764778e12b2246dcbb36439ba21214946801651d0acfb89578a564e43",
         "locator": {
           "kind": "symbol",
-          "name": "RealBridgeIntegrationTests.test_real_bridge_and_pipeline_run_against_a_real_contract"
+          "name": "test_ar_bridge_structured_mqc_extraction_no_markdown_scraping"
         }
       },
-      "facet": "Proves InProcessARBridge executes real citation_fix, route_index_refresh, bundle build, and run_curation_pipeline end to end against a real temporary AR leaf contract.",
-      "id": "PRF-6ANSGW",
+      "facet": "Proves extract_structured_mqc_findings reads structured dicts directly without scraping Markdown tables.",
+      "id": "PRF-EJT6J7",
       "invariant": "INV-4C4TPB",
       "origin": {
-        "handoffEntry": "261210-GCP-L2/in-process-bridge-and-orchestrator",
-        "leaf": "261210-GCP-L2"
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
       }
     },
     {
       "anchor": {
-        "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-        "content": "sha256:52ec9416949fc4bb28f0494591cc8c93129aa58e0a73f8f7367a278110295a27",
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:23a4e00be7fefe800875421b66501185403ceafd5b37314cf4251e8027d7ae78",
         "locator": {
           "kind": "symbol",
-          "name": "GuidedCurationClosureTests.test_phase2_grounding_covers_and_retry_provenance"
+          "name": "test_assembler_strict_handoff_namespacing_and_flip_ban"
         }
       },
-      "facet": "Proves ungrounded changed claims downgrade to moved with canonical covers and failed_quote_kind='both', _merge_covers separates stored id and handoff covers, and Phase 2b retry stamps the winning call_id without mutating the first call while forwarding default max_tokens.",
-      "id": "PRF-9SAD9H",
+      "facet": "Proves strict three-section handoff validation, call namespacing, and multi-round flip blocking.",
+      "id": "PRF-FG5792",
       "invariant": "INV-0GBWN7",
       "origin": {
-        "handoffEntry": "261210-GCP-L2/phase2-3-4-5-schema-and-flip-guards",
-        "leaf": "261210-GCP-L2"
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
       }
     },
     {
       "anchor": {
-        "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-        "content": "sha256:3b9915ddf74461c64fb27ff0d035b4b15f3f11cac2cb5954e6c10d4ea7a88610",
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:41adcc9f183341e344d17705abdefa09e974b2b1dbae79e8b84d14f829f02bb1",
         "locator": {
           "kind": "symbol",
-          "name": "GuidedCurationClosureTests.test_focused_large_card_view_and_cumulative_chunk_validation"
+          "name": "test_real_ar_bundle_parity_and_dry_run_citation_fix"
         }
       },
-      "facet": "Proves build_focused_large_card_view retains focused source evidence while omitting unrelated evidence lines, and _review_card_chunks validates and merges targeted hunks cumulatively across chunks against the full card with zero dropped_chunk_errors.",
-      "id": "PRF-GJ6Q65",
-      "invariant": "INV-YAWCR1",
-      "origin": {
-        "handoffEntry": "261210-GCP-L2/card-editor-and-phase1-validation",
-        "leaf": "261210-GCP-L2"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-        "content": "sha256:c846e53d693fca5159b54c9675a23037f20df465007856526909eb28c28668d0",
-        "locator": {
-          "kind": "symbol",
-          "name": "GuidedCurationClosureTests.test_kb_revision_keep_alignment_uses_canonical_check_and_strips_supersedes"
-        }
-      },
-      "facet": "Proves align_kb_revision_kept_rows delegates to invariant_revision_violation, strips supersedes and other meaning keys, and preserves kept scope fields.",
-      "id": "PRF-GWQTF9",
-      "invariant": "INV-0GBWN7",
-      "origin": {
-        "handoffEntry": "261210-GCP-L2/phase2-3-4-5-schema-and-flip-guards",
-        "leaf": "261210-GCP-L2"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-        "content": "sha256:acef185a3cb1ff13874b13595bb3ff5964d58642a2bfde4584143e01d7549733",
-        "locator": {
-          "kind": "symbol",
-          "name": "OrchestratorOutputTests.test_a_full_six_phase_run_closes_and_unexpected_errors_still_flush_receipts"
-        }
-      },
-      "facet": "Proves a full six-phase stub run closes with completed state/stop_reason and an unexpected RuntimeError still flushes run_provenance.json with state='error' and the exception detail.",
-      "id": "PRF-VFGHQE",
+      "facet": "Proves InProcessARBridge matches real AR bundle and dry-run citation_fix against a temporary worktree contract.",
+      "id": "PRF-JSP99X",
       "invariant": "INV-4C4TPB",
       "origin": {
-        "handoffEntry": "261210-GCP-L2/in-process-bridge-and-orchestrator",
-        "leaf": "261210-GCP-L2"
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
       }
     },
     {
       "anchor": {
-        "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-        "content": "sha256:1f0a958c3a4d2d4e9918ec77f8281d5b549aae1b3b2703c0e789c640d14a75e5",
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:a87efed795a6a118abc872dc053bd174c4dac0ae90c89c07d0dc508275c13bb2",
         "locator": {
           "kind": "symbol",
-          "name": "OrchestratorOutputTests.test_a_no_work_leaf_writes_caller_outputs_and_bridge_tool_stats"
+          "name": "test_dual_bound_packing_output_cap_and_overbudget_fail_closed"
         }
       },
-      "facet": "Proves caller-supplied llm_calls.jsonl and run_provenance.json record bridge toolStats and write nothing outside out_dir.",
-      "id": "PRF-X63387",
+      "facet": "Proves pack_batches enforces input/output/item bounds and aborts SLICE_OVERFLOW fail-closed.",
+      "id": "PRF-NAXNKD",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:7117caed58c79f88fc7ed0c01a5d513956b39c7c134f4fbccfd5a9ed60974813",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_quote_grounding_substring_exact_and_diff_prefixes"
+        }
+      },
+      "facet": "Proves validate_quote_grounding enforces substring-exact quote matching across diff prefixes.",
+      "id": "PRF-RMNNV0",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:6a5eb50c087a8ab802afb18f9a10b3b120dd8d8ccd54ceb2ce4cb4c11aff5f04",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_orchestrator_end_to_end_and_always_flush_provenance_on_abort"
+        }
+      },
+      "facet": "Proves 4-stage orchestrator execution and unconditional provenance/call-log flushing on abort or unexpected error.",
+      "id": "PRF-TVKPCB",
       "invariant": "INV-4C4TPB",
       "origin": {
-        "handoffEntry": "261210-GCP-L2/in-process-bridge-and-orchestrator",
-        "leaf": "261210-GCP-L2"
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
       }
     },
     {
       "anchor": {
-        "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-        "content": "sha256:d140fd86b4b006835969aef43152553aae7bd5f71c2d4631fc0a593454e627a2",
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:600e1278fe99472bd8332482406e6867e25089b229a706683f4d4139d85e2de2",
         "locator": {
           "kind": "symbol",
-          "name": "RepairPatchTests.test_disposition_flip_ban_blocks_direct_padded_and_remove_then_reupsert"
+          "name": "test_in_process_ar_bridge_write_and_coherence_routes"
         }
       },
-      "facet": "Proves apply_repair_patch_guarded rejects direct, whitespace-padded, and multi-round remove-then-reupsert disposition flips.",
-      "id": "PRF-YA8FZ6",
-      "invariant": "INV-0GBWN7",
+      "facet": "Proves InProcessARBridge delegates write_handoff and curator_coherence (lowercase curator caller) directly in-process.",
+      "id": "PRF-Z89GH4",
+      "invariant": "INV-4C4TPB",
       "origin": {
-        "handoffEntry": "261210-GCP-L2/phase2-3-4-5-schema-and-flip-guards",
-        "leaf": "261210-GCP-L2"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-        "content": "sha256:b2e9da94595bdd7562d0bc6fbad8182cba1ebb26bda74e2b336f7413f820f70d",
-        "locator": {
-          "kind": "symbol",
-          "name": "Phase3DependentTests.test_dependents_merge_standalone_deferrals_sanitize_descriptors_and_fail_closed"
-        }
-      },
-      "facet": "Proves Phase 3 prompt names fields.confirmed.task, collect_dependent_targets merges standalone blocking deferrals, sanitize_dependent_record converts unresolvable_links into canonical stands_on_patch.remove descriptors, and a blocking changed_document refuses skip_deferred_unedited with LLM_SCHEMA_INVALID.",
-      "id": "PRF-ZK5MJW",
-      "invariant": "INV-0GBWN7",
-      "origin": {
-        "handoffEntry": "261210-GCP-L2/phase2-3-4-5-schema-and-flip-guards",
-        "leaf": "261210-GCP-L2"
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
       }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "`RealBridgeIntegrationTests` and `OrchestratorOutputTests` prove real in-process bridge execution against a temporary AR worktree contract, 6-phase closure, writer-refusal patch mutation, and receipt flushing on unexpected errors.",
+      "note": "End-to-end orchestrator, real `InProcessARBridge` write/coherence routes, and real AR bundle parity/dry-run `citation_fix` tests prove in-process 4-stage execution, strict handoff validation, and unconditional provenance flushing on abort.\n\nAnchor: `test_orchestrator_end_to_end_and_always_flush_provenance_on_abort`; `test_in_process_ar_bridge_write_and_coherence_routes`; `test_real_ar_bundle_parity_and_dry_run_citation_fix`",
       "targets": [
         {
           "anchor": {
-            "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-            "content": "sha256:41e1ba887462c6c4d73cb205a7445e8248a2d4fde9fe8434a692b91581eaee45",
+            "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+            "content": "sha256:6e406e01fbfe83db2b1bdabd029d4955031a4dbb818b0794abbc1e72b41f56ec",
             "locator": {
-              "kind": "symbol",
-              "name": "OrchestratorOutputTests"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-            "content": "sha256:b0959d7c1b18c44c13352fda0b7140449c902793ab6117571ad9867f0e69fb6f",
-            "locator": {
-              "kind": "symbol",
-              "name": "RealBridgeIntegrationTests"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -185,37 +156,14 @@
       ]
     },
     "2": {
-      "note": "`RepairPatchTests`, `CardEditorTests`, `GuidedCurationClosureTests`, `Phase3DependentTests`, `FamilyRouteSyncTests`, and `GateAndSanitizationTests` prove repair-patch and disposition-flip-ban, quote-grounding, dependent-sanitization, family route-sync, AR parser delegation, and MQC sanitization guards.",
+      "note": "Core unit tests prove AR-literal prompt vocabularies and determinism, dual-bound batch packing and omitted-id re-ask, quote grounding, strict assembler flip-ban/namespacing, deterministic alignments, structured MQC extraction, and Stage 0 registry/shared-prefix/test scanners.\n\nAnchor: `test_system_contract_vocabularies_match_ar_literals_and_token_budget`; `test_dual_bound_packing_output_cap_and_overbudget_fail_closed`; `test_assembler_strict_handoff_namespacing_and_flip_ban`; `test_alignments_keep_covers_kb_revision_and_family_routes`; `test_ar_bridge_structured_mqc_extraction_no_markdown_scraping`; `test_stage0_registry_kinds_shared_prefix_and_test_scanners`",
       "targets": [
         {
           "anchor": {
-            "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-            "content": "sha256:06fdb6f269d5b8f1708aec3df9c1012ab6577e503157617aa151c4568a210de2",
+            "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+            "content": "sha256:6e406e01fbfe83db2b1bdabd029d4955031a4dbb818b0794abbc1e72b41f56ec",
             "locator": {
-              "kind": "symbol",
-              "name": "RepairPatchTests"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-            "content": "sha256:ed3895095120c4ba0cd4de459ae040a45b0e34dc6cecac48ca9b958031bf0fa6",
-            "locator": {
-              "kind": "symbol",
-              "name": "GuidedCurationClosureTests"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
-            "content": "sha256:084b268f07d1397bb2bb36b0229ad882b3e785c95f416664dd6d832da1c5f5ef",
-            "locator": {
-              "kind": "symbol",
-              "name": "GateAndSanitizationTests"
+              "kind": "file"
             }
           },
           "kind": "test"

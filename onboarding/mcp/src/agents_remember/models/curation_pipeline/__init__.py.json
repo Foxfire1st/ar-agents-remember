@@ -3,15 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Package facade re-exports all curated-pipeline wire/config/telemetry types and shared defaults in `__all__`.",
+      "note": "Package facade re-exports all curated-pipeline wire/config/telemetry types and all five shared defaults in `__all__`.\n\nAnchor: `__all__`",
       "targets": [
         {
           "anchor": {
-            "blob": "147cce8d9deefdf1a29a0ccd907d9281c46b8bd8",
-            "content": "sha256:c04029c2b19adeae50d336ca5df8ba245674e5bb7966b2e20b50ba5d768991b9",
+            "blob": "5ca1f2d7c050d78693f8fd2bfa5e2da15010a8ce",
+            "content": "sha256:4ec0a52b1e96164b0ebd1497b7f9b2add0c937612a0c948a7b67cab205cb87fc",
             "locator": {
-              "kind": "symbol",
-              "name": "__all__"
+              "kind": "file"
             }
           },
           "kind": "code"

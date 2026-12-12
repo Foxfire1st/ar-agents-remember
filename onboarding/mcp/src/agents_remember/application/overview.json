@@ -9037,57 +9037,15 @@
         }
       ]
     },
-    "545": {
-      "note": "`HostSeatBackend` enforces `HostPort`-only access, verified `serverExclusion`, idle `prompt=None` launch, bounded `read_turn` slices via `await_turn`, resolved forbidden-root scratch confinement, and fail-closed seat/scratch retirement.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "82ca3c5b0f3fce52a609e1ecb0feb9fce2f15242",
-            "content": "sha256:5f61480b188d26f1cb826d90a5ecd82d9e73a1c61fc60828f2028f710f2def7c",
-            "locator": {
-              "kind": "symbol",
-              "name": "HostSeatBackend"
-            },
-            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f45efc1d73e2ae2bbf7e8233a85d8728f34937d8",
-            "content": "sha256:ece8c5d605cebc41d3fb9a7af88615ed1bcd7c36d886c054d1cd09d3e5e27114",
-            "locator": {
-              "kind": "symbol",
-              "name": "await_turn"
-            },
-            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat_wait.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "553ad54635595bebf64dc7bfb48532fd0096aa70",
-            "content": "sha256:8618773243f06bd0dfcaa2133df93444fb421698233995860c87caf35b11533a",
-            "locator": {
-              "kind": "symbol",
-              "name": "create_scratch_root"
-            },
-            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat_scratch.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "546": {
-      "note": "`OpenAICompatBackend`, `extract_json`, `compute_verbatim_synth_cap`, and `build_backend` implement the local-AI HTTP plugin, strict-first JSON extraction, context-aware token cap, and profile-to-backend factory.",
+      "note": "`OpenAICompatBackend`, `extract_json`, `compute_prompt_budget`, `check_request_budget`, and `build_backend` implement the local-AI HTTP plugin, strict-first depth-0 JSON extraction, fail-closed prompt budgeting, and profile-to-backend factory.\n\nAnchor: `OpenAICompatBackend`; `extract_json`; `compute_prompt_budget`; `check_request_budget`; `build_backend`",
       "targets": [
         {
           "anchor": {
-            "blob": "add7fcba836bb900ea9e12555eaf697dd512b9b5",
-            "content": "sha256:b5eb4715e03224629e70f7cb7dce223947f736af3bc22fc2e7f3d3a9b3d55b44",
+            "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
+            "content": "sha256:0c31ddaa68f765d5de30a4a4b77c51b20b08430536bbb570ed4b9a7bea2ea578",
             "locator": {
-              "kind": "symbol",
-              "name": "OpenAICompatBackend"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/curation_pipeline/backends/openai_compat.py"
           },
@@ -9095,11 +9053,10 @@
         },
         {
           "anchor": {
-            "blob": "1c22b362535be10daf16f71395065a0f890c5b35",
-            "content": "sha256:be3f3a380831117c8f72d01987b43f2099f4cbec79c2f9e57b1211afcf538903",
+            "blob": "f5be71ac1c11cd03b5cf03ddced988398c50f6a5",
+            "content": "sha256:cf0a9e67e8dfbe6ba45bafcb33c5239f6922b58a90b9898918e48ec332fb2f36",
             "locator": {
-              "kind": "symbol",
-              "name": "extract_json"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/curation_pipeline/backends/json_extract.py"
           },
@@ -9107,11 +9064,10 @@
         },
         {
           "anchor": {
-            "blob": "e58d594032db6d73746b0b1e1f8c64c500e26a2d",
-            "content": "sha256:191b41449f2ea6d5e2459bfd5308518d6bbbdcb9e02ad4a7abbb48915c8c6c14",
+            "blob": "bf1e7fa3b4a60c67b893898835bdcc3d82ea7094",
+            "content": "sha256:9f0fb5869a0a8f088d70c3372b2b9105ac913a0bcc416f95c7609542d4e796da",
             "locator": {
-              "kind": "symbol",
-              "name": "compute_verbatim_synth_cap"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
           },
@@ -9119,11 +9075,10 @@
         },
         {
           "anchor": {
-            "blob": "25cc3cc9d710fc58c2e0176c127c1978159d591f",
-            "content": "sha256:c6c31a930e07198a4214febfd83f75eb4535a555d38e51a84b95d09b0ff75199",
+            "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
+            "content": "sha256:723d28fd6a0d50a9a73ca171d36ebf5baa5f4e76e9c23d995eff35a4ded04e9e",
             "locator": {
-              "kind": "symbol",
-              "name": "build_backend"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/curation_pipeline/backends/factory.py"
           },
@@ -9132,15 +9087,14 @@
       ]
     },
     "547": {
-      "note": "`InProcessARBridge` and `run_curation_pipeline` execute Phases 0–5 in-process over canonical AR routes, always flushing `llm_calls.jsonl` and `run_provenance.json` in `finally` and writing `handoff.json` when strict handoff validation succeeds (recording `handoffWriteError` otherwise).",
+      "note": "`InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with structured MQC extraction, unconditionally closing backends and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, `hostSeat`) in `_finalize_run`.\n\nAnchor: `InProcessARBridge`; `run_curation_pipeline`",
       "targets": [
         {
           "anchor": {
-            "blob": "a9953c19919757f784f84c4b2e40be98e24abfe1",
-            "content": "sha256:987e3a5247de6a09993ab9bcbaf0b14c3172807475278634582729a73cb2f7ed",
+            "blob": "1a6b4b275ce2ea4432099014a6fcd47868b1e516",
+            "content": "sha256:353e99792f06a40076ee1e4fbeda0761bde7da2e5a1ac155dc56b33b79e1c76a",
             "locator": {
-              "kind": "symbol",
-              "name": "InProcessARBridge"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
           },
@@ -9148,11 +9102,10 @@
         },
         {
           "anchor": {
-            "blob": "ae3aad26a634501c48bbb300e9ea6c1fb27b3896",
-            "content": "sha256:cc6dcd7397622016bec08ad0ae2e57005dcaa7207883d9ecf793bff748289e25",
+            "blob": "087af9fe3aac0cddb57b03c79244daeaf2bddb08",
+            "content": "sha256:5da7d9a3ba59c80fa814ad8951ac0cce7c4a964c8b41f6efaa93519ff24d26ff",
             "locator": {
-              "kind": "symbol",
-              "name": "run_curation_pipeline"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
           },
@@ -9161,15 +9114,14 @@
       ]
     },
     "548": {
-      "note": "`card_editor`, `card_slicer`, `assembler_repair`, and `phases/phase1_cards..phase5_repair` delegate parsing/validation to AR's canonical rules and enforce cumulative chunk validation, quote grounding, multi-round flip blocking, canonical `stands_on_patch.remove`, and deterministic MQC sanitization.",
+      "note": "`card_editor`, `assembler`, `alignments`, `batching`, and `stage1_cards`..`stage3_publish` delegate parsing/validation to AR's canonical rules and enforce whole-card heading-range edits, dual-bound coarse batching, quote grounding, multi-round flip blocking, canonical `stands_on_patch` sanitization, and transactional MQC repair.\n\nAnchor: `relocate_overview_r80_7_citations`; `apply_repair_patch_guarded`; `align_kb_revision_kept_rows`; `execute_batched_items`; `_stage_and_commit_mqc_patch`",
       "targets": [
         {
           "anchor": {
-            "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
-            "content": "sha256:436e885edc22408bedf1e7648229f826a4621e1d2bc71f3999d922be8cc711b5",
+            "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
+            "content": "sha256:84cfc117e90b215de9f5644ab54d3a965fd4e4471f8e86b1dad1654dee6b59f6",
             "locator": {
-              "kind": "symbol",
-              "name": "relocate_overview_r80_7_citations"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/curation_pipeline/card_editor.py"
           },
@@ -9177,37 +9129,83 @@
         },
         {
           "anchor": {
-            "blob": "f022493e04707408c0e6a8560bc21cf531da2e13",
-            "content": "sha256:252271f47487d5a3484d95c47eb755d6a3d3b9827134021cb4640fa915c9f6bc",
+            "blob": "d64ed939a0f7c25637c8d1c32998dc3dc662b31f",
+            "content": "sha256:6ab46c4b734e101c44ccf5dd01c28d8ae3f4d40b3eddb46e4a5b7c9e46f38acb",
             "locator": {
-              "kind": "symbol",
-              "name": "apply_repair_patch_guarded"
+              "kind": "file"
             },
-            "path": "mcp/src/agents_remember/application/curation_pipeline/assembler_repair.py"
+            "path": "mcp/src/agents_remember/application/curation_pipeline/assembler.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "51259867109ce6c0bc2f13c7f49ef36e983d1164",
-            "content": "sha256:53a9c2ab76e1071f1076af30c7d0d57266ffa04765f3f9e70aa645ca5007074d",
+            "blob": "140b75d76340487e672f0f9e2a1003c990ed7940",
+            "content": "sha256:b2de9e95f23800007eabff4b6037f772080df7befc0c79a5047033ff4808f2eb",
             "locator": {
-              "kind": "symbol",
-              "name": "align_kb_revision_kept_rows"
+              "kind": "file"
             },
-            "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase4_alignments.py"
+            "path": "mcp/src/agents_remember/application/curation_pipeline/alignments.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "aa380851991a87ff57788de8912a8f66e6cabc83",
-            "content": "sha256:78f859558b0d53cdac48d25c2d2c1e5b17411eed8c06c128f65e2821631adda7",
+            "blob": "28c31b1d6cab084534899638328d5cc3e929b04d",
+            "content": "sha256:ad108467c2b97528b7c4c489488640de0c95ae277215999a4426a9604f16322f",
             "locator": {
-              "kind": "symbol",
-              "name": "sanitize_mqc_value"
+              "kind": "file"
             },
-            "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase5_repair.py"
+            "path": "mcp/src/agents_remember/application/curation_pipeline/batching.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "76ba710d6fffd7def53b6ad423f6cf1d223a4977",
+            "content": "sha256:eb406b924c53fe61a9aa2e22c87588106ac301b566abe28870e4356ba9b249b1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_mqc.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "549": {
+      "note": "`HostSeatBackend` enforces `HostPort`-only access, verified `serverExclusion`, idle `prompt=None` launch in one fixed owner-checked `0o700` reusable folder (`ensure_scratch_root`), bounded `read_turn` slices via `await_turn` (`later_turn` classification), `reuse_session=True` prefix dedup and proactive pre-turn rotation, exclusive `0o600` per-seat prompt files with `>24h` sweep, and per-seat prompt-file cleanup plus seat archival on every exit.\n\nAnchor: `HostSeatBackend`; `await_turn`; `ensure_scratch_root`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "297ea10567f18f1c520380e0eca404ff5879ccd8",
+            "content": "sha256:3181b1897b23c4e77b8bd04fd38b26d3e544af50ce9a3f4ea68b2610b17bb004",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "68a8e2d05fb07fbb42fdce48b1ade189a0e7ae09",
+            "content": "sha256:eeec3eb4f365777023de5eb1991a55c0e06fbe06fc00f4963c7f5f6bcdc8864d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat_wait.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "28c122a6dc3824f24cb5fe830b583afaf0035919",
+            "content": "sha256:e26368d68896778c10c9d38d3fb514605738d05813678c44fb4e033a6ca9e2ec",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat_scratch.py"
           },
           "kind": "code"
         }

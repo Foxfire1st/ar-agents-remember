@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`_run_coherence`, `_judge_coherence_batches`, `_validate_coherence_evidence_ref`, `_publish_coherence`, and `_repair_publish_refusal` close `curator_coherence` with AR-verified `evidenceRef` bindings.\n\nAnchor: `_run_coherence`; `_judge_coherence_batches`; `_validate_coherence_evidence_ref`; `_publish_coherence`; `_repair_publish_refusal`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "950542edea5623e72317cfec4cb23b699372e510",
+            "content": "sha256:e4b59bcdb5e08ed2cb9c67024e411963301abe84cb4694f9e2a8e0bbec7e2832",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

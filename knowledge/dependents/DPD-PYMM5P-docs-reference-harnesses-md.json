@@ -7,6 +7,21 @@
     "task": "261210-GCP-L1",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/reference/harnesses.md",
+        "note": "Update lines 180-181 and 240-241 to match cold Bootstrap host provisioning on viewing launcher options, then confirm DPD-PYMM5P."
+      },
+      "createdAt": "2026-12-12T09:40:29.004242Z",
+      "createdByLeaf": "261210-GCP-L3",
+      "fileBlob": "9a1c3e361c65c97b146ebe136807e0dc208b3b01",
+      "id": "DFR-QM15DE",
+      "owner": "261210-GCP-L3",
+      "passage": "docs/reference/harnesses.md lines 180-181 and 240-241 (claims Bootstrap takes the host's default when the launcher lists none because the host does not run yet)",
+      "reason": "Pre-base factual contradiction verified against role_launch_routes.py:234-326, role_launch_cold.py:1-54, and ColdStartNotice.tsx:1-3 (cold Bootstrap options view provisions the host and waits for the real catalog or refuses with HTTP 409). 261210-GCP-L3 did not edit docs/reference/harnesses.md, so DPD-PYMM5P is deferred rather than confirmed."
+    }
+  ],
   "document": "docs/reference/harnesses.md",
   "id": "DPD-PYMM5P",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 14,
+  "revision": 15,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -107,14 +122,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-10T20:07:18+01:00",
+    "at": "2026-12-12T10:40:25+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L1",
+    "leaf": "261210-GCP-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121003-0001-4000-8000-261210000001",
+    "seat": "26121203-0001-4000-8000-261212000002",
     "task": "261210-GCP"
   }
 }

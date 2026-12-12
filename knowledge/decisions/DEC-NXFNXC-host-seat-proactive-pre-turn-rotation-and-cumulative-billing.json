@@ -1,0 +1,66 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Supersedes the initial 1-seat/leaf assumption with predictive pre-turn rotation and cumulative billing without modifying HostPort, binding all future host_seat runs."
+  },
+  "alternatives": [
+    {
+      "option": "Default HostSeatProfileConfig.reuse_session=True with Turn-1/hash-change shared_prefix deduplication, dual _retained_tokens (Turn-1-only system_prompt) and cumulative retained (including output) + overhead _billed_tokens accounting, predictive proactive pre-turn rotation below COMPACTION_SAFETY_MARGIN_TOKENS=24,576, and single fresh-seat recovery retry.",
+      "reason": "3/3 Council Repair R2 ruling (2026-12-12T07:56:00Z) verified on Cloud bug_l81: prevents auto-compaction without editing HostPort/Paseo, achieves 0 shared_prefix duplications and 0 leaked processes, and reports accurate cumulative billedTokens in run_provenance.json.",
+      "status": "chosen"
+    },
+    {
+      "option": "Enforce a strict 1-seat-per-leaf cap without proactive rotation and track only per-turn token deltas in _billed_tokens.",
+      "reason": "A strict 1-seat/leaf cap allows retained tokens to hit harness auto-compaction on multi-stage leaves, and per-turn delta accounting understated cumulative Cloud billed tokens.",
+      "reconsider_when": "HostPort/TurnRead adds an explicit compaction-control API or cloud harness context windows grow large enough that multi-stage leaves never approach compaction thresholds.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "Cloud host_seat leaves rotate cleanly before retained tokens reach max_context - harness_overhead_tokens - output_reserve - 24,576, automatically re-sending shared_prefix on Turn 1 of the new seat.",
+    "run_provenance.json pins telemetry.hostSeat (retainedTokens, peakRetainedTokens, billedTokens, seatRotations)."
+  ],
+  "context": "Cloud host_seat execution with reuseSession=True accumulates conversation history across turns without a compaction-event field on HostPort/TurnRead; forcing a single seat across an entire large leaf risked silent harness auto-compaction, while per-turn delta billing understated cumulative billed tokens.",
+  "decider": "3/3 Council (261210-GCP-L3 Decision Log 2026-12-12T07:56:00Z)",
+  "id": "DEC-NXFNXC",
+  "links": [
+    {
+      "relation": "motivated_change_to",
+      "target": "FAM-KF97NV"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-H744ZT"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-H2CWNN"
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261210-gcp-l3-curation-handoff"
+    },
+    "handoffEntry": "dec-host-seat-proactive-rotation",
+    "leaf": "261210-GCP-L3",
+    "task": "261210-GCP"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-12T11:11:06+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121203-0001-4000-8000-261212000002",
+    "task": "261210-GCP"
+  }
+}

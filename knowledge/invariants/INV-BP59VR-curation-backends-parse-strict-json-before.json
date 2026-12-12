@@ -6,11 +6,12 @@
     ],
     "justification": "Spans json_extract.py, token_gate.py, and openai_compat.py, preventing silent JSON mutation on <think> strings, over-budgeting small local context windows, and partial API-key leaks across response truncation."
   },
-  "applicability": "JSON extraction, verbatim synthesis capping, and OpenAI-compatible HTTP error handling in application/curation_pipeline/backends/.",
+  "applicability": "JSON extraction, fail-closed prompt budgeting, pre-call budget gating, and OpenAI-compatible HTTP payload and error handling in application/curation_pipeline/backends/.",
   "conditions": [
-    "extract_json runs unmodified json.loads before logged benign pre-parses including strip_think_block.",
-    "compute_verbatim_synth_cap defaults overhead_tokens to 0 and bounds known windows smaller than VERBATIM_SYNTH_FLOOR to available room.",
-    "OpenAICompatBackend redacts the API key before 400-char response truncation and converts httpx.InvalidURL and non-2xx statuses into structured LLMCallResult failures."
+    "extract_json runs unmodified json.loads before logged depth-0 benign pre-parses (_scan_values, strip_think_block, strip_markdown_fence, strip_trailing_comma).",
+    "compute_prompt_budget computes max_context - max_tokens - overhead_tokens - PROTOCOL_AND_TOKENIZER_MARGIN_TOKENS (4,096) with no 160K ceiling, charging overhead_tokens=0 for OpenAICompatBackend and raising CurationBackendError when below MIN_PROMPT_BUDGET_TOKENS (8,192).",
+    "check_request_budget refuses over-budget requests fail-closed with slice_overflow before send without silently truncating shared_prefix or user prompts.",
+    "OpenAICompatBackend._payload passes profile.max_tokens when request.max_tokens is None (overriding duplicate extra_body keys), while OpenAICompatBackend._status_error, _exchange, and _read_response redact API keys before 400-char response truncation and convert httpx.InvalidURL and non-2xx statuses into structured LLMCallResult failures."
   ],
   "exclusions": [
     "Calls with expect_json=False, which bypass JSON extraction.",
@@ -28,20 +29,20 @@
     "leaf": "261210-GCP-L1",
     "task": "261210-GCP"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Curation backends parse strict JSON before logged think-block/benign pre-parse, charge harness overhead only to host_seat while bounding small context windows to available room, redact API secrets before response truncation, and convert httpx.InvalidURL and non-2xx statuses into structured LLMCallResult failures.",
+  "statement": "Curation backends parse strict JSON before logged depth-0/think-block benign pre-parse, compute one fail-closed prompt_budget() from required max_context with no arbitrary 160K ceiling (charging harness_overhead_tokens only to host_seat and refusing budgets below MIN_PROMPT_BUDGET_TOKENS=8,192), honour profile.max_tokens when request.max_tokens is None, refuse over-budget requests fail-closed as slice_overflow without truncation, redact API secrets before response truncation, and convert httpx.InvalidURL and non-2xx statuses into structured LLMCallResult failures.",
   "supersedes": [],
-  "title": "Curation backends parse strict JSON first, bound caps, and redact keys",
+  "title": "Curation backends parse strict JSON, enforce prompt budgets, and redact keys",
   "writer": {
-    "at": "2026-12-10T20:07:18+01:00",
+    "at": "2026-12-12T11:11:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L1",
+    "leaf": "261210-GCP-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121003-0001-4000-8000-261210000001",
+    "seat": "26121203-0001-4000-8000-261212000002",
     "task": "261210-GCP"
   }
 }

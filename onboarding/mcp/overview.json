@@ -75,12 +75,12 @@
       ]
     },
     "103": {
-      "note": "The current umbrella parser registers converted knowledge authoring and the read-only handoff-check command, and it registers no review-record-comparison command.",
+      "note": "The current umbrella parser registers converted knowledge authoring, `curate`, and the read-only handoff-check command, and it registers no review-record-comparison command.\n\nAnchor: `build_parser`; `_register_knowledge_commands`; `_register_curation_commands`",
       "targets": [
         {
           "anchor": {
-            "blob": "858f7226d7cfed85801d0919672bc809b4fd89fb",
-            "content": "sha256:1883f800c2fd93fa3df09609256a156358fcd21731f87cc5e86b9014c7cf2973",
+            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
+            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
             "locator": {
               "kind": "file"
             },
@@ -3266,12 +3266,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6b037549ad0e37bf1c7eb6255fbe0d616a7099c1",
+            "blob": "a66a0efb754a042a105cbe00911b5f50228c6e09",
             "content": "sha256:98140684ab120315f502842c9bd3eda8bcf9ae928ce9ee5278aea19b9990c15f",
             "locator": {
-              "end": 405,
+              "end": 407,
               "kind": "line_range",
-              "start": 354
+              "start": 356
             },
             "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
           },
@@ -3279,12 +3279,12 @@
         },
         {
           "anchor": {
-            "blob": "6b037549ad0e37bf1c7eb6255fbe0d616a7099c1",
+            "blob": "a66a0efb754a042a105cbe00911b5f50228c6e09",
             "content": "sha256:420d64a1c4d95836582ea0d2b4c008c227a361917b3e2879fe89b28a56a32414",
             "locator": {
-              "end": 626,
+              "end": 628,
               "kind": "line_range",
-              "start": 542
+              "start": 544
             },
             "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
           },
@@ -4764,12 +4764,12 @@
       ]
     },
     "379": {
-      "note": "The previously named comparison-record CLI producer is retired; the current umbrella parser registers converted file authoring and no review-record-comparison command.",
+      "note": "The previously named comparison-record CLI producer is retired; the current umbrella parser registers converted file authoring and no review-record-comparison command.\n\nAnchor: `build_parser`; `_register_knowledge_commands`",
       "targets": [
         {
           "anchor": {
-            "blob": "858f7226d7cfed85801d0919672bc809b4fd89fb",
-            "content": "sha256:1883f800c2fd93fa3df09609256a156358fcd21731f87cc5e86b9014c7cf2973",
+            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
+            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
             "locator": {
               "kind": "file"
             },
@@ -5879,15 +5879,14 @@
       ]
     },
     "431": {
-      "note": "Window-scoped provider-limit suppression persists `recordedAt` and suppressions in `provider-limit-suppressions.json` via `serving/paseo/provider_limit_suppressions.py` and `provider_limits.py`, hooks bound live tool calls off-loop in `mcp/server.py`, and exposes `agents-remember provider-limits` (`status`, `suppress`, `unsuppress`) via `cli/__main__.py` and `cli/provider_limit_hold.py`.",
+      "note": "Window-scoped provider-limit suppression persists `recordedAt` and suppressions in `provider-limit-suppressions.json` via `serving/paseo/provider_limit_suppressions.py` and `provider_limits.py`, hooks bound live tool calls off-loop in `mcp/server.py`, and exposes `agents-remember provider-limits` (`status`, `suppress`, `unsuppress`) via `cli/__main__.py` and `cli/provider_limit_hold.py`.\n\nAnchor: `_maybe_suppress_provider_limits`",
       "targets": [
         {
           "anchor": {
             "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
-            "content": "sha256:d66397004628e1e195d4f1cc6a452960e164b7f8d659dc4e865e4e9a3f9ca3a6",
+            "content": "sha256:515e3ef3b21ac58fd76457ee3a14693be8564e6a58ee7a238388df6a75b84327",
             "locator": {
-              "kind": "symbol",
-              "name": "_maybe_suppress_provider_limits"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
           },
@@ -5928,8 +5927,8 @@
         },
         {
           "anchor": {
-            "blob": "858f7226d7cfed85801d0919672bc809b4fd89fb",
-            "content": "sha256:1883f800c2fd93fa3df09609256a156358fcd21731f87cc5e86b9014c7cf2973",
+            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
+            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
             "locator": {
               "kind": "file"
             },
@@ -6622,7 +6621,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fec54d0de31162c360fdcf4e95c653a81832aab0",
+            "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
             "content": "sha256:37a542051054cc772afbd2e7670eacd9522841373cd23e283e775356f0e73cdf",
             "locator": {
               "kind": "symbol",
@@ -6634,13 +6633,40 @@
         },
         {
           "anchor": {
-            "blob": "fec54d0de31162c360fdcf4e95c653a81832aab0",
+            "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
             "content": "sha256:74b2e219b5799f79ec7794fbfd6baac123b06f85ed6efe4929664b0533471790",
             "locator": {
               "kind": "symbol",
               "name": "_optional_positive_number"
             },
             "path": "mcp/src/agents_remember/kernel/_agentic_settings_curator.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "451": {
+      "note": "`cli/curate.py` (`add_arguments`, `run`) is registered via `cli/__main__.py._register_curation_commands` to run one leaf's 4-stage guided curation in-process without starting an MCP server.\n\nAnchor: `run`; `_register_curation_commands`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d9a1f5ecc94f3cf7763c929f828f41871ea320ef",
+            "content": "sha256:0fb9ce48fc1a40f654627325a77ed197eca820246558ca615b929ff28b5471ba",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/curate.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
+            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/__main__.py"
           },
           "kind": "code"
         }
@@ -6833,7 +6859,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6b037549ad0e37bf1c7eb6255fbe0d616a7099c1",
+            "blob": "a66a0efb754a042a105cbe00911b5f50228c6e09",
             "content": "sha256:621bc2e6a508d74aa5f647066d6609eb5b704b98b1ae0c35578a234bf946e695",
             "locator": {
               "kind": "symbol",
@@ -7130,8 +7156,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "858f7226d7cfed85801d0919672bc809b4fd89fb",
-            "content": "sha256:1883f800c2fd93fa3df09609256a156358fcd21731f87cc5e86b9014c7cf2973",
+            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
+            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
             "locator": {
               "kind": "file"
             },
@@ -7277,8 +7303,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "858f7226d7cfed85801d0919672bc809b4fd89fb",
-            "content": "sha256:1883f800c2fd93fa3df09609256a156358fcd21731f87cc5e86b9014c7cf2973",
+            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
+            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
             "locator": {
               "kind": "file"
             },
@@ -7327,8 +7353,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "858f7226d7cfed85801d0919672bc809b4fd89fb",
-            "content": "sha256:1883f800c2fd93fa3df09609256a156358fcd21731f87cc5e86b9014c7cf2973",
+            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
+            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
             "locator": {
               "kind": "file"
             },
@@ -7375,8 +7401,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "858f7226d7cfed85801d0919672bc809b4fd89fb",
-            "content": "sha256:1883f800c2fd93fa3df09609256a156358fcd21731f87cc5e86b9014c7cf2973",
+            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
+            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
             "locator": {
               "kind": "file"
             },
@@ -7440,8 +7466,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "858f7226d7cfed85801d0919672bc809b4fd89fb",
-            "content": "sha256:1883f800c2fd93fa3df09609256a156358fcd21731f87cc5e86b9014c7cf2973",
+            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
+            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
             "locator": {
               "kind": "file"
             },
@@ -7507,8 +7533,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "858f7226d7cfed85801d0919672bc809b4fd89fb",
-            "content": "sha256:1883f800c2fd93fa3df09609256a156358fcd21731f87cc5e86b9014c7cf2973",
+            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
+            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
             "locator": {
               "kind": "file"
             },

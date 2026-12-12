@@ -6,16 +6,16 @@
 
 ## Purpose
 
-Public handoff assembly facade that namespaces local handles per model call, detects cross-phase history conflicts, sanitizes and validates strict handoffs against the provenance ledger, and re-exports family/examined/repair helpers.
+Owns in-memory handoff drafting (`HandoffDraft`), provenance and baseline-disposition tracking (`ProvenanceLedger`, `DispositionFlipRecord`), call-scoped handle namespacing, guarded repair-patch application under the multi-round disposition-flip ban, and strict three-section handoff serialization (`write_strict_handoff`).
 
 ## Code Commentary
 
-`namespace_call_entries` namespaces per-call `request.entries` (`entry["id"]`) and rewrites `handoff:` and bare-ID references into collision-free call-scoped identifiers (`NamespaceCallRequest`). `detect_cross_phase_conflicts` reports history subjects with conflicting dispositions. `sanitize_and_validate_strict_handoff` enforces exact top-level `STRICT_HANDOFF_KEYS` (`entries`, `records`, `history`) via `draft.to_strict_dict()` (raising `HarnessAbort` on mismatch), strips item-level metadata keys (`source_call_id`, `prompt_sha256`, `model_reasoning`, `_provenance`), normalizes string `because` values to lists, and calls `ProvenanceLedger.verify_handoff_coverage`; `write_strict_handoff` persists canonical UTF-8 JSON to the caller-supplied path.
+`HandoffDraft` holds `entries`, `records`, and `history`, blocking unauthorized disposition flips in `upsert_history` and merging stronger verdicts via `merge_history_rows` / `verdict_strength`. `ProvenanceLedger` records every emitted item (`ProvenanceItem`), deterministic alignment, and authorized flip (`DispositionFlipRecord`), snapshots `baseline_dispositions` before Stage 3 repair, and enforces coverage via `verify_handoff_coverage`. `namespace_call_entries` namespaces per-call `entries` and rewrites `handoff:` handles into collision-free identifiers. `register_emitted` normalizes records (`deterministic_record_key`, `normalize_record_for_handoff`) and history rows (`normalize_history_row_for_handoff`) into the draft and ledger. `apply_repair_patch_guarded` enforces `detect_unauthorized_disposition_flips` against baseline dispositions so multi-round repairs cannot silently flip dispositions without a fresh Stage 2A rejudgment. `write_strict_handoff` enforces `STRICT_HANDOFF_KEYS`, strips item metadata, normalizes string `because` values to lists, verifies provenance coverage, and writes canonical UTF-8 JSON.
 
 ## Relationships
 
-Composes and re-exports `handoff.HandoffDraft`, `assembler_families.sync_family_member_routes`, `assembler_examined.sync_attached_invariant_covers`, `assembler_examined.sync_family_assigned_examined`, and `assembler_repair` (`validate_repair_patch_keys`, `apply_repair_patch_guarded`, `sanitize_new_record_admission_criteria`). Called by `orchestrator.py` and `phases/phase4_commit.py`.
+Consumed by `orchestrator.py`, `alignments.py`, `stage1_card_repair.py`, `stage2_knowledge.py`, `stage2_relations.py`, `stage3_publish.py`, `stage3_mqc.py`, and `stage3_rejudge.py`.
 
 ## Evidence
 
-- `namespace_call_entries`, `detect_cross_phase_conflicts`, `sanitize_and_validate_strict_handoff`, and `write_strict_handoff` enforce strict three-section handoffs backed by provenance coverage. [1]
+- `HandoffDraft`, `ProvenanceLedger`, `namespace_call_entries`, `apply_repair_patch_guarded`, and `write_strict_handoff` enforce strict three-section handoffs, multi-round disposition-flip blocking, and provenance coverage. [1]

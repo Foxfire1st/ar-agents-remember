@@ -330,6 +330,16 @@
       "knowledge/dependents/DPD-T00S78-docs-guides-onboard-existing-repo-md.json",
       "knowledge/dependents/DPD-TCXJRQ-docs-guides-refresh-stale-onboarding-md.json"
     ],
+    "file:mcp/src/agents_remember/application/curation_pipeline/backends/factory.py": [
+      "knowledge/dependents/DPD-W0T9V9-l188-docs-reference-settings-json-md.json"
+    ],
+    "file:mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py": [
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
+      "knowledge/dependents/DPD-W0T9V9-l188-docs-reference-settings-json-md.json"
+    ],
+    "file:mcp/src/agents_remember/application/curation_pipeline/backends/openai_compat.py": [
+      "knowledge/dependents/DPD-W0T9V9-l188-docs-reference-settings-json-md.json"
+    ],
     "file:mcp/src/agents_remember/application/direct_execution_grants.py": [
       "knowledge/dependents/DPD-XAARS1-docs-workflows-md.json"
     ],
@@ -744,6 +754,9 @@
     "file:mcp/src/agents_remember/cli/__main__.py": [
       "knowledge/dependents/DPD-86HJGF-docs-architecture-md.json"
     ],
+    "file:mcp/src/agents_remember/cli/curate.py": [
+      "knowledge/dependents/DPD-86HJGF-docs-architecture-md.json"
+    ],
     "file:mcp/src/agents_remember/cli/dashboard.py": [
       "knowledge/dependents/DPD-06057Y-docs-readme-md.json",
       "knowledge/dependents/DPD-633P3W-l188-docs-llms-txt.json",
@@ -1024,6 +1037,10 @@
       "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json",
       "knowledge/dependents/DPD-W0T9V9-l188-docs-reference-settings-json-md.json",
       "knowledge/dependents/DPD-XV7QBE-docs-install-readme-md.json"
+    ],
+    "file:mcp/src/agents_remember/kernel/_agentic_settings_curator.py": [
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
+      "knowledge/dependents/DPD-W0T9V9-l188-docs-reference-settings-json-md.json"
     ],
     "file:mcp/src/agents_remember/kernel/_agentic_settings_sections.py": [
       "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json",

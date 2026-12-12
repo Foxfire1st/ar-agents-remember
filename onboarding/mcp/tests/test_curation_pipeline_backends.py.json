@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
         "content": "sha256:9337b58132e55dd041342cab9a9d01ba011e761a037388dfaab0e68e33ab0a19",
         "locator": {
           "kind": "symbol",
@@ -20,58 +20,58 @@
     },
     {
       "anchor": {
-        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
-        "content": "sha256:0efa8d36c0935941e7e19745bd2bbf39bdeb992f1b68428b9bc17db8b4eb1f0c",
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:3d9506a32bd49dc3ba9b5eb5e1d5788d6ad0cea6cfdfef37a64df495cb22373b",
         "locator": {
           "kind": "symbol",
-          "name": "TestTokenGate.test_the_cap_follows_the_window_and_only_a_host_seat_pays_harness_overhead"
+          "name": "TestHostSeat.test_mid_leaf_unavailable_on_reused_seat_rotates_and_resends_prefix"
         }
       },
-      "facet": "Proves OpenAICompatBackend pays zero harness overhead, small windows clamp to available room, and HostSeatBackend deducts harness overhead.",
-      "id": "PRF-2M63KW",
+      "facet": "Proves turn_unavailable on a reused seat triggers bounded fresh-seat rotation and re-sends shared_prefix.",
+      "id": "PRF-25D9ZR",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "E-H744ZT",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:c22567dc0e0524cf5cb460f39f32870f3e59cf41e8c676d1f583f17edd048c58",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_interleaved_backends_isolate_prompt_files_without_cross_deletion"
+        }
+      },
+      "facet": "Proves interleaved HostSeatBackend instances create non-colliding O_EXCL 0o600 prompt files, unlink only their own files on close with zero cross-deletion, and refuse colliding write_prompt_file calls.",
+      "id": "PRF-2G83RQ",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:e171cb24851fe1bdda9494c48a3e670079dc58b4c212c4e10118cff0d0cecfa0",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestTokenGate.test_prompt_budget_follows_window_without_arbitrary_ceiling_and_refuses_too_small"
+        }
+      },
+      "facet": "Proves compute_prompt_budget scales without a 160K cap, charges overhead only when supplied, and refuses budgets below 8,192.",
+      "id": "PRF-7KY6ER",
       "invariant": "INV-BP59VR",
       "origin": {
-        "handoffEntry": "261210-GCP-L1 / L1-R1-F06+F07+F09",
-        "leaf": "261210-GCP-L1"
+        "handoffEntry": "E-BP59VR",
+        "leaf": "261210-GCP-L3"
       }
     },
     {
       "anchor": {
-        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
-        "content": "sha256:36c2475caec95b7c384761bae265c5d28067b8030a6be2c69c2028b94b01064e",
-        "locator": {
-          "kind": "symbol",
-          "name": "TestHostSeat.test_a_distinct_slice_gets_a_fresh_seat_and_a_fresh_scratch_folder"
-        }
-      },
-      "facet": "Proves distinct slice_key retires the prior seat and removes its scratch folder before launching a new seat in a fresh folder.",
-      "id": "PRF-39MZ5G",
-      "invariant": "INV-ZKDE8P",
-      "origin": {
-        "handoffEntry": "261210-GCP-L1 / L1-R1-F04+F05",
-        "leaf": "261210-GCP-L1"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
-        "content": "sha256:14d0f0a528260acd67470c4a6fcfd6c14eb1054b1a8c66d7bab8eb83c724e786",
-        "locator": {
-          "kind": "symbol",
-          "name": "TestHostSeat.test_a_reply_is_parsed_and_the_seat_is_archived_on_close"
-        }
-      },
-      "facet": "Proves scratch folder is empty, removed on close, and refused with CurationBackendError when inside a forbidden worktree root.",
-      "id": "PRF-63WN9X",
-      "invariant": "INV-ZKDE8P",
-      "origin": {
-        "handoffEntry": "261210-GCP-L1 / L1-R1-F04+F05",
-        "leaf": "261210-GCP-L1"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
         "content": "sha256:c3b97dcda184fc61d110539aef0db47e64a5fa5cdb046c192883343f4b8b260d",
         "locator": {
           "kind": "symbol",
@@ -88,8 +88,25 @@
     },
     {
       "anchor": {
-        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
-        "content": "sha256:ba4f0baa7ceecca9a488d84f23d76c2ca01d179dd6a8140e1ccf9c758497f540",
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:3f77dcc1ce8fe2a2ce3dff45f8bebc6c08e72a7cbeac43eefa9e96841a1679ff",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestOpenAICompat.test_over_budget_request_fails_closed_without_sending_or_truncating"
+        }
+      },
+      "facet": "Proves over-budget requests fail closed as slice_overflow before HTTP transport without truncating prompts.",
+      "id": "PRF-904EK5",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "E-BP59VR",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:1f0b16e2f22291da4accf15a9a6220aaec11fb7d97c4335dd58ad927122c8735",
         "locator": {
           "kind": "symbol",
           "name": "TestOpenAICompat.test_the_key_is_never_printed_and_a_missing_one_fails_loud"
@@ -105,8 +122,110 @@
     },
     {
       "anchor": {
-        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
-        "content": "sha256:9c86ce638020e6c1e47907608551472c7459f1eedda930e23596ce8993038d14",
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:0a650129c38f598bb37e1e06bc23de8350424d088644366607e44ae74c59e691",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_single_scratch_folder_reused_across_rotations_and_backends"
+        }
+      },
+      "facet": "Proves remove_scratch and SCRATCH_PREFIX are absent, default XDG_STATE_HOME/agents-remember/ar-curation-pipeline is created 0o700 (refusing relative XDG_STATE_HOME), and multiple rotations and HostSeatBackend instances reuse the exact same folder.",
+      "id": "PRF-E7F3R9",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:f3a17df08fc8ab857577cb8cecca34797bd8713f8cf9014a3359a1d4d561681c",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_reuse_session_deduplicates_prefix_tracks_dual_tokens_and_rotates"
+        }
+      },
+      "facet": "Proves shared_prefix sends once per seat, system_prompt counts once in retained tokens, cumulative billed tokens accrue properly, and proactive rotation re-sends prefix.",
+      "id": "PRF-ERBEEE",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "E-H744ZT",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:1d9f8e3b2f90b0637a6d7d18c1f82492593e88654f845ac0379d58a2bf6c5d8f",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestJsonExtract.test_depth_zero_scan_never_extracts_nested_object_from_broken_outer_json"
+        }
+      },
+      "facet": "Proves _scan_values scans depth-0 values only and never extracts an inner object from broken outer JSON.",
+      "id": "PRF-GHARWG",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "E-BP59VR",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:54e4f6f4a1e709eaf9d93dcc9c62a5a1067cefc21c7a900d9064a1836fdcef35",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_mid_leaf_later_turn_on_reused_seat_rotates_and_resends_prefix"
+        }
+      },
+      "facet": "Proves turn_later_turn on a reused seat retires the seat, rotates once to a fresh seat, and re-sends shared_prefix.",
+      "id": "PRF-J6A5M6",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "E-H744ZT",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:eba3166cb3f5b4fe0b10eed0aa8eaf643b5359a780eba3c7a75630db350fa0a6",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_scratch_startup_sweep_removes_stale_prompt_files_only"
+        }
+      },
+      "facet": "Proves startup sweep unlinks only regular prompt-*.txt files older than 24h while keeping <24h prompt files, unrelated files, and symlinks.",
+      "id": "PRF-JAZE65",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:da1dfa02e987e34deed5259a48221d0113f692810b69d08f2ed0ab799bd56e14",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_a_reply_is_parsed_and_the_seat_is_archived_on_close"
+        }
+      },
+      "facet": "Proves the single reusable 0o700 scratch folder persists empty after seat archival on close and is refused with CurationBackendError before mkdir when inside a forbidden worktree root.",
+      "id": "PRF-QSQRRS",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:b0cab7f933993d84a0a52ce9eb31b1263534fcca0a05493c93bfa20fc88bb39a",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_the_launch_carries_the_real_exclusion_record_and_a_codex_seat_is_refused"
@@ -122,8 +241,25 @@
     },
     {
       "anchor": {
-        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
-        "content": "sha256:b2da6db93c83d090037f01670deef53065e3f2d2770bf2564fae4054c5f658f4",
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:5b0e227c1a704420306cf420f5c3dbc82e83522b5b6dbd9c513da1b417de2117",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_a_distinct_slice_gets_a_fresh_seat_when_reuse_is_disabled"
+        }
+      },
+      "facet": "Proves distinct slice_key archives the prior seat and launches a fresh seat reusing the exact same single scratch folder.",
+      "id": "PRF-R9SG5P",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:80b25d8365aaddb54847c50d7ca68c615d9cc23245470507e475cb2e2a5ded46",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_the_first_prompt_is_a_sent_turn_and_every_turn_reads_its_own_id"
@@ -139,7 +275,24 @@
     },
     {
       "anchor": {
-        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:69accde14e2ece167eb843035096e3610f0d0991d35b8696eb728846e1690782",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestOpenAICompat.test_a_local_server_needs_no_key_and_reports_both_cache_tiers"
+        }
+      },
+      "facet": "Proves OpenAICompatBackend._payload honours profile.max_tokens over extra_body and allows per-request overrides.",
+      "id": "PRF-SSM0YW",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "E-BP59VR",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
         "content": "sha256:c4d1adcec81cdf899f76dfaad8381e7054c4f121bc85cf77b1e5f5e9dfa7188a",
         "locator": {
           "kind": "symbol",
@@ -156,7 +309,7 @@
     },
     {
       "anchor": {
-        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
         "content": "sha256:5e4ccdb3ab3c6d3b504735e4463f0c40e196f0b454aa8a29fd99a499634d9b57",
         "locator": {
           "kind": "symbol",
@@ -170,64 +323,53 @@
         "handoffEntry": "261210-GCP-L1 / L1-R1-F04+F05",
         "leaf": "261210-GCP-L1"
       }
+    },
+    {
+      "anchor": {
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:c06d5ff636980cce75d7e3d0042ca210f3b80d7f6f72e949ee65297ad9bd34fc",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_scratch_root_refuses_symlink_non_dir_wrong_uid_loose_mode_and_forbidden_root"
+        }
+      },
+      "facet": "Proves ensure_scratch_root refuses symlinks, non-directories, loose permissions (0o777, without chmod), forbidden roots before mkdir, and foreign UIDs.",
+      "id": "PRF-V6XNTA",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "content": "sha256:3d1dbffd4317c8a6524f3c2ee542cfc621c9359c2d98c5e83bba4d02f3f0c007",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_prompt_files_unlinked_on_rotation_failure_exhausted_repair_and_interrupt"
+        }
+      },
+      "facet": "Proves tracked prompt files are unlinked on rotation, turn failure, exhausted JSON repair, and KeyboardInterrupt while the shared scratch folder persists cleanly.",
+      "id": "PRF-Y9VDZZ",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
+        "leaf": "261210-GCP-L3"
+      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Hermetic backend tests cover JSON extraction, token gating, OpenAI-compatible HTTP plugin, real `PaseoHost.build_launch` exclusion and fail-closed seat lifecycle, and factory construction.",
+      "note": "Hermetic backend tests (29 cases) cover JSON extraction (depth-zero outer scan and unclosed-object retry), fail-closed prompt budgeting and over-budget refusal, OpenAI-compatible HTTP plugin, real `PaseoHost.build_launch` exclusion, session reuse with prefix deduplication/proactive rotation, single reusable `0o700` scratch folder hardening/concurrency/sweep/per-seat prompt-file cleanup, and factory construction.",
       "targets": [
         {
           "anchor": {
-            "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
-            "content": "sha256:fdabcf2a0a158574f6b9b3daa0fcaab69f986705072a70dcb84736215470e975",
+            "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+            "content": "sha256:c5088384d79dcb9bda1e7cdf11b0d5995723d7e0a4220c38c0d7c00a40e6492d",
             "locator": {
-              "kind": "symbol",
-              "name": "TestJsonExtract"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
-            "content": "sha256:ca2919c1131275ce78d240e72aedd7042dae3976974499d747b2e1b7cc4476e3",
-            "locator": {
-              "kind": "symbol",
-              "name": "TestTokenGate"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
-            "content": "sha256:307e58d8bdff556d4f3a515a519e2e22860c0933b91846b2bee7404506646daa",
-            "locator": {
-              "kind": "symbol",
-              "name": "TestOpenAICompat"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
-            "content": "sha256:3cfc072ad162074313f50a46940d917de8322f21445900076a0ecbc85763f2ef",
-            "locator": {
-              "kind": "symbol",
-              "name": "TestHostSeat"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
-            "content": "sha256:052fce79832df9f2e764a1623ac7e777b2ff615622563edaaa808c819f2cacc1",
-            "locator": {
-              "kind": "symbol",
-              "name": "TestFactory"
+              "kind": "file"
             }
           },
           "kind": "test"

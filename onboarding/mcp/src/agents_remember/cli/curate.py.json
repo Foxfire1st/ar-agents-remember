@@ -1,0 +1,41 @@
+{
+  "path": "mcp/src/agents_remember/cli/curate.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "d9a1f5ecc94f3cf7763c929f828f41871ea320ef",
+        "content": "sha256:e285cf3d6543b8af35913556e0ed63457139de1300b05c630c0157da8dd23c95",
+        "locator": {
+          "kind": "symbol",
+          "name": "run"
+        }
+      },
+      "id": "RLZ-BFTHPF",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Thin finite-command CLI adapter wiring contract worktrees, user-layer profiles, and run_curation_pipeline.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`add_arguments`, `run`, and `EXIT_REFUSED` wire `agents-remember curate` to contract-derived worktrees, user-layer `curatorPipeline` profiles, and in-process `run_curation_pipeline` execution with exit codes `0`/`1`/`2`.\n\nAnchor: `EXIT_REFUSED`; `add_arguments`; `run`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d9a1f5ecc94f3cf7763c929f828f41871ea320ef",
+            "content": "sha256:0fb9ce48fc1a40f654627325a77ed197eca820246558ca615b929ff28b5471ba",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -3,25 +3,25 @@
   "proves": [
     {
       "anchor": {
-        "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
-        "content": "sha256:ed5e849eeb15e4ee1cf4b66dcb0291161935675b963b2048e4438af6c5c7be2b",
+        "blob": "2535db15e65f82ac17397e344e90d75d66147fd3",
+        "content": "sha256:048487f48c08d48c79d9788fa161e41a7798ec9c77c38a11426742389e559857",
         "locator": {
           "kind": "symbol",
-          "name": "test_the_model_profiles_read_the_one_statement_of_the_defaults"
+          "name": "test_both_profile_kinds_load_from_the_user_layer"
         }
       },
-      "facet": "Proves HostSeatProfileConfig and OpenAICompatProfileConfig inherit DEFAULT_HARNESS_OVERHEAD_TOKENS and DEFAULT_MAX_TOKENS from kernel/_agentic_settings_core.py.",
-      "id": "PRF-5J45QJ",
+      "facet": "Proves both host_seat (with reuse_session=True default and required maxContext) and openai_compatible load cleanly from user settings.",
+      "id": "PRF-1V22V0",
       "invariant": "INV-H2CWNN",
       "origin": {
-        "handoffEntry": "261210-GCP-L1 / L1-R1-F08+F11",
-        "leaf": "261210-GCP-L1"
+        "handoffEntry": "E-H2CWNN",
+        "leaf": "261210-GCP-L3"
       }
     },
     {
       "anchor": {
-        "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
-        "content": "sha256:cd8adccf98783f245331217478750765be01cc8094569772edd36ae192e91442",
+        "blob": "2535db15e65f82ac17397e344e90d75d66147fd3",
+        "content": "sha256:c1fed4ae4189c8c8b9bf1840287c5ba2ef21269e5b764d3c3dbe748f934e5c75",
         "locator": {
           "kind": "symbol",
           "name": "test_a_profile_refusal_names_its_cause"
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
+        "blob": "2535db15e65f82ac17397e344e90d75d66147fd3",
         "content": "sha256:1259c9d4828af9c4f103c8e9d71b6dcb7fd4c766e9f8f954d8da5d12e9db03eb",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,24 @@
     },
     {
       "anchor": {
-        "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
+        "blob": "2535db15e65f82ac17397e344e90d75d66147fd3",
+        "content": "sha256:d613059b0c61ac6da3ccba8f9baef169069a536a4306ad822c4c2dde0f7d0b5f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_model_profiles_read_the_one_statement_of_the_defaults"
+        }
+      },
+      "facet": "Proves HostSeatProfileConfig (reuse_session=True, max_tokens, harness_overhead_tokens, effective_max_items_per_batch) and OpenAICompatProfileConfig (max_tokens, effective_max_items_per_batch) read all four profile default constants from kernel/_agentic_settings_core.py.",
+      "id": "PRF-K8C8VY",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "E-H2CWNN-PRF-R2",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "2535db15e65f82ac17397e344e90d75d66147fd3",
         "content": "sha256:6728cf22f85449c50e953cc1519fc934522ff21594b460d87693bbe9dcca4579",
         "locator": {
           "kind": "symbol",
@@ -73,37 +90,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Hermetic tests verify user-layer-only parsing, repository refusal, NaN/Infinity and blank-string refusals, untouched role knobs/seed, and shared defaults.",
+      "note": "Hermetic tests verify user-layer-only parsing, repository refusal, required `maxContext`/`maxItemsPerBatch`/`NaN`/`Infinity`/blank-string refusals, untouched role knobs/seed, and shared defaults.\n\nAnchor: `test_a_repository_authored_block_is_refused`; `test_a_profile_refusal_names_its_cause`; `test_the_role_knobs_and_the_seed_stay_untouched`",
       "targets": [
         {
           "anchor": {
-            "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
-            "content": "sha256:1259c9d4828af9c4f103c8e9d71b6dcb7fd4c766e9f8f954d8da5d12e9db03eb",
+            "blob": "2535db15e65f82ac17397e344e90d75d66147fd3",
+            "content": "sha256:f1e90ad2d6cb933a81893de1b42295aa51b3b5cda3943ca5fd96588d64abf5c8",
             "locator": {
-              "kind": "symbol",
-              "name": "test_a_repository_authored_block_is_refused"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
-            "content": "sha256:cd8adccf98783f245331217478750765be01cc8094569772edd36ae192e91442",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_a_profile_refusal_names_its_cause"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
-            "content": "sha256:6728cf22f85449c50e953cc1519fc934522ff21594b460d87693bbe9dcca4579",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_the_role_knobs_and_the_seed_stay_untouched"
+              "kind": "file"
             }
           },
           "kind": "test"

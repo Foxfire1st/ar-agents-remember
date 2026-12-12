@@ -6,16 +6,16 @@
 
 ## Purpose
 
-Counts prompt tokens via vendored `tiktoken` (offline-safe) and computes the context-aware verbatim synthesis token cap for curated-pipeline backends.
+Counts prompt tokens via vendored `tiktoken` (offline-safe), computes fail-closed prompt token budgets without arbitrary ceilings, validates per-request budgets (`check_request_budget`), and hashes sanitized profile fingerprints (`profile_fingerprint_with_digest`).
 
 ## Code Commentary
 
-`count_tokens(text, encoding="o200k_base")` loads the encoding inside `models.tokens.vendored_vocabulary_cache` (cached via `@lru_cache(maxsize=4)`) so no network fetch occurs; on `KeyError`, `ValueError`, or `OSError`, it falls back deterministically to `max(1, ceil(len(text) / 4))`. `compute_verbatim_synth_cap(max_context, max_tokens, *, overhead_tokens=0, floor=64_000, ceiling=160_000)` returns `floor` when `max_context is None`; otherwise it computes `room = max_context - max_tokens - overhead_tokens`, clamping to `min(ceiling, room)` when `room >= floor` and `max(1, room)` when a known window is smaller than `floor`. Default `overhead_tokens=0` ensures direct HTTP servers pay no harness overhead while `HostSeatBackend` explicitly passes `harness_overhead_tokens`.
+`count_tokens(text, encoding="o200k_base")` loads the encoding inside `models.tokens.vendored_vocabulary_cache` (cached via `@lru_cache(maxsize=4)`) so no network fetch occurs; on `KeyError`, `ValueError`, or `OSError`, it falls back deterministically to `max(1, ceil(len(text) / 4))`. `compute_prompt_budget(max_context, max_tokens, *, overhead_tokens=0)` computes `max_context - max_tokens - overhead_tokens - PROTOCOL_AND_TOKENIZER_MARGIN_TOKENS` (`4_096`) with no 160K ceiling and no `None` fallback, raising `CurationBackendError` on non-positive/invalid bounds or when the resulting budget falls below `MIN_PROMPT_BUDGET_TOKENS` (`8_192`). Default `overhead_tokens=0` ensures direct HTTP servers pay no harness overhead while `HostSeatBackend` passes `harness_overhead_tokens`. `check_request_budget(request, *, budget, fingerprint)` counts system, prefix, and user tokens before any call and returns a fail-closed `slice_overflow:` error string when their sum exceeds `budget`. `profile_fingerprint_with_digest(fields)` attaches a canonical SHA-256 digest over sorted sanitized fields.
 
 ## Relationships
 
-Uses `models.tokens.vendored_vocabulary_cache`; called by `HostSeatBackend` and `OpenAICompatBackend`.
+Uses `models.tokens.vendored_vocabulary_cache`, `models.curation_pipeline.LLMCallRequest`, and `errors.CurationBackendError`; called by `HostSeatBackend`, `OpenAICompatBackend`, `batching.py`, `stage0_prep.py`, `stage1_cards.py`, `stage3_coherence.py`, and `stage3_mqc.py`.
 
 ## Evidence
 
-- `count_tokens` uses vendored `o200k_base` with a deterministic 4-char/token fallback, and `compute_verbatim_synth_cap` defaults overhead to 0 while bounding small known windows to available room. [1]
+- `count_tokens`, `compute_prompt_budget`, `check_request_budget`, and `profile_fingerprint_with_digest` enforce offline token counting, fail-closed prompt budgets (`>= 8,192`, `4,096` margin, no 160K ceiling), pre-call `slice_overflow` refusal, and canonical profile fingerprinting. [1]

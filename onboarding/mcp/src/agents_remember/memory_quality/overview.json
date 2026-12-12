@@ -54,27 +54,14 @@
       ]
     },
     "102": {
-      "note": "Finite command handlers enter definition_scope; parser registration leaves the dashboard handler unwrapped.\n\nAnchor: `build_parser`, `_run_finite_command`",
+      "note": "Finite command handlers enter definition_scope; parser registration leaves the dashboard handler unwrapped.\n\nAnchor: `build_parser`; `_run_finite_command`",
       "targets": [
         {
           "anchor": {
-            "blob": "858f7226d7cfed85801d0919672bc809b4fd89fb",
-            "content": "sha256:fffab67491f1245146827f300b9e3bb69c5acfc098526d57b932c830de6b2bc9",
+            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
+            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
             "locator": {
-              "kind": "symbol",
-              "name": "build_parser"
-            },
-            "path": "mcp/src/agents_remember/cli/__main__.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "858f7226d7cfed85801d0919672bc809b4fd89fb",
-            "content": "sha256:84a887e1f19233f80852c6b5d9c76b54475d5156b7caa84e25b9eb108138c9a9",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_finite_command"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/cli/__main__.py"
           },

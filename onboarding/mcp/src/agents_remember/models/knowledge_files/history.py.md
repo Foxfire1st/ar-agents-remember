@@ -30,7 +30,8 @@ checks that compare a row with facts the caller reads from the base (K_B) and ca
   `_require_disposition_evidence` refuses a disposition its own covers or effect contradict:
   `changed` needs an effect; only `changed` and `deleted` may carry one, and `deleted` only
   `retire`; `deleted` without `retire` needs a removed entry. The `_COVER_REQUIREMENTS` table holds
-  the rest: `moved` needs a re-anchored entry and no added or removed entry; `extended` needs an
+  the rest (with `MOVED_REANCHOR_REQUIREMENT` exported as a public constant alias for its `moved`
+  message): `moved` needs a re-anchored entry and no added or removed entry; `extended` needs an
   added entry; `no_impact` refuses added or removed entries.
 - `CoveredEntry` is `{id: RLZ/PRF, before, after}`; each side is an anchor naming its `path`, or
   `"absent"`, never both absent. `added`, `removed` and `reanchored` derive from the two sides; any

@@ -1,0 +1,22 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_writer_parity.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Writer-parity tests prove real `leaf_write_report` dry-run acceptance across all five kinds, prompt-vs-writer schema parity, and AR-valid `align_unreanchored_moved_rows` behavior.\n\nAnchor: `test_real_leaf_write_report_dry_run_all_five_kinds`; `test_prompt_vs_writer_parity_and_author_attach_reconsider_guards`; `test_align_unreanchored_moved_canonical_and_outcome_sync`; `test_align_unreanchored_moved_preserves_id_covers_and_passes_ar_invariant_row`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "970395292756565be94b63d49d4740ea6c3bb6fc",
+            "content": "sha256:7852b2bf8521651a0983f7803aafe00a7b5ab520da72993f4f5150a13bddc6ea",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
