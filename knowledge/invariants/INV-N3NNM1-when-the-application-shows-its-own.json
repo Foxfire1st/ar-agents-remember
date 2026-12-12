@@ -7,8 +7,8 @@
   },
   "applicability": "Native failed-agent-load presentation on a dashboard/plugin pair negotiating that report.",
   "conditions": [
-    "The plugin first establishes exact selected-screen identity.",
-    "The native application displays its own failure pane and Retry."
+    "The plugin first establishes exact selected-screen identity inside the resolved focused pane scope (reconfirming cached wrapped pane uniqueness before emitting).",
+    "The native application displays its own failure pane and Retry inside that same resolved pane scope."
   ],
   "exclusions": [
     "Older plugins without this report retain their separately disclosed behavior."
@@ -25,27 +25,20 @@
     "leaf": "260928-MIK-L140",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "When the application shows its own pane for a host that could not load the agent, the current plug-in reports it and the dashboard removes its waiting line and lets input through; the dashboard names no failure of its own.",
+  "statement": "When the application shows its own pane for a host that could not load the agent inside the resolved focused pane scope (the uniquely visible workspace-pane-<focusedPaneId> element when layout pane wrappers exist, reconfirmed if cached, or document-wide when unwrapped), the current plug-in reports load-failed without letting a sibling pane's error veto the focused pane, and the dashboard removes its waiting line and lets input through; the dashboard names no failure of its own.",
   "supersedes": [],
+  "title": "Focused-pane native load-failed ends dashboard wait without sibling veto",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L140",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-12T21:35:03+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L90",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121290-0004-4000-8000-261112000090",
+    "task": "261112-BUG"
   }
 }

@@ -153,16 +153,15 @@
       ]
     },
     "3": {
-      "note": "The client bridge negotiates display replies while keeping native navigation, selected-screen admission and drawing/failure distinct.",
+      "note": "The client bridge negotiates display replies while keeping native navigation, focused-pane selected-screen admission, and scoped drawing/failure distinct.",
       "targets": [
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-            "content": "sha256:9d7fd5584c0640bb1ce8fbdee5ed971c7294a11fbd84e4e9f9a7b97adc21fdcf",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:d0d058e6ebefed34790d6e2693c91ad1453931581dca191d0cc5af54d8f95550",
             "locator": {
-              "end": 407,
-              "kind": "line_range",
-              "start": 375
+              "kind": "symbol",
+              "name": "readFocusedPane"
             },
             "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
           },
@@ -170,12 +169,11 @@
         },
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-            "content": "sha256:c478bb26e1313cddec510d8f4e898c792cb0c243fec8b6e6b7c5070e2546c363",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:f21a5fa942a9b70715b7f339270b23bd22bf6426571f8fa7028735d1fc7c3a42",
             "locator": {
-              "end": 549,
-              "kind": "line_range",
-              "start": 516
+              "kind": "symbol",
+              "name": "resolvePaneScope"
             },
             "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
           },
@@ -183,12 +181,23 @@
         },
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-            "content": "sha256:430d7d89f02d9bf936f328572bed975e398e5e360d863f43f7826951340494c4",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:7679fe3c9486b94874da85ca1e724e7416635f4f8c18005b3849f9645b945ea8",
             "locator": {
-              "end": 593,
-              "kind": "line_range",
-              "start": 559
+              "kind": "symbol",
+              "name": "confirmDisplay"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:000c50445a7263542477cd8bf33ecee3e12b239ffdd122e9bbdaf6467d4cd5b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "openAgent"
             },
             "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
           },
@@ -289,12 +298,12 @@
       ]
     },
     "7": {
-      "note": "The displayed chat is observed independently and published only to a dashboard that negotiates showing.",
+      "note": "The displayed chat is observed independently with focused-pane scoping when wrapped, synced on confirmed shown, and published only to a dashboard that negotiates showing.",
       "targets": [
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-            "content": "sha256:e5d6cc8e118f10b0d34fde8973aa85a7c25baaa598cc4acbd4ac3f21b0c62efb",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:1b49bcfe2c5903327bd36ecf802fa4666a6e44af7115d9c47f0517fe1c90d393",
             "locator": {
               "kind": "symbol",
               "name": "visibleChatAgent"
@@ -305,8 +314,8 @@
         },
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-            "content": "sha256:08902861afaa618046609c51e92aad23b689d2f5214eb26d324970841437575e",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:dc8e275f90454d195a8d28431b98078b1751769999344002ccbe9455a0ef6950",
             "locator": {
               "kind": "symbol",
               "name": "shownChat"
@@ -317,7 +326,7 @@
         },
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
             "content": "sha256:8464eedf48c97b38b9e0bdccb1f461507055ead867f1cd2c707179aa52c1c587",
             "locator": {
               "kind": "symbol",
@@ -334,7 +343,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
             "content": "sha256:bec48ec9607ca04734850349f0868cbe3b587013436ed99a63b2c644aa8ff969",
             "locator": {
               "kind": "symbol",
