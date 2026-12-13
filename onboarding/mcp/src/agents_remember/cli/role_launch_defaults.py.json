@@ -89,15 +89,14 @@
       ]
     },
     "3": {
-      "note": "Loader validates authority and effective alternative distinctness.",
+      "note": "Loader validates authority and effective alternative distinctness.\n\nAnchor: `load_agentic_settings`",
       "targets": [
         {
           "anchor": {
-            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
-            "content": "sha256:d709c4479088842b26eb621a81d5b87d5cbaaed0f4cbeb1813505a3c83b1ce59",
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+            "content": "sha256:93034e669e2abb4f31fb593936a5963661f5698ae668ea19ac42f4d43524a86a",
             "locator": {
-              "kind": "symbol",
-              "name": "load_agentic_settings"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
           },

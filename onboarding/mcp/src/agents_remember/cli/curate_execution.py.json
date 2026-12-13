@@ -1,0 +1,113 @@
+{
+  "path": "mcp/src/agents_remember/cli/curate_execution.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "f146c16d06aad86f6d4ba4d4908d72fc1ec8251c",
+        "content": "sha256:65be18e720be0fac69340aeffd613a8b9e253b0ce4ec81d0457bcaa1526c76e4",
+        "locator": {
+          "kind": "symbol",
+          "name": "execute_pipeline_receipt"
+        }
+      },
+      "id": "RLZ-480YSV",
+      "invariant": "INV-XQVGGW",
+      "origin": {
+        "handoffEntry": "E-L4-SEAT",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Runs the double-forked detached worker after positive release byte G, binds worktree_services, acquires the shared lease, verifies authority/code-lane closure, writes canonical summary reports, and delivers candidates.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Double-forks to PID 1, publishes process+build identity on `id_fd`, aborts with zero writes unless `RELEASE_BYTE` arrives on `go_fd`, and redirects stderr to the enclosure scratch crash log.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f146c16d06aad86f6d4ba4d4908d72fc1ec8251c",
+            "content": "sha256:593ed23fd7767ed54d2a5020277873f7afa7d28e690e04988652584f9a457128",
+            "locator": {
+              "kind": "symbol",
+              "name": "_daemonize_and_await_release"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f146c16d06aad86f6d4ba4d4908d72fc1ec8251c",
+            "content": "sha256:88be44d6e42c0aef2401591806b8af3bc8fbfa4c83bb65ae92185360a1bf5cdf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_redirect_stdio"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Renders canonical cumulative reports and verifies coordination root, contract, checked code-lane closure, and profile identity before running the bound pipeline and committing terminal/delivery state.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f146c16d06aad86f6d4ba4d4908d72fc1ec8251c",
+            "content": "sha256:ed6a21d7e4e1ad5f107b6fef464169c02e8c0205ef0ffa28629d66e1b34e5546",
+            "locator": {
+              "kind": "symbol",
+              "name": "_render_cumulative_report"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f146c16d06aad86f6d4ba4d4908d72fc1ec8251c",
+            "content": "sha256:d1a8840dcd872fb87e1b511cac73cbf9960f046ff47e7a76213b613c634f6fec",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_execution_authority"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f146c16d06aad86f6d4ba4d4908d72fc1ec8251c",
+            "content": "sha256:560c31a1f09b04d6adb1c2f3504fa0b261821c154a68839d74c30c6643628a65",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_bound_pipeline"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f146c16d06aad86f6d4ba4d4908d72fc1ec8251c",
+            "content": "sha256:0d31616433549cd28fb818069e3b2a09eaf04d1895e8dd2151702f1993e9f150",
+            "locator": {
+              "kind": "symbol",
+              "name": "_commit_and_deliver"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f146c16d06aad86f6d4ba4d4908d72fc1ec8251c",
+            "content": "sha256:65be18e720be0fac69340aeffd613a8b9e253b0ce4ec81d0457bcaa1526c76e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_pipeline_receipt"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -219,6 +219,9 @@ Historical citation receipt retained from reference 58 in the paired sidecar at 
 
 The stored record's writer stamp is product metadata. Owner history carries revision writes and the passing review fact, while crossing history can preserve exact side evidence. The selected tree derives revision standing from those facts, separately from each kind's lifecycle word and the authored payload seal.
 
+
+`models/role_agents.py` now admits `'completed'` and `'failed'` in `RoleStartStatus` for guided-pipeline Curator terminal occupancy and `'acknowledged-pass'` in `RoleMessageResponse.taken` for verified canonical memory PASS acknowledgements.
+
 ## Evidence
 
 ### Repo-Internal References
@@ -489,7 +492,9 @@ The stored record's writer stamp is product metadata. Owner history carries revi
 
 - Current imported source owns this scoped route boundary. [278]
 
+
 - Current imported source owns this scoped route boundary. [276]
+
 
 
 - The dashboard's tokens for the codes. [280]

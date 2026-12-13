@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1a6b4b275ce2ea4432099014a6fcd47868b1e516",
-        "content": "sha256:dc150764cee38e2cb70fd78e0144a400af44d5af7cd5b5d12ffa2834dfc3700e",
+        "blob": "a8c28176a3c2377951bf39eed74655751c62f89a",
+        "content": "sha256:76e57f06341ea86d6aa7f37ae3717bcc5351c00df477b5ba5723bd41a62eb693",
         "locator": {
           "kind": "symbol",
           "name": "InProcessARBridge"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "1a6b4b275ce2ea4432099014a6fcd47868b1e516",
+        "blob": "a8c28176a3c2377951bf39eed74655751c62f89a",
         "content": "sha256:c5c5dbe5de5371529e6a641a8093db7152c618bf6d06f1a95e34da3cb6ccfea5",
         "locator": {
           "kind": "symbol",
@@ -40,12 +40,12 @@
   ],
   "references": {
     "1": {
-      "note": "`InProcessARBridge` delegates curation bundle, citation fix, route refresh, leaf write, memory quality, and coherence (with lowercase `'curator'` caller) directly in-process while tracking `BridgeStats` and extracting structured MQC findings without Markdown scraping.\n\nAnchor: `InProcessARBridge`; `BridgeStats`; `extract_structured_mqc_findings`",
+      "note": "`InProcessARBridge` delegates curation bundle, citation fix, route refresh, leaf write, memory quality, and coherence (with lowercase `'curator'` caller) directly in-process while tracking `BridgeStats` and extracting structured MQC findings without Markdown scraping.",
       "targets": [
         {
           "anchor": {
-            "blob": "1a6b4b275ce2ea4432099014a6fcd47868b1e516",
-            "content": "sha256:353e99792f06a40076ee1e4fbeda0761bde7da2e5a1ac155dc56b33b79e1c76a",
+            "blob": "a8c28176a3c2377951bf39eed74655751c62f89a",
+            "content": "sha256:47ee20137070214e50dfd0505a73a09c0f32e4d82770e1279673be5758e5d7bf",
             "locator": {
               "kind": "file"
             }
@@ -55,12 +55,12 @@
       ]
     },
     "2": {
-      "note": "`registered_item_kinds` exposes AR's canonical `ITEM_KINDS` registry and `leaf_document_ref` resolves the coordination-relative leaf task JSON path.\n\nAnchor: `registered_item_kinds`; `leaf_document_ref`",
+      "note": "`registered_item_kinds` exposes AR's canonical `ITEM_KINDS` registry and `leaf_document_ref` resolves the coordination-relative leaf task JSON path.",
       "targets": [
         {
           "anchor": {
-            "blob": "1a6b4b275ce2ea4432099014a6fcd47868b1e516",
-            "content": "sha256:353e99792f06a40076ee1e4fbeda0761bde7da2e5a1ac155dc56b33b79e1c76a",
+            "blob": "a8c28176a3c2377951bf39eed74655751c62f89a",
+            "content": "sha256:47ee20137070214e50dfd0505a73a09c0f32e4d82770e1279673be5758e5d7bf",
             "locator": {
               "kind": "file"
             }

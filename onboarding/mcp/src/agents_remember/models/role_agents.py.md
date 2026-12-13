@@ -32,6 +32,9 @@ RoleStartCall carries optional step_up reason beside the existing selection, UUI
 
 This account is bound to the candidate source, not a claim of a running serving build or a fresh execution/acceptance verdict. Existing historical accounts remain historical.
 
+
+`RoleStartStatus` adds `'completed'` and `'failed'` for terminal guided-pipeline Curator seats, and `RoleMessageResponse.taken` adds `'acknowledged-pass'` for verified canonical Reviewer memory PASS notices.
+
 ## Evidence
 
 
@@ -44,8 +47,11 @@ This account is bound to the candidate source, not a claim of a running serving 
 - Frozen implementation of RoleStartCall supporting the stated file behavior. [1]
 
 - Current RoleMessageCall declares body/attachment inputs and waiting-message withdrawal; declarations do not prove every composed branch files payloads. [2]
+
 - Frozen implementation of RoleStartResponse supporting the stated file behavior. [3]
+
 - Current response DTO declares its listed message/held fields (including `recipientAgentId` and `bindingConfirmation`), admits the reported replacement value, and carries no `turnId` on either delivery path; source declarations are not universal completeness evidence. [4]
+
 
 
 
@@ -60,6 +66,7 @@ The public message refusal vocabulary includes investigator-capacity. This names
 
 
 - The current source implements this file’s stated Investigator boundary. [5]
+
 
 
 ## Current second-server observation

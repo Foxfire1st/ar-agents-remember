@@ -189,7 +189,7 @@
       ]
     },
     "4": {
-      "note": "Held-seat opening and receipt restoration invoke `validate_instruction_detail_artifacts` before sending the opening message.\n\nAnchor: validate_instruction_detail_artifacts",
+      "note": "Held-seat opening and receipt restoration invoke `validate_instruction_detail_artifacts` before sending the opening message.",
       "targets": [
         {
           "anchor": {
@@ -216,10 +216,10 @@
         },
         {
           "anchor": {
-            "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-            "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+            "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
+            "content": "sha256:0c17a27eb12bab42c995a1bd4661de2ea737d0718b0637db27eaf788da818a41",
             "locator": {
-              "end": 157,
+              "end": 170,
               "kind": "line_range",
               "start": 82
             },
@@ -229,7 +229,7 @@
         },
         {
           "anchor": {
-            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
+            "blob": "85fc48cdd3cfc487ac20934006eaacd1ba5d62ee",
             "content": "sha256:6c42f5a7b393a6cbc366de91362cedfcca67306ba69b62abdb831c589327ddf2",
             "locator": {
               "end": 269,
@@ -237,6 +237,16 @@
               "start": 251
             },
             "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f21de0b64f65351d006b9584d9505233c87cecac",
+            "content": "sha256:d7c20ee35b7b54334a802563fc2b98b5cb3ea16cbae6f18f21f18acfdfe280d2",
+            "locator": {
+              "kind": "file"
+            }
           },
           "kind": "code"
         }

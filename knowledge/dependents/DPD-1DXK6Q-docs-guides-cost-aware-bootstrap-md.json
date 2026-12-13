@@ -7,6 +7,21 @@
     "task": "261125-DEP-L25",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/guides/cost-aware-bootstrap.md",
+        "note": "Update docs/guides/cost-aware-bootstrap.md lines 64-70, 92-93, and 131-132 to document user-layer synthetic curator-pipeline and consolidator step-up, then confirm DPD-1DXK6Q."
+      },
+      "createdAt": "2026-12-12T23:41:55.659574Z",
+      "createdByLeaf": "261210-GCP-L4",
+      "fileBlob": "30baf289e1213a1269c4acffb9814842cb5b2f28",
+      "id": "DFR-TVZNYB",
+      "owner": "261210-GCP-L4",
+      "passage": "docs/guides/cost-aware-bootstrap.md lines 64-70, 92-93, and 131-132 ('So a row names only what the host offers', 'A role can use only a harness that the host offers', and omitting consolidator from step-up roles)",
+      "reason": "Contradicted by 261210-GCP-L4 synthetic user-layer 'curator-pipeline' harness admitted outside host catalogs (paseo_catalog.py, _agentic_settings_core.py, _agentic_settings_sections.py) and pre-base consolidator step-up admission; 261210-GCP-L4 non-goals exclude public doc edits, so DPD-1DXK6Q is deferred."
+    }
+  ],
   "document": "docs/guides/cost-aware-bootstrap.md",
   "id": "DPD-1DXK6Q",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 13,
+  "revision": 14,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -67,17 +82,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T07:36:16+01:00",
+    "at": "2026-12-13T00:41:53+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L25",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L4",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "26121204-0001-4000-8000-261212000003",
+    "task": "261210-GCP"
   }
 }

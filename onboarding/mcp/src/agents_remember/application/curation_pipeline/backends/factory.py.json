@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
+        "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
         "content": "sha256:347fb04fc6eda375d7b2efa4ad5edabc22e7bdcb26ad1afa1f7efa473ee58066",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
+        "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
         "content": "sha256:1fa0b828d6b89f9a7a1437dc4bcfdd7e298b71b05e7499175e49f7a37f8927d8",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
+        "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
         "content": "sha256:c23c94aa3b39edbb03979d0a53f69b0965c17d125bd3835ced7ba1752030473b",
         "locator": {
           "kind": "symbol",
@@ -58,26 +58,14 @@
   ],
   "references": {
     "1": {
-      "note": "`build_backend` resolves named or default profiles and refuses missing or malformed configurations with `CurationBackendError`.",
+      "note": "`build_backend` resolves named or default profiles and refuses missing or malformed configurations with `CurationBackendError`.\n\nAnchor: `build_backend`; `_backend_for`",
       "targets": [
         {
           "anchor": {
-            "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
-            "content": "sha256:c6c31a930e07198a4214febfd83f75eb4535a555d38e51a84b95d09b0ff75199",
+            "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
+            "content": "sha256:e695a9af6dfd7bbdbf1427e253947470391f6da5e61469248160ea205ba9b07f",
             "locator": {
-              "kind": "symbol",
-              "name": "build_backend"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
-            "content": "sha256:1f30c6d8725b9f45ebf296afbe6bd0fc186bf8e6e66bd50f99c406179de4201a",
-            "locator": {
-              "kind": "symbol",
-              "name": "_backend_for"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -89,7 +77,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "59abf6b66fbe3dbbfa1f5d2029d54aa226c8d896",
+            "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
             "content": "sha256:1fa0b828d6b89f9a7a1437dc4bcfdd7e298b71b05e7499175e49f7a37f8927d8",
             "locator": {
               "kind": "symbol",

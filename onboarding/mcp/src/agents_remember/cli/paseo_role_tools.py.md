@@ -65,6 +65,9 @@ _started delegates receipt-based answer projection to role_start_answer.started_
 
 The role-message facade, native held ordering, recipient identity, parent containment, scope-sensitive revival and report collection are unchanged by this extraction. This module is not an independent review or task-acceptance owner.
 
+
+`send_role_message` invokes `_maybe_handle_pipeline_message` before unfinished-start holds, pre-flighting held guided-pipeline Curator wakes with `preflight_held_pipeline_intake` and routing non-held pipeline messages to `handle_pipeline_role_message`. `_deliver_or_hold` skips Paseo provider-limit holds for guided-pipeline seats, and `_answer_finished_hold` turns `outcome == 'open-failed'` into a `host-unreachable` refusal.
+
 ## Evidence
 
 
@@ -84,7 +87,6 @@ The role-message facade, native held ordering, recipient identity, parent contai
 
 - Exceeding 24 reads refuses and discloses list cut rather than selecting newest agent. [8]
 
-- Prepared launch and receipt-aware resume publish role facts before their host call. The answer builder projects the saved receipt. Best-effort publication establishes no plug-in consumption. [18]
 
 
 
@@ -142,6 +144,7 @@ Architect, Orchestrator and Manager may start Investigator only within their adm
 
 
 
+
 - The public message call uses the imported recipient-resolution owner, report collection, prologue filing and held/native dispatch. Leaf revival compares current grant-sensitive canonical task/contract scope before bridge use.
 
 
@@ -164,7 +167,9 @@ Architect, Orchestrator and Manager may start Investigator only within their adm
 
 
 
+
 - Prepared launch and receipt-aware resume publish role facts before their host call. The answer builder projects the saved receipt. Best-effort publication establishes no plug-in consumption. [18]
+
 
 
 
@@ -178,7 +183,6 @@ Architect, Orchestrator and Manager may start Investigator only within their adm
 - The start path's own override rule, now owned by the caller-harness module. [19]
 
 - The extracted answer owner derives second-copy status from the applied task-server flag and recorded exclusion. [16]
-- The start carries the client harness; configured-host choices are checked before dispatch, while a cold root defers binding and validation until after preparation. [20]
 
 
 

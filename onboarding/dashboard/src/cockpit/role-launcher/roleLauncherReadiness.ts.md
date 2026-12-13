@@ -16,6 +16,9 @@ Live occupant, ready/complete/busy state, request policy and exact retry scope d
 
 Pure predicates do not mutate selection or admit backend work. Retry scope matching is distinct from the UI busy/loading guards.
 
+
+`startButtonTitle` produces concise hover titles explaining why Start is disabled or ready, specifically calling out reserved held seats and occupied terminal guided-pipeline Curator seats (`completed`/`failed`) that require retirement or explicit replacement.
+
 ## Evidence
 
 - resolveLaunchReadiness is a current owner of the behavior described above. [1]

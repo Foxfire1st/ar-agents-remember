@@ -18,10 +18,13 @@ This file does not poll, launch actors or decide semantic task acceptance. A wri
 
 ## Current Contract
 
-`executionFailure` still combines host-unreachable and unknown-launch recovery text. `RoleExecutionStatus` combines that with action failure and renders one alert when any message exists. With no message it now delegates to `StepUpStatus` by default; `showStepUp=false` suppresses that branch. The launcher sets false because its action row already renders the step-up status. Failure wins over that fallback status. Revive remains separately gated by `canRevive === true` and the caller enabled flag. Neither branch prints a reply or decides task acceptance.
+`executionFailure` combines host-unreachable, unknown-launch recovery text, and failed guided-curation-pipeline details (`pipelineFailure`). `RoleExecutionStatus` combines that with action failure and renders one `role="alert"` line when any message exists. With no failure, `executionStatusNotice` chooses the single notice in precedence order — `execution.warning` (`role-execution-warning`), active guided-pipeline progress (`role-pipeline-status`), or `catalogWarning` (`role-catalog-warning`) — and when no notice applies it delegates to `StepUpStatus` by default (`showStepUp=false` suppresses that branch, as used by the launcher whose action row already renders step-up status). Failure wins over notice and fallback status. Revive remains separately gated by `canRevive === true` and the caller enabled flag. Neither branch prints a reply or decides task acceptance.
 
 
 This account is bound to the candidate source, not a claim of a running serving build or a fresh execution/acceptance verdict. Existing historical accounts remain historical.
+
+
+For guided-curation-pipeline executions, `RoleExecutionStatus` surfaces pipeline failure details (`stopReason` and `detail`) in its single `role="alert"` failure line, shows a compact progress notice (`role-pipeline-status`) while `starting` or `running`, and surfaces `catalogWarning` (`role-catalog-warning`, e.g., when Paseo is unreachable while local pipeline profiles remain usable) without expanding strip height with reply prose.
 
 ## Evidence
 
@@ -31,12 +34,15 @@ This account is bound to the candidate source, not a claim of a running serving 
 
 
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [3]
+
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [4]
+
 
 The current source and test assertions below establish the documented ownership; test citations do not claim a rerun in this pass.
 
 
 - Current source owner or exact assertion described above. [5]
+
 - Current source owner or exact assertion described above. [6]
 
 

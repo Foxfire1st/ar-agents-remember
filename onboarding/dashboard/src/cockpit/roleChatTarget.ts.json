@@ -1,0 +1,25 @@
+{
+  "path": "dashboard/src/cockpit/roleChatTarget.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "4e8ab36346755e8d734b299e2a0e2d6ccd082dbb",
+        "content": "sha256:70c21d015d9586989535521cfcc4b3258f06c6afd8d33035f966185476940ce5",
+        "locator": {
+          "kind": "symbol",
+          "name": "chatFrameTarget"
+        }
+      },
+      "id": "RLZ-X66TF9",
+      "invariant": "INV-0F6N9Y",
+      "origin": {
+        "handoffEntry": "E-L4-DASH",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Returns null for guided-curation-pipeline seats so no bogus PaseoChatFrame navigation runs.",
+      "role": "presentation"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

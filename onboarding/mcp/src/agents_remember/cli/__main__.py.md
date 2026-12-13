@@ -119,6 +119,9 @@ The knowledge-command registry also exposes handoff-check, delegating its argume
 
 - Registers read-only handoff-check command. [20]
 
+
+Dispatches internal hidden command `_curate-execution` (`curate_execution.COMMAND`) inside `main()` under `definition_scope()` after binding `host_port`, without listing it in public parser help.
+
 ## Evidence
 
 - The command parser registers text conversion and standing/state conversion separately. [24]
@@ -172,8 +175,11 @@ Source: mcp/src/agents_remember/cli/__main__.py
 
 - Frozen implementation of `build_parser` supporting the stated file behavior (delegating to four registration helpers: memory, knowledge, curation, and runtime). [16]
 
+
 - The `dashboard` subcommand adapter this dispatches to. [1]
 
 - Frozen implementation of `main` supporting the stated file behavior. [17]
+
 - The runtime-command registry registers `provider-limits` and `upgrade-user-settings` with their adapters; `handoff-check` is registered separately in the knowledge-command registry, and `curate` is registered under `_register_curation_commands`. [18]
+
 - Registers `memory-briefs` under `_register_memory_commands` to refresh derived `briefs/` in a converted external memory checkout. [26]

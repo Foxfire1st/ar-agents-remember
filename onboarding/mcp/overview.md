@@ -322,6 +322,11 @@ Superseded card wording retained for custody (not the current source locator or 
 
 > Ordinary development supports isolated host pytest, including focused/serial investigation, without certifying authority. The root declaration is 10,000 unit and 2,000 integration cases (`pyproject.toml:333-334`). The earlier D226 4,000-to-5,000 epoch and L54's D299 5,000-to-6,000 raise are historical; D460 raised only the unit ceiling and left integration unchanged at that time; D579 subsequently raises integration from 1000 to 2000, retaining guard behavior. A configured ceiling is not a collected or executed population. Distinct user-operation/failure/regression protection justifies cases; unused support and duplicate matrices are not restored for coverage. Coverage is diagnostic, production CRAP 20 is a review trigger, and Radon reports do not enforce acceptance. Lint, formatting, typing, structural rules, and test failures remain enforcing; diagnostic execution errors remain visible. Certifying claims require genuine pinned Dagger admission and the existing lifecycle publication owners, exact candidate/process identity, disposable state, and credential isolation. A copied report, host pass, sync result, or use of Dagger alone is insufficient.
 
+
+### Native Guided-Pipeline Curator Seat Modules
+
+Four cohesive CLI modules integrate guided curation into native role lifecycle routing while staying under the 1,200-line file rail: [role_pipeline_seat.py](src/agents_remember/cli/role_pipeline_seat.py.md) (process-triple liveness/pidfd signaling, double-fork spawn handshake, Cloud `innerSeatIds` debt settlement, synthetic catalog options), [role_pipeline_dispatch.py](src/agents_remember/cli/role_pipeline_dispatch.py.md) (user-layer override isolation, Paseo-down local options fallback, held reservation vs direct launch, terminal occupancy replacement), [role_pipeline_intake.py](src/agents_remember/cli/role_pipeline_intake.py.md) (checked Reviewer code-PASS intake, `standalone-dashboard` mode, direct Reviewer candidate delivery, canonical memory PASS handling), and [curate_execution.py](src/agents_remember/cli/curate_execution.py.md) (detached `_curate-execution` worker binding `host_port` + `worktree_services` and acquiring the shared writer lease).
+
 ## Evidence
 
 - **Retained historical source account — superseded by the current route account:** The on-demand cards read at the route.
@@ -496,31 +501,43 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:1
 Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:226-248 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit ce4594231eac0b18950d22d6aee0d3b9f3eba3db. Retired means the anchor no longer stands, not that the cited subject was deleted [344]
 
 - Retained historical source account — superseded by the current route account:** The umbrella registers the conversion command. [69]
+
 - Retained historical source account — superseded by the current route account:** The subcommand registration. [80]
+
 - Retained historical source account — superseded by the current route account:** The subcommand registration. [83]
+
 - Retained historical source account — superseded by the current route account:** The subcommand registration. [86]
+
 - Retained historical source account — superseded by the current route account:** The subcommand registration. [90]
+
 - Retained historical source account — superseded by the current route account:** The subcommand registration. [95]
+
 - The current umbrella parser registers converted knowledge authoring, `curate`, and the read-only handoff-check command, and it registers no review-record-comparison command. [103]
+
 - The composition root's adapters for the review, the entry list, the source-content read, the tree view and the knowledge reader, each bound to this configuration. [193]
 - The repeatable saved launch call contains the agent identity, workspace, first-message state, parent identity and configured task tool-server binding. [229]
 - It supplies the owner's shutdown to the app. [241]
 - The host step of the install. [251]
 - Retained historical source account — superseded by the current route account:** Replay retains agent identity and typed created/refused/no-answer outcomes. Held launch calls omit the first host prompt. [303]
 - The bridge's internal daemon client and its first-message delivery, and the two chat routes over them: the tree's preloaded live-agent answer and the single-document read that corrects it. [310]
+
 - The saved-call executor rechecks the named step-up predecessor before archiving it. A found, unarchived predecessor must be idle and prompt-free. [332]
+
 - The request-head bound is 64 KiB in both foreground and reload serving. [347]
 - The seat list uses current bounded launch records and the host census, retaining incomplete-read facts. [348]
 - The composition root supplies the application adapters to the serving collaborators. Anchor: `ServingCollaborators` [360]
+
 - The previously named comparison-record CLI producer is retired; the current umbrella parser registers converted file authoring and no review-record-comparison command. [379]
+
 - The explainer uses the settings-selected launch and a bound task server. Creating the seat and sending its request are separate operations. [383]
 - Additional host-checked explainer-binding source is distinct from ordinary role launch-record listing and adds none for taskless scope. [387]
-- The direct options route requests its exact pair. The pane reuses that answer, and Start validation uses a separate operation-local memo. Saved-only display reads skip discovery. [391]
 - General families plus four explainer additions, narrowed to the allowlist of a bound role; the seat check covers only those four while the process still serves them [405]
 - Fresh create checks the reported provider and requested model, effort and features. Create and adoption record the normalized host mode alongside the request. [407]
-- A step-up row contributes its mode on its effective harness. An explicit launcher mode wins, and if no named mode applies the host default requires known modes and an advertised value. Otherwise no mode is sent. [408]
+
 - Window-scoped provider-limit suppression persists `recordedAt` and suppressions in `provider-limit-suppressions.json` via `serving/paseo/provider_limit_suppressions.py` and `provider_limits.py`, hooks bound live tool calls off-loop in `mcp/server.py`, and exposes `agents-remember provider-limits` (`status`, `suppress`, `unsuppress`) via `cli/__main__.py` and `cli/provider_limit_hold.py`. [431]
+
 - `cli/curate.py` (`add_arguments`, `run`) is registered via `cli/__main__.py._register_curation_commands` to run one leaf's 4-stage guided curation in-process without starting an MCP server. [451]
+
 - An eligible settled empty step-up retains its ordinary retryable call. If the recorded native Antigravity agent is absent, Retry settles the refusal and drops the call. [335]
 - **Retained historical source account — superseded by the current route account:** Baseline adoption commits memory content and returns a cache observation. Source caption: `adopt_initial_baseline` `memory_content_commit` [158]
 - The current task registration surface mounts task_reopen through _register_task_reopen_tools and delegates the call to its payload owner. [285]
@@ -827,6 +844,7 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 
 
 - The direct options route requests its exact pair. The pane reuses that answer, and Start validation uses a separate operation-local memo. Saved-only display reads skip discovery. [391]
+
 - Durable parts preserve successful answers and distinguish saved from unknown after failures. [392]
 - Host names match IDs before labels, without case. [393]
 - Exact tree endpoint composition, not candidate directories [183]
@@ -864,6 +882,7 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 
 
 - A step-up row contributes its mode on its effective harness. An explicit launcher mode wins, and if no named mode applies the host default requires known modes and an advertised value. Otherwise no mode is sent. [408]
+
 
 - Known offerings govern rejection of unsupported non-mode selections. Start-call feature authority is checked independently, and an unlisted mode passes to the host. [409]
 - `git_command_spec` supplies the sanctioned Git argv without spawning, and the shared commit-check runner owns the hook session and log. [424]

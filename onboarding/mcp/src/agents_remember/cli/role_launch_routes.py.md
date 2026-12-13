@@ -42,6 +42,9 @@ Route registration mounts `/api/role-launch/progress/{request_id}`, `register_do
 
 The dispatch endpoint takes `_DISPATCH_LOCK` first, runs `role_launch_admission.admit` and `prepare_first_run_for` inside the lock, binds `with_caller_harness` after preparation, preserves completed stages on `refuse_after_preparation`, and records `firstRun` on the starting receipt. Missing-copy warnings and bridge status mapping live in `cli.role_launch_request_rules`.
 
+
+`_load_options_catalog` enriches Curator launcher options via `enrich_curator_launcher_options` (with Paseo-down local fallback), `POST /api/role-launch/options` (`_role_launch_options_endpoint`) short-circuits Mode-2 `agent_id == "curator-pipeline"` requests with `pipeline_model_options_payload`, `_is_pipeline_result_request` skips Paseo runtime checks when reading pipeline results, and `_revive_execution` refuses reviving a guided-pipeline receipt.
+
 ## Evidence
 
 - Before workspace-open and agent-create, the observer sees the starting receipt, its saved agent ID and the stored artifact. [5]
@@ -55,7 +58,6 @@ The dispatch endpoint takes `_DISPATCH_LOCK` first, runs `role_launch_admission.
 - Occupancy receives the step-up marker and actual predecessor facts. [17]
 
 - The launch-warning builder puts missing requirement filenames before the step-up notice. [19]
-- The dispatch endpoint that admits, prepares, binds and refuses in one locked order. [20]
 
 - Cold preparation runs under the dispatch lock, and a later refusal keeps the preparation it made. [21]
 
@@ -65,22 +67,27 @@ The dispatch endpoint takes `_DISPATCH_LOCK` first, runs `role_launch_admission.
 - `_launch_prepared_role_session` bounds direct `opening_message` via `role_opening_offload`, preflights/writes `.opening-message.md` and both handover files, records `openingMessageArtifact` and `stepUpArtifact` in the starting receipt, and builds the saved host call. [3]
 
 - `_revive_execution` verifies grant-aware leaf scope before native bridge revival. [4]
+
 - Checks path, bytes, digest, read-only mode, exact reuse and conflicting-content refusal. [9]
 - Checks size limit and refuses links without changing their target. [10]
-- The route registrar mounts the document-chat tree beside the selected read and report routes. The tree handler uses one live-agent census for its receipt-derived answer. [14]
 
 - The starting receipt carries task-copy metadata and warns of missing requirement copies ahead of step-up advice; later canonical task publication refreshes copies; the start answer projects identity and handover addresses while whole `role_start` can carry `productMessage`. [15]
+
 
 - Frozen takeover and requested reason are recorded before the host call. [18]
 
 
 - The Manager records an Architect address when available; an Orchestrator starter's parent receipt determines whether the address can be recorded; launch proceeds on lookup/write failure. [22]
+
 - The launcher invokes the notice owner after a successful dispatch response. [28]
+
 
 
 - The starting receipt retains the workspace brief advisory in preparation, and the role start answer can carry it in the warning. [29]
 
 - Interrupts between receipt and call and checks retry retains one agent identity. [6]
 - Changes task/capsule/prompt inputs and verifies repeat returns or replays saved receipt without new preparation. [7]
+
 - The route registrar mounts the document-chat tree beside the selected read and report routes. The tree handler uses one live-agent census for its receipt-derived answer. [14]
+
 - The dispatch endpoint that admits, prepares, binds and refuses in one locked order. [20]

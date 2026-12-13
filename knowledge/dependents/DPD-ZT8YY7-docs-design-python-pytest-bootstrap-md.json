@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "b662fa9f47d681fd7208f761419bdbdd3d7c6a7e",
-    "commit": "348aea42a7f7b1a9ea375d5e47fa80231b8c7337",
+    "codeTree": "a859c1d6aff2fde3e0c03f1c2815ce08937811e0",
+    "commit": "f5d68b26b8b287434c2022cd3317b7c1aa4c581d",
     "role": "curator",
-    "statement": "Verified docs/design/python-pytest-bootstrap.md remains accurate after updating unit-regression entries in test-evidence-lanes.toml.",
-    "task": "261210-GCP-L3",
+    "statement": "Verified docs/design/python-pytest-bootstrap.md remains accurate after adding test_curator_pipeline_routing.py to test-evidence-lanes.toml.",
+    "task": "261210-GCP-L4",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 65,
+  "revision": 66,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
+      "blob": "b91f5c1a5979a51d0dca80644cad242ee520918a",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,8 +103,8 @@
     },
     {
       "anchor": {
-        "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
-        "content": "sha256:1abb5e5bd11f46ed2e5e7a382f372e01b9cbab38f8afa13fb04ee40874613aea",
+        "blob": "b91f5c1a5979a51d0dca80644cad242ee520918a",
+        "content": "sha256:40c1a45a81852b70f30bc8bea154e01c0eb9289828f8c58258ca2dcd805f4fa6",
         "locator": {
           "end": 912,
           "kind": "line_range",
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-12T10:40:25+01:00",
+    "at": "2026-12-13T00:14:41+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L3",
+    "leaf": "261210-GCP-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121203-0001-4000-8000-261212000002",
+    "seat": "26121204-0001-4000-8000-261212000003",
     "task": "261210-GCP"
   }
 }

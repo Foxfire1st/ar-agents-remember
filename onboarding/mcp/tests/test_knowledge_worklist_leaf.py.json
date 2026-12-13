@@ -469,16 +469,16 @@
       ]
     },
     "43": {
-      "note": "The lifecycle catalog lists mcp/tests/test_knowledge_worklist_leaf.py as an exact consumer of mcp/tests/_user_settings_guard.py and mcp/tests/fixtures/repository_profiles/node/package-lock.json.\n\nAnchor: \"test_knowledge_worklist_leaf.py\"",
+      "note": "The lifecycle catalog lists mcp/tests/test_knowledge_worklist_leaf.py as an exact consumer of mcp/tests/_user_settings_guard.py and mcp/tests/fixtures/repository_profiles/node/package-lock.json.",
       "targets": [
         {
           "anchor": {
-            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
+            "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
             "content": "sha256:dfd4223af6cc1abfd7ff62be6523ce9ffbdf6cd366929876a167e5e5e9c111de",
             "locator": {
-              "end": 472,
+              "end": 473,
               "kind": "line_range",
-              "start": 472
+              "start": 473
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -486,12 +486,12 @@
         },
         {
           "anchor": {
-            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
+            "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
             "content": "sha256:dfd4223af6cc1abfd7ff62be6523ce9ffbdf6cd366929876a167e5e5e9c111de",
             "locator": {
-              "end": 3140,
+              "end": 3196,
               "kind": "line_range",
-              "start": 3140
+              "start": 3196
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

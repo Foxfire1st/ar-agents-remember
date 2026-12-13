@@ -34,6 +34,9 @@ Before a resend, a message attempted under a host id goes alone and under that i
 
 A `ValueError` from `_restore_launch_handover` releases the claim and returns `cannot-open` with the recovery detail; an `(AgenticSettingsError, OSError, ValueError)` from `prepare_held_opening_batch` releases the claim, preserves all waiting messages without calling `run_launch_call`, and returns `open-failed`. Successful opening stages terminal metadata before removal, and FIFO, batching, store limits, permission guards, and bounded sweep contracts remain intact.
 
+
+`_apply_drain_result` skips the generic `status='running'` overwrite when `result.get('outcome') == 'opened'` and `is_guided_pipeline_receipt(current)` is true, preserving the state written by `open_held_pipeline_seat`.
+
 ## Evidence
 
 
@@ -46,8 +49,12 @@ A `ValueError` from `_restore_launch_handover` releases the claim and returns `c
 
 - `role_held_opening.open_held_seat` (delegated from `_open_held_seat`) runs handover restoration (`cannot-open` on `ValueError`) and `prepare_held_opening_batch` (`open-failed` on `AgenticSettingsError`/`OSError`/`ValueError`) before host launch, releasing the claim and preserving waiting messages on failure. [5]
 
+
 - Held-seat opening checks frozen details and restores or verifies recorded handover/opening artifact files before composing its message. [6]
+
 - The held opening inserts its product notice between the restored prompt (ending with its suffix `artifact_line`) and the bounded FIFO batch. [9]
 
+
 - Admission appends under the store lock and refuses overflow without dropping text. [1]
+
 - Test source checks cannot-open, zero second host calls and retained/reclaimable work. [7]

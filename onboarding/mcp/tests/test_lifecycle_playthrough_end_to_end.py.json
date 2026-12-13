@@ -24,12 +24,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
+            "blob": "b91f5c1a5979a51d0dca80644cad242ee520918a",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 826,
+              "end": 827,
               "kind": "line_range",
-              "start": 826
+              "start": 827
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -60,12 +60,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
+            "blob": "b91f5c1a5979a51d0dca80644cad242ee520918a",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 826,
+              "end": 827,
               "kind": "line_range",
-              "start": 826
+              "start": 827
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -177,16 +177,16 @@
       ]
     },
     "20": {
-      "note": "The lifecycle catalog lists mcp/tests/test_lifecycle_playthrough_end_to_end.py as an exact consumer of _user_settings_guard.py, checkpoint_landing_test_support.py, curator_coherence_test_support.py, fixtures/repository_profiles/node/package-lock.json, and writer_worklist_test_support.py.\n\nAnchor: \"test_lifecycle_playthrough_end_to_end.py\"",
+      "note": "The lifecycle catalog lists mcp/tests/test_lifecycle_playthrough_end_to_end.py as an exact consumer of _user_settings_guard.py, checkpoint_landing_test_support.py, curator_coherence_test_support.py, fixtures/repository_profiles/node/package-lock.json, and writer_worklist_test_support.py.",
       "targets": [
         {
           "anchor": {
-            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
+            "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 524,
+              "end": 525,
               "kind": "line_range",
-              "start": 524
+              "start": 525
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -194,12 +194,12 @@
         },
         {
           "anchor": {
-            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
+            "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 1218,
+              "end": 1219,
               "kind": "line_range",
-              "start": 1218
+              "start": 1219
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -207,12 +207,12 @@
         },
         {
           "anchor": {
-            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
+            "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 1434,
+              "end": 1435,
               "kind": "line_range",
-              "start": 1434
+              "start": 1435
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -220,12 +220,12 @@
         },
         {
           "anchor": {
-            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
+            "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 3192,
+              "end": 3248,
               "kind": "line_range",
-              "start": 3192
+              "start": 3248
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -233,12 +233,12 @@
         },
         {
           "anchor": {
-            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
+            "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 5641,
+              "end": 5697,
               "kind": "line_range",
-              "start": 5641
+              "start": 5697
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

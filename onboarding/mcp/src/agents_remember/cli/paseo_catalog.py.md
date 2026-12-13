@@ -23,6 +23,9 @@ launcher_options exposes each role’s configured stepUp alternative. The resolv
 
 Explicit provider refresh, host-profile discovery, per-choice provider/model binding, omitted lower-choice disclosure, and role-launch provider offering filtering remain with this owner; `paseo_catalog_scope` is imported from `paseo_bridge`. The host’s IDs and labels govern spelling normalization; disk persistence belongs to paseo_catalog_store.
 
+
+Exempts `curator-pipeline` from Paseo-offered provider refusals in `launcher_options` and routes `curator-pipeline` selection through `_try_resolve_pipeline_selection` (delegating to `role_pipeline_dispatch.resolve_pipeline_choice`), clearing `effort`, `serviceTier`, `mode`, `featureValues`, and `extraArgs` and never leaking a pipeline profile name into an explicit Paseo harness override.
+
 ## Evidence
 
 
@@ -30,6 +33,7 @@ Explicit provider refresh, host-profile discovery, per-choice provider/model bin
 
 
 - Catalog validation and step-up provenance share the role-start resolver. [7]
+
 
 
 
@@ -45,13 +49,13 @@ Explicit provider refresh, host-profile discovery, per-choice provider/model bin
 
 
 
-- The metadata reader shares its answer within an operation. Start validation memoizes selected-pair answers. The direct model-options branch queries its supplied pair and the pane keeps its answer. [1]
 
 
 
 
 
 - The shared resolver binds each launch choice to its source and the selected harness. [2]
+
 
 
 
@@ -81,5 +85,7 @@ Explicit provider refresh, host-profile discovery, per-choice provider/model bin
 - The digest excludes an empty feature override map. [12]
 
 - The metadata reader shares its answer within an operation. Start validation memoizes selected-pair answers. The direct model-options branch queries its supplied pair and the pane keeps its answer. [1]
+
 - Launcher options expose metadata, resolved sources and any configured step-up alternative. [6]
+
 - The mode follows launcher, applicable host profile and matching settings-row precedence. The create request includes a mode only when resolution supplies one. [11]

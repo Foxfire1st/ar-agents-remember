@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
         "content": "sha256:352aeecbb61b1546e1c531078d752b12ab659017adad5b11888bfa7f3a6ffadb",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
         "content": "sha256:e8e7f45bb79d62397080e1431a2720d28274496a14c69a2664c809695cfea3c0",
         "locator": {
           "kind": "symbol",
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
-        "content": "sha256:29633dddb693d50096d70645c3997d3777bdd802aa5346938a84df5b410d8c0c",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+        "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
         "locator": {
           "kind": "symbol",
           "name": "send_role_message"
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
-        "content": "sha256:deaa09566f283503d18a55f178fd9da5383e677699cb508e726d869a977ef343",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+        "content": "sha256:ba859731d76a4455b3b2bd11fa18bb04615d69dccf21e600c4e1b4456be2c20d",
         "locator": {
           "kind": "file"
         }
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
         "content": "sha256:2472cefe0f77a03045a4b389e5f8e1102c885b522d539b95d6a9ff74107686da",
         "locator": {
           "kind": "symbol",
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
-        "content": "sha256:dcd1ca68a5f81090bc581adf02f4caacb9627c175e485a073557309beb399097",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+        "content": "sha256:6c81082d1ada9f7f28520bb78234483637dac568891a6c1668b20d1c9a1e7375",
         "locator": {
           "kind": "symbol",
           "name": "_deliver_or_hold"
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
         "content": "sha256:35d445b9fbcf93f458571be8f1390bc1608b893aa8f8d362f1414820e2be1fb6",
         "locator": {
           "kind": "symbol",
@@ -129,12 +129,12 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
         "content": "sha256:d9c486831df4838ded9e6993733bcfb0961a4c32142f7e6bdfd15c0491c35cfe",
         "locator": {
-          "end": 1049,
+          "end": 1090,
           "kind": "line_range",
-          "start": 1011
+          "start": 1052
         }
       },
       "id": "RLZ-BVTKAZ",
@@ -148,7 +148,7 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
         "content": "sha256:de683d10ee1b20ef69e4fa1dac6d77c5c5e8d6c7cc65154bc8373eaefb253a9b",
         "locator": {
           "kind": "symbol",
@@ -166,7 +166,7 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
         "content": "sha256:7091f164e8a80474cd1ff08c45fd12d0c6c95e2907037dfed4406e193a891d75",
         "locator": {
           "kind": "symbol",
@@ -184,7 +184,7 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
         "content": "sha256:4da243e498ffe93f8bf0e4cd2466b5da0d94d6a5d1f9f6bd243f977e812ac7ed",
         "locator": {
           "kind": "symbol",
@@ -202,8 +202,8 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
-        "content": "sha256:29633dddb693d50096d70645c3997d3777bdd802aa5346938a84df5b410d8c0c",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+        "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
         "locator": {
           "kind": "symbol",
           "name": "send_role_message"
@@ -220,8 +220,8 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
-        "content": "sha256:dcd1ca68a5f81090bc581adf02f4caacb9627c175e485a073557309beb399097",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+        "content": "sha256:6c81082d1ada9f7f28520bb78234483637dac568891a6c1668b20d1c9a1e7375",
         "locator": {
           "kind": "symbol",
           "name": "_deliver_or_hold"
@@ -238,8 +238,8 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
-        "content": "sha256:dcd1ca68a5f81090bc581adf02f4caacb9627c175e485a073557309beb399097",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+        "content": "sha256:6c81082d1ada9f7f28520bb78234483637dac568891a6c1668b20d1c9a1e7375",
         "locator": {
           "kind": "symbol",
           "name": "_deliver_or_hold"
@@ -256,7 +256,7 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
         "content": "sha256:6ffaa2bb8c2ffe14213bcf6ab7316a98b9a2f78b7f956f67e9a8d8404ca60fb9",
         "locator": {
           "kind": "symbol",
@@ -274,7 +274,7 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
         "content": "sha256:35d445b9fbcf93f458571be8f1390bc1608b893aa8f8d362f1414820e2be1fb6",
         "locator": {
           "kind": "symbol",
@@ -292,8 +292,8 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
-        "content": "sha256:29633dddb693d50096d70645c3997d3777bdd802aa5346938a84df5b410d8c0c",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+        "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
         "locator": {
           "kind": "symbol",
           "name": "send_role_message"
@@ -310,7 +310,7 @@
     },
     {
       "anchor": {
-        "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+        "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
         "content": "sha256:6ffaa2bb8c2ffe14213bcf6ab7316a98b9a2f78b7f956f67e9a8d8404ca60fb9",
         "locator": {
           "kind": "symbol",
@@ -350,12 +350,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+            "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
             "content": "sha256:694e9bf81ae3b2dcdcb9e69f5f6790f6ba06cbed892d1baa993d5b54efcf83f5",
             "locator": {
-              "end": 937,
+              "end": 978,
               "kind": "line_range",
-              "start": 920
+              "start": 961
             }
           },
           "kind": "code"
@@ -367,7 +367,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+            "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
             "content": "sha256:35d445b9fbcf93f458571be8f1390bc1608b893aa8f8d362f1414820e2be1fb6",
             "locator": {
               "kind": "symbol",
@@ -379,15 +379,14 @@
       ]
     },
     "14": {
-      "note": "Upstream held-message ordering is decided before native send (bypassing pre-open provider-limit holds for uncreated deferred held seats and propagating live `recipientAgentId` and `bindingConfirmation` on held-seat open); permission holding never answers a prompt.",
+      "note": "Upstream held-message ordering is decided before native send (bypassing pre-open provider-limit holds for uncreated deferred held seats and propagating live `recipientAgentId` and `bindingConfirmation` on held-seat open); permission holding never answers a prompt.\n\nAnchor: `_deliver_or_hold`",
       "targets": [
         {
           "anchor": {
-            "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
-            "content": "sha256:dcd1ca68a5f81090bc581adf02f4caacb9627c175e485a073557309beb399097",
+            "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+            "content": "sha256:ba859731d76a4455b3b2bd11fa18bb04615d69dccf21e600c4e1b4456be2c20d",
             "locator": {
-              "kind": "symbol",
-              "name": "_deliver_or_hold"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -417,12 +416,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+            "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
             "content": "sha256:cdc0ac9bcebfcd8b64b94b0ffe0871fac747471bf8c584a5f784024bfb530654",
             "locator": {
-              "end": 172,
+              "end": 200,
               "kind": "line_range",
-              "start": 171
+              "start": 199
             },
             "path": "mcp/src/agents_remember/cli/role_start_answer.py"
           },
@@ -435,12 +434,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
-            "content": "sha256:26d87d9df225d7f7552bd73bd494540cb202246d07350830a53ecec682da9c76",
+            "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
+            "content": "sha256:8772884b976e6ec9d3547c4e240b6fb6fcf94fc3b192ed93d6b44e18a84c133d",
             "locator": {
-              "end": 92,
+              "end": 124,
               "kind": "line_range",
-              "start": 26
+              "start": 48
             },
             "path": "mcp/src/agents_remember/cli/role_start_answer.py"
           },
@@ -449,12 +448,12 @@
       ]
     },
     "18": {
-      "note": "Prepared launch and receipt-aware resume publish role facts before their host call. The answer builder projects the saved receipt. Best-effort publication establishes no plug-in consumption.\n\nAnchor: `_execute_prepared_launch`; `started_answer`",
+      "note": "Prepared launch and receipt-aware resume publish role facts before their host call. The answer builder projects the saved receipt. Best-effort publication establishes no plug-in consumption.",
       "targets": [
         {
           "anchor": {
-            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
-            "content": "sha256:c553cb8db405eef5f9072aebd05976b1a6db2f86ec356f4fd440f418862bf96a",
+            "blob": "85fc48cdd3cfc487ac20934006eaacd1ba5d62ee",
+            "content": "sha256:418c32ad553f24b09e1d7e6ed1f78f2a397cb497776090a023ce41731f237736",
             "locator": {
               "kind": "file"
             },
@@ -464,8 +463,8 @@
         },
         {
           "anchor": {
-            "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
-            "content": "sha256:84a8e040e69e3a03fbb28c49c0a7d6cebacd5a41aa4f0226f2f11dd3897ca7d4",
+            "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
+            "content": "sha256:79b2619fe13facd86e596ee0b8a81912151e91ee4fec8e4dbdd4eac19dd6513b",
             "locator": {
               "kind": "file"
             },
@@ -552,12 +551,12 @@
         },
         {
           "anchor": {
-            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
-            "content": "sha256:7694909ca64fd63c464af3baa93bc782fa731115f9bdea6c48784ee0683e6e02",
+            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+            "content": "sha256:67706d0ff968ada691cad8570e6343ed72aa543169f942d6905120ea15268751",
             "locator": {
-              "end": 378,
+              "end": 405,
               "kind": "line_range",
-              "start": 339
+              "start": 364
             },
             "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
           },

@@ -187,16 +187,16 @@
       ]
     },
     "6": {
-      "note": "Registered in the `unit-regression` lane of `test-evidence-lanes.toml` and in the `evidence-lifecycle.toml` consumer catalog.\n\nAnchor: \"test_fast_reference_anchor_validation.py\"",
+      "note": "Registered in the `unit-regression` lane of `test-evidence-lanes.toml` and in the `evidence-lifecycle.toml` consumer catalog.",
       "targets": [
         {
           "anchor": {
-            "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
+            "blob": "b91f5c1a5979a51d0dca80644cad242ee520918a",
             "content": "sha256:03960988c9ef6749f40a667e748180ad7c58fc120d4ebb26658f62ab0f3017d2",
             "locator": {
-              "end": 212,
+              "end": 213,
               "kind": "line_range",
-              "start": 212
+              "start": 213
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -204,12 +204,12 @@
         },
         {
           "anchor": {
-            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
+            "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
             "content": "sha256:03960988c9ef6749f40a667e748180ad7c58fc120d4ebb26658f62ab0f3017d2",
             "locator": {
-              "end": 338,
+              "end": 339,
               "kind": "line_range",
-              "start": 338
+              "start": 339
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

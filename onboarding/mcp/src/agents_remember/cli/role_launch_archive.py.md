@@ -32,6 +32,9 @@ The service writes only the launch receipts' archive fields, `LeafAgentArchive` 
 - A host that does not confirm the archive leaves the target owed; nothing is reported archived that
   was not confirmed.
 
+
+Adds `_preview_pipeline_target` and `_settle_pipeline_target`: stops any live verified detached worker process (`stop_pipeline_process`), settles owed inner Cloud seats (`settle_pipeline_inner_seats`), and settles host-free archival once process exit and zero remaining owed `innerSeatIds` are confirmed.
+
 ## Evidence
 
 

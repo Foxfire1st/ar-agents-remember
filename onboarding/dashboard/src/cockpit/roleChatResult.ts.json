@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "69cbbc6f292f0a0158e9bd88499acacc6cab21d2",
+        "blob": "d8076b56446d7e8f58bd53e82f2fda71cc050d76",
         "content": "sha256:d70f16cf0ab9ebe62c8e94f36a07b69f498940c7544d0c3964961ce47225fca6",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "69cbbc6f292f0a0158e9bd88499acacc6cab21d2",
+        "blob": "d8076b56446d7e8f58bd53e82f2fda71cc050d76",
         "content": "sha256:d70f16cf0ab9ebe62c8e94f36a07b69f498940c7544d0c3964961ce47225fca6",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "69cbbc6f292f0a0158e9bd88499acacc6cab21d2",
-        "content": "sha256:70b82d2926585a217e44d2cc9952dc3ba3544815f909edfe4edbfe61ad9d715f",
+        "blob": "d8076b56446d7e8f58bd53e82f2fda71cc050d76",
+        "content": "sha256:1e252d7850a407ce0aeea0b35e24332dbedea012c7205877a75407de821967c7",
         "locator": {
           "kind": "symbol",
           "name": "fetchRoleExecutionResult"
@@ -58,15 +58,14 @@
   ],
   "references": {
     "1": {
-      "note": "fetchRoleExecutionResult is a current owner of the behavior described above.",
+      "note": "fetchRoleExecutionResult is a current owner of the behavior described above.\n\nAnchor: `fetchRoleExecutionResult`",
       "targets": [
         {
           "anchor": {
-            "blob": "69cbbc6f292f0a0158e9bd88499acacc6cab21d2",
-            "content": "sha256:70b82d2926585a217e44d2cc9952dc3ba3544815f909edfe4edbfe61ad9d715f",
+            "blob": "d8076b56446d7e8f58bd53e82f2fda71cc050d76",
+            "content": "sha256:f0af99d602e190abe7e3d24d44571928a1046dd2a0f991a8d6fa04c473634ed8",
             "locator": {
-              "kind": "symbol",
-              "name": "fetchRoleExecutionResult"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -78,7 +77,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "69cbbc6f292f0a0158e9bd88499acacc6cab21d2",
+            "blob": "d8076b56446d7e8f58bd53e82f2fda71cc050d76",
             "content": "sha256:d70f16cf0ab9ebe62c8e94f36a07b69f498940c7544d0c3964961ce47225fca6",
             "locator": {
               "kind": "symbol",

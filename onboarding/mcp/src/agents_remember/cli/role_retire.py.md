@@ -18,6 +18,9 @@ The scan reads mixed report folders through `read_enumerated_receipt`, passing o
 
 `_archive_retiree` persists `retireIntent` via `hold_retirement` BEFORE calling host `agent-archive` so a racing host refresh defers to the product-owned retirement. If Paseo definitively refuses (`paseo_archive_refused`), `_clear_refused_archive` withdraws `retireIntent` and returns `archive-refused`. If transport is uncertain, `retireIntent` stays for identical retry (`host-unreachable`). If host archive succeeds but `_finish_retirement` (`settle_retirement`) fails to persist, `retire-record-failed` returns the actual split with `retireIntent` so an identical retry completes settlement instead of reporting `already-retired`. Same-call replacement is handled separately by `cli/role_launch_liveness.py` and `cli/role_retirement_receipt.py`.
 
+
+Adds `_stop_pipeline_for_retire` and `_retire_pipeline_seat` in `_archive_retiree`: requires `interrupt_turn=True` to stop a running pipeline worker, waits up to 35 s (`RETIRE_SIGTERM_GRACE_SECONDS`) via `stop_pipeline_process`, archives owed Cloud seats via `settle_pipeline_inner_seats`, and settles retirement host-free once process exit and 0 owed seats are confirmed.
+
 ## Evidence
 
 - `_retire_seat` locates a unique receipt, checks caller scope via `retirement_scope_refusal`, refuses unresolved launches, and handles authorized `already-retired` repeats before host archival. [1]

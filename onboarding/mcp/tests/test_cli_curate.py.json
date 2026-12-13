@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "45e6738966d84b2dcaee7f340d3bbd4c652594eb",
+        "blob": "94d4b14b32d85c3d9ba0393545b47ad98cec240e",
         "content": "sha256:86bbbfb9f5c2aaa470c62173e01fae976ab7333894e473bc9f0421bacda856f9",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "45e6738966d84b2dcaee7f340d3bbd4c652594eb",
+        "blob": "94d4b14b32d85c3d9ba0393545b47ad98cec240e",
         "content": "sha256:49d457c8bb73669da60d2e46a1c8bfd95c8ee4cb3e236e62e919df090a666769",
         "locator": {
           "kind": "symbol",
@@ -39,12 +39,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Hermetic CLI tests verify finite-command registration, active-settings `--config` help, contract worktree wiring, exit codes `0`/`1`/`2`, backend cleanup on config refusal, and remedy-only error messages.\n\nAnchor: `test_curate_is_registered_under_the_finite_dispatcher`; `test_run_passes_the_contract_worktrees_and_prints_the_receipt`; `test_a_config_refusal_closes_the_built_backend`; `test_the_command_carries_no_documentation_page_names`",
+      "note": "Hermetic CLI tests verify finite-command registration, active-settings `--config` help, contract worktree wiring, exit codes `0`/`1`/`2`, backend cleanup on config refusal, and remedy-only error messages.",
       "targets": [
         {
           "anchor": {
-            "blob": "45e6738966d84b2dcaee7f340d3bbd4c652594eb",
-            "content": "sha256:48f907bd8918d776fe4cebb598f1be79c65ec793d361b1d09ed386c8ea7748a7",
+            "blob": "94d4b14b32d85c3d9ba0393545b47ad98cec240e",
+            "content": "sha256:c9f69ffb5b59960f76246a43ae9347a36f7640b19ba1fe00788517f151ae5f64",
             "locator": {
               "kind": "file"
             }

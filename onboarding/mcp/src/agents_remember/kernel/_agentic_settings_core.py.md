@@ -68,6 +68,9 @@ Only completed failing code review rounds count for Worker; only completed faili
 
 Existing review maxRounds, roleMessageLimit, landing timeout, optional profile-owned quality memory cap, user-settings location guard and active-versus-unused key vocabulary remain independent.
 
+
+Defines synthetic `CURATOR_PIPELINE_HARNESS = 'curator-pipeline'` (never in `HARNESS_IDS`), admitted by `_require_harness_id` only when `allow_curator_pipeline=True` on user-layer `roles.curator.harness` or `rolesPerLevel.*.curator.harness`. In `resolved_role_knobs`, a curator override resolving `curator-pipeline` isolates its choices without inheriting unrelated host role fields.
+
 ## Evidence
 
 
@@ -81,6 +84,7 @@ Existing review maxRounds, roleMessageLimit, landing timeout, optional profile-o
 
 
 - Effective flat/altitude merge rechecks distinctness. [6]
+
 
 
 
@@ -111,6 +115,7 @@ The module's own top-level surface is listed in Code Commentary; no cross-file c
 
 
 - `AgenticSettings` is the merged, typed agentic settings value for one read (global <- local). [2]
+
 
 
 

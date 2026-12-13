@@ -44,6 +44,9 @@ _request_digest includes stepUp only when explicitly present, keeping absence-co
 
 Existing schema/read refusals, exclusive receipt creation, canonical taskless identity, closing/archive debt and predecessor report custody remain in force.
 
+
+`_public_execution_flags` keeps terminal guided-pipeline seats (`completed`/`failed`) occupied (`canStart=False`) until retired or replaced, and `_public_execution` projects `executionKind`, `pipelineProfile`, `stopReason`, `intakeMode`, `repairRound`, `pendingDelivery`, `passAcknowledged`, and `pipelineOutcome`.
+
 ## Evidence
 
 
@@ -101,6 +104,7 @@ An Investigator receipt address requires its exact request UUID.
 
 
 - The public execution whitelist includes request identity, status, observed choices and eligible Result, Retry or Revive information drawn from the same receipt. [4]
+
 
 
 
@@ -172,6 +176,7 @@ A receipt moved by Start between inspection and reading is treated as absent.
 
 
 
+
 ## The message-binding address admission reads
 
 `message_binding_projection_path` is the public name of the binding-file address; the request-id refusal and the discard path use it too. Admission reads the same file a preparation wrote, which is how a retry whose receipt never landed returns to the seat it prepared instead of preparing the root again. Receipt creation, replay and projection semantics are unchanged.
@@ -196,8 +201,11 @@ A receipt moved by Start between inspection and reading is treated as absent.
 
 - The current source implements this file’s stated Investigator boundary. [14]
 
+
 - Interrupts between receipt and call and checks retry retains one agent identity. [6]
 - Changes task/capsule/prompt inputs and verifies repeat returns or replays saved receipt without new preparation. [7]
 - `_read_receipt` (in `role_receipt_files.py`, re-exported here) distinguishes a missing receipt from an unreadable or malformed one: non-regular paths refuse, decoding/JSON/value-conversion/depth failures return HTTP 409 with reconcile advice, and non-object/wrong-schema records are malformed. The document reader adds shared chat-shape validation; none of these refusals rewrites a receipt or starts/replays a launch. [15]
+
 - Decision, artifacts, predecessor liveness, predecessor replacement settlement, deferred held routing, and outcome reconciliation preserve saved identity. [16]
+
 - Test source checks validator refusal before host replay. [20]

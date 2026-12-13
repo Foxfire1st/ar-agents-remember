@@ -14,6 +14,7 @@ The stages run in order through the owners that already exist. **Scaffold** — 
 
 - Public first-run preparation leaves that existing execution alone. [8]
 
+
 ## Evidence
 
 - The three stages in order, and the report that carries what each observed. [1]
@@ -24,4 +25,5 @@ The stages run in order through the owners that already exist. **Scaffold** — 
 
 - The post-provision proof: the daemon answers and the plug-in it loaded is the installed one. [3]
 - A provision failure and a plug-in load failure each carry the completed stages and the running daemon. [5]
+
 - A receipt or matching selection binding marks an existing request. [7]

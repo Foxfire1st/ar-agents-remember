@@ -203,12 +203,12 @@
       ]
     },
     "7": {
-      "note": "A receipt or matching selection binding marks an existing request.\n\nAnchor: `admit`",
+      "note": "A receipt or matching selection binding marks an existing request.",
       "targets": [
         {
           "anchor": {
-            "blob": "889b5b8c0b2aa4fd97978d11da09424b1bb409b8",
-            "content": "sha256:31e4b30fbea53893315e4ef0b61d37ae3694e0251a89764e6d2e2b360bd59d68",
+            "blob": "4765985b111fd19109c43f94df0e6e295aff800c",
+            "content": "sha256:604204d7b11776ccb918bb3864a39a390ccafcc5a13111bd29dce715bfbcc378",
             "locator": {
               "kind": "file"
             },
@@ -219,15 +219,14 @@
       ]
     },
     "8": {
-      "note": "Public first-run preparation leaves that existing execution alone.",
+      "note": "Public first-run preparation leaves that existing execution alone.\n\nAnchor: `prepare_first_run_for`",
       "targets": [
         {
           "anchor": {
-            "blob": "889b5b8c0b2aa4fd97978d11da09424b1bb409b8",
-            "content": "sha256:d7f7f194376b0cedfa3496b14aef9878e57b01f72deea9aeba4e8b84d1f3bfd4",
+            "blob": "4765985b111fd19109c43f94df0e6e295aff800c",
+            "content": "sha256:604204d7b11776ccb918bb3864a39a390ccafcc5a13111bd29dce715bfbcc378",
             "locator": {
-              "kind": "symbol",
-              "name": "prepare_first_run_for"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/cli/role_launch_admission.py"
           },

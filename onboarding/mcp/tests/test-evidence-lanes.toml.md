@@ -40,7 +40,7 @@ test_sync_reapply_merge.py is declared once in unit-regression; lane membership 
 
 ## Seat tool-server module registration
 
-`test_explainer_seat_tool_server.py` (line 195), `test_launch_seat_server_records.py` (line 370), `test_seat_folder_bounds.py`, `test_seat_forwarder_parts.py` and `test_seat_identity_reader.py` (lines 634-636) are each declared once in `unit-regression`. `test_seat_forwarder_fallback.py`, `test_seat_forwarder_processes.py` and `test_seat_server_sessions.py` (lines 859-861) are each declared once in `integration`, beside `test_paseo_tool_server_start.py` (line 839). The integration members start real forwarder and seat server processes, or run the seat server on a real socket. Membership selects evidence and claims no execution result.
+`test_explainer_seat_tool_server.py` (line 196), `test_launch_seat_server_records.py` (line 371), `test_seat_folder_bounds.py`, `test_seat_forwarder_parts.py` and `test_seat_identity_reader.py` (lines 635-637) are each declared once in `unit-regression`. `test_seat_forwarder_fallback.py`, `test_seat_forwarder_processes.py` and `test_seat_server_sessions.py` (lines 860-862) are each declared once in `integration`, beside `test_paseo_tool_server_start.py` (line 840). The integration members start real forwarder and seat server processes, or run the seat server on a real socket. Membership selects evidence and claims no execution result.
 
 ## Code Commentary
 
@@ -152,6 +152,9 @@ This is a current source account, not an executed test, CODE/MEMORY grade, live 
 Earlier thirteen-canvas registration account:
 
 >  The current unit-regression lane declares sixteen canvas case modules. The lifecycle catalog declares canvas_host_test_support.py with affected cadence and a shared-builder rationale: host, presenter and route cases use one task, packet, published-revision and comparison shape. Membership and support declarations establish no execution or acceptance.
+
+
+Registers `mcp/tests/test_curator_pipeline_routing.py` in the `unit-regression` lane.
 
 ## Evidence
 
@@ -281,7 +284,7 @@ Membership selects evidence without proving invocation.
 
 - `mcp/tests/test_kno_r07_briefs_and_pairing.py` and `mcp/tests/test_kno_r07_knowledge_queries.py` are declared once each in `unit-regression` in canonical order; membership selects evidence and certifies no invocation. [934]
 
-- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 503 (752 unit-regression, 912 total). [936]
+- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 504 (753 unit-regression, 913 total). [936]
 
 
 
@@ -314,11 +317,17 @@ Membership selects evidence without proving invocation.
 
 
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [925]
+
 - The current lane catalog declares test populations; no invocation or pass is implied. [926]
+
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [927]
+
 - The seven lane identities remain declared; this is membership, not execution. [928]
+
 - The four DEP-R07 type-checker defect regression modules are declared once each in unit-regression in canonical order; membership selects evidence and certifies no invocation. [933]
+
 - The parsed catalog declares each module path once across the seven lanes (including `test_cli_curate.py` and the twelve `test_curation_pipeline_*.py` modules in `unit-regression`). [938]
+
 
 
 - `mcp/tests/test_curation_pipeline_core.py` is registered once in `unit-regression` in canonical order; membership selects evidence and certifies no invocation. [944]

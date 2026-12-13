@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
-        "content": "sha256:ca794ccea9e8777ca669a57b5284b83b49233f709c89fe795f417a5ab5ef860f",
+        "blob": "5c83175b42ec34f5dea041e0b3f325a87ae1ca0b",
+        "content": "sha256:e89db1dfeb4a5f676d7ddef2e0dca80362195189b2fa9ca18cdc08e7452469aa",
         "locator": {
           "kind": "symbol",
           "name": "RoleExecutionStatus"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
-        "content": "sha256:ca794ccea9e8777ca669a57b5284b83b49233f709c89fe795f417a5ab5ef860f",
+        "blob": "5c83175b42ec34f5dea041e0b3f325a87ae1ca0b",
+        "content": "sha256:e89db1dfeb4a5f676d7ddef2e0dca80362195189b2fa9ca18cdc08e7452469aa",
         "locator": {
           "kind": "symbol",
           "name": "RoleExecutionStatus"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
-        "content": "sha256:ca794ccea9e8777ca669a57b5284b83b49233f709c89fe795f417a5ab5ef860f",
+        "blob": "5c83175b42ec34f5dea041e0b3f325a87ae1ca0b",
+        "content": "sha256:e89db1dfeb4a5f676d7ddef2e0dca80362195189b2fa9ca18cdc08e7452469aa",
         "locator": {
           "kind": "symbol",
           "name": "RoleExecutionStatus"
@@ -53,6 +53,24 @@
         "leaf": "260928-MIK-L75"
       },
       "rationale": "Renders the combined failure alert; when no failure holds, optional StepUpStatus is the fallback unless the caller disables it. The launcher disables that fallback because its action row owns the stepped-up status.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "5c83175b42ec34f5dea041e0b3f325a87ae1ca0b",
+        "content": "sha256:e89db1dfeb4a5f676d7ddef2e0dca80362195189b2fa9ca18cdc08e7452469aa",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleExecutionStatus"
+        }
+      },
+      "id": "RLZ-SWAVEJ",
+      "invariant": "INV-0F6N9Y",
+      "origin": {
+        "handoffEntry": "E-L4-DASH",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Renders compact running progress, single role=alert pipeline failures, and catalogDiscovery.warning without reply prose.",
       "role": "presentation"
     }
   ],
@@ -98,8 +116,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
-            "content": "sha256:b5379c5116d9e5b82c3370bbc491240c7b839e6a15263b2d75264a2a827ce738",
+            "blob": "5c83175b42ec34f5dea041e0b3f325a87ae1ca0b",
+            "content": "sha256:12848f046cec03dd622500b90254261ced9cb323b0df950f8c8c7b94820cda59",
             "locator": {
               "kind": "file"
             }
@@ -113,8 +131,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
-            "content": "sha256:b5379c5116d9e5b82c3370bbc491240c7b839e6a15263b2d75264a2a827ce738",
+            "blob": "5c83175b42ec34f5dea041e0b3f325a87ae1ca0b",
+            "content": "sha256:12848f046cec03dd622500b90254261ced9cb323b0df950f8c8c7b94820cda59",
             "locator": {
               "kind": "file"
             }
@@ -124,12 +142,12 @@
       ]
     },
     "5": {
-      "note": "Current source owner or exact assertion described above.\n\nAnchor: RoleExecutionStatus",
+      "note": "Current source owner or exact assertion described above.",
       "targets": [
         {
           "anchor": {
-            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
-            "content": "sha256:b5379c5116d9e5b82c3370bbc491240c7b839e6a15263b2d75264a2a827ce738",
+            "blob": "5c83175b42ec34f5dea041e0b3f325a87ae1ca0b",
+            "content": "sha256:12848f046cec03dd622500b90254261ced9cb323b0df950f8c8c7b94820cda59",
             "locator": {
               "kind": "file"
             }
@@ -143,7 +161,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+            "blob": "5c83175b42ec34f5dea041e0b3f325a87ae1ca0b",
             "content": "sha256:81fb217aa26fb64007a69745111526017203626095fe453716bee72d10139d08",
             "locator": {
               "kind": "symbol",

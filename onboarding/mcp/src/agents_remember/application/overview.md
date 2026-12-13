@@ -264,6 +264,11 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 - `assembler.py` (`HandoffDraft`, `ProvenanceLedger`, `apply_repair_patch_guarded`, `write_strict_handoff`) and `alignments.py` (`sync_attached_invariant_covers`, `align_kb_revision_kept_rows`, `sync_family_member_routes`, `align_unreanchored_moved_rows`, `sanitize_dependent_record`, `cleanup_superseded_same_file_hunks`) enforce strict three-section handoffs, deterministic AR closure alignments, and multi-round baseline-anchored disposition-flip blocking.
 - `stage0_prep.py` (zero-LLM registry parity, Pass-1 `citation_fix`, non-truncating `shared_prefix` sizing, Python/TS/JS test scanning), `stage1_cards.py` + `stage1_card_repair.py` (dual-bound small-card batches, whole-card heading-anchor range batching without card slicing, oversized-diff summary fallback, linear Pass-2 `citation_fix` monotonicity, onboarding traces), `stage2_knowledge.py` + `stage2_knowledge_validation.py` + `stage2_relations.py` + `stage2_relations_validation.py` (quote-grounded Stage 2A invariants/same-file/unexplained hunks and Stage 2B families/unassigned-invariant memberships/dependents/generic worklist triage), and `stage3_publish.py` + `stage3_mqc.py` + `stage3_rejudge.py` + `stage3_coherence.py` (dry-run cleanup, bounded guarded commit + transactional copy-and-promote MQC repair, bounded fresh single-invariant rejudgment, and `curator_coherence` `prepare` -> `publish` -> `validate` closure).
 
+
+### Guided-Pipeline Pre-Flight and Writer Lease
+
+[backends/preflight.py](curation_pipeline/backends/preflight.py.md) owns exact profile resolution, Claude-only `host_seat` `serverExclusion` verification on pinned Paseo, and the read-only `ar-curate-check/v1` pre-flight check. [lease.py](curation_pipeline/lease.py.md) owns the unified resolved-`memory_root` writer lease pathname (`<coordination_root>/locks/curation-<sha256[:16]>.lease`) shared across CLI `curate` and detached `_curate-execution` plus the 30 s `SIGTERM` commit deferral guard used by `ar_bridge.py` and `orchestrator.py`.
+
 ## Evidence
 
 - The one state function.
@@ -961,6 +966,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 
 - `HostSeatBackend` enforces `HostPort`-only access, verified `serverExclusion`, idle `prompt=None` launch in one fixed owner-checked `0o700` reusable folder (`ensure_scratch_root`), bounded `read_turn` slices via `await_turn` (`later_turn` classification), `reuse_session=True` prefix dedup and proactive pre-turn rotation, exclusive `0o600` per-seat prompt files with `>24h` sweep, and per-seat prompt-file cleanup plus seat archival on every exit. [549]
 
+
 - `OpenAICompatBackend`, `extract_json`, `compute_prompt_budget`, `check_request_budget`, and `build_backend` implement the local-AI HTTP plugin, strict-first depth-0 JSON extraction, fail-closed prompt budgeting, and profile-to-backend factory. [546]
+
 - `InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with structured MQC extraction, unconditionally closing backends and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, `hostSeat`) in `_finalize_run`. [547]
+
 - `card_editor`, `assembler`, `alignments`, `batching`, and `stage1_cards`..`stage3_publish` delegate parsing/validation to AR's canonical rules and enforce whole-card heading-range edits, dual-bound coarse batching, quote grounding, multi-round flip blocking, canonical `stands_on_patch` sanitization, and transactional MQC repair. [548]

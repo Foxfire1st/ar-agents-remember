@@ -68,6 +68,9 @@ Loop budgets, quality memoryCapBytes-only parser, landing timeout and accepted-u
 - A portfolio strategist posture is dropped; other postures stay open strings [10]
 - Removed role rows are skipped before shape checks [11]
 
+
+Passes `allow_curator_pipeline=(role == 'curator')` only on user-layer role blocks and refuses `CURATOR_PIPELINE_HARNESS` in `orchestration.harnesses`, non-curator roles, and `stepUp` blocks.
+
 ## Evidence
 
 
@@ -76,7 +79,9 @@ Loop budgets, quality memoryCapBytes-only parser, landing timeout and accepted-u
 
 
 
+
 - Ordinary shape parsing is shared without adding a new execution adapter. [5]
+
 
 
 
@@ -122,6 +127,7 @@ The one earlier role key and canonical Investigator key are compared within each
 
 
 - `_parse_roles` resolves the role keys, skips removed role rows and builds one `RoleKnobs` per role. [2]
+
 
 
 

@@ -428,7 +428,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
+            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
             "content": "sha256:d464b721ab61acb5e0c79ad3210870eadeddf5510a8dc5f096c0c0468b32f7e5",
             "locator": {
               "end": 5,
@@ -473,12 +473,12 @@
       ]
     },
     "139": {
-      "note": "`build_parser` requires a subcommand, registers `dashboard`, and delegates memory, knowledge, curation, and runtime/settings command registration to four helpers. `main` parses the public command arguments and calls the selected handler; its internal leaf-enclosure entry is handled before that public parser.\n\nAnchor: `build_parser`; `main`",
+      "note": "`build_parser` requires a subcommand, registers `dashboard`, and delegates memory, knowledge, curation, and runtime/settings command registration to four helpers. `main` parses the public command arguments and calls the selected handler; its internal leaf-enclosure entry is handled before that public parser.",
       "targets": [
         {
           "anchor": {
-            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
-            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
+            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
             "locator": {
               "kind": "file"
             },
@@ -2674,7 +2674,7 @@
         },
         {
           "anchor": {
-            "blob": "aa142da0e88c5456a2cd039acb330e40ac37884e",
+            "blob": "f4fed959a08e8098c90109b487e9251059382239",
             "content": "sha256:334c3016ebb9b3e44f23bd75183abe9215f91636a073430aaddd8d8ffd300056",
             "locator": {
               "end": 158,
@@ -4482,7 +4482,7 @@
         },
         {
           "anchor": {
-            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
+            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
             "content": "sha256:d464b721ab61acb5e0c79ad3210870eadeddf5510a8dc5f096c0c0468b32f7e5",
             "locator": {
               "end": 5,
@@ -4521,12 +4521,12 @@
         },
         {
           "anchor": {
-            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
+            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
             "content": "sha256:a0a3235a43d6ce24322ab1a105dafe32fd93bd7a37772c0e42630e7b0bdc2508",
             "locator": {
-              "end": 864,
+              "end": 922,
               "kind": "line_range",
-              "start": 806
+              "start": 864
             },
             "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
           },
@@ -4534,12 +4534,12 @@
         },
         {
           "anchor": {
-            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
+            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
             "content": "sha256:03bef96cd22b7e70f503758c3623a53ff11a92b4566b7b0ecf822973b8b1fe29",
             "locator": {
-              "end": 923,
+              "end": 981,
               "kind": "line_range",
-              "start": 913
+              "start": 971
             },
             "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
           },
@@ -4573,7 +4573,7 @@
         },
         {
           "anchor": {
-            "blob": "6cd7783c51bff86ff44887d730c7de1e7cf526bc",
+            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
             "content": "sha256:57a8b27e0972420a8941a60843d82e1a92a3ee11853f02e23635285a9127fb71",
             "locator": {
               "end": 255,
@@ -4586,7 +4586,7 @@
         },
         {
           "anchor": {
-            "blob": "6cd7783c51bff86ff44887d730c7de1e7cf526bc",
+            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
             "content": "sha256:81f97e57685de9eb75e67c3a5c5d80967448ab3ba2385f683be825e723555e4b",
             "locator": {
               "end": 412,
@@ -4599,7 +4599,7 @@
         },
         {
           "anchor": {
-            "blob": "6cd7783c51bff86ff44887d730c7de1e7cf526bc",
+            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
             "content": "sha256:0f56026d2282c75995fe899363cb20f80788dd3465a7a674607e4a232dbe8602",
             "locator": {
               "end": 1043,
@@ -4651,12 +4651,12 @@
         },
         {
           "anchor": {
-            "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+            "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
             "content": "sha256:91f5b4e4420ea1c5aa0362b424ebc783469590ce419a62543589996a7c719334",
             "locator": {
-              "end": 771,
+              "end": 812,
               "kind": "line_range",
-              "start": 723
+              "start": 764
             },
             "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
           },
@@ -5691,7 +5691,7 @@
       ]
     },
     "86": {
-      "note": "The launcher and role-start tool share one locked dispatch path for preparation, launch, receipts and same-request reconciliation. The role-start facade accepts a bound role caller; a tool server without a binding is refused with `caller-has-no-binding` and the dashboard pointer, and no start follows. Malformed bindings and bound policy violations return their named refusal.",
+      "note": "The launcher and role-start tool share one locked dispatch path for preparation, launch, receipts and same-request reconciliation. The role-start facade accepts an AR-bound caller or a genuinely unbound chat caller; malformed bindings, bound policy violations and other caller refusals return their named refusal rather than switching to the unbound route. The unbound caller has no parent and cannot replace a seat holder. Anchor: `Handle a developer-declared takeover`",
       "targets": [
         {
           "anchor": {
@@ -5760,12 +5760,12 @@
         },
         {
           "anchor": {
-            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
-            "content": "sha256:8444751ec23a80f8b6353f67d684c5073a62f08f09d5c66f10f64cd396af6d49",
+            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+            "content": "sha256:67706d0ff968ada691cad8570e6343ed72aa543169f942d6905120ea15268751",
             "locator": {
-              "end": 377,
+              "end": 405,
               "kind": "line_range",
-              "start": 339
+              "start": 364
             },
             "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
           },

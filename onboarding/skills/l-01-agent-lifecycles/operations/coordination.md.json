@@ -255,12 +255,12 @@
         },
         {
           "anchor": {
-            "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
-            "content": "sha256:41d917281ef64a736a8b3ef1ceaf0572229be114e57aa359a9e859b894acd9e0",
+            "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+            "content": "sha256:54c2ed34e7711807915d44351a0feaa926337ac06a557cd4de60ae2e0b2379d0",
             "locator": {
-              "end": 442,
+              "end": 476,
               "kind": "line_range",
-              "start": 404
+              "start": 433
             },
             "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
           },
@@ -281,7 +281,7 @@
         },
         {
           "anchor": {
-            "blob": "6cd7783c51bff86ff44887d730c7de1e7cf526bc",
+            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
             "content": "sha256:a5ff0faa4d1e9ac831a5037b1778e436dddbb09d87afa78fb5783a0bd2e660bf",
             "locator": {
               "end": 227,
@@ -294,7 +294,7 @@
         },
         {
           "anchor": {
-            "blob": "6cd7783c51bff86ff44887d730c7de1e7cf526bc",
+            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
             "content": "sha256:81f97e57685de9eb75e67c3a5c5d80967448ab3ba2385f683be825e723555e4b",
             "locator": {
               "end": 412,
@@ -320,7 +320,7 @@
         },
         {
           "anchor": {
-            "blob": "6cd7783c51bff86ff44887d730c7de1e7cf526bc",
+            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
             "content": "sha256:f9ee6451eead98f3bcde072fbeccd959f7dd6d1679021dae0b96a779499ffe83",
             "locator": {
               "end": 915,
@@ -333,7 +333,7 @@
         },
         {
           "anchor": {
-            "blob": "6cd7783c51bff86ff44887d730c7de1e7cf526bc",
+            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
             "content": "sha256:633c8c08df3553407d329b91fbcb568e13ac557d18a253948f535c308b51daca",
             "locator": {
               "end": 958,

@@ -13,7 +13,7 @@ Build the role-start tool’s internal answer from its exact durable receipt. Th
 
 ## Current Contract
 
-started_answer reads the receipt for the request’s canonical address and checks requestId. It maps saved execution status to running/held/rejected/unknown, retains report/assignment/preparation/choice fields and checks a stopped agent before treating it as running.
+`started_answer` reads the receipt for the request's canonical address and checks `requestId`. For Paseo-hosted seats it maps saved execution status to `running`/`held`/`rejected`/`unknown`, retains report/assignment/preparation/choice fields, and checks a stopped agent before treating it as `running`. For guided-pipeline Curator seats (`is_guided_pipeline_receipt`), it preserves `'completed'` and `'failed'` launch status without remapping them to `'running'`, refuses replaying a retired or stopped pipeline seat before any host read, and emits pipeline-appropriate `nextAction` text; `_bootstrap_start_fields` extracts the Bootstrap continuation fields cleanly.
 
 The answer appends step_up_note using the receipt’s observed model/source and carries stepUp metadata. A rejected receipt whose public projection says canRetry advises the same request, selection, reason and overrides; nonretryable rejection still advises a new request. Held seats need a first addressed message, not a second start.
 
@@ -25,6 +25,7 @@ This answer builder does not publish role facts: the obsolete post-answer plugin
 
 
 - Receipt identity, status, disclosure and conditional remedy all derive from saved state. [1]
+
 
 
 - Public facade delegates to this extracted owner. [2]
@@ -53,7 +54,7 @@ This answer builder does not publish role facts: the obsolete post-answer plugin
 
 
 
-- The receipt-derived answer that adds the continuation for the free agent. [6]
+
 
 
 
@@ -70,8 +71,7 @@ For Bootstrap the answer independently adds the dashboard address result and the
 
 - The receipt-derived answer that adds the continuation for the free agent. [6]
 
+
 - A bootstrap start answers with its seat and the place it is continued, and a dashboard that does not answer is reported instead of published. [7]
+
 - Dashboard publication requires the owner/origin result; host chat independently derives its route from embed, reported server id and receipt agent id without an HTTP chat-page probe. [8]
-
-
-- A bootstrap start answers with its seat and the place it is continued, and a dashboard that does not answer is reported instead of published. [7]

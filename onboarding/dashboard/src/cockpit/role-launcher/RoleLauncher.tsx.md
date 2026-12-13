@@ -25,6 +25,9 @@ The document fields admit a master that no sprint commands. The Sprint field's e
 
 This account is bound to the candidate source, not a claim of a running serving build or a fresh execution/acceptance verdict. Existing historical accounts remain historical.
 
+
+For `curator-pipeline`, the model `<option>` exposes `unavailableReason` as its tooltip title, the agent/defaults tooltips include `settingsPath`, the Start button uses `startButtonTitle` (explaining held reservation, occupied terminal seat, or settings refusal), and `LauncherActionBar` forwards `catalogDiscovery?.warning` to `RoleExecutionStatus`.
+
 ## Evidence
 
 
@@ -37,7 +40,9 @@ This account is bound to the candidate source, not a claim of a running serving 
 
 
 
+
 - Reference fields follow the role and whether the row is bound to a document. [2]
+
 
 
 
@@ -52,13 +57,16 @@ This account is bound to the candidate source, not a claim of a running serving 
 
 
 
+
 - The visual grid keeps whole-control wrapping. [6]
 
 
 
 
 
+
 - The complete selected document label and identity survive truncation in hover; an empty or unmatched document selector instead names only its purpose. [7]
+
 
 
 
@@ -87,7 +95,9 @@ Ordinary singleton and Projects bound rows still adopt an open request and disab
 
 
 
+
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [9]
+
 
 
 - The shared launcher retains the reasoned StepUp/base-preview composition, runs seeded document repair only, and adds catalog provenance without pruning configured overrides.

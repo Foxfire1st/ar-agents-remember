@@ -7,6 +7,21 @@
     "task": "261210-GCP-L1",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/install/codex.md",
+        "note": "Update docs/install/codex.md lines 30-31 to match cold Bootstrap host provisioning on viewing launcher options, then confirm DPD-GNFCSM."
+      },
+      "createdAt": "2026-12-12T23:41:55.719304Z",
+      "createdByLeaf": "261210-GCP-L4",
+      "fileBlob": "5b80090ea3114047ba71fb599944fa08e053a890",
+      "id": "DFR-NTC154",
+      "owner": "261210-GCP-L4",
+      "passage": "docs/install/codex.md lines 30-31 ('A machine where the host does not run yet lists no harness. The first Bootstrap start then takes the host's default harness and model; once the host runs, the launcher lists Codex and its models.')",
+      "reason": "Pre-base factual contradiction matching DFR-EJXYJV and DFR-0PG761: cold Bootstrap options view provisions the host and returns the real catalog or HTTP 409 (role_launch_routes.py, role_launch_cold.py, ColdStartNotice.tsx) rather than listing no harness and taking the host default on Start; 261210-GCP-L4 did not edit docs/install/codex.md, so DPD-GNFCSM is deferred."
+    }
+  ],
   "document": "docs/install/codex.md",
   "id": "DPD-GNFCSM",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 17,
+  "revision": 18,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -160,14 +175,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-10T20:07:18+01:00",
+    "at": "2026-12-13T00:41:53+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L1",
+    "leaf": "261210-GCP-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121003-0001-4000-8000-261210000001",
+    "seat": "26121204-0001-4000-8000-261212000003",
     "task": "261210-GCP"
   }
 }

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "b662fa9f47d681fd7208f761419bdbdd3d7c6a7e",
-    "commit": "348aea42a7f7b1a9ea375d5e47fa80231b8c7337",
+    "codeTree": "a859c1d6aff2fde3e0c03f1c2815ce08937811e0",
+    "commit": "f5d68b26b8b287434c2022cd3317b7c1aa4c581d",
     "role": "curator",
-    "statement": "Verified CONTRIBUTING.md (7 lanes, 10500/2000 budgets, catalog rewrite command) remains accurate after adding test_cli_curate.py and split curation-pipeline tests to test-evidence-lanes.toml.",
-    "task": "261210-GCP-L3",
+    "statement": "Verified CONTRIBUTING.md remains accurate after registering test_curator_pipeline_routing.py in test-evidence-lanes.toml without changing lane structure or budgets.",
+    "task": "261210-GCP-L4",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 60,
+  "revision": 61,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
+      "blob": "b91f5c1a5979a51d0dca80644cad242ee520918a",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-12T10:40:25+01:00",
+    "at": "2026-12-13T00:14:41+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L3",
+    "leaf": "261210-GCP-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121203-0001-4000-8000-261212000002",
+    "seat": "26121204-0001-4000-8000-261212000003",
     "task": "261210-GCP"
   }
 }

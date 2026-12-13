@@ -29,3 +29,5 @@ Current source interpretation at the reviewed freeze; the seat-to-chat mapping, 
 `system-specialist` mapping and the observed-chat rule are pinned by `dashboard/src/cockpit/roleChatTarget.test.ts`
 and `dashboard/src/panels/lifecycle-list/bellSubjects.test.tsx`. No live-page witness and no CPU or resource
 measurement: evidence item 6 is unrun and carried to L36, item 7 unrun.
+
+`chatFrameTarget` returns `null` when the scoped execution carries `executionKind === GUIDED_PIPELINE_EXECUTION_KIND` so guided-curation-pipeline seats never trigger bogus `PaseoChatFrame` navigation.

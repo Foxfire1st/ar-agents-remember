@@ -16,7 +16,11 @@ Per-request reads require the selected UUID; pending not-found reads can retry, 
 
 Result/report transport is separate from start dispatch and rendering. A report exists or a host ends does not mean the task passed review or landed.
 
+
+Adds `FetchRoleExecutionResultOptions` (`signal?: AbortSignal`, `onHttpStatus?: (status: number) => void`) to `fetchRoleExecutionResult` so live pipeline polling can abort in-flight requests and stop cleanly on HTTP 404 or 409.
+
 ## Evidence
 
 - fetchRoleExecutionResult is a current owner of the behavior described above. [1]
+
 - openRoleExecutionReport is a current owner of the behavior described above. [2]

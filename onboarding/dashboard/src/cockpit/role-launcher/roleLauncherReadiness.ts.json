@@ -1,13 +1,32 @@
 {
   "path": "dashboard/src/cockpit/role-launcher/roleLauncherReadiness.ts",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "8fab319f75e7d2284426b9b7af9d9160775431ee",
+        "content": "sha256:6479844cd83f58f5eeafa1ca6a2f5191769090e9103c9cfa17c9a2d9c1769654",
+        "locator": {
+          "kind": "symbol",
+          "name": "startButtonTitle"
+        }
+      },
+      "id": "RLZ-BXKPQQ",
+      "invariant": "INV-0F6N9Y",
+      "origin": {
+        "handoffEntry": "E-L4-DASH",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Explains disabled Start on reserved held seats and occupied terminal pipeline seats.",
+      "role": "presentation"
+    }
+  ],
   "references": {
     "1": {
       "note": "resolveLaunchReadiness is a current owner of the behavior described above.",
       "targets": [
         {
           "anchor": {
-            "blob": "9587f2f625e895a2933a3474ec4cfab7f630fdc0",
+            "blob": "8fab319f75e7d2284426b9b7af9d9160775431ee",
             "content": "sha256:c3f86277f2b02bab72698fea8e0d2f9287e2ca96e40c5bb99bffa9dcdcd88e2c",
             "locator": {
               "kind": "symbol",
@@ -23,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9587f2f625e895a2933a3474ec4cfab7f630fdc0",
+            "blob": "8fab319f75e7d2284426b9b7af9d9160775431ee",
             "content": "sha256:52cc94fcb358aeaf1bbef412313954442891c30ecc80a4c3e5f2c89be6bc52c8",
             "locator": {
               "kind": "symbol",

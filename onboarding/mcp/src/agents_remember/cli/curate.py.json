@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d9a1f5ecc94f3cf7763c929f828f41871ea320ef",
-        "content": "sha256:e285cf3d6543b8af35913556e0ed63457139de1300b05c630c0157da8dd23c95",
+        "blob": "db505edbcd58e3f1fbb4958b326c86296bf92082",
+        "content": "sha256:5c40bea8c13a0823cb58a183b1dc4c7e50c5dd71af89b3982816dc5640421e99",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_check"
+        }
+      },
+      "id": "RLZ-8G01T8",
+      "invariant": "INV-BNB5P1",
+      "origin": {
+        "handoffEntry": "E-L4-SETTINGS",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Wires read-only agents-remember curate --check to run_profile_preflight without mutating worktrees.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "db505edbcd58e3f1fbb4958b326c86296bf92082",
+        "content": "sha256:033c0a94b0f14aee8635e93dbf59090ea21133c29e23e8c500161f9fc63ed1c6",
         "locator": {
           "kind": "symbol",
           "name": "run"
@@ -22,12 +40,12 @@
   ],
   "references": {
     "1": {
-      "note": "`add_arguments`, `run`, and `EXIT_REFUSED` wire `agents-remember curate` to contract-derived worktrees, user-layer `curatorPipeline` profiles, and in-process `run_curation_pipeline` execution with exit codes `0`/`1`/`2`.\n\nAnchor: `EXIT_REFUSED`; `add_arguments`; `run`",
+      "note": "`add_arguments`, `run`, and `EXIT_REFUSED` wire `agents-remember curate` to contract-derived worktrees, user-layer `curatorPipeline` profiles, and in-process `run_curation_pipeline` execution with exit codes `0`/`1`/`2`.",
       "targets": [
         {
           "anchor": {
-            "blob": "d9a1f5ecc94f3cf7763c929f828f41871ea320ef",
-            "content": "sha256:0fb9ce48fc1a40f654627325a77ed197eca820246558ca615b929ff28b5471ba",
+            "blob": "db505edbcd58e3f1fbb4958b326c86296bf92082",
+            "content": "sha256:9dc511b8c966a856a19837ea520618125131046e29fed73fad91f0546da472ac",
             "locator": {
               "kind": "file"
             }

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "b662fa9f47d681fd7208f761419bdbdd3d7c6a7e",
-    "commit": "348aea42a7f7b1a9ea375d5e47fa80231b8c7337",
+    "codeTree": "a859c1d6aff2fde3e0c03f1c2815ce08937811e0",
+    "commit": "f5d68b26b8b287434c2022cd3317b7c1aa4c581d",
     "role": "curator",
-    "statement": "Verified docs/guides/review-page-and-explainer.md remains accurate after exporting MOVED_REANCHOR_REQUIREMENT in history.py and adding curatorPipeline defaults in _agentic_settings_core.py.",
-    "task": "261210-GCP-L3",
+    "statement": "Verified docs/guides/review-page-and-explainer.md remains accurate against updated role_launch_routes.py, paseo_catalog.py, agentic_settings.py, and _agentic_settings_core.py.",
+    "task": "261210-GCP-L4",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 32,
+  "revision": 33,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -251,22 +251,22 @@
       "path": "mcp/src/agents_remember/mcp/registration/explainer.py"
     },
     {
-      "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
+      "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
     {
-      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+      "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+      "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
     {
-      "blob": "436f12132c6affb9f6bc8f2b0949679d78a31334",
+      "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
@@ -350,14 +350,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-12T10:40:25+01:00",
+    "at": "2026-12-13T00:14:41+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L3",
+    "leaf": "261210-GCP-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121203-0001-4000-8000-261212000002",
+    "seat": "26121204-0001-4000-8000-261212000003",
     "task": "261210-GCP"
   }
 }

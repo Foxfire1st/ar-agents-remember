@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
-        "content": "sha256:74a999c956568f17fdcf321fd5c72fea0a9043632e2d6b08809164d4cb6581b4",
+        "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+        "content": "sha256:93034e669e2abb4f31fb593936a5963661f5698ae668ea19ac42f4d43524a86a",
         "locator": {
           "kind": "file"
         }
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
-        "content": "sha256:d709c4479088842b26eb621a81d5b87d5cbaaed0f4cbeb1813505a3c83b1ce59",
+        "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+        "content": "sha256:0d103e02ed985c3879d828d8cba6b80a800b5ab7b0f1de2956169db41fb0e785",
         "locator": {
           "kind": "symbol",
           "name": "load_agentic_settings"
@@ -39,8 +39,26 @@
     },
     {
       "anchor": {
-        "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
-        "content": "sha256:b677dcc4fe86d0213b4e5a1e9647270030843896cb66cd195b2f4e6952736e0b",
+        "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+        "content": "sha256:aa04686b8ec6eae9b81fd097111828d8c34d926975a2ea86afa18916ba71c2de",
+        "locator": {
+          "kind": "symbol",
+          "name": "_sanitize_local_curator_layer"
+        }
+      },
+      "id": "RLZ-CXJJK6",
+      "invariant": "INV-BNB5P1",
+      "origin": {
+        "handoffEntry": "E-L4-SETTINGS",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Strips repository-layer curator harness, model, and extraArgs whenever user-layer curator resolves curator-pipeline.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+        "content": "sha256:948ba3af898d7b2a208b74f8ced4dc6094296897fba2698ad9132647804636c8",
         "locator": {
           "kind": "symbol",
           "name": "_refuse_repository_role_authority"
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+        "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
         "content": "sha256:4c5220ce1159d02119e6b4cc4f52f67b92e0c81a41c786667cecb61be8636d80",
         "locator": {
           "kind": "symbol",
@@ -75,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
-        "content": "sha256:b677dcc4fe86d0213b4e5a1e9647270030843896cb66cd195b2f4e6952736e0b",
+        "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+        "content": "sha256:948ba3af898d7b2a208b74f8ced4dc6094296897fba2698ad9132647804636c8",
         "locator": {
           "kind": "symbol",
           "name": "_refuse_repository_role_authority"
@@ -94,15 +112,14 @@
   ],
   "references": {
     "10": {
-      "note": "Only effective IDs and accepted-unused execution keys remain.",
+      "note": "Only effective IDs and accepted-unused execution keys remain.\n\nAnchor: `_parse_harnesses`",
       "targets": [
         {
           "anchor": {
-            "blob": "9c254c77ef570d89c9a32e66bd3e83f22204317d",
-            "content": "sha256:279eec2b84e1a34738d5aa671b2c797b80f76b01dd074c654e70c8a17206c7a8",
+            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+            "content": "sha256:18141f8a3d61ee7c1a224cdb0c33840cfecf38fb0ad544b98d1d3cea53be29bc",
             "locator": {
-              "kind": "symbol",
-              "name": "_parse_harnesses"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/_agentic_settings_sections.py"
           },
@@ -115,7 +132,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
             "content": "sha256:833dac15b9c2e137a8263beb2a2a62193b51da4cceec9705db33bb7e1ff2c2ce",
             "locator": {
               "kind": "symbol",
@@ -131,7 +148,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
             "content": "sha256:4c5220ce1159d02119e6b4cc4f52f67b92e0c81a41c786667cecb61be8636d80",
             "locator": {
               "kind": "symbol",
@@ -143,15 +160,14 @@
       ]
     },
     "13": {
-      "note": "The repository-authority refusal skips removed role rows",
+      "note": "The repository-authority refusal skips removed role rows\n\nAnchor: `_refuse_repository_role_authority`",
       "targets": [
         {
           "anchor": {
-            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
-            "content": "sha256:b677dcc4fe86d0213b4e5a1e9647270030843896cb66cd195b2f4e6952736e0b",
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+            "content": "sha256:93034e669e2abb4f31fb593936a5963661f5698ae668ea19ac42f4d43524a86a",
             "locator": {
-              "kind": "symbol",
-              "name": "_refuse_repository_role_authority"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -159,15 +175,14 @@
       ]
     },
     "2": {
-      "note": "Per-use layering validates role features and effective alternative distinctness.",
+      "note": "Per-use layering validates role features and effective alternative distinctness.\n\nAnchor: `load_agentic_settings`",
       "targets": [
         {
           "anchor": {
-            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
-            "content": "sha256:d709c4479088842b26eb621a81d5b87d5cbaaed0f4cbeb1813505a3c83b1ce59",
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+            "content": "sha256:93034e669e2abb4f31fb593936a5963661f5698ae668ea19ac42f4d43524a86a",
             "locator": {
-              "kind": "symbol",
-              "name": "load_agentic_settings"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -179,7 +194,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
             "content": "sha256:11c25713eedfff4a37e06ce5cce7318f395e7d40b6cca3a796b8c0bc55e019ef",
             "locator": {
               "kind": "symbol",
@@ -195,7 +210,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
             "content": "sha256:90e67f339d06a4509906d3a8949d1655eea987a519d61673979c752150005722",
             "locator": {
               "kind": "symbol",
@@ -207,15 +222,14 @@
       ]
     },
     "5": {
-      "note": "Repository alternatives are refused, including altitude rows; rows keyed by a removed role name are skipped.",
+      "note": "Repository alternatives are refused, including altitude rows; rows keyed by a removed role name are skipped.\n\nAnchor: `_refuse_repository_role_authority`",
       "targets": [
         {
           "anchor": {
-            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
-            "content": "sha256:b677dcc4fe86d0213b4e5a1e9647270030843896cb66cd195b2f4e6952736e0b",
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+            "content": "sha256:93034e669e2abb4f31fb593936a5963661f5698ae668ea19ac42f4d43524a86a",
             "locator": {
-              "kind": "symbol",
-              "name": "_refuse_repository_role_authority"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -244,7 +258,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "436f12132c6affb9f6bc8f2b0949679d78a31334",
+            "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
             "content": "sha256:78d7ff988ea8a2487021fd23b3ef8cb706b2be89621f6fb62ff36662ff84526a",
             "locator": {
               "kind": "symbol",
@@ -261,7 +275,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "436f12132c6affb9f6bc8f2b0949679d78a31334",
+            "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
             "content": "sha256:83dc3d5d9258c885b9054f7ede52253c2c01c2ef1894983e70bfcdbf5e12fda4",
             "locator": {
               "kind": "symbol",
@@ -274,15 +288,14 @@
       ]
     },
     "9": {
-      "note": "Typed settings retain their independent defaults.",
+      "note": "Typed settings retain their independent defaults.\n\nAnchor: `AgenticSettings`",
       "targets": [
         {
           "anchor": {
-            "blob": "436f12132c6affb9f6bc8f2b0949679d78a31334",
-            "content": "sha256:5da84ecd1b3846d63903741b136bc48f7c4183808c1ab56321d6f89a4a0c8b1e",
+            "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
+            "content": "sha256:4873b161f17be248daf5e0b93750fbab07765fa0313d2cc0fbf569b956eb04de",
             "locator": {
-              "kind": "symbol",
-              "name": "AgenticSettings"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
           },

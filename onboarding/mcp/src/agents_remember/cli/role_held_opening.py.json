@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-        "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+        "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
+        "content": "sha256:7aaf301c84d1131b34d6f766b63260783327b33cf21e1f89282733d83277b8a7",
         "locator": {
           "kind": "symbol",
           "name": "open_held_seat"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
+        "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
         "content": "sha256:3d801a90f73e8a18b6177e979d6e36a90755e36b3a83f672fe62f6a60d63c95e",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-        "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+        "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
+        "content": "sha256:7aaf301c84d1131b34d6f766b63260783327b33cf21e1f89282733d83277b8a7",
         "locator": {
           "kind": "symbol",
           "name": "open_held_seat"
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-        "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+        "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
+        "content": "sha256:7aaf301c84d1131b34d6f766b63260783327b33cf21e1f89282733d83277b8a7",
         "locator": {
           "kind": "symbol",
           "name": "open_held_seat"
@@ -75,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-        "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+        "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
+        "content": "sha256:7aaf301c84d1131b34d6f766b63260783327b33cf21e1f89282733d83277b8a7",
         "locator": {
           "kind": "symbol",
           "name": "open_held_seat"
@@ -94,12 +94,12 @@
   ],
   "references": {
     "1": {
-      "note": "`_run_held_open_call` fences leaf held-seat openings via `_leaf_before_create(..., opening_held=True)`, archives both original and retried IDs on concurrent close via `_refuse_closing_launch`, and clears `heldOpenPending` on completion.\n\nAnchor: `_run_held_open_call`",
+      "note": "`_run_held_open_call` fences leaf held-seat openings via `_leaf_before_create(..., opening_held=True)`, archives both original and retried IDs on concurrent close via `_refuse_closing_launch`, and clears `heldOpenPending` on completion.",
       "targets": [
         {
           "anchor": {
-            "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-            "content": "sha256:6bc8943b7c2034ea1977e54f6d8987d4c122ea22cb976c6fec7a3d141b004dd9",
+            "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
+            "content": "sha256:8f7e4fdd0ab18cb5c317c021e276904c68934ca9f37b148a22a34c5677c54799",
             "locator": {
               "kind": "file"
             }
@@ -109,15 +109,14 @@
       ]
     },
     "2": {
-      "note": "`open_held_seat` restores handover artifacts, bounds waiting batches, sets `allowMissingParent=True`, runs `mode=\"create\"` for deferred held receipts (or `\"open-held\"` for legacy), stages delivery ends before removal, and settles seat-lost outcomes.",
+      "note": "`open_held_seat` restores handover artifacts, bounds waiting batches, sets `allowMissingParent=True`, runs `mode=\"create\"` for deferred held receipts (or `\"open-held\"` for legacy), stages delivery ends before removal, and settles seat-lost outcomes.\n\nAnchor: `open_held_seat`",
       "targets": [
         {
           "anchor": {
-            "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-            "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+            "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
+            "content": "sha256:8f7e4fdd0ab18cb5c317c021e276904c68934ca9f37b148a22a34c5677c54799",
             "locator": {
-              "kind": "symbol",
-              "name": "open_held_seat"
+              "kind": "file"
             }
           },
           "kind": "code"

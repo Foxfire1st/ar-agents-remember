@@ -75,12 +75,12 @@
       ]
     },
     "103": {
-      "note": "The current umbrella parser registers converted knowledge authoring, `curate`, and the read-only handoff-check command, and it registers no review-record-comparison command.\n\nAnchor: `build_parser`; `_register_knowledge_commands`; `_register_curation_commands`",
+      "note": "The current umbrella parser registers converted knowledge authoring, `curate`, and the read-only handoff-check command, and it registers no review-record-comparison command.",
       "targets": [
         {
           "anchor": {
-            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
-            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
+            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
             "locator": {
               "kind": "file"
             },
@@ -3508,7 +3508,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
+            "blob": "85fc48cdd3cfc487ac20934006eaacd1ba5d62ee",
             "content": "sha256:1600ec17021e147bf20fddc989bd7f8305aba43470f5810c182f7b6a6db24f75",
             "locator": {
               "kind": "symbol",
@@ -3625,12 +3625,12 @@
       ]
     },
     "332": {
-      "note": "The saved-call executor rechecks the named step-up predecessor before archiving it. A found, unarchived predecessor must be idle and prompt-free.\n\nAnchor: `require_step_up_archive_idle`; `_run_prepared_launch`",
+      "note": "The saved-call executor rechecks the named step-up predecessor before archiving it. A found, unarchived predecessor must be idle and prompt-free.",
       "targets": [
         {
           "anchor": {
-            "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
-            "content": "sha256:7dfa6d8d5e09cd66d96260cc80e1936f1756df316d4b5e6cc7c0063a5513ffb1",
+            "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+            "content": "sha256:501eaac03f605d1e2f4e83abaae0804a3705575ac546c2626f04ad6fc8a5db40",
             "locator": {
               "kind": "file"
             },
@@ -3640,8 +3640,8 @@
         },
         {
           "anchor": {
-            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
-            "content": "sha256:c553cb8db405eef5f9072aebd05976b1a6db2f86ec356f4fd440f418862bf96a",
+            "blob": "85fc48cdd3cfc487ac20934006eaacd1ba5d62ee",
+            "content": "sha256:418c32ad553f24b09e1d7e6ed1f78f2a397cb497776090a023ce41731f237736",
             "locator": {
               "kind": "file"
             },
@@ -4764,12 +4764,12 @@
       ]
     },
     "379": {
-      "note": "The previously named comparison-record CLI producer is retired; the current umbrella parser registers converted file authoring and no review-record-comparison command.\n\nAnchor: `build_parser`; `_register_knowledge_commands`",
+      "note": "The previously named comparison-record CLI producer is retired; the current umbrella parser registers converted file authoring and no review-record-comparison command.",
       "targets": [
         {
           "anchor": {
-            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
-            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
+            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
             "locator": {
               "kind": "file"
             },
@@ -4935,7 +4935,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
+            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
             "content": "sha256:c66af9c85cd326f4a585ffaf27da472e2b8490f9b8ccc51ed0f0e125ca59bfbd",
             "locator": {
               "kind": "symbol",
@@ -5036,10 +5036,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
-            "content": "sha256:e563e2ee65b2df274c3089325dda4fe88f87421fa159419a640efb51f8e02e5b",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:a7c2d0a24f811e0d56d0f40cdb8ace82b50751f369e9518cb6bcde56662a26b4",
             "locator": {
-              "end": 160,
+              "end": 164,
               "kind": "line_range",
               "start": 85
             },
@@ -5062,12 +5062,12 @@
         },
         {
           "anchor": {
-            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
-            "content": "sha256:cbacfae0c62790d0694c3d9daf5d19745c011ee7818e2fa4c62cf446f7eaa351",
+            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+            "content": "sha256:9d0b1ed70dd545899d2317f069e96833e13c1514db3321cf5556af445a36c61a",
             "locator": {
-              "end": 232,
+              "end": 290,
               "kind": "line_range",
-              "start": 217
+              "start": 220
             },
             "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
           },
@@ -5485,12 +5485,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "40e851e84e877ec24e832e795f13900d2a6fbca9",
-            "content": "sha256:77a826c6f43c286c0cf0475b0b8fe70369e03109d51a4a005d2620b7af2cd2bf",
+            "blob": "307074fc887e0808e788b690d984e5fa81792fdd",
+            "content": "sha256:c919b9ba5111b8d720f06e9eb401ce7f97a550797a610175f2994b86e9d3a00f",
             "locator": {
-              "end": 74,
+              "end": 108,
               "kind": "line_range",
-              "start": 60
+              "start": 88
             },
             "path": "mcp/src/agents_remember/cli/role_start_execution.py"
           },
@@ -5524,12 +5524,12 @@
         },
         {
           "anchor": {
-            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
-            "content": "sha256:194d1b7b154648b320a7be0b7e0f5e63bfed7f43d41e01ee812d9781c1bb81fb",
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+            "content": "sha256:157b739a2ce64f629ed528e7560f6210a029d66388a44b7f98190252f7ab4647",
             "locator": {
-              "end": 382,
+              "end": 388,
               "kind": "line_range",
-              "start": 361
+              "start": 364
             },
             "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
           },
@@ -5537,12 +5537,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
-            "content": "sha256:9cf4969d72e6b64d7baa6fd0fa8a90b07965987e21e11e707f22bfdd4532121d",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:6daac49a83eb0b7c79bbe4dbb277ed6a341c659a431857dd52bba3517cb57c5d",
             "locator": {
-              "end": 322,
+              "end": 385,
               "kind": "line_range",
-              "start": 306
+              "start": 365
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -5550,12 +5550,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
-            "content": "sha256:5f67a7a9003eb64471e805484105c55d118baff4839f8c2c587757c886b68262",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:cec2848662b116aa16ccfc4e988a9d9375ccdf665f777f63378bbcfa958fd9a5",
             "locator": {
-              "end": 391,
+              "end": 455,
               "kind": "line_range",
-              "start": 384
+              "start": 443
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -5563,12 +5563,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
-            "content": "sha256:97504366f9da7c1af4b264edb05eef9a592df204edfeb099162bb6467753cb62",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:fc3b182dbc53f58a15f50d78898120b350a083ade0d375d33991919d9c063b5e",
             "locator": {
-              "end": 511,
+              "end": 575,
               "kind": "line_range",
-              "start": 489
+              "start": 550
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -5581,12 +5581,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
             "content": "sha256:b4fd32d47e3e4d3008d98f87a5e9d950193d9c6a0ff8ff3efeb69a03e39b0a37",
             "locator": {
-              "end": 326,
+              "end": 357,
               "kind": "line_range",
-              "start": 292
+              "start": 323
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -5594,12 +5594,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
             "content": "sha256:97504366f9da7c1af4b264edb05eef9a592df204edfeb099162bb6467753cb62",
             "locator": {
-              "end": 511,
+              "end": 542,
               "kind": "line_range",
-              "start": 489
+              "start": 520
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -5607,12 +5607,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
             "content": "sha256:d404cd58769bfa7c2f69daf66d58e0df6d3fe80804a854cdf5120fe9f2b33c75",
             "locator": {
-              "end": 684,
+              "end": 715,
               "kind": "line_range",
-              "start": 644
+              "start": 675
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -5620,12 +5620,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
             "content": "sha256:98995d13e12caa2233c05fbc2a282a604e44aaab99876d4258742e2854b16dc4",
             "locator": {
-              "end": 829,
+              "end": 860,
               "kind": "line_range",
-              "start": 810
+              "start": 841
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -5633,12 +5633,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
             "content": "sha256:f66ae3ea84b30c53cafb4af9078fe5e8acf39ae35764436ec796c75aa8b44f7c",
             "locator": {
-              "end": 887,
+              "end": 918,
               "kind": "line_range",
-              "start": 873
+              "start": 904
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -5879,7 +5879,7 @@
       ]
     },
     "431": {
-      "note": "Window-scoped provider-limit suppression persists `recordedAt` and suppressions in `provider-limit-suppressions.json` via `serving/paseo/provider_limit_suppressions.py` and `provider_limits.py`, hooks bound live tool calls off-loop in `mcp/server.py`, and exposes `agents-remember provider-limits` (`status`, `suppress`, `unsuppress`) via `cli/__main__.py` and `cli/provider_limit_hold.py`.\n\nAnchor: `_maybe_suppress_provider_limits`",
+      "note": "Window-scoped provider-limit suppression persists `recordedAt` and suppressions in `provider-limit-suppressions.json` via `serving/paseo/provider_limit_suppressions.py` and `provider_limits.py`, hooks bound live tool calls off-loop in `mcp/server.py`, and exposes `agents-remember provider-limits` (`status`, `suppress`, `unsuppress`) via `cli/__main__.py` and `cli/provider_limit_hold.py`.",
       "targets": [
         {
           "anchor": {
@@ -5927,8 +5927,8 @@
         },
         {
           "anchor": {
-            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
-            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
+            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
             "locator": {
               "kind": "file"
             },
@@ -6646,12 +6646,12 @@
       ]
     },
     "451": {
-      "note": "`cli/curate.py` (`add_arguments`, `run`) is registered via `cli/__main__.py._register_curation_commands` to run one leaf's 4-stage guided curation in-process without starting an MCP server.\n\nAnchor: `run`; `_register_curation_commands`",
+      "note": "`cli/curate.py` (`add_arguments`, `run`) is registered via `cli/__main__.py._register_curation_commands` to run one leaf's 4-stage guided curation in-process without starting an MCP server.",
       "targets": [
         {
           "anchor": {
-            "blob": "d9a1f5ecc94f3cf7763c929f828f41871ea320ef",
-            "content": "sha256:0fb9ce48fc1a40f654627325a77ed197eca820246558ca615b929ff28b5471ba",
+            "blob": "db505edbcd58e3f1fbb4958b326c86296bf92082",
+            "content": "sha256:9dc511b8c966a856a19837ea520618125131046e29fed73fad91f0546da472ac",
             "locator": {
               "kind": "file"
             },
@@ -6661,8 +6661,8 @@
         },
         {
           "anchor": {
-            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
-            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
+            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
             "locator": {
               "kind": "file"
             },
@@ -7156,8 +7156,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
-            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
+            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
             "locator": {
               "kind": "file"
             },
@@ -7303,8 +7303,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
-            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
+            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
             "locator": {
               "kind": "file"
             },
@@ -7353,8 +7353,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
-            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
+            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
             "locator": {
               "kind": "file"
             },
@@ -7401,8 +7401,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
-            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
+            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
             "locator": {
               "kind": "file"
             },
@@ -7466,8 +7466,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
-            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
+            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
             "locator": {
               "kind": "file"
             },
@@ -7533,8 +7533,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
-            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
+            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
             "locator": {
               "kind": "file"
             },

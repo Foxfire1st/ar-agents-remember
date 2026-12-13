@@ -5,7 +5,7 @@
     ],
     "justification": "An admitted start of a leaf Reviewer or Curator through the product. The cited tests exercise this rule where a regression could change a reader or lifecycle outcome."
   },
-  "applicability": "An admitted start of a leaf Reviewer or Curator through the product.",
+  "applicability": "An admitted start of a Paseo-hosted leaf Reviewer or Curator through the product.",
   "conditions": [
     "The start has an exact paired workspace and a resolved recipient.",
     "A genuine new start or replacement gets a fresh notice. A replay of the same start sends no duplicate.",
@@ -13,7 +13,8 @@
     "The converted-memory moment uses effectively ignored briefs/_task/ or the recipient's recorded task scratch. The unconverted notice has no moment file."
   ],
   "exclusions": [
-    "Other roles, edits and extra rounds in the same seat do not produce a start moment."
+    "Other roles, edits and extra rounds in the same seat do not produce a start moment.",
+    "Native guided-pipeline Curator seats (is_guided_pipeline_receipt(receipt) is True), which bypass product_start_message directly in _receipt_without_message, held_seat_opening, and dashboard_start_message while keeping _started_agent_id(receipt) returning receipt['agentId']."
   ],
   "id": "INV-9Z6T69",
   "origin": {
@@ -28,27 +29,20 @@
     "leaf": "261112-KNO-L4",
     "task": "261112-KNO"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "New Reviewer and Curator starts send one bounded product notice, with the moment file in ignored task memory or the recipient's task scratch for converted memory, and a no-file notice for unconverted memory.",
+  "statement": "New Paseo-hosted Reviewer and Curator starts send one bounded product notice (exempting native guided-pipeline Curator seats directly via is_guided_pipeline_receipt while preserving _started_agent_id), with the moment file in ignored task memory or the recipient's task scratch for converted memory, and a no-file notice for unconverted memory.",
   "supersedes": [],
+  "title": "Paseo-hosted Reviewer/Curator starts send one bounded notice",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-KNO-L4",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-KNO",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-13T00:14:41+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121204-0001-4000-8000-261212000003",
+    "task": "261210-GCP"
   }
 }
