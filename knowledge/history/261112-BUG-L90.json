@@ -1,0 +1,875 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L90",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-12T21:43:50+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L90",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26121290-0004-4000-8000-261112000090",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-12T21:43:50+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L90",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26121290-0003-4000-8000-261112000090",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "1a2fe491aa317c744338851d08cf36d98cd8cdc6",
+    "verdictRef": "notes/reports/reviewer/26121290-0003-4000-8000-261112000090/role-launch/261112-BUG-L90-reviewer-memory-round1-verdict.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
+            "locator": {
+              "end": 912,
+              "kind": "line_range",
+              "start": 485
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "end": 693,
+              "kind": "line_range",
+              "start": 156
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-C3ZC91"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0QWDYH",
+      "items": [
+        "sha256:7c37254b9c6d4644468ea350bb4c7b9a728deb883783664e39ce14b194206dc9"
+      ],
+      "reason": "Meaning unchanged; re-anchored RLZ-C3ZC91 (installBridge line range 485-912) at Freeze 2 tree cc563e27d117. Open-generation suppression is unchanged.",
+      "revision": 2,
+      "subject": "INV-7D9QDG"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-16D9TP",
+      "items": [
+        "sha256:91fa3eb905b98c6b2366e31989e5d81e519f4050c0ba20096645adfa5a7ffea7"
+      ],
+      "reason": "Test fixture directoryEntries builder in fakeClient in paseoPluginBridge.test.ts; test harness plumbing, not a production invariant realization.",
+      "subject": "hunk:sha256:91fa3eb905b98c6b2366e31989e5d81e519f4050c0ba20096645adfa5a7ffea7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1FKKXQ",
+      "items": [
+        "sha256:c596e8537dfea0581801615c16d4cc905bbdb299e93119ba36f43999ba5dcb52"
+      ],
+      "reason": "Updated paseo_plugin/overview.md prose and citations [3], [7] for focused-pane display confirmation, wrapped showing/pick identity isolation, and Paseo-upgrade re-verification of workspace-pane-${pane.id}.",
+      "sources": [
+        {
+          "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-9G4ASB"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1Q66F0",
+      "items": [
+        "sha256:e0557ba736f2d7dcf3133bdcccf085dd6f7ad6333b2c91a2ac92dc64df51746e"
+      ],
+      "reason": "Meaning unchanged; re-anchored RLZ-9G4ASB (installBridge) at Freeze 2 tree cc563e27d117. Retained selection, Parent error handling, and SDK catalog checks are unchanged.",
+      "revision": 1,
+      "subject": "INV-STRQX4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-PG0AHJ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-226XYY",
+      "items": [
+        "sha256:9087e2873401933437409520997db4e52452f2cf545404cda0c4c73b56e3ee13"
+      ],
+      "reason": "Meaning unchanged; re-anchored RLZ-PG0AHJ (installBridge) at Freeze 2 tree cc563e27d117. Plural visible native selection intersection (selection.ts and publishSelection) is completely untouched.",
+      "revision": 1,
+      "subject": "INV-C71CTF"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-1P5780"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6ADDZH",
+      "items": [
+        "sha256:44bbd88cc87e8e4a3d7cf04e0a23f400a46af496df70d45dbebde3a28aaba9b0"
+      ],
+      "reason": "Meaning unchanged; re-anchored RLZ-1P5780 (installBridge) at Freeze 2 tree cc563e27d117. Directory snapshot ordering and bridge teardown cleanup are unchanged.",
+      "revision": 1,
+      "subject": "INV-XENPC7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-W98CK3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6AXP98",
+      "items": [
+        "sha256:642dac16670513808f7821d10acc3cdfb259fe33c7c09d376f2c95dda580aa20"
+      ],
+      "reason": "Meaning unchanged; re-anchored RLZ-W98CK3 (installBridge) at Freeze 2 tree cc563e27d117. Parent action source/relation rechecks and guards remain intact.",
+      "revision": 1,
+      "subject": "INV-0286SX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9V8YXG",
+      "items": [
+        "sha256:3603ec1f67ed000aa23c347baf46e93e1b8ff4a460f87ef09ebc0459de7bed80"
+      ],
+      "reason": "Test fixture extraAgents spread in fakeClient in paseoPluginBridge.test.ts; test harness plumbing, not a production invariant realization.",
+      "subject": "hunk:sha256:3603ec1f67ed000aa23c347baf46e93e1b8ff4a460f87ef09ebc0459de7bed80"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ASBS0Q",
+      "items": [
+        "sha256:fd276e1e44513dbeb17425385549950a4d76e7d4b28b1bd592774612ca4918d4"
+      ],
+      "reason": "Test fixture helper signature fakeClient(extraAgents) in paseoPluginBridge.test.ts; test harness plumbing, not a production invariant realization.",
+      "subject": "hunk:sha256:fd276e1e44513dbeb17425385549950a4d76e7d4b28b1bd592774612ca4918d4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+            "content": "sha256:79a751e2c6c98ea05ca70ac216652facc6bc2a85ad2e1ddc63f9f6ab43eb7a37",
+            "locator": {
+              "kind": "symbol",
+              "name": "the control channel inside the frame > split-pane focused display confirmation > reconfirms cached pane uniqueness before emitting load-failed on DOM mutation and settles once ambiguity clears"
+            },
+            "path": "dashboard/src/cockpit/paseoPluginBridge.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-E488J2"
+        },
+        {
+          "after": {
+            "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+            "content": "sha256:eeee682b5527c934832f9b5990626c5be99cdcc6ab695f5b2761924967acb0e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "the control channel inside the frame > split-pane focused display confirmation > isolates sibling loading/error/not-found markers from focused pane and fails closed on focused load-error"
+            },
+            "path": "dashboard/src/cockpit/paseoPluginBridge.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-PZPVES"
+        },
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-20XGHX"
+        },
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:0ea24d0525a073addefcefbd65bd082d0ecc8ac8376146bbd4b57f173a37d767",
+            "locator": {
+              "kind": "symbol",
+              "name": "loadFailedIn"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-KG98SJ"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-AY1KP6",
+      "items": [
+        "sha256:1142274bccc7f61877f356bda52a22c8da66f1b7cfca5d368338c409175ca3dd"
+      ],
+      "reason": "Scoped INV-N3NNM1 (rev 1 -> 2) so agent-load-error detection via loadFailedIn and cached-pane uniqueness reconfirmation run strictly inside the resolved focused pane scope when layout pane wrappers exist (or document-wide when unwrapped), preventing sibling pane errors from vetoing the focused pane; re-anchored RLZ-20XGHX and attached loadFailedIn plus 2 split-pane proofs. Evidence (L90-INV-N3NNM1): Code Review Round 1 PASS verdict notes/reports/reviewer/26121290-0003-4000-8000-261112000090/role-launch/261112-BUG-L90-reviewer-26121290-0003-4000-8000-261112000090.md on Freeze 2 tree cc563e27d117cd86ff2688d25580be875678289d",
+      "revision": 2,
+      "subject": "INV-N3NNM1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:70cf9a2ff6df08f9623bdad386a353116fb8709ab656609984661235f94e78dd",
+            "locator": {
+              "end": 357,
+              "kind": "line_range",
+              "start": 336
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:d83f3332321b88f95bee5a4732ede4df54169ced41dea2b27108c0ff5919b54f",
+            "locator": {
+              "end": 312,
+              "kind": "line_range",
+              "start": 300
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-B533QM"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-D5QE33",
+      "items": [
+        "sha256:14aceba274a9e5bbe00e6d6b29dcb8d4a168e4988512315527c1e28db99f4005"
+      ],
+      "reason": "Meaning unchanged; re-anchored RLZ-B533QM in bridge.ts to lines 336-357 covering both @getpaseo/server 0.16.2 package/source inspection (distinct from 0.16.2 live measurements) and @getpaseo/server 0.17.4 package and source inspection of split-pane wrappers, tabs, and inline panel markers.",
+      "revision": 3,
+      "subject": "INV-0TCWT9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+            "content": "sha256:183c3f55dfdc813bff6b0acfe9f855d43b7951e8648e320215cec160134a4547",
+            "locator": {
+              "kind": "symbol",
+              "name": "the control channel inside the frame > split-pane focused display confirmation > ignores hidden cached duplicates and unknown workspace-pane chrome, while failing closed on ambiguous or missing panes"
+            },
+            "path": "dashboard/src/cockpit/paseoPluginBridge.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-1Q2HGF"
+        },
+        {
+          "after": {
+            "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+            "content": "sha256:1a5c77cf5349c9764c51d469c92d33954b4d6342fd491cdd4d77ed3897ab6008",
+            "locator": {
+              "kind": "symbol",
+              "name": "the control channel inside the frame > split-pane focused display confirmation > preserves flat-DOM multi-tab refusal, compact 2-pane stored layout confirmation, and plural selection"
+            },
+            "path": "dashboard/src/cockpit/paseoPluginBridge.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-3X4Q4Y"
+        },
+        {
+          "after": {
+            "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+            "content": "sha256:b9be228679f18ffd43b0048c4d4f99a878593c5337886fe0d1a8556d45249d2a",
+            "locator": {
+              "kind": "symbol",
+              "name": "the control channel inside the frame > split-pane focused display confirmation > confirms real ar.open in both split-pane focus directions while sibling panes stay selected and drawn"
+            },
+            "path": "dashboard/src/cockpit/paseoPluginBridge.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-4Y0ZGE"
+        },
+        {
+          "after": {
+            "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+            "content": "sha256:1c445347e4ed93ca21098c3e1909ac349667829908f665021ecf486456537c91",
+            "locator": {
+              "kind": "symbol",
+              "name": "the control channel inside the frame > split-pane focused display confirmation > never lets a sibling's drawn chat satisfy a loading or empty focused pane until focused mounts via DOM or timer"
+            },
+            "path": "dashboard/src/cockpit/paseoPluginBridge.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-J7083E"
+        },
+        {
+          "after": {
+            "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+            "content": "sha256:a83a83a56205ea877614dcb6a0485bb55eabd4009294b4e626c0a1bdc37d4b10",
+            "locator": {
+              "kind": "symbol",
+              "name": "the control channel inside the frame > split-pane focused display confirmation > reconfirms cached pane uniqueness before emitting shown on timer-only scroll and settles once ambiguity clears"
+            },
+            "path": "dashboard/src/cockpit/paseoPluginBridge.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-YCMVP0"
+        },
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:2a825844f02c482d62b047a2cc369f4742bc6617fd41c34d89c6e59fbaf99563",
+            "locator": {
+              "kind": "symbol",
+              "name": "agentChatVisible"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:38a4834dc2dba60ca9b9146a51899241bc6de67efa6968a9f896939865129db7",
+            "locator": {
+              "kind": "symbol",
+              "name": "agentChatVisible"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-4EXMTZ"
+        },
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:7679fe3c9486b94874da85ca1e724e7416635f4f8c18005b3849f9645b945ea8",
+            "locator": {
+              "kind": "symbol",
+              "name": "confirmDisplay"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:2588180a98991eaeb9596655ec9be3b3c1c20562d9abbee5a85c3ec8bbe2ea40",
+            "locator": {
+              "kind": "symbol",
+              "name": "confirmDisplay"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-5XXHCD"
+        },
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:f21a5fa942a9b70715b7f339270b23bd22bf6426571f8fa7028735d1fc7c3a42",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolvePaneScope"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-63KCAY"
+        },
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:d0d058e6ebefed34790d6e2693c91ad1453931581dca191d0cc5af54d8f95550",
+            "locator": {
+              "kind": "symbol",
+              "name": "readFocusedPane"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-6FBX8Z"
+        },
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:84b39b7ddf8b025565b4e1c3cfc957f20df185862f8ebaccd2b6009c7d3a9599",
+            "locator": {
+              "kind": "symbol",
+              "name": "paneSelectionAgrees"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-FZW27W"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:dc2febbb6af49e5234bfc30e74df9fc6cb40241d185d0f37c39eab80914bbafa",
+            "locator": {
+              "kind": "symbol",
+              "name": "noContradictingSelection"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-GFZT5P"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-E25F1M",
+      "items": [
+        "sha256:2823d86bc5223a0a7ed6c9c3f9a85f98a18df4889bbb30835edb7d537c2d9d66"
+      ],
+      "reason": "Scoped INV-72Y8R3 (rev 1 -> 2) to the uniquely visible workspace-pane-<focusedPaneId> container matched against layout paneIds when real pane wrappers exist (preserving document-wide fail-closed semantics when unwrapped, adding mid-wait cached-pane uniqueness reconfirmation before on-chat/load-failed/shown and distinct scope-read-failed diagnostics, and carrying the Paseo-upgrade note to re-verify workspace-pane-<pane.id> wrapping AdaptiveWorkspaceChrome and WorkspacePanelHost). Replaced removed noContradictingSelection (RLZ-GFZT5P) with readFocusedPane, resolvePaneScope, and paneSelectionAgrees; re-anchored RLZ-4EXMTZ and RLZ-5XXHCD; attached 5 split-pane unit proofs. Evidence (L90-INV-72Y8R3): Code Review Round 1 PASS verdict notes/reports/reviewer/26121290-0003-4000-8000-261112000090/role-launch/261112-BUG-L90-reviewer-26121290-0003-4000-8000-261112000090.md on Freeze 2 tree cc563e27d117cd86ff2688d25580be875678289d",
+      "revision": 2,
+      "subject": "INV-72Y8R3"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-FV0QZW",
+      "items": [
+        "sha256:9f300a245c72799c8e4a8a895c42b5c04d261b698c432d8f7b0a8acdf536ec5e"
+      ],
+      "reason": "Reviewed dashboard/src/overview.md against the two modified cockpit test files; dashboard production code (paseoFrameControl.ts) was untouched and all overview statements remain current.",
+      "sources": [
+        {
+          "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+          "path": "dashboard/src/cockpit/paseoPluginBridge.test.ts"
+        },
+        {
+          "blob": "5ed62bb550e74b55cc1309624a5b5a060e58595a",
+          "path": "dashboard/src/cockpit/paseoPluginPick.test.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:000c50445a7263542477cd8bf33ecee3e12b239ffdd122e9bbdaf6467d4cd5b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "openAgent"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:08cd33668f4ccad39a12d4db29dc861c4c587a9fd356b4f28a153d0a0c3da485",
+            "locator": {
+              "kind": "symbol",
+              "name": "openAgent"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-EX1831"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HAMS5J",
+      "items": [
+        "sha256:f9e9cd189589b4f7d4e75817de9c58b9931cea42240d0d30ca80bb4fa1854673"
+      ],
+      "reason": "Meaning unchanged; re-anchored RLZ-EX1831 (openAgent) at Freeze 2 tree cc563e27d117. Agent-only navigation with no workspace hop is unchanged.",
+      "revision": 1,
+      "subject": "INV-BTK24H"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MHFBMK",
+      "items": [
+        "sha256:7907f7ad5d18276aee1f9a9457e56f4f20a9a60c1cc9b669a07cef74568bbef7"
+      ],
+      "reason": "Split-pane focused display confirmation Vitest suite in paseoPluginBridge.test.ts; test cases prove INV-72Y8R3 and INV-N3NNM1 via sidecar proofs rather than realizing a new production invariant.",
+      "subject": "hunk:sha256:7907f7ad5d18276aee1f9a9457e56f4f20a9a60c1cc9b669a07cef74568bbef7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-TWYV9Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-N9M9PW",
+      "items": [
+        "sha256:b32f3545ab55517df8530a0426b708abb2db92ef79b99cd2761523425931ee81"
+      ],
+      "reason": "Meaning unchanged; re-anchored RLZ-TWYV9Y (installBridge) at Freeze 2 tree cc563e27d117. Document-mode sidebar collapse and toggle hiding are untouched.",
+      "revision": 1,
+      "subject": "INV-4S93MX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NQ6JT8",
+      "items": [
+        "sha256:e41457db8fbb16e60c9a55b0187af0d15858a3dc1344b14c954266ba82b6ba19"
+      ],
+      "reason": "Test fixture agents.list subscription mock in fakeClient in paseoPluginBridge.test.ts; test harness plumbing, not a production invariant realization.",
+      "subject": "hunk:sha256:e41457db8fbb16e60c9a55b0187af0d15858a3dc1344b14c954266ba82b6ba19"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "examined": [
+        {
+          "id": "INV-72Y8R3",
+          "revision": 2
+        },
+        {
+          "id": "INV-BTK24H",
+          "revision": 1
+        },
+        {
+          "id": "INV-KSCJ1Q",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-PNQPHZ",
+      "items": [
+        "sha256:dc51d7824eac723a50447116f1b1e11c78174f3564fe680863db7a70baef813a"
+      ],
+      "reason": "Examined all 3 members (INV-72Y8R3 rev 2, INV-BTK24H rev 1, INV-KSCJ1Q rev 3); updated guarantee (rev 4 -> 5) to scope shown, on-chat, and load-failed display confirmation to the uniquely visible workspace-pane-<focusedPaneId> element matched against layout paneIds when real pane wrappers exist (with cached-pane uniqueness reconfirmation and distinct fail-closed reasons) while preserving document-wide checks when unwrapped and keeping agent-only navigation and timeout probes unchanged.",
+      "revision": 5,
+      "subject": "FAM-JY9AN3"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-QSRA5H",
+      "items": [],
+      "reason": "Confirmed DPD-0K35N0 (docs/release-checklist.md, rev 19 -> 20) against updated client/bridge.ts at Freeze 2 tree cc563e27d117; all unsupported host assumptions remain tagged with UNSUPPORTED/unsupported comments matching the checklist's grep check, requiring no edits to docs/release-checklist.md.",
+      "revision": 20,
+      "subject": "DPD-0K35N0"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RXQQSW",
+      "items": [
+        "sha256:20341e1cd01b625a32643e567b98807da3ebcc6d7c1067e584d4d66b0b3796a1"
+      ],
+      "reason": "Updated bridge.ts.md prose and citations [3], [4], [7], [8], [10], [11] for focused-pane scoping, cached-pane uniqueness reconfirmation, once-per-generation wait diagnostics, wrapped-pane visibleChatAgent/shownChat identity, strict INV-0TCWT9 0.16.2 vs 0.17.4 evidence separation, and the Paseo-upgrade verification note.",
+      "sources": [
+        {
+          "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-8EBCSC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-S18JY7",
+      "items": [
+        "sha256:730acefa8d02e0b6a5fbd88d095c07262325a0d481e10297562070f5492b707c"
+      ],
+      "reason": "Meaning unchanged; re-anchored RLZ-8EBCSC (installBridge) at Freeze 2 tree cc563e27d117. Negotiated on-chat release before drawing and waiting-line preservation are unchanged.",
+      "revision": 1,
+      "subject": "INV-CB2QY3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TWAY4F",
+      "items": [
+        "sha256:462b646d01c8fa8548e1ee3385d7eb2e7047e8f0e3d8a932d14a1137d680ce3a",
+        "sha256:9f8823f745f8c14c4ddc8431bad9b066adc03561e93eebcf82116903c558d77b"
+      ],
+      "reason": "Updated paseoPluginPick.test.ts.md prose and added citation [5] covering mixed-width wrapped split-pane pick provenance and focused-terminal non-bleed.",
+      "sources": [
+        {
+          "blob": "5ed62bb550e74b55cc1309624a5b5a060e58595a",
+          "path": "dashboard/src/cockpit/paseoPluginPick.test.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/paseoPluginPick.test.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VFJFCZ",
+      "items": [
+        "sha256:3205f064ca9fcf3bafe8ad856fb290f6a65624d5ae0fa34dd5903dc94d997549"
+      ],
+      "reason": "Test fixture agents map type annotation in paseoPluginBridge.test.ts; test harness plumbing, not a production invariant realization.",
+      "subject": "hunk:sha256:3205f064ca9fcf3bafe8ad856fb290f6a65624d5ae0fa34dd5903dc94d997549"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XD48AT",
+      "items": [
+        "sha256:31a7fde48c9b5a99ba97b5f9e94269c6c783a7bbcf3f3edb07a57b1c0fa97e3c"
+      ],
+      "reason": "File-header prose comment in bridge.ts summarizing the focused-pane shown contract already realized by readFocusedPane, resolvePaneScope, paneSelectionAgrees, agentChatVisible, and confirmDisplay under INV-72Y8R3.",
+      "subject": "hunk:sha256:31a7fde48c9b5a99ba97b5f9e94269c6c783a7bbcf3f3edb07a57b1c0fa97e3c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YDSB2P",
+      "items": [
+        "sha256:13d9550d4a3eb7847f8f5370dabb0fb2113f574ba061bbd431b59c4baedc2c29"
+      ],
+      "reason": "Updated paseoPluginBridge.test.ts.md prose and added citation [5] covering the split-pane focused display confirmation suite, mid-wait ambiguity reconfirmation regressions, scope-read-failed coverage, and 0.17.4 package-and-source-inspection fixture attribution.",
+      "sources": [
+        {
+          "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+          "path": "dashboard/src/cockpit/paseoPluginBridge.test.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/paseoPluginBridge.test.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4S93MX",
+          "revision": 1
+        },
+        {
+          "id": "INV-7D9QDG",
+          "revision": 2
+        },
+        {
+          "id": "INV-7QV5CQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-A3AK6R",
+          "revision": 1
+        },
+        {
+          "id": "INV-QS9SRX",
+          "revision": 2
+        },
+        {
+          "id": "INV-STRQX4",
+          "revision": 1
+        },
+        {
+          "id": "INV-WEZ24E",
+          "revision": 1
+        },
+        {
+          "id": "INV-X60KEC",
+          "revision": 3
+        },
+        {
+          "id": "INV-XQMXT2",
+          "revision": 1
+        },
+        {
+          "id": "INV-YJ2H50",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-ZMWB0W",
+      "items": [
+        "sha256:84ad9248c762191772e39f42c8cecbd1c44e909ffda4cd73e78816e0bdacea56"
+      ],
+      "reason": "Examined all 10 members; only bridge.ts anchor refreshes occurred on INV-4S93MX, INV-7D9QDG, and INV-STRQX4, and the joint guarantee on retired Chats sidebar, explainer header menu, document-mode collapse, and Parent control remains unchanged.",
+      "revision": 4,
+      "subject": "FAM-8GST1A"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:b8ab843ac5f04c5e4cfb707bc9b25fac06ce3c850c99adcdfb8be55d77d4e48a",
+      "record": "DPD-0K35N0",
+      "revision": 20,
+      "writer": {
+        "at": "2026-12-12T21:35:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L90",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121290-0004-4000-8000-261112000090",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:42f772eee24f648450d51c2bd63e6196ec7c92617dbf458519688e06691d694c",
+      "record": "FAM-JY9AN3",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-12T21:35:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L90",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121290-0004-4000-8000-261112000090",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:df09fe0b8ea65b2175c0b4708826ca1cb7f7b5e606f64207fb175f502cfe2e3c",
+      "record": "INV-72Y8R3",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-12T21:35:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L90",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121290-0004-4000-8000-261112000090",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d0b24cc8fbcf18c1a99adb300145cc26a756e481468284f9cd856ba78b359ed3",
+      "record": "INV-N3NNM1",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-12T21:35:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L90",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121290-0004-4000-8000-261112000090",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

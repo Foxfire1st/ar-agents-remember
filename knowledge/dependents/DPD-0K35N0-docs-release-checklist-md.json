@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
-    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
+    "codeTree": "e679795811085724297b8508d3a627b738b6a3d9",
+    "commit": "67904e791a6cb928dd23f6d0a04c1b20da7700e6",
     "role": "curator",
-    "statement": "Verified docs/release-checklist.md at candidate tree b0a9c5e7: L1 changes in mcp/pyproject.toml (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
-    "task": "261210-GCP-L1",
-    "uncommitted": true
+    "statement": "Resolved master crossing merge for docs/release-checklist.md combining both 261210-GCP-L1 (mcp/pyproject.toml) and 261112-BUG-L90 (client/bridge.ts UNSUPPORTED markers) at the settled merged code commit; all documented release-checklist claims remain accurate.",
+    "task": "261210-GCP",
+    "uncommitted": false
   },
   "document": "docs/release-checklist.md",
   "id": "DPD-0K35N0",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 20,
+  "revision": 21,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,7 +66,7 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
     },
     {
-      "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+      "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
     },
@@ -142,14 +142,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-10T20:07:18+01:00",
+    "at": "2026-12-13T01:04:34+01:00",
     "by": "agent",
+    "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-1",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121003-0001-4000-8000-261210000001",
+    "seat": "26121204-0001-4000-8000-261212000003",
     "task": "261210-GCP"
   }
 }

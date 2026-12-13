@@ -10,7 +10,8 @@
   "conditions": [
     "The bridge holds an unanswered open for the requested agent in the current generation.",
     "The frame's application reports through the standard channel (ready, shown, error).",
-    "The workspace under test comes from the host's agent record, not the incoming message."
+    "The workspace under test comes from the host's agent record, not the incoming message.",
+    "When visible workspace-pane-* wrappers matching layout paneIds exist, pane resolution requires exact count 1 for workspace-pane-<focusedPaneId> and fails closed with pane-not-found, ambiguous-panes, or scope-read-failed otherwise; Paseo upgrades must re-verify that workspace-pane-<pane.id> wraps AdaptiveWorkspaceChrome and WorkspacePanelHost."
   ],
   "exclusions": [
     "Documents without a live agent, which show the launcher per MIK-R95."
@@ -27,27 +28,20 @@
     "leaf": "260928-MIK-L121",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "An open of agent A confirms only when the frame route names the host-record workspace as exact path segments, the stored layout under the exact <server>:<workspace> key names agent_<A> as the shown pane's focused tab, no visible aria-selected agent tab names another agent, and a chat scroll root matching the agent-chat-scroll- prefix (id or test id, either bundle literal or runtime variant) is visibly mounted with no visible loading/not-found marker; any miss fails closed with no fallback.",
+  "statement": "An open of agent A confirms only when the frame route names the host-record workspace as exact /h/<server>/workspace/<workspaceId> path segments, the stored layout under the exact <server>:<workspaceId> key names a non-hidden focused pane whose focusedTabId is agent_<A>, and within the resolved DOM scope (the uniquely visible workspace-pane-<focusedPaneId> element matched against layout paneIds when any real pane wrapper is visible, or page.document when unwrapped) either zero visible desktop tabs exist or exactly one visible aria-selected=true tab matches workspace-tab-agent_<A> and a chat scroll root matching the agent-chat-scroll- prefix (id or test id) is visibly mounted with no visible loading/not-found marker; cached wrapped pane candidates reconfirm unique scope before emitting on-chat, load-failed, or shown, and any missing, ambiguous, unreadable, or disagreeing state fails closed with no fallback.",
   "supersedes": [],
+  "title": "Display confirmation scopes strictly to the focused split pane",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L121",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-12T21:35:03+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L90",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121290-0004-4000-8000-261112000090",
+    "task": "261112-BUG"
   }
 }

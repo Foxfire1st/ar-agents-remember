@@ -1,0 +1,40 @@
+{
+  "closed": true,
+  "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-1",
+  "rows": [
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-JT3CYA",
+      "items": [],
+      "reason": "Resolved master crossing-sync conflict on DPD-0K35N0 (docs/release-checklist.md), combining both 261210-GCP-L1 (mcp/pyproject.toml) and 261112-BUG-L90 (client/bridge.ts) live anchors at the settled merged code commit.",
+      "revision": 21,
+      "subject": "DPD-0K35N0"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "sharedRevisions": [
+    {
+      "record": "DPD-0K35N0",
+      "revision": 20
+    }
+  ],
+  "written": [
+    {
+      "contentDigest": "sha256:ef2195875b766ba15824c28ca934b925d975255aa6e941571fed64b38bb08288",
+      "record": "DPD-0K35N0",
+      "revision": 21,
+      "writer": {
+        "at": "2026-12-13T01:04:34+01:00",
+        "by": "agent",
+        "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-1",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    }
+  ]
+}

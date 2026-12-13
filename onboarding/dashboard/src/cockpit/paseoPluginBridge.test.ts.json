@@ -3,7 +3,58 @@
   "proves": [
     {
       "anchor": {
-        "blob": "5b0ef7f71d21cdfa42d7b69beda571f468de68a2",
+        "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+        "content": "sha256:183c3f55dfdc813bff6b0acfe9f855d43b7951e8648e320215cec160134a4547",
+        "locator": {
+          "kind": "symbol",
+          "name": "the control channel inside the frame > split-pane focused display confirmation > ignores hidden cached duplicates and unknown workspace-pane chrome, while failing closed on ambiguous or missing panes"
+        }
+      },
+      "facet": "Hidden cached duplicate pane wrappers and unrelated workspace-pane-chrome elements do not block confirmation, whereas two visible matching wrappers, a missing focused pane, or a DOM query exception fail closed with once-per-generation ambiguous-panes, pane-not-found, or scope-read-failed diagnostics.",
+      "id": "PRF-1Q2HGF",
+      "invariant": "INV-72Y8R3",
+      "origin": {
+        "handoffEntry": "L90-INV-72Y8R3",
+        "leaf": "261112-BUG-L90"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+        "content": "sha256:1a5c77cf5349c9764c51d469c92d33954b4d6342fd491cdd4d77ed3897ab6008",
+        "locator": {
+          "kind": "symbol",
+          "name": "the control channel inside the frame > split-pane focused display confirmation > preserves flat-DOM multi-tab refusal, compact 2-pane stored layout confirmation, and plural selection"
+        }
+      },
+      "facet": "Without visible pane wrappers, two selected flat-DOM tabs fail closed while preserving plural selection, and a compact unwrapped shell with two stored panes confirms the focused agent.",
+      "id": "PRF-3X4Q4Y",
+      "invariant": "INV-72Y8R3",
+      "origin": {
+        "handoffEntry": "L90-INV-72Y8R3",
+        "leaf": "261112-BUG-L90"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+        "content": "sha256:b9be228679f18ffd43b0048c4d4f99a878593c5337886fe0d1a8556d45249d2a",
+        "locator": {
+          "kind": "symbol",
+          "name": "the control channel inside the frame > split-pane focused display confirmation > confirms real ar.open in both split-pane focus directions while sibling panes stay selected and drawn"
+        }
+      },
+      "facet": "Real ar.open confirms navigated, on-chat, and shown in both two-pane focus directions while the sibling pane remains visibly selected and drawn.",
+      "id": "PRF-4Y0ZGE",
+      "invariant": "INV-72Y8R3",
+      "origin": {
+        "handoffEntry": "L90-INV-72Y8R3",
+        "leaf": "261112-BUG-L90"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
         "content": "sha256:6e3711f8b1ea29d65c8fb1710fb04778e713bc3c700c336269ec7040dd05206f",
         "locator": {
           "kind": "symbol",
@@ -20,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "5b0ef7f71d21cdfa42d7b69beda571f468de68a2",
+        "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
         "content": "sha256:8f2fe8738bec3fd24b71037ef8b3f51bfb299d10382ab4c5a7e169bb6a24c9d8",
         "locator": {
           "kind": "symbol",
@@ -34,17 +85,85 @@
         "handoffEntry": "L89-CURATOR-TRAY07-native-showing-proofs",
         "leaf": "260928-MIK-L89"
       }
+    },
+    {
+      "anchor": {
+        "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+        "content": "sha256:79a751e2c6c98ea05ca70ac216652facc6bc2a85ad2e1ddc63f9f6ab43eb7a37",
+        "locator": {
+          "kind": "symbol",
+          "name": "the control channel inside the frame > split-pane focused display confirmation > reconfirms cached pane uniqueness before emitting load-failed on DOM mutation and settles once ambiguity clears"
+        }
+      },
+      "facet": "When a hidden duplicate wrapper turns visible mid-wait, cached-pane reconfirmation blocks load-failed with ambiguous-panes on DOM mutation and emits one load-failed with zero residual timers once ambiguity clears.",
+      "id": "PRF-E488J2",
+      "invariant": "INV-N3NNM1",
+      "origin": {
+        "handoffEntry": "L90-INV-N3NNM1",
+        "leaf": "261112-BUG-L90"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+        "content": "sha256:1c445347e4ed93ca21098c3e1909ac349667829908f665021ecf486456537c91",
+        "locator": {
+          "kind": "symbol",
+          "name": "the control channel inside the frame > split-pane focused display confirmation > never lets a sibling's drawn chat satisfy a loading or empty focused pane until focused mounts via DOM or timer"
+        }
+      },
+      "facet": "A drawn sibling chat never satisfies a loading or empty focused pane; confirmation waits until the focused pane's own scroll root mounts via DOM mutation or 250 ms timer.",
+      "id": "PRF-J7083E",
+      "invariant": "INV-72Y8R3",
+      "origin": {
+        "handoffEntry": "L90-INV-72Y8R3",
+        "leaf": "261112-BUG-L90"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+        "content": "sha256:eeee682b5527c934832f9b5990626c5be99cdcc6ab695f5b2761924967acb0e4",
+        "locator": {
+          "kind": "symbol",
+          "name": "the control channel inside the frame > split-pane focused display confirmation > isolates sibling loading/error/not-found markers from focused pane and fails closed on focused load-error"
+        }
+      },
+      "facet": "Sibling loading, load-error, and not-found markers do not veto a healthy focused pane, whereas a focused pane's own agent-load-error settles with load-failed and clears all timers.",
+      "id": "PRF-PZPVES",
+      "invariant": "INV-N3NNM1",
+      "origin": {
+        "handoffEntry": "L90-INV-N3NNM1",
+        "leaf": "261112-BUG-L90"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+        "content": "sha256:a83a83a56205ea877614dcb6a0485bb55eabd4009294b4e626c0a1bdc37d4b10",
+        "locator": {
+          "kind": "symbol",
+          "name": "the control channel inside the frame > split-pane focused display confirmation > reconfirms cached pane uniqueness before emitting shown on timer-only scroll and settles once ambiguity clears"
+        }
+      },
+      "facet": "When a hidden duplicate wrapper turns visible mid-wait, cached-pane reconfirmation blocks shown with ambiguous-panes on timer-only ticks and emits one shown with zero residual timers once the duplicate hides.",
+      "id": "PRF-YCMVP0",
+      "invariant": "INV-72Y8R3",
+      "origin": {
+        "handoffEntry": "L90-INV-72Y8R3",
+        "leaf": "261112-BUG-L90"
+      }
     }
   ],
   "realizes": [
     {
       "anchor": {
-        "blob": "5b0ef7f71d21cdfa42d7b69beda571f468de68a2",
+        "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
         "content": "sha256:2397d21b2402171ac3d798ec1417ec336b0c4b563b4e8cc8fc9ade0754c2ece8",
         "locator": {
-          "end": 97,
+          "end": 124,
           "kind": "line_range",
-          "start": 85
+          "start": 112
         }
       },
       "id": "RLZ-HT5WNG",
@@ -63,12 +182,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b0ef7f71d21cdfa42d7b69beda571f468de68a2",
+            "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
             "content": "sha256:9decb38393f068dd1586140f04380fabc9b10b8eaddac5e277150b4ea4e04d3c",
             "locator": {
-              "end": 390,
+              "end": 417,
               "kind": "line_range",
-              "start": 132
+              "start": 159
             }
           },
           "kind": "test"
@@ -80,12 +199,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b0ef7f71d21cdfa42d7b69beda571f468de68a2",
+            "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
             "content": "sha256:6e3711f8b1ea29d65c8fb1710fb04778e713bc3c700c336269ec7040dd05206f",
             "locator": {
-              "end": 617,
+              "end": 644,
               "kind": "line_range",
-              "start": 569
+              "start": 596
             }
           },
           "kind": "test"
@@ -97,12 +216,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b0ef7f71d21cdfa42d7b69beda571f468de68a2",
+            "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
             "content": "sha256:8f2fe8738bec3fd24b71037ef8b3f51bfb299d10382ab4c5a7e169bb6a24c9d8",
             "locator": {
-              "end": 635,
+              "end": 662,
               "kind": "line_range",
-              "start": 619
+              "start": 646
             }
           },
           "kind": "test"
@@ -114,12 +233,29 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b0ef7f71d21cdfa42d7b69beda571f468de68a2",
+            "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
             "content": "sha256:2397d21b2402171ac3d798ec1417ec336b0c4b563b4e8cc8fc9ade0754c2ece8",
             "locator": {
-              "end": 97,
+              "end": 124,
               "kind": "line_range",
-              "start": 85
+              "start": 112
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "Split-pane display confirmation cases verify focused-pane scoping, cross-pane error/loading isolation, mixed-width and terminal focus, rate-limited diagnostics, mid-wait cached-pane uniqueness reconfirmation, and unwrapped fallback.\n\nAnchor: \"split-pane focused display confirmation\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0bf2286b66696b343e44fb6a929cd803d0b38cb0",
+            "content": "sha256:b2d1794401d80eedeb8b4bbe43f133f7aa8bbd152f9cf53a9e00645f9adae9cd",
+            "locator": {
+              "end": 1181,
+              "kind": "line_range",
+              "start": 728
             }
           },
           "kind": "test"
