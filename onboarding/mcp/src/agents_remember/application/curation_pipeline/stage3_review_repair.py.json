@@ -1,0 +1,41 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_review_repair.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "7b23a9b99dc55f8d49016f31fb0ce6a0d9ad11aa",
+        "content": "sha256:80512bf66d37622402144b5f149d7639fc91fd894e27ef1362fd8d9cc781c0a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_scoped_review_repair"
+        }
+      },
+      "id": "RLZ-NKKJE0",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C3",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Executes target-confined card/knowledge/route-index repair, finding-tagged fresh Stage-2A rejudgment, repair_no_progress detection, full MQC + fresh coherence + knowledge_integrity_check renewal, and next-round checkpoint writing.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`run_scoped_review_repair`, `_execute_scoped_repair`, `_run_scoped_card_repairs`, `_run_scoped_knowledge_patch`, and `_assert_post_repair_integrity` execute target-confined Reviewer finding repairs with full rollback and renewed MQC, coherence, and KIC gates.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7b23a9b99dc55f8d49016f31fb0ce6a0d9ad11aa",
+            "content": "sha256:30446d689e4bcb7e84e777d3b70bbf7a28f0a398c8bd28cdb9c56974eca3c402",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -10,7 +10,7 @@ Defines caller-supplied stateless run configuration (`PipelineConfig`, `Pipeline
 
 ## Code Commentary
 
-`PipelineConfig.__post_init__` rejects any relative path for `contract_path`, `code_root`, `memory_root`, `out_dir`, or `config_path`, rejects blank `authorization_ref`, and requires non-negative repair caps (`DEFAULT_MAX_REPAIR_ROUNDS = 2`, `DEFAULT_MAX_CARD_REPAIR_ROUNDS = 2`, `LARGE_CARD_THRESHOLD_BYTES = 40_960`). Context windows, token budgets, and batch-size limits live solely on the configured `CurationModelBackend` rather than in `config.py`. `SUPPORTED_ITEM_KINDS` maps all 15 AR worklist item kinds to `stage1_cards`, `stage2a_knowledge`, or `stage2b_families_dependents` so Stage 0 fails closed on any unmapped registry kind.
+`PipelineConfig.__post_init__` rejects any relative path for `contract_path`, `code_root`, `memory_root`, `out_dir`, or `config_path`, rejects blank `authorization_ref`, and requires non-negative repair caps (`DEFAULT_MAX_REPAIR_ROUNDS = 2`, `DEFAULT_MAX_CARD_REPAIR_ROUNDS = 2`, `LARGE_CARD_THRESHOLD_BYTES = 40_960`). Context windows, token budgets, and batch-size limits live solely on the configured `CurationModelBackend` rather than in `config.py`. `SUPPORTED_ITEM_KINDS` maps all 15 AR worklist item kinds to `stage1_cards`, `stage2a_knowledge`, or `stage2b_families_dependents` so Stage 0 fails closed on any unmapped registry kind. `StopReason` also defines `REPAIR_NO_PROGRESS`, `REPAIR_TARGET_VIOLATION`, and `CHECKPOINT_DRIFT` for scoped Reviewer finding repair runs.
 
 ## Relationships
 

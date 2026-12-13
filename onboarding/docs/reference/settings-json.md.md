@@ -10,7 +10,7 @@ Describe the four settings files, where each lives, what it holds and when each 
 
 ## Code Commentary
 
-The page distinguishes the user settings file, the repository settings file and the memory settings file, all named `settings.json`, by their locations. It lists the keys each file holds, including the coordination and workspace roots, code repositories, dashboard port, tool log and the host block `paseoRuntime`. Comments are not JSON and refuse the load.
+The page distinguishes the user settings file, the repository settings file and the memory settings file, all named `settings.json`, by their locations. It lists the keys each file holds, including the coordination and workspace roots, code repositories, dashboard port, tool log, the host block `paseoRuntime`, and user-layer-only `orchestration.curatorPipeline` / guided-pipeline Curator seat (`"curator-pipeline"` with exact profile keys and read-only `agents-remember curate --check`) rules. Comments are not JSON and refuse the load.
 
 ## Invariants And Boundaries
 

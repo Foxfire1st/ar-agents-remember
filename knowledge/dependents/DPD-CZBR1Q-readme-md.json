@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
-    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
+    "codeTree": "897bd6aacbdf45456f66d17841fe265cb716e0c9",
+    "commit": "abe8c9b51eb795869de5009cd06919ecfdc8fea8",
     "role": "curator",
-    "statement": "Verified README.md at candidate tree b0a9c5e7: L1 changes in mcp/pyproject.toml (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
-    "task": "261210-GCP-L1",
+    "statement": "Verified README.md Status section updated to 3.5.0 matching pyproject.toml, version.py, and uv.lock; all other claims remain accurate.",
+    "task": "261210-GCP-L5",
     "uncommitted": true
   },
   "document": "README.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 34,
+  "revision": 35,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
+      "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -87,14 +87,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-10T20:07:18+01:00",
+    "at": "2026-12-13T18:03:25+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L1",
+    "leaf": "261210-GCP-L5",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121003-0001-4000-8000-261210000001",
+    "seat": "26121315-0002-4000-8000-261210000001",
     "task": "261210-GCP"
   }
 }

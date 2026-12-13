@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "13da5ee687cd9102dedcb8ee56a7691c2c7666e9",
-        "content": "sha256:3750b319b3db587dc3fef3a6a33aa01c15f024643a15144fe71a7d2dc2a9755e",
+        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+        "content": "sha256:c6585768255dfa39599716caa1e6c5ac20962004b6860606d7344fb186c9dd40",
         "locator": {
           "kind": "symbol",
           "name": "_execute_stages"
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "13da5ee687cd9102dedcb8ee56a7691c2c7666e9",
+        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+        "content": "sha256:ff21a4831bbff0587020d4fa15f1b96f351a445b96c548e2de19e0454ce050cb",
+        "locator": {
+          "kind": "symbol",
+          "name": "_finalize_repair_run"
+        }
+      },
+      "id": "RLZ-5T9ZWW",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C1",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Reuses shared provenance/handoff/backend finalization across cross-process repair runs with prior_logged_call_ids.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
         "content": "sha256:a64076f1826f51b9da1f8c29eb9419b20bb19fa20a1ba0ff7e6b6545d2960a9e",
         "locator": {
           "kind": "symbol",
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "13da5ee687cd9102dedcb8ee56a7691c2c7666e9",
-        "content": "sha256:a5b3cd76a1be551d9920948940efc26c578d9b39883d09a39f35eca0db606528",
+        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+        "content": "sha256:c17b9d712e7bca715d96e6dde3c4e4dd89c73020f7434614bc3049155346333b",
         "locator": {
           "kind": "symbol",
           "name": "_finalize_run"
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "13da5ee687cd9102dedcb8ee56a7691c2c7666e9",
+        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
         "content": "sha256:4144b9bd37ff1d53dfb480b4da3e24cd3b505eb323306657c4e4221c40e7ea32",
         "locator": {
           "kind": "symbol",
@@ -80,8 +98,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "13da5ee687cd9102dedcb8ee56a7691c2c7666e9",
-            "content": "sha256:e18912bdb7c355fa2824354ca186541ebce832e1a2d37a230b657d3b1776443c",
+            "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+            "content": "sha256:4fa23b54039fee173794af046c5e11372dc2e103084e205f4c086973b97ee9b6",
             "locator": {
               "kind": "file"
             }

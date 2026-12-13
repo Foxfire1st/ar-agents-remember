@@ -10,7 +10,7 @@ Provides shared Stage 3 context/input/result dataclasses, route-index refresh an
 
 ## Code Commentary
 
-Defines `Stage3Result`, `_Stage3Context`, and `Stage3Inputs`, plus `_refresh_route_index` (loudly failing on refresh failure after commits) and `_sync_aligned_moved_outcomes`. `_execute_rejudgments` enforces `_MAX_REJUDGMENTS_PER_ROUND = 8` and verifies requested subjects belong to the leaf's known invariant catalog before calling `_rejudge_one_invariant`. Each fresh rejudgment invokes a standalone Stage-2A call with full diff/record evidence and verbatim quote grounding (`allow_disposition_change=True`), records any approved flip in `ProvenanceLedger.record_flip`, and preserves existing/attached covers (`_rejudgment_covers`).
+Defines `Stage3Result`, `_Stage3Context` (carrying `prior_logged_call_ids` for cross-process repair-round call provenance), and `Stage3Inputs`, plus `_refresh_route_index` (loudly failing on refresh failure after commits) and `_sync_aligned_moved_outcomes`. `_execute_rejudgments` enforces `_MAX_REJUDGMENTS_PER_ROUND = 8` and verifies requested subjects belong to the leaf's known invariant catalog before calling `_rejudge_one_invariant`. Each fresh rejudgment invokes a standalone Stage-2A call with full diff/record evidence and verbatim quote grounding (`allow_disposition_change=True`), records any approved flip in `ProvenanceLedger.record_flip`, and preserves existing/attached covers (`_rejudgment_covers`).
 
 ## Relationships
 

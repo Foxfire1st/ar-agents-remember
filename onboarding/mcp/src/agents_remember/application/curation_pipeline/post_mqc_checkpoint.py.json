@@ -1,0 +1,59 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "f6ae39faefdb7eba1b5aec4c1838ce653c6640c1",
+        "content": "sha256:e45597788868f229690edd2d632f1cc11ba97c2646872998505a28b7f3398a55",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_checkpoint_live_trees"
+        }
+      },
+      "id": "RLZ-RG2PGT",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C1",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Fails closed before any scoped repair edit unless live code and live memory candidate trees match both the checkpoint and expectedMemoryTree.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f6ae39faefdb7eba1b5aec4c1838ce653c6640c1",
+        "content": "sha256:b55c6db403b2b473972fe4bac3606ada19708e6ec47200bc880c9139fa133053",
+        "locator": {
+          "kind": "symbol",
+          "name": "write_post_mqc_checkpoint"
+        }
+      },
+      "id": "RLZ-TFXQEH",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C1",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Persists post_mqc_checkpoint.json with immutable SHA-256 verified checkpoint_refs.json carrying file diffs, stored base records, and invariant catalog.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`PostMqcCheckpoint`, `write_post_mqc_checkpoint`, `load_post_mqc_checkpoint`, `verify_checkpoint_live_trees`, and `restore_stage_objects` persist SHA-256 verified post-MQC state and fail closed on live code or memory tree drift.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f6ae39faefdb7eba1b5aec4c1838ce653c6640c1",
+            "content": "sha256:cdbb1b345206b9bef90f6319f56a36e7d5b190b5d054c5d31e701f2e5ef83ca1",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

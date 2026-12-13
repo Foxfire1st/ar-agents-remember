@@ -28,6 +28,23 @@
           "kind": "file"
         }
       },
+      "id": "RLZ-KW3114",
+      "invariant": "INV-ZKEF8F",
+      "origin": {
+        "handoffEntry": "E-ZKEF8F-paseo-0174",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Pins @getpaseo/cli 0.17.4; changing this pin is the primary revisit trigger to re-check upstream per-launch exclusion for Codex, ACP (Gemini/Hermes), and Pi.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "394d479142fdaa5d8c201c64c3e355d02bc7966c",
+        "content": "sha256:f86ee360b164e8a5f25e2461393a27189bce51f34d9b1a721f6d17bbd2050d4f",
+        "locator": {
+          "kind": "file"
+        }
+      },
       "id": "RLZ-SW9NTN",
       "invariant": "INV-JS6GJ7",
       "origin": {

@@ -1,17 +1,20 @@
 {
   "admission": {
     "criteria": [
-      "prevents_costly_mistake"
+      "prevents_costly_mistake",
+      "spans_locations",
+      "guarded_by_test"
     ],
-    "justification": "Treating a measured current limitation as a permanent capability, or concealing it, misleads later launch work."
+    "justification": "Anchoring the pinned @getpaseo/cli 0.17.4 Claude-only exclusion boundary across both pin files and exclusion code guarantees future Paseo upgrades or exclusion edits surface the revisit obligation on impact reads."
   },
-  "applicability": "The admitted Codex, ACP/Hermes and Pi exception on host0.11.1.",
+  "applicability": "Pinned @getpaseo/cli 0.17.4 per-launch server exclusion across role launches and host_seat guided curation for Claude vs Codex, ACP (Gemini/Hermes), and Pi.",
   "conditions": [
-    "The lack of a supported per-launch mechanism is source-proved and architect-ruled.",
-    "The receipt/answer records the remaining copy rather than silently launching a second fallback."
+    "The lack of a supported per-launch exclusion mechanism for Codex, ACP (Gemini/Hermes), and Pi on @getpaseo/cli 0.17.4 is source-proved and architect-ruled.",
+    "Ordinary role-launch receipts record the remaining copy rather than silently mutating user config, and host_seat guided curation fails closed for non-Claude harnesses via host_seat_exclusion_error.",
+    "Whenever @getpaseo/cli is upgraded (contract.json / paseo_host_contract.py / paseo_packages.py) or launch exclusion code changes (agent_binding.py / preflight.py), upstream per-launch exclusion for Codex, ACP (Gemini/Hermes), and Pi must be re-checked."
   ],
   "exclusions": [
-    "No permanent claim about later host/provider versions."
+    "No permanent claim about later @getpaseo/cli versions; revisit on any Paseo upgrade or exclusion change."
   ],
   "id": "INV-ZKEF8F",
   "origin": {
@@ -25,27 +28,20 @@
     "leaf": "260928-MIK-L113",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "For Codex, for a harness the host runs over ACP such as Hermes, and for Pi the pinned host offers nothing that keeps one server out of one launch; the exception was put to the architect before it was taken, and for these the answer says that a second copy is loaded.",
+  "statement": "On pinned @getpaseo/cli 0.17.4, per-launch exclusion of the ambient agents-remember MCP server works only for Claude (via providerOptions.disallowedTools): Codex, ACP-hosted harnesses (Gemini, Hermes), and Pi have no supported per-launch exclusion switch, so ordinary role launches record that a second copy is loaded while host_seat guided curation fails closed for every non-Claude harness; upgrading @getpaseo/cli or changing launch exclusion code requires re-checking upstream per-launch exclusion support for Codex, ACP (Gemini/Hermes), and Pi before altering or lifting this boundary.",
   "supersedes": [],
+  "title": "Pinned Paseo 0.17.4 per-launch exclusion is Claude-only; revisit on upgrade",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L113",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-13T18:03:25+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L5",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121315-0002-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

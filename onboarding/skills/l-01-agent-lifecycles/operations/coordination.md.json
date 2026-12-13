@@ -242,7 +242,7 @@
         },
         {
           "anchor": {
-            "blob": "a1f679d7e4a74886a85d0cceb49f427a011ae40a",
+            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
             "content": "sha256:e3588177fc1fbf110ba76a3dc4da21a37893632b85ae281adb76da8a93b838b7",
             "locator": {
               "end": 34,
@@ -255,12 +255,12 @@
         },
         {
           "anchor": {
-            "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
-            "content": "sha256:daef90c0f9d06e08dccd06b9464e4472cf8402ecaafe4e26473a29ed6c09607f",
+            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "content": "sha256:cca3e42c62bdb35ccb5be6ba1cda7d81801d484b0483b5c4eb792e4cb8efb951",
             "locator": {
-              "end": 440,
+              "end": 476,
               "kind": "line_range",
-              "start": 391
+              "start": 406
             },
             "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
           },
@@ -281,7 +281,7 @@
         },
         {
           "anchor": {
-            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
             "content": "sha256:31d6a17c01f0f9a79634ee3b316f52b86e83100943daa18e366e2e77aafec5bf",
             "locator": {
               "end": 208,
@@ -294,7 +294,7 @@
         },
         {
           "anchor": {
-            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
             "content": "sha256:60baef33d2199b544549317292d701a36de6cde95fbaaf23dec9ae6576caa338",
             "locator": {
               "end": 412,
@@ -320,7 +320,7 @@
         },
         {
           "anchor": {
-            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
             "content": "sha256:b58660a74bd0fb1a36afac1e8a9222be4b37f80185a5dd65ce7c85a80513ab48",
             "locator": {
               "end": 909,
@@ -333,7 +333,7 @@
         },
         {
           "anchor": {
-            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
             "content": "sha256:7b0666d0444a8d98615d4dbfaee57996f4c4ea0c59ef14f0ab7ac6910c02fef8",
             "locator": {
               "end": 961,

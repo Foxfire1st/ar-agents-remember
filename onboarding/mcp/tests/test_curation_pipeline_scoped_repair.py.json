@@ -1,0 +1,75 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_scoped_repair.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "41606263ad509e6b87d9dace5d3affc3a200e3dd",
+        "content": "sha256:f53bcd574d5a733fa823394ab98c946cc67d9e0ffdd1bea2fab2c183ffa4034e",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineScopedRepairTests.test_scoped_repair_rollback_kic_delta_merged_confinement_and_renewal"
+        }
+      },
+      "facet": "Proves three-class scoped repair, .git-preserving memory rollback, real and refused in-process KIC delta enforcement, and MQC/coherence renewal.",
+      "id": "PRF-ETB9A6",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C3",
+        "leaf": "261210-GCP-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41606263ad509e6b87d9dace5d3affc3a200e3dd",
+        "content": "sha256:388befcd31b4220a0d751deb54063491de3b919a250aaa6727e8dbde60ccf229",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineScopedRepairTests.test_execute_receipt_repair_and_failed_r2_preserves_prior_rounds"
+        }
+      },
+      "facet": "Proves execute_pipeline_receipt --repair-verdict dispatch and roundHistory preservation when Round 2 fails.",
+      "id": "PRF-KJGG23",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C3",
+        "leaf": "261210-GCP-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41606263ad509e6b87d9dace5d3affc3a200e3dd",
+        "content": "sha256:7fc23f39d0e5e9a94cb4965d1417369e7bc383b88d4b5ea1a2ea4037d34092fa",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineScopedRepairTests.test_exact_word_boundary_verdict_scoping_and_confinement_guards"
+        }
+      },
+      "facet": "Proves exact word-boundary finding scoping and patch/merged-work target confinement refusal.",
+      "id": "PRF-KMGKMY",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C3",
+        "leaf": "261210-GCP-L5"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`CurationPipelineScopedRepairTests` proves word-boundary finding scoping, target confinement, `.git`-preserving rollback, in-process KIC delta enforcement, and `roundHistory` preservation across repair rounds.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "41606263ad509e6b87d9dace5d3affc3a200e3dd",
+            "content": "sha256:f529c1fe24cb8fe8149fdbb9d542594476f24552f635e30b5ff5654fae6a499b",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

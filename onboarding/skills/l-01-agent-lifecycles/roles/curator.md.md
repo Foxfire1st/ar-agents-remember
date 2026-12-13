@@ -45,7 +45,7 @@ At its stage end an unfinished Curator sends what it awaits, and from whom, to i
 
 ### Conventions
 
-Canonical skills own instructions. Generated copies are synchronized artifacts; curate the matching sidecar against its own source path. One output list preserves the producer’s nine fields and fills only curator-owned decisions.
+Canonical skills own instructions. Generated copies are synchronized artifacts; curate the matching sidecar against its own source path. One output list preserves the producer’s nine fields and fills only curator-owned decisions. Guided-pipeline Curator seats open from checked Reviewer code-PASS intake, deliver directly to Reviewer, repair canonical sealed blocking findings within the review-round budget, leave closeout-ready to Reviewer, and require `replaces_agent_id` for replacement.
 
 ### Invariants And Boundaries
 

@@ -6,7 +6,7 @@
 
 ## Message/file transport
 
-Message-file payload rules live in `reference/message-handover.md`; `operations/review.md` directs direct peer verdict/list handovers and the single ready-for-closeout notice to Manager after code PASS, memory PASS, and settled final checks.
+Message-file payload rules live in `reference/message-handover.md`; `operations/review.md` directs direct peer verdict/list handovers (including held guided-pipeline Curator seats, where canonical sealed blocking findings trigger target-confined pipeline repair on the same seat within the review-round budget) and states that Reviewer alone sends the single ready-for-closeout notice to Manager after code PASS, memory PASS, and settled final checks.
 
 On consolidation leaves (`consolidationList` present), review runs in the memory lane only (no code review round); findings and PASS verdicts hand directly between Reviewer and Consolidator, and ready-for-closeout goes to Manager once memory PASS settles.
 

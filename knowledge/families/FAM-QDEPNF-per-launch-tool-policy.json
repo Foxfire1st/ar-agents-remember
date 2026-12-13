@@ -5,7 +5,7 @@
     ],
     "justification": "The members jointly preserve the user-controlled installation boundary across code, state reporting and agent-launch behavior; no individual local guard or notice prevents both wrong-root mutations and a misleading recovery/launch contract."
   },
-  "guarantee": "A supported host launch suppresses exactly the ambient product tools while retaining the bound task server and existing user deny policy; unsupported pinned-provider cases remain explicit per-agent exceptions with the protective task-server instruction. The supplied-map filter and carried configuration root keep the generated task server on the selected host, without writing user/harness configuration.",
+  "guarantee": "A supported host launch suppresses exactly the ambient product tools while retaining the bound task server and existing user deny policy; on pinned @getpaseo/cli 0.17.4 per-launch exclusion is supported only for Claude (ordinary non-Claude launches record the remaining copy as an explicit exception while host_seat guided curation fails closed for non-Claude harnesses), and any Paseo upgrade or exclusion-code change requires re-checking upstream per-launch exclusion for Codex, ACP (Gemini/Hermes), and Pi. The supplied-map filter and carried configuration root keep the generated task server on the selected host without writing user or harness configuration.",
   "id": "FAM-QDEPNF",
   "members": [
     "INV-EMEW6K",
@@ -25,31 +25,25 @@
     "leaf": "260928-MIK-L113",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "routes": [
     "mcp/src/agents_remember/application",
     "mcp/src/agents_remember/cli",
+    "mcp/src/agents_remember/kernel/primitives",
+    "mcp/src/agents_remember/package_data/paseo_host",
     "mcp/src/agents_remember/serving/paseo"
   ],
   "schema": "ar-family/v1",
   "title": "Truthful per-launch product-tool policy without changing user configuration",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L113",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-13T18:03:25+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L5",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121315-0002-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

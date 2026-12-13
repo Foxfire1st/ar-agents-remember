@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake",
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Unconfined repair loops could overwrite unrelated curated memory, silently regress knowledge integrity, or return unchanged candidates as repaired."
+  },
+  "applicability": "Scoped guided-pipeline repair runs repairing sealed Reviewer MF-* memory findings.",
+  "conditions": [
+    "derive_repair_target_scope derives allowed onboarding cards, knowledge record IDs, history subjects, and authorized INV-* rejudgment subjects strictly from sealed finding descriptions and exact word-boundary latest-round verdict excerpts.",
+    "check_patch_target_confinement, check_merged_work_confinement, and verify_memory_diff_confinement refuse off-target edits, while restore_memory_bytes_snapshot rolls back the memory worktree (preserving .git) on any failure.",
+    "run_scoped_review_repair routes Reviewer-directed INV-* changes through finding-tagged fresh Stage-2A rejudgment, fails closed on zero net memory tree change (repair_no_progress), and renews full MQC, fresh coherence, and in-process knowledge_integrity_check delta verification before returning to Reviewer."
+  ],
+  "exclusions": [],
+  "id": "INV-AJHPRF",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_scoped_repair.py::CurationPipelineScopedRepairTests::test_scoped_repair_rollback_kic_delta_merged_confinement_and_renewal"
+      ],
+      "path": "l5-handoff.json"
+    },
+    "handoffEntry": "261210-GCP-L5-C3",
+    "leaf": "261210-GCP-L5",
+    "task": "261210-GCP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Scoped review repair derives allowed targets strictly from sealed finding descriptions and verdict references, enforces patch-level and working-tree diff confinement across cards/overviews, knowledge/history/OM-6 DPD-* deferrals, and route indexes, routes Reviewer-directed INV-* changes through finding-tagged fresh Stage-2A rejudgment, fails closed on zero net memory tree change (repair_no_progress), and renews full MQC, fresh coherence, and in-process knowledge_integrity_check before returning to Reviewer.",
+  "supersedes": [],
+  "title": "Target-confined scoped MF-* repair, rollback, and KIC/MQC renewal",
+  "writer": {
+    "at": "2026-12-13T18:03:25+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L5",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121315-0002-4000-8000-261210000001",
+    "task": "261210-GCP"
+  }
+}

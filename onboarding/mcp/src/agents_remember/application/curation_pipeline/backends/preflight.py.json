@@ -18,6 +18,24 @@
       },
       "rationale": "Enforces exact case-sensitive profile ID matching, Claude-only host_seat serverExclusion verification, and read-only ar-curate-check/v1 pre-flight probes.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "d7b3b75ede95e824a0b5189ec47632a1f8f28e43",
+        "content": "sha256:d133d29df2f9640db65db167b5be37591422ffe4c60d6d74d68ea612415dc0f3",
+        "locator": {
+          "kind": "symbol",
+          "name": "host_seat_exclusion_error"
+        }
+      },
+      "id": "RLZ-R4WJCA",
+      "invariant": "INV-ZKEF8F",
+      "origin": {
+        "handoffEntry": "E-ZKEF8F-paseo-0174",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Enforces the fail-closed Claude-only host_seat guided-curation boundary against pinned Paseo 0.17.4 launch_server_exclusion.",
+      "role": "enforcement"
     }
   ],
   "references": {
