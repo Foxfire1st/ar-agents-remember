@@ -25,12 +25,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25bf36570c564790806ae653e4f1cbfa0d958e5d",
-            "content": "sha256:23f586f9bf9624f684a5dca2fea1e93c457686abf08f51f32f5abac2c8e23a02",
+            "blob": "7297451012e4f760ce7d962ae3e424bce69b4ffe",
+            "content": "sha256:30433ed08dca1a6410af601c4e994b67a606207e0cb09a686a436a2ec48ef9c8",
             "locator": {
-              "end": 84,
+              "end": 110,
               "kind": "line_range",
-              "start": 43
+              "start": 33
             },
             "path": "dashboard/src/cockpit/role-launcher/ModeOverrideSelect.tsx"
           },
@@ -43,12 +43,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
             "content": "sha256:b4fd32d47e3e4d3008d98f87a5e9d950193d9c6a0ff8ff3efeb69a03e39b0a37",
             "locator": {
-              "end": 326,
+              "end": 357,
               "kind": "line_range",
-              "start": 292
+              "start": 323
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -56,12 +56,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
             "content": "sha256:97504366f9da7c1af4b264edb05eef9a592df204edfeb099162bb6467753cb62",
             "locator": {
-              "end": 511,
+              "end": 542,
               "kind": "line_range",
-              "start": 489
+              "start": 520
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -69,12 +69,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
             "content": "sha256:88f7cc7c5c0980e5901b6360a5674bb0e1f091c49587c406e9afca984eed093d",
             "locator": {
-              "end": 686,
+              "end": 717,
               "kind": "line_range",
-              "start": 644
+              "start": 675
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -82,12 +82,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
             "content": "sha256:4dbb4d258d00e659098add02584bff171c4ac97afc9821194f3f7cfdf93eedcf",
             "locator": {
-              "end": 887,
+              "end": 918,
               "kind": "line_range",
-              "start": 881
+              "start": 912
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -1235,12 +1235,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8aa5880b5e798d5c943a0acb7515debf5fde244e",
-            "content": "sha256:18122260b28f99ef258102b738664a036a7a0066b9b75fc900944f7f066903e4",
+            "blob": "2f57e074a705b6214bdb569fe8fa9f9f777491e4",
+            "content": "sha256:73300235ff459a838a644ae3077e04306e12bb9730f916c1b3f04a5547b4ef38",
             "locator": {
-              "end": 125,
+              "end": 130,
               "kind": "line_range",
-              "start": 117
+              "start": 105
             },
             "path": "dashboard/src/cockpit/roleChatControls.ts"
           },

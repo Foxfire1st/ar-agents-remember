@@ -1,0 +1,113 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/lease.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "508746c7df369324bfb2aeab657842ff985589bc",
+        "content": "sha256:1947d29d8aa7f9c33075a0bf1ea644b40ca3f2dfe7485e93665162c87e28b89a",
+        "locator": {
+          "kind": "symbol",
+          "name": "acquire_curation_writer_lease"
+        }
+      },
+      "id": "RLZ-VY7CES",
+      "invariant": "INV-XQVGGW",
+      "origin": {
+        "handoffEntry": "E-L4-SEAT",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Enforces one deterministic resolved-memoryRoot writer lease path outside memory_root shared by CLI curate and detached _curate-execution.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Resolves one deterministic lease path under `<coordination_root>/locks/` strictly outside `memory_root` and acquires it via non-nesting `try_file_lease`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "508746c7df369324bfb2aeab657842ff985589bc",
+            "content": "sha256:22a4ae9060adddb96859eab9ae88163778ca2ca0262c7570108a23534996b4ee",
+            "locator": {
+              "kind": "symbol",
+              "name": "COMMIT_DEFER_SECONDS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "508746c7df369324bfb2aeab657842ff985589bc",
+            "content": "sha256:d09e8c00f61c244a72bd71b8c6c35a1bedfae25037e70da51bd58745d0b1a06b",
+            "locator": {
+              "kind": "symbol",
+              "name": "RETIRE_SIGTERM_GRACE_SECONDS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "508746c7df369324bfb2aeab657842ff985589bc",
+            "content": "sha256:10fefebebd7dd6272fc798490a10e41b6b1dffca118746b37b51bb4bba8a632b",
+            "locator": {
+              "kind": "symbol",
+              "name": "curation_lease_path"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "508746c7df369324bfb2aeab657842ff985589bc",
+            "content": "sha256:1947d29d8aa7f9c33075a0bf1ea644b40ca3f2dfe7485e93665162c87e28b89a",
+            "locator": {
+              "kind": "symbol",
+              "name": "acquire_curation_writer_lease"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Installs main-thread SIGTERM handling that defers termination up to 30 s inside `defer_sigterm_during_commit` and raises `TerminationRequested` once the commit exits.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "508746c7df369324bfb2aeab657842ff985589bc",
+            "content": "sha256:94f8de3b2a18677105463ec30377b8eabe1fc35e7b62c6fef65c55f91237ec2a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_SigtermState"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "508746c7df369324bfb2aeab657842ff985589bc",
+            "content": "sha256:f611b1dac897dee44eef97367661327fb946e82db22f03243fa0e88b780c6f11",
+            "locator": {
+              "kind": "symbol",
+              "name": "sigterm_guard"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "508746c7df369324bfb2aeab657842ff985589bc",
+            "content": "sha256:f813c9908dab83b0fa0c0f1365a27f902a9929cdd15c7068297225b50db099a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "defer_sigterm_during_commit"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

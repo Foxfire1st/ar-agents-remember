@@ -1,0 +1,37 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/prompts.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`CANONICAL_VOCABULARIES`, `build_system_contract`, `contract_sha256`, and `sanitize_prompt_value` generate AR-literal contracts and deterministic root-scrubbed prompt inputs.\n\nAnchor: `CANONICAL_VOCABULARIES`; `build_system_contract`; `contract_sha256`; `sanitize_prompt_value`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7783236e752f328c6bfd877dfc015093ff48c30a",
+            "content": "sha256:d8f8899f5ad89b8cf4d7c4072631d4fe286b0a34473467b59e06fdc22375e8e6",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Structured prompt builders render Stage 1 cards, Stage 2A knowledge, Stage 2B relations/dependents, Stage 3 repair, and Stage 3 coherence prompts.\n\nAnchor: `build_stage1_cards_prompt`; `build_stage2a_knowledge_prompt`; `build_stage2b_prompt`; `build_stage3_repair_prompt`; `build_stage3_coherence_prompt`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7783236e752f328c6bfd877dfc015093ff48c30a",
+            "content": "sha256:d8f8899f5ad89b8cf4d7c4072631d4fe286b0a34473467b59e06fdc22375e8e6",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

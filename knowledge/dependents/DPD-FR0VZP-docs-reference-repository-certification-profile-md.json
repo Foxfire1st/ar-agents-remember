@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "38983d51251fd07d4cc5dc2afc2113309fe515a8",
-    "commit": "0545a566e28f1cf201c891b936a2e725f857b813",
+    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
+    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
     "role": "curator",
-    "statement": "Confirmed docs/reference/repository-certification-profile.md at candidate tree 38983d51251f: L2 only regenerated profileDigest (L112) and one selector configurationDigest (L3183) in mcp/certification-profile-v1.json; schema, gate rules, and digest algorithm remain accurate.",
-    "task": "261204-CUR-L2",
+    "statement": "Verified docs/reference/repository-certification-profile.md at candidate tree b0a9c5e7: L1 changes in mcp/certification-profile-v1.json, mcp/pyproject.toml, mcp/src/agents_remember/errors.py (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
+    "task": "261210-GCP-L1",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 27,
+  "revision": 28,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -81,7 +81,7 @@
       "path": "mcp/src/agents_remember/worktrees/modules/quality/gate.py"
     },
     {
-      "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
+      "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
       "kind": "file",
       "path": "mcp/src/agents_remember/errors.py"
     },
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "be08cede93e809a60fc91c164f68a54a30a030dd",
+      "blob": "9c6432dff02563e69246a68c44e14c8578dfd7c5",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "50c060c0be721b5d29e571dda8bcf1500f742087",
+      "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-12-05T06:46:48+01:00",
+    "at": "2026-12-10T20:07:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L2",
+    "leaf": "261210-GCP-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
-    "task": "261204-CUR"
+    "seat": "26121003-0001-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

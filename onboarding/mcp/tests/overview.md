@@ -23,7 +23,7 @@ The working-set budget's tests are split by owner: `test_knowledge_index_access_
 
 Four KNO-R05@v3 consolidator unit-regression modules — `test_consolidation_pass.py`, `test_consolidation_state.py`, `test_consolidator_role.py`, and `test_knowledge_consolidation_proposal.py` — are declared in `unit-regression` and as exact consumers on the existing settings-guard, Node-lockfile, and shared knowledge/role test-support artifact rows (source declarations, not execution). `mcp/tests/test_language_set_and_tags_engine.py` exercises KNO-R10@v1 (`LanguageSet`/`LanguageProvider` seam, `.lean` reservation, extractor-version cache isolation, declarative `tags.scm` engine, explicit `model.anchors_in` scoping, and shared `read_anchors`/`extents` holder containment) and `mcp/tests/test_language_catalog_and_lazy_cache.py` exercises KNO-R11@v1 (uniform auto-detecting language catalog, pinned lazy `AR_LANGUAGE_CACHE`, custom registration, and core dependency flip), both declared in `unit-regression` and on their exact support/fixture consumer rows (source declarations, not execution).
 
-The unit-regression lane includes the seat-identity suite (`test_server_bindings.py`, `test_launch_identity_confirmation.py`, `test_launch_seat_server_records.py` and `test_launch_identity_brief.py`), which exercises peer server-binding registration, eager/held launch confirmation and retry/refusal, confirmation on the forwarder's attached record beside a seat server's detached one, harness-agnostic external-spawner confirmation (exact-1 live attached match, create-mode 1.0 s settled outside-roots detached seat-server fallback with `external-mcp-spawner-detached-seat`, PID-reuse-safe same-UID foreign-ancestor guard with capability-protected same-UID skipping (`skippedAncestors` disclosure when non-empty and omitted when empty) and fail-closed non-capability-protected/recycled/foreign refusals, transient `roots == []` sibling deferral vs deadline refusal, and `open-held` attached-only external-spawner confirmation/retry), opening-brief `server_info` self-check, parent role-source recovery rules, and bound-environment `role_message` sender attribution, alongside `test_tool_descriptions.py` (including Hermes `v0.23.6` 64-character wire-name clamping distinctness across all 44 public tools) and `test_memory_verdict_ref.py`, whose source assertions cover memory `verdictRef` file validation, collected `notes/reports/<rel>` mapping across closeout and direct landing, unmapped legacy notes, static/runtime `COLLECTED_REPORT_DIRECTORY` single-definition checks across `taskReportRoot` producers and `memory/conversion/state_owners.py`, and post-cleanup readability (source declarations, not a run receipt).
+The unit-regression lane includes the seat-identity suite (`test_server_bindings.py`, `test_launch_identity_confirmation.py` — whose double-failure held-seat confirmation case asserts explicit `status="refused", refusal="seat-lost"` validating `RoleMessageResponse` — `test_launch_seat_server_records.py` and `test_launch_identity_brief.py`), alongside `test_paseo_role_messages_wait.py` (wait follow-up slices and exact `RoleMessageStatus`/`RoleMessageRefusal` literal pins including `"seat-lost"`), `test_retried_held_store_migration.py` (retried held-seat openings, crash cuts 1–4, symlink/unowned fail-closed guards, 2-target archive compaction, pinned `paseo_bridge.mjs` `:first-message` format, and strict unopened-seat reconciliation), `test_retried_held_store_callers.py` (Sender B retry following, twin ordinary launch retry outcomes, all drain callers, reset-index re-keying, `:first-message` adoption, and pre-publication ordinary crash recovery), and `test_retried_held_store_remediation.py` (write-before-unlink durability, unresolved-open/absent-retry reconciliation, zero closed-seat store creation, migration proof/generation checks, guarded post-work, `pending-closure-unlink` idempotency, and honest `receipt-update-failed` reporting), which exercises peer server-binding registration, eager/held launch confirmation and retry/refusal, confirmation on the forwarder's attached record beside a seat server's detached one, harness-agnostic external-spawner confirmation (exact-1 live attached match, create-mode 1.0 s settled outside-roots detached seat-server fallback with `external-mcp-spawner-detached-seat`, PID-reuse-safe same-UID foreign-ancestor guard with capability-protected same-UID skipping (`skippedAncestors` disclosure when non-empty and omitted when empty) and fail-closed non-capability-protected/recycled/foreign refusals, transient `roots == []` sibling deferral vs deadline refusal, and `open-held` attached-only external-spawner confirmation/retry), opening-brief `server_info` self-check, parent role-source recovery rules, and bound-environment `role_message` sender attribution, alongside `test_tool_descriptions.py` (including Hermes `v0.23.6` 64-character wire-name clamping distinctness across all 44 public tools) and `test_memory_verdict_ref.py`, whose source assertions cover memory `verdictRef` file validation, collected `notes/reports/<rel>` mapping across closeout and direct landing, unmapped legacy notes, static/runtime `COLLECTED_REPORT_DIRECTORY` single-definition checks across `taskReportRoot` producers and `memory/conversion/state_owners.py`, and post-cleanup readability (source declarations, not a run receipt).
 
 The seat tool-server suites cover one tool server per seat: a launch hands the host one stdio definition whose command is the seat forwarder, and the forwarder joins or starts the seat's one detached seat server over a Unix socket, or falls back to a full server of its own. `seat_forwarder_support.py` runs the real forwarder and seat server as processes through a launcher that replaces the user's socket folder with a folder of the test's own; `test_role_tool_scope.py` runs its three real stdio sessions through it too and checks that a file of each seat is in that folder and none is in the user's folders. The integration lane holds the process suites: `test_seat_forwarder_processes.py` (one server for many threads, the idle end, lost servers, build changes, binding records), `test_seat_forwarder_fallback.py` (each failed step of a start and the fallback), `test_seat_server_sessions.py` (the server in process: one write lock, what keeps it, its ending under the folder's lock or, once `END_LOCK_SECONDS` has passed, without it, frames and its log) and `test_paseo_tool_server_start.py` (a launch's definition started for real). The unit-regression lane holds `test_seat_forwarder_parts.py` (place, name, build identity, opening lines, start imports and one deadline), `test_seat_folder_bounds.py` (bounded files on disk), `test_seat_identity_reader.py` (the build's reader process, never waited for past the deadline), `test_explainer_seat_tool_server.py` (an adopted explainer seat's recorded tool server) and `test_launch_seat_server_records.py`. `test_paseo_launch_outcomes.py`, `test_paseo_agent_tools.py`, `test_explainer_host.py`, `test_build_currentness.py`, `test_server_bindings.py` and `test_pnt_sandbox_processes.py` cover the definition, the receipts, the running-servers report, harness-root filtering and the sandbox's stop of seat servers. The process suites need Linux and assert source behaviour; they certify no host run.
 
@@ -133,7 +133,7 @@ Registration intent is one lane entry for a new test module plus canonical consu
 
 ### Shared support, settings and candidate observations
 
-The live-host evidence lane is the one place where the suite runs a real Paseo host. `paseo_live_host.py` builds a disposable world: the build's pinned host (Paseo 0.16.2) with the packaged plugin, installed and started through the product's `paseo provision` and `paseo stop` on a free port, an allowlisted environment and a Claude login copied in only for the run. `live_host_role_stub.py` is the seat's stand-in `role_message` server. `test_paseo_live_host_evidence.py` (lane `provider-conformance`, marker `integration`, run only with `--live-paseo-host`) proves the plugin's refetch read of a hand-off turn, turn-scoped rows and the bridge cancel on that host. `test_paseo_live_host_world.py` (lane `unit-regression`) checks without a host that the world keeps no runner session, login or key, that an exported opt-in variable neither survives `conftest.py` nor opts the lane in, that an exported harness credential such as `CLAUDE_CODE_OAUTH_TOKEN` does not survive it either, and that a failed stop or a failed removal of the login copy still ends and names every process left in the world.
+The live-host evidence lane is the one place where the suite runs a real Paseo host. `paseo_live_host.py` builds a disposable world: the build's pinned host (Paseo 0.17.4) with the packaged plugin, installed and started through the product's `paseo provision` and `paseo stop` on a free port, an allowlisted environment and a Claude login copied in only for the run. `live_host_role_stub.py` is the seat's stand-in `role_message` server. `test_paseo_live_host_evidence.py` (lane `provider-conformance`, marker `integration`, run only with `--live-paseo-host`) proves the plugin's refetch read of a hand-off turn, turn-scoped rows and the bridge cancel on that host. `test_paseo_live_host_world.py` (lane `unit-regression`) checks without a host that the world keeps no runner session, login or key, that an exported opt-in variable neither survives `conftest.py` nor opts the lane in, that an exported harness credential such as `CLAUDE_CODE_OAUTH_TOKEN` does not survive it either, and that a failed stop or a failed removal of the login copy still ends and names every process left in the world.
 
 `_user_settings_guard.py` is the shared write-path owner. It derives the product candidate path and compares lexical/resolved identity with the account database's home-based real settings path. A match refuses before returning a path, with a temporary `XDG_CONFIG_HOME` remedy. When the database is unavailable, comparison uses the guard's earliest observed/import-time home; it cannot prove a process-start home mutated before import. The guard creates nothing itself. The world and Paseo helpers call it before settings-parent creation or mutation, including Paseo removal; no current structural-seat settings helper calls it. `EntryPointWorld` can already have constructed disposable fixture repositories before that refusal; the guarantee protects settings, not all world effects.
 
@@ -303,7 +303,7 @@ In `mcp/tests/evidence-lifecycle.toml`, the Node fixture lockfile artifact is de
 
 - The lane manifest declares `mcp/tests/test_fresh_user_harness.py` in `unit-regression`; the retired citation-index-resilience test is absent. Membership is selection only.
 
-Current declaration checked at `mcp/tests/test-evidence-lanes.toml:4-5` and `mcp/tests/test-evidence-lanes.toml:205` (`test_fresh_user_harness.py`); the retired test is absent from the parsed lane.
+Current declaration checked at `mcp/tests/test-evidence-lanes.toml:4-5` and `mcp/tests/test-evidence-lanes.toml:209` (`test_fresh_user_harness.py`); the retired test is absent from the parsed lane.
 
 - The lifecycle catalog declares `scripts/e2e_harness/fresh_user_fixture.py`, `scripts/e2e_harness/fresh_user_scenario.py` and `scripts/e2e_harness/run_fresh_user.py` as permanent `shared-support` artifacts with exact-source consumer lists and their respective `node:` replacement contracts; registration alone is not acceptance.
 
@@ -392,6 +392,8 @@ The lane manifest declares `test_review_side_build.py` in `unit-regression` and 
 `test_review_prewarm.py` is likewise selected once in `unit-regression` and is registered as an exact consumer on the same five lifecycle support/fixture rows. Its assertions cover the landing request naming and the helper's non-raising contract, the build-to-hit path with no base build span on the next open, the `present`, `budget`, `no-servable-build` and `no-next-leaf` skips, a failed build that leaves the next open building, one structured outcome line, and the child's own identity refusal with its measured elapsed time. The no-answer case drives a fake clock and every short wait uses `HANG_GUARD_SECONDS`, so the module compares no real elapsed time with a bound. These are declared assertions over fixture repositories and fake or real children; they certify no live host run.
 
 The instruction-renewal subprocess in AnswerAndTextTests uses sys.executable.
+
+`test_cli_curate.py` and the fourteen `test_curation_pipeline_*.py` modules (`backends`, `core`, `regressions`, `review_repair`, `scoped_repair`, `settings`, `stage1_cards`, `stage1_guards`, `stage2a_knowledge`, `stage2b_records`, `stage2b_relations`, `stage3_commit`, `stage3_mqc_coherence`, `writer_parity`) are registered in ascending order in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and declared as exact consumers on `_user_settings_guard.py` and portable Node `package-lock.json` in `mcp/tests/evidence-lifecycle.toml`, with `curation_pipeline_test_support.py` and `curation_pipeline_repair_fixtures.py` declared as permanent `shared-support` artifacts. Together they provide hermetic unit and temporary-worktree integration coverage of user-layer-only `orchestration.curatorPipeline` parsing/refusal, `HostSeatBackend` (required `maxContext`, `reuse_session=True` prefix dedup, dual retained/billed counters, proactive pre-turn rotation, mid-leaf recovery retry, real `PaseoHost().build_launch` exclusion, Turn-1 `send_message` + `read_turn` tracking, single reusable `0o700` scratch folder with per-seat `O_EXCL`/`0o600` prompt-file cleanup and `>24h` stale sweep), `OpenAICompatBackend`, `extract_json`, `compute_prompt_budget`/`check_request_budget`, `factory.build_backend`, `cli/curate.py`, the 4-stage context-aware coarse-batched guided curation core (`InProcessARBridge`, `card_editor`, `assembler`, `alignments`, `batching`, `prompts`, `stage0_prep..stage3_rejudge`, `orchestrator.run_curation_pipeline`), and post-MQC checkpointing, canonical BLOCK authentication, target-confined scoped review-repair, rollback, KIC delta enforcement, and isolated Paseo 0.17.4 impact reads.
 
 ## Retained Evidence Context
 
@@ -558,6 +560,11 @@ The explainer tests check bound reading inputs, moved Update with preserved stag
 The task-entry fixture supplies stale helper work and an obsolete declared wait to a closed seat. It observes paused with no waiting seats, then work on the next turn (test_task_entries.py:537–560). Separate fixtures cover archive timestamp ordering and receipt-backed registry restoration before the dashboard snapshot.
 
 The recorded-base suite tests inheritance across an untrailed memory merge, exact commit ancestry and converted onboarding cards. The carry-over tests judge inherited memory and carried payloads against one receiving-leaf base. The live review and precompute cases distinguish a changed memory-base commit even when the captured trees match.
+
+
+### Guided-Pipeline Curator Routing Regression Suite
+
+[test_curator_pipeline_routing.py](test_curator_pipeline_routing.py.md) and its three shared subtest modules ([curator_pipeline_audit_support.py](curator_pipeline_audit_support.py.md), [curator_pipeline_lifecycle_support.py](curator_pipeline_lifecycle_support.py.md), [curator_pipeline_routing_support.py](curator_pipeline_routing_support.py.md)) cover user-layer `curator-pipeline` authority, `curate --check`, unified writer lease, double-fork EOF abort, SIGTERM deferral, checked Reviewer intake, terminal occupancy, Cloud inner-seat owed debt, direct Reviewer delivery, canonical memory PASS verification, and Dashboard options/Paseo-down fallback.
 
 ## Evidence
 
@@ -1197,7 +1204,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - Registered preview preserves startup/Git state while checking call records. [1706]
 - The real paired-enclosure fixture initializes and verifies its empty repository lock before measuring refusal. [1773]
 
-- The three live cases on Paseo 0.16.2. [1924]
+- The three live cases on Paseo 0.17.4. [1924]
 
 
 - The world child proves its reviewed source and leaves the fake-account home empty on refusal; the scanner derives its support population recursively. [1710]
@@ -1270,40 +1277,21 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - `test_global_state_isolation.py` runs every loaded reset row, the seat's handed-over children (with exact non-blocking child waits) and the serving way included. [1926]
 
 
+
 - mcp/tests/test_family_row_writer_gate_alignment.py exercises BUG-R57@v1 writer-gate family-row alignment (empty-family examined admission and departed-member base-revision fallback) and is registered in unit-regression and the lifecycle catalog's four consumer rows. [1901]
 
 
 - The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1902]
-
-
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1903]
-
-
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1904]
-
-
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1905]
-
-
 - The evidence registry has twelve exact-consumer rows that name mcp/tests/test_terminal_blocker_reasons.py. [1906]
-
-
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1907]
-
-
 - The current lifecycle catalog declares test_landing_report.py as an exact consumer of _user_settings_guard.py, curator_coherence_test_support.py, fixtures/repository_profiles/node/package-lock.json, and landing_report_test_support.py. [1909]
-
-
 - The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. [1910]
-
-
 - mcp/tests/test_githooks_l29_repairs.py and mcp/tests/test_sync_commit_check.py are selected in unit-regression and declared as exact consumers in the evidence lifecycle catalog. [1911]
-
-
 - mcp/tests/test_master_end_document_staleness.py exercises BUG-R56@v1 master-end document staleness across real repositories and is registered in unit-regression and the lifecycle catalog's settings-guard and Node-lockfile consumer rows. [1912]
-
-
 - The current unit-regression lane selects test_knowledge_leaf_read.py and the lifecycle catalog declares it as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1921]
-
-
 - mcp/tests/test_provider_limit_suppression.py exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in unit-regression and the lifecycle catalog's three consumer rows. [1922]
+
+- `test_cli_curate.py` and the fourteen `test_curation_pipeline_*.py` suites (`backends`, `core`, `regressions`, `review_repair`, `scoped_repair`, `settings`, `stage1_cards`, `stage1_guards`, `stage2a_knowledge`, `stage2b_records`, `stage2b_relations`, `stage3_commit`, `stage3_mqc_coherence`, `writer_parity`) are registered in `unit-regression` and declared as exact consumers in `evidence-lifecycle.toml` (with `curation_pipeline_test_support.py` and `curation_pipeline_repair_fixtures.py` declared as permanent shared-support artifacts). [1931]

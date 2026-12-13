@@ -565,12 +565,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92d66d103c5ea915238eb0f36c91fbcb9fa792a2",
+            "blob": "613f80125dc184c289bb2e68884f195b921d25bc",
             "content": "sha256:c9470bbab7b8712d7c1d5dd77965714b9fb53122acf04a784b0677823ced2286",
             "locator": {
-              "end": 365,
+              "end": 372,
               "kind": "line_range",
-              "start": 362
+              "start": 369
             },
             "path": "docs/host.md"
           },
@@ -792,7 +792,7 @@
         },
         {
           "anchor": {
-            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
             "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
             "locator": {
               "kind": "symbol",

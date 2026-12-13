@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-        "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+        "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+        "content": "sha256:2737e1daeb331ced4e9b9c3ef0225bf72e986ddf08e814ee6e57742ee1bd90ac",
         "locator": {
           "kind": "symbol",
           "name": "open_held_seat"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-        "content": "sha256:3d801a90f73e8a18b6177e979d6e36a90755e36b3a83f672fe62f6a60d63c95e",
+        "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+        "content": "sha256:8ad59cf113984aedaa57dfa52e36c04f87ad246d521e8d05df879ae60c30e641",
         "locator": {
           "kind": "symbol",
           "name": "_run_held_open_call"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-        "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+        "blob": "b5bc9eb62e931b5d279ae5e0dc39b5dcb2745498",
+        "content": "sha256:640a7b2d8ba041cf2539d7f31ae1fae5141c3bf977c288a601328207df32d79c",
         "locator": {
           "kind": "symbol",
           "name": "open_held_seat"
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-        "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+        "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+        "content": "sha256:2737e1daeb331ced4e9b9c3ef0225bf72e986ddf08e814ee6e57742ee1bd90ac",
         "locator": {
           "kind": "symbol",
           "name": "open_held_seat"
@@ -75,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-        "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+        "blob": "b5bc9eb62e931b5d279ae5e0dc39b5dcb2745498",
+        "content": "sha256:640a7b2d8ba041cf2539d7f31ae1fae5141c3bf977c288a601328207df32d79c",
         "locator": {
           "kind": "symbol",
           "name": "open_held_seat"
@@ -88,20 +88,61 @@
         "handoffEntry": "L100-R100-4a-recovery",
         "leaf": "260928-MIK-L100"
       },
-      "rationale": "Moved from role_held_messages._open_held_seat to role_held_opening.open_held_seat; retains _stage_batch_ends before _remove_ids on delivery.",
+      "rationale": "Opens held seats atomically via single-lock commit_held_seat_opening (receipt-first same-ID prune or cross-ID heldStoreMigration) followed by unlocked finish_migration_post_work.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+        "content": "sha256:2220d80913795ceedd38b080bfb952a46e19830faf15725af54a9132c722cc00",
+        "locator": {
+          "kind": "symbol",
+          "name": "_clear_open_pending_if_unretried"
+        }
+      },
+      "id": "RLZ-YC11HT",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Preserves heldOpenPending and pendingRetryAgentId on non-lost refusals whenever a retry or binding confirmation exists, expiring the claim for safe reconciliation.",
       "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`_run_held_open_call` fences leaf held-seat openings via `_leaf_before_create(..., opening_held=True)`, archives both original and retried IDs on concurrent close via `_refuse_closing_launch`, and clears `heldOpenPending` on completion.\n\nAnchor: `_run_held_open_call`",
+      "note": "`_run_held_open_call`, `_clear_open_pending_if_unretried`, and `_settle_lost_held_seat` preserve `heldOpenPending` and `pendingRetryAgentId` across retries and non-lost refusals, archive retried IDs on concurrent close, and settle lost seats with `appliedToReceipt=True`.",
       "targets": [
         {
           "anchor": {
-            "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-            "content": "sha256:6bc8943b7c2034ea1977e54f6d8987d4c122ea22cb976c6fec7a3d141b004dd9",
+            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "content": "sha256:8ad59cf113984aedaa57dfa52e36c04f87ad246d521e8d05df879ae60c30e641",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_run_held_open_call"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "content": "sha256:2220d80913795ceedd38b080bfb952a46e19830faf15725af54a9132c722cc00",
+            "locator": {
+              "kind": "symbol",
+              "name": "_clear_open_pending_if_unretried"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "content": "sha256:bef4984f28d141bdf547cd90b528582f3694b66a50caac060b21dc531ef92550",
+            "locator": {
+              "kind": "symbol",
+              "name": "_settle_lost_held_seat"
             }
           },
           "kind": "code"
@@ -109,15 +150,26 @@
       ]
     },
     "2": {
-      "note": "`open_held_seat` restores handover artifacts, bounds waiting batches, sets `allowMissingParent=True`, runs `mode=\"create\"` for deferred held receipts (or `\"open-held\"` for legacy), stages delivery ends before removal, and settles seat-lost outcomes.",
+      "note": "`open_held_seat` and `_prepare_opening_call` restore handover artifacts, persist `pendingRetryAgentId` before attempt 2, commit created openings atomically via `commit_held_seat_opening` plus unlocked `finish_migration_post_work`, and expire claims via `expire_held_open_claim` when reconciliation is required (while dispatching guided-pipeline Curator receipts to `role_pipeline_intake.open_held_pipeline_seat`).",
       "targets": [
         {
           "anchor": {
-            "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
-            "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "content": "sha256:2737e1daeb331ced4e9b9c3ef0225bf72e986ddf08e814ee6e57742ee1bd90ac",
             "locator": {
               "kind": "symbol",
               "name": "open_held_seat"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "content": "sha256:bf1cfe4814691acea7056ccd78ec31d8f27671b3812eaaa920301643335c87bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_prepare_opening_call"
             }
           },
           "kind": "code"

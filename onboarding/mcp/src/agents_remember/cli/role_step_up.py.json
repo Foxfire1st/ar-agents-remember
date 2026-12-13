@@ -126,12 +126,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "40e851e84e877ec24e832e795f13900d2a6fbca9",
-            "content": "sha256:77a826c6f43c286c0cf0475b0b8fe70369e03109d51a4a005d2620b7af2cd2bf",
+            "blob": "307074fc887e0808e788b690d984e5fa81792fdd",
+            "content": "sha256:c919b9ba5111b8d720f06e9eb401ce7f97a550797a610175f2994b86e9d3a00f",
             "locator": {
-              "end": 74,
+              "end": 108,
               "kind": "line_range",
-              "start": 60
+              "start": 88
             },
             "path": "mcp/src/agents_remember/cli/role_start_execution.py"
           },
@@ -164,12 +164,12 @@
         },
         {
           "anchor": {
-            "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
             "content": "sha256:194d1b7b154648b320a7be0b7e0f5e63bfed7f43d41e01ee812d9781c1bb81fb",
             "locator": {
-              "end": 377,
+              "end": 385,
               "kind": "line_range",
-              "start": 356
+              "start": 364
             },
             "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
           },
@@ -177,12 +177,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
-            "content": "sha256:9cf4969d72e6b64d7baa6fd0fa8a90b07965987e21e11e707f22bfdd4532121d",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:6daac49a83eb0b7c79bbe4dbb277ed6a341c659a431857dd52bba3517cb57c5d",
             "locator": {
-              "end": 322,
+              "end": 385,
               "kind": "line_range",
-              "start": 306
+              "start": 365
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -190,12 +190,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
-            "content": "sha256:5f67a7a9003eb64471e805484105c55d118baff4839f8c2c587757c886b68262",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:cec2848662b116aa16ccfc4e988a9d9375ccdf665f777f63378bbcfa958fd9a5",
             "locator": {
-              "end": 391,
+              "end": 455,
               "kind": "line_range",
-              "start": 384
+              "start": 443
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -203,12 +203,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
-            "content": "sha256:97504366f9da7c1af4b264edb05eef9a592df204edfeb099162bb6467753cb62",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:fc3b182dbc53f58a15f50d78898120b350a083ade0d375d33991919d9c063b5e",
             "locator": {
-              "end": 511,
+              "end": 575,
               "kind": "line_range",
-              "start": 489
+              "start": 550
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },

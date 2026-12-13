@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "User-layer settings authority, verified tool exclusion, idle-seat read_turn execution, scratch/seat retirement, and strict JSON/cap/redaction guards jointly promise isolated, secret-safe, non-truncating curated-pipeline model exchanges that no single module guarantees alone."
+  },
+  "guarantee": "Guided curation pipeline backends and the synthetic 'curator-pipeline' Curator harness selector are configured solely from the user settings layer (refusing repository-layer curatorPipeline or curator-pipeline declarations and stripping repo-layer curator hijack overrides when user settings resolve curator-pipeline, with exact case-sensitive profile ID matching, override isolation, and read-only curate --check pre-flight) with required positive maxContext on both profile kinds, finite positive bounds, and five single-owned defaults in kernel/_agentic_settings_core.py; host-seat launches enforce pre-mutation Claude-only verified ambient-tool exclusion on pinned Paseo without altering ordinary task-server-less launches, reuse one fixed owner-checked 0o700 per-user seat folder (<state>/agents-remember/ar-curation-pipeline) outside all repository/workspace/coordination roots holding only live O_CREAT|O_EXCL|O_NOFOLLOW 0o600 prompt files of running seats, persist every minted inner agent_id via on_seat_change before run_launch and track owed_seat_ids so unresolved Cloud seat creations stay owed debt until archival settles, execute every turn including Turn 1 via send_message and bounded read_turn slices with reuseSession=True Turn-1 shared_prefix deduplication, dual retained/billed token accounting, proactive pre-turn rotation below the 24,576-token compaction margin, and single fresh-seat recovery retry, archive seats and unlink only each retiring seat's own tracked prompt files on every exit, and both host-seat and OpenAI-compatible backends parse strict JSON first, enforce a single fail-closed prompt_budget() with no 160K ceiling and profile.max_tokens pass-through, refuse over-budget requests as slice_overflow without truncation, and redact API secrets before response truncation.",
+  "id": "FAM-KF97NV",
+  "members": [
+    "INV-JD22A4",
+    "INV-H744ZT",
+    "INV-ZKDE8P",
+    "INV-BP59VR",
+    "INV-H2CWNN",
+    "INV-BNB5P1"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261210-GCP-L1-curation-handoff"
+    },
+    "handoffEntry": "fam-curation-backends",
+    "leaf": "261210-GCP-L1",
+    "task": "261210-GCP"
+  },
+  "revision": 3,
+  "routes": [
+    "mcp/src/agents_remember/application",
+    "mcp/src/agents_remember/cli",
+    "mcp/src/agents_remember/kernel",
+    "mcp/src/agents_remember/models/curation_pipeline"
+  ],
+  "schema": "ar-family/v1",
+  "title": "Curated-pipeline backends run fail-closed under user-authorized profiles",
+  "writer": {
+    "at": "2026-12-13T00:41:53+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121204-0001-4000-8000-261212000003",
+    "task": "261210-GCP"
+  }
+}

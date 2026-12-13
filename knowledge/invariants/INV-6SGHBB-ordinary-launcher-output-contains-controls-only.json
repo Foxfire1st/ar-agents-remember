@@ -13,7 +13,7 @@
     "Base mode, notes and feature chips are explicitly non-applied previews after step-up. The receipt supplies its model and step-up source. The status shows an observed mode when the receipt supplies one and labels the mode and features unreported when it has no mode observation.",
     "A pending metadata request may show selectable inventory from the matching saved catalogue with remembered scope defaults. An answer for the current generation replaces that inventory when it arrives.",
     "While the displayed model’s options are pending, its selector carries the pending indication and remains selectable.",
-    "The catalogue does not add a separate status line to the launcher controls."
+    "The catalogue does not add a separate status line to the launcher controls; Paseo-down catalogDiscovery.warning and active guided-pipeline progress share the single RoleExecutionStatus notice slot (INV-0F6N9Y)."
   ],
   "exclusions": [
     "The chat frame and the messages it shows are outside this obligation.",
@@ -32,27 +32,19 @@
     "leaf": "260928-MIK-L75",
     "task": "260928-MIK"
   },
-  "revision": 5,
+  "revision": 6,
   "schema": "ar-invariant/v1",
   "statement": "The launcher shows its controls, one actionable failure line when needed, and compact receipt-driven step-up identification. The shown model remains selectable while its options are pending. Execution detail, reply text and report paths stay outside the control strip.",
   "supersedes": [],
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L19",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-13T00:41:53+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121204-0001-4000-8000-261212000003",
+    "task": "261210-GCP"
   }
 }

@@ -1,0 +1,59 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/json_extract.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "f5be71ac1c11cd03b5cf03ddced988398c50f6a5",
+        "content": "sha256:cc7dd32e5d76eaa7a4f13e71456454fdbca7e4a0018adbd380b6a67c3375c4c6",
+        "locator": {
+          "kind": "symbol",
+          "name": "_scan_values"
+        }
+      },
+      "id": "RLZ-5101JN",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "E-BP59VR",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Scans top-level depth-0 JSON values during surrounding-prose extraction so broken outer containers never extract inner objects.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f5be71ac1c11cd03b5cf03ddced988398c50f6a5",
+        "content": "sha256:be3f3a380831117c8f72d01987b43f2099f4cbec79c2f9e57b1211afcf538903",
+        "locator": {
+          "kind": "symbol",
+          "name": "extract_json"
+        }
+      },
+      "id": "RLZ-E3V3AC",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F06+F07+F09",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Runs strict json.loads on unmodified text before benign repairs (including logged strip_think_block) so valid JSON containing <think> tags is never mutated.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`extract_json` attempts strict unmodified `json.loads` before logged depth-0 benign pre-parses (`_scan_values`) and emits exact ±100-character `JSONDecodeError` + bracket-stack diagnostics (`format_diagnostic`).\n\nAnchor: `extract_json`; `_scan_values`; `format_diagnostic`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f5be71ac1c11cd03b5cf03ddced988398c50f6a5",
+            "content": "sha256:cf0a9e67e8dfbe6ba45bafcb33c5239f6922b58a90b9898918e48ec332fb2f36",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

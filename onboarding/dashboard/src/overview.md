@@ -349,6 +349,11 @@ the task entry's page reads now end with the task they belong to. The change-set
 
 **L184.** The tray and the detail panels now show a served provider limit: its word with the time left where a display clock exists, the bare word with the exact reset in hover and accessible name where none does, and one scan in the test tree forbids computing a limit anywhere in application source.
 
+
+### Guided-Pipeline Curator Selector and Live Polling
+
+For `role === 'curator'`, the Dashboard launcher renders the synthetic `curator-pipeline` (`Guided pipeline`) option with exact case-sensitive profile IDs (`matchesModelChoice`), shows actionable `unavailableReason` for excluded non-Claude `host_seat` profiles, hides `ModeOverrideSelect`, keeps Start disabled with `startButtonTitle` on held or occupied terminal seats, returns `null` from `roleChatTarget` (preventing bogus `PaseoChatFrame` navigation), opens the canonical `notes/reports/role-launch/` summary via Result, and polls `/api/role-launch/result` every 2500 ms via [usePipelineExecutionPolling.ts](cockpit/role-launcher/usePipelineExecutionPolling.ts.md) (tested by [RoleLauncher.curatorPipeline.test.tsx](cockpit/role-launcher/RoleLauncher.curatorPipeline.test.tsx.md)).
+
 ## Evidence
 
 
@@ -444,6 +449,7 @@ Anchor: `useReviewCatalogue` `DocChangeSetBar`
 
 - Native execution results are scoped by document identity and, for selections using request receipts, by the active request ID. Stored/saved receipts are selected only under those scopes. [46]
 
+
 - Frame descriptor activation and explicit retry are separate from retained frame identity. [47]
 
 - Every leaf's review entry opens the page's own default comparison — the live candidate for a live leaf, the delivered recorded pair for a closed one — independently of summary availability [48]
@@ -514,6 +520,7 @@ Anchor: `useReviewCatalogue` `DocChangeSetBar`
 - Mounted cases distinguish observed mode from requested mode and preserve the unreported state. [99]
 
 - The ordinary selector offers the selected harness’s modes, identifies the default source and keeps a chosen mode if it drops out of the list. [100]
+
 - The launch refuses applicable catalog-governed agent, model and effort failures before creation, and independently refuses permission-bearing or unknown-bearing start-call feature keys. It forwards a named mode even when the host does not list it. [101]
 
 

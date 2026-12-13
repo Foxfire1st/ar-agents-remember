@@ -1,0 +1,215 @@
+{
+  "path": "mcp/tests/test_curator_pipeline_routing.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+        "content": "sha256:578be54df3c2c04bcfde7a37f5c50209fc633c977ae3d888bd9ea2ebd12c1943",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_terminal_occupancy_replay_and_cloud_debt_archival"
+        }
+      },
+      "facet": "Proves terminal completed/failed occupancy, explicit replacesAgentId replacement, host-free archival, and uncertain Cloud innerSeatIds remaining owed on host absence.",
+      "id": "PRF-E35QGC",
+      "invariant": "INV-XQVGGW",
+      "origin": {
+        "handoffEntry": "E-L4-SEAT",
+        "leaf": "261210-GCP-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+        "content": "sha256:ecfdfc4b4b2277269ca4296e267cdabe604a02076539531bf61eac5872ef2a8b",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_process_liveness_sigterm_deferral_and_spawn_abort"
+        }
+      },
+      "facet": "Proves PID-triple liveness/signaling, 30 s SIGTERM commit deferral with 35 s retire grace, and child EOF abort with zero writes when parent dies before release byte.",
+      "id": "PRF-FES85H",
+      "invariant": "INV-XQVGGW",
+      "origin": {
+        "handoffEntry": "E-L4-SEAT",
+        "leaf": "261210-GCP-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+        "content": "sha256:30c2066e5eb91805cf12959fc3a0b2749fd6c36bbe1e7f616de2d9aec8f7a811",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_intake_code_pass_verification_and_premature_wake_refusal"
+        }
+      },
+      "facet": "Proves actual code reviewState PASS verification, no-ID BLOCK rejection, premature non-Reviewer wake refusal, and standalone-dashboard disclosure.",
+      "id": "PRF-HXP838",
+      "invariant": "INV-XQVGGW",
+      "origin": {
+        "handoffEntry": "E-L4-SEAT",
+        "leaf": "261210-GCP-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+        "content": "sha256:4df2afad7305dd43c2b3cef7df69665712d2081b558248fb866a7f4f019e062e",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_curate_check_and_unified_writer_lease"
+        }
+      },
+      "facet": "Proves exact profile ID resolution, Claude-only host_seat pre-flight refusal, and read-only curate --check output.",
+      "id": "PRF-MXB9Z3",
+      "invariant": "INV-BNB5P1",
+      "origin": {
+        "handoffEntry": "E-L4-SETTINGS",
+        "leaf": "261210-GCP-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+        "content": "sha256:7264f6250d5795f4b0e9a5a5e73dcfaadd74fdcecfbc11a007eb29f44ab0322d",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
+        }
+      },
+      "facet": "Proves synthetic curator-pipeline options API projection, Paseo-down local fallback, Mode-2 payload, and canonical 200 OK report path.",
+      "id": "PRF-NAVED2",
+      "invariant": "INV-0F6N9Y",
+      "origin": {
+        "handoffEntry": "E-L4-DASH",
+        "leaf": "261210-GCP-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+        "content": "sha256:a0eb2175f20159615eb7a5a3bfc473ed8667570ec21f7b739a7c4377fd60fca9",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_settings_authority_and_override_isolation"
+        }
+      },
+      "facet": "Proves user-layer-only curator-pipeline admission, repo-layer hijack stripping, refusal on non-curator/stepUp/harnesses/repo, and Paseo override isolation.",
+      "id": "PRF-TD50ZF",
+      "invariant": "INV-BNB5P1",
+      "origin": {
+        "handoffEntry": "E-L4-SETTINGS",
+        "leaf": "261210-GCP-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+        "content": "sha256:a8131bdc2b5edb263252bb279f5edb35b2e8202ada5ac7d88a613b1a1ed3ceef",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_reviewer_delivery_and_canonical_memory_pass"
+        }
+      },
+      "facet": "Proves direct Reviewer candidate delivery, pendingDelivery/live-Manager fallback, and canonical memoryReviewState pass/pass-with-notes tree-SHA verification.",
+      "id": "PRF-YDYZGW",
+      "invariant": "INV-XQVGGW",
+      "origin": {
+        "handoffEntry": "E-L4-SEAT",
+        "leaf": "261210-GCP-L4"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Proves user-layer-only `curator-pipeline` admission, repo-layer hijack refusal, `curate --check`, unified writer lease exclusion, PID-triple liveness, SIGTERM deferral, and pipe-#2 EOF spawn abort.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "content": "sha256:a0eb2175f20159615eb7a5a3bfc473ed8667570ec21f7b739a7c4377fd60fca9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_settings_authority_and_override_isolation"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "content": "sha256:4df2afad7305dd43c2b3cef7df69665712d2081b558248fb866a7f4f019e062e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_curate_check_and_unified_writer_lease"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "content": "sha256:ecfdfc4b4b2277269ca4296e267cdabe604a02076539531bf61eac5872ef2a8b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_process_liveness_sigterm_deferral_and_spawn_abort"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Proves checked Reviewer code-PASS intake, `product_start_message` exemption, terminal occupancy, Cloud `innerSeatIds` owed-debt archival, direct Reviewer delivery, canonical memory PASS verification, and Dashboard options/Paseo-down fallback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "content": "sha256:30c2066e5eb91805cf12959fc3a0b2749fd6c36bbe1e7f616de2d9aec8f7a811",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_intake_code_pass_verification_and_premature_wake_refusal"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "content": "sha256:578be54df3c2c04bcfde7a37f5c50209fc633c977ae3d888bd9ea2ebd12c1943",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_terminal_occupancy_replay_and_cloud_debt_archival"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "content": "sha256:a8131bdc2b5edb263252bb279f5edb35b2e8202ada5ac7d88a613b1a1ed3ceef",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_reviewer_delivery_and_canonical_memory_pass"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "content": "sha256:7264f6250d5795f4b0e9a5a5e73dcfaadd74fdcecfbc11a007eb29f44ab0322d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dashboard_options_api_paseo_down_and_detached_report"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

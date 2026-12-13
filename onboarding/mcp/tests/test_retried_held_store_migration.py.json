@@ -1,0 +1,229 @@
+{
+  "path": "mcp/tests/test_retried_held_store_migration.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "a73c04d4b969b2f62b6effc24aeb00ff915c91e1",
+        "content": "sha256:d9911f961533ef60624d9aea87eb84921a026e52fa581608930ec8e34fa5f0cb",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreMigrationTests.test_symlink_and_non_regular_file_refusal_on_old_and_new_stores"
+        }
+      },
+      "facet": "Symlink and non-regular old or new store paths fail closed across migration, recovery, and ordinary retry.",
+      "id": "PRF-2PJJ3N",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a73c04d4b969b2f62b6effc24aeb00ff915c91e1",
+        "content": "sha256:859740772cead655b6372a03d70b7be9789c001ad4706db9a07207890f73ad83",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreMigrationTests.test_r1_open_refusal_and_archive_cap"
+        }
+      },
+      "facet": "Non-lost refusal after retry retains heldOpenPending and pendingRetryAgentId so the next drain adopts live B.",
+      "id": "PRF-4RTQAV",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a73c04d4b969b2f62b6effc24aeb00ff915c91e1",
+        "content": "sha256:728cace1d0b936f132a3bc249387bbfc79f1b4e38e27fddd92a6ed65d21ed70c",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreMigrationTests.test_r1_reconcile_source_sort_order_rekey_claims_and_closed_propagation"
+        }
+      },
+      "facet": "Closed reconcile_migration_source creates no new store and new_id < old_id shared reconciliation cleans both stores with zero preserved.",
+      "id": "PRF-5S2D6Z",
+      "invariant": "INV-J8FGWF",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-J8FGWF",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a73c04d4b969b2f62b6effc24aeb00ff915c91e1",
+        "content": "sha256:62acf73bb6dca157ecb7c105c7bd1f55641b88c4422456ee4ed0a8a95ce22612",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreMigrationTests.test_crash_cut_1_receipt_first_same_id_prune_avoids_double_open_resend_and_closure_misclassification"
+        }
+      },
+      "facet": "Same-ID opening crash after receipt write recovers prune without double-opening, resending M1, or classifying confirmed M1 as waiting on closure.",
+      "id": "PRF-77PTTD",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a73c04d4b969b2f62b6effc24aeb00ff915c91e1",
+        "content": "sha256:936b389f9c0ff162e2ab3466f13673cea82034e0ad4160438c0338d55fc81607",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreMigrationTests.test_r1_rekey_claim_ids_and_held_seat_closed_propagation"
+        }
+      },
+      "facet": "pending-reset-rekey closure preserves deliveryClaimIds as closed-with-delivery-unconfirmed and HeldSeatClosed propagates out of _execute_confirmed_launch.",
+      "id": "PRF-8A7QXT",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a73c04d4b969b2f62b6effc24aeb00ff915c91e1",
+        "content": "sha256:12a1dad0a598479d41f518b49fb03c7c5b2089e067a283929b4041ee7209d3f2",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreMigrationTests.test_r1_strict_unopened_guard_and_dual_live_candidates"
+        }
+      },
+      "facet": "Strict unopened guard rejects last_turn=None and seats with permission, error, or attention while inspecting every dual-live candidate before adoption or archival.",
+      "id": "PRF-BRQSR6",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a73c04d4b969b2f62b6effc24aeb00ff915c91e1",
+        "content": "sha256:7818245cada559a2c36f0de1f37629b9552c8579a5d62fc86348e87c41bd1920",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreMigrationTests.test_racing_second_drain_during_open_claims_nothing_and_creates_no_second_agent"
+        }
+      },
+      "facet": "Racing drain and sweep during held-seat open claim nothing and spawn zero duplicate host agents.",
+      "id": "PRF-FGM8RY",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a73c04d4b969b2f62b6effc24aeb00ff915c91e1",
+        "content": "sha256:645fcb0592e0a4967ac265bbbadd53ef511661848a3d455abb9d2a927a91f675",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreMigrationTests.test_crash_cut_3_after_receipt_before_copy_resumes_ahead_of_admission_withdrawal_and_drain"
+        }
+      },
+      "facet": "pending-copy crash cut resumes copy ahead of new admission, withdrawal, and drain so later arrivals never overtake survivors.",
+      "id": "PRF-M78T0R",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a73c04d4b969b2f62b6effc24aeb00ff915c91e1",
+        "content": "sha256:fc9d48c428d0b94b41134b5b27b42ddd7aa581408d607476d5a730fbcf9907d0",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreMigrationTests.test_retried_open_concurrent_arrival_preserves_fields_fifo_queue_and_cleanup"
+        }
+      },
+      "facet": "Concurrent arrivals during retried opening migrate in FIFO order with all optional fields preserved, remain queued across turn-end wake, and clean up cleanly.",
+      "id": "PRF-R560S8",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a73c04d4b969b2f62b6effc24aeb00ff915c91e1",
+        "content": "sha256:fa984243eeef698ffd6f746f51e21160ec40cc14b9196e4c417eefe841f5d9a6",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreMigrationTests.test_r1_ordinary_retry_predecessor_and_pinned_first_message_format"
+        }
+      },
+      "facet": "Pins opening_first_message_id and _retry_launch_call against literal FIRST_MESSAGE_SUFFIX and template in paseo_bridge.mjs.",
+      "id": "PRF-V5SM71",
+      "invariant": "INV-0TCWT9",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-0TCWT9",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a73c04d4b969b2f62b6effc24aeb00ff915c91e1",
+        "content": "sha256:250adb7be640a389913c7dcdf11ab48abf230bc4ec180e4e30068e78a8bdaab8",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreMigrationTests.test_crash_cut_4_after_copy_before_unlink_archive_preview_shared_reconcile_and_fail_closed"
+        }
+      },
+      "facet": "pending-unlink crash cut previews non-mutatingly, reconciles cleanly, and keeps unowned and conflicting stores fail-closed.",
+      "id": "PRF-VBQWRF",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a73c04d4b969b2f62b6effc24aeb00ff915c91e1",
+        "content": "sha256:df24dcc3bea2dd25a20f099101c1dd78434eb75b3947046b0f131810d7359d4c",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreMigrationTests.test_crash_cut_2_pre_receipt_retry_pending_retry_agent_reconciled_by_archive"
+        }
+      },
+      "facet": "Pre-receipt pendingRetryAgentId is previewed and archived by LeafAgentArchive and refuse_retired_start within the 2-target cap.",
+      "id": "PRF-VFGREZ",
+      "invariant": "INV-AJKQV2",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-AJKQV2",
+        "leaf": "261112-BUG-L91"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`RetriedHeldStoreMigrationTests` covers retried held-seat openings, crash cuts 1–4, symlink/unowned fail-closed guards, 2-target archive compaction, pinned `paseo_bridge.mjs` `:first-message` format, and strict unopened-seat reconciliation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a73c04d4b969b2f62b6effc24aeb00ff915c91e1",
+            "content": "sha256:f25aa8664ff22e5095030eabd3cf4324d5aa0da845c40e648eb858ffb6574e09",
+            "locator": {
+              "kind": "symbol",
+              "name": "RetriedHeldStoreMigrationTests"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

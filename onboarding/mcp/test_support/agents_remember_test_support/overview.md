@@ -54,7 +54,7 @@ Repository-owned design descriptions live in `docs/design/python-evidence-system
 - Production coverage is diagnostic and CRAP20 is a review trigger. Lint, typing, structural rules, real test failures and malformed diagnostic inputs remain enforcing.
 - The retired causal/retry route-evidence and route-measurement machinery must not be restored as a duplicate measurement path, and removed tests must not be treated as current protection.
 
-Case budgets belong to the root `pyproject.toml` rather than this overview or a test-local default. Its current declarations at `pyproject.toml:371-372` are `unit_case_budget = 10500` and `integration_case_budget = 2000`; the unit ceiling has been raised four times since D226's 4000 — to 5000, to 6000 by L54, to 10000 by L193's D460, and to 10500 on 2026-12-01 — and integration remains 2000 from D579; guard behavior is unchanged. Readers must re-read that owner when the limits change.
+Case budgets belong to the root `pyproject.toml` rather than this overview or a test-local default. Its current declarations at `pyproject.toml:377-378` are `unit_case_budget = 10500` and `integration_case_budget = 2000`; the unit ceiling has been raised four times since D226's 4000 — to 5000, to 6000 by L54, to 10000 by L193's D460, and to 10500 on 2026-12-01 — and integration remains 2000 from D579; guard behavior is unchanged. Readers must re-read that owner when the limits change.
 
 ## File-Level Onboarding Map
 
@@ -77,7 +77,9 @@ Retained earlier citation wording, outside its current number: - Root configurat
 
 
 
+
 - Development dependencies and checkout import paths are distinct from installed product-package discovery. [4]
+
 
 
 

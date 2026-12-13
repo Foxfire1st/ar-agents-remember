@@ -1,0 +1,93 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/factory.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
+        "content": "sha256:347fb04fc6eda375d7b2efa4ad5edabc22e7bdcb26ad1afa1f7efa473ee58066",
+        "locator": {
+          "kind": "symbol",
+          "name": "_openai_profile"
+        }
+      },
+      "id": "RLZ-93V47N",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "E-H2CWNN",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Adapts kernel settings to OpenAICompatProfileConfig forwarding max_tokens and max_items_per_batch.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
+        "content": "sha256:1fa0b828d6b89f9a7a1437dc4bcfdd7e298b71b05e7499175e49f7a37f8927d8",
+        "locator": {
+          "kind": "symbol",
+          "name": "_forbidden_roots"
+        }
+      },
+      "id": "RLZ-S2KFST",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F04+F05",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Populates workspace, coordination, transcript, repository, and memory roots as forbidden scratch locations for production HostSeatBackend construction.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
+        "content": "sha256:c23c94aa3b39edbb03979d0a53f69b0965c17d125bd3835ced7ba1752030473b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_host_seat_profile"
+        }
+      },
+      "id": "RLZ-VY67HM",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "E-H2CWNN",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Adapts kernel settings to HostSeatProfileConfig failing loud if harness or maxContext is missing.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`build_backend` resolves named or default profiles and refuses missing or malformed configurations with `CurationBackendError`.\n\nAnchor: `build_backend`; `_backend_for`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
+            "content": "sha256:e695a9af6dfd7bbdbf1427e253947470391f6da5e61469248160ea205ba9b07f",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_forbidden_roots` populates resolved workspace, coordination, transcript, repository, and memory roots for production `HostSeatBackend` confinement.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
+            "content": "sha256:1fa0b828d6b89f9a7a1437dc4bcfdd7e298b71b05e7499175e49f7a37f8927d8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_forbidden_roots"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

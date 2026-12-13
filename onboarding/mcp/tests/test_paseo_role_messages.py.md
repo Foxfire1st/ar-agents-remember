@@ -7,9 +7,8 @@
 ## Purpose
 
 Covers role messaging between role agents against a fake bridge: how a role resolves to its live agent
-through the receipts, which recipients are refused and which are held, how a refused or unanswered send
-is delivered exactly once, and how a wait reports the turn that consumed the message. Delivery is
-at-most-once even when the recipient's own timeline already holds the copy.
+through the receipts, which recipients are refused and which are held, and how a refused or unanswered send
+is delivered exactly once. Delivery is at-most-once even when the recipient's own timeline already holds the copy. Wait follow-up and wire-vocabulary literal pins live in the sibling suite [test_paseo_role_messages_wait.py](test_paseo_role_messages_wait.py.md).
 
 ## Code Commentary
 
@@ -38,18 +37,11 @@ at-most-once even when the recipient's own timeline already holds the copy.
   `test_a_refused_send_is_held_and_no_answer_names_a_cancellation` keep steering provider-scoped and a
   refusal held; `test_the_hosts_own_activity_record_holds_a_message_the_snapshot_calls_idle` lets the
   host's own activity record decide too.
-- **Waits.** `test_a_wait_returns_the_outcome_of_the_turn_that_consumed_the_message`,
-  `test_a_wait_follows_the_message_into_the_turn_that_consumes_it` and
-  `test_a_wait_that_times_out_leaves_the_message_delivered` keep a wait tied to the consuming turn and a
-  timeout a delivered message.
-- **Text and refusals.** `test_the_delivered_text_opens_with_the_line_that_names_the_sender` and
-  `test_the_results_and_refusals_are_exactly_the_named_ones` pin the delivered prefix and the named
-  result and refusal codes.
+- **Text.** `test_the_delivered_text_opens_with_the_line_that_names_the_sender` pins the delivered prefix (wait follow-up cases and `test_the_results_and_refusals_are_exactly_the_named_ones` moved to `test_paseo_role_messages_wait.py`).
 
 ### Conventions
 
-Cases use `paseo_role_tools_test_support` for the bridge and message fixtures, and
-`runtime_that_names_no_turn()` / `message_with()` to vary what the runtime reports about a turn.
+Cases use `paseo_role_tools_test_support` for the bridge and message fixtures.
 
 ### Invariants And Boundaries
 
@@ -75,4 +67,4 @@ Cases use `paseo_role_tools_test_support` for the bridge and message fixtures, a
 
 - Retired at the fifth freeze d59c3493: mcp/tests/test_paseo_role_messages.py:1-966 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit ac1eb07f71a35c1093e2e3ee45e585db52f3138c. Retired means the anchor no longer stands, not that the cited subject was deleted.
 
-- Role addressing, reachability bounds, holding, at-most-once delivery, turn steering and waits are asserted here. [1]
+- Role addressing, reachability bounds, holding, at-most-once delivery and turn steering are asserted here. [1]

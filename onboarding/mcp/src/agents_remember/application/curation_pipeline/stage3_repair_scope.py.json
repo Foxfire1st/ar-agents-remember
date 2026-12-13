@@ -1,0 +1,41 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_repair_scope.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "22427356d0554e0092270469c454c2b0c3d64499",
+        "content": "sha256:12b4e4860a472d2f76646373db40addb57d8cecb411839d0106ee522ab82733c",
+        "locator": {
+          "kind": "symbol",
+          "name": "derive_repair_target_scope"
+        }
+      },
+      "id": "RLZ-T9JZVH",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C3",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Derives closed sets of allowed onboarding cards, knowledge record IDs, and INV-* rejudgment subjects strictly from sealed findings and verdict excerpts.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`load_repair_verdict_spec`, `_extract_verdict_excerpts`, `derive_repair_target_scope`, `check_patch_target_confinement`, `restore_memory_bytes_snapshot`, and `verify_memory_diff_confinement` enforce strict finding-scoped target confinement and atomic rollback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "22427356d0554e0092270469c454c2b0c3d64499",
+            "content": "sha256:0747f4fc9fec4c33ccd2349224eb11416b16025fe36044871268c322543af33c",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

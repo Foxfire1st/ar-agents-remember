@@ -449,12 +449,12 @@
         },
         {
           "anchor": {
-            "blob": "6b037549ad0e37bf1c7eb6255fbe0d616a7099c1",
+            "blob": "a66a0efb754a042a105cbe00911b5f50228c6e09",
             "content": "sha256:43d2c15008f4377e753134f2ee6d351e1dfa918d14e588929fc4a873b6adb77f",
             "locator": {
-              "end": 838,
+              "end": 840,
               "kind": "line_range",
-              "start": 836
+              "start": 838
             },
             "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
           },
@@ -498,12 +498,12 @@
         },
         {
           "anchor": {
-            "blob": "6b037549ad0e37bf1c7eb6255fbe0d616a7099c1",
+            "blob": "a66a0efb754a042a105cbe00911b5f50228c6e09",
             "content": "sha256:8ffaa1d0d4fdb66da43e45ba824cbab6a99ee394398e1adecca5ecdda2e9c54a",
             "locator": {
-              "end": 818,
+              "end": 820,
               "kind": "line_range",
-              "start": 816
+              "start": 818
             },
             "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
           },

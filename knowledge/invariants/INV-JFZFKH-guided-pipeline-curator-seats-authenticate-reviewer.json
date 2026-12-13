@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake",
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Unauthenticated or over-budget repair spawns would mutate curated memory without canonical Reviewer authority or bypass AR's configured review-round limits."
+  },
+  "applicability": "Completed guided-pipeline Curator seats receiving Reviewer memory BLOCK or PASS role_message notices.",
+  "conditions": [
+    "handle_pipeline_block_message verifies canonical task JSON memoryReviewState (findingsRemain=True, non-empty sealed remainingFindingIds, exact candidate and live memory tree SHAs, replay protection).",
+    "_check_review_round_budget enforces orchestration.loops.defaults.maxRounds plus additionalRounds without hardcoded caps or replacement resets.",
+    "spawn_pipeline_execution and execute_pipeline_receipt forward and verify immutable repairVerdictPath and repairVerdictSha256 under the shared writer lease while recording cumulative roundHistory."
+  ],
+  "exclusions": [],
+  "id": "INV-JFZFKH",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_review_repair.py::CurationPipelineReviewRepairTests::test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+      ],
+      "path": "l5-handoff.json"
+    },
+    "handoffEntry": "261210-GCP-L5-C2",
+    "leaf": "261210-GCP-L5",
+    "task": "261210-GCP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Guided-pipeline Curator seats authenticate Reviewer BLOCK role_message triggers strictly against canonical memoryReviewState (rejecting stale tree, zero actionable remainingFindingIds, or replay), honor AR's existing review-round budget (orchestration.loops.defaults.maxRounds + additionalRounds without hardcoded cap or replacement reset), and spawn _curate-execution --repair-verdict under the same PID-triple and positive release-byte protocol.",
+  "supersedes": [],
+  "title": "Canonical Reviewer BLOCK auth, round budget, and repair spawn",
+  "writer": {
+    "at": "2026-12-13T18:03:25+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L5",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121315-0002-4000-8000-261210000001",
+    "task": "261210-GCP"
+  }
+}

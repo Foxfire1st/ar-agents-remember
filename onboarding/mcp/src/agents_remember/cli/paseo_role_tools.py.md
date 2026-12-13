@@ -37,7 +37,7 @@ Only the leaf’s owning Manager may call `start_leaf_set`; the ordinary caller 
 
 `role_message_limit` reloads effective settings and `send_role_message` applies the shared text refusal. Only after recipient resolution succeeds does the ordinary prologue collect reports, locate the recipient, file the message and dispatch locally. An unfinished-start resolution instead returns through `_hold_for_unresolved` before report collection and `_file_message`; its `_MessageSend` has no filed identity, so this branch does not establish a retained body/attachment file or file/hash wake pointer. That implementation gap does not weaken the normative filing obligation.
 
-`_deliver_or_hold` preserves held-message ordering. Its unheld branch enters facade-local `_deliver`, admits Investigator capacity before native send/resume, waits outside the lock and invokes the imported long-reply helper only when `filed` exists. `_held_then_delivered` merges `wait_for_turn` directly without that helper, so a successful held drain does not establish the ordinary character-cut/full-reply-file guarantee. The local capacity refusal is caught by the prologue and retains the filed refusal record; `role_message_delivery` holds no private delivery dispatcher to contrast it with. These are source-attribution limits for Owner/Worker disposition, not a new runtime result, waiver or CODE repair. Body/attachments travel as a file/hash line only on branches whose filed identity exists.
+`_deliver_or_hold` preserves held-message ordering, holding behind any open `heldStoreMigration` (`has_pending_migration(located[1])`) as well as existing waiting rows. Its unheld branch enters facade-local `_deliver`, admits Investigator capacity before native send/resume, waits outside the lock and invokes the imported long-reply helper only when `filed` exists. `_hold_for_seat` delegates post-drain answer construction (`_MessageSend`, `answer_post_drain_hold`, `held_then_delivered`, `name_replacement`, `held_readback`, `held_refusal`) to `cli/role_held_answers.py` (where `held_then_delivered` merges `wait_for_turn` directly without `_file_long_reply`, so a successful held drain does not establish the ordinary character-cut/full-reply-file guarantee). `_refusal_answer` attaches `held_readback` for `"seat-lost"` as well as `"recipient-archived"` and `"recipient-not-found"`. The local capacity refusal is caught by the prologue and retains the filed refusal record; `role_message_delivery` holds no private delivery dispatcher to contrast it with. These are source-attribution limits for Owner/Worker disposition, not a new runtime result, waiver or CODE repair. Body/attachments travel as a file/hash line only on branches whose filed identity exists.
 
 `role_message_delivery` is the selected shared library for file preparation/storage, links, text refusal, successor naming and long-reply filing; its remaining recipient-resolution helpers are not this public call path. The prologue's shared archived answer can name a known live successor, while local resume/refusal constructors preserve their own explicit recovery boundaries. No-runtime/host-unreachable advice, actual-parent-ID questions and ordinary role/task returns remain separate; no remedy unarchives an old agent.
 
@@ -47,7 +47,7 @@ Caller binding, recipient resolution and role starts live in `paseo_role_caller.
 
 Before a native send, `_deliver` reads the host's own activity record through `agent_in_turn`. When that record says the recipient is in a turn the message is not sent: the refusal is `recipient-busy` with `holdReason` `recipient-in-turn`, and the caller holds it under the held-store owner. The bridge makes the second read at the moment of the send and answers `busy` for any provider it does not know to take a steer, so every such message is held rather than sent into the turn.
 
-A delivery that carried held messages answers `ok` with `status` `accepted`, carries no `turnId`, and when the delivery opened a held seat applies `role_deferred_held.opened_held_seat_answer` so `recipientAgentId` names the live opened agent ID (including after a single BUG-R51 retry) and `bindingConfirmation` is propagated onto `RoleMessageResponse`; the turn id stays available to a caller that waits. A send the host did not answer is held with `host-unreachable` and the answer says the message is held, not lost. `_name_replacement` reports a replaced running turn on both answer paths: `taken` is `replaced` and the warning states plainly that the runtime replaced the recipient's turn to take the message, and that the turn did not continue because it was cancelled.
+A delivery that carried held messages answers `ok` with `status` `accepted`, carries no `turnId`, and when the delivery opened a held seat applies `role_deferred_held.opened_held_seat_answer` (via `cli/role_held_answers.py`) so `recipientAgentId` names the live opened agent ID (including after a single BUG-R51 retry) and `bindingConfirmation` is propagated onto `RoleMessageResponse`; the turn id stays available to a caller that waits. A send the host did not answer is held with `host-unreachable` and the answer says the message is held, not lost. `role_held_answers.name_replacement` (aliased locally as `_name_replacement`) reports a replaced running turn on both answer paths: `taken` is `replaced` and the warning states plainly that the runtime replaced the recipient's turn to take the message, and that the turn did not continue because it was cancelled.
 
 ## Feature passthrough, choice metadata and message-time collection
 
@@ -64,6 +64,9 @@ _start_role carries call.step_up into the typed RoleDispatchRequest beside uncha
 _started delegates receipt-based answer projection to role_start_answer.started_answer. Running/held/unknown/refused meanings and report paths remain receipt-derived; the extracted answer adds observed step-up disclosure and conditional same-request recovery advice for an empty retryable successor. Plugin role-facts publication is not an answer-side effect: the receipt-aware launch/resume owners publish before their host call, best effort and separately from host execution.
 
 The role-message facade, native held ordering, recipient identity, parent containment, scope-sensitive revival and report collection are unchanged by this extraction. This module is not an independent review or task-acceptance owner.
+
+
+`send_role_message` invokes `_maybe_handle_pipeline_message` before unfinished-start holds, pre-flighting held guided-pipeline Curator wakes with `preflight_held_pipeline_intake` and routing non-held pipeline messages to `handle_pipeline_role_message`. `_deliver_or_hold` skips Paseo provider-limit holds for guided-pipeline seats, and `_answer_finished_hold` turns `outcome == 'open-failed'` into a `host-unreachable` refusal.
 
 ## Evidence
 
@@ -83,12 +86,6 @@ The role-message facade, native held ordering, recipient identity, parent contai
 - Checks live taskless-role ambiguity reports IDs and sends no message. [7]
 
 - Exceeding 24 reads refuses and discloses list cut rather than selecting newest agent. [8]
-
-- Prepared launch and receipt-aware resume publish role facts before their host call. The answer builder projects the saved receipt. Best-effort publication establishes no plug-in consumption. [18]
-
-
-
-
 
 ## Preparation Answer
 
@@ -137,7 +134,8 @@ Architect, Orchestrator and Manager may start Investigator only within their adm
 - Unheld native dispatch owns capacity/send/resume and invokes shared long-reply filing after its wait. [13]
 
 
-- Upstream held-message ordering is decided before native send (bypassing pre-open provider-limit holds for uncreated deferred held seats and propagating live `recipientAgentId` and `bindingConfirmation` on held-seat open); permission holding never answers a prompt. [14]
+- Upstream held-message ordering (`_deliver_or_hold`, `_hold_for_seat`, `_refusal_answer`) holds behind pending store migrations, bypasses pre-open provider-limit holds for deferred held seats, delegates post-drain responses to `role_held_answers.answer_post_drain_hold`, and attaches readback on `seat-lost`. [14]
+
 
 
 
@@ -159,12 +157,8 @@ Architect, Orchestrator and Manager may start Investigator only within their adm
 - Readback, provenance and retry advice are extracted without changing receipt identity. [17]
 
 
-
-
-
-
-
 - Prepared launch and receipt-aware resume publish role facts before their host call. The answer builder projects the saved receipt. Best-effort publication establishes no plug-in consumption. [18]
+
 
 
 
@@ -178,7 +172,6 @@ Architect, Orchestrator and Manager may start Investigator only within their adm
 - The start path's own override rule, now owned by the caller-harness module. [19]
 
 - The extracted answer owner derives second-copy status from the applied task-server flag and recorded exclusion. [16]
-- The start carries the client harness; configured-host choices are checked before dispatch, while a cold root defers binding and validation until after preparation. [20]
 
 
 

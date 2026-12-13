@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "92d66d103c5ea915238eb0f36c91fbcb9fa792a2",
+        "blob": "613f80125dc184c289bb2e68884f195b921d25bc",
         "content": "sha256:f8a25b7d9654be043a277deeec68c505e819b79869244af69727331d700d5984",
         "locator": {
-          "end": 303,
+          "end": 310,
           "kind": "line_range",
-          "start": 281
+          "start": 288
         }
       },
       "id": "RLZ-4HET4N",
@@ -23,12 +23,12 @@
   ],
   "references": {
     "1": {
-      "note": "The host guide states the native refusal, ACP route and the distinct installed witness.\n\nAnchor: \"docs/host.md\"",
+      "note": "The host guide states the curate `host_seat` usage, native Antigravity refusal, ACP route and the distinct installed witness.",
       "targets": [
         {
           "anchor": {
-            "blob": "92d66d103c5ea915238eb0f36c91fbcb9fa792a2",
-            "content": "sha256:7549bc1372a1b68802e9d1f1b175c086d7b827e64f43a022ec9df818e962de12",
+            "blob": "613f80125dc184c289bb2e68884f195b921d25bc",
+            "content": "sha256:44cd41a474e09889a5ba5e6602e914d7ec4bbe6f08593f55a26e9e4a065a227e",
             "locator": {
               "kind": "file"
             }

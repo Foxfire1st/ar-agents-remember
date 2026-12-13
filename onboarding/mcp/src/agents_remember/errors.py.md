@@ -75,6 +75,8 @@ No additional source change is performed by this documentation pass.
 
 `StateConversionError` reports an inadmissible input or a conversion failure that left the memory unchanged. Publication failures with unresolved restoration use a different error so the caller knows which paths need attention.
 
+`CurationBackendError` (subclass of `AgentsRememberError`) reports a curated-pipeline backend configuration or construction refusal (such as a missing or unsupported profile, an empty named `apiKeyEnv` variable, or a forbidden scratch root inside a workspace/worktree). It names the wrong configuration fact and never prints a secret value; failed model calls are reported via `LLMCallResult` rather than raising this error.
+
 ## Evidence
 
 ### Docs References
@@ -155,5 +157,11 @@ No cross-repository evidence is required for these file-local claims.
 
 - **The retention owner's typed failure, whose status distinguishes a ref the record never held, a ref that has moved and a ref that could not be deleted.**  Anchor: `CodeObjectRetentionError` [18]
 
+
 - The tokenizer vocabulary and the grammar an install cannot supply: the counter's missing vendored vocabulary and a citation check's missing grammar, each raised rather than downloaded or approximated.** Current anchors: `TokenizerVocabularyError`, `GrammarUnavailableError`. The earlier `ConversationCompositionError`, `HarnessAdapterDisconnectedError` and `NativeHistoryLimitExceeded` names are historical, not classes in this source. [5]
-- The shared named host failure and its code/step/message/detail fields. [24]
+
+
+- The shared named host failure and its code/step/message/detail fields. Anchor: `PaseoRuntimeFailure` [24]
+
+
+- `CurationBackendError` is the typed configuration/construction refusal for curated-pipeline backends, distinct from per-call `LLMCallResult` failures. [26]

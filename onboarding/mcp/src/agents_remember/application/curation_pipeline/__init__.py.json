@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Package marker for the curated-pipeline application subpackage.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "82bac7028f2f5d90e94e92e4a5ef6a099f35e8fa",
+            "content": "sha256:30544e7f1e87ead2d5bf089b8c8261b3f744044b20598e0210facc89f12ddcfd",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

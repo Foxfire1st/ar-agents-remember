@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans role_held_reconcile.py and role_held_messages.py, is guarded by TestGuidedPipelineHeldGuards::test_guided_pipeline_held_guards, and prevents Paseo host probing, ordinary retry adoption, or running-status clobbering on non-Paseo guided-pipeline Curator receipts."
+  },
+  "applicability": "Guided-pipeline Curator receipts traversing Paseo held-seat reconciliation, ordinary retry adoption, and opened-drain receipt updates in role_held_reconcile.py and role_held_messages.py.",
+  "conditions": [
+    "reconcile_unresolved_held_open returns None immediately for guided-pipeline receipts without calling host_port().read_seat.",
+    "_pending_ordinary_retry_target returns None for guided-pipeline receipts so crashed ordinary retry reconciliation never adopts them as Paseo retry seats.",
+    "_apply_drain_result on an opened drain records ended lines and recounts waiting messages without overwriting a guided-pipeline receipt's status, detail, hostAgentExists, or openedHeldAt with Paseo running state."
+  ],
+  "exclusions": [
+    "Ordinary Paseo-hosted deferred held seats, which retain unresolved held-open reconciliation, pending ordinary retry adoption, and running-status promotion on opened drains.",
+    "Guided-pipeline held-seat opening dispatch in role_held_opening.py and archival settlement in role_launch_archive.py."
+  ],
+  "id": "INV-XTCCWY",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_deferred_held_seat.py::TestGuidedPipelineHeldGuards::test_guided_pipeline_held_guards"
+      ],
+      "path": "261210-GCP-L6-curation"
+    },
+    "handoffEntry": "L6-R2",
+    "leaf": "261210-GCP-L6",
+    "task": "261210-GCP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Guided-pipeline Curator receipts bypass Paseo unresolved held-open probing, ordinary pending-retry adoption, and Paseo running-status promotion on opened drains.",
+  "supersedes": [],
+  "title": "Guided-pipeline receipts bypass Paseo reconcile, retry, and status promotion",
+  "writer": {
+    "at": "2026-12-13T19:47:02+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L6",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121318-0003-4000-8000-261210000006",
+    "task": "261210-GCP"
+  }
+}

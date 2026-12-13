@@ -7,6 +7,21 @@
     "task": "261204-CUR-L2",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/reference/knowledge-system.md",
+        "note": "Update L136-138 to include WKN-/DPD- record prefixes and DEFERRAL_RECORD_DISPOSITIONS, and update L251-257 to include consolidation_target, then confirm DPD-TXRND9."
+      },
+      "createdAt": "2026-12-12T10:11:09.337257Z",
+      "createdByLeaf": "261210-GCP-L3",
+      "fileBlob": "985e0b978a2fb0ad458540b2841fd2f0f72e8c97",
+      "id": "DFR-QMTK4Y",
+      "owner": "261210-GCP-L3",
+      "passage": "docs/reference/knowledge-system.md lines 136-138 (record row kinds omitting WKN-/DPD- prefixes and DEFERRAL_RECORD_DISPOSITIONS) and lines 251-257 (worklist item kinds omitting 15th kind consolidation_target)",
+      "reason": "261210-GCP-L3 made no edits to docs/reference/knowledge-system.md; whole-document OM-6 audit found pre-base contradictions at L136-138 against history.py:139-145,511-522,566-598 (missing WKN-/DPD- prefixes and deferred/re_deferred/deferral_lifted dispositions) and L251-257 (missing consolidation_target worklist kind), so confirmation is replaced with a deferral-only write."
+    }
+  ],
   "document": "docs/reference/knowledge-system.md",
   "id": "DPD-TXRND9",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 28,
+  "revision": 29,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -462,14 +477,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-05T06:46:48+01:00",
+    "at": "2026-12-12T11:11:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L2",
+    "leaf": "261210-GCP-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
-    "task": "261204-CUR"
+    "seat": "26121203-0001-4000-8000-261212000002",
+    "task": "261210-GCP"
   }
 }

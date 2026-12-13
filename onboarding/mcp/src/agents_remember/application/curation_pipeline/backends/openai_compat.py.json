@@ -1,0 +1,95 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/openai_compat.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
+        "content": "sha256:30c220881915bce2c4ed478d75f098ffa3d852f1ac7b85dee54247bc75350ef4",
+        "locator": {
+          "kind": "symbol",
+          "name": "OpenAICompatBackend._payload"
+        }
+      },
+      "id": "RLZ-KS0F0Z",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "E-BP59VR",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Merges extra_body under core keys and honours profile.max_tokens when request.max_tokens is None.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
+        "content": "sha256:8d0e55f5d2b0d1429a7c3d7200ef3ac7e7a36605670fa8550e0cd9bab88ac2aa",
+        "locator": {
+          "kind": "symbol",
+          "name": "OpenAICompatBackend._status_error"
+        }
+      },
+      "id": "RLZ-NRDBBZ",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F06+F07+F09",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Redacts the API key from the full response body before truncating to 400 characters so secrets straddling the truncation boundary cannot leak.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
+        "content": "sha256:16f1c49ac27e417b0ecc5ec30156eb9b7b740a7f4baea1b65d680275fb8df744",
+        "locator": {
+          "kind": "symbol",
+          "name": "OpenAICompatBackend.complete_json"
+        }
+      },
+      "id": "RLZ-P1XW3Z",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "E-BP59VR",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Runs check_request_budget fail-closed before HTTP send and parses replies via extract_json.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
+        "content": "sha256:b138fda0c4eb69df8c77d0c1321a7ab869e43044df4b0d5b074aabc332cb93cb",
+        "locator": {
+          "kind": "symbol",
+          "name": "OpenAICompatBackend.prompt_budget"
+        }
+      },
+      "id": "RLZ-PVM1Q7",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "E-BP59VR",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Delegates to compute_prompt_budget with overhead_tokens=0 and required max_context.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`OpenAICompatBackend` enforces fail-closed `prompt_budget()` and `check_request_budget`, honours `profile.max_tokens`, sends 2-tier chat-completions payloads, redacts API keys before response truncation, converts `InvalidURL` and non-2xx responses into structured failures, and reads two-tier cache telemetry.\n\nAnchor: `OpenAICompatBackend`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
+            "content": "sha256:0c31ddaa68f765d5de30a4a4b77c51b20b08430536bbb570ed4b9a7bea2ea578",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,3295 @@
+{
+  "closed": true,
+  "leaf": "261210-GCP-L5",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-13T18:23:44+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261210-GCP-L5",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26121315-0002-4000-8000-261210000001",
+      "task": "261210-GCP"
+    },
+    "reviewer": {
+      "at": "2026-12-13T18:23:44+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261210-GCP-L5",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26121315-0003-4000-8000-261210000001",
+      "task": "261210-GCP"
+    },
+    "round": 2,
+    "tree": "03fe3345c5d50a921357f16e6c8d060a457eda02",
+    "verdictRef": "notes/reports/reviewer/26121315-0003-4000-8000-261210000001/role-launch/261210-GCP-L5-memory-review-verdict.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:a19cbe6e3e39ede98feca0b1361d96ccf4bb78f354a9d9b9e940ffdfb5582170",
+            "locator": {
+              "end": 33,
+              "kind": "line_range",
+              "start": 30
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
+            "content": "sha256:1c6da86f0d9459b45a3988d785735feb15c0d38559ca254499a83b7fff6cbecf",
+            "locator": {
+              "end": 33,
+              "kind": "line_range",
+              "start": 30
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-EEEG4W"
+        },
+        {
+          "after": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:17612e6b8a719151f91dfb2bb890207b34b278441d977c0803ff517b77db16e8",
+            "locator": {
+              "end": 33,
+              "kind": "line_range",
+              "start": 33
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
+            "content": "sha256:8319fbe0df13088ed578420e2470da01a84d2d4ad567e26498810c2cf2f1fc65",
+            "locator": {
+              "end": 33,
+              "kind": "line_range",
+              "start": 33
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-PDP66S"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-09ZC74",
+      "items": [
+        "sha256:b812188ad123c3456731684514233031bb4e16328fe0e40faa30f631c0f08a7a"
+      ],
+      "reason": "Verified INV-5TKYXM against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 4,
+      "subject": "INV-5TKYXM"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+            "content": "sha256:fc1f172ea10a162b2853f55fc4ccc133de619b8eba373e2d9ba4bb55d2921715",
+            "locator": {
+              "end": 38,
+              "kind": "line_range",
+              "start": 38
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/review.md"
+          },
+          "before": {
+            "blob": "a1f679d7e4a74886a85d0cceb49f427a011ae40a",
+            "content": "sha256:ee123e037bf214f31fb1e6a983269a761ba4eaaca595f40fb2209435f79d082e",
+            "locator": {
+              "end": 38,
+              "kind": "line_range",
+              "start": 38
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/review.md"
+          },
+          "id": "RLZ-4KB0MB"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0B4RR5",
+      "items": [
+        "sha256:8e46ed02b3a113a90b66838fa2a3c2cda941afc86c1f3bb3b4c4e6bea5708f8d"
+      ],
+      "reason": "Verified INV-8SBKWP against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 1,
+      "subject": "INV-8SBKWP"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0MZF7Z",
+      "items": [
+        "sha256:699c271202cf08ab8e9d288ef72781af226bd0fe94b3ef5a98bd58afbe9d7316"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/batching.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:699c271202cf08ab8e9d288ef72781af226bd0fe94b3ef5a98bd58afbe9d7316"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:caa6e71283697d0f00e695e140786b6a766d742b969d0000fe40967407d2e04e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:07ad8dd7b7321f81fc37f3cf1eb559a6d3ebb5f7e63c8d960f83cc02da3b216a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-VT0A1C"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1EVW56",
+      "items": [
+        "sha256:01d6749b4f95453f0234b294e8f8286e48b958231dd3ae78255fe9885edcd366"
+      ],
+      "reason": "Verified INV-QZW2X2 against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 4,
+      "subject": "INV-QZW2X2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1MQXSZ",
+      "items": [
+        "sha256:eaa84475644f8464896e95438ebbb086dc909d79ac5613d76ae4928804efc301"
+      ],
+      "reason": "Updated onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "6d892f71410c61a7b3a67ffbce3a3891f96c7729",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
+            "content": "sha256:c5276bd2016cd3cbfaea8f14b92e7f88e991389105a8702d4e2297ad0b40c614",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/curate_execution.py"
+          },
+          "before": {
+            "blob": "f146c16d06aad86f6d4ba4d4908d72fc1ec8251c",
+            "content": "sha256:65be18e720be0fac69340aeffd613a8b9e253b0ce4ec81d0457bcaa1526c76e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/curate_execution.py"
+          },
+          "id": "RLZ-480YSV"
+        },
+        {
+          "after": {
+            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "content": "sha256:02949f78b96607a79d3909852eccd9cc14a1377ef79e4b62c77d68b4c75b1637",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn_pipeline_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+          },
+          "before": {
+            "blob": "034131124fa4c0964ea040bd43c35e11138d3f0c",
+            "content": "sha256:b3a6810ac0e74cdbca72323b154263c65aaac65da469e3bacfc1a349d1db0601",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn_pipeline_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+          },
+          "id": "RLZ-WPNEYK"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-27T148",
+      "items": [
+        "sha256:28ab15ab8db929e32368a09622ba4859d5bcf136eccef4343116b23fd90ab3f5"
+      ],
+      "reason": "Updated INV-XQVGGW exclusions (revision 1 -> 2) per L5-M1-F02 to remove the stale 'deferred to 261210-GCP-L5' claim now that L5 shipped scoped Reviewer MF-* finding repair loop automation on execute_pipeline_receipt and spawn_pipeline_execution, pointing explicitly to INV-K478W9, INV-JFZFKH, and INV-AJHPRF in FAM-Q20PAQ.",
+      "revision": 2,
+      "subject": "INV-XQVGGW"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-2RW7RA",
+      "items": [
+        "sha256:60874d439ebad73f7b972945b543b4a4d4c6183ee2faf155e3880230ea5517ec"
+      ],
+      "reason": "Confirmed CONTRIBUTING.md at revision 63 after L5 added two unit-regression test modules; 7-lane manifest and lifecycle catalog claims remain accurate.",
+      "revision": 63,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3AE0MP",
+      "items": [
+        "sha256:b0abbeee627eaab44da4ece6a5955f6db1f6f22b91909c64e92bf5cd6aa185f8"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2_relations_validation.py card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "bbc3e23d24a6bdda906af5cf83273ef769d51546",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2_relations_validation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2_relations_validation.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:c937de39481f82d8abb2345092e2bf3c1e0bd73dde23c27fe09f6595d19f9215",
+            "locator": {
+              "end": 36,
+              "kind": "line_range",
+              "start": 33
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
+            "content": "sha256:5c775112c5ae06c36008f00192ef1c2736fc53afeaac36275e80bb0508a82fd4",
+            "locator": {
+              "end": 36,
+              "kind": "line_range",
+              "start": 33
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-K60P42"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3FHE9P",
+      "items": [
+        "sha256:2d05a06bf77a2ca276b0e359c1d4d579eb6d34ffd55e434251ffb82b4a307861"
+      ],
+      "reason": "Verified INV-RKGNF8 against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 1,
+      "subject": "INV-RKGNF8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3GXTW9",
+      "items": [
+        "sha256:07efcc6cdce9c3447d196f313da373f0237831a54a109432eaffc236095dde4d"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/stage2_relations_validation.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:07efcc6cdce9c3447d196f313da373f0237831a54a109432eaffc236095dde4d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-42A86X",
+      "items": [
+        "sha256:31f79532f84bd120bcbcf963b5a88aaffca0cd9c0e906674883aae1f173d7ddb"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:31f79532f84bd120bcbcf963b5a88aaffca0cd9c0e906674883aae1f173d7ddb"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-43Z3Y7",
+      "items": [
+        "sha256:a7fe212be6f8bbf9bf4004534f241e85b6a3e7c39d437b2b27fec3c03da6c13d"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:a7fe212be6f8bbf9bf4004534f241e85b6a3e7c39d437b2b27fec3c03da6c13d"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-45BFP0",
+      "items": [
+        "sha256:cb9f4e48fa2e18f34772061474a763d44c45679fbcbde4922af1a7d0eccca65d"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/cli/role_pipeline_intake.py card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "7c8d2be636143483b9c1ef18ed5eb461e379cdd8",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_intake.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7E3JNX",
+          "revision": 1
+        },
+        {
+          "id": "INV-QN22D9",
+          "revision": 1
+        },
+        {
+          "id": "INV-RKGNF8",
+          "revision": 1
+        },
+        {
+          "id": "INV-V7M37D",
+          "revision": 5
+        },
+        {
+          "id": "INV-W24J6Q",
+          "revision": 2
+        },
+        {
+          "id": "INV-W58B84",
+          "revision": 4
+        },
+        {
+          "id": "INV-ZNJ14G",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-4HGF1S",
+      "items": [
+        "sha256:312bd7af4c7e3c7f31d1d6bba6f0f93f6445010a75a4c43652af65f3a857eb89"
+      ],
+      "reason": "Re-examined all members of FAM-83BTBD; L5 changes (3.5.0 bump, two new test modules, capsule budget refresh, and one-sentence guided-pipeline Curator seat skill clarifications) preserve the family's existing joint guarantee without change.",
+      "revision": 5,
+      "subject": "FAM-83BTBD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4PW61V",
+      "items": [
+        "sha256:d24c38899a9ed0ba98638cfeee79687b07a1c414bc74c3a3228d6d886139a325"
+      ],
+      "reason": "Created source-verified onboarding card and sidecar for new L5 file mcp/src/agents_remember/application/curation_pipeline/stage3_review_repair.py.",
+      "sources": [
+        {
+          "blob": "7b23a9b99dc55f8d49016f31fb0ce6a0d9ad11aa",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_review_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3_review_repair.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4WAGAR",
+      "items": [
+        "sha256:4fc78037173fac5d12facbcda1d8d7ebc7d7007fadeee75b43fda00f6b3fb60e"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:4fc78037173fac5d12facbcda1d8d7ebc7d7007fadeee75b43fda00f6b3fb60e"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-04TFQ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-5MFB9S",
+          "revision": 2
+        },
+        {
+          "id": "INV-BPDGMZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-BT54AJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-D5BANQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-ET2ZX0",
+          "revision": 1
+        },
+        {
+          "id": "INV-JV7S6Y",
+          "revision": 6
+        },
+        {
+          "id": "INV-S2G66K",
+          "revision": 1
+        },
+        {
+          "id": "INV-VD1BVN",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-58Q637",
+      "items": [
+        "sha256:067d12adb8335b3ffc6b538e94f96c65354f69a662af8ef00bc9d3c0733a71fb"
+      ],
+      "reason": "Re-examined all members of FAM-N6S3XT; L5 changes (3.5.0 bump, two new test modules, capsule budget refresh, and one-sentence guided-pipeline Curator seat skill clarifications) preserve the family's existing joint guarantee without change.",
+      "revision": 6,
+      "subject": "FAM-N6S3XT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
+            "content": "sha256:cad3de3fafd07985034fab42a4ec5b4546b056a138d79d3d8fb31aa0d746befd",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "6a390f583e5e5011ed0b163749e9eb8fec71ccfd",
+            "content": "sha256:7e614615dba81f83fed854795a5715d28b860f5a86d0550b0d540d35f47b892e",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-7M3P2R"
+        },
+        {
+          "after": {
+            "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
+            "content": "sha256:e4f462093c216a27fd6d4b43858c0657228e9ae48673f5438b2c060319b44592",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
+            "content": "sha256:df1ca40da432d805e4ad80e7cf5c0ab9ac84a431b97f11145f95dbe89ec01f6b",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-A4TZZ0"
+        },
+        {
+          "after": {
+            "blob": "d240b56590af44bf831d40c8e1117278a9915f95",
+            "content": "sha256:9044f71936fc3cac7aff56dd3ea9e766f7371751bff9b0877d78776b29c9b627",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "before": {
+            "blob": "a5112823feba882e01a74816967b4fcd517f8865",
+            "content": "sha256:e35db5efb19ea1afd03fc1f4a52f22b649ae77bd299b043093edc25607833906",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "id": "RLZ-YGKGJR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5AF426",
+      "items": [
+        "sha256:f563c158c6ddf6861adf6102fcc592b7a2e050b9f15d1bb5836b84f41ca7204b"
+      ],
+      "reason": "Verified INV-BQFZCR against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 4,
+      "subject": "INV-BQFZCR"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5CV0CB",
+      "items": [
+        "sha256:6094f9f2a87248a2b1e438303bd6a1ec49449e8e3e556b56c8cfeb3343463873"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/batching.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:6094f9f2a87248a2b1e438303bd6a1ec49449e8e3e556b56c8cfeb3343463873"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5MNA2X",
+      "items": [
+        "sha256:ddc3c543e52f11ece20b5bbf793facccd098149272ed7d332da12c9dd9bc24e8"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:ddc3c543e52f11ece20b5bbf793facccd098149272ed7d332da12c9dd9bc24e8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:5770bb8aa601f579483e9ef4ee36fa41dacdddb98d4381d70e18822b21905297",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+            "content": "sha256:7ddd56a84c161c0f8d55bbb22e54c17e94ef223d3a0460a5a85d76ed3e069934",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-ZN9615"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5P1QWE",
+      "items": [
+        "sha256:1684c0787a51548a5d69e02016ed2111f269d484f2a0e07ec215e24e9cb649e8"
+      ],
+      "reason": "Verified INV-GWA6VR against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 1,
+      "subject": "INV-GWA6VR"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:eaa3aba54728ba946e5004ea3c1e82600d34a96d5124d72864aed7c390617a87",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+            "content": "sha256:4ec9be6fc55690389876974999a82f1c7962fc7152a58f86160c263dff90fae5",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-JFZ5WP"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6102JQ",
+      "items": [
+        "sha256:63dd5c5824991d119306ea18a6ac5ec794131e0bdcca9f33a7700c33cc7dd979"
+      ],
+      "reason": "Verified INV-7VZRZW against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 2,
+      "subject": "INV-7VZRZW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-622713",
+      "items": [
+        "sha256:6ece9909d81fca632ad329b34ccff46d39f9dede3c8fdf141ef37fcd92279ba8"
+      ],
+      "reason": "Updated onboarding:mcp/tests/overview card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "559bbeb50b0aecaaa329b97805dfa8743778ea2f",
+          "path": "mcp/tests/curation_pipeline_repair_fixtures.py"
+        },
+        {
+          "blob": "00fbdbd36c3bc711b56eb59a2e725e1b63f2d0b6",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "87aa06ece86fb831f454e658f497c589c0f49e87",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "56843d21bf29cc0aecb7913d78f68e6867ad119f",
+          "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+        },
+        {
+          "blob": "41606263ad509e6b87d9dace5d3affc3a200e3dd",
+          "path": "mcp/tests/test_curation_pipeline_scoped_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-63XSBG",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "Updated onboarding:mcp/pyproject.toml card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
+            "content": "sha256:0dd463b46c694c426cd714c5e7198e536009dc4d647b84a2df9ee44f8707b21f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "6a390f583e5e5011ed0b163749e9eb8fec71ccfd",
+            "content": "sha256:68f5b91e07817acdeb8846289645d8347d3d26e38c508d04ec85af77b36365dc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
+            "content": "sha256:f2529e436399b5d07b843f9900dc02717cee05ccfac6b321ef5ce92ce930bc31",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
+            "content": "sha256:908a5c59caf4cebcf89ce0d5414b07301e1fb2623466a17d21916144a1e6bbea",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6ZZ2FK",
+      "items": [
+        "sha256:9e8884726b983f945cde9fcbf52f780c15973adff9f9f064ed2031f0b2848093"
+      ],
+      "reason": "Verified INV-41H1CS against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+            "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
+            "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-8QRPKW"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-73TZD1",
+      "items": [
+        "sha256:0c07af9fb474c28b4692488bd783047a54c9e3a0a3343848f407f6c08f994b26"
+      ],
+      "reason": "Verified INV-P8F6BT against frozen L5 candidate tree; its statement and conditions remain true unchanged after post-sync re-anchoring of RLZ-8QRPKW.",
+      "revision": 1,
+      "subject": "INV-P8F6BT"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7E002P",
+      "items": [
+        "sha256:d43776989f6bd703b7c964d3a5f6cd86d08ed926a1324241c146ce4167d6fe00"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:d43776989f6bd703b7c964d3a5f6cd86d08ed926a1324241c146ce4167d6fe00"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-7E57RR",
+      "items": [
+        "sha256:7eb92b4697d0d617ad8133f7e7c28949bd79535b8565f2351ea6a9689417823e"
+      ],
+      "reason": "Verified README.md Status section updated to 3.5.0 matching pyproject.toml, version.py, and uv.lock; all other claims remain accurate.",
+      "revision": 35,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7K7X4S",
+      "items": [
+        "sha256:0234f4ed66e0a0a28eedb22eff864d0389a5e653fe8133dc9e2833ecfe6f9964",
+        "sha256:1dea039707876da01903d0c92a19195384c54b2af86c5921ea51617e9632438a",
+        "sha256:8f76190d6cbeea92fdeac06144a9b44c9177372bcf6e88a29a28fcc12958df50"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/config.py card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "3f2efdd67622132e1343ff09c8d9ca445f8010ad",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/config.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/config.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "examined": [
+        {
+          "id": "INV-C9SY1X",
+          "revision": 1
+        },
+        {
+          "id": "INV-EMEW6K",
+          "revision": 2
+        },
+        {
+          "id": "INV-GKNF5W",
+          "revision": 1
+        },
+        {
+          "id": "INV-HFREW1",
+          "revision": 2
+        },
+        {
+          "id": "INV-P8F6BT",
+          "revision": 1
+        },
+        {
+          "id": "INV-XJJ3NX",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZKEF8F",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZKV9B3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-7PGMVM",
+      "items": [],
+      "reason": "Clarified FAM-QDEPNF guarantee and expanded routes to include kernel/primitives and package_data/paseo_host per GCP-L5@v3 so both pin-only and exclusion-only impact reads surface FAM-QDEPNF alongside INV-ZKEF8F.",
+      "revision": 2,
+      "subject": "FAM-QDEPNF"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:42494704d35cfb8f68d73b8e97c57cdc4529647d0c33c4c7b43ef388d7c91790",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-753KBD"
+        },
+        {
+          "after": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:42494704d35cfb8f68d73b8e97c57cdc4529647d0c33c4c7b43ef388d7c91790",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-KYFQZV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-83861N",
+      "items": [
+        "sha256:b5bb0a6752b8315937bb14c8a5181b7cb7a6c0d31a34a646ff2de233ed807a48"
+      ],
+      "reason": "Verified INV-25E23P against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 1,
+      "subject": "INV-25E23P"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-84RABF",
+      "items": [
+        "sha256:a5752d6b8ac4ebb6a3c85d901fabeff71f80f2c6bc05daa0c9f237f419f991c1"
+      ],
+      "reason": "Updated onboarding:mcp/overview card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
+          "path": "mcp/src/agents_remember/cli/curate_execution.py"
+        },
+        {
+          "blob": "7c8d2be636143483b9c1ef18ed5eb461e379cdd8",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+        },
+        {
+          "blob": "508c9df8fdd357818e7b3b874d2dd15d9c5ab308",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+        },
+        {
+          "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+        },
+        {
+          "blob": "6d892f71410c61a7b3a67ffbce3a3891f96c7729",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/curation.md"
+        },
+        {
+          "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/review.md"
+        },
+        {
+          "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+        },
+        {
+          "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+        },
+        {
+          "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md"
+        },
+        {
+          "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8KRS73",
+      "items": [
+        "sha256:cbb0396ff7cf31d1c71eb1f59d7011f213cbe2368c41eec86bcd72db89e22c93"
+      ],
+      "reason": "Refreshed reconsider_on anchor on DEC-JCDMW3 (revision 15 -> 16) via still_rejected answer to reconsider:DEC-JCDMW3#1; decision remains active with no normative change.",
+      "revision": 16,
+      "subject": "DEC-JCDMW3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8V7BC1",
+      "items": [
+        "sha256:37a39f4d8783a8305249d79721bdb87a966dd91b079dc50c4f5277125f11ab88"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3_rejudge.py card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "9527d5b731997975a89295622e6c14506f1a0ed1",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_rejudge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3_rejudge.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "87aa06ece86fb831f454e658f497c589c0f49e87",
+            "content": "sha256:3aaf26f6a013e2502a6b08af50846059ae7b35b1c2f4442375160d3323a472de",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "948a4e4234e4cfe8724f81ed556d86bcc4b38a9d",
+            "content": "sha256:cbc293935e00a8cce157bbbc100f92a6be90aa7ddbcfe0d36fc6f7f0ec7c35fd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "00fbdbd36c3bc711b56eb59a2e725e1b63f2d0b6",
+            "content": "sha256:2ecaec6157d49025639ed8bc8b8ffe119d1e1f4629ad3e7b5f621cc2d7babd7c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "392e74d045ecada8d3caa58851eb40f5ce257a49",
+            "content": "sha256:2e07cd0a869eb54a3ee837cf5950342175c803b376784ee99a91cbee96d000bb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-95Q2T3",
+      "items": [
+        "sha256:41ec4f6c2976c67e8ae70f6be51935718b8ee4f4d1e13a52d75b0a1d5424df37"
+      ],
+      "reason": "Verified INV-T8672G against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7HBKZR",
+          "revision": 2
+        },
+        {
+          "id": "INV-AF2DN3",
+          "revision": 1
+        },
+        {
+          "id": "INV-AW14ZP",
+          "revision": 1
+        },
+        {
+          "id": "INV-CV3MW4",
+          "revision": 3
+        },
+        {
+          "id": "INV-K76Z77",
+          "revision": 1
+        },
+        {
+          "id": "INV-S9H78W",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-97VA0V",
+      "items": [
+        "sha256:7e486a7272e1909a7ac0c0abe6ef1a92cbb8ea7362e292c4d9b99987734f83b5"
+      ],
+      "reason": "Re-examined all members of FAM-K65H24; L5 changes (3.5.0 bump, two new test modules, capsule budget refresh, and one-sentence guided-pipeline Curator seat skill clarifications) preserve the family's existing joint guarantee without change.",
+      "revision": 3,
+      "subject": "FAM-K65H24"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9REZGD",
+      "items": [
+        "sha256:67b7dc5bb475d024aa216f12f1e98989805dd55ec529d20959b940ef18fe12e1"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/stage3_rejudge.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:67b7dc5bb475d024aa216f12f1e98989805dd55ec529d20959b940ef18fe12e1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9T374B",
+      "items": [
+        "sha256:f26820a076f682a6160fa47707aaff19bc10a47baf96a09a37d6e22ea8d9a6a2"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/stage3_rejudge.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:f26820a076f682a6160fa47707aaff19bc10a47baf96a09a37d6e22ea8d9a6a2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9TPNY4",
+      "items": [
+        "sha256:88c16f66e1fba047d3365896043fa543e375fa3877b52a9fd1bc492a279d5ad1"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:88c16f66e1fba047d3365896043fa543e375fa3877b52a9fd1bc492a279d5ad1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-A3XJSE",
+      "items": [
+        "sha256:a2a510f057885212393b48468fd2949b36ec975bb554a75cb0d40cd5be47378b"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:a2a510f057885212393b48468fd2949b36ec975bb554a75cb0d40cd5be47378b"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ADC543",
+      "items": [
+        "sha256:d1e39b53e0875d785a45ad36115a552841e3b225f3c8a091c490c4c7d69347e1"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/curate_execution.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:d1e39b53e0875d785a45ad36115a552841e3b225f3c8a091c490c4c7d69347e1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:caa6e71283697d0f00e695e140786b6a766d742b969d0000fe40967407d2e04e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:07ad8dd7b7321f81fc37f3cf1eb559a6d3ebb5f7e63c8d960f83cc02da3b216a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-MNQ404"
+        },
+        {
+          "after": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:caa6e71283697d0f00e695e140786b6a766d742b969d0000fe40967407d2e04e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:07ad8dd7b7321f81fc37f3cf1eb559a6d3ebb5f7e63c8d960f83cc02da3b216a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-P956HN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AGZKQG",
+      "items": [
+        "sha256:3f2c224b98c3e56c9b5a09b800fb066c2ab8bfbd5b8e33366bcf8e75f4110422"
+      ],
+      "reason": "Verified INV-K48GZ2 against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 3,
+      "subject": "INV-K48GZ2"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-63Z0MN",
+          "revision": 4
+        },
+        {
+          "id": "INV-NNQR91",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-AV4N64",
+      "items": [
+        "sha256:b4dfa7ecf96d730f9a2f2aa0cb139e4e33f371034d0dc889e118b27ffb8f54e9"
+      ],
+      "reason": "Re-examined all members of FAM-GDXSJG; L5 changes (3.5.0 bump, two new test modules, capsule budget refresh, and one-sentence guided-pipeline Curator seat skill clarifications) preserve the family's existing joint guarantee without change.",
+      "revision": 8,
+      "subject": "FAM-GDXSJG"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AW1ZXR",
+      "items": [
+        "sha256:1255924834fa182d7184b7cff2f0513653f1d5060de00ee6d3295dc744c773ae"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:1255924834fa182d7184b7cff2f0513653f1d5060de00ee6d3295dc744c773ae"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-208SQT",
+          "revision": 2
+        },
+        {
+          "id": "INV-CXEEF4",
+          "revision": 1
+        },
+        {
+          "id": "INV-K5SFG7",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-B1HNPT",
+      "items": [
+        "sha256:6202309a59ac838368f9ad46cc588b147ca3d55c3fdb06ed41ea36ba205ca8ad"
+      ],
+      "reason": "Re-examined all members of FAM-YGXZTQ; L5 changes (3.5.0 bump, two new test modules, capsule budget refresh, and one-sentence guided-pipeline Curator seat skill clarifications) preserve the family's existing joint guarantee without change.",
+      "revision": 1,
+      "subject": "FAM-YGXZTQ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B7WSE8",
+      "items": [
+        "sha256:44cdca81015f8121a8dc4da1ff5237dc41702bedd3ee81716d30ae2fad6c1a9e"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/curate_execution.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:44cdca81015f8121a8dc4da1ff5237dc41702bedd3ee81716d30ae2fad6c1a9e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BB7BX9",
+      "items": [
+        "sha256:6897bb3f6a984c1f51475d19141cc4898dca3b33fa2b89b93046639f2c991000"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:6897bb3f6a984c1f51475d19141cc4898dca3b33fa2b89b93046639f2c991000"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "87aa06ece86fb831f454e658f497c589c0f49e87",
+            "content": "sha256:3aaf26f6a013e2502a6b08af50846059ae7b35b1c2f4442375160d3323a472de",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "948a4e4234e4cfe8724f81ed556d86bcc4b38a9d",
+            "content": "sha256:cbc293935e00a8cce157bbbc100f92a6be90aa7ddbcfe0d36fc6f7f0ec7c35fd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "00fbdbd36c3bc711b56eb59a2e725e1b63f2d0b6",
+            "content": "sha256:2ecaec6157d49025639ed8bc8b8ffe119d1e1f4629ad3e7b5f621cc2d7babd7c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "392e74d045ecada8d3caa58851eb40f5ce257a49",
+            "content": "sha256:2e07cd0a869eb54a3ee837cf5950342175c803b376784ee99a91cbee96d000bb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-BBDCYT",
+      "items": [
+        "sha256:96d205da453ee07e60c4c3a00fcff9a28f7b25bd912ae6e846d78c4e32426366"
+      ],
+      "reason": "Verified INV-1ZKP4R against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BNYRVZ",
+      "items": [
+        "sha256:0c4516db5eebfbe90b475e89d35fc0119dbe0d9bc74d54dd3e2e43a3051013bd"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/curate_execution.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:0c4516db5eebfbe90b475e89d35fc0119dbe0d9bc74d54dd3e2e43a3051013bd"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-C3SR78",
+      "items": [
+        "sha256:590905e9734b3417bade7d7aeb495557ae55470ae719d03aa2d547aa366882ac"
+      ],
+      "reason": "Confirmed docs/design/python-evidence-system.md at revision 51 after L5 test-catalog additions; 7-lane and lifecycle inventory claims remain accurate.",
+      "revision": 51,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C7GRV3",
+      "items": [
+        "sha256:8f76190d6cbeea92fdeac06144a9b44c9177372bcf6e88a29a28fcc12958df50"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/config.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:8f76190d6cbeea92fdeac06144a9b44c9177372bcf6e88a29a28fcc12958df50"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C7NN7F",
+      "items": [
+        "sha256:8f14e0c57f715984ecbd9de0c3a0ec0f5c2bda55f0bfd64532f682c8af16ec33"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:8f14e0c57f715984ecbd9de0c3a0ec0f5c2bda55f0bfd64532f682c8af16ec33"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CT97TS",
+      "items": [
+        "sha256:f618b6a59e4fa5e7a842dbe19216f5fb8de67d4777b75f18b5611664e4f54101"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/orchestrator.py card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DDEGV6",
+      "items": [
+        "sha256:26af6e7c6077d9b77d49aae250eefbea0b37718f6adbe6b7c1ce7694bc069b26"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/tests/curation_pipeline_repair_fixtures.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:26af6e7c6077d9b77d49aae250eefbea0b37718f6adbe6b7c1ce7694bc069b26"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DRGGVZ",
+      "items": [
+        "sha256:780545b5bb02aac68a6c511d1b9812c1a58de3839de19322485c30fa464ef198"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/kernel/primitives/version.py card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "d240b56590af44bf831d40c8e1117278a9915f95",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/version.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DV82SE",
+      "items": [
+        "sha256:9b471727beec0b9c7bd047ca9c5b17e1a6d2b8b4c22234c1cf86838cd57d46d5"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/stage2_relations_validation.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:9b471727beec0b9c7bd047ca9c5b17e1a6d2b8b4c22234c1cf86838cd57d46d5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E5YMXD",
+      "items": [
+        "sha256:f87bf29b8a4ff0a07afb44d5859a9931a86e4982bf179dc26e57b835398dc615"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:f87bf29b8a4ff0a07afb44d5859a9931a86e4982bf179dc26e57b835398dc615"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FFBHP8",
+      "items": [
+        "sha256:629c24d915d728c7a87724b43387cecf3a03ede68e887493c66570f01c02055a"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/curate_execution.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:629c24d915d728c7a87724b43387cecf3a03ede68e887493c66570f01c02055a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FP9A71",
+      "items": [
+        "sha256:385423ae9df9f9f87d841a5de9dfd7015abb3a232a623928cc8e3c1d89f694e1"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/curate_execution.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:385423ae9df9f9f87d841a5de9dfd7015abb3a232a623928cc8e3c1d89f694e1"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 1
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 2
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 3
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 1
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 1
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 1
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 2
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-FS6V5N",
+      "items": [
+        "sha256:8791f20c8f40dbb5b364231443f391860db5b9ef046d6cdefd6f771422bd61bd"
+      ],
+      "reason": "Extended FAM-Q20PAQ with INV-K478W9, INV-JFZFKH, and INV-AJHPRF and refreshed examined member revisions after updating INV-XQVGGW to revision 2 (L5-M1-F02).",
+      "revision": 4,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
+            "content": "sha256:ca698a9a014dbabc89f834740709f97a788b0be0fb8858b6a24e575076d40d3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "before": {
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+            "content": "sha256:95f6d4ef278f82da23620ffc6368f936961343d89df480c3dd71cc00db4cbfb5",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "id": "RLZ-B0HJPE"
+        },
+        {
+          "after": {
+            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "content": "sha256:2737e1daeb331ced4e9b9c3ef0225bf72e986ddf08e814ee6e57742ee1bd90ac",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "before": {
+            "blob": "b5bc9eb62e931b5d279ae5e0dc39b5dcb2745498",
+            "content": "sha256:640a7b2d8ba041cf2539d7f31ae1fae5141c3bf977c288a601328207df32d79c",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "id": "RLZ-R6PF51"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FY95WF",
+      "items": [
+        "sha256:91bb5ef2fc74c19a2bb4719cc4305bcf9fbd17d4202ec95997708da7e71ea03e"
+      ],
+      "reason": "Verified INV-JV7S6Y against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 6,
+      "subject": "INV-JV7S6Y"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GC6F8C",
+      "items": [
+        "sha256:e2f90a2489e248e6000525d9c0f262a4f2b2f4d97c762fa0c981dd22296b307f"
+      ],
+      "reason": "Updated onboarding:skills/l-01-agent-lifecycles/reference/knowledge/commands.md card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+          "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5cc896f7ea160a9a9df9b1aaf4b77466d7f8fead",
+            "content": "sha256:35c4229d3b46a4c347976f45c7e187e80402638763364ab3d309779156c459c8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/settings-json.md"
+          },
+          "before": {
+            "blob": "59612a97a96508fab4dc72e98c0f92f7f3214e96",
+            "content": "sha256:280a4dac7c4fd49dd23173c6b430a2b9e682391b9b6836df57fdf0a3497bad31",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/settings-json.md"
+          },
+          "id": "RLZ-B5AG32"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GPB77K",
+      "items": [
+        "sha256:6ab5af8213a655d0854bc326049acbb07ff9dc2d189a1af2d7ff299171b47b35"
+      ],
+      "reason": "Verified INV-0H5MHX against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-GRVTYS",
+      "items": [
+        "sha256:9cb2012a128aba00463a48146c869080471174e1df97d2994b8a327977d587eb"
+      ],
+      "reason": "Confirmed docs/design/python-pytest-bootstrap.md at revision 68 after L5 added two unit-regression modules; integration-lane claims remain accurate.",
+      "revision": 68,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GYARH2",
+      "items": [
+        "sha256:855f301e76d842106e2bcb6e24cfdbc7fb475d0044c1249f71a9ea2528626de8"
+      ],
+      "reason": "Created source-verified onboarding card and sidecar for new L5 file mcp/tests/test_curation_pipeline_review_repair.py.",
+      "sources": [
+        {
+          "blob": "56843d21bf29cc0aecb7913d78f68e6867ad119f",
+          "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_review_repair.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6d892f71410c61a7b3a67ffbce3a3891f96c7729",
+            "content": "sha256:7da6eef9f4fd91393fd55efb938a8317750692b094a9ac35ae502c4ce73ad287",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "fb271aa12a95e5b4050e36fdc81d2059a2d6bb58",
+            "content": "sha256:fae91d7cd6ccced28fff01fadb0128c690d119e8272963b8068c6b35bd454f8f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9J6CEC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GZV1AG",
+      "items": [
+        "sha256:e197b5bb7edcde010ef415cfdf8073004b81403a06c880858eeaf890b8ab2b03"
+      ],
+      "reason": "Verified INV-EHJV8E against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 1,
+      "subject": "INV-EHJV8E"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:3d369579f06f3eb781652eadd93dcf96b3f5c74ac91d6fcd3836efef8a301748",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:0bfb3727840e5a562e3134f70accd0048c2999a807f864b9a055319f25820143",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-85MKD0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-H36X22",
+      "items": [
+        "sha256:35d4b204b98c4b7233f791cbca4f798bcdb7fa56f084a8e656c83b6b3604ad7e"
+      ],
+      "reason": "Verified INV-A6GAKX against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 1,
+      "subject": "INV-A6GAKX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H5MG4H",
+      "items": [
+        "sha256:82dd5ba2798eeb5100a57e0667b8279960ce49482130008d44cac1bcb23572b7"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/curate_execution.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:82dd5ba2798eeb5100a57e0667b8279960ce49482130008d44cac1bcb23572b7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HG397X",
+      "items": [
+        "sha256:9edab9ad01987a0548f7bfe612a8102422f3b50df1f4eb24385c3a20b9931379"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/batching.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:9edab9ad01987a0548f7bfe612a8102422f3b50df1f4eb24385c3a20b9931379"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HM98XF",
+      "items": [
+        "sha256:4e9ae5b33d07e0e5de00adcd7d1e1fb1d7d413f578d849ae3394ccfaee35706a"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:4e9ae5b33d07e0e5de00adcd7d1e1fb1d7d413f578d849ae3394ccfaee35706a"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+            "content": "sha256:c6585768255dfa39599716caa1e6c5ac20962004b6860606d7344fb186c9dd40",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_stages"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "before": {
+            "blob": "13da5ee687cd9102dedcb8ee56a7691c2c7666e9",
+            "content": "sha256:3750b319b3db587dc3fef3a6a33aa01c15f024643a15144fe71a7d2dc2a9755e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_stages"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "id": "RLZ-1DY7TM"
+        },
+        {
+          "after": {
+            "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
+            "content": "sha256:88e03c03e6e48ce7ec343a1c8f4648657467ec7aeda657c9fba205e945ef8a3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "InProcessARBridge"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+          },
+          "before": {
+            "blob": "a8c28176a3c2377951bf39eed74655751c62f89a",
+            "content": "sha256:76e57f06341ea86d6aa7f37ae3717bcc5351c00df477b5ba5723bd41a62eb693",
+            "locator": {
+              "kind": "symbol",
+              "name": "InProcessARBridge"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+          },
+          "id": "RLZ-BQHPK3"
+        },
+        {
+          "after": {
+            "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+            "content": "sha256:c17b9d712e7bca715d96e6dde3c4e4dd89c73020f7434614bc3049155346333b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_run"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "before": {
+            "blob": "13da5ee687cd9102dedcb8ee56a7691c2c7666e9",
+            "content": "sha256:a5b3cd76a1be551d9920948940efc26c578d9b39883d09a39f35eca0db606528",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_run"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "id": "RLZ-CY5W60"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HMRV8S",
+      "items": [
+        "sha256:e47e0672b6712c4706d03ce032840c7ef3991799982b41ed8011bf40003d973a"
+      ],
+      "reason": "Verified INV-4C4TPB against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 3,
+      "subject": "INV-4C4TPB"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HXRTFA",
+      "items": [
+        "sha256:d3c3960c89226cf3ff2ca17825b08d2eb3b8b43aa6aa875c48e670879b7f617a"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:d3c3960c89226cf3ff2ca17825b08d2eb3b8b43aa6aa875c48e670879b7f617a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-J1HHM1",
+      "items": [
+        "sha256:68c4fc2434d62cfe0f5a9721cdcaf85440fed079035c2ce47fe74b81a7874e42"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/stage2_relations_validation.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:68c4fc2434d62cfe0f5a9721cdcaf85440fed079035c2ce47fe74b81a7874e42"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-J8HZR0",
+      "items": [
+        "sha256:ba57357c5dad8ee3100997e64e6e698d74af411b7db8e0d0c38307b9e233c416"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/overview card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+        },
+        {
+          "blob": "e6d22f516046556da82d6341b5ce8de36d94db6f",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/batching.py"
+        },
+        {
+          "blob": "3f2efdd67622132e1343ff09c8d9ca445f8010ad",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/config.py"
+        },
+        {
+          "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+        },
+        {
+          "blob": "f6ae39faefdb7eba1b5aec4c1838ce653c6640c1",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+        },
+        {
+          "blob": "bbc3e23d24a6bdda906af5cf83273ef769d51546",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2_relations_validation.py"
+        },
+        {
+          "blob": "b9ee69c26794466c2c71b8306b7ca5ee473b9c8f",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py"
+        },
+        {
+          "blob": "9527d5b731997975a89295622e6c14506f1a0ed1",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_rejudge.py"
+        },
+        {
+          "blob": "22427356d0554e0092270469c454c2b0c3d64499",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_repair_scope.py"
+        },
+        {
+          "blob": "7b23a9b99dc55f8d49016f31fb0ce6a0d9ad11aa",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_review_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JDTAZG",
+      "items": [
+        "sha256:13f1f9cccdf4211238d350e0c56724a6e21c1f6e9e9ad8d0e01a0b708fa0fff2"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/batching.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:13f1f9cccdf4211238d350e0c56724a6e21c1f6e9e9ad8d0e01a0b708fa0fff2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "34273f3de0cf70bd6308f8d2f7250824e2426c9f",
+            "content": "sha256:32152f34889703b4b044627be93f74f09399fae3d2044d00899cc50ea0da029a",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "before": {
+            "blob": "2648b57db60a8d8a7eb63af197946f4ede4c62a7",
+            "content": "sha256:e155c34f7aeb62d488872f52d872032f2318f45f065b67c881f3265b82e4cfe4",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "id": "RLZ-5R1WWT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-JKDPKV",
+      "items": [
+        "sha256:6356607ee56d269d263f6578dda311084ed0ef8364b57b45610b254f3c1674fe"
+      ],
+      "reason": "Verified INV-MG3HK1 against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 4,
+      "subject": "INV-MG3HK1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JM89R9",
+      "items": [
+        "sha256:4fc78037173fac5d12facbcda1d8d7ebc7d7007fadeee75b43fda00f6b3fb60e",
+        "sha256:7afcc1c4edae4287ca984555fe0edd3312efae251ce1ffcd1f3ddd36e7c19802",
+        "sha256:a2a510f057885212393b48468fd2949b36ec975bb554a75cb0d40cd5be47378b",
+        "sha256:b2cdecbc83dc665e8fdb8b107d21124b2e4ef997ea550406102a9f0ee2e41850",
+        "sha256:d43776989f6bd703b7c964d3a5f6cd86d08ed926a1324241c146ce4167d6fe00",
+        "sha256:f87bf29b8a4ff0a07afb44d5859a9931a86e4982bf179dc26e57b835398dc615",
+        "sha256:fd2698eefcd3a5f99681aac9e9c2f92872c5752f7de2a2a81274cfaf769f9476"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "b9ee69c26794466c2c71b8306b7ca5ee473b9c8f",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-JPE8RG",
+      "items": [
+        "sha256:dafa7af704c31ace17a7a8a85b1c2cc6452ca384bad7a3ac674030a42001fedf",
+        "sha256:f3ad0ac399ca958dbe925784cf82a7b94982b33ab6e888026eb2f781ad4d1232"
+      ],
+      "reason": "Confirmed L5 edits to docs/reference/settings-json.md (lines 904-935, orchestration.curatorPipeline and guided-pipeline Curator seat rules) at revision 29 while re-deferring untouched DFR-009WHB (owner 261112-KNO) and DFR-PTH649 (owner 261210-GCP-L3) onto the candidate blob.",
+      "revision": 29,
+      "subject": "DPD-W0T9V9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JV4CJX",
+      "items": [
+        "sha256:4b01f11e8b8316a24762950e6d9915541205651ef2c74eb05ebd3b71ed52cb89"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/curate_execution.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:4b01f11e8b8316a24762950e6d9915541205651ef2c74eb05ebd3b71ed52cb89"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-K10FMN",
+      "items": [
+        "sha256:1cbb8bc918d4ba8aeec181410bfee0c9b770b89b1a3440d14fb25641dfdddd38"
+      ],
+      "reason": "Reviewed unexplained diff hunk in skills/l-01-agent-lifecycles/reference/knowledge/commands.md: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:1cbb8bc918d4ba8aeec181410bfee0c9b770b89b1a3440d14fb25641dfdddd38"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-K29ED7",
+      "items": [
+        "sha256:57de99367068c70b4f22a58a361f37e571db478b96d169d99ecc8e80a2173f64"
+      ],
+      "reason": "Confirmed docs/reference/worktrees-c09.md at revision 24 after L5 guided-pipeline review clarifications in operations/review.md; closeout/worktree contracts remain accurate.",
+      "revision": 24,
+      "subject": "DPD-9K25G8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:a0c801e198d563902e8d5792d2b4c7c85199fa079217afa4f42af67a96162944",
+            "locator": {
+              "end": 40,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:994636a346d8f540944ed78d77711de132d2677632817056b6aaa904d3e151f3",
+            "locator": {
+              "end": 40,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-WDW9QT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-K8NYVW",
+      "items": [
+        "sha256:762bacd78a7e32d696c47c4e68a6c814d13d6868144c30a5cd0c38046093a736"
+      ],
+      "reason": "Verified INV-CV3MW4 against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 3,
+      "subject": "INV-CV3MW4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:5770bb8aa601f579483e9ef4ee36fa41dacdddb98d4381d70e18822b21905297",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+            "content": "sha256:7ddd56a84c161c0f8d55bbb22e54c17e94ef223d3a0460a5a85d76ed3e069934",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-EK6J3B"
+        },
+        {
+          "after": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:caa6e71283697d0f00e695e140786b6a766d742b969d0000fe40967407d2e04e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:07ad8dd7b7321f81fc37f3cf1eb559a6d3ebb5f7e63c8d960f83cc02da3b216a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-EQZH1P"
+        },
+        {
+          "after": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:7ec1b64d97ed610195230930050b411c44ea76435b63d80e46c2075a7c3662a1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
+            "content": "sha256:2e35fb6e5cafbf96ad2a0ae509deaf5dc927caa58b162dd2c86cdc74255b5e18",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-JSEK7Q"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KHMXJ3",
+      "items": [
+        "sha256:fa99f12068da4e0f653e9a5897c84e11650a8377e9c1df464ffff06368636d0b"
+      ],
+      "reason": "Verified INV-NNQR91 against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 3,
+      "subject": "INV-NNQR91"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KS3SN4",
+      "items": [
+        "sha256:7ec7bb63660536e7fb0acd10f661e21129eaa6301a4178e05550053defca7f3d"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/curate_execution.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:7ec7bb63660536e7fb0acd10f661e21129eaa6301a4178e05550053defca7f3d"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "87aa06ece86fb831f454e658f497c589c0f49e87",
+            "content": "sha256:3aaf26f6a013e2502a6b08af50846059ae7b35b1c2f4442375160d3323a472de",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "948a4e4234e4cfe8724f81ed556d86bcc4b38a9d",
+            "content": "sha256:cbc293935e00a8cce157bbbc100f92a6be90aa7ddbcfe0d36fc6f7f0ec7c35fd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KWBTSE",
+      "items": [
+        "sha256:828d834bd573fade83e04ad3018213b4a796519e25b97515cf91add9f0312dbe"
+      ],
+      "reason": "Verified INV-BXWQRD against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KZ4AA0",
+      "items": [
+        "sha256:7afcc1c4edae4287ca984555fe0edd3312efae251ce1ffcd1f3ddd36e7c19802"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:7afcc1c4edae4287ca984555fe0edd3312efae251ce1ffcd1f3ddd36e7c19802"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-M0B23R",
+      "items": [
+        "sha256:0bbd2c58a4b5f55eaa81e07f9195244f1ae939dec3fcc81eac224ebf8d8375c4"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/curate_execution.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:0bbd2c58a4b5f55eaa81e07f9195244f1ae939dec3fcc81eac224ebf8d8375c4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-M709V0",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Updated onboarding:mcp/tests/evidence-lifecycle.toml card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "00fbdbd36c3bc711b56eb59a2e725e1b63f2d0b6",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MNJTPD",
+      "items": [
+        "sha256:bae871ad4980079f3f1983b3ca75107e423c339b4b2f01ff1ed485801cc40799"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:bae871ad4980079f3f1983b3ca75107e423c339b4b2f01ff1ed485801cc40799"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MR7JZQ",
+      "items": [
+        "sha256:82e92bb974d82e13b12e7bdeeaf07cb68455050a3ce1dafec53cc987a536329e"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:82e92bb974d82e13b12e7bdeeaf07cb68455050a3ce1dafec53cc987a536329e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MRXHSB",
+      "items": [
+        "sha256:af5b67612762a78c90751e7f44bee9310ef8b9da44d141162ed3d9b136ccfba8"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:af5b67612762a78c90751e7f44bee9310ef8b9da44d141162ed3d9b136ccfba8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "00fbdbd36c3bc711b56eb59a2e725e1b63f2d0b6",
+            "content": "sha256:2ecaec6157d49025639ed8bc8b8ffe119d1e1f4629ad3e7b5f621cc2d7babd7c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "392e74d045ecada8d3caa58851eb40f5ce257a49",
+            "content": "sha256:2e07cd0a869eb54a3ee837cf5950342175c803b376784ee99a91cbee96d000bb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "87aa06ece86fb831f454e658f497c589c0f49e87",
+            "content": "sha256:3aaf26f6a013e2502a6b08af50846059ae7b35b1c2f4442375160d3323a472de",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "948a4e4234e4cfe8724f81ed556d86bcc4b38a9d",
+            "content": "sha256:cbc293935e00a8cce157bbbc100f92a6be90aa7ddbcfe0d36fc6f7f0ec7c35fd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-MYZG8G",
+      "items": [
+        "sha256:bef802ebdbe497eae51727114b3e7237a13bf1dc26f3eeb667c532dcefc01804"
+      ],
+      "reason": "Verified INV-H1BCMX against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NHM04R",
+      "items": [
+        "sha256:252681bd44d78e269544108d1505a0b75673f31d8f18b723d36fec59d9c8b428"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/tests/test_curation_pipeline_scoped_repair.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:252681bd44d78e269544108d1505a0b75673f31d8f18b723d36fec59d9c8b428"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-NJDFGF",
+      "items": [
+        "sha256:e2fd6554c7848563004e6e367823881ffa129bca98bcb1f793cd69c1fbbfd7a1"
+      ],
+      "reason": "Reviewed onboarding:mcp/src/agents_remember/kernel/primitives/overview against L5 changes; existing overview prose remains accurate with refreshed anchors.",
+      "sources": [
+        {
+          "blob": "d240b56590af44bf831d40c8e1117278a9915f95",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NJJP99",
+      "items": [
+        "sha256:26af6e7c6077d9b77d49aae250eefbea0b37718f6adbe6b7c1ce7694bc069b26",
+        "sha256:81a81a86d162d993bd8fd854c45aa270d1888d0688c9451dbbdc2484139d028e"
+      ],
+      "reason": "Created source-verified onboarding card and sidecar for new L5 file mcp/tests/curation_pipeline_repair_fixtures.py.",
+      "sources": [
+        {
+          "blob": "559bbeb50b0aecaaa329b97805dfa8743778ea2f",
+          "path": "mcp/tests/curation_pipeline_repair_fixtures.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/curation_pipeline_repair_fixtures.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NM5TA2",
+      "items": [
+        "sha256:8883cd91ae2d9f959b179366a34860e837ce575c0ef1d9fbb6961a69598238a4"
+      ],
+      "reason": "Created source-verified onboarding card and sidecar for new L5 file mcp/src/agents_remember/application/curation_pipeline/stage3_repair_scope.py.",
+      "sources": [
+        {
+          "blob": "22427356d0554e0092270469c454c2b0c3d64499",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_repair_scope.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3_repair_scope.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NPDB3W",
+      "items": [
+        "sha256:67a52d33055bba026be3d68161ea69eb2fabbda8f42aa1ef202c1e98ed11f2de"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:67a52d33055bba026be3d68161ea69eb2fabbda8f42aa1ef202c1e98ed11f2de"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NRFHSY",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Updated onboarding:mcp/tests/test-evidence-lanes.toml card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "87aa06ece86fb831f454e658f497c589c0f49e87",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NWM3G5",
+      "items": [
+        "sha256:b2cdecbc83dc665e8fdb8b107d21124b2e4ef997ea550406102a9f0ee2e41850"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:b2cdecbc83dc665e8fdb8b107d21124b2e4ef997ea550406102a9f0ee2e41850"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P0WCWW",
+      "items": [
+        "sha256:0234f4ed66e0a0a28eedb22eff864d0389a5e653fe8133dc9e2833ecfe6f9964"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/config.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:0234f4ed66e0a0a28eedb22eff864d0389a5e653fe8133dc9e2833ecfe6f9964"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P7ZZ37",
+      "items": [
+        "sha256:983bc7f5ac8a5a3480d512b2588078fd8279616fff13eeffc097b7def191904a"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:983bc7f5ac8a5a3480d512b2588078fd8279616fff13eeffc097b7def191904a"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:42494704d35cfb8f68d73b8e97c57cdc4529647d0c33c4c7b43ef388d7c91790",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-PSB0M3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PGWR7A",
+      "items": [
+        "sha256:ad7a7aa2d8c34d33724d24592162d1a83c7275bbce276bb1a0d5340332fab888"
+      ],
+      "reason": "Verified INV-VD1BVN against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 1,
+      "subject": "INV-VD1BVN"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PQBNH6",
+      "items": [
+        "sha256:2ff3277a734abbc93701ec210b60fe26b4c849221bd6ebde747b1361e500dc3c"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:2ff3277a734abbc93701ec210b60fe26b4c849221bd6ebde747b1361e500dc3c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QC9PJG",
+      "items": [
+        "sha256:b11b7b459024e7b98f1768b401c67b12ef241f4b292302254e18463468449e90"
+      ],
+      "reason": "Created source-verified onboarding card and sidecar for new L5 file mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py.",
+      "sources": [
+        {
+          "blob": "f6ae39faefdb7eba1b5aec4c1838ce653c6640c1",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/post_mqc_checkpoint.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QGTM8Z",
+      "items": [
+        "sha256:3d5023f745c3f39b762644d7c6eda4030bb74805fdc2322316fb2fa52b87233f"
+      ],
+      "reason": "Updated onboarding:skills/l-01-agent-lifecycles/operations/review.md card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+          "path": "skills/l-01-agent-lifecycles/operations/review.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/operations/review.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QSA5FP",
+      "items": [
+        "sha256:e771d712aa7f6c2c0e6361bc548766f3176d4be734fee418da1098c3cdf50431"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/cli/role_pipeline_seat.py card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_seat.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QWTRMT",
+      "items": [
+        "sha256:56270a662151934bbbfd8163147a7d8c59ce748f82da2c5978550c869ca140c5"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:56270a662151934bbbfd8163147a7d8c59ce748f82da2c5978550c869ca140c5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-R63PFY",
+      "items": [
+        "sha256:94c671ed035a745a0c55a702c3dac0a8c357490a6da9fdbece393305c696b08a"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:94c671ed035a745a0c55a702c3dac0a8c357490a6da9fdbece393305c696b08a"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6d892f71410c61a7b3a67ffbce3a3891f96c7729",
+            "content": "sha256:7da6eef9f4fd91393fd55efb938a8317750692b094a9ac35ae502c4ce73ad287",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "fb271aa12a95e5b4050e36fdc81d2059a2d6bb58",
+            "content": "sha256:fae91d7cd6ccced28fff01fadb0128c690d119e8272963b8068c6b35bd454f8f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9FX5WR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-REH3DH",
+      "items": [
+        "sha256:7a326c71cdbf3de560fd4d9a3c3814a1e1d080ce096541cf6f312a7e6a33522a"
+      ],
+      "reason": "Verified INV-Y6GVZ7 against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 7,
+      "subject": "INV-Y6GVZ7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6d892f71410c61a7b3a67ffbce3a3891f96c7729",
+            "content": "sha256:7da6eef9f4fd91393fd55efb938a8317750692b094a9ac35ae502c4ce73ad287",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "fb271aa12a95e5b4050e36fdc81d2059a2d6bb58",
+            "content": "sha256:fae91d7cd6ccced28fff01fadb0128c690d119e8272963b8068c6b35bd454f8f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-RHRQZQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RFG61V",
+      "items": [
+        "sha256:4d6994ae18b03dbcb476cf9f85755c06596801ac9e40e74a6d16c8fe8856b798"
+      ],
+      "reason": "Verified INV-4HZG3V against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 3,
+      "subject": "INV-4HZG3V"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RTMJDT",
+      "items": [
+        "sha256:dd377123fbfa99ee2aba03cdc76934985b7bd53cd24e51389964da5383cc0c8f"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:dd377123fbfa99ee2aba03cdc76934985b7bd53cd24e51389964da5383cc0c8f"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:60770bdee74431527b113e8d0e65c975bdbf703303a3ec283ed5f23ba9f53aae",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+            "content": "sha256:09c76733f3d7e14ff7c1b3c4a390fc13621876a37621d271853739ec91c45ab1",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-W7BYTX"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-S5763R",
+      "items": [
+        "sha256:4e20dce3a124f56d6306985104c809e75ece8db37dcb4f9373174baa58615e04"
+      ],
+      "reason": "Verified INV-JAACMT against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 1,
+      "subject": "INV-JAACMT"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-T39SH4",
+      "items": [
+        "sha256:f379ae0fb443f41f3e69119bb222fdfc5a126d4e38950be5c3b415ec2ff5feec"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/batching.py card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "e6d22f516046556da82d6341b5ce8de36d94db6f",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/batching.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/batching.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-T8J5DF",
+      "items": [
+        "sha256:96328f62e26b17d66f186ce07c08ad8ff8dcc499e4f40dfd615ba9d0bda016c1"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TAK3GR",
+      "items": [
+        "sha256:ea4571cde609247b00d68dcfc7a6b09c54b227be2c8ca4e40eccf62f7d1d09f3"
+      ],
+      "reason": "Created source-verified onboarding card and sidecar for new L5 file mcp/tests/test_curation_pipeline_scoped_repair.py.",
+      "sources": [
+        {
+          "blob": "41606263ad509e6b87d9dace5d3affc3a200e3dd",
+          "path": "mcp/tests/test_curation_pipeline_scoped_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_scoped_repair.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TBJPXS",
+      "items": [
+        "sha256:16b843e98d833a8cb18bb5073b4c5faf0dcc9d485669579ffcda9c5850b23159"
+      ],
+      "reason": "Updated onboarding:skills/l-01-agent-lifecycles/roles/manager.md card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+          "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/manager.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TTHDS9",
+      "items": [
+        "sha256:6289b2187aff65657f7cd4aee32dceba22254d1a14da65ccdffcfc50c0f6bdc0"
+      ],
+      "reason": "Updated onboarding:mcp/src/agents_remember/cli/curate_execution.py card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
+          "path": "mcp/src/agents_remember/cli/curate_execution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/curate_execution.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:42494704d35cfb8f68d73b8e97c57cdc4529647d0c33c4c7b43ef388d7c91790",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-7ZK6TT"
+        },
+        {
+          "after": {
+            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+            "content": "sha256:a49dc3eba8d4d921b6416e6adf268f6324a4c04dd96d9e4fe489068af9935a88",
+            "locator": {
+              "end": 27,
+              "kind": "line_range",
+              "start": 24
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/review.md"
+          },
+          "before": {
+            "blob": "a1f679d7e4a74886a85d0cceb49f427a011ae40a",
+            "content": "sha256:0c52fca2d6d2fb9df85aae4b314eda370236c1e3934f3c8410c856462aa06ea1",
+            "locator": {
+              "end": 27,
+              "kind": "line_range",
+              "start": 24
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/review.md"
+          },
+          "id": "RLZ-B884C1"
+        },
+        {
+          "after": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:17612e6b8a719151f91dfb2bb890207b34b278441d977c0803ff517b77db16e8",
+            "locator": {
+              "end": 33,
+              "kind": "line_range",
+              "start": 33
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
+            "content": "sha256:8319fbe0df13088ed578420e2470da01a84d2d4ad567e26498810c2cf2f1fc65",
+            "locator": {
+              "end": 33,
+              "kind": "line_range",
+              "start": 33
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-VESCVY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-V7P8B1",
+      "items": [
+        "sha256:8899fda2d559036c8b15d84e4a13ee56235404bd8144e9d713c3a8b5efd04fdc"
+      ],
+      "reason": "Verified INV-ZNJ14G against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 2,
+      "subject": "INV-ZNJ14G"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-8AMSGV",
+          "revision": 7
+        },
+        {
+          "id": "INV-A6GAKX",
+          "revision": 1
+        },
+        {
+          "id": "INV-CAJ09X",
+          "revision": 2
+        },
+        {
+          "id": "INV-NFV5VJ",
+          "revision": 3
+        },
+        {
+          "id": "INV-P2WRNQ",
+          "revision": 2
+        },
+        {
+          "id": "INV-PEVJ6G",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-V8SHJX",
+      "items": [
+        "sha256:dc916577af44079d2f445ca8021fa35713bd5996ea87bb740e2797003ab8b193"
+      ],
+      "reason": "Re-examined all members of FAM-PNH1QS; L5 changes (3.5.0 bump, two new test modules, capsule budget refresh, and one-sentence guided-pipeline Curator seat skill clarifications) preserve the family's existing joint guarantee without change.",
+      "revision": 6,
+      "subject": "FAM-PNH1QS"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5BPF6M",
+          "revision": 1
+        },
+        {
+          "id": "INV-8SBKWP",
+          "revision": 1
+        },
+        {
+          "id": "INV-KVQ91Z",
+          "revision": 1
+        },
+        {
+          "id": "INV-WEF33P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-VBT5T4",
+      "items": [
+        "sha256:c13b54ee7c700fdaaac1eb72af7532d8b1171043ff610428b71b854aa98ca456"
+      ],
+      "reason": "Re-examined all members of FAM-CZZ8N4; L5 changes (3.5.0 bump, two new test modules, capsule budget refresh, and one-sentence guided-pipeline Curator seat skill clarifications) preserve the family's existing joint guarantee without change.",
+      "revision": 1,
+      "subject": "FAM-CZZ8N4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VFHQ8Q",
+      "items": [
+        "sha256:fec52caad85cbd0360d7515675255e8b4ad07cd5a59804fc383cfad963ee3b0b"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:fec52caad85cbd0360d7515675255e8b4ad07cd5a59804fc383cfad963ee3b0b"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VKWNFS",
+      "items": [
+        "sha256:0b55fa6eff22dbf1b5f4d760a02e9ffbb6249160adfec91761ab3aa038cc64bc"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:0b55fa6eff22dbf1b5f4d760a02e9ffbb6249160adfec91761ab3aa038cc64bc"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VSWTQ4",
+      "items": [
+        "sha256:9a243d46180f6c68f0790cb4bee8530aa7786c8d008f5a046ecec0578831edfb"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:9a243d46180f6c68f0790cb4bee8530aa7786c8d008f5a046ecec0578831edfb"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W5WRG8",
+      "items": [
+        "sha256:94b399d9d67db81691aec2e78e0db0ac2fd4e4387354c1b7144ecbdf1a997f7c"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/tests/test_curation_pipeline_review_repair.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:94b399d9d67db81691aec2e78e0db0ac2fd4e4387354c1b7144ecbdf1a997f7c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WESDFK",
+      "items": [
+        "sha256:17beba46d9a23e447d62c93478185cf25c92db5d197b66c467d61ce3e36292d4"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/curate_execution.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:17beba46d9a23e447d62c93478185cf25c92db5d197b66c467d61ce3e36292d4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WJGZ1T",
+      "items": [
+        "sha256:a4c9b64053c68e4afaf99d21d4d018797d86d01dd971d65d64892e0d1d9008ff"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:a4c9b64053c68e4afaf99d21d4d018797d86d01dd971d65d64892e0d1d9008ff"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WQPNCY",
+      "items": [
+        "sha256:e9618d23eb9aa6e557cd8cc9d5b882585068d621fc14fe95e5e5501cb16709cf"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/curate_execution.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:e9618d23eb9aa6e557cd8cc9d5b882585068d621fc14fe95e5e5501cb16709cf"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
+            "content": "sha256:f2529e436399b5d07b843f9900dc02717cee05ccfac6b321ef5ce92ce930bc31",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
+            "content": "sha256:908a5c59caf4cebcf89ce0d5414b07301e1fb2623466a17d21916144a1e6bbea",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
+            "content": "sha256:0dd463b46c694c426cd714c5e7198e536009dc4d647b84a2df9ee44f8707b21f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "6a390f583e5e5011ed0b163749e9eb8fec71ccfd",
+            "content": "sha256:68f5b91e07817acdeb8846289645d8347d3d26e38c508d04ec85af77b36365dc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
+            "content": "sha256:0dd463b46c694c426cd714c5e7198e536009dc4d647b84a2df9ee44f8707b21f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "6a390f583e5e5011ed0b163749e9eb8fec71ccfd",
+            "content": "sha256:68f5b91e07817acdeb8846289645d8347d3d26e38c508d04ec85af77b36365dc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-X7M3W9",
+      "items": [
+        "sha256:9914c9e1b37d1011067ca55551752e7b6f78857aca5f216829f577c323b72ba5"
+      ],
+      "reason": "Verified INV-DY0898 against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-XABFJZ",
+      "items": [
+        "sha256:f8dc2dcd30d3d2e2fc8fdcaa55e1cc25946cdbb6c100e520bab234056d0fac8a"
+      ],
+      "reason": "Reviewed onboarding:skills/l-01-agent-lifecycles/roles/overview against L5 changes; existing overview prose remains accurate with refreshed anchors.",
+      "sources": [
+        {
+          "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+          "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+        },
+        {
+          "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+          "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "56843d21bf29cc0aecb7913d78f68e6867ad119f",
+            "content": "sha256:24132f6909b3510d660236e1d7b19116664ccd0707ac809f26b13a26f1edde74",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
+            },
+            "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+          },
+          "before": "absent",
+          "id": "PRF-NA5GC6"
+        },
+        {
+          "after": {
+            "blob": "25e161e23d33b12122c835a78279b436a3a98d49",
+            "content": "sha256:8e778af9cb90168ff29310592c415fe5ae210d1051505d4e2fcb9a67fc36cfd6",
+            "locator": {
+              "kind": "symbol",
+              "name": "PASEO_VERSION"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/paseo_host_contract.py"
+          },
+          "before": "absent",
+          "id": "RLZ-147M4A"
+        },
+        {
+          "after": {
+            "blob": "394d479142fdaa5d8c201c64c3e355d02bc7966c",
+            "content": "sha256:f86ee360b164e8a5f25e2461393a27189bce51f34d9b1a721f6d17bbd2050d4f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
+          },
+          "before": "absent",
+          "id": "RLZ-KW3114"
+        },
+        {
+          "after": {
+            "blob": "d7b3b75ede95e824a0b5189ec47632a1f8f28e43",
+            "content": "sha256:d133d29df2f9640db65db167b5be37591422ffe4c60d6d74d68ea612415dc0f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "host_seat_exclusion_error"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/preflight.py"
+          },
+          "before": "absent",
+          "id": "RLZ-R4WJCA"
+        },
+        {
+          "after": {
+            "blob": "2e1394f3d0c3b22a9671ff5f57aa253a68b38a8b",
+            "content": "sha256:443d6dc3fe1ba145694a141c7fa447bd0116b0bf846c7a3a27cf2e8bbe199716",
+            "locator": {
+              "kind": "symbol",
+              "name": "installed_lock_matches"
+            },
+            "path": "mcp/src/agents_remember/serving/paseo/paseo_packages.py"
+          },
+          "before": "absent",
+          "id": "RLZ-ZT6NFS"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-XH1FZC",
+      "items": [
+        "sha256:4a5501f14400267a3e6c1a2fe512c7d1b7aae40ecaeb6c995e8d564c8eab9759"
+      ],
+      "reason": "Strengthened INV-ZKEF8F in place per GCP-L5@v3 to bind Claude-only per-launch exclusion for both role launches and fail-closed host_seat guided curation to pinned @getpaseo/cli 0.17.4 across contract.json, paseo_host_contract.py, paseo_packages.py, agent_binding.py, and preflight.py with proof PRF-NA5GC6.",
+      "revision": 2,
+      "subject": "INV-ZKEF8F"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XRHPNH",
+      "items": [
+        "sha256:de1576d4506f56fad784d966082bb351c4fa0706cc0f7cc3bc69cafbed0319f3"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/curate_execution.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:de1576d4506f56fad784d966082bb351c4fa0706cc0f7cc3bc69cafbed0319f3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XVCHBY",
+      "items": [
+        "sha256:6337f5917f5b9558cb24f13573ca515ade74919408f2ffbfcd8059c84c419b92"
+      ],
+      "reason": "Updated onboarding:skills/l-01-agent-lifecycles/roles/curator.md card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+          "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/curator.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y0RMPA",
+      "items": [
+        "sha256:3d93e57581b2c94a9dab77e986b0e3feeae99c1f30818d1f40dbd9f0aefb5056"
+      ],
+      "reason": "Created source-verified onboarding card and sidecar for new L5 file mcp/src/agents_remember/cli/role_pipeline_repair.py.",
+      "sources": [
+        {
+          "blob": "508c9df8fdd357818e7b3b874d2dd15d9c5ab308",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_repair.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Y8ZKS6",
+      "items": [
+        "sha256:0a9905d98ded6023e6d3fce9225acf20da379af975be8783cd53db5f95df7c34"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:0a9905d98ded6023e6d3fce9225acf20da379af975be8783cd53db5f95df7c34"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Y96GQY",
+      "items": [
+        "sha256:73af609f36249c9c67d53c5af27b2892954ca21130a59b855afefdc274080951"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/curate_execution.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:73af609f36249c9c67d53c5af27b2892954ca21130a59b855afefdc274080951"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YA1NV3",
+      "items": [
+        "sha256:d30c72c0993f17dc788049592f82e4d9f0b882fb86860b7613b16ceb6cdc420b"
+      ],
+      "reason": "Updated onboarding:skills/l-01-agent-lifecycles/operations/curation.md card/overview and re-anchored sidecar to reflect L5 source changes.",
+      "sources": [
+        {
+          "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+          "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/operations/curation.md"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z487H1",
+      "items": [
+        "sha256:b459f05a5bd3c85e0d3baed551136c60441102c692a9cd88f6a088b884f4746d"
+      ],
+      "reason": "Reviewed unexplained diff hunk in mcp/src/agents_remember/cli/role_pipeline_intake.py: supporting plumbing, stop-reason or helper refactor, test fixture/suite addition, or CLI docs wording governed by admitted L5 invariants (C1-C3) and strengthened INV-ZKEF8F without needing a separate standalone invariant.",
+      "subject": "hunk:sha256:b459f05a5bd3c85e0d3baed551136c60441102c692a9cd88f6a088b884f4746d"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-ZE2H3C",
+      "items": [
+        "sha256:99fb18ddc813b4a7983e9b1152e55ebf0baac5ce9442b17966dea746a41bafab"
+      ],
+      "reason": "L5 appended one sentence to skills/l-01-agent-lifecycles/roles/manager.md line 16 documenting guided-pipeline Curator seat reservation under role_start_set and replaces_agent_id; this does not change Manager vs Orchestrator coordination authority and does not trigger the reconsideration condition.",
+      "subject": "reconsider:DEC-JCDMW3#1"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZPS939",
+      "items": [
+        "sha256:9a597c207fe0c4785be6440b88e7d81c7c63fe62a1af3c533cb434e3d16069a7"
+      ],
+      "reason": "Reviewed onboarding:skills/l-01-agent-lifecycles/overview against L5 changes; existing overview prose remains accurate with refreshed anchors.",
+      "sources": [
+        {
+          "blob": "6d892f71410c61a7b3a67ffbce3a3891f96c7729",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+          "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+        },
+        {
+          "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+          "path": "skills/l-01-agent-lifecycles/operations/review.md"
+        },
+        {
+          "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+          "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:eaa3aba54728ba946e5004ea3c1e82600d34a96d5124d72864aed7c390617a87",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+            "content": "sha256:4ec9be6fc55690389876974999a82f1c7962fc7152a58f86160c263dff90fae5",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-DT71R6"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZYNFRA",
+      "items": [
+        "sha256:8383e4cfb94d0a49d7b0036b8545bd9a4591bcbf5826324aebde9159d2af1a6a"
+      ],
+      "reason": "Verified INV-208SQT against frozen L5 candidate tree; its statement and conditions still hold unchanged after L5's edits and post-sync re-anchoring.",
+      "revision": 2,
+      "subject": "INV-208SQT"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:ed88d8ccf6f9a793c90fd2bdb5e07d0de4b59c4f74c6b9d25d8e7efe63b6f1b9",
+      "record": "DEC-JCDMW3",
+      "revision": 16,
+      "writer": {
+        "at": "2026-12-13T18:03:25+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:b3d2704372cd6a34d2c88ad9912f4ab0949069387f464f2ad3d17eb1f91a2df0",
+      "record": "DPD-78737N",
+      "revision": 63,
+      "writer": {
+        "at": "2026-12-13T18:03:25+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:e863ee36cc3d9c8cfda3087797e518bff14badb96d93137a57c0d0fb842db518",
+      "record": "DPD-9K25G8",
+      "revision": 24,
+      "writer": {
+        "at": "2026-12-13T18:03:25+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:2e5e5ea3a88b2c0641b3c3b058efff080e6005dc90aef0276eb08f8832556424",
+      "record": "DPD-CZBR1Q",
+      "revision": 35,
+      "writer": {
+        "at": "2026-12-13T18:03:25+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:580486469198ffd7c3b7246468a21866f7bedaba0364b01abf8f4fbb037c4c05",
+      "record": "DPD-W0T9V9",
+      "revision": 29,
+      "writer": {
+        "at": "2026-12-13T18:03:25+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:f14255bcca121d5dbf015a5f93da52b393f062042f0f8c0cc116b5c2540f21b8",
+      "record": "DPD-ZMQ523",
+      "revision": 51,
+      "writer": {
+        "at": "2026-12-13T18:03:25+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:799508b620d5a65a81c4599a2a8ffb512aefb58ffed16e308fe059fe07a8192b",
+      "record": "DPD-ZT8YY7",
+      "revision": 68,
+      "writer": {
+        "at": "2026-12-13T18:03:25+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:b9580f3c3fcf912d75010ef21e3f141ff124ae6b6a1220a876155fadc810817c",
+      "record": "FAM-Q20PAQ",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-13T18:03:25+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:9b5055117b028f8b3814c9aa81939808380e7f21ced76b330dbbf34a8c7d6de3",
+      "record": "FAM-QDEPNF",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-13T18:03:25+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:902f4b4ae0177e8f1dcf09bdb2960ab91cdb003950863b50b7a5cf54fed5f44b",
+      "record": "INV-AJHPRF",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-13T18:03:25+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:af3f059595af001b5e3edefaf674b9233e731fa28590428fd782b843991ad315",
+      "record": "INV-JFZFKH",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-13T18:03:25+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:77af5e3d6af9b865159b058a842105d09930fc00b777fd01ded8f0e7f8650519",
+      "record": "INV-K478W9",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-13T18:03:25+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:1f45c4ce341e39a170c87102961938f16ead02c2f4ace744cb19fa31a872cd81",
+      "record": "INV-XQVGGW",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-13T18:18:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:09d163771167be16884ebcc80e53d3298110b5d766702f6644ddd677efbafc39",
+      "record": "INV-ZKEF8F",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-13T18:03:25+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    }
+  ]
+}

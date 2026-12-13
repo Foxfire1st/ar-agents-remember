@@ -6,7 +6,7 @@ Curator owns reconciliation, memory authoring, full quality/coherence evidence, 
 
 ## Message/file transport
 
-Message-file payload rules live in `reference/message-handover.md`; `operations/curation.md` directs sending the memory candidate directly to Reviewer via `role_message` (sibling role, leaf refs, whole IDs) and writing the coherence record before turn end.
+Message-file payload rules live in `reference/message-handover.md`; `operations/curation.md` directs sending the memory candidate directly to Reviewer via `role_message` (sibling role, leaf refs, whole IDs) and writing the coherence record before turn end. Guided-pipeline Curator seats open from checked Reviewer code-PASS intake (or explicit standalone Dashboard launch), deliver candidates directly to Reviewer, repair canonical sealed blocking findings within the review-round budget, and leave closeout-ready reporting strictly to Reviewer.
 
 ## Governing Overview
 

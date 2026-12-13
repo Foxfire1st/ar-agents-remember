@@ -1,0 +1,77 @@
+{
+  "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.curatorPipeline.test.tsx",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "e863d3422f29c023e7d227329025928736b9f89f",
+        "content": "sha256:50da321d78daac16144dd200e773d04f85c3bb74442d234bf2615d65fe197ca9",
+        "locator": {
+          "kind": "symbol",
+          "name": "curator-pipeline execution status, frame target, and live polling > polls every 2500ms while running, stops on terminal, and re-enters on repair restart"
+        }
+      },
+      "facet": "Proves 2500 ms scoped polling stopping on terminal status and re-entering on repair restart.",
+      "id": "PRF-RQ08F8",
+      "invariant": "INV-0F6N9Y",
+      "origin": {
+        "handoffEntry": "E-L4-DASH",
+        "leaf": "261210-GCP-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "e863d3422f29c023e7d227329025928736b9f89f",
+        "content": "sha256:985bd7c20233c6bfad17d076a221059f577fa464dd2c20689c67b4032ea4fc06",
+        "locator": {
+          "kind": "symbol",
+          "name": "curator-pipeline selector model and readiness > enforces exact case-sensitive profile matching without fuzzy label fallback"
+        }
+      },
+      "facet": "Proves exact case-sensitive profile ID matching without fuzzy label fallback in Dashboard launcher.",
+      "id": "PRF-XC5S1V",
+      "invariant": "INV-0F6N9Y",
+      "origin": {
+        "handoffEntry": "E-L4-DASH",
+        "leaf": "261210-GCP-L4"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Verifies exact profile matching, non-Claude `host_seat` unavailable gating, and disabled Start titles on held and occupied terminal pipeline seats.\n\nAnchor: `curator-pipeline selector model and readiness`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e863d3422f29c023e7d227329025928736b9f89f",
+            "content": "sha256:87bdcc5c8cea13fe74dc494a3d4c0e7407d8c756c98ec52e7b0e259bb044746e",
+            "locator": {
+              "end": 210,
+              "kind": "line_range",
+              "start": 89
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Verifies compact running/alert rendering, null `chatFrameTarget`, 2500 ms live polling and abort/error termination, Mode-2 modelOptions freshness, and hidden `ModeOverrideSelect` with `catalogDiscovery.warning`.\n\nAnchor: `curator-pipeline execution status, frame target, and live polling`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e863d3422f29c023e7d227329025928736b9f89f",
+            "content": "sha256:e9e6a37dd70c6a5c94f8895c95b91de67e8de62d3d02e63391073820fef381ee",
+            "locator": {
+              "end": 616,
+              "kind": "line_range",
+              "start": 212
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -58,8 +58,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "d5ea59401b00821cc84191bb29d749dcc1e6b6aa",
-        "content": "sha256:3038d19d34b1cd7b90f915e38f6e5b9c3fc11b4c1303fec555636444ba2e8cdc",
+        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+        "content": "sha256:5833f380508701ddcad52c24a6ca4ca3c78f2df44fde290d4b6030c43eb124d7",
         "locator": {
           "end": 20,
           "kind": "line_range",
@@ -77,19 +77,19 @@
     "leaf": "260928-MIK-L72",
     "task": "260928-MIK"
   },
-  "revision": 15,
+  "revision": 16,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-11-27T06:21:49+01:00",
+    "at": "2026-12-13T18:03:25+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L5",
+    "leaf": "261210-GCP-L5",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9912e621-bf86-5308-9af5-d32e5077e25a",
-    "task": "261112-KNO"
+    "seat": "26121315-0002-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

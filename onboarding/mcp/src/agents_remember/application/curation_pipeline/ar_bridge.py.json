@@ -1,0 +1,92 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
+        "content": "sha256:88e03c03e6e48ce7ec343a1c8f4648657467ec7aeda657c9fba205e945ef8a3e",
+        "locator": {
+          "kind": "symbol",
+          "name": "InProcessARBridge"
+        }
+      },
+      "id": "RLZ-BQHPK3",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "261210-GCP-L2/in-process-bridge-and-orchestrator",
+        "leaf": "261210-GCP-L2"
+      },
+      "rationale": "InProcessARBridge delegates every knowledge read/write, citation_fix, route_index_refresh, memory_quality_check, and curator_coherence call to AR's canonical in-process application routes while recording bridge tool statistics.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
+        "content": "sha256:c5c5dbe5de5371529e6a641a8093db7152c618bf6d06f1a95e34da3cb6ccfea5",
+        "locator": {
+          "kind": "symbol",
+          "name": "extract_structured_mqc_findings"
+        }
+      },
+      "id": "RLZ-KH82TC",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Reads structured MQC findings directly from run_memory_quality_request dicts without Markdown table scraping.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
+        "content": "sha256:8789857ffbef5bb6aa30ab827e27de1d3718a74b0acab43bffcd10d95d076047",
+        "locator": {
+          "kind": "symbol",
+          "name": "InProcessARBridge.knowledge_integrity_check"
+        }
+      },
+      "id": "RLZ-PESQX3",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C3",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Runs validate_tree in-process against base memory commit and code worktree, failing on any refusal while reporting non-blocking report-only migration debt.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`InProcessARBridge` delegates curation bundle, citation fix, route refresh, leaf write, memory quality, and coherence (with lowercase `'curator'` caller) directly in-process while tracking `BridgeStats` and extracting structured MQC findings without Markdown scraping.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
+            "content": "sha256:1d0e459380bedf1deb1ebea0650cc8a874a6687a8df00dc9a839da928d99039b",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`registered_item_kinds` exposes AR's canonical `ITEM_KINDS` registry and `leaf_document_ref` resolves the coordination-relative leaf task JSON path.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
+            "content": "sha256:1d0e459380bedf1deb1ebea0650cc8a874a6687a8df00dc9a839da928d99039b",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

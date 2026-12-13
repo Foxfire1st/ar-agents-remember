@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "38983d51251fd07d4cc5dc2afc2113309fe515a8",
-    "commit": "0545a566e28f1cf201c891b936a2e725f857b813",
+    "codeTree": "897bd6aacbdf45456f66d17841fe265cb716e0c9",
+    "commit": "abe8c9b51eb795869de5009cd06919ecfdc8fea8",
     "role": "curator",
-    "statement": "Confirmed docs/design/python-pytest-bootstrap.md at candidate tree 38983d51251f: additive test-evidence-lanes.toml registrations preserve all lanes, budgets (10500/2000), and isolation rules; updated stands_on[12] line range 906-908 -> 909-911.",
-    "task": "261204-CUR-L2",
+    "statement": "Verified docs/design/python-pytest-bootstrap.md after L5 added two unit-regression modules; integration-lane descriptions remain accurate.",
+    "task": "261210-GCP-L5",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 62,
+  "revision": 68,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "505f613e0b0dc844a991abee4ca96fcdf8f64423",
+      "blob": "87aa06ece86fb831f454e658f497c589c0f49e87",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,12 +103,12 @@
     },
     {
       "anchor": {
-        "blob": "505f613e0b0dc844a991abee4ca96fcdf8f64423",
-        "content": "sha256:d9b7e0188bd0ee0c0269b7c93f6679bcd732b61c41bd52a399aa6d82b50f5ff1",
+        "blob": "87aa06ece86fb831f454e658f497c589c0f49e87",
+        "content": "sha256:33b6022c4f9a770ee4e7ca5d64def9ac71d341acc1b3e4f1d0e337b77ddc0472",
         "locator": {
-          "end": 911,
+          "end": 929,
           "kind": "line_range",
-          "start": 909
+          "start": 927
         },
         "path": "mcp/tests/test-evidence-lanes.toml"
       },
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-05T06:46:48+01:00",
+    "at": "2026-12-13T18:03:25+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L2",
+    "leaf": "261210-GCP-L5",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
-    "task": "261204-CUR"
+    "seat": "26121315-0002-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

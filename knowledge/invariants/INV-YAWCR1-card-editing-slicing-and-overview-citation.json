@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans card_editor.py, stage1_cards.py, and stage1_card_repair.py, is proven by test_curation_pipeline_stage1_cards.py and test_curation_pipeline_core.py, and prevents card-parser drift."
+  },
+  "applicability": "Every onboarding card edit, large-card heading-range pass, Pass-2 citation repair, and overview R80.7 citation relocation in application/curation_pipeline/.",
+  "conditions": [
+    "card_editor delegates heading, fence, marker, table, and citation-cell validation to AR's rules_overviews.scan_overview, PURPOSE_HEADINGS, markers.find_markers, tables, citation_cells, and citation_model.",
+    "Large cards (>40 KB or high stale-anchor count) stay verbatim in input while _process_large_card / _apply_large_card_range batch contiguous ## heading sections (index_heading_sections) into targeted {find, replace} hunks without line slicing.",
+    "_fit_card_diffs uses a compact provenance-logged summary fallback when a single file's diff exceeds prompt_budget rather than truncating silently or overflowing.",
+    "validate_card_decision and _pass2_fix_and_repair enforce stale-ref coverage, linear-bounded Pass-2 citation_fix preflight/repair with unresolved-target monotonicity, and fail-closed R80.7 overview relocation."
+  ],
+  "exclusions": [
+    "Mechanical Pass-1 citation anchor refreshes performed directly by AR's canonical citation_fix route."
+  ],
+  "id": "INV-YAWCR1",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_core.py::CardEditorTests + GuidedCurationClosureTests::test_focused_large_card_view_and_cumulative_chunk_validation"
+      ],
+      "path": "curator-handoff-l2.json"
+    },
+    "handoffEntry": "261210-GCP-L2/card-editor-and-phase1-validation",
+    "leaf": "261210-GCP-L2",
+    "task": "261210-GCP"
+  },
+  "revision": 2,
+  "schema": "ar-invariant/v1",
+  "statement": "Stage 1 onboarding card editing passes whole cards (using output-bounded heading-anchor range batching and targeted {find, replace} hunks for large cards without line slicing, plus a compact provenance-logged summary fallback for oversized single-file diffs), delegates heading, fence, marker, table, and citation-cell scanning to AR's canonical parsers, validates edits against full card structure and Pass-2 citation_fix monotonicity, and relocates overview R80.7 citations fail-closed.",
+  "supersedes": [],
+  "title": "Whole-card editing and heading-range batching delegate to AR parsers",
+  "writer": {
+    "at": "2026-12-12T11:11:06+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121203-0001-4000-8000-261212000002",
+    "task": "261210-GCP"
+  }
+}

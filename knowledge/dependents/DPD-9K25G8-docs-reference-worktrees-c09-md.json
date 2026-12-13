@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
-    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
+    "codeTree": "897bd6aacbdf45456f66d17841fe265cb716e0c9",
+    "commit": "abe8c9b51eb795869de5009cd06919ecfdc8fea8",
     "role": "curator",
-    "statement": "Confirmed docs/reference/worktrees-c09.md at candidate tree c27ebe074b79: per-call CallParsePool and pre-opened side reuse in gate.py/landing.py preserve all closeout and landing gate semantics documented here.",
-    "task": "261204-CUR-L1",
+    "statement": "Verified docs/reference/worktrees-c09.md after L5 guided-pipeline review clarifications in operations/review.md; closeout and worktree contracts remain accurate.",
+    "task": "261210-GCP-L5",
     "uncommitted": true
   },
   "document": "docs/reference/worktrees-c09.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 23,
+  "revision": 24,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -254,7 +254,7 @@
       "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_controls.py"
     },
     {
-      "blob": "a1f679d7e4a74886a85d0cceb49f427a011ae40a",
+      "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/operations/review.md"
     },
@@ -290,14 +290,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-13T18:03:25+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261210-GCP-L5",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
-    "task": "261204-CUR"
+    "seat": "26121315-0002-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

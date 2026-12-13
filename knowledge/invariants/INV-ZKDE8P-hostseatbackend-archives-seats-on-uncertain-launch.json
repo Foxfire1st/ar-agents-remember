@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans host_seat.py, host_seat_scratch.py, and factory.py, preventing leaked live host seats and scratch folders placed inside workspace, coordination, transcript, repository, or memory roots."
+  },
+  "applicability": "Every HostSeatBackend seat lifecycle, single reusable per-user scratch folder ensure/sweep, and per-seat prompt handoff file via factory.build_backend or HostSeatBackend.",
+  "conditions": [
+    "ensure_scratch_root targets the single fixed folder <state>/agents-remember/ar-curation-pipeline (or scratch_parent/ar-curation-pipeline), checks resolved parent and target confinement against every resolved forbidden root before mkdir, runs pre/post-mkdir lstat via _verify_owned_private_dir before resolve() to refuse symlinks, non-directories, foreign UIDs, and loose modes ((mode & 0o077) != 0 without calling chmod), creates missing folders with mode 0o700, and sweeps only regular prompt-*.txt files older than 24h via _sweep_stale_prompt_files.",
+    "write_prompt_file creates uniquely named per-seat prompt-<seat_token>-<call_id>.txt files with O_WRONLY|O_CREAT|O_EXCL|O_NOFOLLOW mode 0o600; remove_scratch and SCRATCH_PREFIX do not exist so no caller can rmtree the shared folder or cross-delete concurrent seats' files.",
+    "HostSeatBackend._retire_seat rotates _seat_token, unlinks only that seat's tracked _written_prompt_files via remove_prompt_files while preserving the shared folder, and archives any minted or lost agent ID on close, rotation, failure, uncertain launch, BaseException, or exhausted JSON repair."
+  ],
+  "exclusions": [
+    "Tests that explicitly supply custom scratch_parent and forbidden_roots via HostSeatOptions.",
+    "OpenAICompatBackend, which creates neither seats nor scratch directories."
+  ],
+  "id": "INV-ZKDE8P",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "role-reports/reviewer/26121002-0001-4000-8000-261210000001/261210-GCP-L1-round-2-fix-verification-verdict.md"
+      ],
+      "path": "261210-GCP-L1-curation-handoff"
+    },
+    "handoffEntry": "261210-GCP-L1 / L1-R1-F04+F05",
+    "leaf": "261210-GCP-L1",
+    "task": "261210-GCP"
+  },
+  "revision": 2,
+  "schema": "ar-invariant/v1",
+  "statement": "HostSeatBackend archives seats on every exit (close, rotation, failure, uncertain launch, BaseException, and exhausted JSON repair) and isolates all curated seats inside one fixed, owner-checked 0o700 per-user folder (<state>/agents-remember/ar-curation-pipeline) verified outside every forbidden workspace/coordination/repository root with pre/post-mkdir lstat checks (refusing symlinks, non-directories, foreign UIDs, and loose permissions without chmod), concurrent-safe O_CREAT|O_EXCL|O_NOFOLLOW 0o600 per-seat prompt files unlinked only by their creating seat on _retire_seat (with remove_scratch and SCRATCH_PREFIX removed), and a >24h regular prompt-*.txt startup sweep.",
+  "supersedes": [],
+  "title": "Curated host seats archive on exit and reuse one owner-checked folder",
+  "writer": {
+    "at": "2026-12-12T16:52:20+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121203-0001-4000-8000-261212000002",
+    "task": "261210-GCP"
+  }
+}

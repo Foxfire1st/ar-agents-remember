@@ -28,6 +28,9 @@ The reply-filing helper retains the complete waited.text in both successful fili
 
 This module also owns `MAY_START`, which defines the caller-to-target role-start matrix and includes `consolidator` alongside the other leaf roles.
 
+
+In `_live_agents` / `_candidate_state`, guided-pipeline receipts (`is_guided_pipeline_receipt`) are classified locally via `receipt_is_closed` without calling `host_port().read_seat`.
+
 ## Evidence
 
 - **Retained historical source account — superseded by the current contract:** Count only text and refuse excess without silently moving or truncating it. [1]

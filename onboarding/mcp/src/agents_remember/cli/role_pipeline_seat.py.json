@@ -1,0 +1,164 @@
+{
+  "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+        "content": "sha256:02949f78b96607a79d3909852eccd9cc14a1377ef79e4b62c77d68b4c75b1637",
+        "locator": {
+          "kind": "symbol",
+          "name": "spawn_pipeline_execution"
+        }
+      },
+      "id": "RLZ-WPNEYK",
+      "invariant": "INV-XQVGGW",
+      "origin": {
+        "handoffEntry": "E-L4-SEAT",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Verifies child PID-triple and buildIdentity, commits identity to receipt before writing positive release byte G, and manages PID-triple liveness/signaling and owed innerSeatIds archival.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+        "content": "sha256:02949f78b96607a79d3909852eccd9cc14a1377ef79e4b62c77d68b4c75b1637",
+        "locator": {
+          "kind": "symbol",
+          "name": "spawn_pipeline_execution"
+        }
+      },
+      "id": "RLZ-X690JR",
+      "invariant": "INV-JFZFKH",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C2",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Forwards --repair-verdict <path> to the double-forked detached _curate-execution grandchild.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Classifies pipeline receipts, builds canonical `notes/reports/role-launch/` and scratch paths, verifies `(pid, startTicks, bootId)` liveness/pidfd signaling, and enforces the 35 s SIGTERM grace.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "content": "sha256:d33876a10a68448f04a3b15eb12759220eb66c6eef334de28cb25bb034bd8f48",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_guided_pipeline_receipt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "content": "sha256:796a122ff4009e11fd8845a76dcc41e7f5260322c5f5d91e8d440ec9c1b5b2a6",
+            "locator": {
+              "kind": "symbol",
+              "name": "pipeline_canonical_report_path"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "content": "sha256:fabf7f2dbb55e2412d3668d32bea940e1915c3b4a321af4ea173bd5b64930873",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_process_liveness"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "content": "sha256:366c796ffd851ed5fdddb4cc3b2494e3fdf094152c837971b1b25b6c172d6fcc",
+            "locator": {
+              "kind": "symbol",
+              "name": "signal_verified_process"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "content": "sha256:a3057c8e1a0a325f8509ad85b31945cdc54e2443f5c1c82312393572c2a6af7f",
+            "locator": {
+              "kind": "symbol",
+              "name": "stop_pipeline_process"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Spawns detached `_curate-execution` with build-identity verification and post-publish release byte `G`, tracks and settles owed inner Cloud seats, projects synthetic catalog options, and reconciles confirmed-dead or stranded receipts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "content": "sha256:02949f78b96607a79d3909852eccd9cc14a1377ef79e4b62c77d68b4c75b1637",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn_pipeline_execution"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "content": "sha256:064bcaa4b3e4c92e80ed6b85c0421024bfa3caa3322a1a64334ab36c9f319886",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_pipeline_inner_seat_event"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "content": "sha256:fb5473e48d06bc9dc3a1ecd01eae5036340c75c39682f2c82dddccf22016909f",
+            "locator": {
+              "kind": "symbol",
+              "name": "settle_pipeline_inner_seats"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "content": "sha256:9cf2008ee379dbc6eef92daee1a40d2977e8a670572ec9a63d33b81c6f10bc11",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_curator_pipeline_agent_option"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "content": "sha256:c599354dcb639666dd95e7267d2bca9328fa99faee8fd4619bae479cbe406716",
+            "locator": {
+              "kind": "symbol",
+              "name": "reconcile_running_pipeline_receipt"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

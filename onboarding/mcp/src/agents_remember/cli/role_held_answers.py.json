@@ -1,0 +1,261 @@
+{
+  "path": "mcp/src/agents_remember/cli/role_held_answers.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+        "content": "sha256:54ede843453e560f29b97108cb0bbd3ed128d5e681aeb3f9c9f514d90ddff3ed",
+        "locator": {
+          "kind": "symbol",
+          "name": "_refuse_pipeline_open_failed"
+        }
+      },
+      "id": "RLZ-0M78CK",
+      "invariant": "INV-7MPCDP",
+      "origin": {
+        "handoffEntry": "L6-R1",
+        "leaf": "261210-GCP-L6"
+      },
+      "rationale": "Enforces schema-based guided-pipeline detection on open-failed drains without prose-sniffing fallback, treating missing or unreadable receipts as non-guided so they take the ordinary open-failed hold path.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+        "content": "sha256:3857c9b3540b6fc529c8c9e6ddd2edffb57626684c321d6407d43e2d16d2af0b",
+        "locator": {
+          "kind": "symbol",
+          "name": "normalize_migrated_reason"
+        }
+      },
+      "id": "RLZ-5GQKNB",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Normalizes opening hold reasons to recipient-in-turn for both retried and same-ID running seats.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+        "content": "sha256:6852c2fe68e05e43935a431ba567b574a225e23ce3e3705c239ed0bcd869a983",
+        "locator": {
+          "kind": "symbol",
+          "name": "answer_finished_hold"
+        }
+      },
+      "id": "RLZ-D5SPTE",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Judges role_message completion by own heldMessageId, surfaces receipt-update-failed non-resend warnings, threads liveAgentId, and raises explicit seat-lost refusals.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+        "content": "sha256:5c1334738c543f7d2d56e429a8de89199689f8f8cfe89d13ceb3187bd37aa37e",
+        "locator": {
+          "kind": "symbol",
+          "name": "held_then_delivered"
+        }
+      },
+      "id": "RLZ-QR5NNP",
+      "invariant": "INV-4XSRF7",
+      "origin": {
+        "handoffEntry": "MIK-R171@v1 rule 4",
+        "leaf": "260928-MIK-L171"
+      },
+      "rationale": "It builds that answer; here it keeps the receiving turn's id internal instead of emitting it as a response field the model forbids.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+        "content": "sha256:5c1334738c543f7d2d56e429a8de89199689f8f8cfe89d13ceb3187bd37aa37e",
+        "locator": {
+          "kind": "symbol",
+          "name": "held_then_delivered"
+        }
+      },
+      "id": "RLZ-WETPS8",
+      "invariant": "INV-18M0W3",
+      "origin": {
+        "handoffEntry": "L171-F07 / L171-A4",
+        "leaf": "260928-MIK-L171"
+      },
+      "rationale": "The held-drain answer must propagate the transport disposition through the same replacement warning helper as direct delivery.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_MessageSend`, `name_replacement`, `drain_ended_ids`, `live_drain_agent_id`, and `normalize_migrated_reason` define the send context, replacement warning, and migrated-reason/live-ID helpers shared with developer delivery.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:ceb7837f794f4bbbfdad992a0b8fdfe6911ffdce4ad61a5a268b3d347e4fc744",
+            "locator": {
+              "kind": "symbol",
+              "name": "_MessageSend"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:cb4c08ac3b40ff7bc9faf5aa5a32c4f0f199080c908843377347dabb1ebbd962",
+            "locator": {
+              "kind": "symbol",
+              "name": "name_replacement"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:1feedd24cdbaecb193dc4ee4b316c9454a676c20499db6f0db2a285ef9515c2b",
+            "locator": {
+              "kind": "symbol",
+              "name": "drain_ended_ids"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:7dbeeb53dd1438f5f4ca1f35434763517ae6024b60d8177fe595e7a5ccae704a",
+            "locator": {
+              "kind": "symbol",
+              "name": "live_drain_agent_id"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:3857c9b3540b6fc529c8c9e6ddd2edffb57626684c321d6407d43e2d16d2af0b",
+            "locator": {
+              "kind": "symbol",
+              "name": "normalize_migrated_reason"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`answer_finished_hold` and `_unapplied_delivery_answer` judge delivery by own `heldMessageId`, surface `receipt-update-failed` non-resend warnings, and refuse `seat-lost` explicitly.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:6852c2fe68e05e43935a431ba567b574a225e23ce3e3705c239ed0bcd869a983",
+            "locator": {
+              "kind": "symbol",
+              "name": "answer_finished_hold"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:465e8efeae435ed3bbe3a9b7a18d67d05d3818ed4205af0b0cf6460cd492c313",
+            "locator": {
+              "kind": "symbol",
+              "name": "_unapplied_delivery_answer"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`held_then_delivered`, `held_partial_progress`, `held_answer`, `answer_post_drain_hold`, and `held_refusal` format delivered/held/refused responses with refreshed migrated counts and readback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:5c1334738c543f7d2d56e429a8de89199689f8f8cfe89d13ceb3187bd37aa37e",
+            "locator": {
+              "kind": "symbol",
+              "name": "held_then_delivered"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:ed837a64b644634bff266804791b7bb7b09897255d2026a53f8e8a7524c28c81",
+            "locator": {
+              "kind": "symbol",
+              "name": "held_partial_progress"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:1ade6b2c8e3d0906a9256e123b85430673729e74a6ab01336b5aecdca3e341b1",
+            "locator": {
+              "kind": "symbol",
+              "name": "held_answer"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:0776e84c43c224b8514450fe0c846b9a701a6b67eb16a1529ba619ee2684676a",
+            "locator": {
+              "kind": "symbol",
+              "name": "answer_post_drain_hold"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:fde165f091b6b91be58ce957bb59f0c95ba5f1c61f5e5423a7dbc2b6bccedd27",
+            "locator": {
+              "kind": "symbol",
+              "name": "held_refusal"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`_refuse_pipeline_open_failed` checks `is_guided_pipeline_receipt` on the in-memory or on-disk receipt (treating `HTTPException` reads as `None`) and raises `host-unreachable` only for readable guided-pipeline receipts without substring-matching drain detail text.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:54ede843453e560f29b97108cb0bbd3ed128d5e681aeb3f9c9f514d90ddff3ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "_refuse_pipeline_open_failed"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

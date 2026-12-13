@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -34,13 +34,13 @@
         "handoffEntry": "architect, message of 2026-10-11 17:32",
         "leaf": "260928-MIK-L140"
       },
-      "rationale": "Its display check ends the wait with the answer load-failed when the application shows its failure pane on the asked agent's chat, for a dashboard that reads it.",
+      "rationale": "installBridge ends the wait with negotiated load-failed when loadFailedIn finds a visible failure pane inside the resolved focused pane root after reconfirming unique scope, without sibling errors vetoing the focused pane.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-        "content": "sha256:38a4834dc2dba60ca9b9146a51899241bc6de67efa6968a9f896939865129db7",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:2a825844f02c482d62b047a2cc369f4742bc6617fd41c34d89c6e59fbaf99563",
         "locator": {
           "kind": "symbol",
           "name": "agentChatVisible"
@@ -52,13 +52,13 @@
         "handoffEntry": "MIK-R121-R4-P1",
         "leaf": "260928-MIK-L121"
       },
-      "rationale": "The R3 single-literal probe was false on every real web display; the prefix probe matches the live-measured web variant.",
+      "rationale": "Narrowed to [id^=\"agent-chat-scroll-\"], [data-testid^=\"agent-chat-scroll-\"] inside the resolved pane root with no visible agent-loading or agent-not-found in scope.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-        "content": "sha256:2588180a98991eaeb9596655ec9be3b3c1c20562d9abbee5a85c3ec8bbe2ea40",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:7679fe3c9486b94874da85ca1e724e7416635f4f8c18005b3849f9645b945ea8",
         "locator": {
           "kind": "symbol",
           "name": "confirmDisplay"
@@ -70,13 +70,49 @@
         "handoffEntry": "MIK-R121-R4-P1",
         "leaf": "260928-MIK-L121"
       },
-      "rationale": "confirmDisplay requires onAgentChat identity plus chatDrawn before shown; negotiated on-chat and load-failed are distinct lesser/different completion signals.",
+      "rationale": "confirmDisplay enforces readFocusedPane, layout-paneIds-scoped resolvePendingScope + reconfirmCachedScope, paneSelectionAgrees, once-per-generation wait diagnostics, scoped loadFailedIn/chatDrawn, and tellShowing() on confirmed shown.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:f21a5fa942a9b70715b7f339270b23bd22bf6426571f8fa7028735d1fc7c3a42",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolvePaneScope"
+        }
+      },
+      "id": "RLZ-63KCAY",
+      "invariant": "INV-72Y8R3",
+      "origin": {
+        "handoffEntry": "L90-INV-72Y8R3",
+        "leaf": "261112-BUG-L90"
+      },
+      "rationale": "Resolves DOM scope strictly against layout paneIds over visible workspace-pane-${id} wrappers (no CSS interpolation, ignoring unrelated workspace-pane-* chrome), failing closed with pane-not-found, ambiguous-panes, or scope-read-failed when wrapped and returning documentRoot when unwrapped.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:d0d058e6ebefed34790d6e2693c91ad1453931581dca191d0cc5af54d8f95550",
+        "locator": {
+          "kind": "symbol",
+          "name": "readFocusedPane"
+        }
+      },
+      "id": "RLZ-6FBX8Z",
+      "invariant": "INV-72Y8R3",
+      "origin": {
+        "handoffEntry": "L90-INV-72Y8R3",
+        "leaf": "261112-BUG-L90"
+      },
+      "rationale": "Single route and workspace-layout-state parser returning the non-hidden focused pane id, focusedTabId, and full paneIds set from panesOf(layout.root) while failing closed on foreign, query-only, cross-server, unparsable, or hidden layouts.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -93,8 +129,8 @@
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -111,12 +147,12 @@
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-        "content": "sha256:d83f3332321b88f95bee5a4732ede4df54169ced41dea2b27108c0ff5919b54f",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:70cf9a2ff6df08f9623bdad386a353116fb8709ab656609984661235f94e78dd",
         "locator": {
-          "end": 312,
+          "end": 357,
           "kind": "line_range",
-          "start": 300
+          "start": 336
         }
       },
       "id": "RLZ-B533QM",
@@ -125,17 +161,17 @@
         "handoffEntry": "MIK-R123@v1:sentences-0.11.1",
         "leaf": "260928-MIK-L123"
       },
-      "rationale": "The source comment identifies the pinned 0.16.2 build and its route, query intent, state key and tab identity.",
+      "rationale": "Adapter comments keep @getpaseo/server 0.16.2 package/source inspection and live measurements strictly distinct from @getpaseo/server 0.17.4 package and source inspection of split-pane wrappers, tabs, and inline panel markers.",
       "role": "presentation"
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
         "locator": {
-          "end": 693,
+          "end": 912,
           "kind": "line_range",
-          "start": 156
+          "start": 485
         }
       },
       "id": "RLZ-C3ZC91",
@@ -149,8 +185,8 @@
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-        "content": "sha256:08cd33668f4ccad39a12d4db29dc861c4c587a9fd356b4f28a153d0a0c3da485",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:000c50445a7263542477cd8bf33ecee3e12b239ffdd122e9bbdaf6467d4cd5b6",
         "locator": {
           "kind": "symbol",
           "name": "openAgent"
@@ -167,25 +203,25 @@
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-        "content": "sha256:dc2febbb6af49e5234bfc30e74df9fc6cb40241d185d0f37c39eab80914bbafa",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:84b39b7ddf8b025565b4e1c3cfc957f20df185862f8ebaccd2b6009c7d3a9599",
         "locator": {
           "kind": "symbol",
-          "name": "noContradictingSelection"
+          "name": "paneSelectionAgrees"
         }
       },
-      "id": "RLZ-GFZT5P",
+      "id": "RLZ-FZW27W",
       "invariant": "INV-72Y8R3",
       "origin": {
-        "handoffEntry": "MIK-R121-R4-P1",
-        "leaf": "260928-MIK-L121"
+        "handoffEntry": "L90-INV-72Y8R3",
+        "leaf": "261112-BUG-L90"
       },
-      "rationale": "Strip agreement blocks confirmation against a stale/contradicting visible selection; render lag keeps the wait open for the timer.",
+      "rationale": "Enforces focused-pane desktop tab-strip agreement over visible [data-testid^=\"workspace-tab-\"][aria-selected] elements while admitting compact switchers (0 visible desktop tabs) and rejecting wrong-agent, terminal-only, deselection-gap, and flat-DOM multi-selected ambiguity.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
         "content": "sha256:3675faa5b02f7fffe24de8f89ffd0b72d0a388f953ce1288dd1c735677af2bb4",
         "locator": {
           "kind": "symbol",
@@ -203,8 +239,26 @@
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:0ea24d0525a073addefcefbd65bd082d0ecc8ac8376146bbd4b57f173a37d767",
+        "locator": {
+          "kind": "symbol",
+          "name": "loadFailedIn"
+        }
+      },
+      "id": "RLZ-KG98SJ",
+      "invariant": "INV-N3NNM1",
+      "origin": {
+        "handoffEntry": "L90-INV-N3NNM1",
+        "leaf": "261112-BUG-L90"
+      },
+      "rationale": "Scopes agent-load-error detection strictly to the resolved pane root so sibling pane load errors never veto or terminate the focused pane's display wait.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -221,8 +275,8 @@
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -239,8 +293,8 @@
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+        "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -257,7 +311,7 @@
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
         "content": "sha256:3f61656bb07a906a7620eb85454f8c4871076c905c10ab0f3ceceaf1a74fdb0a",
         "locator": {
           "kind": "symbol",
@@ -275,7 +329,7 @@
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
         "content": "sha256:03ad0b7d322a9517452725becde2a0ffd7b5d6be0f2311c32d9e8ac550c05890",
         "locator": {
           "kind": "symbol",
@@ -293,7 +347,7 @@
     },
     {
       "anchor": {
-        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
         "content": "sha256:174fc7937690e3ad9cdbf986840338e16324e10bf476dcc9057504ae5be2a17b",
         "locator": {
           "end": 31,
@@ -317,12 +371,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
             "content": "sha256:3675faa5b02f7fffe24de8f89ffd0b72d0a388f953ce1288dd1c735677af2bb4",
             "locator": {
-              "end": 140,
+              "end": 141,
               "kind": "line_range",
-              "start": 131
+              "start": 132
             }
           },
           "kind": "code"
@@ -330,16 +384,77 @@
       ]
     },
     "10": {
-      "note": "The 0.16.2 web build documents the exact route, agent intent, store key, focus and tab ID.",
+      "note": "Adapter comments keep @getpaseo/server 0.16.2 live measurements distinct from @getpaseo/server 0.17.4 package and source inspection of split-pane wrappers, tabs, scroll roots, and inline markers.",
       "targets": [
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-            "content": "sha256:d83f3332321b88f95bee5a4732ede4df54169ced41dea2b27108c0ff5919b54f",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:c301a1b2989e8f7daeb60470d63c0f41307aa1f95f258c153fe16090f2e73a78",
             "locator": {
-              "end": 312,
+              "end": 257,
               "kind": "line_range",
-              "start": 300
+              "start": 221
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:1ca2d327dd20d6171549110b578ee5461b335afdfcf60ef8c7bb038367dc497a",
+            "locator": {
+              "end": 398,
+              "kind": "line_range",
+              "start": 336
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "Pure helpers read exact route/storage focused pane state, resolve visible layout-paneIds DOM scope fail-closed, and verify desktop tab-strip agreement and scoped chat/error probes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:d0d058e6ebefed34790d6e2693c91ad1453931581dca191d0cc5af54d8f95550",
+            "locator": {
+              "kind": "symbol",
+              "name": "readFocusedPane"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:f21a5fa942a9b70715b7f339270b23bd22bf6426571f8fa7028735d1fc7c3a42",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolvePaneScope"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:84b39b7ddf8b025565b4e1c3cfc957f20df185862f8ebaccd2b6009c7d3a9599",
+            "locator": {
+              "kind": "symbol",
+              "name": "paneSelectionAgrees"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:2a825844f02c482d62b047a2cc369f4742bc6617fd41c34d89c6e59fbaf99563",
+            "locator": {
+              "kind": "symbol",
+              "name": "agentChatVisible"
             }
           },
           "kind": "code"
@@ -351,12 +466,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
             "content": "sha256:3f61656bb07a906a7620eb85454f8c4871076c905c10ab0f3ceceaf1a74fdb0a",
             "locator": {
-              "end": 149,
+              "end": 150,
               "kind": "line_range",
-              "start": 143
+              "start": 144
             }
           },
           "kind": "code"
@@ -368,8 +483,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
             "locator": {
               "kind": "symbol",
               "name": "installBridge"
@@ -380,16 +495,15 @@
       ]
     },
     "4": {
-      "note": "Native screen identity precedes on-chat; visible conversation or the native failure pane settles the request.\n\nAnchor: \"const confirmDisplay = () => {\"",
+      "note": "Focused-pane screen identity, cached-scope reconfirmation, and rate-limited diagnostics precede on-chat; scoped conversation or native failure pane settles the request and syncs showing.",
       "targets": [
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-            "content": "sha256:2588180a98991eaeb9596655ec9be3b3c1c20562d9abbee5a85c3ec8bbe2ea40",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:7679fe3c9486b94874da85ca1e724e7416635f4f8c18005b3849f9645b945ea8",
             "locator": {
-              "end": 549,
-              "kind": "line_range",
-              "start": 528
+              "kind": "symbol",
+              "name": "confirmDisplay"
             }
           },
           "kind": "code"
@@ -437,8 +551,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:727bdcfedc20247bb57c8e89c42158939f07ce3c698d59d32e00f49a92161a03",
             "locator": {
               "kind": "symbol",
               "name": "installBridge"
@@ -449,16 +563,26 @@
       ]
     },
     "8": {
-      "note": "Pick provenance reads the focused agent consistently across native layouts and plural visible selections.\n\nAnchor: \"const visibleChatAgent = (): string \\| null => {\"",
+      "note": "Pick provenance and shown-chat identity scope strictly to the focused pane when wrapped and preserve unwrapped document-wide fallback.",
       "targets": [
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
-            "content": "sha256:e5d6cc8e118f10b0d34fde8973aa85a7c25baaa598cc4acbd4ac3f21b0c62efb",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:1b49bcfe2c5903327bd36ecf802fa4666a6e44af7115d9c47f0517fe1c90d393",
             "locator": {
-              "end": 445,
-              "kind": "line_range",
-              "start": 439
+              "kind": "symbol",
+              "name": "visibleChatAgent"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
+            "content": "sha256:dc8e275f90454d195a8d28431b98078b1751769999344002ccbe9455a0ef6950",
+            "locator": {
+              "kind": "symbol",
+              "name": "shownChat"
             }
           },
           "kind": "code"
@@ -470,12 +594,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "blob": "f9c9fc5d86d8f85cb1801cc643150581e53506e1",
             "content": "sha256:8464eedf48c97b38b9e0bdccb1f461507055ead867f1cd2c707179aa52c1c587",
             "locator": {
-              "end": 489,
+              "end": 678,
               "kind": "line_range",
-              "start": 483
+              "start": 672
             }
           },
           "kind": "code"

@@ -1,0 +1,175 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_core.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:5fba706002e57ede606167f2db890632f6faf2f87414cb5d7a143246dd5c7235",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_alignments_keep_covers_kb_revision_and_family_routes"
+        }
+      },
+      "facet": "Proves deterministic keep, attached cover, K_B revision, and family-route alignments.",
+      "id": "PRF-BXZ80F",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:edcd372764778e12b2246dcbb36439ba21214946801651d0acfb89578a564e43",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_ar_bridge_structured_mqc_extraction_no_markdown_scraping"
+        }
+      },
+      "facet": "Proves extract_structured_mqc_findings reads structured dicts directly without scraping Markdown tables.",
+      "id": "PRF-EJT6J7",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:23a4e00be7fefe800875421b66501185403ceafd5b37314cf4251e8027d7ae78",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_assembler_strict_handoff_namespacing_and_flip_ban"
+        }
+      },
+      "facet": "Proves strict three-section handoff validation, call namespacing, and multi-round flip blocking.",
+      "id": "PRF-FG5792",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:41adcc9f183341e344d17705abdefa09e974b2b1dbae79e8b84d14f829f02bb1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_real_ar_bundle_parity_and_dry_run_citation_fix"
+        }
+      },
+      "facet": "Proves InProcessARBridge matches real AR bundle and dry-run citation_fix against a temporary worktree contract.",
+      "id": "PRF-JSP99X",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:a87efed795a6a118abc872dc053bd174c4dac0ae90c89c07d0dc508275c13bb2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dual_bound_packing_output_cap_and_overbudget_fail_closed"
+        }
+      },
+      "facet": "Proves pack_batches enforces input/output/item bounds and aborts SLICE_OVERFLOW fail-closed.",
+      "id": "PRF-NAXNKD",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:7117caed58c79f88fc7ed0c01a5d513956b39c7c134f4fbccfd5a9ed60974813",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_quote_grounding_substring_exact_and_diff_prefixes"
+        }
+      },
+      "facet": "Proves validate_quote_grounding enforces substring-exact quote matching across diff prefixes.",
+      "id": "PRF-RMNNV0",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:6a5eb50c087a8ab802afb18f9a10b3b120dd8d8ccd54ceb2ce4cb4c11aff5f04",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_orchestrator_end_to_end_and_always_flush_provenance_on_abort"
+        }
+      },
+      "facet": "Proves 4-stage orchestrator execution and unconditional provenance/call-log flushing on abort or unexpected error.",
+      "id": "PRF-TVKPCB",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+        "content": "sha256:600e1278fe99472bd8332482406e6867e25089b229a706683f4d4139d85e2de2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_in_process_ar_bridge_write_and_coherence_routes"
+        }
+      },
+      "facet": "Proves InProcessARBridge delegates write_handoff and curator_coherence (lowercase curator caller) directly in-process.",
+      "id": "PRF-Z89GH4",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "End-to-end orchestrator, real `InProcessARBridge` write/coherence routes, and real AR bundle parity/dry-run `citation_fix` tests prove in-process 4-stage execution, strict handoff validation, and unconditional provenance flushing on abort.\n\nAnchor: `test_orchestrator_end_to_end_and_always_flush_provenance_on_abort`; `test_in_process_ar_bridge_write_and_coherence_routes`; `test_real_ar_bundle_parity_and_dry_run_citation_fix`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+            "content": "sha256:6e406e01fbfe83db2b1bdabd029d4955031a4dbb818b0794abbc1e72b41f56ec",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Core unit tests prove AR-literal prompt vocabularies and determinism, dual-bound batch packing and omitted-id re-ask, quote grounding, strict assembler flip-ban/namespacing, deterministic alignments, structured MQC extraction, and Stage 0 registry/shared-prefix/test scanners.\n\nAnchor: `test_system_contract_vocabularies_match_ar_literals_and_token_budget`; `test_dual_bound_packing_output_cap_and_overbudget_fail_closed`; `test_assembler_strict_handoff_namespacing_and_flip_ban`; `test_alignments_keep_covers_kb_revision_and_family_routes`; `test_ar_bridge_structured_mqc_extraction_no_markdown_scraping`; `test_stage0_registry_kinds_shared_prefix_and_test_scanners`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "aeedfccbbc6eb602ea98cd778d5737fc4299ffe8",
+            "content": "sha256:6e406e01fbfe83db2b1bdabd029d4955031a4dbb818b0794abbc1e72b41f56ec",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "097a3b20f3a338b9c72c8f8cf03321a655d2af6e",
-    "commit": "0155c1637fbf4a101357552f18124ded76b8f183",
+    "codeTree": "897bd6aacbdf45456f66d17841fe265cb716e0c9",
+    "commit": "abe8c9b51eb795869de5009cd06919ecfdc8fea8",
     "role": "curator",
-    "statement": "Audited README.md at 3.4.1 candidate tree 097a3b20f3a3: the Status section states version 3.4.1 and Python 3.14 matching mcp/pyproject.toml, version.py, and mcp/uv.lock with no release-candidate wording, and all links, badges, capabilities, and four install steps remain accurate.",
-    "task": "261112-BUG-L88",
+    "statement": "Verified README.md Status section updated to 3.5.0 matching pyproject.toml, version.py, and uv.lock; all other claims remain accurate.",
+    "task": "261210-GCP-L5",
     "uncommitted": true
   },
   "document": "README.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 33,
+  "revision": 35,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "fde2a5d097bb95c320142763ec2dcbe618f8c45e",
+      "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -87,14 +87,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-06T02:28:10+01:00",
+    "at": "2026-12-13T18:03:25+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L88",
+    "leaf": "261210-GCP-L5",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d6a0c489-1f6a-4a87-8b2c-120601230001",
-    "task": "261112-BUG"
+    "seat": "26121315-0002-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

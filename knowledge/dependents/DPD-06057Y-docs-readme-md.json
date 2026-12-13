@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
-    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
+    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
+    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
     "role": "curator",
-    "statement": "Audited docs/README.md at 3.2.0 candidate tree acc5f983: the documentation index, install steps, harness pages, guides, reference, and contributor links remain accurate for 3.2.0.",
-    "task": "261125-DEP-L32",
+    "statement": "Verified docs/README.md at candidate tree b0a9c5e7: L1 changes in mcp/pyproject.toml (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
+    "task": "261210-GCP-L1",
     "uncommitted": true
   },
   "document": "docs/README.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 22,
+  "revision": 23,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+      "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -47,14 +47,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T17:36:58+01:00",
+    "at": "2026-12-10T20:07:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L32",
+    "leaf": "261210-GCP-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
-    "task": "261125-DEP"
+    "seat": "26121003-0001-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

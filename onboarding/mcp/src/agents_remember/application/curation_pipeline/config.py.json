@@ -1,0 +1,37 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/config.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`PipelineConfig` requires absolute caller-supplied paths and non-blank `authorization_ref`; `StopReason` and `MODEL_STOP_WORDS` fix the end-word vocabulary.\n\nAnchor: `PipelineConfig`; `StopReason`; `MODEL_STOP_WORDS`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3f2efdd67622132e1343ff09c8d9ca445f8010ad",
+            "content": "sha256:1c0f79a15d491a5fb1d68c66f04d86b0e46d410e5456c338c95a03c8f97aa116",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`SUPPORTED_ITEM_KINDS` maps all 15 AR worklist item kinds to their owning 4-stage pipeline handler.\n\nAnchor: `SUPPORTED_ITEM_KINDS`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3f2efdd67622132e1343ff09c8d9ca445f8010ad",
+            "content": "sha256:1c0f79a15d491a5fb1d68c66f04d86b0e46d410e5456c338c95a03c8f97aa116",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

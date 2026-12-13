@@ -1,0 +1,22 @@
+{
+  "path": "mcp/tests/curation_pipeline_repair_fixtures.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`build_leaf_world`, `sample_checkpoint`, `setup_block_auth_world`, `build_paseo_impact_fixture`, and `make_repair_receipt_fixture` supply hermetic fixtures for review-repair, scoped-repair, and isolated Paseo impact tests.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "559bbeb50b0aecaaa329b97805dfa8743778ea2f",
+            "content": "sha256:6c0878c081b3cce4fc26689cf02034cb19d362d95152b2480ff947ab3c580940",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

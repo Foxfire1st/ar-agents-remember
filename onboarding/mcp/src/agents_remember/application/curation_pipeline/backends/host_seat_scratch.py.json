@@ -1,0 +1,158 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat_scratch.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "28c122a6dc3824f24cb5fe830b583afaf0035919",
+        "content": "sha256:4a4956b1bc0aa0f76b48071d3842d12ee65c1c8ff0d80b6bf8e494fbcc63f12d",
+        "locator": {
+          "kind": "symbol",
+          "name": "_sweep_stale_prompt_files"
+        }
+      },
+      "id": "RLZ-9T2NX1",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Sweeps only regular prompt-*.txt files older than 24 hours on scratch open, preserving fresh live files, unrelated files, and symlinks.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "28c122a6dc3824f24cb5fe830b583afaf0035919",
+        "content": "sha256:4759c8843f71e5c4ab9b0af2de6fe5e53aebd20fd506f1ccd05f91c9845e4f53",
+        "locator": {
+          "kind": "symbol",
+          "name": "ensure_scratch_root"
+        }
+      },
+      "id": "RLZ-JTBAJK",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Ensures the single fixed <state>/agents-remember/ar-curation-pipeline folder outside forbidden roots before mkdir, verifies pre/post-mkdir lstat ownership and 0o700 permissions, and runs the >24h stale prompt file startup sweep.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "28c122a6dc3824f24cb5fe830b583afaf0035919",
+        "content": "sha256:f2702218c311442e7f60a20b40f4a46db5f93da61afe3b2faacc6f11638e6161",
+        "locator": {
+          "kind": "symbol",
+          "name": "remove_prompt_files"
+        }
+      },
+      "id": "RLZ-Q0EH9Q",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Unlinks only the tracked prompt files owned by one retiring seat without globbing or removing the shared scratch folder.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "28c122a6dc3824f24cb5fe830b583afaf0035919",
+        "content": "sha256:78de074386a99edce83b31ee4f812b2c730b829157480ece3f76c032054ffca9",
+        "locator": {
+          "kind": "symbol",
+          "name": "write_prompt_file"
+        }
+      },
+      "id": "RLZ-QXJSSA",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Exclusively creates per-seat 0o600 prompt files via O_WRONLY|O_CREAT|O_EXCL|O_NOFOLLOW so concurrent seats never collide.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "28c122a6dc3824f24cb5fe830b583afaf0035919",
+        "content": "sha256:10ef4372a3d371686c7d152b7a0f6553502fba6187e648ae78b263f39213815b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_verify_owned_private_dir"
+        }
+      },
+      "id": "RLZ-SFGTG5",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Checks lstat before resolve() to refuse symlinks, non-directories, foreign UIDs, and group/world-accessible modes without calling chmod.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`ensure_scratch_root` enforces forbidden-root confinement and pre/post-mkdir `lstat` ownership/`0o700` checks on `<state>/agents-remember/ar-curation-pipeline` and sweeps `>24h` regular `prompt-*.txt` leftovers; `write_prompt_file` creates `O_CREAT\\|O_EXCL\\|O_NOFOLLOW` `0o600` per-seat files; `remove_prompt_files` unlinks only tracked seat files.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "28c122a6dc3824f24cb5fe830b583afaf0035919",
+            "content": "sha256:4759c8843f71e5c4ab9b0af2de6fe5e53aebd20fd506f1ccd05f91c9845e4f53",
+            "locator": {
+              "kind": "symbol",
+              "name": "ensure_scratch_root"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "28c122a6dc3824f24cb5fe830b583afaf0035919",
+            "content": "sha256:78de074386a99edce83b31ee4f812b2c730b829157480ece3f76c032054ffca9",
+            "locator": {
+              "kind": "symbol",
+              "name": "write_prompt_file"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "28c122a6dc3824f24cb5fe830b583afaf0035919",
+            "content": "sha256:f2702218c311442e7f60a20b40f4a46db5f93da61afe3b2faacc6f11638e6161",
+            "locator": {
+              "kind": "symbol",
+              "name": "remove_prompt_files"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "28c122a6dc3824f24cb5fe830b583afaf0035919",
+            "content": "sha256:10ef4372a3d371686c7d152b7a0f6553502fba6187e648ae78b263f39213815b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_owned_private_dir"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "28c122a6dc3824f24cb5fe830b583afaf0035919",
+            "content": "sha256:4a4956b1bc0aa0f76b48071d3842d12ee65c1c8ff0d80b6bf8e494fbcc63f12d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_sweep_stale_prompt_files"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,23 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Package facade re-exports `CurationModelBackend`, `HostSeatBackend`, `OpenAICompatBackend`, and `build_backend`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9e26c5d50d83f2008de446667e391af87130b2c2",
+            "content": "sha256:81393d62d4f05848aefdc774ad085c1cc3ce094fd9aaf2273cb753ac17a7a4bf",
+            "locator": {
+              "kind": "symbol",
+              "name": "__all__"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

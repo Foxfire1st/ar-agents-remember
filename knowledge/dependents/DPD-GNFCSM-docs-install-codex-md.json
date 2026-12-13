@@ -1,12 +1,27 @@
 {
   "confirmed": {
-    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
-    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
+    "codeTree": "35cc5d6d6319b0f386e2a6fa3e6334921013a50d",
+    "commit": "abe8c9b51eb795869de5009cd06919ecfdc8fea8",
     "role": "curator",
-    "statement": "Audited docs/install/codex.md at 3.2.0 candidate tree acc5f983 and re-pointed its three Paseo server fixture links from paseo-0-16 to paseo-0-17: toCodexMcpConfig still omits per-server timeout on stdio and HTTP/SSE transports, and install steps, startup allowlist, modes, and CODEX_HOME guidance remain accurate.",
-    "task": "261125-DEP-L32",
-    "uncommitted": true
+    "statement": "Resolved crossing-2 for docs/install/codex.md against merged code abe8c9b51eb7 (tree 35cc5d6d6319): combined 261210-GCP-L1 (agent_binding/paseo_launch) and 261112-BUG-L91 (opening_first_message_id, adopted_execution, and seat-lost in RoleMessageRefusal) leave Codex install steps, startup allowlist, modes, 300s timeout, and CODEX_HOME guidance accurate; pre-base deferral DFR-NTC154 remains open.",
+    "task": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+    "uncommitted": false
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/install/codex.md",
+        "note": "Update docs/install/codex.md lines 30-31 to match cold Bootstrap host provisioning on viewing launcher options, then confirm DPD-GNFCSM."
+      },
+      "createdAt": "2026-12-12T23:41:55.719304Z",
+      "createdByLeaf": "261210-GCP-L4",
+      "fileBlob": "5b80090ea3114047ba71fb599944fa08e053a890",
+      "id": "DFR-NTC154",
+      "owner": "261210-GCP-L4",
+      "passage": "docs/install/codex.md lines 30-31 ('A machine where the host does not run yet lists no harness. The first Bootstrap start then takes the host's default harness and model; once the host runs, the launcher lists Codex and its models.')",
+      "reason": "Pre-base factual contradiction matching DFR-EJXYJV and DFR-0PG761: cold Bootstrap options view provisions the host and returns the real catalog or HTTP 409 (role_launch_routes.py, role_launch_cold.py, ColdStartNotice.tsx) rather than listing no harness and taking the host default on Start; 261210-GCP-L4 did not edit docs/install/codex.md, so DPD-GNFCSM is deferred."
+    }
+  ],
   "document": "docs/install/codex.md",
   "id": "DPD-GNFCSM",
   "origin": {
@@ -17,16 +32,16 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 16,
+  "revision": 19,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+      "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+      "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
@@ -46,17 +61,17 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_daemon.py"
     },
     {
-      "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
+      "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
     {
-      "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+      "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
     {
-      "blob": "6c55580db402fcce2c6b445fba347f26a7f364b3",
+      "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/role_agents.py"
     },
@@ -160,14 +175,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T17:36:58+01:00",
+    "at": "2026-12-13T17:07:39+01:00",
     "by": "agent",
+    "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L32",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
-    "task": "261125-DEP"
+    "seat": "26121315-0002-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

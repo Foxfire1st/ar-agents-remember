@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "e988bc2bcf1b9ee85d4a910d89c8216c9082113f",
+        "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
         "content": "sha256:2d86e546e1bb3af60ff537fc8494a94c4a319aec54aaf88aae8fbb6730766cfa",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "e988bc2bcf1b9ee85d4a910d89c8216c9082113f",
+        "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
         "content": "sha256:602ce474c866289c3157b1c31f40869df9a47241e4bf6db4c7245f094cb6748f",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "e988bc2bcf1b9ee85d4a910d89c8216c9082113f",
+        "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
         "content": "sha256:62e9a289c1bb72b2d4039193e1dbb6f61bcac730d952143a3d424a642e33c2e6",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "e988bc2bcf1b9ee85d4a910d89c8216c9082113f",
+        "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
         "content": "sha256:36d2bd7d156ce9dd9bdf727ae76b1a49999d0764f4ca074b3655ec8615809024",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "e988bc2bcf1b9ee85d4a910d89c8216c9082113f",
+        "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
         "content": "sha256:2bb37a6b48d911a248712842fd021c6b9166282aa879b57af29ed1dfdf482056",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,41 @@
     },
     {
       "anchor": {
-        "blob": "e988bc2bcf1b9ee85d4a910d89c8216c9082113f",
+        "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
+        "content": "sha256:8d1b1224cb9cbb1b2f6945358e382f652892f48810b13325341b735270d0fae8",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestGuidedPipelineHeldGuards.test_guided_pipeline_held_guards"
+        }
+      },
+      "facet": "Verifies reconcile_unresolved_held_open skips Paseo host probing, _pending_ordinary_retry_target returns None (with ordinary positive control), and _apply_drain_result on opened drains leaves guided status and hostAgentExists unchanged without setting openedHeldAt.",
+      "id": "PRF-BD2KG1",
+      "invariant": "INV-XTCCWY",
+      "origin": {
+        "handoffEntry": "L6-R2",
+        "leaf": "261210-GCP-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
+        "content": "sha256:8d1b1224cb9cbb1b2f6945358e382f652892f48810b13325341b735270d0fae8",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestGuidedPipelineHeldGuards.test_guided_pipeline_held_guards"
+        }
+      },
+      "facet": "Verifies answer_finished_hold and _refuse_pipeline_open_failed raise host-unreachable on readable guided receipts (in-memory and on disk) while missing and corrupt JSON receipts take the ordinary open-failed hold path even when drain detail contains 'guided'.",
+      "id": "PRF-FZZNAY",
+      "invariant": "INV-7MPCDP",
+      "origin": {
+        "handoffEntry": "L6-R1",
+        "leaf": "261210-GCP-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
         "content": "sha256:d58973945bb2c0cf6c5d06b6740fd174c9f65aaaedf22cdf8dffd7258db90335",
         "locator": {
           "kind": "symbol",
@@ -105,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "e988bc2bcf1b9ee85d4a910d89c8216c9082113f",
+        "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
         "content": "sha256:e18a8b3773f4b333e2d92599a5d337c1e21cd8f66badf95dfccf025a0eedbec8",
         "locator": {
           "kind": "symbol",
@@ -122,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "e988bc2bcf1b9ee85d4a910d89c8216c9082113f",
+        "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
         "content": "sha256:d78aabcd821ea38ca8175cde1f0c77db1bde9c9c67c57dc714e6e9228a3aef7b",
         "locator": {
           "kind": "symbol",
@@ -145,7 +179,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e988bc2bcf1b9ee85d4a910d89c8216c9082113f",
+            "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
             "content": "sha256:25866f3da71fc2db57a6c7e9cea59bfc88272696499a3505d08d7df5487bdd67",
             "locator": {
               "kind": "symbol",
@@ -161,7 +195,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e988bc2bcf1b9ee85d4a910d89c8216c9082113f",
+            "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
             "content": "sha256:ec0d2449d4421d2d2eb810d1b9e89b7cb971c75145aa252011cc004a0c0856ad",
             "locator": {
               "kind": "symbol",
@@ -177,11 +211,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e988bc2bcf1b9ee85d4a910d89c8216c9082113f",
+            "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
             "content": "sha256:22cbaca76676d4d9d2f0617285ad359ca59918a550995c9f057992db85a9a6b5",
             "locator": {
               "kind": "symbol",
               "name": "TestDeferredHeldReplacementAndLimits"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "`TestGuidedPipelineHeldGuards` directly covers guided-pipeline guards in `reconcile_unresolved_held_open`, `_pending_ordinary_retry_target`, `_apply_drain_result`, and `_refuse_pipeline_open_failed` (including missing and corrupt JSON receipts with `\"guided\"` in drain detail).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
+            "content": "sha256:05dab5b51643b97541a45353c917df9e82d9cb1d4a79f95c4ef9325519a5422f",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestGuidedPipelineHeldGuards"
             }
           },
           "kind": "test"

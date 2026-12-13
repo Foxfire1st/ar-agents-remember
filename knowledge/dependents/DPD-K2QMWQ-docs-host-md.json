@@ -1,12 +1,27 @@
 {
   "confirmed": {
-    "codeTree": "eee811c663923d17a5a1e39538cd2d1235618ab5",
-    "commit": "3843b411aee6a4249246c81ef1acb33fbb515ce4",
+    "codeTree": "35cc5d6d6319b0f386e2a6fa3e6334921013a50d",
+    "commit": "abe8c9b51eb795869de5009cd06919ecfdc8fea8",
     "role": "curator",
-    "statement": "Confirmed docs/host.md at candidate tree eee811c66392: adding refresh: bool = False to build_currentness.py::_BuildComparisons.inspect leaves seat-server reconnect/reload remedies and host documentation under 'The tool server of a role agent' accurate.",
-    "task": "261112-BUG-L85",
-    "uncommitted": true
+    "statement": "Resolved crossing-2 for docs/host.md against merged code abe8c9b51eb7 (tree 35cc5d6d6319): preserves 261210-GCP-L3 curate host_seat summary (host_seat.py, _agentic_settings_curator.py) and 261112-BUG-L91 cli/paseo_launch.py helpers with shifted line_range anchor updated to 611-631; pre-base deferral DFR-CY26MD remains open.",
+    "task": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+    "uncommitted": false
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/host.md",
+        "note": "Reconcile lines 26-28 and line 265 against role_launch_cold.py and fresh_host.py."
+      },
+      "createdAt": "2026-12-12T09:40:28.747849Z",
+      "createdByLeaf": "261210-GCP-L3",
+      "fileBlob": "613f80125dc184c289bb2e68884f195b921d25bc",
+      "id": "DFR-CY26MD",
+      "owner": "261210-GCP-L1",
+      "passage": "docs/host.md lines 26-28 (shifted from 19-21; cold provisioning on pressing Start rather than viewing Bootstrap options per role_launch_cold.py:1-54) and line 265 (shifted from 258; claims paseoRuntime.providers initializes to {} contradicting fresh_host.py:27-60 auto-populating hermes when on PATH).",
+      "reason": "261210-GCP-L3 edited only lines 13-18 to document agents-remember curate host_seat usage and left the pre-base deferred passages (now lines 26-28 and 265) untouched; re-deferring DFR-EXHDF3 onto the candidate blob with owner 261210-GCP-L1 unchanged."
+    }
+  ],
   "document": "docs/host.md",
   "id": "DPD-K2QMWQ",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 35,
+  "revision": 38,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -86,12 +101,12 @@
       "path": "mcp/src/agents_remember/package_data/host-harness-homes.json"
     },
     {
-      "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+      "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
     {
-      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+      "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
@@ -126,7 +141,7 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_log.ts"
     },
     {
-      "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
+      "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
@@ -180,12 +195,12 @@
     },
     {
       "anchor": {
-        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
         "content": "sha256:feaef2abe7d22b9286687d75a1c9be6ff9cc5892048e69339076b38c8351c82c",
         "locator": {
-          "end": 623,
+          "end": 631,
           "kind": "line_range",
-          "start": 603
+          "start": 611
         },
         "path": "mcp/src/agents_remember/cli/paseo_launch.py"
       },
@@ -259,7 +274,7 @@
       "path": "scripts/bootstrap-mcp-venv.sh"
     },
     {
-      "blob": "64df65b78a76b3a932684a8a180a05511527a492",
+      "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -278,7 +293,7 @@
     },
     {
       "anchor": {
-        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -552,7 +567,7 @@
     },
     {
       "anchor": {
-        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
         "content": "sha256:6f76cd29ed2b559521ec5897324c5c6f1c0e46d07017c9179db89446174fc0aa",
         "locator": {
           "kind": "symbol",
@@ -578,7 +593,7 @@
     },
     {
       "anchor": {
-        "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+        "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
         "content": "sha256:21f0800be2a7997db8296707a004b040b28dba444cb781207687a04bf3ee2259",
         "locator": {
           "kind": "symbol",
@@ -614,17 +629,29 @@
       },
       "heading": "The tool server of a role agent",
       "kind": "anchor"
+    },
+    {
+      "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+      "heading": "The Host",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+    },
+    {
+      "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
+      "heading": "The Host",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/kernel/_agentic_settings_curator.py"
     }
   ],
   "writer": {
-    "at": "2026-12-05T23:29:21+01:00",
+    "at": "2026-12-13T17:07:39+01:00",
     "by": "agent",
+    "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L85",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
-    "task": "261112-BUG"
+    "seat": "26121315-0002-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

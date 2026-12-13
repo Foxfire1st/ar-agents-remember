@@ -1,0 +1,258 @@
+{
+  "closed": true,
+  "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+  "rows": [
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-2XRYY3",
+      "items": [],
+      "reason": "Resolved crossing-2 for CONTRIBUTING.md against merged code abe8c9b51eb7 (tree 35cc5d6d6319): combined 261210-GCP-L1..L4 and 261112-BUG-L91 additive test-evidence-lanes.toml registrations and certification-profile-v1.json digests preserve all documented lanes, budgets (10500/2000), and workflow.",
+      "revision": 62,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4199T2",
+      "items": [],
+      "reason": "Resolved crossing-2 for docs/design/python-evidence-system.md against merged code abe8c9b51eb7 (tree 35cc5d6d6319): combined 261210-GCP-L1..L4 (guided-pipeline suites and shared-support modules) and 261112-BUG-L91 (4 held-store retry/wait suites) additive catalog registrations preserve all evidence-system lanes, lifecycle rules, and selection contracts.",
+      "revision": 50,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-43J9WP",
+      "items": [],
+      "reason": "Resolved crossing-2 for docs/install/codex.md against merged code abe8c9b51eb7 (tree 35cc5d6d6319): combined 261210-GCP-L1 (agent_binding/paseo_launch) and 261112-BUG-L91 (opening_first_message_id, adopted_execution, and seat-lost in RoleMessageRefusal) leave Codex install steps, startup allowlist, modes, 300s timeout, and CODEX_HOME guidance accurate; pre-base deferral DFR-NTC154 remains open.",
+      "revision": 19,
+      "subject": "DPD-GNFCSM"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4RGKPH",
+      "items": [],
+      "reason": "Resolved crossing-2 for docs/host.md against merged code abe8c9b51eb7 (tree 35cc5d6d6319): preserves 261210-GCP-L3 curate host_seat summary (host_seat.py, _agentic_settings_curator.py) and 261112-BUG-L91 cli/paseo_launch.py helpers with shifted line_range anchor updated to 611-631; pre-base deferral DFR-CY26MD remains open.",
+      "revision": 38,
+      "subject": "DPD-K2QMWQ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8J0SH5",
+      "items": [],
+      "reason": "Resolved crossing-2 for docs/install/claude-code.md against merged code abe8c9b51eb7 (tree 35cc5d6d6319): combined 261210-GCP-L1 (agent_binding/paseo_launch serverExclusion & settings) and 261112-BUG-L91 (opening_first_message_id/adopted_execution helpers) leave Claude Code install steps, permission modes, mcp__agents-remember exclusion, and model_not_offered behavior accurate; pre-base deferral DFR-0PG761 remains open.",
+      "revision": 25,
+      "subject": "DPD-3E9E2R"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-HMPGKA",
+      "items": [],
+      "reason": "Resolved crossing-2 for docs/architecture.md against merged code abe8c9b51eb7 (tree 35cc5d6d6319): preserves 261210-GCP-L3 agents-remember curate documentation (cli/curate.py) alongside 261112-BUG-L91 opening_first_message_id/adopted_execution helpers in cli/paseo_launch.py without altering tool-server, seat-server, or host architecture; pre-base deferral DFR-Z7JF6F remains open.",
+      "revision": 44,
+      "subject": "DPD-86HJGF"
+    },
+    {
+      "covers": [],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-M835T1",
+      "items": [],
+      "reason": "Resolved crossing-2 conflict combining 261210-GCP-L4 Paseo-hosted held-seat scoping (excluding native guided-pipeline Curator seats per INV-XQVGGW) with 261112-BUG-L91 atomic single-lock opening commit, heldOpenPending/pendingRetryAgentId/deliveryClaim fencing, :first-message reconciliation, and explicit seat-lost refusal against merged code abe8c9b51eb7.",
+      "revision": 5,
+      "subject": "INV-RTQCXN"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YJPK90",
+      "items": [],
+      "reason": "Resolved crossing-2 for docs/design/python-pytest-bootstrap.md against merged code abe8c9b51eb7 (tree 35cc5d6d6319): combined 261210-GCP-L1..L4 and 261112-BUG-L91 additive test-evidence-lanes.toml registrations preserve all lanes, budgets (10500/2000), and isolation rules; updated shifted line_range anchor to 927-929.",
+      "revision": 67,
+      "subject": "DPD-ZT8YY7"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "sharedRevisions": [
+    {
+      "record": "DPD-B540GW",
+      "revision": 33
+    },
+    {
+      "record": "DPD-GHEXS9",
+      "revision": 30
+    },
+    {
+      "record": "INV-RTQCXN",
+      "revision": 4
+    }
+  ],
+  "written": [
+    {
+      "contentDigest": "sha256:521b2de87ffbee08b4e10189ec81f266a834002cd1304df6d7849cec561146a2",
+      "record": "DPD-3E9E2R",
+      "revision": 25,
+      "writer": {
+        "at": "2026-12-13T17:07:39+01:00",
+        "by": "agent",
+        "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:77aa309295b945778e3f3e98a31466dfd490f506069ee222e3d2eb30a89dd902",
+      "record": "DPD-78737N",
+      "revision": 62,
+      "writer": {
+        "at": "2026-12-13T17:07:39+01:00",
+        "by": "agent",
+        "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:f9bdc7880b091da183117f8d036f52effb4c8e4a8f943b2e926fa8d55d0cefc9",
+      "record": "DPD-86HJGF",
+      "revision": 44,
+      "writer": {
+        "at": "2026-12-13T17:07:39+01:00",
+        "by": "agent",
+        "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:463108e32751c3d7a09de6b65cf3e6a2705a9201826d5666043422981457dfa2",
+      "record": "DPD-B540GW",
+      "revision": 33,
+      "writer": {
+        "at": "2026-12-13T10:04:52+01:00",
+        "by": "product",
+        "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+        "effort": "none",
+        "harness": "product",
+        "model": "none",
+        "operation": "crossing-merge",
+        "role": "product",
+        "seat": "product",
+        "task": "261210_GUIDED-CURATION-PIPELINE"
+      }
+    },
+    {
+      "contentDigest": "sha256:3f4fb126c685336a2c4edadfc3c5060e3f67685e14402781e545a8f81b78e827",
+      "record": "DPD-GHEXS9",
+      "revision": 30,
+      "writer": {
+        "at": "2026-12-13T10:04:52+01:00",
+        "by": "product",
+        "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+        "effort": "none",
+        "harness": "product",
+        "model": "none",
+        "operation": "crossing-merge",
+        "role": "product",
+        "seat": "product",
+        "task": "261210_GUIDED-CURATION-PIPELINE"
+      }
+    },
+    {
+      "contentDigest": "sha256:ede0e6644dc7a6e8d148d9bbde39ba346be1195bc924c7df5acb1ddab4cdf771",
+      "record": "DPD-GNFCSM",
+      "revision": 19,
+      "writer": {
+        "at": "2026-12-13T17:07:39+01:00",
+        "by": "agent",
+        "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:92d7420426392f13f419b55ac38a65e2f3e10e2fb70c20873f30198978bb9d9e",
+      "record": "DPD-K2QMWQ",
+      "revision": 38,
+      "writer": {
+        "at": "2026-12-13T17:07:39+01:00",
+        "by": "agent",
+        "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:6715745ce97ca073d39c0522453011b04235727f8c0c3f8db200c5291712f623",
+      "record": "DPD-ZMQ523",
+      "revision": 50,
+      "writer": {
+        "at": "2026-12-13T17:07:39+01:00",
+        "by": "agent",
+        "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:db12d5d1baa40d8e316d76fe41cfed91305a45b431b5a458be1656f9b9e37e64",
+      "record": "DPD-ZT8YY7",
+      "revision": 67,
+      "writer": {
+        "at": "2026-12-13T17:07:39+01:00",
+        "by": "agent",
+        "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:9c3c9999b992335c8b479951b70cbb06e738e0283e639bab45856f8f6fad480e",
+      "record": "INV-RTQCXN",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-13T17:07:39+01:00",
+        "by": "agent",
+        "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121315-0002-4000-8000-261210000001",
+        "task": "261210-GCP"
+      }
+    }
+  ]
+}

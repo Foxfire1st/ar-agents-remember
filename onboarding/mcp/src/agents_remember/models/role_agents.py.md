@@ -21,7 +21,7 @@ RoleStartCall extends canonical selection with required UUID and optional overri
 
 ## Held set and message wire states
 
-`RoleStartSetCall` carries one set request UUID and exact leaf references with separate Worker/Reviewer/Curator choices, optional Reviewer first work and replacement IDs. `SeatLaunchOverride` carries speed choices only. Both single starts and set replacement carry explicit interruption permission. `RoleStartStatus` and `RoleMessageStatus` admit `held`: a held seat is reserved on disk without a host turn (creating on first message under deferred held seats, or re-confirming for legacy pre-created held seats), and a held message is product-stored rather than host-accepted. `RoleMessageResponse` declares `recipientAgentId` (updated to the live opened agent ID, including after a single BUG-R51 retry) and `bindingConfirmation` alongside waiting IDs/counts, retained terminal lines, and held-seat opening; withdrawal is a distinct input. `RoleStartSetResponse` reports each seat and partial completion without implying task acceptance.
+`RoleStartSetCall` carries one set request UUID and exact leaf references with separate Worker/Reviewer/Curator choices, optional Reviewer first work and replacement IDs. `SeatLaunchOverride` carries speed choices only. Both single starts and set replacement carry explicit interruption permission. `RoleStartStatus` and `RoleMessageStatus` admit `held`: a held seat is reserved on disk without a host turn (creating on first message under deferred held seats, or re-confirming for legacy pre-created held seats), and a held message is product-stored rather than host-accepted. `RoleMessageRefusal` declares `"seat-lost"` so a lost held-seat opening refuses explicitly through the strict wire response model instead of falling through to `held`. `RoleMessageResponse` declares `recipientAgentId` (updated to the live opened agent ID, including after a single BUG-R51 retry) and `bindingConfirmation` alongside waiting IDs/counts, retained terminal lines, and held-seat opening; withdrawal is a distinct input. `RoleStartSetResponse` reports each seat and partial completion without implying task acceptance.
 
 For consolidation leaves (`consolidationList` present), `RoleStartSetCall` accepts optional `consolidator` overrides alongside `reviewer`, and `RoleStartSetResponse` reports the two-seat Consolidator/Reviewer set with no Worker or Curator.
 
@@ -31,6 +31,9 @@ RoleStartCall carries optional step_up reason beside the existing selection, UUI
 
 
 This account is bound to the candidate source, not a claim of a running serving build or a fresh execution/acceptance verdict. Existing historical accounts remain historical.
+
+
+`RoleStartStatus` adds `'completed'` and `'failed'` for terminal guided-pipeline Curator seats, and `RoleMessageResponse.taken` adds `'acknowledged-pass'` for verified canonical Reviewer memory PASS notices.
 
 ## Evidence
 
@@ -43,9 +46,11 @@ This account is bound to the candidate source, not a claim of a running serving 
 
 - Frozen implementation of RoleStartCall supporting the stated file behavior. [1]
 
-- Current RoleMessageCall declares body/attachment inputs and waiting-message withdrawal; declarations do not prove every composed branch files payloads. [2]
+- Current `RoleMessageCall` and `RoleMessageRefusal` declare body/attachment inputs, waiting-message withdrawal, and the 14 refusal literals including `"seat-lost"`; declarations do not prove every composed branch files payloads. [2]
 - Frozen implementation of RoleStartResponse supporting the stated file behavior. [3]
+
 - Current response DTO declares its listed message/held fields (including `recipientAgentId` and `bindingConfirmation`), admits the reported replacement value, and carries no `turnId` on either delivery path; source declarations are not universal completeness evidence. [4]
+
 
 
 
@@ -59,7 +64,8 @@ The public message refusal vocabulary includes investigator-capacity. This names
 
 
 
-- The current source implements this file’s stated Investigator boundary. [5]
+- `RoleMessageRefusal` includes `investigator-capacity` and `seat-lost` within its finite literal set. [5]
+
 
 
 ## Current second-server observation

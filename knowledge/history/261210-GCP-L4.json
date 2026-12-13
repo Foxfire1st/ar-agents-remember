@@ -1,0 +1,4871 @@
+{
+  "closed": true,
+  "leaf": "261210-GCP-L4",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-13T01:30:14+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261210-GCP-L4",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26121204-0001-4000-8000-261212000003",
+      "task": "261210-GCP"
+    },
+    "reviewer": {
+      "at": "2026-12-13T01:30:14+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261210-GCP-L4",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26121204-0001-4000-8000-261212000002",
+      "task": "261210-GCP"
+    },
+    "round": 4,
+    "tree": "6bf18448ba88ec9eebe58f9d416f569734f06101",
+    "verdictRef": "notes/reports/reviewer/26121204-0001-4000-8000-261212000002/261210-GCP-L4-memory-review-r4-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-03ZQ16",
+      "items": [
+        "sha256:c9d6e33c3ba8ac182190456352f2beb361e109f8966ac8dbdce0f5b480adc205"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for dashboard/src/cockpit/role-launcher/RoleLauncher.tsx to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+          "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-05ZE31",
+      "items": [],
+      "reason": "Confirmed SECURITY.md remains accurate after role_start_answer.py added guided-pipeline terminal/stopped handling.",
+      "revision": 32,
+      "subject": "DPD-8PE0G9"
+    },
+    {
+      "deferralIds": [
+        "DFR-JPPZKA"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-08T6DE",
+      "items": [],
+      "reason": "Deferred docs/roles.md lines 3-4, 168-176, 250-293, 370-395, and 534-535 (unqualified Paseo chat/host, held-seat steering, .handover.*, and Dashboard Revive claims contradicted by L4 guided-pipeline Curator seats; public doc edits out of L4 scope).",
+      "revision": 33,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-15MGVF",
+      "items": [
+        "sha256:b48dd314bb25bc12a8fede1e2e6ebf47c7c6427ea467a20b572379a5b33a4f4a"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:b48dd314bb25bc12a8fede1e2e6ebf47c7c6427ea467a20b572379a5b33a4f4a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1EAAMJ",
+      "items": [
+        "sha256:2d8dc799342a8d30f3ca23ffe35d9d73d8e0e0b3c8441c19c6f8b30fab88b0c7"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:2d8dc799342a8d30f3ca23ffe35d9d73d8e0e0b3c8441c19c6f8b30fab88b0c7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1J0DRV",
+      "items": [
+        "sha256:ccfdfe5977c1728c12a9df034bb37ce35d14ea7b646df94ec13abbef8a08707a",
+        "sha256:eac3957c29f2e6d3a6ec37a14e035d0531828ea621f476052bd0c261586dc8b8"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_launch_admission.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "4765985b111fd19109c43f94df0e6e295aff800c",
+          "path": "mcp/src/agents_remember/cli/role_launch_admission.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_admission.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1NP22J",
+      "items": [
+        "sha256:5a37d11670eac16d4f8d173841153aaf19db6ea0aba9f2da617a948a32660456"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_start_answer.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
+          "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_start_answer.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1WVNPA",
+      "items": [
+        "sha256:ae701cba3e8c90d84acc4db4317785b0de8e4e29ddb66791f17ca3ed4f62daa0"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for dashboard/src/cockpit/role-launcher/usePipelineExecutionPolling.ts to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
+          "path": "dashboard/src/cockpit/role-launcher/usePipelineExecutionPolling.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/role-launcher/usePipelineExecutionPolling.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c83175b42ec34f5dea041e0b3f325a87ae1ca0b",
+            "content": "sha256:e89db1dfeb4a5f676d7ddef2e0dca80362195189b2fa9ca18cdc08e7452469aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleExecutionStatus"
+            },
+            "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+          },
+          "before": {
+            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+            "content": "sha256:ca794ccea9e8777ca669a57b5284b83b49233f709c89fe795f417a5ab5ef860f",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleExecutionStatus"
+            },
+            "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+          },
+          "id": "RLZ-PVSA13"
+        },
+        {
+          "after": {
+            "blob": "d8076b56446d7e8f58bd53e82f2fda71cc050d76",
+            "content": "sha256:1e252d7850a407ce0aeea0b35e24332dbedea012c7205877a75407de821967c7",
+            "locator": {
+              "kind": "symbol",
+              "name": "fetchRoleExecutionResult"
+            },
+            "path": "dashboard/src/cockpit/roleChatResult.ts"
+          },
+          "before": {
+            "blob": "69cbbc6f292f0a0158e9bd88499acacc6cab21d2",
+            "content": "sha256:70b82d2926585a217e44d2cc9952dc3ba3544815f909edfe4edbfe61ad9d715f",
+            "locator": {
+              "kind": "symbol",
+              "name": "fetchRoleExecutionResult"
+            },
+            "path": "dashboard/src/cockpit/roleChatResult.ts"
+          },
+          "id": "RLZ-Y3GC40"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-1XYCXY",
+      "items": [
+        "sha256:72d0abcebc9eeabb3098f586ce17068d848d30e2271c1fafab1248c20a2c518e"
+      ],
+      "reason": "RoleExecutionStatus and roleChatResult extend pipeline failure projection and fetch options while keeping action, host, unresolved-launch, and pipeline failures in one actionable alert line.",
+      "revision": 3,
+      "subject": "INV-C7AT8R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-23J9VZ",
+      "items": [
+        "sha256:ce06d3d16a39883fea56fd5449a6db55caf6055824161a7f1e4524d29a3af4ec"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_launch_routes.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+          "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_routes.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-25YKCP",
+      "items": [
+        "sha256:0b600ea3c6e8a1fe3aa706a024ec471f3b6a04ef5aa6e19d3eef3281d777cbc2"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:0b600ea3c6e8a1fe3aa706a024ec471f3b6a04ef5aa6e19d3eef3281d777cbc2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-29QKKN",
+      "items": [
+        "sha256:21f589738482b3faf36ed0728ee3eda6a048a204213821e998f9ef6625af9790"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/kernel/_agentic_settings_sections.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+          "path": "mcp/src/agents_remember/kernel/_agentic_settings_sections.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/_agentic_settings_sections.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2AF9A2",
+      "items": [
+        "sha256:928c614b418c1c86181cfcb8d5ecea4d5b3209bea906f5e1c9696703af1ea36e"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/paseo_role_tools.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+          "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_role_tools.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2KGVP2",
+      "items": [
+        "sha256:b7604ac4e394e481a7ea377266a4e0381f7a99d33b31966acc5b0e043a366b8c"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:b7604ac4e394e481a7ea377266a4e0381f7a99d33b31966acc5b0e043a366b8c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2S80NQ",
+      "items": [
+        "sha256:0cb9807b493c964e57a61e15878e4a92fee4700434ed3a6db6427b3043110d84"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/cli/curate.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:0cb9807b493c964e57a61e15878e4a92fee4700434ed3a6db6427b3043110d84"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2TA252",
+      "items": [
+        "sha256:01ce608480273ee7e6fcdca274f82a4fa8cea8050b720e63d61366ce3b0034e4"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:01ce608480273ee7e6fcdca274f82a4fa8cea8050b720e63d61366ce3b0034e4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:2970d47600e2b77243137ce93e969f19f8169ce09e657af6d27f116e32ae8576",
+            "locator": {
+              "end": 193,
+              "kind": "line_range",
+              "start": 146
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "before": {
+            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "content": "sha256:44778c56dd7dfe737d01d9b2d1fb4da46e5c75fc7d0edcf69de24cee53f600ca",
+            "locator": {
+              "end": 193,
+              "kind": "line_range",
+              "start": 146
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "id": "RLZ-PBVSKD"
+        },
+        {
+          "after": {
+            "blob": "8ffbf44a688810bb5ddff39323c8ac41750c35a4",
+            "content": "sha256:e8d89c5291c740c6cabccc7cd2c3175b32eac53030c3215259c63bae2e27c3cc",
+            "locator": {
+              "end": 223,
+              "kind": "line_range",
+              "start": 133
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "before": {
+            "blob": "821f21c80bdb705adf01849d194ac6ef9bfb6375",
+            "content": "sha256:d530f9a4f664bdda5c068b4e4f5089ea8f688bcd641a5d9e070daffaecbd62ba",
+            "locator": {
+              "end": 223,
+              "kind": "line_range",
+              "start": 133
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "id": "RLZ-XFZP5T"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3H6XQF",
+      "items": [
+        "sha256:51e36ce3a7a288c5b4adb6c2a31dcc938d0b2529f928438e495a95fb32823395"
+      ],
+      "reason": "paseo_catalog.py exempts synthetic curator-pipeline and RoleChatsView wires usePipelineExecutionPolling; ordinary model/receipt metadata and omitted nonfresh feature values remain unchanged.",
+      "revision": 1,
+      "subject": "INV-1DBF74"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3HFE64",
+      "items": [
+        "sha256:08fa36d3a769b9086bc8328e4c5cd8f52854e9027180dd42f6e65d310da02546"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:08fa36d3a769b9086bc8328e4c5cd8f52854e9027180dd42f6e65d310da02546"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3V7NXG",
+      "items": [
+        "sha256:cb9f4e48fa2e18f34772061474a763d44c45679fbcbde4922af1a7d0eccca65d"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_pipeline_intake.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "dca5663a4f0e195438c3fa3969fb83fe4cf603e9",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_intake.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3VYXMK",
+      "items": [
+        "sha256:2ffd09e1a56412c6b90d6016bf05cb55a44a59f1f7db3c091d3f14ccbb44954d"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:2ffd09e1a56412c6b90d6016bf05cb55a44a59f1f7db3c091d3f14ccbb44954d"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3Y0NXS",
+      "items": [
+        "sha256:ce3a221e806fa29eba36b2639ff6318b07cd1d89c4e360e473491c96675eae2e"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/models/overview to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+          "path": "mcp/src/agents_remember/models/role_agents.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-42N625",
+      "items": [
+        "sha256:e2ff73a81a12b2244544ea010a485c5ef1e58cb7702dea1ee8c51ec40012585e"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/overview to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+          "path": "mcp/src/agents_remember/cli/__main__.py"
+        },
+        {
+          "blob": "db505edbcd58e3f1fbb4958b326c86296bf92082",
+          "path": "mcp/src/agents_remember/cli/curate.py"
+        },
+        {
+          "blob": "f146c16d06aad86f6d4ba4d4908d72fc1ec8251c",
+          "path": "mcp/src/agents_remember/cli/curate_execution.py"
+        },
+        {
+          "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+          "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+        },
+        {
+          "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+          "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+        },
+        {
+          "blob": "64db4787b6949f521b50dfa548e006f9f20be9e0",
+          "path": "mcp/src/agents_remember/cli/product_start_message.py"
+        },
+        {
+          "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
+          "path": "mcp/src/agents_remember/cli/role_deferred_held.py"
+        },
+        {
+          "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+          "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+        },
+        {
+          "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
+          "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+        },
+        {
+          "blob": "4765985b111fd19109c43f94df0e6e295aff800c",
+          "path": "mcp/src/agents_remember/cli/role_launch_admission.py"
+        },
+        {
+          "blob": "c5369bdfd2ea6ebd523033a1a16ed78d2c08aa67",
+          "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+        },
+        {
+          "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+          "path": "mcp/src/agents_remember/cli/role_launch_liveness.py"
+        },
+        {
+          "blob": "85fc48cdd3cfc487ac20934006eaacd1ba5d62ee",
+          "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+        },
+        {
+          "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+          "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+        },
+        {
+          "blob": "7ee4a24b9717d0c72f0fbaeec561b8dd0a8aa808",
+          "path": "mcp/src/agents_remember/cli/role_message_delivery.py"
+        },
+        {
+          "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+        },
+        {
+          "blob": "dca5663a4f0e195438c3fa3969fb83fe4cf603e9",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+        },
+        {
+          "blob": "034131124fa4c0964ea040bd43c35e11138d3f0c",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+        },
+        {
+          "blob": "f4fed959a08e8098c90109b487e9251059382239",
+          "path": "mcp/src/agents_remember/cli/role_retire.py"
+        },
+        {
+          "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
+          "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+        },
+        {
+          "blob": "307074fc887e0808e788b690d984e5fa81792fdd",
+          "path": "mcp/src/agents_remember/cli/role_start_execution.py"
+        },
+        {
+          "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
+          "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
+        },
+        {
+          "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+          "path": "mcp/src/agents_remember/kernel/_agentic_settings_sections.py"
+        },
+        {
+          "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+          "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-45A16C",
+      "items": [
+        "sha256:34befab6e8751ff5c9b780acb9b23919e3711844c57ec87b31a4160b3e47fae6"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/RoleExecutionStatus.tsx outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:34befab6e8751ff5c9b780acb9b23919e3711844c57ec87b31a4160b3e47fae6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:91c4dc8d2c235adc7e6ccf14aeb213f636bc669dcf1166048c76e650cdee84b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "launcher_options"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "before": {
+            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "content": "sha256:77183e2d8fae07aeee0e8a56738fd39c0dbfb5b0709e07855fb8c151cb20d826",
+            "locator": {
+              "kind": "symbol",
+              "name": "launcher_options"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "id": "RLZ-AGKMMW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-4DFW1S",
+      "items": [
+        "sha256:6eae4e29b4f03d5bb216c254752ddf4544eda4725bda5d2cc8643b9e7cf276a7"
+      ],
+      "reason": "paseo_catalog.py exempts synthetic curator-pipeline from Paseo provider offering checks while continuing to omit native Antigravity and preserve ACP and refusal behavior.",
+      "revision": 1,
+      "subject": "INV-RVQGY8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4J0NWT",
+      "items": [
+        "sha256:597797302fbd6746821a056ab153a4f307d60e776d6ed2cbea599b036a4d3c7b"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:597797302fbd6746821a056ab153a4f307d60e776d6ed2cbea599b036a4d3c7b"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4KJQD0",
+      "items": [],
+      "reason": "Updated or authored onboarding card/overview prose and citations for dashboard/src/cockpit/RoleChatsView.tsx to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "8ffbf44a688810bb5ddff39323c8ac41750c35a4",
+          "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/RoleChatsView.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4N2TZZ",
+      "items": [
+        "sha256:4d05ff685a4c4d9abf5d15c9d3675c8b6875c95941a8e440f5f1f3649a145e4c"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:4d05ff685a4c4d9abf5d15c9d3675c8b6875c95941a8e440f5f1f3649a145e4c"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+            "content": "sha256:ba859731d76a4455b3b2bd11fa18bb04615d69dccf21e600c4e1b4456be2c20d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+            "content": "sha256:deaa09566f283503d18a55f178fd9da5383e677699cb508e726d869a977ef343",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-4AJ94X"
+        },
+        {
+          "after": {
+            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+            "content": "sha256:be36eeec00a29b655c98c3ea7b5b416b1a5d573e3260c110052c0029ba358180",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+          },
+          "before": {
+            "blob": "6cd7783c51bff86ff44887d730c7de1e7cf526bc",
+            "content": "sha256:376e388947d6d85f393192ba6068694058f3a0a8bc44c600bbbe7afe9865fa6d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+          },
+          "id": "RLZ-83E20B"
+        },
+        {
+          "after": {
+            "blob": "b91f5c1a5979a51d0dca80644cad242ee520918a",
+            "content": "sha256:3497d136e4d41ade5de5c8576454b1ae4f1c28e22d1c074fa80559b6846dc6ad",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
+            "content": "sha256:f77b68171381b18ea481b110ae21fe592d0e7e1c06abcff163993e93ea50528b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
+            "content": "sha256:6c329f488ad1026a790b0b949d8ba54464efd2420e88cd282ce527e27e1e63f1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
+            "content": "sha256:4ad6f48c5ddc1d6b3bca2b5bf71c410e83791ae6eb1f7f3a67c98a6f90bf8350",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5334ZG",
+      "items": [
+        "sha256:7c6dbf868ad9138303e8c60bbc52eecd5a7d04ae0a9a4e808ffb67969478bee5"
+      ],
+      "reason": "paseo_role_tools.py and role_held_messages.py route guided-pipeline Curator seats and catalogs register new L4 tests; silent role-agent turn-end notification and wake policy remain unchanged.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-569CHK",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/tests/evidence-lifecycle.toml to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5E0V9P",
+      "items": [
+        "sha256:3897d0ed32c650ccebe5e1482307cf41dbba76ad36e707d3b90da8703e23d9f9"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:3897d0ed32c650ccebe5e1482307cf41dbba76ad36e707d3b90da8703e23d9f9"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-5J7PBW",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md remains accurate after registering test_curator_pipeline_routing.py in test-evidence-lanes.toml.",
+      "revision": 61,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "content": "sha256:05d14f669edab705405b43dd97ce627ca155eb9bd36d73567ab347fb0c41d8bc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "before": {
+            "blob": "71b2d1936689ce8f01f51d7ae1da4f1f958c276b",
+            "content": "sha256:d07904c1541dff9cf568e44fd87bcc57a7e1dc213cfa50806d05a62ebf9d0f1c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "id": "RLZ-T4SZ1K"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5JC6RB",
+      "items": [
+        "sha256:c41d450795879614f942b0b4ab1e11144e81145cda2414588ab143c7b6e96bc6"
+      ],
+      "reason": "models/role_agents.py adds completed/failed RoleStartStatus and acknowledged-pass taken value; first-message handover artifact locator suffix remains unchanged.",
+      "revision": 2,
+      "subject": "INV-5H5VR2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5ZPMP4",
+      "items": [
+        "sha256:aff51642af4ae4a61384a08a7f818f0cae7be549b0a107226dd067849e3dd594"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:aff51642af4ae4a61384a08a7f818f0cae7be549b0a107226dd067849e3dd594"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-60PAJB",
+      "items": [
+        "sha256:60ba0267787be0d7fc893befd9a0411d8c183872619cbea914fd8f04adc2a9ef",
+        "sha256:8d6c70285c9c11610fa2b026cd2cc70b89608cc800fc8d8f9825fa95f9a2e360"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/tests/test_cli_curate.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "94d4b14b32d85c3d9ba0393545b47ad98cec240e",
+          "path": "mcp/tests/test_cli_curate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_cli_curate.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+            "content": "sha256:b5b223c4a4b9a98b8ff3c098217d95dddd1e4bbb2071536c35bf87318a10d37a",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostSeatBackend._launch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+          },
+          "before": {
+            "blob": "297ea10567f18f1c520380e0eca404ff5879ccd8",
+            "content": "sha256:dfa889e1cf5384d64b61a82c93e8e65853758ab091e6d168b8e1d4f56f35573c",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostSeatBackend._launch"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+          },
+          "id": "RLZ-95ZTT2"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-6335KR",
+      "items": [
+        "sha256:ee1068b0a26939850803d850eb4beb575100d956d14a7b1122e17da8696da71d"
+      ],
+      "reason": "Added HostSeatBackend on_seat_change persistence of minted/created/uncertain/lost/archived inner Cloud seat IDs before run_launch (clearing pre-create-entry aborts) and owed_seat_ids property tracking so unresolved creations remain owed debt.",
+      "revision": 3,
+      "subject": "INV-H744ZT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+            "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+            "content": "sha256:29633dddb693d50096d70645c3997d3777bdd802aa5346938a84df5b410d8c0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-NJAC7Y"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-6A90R0",
+      "items": [
+        "sha256:c07cc7652a059bfcdb2db31eca7d1f67791156b93edbf287584970a9b8c95e3b"
+      ],
+      "reason": "paseo_role_tools.py adds guided-pipeline routing ahead of unfinished-start holds; startup adoption of saved provider-limited held waits remains unchanged.",
+      "revision": 1,
+      "subject": "INV-GV3950"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6JJMCM",
+      "items": [
+        "sha256:a5b4d9753fe35973ab4ce83530f6f10c88a27b368c889123788f43139c8c321e"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_held_opening.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
+          "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_held_opening.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6NV6DN",
+      "items": [
+        "sha256:ac0926a31be6b98878825aa0d1eb957924fa22cc6fc220b32e253a32de1e78a2"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/cli/curate.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:ac0926a31be6b98878825aa0d1eb957924fa22cc6fc220b32e253a32de1e78a2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-74WMK2",
+      "items": [
+        "sha256:446d4878b646bf8ad61b5fb82a35317de08833d0333905497a409a37751155d0"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:446d4878b646bf8ad61b5fb82a35317de08833d0333905497a409a37751155d0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7584VE",
+      "items": [
+        "sha256:6e3c30f9175c357404a83439fada823ff4d49ab3422275ce2c2ca91d2bb7b140"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/cli/role_launch_archive.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:6e3c30f9175c357404a83439fada823ff4d49ab3422275ce2c2ca91d2bb7b140"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-75EKF5",
+      "items": [
+        "sha256:a6d21c982970a7e201d0e51447eff75f25a45521454e063687ce20a49bb722b3"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:a6d21c982970a7e201d0e51447eff75f25a45521454e063687ce20a49bb722b3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7DD80F",
+      "items": [
+        "sha256:80452647a67823942d5cf7431f148e134f8a547c2c22b44cbc8b7ae06c0f0ef5"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/factory.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:80452647a67823942d5cf7431f148e134f8a547c2c22b44cbc8b7ae06c0f0ef5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+            "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+            "content": "sha256:29633dddb693d50096d70645c3997d3777bdd802aa5346938a84df5b410d8c0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-3DKDAC"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-7PR4X0",
+      "items": [
+        "sha256:930e7544d45ff7a0df6cb0d1ccd28618c6aae361881647647a5131056af3229a"
+      ],
+      "reason": "role_launch_archive.py and paseo_role_tools.py add guided-pipeline archive settlement while preserving request-ID start reconciliation and archive settlement semantics.",
+      "revision": 1,
+      "subject": "INV-GM5MS3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7XC57G",
+      "items": [
+        "sha256:6289b2187aff65657f7cd4aee32dceba22254d1a14da65ccdffcfc50c0f6bdc0"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/curate_execution.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "f146c16d06aad86f6d4ba4d4908d72fc1ec8251c",
+          "path": "mcp/src/agents_remember/cli/curate_execution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/curate_execution.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7ZY8Q5",
+      "items": [
+        "sha256:8353baad06a1f9e9c54b54abe5db3721d6d93cf3d84ed046b31ceaf7681d3426"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/__main__.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+          "path": "mcp/src/agents_remember/cli/__main__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/__main__.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-80Q7S7",
+      "items": [
+        "sha256:280cfac0a719d466c1159e6fb6edb4eb17d253d544291c2a76757149df40111d"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:280cfac0a719d466c1159e6fb6edb4eb17d253d544291c2a76757149df40111d"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+            "content": "sha256:41d66dfd030fa1677a1f994aac2a5963b9f974655b3d3f46ad009bc7a6557b1b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reconcile_prior_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_liveness.py"
+          },
+          "before": {
+            "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
+            "content": "sha256:a01f287d06908ddec81c6e33694b49dc6d9edee81bfc4e47536e5570526db0a0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reconcile_prior_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_liveness.py"
+          },
+          "id": "RLZ-ME9W68"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-83ABJP",
+      "items": [
+        "sha256:4326dee258c0d6be64a1dd303f4f5fa08ce3701cb259d477d51eff16bf6360dc"
+      ],
+      "reason": "Scoped starting/unknown stored-call replay to Paseo-hosted receipts (exempting is_guided_pipeline_receipt in _reconcile_prior_execution) and added explicit exclusion for native guided-pipeline Curator seats (INV-XQVGGW).",
+      "revision": 4,
+      "subject": "INV-ZD9BK1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
+            "content": "sha256:7aaf301c84d1131b34d6f766b63260783327b33cf21e1f89282733d83277b8a7",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "before": {
+            "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
+            "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "id": "RLZ-XRBVHQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-862DQ4",
+      "items": [
+        "sha256:af74c3c9ec86c212540c80079445e1c5c336e2233e4bb2922fef713bf46b0356"
+      ],
+      "reason": "role_held_messages.py and role_held_opening.py branch guided-pipeline receipts before Paseo held-open; crash-recovery held queue admission and counter invariants remain unchanged.",
+      "revision": 1,
+      "subject": "INV-ATA2Z7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+            "content": "sha256:33e341bad1167ee86887c9b84b54984e3d9e547ad9475de02dad2b8cceec0c26",
+            "locator": {
+              "kind": "symbol",
+              "name": "_revive_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+          },
+          "before": {
+            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
+            "content": "sha256:4c24f13a69cee68fbd2c1dde8d15129b0122f9473303ec967c7745d772f6758b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_revive_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+          },
+          "id": "RLZ-SDF928"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-8DT37Q",
+      "items": [
+        "sha256:97c68945298d9a2a6ecbac13b966f3e1440e2a2190e137e5fa2ea1b944558322"
+      ],
+      "reason": "role_launch_routes.py refuses reviving guided-pipeline receipts while preserving canonical task/grant scope comparison before reviving Paseo leaf-bound roles.",
+      "revision": 2,
+      "subject": "INV-MFVW1K"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
+            "content": "sha256:7aaf301c84d1131b34d6f766b63260783327b33cf21e1f89282733d83277b8a7",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "before": {
+            "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
+            "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "id": "RLZ-P8GZ74"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-8R8N67",
+      "items": [
+        "sha256:c81f9519fdf5bc6647ae36359694db7e1c001018519c1481c7a5a37572503f32"
+      ],
+      "reason": "role_held_opening.py routes guided-pipeline receipts to open_held_pipeline_seat; deferred held-seat opens after parent reload or archive remain unchanged.",
+      "revision": 1,
+      "subject": "INV-EQAWP7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8TBPYG",
+      "items": [
+        "sha256:597328c134daac6b480b332c38104b61206be2590b0753fe5ce7f800d24c640f"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/tests/test_curator_pipeline_routing.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+          "path": "mcp/tests/test_curator_pipeline_routing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curator_pipeline_routing.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "85fc48cdd3cfc487ac20934006eaacd1ba5d62ee",
+            "content": "sha256:51b64dd3461d73ea0c0c14552b80b5984518045c8bf2be90599efb9c6235d649",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
+            "content": "sha256:32caa15ccec56db8c61e7325ff81fceb0adbf16ec6af00126754bd622152abc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-N8SXH0"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8V9PEG",
+      "items": [
+        "sha256:01ce64fc78a5b815ab1ca398bb1ab6874badfaccdc568060cbe2bac6f0e0b826"
+      ],
+      "reason": "Scoped ordinary canStart/canRetry receipt projection and closing-mark exception to Paseo-hosted receipts and added explicit exclusion for native guided-pipeline Curator seats (INV-XQVGGW), where _public_execution_flags keeps unmarked terminal completed/failed seats at canStart=False until retired and canRetry=False.",
+      "revision": 4,
+      "subject": "INV-4E130M"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8WKK8S",
+      "items": [
+        "sha256:5dbd8e17c7fc62d93acfea0eb2f85c96e220577f60cea36e05fd909f29252f20"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for dashboard/src/cockpit/RoleExecutionStatus.tsx to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "5c83175b42ec34f5dea041e0b3f325a87ae1ca0b",
+          "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/RoleExecutionStatus.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-90EF7J",
+      "items": [
+        "sha256:f21080b87bdc98ce111f244eefbf2a11ea76d4d5875e113274887e1349db2612"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:f21080b87bdc98ce111f244eefbf2a11ea76d4d5875e113274887e1349db2612"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-928N0R",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/tests/test-evidence-lanes.toml to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "b91f5c1a5979a51d0dca80644cad242ee520918a",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f4fed959a08e8098c90109b487e9251059382239",
+            "content": "sha256:4febc84199b6380505e89f592fddd69fba4b47832a4b5d65e2364f79d54264b4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "before": {
+            "blob": "aa142da0e88c5456a2cd039acb330e40ac37884e",
+            "content": "sha256:85c7b59e1f57816aa909cd60b20b3ea1d13cce0cc8ccca645081c900322be58e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "id": "RLZ-2NT148"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-95D9E9",
+      "items": [
+        "sha256:80986616430a86009b7108111731871337c8ba350e2a2462315005e68370056d"
+      ],
+      "reason": "role_retire.py and paseo_role_tools.py add guided-pipeline retirement and intake refusal branches without altering the centralized refusal_references URI registry.",
+      "revision": 1,
+      "subject": "INV-7CZVBD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-97XC8Q",
+      "items": [
+        "sha256:78e481ba8fdee896a6382cbf5887689c6301149b057a94ded4ea4f94e49f446e"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:78e481ba8fdee896a6382cbf5887689c6301149b057a94ded4ea4f94e49f446e"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "content": "sha256:ca698a9a014dbabc89f834740709f97a788b0be0fb8858b6a24e575076d40d3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "before": {
+            "blob": "71b2d1936689ce8f01f51d7ae1da4f1f958c276b",
+            "content": "sha256:08e5377b63870a185a763c139b80ecb9c0110f827bc3047182ead38a33b4c25f",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "id": "RLZ-QV74SA"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-9PDR3H",
+      "items": [
+        "sha256:3e56938af49e41a39419a23d9d9db57df885ae53fe00456dbd95e0e1544e9e0e"
+      ],
+      "reason": "RoleMessageResponse.taken adds 'acknowledged-pass' alongside existing 'replaced'; held-batch replaced disposition and warning remain unchanged.",
+      "revision": 1,
+      "subject": "INV-18M0W3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AA7C51",
+      "items": [
+        "sha256:7592c3567716e48df594cb69fca23edc8b21e3c06353726ebfd3a8ec57470353"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/RoleExecutionStatus.tsx outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:7592c3567716e48df594cb69fca23edc8b21e3c06353726ebfd3a8ec57470353"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AWRY33",
+      "items": [
+        "sha256:837ae5245fd4061a96c656ae1d1b7424fecd327a947942f9c0bc05613b4ce397"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:837ae5245fd4061a96c656ae1d1b7424fecd327a947942f9c0bc05613b4ce397"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BBEWSZ",
+      "items": [
+        "sha256:4e35df08c837119c015cd5587fe942c9c7afb0b94735e873478b76a43e746e18"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BD7Y8E",
+      "items": [
+        "sha256:a41f06bc39e2d4f632a01c3d2fa0d8dfd110ec248cc19e3a2d8cb20108c6cd65"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/cli/curate.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:a41f06bc39e2d4f632a01c3d2fa0d8dfd110ec248cc19e3a2d8cb20108c6cd65"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BEPDD0",
+      "items": [
+        "sha256:72104ec86304f9dcae5473c0dc35f0716ba814a06f55e71a9fc9d136ca409df0"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/paseo_catalog.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+          "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_catalog.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BKAZGR",
+      "items": [
+        "sha256:a6d9091dfa1890a8a877a02b805e2855da16e5e76f268be20230a883bc3a346a"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_retire.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "f4fed959a08e8098c90109b487e9251059382239",
+          "path": "mcp/src/agents_remember/cli/role_retire.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_retire.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BR2CVD",
+      "items": [
+        "sha256:841e278eeef74799362115eebc5ec0053a183e33c9b4b8896ee712ef185f00e7"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/RoleExecutionStatus.tsx outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:841e278eeef74799362115eebc5ec0053a183e33c9b4b8896ee712ef185f00e7"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-C00ZJR",
+      "items": [],
+      "reason": "Confirmed docs/design/python-evidence-system.md remains accurate against updated evidence catalogs.",
+      "revision": 49,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C75PBR",
+      "items": [
+        "sha256:a4bf2872ad2be81086c43c0ecb097217d801448b8c604db9544310d321c45228"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:a4bf2872ad2be81086c43c0ecb097217d801448b8c604db9544310d321c45228"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C8Y176",
+      "items": [
+        "sha256:4751b9257378bcf243fb1eca88124b50ecafb904bdba2be2de2fb1c008029a73",
+        "sha256:a2ecc9bb9109cff68ac2b5a79a09b20e4440533357a67355ec8ae94f6cb773b0"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for dashboard/src/cockpit/role-launcher/roleLauncherReadiness.ts to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "8fab319f75e7d2284426b9b7af9d9160775431ee",
+          "path": "dashboard/src/cockpit/role-launcher/roleLauncherReadiness.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/role-launcher/roleLauncherReadiness.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+            "content": "sha256:f69eac6bb77a4ae64a64455becec054ae04b7997d12a36f404fbbf60904df3e4",
+            "locator": {
+              "end": 223,
+              "kind": "line_range",
+              "start": 213
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+          },
+          "before": {
+            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
+            "content": "sha256:bc9994cfb9eef009fdb093df6285b0b2e04028561689e697ca45eefd1ce4b09c",
+            "locator": {
+              "end": 223,
+              "kind": "line_range",
+              "start": 213
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+          },
+          "id": "RLZ-0GEZAR"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CJSDWZ",
+      "items": [
+        "sha256:34d72578504b6b97ae40753f008f79068b0cd462711fca0b5385fee30350f7a0"
+      ],
+      "reason": "role_launch_routes.py and role_launch_receipts.py add pipeline options/result handling while keeping in-progress launch options gating and read-only receipt reads intact.",
+      "revision": 1,
+      "subject": "INV-GPC5PN"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f4fed959a08e8098c90109b487e9251059382239",
+            "content": "sha256:bf5a11ca8bcc9cc4dcab22f4f70424c09aedecc3ebab5987520ab434408f84f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_no_open_children"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "before": {
+            "blob": "aa142da0e88c5456a2cd039acb330e40ac37884e",
+            "content": "sha256:8764e39a40d20eb613feb3bd85a727aa57a013a2d8e5213c715b5730b5018ea4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_no_open_children"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "id": "RLZ-QM3PVX"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CQ7ME3",
+      "items": [
+        "sha256:1a1ddef3be2d516ef0debcf2671f9b5e44e25b7058dcef7b7bfca03981a129fc"
+      ],
+      "reason": "role_retire.py adds _stop_pipeline_for_retire/_retire_pipeline_seat after _require_no_open_children; explicit retirement still refuses while any child seat remains open.",
+      "revision": 1,
+      "subject": "INV-KRCG05"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 2
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 1
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-CWT543",
+      "items": [
+        "sha256:02ac2fc07a5991426ad79496fcbe5945f66aa24da1f371a127db3439b542dd07"
+      ],
+      "reason": "Examined all 7 members after revising INV-9Z6T69 to exempt native guided-pipeline Curator seats from product_start_message; the family guarantee ('An eligible converted role start gives the recipient a separate change report') stands accurate as Paseo-hosted starts define eligibility.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CYA539",
+      "items": [
+        "sha256:202e8379ec7aa902f992ccb0080251c44913eae07f65ff5753bfd8f69c61bf87"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:202e8379ec7aa902f992ccb0080251c44913eae07f65ff5753bfd8f69c61bf87"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D09F9X",
+      "items": [
+        "sha256:9e8629633870610e25a080bf951088fd3ca2952fc59f898657af3649d8fd8622"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_launch_receipts.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "85fc48cdd3cfc487ac20934006eaacd1ba5d62ee",
+          "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_receipts.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-D4TRAY",
+      "items": [
+        "sha256:024c0a0eb648cd87b1a4b107ab32608c5e66868f00beaaa22e7a10dd8f0d54d0"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/factory.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:024c0a0eb648cd87b1a4b107ab32608c5e66868f00beaaa22e7a10dd8f0d54d0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-D6VFZ7",
+      "items": [
+        "sha256:85166f37b8f1fa372199d537003cd90e3dd3fe9bd5f7a9407b68f989cbe656bb"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/cli/role_launch_archive.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:85166f37b8f1fa372199d537003cd90e3dd3fe9bd5f7a9407b68f989cbe656bb"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-ATA2Z7",
+          "revision": 1
+        },
+        {
+          "id": "INV-PJA167",
+          "revision": 2
+        },
+        {
+          "id": "INV-TTYYP8",
+          "revision": 3
+        },
+        {
+          "id": "INV-Y1SDE2",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-DE9NJ5",
+      "items": [
+        "sha256:4a23af7b04fe27f16607406d776cbe77a960ce7655b73fa4148b3fe1da10bbeb"
+      ],
+      "reason": "Reached via INV-ATA2Z7 (no_impact); native held FIFO batch ordering and crash recovery remain unchanged.",
+      "revision": 3,
+      "subject": "FAM-S140B6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DK4F7Y",
+      "items": [
+        "sha256:ba199cfaf8861e024b9126029556d86d2441a815ffe94eaa6f51524b5b063f97"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:ba199cfaf8861e024b9126029556d86d2441a815ffe94eaa6f51524b5b063f97"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DMRZ41",
+      "items": [
+        "sha256:199c9c3fa7b44f0e1ac1bcd0da3712d7c914f11ecce837562b36a7388678e054",
+        "sha256:5635ea8508e018bf7860e17bc9dc6ae6fa9df2530907ed3594a3211c00c16617",
+        "sha256:cefc91678e359e662ed5e927c550d28363c3a12457a6088bffec01b4b38e9327"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for dashboard/src/cockpit/role-launcher/ModeOverrideSelect.tsx to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "7297451012e4f760ce7d962ae3e424bce69b4ffe",
+          "path": "dashboard/src/cockpit/role-launcher/ModeOverrideSelect.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/role-launcher/ModeOverrideSelect.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DN37M8",
+      "items": [
+        "sha256:7fb6eaf9c000bf3bed5c25a3ff4cbbd45f7fc33041e7258cb03f85472970e556"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/models/role_agents.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+          "path": "mcp/src/agents_remember/models/role_agents.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/role_agents.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
+            "content": "sha256:7aaf301c84d1131b34d6f766b63260783327b33cf21e1f89282733d83277b8a7",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "before": {
+            "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
+            "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "id": "RLZ-59PWQ7"
+        },
+        {
+          "after": {
+            "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
+            "content": "sha256:d3a927af08dcc5e13e0d343527c3fd1c9100e11ad5b047216138f8223789d41d",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_leaf_holder"
+            },
+            "path": "mcp/src/agents_remember/cli/role_deferred_held.py"
+          },
+          "before": {
+            "blob": "e69137c506126b5568e31f92e95628a8b8415f77",
+            "content": "sha256:27f14a6bc315a99468c522e71c8148b88cd747fbd9f4651ce3962be80b2029b1",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_leaf_holder"
+            },
+            "path": "mcp/src/agents_remember/cli/role_deferred_held.py"
+          },
+          "id": "RLZ-DK535C"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-DNXW3Q",
+      "items": [
+        "sha256:ec5d8a5c741ff1043693a5bb2c8d2f9b18e4191413b3bd2cd811616ee39b6856"
+      ],
+      "reason": "Scoped deferred held-seat replayRequest/handover-on-disk reservation and verbatim first-message opening to Paseo-hosted seats and added explicit exclusion for native guided-pipeline Curator seats (INV-XQVGGW).",
+      "revision": 4,
+      "subject": "INV-RTQCXN"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DX7T3D",
+      "items": [
+        "sha256:d61cabd001be84a336985d3257d765d2dc66d113284c2107f83a4e2087c47632"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:d61cabd001be84a336985d3257d765d2dc66d113284c2107f83a4e2087c47632"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DXR21K",
+      "items": [
+        "sha256:e771d712aa7f6c2c0e6361bc548766f3176d4be734fee418da1098c3cdf50431"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_pipeline_seat.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "034131124fa4c0964ea040bd43c35e11138d3f0c",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_seat.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7GVWYD",
+          "revision": 4
+        },
+        {
+          "id": "INV-AE8ZGP",
+          "revision": 1
+        },
+        {
+          "id": "INV-G71Q09",
+          "revision": 1
+        },
+        {
+          "id": "INV-JD110F",
+          "revision": 1
+        },
+        {
+          "id": "INV-K9B8G8",
+          "revision": 1
+        },
+        {
+          "id": "INV-ME6CA1",
+          "revision": 4
+        },
+        {
+          "id": "INV-PH90HV",
+          "revision": 3
+        },
+        {
+          "id": "INV-TA1XAA",
+          "revision": 1
+        },
+        {
+          "id": "INV-YNWH01",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZPRPXZ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-E49X8A",
+      "items": [
+        "sha256:41dfb59c885afe9e3b764f04127b85e6ce4fd1fcdb86db0d347d923cd53e82ac"
+      ],
+      "reason": "Reached via INV-AE8ZGP (no_impact); Operations task attention and shown-chat identity ownership remain unchanged.",
+      "revision": 7,
+      "subject": "FAM-57TZPE"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EHYGZB",
+      "items": [
+        "sha256:6a1038c23c6e3116383433e2bdb6bc6cce0174282a7b347c129027aff723523d"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/application/curation_pipeline/backends/factory.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/factory.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/backends/factory.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "85fc48cdd3cfc487ac20934006eaacd1ba5d62ee",
+            "content": "sha256:51b64dd3461d73ea0c0c14552b80b5984518045c8bf2be90599efb9c6235d649",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
+            "content": "sha256:32caa15ccec56db8c61e7325ff81fceb0adbf16ec6af00126754bd622152abc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-J152FK"
+        },
+        {
+          "after": {
+            "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+            "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+            "content": "sha256:29633dddb693d50096d70645c3997d3777bdd802aa5346938a84df5b410d8c0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-V2YZGK"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-FD9DPE",
+      "items": [
+        "sha256:d28ea5741a1578baf7961a9d545f579c753b188940f5cf09ffd694086b0bd859"
+      ],
+      "reason": "role_launch_receipts.py and paseo_role_tools.py preserve read-only options/status/result behavior with zero report-folder collection or deletion on reads.",
+      "revision": 1,
+      "subject": "INV-Z0DCW1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "85fc48cdd3cfc487ac20934006eaacd1ba5d62ee",
+            "content": "sha256:418c32ad553f24b09e1d7e6ed1f78f2a397cb497776090a023ce41731f237736",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
+            "content": "sha256:c553cb8db405eef5f9072aebd05976b1a6db2f86ec356f4fd440f418862bf96a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-SA35BD"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-FF9V6Z",
+      "items": [
+        "sha256:1014ca358a072ea570c1dd589dea75f9224a083f3bef5b8515f959737c56e1a0"
+      ],
+      "reason": "role_launch_receipts.py extends _public_execution projection; saved launch restore handover/opening validation and recovery remain unchanged.",
+      "revision": 3,
+      "subject": "INV-87JRHY"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-FGSYAH",
+      "items": [
+        "sha256:77feeda47bff3e27ed95119841a047151c0e786378cefef74cd695cc16014dc3",
+        "sha256:cc940917056a854c67a0f6788ad3d687648a1dc6fe03a507a35cd6f830ea071d"
+      ],
+      "reason": "Confirmed RoleChatsView.tsx after wiring usePipelineExecutionPolling; shown-chat identity contract remains intact.",
+      "revision": 5,
+      "subject": "DPD-99CBY7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+            "content": "sha256:29c05ad7dbdbba3512c9f522094c5d5921b6937a1346911b2279e8d391008417",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "before": {
+            "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+            "content": "sha256:efdb5d224958f6a923779279a284f3757424579836aaf95cab976600cf5df923",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "id": "RLZ-P6CYPA"
+        },
+        {
+          "after": {
+            "blob": "bea13dd16645ddf03b448b10264c913204753d4e",
+            "content": "sha256:5b38b09e40f75559dc420997aa5afb1656dbe482331009707a357413190b8520",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "before": {
+            "blob": "83e0da55c1ce6e8f310e0ed8072b8647161207cc",
+            "content": "sha256:8f685efc5823fb9e5db8849d3e72d48c9d6a95ccdb0273ddec840249fb497da2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "id": "RLZ-V5XNE3"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-FPJ27K",
+      "items": [
+        "sha256:b2b10d4a20c02d0e6f9c0650db662916d56d662318217ff1f92aa5354d7dcdfc"
+      ],
+      "reason": "RoleLauncher.tsx and roleLaunchModel.ts add curator-pipeline selector support without altering Bootstrap starts from the dashboard role launcher.",
+      "revision": 1,
+      "subject": "INV-Y9RR2B"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f4fed959a08e8098c90109b487e9251059382239",
+            "content": "sha256:4febc84199b6380505e89f592fddd69fba4b47832a4b5d65e2364f79d54264b4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "before": {
+            "blob": "aa142da0e88c5456a2cd039acb330e40ac37884e",
+            "content": "sha256:85c7b59e1f57816aa909cd60b20b3ea1d13cce0cc8ccca645081c900322be58e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "id": "RLZ-FRTZHC"
+        },
+        {
+          "after": {
+            "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+            "content": "sha256:501eaac03f605d1e2f4e83abaae0804a3705575ac546c2626f04ad6fc8a5db40",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_liveness.py"
+          },
+          "before": {
+            "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
+            "content": "sha256:7dfa6d8d5e09cd66d96260cc80e1936f1756df316d4b5e6cc7c0063a5513ffb1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_liveness.py"
+          },
+          "id": "RLZ-KN9SG0"
+        },
+        {
+          "after": {
+            "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+            "content": "sha256:6c81082d1ada9f7f28520bb78234483637dac568891a6c1668b20d1c9a1e7375",
+            "locator": {
+              "kind": "symbol",
+              "name": "_deliver_or_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+            "content": "sha256:dcd1ca68a5f81090bc581adf02f4caacb9627c175e485a073557309beb399097",
+            "locator": {
+              "kind": "symbol",
+              "name": "_deliver_or_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-QBFBXB"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-FS7TP5",
+      "items": [
+        "sha256:a074ec6a045e92f96af9b0d994d2fff974092551cb7843119fb25719a702b66e"
+      ],
+      "reason": "role_retire.py, role_launch_liveness.py, and paseo_role_tools.py add guided-pipeline retirement with interrupt_turn enforcement and 35 s SIGTERM grace while preserving uniqueness, scope, and interruption-first checks.",
+      "revision": 3,
+      "subject": "INV-ECNV2S"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7ee4a24b9717d0c72f0fbaeec561b8dd0a8aa808",
+            "content": "sha256:b92c568c7f228f29f2a7cd0b1323fc019c267729b3078429d153dcf917091df3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_candidate_state"
+            },
+            "path": "mcp/src/agents_remember/cli/role_message_delivery.py"
+          },
+          "before": {
+            "blob": "13eddadfb76da182c7286d1f8af9fa3c6456536e",
+            "content": "sha256:5d4ac3a4c17b9e5a83e030730ff3e76e71a2aedcd441dafecb09c1e3918d63c1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_candidate_state"
+            },
+            "path": "mcp/src/agents_remember/cli/role_message_delivery.py"
+          },
+          "id": "RLZ-81PMYM"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-FZ58MC",
+      "items": [
+        "sha256:4d672172607fe5868867944bc59c4598ba35f35b98990911bc995fd74e65152c"
+      ],
+      "reason": "role_message_delivery.py::_candidate_state classifies guided-pipeline receipts locally via receipt_is_closed without calling host_port().read_seat; role_message recipient addressing rules remain unchanged.",
+      "revision": 2,
+      "subject": "INV-R9S24S"
+    },
+    {
+      "deferralIds": [
+        "DFR-NTC154"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-G8TAGG",
+      "items": [],
+      "reason": "Deferred docs/install/codex.md lines 30-31 (pre-base cold-Bootstrap contradiction matching DFR-EJXYJV and DFR-0PG761; public doc edits out of L4 scope).",
+      "revision": 18,
+      "subject": "DPD-GNFCSM"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GFYCSA",
+      "items": [
+        "sha256:755f1698d63806b71354c123103f5a80aab134e112b19b5e7ed3ec72e0a78266"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/cli/paseo_catalog.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:755f1698d63806b71354c123103f5a80aab134e112b19b5e7ed3ec72e0a78266"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GHQ7FJ",
+      "items": [
+        "sha256:d7b481a2ff29cf233aef801cbcb8b8c763a33afe31741e5bb5b6ffb13cb419cf"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for dashboard/src/cockpit/role-launcher/RoleLauncher.curatorPipeline.test.tsx to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "e863d3422f29c023e7d227329025928736b9f89f",
+          "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.curatorPipeline.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/role-launcher/RoleLauncher.curatorPipeline.test.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "content": "sha256:05d14f669edab705405b43dd97ce627ca155eb9bd36d73567ab347fb0c41d8bc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "before": {
+            "blob": "71b2d1936689ce8f01f51d7ae1da4f1f958c276b",
+            "content": "sha256:d07904c1541dff9cf568e44fd87bcc57a7e1dc213cfa50806d05a62ebf9d0f1c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "id": "RLZ-055VPB"
+        },
+        {
+          "after": {
+            "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
+            "content": "sha256:79b2619fe13facd86e596ee0b8a81912151e91ee4fec8e4dbdd4eac19dd6513b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+          },
+          "before": {
+            "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+            "content": "sha256:84a8e040e69e3a03fbb28c49c0a7d6cebacd5a41aa4f0226f2f11dd3897ca7d4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+          },
+          "id": "RLZ-DRD8Z5"
+        },
+        {
+          "after": {
+            "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
+            "content": "sha256:afd9664f6fb2f2eb7c64193d71a5ccd80be31ec784ef12dfcfe44adcf4d1014c",
+            "locator": {
+              "kind": "symbol",
+              "name": "started_answer"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+          },
+          "before": {
+            "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+            "content": "sha256:612ca20a5d158914f857d2d18b07ebb7fb80289f46eb95aef6e11822b7d4a56d",
+            "locator": {
+              "kind": "symbol",
+              "name": "started_answer"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+          },
+          "id": "RLZ-FYTPV0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-GNHT74",
+      "items": [
+        "sha256:7067713045b7a8bab4e7fdf5b16b9100da3b1b3d2df1e444d6454ffcadfb720e",
+        "sha256:e94097a61b2ce671f1f6883b309cf361e01a2c575cd3acd5bf9ee4032d5220fa"
+      ],
+      "reason": "Extracted _bootstrap_start_fields and added completed/failed RoleStartStatus values for guided-pipeline Curator seats; Bootstrap start answer identity and dashboardAddress publication remain unchanged.",
+      "revision": 2,
+      "subject": "INV-0GPNBS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
+            "content": "sha256:6c329f488ad1026a790b0b949d8ba54464efd2420e88cd282ce527e27e1e63f1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
+            "content": "sha256:4ad6f48c5ddc1d6b3bca2b5bf71c410e83791ae6eb1f7f3a67c98a6f90bf8350",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "b91f5c1a5979a51d0dca80644cad242ee520918a",
+            "content": "sha256:3497d136e4d41ade5de5c8576454b1ae4f1c28e22d1c074fa80559b6846dc6ad",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
+            "content": "sha256:f77b68171381b18ea481b110ae21fe592d0e7e1c06abcff163993e93ea50528b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-GNVA5E",
+      "items": [
+        "sha256:6bd513bd9d1a72db61dd4d013b860fec44ee590d9403ed10803c55d0c1acba64"
+      ],
+      "reason": "evidence-lifecycle.toml and test-evidence-lanes.toml maintain exact current consumer and lane registration including test_curator_pipeline_routing.py and its three shared-support modules.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-04TFQ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-5MFB9S",
+          "revision": 2
+        },
+        {
+          "id": "INV-BPDGMZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-BT54AJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-D5BANQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-ET2ZX0",
+          "revision": 1
+        },
+        {
+          "id": "INV-JV7S6Y",
+          "revision": 6
+        },
+        {
+          "id": "INV-S2G66K",
+          "revision": 1
+        },
+        {
+          "id": "INV-VD1BVN",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-GPAWKP",
+      "items": [
+        "sha256:067d12adb8335b3ffc6b538e94f96c65354f69a662af8ef00bc9d3c0733a71fb"
+      ],
+      "reason": "Reached via INV-JV7S6Y (no_impact); Paseo-hosted seat bound-server identity confirmation remains unchanged.",
+      "revision": 6,
+      "subject": "FAM-N6S3XT"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4CJ7H0",
+          "revision": 1
+        },
+        {
+          "id": "INV-8WCSQ7",
+          "revision": 1
+        },
+        {
+          "id": "INV-9VQQ7W",
+          "revision": 2
+        },
+        {
+          "id": "INV-AJKQV2",
+          "revision": 2
+        },
+        {
+          "id": "INV-F1TY2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-FEB6Y6",
+          "revision": 2
+        },
+        {
+          "id": "INV-GM5MS3",
+          "revision": 1
+        },
+        {
+          "id": "INV-HBMPXC",
+          "revision": 1
+        },
+        {
+          "id": "INV-K43DJZ",
+          "revision": 3
+        },
+        {
+          "id": "INV-PRP52X",
+          "revision": 1
+        },
+        {
+          "id": "INV-VPXD65",
+          "revision": 2
+        },
+        {
+          "id": "INV-W41C85",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-GZXE80",
+      "items": [
+        "sha256:b6ec190da2cecd1cb3b1ed8e06b6ce3c1b5a1eb7369e526747e903c4f5e410e6"
+      ],
+      "reason": "Reached via INV-GM5MS3 and INV-VPXD65 (both no_impact); closing-task archival, owed-debt blocking, and enclosure launch fencing remain intact and extend host-free settlement to guided-pipeline seats.",
+      "revision": 3,
+      "subject": "FAM-VNK792"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-H7QAPR",
+      "items": [
+        "sha256:e33a1dd0ba626f236d322ab7a09f8e1f6b593fcb38ca2d95438f1ba22e4332aa"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/kernel/agentic_settings.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+          "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/agentic_settings.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HJ5Q39",
+      "items": [
+        "sha256:6b74418a3422ad009b1917ec5075bb3bb27f2fd9325a64cd7f006a2118e25adb"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:6b74418a3422ad009b1917ec5075bb3bb27f2fd9325a64cd7f006a2118e25adb"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-JAEZKY",
+      "items": [],
+      "reason": "Confirmed docs/guides/review-page-and-explainer.md remains accurate against updated role_launch_routes.py, paseo_catalog.py, and kernel settings.",
+      "revision": 33,
+      "subject": "DPD-PMZ21Z"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b91f5c1a5979a51d0dca80644cad242ee520918a",
+            "content": "sha256:3497d136e4d41ade5de5c8576454b1ae4f1c28e22d1c074fa80559b6846dc6ad",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
+            "content": "sha256:f77b68171381b18ea481b110ae21fe592d0e7e1c06abcff163993e93ea50528b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-JBTPTZ",
+      "items": [
+        "sha256:90abf717830cdcb20666d215878bc16ac0eebc6b184a8f85db14c9232037786b"
+      ],
+      "reason": "test-evidence-lanes.toml adds surviving test_curator_pipeline_routing.py matching surviving operations.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JFPJC0",
+      "items": [
+        "sha256:32a34082128fcce5b7bc1c66aac1a03926cf05dbaf4422d767989b80e8a52e5d"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:32a34082128fcce5b7bc1c66aac1a03926cf05dbaf4422d767989b80e8a52e5d"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-63Z0MN",
+          "revision": 4
+        },
+        {
+          "id": "INV-NNQR91",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-JHTCTC",
+      "items": [
+        "sha256:b4dfa7ecf96d730f9a2f2aa0cb139e4e33f371034d0dc889e118b27ffb8f54e9"
+      ],
+      "reason": "Reached via INV-63Z0MN (no_impact); ordinary launcher launch-choice propagation and packaged runtime skills remain unchanged.",
+      "revision": 8,
+      "subject": "FAM-GDXSJG"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JJCSDN",
+      "items": [
+        "sha256:f618b6a59e4fa5e7a842dbe19216f5fb8de67d4777b75f18b5611664e4f54101"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/application/curation_pipeline/orchestrator.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "13da5ee687cd9102dedcb8ee56a7691c2c7666e9",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-43CXH6",
+          "revision": 2
+        },
+        {
+          "id": "INV-5MP23G",
+          "revision": 3
+        },
+        {
+          "id": "INV-6SGHBB",
+          "revision": 6
+        },
+        {
+          "id": "INV-8J056T",
+          "revision": 1
+        },
+        {
+          "id": "INV-C7AT8R",
+          "revision": 3
+        },
+        {
+          "id": "INV-DH5NRM",
+          "revision": 1
+        },
+        {
+          "id": "INV-EFDE52",
+          "revision": 1
+        },
+        {
+          "id": "INV-TA2JW5",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZVQ7E3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-JWEQGZ",
+      "items": [
+        "sha256:7ac9d01dbac48ba68d7ed0b74fa8954ff5366401fe7f095d4f64f4117ea3a6ca"
+      ],
+      "reason": "Examined all members after clarifying INV-6SGHBB conditions[5] (and keeping INV-43CXH6 and INV-C7AT8R no_impact); the family guarantee ('The launcher strip carries no execution prose and keeps the report one action away') remains intact as Paseo-down warnings and guided-pipeline progress share the single RoleExecutionStatus notice slot without reply prose.",
+      "revision": 8,
+      "subject": "FAM-RT2XDA"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-K0EFZ3",
+      "items": [
+        "sha256:efada345ed0181242f1f0960e22c40e24533056cf456bbcf7f28997cd7472a9e"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:efada345ed0181242f1f0960e22c40e24533056cf456bbcf7f28997cd7472a9e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-K7VF3G",
+      "items": [
+        "sha256:5e6c6ff9111d7d4fb2f92e2cca776f5fb0fddd91fb4b138d92a8ebb0a93a2a13"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/cli/product_start_message.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:5e6c6ff9111d7d4fb2f92e2cca776f5fb0fddd91fb4b138d92a8ebb0a93a2a13"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KDD44C",
+      "items": [
+        "sha256:1edc200efaa75780b459db785a589ab08747539eb57cbbe70bfea13003113771"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/tests/overview to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "8afb0ab1bdbc56ba0e001bc6c7521acb4ce6dda9",
+          "path": "mcp/tests/curator_pipeline_audit_support.py"
+        },
+        {
+          "blob": "ffa2610e92c72fa4d7265fd72e2c9af03fffcced",
+          "path": "mcp/tests/curator_pipeline_lifecycle_support.py"
+        },
+        {
+          "blob": "34bd8485a4018ba230862fe0c6f9422d0c7da63a",
+          "path": "mcp/tests/curator_pipeline_routing_support.py"
+        },
+        {
+          "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "b91f5c1a5979a51d0dca80644cad242ee520918a",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "94d4b14b32d85c3d9ba0393545b47ad98cec240e",
+          "path": "mcp/tests/test_cli_curate.py"
+        },
+        {
+          "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+          "path": "mcp/tests/test_curator_pipeline_routing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KNF5HG",
+      "items": [
+        "sha256:5928711a44ebf45d62fbdb2df4bb7efc89a6ae5d844b771eca1fc358b9d57499"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:5928711a44ebf45d62fbdb2df4bb7efc89a6ae5d844b771eca1fc358b9d57499"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
+            "content": "sha256:4873b161f17be248daf5e0b93750fbab07765fa0313d2cc0fbf569b956eb04de",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
+          },
+          "before": {
+            "blob": "436f12132c6affb9f6bc8f2b0949679d78a31334",
+            "content": "sha256:b6c3812523e651f6835f8f514a37d8ef9b7a6e9482a7dd4531c1791e0f8dfd0f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
+          },
+          "id": "RLZ-0152M0"
+        },
+        {
+          "after": {
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+            "content": "sha256:93034e669e2abb4f31fb593936a5963661f5698ae668ea19ac42f4d43524a86a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "before": {
+            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+            "content": "sha256:74a999c956568f17fdcf321fd5c72fea0a9043632e2d6b08809164d4cb6581b4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "id": "RLZ-0941ZP"
+        },
+        {
+          "after": {
+            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+            "content": "sha256:18141f8a3d61ee7c1a224cdb0c33840cfecf38fb0ad544b98d1d3cea53be29bc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/_agentic_settings_sections.py"
+          },
+          "before": {
+            "blob": "9c254c77ef570d89c9a32e66bd3e83f22204317d",
+            "content": "sha256:c097710fafa8c4abc39d94477a58ce14f7702a3717a006615d5563a2c9be311b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/_agentic_settings_sections.py"
+          },
+          "id": "RLZ-REP4H0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KW7256",
+      "items": [
+        "sha256:a29d70e7c9549ab70296bae871619bd4d3d39b61c832843d7512d2015ee50712"
+      ],
+      "reason": "kernel settings modules strip repo-layer curator extraArgs when user settings resolve curator-pipeline and paseo_catalog clears extraArgs for pipeline seats; ordinary harness/role extraArgs behavior remains unchanged.",
+      "revision": 2,
+      "subject": "INV-9DMNQS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KX277N",
+      "items": [
+        "sha256:5ef40fb58c42a0038d32317739398d87e18521b3092ba8112f75ab9b651c931e"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_pipeline_dispatch.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b91f5c1a5979a51d0dca80644cad242ee520918a",
+            "content": "sha256:3497d136e4d41ade5de5c8576454b1ae4f1c28e22d1c074fa80559b6846dc6ad",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "0fb0980e742245d8ca282e98ce66089c9e0467b0",
+            "content": "sha256:f77b68171381b18ea481b110ae21fe592d0e7e1c06abcff163993e93ea50528b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
+            "content": "sha256:6c329f488ad1026a790b0b949d8ba54464efd2420e88cd282ce527e27e1e63f1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "60db8ce4df757364f36fb810cca79d91e9dfe799",
+            "content": "sha256:4ad6f48c5ddc1d6b3bca2b5bf71c410e83791ae6eb1f7f3a67c98a6f90bf8350",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-M6MT4V",
+      "items": [
+        "sha256:75544f57b6363a9a4e1471d0dced91fa92b9ee3c2bf51799c67b161f844b921c"
+      ],
+      "reason": "Catalog diffs register new L4 test and support files; enclosure scratch-root isolation remains unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "deferralIds": [
+        "DFR-TVZNYB"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-M7D9HE",
+      "items": [],
+      "reason": "Deferred docs/guides/cost-aware-bootstrap.md lines 64-70, 92-93, and 131-132 (unqualified host-offered harness claim and missing consolidator step-up contradicted by L4 curator-pipeline and current code; public doc edits out of L4 scope).",
+      "revision": 14,
+      "subject": "DPD-1DXK6Q"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "307074fc887e0808e788b690d984e5fa81792fdd",
+            "content": "sha256:df3fee876d23131fa9913a04b6eca49d05bd0946723160d86a150189a410c3f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_execution.py"
+          },
+          "before": {
+            "blob": "40e851e84e877ec24e832e795f13900d2a6fbca9",
+            "content": "sha256:b1498800b2102125f090e70da4f8abdf7375f8784f520b78af08cba1803643f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_execution.py"
+          },
+          "id": "RLZ-JPEXMT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MAJZ1H",
+      "items": [
+        "sha256:6dcba99fc0a4854065ed295c46302d40abfeafb91e12ad93a5007598e9b6555d"
+      ],
+      "reason": "role_launch_routes.py and role_start_execution.py route curator-pipeline starts before Paseo launch preparation; parented handover question and peer route projection remain unchanged.",
+      "revision": 7,
+      "subject": "INV-8AMSGV"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MCHRX9",
+      "items": [
+        "sha256:ac1ee4d29cbef3160a2e3517d94565a72b8512fdc9b2a2c8e52b86b0d54f9028"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:ac1ee4d29cbef3160a2e3517d94565a72b8512fdc9b2a2c8e52b86b0d54f9028"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ME2NAP",
+      "items": [
+        "sha256:dbec933b6b5a4cc5eb8e90f55d99d735bd264a1b9e06091bd9a56f0c26acb982"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/cli/product_start_message.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:dbec933b6b5a4cc5eb8e90f55d99d735bd264a1b9e06091bd9a56f0c26acb982"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MFDZKB",
+      "items": [
+        "sha256:3dfb40335928b8f4a8a3484e2c9d942aba33e62aff9bc14988d204409bd41d5a"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/factory.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:3dfb40335928b8f4a8a3484e2c9d942aba33e62aff9bc14988d204409bd41d5a"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+            "content": "sha256:0d103e02ed985c3879d828d8cba6b80a800b5ab7b0f1de2956169db41fb0e785",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_agentic_settings"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "before": {
+            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+            "content": "sha256:d709c4479088842b26eb621a81d5b87d5cbaaed0f4cbeb1813505a3c83b1ce59",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_agentic_settings"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "id": "RLZ-140T5P"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MHWHB5",
+      "items": [
+        "sha256:d13bd058b39f0ceea94e455c401068fb08682a72c9f1bd7a0155a824fea07c41"
+      ],
+      "reason": "kernel/agentic_settings.py adds _sanitize_local_curator_layer for curator-pipeline; single standard user config location guard remains unchanged.",
+      "revision": 1,
+      "subject": "INV-B7D1WM"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MZQ5Z4",
+      "items": [
+        "sha256:a2c64ba2a1a0e8b9f00764ffb7a075ce9a7859d088db9d0c477beb22ba44c715",
+        "sha256:a3fc2021f162ac366f40314a3c1e49f0a16d8e8bfd1c86c4df2392c02e3277d6"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/tests/curator_pipeline_audit_support.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "8afb0ab1bdbc56ba0e001bc6c7521acb4ce6dda9",
+          "path": "mcp/tests/curator_pipeline_audit_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/curator_pipeline_audit_support.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8ffbf44a688810bb5ddff39323c8ac41750c35a4",
+            "content": "sha256:a179537d5b86403886c630a156d73f7745576d3980a879f28db8e1cf97f801a3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "before": {
+            "blob": "821f21c80bdb705adf01849d194ac6ef9bfb6375",
+            "content": "sha256:0a80052f075204608df57519339cdcdeff8329384f417850198e6d4ba2a66158",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "id": "RLZ-5Y0T30"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-N2TRXP",
+      "items": [
+        "sha256:1d324ef680d464da5a7b99c98fef5fa23b31e7d3c6a55fc6bfac37ebe5ce1de9"
+      ],
+      "reason": "RoleChatsView.tsx wires usePipelineExecutionPolling without changing active unbound frame shown-chat identity publication.",
+      "revision": 1,
+      "subject": "INV-AE8ZGP"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N5WHCD",
+      "items": [
+        "sha256:a48a435735bd27014fc26456994ac2435a0e150f353ce14a8f70d811851be0d2"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:a48a435735bd27014fc26456994ac2435a0e150f353ce14a8f70d811851be0d2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NAVKFZ",
+      "items": [
+        "sha256:e3d3670c3f3fa4ca5e6b10823eb828b40dc02a26294b1905fed0e728dd8e2da6"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/factory.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:e3d3670c3f3fa4ca5e6b10823eb828b40dc02a26294b1905fed0e728dd8e2da6"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7FMDAS",
+          "revision": 2
+        },
+        {
+          "id": "INV-82ZTHK",
+          "revision": 3
+        },
+        {
+          "id": "INV-8AMSGV",
+          "revision": 7
+        },
+        {
+          "id": "INV-9S49CW",
+          "revision": 3
+        },
+        {
+          "id": "INV-HGSFJ8",
+          "revision": 5
+        }
+      ],
+      "id": "ROW-NCR8FT",
+      "items": [
+        "sha256:000a4e18a5de4c639f3274a3d1076eee420a3114a92e7ff4c3f739ac2ccf17c1"
+      ],
+      "reason": "Reached via INV-8AMSGV (no_impact); developer question chain routing and wait policy remain unchanged.",
+      "revision": 3,
+      "subject": "FAM-7AEA19"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NG7HEY",
+      "items": [
+        "sha256:d1629c8f995b4e5680b5ff88df699eae0634106078ca20adf6e27ea6ac0fa852"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/factory.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:d1629c8f995b4e5680b5ff88df699eae0634106078ca20adf6e27ea6ac0fa852"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NNFWXE",
+      "items": [
+        "sha256:62e05b26c12ac41c75f372a8bf15ec1001e286a121f346ecd4f0e0b38a694e33"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatResult.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:62e05b26c12ac41c75f372a8bf15ec1001e286a121f346ecd4f0e0b38a694e33"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NXR6BA",
+      "items": [
+        "sha256:0b218c63c5ad7b58684d9e40e55d0fff8bf0fac99b306f4641db9761a1207021"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/orchestrator.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:0b218c63c5ad7b58684d9e40e55d0fff8bf0fac99b306f4641db9761a1207021"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-P6GXK2",
+      "items": [
+        "sha256:303e8def883c7e720430e5eea93be497b0cd48f130874621fda42e27eab7dabb"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_message_delivery.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "7ee4a24b9717d0c72f0fbaeec561b8dd0a8aa808",
+          "path": "mcp/src/agents_remember/cli/role_message_delivery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_message_delivery.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+            "content": "sha256:7892dcbd7664f4fa6f4f30338a8d1c46189d3abcccc005d81b9c5aa77460826a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+          },
+          "before": {
+            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
+            "content": "sha256:de641e32393b70ddece7e6851e3148cb035d0e576e265f0847b767245178d8a2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+          },
+          "id": "RLZ-QQR1B1"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PE4Y6W",
+      "items": [
+        "sha256:561715c902609c8a7c70daff9730853e791bcd9b5a0d9689f5a766c80c463d89"
+      ],
+      "reason": "paseo_catalog.py, role_launch_routes.py, and roleLaunchModel.ts add curator-pipeline mode-clearing and options enrichment; ordinary explicit dashboard permission mode precedence remains unchanged.",
+      "revision": 4,
+      "subject": "INV-7DMXZ3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PHR4AE",
+      "items": [
+        "sha256:2edf91eede48c493d08919326fa5064f1d95d3d350eae44251ef1a26b802e62a",
+        "sha256:f9b42591469a8990b75b37a31bf048d84f397bfec9207b703e6c7e3ac105a1e0"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/tests/curator_pipeline_lifecycle_support.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "ffa2610e92c72fa4d7265fd72e2c9af03fffcced",
+          "path": "mcp/tests/curator_pipeline_lifecycle_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/curator_pipeline_lifecycle_support.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-002A1G",
+          "revision": 1
+        },
+        {
+          "id": "INV-1Q4W04",
+          "revision": 1
+        },
+        {
+          "id": "INV-7DMXZ3",
+          "revision": 4
+        },
+        {
+          "id": "INV-AFTG56",
+          "revision": 2
+        },
+        {
+          "id": "INV-N9D91D",
+          "revision": 4
+        },
+        {
+          "id": "INV-VKTCC4",
+          "revision": 1
+        },
+        {
+          "id": "INV-WT3VCM",
+          "revision": 1
+        },
+        {
+          "id": "INV-YDDMGJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-PKEZGW",
+      "items": [
+        "sha256:f5b1713baabdcdc5e886ca8084e7d3dfc292c91123bfa331b9d8a6b6189677be"
+      ],
+      "reason": "Reached via INV-7DMXZ3, INV-AFTG56, and INV-VKTCC4 (all no_impact); Paseo host offering resolution for ordinary harnesses remains unchanged while curator-pipeline is isolated in FAM-KF97NV/FAM-Q20PAQ.",
+      "revision": 6,
+      "subject": "FAM-N17BB4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PNCA9R",
+      "items": [
+        "sha256:032f373c07949f7d3d7d0b7293ddeab9d48279d779d83ade2cc76f007e52d0a8"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_start_execution.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "307074fc887e0808e788b690d984e5fa81792fdd",
+          "path": "mcp/src/agents_remember/cli/role_start_execution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_start_execution.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PRF573",
+      "items": [
+        "sha256:00a87e474deb61167821273aea4138ee2dfd3b64b60b37d26172c6eaa0da7c79"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/cli/curate.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:00a87e474deb61167821273aea4138ee2dfd3b64b60b37d26172c6eaa0da7c79"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PS8F7Z",
+      "items": [
+        "sha256:dbb67b1aef6a5acc9385bec578b67080eda704de07327b65af2bc1e940abe54c"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for dashboard/src/overview to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "5c83175b42ec34f5dea041e0b3f325a87ae1ca0b",
+          "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+        },
+        {
+          "blob": "7297451012e4f760ce7d962ae3e424bce69b4ffe",
+          "path": "dashboard/src/cockpit/role-launcher/ModeOverrideSelect.tsx"
+        },
+        {
+          "blob": "e863d3422f29c023e7d227329025928736b9f89f",
+          "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.curatorPipeline.test.tsx"
+        },
+        {
+          "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+          "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+        },
+        {
+          "blob": "e424eccde1f72c3aec2b5b8311770339b2b496d9",
+          "path": "dashboard/src/cockpit/role-launcher/roleLauncherDisplay.ts"
+        },
+        {
+          "blob": "8fab319f75e7d2284426b9b7af9d9160775431ee",
+          "path": "dashboard/src/cockpit/role-launcher/roleLauncherReadiness.ts"
+        },
+        {
+          "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
+          "path": "dashboard/src/cockpit/role-launcher/usePipelineExecutionPolling.ts"
+        },
+        {
+          "blob": "2f57e074a705b6214bdb569fe8fa9f9f777491e4",
+          "path": "dashboard/src/cockpit/roleChatControls.ts"
+        },
+        {
+          "blob": "d8076b56446d7e8f58bd53e82f2fda71cc050d76",
+          "path": "dashboard/src/cockpit/roleChatResult.ts"
+        },
+        {
+          "blob": "4e8ab36346755e8d734b299e2a0e2d6ccd082dbb",
+          "path": "dashboard/src/cockpit/roleChatTarget.ts"
+        },
+        {
+          "blob": "bea13dd16645ddf03b448b10264c913204753d4e",
+          "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Q9J9P2",
+      "items": [
+        "sha256:44c4ee1bd12a308fef1e16027406baf9ba21ebfb9803cf6cc9ad7793b3fb7055"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/application/curation_pipeline/backends/preflight.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "d7b3b75ede95e824a0b5189ec47632a1f8f28e43",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/preflight.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/backends/preflight.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QB8760",
+      "items": [
+        "sha256:23127e84fcc1ca6e2357a234c0ff717a07c063491b82fbc07eb4a5deb3a6edbd"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:23127e84fcc1ca6e2357a234c0ff717a07c063491b82fbc07eb4a5deb3a6edbd"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+            "content": "sha256:b652497b658e2e5b6a7c137383d8dbd44822b021279f45ae00f17d317a212f0c",
+            "locator": {
+              "end": 688,
+              "kind": "line_range",
+              "start": 566
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "before": {
+            "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+            "content": "sha256:5665e8a72f5a8120d27b8eda966ccf02cff3c749df2d0947db9b07d3264cc16e",
+            "locator": {
+              "end": 688,
+              "kind": "line_range",
+              "start": 566
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "id": "RLZ-N85X2R"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-QD74ZZ",
+      "items": [
+        "sha256:d785ba5a11aadd489b7fa0dbdbba9c535cfee39ed5955ece0a0f01854889bc41"
+      ],
+      "reason": "RoleLauncher and roleLaunchModel add curator-pipeline profile projection and tooltips; ordinary extracted dashboard launcher feature preservation remains unchanged.",
+      "revision": 4,
+      "subject": "INV-63Z0MN"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QE68F3",
+      "items": [
+        "sha256:552d5f277ec005bb108e17350fdae66b30443a6d349a9feba7c9a9648c433ab2"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/factory.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:552d5f277ec005bb108e17350fdae66b30443a6d349a9feba7c9a9648c433ab2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/__main__.py"
+          },
+          "before": {
+            "blob": "0a4b75ae44d593d451c65406561c494832f4fa53",
+            "content": "sha256:dba9ac5a1bc0afb949f4cd5fbde08935069e145fdbbab6aa8827db2eb04a36bc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/__main__.py"
+          },
+          "id": "RLZ-57VSEG"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-QNREH9",
+      "items": [
+        "sha256:de20ca36d016712463645094e8064001390c4cc56200ad1b4d2b13f82c71d8d3"
+      ],
+      "reason": "cli/__main__.py adds hidden _curate-execution dispatch; upgrade-user-settings transfer and permission behavior remain unchanged.",
+      "revision": 2,
+      "subject": "INV-3HQNH1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QSD1A2",
+      "items": [
+        "sha256:a2a1070ef8991d5cc5c556a3c656c1d863d3ed9dc974b8da9e0082fbb77edd8f",
+        "sha256:b5e9c4b24dc45594abf50945291ccbad4dfdf81dafa750e05866af63c835fe26"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/tests/curator_pipeline_routing_support.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "34bd8485a4018ba230862fe0c6f9422d0c7da63a",
+          "path": "mcp/tests/curator_pipeline_routing_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/curator_pipeline_routing_support.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "85fc48cdd3cfc487ac20934006eaacd1ba5d62ee",
+            "content": "sha256:51b64dd3461d73ea0c0c14552b80b5984518045c8bf2be90599efb9c6235d649",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
+            "content": "sha256:32caa15ccec56db8c61e7325ff81fceb0adbf16ec6af00126754bd622152abc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-DDBBDE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-QTS5SV",
+      "items": [
+        "sha256:bf13ba196ffc7a23c884827e3dbbbdfa818354c8ee5898062a32dafb625e448e"
+      ],
+      "reason": "role_launch_receipts.py projects additional guided-pipeline metadata fields while preserving all existing execution result summary and report fields.",
+      "revision": 1,
+      "subject": "INV-72PQ2M"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c5369bdfd2ea6ebd523033a1a16ed78d2c08aa67",
+            "content": "sha256:937acbd079cfad20eb7a88c165420f27b348ea86193cc388a57c888001139fb4",
+            "locator": {
+              "kind": "symbol",
+              "name": "ArchiveAttempt._settle_target"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+          },
+          "before": {
+            "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+            "content": "sha256:90e11b882c50e3837eff09a1567a875dcfcd3019a5d8dc65475d3ce91234383f",
+            "locator": {
+              "kind": "symbol",
+              "name": "ArchiveAttempt._settle_target"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+          },
+          "id": "RLZ-4868Q0"
+        },
+        {
+          "after": {
+            "blob": "c5369bdfd2ea6ebd523033a1a16ed78d2c08aa67",
+            "content": "sha256:1f94333bbb2b4454a38660fd09a9b41d81ca9229fc64c51ed08c3dfe36302536",
+            "locator": {
+              "kind": "symbol",
+              "name": "ArchiveAttempt.preview"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+          },
+          "before": {
+            "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+            "content": "sha256:5e6cf7cecf5be226c0c8f9cc7109317980957718b2b21f229e62d4d434bc8f6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "ArchiveAttempt.preview"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+          },
+          "id": "RLZ-ZRS4XM"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-R4B7X3",
+      "items": [
+        "sha256:daa1d14c7fbc347ec860a245b4f0bb1882009156992c0985c1ba2b8c36c7ef1d"
+      ],
+      "reason": "role_launch_archive.py and role_launch_receipts.py extend host-free terminal archive settlement to guided-pipeline Curator seats once process exit and zero owed innerSeatIds are confirmed.",
+      "revision": 2,
+      "subject": "INV-VPXD65"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0SSZQM",
+          "revision": 1
+        },
+        {
+          "id": "INV-6NJ5ZH",
+          "revision": 1
+        },
+        {
+          "id": "INV-E27J2R",
+          "revision": 3
+        },
+        {
+          "id": "INV-GV3950",
+          "revision": 1
+        },
+        {
+          "id": "INV-W48HES",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-R7BX68",
+      "items": [
+        "sha256:a27fca64ee14c85739521770311634a280fe2db76505473b0b508c06962edefd"
+      ],
+      "reason": "Reached via INV-GV3950 (no_impact); provider-limited held-message reset delivery remains unchanged.",
+      "revision": 1,
+      "subject": "FAM-Y44NA4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RPZK9R",
+      "items": [
+        "sha256:654d3c958cebd7ca86eddc0ec2aedb3fa826dfe48fb6afb57ed98680cd7eba8d"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/cli/curate.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:654d3c958cebd7ca86eddc0ec2aedb3fa826dfe48fb6afb57ed98680cd7eba8d"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+            "content": "sha256:6c81082d1ada9f7f28520bb78234483637dac568891a6c1668b20d1c9a1e7375",
+            "locator": {
+              "kind": "symbol",
+              "name": "_deliver_or_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+            "content": "sha256:dcd1ca68a5f81090bc581adf02f4caacb9627c175e485a073557309beb399097",
+            "locator": {
+              "kind": "symbol",
+              "name": "_deliver_or_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-6HF52M"
+        },
+        {
+          "after": {
+            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "content": "sha256:05d14f669edab705405b43dd97ce627ca155eb9bd36d73567ab347fb0c41d8bc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "before": {
+            "blob": "71b2d1936689ce8f01f51d7ae1da4f1f958c276b",
+            "content": "sha256:d07904c1541dff9cf568e44fd87bcc57a7e1dc213cfa50806d05a62ebf9d0f1c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "id": "RLZ-J3TCD3"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-RXVRG2",
+      "items": [
+        "sha256:8387326fcef1d126f46cc3d7f851551ed695dbed80c1c1b44d324d0ec1c2cfa5",
+        "sha256:d6e4a1b42286b94b3faa6f0924b262e2edbf97ddb89e4eb2df5966dc8db3142c"
+      ],
+      "reason": "role_held_messages.py, paseo_role_tools.py, and models/role_agents.py add guided-pipeline Curator branches; turn-end and provider-limit held delivery with per-boot dedup remain unchanged.",
+      "revision": 6,
+      "subject": "INV-4DQMNE"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-S57106",
+      "items": [
+        "sha256:b0cd15e3fd60cf4dc30639f8511fb949f97415a8a311698e1ff7a7caf0c582ce"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:b0cd15e3fd60cf4dc30639f8511fb949f97415a8a311698e1ff7a7caf0c582ce"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
+            "content": "sha256:6c81082d1ada9f7f28520bb78234483637dac568891a6c1668b20d1c9a1e7375",
+            "locator": {
+              "kind": "symbol",
+              "name": "_deliver_or_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+            "content": "sha256:dcd1ca68a5f81090bc581adf02f4caacb9627c175e485a073557309beb399097",
+            "locator": {
+              "kind": "symbol",
+              "name": "_deliver_or_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-NJJDFT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-S94ETN",
+      "items": [
+        "sha256:2db2e42aee71371afee18f34f1a4ffe920811f834682b53a418b6ff0198190e2"
+      ],
+      "reason": "role_held_messages.py and paseo_role_tools.py add guided-pipeline intake routing and open-failed handling; unreachable-host message holding remains unchanged.",
+      "revision": 1,
+      "subject": "INV-AMJAZT"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SDP17V",
+      "items": [
+        "sha256:b18e36028508984b3c5499afaf34b28acfef2371f140666efad16b6a85f2140b"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/product_start_message.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "64db4787b6949f521b50dfa548e006f9f20be9e0",
+          "path": "mcp/src/agents_remember/cli/product_start_message.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/product_start_message.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SNRG4D",
+      "items": [
+        "sha256:ea6dffa6eba6d51d44e40b9a1dfc2a64522fc5cbe88cebf6f8eaa840395aa8b0"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:ea6dffa6eba6d51d44e40b9a1dfc2a64522fc5cbe88cebf6f8eaa840395aa8b0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c83175b42ec34f5dea041e0b3f325a87ae1ca0b",
+            "content": "sha256:e89db1dfeb4a5f676d7ddef2e0dca80362195189b2fa9ca18cdc08e7452469aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleExecutionStatus"
+            },
+            "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+          },
+          "before": {
+            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+            "content": "sha256:ca794ccea9e8777ca669a57b5284b83b49233f709c89fe795f417a5ab5ef860f",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleExecutionStatus"
+            },
+            "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+          },
+          "id": "RLZ-59C2R6"
+        },
+        {
+          "after": {
+            "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
+            "content": "sha256:6ff4b1e8763d145b58f88224447bc08cc712c6f0a2e654590120744a2a94b9cc",
+            "locator": {
+              "end": 1041,
+              "kind": "line_range",
+              "start": 954
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "before": {
+            "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+            "content": "sha256:696f8896048836abf48e1da40fed093d12aa0f2a229d7252984f71bf22bfab13",
+            "locator": {
+              "end": 1041,
+              "kind": "line_range",
+              "start": 954
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "id": "RLZ-TNTSC0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-SRWA2P",
+      "items": [
+        "sha256:1dfc70b4f8d0e353fa5a1237cfb363d539eb1ced536b5cfa9eb0fb46d690c72b"
+      ],
+      "reason": "RoleExecutionStatus and RoleLauncher add compact guided-pipeline progress/alert/warning lines independent of reply content; launcher height remains invariant across reply lengths.",
+      "revision": 2,
+      "subject": "INV-43CXH6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c83175b42ec34f5dea041e0b3f325a87ae1ca0b",
+            "content": "sha256:e89db1dfeb4a5f676d7ddef2e0dca80362195189b2fa9ca18cdc08e7452469aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleExecutionStatus"
+            },
+            "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+          },
+          "before": {
+            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+            "content": "sha256:ca794ccea9e8777ca669a57b5284b83b49233f709c89fe795f417a5ab5ef860f",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleExecutionStatus"
+            },
+            "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+          },
+          "id": "RLZ-FDMVYM"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-SSA85P",
+      "items": [
+        "sha256:60af9b1b836b10656f3c3c91c7b3d1711d5cbcf0f8bd34d595bf3354a2e0296a"
+      ],
+      "reason": "Clarified conditions[5] to note Paseo-down catalogDiscovery.warning and active guided-pipeline progress share the single RoleExecutionStatus notice slot (INV-0F6N9Y) without adding a separate status line or reply prose.",
+      "revision": 6,
+      "subject": "INV-6SGHBB"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SSPFXH",
+      "items": [
+        "sha256:7a25ebc9eafa41746bed0c002245e16fc66267cccd522c5abf49c5c350e81077"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:7a25ebc9eafa41746bed0c002245e16fc66267cccd522c5abf49c5c350e81077"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-STF86V",
+      "items": [
+        "sha256:50c4b34ef222151110e50d1df8bc51a64f64cb6526f71574798275222166cd46"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/curate.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "db505edbcd58e3f1fbb4958b326c86296bf92082",
+          "path": "mcp/src/agents_remember/cli/curate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/curate.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-BNB5P1",
+          "revision": 1
+        },
+        {
+          "id": "INV-BP59VR",
+          "revision": 2
+        },
+        {
+          "id": "INV-H2CWNN",
+          "revision": 2
+        },
+        {
+          "id": "INV-H744ZT",
+          "revision": 3
+        },
+        {
+          "id": "INV-JD22A4",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZKDE8P",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-SX9EQW",
+      "items": [
+        "sha256:ac2fdfe19255bbee3a5c9d2b49939d5bae8ff35eb18fd81523c50321b6d03a1b"
+      ],
+      "reason": "Strengthened guarantee and added E-L4-SETTINGS alongside updated INV-H744ZT to cover user-layer-only curator-pipeline admission, repo-layer hijack blocking, exact profile resolution, Claude-only host_seat pre-flight (curate --check), and durable on_seat_change/owed_seat_ids Cloud inner-seat debt tracking.",
+      "revision": 3,
+      "subject": "FAM-KF97NV"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-C9SY1X",
+          "revision": 1
+        },
+        {
+          "id": "INV-EMEW6K",
+          "revision": 2
+        },
+        {
+          "id": "INV-GKNF5W",
+          "revision": 1
+        },
+        {
+          "id": "INV-HFREW1",
+          "revision": 2
+        },
+        {
+          "id": "INV-P8F6BT",
+          "revision": 1
+        },
+        {
+          "id": "INV-XJJ3NX",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZKEF8F",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZKV9B3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-T1HG7K",
+      "items": [
+        "sha256:246ec1213607a0ea6c6ceec571411cd8b0208971e9edee17aaf23e5338ceeeff"
+      ],
+      "reason": "Reached via INV-EMEW6K (no_impact); per-launch product-tool exclusion policy remains unchanged (no INV-ZKEF8F / FAM-QDEPNF Paseo 0.17.4 revisit trigger authored in 261210-GCP-L4 per Decision Log).",
+      "revision": 1,
+      "subject": "FAM-QDEPNF"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TCQ62B",
+      "items": [
+        "sha256:96328f62e26b17d66f186ce07c08ad8ff8dcc499e4f40dfd615ba9d0bda016c1"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "a8c28176a3c2377951bf39eed74655751c62f89a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "64db4787b6949f521b50dfa548e006f9f20be9e0",
+            "content": "sha256:70ed11adf0a7d1509621f1130aa5eefa86be0d37e88cd4f6026bcba9dcfb7378",
+            "locator": {
+              "kind": "symbol",
+              "name": "dashboard_start_message"
+            },
+            "path": "mcp/src/agents_remember/cli/product_start_message.py"
+          },
+          "before": {
+            "blob": "d98bd5ec252fcd266891c7a10433d1da42a96c36",
+            "content": "sha256:8c5c64eed13608b8de2d784190b85dca960b80b53e22277b0b9714707a314356",
+            "locator": {
+              "kind": "symbol",
+              "name": "dashboard_start_message"
+            },
+            "path": "mcp/src/agents_remember/cli/product_start_message.py"
+          },
+          "id": "RLZ-9CZ1T1"
+        },
+        {
+          "after": {
+            "blob": "64db4787b6949f521b50dfa548e006f9f20be9e0",
+            "content": "sha256:244e942b90ac781d1b9e9748b4c45dc5f593817f270757143012fdd1c3502ad6",
+            "locator": {
+              "kind": "symbol",
+              "name": "held_seat_opening"
+            },
+            "path": "mcp/src/agents_remember/cli/product_start_message.py"
+          },
+          "before": {
+            "blob": "d98bd5ec252fcd266891c7a10433d1da42a96c36",
+            "content": "sha256:0978f2784c4991ee59c24737e257c25ed8e9abe63e1e0304b1f0d81fd82ed78b",
+            "locator": {
+              "kind": "symbol",
+              "name": "held_seat_opening"
+            },
+            "path": "mcp/src/agents_remember/cli/product_start_message.py"
+          },
+          "id": "RLZ-9R75NW"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-THZXS9",
+      "items": [
+        "sha256:3553763f9c98904619615c1230feca3256809d4db9ed08a5fa0d26b1317e998b"
+      ],
+      "reason": "Exempted native guided-pipeline Curator seats directly from product_start_message via is_guided_pipeline_receipt while keeping _started_agent_id returning receipt['agentId'].",
+      "revision": 2,
+      "subject": "INV-9Z6T69"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-8XCZY1",
+          "revision": 1
+        },
+        {
+          "id": "INV-K03WFZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-N70HF0",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z0DCW1",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z1HWDF",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-TT4XHN",
+      "items": [
+        "sha256:2f362fd1d941cf4b60b74a52db902f75df89a749e5a22be918392ab95e170d8b"
+      ],
+      "reason": "Reached via INV-Z0DCW1 (no_impact); canonical report collection strictly on the write path (and never on reads) remains intact, including guided-pipeline canonical summary reports.",
+      "revision": 2,
+      "subject": "FAM-2BRZW7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "content": "sha256:ca698a9a014dbabc89f834740709f97a788b0be0fb8858b6a24e575076d40d3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "before": {
+            "blob": "71b2d1936689ce8f01f51d7ae1da4f1f958c276b",
+            "content": "sha256:08e5377b63870a185a763c139b80ecb9c0110f827bc3047182ead38a33b4c25f",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "id": "RLZ-PCPVCG"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-TVZ9ZH",
+      "items": [
+        "sha256:9bc7e172193eb1fd6e5ea33b5e298b09a28fb05910bf1832dc1d22b97acc6b7b"
+      ],
+      "reason": "models/role_agents.py adds 'acknowledged-pass' to RoleMessageResponse.taken without adding any new public message tool or dashboard message view.",
+      "revision": 1,
+      "subject": "INV-XZ766Y"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TZZ89X",
+      "items": [
+        "sha256:3087d2a7c8f7f41fe80017fc36c6b40e710208d4b43271bd2499d9b9f2ef3ed5"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/application/curation_pipeline/lease.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "508746c7df369324bfb2aeab657842ff985589bc",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/lease.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/lease.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
+            "content": "sha256:79b2619fe13facd86e596ee0b8a81912151e91ee4fec8e4dbdd4eac19dd6513b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+          },
+          "before": {
+            "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+            "content": "sha256:84a8e040e69e3a03fbb28c49c0a7d6cebacd5a41aa4f0226f2f11dd3897ca7d4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+          },
+          "id": "RLZ-VP3VPF"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-V0Z1CQ",
+      "items": [
+        "sha256:83aece7be1de15aa65ff57141f0339f1ed623497e24ea132c972fd38fb49998a"
+      ],
+      "reason": "role_start_answer.py preserves second-copy warning behavior on ordinary Paseo launch receipts while adding pipeline terminal/stopped handling.",
+      "revision": 2,
+      "subject": "INV-EMEW6K"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "content": "sha256:ca698a9a014dbabc89f834740709f97a788b0be0fb8858b6a24e575076d40d3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "before": {
+            "blob": "6c55580db402fcce2c6b445fba347f26a7f364b3",
+            "content": "sha256:95f6d4ef278f82da23620ffc6368f936961343d89df480c3dd71cc00db4cbfb5",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "id": "RLZ-B0HJPE"
+        },
+        {
+          "after": {
+            "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
+            "content": "sha256:7aaf301c84d1131b34d6f766b63260783327b33cf21e1f89282733d83277b8a7",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "before": {
+            "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
+            "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "id": "RLZ-R6PF51"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-VVEEBQ",
+      "items": [
+        "sha256:16741751050109d674bc1dbe407c18e8ae0526e5d7e6f169916692716ef86cf8"
+      ],
+      "reason": "role_launch_receipts.py, role_deferred_held.py, role_held_opening.py, and models/role_agents.py add guided-pipeline branches; eager launch and held-seat exclusive seat binding confirmation remain unchanged.",
+      "revision": 6,
+      "subject": "INV-JV7S6Y"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:91c4dc8d2c235adc7e6ccf14aeb213f636bc669dcf1166048c76e650cdee84b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "launcher_options"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "before": {
+            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "content": "sha256:77183e2d8fae07aeee0e8a56738fd39c0dbfb5b0709e07855fb8c151cb20d826",
+            "locator": {
+              "kind": "symbol",
+              "name": "launcher_options"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "id": "RLZ-4FRACE"
+        },
+        {
+          "after": {
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:543818d383a256d6780b610978bbb520b97aa3e0175af1855d9f94c99786e8f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_agent_selection"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "before": {
+            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "content": "sha256:69f637c761167dc15d8b99a868e04068f45d10e52e2fecd4eacc1bf24bb2fc86",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_agent_selection"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "id": "RLZ-HFP40K"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-VVVYDS",
+      "items": [
+        "sha256:64499416aa465181eaea0648ce8e6510ae45ff862f7293d6c8ce6a108116ef02"
+      ],
+      "reason": "paseo_catalog.py and roleLaunchModel.ts add synthetic curator-pipeline options and exact matching while preserving configured Paseo metadata reading for ordinary harnesses.",
+      "revision": 4,
+      "subject": "INV-RQ2ZB8"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VZT5AX",
+      "items": [
+        "sha256:d60da640bc7507e269129f0c58cbe30bfcc7eaaab01d219f5e8fa0bec87a5126"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for dashboard/src/cockpit/roleChatControls.ts to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "2f57e074a705b6214bdb569fe8fa9f9f777491e4",
+          "path": "dashboard/src/cockpit/roleChatControls.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/roleChatControls.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W4QQ3W",
+      "items": [
+        "sha256:ac607aac29d761c3899ef31ec42b16033f483509d0f8aefb55b103410e7f5441"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_launch_archive.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "c5369bdfd2ea6ebd523033a1a16ed78d2c08aa67",
+          "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_archive.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W5QCH8",
+      "items": [
+        "sha256:9d8c3d275313d3d23e7bf9709b636980bb9732d0bc79eab18a90482f6ec5befe"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/application/curation_pipeline/backends/factory.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:9d8c3d275313d3d23e7bf9709b636980bb9732d0bc79eab18a90482f6ec5befe"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-WEYJMR",
+      "items": [],
+      "reason": "Confirmed docs/design/python-pytest-bootstrap.md remains accurate against updated test-evidence-lanes.toml.",
+      "revision": 66,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WMXF7V",
+      "items": [
+        "sha256:2fc5962169e5c3024422867495bdff0b3a6306bbd100a634ab2e0771036904c8"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_launch_liveness.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+          "path": "mcp/src/agents_remember/cli/role_launch_liveness.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_liveness.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bea13dd16645ddf03b448b10264c913204753d4e",
+            "content": "sha256:ae0f3f0b349685a67fb37bf4d7e390c5bf49b8fd564bb077cae199895a46af13",
+            "locator": {
+              "end": 585,
+              "kind": "line_range",
+              "start": 585
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "before": {
+            "blob": "83e0da55c1ce6e8f310e0ed8072b8647161207cc",
+            "content": "sha256:d46df0f1a209ea08dbf58ea59225e9a658583a98b0daa133f082b69c9a03eb1d",
+            "locator": {
+              "end": 585,
+              "kind": "line_range",
+              "start": 585
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "id": "RLZ-0YC8HB"
+        },
+        {
+          "after": {
+            "blob": "bea13dd16645ddf03b448b10264c913204753d4e",
+            "content": "sha256:66782e740f6da145798ff87f1be04b4fcd86fc160811d1825c0b7d948b981eea",
+            "locator": {
+              "end": 548,
+              "kind": "line_range",
+              "start": 548
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "before": {
+            "blob": "83e0da55c1ce6e8f310e0ed8072b8647161207cc",
+            "content": "sha256:f2e6da2ead26f6599ade1ce3b6ea5332292aa259b65644e7661145749a2a1e6a",
+            "locator": {
+              "end": 548,
+              "kind": "line_range",
+              "start": 548
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "id": "RLZ-35JMQA"
+        },
+        {
+          "after": {
+            "blob": "bea13dd16645ddf03b448b10264c913204753d4e",
+            "content": "sha256:aa1b52d622547e0bbf05abeabaa373c6ce755e3f5067daee5de2d495b14bb938",
+            "locator": {
+              "end": 536,
+              "kind": "line_range",
+              "start": 518
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "before": {
+            "blob": "83e0da55c1ce6e8f310e0ed8072b8647161207cc",
+            "content": "sha256:f895a0fd1a357f0a850937f85392e97429902a73f6f07d3418dc92c77437c661",
+            "locator": {
+              "end": 536,
+              "kind": "line_range",
+              "start": 518
+            },
+            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+          },
+          "id": "RLZ-3SFDSE"
+        },
+        {
+          "after": {
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:543818d383a256d6780b610978bbb520b97aa3e0175af1855d9f94c99786e8f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_agent_selection"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "before": {
+            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "content": "sha256:69f637c761167dc15d8b99a868e04068f45d10e52e2fecd4eacc1bf24bb2fc86",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_agent_selection"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "id": "RLZ-SR53ZZ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-WTEPMW",
+      "items": [
+        "sha256:ed2c205acb73ea5cd09c610886a66d40e7b24d8bb4eb7c434b7c10ad8ad63168"
+      ],
+      "reason": "paseo_catalog.py and roleLaunchModel.ts add exact profile matching for synthetic curator-pipeline; ordinary Paseo provider/model/effort/speed catalog resolution remains unchanged.",
+      "revision": 2,
+      "subject": "INV-AFTG56"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+            "content": "sha256:8ba78a4967372d923533311c7fd640b2b9169eeeea11916b4585d59ec5f12e8b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_drain_result"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+          },
+          "before": {
+            "blob": "6cd7783c51bff86ff44887d730c7de1e7cf526bc",
+            "content": "sha256:c539236032322492374f2b7e17952dc1df5c22015cf49a754016529e54edfae6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_drain_result"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+          },
+          "id": "RLZ-QS13W5"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-WTH2V0",
+      "items": [
+        "sha256:2631280f2179ea8bf8c4b3a36d1c7a668bbcba209c06d6fee81591f8466eeb4d"
+      ],
+      "reason": "role_held_messages.py preserves single-log failed drains and malformed-receipt isolation while skipping generic running overwrite on opened guided-pipeline receipts.",
+      "revision": 2,
+      "subject": "INV-SB6HQS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WXTRQB",
+      "items": [
+        "sha256:b5ae7593a94611913cf4afac18ec137f1fda946694b1e1a21be63fbdb24925df"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_held_messages.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+          "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_held_messages.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
+            "content": "sha256:4873b161f17be248daf5e0b93750fbab07765fa0313d2cc0fbf569b956eb04de",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
+          },
+          "before": {
+            "blob": "436f12132c6affb9f6bc8f2b0949679d78a31334",
+            "content": "sha256:b6c3812523e651f6835f8f514a37d8ef9b7a6e9482a7dd4531c1791e0f8dfd0f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
+          },
+          "id": "RLZ-KN3CBB"
+        },
+        {
+          "after": {
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+            "content": "sha256:948ba3af898d7b2a208b74f8ced4dc6094296897fba2698ad9132647804636c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_refuse_repository_role_authority"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "before": {
+            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+            "content": "sha256:b677dcc4fe86d0213b4e5a1e9647270030843896cb66cd195b2f4e6952736e0b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_refuse_repository_role_authority"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "id": "RLZ-WWF2F1"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-WZKSY6",
+      "items": [
+        "sha256:31e1732895d0d8037ef3321960fecf61c13e7b4697d723a3f127a622cc717c84"
+      ],
+      "reason": "kernel/_agentic_settings_core.py, agentic_settings.py, and paseo_catalog.py reinforce user-layer authority for curator-pipeline while leaving mode and role plaintext notes user-authorized.",
+      "revision": 1,
+      "subject": "INV-VKTCC4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+            "content": "sha256:948ba3af898d7b2a208b74f8ced4dc6094296897fba2698ad9132647804636c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_refuse_repository_role_authority"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "before": {
+            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+            "content": "sha256:b677dcc4fe86d0213b4e5a1e9647270030843896cb66cd195b2f4e6952736e0b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_refuse_repository_role_authority"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "id": "RLZ-H6EECM"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-X2E1HV",
+      "items": [
+        "sha256:498b409ad237339fcf55b0356dac8dfd6c4edc173898543dbb0f3af638319d7a"
+      ],
+      "reason": "kernel/_agentic_settings_core.py adds CURATOR_PIPELINE_HARNESS constant alongside unchanged orchestration.curatorPipeline parsing, five single-owned defaults, KNOWN_ROLE_KNOB_FIELDS, and default_agentic_settings_seed().",
+      "revision": 2,
+      "subject": "INV-H2CWNN"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XDTB9X",
+      "items": [
+        "sha256:9a509b58a8a6ba31561ebff017d54398214d8409961bdd69fd160d2767ae319f"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in mcp/src/agents_remember/cli/curate.py outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:9a509b58a8a6ba31561ebff017d54398214d8409961bdd69fd160d2767ae319f"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "db505edbcd58e3f1fbb4958b326c86296bf92082",
+            "content": "sha256:033c0a94b0f14aee8635e93dbf59090ea21133c29e23e8c500161f9fc63ed1c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "run"
+            },
+            "path": "mcp/src/agents_remember/cli/curate.py"
+          },
+          "before": {
+            "blob": "d9a1f5ecc94f3cf7763c929f828f41871ea320ef",
+            "content": "sha256:e285cf3d6543b8af35913556e0ed63457139de1300b05c630c0157da8dd23c95",
+            "locator": {
+              "kind": "symbol",
+              "name": "run"
+            },
+            "path": "mcp/src/agents_remember/cli/curate.py"
+          },
+          "id": "RLZ-BFTHPF"
+        },
+        {
+          "after": {
+            "blob": "a8c28176a3c2377951bf39eed74655751c62f89a",
+            "content": "sha256:76e57f06341ea86d6aa7f37ae3717bcc5351c00df477b5ba5723bd41a62eb693",
+            "locator": {
+              "kind": "symbol",
+              "name": "InProcessARBridge"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+          },
+          "before": {
+            "blob": "1a6b4b275ce2ea4432099014a6fcd47868b1e516",
+            "content": "sha256:dc150764cee38e2cb70fd78e0144a400af44d5af7cd5b5d12ffa2834dfc3700e",
+            "locator": {
+              "kind": "symbol",
+              "name": "InProcessARBridge"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+          },
+          "id": "RLZ-BQHPK3"
+        },
+        {
+          "after": {
+            "blob": "13da5ee687cd9102dedcb8ee56a7691c2c7666e9",
+            "content": "sha256:a64076f1826f51b9da1f8c29eb9419b20bb19fa20a1ba0ff7e6b6545d2960a9e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_build_provenance_document"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "before": {
+            "blob": "087af9fe3aac0cddb57b03c79244daeaf2bddb08",
+            "content": "sha256:c028093606e31610ee2c059b901439d9f0bef2988ee34c24290d09271301eb83",
+            "locator": {
+              "kind": "symbol",
+              "name": "_build_provenance_document"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "id": "RLZ-CNP7YA"
+        },
+        {
+          "after": {
+            "blob": "13da5ee687cd9102dedcb8ee56a7691c2c7666e9",
+            "content": "sha256:a5b3cd76a1be551d9920948940efc26c578d9b39883d09a39f35eca0db606528",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_run"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "before": {
+            "blob": "087af9fe3aac0cddb57b03c79244daeaf2bddb08",
+            "content": "sha256:377a6ca2252ea34be735152ddff5855741b3cf08001adf25a5564ce3f7521d89",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_run"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "id": "RLZ-CY5W60"
+        },
+        {
+          "after": {
+            "blob": "13da5ee687cd9102dedcb8ee56a7691c2c7666e9",
+            "content": "sha256:4144b9bd37ff1d53dfb480b4da3e24cd3b505eb323306657c4e4221c40e7ea32",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_curation_pipeline"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "before": {
+            "blob": "087af9fe3aac0cddb57b03c79244daeaf2bddb08",
+            "content": "sha256:ad5c963417f75425cc53ba78486ba7f5a122e6cacd1dbb283c0cc9ce65fb34a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_curation_pipeline"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "id": "RLZ-HGVRGH"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-XWB1M7",
+      "items": [
+        "sha256:8794bfb68f381e2767c4926fa5d73b00c7e54862c4898190ff5a90696b34f2c9"
+      ],
+      "reason": "Added read-only agents-remember curate --check, unified resolved-memoryRoot writer lease shared with _curate-execution, 30 s SIGTERM deferral during leaf_write_report(commit=True), TerminationRequested handling, and distinct computationOk/evidenceFlushed/innerSeatsArchived provenance dimensions.",
+      "revision": 3,
+      "subject": "INV-4C4TPB"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y7RMMQ",
+      "items": [
+        "sha256:af1350e9fb4b41a24407ad225a0cd671df42b456bc04abcb568aaf673237d45f"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/application/overview to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "a8c28176a3c2377951bf39eed74655751c62f89a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+        },
+        {
+          "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/factory.py"
+        },
+        {
+          "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+        },
+        {
+          "blob": "d7b3b75ede95e824a0b5189ec47632a1f8f28e43",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/preflight.py"
+        },
+        {
+          "blob": "508746c7df369324bfb2aeab657842ff985589bc",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/lease.py"
+        },
+        {
+          "blob": "13da5ee687cd9102dedcb8ee56a7691c2c7666e9",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 1
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 2
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 3
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 1
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-Y7S105",
+      "items": [
+        "sha256:82ee1959804b21c496053c9dfb9a772cc6988449a952035e214dfca491cb5870",
+        "sha256:b296e1a945456d2b95a394f85dbd9b96fabba634e7332e4caa577f1d7abf8613"
+      ],
+      "reason": "Strengthened guarantee, added E-L4-SEAT and E-L4-DASH alongside updated INV-4C4TPB, and extended routes to include dashboard/src/cockpit and mcp/src/agents_remember/models covering native guided-pipeline Curator seat lifecycle, shared writer lease, SIGTERM deferral, checked Reviewer intake, direct Reviewer delivery, canonical memory PASS verification, and Dashboard selector/polling.",
+      "revision": 3,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y8H3CZ",
+      "items": [
+        "sha256:3f04b724834e5d38fc5f95369ebd835d0424e86c09944f45f8bb1204ed75854f",
+        "sha256:978253f828da7ca4d41dd9b8700710ca08736c50db514cde3828104a20d8b71f"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for dashboard/src/cockpit/roleChatTarget.ts to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "4e8ab36346755e8d734b299e2a0e2d6ccd082dbb",
+          "path": "dashboard/src/cockpit/roleChatTarget.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/roleChatTarget.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YASYYW",
+      "items": [
+        "sha256:d9626124ddcd2e9597545a785098a04f293e7e9231c7a3ad09033feda33dfceb"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/cli/role_deferred_held.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
+          "path": "mcp/src/agents_remember/cli/role_deferred_held.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_deferred_held.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Z3SXT8",
+      "items": [
+        "sha256:1ecaf5952282acb3707497b40d00e5cc1704dff11fc4dccc1f6da72fad7af18b",
+        "sha256:8b9b6aa4084b2e2cc2c997f0289e6c6f57bad5d28b4549dc41b6a1926cd713c9",
+        "sha256:9b44e0e1185d4480b1c9624282bdae866495eecc6599e88da674c342a82cf73a",
+        "sha256:bb3afbcc64f0dd882692e2dd6339d2b9fc5fc1971866f80d2554ce36cc906b0a"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for dashboard/src/cockpit/role-launcher/roleLauncherDisplay.ts to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "e424eccde1f72c3aec2b5b8311770339b2b496d9",
+          "path": "dashboard/src/cockpit/role-launcher/roleLauncherDisplay.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/role-launcher/roleLauncherDisplay.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z7Q3VC",
+      "items": [
+        "sha256:4316e43636eec20263383c12f4d51e96fee4f9ffee8bab00ea1078568d75b540"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:4316e43636eec20263383c12f4d51e96fee4f9ffee8bab00ea1078568d75b540"
+    },
+    {
+      "deferralIds": [
+        "DFR-3Q5YBR"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-ZAAY7F",
+      "items": [],
+      "reason": "Deferred docs/install/pi.md lines 33-34 (pre-base cold-Bootstrap contradiction matching DFR-EJXYJV and DFR-0PG761; public doc edits out of L4 scope).",
+      "revision": 17,
+      "subject": "DPD-2B7PTY"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZB75BW",
+      "items": [
+        "sha256:f3d854b4a574460229aec215914b8db71474566c28be9557bf26dcefbf8e2160"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for dashboard/src/cockpit/roleLaunchModel.ts to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "bea13dd16645ddf03b448b10264c913204753d4e",
+          "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/roleLaunchModel.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZCA7JQ",
+      "items": [
+        "sha256:87bdbc69364cc060be43727ed93bd95726d78e477cb1e40e960b3766d39998b8"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for mcp/src/agents_remember/kernel/_agentic_settings_core.py to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
+          "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/_agentic_settings_core.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZD4HS7",
+      "items": [
+        "sha256:f83dbda43501021ed0235613a24b822628cdcff5d150cfb075660e522704c1d3"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:f83dbda43501021ed0235613a24b822628cdcff5d150cfb075660e522704c1d3"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-3HQNH1",
+          "revision": 2
+        },
+        {
+          "id": "INV-B7D1WM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-ZGA5NJ",
+      "items": [
+        "sha256:e6aa07414ca7ec7fd358142a446d7303969f49cbf4de86701a515bbbedd25e91"
+      ],
+      "reason": "Reached via INV-3HQNH1 and INV-B7D1WM (both no_impact); single user settings path guarantee remains unchanged.",
+      "revision": 2,
+      "subject": "FAM-6M4B49"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZHC61X",
+      "items": [
+        "sha256:1f7aa68854a2d311137e88407de764f2902c16917fc449783ad47a659e1de1ce"
+      ],
+      "reason": "Updated or authored onboarding card/overview prose and citations for dashboard/src/cockpit/roleChatResult.ts to match 261210-GCP-L4 candidate code.",
+      "sources": [
+        {
+          "blob": "d8076b56446d7e8f58bd53e82f2fda71cc050d76",
+          "path": "dashboard/src/cockpit/roleChatResult.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/roleChatResult.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-8AMSGV",
+          "revision": 7
+        },
+        {
+          "id": "INV-A6GAKX",
+          "revision": 1
+        },
+        {
+          "id": "INV-CAJ09X",
+          "revision": 2
+        },
+        {
+          "id": "INV-NFV5VJ",
+          "revision": 3
+        },
+        {
+          "id": "INV-P2WRNQ",
+          "revision": 2
+        },
+        {
+          "id": "INV-PEVJ6G",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-ZKS789",
+      "items": [
+        "sha256:dc916577af44079d2f445ca8021fa35713bd5996ea87bb740e2797003ab8b193"
+      ],
+      "reason": "Reached via INV-8AMSGV (no_impact); Manager/Orchestrator/Architect coordination boundaries remain unchanged.",
+      "revision": 6,
+      "subject": "FAM-PNH1QS"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZYJ815",
+      "items": [
+        "sha256:00bc4a25fc7930800b99a1efc15a9410ef8a66f2e3a07cecc98f0ac874422030"
+      ],
+      "reason": "Supporting imports, type fields, option plumbing, or local helpers in dashboard/src/cockpit/roleChatControls.ts outside invariant-realizing enforcement symbols; behavioral contracts are captured on the updated/new guided-curation-pipeline invariants.",
+      "subject": "hunk:sha256:00bc4a25fc7930800b99a1efc15a9410ef8a66f2e3a07cecc98f0ac874422030"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:9a367c38e08d9385b57e788d975d7d491a1be86c9029c00e855a29bc73fea89f",
+      "record": "DPD-1DXK6Q",
+      "revision": 14,
+      "writer": {
+        "at": "2026-12-13T00:41:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:d698ca1609742e642a6b8d9301ad62495d48d8e8684c221c6c06c2f84ef5658c",
+      "record": "DPD-2B7PTY",
+      "revision": 17,
+      "writer": {
+        "at": "2026-12-13T00:41:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:2d05e2b16a07164720b93afa36ff7c837f68dcbb3cc1a522dabdc3a7c8546aaf",
+      "record": "DPD-78737N",
+      "revision": 61,
+      "writer": {
+        "at": "2026-12-13T00:14:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:54c84deb7c8d123e73826cecc830ad0e3fe7abf3cd970327551f62c275f9b741",
+      "record": "DPD-8PE0G9",
+      "revision": 32,
+      "writer": {
+        "at": "2026-12-13T00:14:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:e0192784f162036a9bfa6a86bfa2731892c6bcd574cb30d1ae8eb6264b3528b6",
+      "record": "DPD-99CBY7",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-13T00:14:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:c055ce27bd1a0a98fba0d7b4fa47843249f71adfff39fc5c4e4556a54dc62a3b",
+      "record": "DPD-B540GW",
+      "revision": 33,
+      "writer": {
+        "at": "2026-12-13T00:41:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:4754be3c6a3b0c6794a56e21b01244aa8e6bd49938d4cfa709b99e93da7e236d",
+      "record": "DPD-GNFCSM",
+      "revision": 18,
+      "writer": {
+        "at": "2026-12-13T00:41:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:6cc5d9de109f7ca80fae45a1ca796c218fe5b2742f137bd57dc544f876de3123",
+      "record": "DPD-PMZ21Z",
+      "revision": 33,
+      "writer": {
+        "at": "2026-12-13T00:14:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:849b994df5899ba7b7667d6b912af1b95554a538526d235b6cb015348b009238",
+      "record": "DPD-ZMQ523",
+      "revision": 49,
+      "writer": {
+        "at": "2026-12-13T00:14:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:130cfa268aae912f7376151a6206e0795cdffbb1d917459c71c8d02dc1aa6570",
+      "record": "DPD-ZT8YY7",
+      "revision": 66,
+      "writer": {
+        "at": "2026-12-13T00:14:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:b9ce3bed9a0da214dd97d16912ffad948467a1c208396cac3b3bb955689908e5",
+      "record": "FAM-KF97NV",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-13T00:41:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:8d97fc02f29b05bb3c8830602a019486993102600090422431fb7d06d2f6d7b5",
+      "record": "FAM-Q20PAQ",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-13T00:14:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:b7cd68d0d0a44566c87a94353ddbddbf94261ae5a13aca2d200883c6797ca259",
+      "record": "INV-0F6N9Y",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-13T00:14:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:5eb5fe49c9c5f7e7b20496968fa4205e8e714f86df64c33b81161ed11c03421d",
+      "record": "INV-4C4TPB",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-13T00:41:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:bc8003551a2c97540d150a3d934000ddd47b316892d1d7ef47b428b468e47757",
+      "record": "INV-4E130M",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-13T00:41:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:1724a937011fd09022de9bb72fadccddbe8dae1b58e308f89505c64746b26dbc",
+      "record": "INV-6SGHBB",
+      "revision": 6,
+      "writer": {
+        "at": "2026-12-13T00:41:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:27754c6b6ffbbdda49b9e4777dd45c6dd90b0453db3cfbbb8aff53689beff25b",
+      "record": "INV-9Z6T69",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-13T00:14:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:78958adb11a525796bf0ec204ea8f7e4d3314a246333edb5a78c6807b16a4d48",
+      "record": "INV-BNB5P1",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-13T00:14:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:9d3f15ad1008627f9ef768c6074cfe8b3485af365b613d2d358c41f554ca6fc0",
+      "record": "INV-H744ZT",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-13T00:41:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:b23a4eaf1b2d14d5555435dfc9aadc407f8860d5859bdd9570b6c34604ddac30",
+      "record": "INV-RTQCXN",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-13T00:41:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:d64cd9551426cd668974f109e8f6aa552a971bafb1708c192b3432a342307593",
+      "record": "INV-XQVGGW",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-13T00:14:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:7ea007542d9968bf18c51d7b2343f0d1eca865ed5e826506030850504332bdac",
+      "record": "INV-ZD9BK1",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-13T00:41:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121204-0001-4000-8000-261212000003",
+        "task": "261210-GCP"
+      }
+    }
+  ]
+}

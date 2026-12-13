@@ -1,0 +1,237 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "content": "sha256:0659701cb631ebb0bede7b4a77c2252f01920b1d9464c70cc4c257a9964f1f76",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend._scratch_dir"
+        }
+      },
+      "id": "RLZ-2989EM",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Lazily opens the single reusable owner-checked scratch folder through ensure_scratch_root with the backend's forbidden_roots.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "content": "sha256:f4af8bb74d827fc25b1e9778f48c3514f017e34a4fec62c8027ba615900acaf2",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend._seat_for"
+        }
+      },
+      "id": "RLZ-4XP6V5",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "E-H744ZT",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Reuses active seat across turns when reuse_session=True and rotates proactively when threshold is reached.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "content": "sha256:b5b223c4a4b9a98b8ff3c098217d95dddd1e4bbb2071536c35bf87318a10d37a",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend._launch"
+        }
+      },
+      "id": "RLZ-95ZTT2",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F02+F03+F10",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Creates the curated seat with prompt=None so the first prompt travels via send_message and read_turn instead of the 3,000-code-point read_seat summary.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "content": "sha256:cef6f424c85e4f152b8fc5804a7a1a534c494da94566d65e4fc80a8140f80253",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend.complete_json"
+        }
+      },
+      "id": "RLZ-9BQW0N",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "E-H744ZT",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Enforces pre-call prompt budget and bounds recoverable mid-leaf seat-loss retries to one fresh-seat rotation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "content": "sha256:2a50c9c12639d3735d5c5262d1fff8b306f44464add2445f2884635c90487ce6",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend._exchange"
+        }
+      },
+      "id": "RLZ-A4T2EZ",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "E-H744ZT",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Executes send_message/read_turn exchange and feeds retained/billed token accounting.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "content": "sha256:a2dd50fc686ddc733a7950f6c5df2774634e9b11c819584d30abdf985a5d15b6",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend._prompt_message"
+        }
+      },
+      "id": "RLZ-BPJJ98",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "E-H744ZT",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Sends shared_prefix only on Turn 1 of a seat or hash change, substituting a Turn-1 reference on subsequent turns.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "content": "sha256:3af6a1bfee3180f5a89bbe504f5dd34fcce9fbe5d0749873181a5a4d9bdc2876",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend._require_exclusion_cleared"
+        }
+      },
+      "id": "RLZ-MRVHZW",
+      "invariant": "INV-JD22A4",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F01",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Fails closed before run_launch whenever the built launch call lacks a serverExclusion record accepted by keeps_tool_copy_out.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "content": "sha256:86ba5643af84c34d03a5ebca9112c50392407bb956c7b880345fcfdf22f286f3",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend._retire_seat"
+        }
+      },
+      "id": "RLZ-PDPGCT",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F04+F05",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Rotates _seat_token, unlinks only that seat's tracked _written_prompt_files via remove_prompt_files while preserving the shared folder, and archives the live seat on every exit.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "content": "sha256:8f1da12c8bd8d990eb6f292af9f05e29ebcb1a866c87d8ce0a27b7727b9ca939",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend._settle"
+        }
+      },
+      "id": "RLZ-RZ2Z8K",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "E-H744ZT",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Updates dual _retained_tokens (Turn-1-only system_prompt) and cumulative _billed_tokens counters.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "content": "sha256:408b36ce7252388f5173b6fe1579bba28483e28d2dbe3c8b25e4faa75277028c",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend._would_hit_rotation_threshold"
+        }
+      },
+      "id": "RLZ-SMACSV",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "E-H744ZT",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Guards against harness auto-compaction using COMPACTION_SAFETY_MARGIN_TOKENS=24,576 before sending a turn.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "content": "sha256:26684a734a760b88ae84cc50283587b85897ed16fbee6fbbc3d3c8d0d293a6c6",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend.prompt_budget"
+        }
+      },
+      "id": "RLZ-TK1Q6Y",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "E-BP59VR",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Delegates to compute_prompt_budget charging profile.harness_overhead_tokens only on host_seat.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`HostSeatBackend` enforces `HostPort`-only access, idle `prompt=None` launch in the single reusable `0o700` scratch folder, verified `serverExclusion`, fail-closed `prompt_budget()`, `reuse_session=True` Turn-1 prefix dedup with dual retained/billed accounting, proactive pre-turn rotation, single mid-leaf recovery retry, and per-seat prompt-file cleanup plus seat archival on every exit.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+            "content": "sha256:5afa4f8fa1f52c41ce71551bce2c6ca2c0ed27f41fbf90fa465f642415d1635b",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_denied_tools` merges host denied rules with `agent_binding.other_product_rule()` deduplicated.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+            "content": "sha256:3e1bdfb5d3a4341f9c2e3e211397b5aef96dacaf3d1bd267a3d664f284c9a382",
+            "locator": {
+              "kind": "symbol",
+              "name": "_denied_tools"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
+        "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
         "content": "sha256:2bb12e9478a7e11a7c366686d5d406947c94e1ce455dcd3445e06dee87e364b5",
         "locator": {
           "kind": "symbol",
@@ -22,12 +22,12 @@
     },
     {
       "anchor": {
-        "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
+        "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
         "content": "sha256:a038ba706605454e1ea6774b363308b04c9ee6cc83f156cc91946d4f02a65e9b",
         "locator": {
-          "end": 665,
+          "end": 689,
           "kind": "line_range",
-          "start": 618
+          "start": 642
         }
       },
       "id": "RLZ-7CJ59T",
@@ -41,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
+        "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
         "content": "sha256:2bb12e9478a7e11a7c366686d5d406947c94e1ce455dcd3445e06dee87e364b5",
         "locator": {
           "kind": "symbol",
@@ -59,7 +59,7 @@
     },
     {
       "anchor": {
-        "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
+        "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
         "content": "sha256:40edfeeb90e4c77c033c48bd882fe72ed2b532d56ae41562d2e00e550f400b63",
         "locator": {
           "kind": "symbol",
@@ -77,7 +77,7 @@
     },
     {
       "anchor": {
-        "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
+        "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
         "content": "sha256:a1ce1f9b474495a426323655e44aa00b2680df195905f8838d3b9adc57d99d23",
         "locator": {
           "kind": "symbol",
@@ -95,7 +95,7 @@
     },
     {
       "anchor": {
-        "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
+        "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
         "content": "sha256:1d44ab80429deb2b5efbc08cc39b39549d6e4e7a3acfd8ba92f161432335b2ca",
         "locator": {
           "kind": "symbol",
@@ -113,8 +113,8 @@
     },
     {
       "anchor": {
-        "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
-        "content": "sha256:7dfa6d8d5e09cd66d96260cc80e1936f1756df316d4b5e6cc7c0063a5513ffb1",
+        "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+        "content": "sha256:501eaac03f605d1e2f4e83abaae0804a3705575ac546c2626f04ad6fc8a5db40",
         "locator": {
           "kind": "file"
         }
@@ -130,8 +130,8 @@
     },
     {
       "anchor": {
-        "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
-        "content": "sha256:a01f287d06908ddec81c6e33694b49dc6d9edee81bfc4e47536e5570526db0a0",
+        "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+        "content": "sha256:41d66dfd030fa1677a1f994aac2a5963b9f974655b3d3f46ad009bc7a6557b1b",
         "locator": {
           "kind": "symbol",
           "name": "_reconcile_prior_execution"
@@ -148,7 +148,7 @@
     },
     {
       "anchor": {
-        "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
+        "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
         "content": "sha256:97dcaca2bbc0e65993436c166ca0866a7febad447b45fc5f3dcf854b22ac440c",
         "locator": {
           "kind": "symbol",
@@ -166,7 +166,7 @@
     },
     {
       "anchor": {
-        "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
+        "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
         "content": "sha256:2bb12e9478a7e11a7c366686d5d406947c94e1ce455dcd3445e06dee87e364b5",
         "locator": {
           "kind": "symbol",
@@ -189,12 +189,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
-            "content": "sha256:b2603b082343c592ed582d5249c641b79023cbd0e2dd5f128c12a884108cd762",
+            "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+            "content": "sha256:1db535fdf130b476bb4651017dedd244e798a0b47939070c3b4ff7785c0a3d56",
             "locator": {
-              "end": 529,
+              "end": 543,
               "kind": "line_range",
-              "start": 494
+              "start": 503
             }
           },
           "kind": "code"
@@ -254,12 +254,12 @@
       ]
     },
     "13": {
-      "note": "The current source implements this file’s stated Investigator and reconciliation boundaries, including zero-host-call occupancy and replacement for deferred held seats.\n\nAnchor: `_reconcile_prior_execution`; `_reconcile_non_leaf`; `_reconcile_leaf_occupancy`; `_reconcile_deferred_held_leaf`",
+      "note": "The current source implements this file’s stated Investigator and reconciliation boundaries, including zero-host-call occupancy and replacement for deferred held seats.",
       "targets": [
         {
           "anchor": {
-            "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
-            "content": "sha256:7dfa6d8d5e09cd66d96260cc80e1936f1756df316d4b5e6cc7c0063a5513ffb1",
+            "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+            "content": "sha256:501eaac03f605d1e2f4e83abaae0804a3705575ac546c2626f04ad6fc8a5db40",
             "locator": {
               "kind": "file"
             }
@@ -269,12 +269,12 @@
       ]
     },
     "14": {
-      "note": "Digest-bound same-request replay reconciles decisions, restarts eligible non-explicitly-retired closed receipts, and reconciles empty successors.\n\nAnchor: `_reconcile_prior_execution`; `_restart_closed_execution`",
+      "note": "Digest-bound same-request replay reconciles decisions, restarts eligible non-explicitly-retired closed receipts, and reconciles empty successors.",
       "targets": [
         {
           "anchor": {
-            "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
-            "content": "sha256:7dfa6d8d5e09cd66d96260cc80e1936f1756df316d4b5e6cc7c0063a5513ffb1",
+            "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+            "content": "sha256:501eaac03f605d1e2f4e83abaae0804a3705575ac546c2626f04ad6fc8a5db40",
             "locator": {
               "kind": "file"
             }
@@ -284,12 +284,12 @@
       ]
     },
     "15": {
-      "note": "Ordinary leaf replacement uses caller scope (`retirement_scope_refusal`) while step-up keeps starter-only authority and unconditional idle/prompt/subagent checks; deferred held seats reconcile locally without host calls.\n\nAnchor: `_reconcile_leaf_occupancy`; `_reconcile_deferred_held_leaf`; `_replacement_caller`; `_require_step_up_idle`",
+      "note": "Ordinary leaf replacement uses caller scope (`retirement_scope_refusal`) while step-up keeps starter-only authority and unconditional idle/prompt/subagent checks; deferred held seats reconcile locally without host calls.",
       "targets": [
         {
           "anchor": {
-            "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
-            "content": "sha256:7dfa6d8d5e09cd66d96260cc80e1936f1756df316d4b5e6cc7c0063a5513ffb1",
+            "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+            "content": "sha256:501eaac03f605d1e2f4e83abaae0804a3705575ac546c2626f04ad6fc8a5db40",
             "locator": {
               "kind": "file"
             }
@@ -303,8 +303,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
-            "content": "sha256:7dfa6d8d5e09cd66d96260cc80e1936f1756df316d4b5e6cc7c0063a5513ffb1",
+            "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+            "content": "sha256:501eaac03f605d1e2f4e83abaae0804a3705575ac546c2626f04ad6fc8a5db40",
             "locator": {
               "kind": "file"
             }
@@ -313,8 +313,8 @@
         },
         {
           "anchor": {
-            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
-            "content": "sha256:c553cb8db405eef5f9072aebd05976b1a6db2f86ec356f4fd440f418862bf96a",
+            "blob": "2e733bd0c01810c18f94bafb02b430752c590c0b",
+            "content": "sha256:ca5fd4c2c993b5f349d038904f5eb71fba0502a7d297686a549e57ec06e48511",
             "locator": {
               "kind": "file"
             },
@@ -356,12 +356,12 @@
       ]
     },
     "2": {
-      "note": "The current reading updates changed lifecycle fields or settles host-observed archives without overwriting `retiredBy` or pending `retireIntent`. An unreachable reading preserves the receipt and labels the response as last known.\n\nAnchor: `_apply_reading`; `_observe_host_archive`; `_apply_status_row`",
+      "note": "The current reading updates changed lifecycle fields or settles host-observed archives without overwriting `retiredBy` or pending `retireIntent`. An unreachable reading preserves the receipt and labels the response as last known.",
       "targets": [
         {
           "anchor": {
-            "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
-            "content": "sha256:7dfa6d8d5e09cd66d96260cc80e1936f1756df316d4b5e6cc7c0063a5513ffb1",
+            "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+            "content": "sha256:501eaac03f605d1e2f4e83abaae0804a3705575ac546c2626f04ad6fc8a5db40",
             "locator": {
               "kind": "file"
             }
@@ -375,8 +375,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
-            "content": "sha256:7dfa6d8d5e09cd66d96260cc80e1936f1756df316d4b5e6cc7c0063a5513ffb1",
+            "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+            "content": "sha256:501eaac03f605d1e2f4e83abaae0804a3705575ac546c2626f04ad6fc8a5db40",
             "locator": {
               "kind": "file"
             }

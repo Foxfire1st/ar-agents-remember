@@ -1,12 +1,27 @@
 {
   "confirmed": {
-    "codeTree": "5391f9b7919d310ac72fba1eba397f48f28600eb",
-    "commit": "7d7c27e1f8d01a77d990fccc828acdcd566d4247",
+    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
+    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
     "role": "curator",
-    "statement": "Audited docs/reference/harnesses.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): the changed content still supports its harness settings and extra-arguments account; its links keep the old paths where the content stays and name the new port modules (paseo_catalog_reader.py) where the content moved.",
-    "task": "261125-DEP-L25",
+    "statement": "Verified docs/reference/harnesses.md at candidate tree b0a9c5e7: L1 changes in mcp/src/agents_remember/kernel/_agentic_settings_core.py, mcp/src/agents_remember/kernel/agentic_settings.py (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
+    "task": "261210-GCP-L1",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/reference/harnesses.md",
+        "note": "Update lines 180-181 and 240-241 to match cold Bootstrap host provisioning on viewing launcher options, then confirm DPD-PYMM5P."
+      },
+      "createdAt": "2026-12-12T09:40:29.004242Z",
+      "createdByLeaf": "261210-GCP-L3",
+      "fileBlob": "9a1c3e361c65c97b146ebe136807e0dc208b3b01",
+      "id": "DFR-QM15DE",
+      "owner": "261210-GCP-L3",
+      "passage": "docs/reference/harnesses.md lines 180-181 and 240-241 (claims Bootstrap takes the host's default when the launcher lists none because the host does not run yet)",
+      "reason": "Pre-base factual contradiction verified against role_launch_routes.py:234-326, role_launch_cold.py:1-54, and ColdStartNotice.tsx:1-3 (cold Bootstrap options view provisions the host and waits for the real catalog or refuses with HTTP 409). 261210-GCP-L3 did not edit docs/reference/harnesses.md, so DPD-PYMM5P is deferred rather than confirmed."
+    }
+  ],
   "document": "docs/reference/harnesses.md",
   "id": "DPD-PYMM5P",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 13,
+  "revision": 15,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,12 +41,12 @@
       "path": "mcp/src/agents_remember/kernel/harnesses.py"
     },
     {
-      "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
+      "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
     {
-      "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
+      "blob": "6ba6c37faa5d2a7804380148c4cf5a3d851febc2",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
@@ -107,17 +122,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T07:36:16+01:00",
+    "at": "2026-12-12T10:40:25+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L25",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L3",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "26121203-0001-4000-8000-261212000002",
+    "task": "261210-GCP"
   }
 }

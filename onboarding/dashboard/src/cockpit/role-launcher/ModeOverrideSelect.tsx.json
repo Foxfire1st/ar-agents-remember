@@ -1,17 +1,35 @@
 {
   "path": "dashboard/src/cockpit/role-launcher/ModeOverrideSelect.tsx",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "7297451012e4f760ce7d962ae3e424bce69b4ffe",
+        "content": "sha256:30433ed08dca1a6410af601c4e994b67a606207e0cb09a686a436a2ec48ef9c8",
+        "locator": {
+          "kind": "symbol",
+          "name": "ModeOverrideSelect"
+        }
+      },
+      "id": "RLZ-NYM6X0",
+      "invariant": "INV-0F6N9Y",
+      "origin": {
+        "handoffEntry": "E-L4-DASH",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Hides permission-mode selection whenever curator-pipeline is selected.",
+      "role": "presentation"
+    }
+  ],
   "references": {
     "1": {
-      "note": "The first option labels the default and its source. The selected value and missing-offer option retain an explicit mode.",
+      "note": "The first option labels the default and its source. The selected value and missing-offer option retain an explicit mode.\n\nAnchor: `ModeOverrideSelect`",
       "targets": [
         {
           "anchor": {
-            "blob": "25bf36570c564790806ae653e4f1cbfa0d958e5d",
-            "content": "sha256:5ef17d25e9e20ca8275bf9b72a55ad4cc763e6a119ecbebfa8567ab3f885010f",
+            "blob": "7297451012e4f760ce7d962ae3e424bce69b4ffe",
+            "content": "sha256:dda2ca24e02547d040d75cbb10d2c3cbb692ae26fbc72ebe304cdf978e4b1e44",
             "locator": {
-              "kind": "symbol",
-              "name": "ModeOverrideSelect"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -23,8 +41,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25bf36570c564790806ae653e4f1cbfa0d958e5d",
-            "content": "sha256:72ce2ffc7c12f2430b3a0713dccfee314945cd5ae25cdd3514efe1a25b61a1c5",
+            "blob": "7297451012e4f760ce7d962ae3e424bce69b4ffe",
+            "content": "sha256:dda2ca24e02547d040d75cbb10d2c3cbb692ae26fbc72ebe304cdf978e4b1e44",
             "locator": {
               "kind": "file"
             }

@@ -1,0 +1,75 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_review_repair.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "56843d21bf29cc0aecb7913d78f68e6867ad119f",
+        "content": "sha256:24132f6909b3510d660236e1d7b19116664ccd0707ac809f26b13a26f1edde74",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
+        }
+      },
+      "facet": "Proves Claude-only host_seat exclusion on pinned Paseo 0.17.4 and verifies isolated pin-only and exclusion-only impact reads surface both INV-ZKEF8F and FAM-QDEPNF.",
+      "id": "PRF-NA5GC6",
+      "invariant": "INV-ZKEF8F",
+      "origin": {
+        "handoffEntry": "E-ZKEF8F-paseo-0174",
+        "leaf": "261210-GCP-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "56843d21bf29cc0aecb7913d78f68e6867ad119f",
+        "content": "sha256:b7d3d4d5fac334e600d34de0df515db8e5b8e47a9d462b0b3dae259ef7b6cdf5",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_post_mqc_checkpoint_roundtrip_and_live_tree_drift_guards"
+        }
+      },
+      "facet": "Proves SHA-256 verified post-MQC checkpoint roundtrip, stage object restoration, and fail-closed live code/memory tree drift refusal.",
+      "id": "PRF-VA8V4E",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C1",
+        "leaf": "261210-GCP-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "56843d21bf29cc0aecb7913d78f68e6867ad119f",
+        "content": "sha256:0ee1a6ebf0f623c764e5f892ae7549e8a6facdf934f87b5c53385bd965d759b0",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+        }
+      },
+      "facet": "Proves canonical memoryReviewState BLOCK authentication, configured review-round budget + additionalRounds gating, cumulative BLOCK-to-PASS latest-round parsing, and immutable repair-verdict spawn.",
+      "id": "PRF-Z1ZJDE",
+      "invariant": "INV-JFZFKH",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C2",
+        "leaf": "261210-GCP-L5"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`CurationPipelineReviewRepairTests` proves post-MQC checkpoint drift guards, canonical BLOCK authentication and round-budget enforcement, cumulative verdict parsing, and isolated Paseo 0.17.4 impact reads.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "56843d21bf29cc0aecb7913d78f68e6867ad119f",
+            "content": "sha256:f8240f3c0ec92b5677ee6e262462383400c5ac00fa7b3a9b0942c1f9328d456a",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

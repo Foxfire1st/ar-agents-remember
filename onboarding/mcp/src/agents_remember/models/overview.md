@@ -74,7 +74,7 @@ The enduring vocabulary rule is one declaration consumed by producers and reader
 > **Retained historical source account — superseded by the current route account:**
 > **Task, structural, and native role identities.** `TaskDocumentRef` is a frozen repository-qualified JSON task-document identity, hashed by repository and normalized confined path. Repository identity prevents cross-repository collisions; task altitude remains topology-owned. `TaskScopedReaderContext` adds the canonical absolute enclosure contract address rather than a provider actor/workspace identity. `task_document.py` owns `MasterExecutionNature` (`organizational|atomic`). Structural agent/gate contracts separate public task/role outcomes from internal runtime correlation and occupant identity.
 
-`role_agents.py` and `role_launcher.py` own single/set role starts, messaging and launcher request/response shapes. Start and message statuses admit held delivery. A direct start may carry the product notice report with delivery state, file paths, hold ID or problem; set responses carry per-seat results, and message responses carry held-message identity, waiting counts, live `recipientAgentId`, and `bindingConfirmation` when opening a held seat. Calls declare replacement and held-message withdrawal operands. The dashboard launcher can submit `agentOverride.modeId`. A launcher options request can select one model by giving both `agentId` and `modelId`. The same request can set `refreshCatalog` for a catalog read. Role-start tool inputs omit a mode. The host decides whether to apply a mode, while the shared launch selector refuses permission-bearing feature overrides. `structural/agent.py` separately restores `RetireChildRequest` and `RetireChildResponse` for native receipt-tracked retirement; original-starter authorization belongs to `cli/role_retire.py`. The inherited native-launch intent separates canonical task/workspace identity, explicit requested model/effort/mode/feature choices, per-choice provenance, and actual host observations. Requested immutable `sessionOptions` are not proof that the host observed mode or service tier. Dynamic validation and launch/replay behavior belong to the native launcher owners, not these schemas. This proposal does not independently certify that full launch path.
+`role_agents.py` and `role_launcher.py` own single/set role starts, messaging and launcher request/response shapes. Start and message statuses admit held delivery, and `RoleMessageRefusal` declares `"seat-lost"` for lost held-seat openings. A direct start may carry the product notice report with delivery state, file paths, hold ID or problem; set responses carry per-seat results, and message responses carry held-message identity, waiting counts, live `recipientAgentId`, and `bindingConfirmation` when opening a held seat. Calls declare replacement and held-message withdrawal operands. The dashboard launcher can submit `agentOverride.modeId`. A launcher options request can select one model by giving both `agentId` and `modelId`. The same request can set `refreshCatalog` for a catalog read. Role-start tool inputs omit a mode. The host decides whether to apply a mode, while the shared launch selector refuses permission-bearing feature overrides. `structural/agent.py` separately restores `RetireChildRequest` and `RetireChildResponse` for native receipt-tracked retirement; original-starter authorization belongs to `cli/role_retire.py`. The inherited native-launch intent separates canonical task/workspace identity, explicit requested model/effort/mode/feature choices, per-choice provenance, and actual host observations. Requested immutable `sessionOptions` are not proof that the host observed mode or service tier. Dynamic validation and launch/replay behavior belong to the native launcher owners, not these schemas. This proposal does not independently certify that full launch path.
 
 The removed terminal/dispatch DTO family is not a current model home. Native role launch request/response and receipt-owned retirement remain separate retained models; their structural identities do not become a promise about removed carrier, terminal readiness or dispatch-brief transport.
 
@@ -189,6 +189,10 @@ These retired source accounts preserve earlier intent only. Their former citatio
 
 `CitationFixResponse` adds optional run status and identity to the existing explicit citation count fields. The envelope distinguishes running/completed/failed background state from the repair result; it does not turn completed computation into clean memory or acceptance.
 
+## Curated-pipeline wire and telemetry models
+
+`models/curation_pipeline/` (rank 2) defines immutable frozen dataclasses and closed `Literal` vocabularies for the curated pipeline without importing services or backends: `BackendKind` (`"host_seat"`, `"openai_compatible"`) and `StopReason` in `kinds.py`; `HostSeatProfileConfig` (required `max_context`, `reuse_session=True` default, `max_tokens`, `effective_max_items_per_batch`), `OpenAICompatProfileConfig` (required `max_context`, `effective_max_items_per_batch`), `CuratorPipelineProfile`, and `CuratorPipelineSettings` in `profiles.py` (importing all five single-statement defaults `DEFAULT_HARNESS_OVERHEAD_TOKENS`, `DEFAULT_MAX_TOKENS`, `DEFAULT_TIMEOUT_SECONDS`, `DEFAULT_MAX_ITEMS_PER_BATCH_OPENAI`, and `DEFAULT_MAX_ITEMS_PER_BATCH_HOST_SEAT` from `kernel._agentic_settings_core`); `LLMCallRequest` and `LLMCallResult` in `calls.py`; and `DeterministicAlignmentRecord`, `QuoteDowngradeRecord`, `DroppedChunkError`, and `PipelineRunSummary` in `records.py` (all re-exported by `models/curation_pipeline/__init__.py`).
+
 Historical citation receipt retained from reference 58 in the paired sidecar at memory base `81cfe4a89f5ffb222bd09640410d268d3fbef254`, detached from current reference 58: Retired at the fifth freeze d59c3493: mcp/src/agents_remember/models/knowledge/review_trees.py:321-321 - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted. The current reference instead names `ReviewTreesResult.entries`; the old anchor failure does not retire that field.
 
 ## Retained Evidence Context
@@ -214,6 +218,9 @@ Historical citation receipt retained from reference 58 in the paired sidecar at 
 - **Retained historical source account — superseded by the current route account:** Historical L111 predecessor account, not the current roster: the composed PUBLIC_TOOLS now declares 44 names and SHAPED_TOOL_BOUNDS carries the final task/landing/role delivery rows including direct_execution_grant at 150 tokens; the earlier 41- and 42-name captions here are historical, not current source counts.
 
 The stored record's writer stamp is product metadata. Owner history carries revision writes and the passing review fact, while crossing history can preserve exact side evidence. The selected tree derives revision standing from those facts, separately from each kind's lifecycle word and the authored payload seal.
+
+
+`models/role_agents.py` now admits `'completed'` and `'failed'` in `RoleStartStatus` for guided-pipeline Curator terminal occupancy and `'acknowledged-pass'` in `RoleMessageResponse.taken` for verified canonical memory PASS acknowledgements.
 
 ## Evidence
 
@@ -485,7 +492,7 @@ The stored record's writer stamp is product metadata. Owner history carries revi
 
 - Current imported source owns this scoped route boundary. [278]
 
-- Current imported source owns this scoped route boundary. [276]
+
 
 
 - The dashboard's tokens for the codes. [280]
@@ -748,3 +755,6 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 - `core.py` declares the closed serving-way names, the four running-server role constants and the strict serving-way payload. [347]
 - `ServerInfoResponse` declares the optional `serving` field, and `RunningServerPayload.role` is a plain string. [348]
 - The registry lists a live record whatever its role. [349]
+
+- Current imported source owns this scoped route boundary. [276]
+- `models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies, profile configs importing all five single-owned kernel defaults (`max_context` required, `reuse_session=True`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult`, and run telemetry records. [352]

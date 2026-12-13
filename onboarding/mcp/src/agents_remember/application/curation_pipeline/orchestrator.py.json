@@ -1,0 +1,113 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+        "content": "sha256:c6585768255dfa39599716caa1e6c5ac20962004b6860606d7344fb186c9dd40",
+        "locator": {
+          "kind": "symbol",
+          "name": "_execute_stages"
+        }
+      },
+      "id": "RLZ-1DY7TM",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Orders deterministic Stage 0 prep, Stage 1 cards, Stage 2 knowledge/relations, and Stage 3 publish/MQC/coherence.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+        "content": "sha256:ff21a4831bbff0587020d4fa15f1b96f351a445b96c548e2de19e0454ce050cb",
+        "locator": {
+          "kind": "symbol",
+          "name": "_finalize_repair_run"
+        }
+      },
+      "id": "RLZ-5T9ZWW",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C1",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Reuses shared provenance/handoff/backend finalization across cross-process repair runs with prior_logged_call_ids.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+        "content": "sha256:a64076f1826f51b9da1f8c29eb9419b20bb19fa20a1ba0ff7e6b6545d2960a9e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_build_provenance_document"
+        }
+      },
+      "id": "RLZ-CNP7YA",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Pins hashed profileFingerprint, contractSha256, bridgeStats, and hostSeat session telemetry into run_provenance.json.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+        "content": "sha256:c17b9d712e7bca715d96e6dde3c4e4dd89c73020f7434614bc3049155346333b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_finalize_run"
+        }
+      },
+      "id": "RLZ-CY5W60",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "E-4C4TPB",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Isolates profile_fingerprint(), client.close(), and receipt flushing in finally so errors in one step never suppress provenance.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+        "content": "sha256:4144b9bd37ff1d53dfb480b4da3e24cd3b505eb323306657c4e4221c40e7ea32",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_curation_pipeline"
+        }
+      },
+      "id": "RLZ-HGVRGH",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "261210-GCP-L2/in-process-bridge-and-orchestrator",
+        "leaf": "261210-GCP-L2"
+      },
+      "rationale": "run_curation_pipeline removes stale handoff.json on start, orders Stages 0-3 via _execute_stages over BatchModelClient, and delegates backend profile_fingerprint(), client.close(), and llm_calls.jsonl / run_provenance.json flushing (with bridgeStats and optional hostSeat telemetry) to _finalize_run in a finally block.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`run_curation_pipeline`, `_execute_stages`, `_finalize_run`, and `_build_provenance_document` execute Stages 0–3 and unconditionally close the backend and flush `llm_calls.jsonl` and `run_provenance.json` (with `profileFingerprint`, `contractSha256`, `bridgeStats`, and `hostSeat` telemetry).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+            "content": "sha256:4fa23b54039fee173794af046c5e11372dc2e103084e205f4c086973b97ee9b6",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

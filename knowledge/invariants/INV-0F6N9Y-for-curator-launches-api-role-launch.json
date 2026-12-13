@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans the Python options/result routes and six Dashboard cockpit modules with Python and Vitest proofs to prevent fuzzy profile misrouting, bogus Paseo frame loads, and runaway or stale polling."
+  },
+  "applicability": "Dashboard Curator role-launch options API, launcher controls, status bar, frame target, and live result polling when curatorPipeline.profiles is configured.",
+  "conditions": [
+    "Synthetic curator-pipeline option appears only for role=='curator' when user settings declare at least one profile, with Paseo-down fallback returning local openai_compatible profiles plus a warning.",
+    "Profile selection uses exact case-sensitive ID matching, disables Start on unavailable non-Claude host_seat profiles and held/occupied terminal seats, and hides ModeOverrideSelect.",
+    "Polling runs every 2500 ms while starting or running, aborts on unmount/scope/request change, survives reload and repair restarts, and stops on terminal receipt, 404, 409, or 3 consecutive errors."
+  ],
+  "exclusions": [
+    "No Dashboard settings editor UI is added."
+  ],
+  "id": "INV-0F6N9Y",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curator_pipeline_routing.py::CuratorPipelineRoutingTests::test_dashboard_options_api_paseo_down_and_detached_report; dashboard/src/cockpit/role-launcher/RoleLauncher.curatorPipeline.test.tsx::\"curator-pipeline selector model and readiness > enforces exact case-sensitive profile matching without fuzzy label fallback\"; dashboard/src/cockpit/role-launcher/RoleLauncher.curatorPipeline.test.tsx::\"curator-pipeline execution status, frame target, and live polling > polls every 2500ms while running, stops on terminal, and re-enters on repair restart\""
+      ],
+      "path": "261210-gcp-l4-final"
+    },
+    "handoffEntry": "E-L4-DASH",
+    "leaf": "261210-GCP-L4",
+    "task": "261210-GCP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "For Curator launches, /api/role-launch/options appends the synthetic 'curator-pipeline' ('Guided pipeline') agent option with exact case-sensitive profile IDs, actionable unavailableReason on non-Claude host_seat profiles, and Paseo-down local profile resilience; the Dashboard launcher hides ModeOverrideSelect, enforces exact profile matching via matchesModelChoice, disables Start with explanatory title on held or occupied terminal seats, returns null chatFrameTarget to avoid PaseoChatFrame navigation, renders compact running/alert status, opens the canonical notes/reports/role-launch summary via Result, and polls /api/role-launch/result every 2500 ms keyed by (requestId, scope, repairRound) until terminal state, 404/409, or 3 consecutive errors.",
+  "supersedes": [],
+  "title": "Dashboard Guided-pipeline Curator selector, status, and scoped polling",
+  "writer": {
+    "at": "2026-12-13T00:14:41+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121204-0001-4000-8000-261212000003",
+    "task": "261210-GCP"
+  }
+}

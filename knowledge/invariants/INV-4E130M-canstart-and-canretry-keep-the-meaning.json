@@ -8,12 +8,13 @@
   },
   "applicability": "Execution lifecycle projection of a role launch receipt and role doctrine interpreting it.",
   "conditions": [
-    "An unmarked receipt keeps the original completed/starting projection.",
+    "An unmarked Paseo-hosted receipt keeps the original completed/starting projection.",
     "The prepared-start refusal projection requires both the leaf's closing mark and `leafArchive.startRefused` true; a closing mark whose settlement has not set that flag leaves the ordinary status.",
     "A seat prepared without first work keeps the product status held through host idle readings, without inventing a host turn; the existing closing-mark refusal remains dominant."
   ],
   "exclusions": [
-    "Semantic acceptance, requirement satisfaction, memory publication and Git landing remain owner judgments."
+    "Semantic acceptance, requirement satisfaction, memory publication and Git landing remain owner judgments.",
+    "Native guided-pipeline Curator receipts (INV-XQVGGW), where _public_execution_flags keeps unmarked terminal completed/failed seats at canStart=False until retired and always sets canRevive=False and canRetry=False."
   ],
   "id": "INV-4E130M",
   "origin": {
@@ -27,27 +28,19 @@
     "leaf": "260928-MIK-L90",
     "task": "260928-MIK"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "`canStart` and `canRetry` keep the meaning the launch leaf gave them and are computed from the receipt's status; no refresh touches an unresolved receipt; a finished turn is recorded as `completed` with the detail 'last turn finished; the agent is idle' and changes no AR task, review, requirement or Git state. A receipt that carries its leaf's closing mark and whose `leafArchive.startRefused` flag is true is the exception: `canStart`, `canRevive` and `canRetry` are false, the explicit `startRefused` flag is projected, and the status is `rejected` when the receipt's own target is already archived or gone; a marked receipt whose settlement has not set that flag keeps its ordinary status.",
+  "statement": "For Paseo-hosted role launch receipts, `canStart` and `canRetry` keep the meaning the launch leaf gave them and are computed from the receipt's status; no refresh touches an unresolved receipt; a finished turn is recorded as `completed` with the detail 'last turn finished; the agent is idle' and changes no AR task, review, requirement or Git state. A Paseo-hosted receipt that carries its leaf's closing mark and whose `leafArchive.startRefused` flag is true is the exception: `canStart`, `canRevive` and `canRetry` are false, the explicit `startRefused` flag is projected, and the status is `rejected` when the receipt's own target is already archived or gone; a marked receipt whose settlement has not set that flag keeps its ordinary status.",
   "supersedes": [],
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L100",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-13T00:41:53+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121204-0001-4000-8000-261212000003",
+    "task": "261210-GCP"
   }
 }

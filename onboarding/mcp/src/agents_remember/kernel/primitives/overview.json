@@ -232,12 +232,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
             "content": "sha256:fee6656df9e4e98d498871d7686652fb88b3fdfdcb3293c02ccadfd3bb122dab",
             "locator": {
-              "end": 541,
+              "end": 547,
               "kind": "line_range",
-              "start": 477
+              "start": 483
             },
             "path": "mcp/src/agents_remember/cli/paseo_launch.py"
           },
@@ -245,12 +245,12 @@
         },
         {
           "anchor": {
-            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
             "content": "sha256:18beaa19a70ae19359336fc397f1820656826124e146277ed0f93d6176d3ed02",
             "locator": {
-              "end": 779,
+              "end": 787,
               "kind": "line_range",
-              "start": 697
+              "start": 705
             },
             "path": "mcp/src/agents_remember/cli/paseo_launch.py"
           },
@@ -258,12 +258,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
             "content": "sha256:9cf4969d72e6b64d7baa6fd0fa8a90b07965987e21e11e707f22bfdd4532121d",
             "locator": {
-              "end": 322,
+              "end": 353,
               "kind": "line_range",
-              "start": 306
+              "start": 337
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -271,12 +271,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
             "content": "sha256:97504366f9da7c1af4b264edb05eef9a592df204edfeb099162bb6467753cb62",
             "locator": {
-              "end": 511,
+              "end": 542,
               "kind": "line_range",
-              "start": 489
+              "start": 520
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -284,12 +284,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
             "content": "sha256:88f7cc7c5c0980e5901b6360a5674bb0e1f091c49587c406e9afca984eed093d",
             "locator": {
-              "end": 686,
+              "end": 717,
               "kind": "line_range",
-              "start": 644
+              "start": 675
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -297,12 +297,12 @@
         },
         {
           "anchor": {
-            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
             "content": "sha256:98995d13e12caa2233c05fbc2a282a604e44aaab99876d4258742e2854b16dc4",
             "locator": {
-              "end": 829,
+              "end": 860,
               "kind": "line_range",
-              "start": 810
+              "start": 841
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -617,15 +617,14 @@
       ]
     },
     "6": {
-      "note": "Agentic settings keep model, effort and service tier as separate role knobs and resolve the role-settings precedence (level override over role default).",
+      "note": "Agentic settings keep model, effort and service tier as separate role knobs and resolve the role-settings precedence (level override over role default).\n\nAnchor: `resolved_role_knobs`",
       "targets": [
         {
           "anchor": {
-            "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
-            "content": "sha256:97f46650bf0348f518a96b02412c347fc410dccba07ecf16b861b4ee2296fd24",
+            "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
+            "content": "sha256:4873b161f17be248daf5e0b93750fbab07765fa0313d2cc0fbf569b956eb04de",
             "locator": {
-              "kind": "symbol",
-              "name": "resolved_role_knobs"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
           },
@@ -634,15 +633,14 @@
       ]
     },
     "7": {
-      "note": "Role settings parsers shape-check each independent field of a role row.",
+      "note": "Role settings parsers shape-check each independent field of a role row.\n\nAnchor: `_role_choices`",
       "targets": [
         {
           "anchor": {
-            "blob": "9c254c77ef570d89c9a32e66bd3e83f22204317d",
-            "content": "sha256:a5df2717f2db4ac7c03a1e4ba24cf0bb184d85e34e14f5b2686c9fdc773b354b",
+            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+            "content": "sha256:18141f8a3d61ee7c1a224cdb0c33840cfecf38fb0ad544b98d1d3cea53be29bc",
             "locator": {
-              "kind": "symbol",
-              "name": "_role_choices"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/_agentic_settings_sections.py"
           },

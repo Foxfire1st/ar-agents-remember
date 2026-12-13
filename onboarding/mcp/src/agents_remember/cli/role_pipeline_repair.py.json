@@ -1,0 +1,41 @@
+{
+  "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "508c9df8fdd357818e7b3b874d2dd15d9c5ab308",
+        "content": "sha256:a295bd1a93e99f14385ab2e6629a4c25d0c5853e0a8239b4c7ac4b9a86c823eb",
+        "locator": {
+          "kind": "symbol",
+          "name": "handle_pipeline_block_message"
+        }
+      },
+      "id": "RLZ-V1PA6R",
+      "invariant": "INV-JFZFKH",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C2",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Authenticates canonical memoryReviewState BLOCK verdicts, enforces AR review-round budget and replay protection, writes repair_verdict.json, and transitions the receipt through starting -> PID publication -> running -> positive release byte.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`handle_pipeline_completed_message`, `verify_memory_block_trigger`, `_check_review_round_budget`, `_write_repair_verdict_artifact`, and `_admit_repair_under_lock` authenticate canonical Reviewer PASS/BLOCK messages and spawn immutable budget-checked scoped repairs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "508c9df8fdd357818e7b3b874d2dd15d9c5ab308",
+            "content": "sha256:22b3e87afac89162356dd717a31f4246b061af949b5b766b487fb233ac094d79",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,41 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_stage3_mqc_coherence.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "fd03d9660a0d67d09b30190cf4f538aa966ddabf",
+        "content": "sha256:d5d3d82d98c9fc171018b15e43985756a9992c344227b181417bd880dec38309",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_transactional_mqc_commit_and_hunk_no_invariant_guard"
+        }
+      },
+      "facet": "Proves copy-and-promote transactional MQC commits leave draft clean on refusal.",
+      "id": "PRF-PD16YV",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Stage 3 MQC and coherence tests prove incremental repair, transactional copy-and-promote MQC commits, `because` validation, dual-bound MQC batching, and AR-resolver `evidenceRef` checking.\n\nAnchor: `test_stage3_mqc_incremental_repair_r80_7_and_coherence_publish_repair`; `test_transactional_mqc_commit_and_hunk_no_invariant_guard`; `test_mqc_dedup_by_gate_ids_and_dual_bound_batching_330_findings`; `test_coherence_validates_evidence_ref_with_ar_resolver`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fd03d9660a0d67d09b30190cf4f538aa966ddabf",
+            "content": "sha256:bf4acf6b4b67b776286ce7831864e0ea4922ff0dc91b0efdab6ec32679dcb683",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

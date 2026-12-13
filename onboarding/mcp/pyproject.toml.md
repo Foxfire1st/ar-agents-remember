@@ -26,15 +26,14 @@ The editable distribution in the uv lock carries the package version declared he
 The package builds with `setuptools`, publishes as `agents-remember-mcp`, uses
 `mcp/README.md` as its package README, and supports exactly the Python 3.14 minor line
 (`>=3.14,<3.15`).
-Runtime dependencies include `mcp` (`>=2.3.0,<3`), `pydantic`, `tiktoken`, `fastapi` (built-in
+Runtime dependencies include `httpx` (`>=0.29,<0.30`, backing the curated pipeline's single local-AI plugin in a plain server install), `mcp` (`>=2.3.0,<3`), `pydantic`, `tiktoken`, `fastapi` (built-in
 `fastapi.sse`), `uvicorn`, and `websockets` (`>=17,<18`): Pydantic owns public response validation,
 tiktoken backs response token accounting, and FastAPI/uvicorn serve the local dashboard. `watchfiles` (`>=1.1,<2`) is the native filesystem watcher behind the dashboard's
 change-driven projection pacing (`serving/change_watcher.py`); the serving layer degrades
 loudly to interval-driven full refreshes when it is missing, so the dependency is core for
 adaptive behaviour, not for the daemon to run at all. The webstack is a **core** dependency (not an optional
 extra) so `agents-remember dashboard` works on a plain install. Development-only
-quality tools live under the `dev` optional dependency group: Coverage.py, httpx
-(the FastAPI `TestClient` backend), pytest, pytest-cov, pytest-xdist, Pyrefly (`>=1.5.0,<2`), Radon, and Ruff.
+quality tools live under the `dev` optional dependency group: Coverage.py, pytest, pytest-cov, pytest-xdist, Pyrefly (`>=1.5.0,<2`), Radon, and Ruff.
 Ruff declares the range `>=0.17.6,<0.18`, so a worktree and a package-dev
 environment resolve the same minor line from the lock and a patch release inside it needs no
 declaration change.
@@ -131,10 +130,11 @@ later reader does not have to reconstruct it from a report.
 
 - Runtime package dependencies should stay separate from source-development
   quality dependencies; Pydantic and tiktoken are runtime dependencies because
-  modeled responses and token metadata are part of normal tool output, and
+  modeled responses and token metadata are part of normal tool output,
   FastAPI/uvicorn are runtime dependencies because the dashboard ships in the
-  package and must run on a plain install. httpx, by contrast, is dev-only — it
-  only backs the FastAPI `TestClient` in tests.
+  package and must run on a plain install, and `httpx` (`>=0.29,<0.30`) is a
+  runtime dependency because the curated pipeline's single local-AI plugin runs
+  on a plain server installation without the `dev` extra.
 - Release version bumps should keep this project version aligned with
   `agents_remember.mcp.SERVER_VERSION` so installed server payloads report the
   same version that PyPI installs.
@@ -168,7 +168,9 @@ later reader does not have to reconstruct it from a report.
 - Public response contracts depend on Pydantic and token accounting depends on tiktoken. [3]
 
 - The declared `mcp` dependency requires `>=2.3.0,<3` so installs carry `MCPServer.remove_tool` and the 2.x SEP-2133 `Extension` API while staying below `mcp` 3. [22]
-- The derived knowledge index declares its SQLite binding as a 3.x range, with its schema-feature reason recorded inline above the entry. [4]
+
+- The derived knowledge index declares its SQLite binding as a 3.x range, with its schema-feature reason recorded inline above the entry. Anchor: `apsw` [4]
+
 - The lock's editable distribution records the same range as a direct requirement and resolves one exact `apsw` release with its platform wheels. [6]
 
 - Production complexity scoring loads Radon and refuses when its development dependency is unavailable. [7]
@@ -176,7 +178,9 @@ later reader does not have to reconstruct it from a report.
 
 
 - MCP server payloads report `SERVER_VERSION`, resolved by the kernel helper from installed package metadata with the source-checkout release fallback. [9]
+
 - The package README documents the installable MCP command and setup-oriented tool surface for PyPI/package readers: the What you need, Install steps, Start and stop the dashboard and the host, Tools, and More sections. [10]
+
 
 
 
@@ -195,6 +199,8 @@ later reader does not have to reconstruct it from a report.
 - Package data declares the general package-data tree and the canvas Markdown and JavaScript resources. Tests pin the general and Markdown patterns and check the generated capability copy against the source. [18]
 
 
-- The editable locked distribution records version 3.4.1. [19]
-- The package metadata declares version 3.4.1. [20]
-- The runtime reads package metadata and uses version 3.4.1 in an uninstalled checkout. [21]
+- The editable locked distribution records version 3.5.0. [19]
+- The package metadata declares version 3.5.0. [20]
+- The runtime reads package metadata and uses version 3.5.0 in an uninstalled checkout. [21]
+
+- `httpx>=0.29,<0.30` is declared as a base runtime dependency in `[project.dependencies]` for the curated pipeline's single local-AI HTTP plugin, complying with the `0.x` minor-line range rule. [23]

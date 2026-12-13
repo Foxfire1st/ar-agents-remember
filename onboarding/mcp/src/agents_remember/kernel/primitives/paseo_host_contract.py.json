@@ -4,6 +4,24 @@
     {
       "anchor": {
         "blob": "25e161e23d33b12122c835a78279b436a3a98d49",
+        "content": "sha256:8e778af9cb90168ff29310592c415fe5ae210d1051505d4e2fcb9a67fc36cfd6",
+        "locator": {
+          "kind": "symbol",
+          "name": "PASEO_VERSION"
+        }
+      },
+      "id": "RLZ-147M4A",
+      "invariant": "INV-ZKEF8F",
+      "origin": {
+        "handoffEntry": "E-ZKEF8F-paseo-0174",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Loads the release-owned Paseo host contract version pin into kernel primitives.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "25e161e23d33b12122c835a78279b436a3a98d49",
         "content": "sha256:a10a9be75d5224507933cba72c70e78267e28126c45dc30e630f5163f4656075",
         "locator": {
           "kind": "symbol",

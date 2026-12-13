@@ -21,12 +21,12 @@
       ]
     },
     "2": {
-      "note": "The umbrella entrypoint dispatches subcommands for this package. Anchor: `main`",
+      "note": "The umbrella entrypoint dispatches subcommands for this package.",
       "targets": [
         {
           "anchor": {
-            "blob": "858f7226d7cfed85801d0919672bc809b4fd89fb",
-            "content": "sha256:1883f800c2fd93fa3df09609256a156358fcd21731f87cc5e86b9014c7cf2973",
+            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
             "locator": {
               "kind": "file"
             },

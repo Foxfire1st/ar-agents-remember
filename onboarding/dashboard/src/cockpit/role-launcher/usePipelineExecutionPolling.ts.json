@@ -1,0 +1,91 @@
+{
+  "path": "dashboard/src/cockpit/role-launcher/usePipelineExecutionPolling.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
+        "content": "sha256:f03c122cc8e38bba2733c740599cb0b462ba8725fbc1e46cdea9e5bc9c7f34c6",
+        "locator": {
+          "kind": "symbol",
+          "name": "usePipelineExecutionPolling"
+        }
+      },
+      "id": "RLZ-FM8A4G",
+      "invariant": "INV-0F6N9Y",
+      "origin": {
+        "handoffEntry": "E-L4-DASH",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Runs the 2500 ms AbortController-guarded poll loop keyed by (polling, requestId, repairRound, scopeKey) with 404/409/3-error termination.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Defines the 2500 ms poll interval, 3-error cap, and `starting`/`running` guided-pipeline status filter.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
+            "content": "sha256:06f841477c84fc7d5b7a21efdd169fbbeeb1c51e395f82e7226e801f76a7e531",
+            "locator": {
+              "kind": "symbol",
+              "name": "PIPELINE_POLL_INTERVAL_MS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
+            "content": "sha256:992a2c0aba35d699352c4003fa0bdf4cec477e18af47c833deb346f2ef9c3a77",
+            "locator": {
+              "kind": "symbol",
+              "name": "PIPELINE_POLL_MAX_ERRORS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
+            "content": "sha256:50289a9b83d52c136d455130e1167ee8b1cd160c78b18b37bcc70624004a1ce4",
+            "locator": {
+              "kind": "symbol",
+              "name": "isPollingPipelineExecution"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Runs the `AbortController`-guarded poll loop stopping on 404, 409 (`onConflict`), terminal receipt, or 3 consecutive errors, keyed by `(polling, requestId, repairRound, scopeKey)`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
+            "content": "sha256:ae5c15723fc109d9bd621e630d954685290901461ad6c2729516d3dbcbd7adc9",
+            "locator": {
+              "kind": "symbol",
+              "name": "startPipelinePollLoop"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
+            "content": "sha256:f03c122cc8e38bba2733c740599cb0b462ba8725fbc1e46cdea9e5bc9c7f34c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "usePipelineExecutionPolling"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

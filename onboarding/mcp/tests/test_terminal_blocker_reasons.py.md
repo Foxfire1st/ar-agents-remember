@@ -10,7 +10,7 @@
 finalize blockage always names the component it stopped on and carries a non-empty reason, so a
 blockage an operator cannot read — and cannot tell apart from a spurious one — is impossible to emit.
 
-The cases are integration-lane members (`mcp/tests/test-evidence-lanes.toml:853`).
+The cases are integration-lane members (`mcp/tests/test-evidence-lanes.toml:880`).
 The complete lifecycle catalog declares this module as an exact consumer on **12**
 artifact rows. That dependency ownership and the ambient-role runner declaration
 are selection metadata, not execution evidence.
@@ -151,5 +151,6 @@ The module has **393 physical lines** and **nine source test definitions**. Its 
 - The integration lane selects mcp/tests/test_terminal_blocker_reasons.py. Execution evidence is recorded separately. [23]
 
 - The lane manifest declares test_terminal_blocker_reasons.py in integration. Membership selects evidence and establishes no invocation. [25]
+
 
 - Twelve exact artifact consumer lists in the lifecycle catalog name this module. The dependency-ownership reader consumes the catalog for selection. [28]

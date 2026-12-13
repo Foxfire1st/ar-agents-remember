@@ -1,0 +1,246 @@
+{
+  "path": "mcp/tests/test_retried_held_store_callers.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+        "content": "sha256:1e3b19464fe21d7c462ca0e0de2e4adc41b00e77eebd1610679d32b7fa1ec06d",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreCallersTests.test_first_message_id_adopts_closed_b_and_rejects_unrelated_turn_without_m1"
+        }
+      },
+      "facet": "Closed non-archived retry B carrying Paseo's real :first-message ID is adopted while live B with an unrelated turn stays still-held.",
+      "id": "PRF-0T3TSA",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+        "content": "sha256:dc620b49d2ce87ffa1a74b23ecf26a484462824a5047c34ee5cf6a9c510af666",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreCallersTests.test_r1_moved_closed_and_reset_delivery_edges"
+        }
+      },
+      "facet": "drain_moved_retry converts concurrent HeldSeatClosed during unlocked migration recovery into recipient-archived.",
+      "id": "PRF-2PKSVZ",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+        "content": "sha256:bc2529e51824d43b3184cd79e2fb544b0c1f9a33d96f3a1723087edc339c20cc",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreCallersTests.test_twin_ordinary_role_start_retry_no_answer"
+        }
+      },
+      "facet": "Ordinary role_start no-answer at create_unopened and open_confirmed preserves original store ownership while recording pendingRetryAgentId.",
+      "id": "PRF-E15YQ1",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+        "content": "sha256:06ee28e6f9f960b8408c41d439df1a9325a125e3d69ef586963c1e74b253c68b",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreCallersTests.test_sender_b_receipt_moved_follows_same_request_retry_and_refuses_mismatches"
+        }
+      },
+      "facet": "Sender B follows verified same-request, same-generation, same-workspace non-closed retry moves and refuses mismatched generation, workspace, or closed seats.",
+      "id": "PRF-E80KBF",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+        "content": "sha256:6830d3f98ab962179e9e135152117c1664a43a6b9a0d371f56a0c90a94e39d6a",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreCallersTests.test_adopt_held_resets_enrolls_pending_copy_limited_until"
+        }
+      },
+      "facet": "adopt_held_resets enrolls a pending-copy survivor's limitedUntil onto the successor seat in HeldResetIndex.",
+      "id": "PRF-ED8XJ4",
+      "invariant": "INV-0SSZQM",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-0SSZQM",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+        "content": "sha256:6ad7615d2a984cc21e221be917ae74cd1a6eb31268d37f903ef46c25a18c4767",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreCallersTests.test_callers_1_2_3_sweep_late_admission_failed_apply_and_recipient_gone"
+        }
+      },
+      "facet": "apply_drain_to_receipt logs a warning and returns False on stale ref with ended rows while _sweep_receipt downgrades to still-held.",
+      "id": "PRF-H9579B",
+      "invariant": "INV-SB6HQS",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-SB6HQS",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+        "content": "sha256:f54752362e8619760e7836c7b9edb6bd807e30508fb5b6d1705d18f721b93906",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreCallersTests.test_caller_6_held_reset_delivery_fenced_rekey_no_obsolete_lock_and_deferred_bypass"
+        }
+      },
+      "facet": "Retried open re-keys HeldResetIndex onto new_id with zero obsolete old_id.json.lock debris and passes fenced expected=apply_ref.",
+      "id": "PRF-K2C4G6",
+      "invariant": "INV-0SSZQM",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-0SSZQM",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+        "content": "sha256:f92e55c155f71f352039b8bcc6c2b90c160aaca62c630b05bc7a344fa944f519",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreCallersTests.test_ordinary_retry_pre_publication_crash_reconciles_b_before_stale_a_and_preserves_debt"
+        }
+      },
+      "facet": "Pre-publication ordinary retry crash adopts proven live B, preserves absent-B uncertainty without creating stale A, and folds unsettled B debt on refusal.",
+      "id": "PRF-NEEKBP",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+        "content": "sha256:454ecf78e177287e3a3c21c46779bcf4d399232456172ea162e877d85b48ef1f",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreCallersTests.test_r1_multipart_recipient_gone_and_same_id_survivor_counts"
+        }
+      },
+      "facet": "Multi-part _deliver_waiting hitting archived recipient on part 2 flushes delivered part 1 before settling part 2, and same-ID survivors normalize reason and counts.",
+      "id": "PRF-RW6ETN",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+        "content": "sha256:a7a4e055f7400ce09ca436870a65e19cb2f6b59839a4f6ab8b7efc3e0f79cfd5",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreCallersTests.test_caller_4_paseo_role_tools_own_id_check_and_seat_lost_refusal"
+        }
+      },
+      "facet": "role_message checks own heldMessageId on opened/partially-delivered drains and refuses seat-lost with a schema-valid RoleMessageResponse.",
+      "id": "PRF-SS2MHJ",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+        "content": "sha256:32d5bbfc52fcd5e713f2dd1387a5ce1b582e41361dc21b73d7077fe0ccdf1042",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreCallersTests.test_r1_reset_delivery_complete_false_single_read_enroll_and_catch"
+        }
+      },
+      "facet": "Corrupt successor store keeps gone=False, single-read enroll preserves live backoff/generation, and _rekey_or_retire_moved errors are contained.",
+      "id": "PRF-WQ20YV",
+      "invariant": "INV-0SSZQM",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-0SSZQM",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+        "content": "sha256:130d78e448f3b97290f88acfce880623c60a8b9665d0fd7ac8fcb0328d6dbb29",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreCallersTests.test_caller_5_developer_delivery_own_id_check_and_live_agent_id"
+        }
+      },
+      "facet": "developer_delivery judges completion by own heldMessageId, names migrated live_id, and raises seat-lost explicitly.",
+      "id": "PRF-XKY98Q",
+      "invariant": "INV-0WDKPN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-0WDKPN",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+        "content": "sha256:238fd1604a70aa470417498db5fb7b81cab7d746c46f8133f8774584dd909e95",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreCallersTests.test_twin_ordinary_role_start_retry_created_refused_and_no_answer"
+        }
+      },
+      "facet": "Ordinary role_start retries migrate start-unfinished rows on created outcomes and preserve original store ownership and closure on refused outcomes.",
+      "id": "PRF-ZY4ANC",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`RetriedHeldStoreCallersTests` verifies Sender B retry following, twin ordinary launch retry outcomes, all drain callers, reset-index re-keying, `:first-message` adoption, and pre-publication ordinary crash recovery.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4119de2f78026b75280ce8be59c85535853be47a",
+            "content": "sha256:22f733241531f77aff39e96f398e06abaaf4ad37509c0ab1e871074a1e18d7b1",
+            "locator": {
+              "kind": "symbol",
+              "name": "RetriedHeldStoreCallersTests"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

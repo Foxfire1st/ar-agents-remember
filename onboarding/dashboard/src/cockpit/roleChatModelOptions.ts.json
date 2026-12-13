@@ -68,12 +68,12 @@
         },
         {
           "anchor": {
-            "blob": "821f21c80bdb705adf01849d194ac6ef9bfb6375",
+            "blob": "8ffbf44a688810bb5ddff39323c8ac41750c35a4",
             "content": "sha256:e6c40cf2198c74ee4df9f495861f94ec34c2cf00c9b4356930d1424a6018a45a",
             "locator": {
-              "end": 142,
+              "end": 143,
               "kind": "line_range",
-              "start": 133
+              "start": 134
             },
             "path": "dashboard/src/cockpit/RoleChatsView.tsx"
           },

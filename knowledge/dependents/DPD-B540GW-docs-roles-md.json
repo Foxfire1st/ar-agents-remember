@@ -1,12 +1,27 @@
 {
   "confirmed": {
-    "codeTree": "d4f8ac0eaff3662d55d20f56f43f70b761891d37",
-    "commit": "4290b36ccba7f6c3591010935b72577cb114927e",
+    "codeTree": "8914d96ea2cb516615516dae017ee24018a4f12d",
+    "commit": "c43793df07a4c0c8017c12b3b0d51f580989324a",
     "role": "curator",
-    "statement": "Updated and audited docs/roles.md at candidate tree d4f8ac0eaff3: documented capability-protected same-UID ancestor skipping and bindingConfirmation.skippedAncestors disclosure (reason: 'capability-protected', omitted when empty) for supervised external daemons while preserving unchanged unreadable-binding refusals and existing role/launch documentation (scripts/check-public-docs.py 54 docs 0 findings).",
-    "task": "261112-BUG-L82",
+    "statement": "Confirmed docs/roles.md at candidate tree 8914d96ea2cb: extracting held-answer helpers from cli/paseo_role_tools.py to cli/role_held_answers.py (added to stands_on), holding behind pending store migration, adding seat-lost readback, and stamp-checking forget_held_receipt in controlplane/held_store_layout.py preserve all documented role, launch-confirmation, held-message, and retirement contracts.",
+    "task": "261112-BUG-L91",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/roles.md",
+        "note": "Update docs/roles.md lines 3-4, 168-176, 250-293, 370-395, and 534-535 to distinguish native guided-pipeline Curator seats from Paseo-hosted role chats, then confirm DPD-B540GW."
+      },
+      "createdAt": "2026-12-12T23:41:55.749314Z",
+      "createdByLeaf": "261210-GCP-L4",
+      "fileBlob": "e4a5acbd39e664592ed32ce48aaa8d81ffa37119",
+      "id": "DFR-JPPZKA",
+      "owner": "261210-GCP-L4",
+      "passage": "docs/roles.md lines 3-4, 168-176, 250-293, 370-395, and 534-535 (unqualified claims that every role agent is a Paseo chat with agents-remember-task/.handover.* artifacts, held-seat role_message holding/steering, and Dashboard Revive)",
+      "reason": "Contradicted by 261210-GCP-L4 native guided-pipeline Curator seats (role_pipeline_dispatch.py, role_pipeline_intake.py, role_pipeline_seat.py, role_launch_routes.py), which run as detached _curate-execution processes without Paseo chat or Revive, reserve held seats with pipelineLaunchSpec rather than replayRequest/.handover.*, and verify code PASS intake instead of generic held-message steering; 261210-GCP-L4 non-goals exclude public doc edits, so DPD-B540GW is deferred."
+    }
+  ],
   "document": "docs/roles.md",
   "id": "DPD-B540GW",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 32,
+  "revision": 33,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -46,7 +61,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_role_caller.py"
     },
     {
-      "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+      "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
@@ -81,7 +96,7 @@
       "path": "mcp/src/agents_remember/worktrees/worktree_contract.py"
     },
     {
-      "blob": "62ddc6a89f3db5fa8fc8924d81489360224fbec6",
+      "blob": "7aebb8068103b437e95012f7d30907958c4e9707",
       "kind": "file",
       "path": "mcp/src/agents_remember/controlplane/held_store_layout.py"
     },
@@ -189,17 +204,23 @@
       "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/server_bindings.py"
+    },
+    {
+      "blob": "d2dd5300e6a7c75f994b9822e3392e3246d70db4",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/role_held_answers.py"
     }
   ],
   "writer": {
-    "at": "2026-12-04T00:06:59+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L82",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
-    "task": "261112-BUG"
+    "at": "2026-12-13T10:04:52+01:00",
+    "by": "product",
+    "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+    "effort": "none",
+    "harness": "product",
+    "model": "none",
+    "operation": "crossing-merge",
+    "role": "product",
+    "seat": "product",
+    "task": "261210_GUIDED-CURATION-PIPELINE"
   }
 }

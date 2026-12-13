@@ -17,7 +17,7 @@ case runs the real dispatch route against an in-memory runtime that records ever
 ### Logic
 
 `FakeRuntime` holds agents and workspaces across calls and answers the catalog, workspace, create, archive, live
-listing, state and resume commands. `fail()` stages a failure before or after an effect, and
+listing, state, `agent-get` (`_agent_get`, returning `serverId` and the raw agent dictionary), and resume commands. `fail()` stages a failure before or after an effect, and
 `_agent_has_message()` reports whether the recipient's timeline contains the message ID. `state()` sets the status and what goes with it.
 
 `RequestId` supplies the request id a fixture's projections read, and `GivenToAgentExpectations` derives what a
@@ -47,7 +47,6 @@ test cannot pass on a value production would never send.
 
 ## Evidence
 
-- The shared fixture records bridge calls and derives the handover artifacts, recovery note and task-server definition from each launch request. [1]
 - The expected tool server is the source's forwarder with `--seat` and `--config`, and the receipt must record `plannedServing` `seat server`. [5]
 
 
@@ -58,4 +57,5 @@ test cannot pass on a value production would never send.
 - Creation records supplied feature values and mode. It records a service tier only when the supplied feature map contains one. [3]
 
 
+- The shared fixture records bridge calls (including `agent-get` via `_agent_get`) and derives the handover artifacts, recovery note and task-server definition from each launch request. [1]
 - `FakeRuntime` writes synthetic `ServerBindingRecord` files for eager providers (`provider_starts_tool_server_at_create`) on `agent-create` when `write_server_bindings` is enabled and removes them on `agent-archive`. [4]

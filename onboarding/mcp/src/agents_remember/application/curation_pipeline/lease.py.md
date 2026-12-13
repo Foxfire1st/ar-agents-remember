@@ -1,0 +1,22 @@
+# mcp/src/agents_remember/application/curation_pipeline/lease.py
+
+## Governing Overview
+
+[Application overview](../overview.md)
+
+## Purpose
+
+Defines the single resolved-`memory_root` writer lease pathname shared by CLI `agents-remember curate` and detached `_curate-execution` workers, plus the main-thread SIGTERM deferral guard protecting transactional commits.
+
+## Code Commentary
+
+`curation_lease_path(coordination_root, memory_root)` hashes the resolved POSIX `memory_root` into `<coordination_root>/locks/curation-<sha256[:16]>.lease` and raises `ValueError` if the resolved lease ever lands inside `memory_root`. `acquire_curation_writer_lease` acquires that pathname via non-nesting `kernel.file_lock.try_file_lease` so CLI and native workers exclude each other from any working directory without nesting `exclusive_file_lock`. `sigterm_guard()` installs a lock-free `_SigtermState` handler for `SIGTERM` that raises `TerminationRequested` immediately outside commits, while `defer_sigterm_during_commit(*, allow_already_received: bool = False)` defers raising for up to `COMMIT_DEFER_SECONDS` (30.0 s) during `leaf_write_report(commit=True)` (raising immediately if `SIGTERM` was already received unless `allow_already_received=True`) and raises right after exit. `RETIRE_SIGTERM_GRACE_SECONDS` is `COMMIT_DEFER_SECONDS + 5.0` (35.0 s).
+
+## Relationships
+
+Used by [curate.py](../../cli/curate.py.md) and [curate_execution.py](../../cli/curate_execution.py.md) for writer exclusion, by [ar_bridge.py](ar_bridge.py.md) for commit-time SIGTERM deferral, by [orchestrator.py](orchestrator.py.md) to classify `TerminationRequested`, and by [role_pipeline_seat.py](../../cli/role_pipeline_seat.py.md) for the 35 s retirement SIGTERM grace.
+
+## Evidence
+
+- Resolves one deterministic lease path under `<coordination_root>/locks/` strictly outside `memory_root` and acquires it via non-nesting `try_file_lease`. [1]
+- Installs main-thread SIGTERM handling that defers termination up to 30 s inside `defer_sigterm_during_commit` and raises `TerminationRequested` once the commit exits. [2]

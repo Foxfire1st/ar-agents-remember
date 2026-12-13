@@ -1,0 +1,56 @@
+{
+  "path": "mcp/tests/curator_pipeline_lifecycle_support.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Groups real SIGTERM survival, Mode-2 route payloads, cross-mode replacement, retired replay races, and provenance/lease ordering subtests behind one entrypoint.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ffa2610e92c72fa4d7265fd72e2c9af03fffcced",
+            "content": "sha256:3c2f15046346dfdb3d4acf1492f6437ea60449d9362de9394b35ca9cc4967d22",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_real_sigterm_commit_and_delivery_survival"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "ffa2610e92c72fa4d7265fd72e2c9af03fffcced",
+            "content": "sha256:6357ad155021f70485cf3c1d4d8577abceca03a70c881c0ff1bddaa34a3c4860",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_cross_mode_replace_and_archive_liveness"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "ffa2610e92c72fa4d7265fd72e2c9af03fffcced",
+            "content": "sha256:78969f88e2885775ed14bf63f6f5b47d01e7dcb040661c13c85185c32625014c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_held_open_retired_replay_and_races"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "ffa2610e92c72fa4d7265fd72e2c9af03fffcced",
+            "content": "sha256:3a7bc9912917ef2c13997218cb82eaafcc25d0c58ff56a5aacf12faefdb04650",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_pipeline_lifecycle_regressions"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

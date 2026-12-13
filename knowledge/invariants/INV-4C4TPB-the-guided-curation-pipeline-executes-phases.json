@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans InProcessARBridge and run_curation_pipeline, is proven by real-contract integration and orchestrator tests, and anchors the guided-curation core family."
+  },
+  "applicability": "Every guided curation run invoked through agents-remember curate, run_curation_pipeline, and InProcessARBridge in cli/curate.py and application/curation_pipeline/.",
+  "conditions": [
+    "InProcessARBridge delegates build_bundle, citation_fix, route_index_refresh, write_handoff (wrapping commit=True leaf_write_report inside defer_sigterm_during_commit), memory_quality_check (extracting structured findings directly via extract_structured_mqc_findings with zero Markdown table scraping), and curator_coherence (lowercase caller.role='curator') directly in-process.",
+    "run_curation_pipeline removes stale handoff.json on start, handles TerminationRequested cleanly (attaching exc.run_result and re-raising after finalize), runs Stages 0-3 via _execute_stages, reconciles evidence_flushed and backend.owed_seat_ids without masking computationOk, and isolates backend profile_fingerprint(), client.close(), and _flush_outputs inside _finalize_run so llm_calls.jsonl and run_provenance.json always flush on exits.",
+    "cli/curate.py::run supports read-only --check pre-flight, acquires the unified non-nesting resolved-memoryRoot writer lease shared with _curate-execution, enforces Claude-only host_seat pre-flight before mutation, closes the backend on config refusal, and returns exit codes 0 (closed), 1 (stopped/failed), or 2 (refused)."
+  ],
+  "exclusions": [],
+  "id": "INV-4C4TPB",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_core.py::RealBridgeIntegrationTests::test_real_bridge_and_pipeline_run_against_a_real_contract + OrchestratorOutputTests (78 passed, 25 subtests passed on clean-copy tree 1d00ac57d621da7585aaeba427ab338f6a7408b8)"
+      ],
+      "path": "curator-handoff-l2.json"
+    },
+    "handoffEntry": "261210-GCP-L2/in-process-bridge-and-orchestrator",
+    "leaf": "261210-GCP-L2",
+    "task": "261210-GCP"
+  },
+  "revision": 3,
+  "schema": "ar-invariant/v1",
+  "statement": "The guided curation pipeline executes Stages 0-3 exclusively in-process through canonical AR application routes (reading structured MQC/worklist dicts directly with zero fake MCP shims or Markdown scraping), is wired through agents-remember curate (including read-only --check and unified resolved-memoryRoot writer lease exclusion) under _run_finite_command, defers SIGTERM up to 30 s during leaf_write_report(commit=True), pins hashed profileFingerprint, contractSha256, and distinct computationOk/evidenceFlushed/innerSeatsArchived status dimensions in run_provenance.json, and unconditionally closes backends and flushes receipts under caller-supplied output paths on every exit.",
+  "supersedes": [],
+  "title": "Guided curation runs Stages 0-3 in-process via CLI and always flushes receipts",
+  "writer": {
+    "at": "2026-12-13T00:41:53+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121204-0001-4000-8000-261212000003",
+    "task": "261210-GCP"
+  }
+}

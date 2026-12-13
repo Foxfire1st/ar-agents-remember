@@ -1,0 +1,110 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/card_editor.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
+        "content": "sha256:2b2bf9b3534e253575b264952982441f3336f7d4b895099e1154bb65afc0a31f",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_preserved_structure"
+        }
+      },
+      "id": "RLZ-4FQRXQ",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Validates marker preservation, H1 preservation, duplicate re-authored refs, citation-cell sources, and table structure via AR parsers.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
+        "content": "sha256:d42cd83dfb3edf47644d55f379dd5422ba45b3d494318ca01071be2c85b1aa3c",
+        "locator": {
+          "kind": "symbol",
+          "name": "index_heading_sections"
+        }
+      },
+      "id": "RLZ-JX1S05",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Indexes ## heading sections via AR overview/fence rules for output-bounded large-card batching without slicing.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
+        "content": "sha256:8ff35551287d9be3db0ac3d3026c89e3c0a0661515515f46f1c19c46cfa24f13",
+        "locator": {
+          "kind": "symbol",
+          "name": "relocate_overview_r80_7_citations"
+        }
+      },
+      "id": "RLZ-PESTBB",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "261210-GCP-L2/card-editor-and-phase1-validation",
+        "leaf": "261210-GCP-L2"
+      },
+      "rationale": "relocate_overview_r80_7_citations uses scan_overview and find_markers, deduplicates multi-marker lines, and returns the original text unchanged unless marker identity and R80.7 checks both pass.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
+        "content": "sha256:53f8eb99621e89d937f7b1d9d6dfc559fba778dcd26b97d5a14ef0a1cce63c68",
+        "locator": {
+          "kind": "symbol",
+          "name": "apply_targeted_hunks"
+        }
+      },
+      "id": "RLZ-YG24QA",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Applies verbatim targeted {find, replace} hunks fail-closed with full-card structure verification.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`extract_citation_markers`, `index_heading_sections`, `apply_targeted_hunks`, `apply_full_card_write`, and `verify_preserved_structure` enforce marker preservation, citation-source checks, and table validity using AR parsers.\n\nAnchor: `extract_citation_markers`; `index_heading_sections`; `apply_targeted_hunks`; `verify_preserved_structure`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
+            "content": "sha256:84cfc117e90b215de9f5644ab54d3a965fd4e4471f8e86b1dad1654dee6b59f6",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`check_overview_citations_at_end` and `relocate_overview_r80_7_citations` validate and relocate overview citations fail-closed using `scan_overview` and `find_markers`.\n\nAnchor: `check_overview_citations_at_end`; `relocate_overview_r80_7_citations`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
+            "content": "sha256:84cfc117e90b215de9f5644ab54d3a965fd4e4471f8e86b1dad1654dee6b59f6",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

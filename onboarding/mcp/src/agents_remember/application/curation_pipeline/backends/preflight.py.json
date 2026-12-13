@@ -1,0 +1,120 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/preflight.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "d7b3b75ede95e824a0b5189ec47632a1f8f28e43",
+        "content": "sha256:6596516d58bf076d762017e13438290465cc34b49b9ad686e465c98939eb2e5d",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_profile_preflight"
+        }
+      },
+      "id": "RLZ-7DPT9X",
+      "invariant": "INV-BNB5P1",
+      "origin": {
+        "handoffEntry": "E-L4-SETTINGS",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Enforces exact case-sensitive profile ID matching, Claude-only host_seat serverExclusion verification, and read-only ar-curate-check/v1 pre-flight probes.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "d7b3b75ede95e824a0b5189ec47632a1f8f28e43",
+        "content": "sha256:d133d29df2f9640db65db167b5be37591422ffe4c60d6d74d68ea612415dc0f3",
+        "locator": {
+          "kind": "symbol",
+          "name": "host_seat_exclusion_error"
+        }
+      },
+      "id": "RLZ-R4WJCA",
+      "invariant": "INV-ZKEF8F",
+      "origin": {
+        "handoffEntry": "E-ZKEF8F-paseo-0174",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Enforces the fail-closed Claude-only host_seat guided-curation boundary against pinned Paseo 0.17.4 launch_server_exclusion.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Enforces exact profile ID matching and builds actionable non-Claude `host_seat` refusal messages naming the pinned Paseo version.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d7b3b75ede95e824a0b5189ec47632a1f8f28e43",
+            "content": "sha256:b588d939c2bf79b2cc2f573079e1017e777a977cf320590b98451e65325a038f",
+            "locator": {
+              "kind": "symbol",
+              "name": "SUPPORTED_HOST_SEAT_HARNESS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d7b3b75ede95e824a0b5189ec47632a1f8f28e43",
+            "content": "sha256:74b2e13a2c09ba8aa63cb9a987f2bc68ab091862280007d851737f7a7e819550",
+            "locator": {
+              "kind": "symbol",
+              "name": "non_claude_host_seat_reason"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d7b3b75ede95e824a0b5189ec47632a1f8f28e43",
+            "content": "sha256:78d43560fc521b73e1a139d757750dc0e671f2dcdbe2578c5ea40d53be4a3fc4",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_profile_name"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Verifies Claude-only `serverExclusion` through `HostPort.build_launch` and `keeps_tool_copy_out` before mutation, and runs read-only `ar-curate-check/v1` pre-flight probes for `host_seat` and `openai_compatible` profiles.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d7b3b75ede95e824a0b5189ec47632a1f8f28e43",
+            "content": "sha256:d133d29df2f9640db65db167b5be37591422ffe4c60d6d74d68ea612415dc0f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "host_seat_exclusion_error"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d7b3b75ede95e824a0b5189ec47632a1f8f28e43",
+            "content": "sha256:744e3a38c5eea992df90dc8e470f90429b169a1d7377e57616a993edb74c771b",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_host_seat_preflight"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d7b3b75ede95e824a0b5189ec47632a1f8f28e43",
+            "content": "sha256:6596516d58bf076d762017e13438290465cc34b49b9ad686e465c98939eb2e5d",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_profile_preflight"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

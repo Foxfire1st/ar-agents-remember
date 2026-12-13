@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9e3bd986acbd30a3aa412aad2428b3ed63a65e6c",
+        "blob": "f40bac68de51e6e50df027ad17004e48cc7cf9f0",
         "content": "sha256:44967590748dc2ce5543f36e4be85cb527220c6483af6bb155b9e7f63756e364",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,44 @@
     },
     {
       "anchor": {
-        "blob": "9e3bd986acbd30a3aa412aad2428b3ed63a65e6c",
-        "content": "sha256:daeb6f6d09d0aa60d68fa610156348f9060ccdbe9776e07e48a49965ba431326",
+        "blob": "f40bac68de51e6e50df027ad17004e48cc7cf9f0",
+        "content": "sha256:18f31097951c9be6927a7c95dd344c5b2197979195185cede255b24e74e80a44",
+        "locator": {
+          "kind": "symbol",
+          "name": "finish_reset_entry"
+        }
+      },
+      "id": "RLZ-P6A89B",
+      "invariant": "INV-0SSZQM",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-0SSZQM",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Inspects pending waits under the launch receipt lock and enrolls moved retried successors without recreating obsolete old-store lock files.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f40bac68de51e6e50df027ad17004e48cc7cf9f0",
+        "content": "sha256:65f2e3a90c67ab658932f4db5e30c5094af206db77c295f3d0d5d3783cd78fbf",
+        "locator": {
+          "kind": "symbol",
+          "name": "_rekey_or_retire_moved"
+        }
+      },
+      "id": "RLZ-R55QVD",
+      "invariant": "INV-0SSZQM",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-0SSZQM",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Retains moved reset entries on incomplete successor store reads and enrolls successors via HeldResetIndex.enroll without clobbering live backoff.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f40bac68de51e6e50df027ad17004e48cc7cf9f0",
+        "content": "sha256:1d081cc6acb6e6b46c6a099e3bb76042ab308242aa36f7746ec7e0a416cf648a",
         "locator": {
           "kind": "symbol",
           "name": "drain_reset_entry"
@@ -44,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9e3bd986acbd30a3aa412aad2428b3ed63a65e6c",
+            "blob": "f40bac68de51e6e50df027ad17004e48cc7cf9f0",
             "content": "sha256:3ce87de8211d804eb709805fa70ed1c0ae7d284b456e7be15ef3cfae06475c7b",
             "locator": {
               "kind": "symbol",
@@ -56,15 +92,37 @@
       ]
     },
     "2": {
-      "note": "`drain_reset_entry` verifies receipt endpoints, runs `drain_held` and `apply_drain_to_receipt`, and contains `(OSError, ValueError, HTTPException)` failures.",
+      "note": "`drain_reset_entry` recovers matching pending migrations, re-keys moved seats via `_rekey_or_retire_moved` (`HeldResetIndex.enroll`), runs `drain_held` and fenced `_apply_reset_drain`, and contains `(OSError, sqlite3.Error, ValueError, HTTPException)` failures.",
       "targets": [
         {
           "anchor": {
-            "blob": "9e3bd986acbd30a3aa412aad2428b3ed63a65e6c",
-            "content": "sha256:daeb6f6d09d0aa60d68fa610156348f9060ccdbe9776e07e48a49965ba431326",
+            "blob": "f40bac68de51e6e50df027ad17004e48cc7cf9f0",
+            "content": "sha256:1d081cc6acb6e6b46c6a099e3bb76042ab308242aa36f7746ec7e0a416cf648a",
             "locator": {
               "kind": "symbol",
               "name": "drain_reset_entry"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f40bac68de51e6e50df027ad17004e48cc7cf9f0",
+            "content": "sha256:65f2e3a90c67ab658932f4db5e30c5094af206db77c295f3d0d5d3783cd78fbf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_rekey_or_retire_moved"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f40bac68de51e6e50df027ad17004e48cc7cf9f0",
+            "content": "sha256:8899c8e1ac3f76bfcb094decb84d464dd56f9009f547f25f1d5613b9e37b4d14",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_reset_drain"
             }
           },
           "kind": "code"
@@ -72,12 +130,12 @@
       ]
     },
     "3": {
-      "note": "`finish_reset_entry` retires gone entries directly and otherwise checks `messages` and `pendingLines` under `exclusive_file_lock` before retiring or deferring the generation; `reset_delivery_ports` constructs `ResetDeliveryPorts`.",
+      "note": "`finish_reset_entry` delegates to `_inspect_reset_pending` under the launch receipt lock (never touching obsolete old store locks), enrolls moved successors, and retires or defers the generation; `reset_delivery_ports` constructs `ResetDeliveryPorts`.",
       "targets": [
         {
           "anchor": {
-            "blob": "9e3bd986acbd30a3aa412aad2428b3ed63a65e6c",
-            "content": "sha256:42930dc828785aee05b05c7f76573c7d5360b6252275aebdd5a189ca0323aa09",
+            "blob": "f40bac68de51e6e50df027ad17004e48cc7cf9f0",
+            "content": "sha256:18f31097951c9be6927a7c95dd344c5b2197979195185cede255b24e74e80a44",
             "locator": {
               "kind": "symbol",
               "name": "finish_reset_entry"
@@ -87,11 +145,11 @@
         },
         {
           "anchor": {
-            "blob": "9e3bd986acbd30a3aa412aad2428b3ed63a65e6c",
-            "content": "sha256:44967590748dc2ce5543f36e4be85cb527220c6483af6bb155b9e7f63756e364",
+            "blob": "f40bac68de51e6e50df027ad17004e48cc7cf9f0",
+            "content": "sha256:69975e55073c47a12319bb953551deda138845d9a1f342f4ed7f433ff5ee5193",
             "locator": {
               "kind": "symbol",
-              "name": "reset_delivery_ports"
+              "name": "_inspect_reset_pending"
             }
           },
           "kind": "code"

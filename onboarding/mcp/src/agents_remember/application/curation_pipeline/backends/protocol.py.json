@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/protocol.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`CurationModelBackend` defines `default_max_tokens`, `max_items_per_batch`, `complete_json`, `prompt_budget`, `profile_fingerprint`, `close`, and context-manager methods.\n\nAnchor: `CurationModelBackend`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "51f6a04f3ac3842e68c454c1aa5f4f7277288294",
+            "content": "sha256:d9e81f1ce26a58377f65e46c9d98160f095270f5bd8dadef5a06645393fea027",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

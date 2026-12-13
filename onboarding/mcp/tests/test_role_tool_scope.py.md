@@ -39,4 +39,5 @@ The module is declared in the `unit-regression` lane of [`test-evidence-lanes.to
 
 
 
+
 - The floor case checks `mcp>=2.3.0,<3` in `mcp/pyproject.toml`, installed `mcp` compliance, `MCPServer.remove_tool`, and unbound and worker-bound `list_tools()`. [6]

@@ -1,6 +1,25 @@
 {
   "path": "mcp/src/agents_remember/serving/paseo/paseo_packages.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "2e1394f3d0c3b22a9671ff5f57aa253a68b38a8b",
+        "content": "sha256:443d6dc3fe1ba145694a141c7fa447bd0116b0bf846c7a3a27cf2e8bbe199716",
+        "locator": {
+          "kind": "symbol",
+          "name": "installed_lock_matches"
+        }
+      },
+      "id": "RLZ-ZT6NFS",
+      "invariant": "INV-ZKEF8F",
+      "origin": {
+        "handoffEntry": "E-ZKEF8F-paseo-0174",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Verifies the provisioned host npm tree matches the pinned @getpaseo/cli 0.17.4 lockfile.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
       "note": "The lock equality check against the packaged lock.",
