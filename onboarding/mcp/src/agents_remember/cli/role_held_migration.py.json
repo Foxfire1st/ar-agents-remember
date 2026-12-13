@@ -1,0 +1,356 @@
+{
+  "path": "mcp/src/agents_remember/cli/role_held_migration.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+        "content": "sha256:af5231ef198c6a1cbc28efef0383bc7b57f6ef1b74dca9ee4312a26638b5db31",
+        "locator": {
+          "kind": "symbol",
+          "name": "complete_migration_reset_rekey"
+        }
+      },
+      "id": "RLZ-3CWKEA",
+      "invariant": "INV-0SSZQM",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-0SSZQM",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Removes superseded source seat entries via HeldResetIndex.remove(intent.source_id) after scheduling the migrated target's earliest reset outside the receipt lock.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+        "content": "sha256:17464f8aca95c00aaa9df509be7c15eefa035f10b3530b19b5d095a0d53aa14c",
+        "locator": {
+          "kind": "symbol",
+          "name": "finish_migration_post_work"
+        }
+      },
+      "id": "RLZ-A21C9W",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Runs unlocked queue notification and provider-limited reset-index re-key outside the receipt lock, catching SQLite/parse errors with warnings so pending-reset-rekey remains recoverable.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+        "content": "sha256:5d94005b1cc2ec7a637534da4fcdfdaf279da65ee743968381ef15d5cb5cdcab",
+        "locator": {
+          "kind": "symbol",
+          "name": "preview_held_store_migration"
+        }
+      },
+      "id": "RLZ-ABVQT7",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Validates survivorIds, claim proof, generation, and regular-file constraints non-mutatingly during dry-run archive and shared-store previews.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+        "content": "sha256:6c60126d04a841175b61dbe1b03e8b42cd0afa2b30259fb873d13706f64a82ff",
+        "locator": {
+          "kind": "symbol",
+          "name": "record_pending_retry_agent"
+        }
+      },
+      "id": "RLZ-ARJCER",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Records pendingRetryAgentId and generation/claim provenance under the receipt lock before attempt 2 creation, refusing closed receipts and conflicting overwrites.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+        "content": "sha256:5832e9278088a48b2e7dcf2a300e48dc1a7d67727cd4184cee9946da1af0ee23",
+        "locator": {
+          "kind": "symbol",
+          "name": "commit_retried_launch_migration"
+        }
+      },
+      "id": "RLZ-EP8NKV",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Migrates start-unfinished waiting rows from old_ref to the retried replacement seat on ordinary launch creation using receipt-first heldStoreMigration.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+        "content": "sha256:1aad0ab515b683751e3c540572981b66c57827c5038d90bd711dcde4e170e80d",
+        "locator": {
+          "kind": "symbol",
+          "name": "settle_pending_migration_locked"
+        }
+      },
+      "id": "RLZ-FHZGVG",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Settles closing seats with open migrations in memory without creating a new store file, persisting phase='pending-closure-unlink' through both unlinks before clearing MIGRATION.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+        "content": "sha256:80dedf7e5c98e1ef2b5dd93575b6849dce070961752a1c2e8330cd03924f24f4",
+        "locator": {
+          "kind": "symbol",
+          "name": "reconcile_migration_source"
+        }
+      },
+      "id": "RLZ-FV56WK",
+      "invariant": "INV-HJ790A",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-HJ790A",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Routes closed or closing receipts through settle_pending_migration_locked so closed seats never create a new store file.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+        "content": "sha256:ef03632e92081cbd3562fb43e9a3dc9c47e03e3e204ab89de1b3f22f90c870ae",
+        "locator": {
+          "kind": "symbol",
+          "name": "commit_held_seat_opening"
+        }
+      },
+      "id": "RLZ-HV0HVM",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Commits held-seat opening atomically under one receipt lock using receipt-first same-ID prune or cross-ID heldStoreMigration intent.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+        "content": "sha256:f59f70e98f45c95b20d0bad8be9f263397bbe196dd171c1e742ea22ee49c9906",
+        "locator": {
+          "kind": "symbol",
+          "name": "_merged_store_claim_ids"
+        }
+      },
+      "id": "RLZ-JEJ3F5",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Preserves deliveryClaimIds across both stores so pending-reset-rekey closure marks claimed rows closed-with-delivery-unconfirmed.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+        "content": "sha256:273e97a77aa38c97a30fdf4adc315c595856b687d4792a14e9743a14e64c20d1",
+        "locator": {
+          "kind": "symbol",
+          "name": "finish_migration_copy_locked"
+        }
+      },
+      "id": "RLZ-WKN93B",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Executes same-ID prune or cross-ID copy and enforces write-before-unlink so pendingLines persist to the receipt before unlinking the old store.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`PendingRetryOverwriteError` and `record_pending_retry_agent` persist pre-retry ownership under the receipt lock and refuse conflicting overwrites.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+            "content": "sha256:dbc428af455910c409482b34faa668e7badf6b099e33d0b0b4059c7ead4e83f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "PendingRetryOverwriteError"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+            "content": "sha256:6c60126d04a841175b61dbe1b03e8b42cd0afa2b30259fb873d13706f64a82ff",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_pending_retry_agent"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`parse_migration_intent` and `is_same_request_binding_retry_moved` validate migration phases, UUIDs, generation, and same-request retry moves fail-closed.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+            "content": "sha256:d031d5a09727cc705f5704a10d031098d0187cea157d0fbc5c698008224c1507",
+            "locator": {
+              "kind": "symbol",
+              "name": "parse_migration_intent"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+            "content": "sha256:f65f9f47b552f8b594619d8a36ea859f8f38eaa153d5951830ece38ff2c29365",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_same_request_binding_retry_moved"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`commit_held_seat_opening`, `commit_retried_launch_migration`, and `finish_migration_copy_locked` implement receipt-first same-ID prune and write-before-unlink cross-ID migration.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+            "content": "sha256:ef03632e92081cbd3562fb43e9a3dc9c47e03e3e204ab89de1b3f22f90c870ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "commit_held_seat_opening"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+            "content": "sha256:5832e9278088a48b2e7dcf2a300e48dc1a7d67727cd4184cee9946da1af0ee23",
+            "locator": {
+              "kind": "symbol",
+              "name": "commit_retried_launch_migration"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+            "content": "sha256:273e97a77aa38c97a30fdf4adc315c595856b687d4792a14e9743a14e64c20d1",
+            "locator": {
+              "kind": "symbol",
+              "name": "finish_migration_copy_locked"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`settle_pending_migration_locked`, `recover_held_store_migration`, `reconcile_migration_source`, and `preview_held_store_migration` settle closing migrations without creating new stores and preview non-mutatingly.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+            "content": "sha256:1aad0ab515b683751e3c540572981b66c57827c5038d90bd711dcde4e170e80d",
+            "locator": {
+              "kind": "symbol",
+              "name": "settle_pending_migration_locked"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+            "content": "sha256:fba4117c083b9c3f97e0574b45403f37f6af1da7fda29fd856713a56c19eac3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "recover_held_store_migration"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+            "content": "sha256:80dedf7e5c98e1ef2b5dd93575b6849dce070961752a1c2e8330cd03924f24f4",
+            "locator": {
+              "kind": "symbol",
+              "name": "reconcile_migration_source"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+            "content": "sha256:5d94005b1cc2ec7a637534da4fcdfdaf279da65ee743968381ef15d5cb5cdcab",
+            "locator": {
+              "kind": "symbol",
+              "name": "preview_held_store_migration"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`finish_migration_post_work` and `complete_migration_reset_rekey` run queue notification and reset-index re-keying outside the receipt lock with recoverable warning handling.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+            "content": "sha256:17464f8aca95c00aaa9df509be7c15eefa035f10b3530b19b5d095a0d53aa14c",
+            "locator": {
+              "kind": "symbol",
+              "name": "finish_migration_post_work"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16dd816a9321ab036d1b6714ecd0576120482fdc",
+            "content": "sha256:af5231ef198c6a1cbc28efef0383bc7b57f6ef1b74dca9ee4312a26638b5db31",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_migration_reset_rekey"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

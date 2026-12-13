@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d4f8ac0eaff3662d55d20f56f43f70b761891d37",
-    "commit": "4290b36ccba7f6c3591010935b72577cb114927e",
+    "codeTree": "8914d96ea2cb516615516dae017ee24018a4f12d",
+    "commit": "c43793df07a4c0c8017c12b3b0d51f580989324a",
     "role": "curator",
-    "statement": "Updated and audited docs/install/hermes.md at candidate tree d4f8ac0eaff3: documented systemd --user capability-protected same-UID ancestor skipping (EACCES with permitted capabilities exceeding reader CapEff) and bindingConfirmation.skippedAncestors disclosure ([{pid, reason: 'capability-protected'}]) while keeping all other unreadable same-UID ancestors fail-closed with unreadable-binding, alongside existing seat-neutral hermes-gateway, detached settle, mode full-access, version pinning, and 64-char clamped tool guidance (scripts/check-public-docs.py 54 docs 0 findings).",
-    "task": "261112-BUG-L82",
+    "statement": "Confirmed docs/install/hermes.md at candidate tree 8914d96ea2cb: additive helpers in cli/paseo_launch.py and held-answer extraction plus pending-migration holding in cli/paseo_role_tools.py leave Hermes ACP provider config, gateway-owned MCP confirmation, 64-char clamping, and recipient-in-turn holding accurate.",
+    "task": "261112-BUG-L91",
     "uncommitted": true
   },
   "deferrals": [
@@ -71,12 +71,12 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+      "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
     {
-      "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+      "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
@@ -101,7 +101,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/worker.md"
     },
     {
-      "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+      "blob": "fde2a5d097bb95c320142763ec2dcbe618f8c45e",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -137,14 +137,15 @@
     }
   ],
   "writer": {
-    "at": "2026-12-10T20:33:04+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L1",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "26121003-0001-4000-8000-261210000001",
-    "task": "261210-GCP"
+    "at": "2026-12-13T10:04:52+01:00",
+    "by": "product",
+    "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+    "effort": "none",
+    "harness": "product",
+    "model": "none",
+    "operation": "crossing-merge",
+    "role": "product",
+    "seat": "product",
+    "task": "261210_GUIDED-CURATION-PIPELINE"
   }
 }

@@ -1,0 +1,318 @@
+{
+  "path": "mcp/src/agents_remember/cli/role_held_reconcile.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "content": "sha256:9e06005aca2cf019ea63833e8c42a244352c8be5037f36dc9f182b2de7606a67",
+        "locator": {
+          "kind": "symbol",
+          "name": "_reconcile_absent_unresolved_seat"
+        }
+      },
+      "id": "RLZ-4QJ1FM",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Settles archived original or retry seats as seat-lost without clearing the open fence to reopen an archived deferred seat, while preserving merely-absent retry ownership.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "content": "sha256:6f30a57b1a06ae244f722fc1e2aaa9b96683be069777ffd1be68080856d0d23c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_adopt_live_unresolved_seat"
+        }
+      },
+      "id": "RLZ-6YPBY1",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Commits crash-adopted held seats with host-owned execution, retry effective_launch_call, bindingConfirmation provenance, and atomic unarchived-extra debt.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "content": "sha256:232e5021bfa147d430ed7791ae8110fb16ae06525731985e209105b02e97ac53",
+        "locator": {
+          "kind": "symbol",
+          "name": "_reconcile_live_unresolved_seat"
+        }
+      },
+      "id": "RLZ-BV7SSZ",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Probes opening-prompt delivery and cleanly-unopened eligibility across every live candidate before adopting one or archiving extras.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "content": "sha256:380eaf4df9e4375bd85b257952252e8b636e83542f98d6f4969fb33f229a5f12",
+        "locator": {
+          "kind": "symbol",
+          "name": "drain_moved_retry"
+        }
+      },
+      "id": "RLZ-C2TFZE",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Follows verified same-request, same-generation, same-workspace retry moves once with post-recovery revalidation and converts concurrent HeldSeatClosed into closed drain outcomes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "content": "sha256:d8ef8425c70e8771afd8807a4f67b52f0e201ce5d1a88024a1596b9d49e99802",
+        "locator": {
+          "kind": "symbol",
+          "name": "prepare_drain_seat"
+        }
+      },
+      "id": "RLZ-CK33YE",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Recovers pending migrations, preserves (request_id, generation, workspace, agent_id) across unlocked rereads, and reconciles unresolved openings before claiming.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "content": "sha256:b45602873872e8c3e21fd209e8a39e16f73b466422d8503b1ece7ce734a49657",
+        "locator": {
+          "kind": "symbol",
+          "name": "claim_batch"
+        }
+      },
+      "id": "RLZ-D3TNNK",
+      "invariant": "INV-PJA167",
+      "origin": {
+        "handoffEntry": "L100-R100-4b-immutable-id",
+        "leaf": "260928-MIK-L100"
+      },
+      "rationale": "The stale-claim branch returns the stored claim unchanged instead of recomputing it from survivors, so the resend keeps its id.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ae67127c725087db9ae5b7cd9d3eeba09eb28751",
+        "content": "sha256:9284eea127d71609debe84eeb350a4b5ab9655fc7d769fff0908e48172f1f923",
+        "locator": {
+          "kind": "symbol",
+          "name": "reconcile_unresolved_held_open"
+        }
+      },
+      "id": "RLZ-EN2CHM",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Keeps heldOpenPending and pendingRetryAgentId fenced past stale-claim expiry and reconciles every live or absent candidate before adopting, settling seat-lost, or reopening.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "content": "sha256:4d24a7132ce5f98f151ac1d7416e81d18f8281093b664c126c2c7708109b018d",
+        "locator": {
+          "kind": "symbol",
+          "name": "_publish_reconciled_ordinary_retry"
+        }
+      },
+      "id": "RLZ-RE55Y0",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Completes predecessor replacement retirement and predecessor held-store settlement before publishing a reconciled ordinary retry.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "content": "sha256:d73fbd0db14589ea14ad969db98ac002648bd2fbfe5effc165a8b2dc157a3441",
+        "locator": {
+          "kind": "symbol",
+          "name": "_is_cleanly_unopened"
+        }
+      },
+      "id": "RLZ-T4REYJ",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Enforces the strict negative guard so unknown last_turn=None or seats with permission, error, or attention are never auto-archived.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "content": "sha256:e064cf3e755b6c88408046123711da3dbb5d2f2cf3a898a0f111bd3814e8167b",
+        "locator": {
+          "kind": "symbol",
+          "name": "reconcile_pending_ordinary_retry"
+        }
+      },
+      "id": "RLZ-WD1PT9",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Reconciles crashed ordinary launches (pendingRetryAgentId=B with stale replayRequest=A) before replaying stale A, adopting proven live B or preserving B uncertainty.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`claim_batch`, `flush_pending_lines`, and `closed_drain` own batch claiming, stale-claim reuse, staged pending-line publication, and closed-drain outcome mapping.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ae67127c725087db9ae5b7cd9d3eeba09eb28751",
+            "content": "sha256:b45602873872e8c3e21fd209e8a39e16f73b466422d8503b1ece7ce734a49657",
+            "locator": {
+              "kind": "symbol",
+              "name": "claim_batch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ae67127c725087db9ae5b7cd9d3eeba09eb28751",
+            "content": "sha256:7faa19b89767dae4026896932ac370f187529053629184e6037d22cd96eaa464",
+            "locator": {
+              "kind": "symbol",
+              "name": "flush_pending_lines"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ae67127c725087db9ae5b7cd9d3eeba09eb28751",
+            "content": "sha256:6d3619db8af6ca5f1cdd98fd338d70f488a0ae8e623b03e7239cdcc01ca65ff3",
+            "locator": {
+              "kind": "symbol",
+              "name": "closed_drain"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`prepare_drain_seat` and `drain_moved_retry` recover pending migrations, revalidate seat identity across unlocked rereads, and follow verified same-request retries once while converting concurrent `HeldSeatClosed` into closed drain outcomes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ae67127c725087db9ae5b7cd9d3eeba09eb28751",
+            "content": "sha256:d8ef8425c70e8771afd8807a4f67b52f0e201ce5d1a88024a1596b9d49e99802",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_drain_seat"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ae67127c725087db9ae5b7cd9d3eeba09eb28751",
+            "content": "sha256:380eaf4df9e4375bd85b257952252e8b636e83542f98d6f4969fb33f229a5f12",
+            "locator": {
+              "kind": "symbol",
+              "name": "drain_moved_retry"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`reconcile_unresolved_held_open`, `expire_held_open_claim`, `_host_proves_opening_delivered`, and `_is_cleanly_unopened` adopt host-proven seats, guard unproven live seats against auto-archival, preserve absent-retry ownership, and settle archived seats as `seat-lost`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ae67127c725087db9ae5b7cd9d3eeba09eb28751",
+            "content": "sha256:9284eea127d71609debe84eeb350a4b5ab9655fc7d769fff0908e48172f1f923",
+            "locator": {
+              "kind": "symbol",
+              "name": "reconcile_unresolved_held_open"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ae67127c725087db9ae5b7cd9d3eeba09eb28751",
+            "content": "sha256:ac3aee57010dd24ccf53179ecf51602b9f8f32f5af0443f83bc8b62a1e074b77",
+            "locator": {
+              "kind": "symbol",
+              "name": "expire_held_open_claim"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ae67127c725087db9ae5b7cd9d3eeba09eb28751",
+            "content": "sha256:461050725c36eb6c9b30c6b09d522ae7c4f6448065a4cb6bc1ab1a19a163dc10",
+            "locator": {
+              "kind": "symbol",
+              "name": "_host_proves_opening_delivered"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ae67127c725087db9ae5b7cd9d3eeba09eb28751",
+            "content": "sha256:d73fbd0db14589ea14ad969db98ac002648bd2fbfe5effc165a8b2dc157a3441",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_cleanly_unopened"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`reconcile_pending_ordinary_retry` reconciles crashed ordinary retries before stale attempt-1 replay, settling replaced predecessors before publication.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ae67127c725087db9ae5b7cd9d3eeba09eb28751",
+            "content": "sha256:e064cf3e755b6c88408046123711da3dbb5d2f2cf3a898a0f111bd3814e8167b",
+            "locator": {
+              "kind": "symbol",
+              "name": "reconcile_pending_ordinary_retry"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

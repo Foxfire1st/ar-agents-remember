@@ -19,6 +19,7 @@ Durable SQLite scheduling index for recipients whose waiting held messages carry
 - `next_attempt()` returns `MIN(next_attempt)` as a UTC `datetime` or `None` when empty.
 - `due_at(now)` returns all rows with `next_attempt <= now.timestamp()` ordered by `(next_attempt, agent)`.
 - `finish(entry, retry_at)` scopes its mutation to `WHERE agent=? AND generation=?`, deleting the row when `retry_at is None` and updating `next_attempt` when `retry_at` is set; an earlier generation can never delete or overwrite a newer scheduled generation for the same recipient.
+- `remove(agent_id)` returns immediately when `self.path` does not exist and otherwise executes `DELETE FROM due WHERE agent=?` under `_writer()` (gated by `require_durable_write_target`) to delete a superseded seat's reset row after migration schedules its successor.
 
 ## Boundaries
 
@@ -27,5 +28,7 @@ This module is a non-knowledge scheduling store explicitly allowed by the databa
 ## Evidence
 
 - `ResetTarget` and `ResetEntry` define the recipient reset scheduling target and generation-fenced entry shape. [1]
-- `HeldResetIndex` stores one row per waiting agent in `<coordination_root>/temp/held-resets.sqlite` indexed on `(next_attempt, agent)` and enforces `require_durable_write_target` before writes while reading in `?mode=ro` mode. [2]
+
+- `HeldResetIndex` stores one row per waiting agent in `<coordination_root>/temp/held-resets.sqlite` indexed on `(next_attempt, agent)`, enforces `require_durable_write_target` before writes (including `remove` for superseded seats), and reads in `?mode=ro` mode. [2]
+
 - `schedule` upserts with a new generation, `enroll` preserves existing live rows via `ON CONFLICT(agent) DO NOTHING`, `next_attempt` and `due_at` query due order, and `finish` fences deletes and retries by `(agent, generation)`. [3]

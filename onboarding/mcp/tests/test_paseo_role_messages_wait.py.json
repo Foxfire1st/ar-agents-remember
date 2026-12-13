@@ -1,0 +1,53 @@
+{
+  "path": "mcp/tests/test_paseo_role_messages_wait.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "f8220858f70d7a85bf0f4b2b591016060788a1ad",
+        "content": "sha256:07524ce2220ddf119057e06a8fb8aef1de711e02d2b2af484c6b87b916991a54",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleMessageWaitTests.test_the_results_and_refusals_are_exactly_the_named_ones"
+        }
+      },
+      "facet": "Pins exact RoleMessageStatus and RoleMessageRefusal literal sets including seat-lost.",
+      "id": "PRF-G8GZDV",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`RoleMessageWaitTests` asserts wait-slice turn outcomes, turn tracking across slices, timeout slicing up to 1800 s, and exact `RoleMessageStatus`/`RoleMessageRefusal` literals including `\"seat-lost\"`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f8220858f70d7a85bf0f4b2b591016060788a1ad",
+            "content": "sha256:4dcb0502e1552099db551344a722c213420e9a35344b1b3d6f6dc9b3dd97db43",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageWaitTests"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f8220858f70d7a85bf0f4b2b591016060788a1ad",
+            "content": "sha256:07524ce2220ddf119057e06a8fb8aef1de711e02d2b2af484c6b87b916991a54",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_results_and_refusals_are_exactly_the_named_ones"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

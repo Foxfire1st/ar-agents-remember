@@ -5,7 +5,7 @@
     ],
     "justification": "Durable discovery, immutable replay identity, FIFO partition choice and bounded rotating receipt walks jointly preserve deliverability through interruption; no one member alone promises that ordered recovery under the host size limit."
   },
-  "guarantee": "An admitted native held FIFO batch remains discoverable across receipt-counter and delivery-record interruptions, retains immutable replay identities, and reaches the host in the fewest complete-message parts under its stable size limit, without building a whole-fleet receipt-path census.",
+  "guarantee": "An admitted native held FIFO batch stays discoverable across counter, delivery-record, opening-commit, and retried-seat store-migration crashes via receipt-first heldStoreMigration (resuming ahead of admission, withdrawal, drain, and settlement without losing waiting rows or stranding old stores), keeps immutable replay IDs, partitions cleanly under the host size limit, and drains via stamp-guarded queue retention and bounded rotation without a whole-fleet census.",
   "id": "FAM-S140B6",
   "members": [
     "INV-ATA2Z7",
@@ -21,7 +21,7 @@
     "leaf": "260928-MIK-L100",
     "task": "260928-MIK"
   },
-  "revision": 3,
+  "revision": 4,
   "routes": [
     "mcp/src/agents_remember/cli",
     "mcp/src/agents_remember/controlplane",
@@ -30,14 +30,14 @@
   "schema": "ar-family/v1",
   "title": "Native held delivery preserves order through recovery and bounded rotation",
   "writer": {
-    "at": "2026-11-25T17:49:01+01:00",
+    "at": "2026-12-13T03:19:45+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L35",
+    "leaf": "261112-BUG-L91",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "c57c6add-929a-55e6-aafd-7ff4a1800a9c",
+    "seat": "6177f477-c168-5c09-ac0c-28063cbef86c",
     "task": "261112-BUG"
   }
 }

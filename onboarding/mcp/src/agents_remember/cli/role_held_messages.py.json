@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-        "content": "sha256:0f56026d2282c75995fe899363cb20f80788dd3465a7a674607e4a232dbe8602",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+        "content": "sha256:dde593f00a30a3f9806d0c85d328a8399b25f3e3cf7683fda0048a7a7c1b4b93",
         "locator": {
           "kind": "symbol",
           "name": "_sweep_receipt"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-        "content": "sha256:a5e592ddd5718311391209f72d34b54ed7c579ae91e2667ccf4796e59366d9e3",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+        "content": "sha256:adec7ffc30ca127edc339cd9c2e05d30f08b1fb962810fea251da87b217e6612",
         "locator": {
           "kind": "symbol",
           "name": "apply_drain_to_receipt"
@@ -34,12 +34,12 @@
         "handoffEntry": "BUG-R35@v1 §2",
         "leaf": "261112-BUG-L35"
       },
-      "rationale": "Catches (ValueError, HTTPException) on _read_receipt(path) and locked open_held_store(ref) while preserving HeldSeatClosed as a silent False return, logging one warning naming the path and returning False without aborting the sweep.",
+      "rationale": "Catches (ValueError, HTTPException) on _read_receipt(path) and locked open_held_store(ref) with one warning naming the path, and on HeldSeatClosed logs one warning whenever result.get('ended') is non-empty before returning False without aborting the sweep.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
         "content": "sha256:b32993d54b51d3cdbe19363a305d9c116177bee4877055ddc0c37a6a4a187c62",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-        "content": "sha256:eb280fb438737f80f512e6673551d06abef185c4477bc26bada04d554f76014e",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+        "content": "sha256:7b0666d0444a8d98615d4dbfaee57996f4c4ea0c59ef14f0ab7ac6910c02fef8",
         "locator": {
           "kind": "symbol",
           "name": "_receipt_needs_drain"
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
         "content": "sha256:4269ed2908d9e8293520577a72ea58c6719d0cc274f0d39673a7fecae5055459",
         "locator": {
           "kind": "symbol",
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-        "content": "sha256:b0c9186b5ac774f445e4639747697e77c4cc206369a28574b28b1fa0d2bb76ec",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+        "content": "sha256:dcff97b671c2a0fbc360a0df6d520101d481b2472fb49f442364cc06048338a1",
         "locator": {
           "kind": "symbol",
           "name": "_deliver_waiting"
@@ -111,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-        "content": "sha256:633c8c08df3553407d329b91fbcb568e13ac557d18a253948f535c308b51daca",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+        "content": "sha256:0d370b9b07bcb658eca2d65babf100e0d4fbe646a85aa0b753d116e37f852030",
         "locator": {
           "kind": "symbol",
           "name": "deliver_ended_turns"
@@ -129,8 +129,8 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-        "content": "sha256:be36eeec00a29b655c98c3ea7b5b416b1a5d573e3260c110052c0029ba358180",
+        "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+        "content": "sha256:92f2fbec37d419d3319d1b87d144859cf66698ebadb2f263dcebd62a5dc6e521",
         "locator": {
           "kind": "file"
         }
@@ -146,7 +146,7 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
         "content": "sha256:fbe1cc81eef38665b89207617e8c19ad55fc8d233d4d4a9f9656a0c2c881a4ae",
         "locator": {
           "kind": "symbol",
@@ -164,25 +164,7 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-        "content": "sha256:f7a6652318bdd89d79a3dbcf5399d17639d1bbdc7aae785d97992a96869ad9d4",
-        "locator": {
-          "kind": "symbol",
-          "name": "_claim_batch"
-        }
-      },
-      "id": "RLZ-D3TNNK",
-      "invariant": "INV-PJA167",
-      "origin": {
-        "handoffEntry": "L100-R100-4b-immutable-id",
-        "leaf": "260928-MIK-L100"
-      },
-      "rationale": "The stale-claim branch returns the stored claim unchanged instead of recomputing it from survivors, so the resend keeps its id.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
         "content": "sha256:077454d067fb511e7267e0600ded9210c8a8f6f3cabee4b5175d6a33328eef5f",
         "locator": {
           "kind": "symbol",
@@ -200,7 +182,7 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
         "content": "sha256:8eec25d18387148541c8897194b740b6cbbd476cb64885562105774a07c4b91d",
         "locator": {
           "kind": "symbol",
@@ -218,8 +200,8 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-        "content": "sha256:f9ee6451eead98f3bcde072fbeccd959f7dd6d1679021dae0b96a779499ffe83",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+        "content": "sha256:090d9e61de482bd47372ff094de905f38403635ee09cbf1adae8a9c209a5018c",
         "locator": {
           "kind": "symbol",
           "name": "sweep_held_messages"
@@ -236,7 +218,7 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
         "content": "sha256:4845c33612afdcf567b29abb3cbfb94a49644f580dd5ce967178cba1148d4f34",
         "locator": {
           "end": 30,
@@ -255,7 +237,25 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+        "content": "sha256:04a97c26f84dd02b0ccca8707888d42def1feeda4dfa3086cbea6f76cd3e3f92",
+        "locator": {
+          "kind": "symbol",
+          "name": "_maybe_forget_held_receipt"
+        }
+      },
+      "id": "RLZ-JJWPP4",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Retains queued receipts with remaining survivors or late concurrent admissions using stamp-checked forget_held_receipt without nested locks.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
         "content": "sha256:14fe910ca3c8ef9a7f152d5f4b8271fb6f9e5bc69855a148917f3352da021dd4",
         "locator": {
           "kind": "symbol",
@@ -273,7 +273,7 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
         "content": "sha256:9d7490d94cc40499bf7ebdc95704f0abf096c6be2fd2f44bf456c10707e7e9af",
         "locator": {
           "kind": "symbol",
@@ -291,8 +291,26 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-        "content": "sha256:8ba78a4967372d923533311c7fd640b2b9169eeeea11916b4585d59ec5f12e8b",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+        "content": "sha256:8055cfc9c03cea8d03d7d6ab55539f588c65e4231eacf550773d6ed1af0434a8",
+        "locator": {
+          "kind": "symbol",
+          "name": "_recipient_gone"
+        }
+      },
+      "id": "RLZ-M851M4",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Flushes earlier delivered multi-part rows before settling remaining waiting rows when the recipient becomes archived or gone mid-drain.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+        "content": "sha256:c539236032322492374f2b7e17952dc1df5c22015cf49a754016529e54edfae6",
         "locator": {
           "kind": "symbol",
           "name": "_apply_drain_result"
@@ -309,8 +327,8 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-        "content": "sha256:f9ee6451eead98f3bcde072fbeccd959f7dd6d1679021dae0b96a779499ffe83",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+        "content": "sha256:090d9e61de482bd47372ff094de905f38403635ee09cbf1adae8a9c209a5018c",
         "locator": {
           "kind": "symbol",
           "name": "sweep_held_messages"
@@ -327,7 +345,7 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
         "content": "sha256:38bc33280ed884a17b5127965c72fd643583fd316437859f9979da9e61f08ab5",
         "locator": {
           "kind": "symbol",
@@ -345,8 +363,8 @@
     },
     {
       "anchor": {
-        "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-        "content": "sha256:fcde7137e7db205cfbe255b6fb8f99ea44a285543dcafd878d283bfc97434ccd",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+        "content": "sha256:4a239820f3bb4d01cd668c7d36a62e463d36b5c7660fbb58d884c1c63612f49a",
         "locator": {
           "kind": "symbol",
           "name": "_readable_queued_receipt"
@@ -364,14 +382,26 @@
   ],
   "references": {
     "1": {
-      "note": "Admission appends under the store lock and refuses overflow without dropping text.",
+      "note": "Admission appends under the store lock and refuses overflow without dropping text; drain, sweep, and apply routines coordinate with `role_held_reconcile` and `role_held_migration`.",
       "targets": [
         {
           "anchor": {
-            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-            "content": "sha256:be36eeec00a29b655c98c3ea7b5b416b1a5d573e3260c110052c0029ba358180",
+            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "content": "sha256:dcff97b671c2a0fbc360a0df6d520101d481b2472fb49f442364cc06048338a1",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_deliver_waiting"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "content": "sha256:04a97c26f84dd02b0ccca8707888d42def1feeda4dfa3086cbea6f76cd3e3f92",
+            "locator": {
+              "kind": "symbol",
+              "name": "_maybe_forget_held_receipt"
             }
           },
           "kind": "code"
@@ -379,12 +409,12 @@
       ]
     },
     "2": {
-      "note": "A drain delegates claim/readiness checks (bypassing host reads for deferred held receipts) and whole-first FIFO delivery.",
+      "note": "`drain_held` prepares the seat via `prepare_drain_seat`, follows verified same-request retry moves once via `drain_moved_retry`, checks readiness (bypassing host reads for deferred held receipts), and runs whole-first FIFO delivery.",
       "targets": [
         {
           "anchor": {
-            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-            "content": "sha256:21676360ad67c0445765ab6c339a371ca06fbbb06fa3c93b9cd1bc675825edc2",
+            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "content": "sha256:31d6a17c01f0f9a79634ee3b316f52b86e83100943daa18e366e2e77aafec5bf",
             "locator": {
               "kind": "symbol",
               "name": "drain_held"
@@ -395,12 +425,12 @@
       ]
     },
     "3": {
-      "note": "Terminal lines are published separately from ended text and retain failure state.\n\nAnchor: `apply_drain_to_receipt` `_apply_drain_result`",
+      "note": "`apply_drain_to_receipt` short-circuits `appliedToReceipt: True`, publishes terminal lines separately from ended text, warns on `HeldSeatClosed` when ended rows exist, and retains failure state.",
       "targets": [
         {
           "anchor": {
-            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-            "content": "sha256:a5e592ddd5718311391209f72d34b54ed7c579ae91e2667ccf4796e59366d9e3",
+            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "content": "sha256:adec7ffc30ca127edc339cd9c2e05d30f08b1fb962810fea251da87b217e6612",
             "locator": {
               "kind": "symbol",
               "name": "apply_drain_to_receipt"
@@ -411,15 +441,26 @@
       ]
     },
     "4": {
-      "note": "Yielded receipt paths, reads and drains are capped; each directory stays open as a live filesystem-order scan. Delivery root discovery is synchronous and retains one walk per discovered root, without the attention reader's sixty-four-folder cap.",
+      "note": "`sweep_held_messages` and `deliver_ended_turns` cap receipt reads/drains, check `has_pending_migration` in `_receipt_needs_drain`, and retain receipts with remaining waits or late admissions via `_maybe_forget_held_receipt`.",
       "targets": [
         {
           "anchor": {
-            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-            "content": "sha256:f9ee6451eead98f3bcde072fbeccd959f7dd6d1679021dae0b96a779499ffe83",
+            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "content": "sha256:090d9e61de482bd47372ff094de905f38403635ee09cbf1adae8a9c209a5018c",
             "locator": {
               "kind": "symbol",
               "name": "sweep_held_messages"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "content": "sha256:7b0666d0444a8d98615d4dbfaee57996f4c4ea0c59ef14f0ab7ac6910c02fef8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_receipt_needs_drain"
             }
           },
           "kind": "code"
@@ -427,14 +468,15 @@
       ]
     },
     "5": {
-      "note": "`role_held_opening.open_held_seat` (delegated from `_open_held_seat`) runs handover restoration (`cannot-open` on `ValueError`) and `prepare_held_opening_batch` (`open-failed` on `AgenticSettingsError`/`OSError`/`ValueError`) before host launch, releasing the claim and preserving waiting messages on failure.\n\nAnchor: `open_held_seat`",
+      "note": "`role_held_opening.open_held_seat` restores handover artifacts, prepares bounded batches, persists `pendingRetryAgentId` before retry, commits via `commit_held_seat_opening` plus unlocked post-work, and expires claims on unanswered/fenced outcomes.",
       "targets": [
         {
           "anchor": {
-            "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
-            "content": "sha256:8f7e4fdd0ab18cb5c317c021e276904c68934ca9f37b148a22a34c5677c54799",
+            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "content": "sha256:2737e1daeb331ced4e9b9c3ef0225bf72e986ddf08e814ee6e57742ee1bd90ac",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "open_held_seat"
             },
             "path": "mcp/src/agents_remember/cli/role_held_opening.py"
           },
@@ -443,8 +485,32 @@
       ]
     },
     "6": {
-      "note": "Held-seat opening checks frozen details and restores or verifies recorded handover/opening artifact files before composing its message.\n\nAnchor: `open_held_seat`; `_restore_launch_handover`",
+      "note": "Held-seat opening checks frozen details and restores or verifies recorded handover/opening artifact files before composing its message.",
       "targets": [
+        {
+          "anchor": {
+            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "content": "sha256:2737e1daeb331ced4e9b9c3ef0225bf72e986ddf08e814ee6e57742ee1bd90ac",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2e733bd0c01810c18f94bafb02b430752c590c0b",
+            "content": "sha256:18760d895b6427fabb1e0eb90793b5aa8e3c099e267fec400ebb6281cad5c315",
+            "locator": {
+              "kind": "symbol",
+              "name": "_restore_launch_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "kind": "code"
+        },
         {
           "anchor": {
             "blob": "4a2b44cfec79480593fdbf45c5a08f224c4fb1db",
@@ -455,28 +521,6 @@
               "start": 54
             },
             "path": "mcp/src/agents_remember/cli/role_handover_restore.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "317fad43e2a3588fc6a194bc2967c6956941f147",
-            "content": "sha256:8f7e4fdd0ab18cb5c317c021e276904c68934ca9f37b148a22a34c5677c54799",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "85fc48cdd3cfc487ac20934006eaacd1ba5d62ee",
-            "content": "sha256:418c32ad553f24b09e1d7e6ed1f78f2a397cb497776090a023ce41731f237736",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
           },
           "kind": "code"
         }

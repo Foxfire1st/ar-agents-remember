@@ -255,12 +255,12 @@
         },
         {
           "anchor": {
-            "blob": "3f1d0afd929b55dca05900fa81bacab5855c8fb8",
-            "content": "sha256:54c2ed34e7711807915d44351a0feaa926337ac06a557cd4de60ae2e0b2379d0",
+            "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
+            "content": "sha256:daef90c0f9d06e08dccd06b9464e4472cf8402ecaafe4e26473a29ed6c09607f",
             "locator": {
-              "end": 476,
+              "end": 440,
               "kind": "line_range",
-              "start": 433
+              "start": 391
             },
             "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
           },
@@ -268,8 +268,8 @@
         },
         {
           "anchor": {
-            "blob": "62ddc6a89f3db5fa8fc8924d81489360224fbec6",
-            "content": "sha256:aac1183591308839df9c20036d6b147c1179c5539a8aadb35e4d1630b54763fd",
+            "blob": "7aebb8068103b437e95012f7d30907958c4e9707",
+            "content": "sha256:aa0fbb1d60d60a190a1d7162be448e1e5fc9efc5ab6ac594a4ad8d31b04acbd8",
             "locator": {
               "end": 449,
               "kind": "line_range",
@@ -281,12 +281,12 @@
         },
         {
           "anchor": {
-            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-            "content": "sha256:a5ff0faa4d1e9ac831a5037b1778e436dddbb09d87afa78fb5783a0bd2e660bf",
+            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "content": "sha256:31d6a17c01f0f9a79634ee3b316f52b86e83100943daa18e366e2e77aafec5bf",
             "locator": {
-              "end": 227,
+              "end": 208,
               "kind": "line_range",
-              "start": 163
+              "start": 173
             },
             "path": "mcp/src/agents_remember/cli/role_held_messages.py"
           },
@@ -294,12 +294,12 @@
         },
         {
           "anchor": {
-            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-            "content": "sha256:81f97e57685de9eb75e67c3a5c5d80967448ab3ba2385f683be825e723555e4b",
+            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "content": "sha256:60baef33d2199b544549317292d701a36de6cde95fbaaf23dec9ae6576caa338",
             "locator": {
               "end": 412,
               "kind": "line_range",
-              "start": 289
+              "start": 282
             },
             "path": "mcp/src/agents_remember/cli/role_held_messages.py"
           },
@@ -320,12 +320,12 @@
         },
         {
           "anchor": {
-            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-            "content": "sha256:f9ee6451eead98f3bcde072fbeccd959f7dd6d1679021dae0b96a779499ffe83",
+            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "content": "sha256:b58660a74bd0fb1a36afac1e8a9222be4b37f80185a5dd65ce7c85a80513ab48",
             "locator": {
-              "end": 915,
+              "end": 909,
               "kind": "line_range",
-              "start": 865
+              "start": 870
             },
             "path": "mcp/src/agents_remember/cli/role_held_messages.py"
           },
@@ -333,12 +333,12 @@
         },
         {
           "anchor": {
-            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
-            "content": "sha256:633c8c08df3553407d329b91fbcb568e13ac557d18a253948f535c308b51daca",
+            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "content": "sha256:7b0666d0444a8d98615d4dbfaee57996f4c4ea0c59ef14f0ab7ac6910c02fef8",
             "locator": {
-              "end": 958,
+              "end": 961,
               "kind": "line_range",
-              "start": 932
+              "start": 944
             },
             "path": "mcp/src/agents_remember/cli/role_held_messages.py"
           },

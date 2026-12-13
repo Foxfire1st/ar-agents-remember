@@ -14,10 +14,4 @@ Receipt identity construction is shared with dashboard registry recovery. Runtim
 
 ## Evidence
 
-
-
-
-
-
-
 - Publish receipt-bound role identity before native start or resume can emit its first event. [1]

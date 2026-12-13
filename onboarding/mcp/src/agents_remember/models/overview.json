@@ -3208,7 +3208,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:d9a14ac5dd62d11e49476cf560c4a158e7ef62b379bb4021024628b393859282",
             "locator": {
               "kind": "symbol",
@@ -3220,7 +3220,7 @@
         },
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:d713c70b57df0d3d731a4ac2cf01db1d3d17c4341ef77717a4cffc96c04220a8",
             "locator": {
               "end": 48,
@@ -3238,7 +3238,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:93646618e32c968257ef1f5ffe4afbd82e81bbd477a1c10daaad783096376da8",
             "locator": {
               "kind": "symbol",
@@ -3250,10 +3250,10 @@
         },
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
-            "content": "sha256:4510518ed2d213765f531963986962b842068a15215bddc435c612f43bfb1c6b",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+            "content": "sha256:cee4cd805905a9ce94ffd56c6bd747cb0842dc797afd9ebc4a05a8cb3a7dd284",
             "locator": {
-              "end": 151,
+              "end": 148,
               "kind": "line_range",
               "start": 88
             },
@@ -3263,8 +3263,8 @@
         },
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
-            "content": "sha256:05d14f669edab705405b43dd97ce627ca155eb9bd36d73567ab347fb0c41d8bc",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+            "content": "sha256:450e8934af5530849e3eda996b40610bbbe40b19589afb2fb75a3b36760b64f1",
             "locator": {
               "kind": "file"
             },
@@ -3279,7 +3279,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:d8cf25c4d5d943b133633b058cff0281c67b32bc03523fccb03c16d167000a21",
             "locator": {
               "kind": "symbol",
@@ -4596,7 +4596,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:d8cf25c4d5d943b133633b058cff0281c67b32bc03523fccb03c16d167000a21",
             "locator": {
               "kind": "symbol",
@@ -4934,12 +4934,12 @@
         },
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:2b865da3b67a81a25a5a35362e0879e240fc54ecc6aff7baa6c900e33d1a98d3",
             "locator": {
-              "end": 180,
+              "end": 179,
               "kind": "line_range",
-              "start": 164
+              "start": 163
             },
             "path": "mcp/src/agents_remember/models/role_agents.py"
           },
@@ -5070,7 +5070,7 @@
         }
       ]
     },
-    "351": {
+    "352": {
       "note": "`models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies, profile configs importing all five single-owned kernel defaults (`max_context` required, `reuse_session=True`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult`, and run telemetry records.\n\nAnchor: `HostSeatProfileConfig`; `OpenAICompatProfileConfig`; `LLMCallRequest`; `LLMCallResult`; `PipelineRunSummary`",
       "targets": [
         {

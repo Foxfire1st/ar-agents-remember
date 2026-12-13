@@ -964,11 +964,11 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - **The pane that reads the partition instead of recomputing it, with every count scoped or reasoned.** [420]
 - **Historical source-bound reference account, not an operative override:** The one observation both the review's inventory and the comparison's expansion read, with the two Git questions it asks. [432]
 
-- `HostSeatBackend` enforces `HostPort`-only access, verified `serverExclusion`, idle `prompt=None` launch in one fixed owner-checked `0o700` reusable folder (`ensure_scratch_root`), bounded `read_turn` slices via `await_turn` (`later_turn` classification), `reuse_session=True` prefix dedup and proactive pre-turn rotation, exclusive `0o600` per-seat prompt files with `>24h` sweep, and per-seat prompt-file cleanup plus seat archival on every exit. [549]
+- `HostSeatBackend` enforces `HostPort`-only access, verified `serverExclusion`, idle `prompt=None` launch in one fixed owner-checked `0o700` reusable folder (`ensure_scratch_root`), bounded `read_turn` slices via `await_turn` (`later_turn` classification), `reuse_session=True` prefix dedup and proactive pre-turn rotation, exclusive `0o600` per-seat prompt files with `>24h` sweep, and per-seat prompt-file cleanup plus seat archival on every exit. [553]
 
 
-- `OpenAICompatBackend`, `extract_json`, `compute_prompt_budget`, `check_request_budget`, and `build_backend` implement the local-AI HTTP plugin, strict-first depth-0 JSON extraction, fail-closed prompt budgeting, and profile-to-backend factory. [546]
+- `OpenAICompatBackend`, `extract_json`, `compute_prompt_budget`, `check_request_budget`, and `build_backend` implement the local-AI HTTP plugin, strict-first depth-0 JSON extraction, fail-closed prompt budgeting, and profile-to-backend factory. [550]
 
-- `InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with structured MQC extraction, unconditionally closing backends and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, `hostSeat`) in `_finalize_run`. [547]
+- `InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with structured MQC extraction, unconditionally closing backends and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, `hostSeat`) in `_finalize_run`. [551]
 
-- `card_editor`, `assembler`, `alignments`, `batching`, and `stage1_cards`..`stage3_publish` delegate parsing/validation to AR's canonical rules and enforce whole-card heading-range edits, dual-bound coarse batching, quote grounding, multi-round flip blocking, canonical `stands_on_patch` sanitization, and transactional MQC repair. [548]
+- `card_editor`, `assembler`, `alignments`, `batching`, and `stage1_cards`..`stage3_publish` delegate parsing/validation to AR's canonical rules and enforce whole-card heading-range edits, dual-bound coarse batching, quote grounding, multi-round flip blocking, canonical `stands_on_patch` sanitization, and transactional MQC repair. [552]

@@ -762,12 +762,12 @@
         },
         {
           "anchor": {
-            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
+            "blob": "f4670bcd7fec977ad270df7c6461edb97be7a37c",
             "content": "sha256:24f5dbcc08c40cc834391fb6fee5739797a94a0c75a18be29a055878d7fdf199",
             "locator": {
-              "end": 360,
+              "end": 364,
               "kind": "line_range",
-              "start": 352
+              "start": 356
             },
             "path": "mcp/tests/paseo_launch_test_support.py"
           },

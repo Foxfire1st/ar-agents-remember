@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "a859c1d6aff2fde3e0c03f1c2815ce08937811e0",
-    "commit": "f5d68b26b8b287434c2022cd3317b7c1aa4c581d",
+    "codeTree": "35cc5d6d6319b0f386e2a6fa3e6334921013a50d",
+    "commit": "abe8c9b51eb795869de5009cd06919ecfdc8fea8",
     "role": "curator",
-    "statement": "Verified docs/design/python-evidence-system.md remains accurate after registering test_curator_pipeline_routing.py and its three shared-support modules in the evidence catalogs.",
-    "task": "261210-GCP-L4",
-    "uncommitted": true
+    "statement": "Resolved crossing-2 for docs/design/python-evidence-system.md against merged code abe8c9b51eb7 (tree 35cc5d6d6319): combined 261210-GCP-L1..L4 (guided-pipeline suites and shared-support modules) and 261112-BUG-L91 (4 held-store retry/wait suites) additive catalog registrations preserve all evidence-system lanes, lifecycle rules, and selection contracts.",
+    "task": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+    "uncommitted": false
   },
   "document": "docs/design/python-evidence-system.md",
   "id": "DPD-ZMQ523",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 49,
+  "revision": 50,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "b91f5c1a5979a51d0dca80644cad242ee520918a",
+      "blob": "3c50bf9543b01087d45447603aa0086a76fd4cd4",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "c46fae868b896cfcbc0bf42641b4b79520c163b1",
+      "blob": "d7743aaab6811f0c1b36f148f42db75e80924938",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-13T00:14:41+01:00",
+    "at": "2026-12-13T17:07:39+01:00",
     "by": "agent",
+    "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121204-0001-4000-8000-261212000003",
+    "seat": "26121315-0002-4000-8000-261210000001",
     "task": "261210-GCP"
   }
 }

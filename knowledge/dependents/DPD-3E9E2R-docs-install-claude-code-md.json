@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
-    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
+    "codeTree": "35cc5d6d6319b0f386e2a6fa3e6334921013a50d",
+    "commit": "abe8c9b51eb795869de5009cd06919ecfdc8fea8",
     "role": "curator",
-    "statement": "Verified docs/install/claude-code.md at candidate tree b0a9c5e7: L1 changes in mcp/src/agents_remember/application/agent_binding.py, mcp/src/agents_remember/cli/paseo_launch.py, mcp/src/agents_remember/kernel/_agentic_settings_core.py, mcp/src/agents_remember/kernel/agentic_settings.py (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
-    "task": "261210-GCP-L1",
-    "uncommitted": true
+    "statement": "Resolved crossing-2 for docs/install/claude-code.md against merged code abe8c9b51eb7 (tree 35cc5d6d6319): combined 261210-GCP-L1 (agent_binding/paseo_launch serverExclusion & settings) and 261112-BUG-L91 (opening_first_message_id/adopted_execution helpers) leave Claude Code install steps, permission modes, mcp__agents-remember exclusion, and model_not_offered behavior accurate; pre-base deferral DFR-0PG761 remains open.",
+    "task": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+    "uncommitted": false
   },
   "deferrals": [
     {
@@ -32,16 +32,16 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 24,
+  "revision": 25,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+      "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
+      "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
@@ -61,12 +61,12 @@
       "path": "mcp/src/agents_remember/application/caller_harness.py"
     },
     {
-      "blob": "6ba6c37faa5d2a7804380148c4cf5a3d851febc2",
+      "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
     {
-      "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+      "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-12T10:40:25+01:00",
+    "at": "2026-12-13T17:07:39+01:00",
     "by": "agent",
+    "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121203-0001-4000-8000-261212000002",
+    "seat": "26121315-0002-4000-8000-261210000001",
     "task": "261210-GCP"
   }
 }

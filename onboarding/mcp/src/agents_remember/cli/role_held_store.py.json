@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
+        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "content": "sha256:a722483d3a55478354ca0689ac1a3c62cd65247b67db440aefca9dfd122eb4a9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_settle"
+        }
+      },
+      "id": "RLZ-0PVWRC",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Routes closing seats with open heldStoreMigration through settle_pending_migration_locked and clears MIGRATION only after durable closure persistence.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
         "content": "sha256:cff092aa000362fb3fdcd3becf62c5f48a756c509d8007f4bc18f15d24e2c010",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
+        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
         "content": "sha256:053f8bc231535bc49f915e05529f3b86fc7eb8e4a30a8433900f333e27d546b1",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
+        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "content": "sha256:10a25f07a6af0fc02439aae57b43bae4bb698e5f569870dba67852c54eedf783",
+        "locator": {
+          "kind": "symbol",
+          "name": "preview_held_store_reconciliation"
+        }
+      },
+      "id": "RLZ-269QEM",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Validates effective held-store migration operands non-mutatingly via preview_effective_store before reconciliation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
         "content": "sha256:8c7353e82783a46ea7592ba015bdbeda6655f7a1091ee6377ddd87bce135d445",
         "locator": {
           "kind": "symbol",
@@ -57,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
-        "content": "sha256:af727706768a3fcf37e2a6aa2b0f72e54f91abc38a3caa8ddb44a263763db3cb",
+        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "content": "sha256:52941dc44ef3fb6c910e409d6238e20a33d557615a4d3c679b3f0312effb2fc8",
         "locator": {
           "kind": "symbol",
           "name": "open_held_store"
@@ -75,8 +111,26 @@
     },
     {
       "anchor": {
-        "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
-        "content": "sha256:693557f736f9dda1be1d000249c7c703fb21dbb579c37a9e0d152a5524e0380e",
+        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "content": "sha256:7f183187a6a1f38767a00f8d263f18e4924b2fa37d56302de7c856d481a256c3",
+        "locator": {
+          "kind": "symbol",
+          "name": "preview_held_store_settlement"
+        }
+      },
+      "id": "RLZ-9JAGAX",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Validates effective held-store migration operands non-mutatingly via preview_effective_store before leaf archive settlement.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "content": "sha256:f06530f51cf4ad530342ebe0096ca3205d7f2f3ccdc419b768bf68e24a696ee5",
         "locator": {
           "kind": "symbol",
           "name": "begin_held_generation"
@@ -93,8 +147,8 @@
     },
     {
       "anchor": {
-        "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
-        "content": "sha256:af727706768a3fcf37e2a6aa2b0f72e54f91abc38a3caa8ddb44a263763db3cb",
+        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "content": "sha256:52941dc44ef3fb6c910e409d6238e20a33d557615a4d3c679b3f0312effb2fc8",
         "locator": {
           "kind": "symbol",
           "name": "open_held_store"
@@ -111,8 +165,8 @@
     },
     {
       "anchor": {
-        "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
-        "content": "sha256:0aba34b3a107bda87124468877e1188ceab55010aeec3b2f7db741dd8a79efc3",
+        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "content": "sha256:f9c41a5f38ac99f161b82b3d287f37fcea8ee7ba1e1511f0e2370b545497ea80",
         "locator": {
           "kind": "symbol",
           "name": "_is_same_request_binding_retry"
@@ -129,7 +183,7 @@
     },
     {
       "anchor": {
-        "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
+        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
         "content": "sha256:7f6605cb0e83cc8027d72a1ef893382d3915c3c0fde658535f1b5b0a2c03a9b2",
         "locator": {
           "kind": "symbol",
@@ -144,16 +198,34 @@
       },
       "rationale": "Reads the durable closure marks for the exact generation.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "content": "sha256:52941dc44ef3fb6c910e409d6238e20a33d557615a4d3c679b3f0312effb2fc8",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_held_store"
+        }
+      },
+      "id": "RLZ-PF769M",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Completes any pending heldStoreMigration file work under the receipt lock ahead of admission, withdrawal, or drain access.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`open_held_store` acquires the receipt lock, verifies exact live seat identity and generation via `_current`, and refuses closed receipts or absent workspaces with `HeldSeatClosed`.",
+      "note": "`open_held_store` acquires the receipt lock, verifies exact live seat identity and generation via `_current`, finishes any pending migration file work ahead of store access, and refuses closed receipts or absent workspaces with `HeldSeatClosed`.",
       "targets": [
         {
           "anchor": {
-            "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
-            "content": "sha256:af727706768a3fcf37e2a6aa2b0f72e54f91abc38a3caa8ddb44a263763db3cb",
+            "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+            "content": "sha256:52941dc44ef3fb6c910e409d6238e20a33d557615a4d3c679b3f0312effb2fc8",
             "locator": {
               "kind": "symbol",
               "name": "open_held_store"
@@ -168,7 +240,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
+            "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
             "content": "sha256:cff092aa000362fb3fdcd3becf62c5f48a756c509d8007f4bc18f15d24e2c010",
             "locator": {
               "kind": "symbol",
@@ -180,12 +252,12 @@
       ]
     },
     "3": {
-      "note": "`_settle` validates store paths, merges `pendingLines`, writes `heldStoreClosures` and `heldWaiting: 0` to the receipt, and unlinks the store file only after durable receipt publication.",
+      "note": "`_settle` delegates open migrations to `settle_pending_migration_locked`, validates store paths, merges `pendingLines`, writes `heldStoreClosures` and `heldWaiting: 0` while stripping `MIGRATION`, and unlinks the store file only after durable receipt publication.",
       "targets": [
         {
           "anchor": {
-            "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
-            "content": "sha256:c1107178c055d83f9dda19f3f07b6026ecb78ece34f2495756df1aec903f285d",
+            "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+            "content": "sha256:a722483d3a55478354ca0689ac1a3c62cd65247b67db440aefca9dfd122eb4a9",
             "locator": {
               "kind": "symbol",
               "name": "_settle"
@@ -196,12 +268,12 @@
       ]
     },
     "4": {
-      "note": "`begin_held_generation` restricts restarts to non-explicitly-retired, non-closing `stopped`/`rejected` seats, settles the prior generation, increments `heldStoreGeneration`, clears host-archive `retiredBy`/`retireReason`, and writes with `prior_generation` checking.",
+      "note": "`begin_held_generation` restricts restarts to non-explicitly-retired, non-closing `stopped`/`rejected` seats, settles the prior generation, increments `heldStoreGeneration`, clears host-archive `retiredBy`/`retireReason` and `pendingRetry*` fields, and writes with `prior_generation` checking.",
       "targets": [
         {
           "anchor": {
-            "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
-            "content": "sha256:693557f736f9dda1be1d000249c7c703fb21dbb579c37a9e0d152a5524e0380e",
+            "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+            "content": "sha256:f06530f51cf4ad530342ebe0096ca3205d7f2f3ccdc419b768bf68e24a696ee5",
             "locator": {
               "kind": "symbol",
               "name": "begin_held_generation"

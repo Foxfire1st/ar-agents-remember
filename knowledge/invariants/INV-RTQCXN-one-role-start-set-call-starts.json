@@ -1,16 +1,20 @@
 {
   "admission": {
     "criteria": [
-      "guarded_by_test"
+      "guarded_by_test",
+      "spans_locations",
+      "family_guarantee"
     ],
-    "justification": "The recorded behavioral fixture assertions guard this obligation; the proof facets distinguish their limited fixture behavior from real-host or full-final acceptance."
+    "justification": "Realized across deferred reservation, single-lock opening commit, unresolved-open reconciliation, host execution adoption, and wire refusal models, guarded by hermetic retry/crash tests, and required for the deferred held-seat lifecycle family guarantee."
   },
-  "applicability": "One owning Manager's leaf-set start, deferred held-seat reservation, replacing held starts, and receipt-bound first-message held-seat opening (MIK-R100 rule 2 as revised by D1045 / BUG-R58@v2).",
+  "applicability": "One owning Manager's leaf-set start, deferred held-seat reservation, replacing held starts, and receipt-bound first-message held-seat opening including binding-confirmation retries and unresolved-open crash reconciliation.",
   "conditions": [
     "The set request derives stable per-role seat request identities and retries partial creation without duplicating seats.",
     "Optional Reviewer work opens Reviewer on the host immediately; ordinary Paseo-hosted held preparation reserves Reviewer (and Paseo-hosted Curator on ordinary leaves; only Reviewer alongside open Consolidator on consolidation leaves carrying consolidationList) on disk with status=held, hostAgentExists=false, execution={}, handover on disk, and stored replayRequest without calling host agent-create.",
     "A replacing held start archives a live predecessor immediately and checks finish_replacing_predecessor before reserving the new seat; any archive or settlement-write failure publishes status=unknown with pendingArchiveAgentId debt and reserves nothing.",
     "Unretired, non-closing deferred held seats are treated as live occupants by seat readers and occupancy reconciliation without host reads, and Paseo-hosted held seats open on first role_message using the stored replayRequest verbatim.",
+    "Opening keeps heldOpenPending and deliveryClaim fenced across host I/O, persists pendingRetryAgentId under the receipt lock before attempt 2 (refusing conflicting overwrites via PendingRetryOverwriteError), commits atomically via commit_held_seat_opening, and refuses lost openings explicitly as RoleMessageRefusal='seat-lost'.",
+    "Unresolved held-seat openings (heldOpenPending or pendingRetryAgentId) reconcile every candidate via host_port().read_seat and exact opening_first_message_id proof before adopting (with complete host-owned adopted_execution and retry bindingConfirmation provenance), settling archived candidates as seat-lost without reopening, or archiving cleanly unopened live seats (strict guard: lifecycle=='idle', not turn_active, last_turn=='none', no pending_permission/error/attention).",
     "One unarchived agent holds a leaf seat, including while closed or reserved; explicit authorized replacement and ambiguous-resolver refusal retain that rule."
   ],
   "exclusions": [
@@ -30,20 +34,20 @@
     "leaf": "260928-MIK-L100",
     "task": "260928-MIK"
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-invariant/v1",
-  "statement": "One role_start_set call starts the leaf's lead seat open on the host immediately while reserving its sibling seats on disk as deferred held seats (Worker open with Reviewer and Curator reserved held on an ordinary leaf; Consolidator open with Reviewer reserved held on a consolidation leaf carrying consolidationList; status held, hostAgentExists false, execution {}, pre-minted agentId, and—for Paseo-hosted held seats—handover on disk and stored replayRequest with zero host calls); repeat sends reconcile identical seat identities; replacing a live predecessor archives and settles it before reserving the new seat (keeping pendingArchiveAgentId debt under status unknown and reserving nothing if archive or settlement write fails); every seat reader keeps unretired, non-closing deferred held seats live without host reads; for Paseo-hosted held seats, the first role_message creates and opens the addressed held seat with its stored replayRequest verbatim and delivers pre-open held messages in one turn; and one-seat occupancy with resolver refusal holds.",
+  "statement": "One role_start_set call starts the leaf's lead seat open on the host immediately while reserving its sibling seats on disk as deferred held seats (Worker open with Reviewer and Curator reserved held on an ordinary leaf; Consolidator open with Reviewer reserved held on a consolidation leaf carrying consolidationList; status held, hostAgentExists false, execution {}, pre-minted agentId, and—for Paseo-hosted held seats—handover on disk and stored replayRequest with zero host calls); repeat sends reconcile identical seat identities; replacing a live predecessor archives and settles it before reserving the new seat (keeping pendingArchiveAgentId debt under status unknown and reserving nothing if archive or settlement write fails); every seat reader keeps unretired, non-closing deferred held seats live without host reads; for Paseo-hosted held seats, the first role_message creates and opens the addressed held seat with its stored replayRequest verbatim while keeping heldOpenPending, pendingRetryAgentId, and deliveryClaim fenced until atomic single-lock opening commit (reconciling unresolved openings against Paseo's exact :first-message proof before adopting or reopening, never auto-archiving unproven active or non-empty seats, and refusing lost openings explicitly as seat-lost); and one-seat occupancy with resolver refusal holds.",
   "supersedes": [],
-  "title": "Leaf-set start defers held seat creation until first message",
+  "title": "Leaf-set start defers held seat creation until atomic first-message open",
   "writer": {
-    "at": "2026-12-13T00:41:53+01:00",
+    "at": "2026-12-13T17:07:39+01:00",
     "by": "agent",
+    "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121204-0001-4000-8000-261212000003",
+    "seat": "26121315-0002-4000-8000-261210000001",
     "task": "261210-GCP"
   }
 }

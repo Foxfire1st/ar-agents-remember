@@ -7698,7 +7698,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
             "content": "sha256:18ab34d71474cc78cf90e8f289f15c2e7ccb4ca736bf2c8b24c9bb8b8d8fe9fa",
             "locator": {
               "kind": "symbol",
@@ -7710,7 +7710,7 @@
         },
         {
           "anchor": {
-            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
             "content": "sha256:e231c66b302c0c4466c9f205148c0193f4ae30fbe02a06fe78e6e0d506ed72b0",
             "locator": {
               "kind": "symbol",
@@ -7748,7 +7748,7 @@
         },
         {
           "anchor": {
-            "blob": "f35fc7a1df7cd56f5a2550c2a2eba7c28ca2368b",
+            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
             "content": "sha256:180588d05a4adb7c4b6dfb122c1b37e8fc06ae4ae95b13cda5e780c6e51c95b3",
             "locator": {
               "end": 31,
@@ -7761,7 +7761,7 @@
         },
         {
           "anchor": {
-            "blob": "f4fed959a08e8098c90109b487e9251059382239",
+            "blob": "aa142da0e88c5456a2cd039acb330e40ac37884e",
             "content": "sha256:447480c9b84f7364d7bff04565a253e337e1d4dfb856a44e58bf09340743388d",
             "locator": {
               "end": 158,
@@ -9037,7 +9037,36 @@
         }
       ]
     },
-    "546": {
+    "55": {
+      "note": "**The comparison's reader over its own two open snapshots, and the adapter's verbatim carry.**",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "99634b1100e73ac23db59be56a0f4536774322e5",
+            "content": "sha256:68a52c804c40a57f9cced1c0a9dddc6d3570559cdb37f467e9f39b38feac8d52",
+            "locator": {
+              "kind": "symbol",
+              "name": "_registered_mapping_reader"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_diff.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
+            "content": "sha256:0b94f85fa9efd6d2146ae50b3fe5bd7031a0bc94699565a8560cf1486723b69e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_comparison_attribution"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_review.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "550": {
       "note": "`OpenAICompatBackend`, `extract_json`, `compute_prompt_budget`, `check_request_budget`, and `build_backend` implement the local-AI HTTP plugin, strict-first depth-0 JSON extraction, fail-closed prompt budgeting, and profile-to-backend factory.",
       "targets": [
         {
@@ -9086,7 +9115,7 @@
         }
       ]
     },
-    "547": {
+    "551": {
       "note": "`InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with structured MQC extraction, unconditionally closing backends and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, `hostSeat`) in `_finalize_run`.",
       "targets": [
         {
@@ -9113,7 +9142,7 @@
         }
       ]
     },
-    "548": {
+    "552": {
       "note": "`card_editor`, `assembler`, `alignments`, `batching`, and `stage1_cards`..`stage3_publish` delegate parsing/validation to AR's canonical rules and enforce whole-card heading-range edits, dual-bound coarse batching, quote grounding, multi-round flip blocking, canonical `stands_on_patch` sanitization, and transactional MQC repair.\n\nAnchor: `relocate_overview_r80_7_citations`; `apply_repair_patch_guarded`; `align_kb_revision_kept_rows`; `execute_batched_items`; `_stage_and_commit_mqc_patch`",
       "targets": [
         {
@@ -9173,7 +9202,7 @@
         }
       ]
     },
-    "549": {
+    "553": {
       "note": "`HostSeatBackend` enforces `HostPort`-only access, verified `serverExclusion`, idle `prompt=None` launch in one fixed owner-checked `0o700` reusable folder (`ensure_scratch_root`), bounded `read_turn` slices via `await_turn` (`later_turn` classification), `reuse_session=True` prefix dedup and proactive pre-turn rotation, exclusive `0o600` per-seat prompt files with `>24h` sweep, and per-seat prompt-file cleanup plus seat archival on every exit.",
       "targets": [
         {
@@ -9206,35 +9235,6 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat_scratch.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "55": {
-      "note": "**The comparison's reader over its own two open snapshots, and the adapter's verbatim carry.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "99634b1100e73ac23db59be56a0f4536774322e5",
-            "content": "sha256:68a52c804c40a57f9cced1c0a9dddc6d3570559cdb37f467e9f39b38feac8d52",
-            "locator": {
-              "kind": "symbol",
-              "name": "_registered_mapping_reader"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_diff.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:0b94f85fa9efd6d2146ae50b3fe5bd7031a0bc94699565a8560cf1486723b69e",
-            "locator": {
-              "kind": "symbol",
-              "name": "_comparison_attribution"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
           },
           "kind": "code"
         }

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
-        "content": "sha256:05d14f669edab705405b43dd97ce627ca155eb9bd36d73567ab347fb0c41d8bc",
+        "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+        "content": "sha256:450e8934af5530849e3eda996b40610bbbe40b19589afb2fb75a3b36760b64f1",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
-        "content": "sha256:274997cf278cde1e5c28fc2d05cd73b78a3219085dc7bb579eb8dcb4ac08c09c",
+        "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
+        "content": "sha256:72102d33849b3d76d39c80ff216ea7fa34f86f94eaa5e175cd45d9e1fe15fada",
         "locator": {
           "kind": "symbol",
           "name": "RoleMessageRefusal"
@@ -38,7 +38,7 @@
     },
     {
       "anchor": {
-        "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+        "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
         "content": "sha256:d75f3632666e9152185c0e266769f3eced03ac67c72860872837ac9fe864a017",
         "locator": {
           "kind": "symbol",
@@ -56,8 +56,8 @@
     },
     {
       "anchor": {
-        "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
-        "content": "sha256:ca698a9a014dbabc89f834740709f97a788b0be0fb8858b6a24e575076d40d3e",
+        "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+        "content": "sha256:95f6d4ef278f82da23620ffc6368f936961343d89df480c3dd71cc00db4cbfb5",
         "locator": {
           "kind": "symbol",
           "name": "RoleMessageResponse"
@@ -74,8 +74,8 @@
     },
     {
       "anchor": {
-        "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
-        "content": "sha256:05d14f669edab705405b43dd97ce627ca155eb9bd36d73567ab347fb0c41d8bc",
+        "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+        "content": "sha256:450e8934af5530849e3eda996b40610bbbe40b19589afb2fb75a3b36760b64f1",
         "locator": {
           "kind": "file"
         }
@@ -91,8 +91,8 @@
     },
     {
       "anchor": {
-        "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
-        "content": "sha256:ca698a9a014dbabc89f834740709f97a788b0be0fb8858b6a24e575076d40d3e",
+        "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+        "content": "sha256:95f6d4ef278f82da23620ffc6368f936961343d89df480c3dd71cc00db4cbfb5",
         "locator": {
           "kind": "symbol",
           "name": "RoleMessageResponse"
@@ -109,8 +109,8 @@
     },
     {
       "anchor": {
-        "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
-        "content": "sha256:ca698a9a014dbabc89f834740709f97a788b0be0fb8858b6a24e575076d40d3e",
+        "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+        "content": "sha256:95f6d4ef278f82da23620ffc6368f936961343d89df480c3dd71cc00db4cbfb5",
         "locator": {
           "kind": "symbol",
           "name": "RoleMessageResponse"
@@ -127,7 +127,7 @@
     },
     {
       "anchor": {
-        "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+        "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
         "content": "sha256:ca698a9a014dbabc89f834740709f97a788b0be0fb8858b6a24e575076d40d3e",
         "locator": {
           "kind": "symbol",
@@ -145,8 +145,8 @@
     },
     {
       "anchor": {
-        "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
-        "content": "sha256:05d14f669edab705405b43dd97ce627ca155eb9bd36d73567ab347fb0c41d8bc",
+        "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+        "content": "sha256:450e8934af5530849e3eda996b40610bbbe40b19589afb2fb75a3b36760b64f1",
         "locator": {
           "kind": "file"
         }
@@ -162,7 +162,25 @@
     },
     {
       "anchor": {
-        "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+        "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
+        "content": "sha256:72102d33849b3d76d39c80ff216ea7fa34f86f94eaa5e175cd45d9e1fe15fada",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleMessageRefusal"
+        }
+      },
+      "id": "RLZ-V0K87P",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Declares seat-lost as an explicit role_message refusal literal in the strict wire response model.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
         "content": "sha256:93646618e32c968257ef1f5ffe4afbd82e81bbd477a1c10daaad783096376da8",
         "locator": {
           "kind": "symbol",
@@ -180,7 +198,7 @@
     },
     {
       "anchor": {
-        "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+        "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
         "content": "sha256:23ee5c83a8ac5129a4120af2ad0f68f2dbb44ba8ea4752bb9a62f68005c8cb80",
         "locator": {
           "end": 80,
@@ -204,7 +222,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:d9a14ac5dd62d11e49476cf560c4a158e7ef62b379bb4021024628b393859282",
             "locator": {
               "kind": "symbol",
@@ -220,7 +238,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:7f3534010ee2c81dd0f7779673922aa241b7710e8ec593b7ffb064591bc3f6e4",
             "locator": {
               "end": 46,
@@ -237,12 +255,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:718ee737a5e25dc32ead341d21ca4bb812abaa4c632985fc8e7eccea57972270",
             "locator": {
-              "end": 208,
+              "end": 207,
               "kind": "line_range",
-              "start": 182
+              "start": 181
             }
           },
           "kind": "code"
@@ -254,7 +272,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:d9a14ac5dd62d11e49476cf560c4a158e7ef62b379bb4021024628b393859282",
             "locator": {
               "kind": "symbol",
@@ -270,7 +288,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:d75f3632666e9152185c0e266769f3eced03ac67c72860872837ac9fe864a017",
             "locator": {
               "kind": "symbol",
@@ -286,7 +304,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:d8cf25c4d5d943b133633b058cff0281c67b32bc03523fccb03c16d167000a21",
             "locator": {
               "kind": "symbol",
@@ -302,24 +320,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:2b865da3b67a81a25a5a35362e0879e240fc54ecc6aff7baa6c900e33d1a98d3",
             "locator": {
-              "end": 180,
+              "end": 179,
               "kind": "line_range",
-              "start": 164
+              "start": 163
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:2267188b169bd63d2f596f44be17ff380e1768c3540c7633dcc05ab2c8fb6ad6",
             "locator": {
-              "end": 231,
+              "end": 230,
               "kind": "line_range",
-              "start": 223
+              "start": 222
             }
           },
           "kind": "code"
@@ -327,11 +345,11 @@
       ]
     },
     "2": {
-      "note": "Current RoleMessageCall declares body/attachment inputs and waiting-message withdrawal; declarations do not prove every composed branch files payloads.",
+      "note": "Current `RoleMessageCall` and `RoleMessageRefusal` declare body/attachment inputs, waiting-message withdrawal, and the 14 refusal literals including `\"seat-lost\"`; declarations do not prove every composed branch files payloads.",
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
             "content": "sha256:93646618e32c968257ef1f5ffe4afbd82e81bbd477a1c10daaad783096376da8",
             "locator": {
               "kind": "symbol",
@@ -342,22 +360,23 @@
         },
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
-            "content": "sha256:4510518ed2d213765f531963986962b842068a15215bddc435c612f43bfb1c6b",
+            "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
+            "content": "sha256:72102d33849b3d76d39c80ff216ea7fa34f86f94eaa5e175cd45d9e1fe15fada",
             "locator": {
-              "end": 151,
-              "kind": "line_range",
-              "start": 88
+              "kind": "symbol",
+              "name": "RoleMessageRefusal"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
-            "content": "sha256:05d14f669edab705405b43dd97ce627ca155eb9bd36d73567ab347fb0c41d8bc",
+            "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
+            "content": "sha256:fbbab6463186dc4f334879a1daa4cd33b9a13aacc08a73d7d9773ed7f4c7f198",
             "locator": {
-              "kind": "file"
+              "end": 112,
+              "kind": "line_range",
+              "start": 88
             }
           },
           "kind": "code"
@@ -369,7 +388,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:d8cf25c4d5d943b133633b058cff0281c67b32bc03523fccb03c16d167000a21",
             "locator": {
               "kind": "symbol",
@@ -396,16 +415,15 @@
       ]
     },
     "5": {
-      "note": "The current source implements this file’s stated Investigator boundary.",
+      "note": "`RoleMessageRefusal` includes `investigator-capacity` and `seat-lost` within its finite literal set.",
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
-            "content": "sha256:701405bcf390d1e674eb645f11967b00456c78791ee73ae4351a31b1205b19b5",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+            "content": "sha256:72102d33849b3d76d39c80ff216ea7fa34f86f94eaa5e175cd45d9e1fe15fada",
             "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 1
+              "kind": "symbol",
+              "name": "RoleMessageRefusal"
             }
           },
           "kind": "code"
@@ -417,7 +435,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae825d0327440d01433dbc83ca68e5d44a1c5a9d",
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
             "content": "sha256:d8cf25c4d5d943b133633b058cff0281c67b32bc03523fccb03c16d167000a21",
             "locator": {
               "kind": "symbol",

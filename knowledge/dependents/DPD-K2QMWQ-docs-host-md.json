@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "5b9e7a8ab4dec597ddef3a690f79c27d9094e855",
-    "commit": "348aea42a7f7b1a9ea375d5e47fa80231b8c7337",
+    "codeTree": "35cc5d6d6319b0f386e2a6fa3e6334921013a50d",
+    "commit": "abe8c9b51eb795869de5009cd06919ecfdc8fea8",
     "role": "curator",
-    "statement": "Re-confirmed docs/host.md (L13-18 curate host_seat summary) against updated host_seat.py at Code Review Round 4 PASS tree 5b9e7a8ab4de; untouched deferred passage DFR-CY26MD (re-deferred from DFR-EXHDF3) remains preserved.",
-    "task": "261210-GCP-L3",
-    "uncommitted": true
+    "statement": "Resolved crossing-2 for docs/host.md against merged code abe8c9b51eb7 (tree 35cc5d6d6319): preserves 261210-GCP-L3 curate host_seat summary (host_seat.py, _agentic_settings_curator.py) and 261112-BUG-L91 cli/paseo_launch.py helpers with shifted line_range anchor updated to 611-631; pre-base deferral DFR-CY26MD remains open.",
+    "task": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
+    "uncommitted": false
   },
   "deferrals": [
     {
@@ -32,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 37,
+  "revision": 38,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -101,12 +101,12 @@
       "path": "mcp/src/agents_remember/package_data/host-harness-homes.json"
     },
     {
-      "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
+      "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
     {
-      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+      "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
@@ -195,12 +195,12 @@
     },
     {
       "anchor": {
-        "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
-        "content": "sha256:60724156c28fbcb4d1c2b443464444cd5f99d46b0b1b625a5c29314b77643e3c",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "content": "sha256:feaef2abe7d22b9286687d75a1c9be6ff9cc5892048e69339076b38c8351c82c",
         "locator": {
-          "end": 623,
+          "end": 631,
           "kind": "line_range",
-          "start": 603
+          "start": 611
         },
         "path": "mcp/src/agents_remember/cli/paseo_launch.py"
       },
@@ -293,7 +293,7 @@
     },
     {
       "anchor": {
-        "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -567,7 +567,7 @@
     },
     {
       "anchor": {
-        "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
         "content": "sha256:6f76cd29ed2b559521ec5897324c5c6f1c0e46d07017c9179db89446174fc0aa",
         "locator": {
           "kind": "symbol",
@@ -593,7 +593,7 @@
     },
     {
       "anchor": {
-        "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+        "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
         "content": "sha256:21f0800be2a7997db8296707a004b040b28dba444cb781207687a04bf3ee2259",
         "locator": {
           "kind": "symbol",
@@ -631,7 +631,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "297ea10567f18f1c520380e0eca404ff5879ccd8",
+      "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
       "heading": "The Host",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
@@ -644,14 +644,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-12T16:52:20+01:00",
+    "at": "2026-12-13T17:07:39+01:00",
     "by": "agent",
+    "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121203-0001-4000-8000-261212000002",
+    "seat": "26121315-0002-4000-8000-261210000001",
     "task": "261210-GCP"
   }
 }
