@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "38983d51251fd07d4cc5dc2afc2113309fe515a8",
-    "commit": "0545a566e28f1cf201c891b936a2e725f857b813",
+    "codeTree": "8914d96ea2cb516615516dae017ee24018a4f12d",
+    "commit": "c43793df07a4c0c8017c12b3b0d51f580989324a",
     "role": "curator",
-    "statement": "Confirmed CONTRIBUTING.md at candidate tree 38983d51251f: additive registration of 3 new L2 test modules in test-evidence-lanes.toml and regenerated digests in certification-profile-v1.json preserve all documented lanes, budgets (10500/2000), and certification workflow.",
-    "task": "261204-CUR-L2",
+    "statement": "Confirmed CONTRIBUTING.md at candidate tree 8914d96ea2cb: additive registration of 4 new unit-regression test modules in test-evidence-lanes.toml preserves all documented lanes, case budgets (10500/2000), and test-catalog workflow.",
+    "task": "261112-BUG-L91",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 57,
+  "revision": 58,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "505f613e0b0dc844a991abee4ca96fcdf8f64423",
+      "blob": "948a4e4234e4cfe8724f81ed556d86bcc4b38a9d",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-05T06:46:48+01:00",
+    "at": "2026-12-13T03:19:45+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L2",
+    "leaf": "261112-BUG-L91",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
-    "task": "261204-CUR"
+    "seat": "6177f477-c168-5c09-ac0c-28063cbef86c",
+    "task": "261112-BUG"
   }
 }

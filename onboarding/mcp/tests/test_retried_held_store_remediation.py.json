@@ -1,0 +1,178 @@
+{
+  "path": "mcp/tests/test_retried_held_store_remediation.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "dbb1b2236015aaba847efd549248e6b98732f443",
+        "content": "sha256:cfc72b5ec7eb1aba37d8fcd0c4cb9c2be964aa50f2dfd3fcebd34580680cfa05",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreRemediationTests.test_prepare_drain_seat_identity_and_ordinary_b_replay_c_refusal_debt"
+        }
+      },
+      "facet": "prepare_drain_seat enforces identity across unlocked rereads and ordinary B-replay proposing C refuses cleanly while preserving live-B archive debt.",
+      "id": "PRF-C4832K",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dbb1b2236015aaba847efd549248e6b98732f443",
+        "content": "sha256:93a0ace769dd0bc08611ff7cf9dd40e2d687ce67c36a6cff9d93e4fa5a3552ca",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreRemediationTests.test_archived_seat_and_pre_creation_crash_recovery"
+        }
+      },
+      "facet": "Archived attempt-1 and retry seats settle cleanly as seat-lost without reopening while pre-creation crash without retry reopens cleanly.",
+      "id": "PRF-DZZGX6",
+      "invariant": "INV-RTQCXN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-RTQCXN",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dbb1b2236015aaba847efd549248e6b98732f443",
+        "content": "sha256:60d9d0e0b601f9af486a13b42582bbb2d1c7100a84107ac8814c694b5ac0b41e",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreRemediationTests.test_migration_generation_mismatch_and_pending_unlink_destination_coverage"
+        }
+      },
+      "facet": "Generation mismatch and missing or truncated destination at pending-unlink refuse without unlinking the last copy.",
+      "id": "PRF-HKKN60",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dbb1b2236015aaba847efd549248e6b98732f443",
+        "content": "sha256:2fe58a242e9f544f641b55daff7cc75e7998381fbf431b1e19d0beee4f6460db",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreRemediationTests.test_archive_late_retry_uncertainty_two_target_cap_and_symlink_refusal"
+        }
+      },
+      "facet": "Absent pendingRetryAgentId stays owed, 3-way target receipts and symlinked unowned stores fail closed in leftAlone.",
+      "id": "PRF-M9YMNH",
+      "invariant": "INV-AJKQV2",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-AJKQV2",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dbb1b2236015aaba847efd549248e6b98732f443",
+        "content": "sha256:6d7894e51dee01a79472c728339f0ae6cbbb18dc6c608523de4b5577180abddb",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreRemediationTests.test_write_before_unlink_preserves_pending_lines_on_crash"
+        }
+      },
+      "facet": "Crash before receipt persistence leaves source store intact so staged pendingLines survive into heldMessageLines on recovery.",
+      "id": "PRF-NB953V",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dbb1b2236015aaba847efd549248e6b98732f443",
+        "content": "sha256:38e2b7527c8b7e0d05f4ec0f00fed4a08aa7a3b4842bd31f97ff34437ffb3a55",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreRemediationTests.test_closed_seat_pending_migration_never_creates_new_store"
+        }
+      },
+      "facet": "settle_held_store, recover_held_store_migration, and LeafAgentArchive settle pending-copy on closed seats with zero new store writes.",
+      "id": "PRF-NYP9YT",
+      "invariant": "INV-HJ790A",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-HJ790A",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dbb1b2236015aaba847efd549248e6b98732f443",
+        "content": "sha256:9a105b701dafd97c3e956cd1a17c5b0bf079e31d52c6a38b01872eb28011d696",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreRemediationTests.test_closure_crash_pending_closure_unlink_preserves_rows_once"
+        }
+      },
+      "facet": "Crash in pending-closure-unlink recovers idempotently preserving waiting rows once and clearing MIGRATION.",
+      "id": "PRF-SGD5YW",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dbb1b2236015aaba847efd549248e6b98732f443",
+        "content": "sha256:f33d4221b22d693c6de7e913333b04bd975458e40b3ad34974013e3683067758",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreRemediationTests.test_shared_reconciliation_dry_run_count_and_symlink_lock_refusal"
+        }
+      },
+      "facet": "Shared reconciliation reports accurate dry-run waitingMessages counts and preserves symlinked lock files.",
+      "id": "PRF-TSZPK4",
+      "invariant": "INV-J8FGWF",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-J8FGWF",
+        "leaf": "261112-BUG-L91"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dbb1b2236015aaba847efd549248e6b98732f443",
+        "content": "sha256:05d571f0fffbe3717f4466c86301c828e1e17de507b445c56b218e6eb9885218",
+        "locator": {
+          "kind": "symbol",
+          "name": "RetriedHeldStoreRemediationTests.test_failed_apply_drain_honest_reporting_and_recipient_gone_staged_ends"
+        }
+      },
+      "facet": "Failed apply_drain_to_receipt answers held/receipt-update-failed with do-not-resend warning on both senders and retains staged pendingLines.",
+      "id": "PRF-VB56PH",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`RetriedHeldStoreRemediationTests` verifies write-before-unlink durability, unresolved-open and absent-retry reconciliation, zero closed-seat store creation, migration proof and generation checks, guarded post-work, `pending-closure-unlink` idempotency, and honest failed-apply reporting.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dbb1b2236015aaba847efd549248e6b98732f443",
+            "content": "sha256:07c7da0ab157f5f96982499daf41081e147fb23ac6e1b9a49affd018bada0087",
+            "locator": {
+              "kind": "symbol",
+              "name": "RetriedHeldStoreRemediationTests"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

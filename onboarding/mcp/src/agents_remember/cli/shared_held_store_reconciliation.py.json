@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4fe448bed0119bc40fdac6d4c595e532e8d35982",
-        "content": "sha256:00294c702defca05fdd202e9abd2cf96671f06061401051b10084d0b527fc57e",
+        "blob": "c6fabff6103f070f7461e63da19ce1fd7994a716",
+        "content": "sha256:89c905ca5d012687b16e28a89c3edb3b88d8e820de67a08e7d6241771dc2dd43",
         "locator": {
           "kind": "symbol",
           "name": "reconcile_shared_held_stores"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "4fe448bed0119bc40fdac6d4c595e532e8d35982",
-        "content": "sha256:4c894a306a0a86faa6bad60aa859621c02d7132ac781b27791b7b662dbcbab3d",
+        "blob": "c6fabff6103f070f7461e63da19ce1fd7994a716",
+        "content": "sha256:20891ae26dd1770b2f919b93da32062262d4eace3605e1c1f423d46ad529ff5e",
         "locator": {
           "kind": "symbol",
           "name": "_reconcile_agent"
@@ -36,16 +36,52 @@
       },
       "rationale": "Preserves unretired, non-closing deferred held seats as live without querying the host or reclaiming their held-message store.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c6fabff6103f070f7461e63da19ce1fd7994a716",
+        "content": "sha256:2a7f7bcab2743c736ae47315976c480dc5c34c1414a202a4fffa251607816b83",
+        "locator": {
+          "kind": "symbol",
+          "name": "_reconcile_migration_owner"
+        }
+      },
+      "id": "RLZ-CE8V6Q",
+      "invariant": "INV-J8FGWF",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-J8FGWF",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Reconciles an orphaned migration source store via preview_held_store_migration or reconcile_migration_source without closing a live replacement seat.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c6fabff6103f070f7461e63da19ce1fd7994a716",
+        "content": "sha256:0c02509b5b00815a5c7c138996048c2b06d6cc5e304cc00b05cfde749ad00d23",
+        "locator": {
+          "kind": "symbol",
+          "name": "_shared_owners"
+        }
+      },
+      "id": "RLZ-VFV8VQ",
+      "invariant": "INV-J8FGWF",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-J8FGWF",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Indexes cross-ID pending_migration_source stores under their owning receipt so shared reconciliation handles them regardless of UUID sort order.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`reconcile_shared_held_stores` blocks live mutation when older writers remain or directory confinement fails, then previews or reconciles each discovered minted agent ID.",
+      "note": "`reconcile_shared_held_stores` blocks live mutation when older writers remain or directory confinement fails, then orders pending-migration source stores ahead of target stores before previewing or reconciling each discovered minted agent ID.",
       "targets": [
         {
           "anchor": {
-            "blob": "4fe448bed0119bc40fdac6d4c595e532e8d35982",
-            "content": "sha256:00294c702defca05fdd202e9abd2cf96671f06061401051b10084d0b527fc57e",
+            "blob": "c6fabff6103f070f7461e63da19ce1fd7994a716",
+            "content": "sha256:89c905ca5d012687b16e28a89c3edb3b88d8e820de67a08e7d6241771dc2dd43",
             "locator": {
               "kind": "symbol",
               "name": "reconcile_shared_held_stores"
@@ -60,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4fe448bed0119bc40fdac6d4c595e532e8d35982",
+            "blob": "c6fabff6103f070f7461e63da19ce1fd7994a716",
             "content": "sha256:e2c80e5f47a383a489e9042772c7bb32a93e28590f6224d5262dc2acf84345f3",
             "locator": {
               "kind": "symbol",
@@ -76,7 +112,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4fe448bed0119bc40fdac6d4c595e532e8d35982",
+            "blob": "c6fabff6103f070f7461e63da19ce1fd7994a716",
             "content": "sha256:ad9d8691346f457793bbfb33280169f8b40f639dbd0c65961dc33286d9b3acd9",
             "locator": {
               "kind": "symbol",
@@ -88,15 +124,26 @@
       ]
     },
     "4": {
-      "note": "`_reconcile_agent` preserves zero/ambiguous owners, open deferred held seats, and errors, checks `_host_closure` for other open receipts, and dispatches to `preview_held_store_reconciliation` or `reconcile_held_store`.",
+      "note": "`_reconcile_agent` and `_reconcile_migration_owner` reconcile pending migration sources without closing live target seats, preserve zero/ambiguous owners and open deferred held seats, check `_host_closure` via `host_port().read_seat`, and dispatch to `preview_held_store_reconciliation` or `reconcile_held_store`.",
       "targets": [
         {
           "anchor": {
-            "blob": "4fe448bed0119bc40fdac6d4c595e532e8d35982",
-            "content": "sha256:4c894a306a0a86faa6bad60aa859621c02d7132ac781b27791b7b662dbcbab3d",
+            "blob": "c6fabff6103f070f7461e63da19ce1fd7994a716",
+            "content": "sha256:20891ae26dd1770b2f919b93da32062262d4eace3605e1c1f423d46ad529ff5e",
             "locator": {
               "kind": "symbol",
               "name": "_reconcile_agent"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c6fabff6103f070f7461e63da19ce1fd7994a716",
+            "content": "sha256:2a7f7bcab2743c736ae47315976c480dc5c34c1414a202a4fffa251607816b83",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reconcile_migration_owner"
             }
           },
           "kind": "code"

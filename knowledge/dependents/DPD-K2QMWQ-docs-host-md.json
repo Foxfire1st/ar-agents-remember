@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "eee811c663923d17a5a1e39538cd2d1235618ab5",
-    "commit": "3843b411aee6a4249246c81ef1acb33fbb515ce4",
+    "codeTree": "8914d96ea2cb516615516dae017ee24018a4f12d",
+    "commit": "c43793df07a4c0c8017c12b3b0d51f580989324a",
     "role": "curator",
-    "statement": "Confirmed docs/host.md at candidate tree eee811c66392: adding refresh: bool = False to build_currentness.py::_BuildComparisons.inspect leaves seat-server reconnect/reload remedies and host documentation under 'The tool server of a role agent' accurate.",
-    "task": "261112-BUG-L85",
+    "statement": "Confirmed docs/host.md at candidate tree 8914d96ea2cb: adding opening_first_message_id and adopted_execution in cli/paseo_launch.py leaves tool_server_definition, planned_serving, Antigravity replay guards, and all host documentation accurate; updated shifted line range 603-623 -> 609-629.",
+    "task": "261112-BUG-L91",
     "uncommitted": true
   },
   "document": "docs/host.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 35,
+  "revision": 36,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -86,7 +86,7 @@
       "path": "mcp/src/agents_remember/package_data/host-harness-homes.json"
     },
     {
-      "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+      "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
@@ -180,12 +180,12 @@
     },
     {
       "anchor": {
-        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+        "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
         "content": "sha256:feaef2abe7d22b9286687d75a1c9be6ff9cc5892048e69339076b38c8351c82c",
         "locator": {
-          "end": 623,
+          "end": 629,
           "kind": "line_range",
-          "start": 603
+          "start": 609
         },
         "path": "mcp/src/agents_remember/cli/paseo_launch.py"
       },
@@ -259,7 +259,7 @@
       "path": "scripts/bootstrap-mcp-venv.sh"
     },
     {
-      "blob": "64df65b78a76b3a932684a8a180a05511527a492",
+      "blob": "fde2a5d097bb95c320142763ec2dcbe618f8c45e",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -278,7 +278,7 @@
     },
     {
       "anchor": {
-        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+        "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -552,7 +552,7 @@
     },
     {
       "anchor": {
-        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+        "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
         "content": "sha256:6f76cd29ed2b559521ec5897324c5c6f1c0e46d07017c9179db89446174fc0aa",
         "locator": {
           "kind": "symbol",
@@ -617,14 +617,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-05T23:29:21+01:00",
+    "at": "2026-12-13T03:19:45+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L85",
+    "leaf": "261112-BUG-L91",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+    "seat": "6177f477-c168-5c09-ac0c-28063cbef86c",
     "task": "261112-BUG"
   }
 }

@@ -4,12 +4,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
+        "blob": "8d65f1e62a18247b3026f5b166c493d48f6c1172",
         "content": "sha256:8b86c46311d11cc01d54b5f942829941adbed82edff860764726d7fc99eb0ece",
         "locator": {
-          "end": 96,
+          "end": 182,
           "kind": "line_range",
-          "start": 96
+          "start": 182
         }
       },
       "id": "RLZ-36FEFX",
@@ -23,8 +23,8 @@
     },
     {
       "anchor": {
-        "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
-        "content": "sha256:84ddc66dac91fe1cf837d34a74dd21f6ba6b4d7845a2c0496d70a98def31426b",
+        "blob": "8d65f1e62a18247b3026f5b166c493d48f6c1172",
+        "content": "sha256:8b040bc691a1632fae79a17386f51e895b7117c588ca26c8a18e40793b0f2f9c",
         "locator": {
           "kind": "symbol",
           "name": "publish_launch_outcome"
@@ -41,8 +41,44 @@
     },
     {
       "anchor": {
-        "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
-        "content": "sha256:55f161c43709caf99c380d66c33f32dfb789badfe497181aa72335aa541632ee",
+        "blob": "8d65f1e62a18247b3026f5b166c493d48f6c1172",
+        "content": "sha256:8b040bc691a1632fae79a17386f51e895b7117c588ca26c8a18e40793b0f2f9c",
+        "locator": {
+          "kind": "symbol",
+          "name": "publish_launch_outcome"
+        }
+      },
+      "id": "RLZ-BERD98",
+      "invariant": "INV-ATA2Z7",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-ATA2Z7",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Routes created ordinary retries through commit_retried_launch_migration, preserves old_ref ownership and pendingRetryAgentId on no-answer outcomes, and on refused outcomes settles the held store against old_ref while folding unsettled pendingRetryAgentId debt within the <= 2 archive target cap via _settle_refused_retry_debt and popping pendingRetryAgentId/pendingRetry.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "8d65f1e62a18247b3026f5b166c493d48f6c1172",
+        "content": "sha256:ae18595acf5a96af3040abbbad34d03798423b5ae5c470798c6d5c75ade7a343",
+        "locator": {
+          "kind": "symbol",
+          "name": "_settle_refused_retry_debt"
+        }
+      },
+      "id": "RLZ-C1F72V",
+      "invariant": "INV-AJKQV2",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-AJKQV2",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Folds unsettled pendingRetryAgentId debt with predecessor debt within the 2-target archive ceiling on refused ordinary launches.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "8d65f1e62a18247b3026f5b166c493d48f6c1172",
+        "content": "sha256:f2e64563aecaa82317e64b12a1d0018da3a283171880ea4565a0b703efb69177",
         "locator": {
           "kind": "symbol",
           "name": "_apply_confirmation_fields"
@@ -59,8 +95,8 @@
     },
     {
       "anchor": {
-        "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
-        "content": "sha256:84ddc66dac91fe1cf837d34a74dd21f6ba6b4d7845a2c0496d70a98def31426b",
+        "blob": "8d65f1e62a18247b3026f5b166c493d48f6c1172",
+        "content": "sha256:8b040bc691a1632fae79a17386f51e895b7117c588ca26c8a18e40793b0f2f9c",
         "locator": {
           "kind": "symbol",
           "name": "publish_launch_outcome"
@@ -77,8 +113,8 @@
     },
     {
       "anchor": {
-        "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
-        "content": "sha256:6bf52ddbf932514063e54508eaa02fe3938502f94b46e8ee8279f8ec162ae9de",
+        "blob": "8d65f1e62a18247b3026f5b166c493d48f6c1172",
+        "content": "sha256:84f1a87e25aac79ddb2f4a1e598f030def9e80f6f38319be194dc9a13996b470",
         "locator": {
           "kind": "symbol",
           "name": "_refused_outcome"
@@ -96,14 +132,26 @@
   ],
   "references": {
     "1": {
-      "note": "Created/held/unknown results preserve prior lifecycle semantics.",
+      "note": "`_created_outcome` and `publish_launch_outcome` commit retried ordinary launches via `commit_retried_launch_migration` and preserve `old_ref` ownership plus `pendingRetryAgentId` on `no-answer` outcomes.",
       "targets": [
         {
           "anchor": {
-            "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
-            "content": "sha256:8cde8efd909985405ef6b071f354434cba789699b1c0d1bc7c53f629c4474f4d",
+            "blob": "8d65f1e62a18247b3026f5b166c493d48f6c1172",
+            "content": "sha256:4554319f375a7c573f0550223113ef7811841b0de3095103003c1f118222c8ed",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_created_outcome"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8d65f1e62a18247b3026f5b166c493d48f6c1172",
+            "content": "sha256:8b040bc691a1632fae79a17386f51e895b7117c588ca26c8a18e40793b0f2f9c",
+            "locator": {
+              "kind": "symbol",
+              "name": "publish_launch_outcome"
             }
           },
           "kind": "code"
@@ -111,14 +159,26 @@
       ]
     },
     "2": {
-      "note": "An eligible settled empty step-up can be retried. An absent native Antigravity agent instead closes the request with HTTP 409 and ACP guidance.",
+      "note": "`_refused_outcome` and `_settle_refused_retry_debt` preserve original store ownership, fold unsettled retry debt within the 2-target archive ceiling, retain eligible settled empty step-ups, and close absent native Antigravity agents with HTTP 409.",
       "targets": [
         {
           "anchor": {
-            "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
-            "content": "sha256:8cde8efd909985405ef6b071f354434cba789699b1c0d1bc7c53f629c4474f4d",
+            "blob": "8d65f1e62a18247b3026f5b166c493d48f6c1172",
+            "content": "sha256:84f1a87e25aac79ddb2f4a1e598f030def9e80f6f38319be194dc9a13996b470",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_refused_outcome"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8d65f1e62a18247b3026f5b166c493d48f6c1172",
+            "content": "sha256:ae18595acf5a96af3040abbbad34d03798423b5ae5c470798c6d5c75ade7a343",
+            "locator": {
+              "kind": "symbol",
+              "name": "_settle_refused_retry_debt"
             }
           },
           "kind": "code"
@@ -126,16 +186,27 @@
       ]
     },
     "3": {
-      "note": "The receipt owner records the task step-up decision before running the saved call and reconciles that decision after publishing the host outcome.",
+      "note": "The receipt owner records the task step-up decision before running the saved call, reconciles pending ordinary retries, and runs decision reconciliation and migration post-work after publishing the host outcome.",
       "targets": [
         {
           "anchor": {
-            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
-            "content": "sha256:ab9c42e80326af74d5faae39e9843e5e0931b851f9f387546270f0dbd0bfe333",
+            "blob": "ab9c9092a66a9e0d6963d03268f036ebe0c08461",
+            "content": "sha256:d1a9817dfc02f955c4bcd6b9b22615f77f2c90d6b838056357b243a6115ee10e",
             "locator": {
-              "end": 249,
-              "kind": "line_range",
-              "start": 149
+              "kind": "symbol",
+              "name": "_execute_prepared_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ab9c9092a66a9e0d6963d03268f036ebe0c08461",
+            "content": "sha256:6c715b47e0d84d153c55f997202c8f279c86c2856595aba1a3bf777d15e6b0d7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_prepared_launch"
             },
             "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
           },

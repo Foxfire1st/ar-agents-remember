@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-        "content": "sha256:1cc8f1e7d83a6092f697c03eb724cd8e4afd09c48fe2d4bc131a02bb592feef6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:37f183011a79755b983b518137cd2098fbb71e766501f54a69911936181e5206",
         "locator": {
           "kind": "symbol",
           "name": "LeafAgentArchive.archive"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
         "content": "sha256:8ff603dd73f0d580a9c93870be1058c6fb06511f7cf7fe711c6d8ce37791c390",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
         "content": "sha256:5642738769b267dd3cb17fc8735d8dcfd762fcdd0d849e1233babd1930209e0e",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-        "content": "sha256:90e11b882c50e3837eff09a1567a875dcfcd3019a5d8dc65475d3ce91234383f",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:099ae13426b846fc9cd067b0f58b6ca0b0df89e69dc5d65a00f0d6661b4d6278",
         "locator": {
           "kind": "symbol",
           "name": "ArchiveAttempt._settle_target"
@@ -75,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-        "content": "sha256:85bcdb733418b9f7bfb42631e9c7bb7151ab6825f3e447fe7334035b154139a0",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:6127a3c2c6b01baf6fb0d9c87b5268eb06769187937c04df6fa4a23aa614147b",
         "locator": {
           "kind": "symbol",
           "name": "refuse_retired_start"
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-        "content": "sha256:1cc8f1e7d83a6092f697c03eb724cd8e4afd09c48fe2d4bc131a02bb592feef6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:37f183011a79755b983b518137cd2098fbb71e766501f54a69911936181e5206",
         "locator": {
           "kind": "symbol",
           "name": "LeafAgentArchive.archive"
@@ -111,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-        "content": "sha256:1cc8f1e7d83a6092f697c03eb724cd8e4afd09c48fe2d4bc131a02bb592feef6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:37f183011a79755b983b518137cd2098fbb71e766501f54a69911936181e5206",
         "locator": {
           "kind": "symbol",
           "name": "LeafAgentArchive.archive"
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
         "content": "sha256:4280a764a6ff35573c531f49177dc49173ef93013698746a3d8f9dbeed9bec38",
         "locator": {
           "kind": "symbol",
@@ -147,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
         "content": "sha256:e86ff729cb653eb7eea435675390db430f32f8a95cb76eecd239d0d1a240bf6e",
         "locator": {
           "kind": "symbol",
@@ -165,7 +165,25 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:14b386696b6fee3a22863bc3dfb4a7527abc26733d802e1511be25a5e870fd4f",
+        "locator": {
+          "kind": "symbol",
+          "name": "_compact_refused_outcomes"
+        }
+      },
+      "id": "RLZ-8VRPPB",
+      "invariant": "INV-AJKQV2",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-AJKQV2",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Keeps refused-start leafArchive.outcomes within the 2-target ceiling while prioritizing owed archive debt.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
         "content": "sha256:171a0f8289c1f1d14ca6792e43be2af05eb3b1ab2b0813b267fe51d3c0c7aa5c",
         "locator": {
           "kind": "symbol",
@@ -183,8 +201,8 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-        "content": "sha256:1cc8f1e7d83a6092f697c03eb724cd8e4afd09c48fe2d4bc131a02bb592feef6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:37f183011a79755b983b518137cd2098fbb71e766501f54a69911936181e5206",
         "locator": {
           "kind": "symbol",
           "name": "LeafAgentArchive.archive"
@@ -201,7 +219,7 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
         "content": "sha256:4ff4deb0b5cccfa21d2b08879abe8c3d880bff1ffd8e1ebe146113d24604791f",
         "locator": {
           "kind": "symbol",
@@ -219,7 +237,7 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
         "content": "sha256:61b5bd61da28fbe07a9a47b33eebd241786b531b791bb7b66fd4a355b042af5d",
         "locator": {
           "kind": "symbol",
@@ -237,7 +255,7 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
         "content": "sha256:4ff4deb0b5cccfa21d2b08879abe8c3d880bff1ffd8e1ebe146113d24604791f",
         "locator": {
           "kind": "symbol",
@@ -255,7 +273,7 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
         "content": "sha256:5642738769b267dd3cb17fc8735d8dcfd762fcdd0d849e1233babd1930209e0e",
         "locator": {
           "kind": "symbol",
@@ -273,8 +291,8 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-        "content": "sha256:1cc8f1e7d83a6092f697c03eb724cd8e4afd09c48fe2d4bc131a02bb592feef6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:37f183011a79755b983b518137cd2098fbb71e766501f54a69911936181e5206",
         "locator": {
           "kind": "symbol",
           "name": "LeafAgentArchive.archive"
@@ -291,8 +309,8 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-        "content": "sha256:85bcdb733418b9f7bfb42631e9c7bb7151ab6825f3e447fe7334035b154139a0",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:6127a3c2c6b01baf6fb0d9c87b5268eb06769187937c04df6fa4a23aa614147b",
         "locator": {
           "kind": "symbol",
           "name": "refuse_retired_start"
@@ -309,7 +327,25 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:db068afedb20f0a9824081cbb3b4a16497d9c8c62e932caf50dcf1ea2fe7f962",
+        "locator": {
+          "kind": "symbol",
+          "name": "_check_unowned_stores"
+        }
+      },
+      "id": "RLZ-HCXWS6",
+      "invariant": "INV-AJKQV2",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-AJKQV2",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Refuses symlinked and non-regular unowned held-message store files in leftAlone instead of skipping them.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
         "content": "sha256:c030c680ac1e3d9fcce5335ede89660146b92742bd506fc7a4aefefee6414ca0",
         "locator": {
           "kind": "symbol",
@@ -327,8 +363,26 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-        "content": "sha256:fd2a960f127ca6187509c31f87dc940b8e05c478ff894db2279b43a95b39da77",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:9f20f3fdd91a6105beee8c535654abe561be2c3da12a50e40625c617a23a526f",
+        "locator": {
+          "kind": "symbol",
+          "name": "ArchiveAttempt._recorded_targets"
+        }
+      },
+      "id": "RLZ-N7N9FE",
+      "invariant": "INV-AJKQV2",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-AJKQV2",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Includes pendingRetryAgentId among bounded archive targets within the 2-target ceiling so pre-receipt retry seats are previewed and archived.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:9f20f3fdd91a6105beee8c535654abe561be2c3da12a50e40625c617a23a526f",
         "locator": {
           "kind": "symbol",
           "name": "ArchiveAttempt._recorded_targets"
@@ -345,8 +399,8 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-        "content": "sha256:1cc8f1e7d83a6092f697c03eb724cd8e4afd09c48fe2d4bc131a02bb592feef6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:37f183011a79755b983b518137cd2098fbb71e766501f54a69911936181e5206",
         "locator": {
           "kind": "symbol",
           "name": "LeafAgentArchive.archive"
@@ -363,7 +417,25 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:9efb255e3de905d4b3c6b2b016ed34786ce8a645f6eba7993e149b956a4aa856",
+        "locator": {
+          "kind": "symbol",
+          "name": "LeafAgentArchive._reconcile_migrations"
+        }
+      },
+      "id": "RLZ-XPVA1T",
+      "invariant": "INV-AJKQV2",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-AJKQV2",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Previews open heldStoreMigration records non-mutatingly before _check_unowned_stores while keeping truly unowned or invalid stores fail-closed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
         "content": "sha256:8ff603dd73f0d580a9c93870be1058c6fb06511f7cf7fe711c6d8ce37791c390",
         "locator": {
           "kind": "symbol",
@@ -381,8 +453,8 @@
     },
     {
       "anchor": {
-        "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-        "content": "sha256:5e6cf7cecf5be226c0c8f9cc7109317980957718b2b21f229e62d4d434bc8f6a",
+        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+        "content": "sha256:9f56b6132efebf1ce92dbfbfcef3d01993016fd25f9829f1716276b5f51bb509",
         "locator": {
           "kind": "symbol",
           "name": "ArchiveAttempt.preview"
@@ -394,21 +466,32 @@
         "handoffEntry": "L58-INV-VPXD65",
         "leaf": "261112-BUG-L58"
       },
-      "rationale": "Reports uncreated deferred held seats as gone in dry-run preview without issuing host agent-state calls while gating pending_creation (entered heldOpenPending or leafCreateEntered) launches into _preview_debt so dry-run reports host-observed debt blockers even before leafArchive.closing is persisted.",
+      "rationale": "Reports uncreated deferred held seats as gone in dry-run preview without issuing host agent-state calls while gating _pending_creation (heldOpenPending, pendingRetryAgentId, or starting/unknown leafCreateEntered) launches into _preview_debt so dry-run reports host-observed debt blockers even before leafArchive.closing is persisted.",
       "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "The archive service derives the exact leaf reference and enumerates current and historical receipts.",
+      "note": "`LeafAgentArchive` derives the exact leaf reference, enumerates receipts, previews open `heldStoreMigration` sources via `_reconcile_migrations`, and fails closed on unowned or symlinked stores in `_check_unowned_stores`.",
       "targets": [
         {
           "anchor": {
-            "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-            "content": "sha256:5e8444022e8baef880a6995c712201e679ecedaae8f3f758205d43cb24aea00c",
+            "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+            "content": "sha256:5d43406006983689aaa8248427c6921245291097db290a27b84f5c3db9c24e00",
             "locator": {
               "kind": "symbol",
               "name": "LeafAgentArchive"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+            "content": "sha256:db068afedb20f0a9824081cbb3b4a16497d9c8c62e932caf50dcf1ea2fe7f962",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_unowned_stores"
             }
           },
           "kind": "code"
@@ -420,7 +503,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+            "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
             "content": "sha256:4616fa06d9dbe05837ae556f8d731a85954482e81c970d8fd8267fecc1a0bae3",
             "locator": {
               "kind": "symbol",
@@ -432,12 +515,12 @@
       ]
     },
     "3": {
-      "note": "A marked start is refused and a returned creation (including any `retried_agent_id`) settled while uncreated deferred held seats settle as `gone` without host I/O, with `_record_retired_target` recording `LeafAgentArchive` `retiredBy` attribution on confirmed archives.\n\nAnchor: `refuse_retired_start`, `_settle_refused_targets`, `_is_uncreated_deferred_held`, `_record_retired_target`",
+      "note": "`refuse_retired_start` settles original and retried (`retried_agent_id` / `pendingRetryAgentId`) targets, compacts `leafArchive.outcomes` within the 2-target ceiling, clears settled retry fields, and records `LeafAgentArchive` retirement attribution.",
       "targets": [
         {
           "anchor": {
-            "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-            "content": "sha256:85bcdb733418b9f7bfb42631e9c7bb7151ab6825f3e447fe7334035b154139a0",
+            "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+            "content": "sha256:6127a3c2c6b01baf6fb0d9c87b5268eb06769187937c04df6fa4a23aa614147b",
             "locator": {
               "kind": "symbol",
               "name": "refuse_retired_start"
@@ -447,33 +530,11 @@
         },
         {
           "anchor": {
-            "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-            "content": "sha256:61b5bd61da28fbe07a9a47b33eebd241786b531b791bb7b66fd4a355b042af5d",
+            "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+            "content": "sha256:14b386696b6fee3a22863bc3dfb4a7527abc26733d802e1511be25a5e870fd4f",
             "locator": {
               "kind": "symbol",
-              "name": "_settle_refused_targets"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-            "content": "sha256:4280a764a6ff35573c531f49177dc49173ef93013698746a3d8f9dbeed9bec38",
-            "locator": {
-              "kind": "symbol",
-              "name": "_is_uncreated_deferred_held"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-            "content": "sha256:171a0f8289c1f1d14ca6792e43be2af05eb3b1ab2b0813b267fe51d3c0c7aa5c",
-            "locator": {
-              "kind": "symbol",
-              "name": "_record_retired_target"
+              "name": "_compact_refused_outcomes"
             }
           },
           "kind": "code"
@@ -481,15 +542,26 @@
       ]
     },
     "4": {
-      "note": "Recorded targets are validated and unreadable or conflicting records are named.",
+      "note": "`ArchiveAttempt._recorded_targets` and `_extract_receipt_targets` validate recorded and pending-retry targets within the 2-target cap and name unreadable or conflicting records in `leftAlone`.",
       "targets": [
         {
           "anchor": {
-            "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
-            "content": "sha256:fd2a960f127ca6187509c31f87dc940b8e05c478ff894db2279b43a95b39da77",
+            "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+            "content": "sha256:9f20f3fdd91a6105beee8c535654abe561be2c3da12a50e40625c617a23a526f",
             "locator": {
               "kind": "symbol",
               "name": "_recorded_targets"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+            "content": "sha256:5f18bc2591827ddcc8e8af4d55d63099e4beac376e0f74361602053060142579",
+            "locator": {
+              "kind": "symbol",
+              "name": "_extract_receipt_targets"
             }
           },
           "kind": "code"
@@ -501,7 +573,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+            "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
             "content": "sha256:8ff603dd73f0d580a9c93870be1058c6fb06511f7cf7fe711c6d8ce37791c390",
             "locator": {
               "kind": "symbol",
@@ -517,7 +589,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "88b9dc17530aa7e27695e856b62fe2d5cc8b64c6",
+            "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
             "content": "sha256:162febe30c71e5904eb439931802f50377b3f767ea58fc0bc3f196d73f29e76f",
             "locator": {
               "kind": "symbol",

@@ -1,0 +1,43 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "Together INV-RTQCXN (deferred reservation and atomic first-message opening), INV-EQAWP7 (parent-reload tolerance), INV-AJKQV2 (closing-mark fencing of entered and retried opens), and INV-VPXD65 (host-free terminal settlement of uncreated seats) promise a complete crash-safe deferred-seat lifecycle that none guarantees alone."
+  },
+  "guarantee": "A leaf's deferred held sibling seats behave as complete, crash-safe leaf-seat occupants from disk reservation through first-message opening or terminal closure: role_start_set reserves them on disk without host calls, seat readers keep them live, the first role_message creates and opens them atomically even after parent reload, archive, or binding-confirmation retry, and a leaf closing mark settles uncreated seats host-free while archiving any entered or retried host seat.",
+  "id": "FAM-KCAAMM",
+  "members": [
+    "INV-RTQCXN",
+    "INV-EQAWP7",
+    "INV-AJKQV2",
+    "INV-VPXD65"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "handoff-l91.json"
+    },
+    "handoffEntry": "fam-deferred-held-seat",
+    "leaf": "261112-BUG-L91",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "routes": [
+    "mcp/src/agents_remember/cli",
+    "mcp/src/agents_remember/models",
+    "mcp/src/agents_remember/mcp/tools"
+  ],
+  "schema": "ar-family/v1",
+  "title": "Deferred held-seat reservation, crash-safe opening, and closing lifecycle",
+  "writer": {
+    "at": "2026-12-13T03:19:45+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L91",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "6177f477-c168-5c09-ac0c-28063cbef86c",
+    "task": "261112-BUG"
+  }
+}

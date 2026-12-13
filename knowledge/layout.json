@@ -880,6 +880,9 @@
     "file:mcp/src/agents_remember/cli/role_handover_projection.py": [
       "knowledge/dependents/DPD-QFGFS0-docs-reference-role-capsules-md.json"
     ],
+    "file:mcp/src/agents_remember/cli/role_held_answers.py": [
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json"
+    ],
     "file:mcp/src/agents_remember/cli/role_instruction_details.py": [
       "knowledge/dependents/DPD-QFGFS0-docs-reference-role-capsules-md.json"
     ],

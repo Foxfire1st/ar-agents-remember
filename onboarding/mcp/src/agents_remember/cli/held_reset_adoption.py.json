@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f84d39436a8c9216e979d4ca83d06971f4291ae6",
+        "blob": "ba6236bcc60d9876fcd090c4ed4949e7c215b17e",
         "content": "sha256:d99900a9c94c6d4ea705e26b08b9dcd0bf3c0d0b536150536e171e192bbe5910",
         "locator": {
           "kind": "symbol",
@@ -18,19 +18,48 @@
       },
       "rationale": "Adoption scans the recipient's store for a still-live provider-limit hold and records its reset target so the index starts from the existing wait.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "ba6236bcc60d9876fcd090c4ed4949e7c215b17e",
+        "content": "sha256:61a2c6d1f2f8151731e1e9cfb427fef9e408776c40bb2d45364e9cc04adeb0a4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_migration_resets"
+        }
+      },
+      "id": "RLZ-M9PNRK",
+      "invariant": "INV-0SSZQM",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-0SSZQM",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Collects limitedUntil timestamps from pending cross-ID migration source stores during startup adoption.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
     "1": {
-      "note": "`_existing_wait` extracts the earliest `limitedUntil` timestamp from complete `read_waiting_rows` output for a readable launch receipt.",
+      "note": "`_existing_wait` and `_migration_resets` extract the earliest `limitedUntil` timestamp across complete `read_waiting_rows` output on the live store and any pending migration source store for a readable launch receipt.",
       "targets": [
         {
           "anchor": {
-            "blob": "f84d39436a8c9216e979d4ca83d06971f4291ae6",
-            "content": "sha256:7eecdeafbc09b84046e664c869b4f9c08e554ec2e08fe3a20885d231a0a7de32",
+            "blob": "ba6236bcc60d9876fcd090c4ed4949e7c215b17e",
+            "content": "sha256:13367c2f710865b021439f57a3d73247363e53fd7a17d04da13dbe197eb88c95",
             "locator": {
               "kind": "symbol",
               "name": "_existing_wait"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ba6236bcc60d9876fcd090c4ed4949e7c215b17e",
+            "content": "sha256:61a2c6d1f2f8151731e1e9cfb427fef9e408776c40bb2d45364e9cc04adeb0a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_migration_resets"
             }
           },
           "kind": "code"
@@ -42,7 +71,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f84d39436a8c9216e979d4ca83d06971f4291ae6",
+            "blob": "ba6236bcc60d9876fcd090c4ed4949e7c215b17e",
             "content": "sha256:d99900a9c94c6d4ea705e26b08b9dcd0bf3c0d0b536150536e171e192bbe5910",
             "locator": {
               "kind": "symbol",

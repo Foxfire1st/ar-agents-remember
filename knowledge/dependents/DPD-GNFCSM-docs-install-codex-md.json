@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
-    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
+    "codeTree": "8914d96ea2cb516615516dae017ee24018a4f12d",
+    "commit": "c43793df07a4c0c8017c12b3b0d51f580989324a",
     "role": "curator",
-    "statement": "Audited docs/install/codex.md at 3.2.0 candidate tree acc5f983 and re-pointed its three Paseo server fixture links from paseo-0-16 to paseo-0-17: toCodexMcpConfig still omits per-server timeout on stdio and HTTP/SSE transports, and install steps, startup allowlist, modes, and CODEX_HOME guidance remain accurate.",
-    "task": "261125-DEP-L32",
+    "statement": "Confirmed docs/install/codex.md at candidate tree 8914d96ea2cb: adding opening_first_message_id and adopted_execution in cli/paseo_launch.py and seat-lost to RoleMessageRefusal in models/role_agents.py leaves Codex install steps, startup allowlist, modes, 300s timeout, and CODEX_HOME guidance accurate.",
+    "task": "261112-BUG-L91",
     "uncommitted": true
   },
   "document": "docs/install/codex.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 16,
+  "revision": 17,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+      "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
@@ -56,7 +56,7 @@
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
     {
-      "blob": "6c55580db402fcce2c6b445fba347f26a7f364b3",
+      "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/role_agents.py"
     },
@@ -160,14 +160,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T17:36:58+01:00",
+    "at": "2026-12-13T03:19:45+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L32",
+    "leaf": "261112-BUG-L91",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
-    "task": "261125-DEP"
+    "seat": "6177f477-c168-5c09-ac0c-28063cbef86c",
+    "task": "261112-BUG"
   }
 }

@@ -1,15 +1,20 @@
 {
   "admission": {
     "criteria": [
-      "guarded_by_test"
+      "guarded_by_test",
+      "spans_locations",
+      "family_guarantee"
     ],
-    "justification": "The recorded behavioral fixture assertions guard this obligation; the proof facets distinguish their limited fixture behavior from real-host or full-final acceptance."
+    "justification": "Realized across held-store migration, reconciliation, opening, launch outcome/receipts, and drain callers, proven by hermetic crash-cut and caller suites, and anchors FAM-S140B6's ordered crash-recovery guarantee."
   },
-  "applicability": "Native held-message admission, delivery and terminal receipt publication for a receipt-tracked recipient.",
+  "applicability": "Native held-message admission, delivery, held-seat opening, retried ordinary launch store migration, terminal closure settlement, and receipt-bound drain callers.",
   "conditions": [
-    "The recipient workspace and durable store remain available after the interrupted step.",
-    "A host-accepted replay without duplicate delivery depends on host deduplication by the durable message ID; transport recovery is at least once.",
-    "Ended text is removed after compact terminal metadata is staged."
+    "The recipient workspace and durable store remain regular non-symlink files inside confined parents; symlinks, non-regular files, generation mismatches, missing survivor coverage, and conflicting same-ID payloads fail closed.",
+    "A host-accepted replay without duplicate delivery depends on host deduplication by the durable message ID or Paseo's exact :first-message opening ID; transport recovery is at least once.",
+    "Ended text is removed only after compact terminal metadata is staged; write-before-unlink persists old_store pendingLines and phase='pending-unlink' (or heldStoreClosures and phase='pending-closure-unlink' on close) onto the launch receipt before unlinking any source store.",
+    "Any open heldStoreMigration resumes idempotently under open_held_store ahead of new admission, withdrawal, or drain so later arrivals never overtake migrated survivors; unlocked queue notification and reset-index re-key run via finish_migration_post_work outside the receipt lock.",
+    "Retried ordinary role_start launches migrate start-unfinished waiting rows via commit_retried_launch_migration on created outcomes, preserve old_ref ownership and pendingRetryAgentId on no-answer outcomes, settle the held store against old_ref while folding unsettled pendingRetryAgentId debt within the <= 2 archive target cap via _settle_refused_retry_debt and popping pendingRetryAgentId/pendingRetry on refused outcomes, and reconcile crashed pending retries via reconcile_pending_ordinary_retry (settling replaced predecessors) before replaying stale attempt 1.",
+    "Concurrent Sender B follows verified same-request, same-generation, same-workspace non-closed retry moves via drain_moved_retry (converting concurrent HeldSeatClosed recoveries into closed drain outcomes), sweep and turn-end wakes retain receipts with remaining survivors or late concurrent admissions via stamp-checked _maybe_forget_held_receipt, multi-part _recipient_gone flushes earlier delivered rows before settling remaining waits, and failed apply_drain_to_receipt reports honest receipt-update-failed warnings without resending."
   ],
   "exclusions": [
     "A real-host exactly-once witness; the existing tests use a fake host.",
@@ -27,27 +32,20 @@
     "leaf": "260928-MIK-L100",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "A crash between store admission and counter publication, or between host delivery with store deletion and end staging, is discovered and completed on restart with the terminal end recorded and no duplicate delivery.",
+  "statement": "A crash between held-store admission and counter publication, between host delivery with store deletion and end staging, or during a same-ID held-seat opening prune, cross-ID retried held-seat or ordinary-launch store migration, or closing-seat migration settlement is discovered and completed idempotently without duplicate opening/delivery, silent message loss, or false recipient-archived refusals: open heldStoreMigration intent resumes ahead of new admission, withdrawal, drain, settlement, and shared reconciliation (preserving FIFO order, optional fields, and write-before-unlink pendingLines durability), Sender B follows verified same-request/same-generation/same-workspace retries, and sweep and turn-end wakes retain receipts with remaining waits or concurrent admissions without nested locks.",
   "supersedes": [],
+  "title": "Crash-safe held delivery, opening commit, and retried store migration",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L100",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-13T03:44:14+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L91",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "6177f477-c168-5c09-ac0c-28063cbef86c",
+    "task": "261112-BUG"
   }
 }

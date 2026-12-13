@@ -1,7 +1,7 @@
 {
   "anchor": {
-    "blob": "2a29108757394bb6c66baa607c8f979b7815a77c",
-    "content": "sha256:a93c7d5d6c4f7e7e33dd492960afb9624fc288727645e550a5166e8430eb83b0",
+    "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
+    "content": "sha256:706f8b1ea380cd7f3f45bf976d8b610e0cfd667620beb3dbe4d619f55dbcb074",
     "locator": {
       "kind": "file"
     },
@@ -17,23 +17,23 @@
     "leaf": "260928-MIK-L118",
     "task": "260928-MIK"
   },
-  "revision": 5,
+  "revision": 6,
   "schema": "ar-weakness/v1",
   "seen": {
     "role": "worker",
     "task": "260928-MIK-L118"
   },
   "state": "open",
-  "statement": "L68 cuts them (MIK-R68, MIK-R36 rule 9); a task that meets this rule lands with the size named and adds its file here; a task adding over 300 lines to such a file says why in its report. L117 lands with paseo_role_tools.py named (1,835 in its candidate). Not fixed here.",
+  "statement": "L68 cuts oversized files (MIK-R68, MIK-R36 rule 9); tasks meeting this rule record the size here. L117 named paseo_role_tools.py at 1,835 lines; 261112-BUG-L91 reduced it from 1,088 to 816 lines via role_held_answers.py extraction (below the 900-line soft limit, still in the 600-900 refactor-pressure band).",
   "writer": {
-    "at": "2026-11-27T02:48:12+01:00",
+    "at": "2026-12-13T03:19:45+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L58",
+    "leaf": "261112-BUG-L91",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "f05ca898-ff46-5ad7-b7cd-b46e4223b3e8",
+    "seat": "6177f477-c168-5c09-ac0c-28063cbef86c",
     "task": "261112-BUG"
   }
 }

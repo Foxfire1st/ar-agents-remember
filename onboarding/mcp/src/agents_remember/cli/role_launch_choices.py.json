@@ -58,8 +58,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
-            "content": "sha256:8cde8efd909985405ef6b071f354434cba789699b1c0d1bc7c53f629c4474f4d",
+            "blob": "8d65f1e62a18247b3026f5b166c493d48f6c1172",
+            "content": "sha256:dd9e836ca20196f635824d9de15c2b39bb286aa1f9307178b570d863f8fb2325",
             "locator": {
               "kind": "file"
             },

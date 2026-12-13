@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fc30b1a004489567e9b2108b7a238d01bd305089",
-        "content": "sha256:bcdc73673bbc7ad2da23fe93a0e272aa777a228d700859760f9f70db76edfd8b",
+        "blob": "1989e0f0432d4a85bb8dc19097b4516376381fe3",
+        "content": "sha256:f60655248f95cb918855b5656db8fa74fd942f1cffd966183ee5b7ddf7f2435d",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "fc30b1a004489567e9b2108b7a238d01bd305089",
-        "content": "sha256:bdabc632db5ca5abccaa642c31ad25c918dd455aa4a2a7a829138f6ba9b600a0",
+        "blob": "1989e0f0432d4a85bb8dc19097b4516376381fe3",
+        "content": "sha256:e60818762c99d4c4414421c6deecaa18f5eafb1fadb5990fb6cbfffb579f97f3",
         "locator": {
           "kind": "symbol",
           "name": "_hold"
@@ -38,8 +38,26 @@
     },
     {
       "anchor": {
-        "blob": "fc30b1a004489567e9b2108b7a238d01bd305089",
-        "content": "sha256:bcdc73673bbc7ad2da23fe93a0e272aa777a228d700859760f9f70db76edfd8b",
+        "blob": "1989e0f0432d4a85bb8dc19097b4516376381fe3",
+        "content": "sha256:0f4ee48aab98d3d2e5c6da859af90358637dea6dbd161ff5f3a73249e32e5fda",
+        "locator": {
+          "kind": "symbol",
+          "name": "_held_answer"
+        }
+      },
+      "id": "RLZ-SST17J",
+      "invariant": "INV-0WDKPN",
+      "origin": {
+        "handoffEntry": "L91-CUR-INV-0WDKPN",
+        "leaf": "261112-BUG-L91"
+      },
+      "rationale": "Judges developer delivery completion by own heldMessageId across opened, delivered, and partially-delivered outcomes while naming live_id and warning on failed apply.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1989e0f0432d4a85bb8dc19097b4516376381fe3",
+        "content": "sha256:f60655248f95cb918855b5656db8fa74fd942f1cffd966183ee5b7ddf7f2435d",
         "locator": {
           "kind": "file"
         }
@@ -60,12 +78,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fc30b1a004489567e9b2108b7a238d01bd305089",
+            "blob": "1989e0f0432d4a85bb8dc19097b4516376381fe3",
             "content": "sha256:2aae3420c8dd32d5fd194c3ab8e841f1b46986b2e6ced66820014cb37f0e1c2b",
             "locator": {
-              "end": 90,
+              "end": 102,
               "kind": "line_range",
-              "start": 78
+              "start": 90
             }
           },
           "kind": "code"
@@ -73,16 +91,37 @@
       ]
     },
     "2": {
-      "note": "Adapts filed developer messages to the existing native host send/held lane.",
+      "note": "`deliver_or_hold`, `_hold`, and `_held_answer` hold behind pending migrations, resolve live retried IDs, judge delivery by own `heldMessageId`, report `receipt-update-failed` without resend, refuse `seat-lost`, and normalize migrated opening reasons.",
       "targets": [
         {
           "anchor": {
-            "blob": "fc30b1a004489567e9b2108b7a238d01bd305089",
-            "content": "sha256:ea40b71cb1589f9b559f9dcdcb005c31ce5582815a34f0351842611d7e205fa3",
+            "blob": "1989e0f0432d4a85bb8dc19097b4516376381fe3",
+            "content": "sha256:95cdc8646bfd1060af6b692a7dd4cef2f5aa418cb26babf3a0ace91667e1d86f",
             "locator": {
-              "end": 112,
-              "kind": "line_range",
-              "start": 99
+              "kind": "symbol",
+              "name": "deliver_or_hold"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1989e0f0432d4a85bb8dc19097b4516376381fe3",
+            "content": "sha256:e60818762c99d4c4414421c6deecaa18f5eafb1fadb5990fb6cbfffb579f97f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_hold"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1989e0f0432d4a85bb8dc19097b4516376381fe3",
+            "content": "sha256:0f4ee48aab98d3d2e5c6da859af90358637dea6dbd161ff5f3a73249e32e5fda",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_answer"
             }
           },
           "kind": "code"
@@ -94,7 +133,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fc30b1a004489567e9b2108b7a238d01bd305089",
+            "blob": "1989e0f0432d4a85bb8dc19097b4516376381fe3",
             "content": "sha256:fa7d52fa120d6c74d05f3a63a0948adc3bd8b6ab3f3c55863cda13f43ebfec9d",
             "locator": {
               "end": 15,
