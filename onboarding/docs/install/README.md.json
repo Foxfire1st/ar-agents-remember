@@ -3,12 +3,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The install guide links four common installation steps and the harness-specific instructions, and records the Python and role-host requirements.",
+      "note": "The install guide links four common installation steps (including cold Bootstrap host provisioning on viewing launcher options before Start) and the harness-specific instructions, and records the Python and role-host requirements.",
       "targets": [
         {
           "anchor": {
-            "blob": "a2abf4825f14447af6db4fa80c1c1ed7e47736c5",
-            "content": "sha256:0ab42597769467632fadd32074dd1cffc6083200ad64d708510ff8d9c2e7c280",
+            "blob": "a08ea80ed093f37d2b261acb5ef066b4181fc508",
+            "content": "sha256:2973b3bc32e5ef2f1cc8e4631690017d10d97b9ad9f976e1dbae71d3c10426e4",
             "locator": {
               "kind": "file"
             }

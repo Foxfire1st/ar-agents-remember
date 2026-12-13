@@ -129,8 +129,8 @@
     },
     {
       "anchor": {
-        "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
-        "content": "sha256:92f2fbec37d419d3319d1b87d144859cf66698ebadb2f263dcebd62a5dc6e521",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+        "content": "sha256:d17f32683817de935007d748e1d2bce8df012835b5afcc0b867ea6a51a34b7d0",
         "locator": {
           "kind": "file"
         }
@@ -141,7 +141,7 @@
         "handoffEntry": "INV-1ZKP4R",
         "leaf": "260928-MIK-L184"
       },
-      "rationale": "The held store is where a waiting row's fields are written and read, so the reset survives here or not at all.",
+      "rationale": "Re-exports HeldMessage and hold_message from controlplane.held_store_layout and gates held drains via _check_drain_readiness -> pause_for_provider_limit before reading host state.",
       "role": "enforcement"
     },
     {
@@ -327,8 +327,8 @@
     },
     {
       "anchor": {
-        "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
-        "content": "sha256:c539236032322492374f2b7e17952dc1df5c22015cf49a754016529e54edfae6",
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+        "content": "sha256:8ba78a4967372d923533311c7fd640b2b9169eeeea11916b4585d59ec5f12e8b",
         "locator": {
           "kind": "symbol",
           "name": "_apply_drain_result"

@@ -1,0 +1,2134 @@
+{
+  "closed": true,
+  "leaf": "261210-GCP-L7",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-14T00:33:08+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261210-GCP-L7",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26121322-0003-4000-8000-261210000007",
+      "task": "261210-GCP"
+    },
+    "reviewer": {
+      "at": "2026-12-14T00:33:08+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261210-GCP-L7",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26121322-0002-4000-8000-261210000007",
+      "task": "261210-GCP"
+    },
+    "round": 2,
+    "tree": "16e0313d58e4d3a2903eaa6b2abfc9c5fc24c4b5",
+    "verdictRef": "notes/reports/reviewer/26121322-0002-4000-8000-261210000007/role-launch/261210-GCP-L7-memory-review-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0HBDV3",
+          "revision": 1
+        },
+        {
+          "id": "INV-19Y5AJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-2CGGW5",
+          "revision": 1
+        },
+        {
+          "id": "INV-4ZDDA6",
+          "revision": 1
+        },
+        {
+          "id": "INV-85BP34",
+          "revision": 1
+        },
+        {
+          "id": "INV-A5WT5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-BSWZCR",
+          "revision": 1
+        },
+        {
+          "id": "INV-C8SVFY",
+          "revision": 2
+        },
+        {
+          "id": "INV-FJ1BZ2",
+          "revision": 1
+        },
+        {
+          "id": "INV-GVKHPX",
+          "revision": 1
+        },
+        {
+          "id": "INV-H8XBMZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-JSBGXW",
+          "revision": 1
+        },
+        {
+          "id": "INV-KK7SWT",
+          "revision": 1
+        },
+        {
+          "id": "INV-MH04VZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-MMN8Z2",
+          "revision": 1
+        },
+        {
+          "id": "INV-MP02G2",
+          "revision": 1
+        },
+        {
+          "id": "INV-N2WNZM",
+          "revision": 1
+        },
+        {
+          "id": "INV-NZ0Z70",
+          "revision": 1
+        },
+        {
+          "id": "INV-QJANTP",
+          "revision": 1
+        },
+        {
+          "id": "INV-QV56TX",
+          "revision": 1
+        },
+        {
+          "id": "INV-R6C4VE",
+          "revision": 1
+        },
+        {
+          "id": "INV-RAA1VA",
+          "revision": 1
+        },
+        {
+          "id": "INV-TNKAMP",
+          "revision": 1
+        },
+        {
+          "id": "INV-V4BFZ8",
+          "revision": 1
+        },
+        {
+          "id": "INV-VRRSAF",
+          "revision": 1
+        },
+        {
+          "id": "INV-VXWT7K",
+          "revision": 1
+        },
+        {
+          "id": "INV-W0SB05",
+          "revision": 1
+        },
+        {
+          "id": "INV-X5YYNC",
+          "revision": 1
+        },
+        {
+          "id": "INV-YQV5CY",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-0KT4J3",
+      "items": [
+        "sha256:9636edc82ac4c98a15a716ba18dba8b9bed40530338e19be76664fa67d295373"
+      ],
+      "reason": "Examined all 29 members; docs-only leaf makes zero code or skill changes and INV-C8SVFY re-anchors preserve the shared seat-server guarantee verbatim.",
+      "revision": 2,
+      "subject": "FAM-120T9N"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4ZA9SH",
+          "revision": 1
+        },
+        {
+          "id": "INV-B06F1V",
+          "revision": 1
+        },
+        {
+          "id": "INV-DWNKBC",
+          "revision": 1
+        },
+        {
+          "id": "INV-KYKYPR",
+          "revision": 2
+        },
+        {
+          "id": "INV-SJKVE0",
+          "revision": 1
+        },
+        {
+          "id": "INV-TPVGJK",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-0TDQ5Q",
+      "items": [
+        "sha256:570a2f9752b2e8351adb6b5d0b513c811d66a9b3e09f81edda2da44884e066c9"
+      ],
+      "reason": "Examined all 6 members; docs-only leaf makes zero Python code changes and INV-DWNKBC re-anchor preserves the ordered role tool allowlist guarantee verbatim.",
+      "revision": 1,
+      "subject": "FAM-0BVSZB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "content": "sha256:cd70481d4ef33c24f9b492eee923e812917a0393e53ca72c0ea9ed3fabd846fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "_deliver_or_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
+            "content": "sha256:daef90c0f9d06e08dccd06b9464e4472cf8402ecaafe4e26473a29ed6c09607f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_deliver_or_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-QBFBXB"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1AFA3A",
+      "items": [
+        "sha256:be88cf45581fbc5c7443548626868f22ca54580d3c42d466f2867fab81dec41c"
+      ],
+      "reason": "Re-anchored RLZ-QBFBXB on _deliver_or_hold in mcp/src/agents_remember/cli/paseo_role_tools.py at 2339dcc95c33: _deliver_or_hold still checks retiredBy before provider_limit_hold or delivery.",
+      "revision": 3,
+      "subject": "INV-ECNV2S"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+            "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
+            "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-RK28PC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1W3C5G",
+      "items": [
+        "sha256:7dfc7918bf26b5899d8d462e3971d08ba736b401ee0269eaabfcae863430d4e9"
+      ],
+      "reason": "Re-anchored RLZ-RK28PC on build_launch_call in mcp/src/agents_remember/cli/paseo_launch.py at 2339dcc95c33: build_launch_call still passes launch.role into preapproval_policy and persists agent.toolPolicy.",
+      "revision": 1,
+      "subject": "INV-DWNKBC"
+    },
+    {
+      "deferralIds": [
+        "DFR-JPPZKA"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-1XPJDG",
+      "items": [
+        "sha256:b80ff371ea8bbde08ba9a7b0b99e06990a5a733f116faf33364dc31e1c92b234"
+      ],
+      "reason": "Confirmed docs/roles.md at eda7dca6150b after distinguishing native guided-pipeline Curator seats from Paseo-hosted chats across launch, messaging, and Revive, adding pipeline/deferred stands_on links and resolving DFR-JPPZKA.",
+      "revision": 34,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+            "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
+            "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-V0EBT3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-21PG4V",
+      "items": [
+        "sha256:a3492ebab157e4a3ec800badad7fa95e1125d881e749c27710345c086ea524ca"
+      ],
+      "reason": "Re-anchored RLZ-V0EBT3 on build_launch_call in mcp/src/agents_remember/cli/paseo_launch.py at 2339dcc95c33: build_launch_call still sets modeId and featureValues directly inside the saved agent creation payload.",
+      "revision": 1,
+      "subject": "INV-YDDMGJ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+            "content": "sha256:c64b85a120746798c228b0f6c1e19b6f8ae8ab43bdb39ad78c85b29f14f4c6ff",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
+            "content": "sha256:ab75b2d64b7dd54d817e58d064c93a86e43697961fd92190f468fab3f3e4075d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-2GJ47Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3EC99B",
+      "items": [
+        "sha256:37fd8def2fe187d789eadab40003f8b41b7c74434eec3c89254d94e3b769306d"
+      ],
+      "reason": "Re-anchored RLZ-2GJ47Y on mcp/src/agents_remember/cli/paseo_launch.py at 2339dcc95c33: seat_choices, extra_arguments_record, seat_launch, build_launch_call, and _provider_options preserve extra-args taken vs noted separation.",
+      "revision": 2,
+      "subject": "INV-9DMNQS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-52SW0R",
+      "items": [],
+      "reason": "Updated Code Commentary in onboarding/docs/roles.md.md to distinguish Paseo-hosted role chats (bound agents-remember-task seat server, .handover.* files, Revive) from detached native guided-pipeline Curator executions (pipelineLaunchSpec, verified Reviewer intake, no Paseo chat or seat server).",
+      "sources": [
+        {
+          "blob": "9e9d0efe1b37da993b8f5fbc21d66b046959c6f7",
+          "path": "docs/roles.md"
+        }
+      ],
+      "subject": "onboarding:docs/roles.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7ddad72c8fd9ef4ca7377f1f3e4533ca876f4f59",
+            "content": "sha256:fccf973ab8771ee61fadf351d2f61d0172f42e19f300465e831758482e15a090",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "985e0b978a2fb0ad458540b2841fd2f0f72e8c97",
+            "content": "sha256:ffdfe1c78b0e60e800d852d70ba093c4b56a4e39b4f009959572ad256ef62d71",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-QTWS6Q"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-553MBC",
+      "items": [
+        "sha256:ed8045ee0f5e8f40e060089bb66e7846349650247dc71da943103b184b09758c"
+      ],
+      "reason": "Re-anchored RLZ-QTWS6Q on edited docs/reference/knowledge-system.md at eda7dca6150b and updated its rationale to reflect all 12 knowledge_read views (including curation_bundle) and text-bearing records, impact, and search replies (lines 437-458).",
+      "revision": 2,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+            "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
+            "content": "sha256:f5b23d2a54fb55c4650bd0fd8874cf775664c7ff11f84ee750f86d01887aef96",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-K0PT1N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-60BJFG",
+      "items": [
+        "sha256:5b09b38d062f09731c2a0519d3117f67053489250ffa0af13c0f9f3d01bd0c96"
+      ],
+      "reason": "Re-anchored RLZ-K0PT1N on build_launch_call in mcp/src/agents_remember/cli/paseo_launch.py at 2339dcc95c33: build_launch_call still forwards launch.host_denied_tools into launch_server_exclusion and exclusion_agent_options.",
+      "revision": 1,
+      "subject": "INV-JD22A4"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0SSZQM",
+          "revision": 2
+        },
+        {
+          "id": "INV-6NJ5ZH",
+          "revision": 1
+        },
+        {
+          "id": "INV-E27J2R",
+          "revision": 3
+        },
+        {
+          "id": "INV-GV3950",
+          "revision": 1
+        },
+        {
+          "id": "INV-W48HES",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-7FN9N2",
+      "items": [
+        "sha256:f43bb0a2f82123202c134839f6e858eab51a6497b042777a583bc3d26273d170"
+      ],
+      "reason": "Examined all 5 members; docs-only edits do not touch held-queue bounds and INV-GV3950 re-anchor preserves provider-limited reset delivery verbatim.",
+      "revision": 1,
+      "subject": "FAM-Y44NA4"
+    },
+    {
+      "deferralIds": [
+        "DFR-3Q5YBR"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-7S0MF8",
+      "items": [
+        "sha256:0c8340cec9d1e3feab3eaf43671174e2894c9a38ae57bb1975232814464bbf5f"
+      ],
+      "reason": "Confirmed docs/install/pi.md at eda7dca6150b after updating cold Bootstrap host provisioning and options discovery prose, adding cold-launch stands_on links and resolving DFR-3Q5YBR.",
+      "revision": 18,
+      "subject": "DPD-2B7PTY"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7ddad72c8fd9ef4ca7377f1f3e4533ca876f4f59",
+            "content": "sha256:fccf973ab8771ee61fadf351d2f61d0172f42e19f300465e831758482e15a090",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "985e0b978a2fb0ad458540b2841fd2f0f72e8c97",
+            "content": "sha256:ffdfe1c78b0e60e800d852d70ba093c4b56a4e39b4f009959572ad256ef62d71",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-TV09XR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8AJ23V",
+      "items": [
+        "sha256:ce564fac84694893108be1e2867e520d05259392c7d26b039fc04cb73c76abd9"
+      ],
+      "reason": "Re-anchored RLZ-TV09XR on edited docs/reference/knowledge-system.md at eda7dca6150b: multi-language symbol anchoring, AR_LANGUAGE_CACHE, and universal vs JS/TS modifier sections are untouched and check-public-docs.py passes with 0 findings.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "deferralIds": [
+        "DFR-QM15DE"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9AMTZ4",
+      "items": [
+        "sha256:b39cf46d71e307583b2ad69b0f8aaf853a198ced14cc9999b5564fd4bf042aee"
+      ],
+      "reason": "Confirmed docs/reference/harnesses.md at eda7dca6150b after updating cold Bootstrap defaults/example and curator-pipeline admission rules, adding cold-launch stands_on links and resolving DFR-QM15DE.",
+      "revision": 16,
+      "subject": "DPD-PYMM5P"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2e733bd0c01810c18f94bafb02b430752c590c0b",
+            "content": "sha256:ca5fd4c2c993b5f349d038904f5eb71fba0502a7d297686a549e57ec06e48511",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "ab9c9092a66a9e0d6963d03268f036ebe0c08461",
+            "content": "sha256:461bfdfaf8fea49670e23a47cdd6a8991fcf8283017ea9722a9c0d5e7b4e2880",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-SA35BD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-A2JTWN",
+      "items": [
+        "sha256:1b8480c0f9802aef5006279b235a8e8189bbddcc4f7608e96a3100fc0d77ced8"
+      ],
+      "reason": "Re-anchored RLZ-SA35BD on mcp/src/agents_remember/cli/role_launch_receipts.py at 2339dcc95c33 and updated its rationale to reflect retry/open orchestration delegating preflight verification and file restoration to role_handover_restore.restore_launch_files.",
+      "revision": 3,
+      "subject": "INV-87JRHY"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2e733bd0c01810c18f94bafb02b430752c590c0b",
+            "content": "sha256:51b64dd3461d73ea0c0c14552b80b5984518045c8bf2be90599efb9c6235d649",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "ab9c9092a66a9e0d6963d03268f036ebe0c08461",
+            "content": "sha256:32caa15ccec56db8c61e7325ff81fceb0adbf16ec6af00126754bd622152abc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-N8SXH0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-A6MHFE",
+      "items": [
+        "sha256:ed014222f25bcee41911b14795b75db046125e43b125c611714b48c6efeb1ae3"
+      ],
+      "reason": "Re-anchored RLZ-N8SXH0 on _public_execution in mcp/src/agents_remember/cli/role_launch_receipts.py at 2339dcc95c33: _public_execution spreads _public_execution_flags and applies _apply_leaf_closing only when closing and leafArchive.startRefused is true.",
+      "revision": 4,
+      "subject": "INV-4E130M"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "content": "sha256:cd70481d4ef33c24f9b492eee923e812917a0393e53ca72c0ea9ed3fabd846fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "_deliver_or_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
+            "content": "sha256:daef90c0f9d06e08dccd06b9464e4472cf8402ecaafe4e26473a29ed6c09607f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_deliver_or_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-6HF52M"
+        },
+        {
+          "after": {
+            "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
+            "content": "sha256:5b60ab00f17740199452bdca97a9034b26b33cc1d71c78b221b60b1b209cb0de",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "before": {
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+            "content": "sha256:450e8934af5530849e3eda996b40610bbbe40b19589afb2fb75a3b36760b64f1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "id": "RLZ-J3TCD3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-APPDPX",
+      "items": [
+        "sha256:0674e787039e1fd2e3043bceb9e92a4e3c923b5bf6566b37facafaa07b3f1b29"
+      ],
+      "reason": "Re-anchored RLZ-6HF52M (paseo_role_tools.py::_deliver_or_hold) and RLZ-J3TCD3 (models/role_agents.py) at 2339dcc95c33: _deliver_or_hold still skips provider_limit_hold for deferred held receipts and applies it to opened seats, and RoleMessageResponse.limitedUntil carries the reset timestamp.",
+      "revision": 6,
+      "subject": "INV-4DQMNE"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e6af20bf9fc827e5429b1d9e042f3ea84e0c50c4",
+            "content": "sha256:7e2441a490bbe303e0610255d5450849b90a1d96167d8328d507b955d5076cad",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/README.md"
+          },
+          "before": {
+            "blob": "467894bbf1ecba68a4e3b28a53476eb72261279e",
+            "content": "sha256:ecc9810ad8cb1401feb7a218ca0e22b7b588de184cdd8c642b275f449afc4912",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/README.md"
+          },
+          "id": "RLZ-33J0TW"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AQ22DC",
+      "items": [
+        "sha256:ff3da722d54e8e596bc257ff4d61f516d259e56efb112101318431acd49bc0e1"
+      ],
+      "reason": "Re-anchored RLZ-33J0TW on docs/README.md at 2339dcc95c33: For contributors still links design/mcp-wave-2-roadmap.md with all five deferred platform items and zero internal IDs.",
+      "revision": 1,
+      "subject": "INV-PFK6DV"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-B057ZK",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "Examined all 9 members; INV-3ZXAD9 holds verbatim on docs/roles.md and docs/reference/knowledge-system.md adds consolidation_target aligning with INV-1PBH5A, with zero code changes.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-8XCZY1",
+          "revision": 1
+        },
+        {
+          "id": "INV-K03WFZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-N70HF0",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z0DCW1",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z1HWDF",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-BEY5KR",
+      "items": [
+        "sha256:2f362fd1d941cf4b60b74a52db902f75df89a749e5a22be918392ab95e170d8b"
+      ],
+      "reason": "Examined all 5 members; only the packaged tool-details.md doc changed under mcp/ with zero Python edits, so the report-collection-before-folder-removal guarantee holds verbatim.",
+      "revision": 2,
+      "subject": "FAM-2BRZW7"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-D0DVF7",
+      "items": [
+        "sha256:7b460317f4a8dc7ea9b3c582e862176f2ad57d73896e37d4779ab50aeb73afd6"
+      ],
+      "reason": "Verified docs/reference/knowledge-system.md at eda7dca6150b: agents-remember memory-briefs remains omitted from both the briefs section (lines 460-479) and maintenance commands (lines 582-589), so WKN-97CD8S stays open unchanged.",
+      "revision": 7,
+      "subject": "WKN-97CD8S"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
+            "content": "sha256:ca698a9a014dbabc89f834740709f97a788b0be0fb8858b6a24e575076d40d3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "before": {
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+            "content": "sha256:95f6d4ef278f82da23620ffc6368f936961343d89df480c3dd71cc00db4cbfb5",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "id": "RLZ-PCPVCG"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DKEQVY",
+      "items": [
+        "sha256:399674e14ffb25d360966e6f1dc12649e38bfa2927eddeba0853e6d6f0dcbf36"
+      ],
+      "reason": "Re-anchored RLZ-PCPVCG on RoleMessageResponse in mcp/src/agents_remember/models/role_agents.py at 2339dcc95c33: RoleMessageResponse retains listed message/held/refusal fields and exposes no turnId.",
+      "revision": 1,
+      "subject": "INV-XZ766Y"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
+            "content": "sha256:29633dddb693d50096d70645c3997d3777bdd802aa5346938a84df5b410d8c0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-3DKDAC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DQ9Y8D",
+      "items": [
+        "sha256:14d83ce5f888a0f22549555f4f00091ae3965347f0158b7b4a93ccc303c6c93d"
+      ],
+      "reason": "Re-anchored RLZ-3DKDAC on send_role_message in mcp/src/agents_remember/cli/paseo_role_tools.py at 2339dcc95c33: send_role_message retains archived-recipient refusal and successor enrichment.",
+      "revision": 1,
+      "subject": "INV-GM5MS3"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7ddad72c8fd9ef4ca7377f1f3e4533ca876f4f59",
+            "content": "sha256:fccf973ab8771ee61fadf351d2f61d0172f42e19f300465e831758482e15a090",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "985e0b978a2fb0ad458540b2841fd2f0f72e8c97",
+            "content": "sha256:ffdfe1c78b0e60e800d852d70ba093c4b56a4e39b4f009959572ad256ef62d71",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-HX636Z"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DQWZA8",
+      "items": [
+        "sha256:b6f782c3a277cf9ae726bca42a7fbdfb6b2c7fa6c209c029737c9733098710d2"
+      ],
+      "reason": "Re-anchored RLZ-HX636Z on edited docs/reference/knowledge-system.md at eda7dca6150b and refined its rationale: stands_on_patch, explicit keep, scoped fail-fast touched_record pre-check, the curator-handoff-ingestion.md reference, and quality/checklist/coherence readiness guidance remain intact.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "deferralIds": [
+        "DFR-C7BKQ1"
+      ],
+      "disposition": "re_deferred",
+      "id": "ROW-E1ARF9",
+      "items": [],
+      "reason": "Re-deferred DFR-HDS6BB onto the candidate docs/install/README.md blob: docs/install/cursor.md remains deleted since 261130-FEA-L1 pending a dependent-record retirement ruling.",
+      "revision": 19,
+      "subject": "DPD-21GMJ5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
+            "content": "sha256:5b60ab00f17740199452bdca97a9034b26b33cc1d71c78b221b60b1b209cb0de",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "before": {
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+            "content": "sha256:450e8934af5530849e3eda996b40610bbbe40b19589afb2fb75a3b36760b64f1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "id": "RLZ-T4SZ1K"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-E87BGD",
+      "items": [
+        "sha256:f21593bc4c59daf5ace9a7f62246c941b4728721ef37b771eb1b43472736e172"
+      ],
+      "reason": "Re-anchored RLZ-T4SZ1K on mcp/src/agents_remember/models/role_agents.py at 2339dcc95c33: RoleStartResponse still declares handoverArtifactPath beside handoverFilePath.",
+      "revision": 2,
+      "subject": "INV-5H5VR2"
+    },
+    {
+      "deferralIds": [
+        "DFR-JE39WB"
+      ],
+      "disposition": "re_deferred",
+      "id": "ROW-EDVKZE",
+      "items": [],
+      "reason": "Re-deferred DFR-THFSZY onto the candidate docs/install/README.md blob: docs/install/openclaw.md remains deleted since 261130-FEA-L1 pending a dependent-record retirement ruling.",
+      "revision": 19,
+      "subject": "DPD-6528VF"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+            "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
+            "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-DY24T1"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-EDWG5A",
+      "items": [
+        "sha256:ae8b98ab95eb2d729dddd498de4084e163fc88208763e693912c5855ffac86d7"
+      ],
+      "reason": "Re-anchored RLZ-DY24T1 on build_launch_call in mcp/src/agents_remember/cli/paseo_launch.py at 2339dcc95c33 and updated its rationale to reflect upstream accepts_tool_servers gating in seat_launch.",
+      "revision": 4,
+      "subject": "INV-N9D91D"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-002A1G",
+          "revision": 1
+        },
+        {
+          "id": "INV-1Q4W04",
+          "revision": 1
+        },
+        {
+          "id": "INV-7DMXZ3",
+          "revision": 4
+        },
+        {
+          "id": "INV-AFTG56",
+          "revision": 2
+        },
+        {
+          "id": "INV-N9D91D",
+          "revision": 4
+        },
+        {
+          "id": "INV-VKTCC4",
+          "revision": 1
+        },
+        {
+          "id": "INV-WT3VCM",
+          "revision": 1
+        },
+        {
+          "id": "INV-YDDMGJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-F516RT",
+      "items": [
+        "sha256:f5b1713baabdcdc5e886ca8084e7d3dfc292c91123bfa331b9d8a6b6189677be"
+      ],
+      "reason": "Examined all 8 members; zero Python or dashboard edits and INV-AFTG56/INV-YDDMGJ/INV-N9D91D re-anchors preserve the host-offering resolution guarantee verbatim.",
+      "revision": 6,
+      "subject": "FAM-N17BB4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2e733bd0c01810c18f94bafb02b430752c590c0b",
+            "content": "sha256:51b64dd3461d73ea0c0c14552b80b5984518045c8bf2be90599efb9c6235d649",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "ab9c9092a66a9e0d6963d03268f036ebe0c08461",
+            "content": "sha256:32caa15ccec56db8c61e7325ff81fceb0adbf16ec6af00126754bd622152abc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-J152FK"
+        },
+        {
+          "after": {
+            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
+            "content": "sha256:29633dddb693d50096d70645c3997d3777bdd802aa5346938a84df5b410d8c0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-V2YZGK"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FF8JJT",
+      "items": [
+        "sha256:c149f02bcc1b2c0188f3b2afb40900c794a1d955dc4b651fdf6ceeb97a3bf3d8"
+      ],
+      "reason": "Re-anchored RLZ-J152FK (role_launch_receipts.py::_public_execution) and RLZ-V2YZGK (paseo_role_tools.py::send_role_message) at 2339dcc95c33: projection reads remain non-mutating and delivery still proceeds if report collection fails.",
+      "revision": 1,
+      "subject": "INV-Z0DCW1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c70b319d15d3b0e3978b24b0400487ec6d2541a9",
+            "content": "sha256:d400404da687ed8a0daa082535ed4fbcfa32bf55f7fa24d921d9328c12b3699a",
+            "locator": {
+              "end": 347,
+              "kind": "line_range",
+              "start": 340
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md"
+          },
+          "before": {
+            "blob": "57855e5d4f056bdd1b2ada1ea46064fab063a68a",
+            "content": "sha256:d400404da687ed8a0daa082535ed4fbcfa32bf55f7fa24d921d9328c12b3699a",
+            "locator": {
+              "end": 347,
+              "kind": "line_range",
+              "start": 340
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md"
+          },
+          "id": "RLZ-55Y8YZ"
+        },
+        {
+          "after": {
+            "blob": "b3e1adabd4b25529a3db5b8b6f1036414761b35e",
+            "content": "sha256:1d354da8cf4b95a9cab62a6316951683f51fde8e88f09859fb09304cb325a608",
+            "locator": {
+              "end": 129,
+              "kind": "line_range",
+              "start": 128
+            },
+            "path": "docs/dashboard.md"
+          },
+          "before": {
+            "blob": "161b10ecbc26412e3845fee795d2383e06ff5576",
+            "content": "sha256:27d13042f3aba8c8d080b8171bfb746eb68f6fbf550a2bfed869372b44a0f2ff",
+            "locator": {
+              "end": 129,
+              "kind": "line_range",
+              "start": 127
+            },
+            "path": "docs/dashboard.md"
+          },
+          "id": "RLZ-9NWQP5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FW046M",
+      "items": [
+        "sha256:846e9388108700c4e312af252bb9dc8855f9bd09fed3a74296520739b34d6159"
+      ],
+      "reason": "Re-anchored RLZ-9NWQP5 on docs/dashboard.md to exact Sprint and Master control rows (lines 128-129, excluding Role on line 127) and refreshed RLZ-55Y8YZ blob on mcp/src/agents_remember/package_data/runtime/docs/tool-details.md (lines 340-347 byte-identical).",
+      "revision": 1,
+      "subject": "INV-Q1GFQS"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-AJKQV2",
+          "revision": 2
+        },
+        {
+          "id": "INV-EQAWP7",
+          "revision": 1
+        },
+        {
+          "id": "INV-RTQCXN",
+          "revision": 5
+        },
+        {
+          "id": "INV-VPXD65",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-FZYHC4",
+      "items": [
+        "sha256:2aed6a7ca8f4676f703484a8f091981ac8a78bb29885edc26b1d834628cfcb50"
+      ],
+      "reason": "Examined all 4 members; docs-only leaf makes zero code edits and INV-EQAWP7/INV-VPXD65 re-anchors preserve the deferred held-seat lifecycle guarantee verbatim.",
+      "revision": 1,
+      "subject": "FAM-KCAAMM"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1423e4ad7a129c82003753d64cf980681fe89525",
+            "content": "sha256:754ea1cf14f513e25a4597921fb99cbe4db6fea0c56b9b5c04c3c1429cb7f79e",
+            "locator": {
+              "kind": "symbol",
+              "name": "listRoleAgentSubagents"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+          },
+          "before": {
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+            "content": "sha256:07da0822e9c263b96c934e4d1057b59aada3bba410b1cb2c267752819263bb89",
+            "locator": {
+              "end": 641,
+              "kind": "line_range",
+              "start": 622
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+          },
+          "id": "RLZ-HFGK3E"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GASKKP",
+      "items": [
+        "sha256:8c43f0032f7be6c6ba93767d2684f752ccac7f00795542ef21e3b47226257ca3"
+      ],
+      "reason": "Re-anchored RLZ-HFGK3E in mcp/src/agents_remember/cli/paseo_bridge.mjs from drifted line range 622-641 to symbol listRoleAgentSubagents at 2339dcc95c33, which sends filter.includeBackground=true on every initial and continuation page.",
+      "revision": 1,
+      "subject": "INV-MRV9R9"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4CJ7H0",
+          "revision": 1
+        },
+        {
+          "id": "INV-8WCSQ7",
+          "revision": 1
+        },
+        {
+          "id": "INV-9VQQ7W",
+          "revision": 2
+        },
+        {
+          "id": "INV-AJKQV2",
+          "revision": 2
+        },
+        {
+          "id": "INV-F1TY2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-FEB6Y6",
+          "revision": 2
+        },
+        {
+          "id": "INV-GM5MS3",
+          "revision": 1
+        },
+        {
+          "id": "INV-HBMPXC",
+          "revision": 1
+        },
+        {
+          "id": "INV-K43DJZ",
+          "revision": 3
+        },
+        {
+          "id": "INV-PRP52X",
+          "revision": 1
+        },
+        {
+          "id": "INV-VPXD65",
+          "revision": 2
+        },
+        {
+          "id": "INV-W41C85",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-GRSQXS",
+      "items": [
+        "sha256:b6ec190da2cecd1cb3b1ed8e06b6ce3c1b5a1eb7369e526747e903c4f5e410e6"
+      ],
+      "reason": "Examined all 12 members; docs-only leaf makes zero code edits and INV-GM5MS3/INV-VPXD65 re-anchors preserve closing-task archival and launch-fencing guarantees verbatim.",
+      "revision": 3,
+      "subject": "FAM-VNK792"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GT4FE7",
+      "items": [],
+      "reason": "Updated Purpose and re-authored whole-file reference [1] in onboarding/docs/install/README.md.md via citation_fix to note cold Bootstrap host provisioning on viewing launcher options before Start.",
+      "sources": [
+        {
+          "blob": "a08ea80ed093f37d2b261acb5ef066b4181fc508",
+          "path": "docs/install/README.md"
+        }
+      ],
+      "subject": "onboarding:docs/install/README.md"
+    },
+    {
+      "deferralIds": [
+        "DFR-XP0M59"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-HKDWJW",
+      "items": [
+        "sha256:bfd64f58877a05c3fc16fc7d8b3517c3fff873576b3ba620dde0de7ee38d7e4d"
+      ],
+      "reason": "Confirmed packaged runtime mirror mcp/src/agents_remember/package_data/runtime/docs/tool-details.md at eda7dca6150b (byte-identical to docs/tool-details.md), adding deferred/pipeline stands_on links and resolving DFR-XP0M59.",
+      "revision": 35,
+      "subject": "DPD-NGC2F6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
+            "content": "sha256:ca698a9a014dbabc89f834740709f97a788b0be0fb8858b6a24e575076d40d3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "before": {
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+            "content": "sha256:95f6d4ef278f82da23620ffc6368f936961343d89df480c3dd71cc00db4cbfb5",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "id": "RLZ-QV74SA"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HPAZWM",
+      "items": [
+        "sha256:e9bc86d6aa16cbef634e945e66f11aa816a9ad8e9b686e1e2cf8975338bff7de"
+      ],
+      "reason": "Re-anchored RLZ-QV74SA on RoleMessageResponse in mcp/src/agents_remember/models/role_agents.py at 2339dcc95c33: RoleMessageResponse still admits status='accepted', taken='replaced', and warning.",
+      "revision": 1,
+      "subject": "INV-18M0W3"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HPCWMD",
+      "items": [],
+      "reason": "Reviewed onboarding/docs/tool-details.md.md against edited docs/tool-details.md: Purpose and Evidence [1] (lines 3-7 unchanged, blob repaired via citation_fix) remain accurate unchanged.",
+      "sources": [
+        {
+          "blob": "c70b319d15d3b0e3978b24b0400487ec6d2541a9",
+          "path": "docs/tool-details.md"
+        }
+      ],
+      "subject": "onboarding:docs/tool-details.md"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-BNB5P1",
+          "revision": 1
+        },
+        {
+          "id": "INV-BP59VR",
+          "revision": 2
+        },
+        {
+          "id": "INV-H2CWNN",
+          "revision": 2
+        },
+        {
+          "id": "INV-H744ZT",
+          "revision": 3
+        },
+        {
+          "id": "INV-JD22A4",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZKDE8P",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-J67C90",
+      "items": [
+        "sha256:2a9a07a7b00fb62844d847fb8314b68f23fac2ea4c24ce33d913886e8faa3332"
+      ],
+      "reason": "Examined all 6 members; docs-only leaf makes zero code edits and INV-JD22A4 re-anchor preserves the fail-closed user-authorized guided-pipeline guarantee verbatim.",
+      "revision": 3,
+      "subject": "FAM-KF97NV"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9e9d0efe1b37da993b8f5fbc21d66b046959c6f7",
+            "content": "sha256:7c49e09d3f886873abc57cc3cdbbb57454cca97524b115e6cf6dbf96512e1ce2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "before": {
+            "blob": "e4a5acbd39e664592ed32ce48aaa8d81ffa37119",
+            "content": "sha256:b13ec3df406d73076754f28227f623881f849a02336367e43a6c590f064d893a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "id": "RLZ-25YEF1"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-K2DK3W",
+      "items": [
+        "sha256:0cf5748b593c06512d1ef4c0344491cec5c3e87eb12ef8f54b05e3c3a72694d0"
+      ],
+      "reason": "Re-anchored RLZ-25YEF1 on edited docs/roles.md at eda7dca6150b: 9-role roster, Consolidator, consolidation-reviewer, role_start_set, consolidation_proposal, and consolidation task prose remain intact.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2e0ddb05a4af2c4a06fd6a8ec7cfd2d64072eb8c",
+            "content": "sha256:f2bff26cdcfff4e59c7860c2783e43825e1e45b9221f08050563734c391a6734",
+            "locator": {
+              "kind": "symbol",
+              "name": "ArchiveAttempt._settle_target"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+          },
+          "before": {
+            "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+            "content": "sha256:099ae13426b846fc9cd067b0f58b6ca0b0df89e69dc5d65a00f0d6661b4d6278",
+            "locator": {
+              "kind": "symbol",
+              "name": "ArchiveAttempt._settle_target"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+          },
+          "id": "RLZ-4868Q0"
+        },
+        {
+          "after": {
+            "blob": "2e0ddb05a4af2c4a06fd6a8ec7cfd2d64072eb8c",
+            "content": "sha256:f531132119beed6f6ee646e0efbedf46565e8e18acdf9c02c84ca5877dce28c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "ArchiveAttempt.preview"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+          },
+          "before": {
+            "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
+            "content": "sha256:9f56b6132efebf1ce92dbfbfcef3d01993016fd25f9829f1716276b5f51bb509",
+            "locator": {
+              "kind": "symbol",
+              "name": "ArchiveAttempt.preview"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+          },
+          "id": "RLZ-ZRS4XM"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KGPVH6",
+      "items": [
+        "sha256:4ed0ef27a3c0f3de15be087f5bd5ced325438e1f5022bb5c7386456ddb22cdca"
+      ],
+      "reason": "Re-anchored RLZ-4868Q0 (ArchiveAttempt._settle_target) and RLZ-ZRS4XM (ArchiveAttempt.preview) in mcp/src/agents_remember/cli/role_launch_archive.py at 2339dcc95c33 and polished RLZ-ZRS4XM rationale to reflect skipping uncreated deferred held seats via _target_pending_creation.",
+      "revision": 2,
+      "subject": "INV-VPXD65"
+    },
+    {
+      "deferralIds": [
+        "DFR-QMTK4Y"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-M0S66J",
+      "items": [
+        "sha256:7757f63b4517a3afb547a473c89e4c2d48a52de941086702a9a35d23dfdc63f9"
+      ],
+      "reason": "Confirmed docs/reference/knowledge-system.md at eda7dca6150b after adding WKN-/DPD- record rows, deferral dispositions, and consolidation_target worklist kind, adding consolidation.py and resolving DFR-QMTK4Y.",
+      "revision": 30,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+            "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
+            "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-9ZCX7V"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PDG8BT",
+      "items": [
+        "sha256:4070a1ded119b0db3fd9ef59e4e33167a26d4445902fd5d94f1dc6267692be9a"
+      ],
+      "reason": "Re-anchored RLZ-9ZCX7V on build_launch_call in mcp/src/agents_remember/cli/paseo_launch.py at 2339dcc95c33: build_launch_call still persists Codex per-tool preapproval_policy alongside agent.mcpServers.",
+      "revision": 1,
+      "subject": "INV-Z17EHY"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "content": "sha256:5741386a9026e30fe007cb6492d76ff8e787712068d8fca4f15987852ac178bd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
+            "content": "sha256:706f8b1ea380cd7f3f45bf976d8b610e0cfd667620beb3dbe4d619f55dbcb074",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-4AJ94X"
+        },
+        {
+          "after": {
+            "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+            "content": "sha256:d17f32683817de935007d748e1d2bce8df012835b5afcc0b867ea6a51a34b7d0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+          },
+          "before": {
+            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "content": "sha256:92f2fbec37d419d3319d1b87d144859cf66698ebadb2f263dcebd62a5dc6e521",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+          },
+          "id": "RLZ-83E20B"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QH67N8",
+      "items": [
+        "sha256:b046828b657eec587ab7ce837fd17230bede0ff5b36158698dc25e5e60bf7840"
+      ],
+      "reason": "Re-anchored RLZ-4AJ94X (paseo_role_tools.py) and RLZ-83E20B (role_held_messages.py) at 2339dcc95c33 and updated both rationales to reflect extraction of answer formatting to role_held_answers.py and waiting-row persistence to controlplane/held_store_layout.py.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b15b4e7904d5c546423d80374eff34d54eb55242",
+            "content": "sha256:5b60ab00f17740199452bdca97a9034b26b33cc1d71c78b221b60b1b209cb0de",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "before": {
+            "blob": "e29da56ed0a362b403e7509f1eb893455d68126b",
+            "content": "sha256:450e8934af5530849e3eda996b40610bbbe40b19589afb2fb75a3b36760b64f1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "id": "RLZ-055VPB"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QJY86D",
+      "items": [
+        "sha256:c5277d893c6cf0cfe5a242c3250f8a70ef03b52cfe75688de1f9f3dee76e9ddc"
+      ],
+      "reason": "Re-anchored RLZ-055VPB on mcp/src/agents_remember/models/role_agents.py at 2339dcc95c33: RoleEnvironmentPreparation (firstRun) and strict RoleStartResponse (dashboardAddress, dashboardAddressDetail, chatAddress, chatAddressDetail, agentId, preparation) remain intact.",
+      "revision": 2,
+      "subject": "INV-0GPNBS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
+            "content": "sha256:29633dddb693d50096d70645c3997d3777bdd802aa5346938a84df5b410d8c0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-NJAC7Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QZGVN5",
+      "items": [
+        "sha256:eee77649c9a5b8c568a09df23c67b17d6c2422e1b93ad1c345da219d5ae5cebc"
+      ],
+      "reason": "Re-anchored RLZ-NJAC7Y on send_role_message in mcp/src/agents_remember/cli/paseo_role_tools.py at 2339dcc95c33: send_role_message still persists limitedUntil holds at the receipt for startup adoption.",
+      "revision": 1,
+      "subject": "INV-GV3950"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+            "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
+            "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-MKRHDV"
+        },
+        {
+          "after": {
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+            "content": "sha256:c8f61edf97cb4d010fedaa19042b7ade71a432931f81378ac28b727085e35280",
+            "locator": {
+              "kind": "symbol",
+              "name": "seat_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
+            "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-SJA3AH"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SF0GN0",
+      "items": [
+        "sha256:f41571c36c6493818d8b5532a3f585a02389aff15b3faebe970b90cd6bfc76ad"
+      ],
+      "reason": "Re-anchored RLZ-MKRHDV (build_launch_call) and moved RLZ-SJA3AH to seat_launch in mcp/src/agents_remember/cli/paseo_launch.py at 2339dcc95c33 to match the split between accepts_tool_servers gating in seat_launch and mcpServers persistence in build_launch_call.",
+      "revision": 2,
+      "subject": "INV-C8SVFY"
+    },
+    {
+      "deferralIds": [
+        "DFR-V9CCXV"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-SH26C8",
+      "items": [
+        "sha256:2573e1474e7bc3a204a450efa198f76bfbb7fb07e6c419c26cfd6c6dca14f1f1"
+      ],
+      "reason": "Confirmed docs/tool-details.md at eda7dca6150b after updating retire_child and role_start_set for deferred held and guided-pipeline Curator seats, adding deferred/pipeline stands_on links and resolving DFR-V9CCXV.",
+      "revision": 33,
+      "subject": "DPD-10YCT2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+            "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
+            "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-CCXPRM"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SNQRVT",
+      "items": [
+        "sha256:94db3a51574f40c5dd27d340e7e4588aa398a9872fcdce378125069aab54d58b"
+      ],
+      "reason": "Re-anchored RLZ-CCXPRM on build_launch_call in mcp/src/agents_remember/cli/paseo_launch.py at 2339dcc95c33: build_launch_call still persists provider, model, thinkingOptionId, modeId, and featureValues into the create payload.",
+      "revision": 2,
+      "subject": "INV-AFTG56"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "content": "sha256:bf1cfe4814691acea7056ccd78ec31d8f27671b3812eaaa920301643335c87bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_prepare_opening_call"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "before": {
+            "blob": "b5bc9eb62e931b5d279ae5e0dc39b5dcb2745498",
+            "content": "sha256:640a7b2d8ba041cf2539d7f31ae1fae5141c3bf977c288a601328207df32d79c",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "id": "RLZ-P8GZ74"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-T8R839",
+      "items": [
+        "sha256:55ba51780db58a0b166ee44c8cb055ecc7accc9206c0910462a1b9d235ed9dc6"
+      ],
+      "reason": "Re-anchored RLZ-P8GZ74 in mcp/src/agents_remember/cli/role_held_opening.py from open_held_seat dispatcher to _prepare_opening_call at 2339dcc95c33, where allowMissingParent=True is set whenever parentAgentId is present.",
+      "revision": 1,
+      "subject": "INV-EQAWP7"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-ATA2Z7",
+          "revision": 2
+        },
+        {
+          "id": "INV-PJA167",
+          "revision": 2
+        },
+        {
+          "id": "INV-TTYYP8",
+          "revision": 3
+        },
+        {
+          "id": "INV-Y1SDE2",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-VE8399",
+      "items": [
+        "sha256:73ddae81bc59fe39021422a9129d3bc35f3ffade2561287a04175b312a43fb0f"
+      ],
+      "reason": "Examined all 4 members; docs-only leaf makes zero code edits and INV-ATA2Z7 re-anchor preserves native held delivery ordering and recovery verbatim.",
+      "revision": 4,
+      "subject": "FAM-S140B6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "content": "sha256:1cfd3dbd8c3aaa9fccc209ebcee2efe40a0586a5e4830710f6688a30da46c2db",
+            "locator": {
+              "kind": "symbol",
+              "name": "_open_host_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "before": {
+            "blob": "b5bc9eb62e931b5d279ae5e0dc39b5dcb2745498",
+            "content": "sha256:640a7b2d8ba041cf2539d7f31ae1fae5141c3bf977c288a601328207df32d79c",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "id": "RLZ-XRBVHQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-VJ0AD3",
+      "items": [
+        "sha256:3072d86a14a3734a055a4e211f1049473b5d665a73f8161e9951672c71eac4d2"
+      ],
+      "reason": "Re-anchored RLZ-XRBVHQ in mcp/src/agents_remember/cli/role_held_opening.py from open_held_seat dispatcher to _open_host_held_seat at 2339dcc95c33, where single-lock commit_held_seat_opening and unlocked finish_migration_post_work execute.",
+      "revision": 2,
+      "subject": "INV-ATA2Z7"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-VWP2EG",
+      "items": [],
+      "reason": "Reviewed onboarding/mcp/src/agents_remember/package_data/runtime/docs/tool-details.md.md against edited runtime tool-details.md: Purpose, Code Commentary, and Evidence [3]/[4] (lines 339-348 unchanged, blobs repaired via citation_fix) remain accurate unchanged.",
+      "sources": [
+        {
+          "blob": "c70b319d15d3b0e3978b24b0400487ec6d2541a9",
+          "path": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/runtime/docs/tool-details.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2e733bd0c01810c18f94bafb02b430752c590c0b",
+            "content": "sha256:51b64dd3461d73ea0c0c14552b80b5984518045c8bf2be90599efb9c6235d649",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "ab9c9092a66a9e0d6963d03268f036ebe0c08461",
+            "content": "sha256:32caa15ccec56db8c61e7325ff81fceb0adbf16ec6af00126754bd622152abc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-DDBBDE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-W3M19H",
+      "items": [
+        "sha256:18850a340c1524fcc9cdccb2c5b1881ac6b9b510dadc6b8f15b44e63161102ac"
+      ],
+      "reason": "Re-anchored RLZ-DDBBDE on _public_execution in mcp/src/agents_remember/cli/role_launch_receipts.py at 2339dcc95c33: result, reportCollection, canRevive, lifecycle flags, and report fields remain projected.",
+      "revision": 1,
+      "subject": "INV-72PQ2M"
+    },
+    {
+      "deferralIds": [
+        "DFR-EJXYJV"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-W6C54X",
+      "items": [
+        "sha256:afe21cfead3fe509f27197cb1ab82463d4b961079158918082ceac76873d6a72"
+      ],
+      "reason": "Confirmed docs/install/README.md at eda7dca6150b after updating cold Bootstrap host provisioning and Platforms refusal prose, adding cold-launch stands_on links and resolving DFR-EJXYJV.",
+      "revision": 23,
+      "subject": "DPD-XV7QBE"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-X3WXS0",
+      "items": [],
+      "reason": "Reviewed onboarding/docs/reference/knowledge-system.md.md against edited docs/reference/knowledge-system.md: Purpose, Code Commentary, and Boundaries remain accurate unchanged.",
+      "sources": [
+        {
+          "blob": "7ddad72c8fd9ef4ca7377f1f3e4533ca876f4f59",
+          "path": "docs/reference/knowledge-system.md"
+        }
+      ],
+      "subject": "onboarding:docs/reference/knowledge-system.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+            "content": "sha256:8ba78a4967372d923533311c7fd640b2b9169eeeea11916b4585d59ec5f12e8b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_drain_result"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+          },
+          "before": {
+            "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
+            "content": "sha256:c539236032322492374f2b7e17952dc1df5c22015cf49a754016529e54edfae6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_drain_result"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+          },
+          "id": "RLZ-QS13W5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XZA8F1",
+      "items": [
+        "sha256:cad3293c5dfc7689bc1ccb7e78a15237bb7920651213bb037f183264113721a7"
+      ],
+      "reason": "Re-anchored RLZ-QS13W5 on _apply_drain_result in mcp/src/agents_remember/cli/role_held_messages.py at 2339dcc95c33: still stages ends, recounts waiting messages, and catches (OSError, HTTPException) on receipt write with one warning and False return.",
+      "revision": 3,
+      "subject": "INV-SB6HQS"
+    },
+    {
+      "deferralIds": [
+        "DFR-TVZNYB"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Z7SPQ7",
+      "items": [
+        "sha256:125cd0b28af05f5a48c3e6b6a6eb91596ec11e4284647c0fe35a30dea70bc840"
+      ],
+      "reason": "Confirmed docs/guides/cost-aware-bootstrap.md at eda7dca6150b after documenting user-layer curator-pipeline exception and Consolidator step-up, adding settings stands_on links and resolving DFR-TVZNYB.",
+      "revision": 15,
+      "subject": "DPD-1DXK6Q"
+    },
+    {
+      "deferralIds": [
+        "DFR-E4SNN8"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ZCAFYP",
+      "items": [
+        "sha256:2e0b6f2d0dba57c44268e438dd67dba7351e6da9ab950a63881b8a11ced7d7e2"
+      ],
+      "reason": "Confirmed docs/install/hermes.md at eda7dca6150b after clarifying repository featureValues refusal exception for service_tier and fast_mode, adding _agentic_settings_core.py and resolving DFR-E4SNN8.",
+      "revision": 31,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "content": "sha256:cd70481d4ef33c24f9b492eee923e812917a0393e53ca72c0ea9ed3fabd846fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "_deliver_or_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
+            "content": "sha256:daef90c0f9d06e08dccd06b9464e4472cf8402ecaafe4e26473a29ed6c09607f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_deliver_or_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-NJJDFT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZJHZ63",
+      "items": [
+        "sha256:ec98e099165310101d4d8847f269d9921a87e6fa8afe1a8321d11f24255642c1"
+      ],
+      "reason": "Re-anchored RLZ-NJJDFT on _deliver_or_hold in mcp/src/agents_remember/cli/paseo_role_tools.py at 2339dcc95c33: unanswered/refused sends still hold with reason and attempted_message_id.",
+      "revision": 1,
+      "subject": "INV-AMJAZT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "content": "sha256:0abde99403f3eac0f7d120d84c5fec90254d812b11f84ef7cfe5172375fa7c4e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:36d1d318eaa9a2af84c2f9e47728b03d520df730dc6332ecaab2619f69b8bc06",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-G47RTT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZVHWQC",
+      "items": [
+        "sha256:0758a1a19eeefc6f05623a0440c0c2e3fc64d75888ad0afd2f47b80ef76525aa"
+      ],
+      "reason": "Re-anchored RLZ-G47RTT on pyproject.toml at 2339dcc95c33: [tool.agents_remember] still sets file_size_armed = true without declaring a limit key.",
+      "revision": 1,
+      "subject": "INV-PDCN3H"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:4ce3e91aee5d26e3a4ef22a7f766b3474e4da4aa50138df2b81031499d5459fe",
+      "record": "DPD-10YCT2",
+      "revision": 33,
+      "writer": {
+        "at": "2026-12-14T00:06:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121322-0003-4000-8000-261210000007",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:396e0496048fa28ed1a795a55b26b6b88db0cb30c8f3a27b788ee0dab8bab186",
+      "record": "DPD-1DXK6Q",
+      "revision": 15,
+      "writer": {
+        "at": "2026-12-14T00:06:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121322-0003-4000-8000-261210000007",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:3a651613168f64c1498a6266049f1e5ccb00249742e7c0f73eb3f6088237709c",
+      "record": "DPD-21GMJ5",
+      "revision": 19,
+      "writer": {
+        "at": "2026-12-14T00:06:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121322-0003-4000-8000-261210000007",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:80a05d220fee1e0d5d288834673ed54311edede21656961f15d53bbfbe261c56",
+      "record": "DPD-2B7PTY",
+      "revision": 18,
+      "writer": {
+        "at": "2026-12-14T00:06:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121322-0003-4000-8000-261210000007",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:72c200c7138a739985b212f6966cec998acc710f97a23d74a2054e9b433f1b3a",
+      "record": "DPD-6528VF",
+      "revision": 19,
+      "writer": {
+        "at": "2026-12-14T00:06:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121322-0003-4000-8000-261210000007",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:a0f8043bf6a53d16d85ce6d6d5944de963e8e0f3a1e68feb67585e47d74f464d",
+      "record": "DPD-B540GW",
+      "revision": 34,
+      "writer": {
+        "at": "2026-12-14T00:06:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121322-0003-4000-8000-261210000007",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:e745de88603408fa9f804325362984625d115d40138ebf9b603a4b36761737f7",
+      "record": "DPD-GHEXS9",
+      "revision": 31,
+      "writer": {
+        "at": "2026-12-14T00:06:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121322-0003-4000-8000-261210000007",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:030aad9d335cf5d3e1b7f9e3db7a50b267d4189bd74c2db3db467ec0190a6aa9",
+      "record": "DPD-NGC2F6",
+      "revision": 35,
+      "writer": {
+        "at": "2026-12-14T00:06:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121322-0003-4000-8000-261210000007",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:58cd1ae465b39be92cee49625fbc49e4249a98ab9d31cfee737b750a1600cc51",
+      "record": "DPD-PYMM5P",
+      "revision": 16,
+      "writer": {
+        "at": "2026-12-14T00:06:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121322-0003-4000-8000-261210000007",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:2b289ce098b5bce36b2b74c1511bb03b004f583ccc5e8347f1c79fe5bb39124b",
+      "record": "DPD-TXRND9",
+      "revision": 30,
+      "writer": {
+        "at": "2026-12-14T00:06:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121322-0003-4000-8000-261210000007",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:2bea882d7774be4798517f13c95cbc21db8a76977fab71be0edbeb063dfc29e1",
+      "record": "DPD-XV7QBE",
+      "revision": 23,
+      "writer": {
+        "at": "2026-12-14T00:06:54+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121322-0003-4000-8000-261210000007",
+        "task": "261210-GCP"
+      }
+    }
+  ]
+}

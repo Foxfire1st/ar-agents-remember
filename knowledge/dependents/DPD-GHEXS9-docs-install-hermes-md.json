@@ -1,27 +1,12 @@
 {
   "confirmed": {
-    "codeTree": "8914d96ea2cb516615516dae017ee24018a4f12d",
-    "commit": "c43793df07a4c0c8017c12b3b0d51f580989324a",
+    "codeTree": "eda7dca6150baa3b2b8a26f17c455b666112e667",
+    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
     "role": "curator",
-    "statement": "Confirmed docs/install/hermes.md at candidate tree 8914d96ea2cb: additive helpers in cli/paseo_launch.py and held-answer extraction plus pending-migration holding in cli/paseo_role_tools.py leave Hermes ACP provider config, gateway-owned MCP confirmation, 64-char clamping, and recipient-in-turn holding accurate.",
-    "task": "261112-BUG-L91",
+    "statement": "Verified docs/install/hermes.md at candidate tree eda7dca6150b: lines 86-88 now accurately state that repository settings refuse mode and any featureValues entry other than service_tier and fast_mode, resolving DFR-E4SNN8.",
+    "task": "261210-GCP-L7",
     "uncommitted": true
   },
-  "deferrals": [
-    {
-      "condition": {
-        "file": "docs/install/hermes.md",
-        "note": "Update docs/install/hermes.md lines 87-88 to distinguish permission/unknown featureValues (refused in repository settings) from NON_PERMISSION_FEATURES (service_tier, fast_mode), then confirm DPD-GHEXS9."
-      },
-      "createdAt": "2026-12-10T19:33:07.368500Z",
-      "createdByLeaf": "261210-GCP-L1",
-      "fileBlob": "002e940a0229493ed2da2e0e54eac3634f9517ce",
-      "id": "DFR-E4SNN8",
-      "owner": "261210-GCP-L1",
-      "passage": "docs/install/hermes.md lines 87-88 ('A repository's settings file that states mode or featureValues is refused' contradicts NON_PERMISSION_FEATURES = {'service_tier', 'fast_mode'} in _agentic_settings_core.py:297 and agentic_settings.py:404-413).",
-      "reason": "Pre-base contradiction identified during 261210-GCP-L1 Memory Review Round 1 (L1-M1-F01 / OM-6); 261210-GCP-L1 non-goals exclude public doc edits, so DPD-GHEXS9 cannot be confirmed unedited and is deferred until docs/install/hermes.md is updated."
-    }
-  ],
   "document": "docs/install/hermes.md",
   "id": "DPD-GHEXS9",
   "origin": {
@@ -32,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 30,
+  "revision": 31,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +41,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
     {
-      "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
+      "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
@@ -66,17 +51,17 @@
       "path": "mcp/src/agents_remember/cli/role_launch_first_run.py"
     },
     {
-      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+      "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
+      "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
     {
-      "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
+      "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
@@ -91,7 +76,7 @@
       "path": "mcp/src/agents_remember/observer/acp_providers.py"
     },
     {
-      "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
+      "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
@@ -101,7 +86,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/worker.md"
     },
     {
-      "blob": "fde2a5d097bb95c320142763ec2dcbe618f8c45e",
+      "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -134,18 +119,22 @@
       "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/server_bindings.py"
+    },
+    {
+      "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     }
   ],
   "writer": {
-    "at": "2026-12-13T10:04:52+01:00",
-    "by": "product",
-    "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
-    "effort": "none",
-    "harness": "product",
-    "model": "none",
-    "operation": "crossing-merge",
-    "role": "product",
-    "seat": "product",
-    "task": "261210_GUIDED-CURATION-PIPELINE"
+    "at": "2026-12-14T00:06:54+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L7",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121322-0003-4000-8000-261210000007",
+    "task": "261210-GCP"
   }
 }

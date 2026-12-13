@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "985e0b978a2fb0ad458540b2841fd2f0f72e8c97",
-        "content": "sha256:ffdfe1c78b0e60e800d852d70ba093c4b56a4e39b4f009959572ad256ef62d71",
+        "blob": "7ddad72c8fd9ef4ca7377f1f3e4533ca876f4f59",
+        "content": "sha256:fccf973ab8771ee61fadf351d2f61d0172f42e19f300465e831758482e15a090",
         "locator": {
           "kind": "file"
         }
@@ -15,13 +15,13 @@
         "handoffEntry": "L2-W8",
         "leaf": "261204-CUR-L2"
       },
-      "rationale": "Documents the single-seat curation workflow, stands_on_patch, explicit keep, touched_record write-time pre-check, and live-validated coherence closeoutReady semantics.",
+      "rationale": "Documents the curator ingestion workflow (stands_on_patch, explicit keep, scoped fail-fast touched_record pre-check, curator-handoff-ingestion.md reference) and quality/checklist/coherence readiness guidance.",
       "role": "presentation"
     },
     {
       "anchor": {
-        "blob": "985e0b978a2fb0ad458540b2841fd2f0f72e8c97",
-        "content": "sha256:ffdfe1c78b0e60e800d852d70ba093c4b56a4e39b4f009959572ad256ef62d71",
+        "blob": "7ddad72c8fd9ef4ca7377f1f3e4533ca876f4f59",
+        "content": "sha256:fccf973ab8771ee61fadf351d2f61d0172f42e19f300465e831758482e15a090",
         "locator": {
           "kind": "file"
         }
@@ -32,13 +32,13 @@
         "handoffEntry": "KNO-R14@v1 R4",
         "leaf": "261112-KNO-L14"
       },
-      "rationale": "Public knowledge-system reference aligned with eleven knowledge_read views and text-bearing records/impact/search in disjoint section lines 386-388 (DPD-TXRND9).",
+      "rationale": "Documents all twelve knowledge_read views (including curation_bundle) and text-bearing records, impact, and search replies (lines 437-458).",
       "role": "presentation"
     },
     {
       "anchor": {
-        "blob": "985e0b978a2fb0ad458540b2841fd2f0f72e8c97",
-        "content": "sha256:ffdfe1c78b0e60e800d852d70ba093c4b56a4e39b4f009959572ad256ef62d71",
+        "blob": "7ddad72c8fd9ef4ca7377f1f3e4533ca876f4f59",
+        "content": "sha256:fccf973ab8771ee61fadf351d2f61d0172f42e19f300465e831758482e15a090",
         "locator": {
           "kind": "file"
         }

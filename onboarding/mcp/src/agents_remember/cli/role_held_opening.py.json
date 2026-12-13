@@ -39,11 +39,11 @@
     },
     {
       "anchor": {
-        "blob": "b5bc9eb62e931b5d279ae5e0dc39b5dcb2745498",
-        "content": "sha256:640a7b2d8ba041cf2539d7f31ae1fae5141c3bf977c288a601328207df32d79c",
+        "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+        "content": "sha256:bf1cfe4814691acea7056ccd78ec31d8f27671b3812eaaa920301643335c87bd",
         "locator": {
           "kind": "symbol",
-          "name": "open_held_seat"
+          "name": "_prepare_opening_call"
         }
       },
       "id": "RLZ-P8GZ74",
@@ -75,11 +75,11 @@
     },
     {
       "anchor": {
-        "blob": "b5bc9eb62e931b5d279ae5e0dc39b5dcb2745498",
-        "content": "sha256:640a7b2d8ba041cf2539d7f31ae1fae5141c3bf977c288a601328207df32d79c",
+        "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+        "content": "sha256:1cfd3dbd8c3aaa9fccc209ebcee2efe40a0586a5e4830710f6688a30da46c2db",
         "locator": {
           "kind": "symbol",
-          "name": "open_held_seat"
+          "name": "_open_host_held_seat"
         }
       },
       "id": "RLZ-XRBVHQ",
