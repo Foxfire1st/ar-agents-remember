@@ -1,27 +1,12 @@
 {
   "confirmed": {
-    "codeTree": "8914d96ea2cb516615516dae017ee24018a4f12d",
-    "commit": "c43793df07a4c0c8017c12b3b0d51f580989324a",
+    "codeTree": "eda7dca6150baa3b2b8a26f17c455b666112e667",
+    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
     "role": "curator",
-    "statement": "Confirmed docs/roles.md at candidate tree 8914d96ea2cb: extracting held-answer helpers from cli/paseo_role_tools.py to cli/role_held_answers.py (added to stands_on), holding behind pending store migration, adding seat-lost readback, and stamp-checking forget_held_receipt in controlplane/held_store_layout.py preserve all documented role, launch-confirmation, held-message, and retirement contracts.",
-    "task": "261112-BUG-L91",
+    "statement": "Verified docs/roles.md at candidate tree eda7dca6150b: lines 3-6, 171-185, 246-311, 414-420, and 560-565 now accurately distinguish native guided-pipeline Curator seats (_curate-execution, pipelineLaunchSpec, verified Reviewer intake, no Paseo chat or Revive) from Paseo-hosted role chats, resolving DFR-JPPZKA.",
+    "task": "261210-GCP-L7",
     "uncommitted": true
   },
-  "deferrals": [
-    {
-      "condition": {
-        "file": "docs/roles.md",
-        "note": "Update docs/roles.md lines 3-4, 168-176, 250-293, 370-395, and 534-535 to distinguish native guided-pipeline Curator seats from Paseo-hosted role chats, then confirm DPD-B540GW."
-      },
-      "createdAt": "2026-12-12T23:41:55.749314Z",
-      "createdByLeaf": "261210-GCP-L4",
-      "fileBlob": "e4a5acbd39e664592ed32ce48aaa8d81ffa37119",
-      "id": "DFR-JPPZKA",
-      "owner": "261210-GCP-L4",
-      "passage": "docs/roles.md lines 3-4, 168-176, 250-293, 370-395, and 534-535 (unqualified claims that every role agent is a Paseo chat with agents-remember-task/.handover.* artifacts, held-seat role_message holding/steering, and Dashboard Revive)",
-      "reason": "Contradicted by 261210-GCP-L4 native guided-pipeline Curator seats (role_pipeline_dispatch.py, role_pipeline_intake.py, role_pipeline_seat.py, role_launch_routes.py), which run as detached _curate-execution processes without Paseo chat or Revive, reserve held seats with pipelineLaunchSpec rather than replayRequest/.handover.*, and verify code PASS intake instead of generic held-message steering; 261210-GCP-L4 non-goals exclude public doc edits, so DPD-B540GW is deferred."
-    }
-  ],
   "document": "docs/roles.md",
   "id": "DPD-B540GW",
   "origin": {
@@ -32,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 33,
+  "revision": 34,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -61,12 +46,12 @@
       "path": "mcp/src/agents_remember/cli/paseo_role_caller.py"
     },
     {
-      "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
+      "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
     {
-      "blob": "aa142da0e88c5456a2cd039acb330e40ac37884e",
+      "blob": "f4fed959a08e8098c90109b487e9251059382239",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_retire.py"
     },
@@ -131,7 +116,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/bootstrap.md"
     },
     {
-      "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+      "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/roles/curator.md"
     },
@@ -141,7 +126,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/investigator.md"
     },
     {
-      "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+      "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/roles/manager.md"
     },
@@ -186,7 +171,7 @@
       "path": "skills/l-01-agent-lifecycles/operations/implementation.md"
     },
     {
-      "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
+      "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
@@ -206,21 +191,40 @@
       "path": "mcp/src/agents_remember/serving/server_bindings.py"
     },
     {
-      "blob": "d2dd5300e6a7c75f994b9822e3392e3246d70db4",
+      "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_held_answers.py"
+    },
+    {
+      "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+    },
+    {
+      "blob": "7c8d2be636143483b9c1ef18ed5eb461e379cdd8",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+    },
+    {
+      "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+    },
+    {
+      "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/role_deferred_held.py"
     }
   ],
   "writer": {
-    "at": "2026-12-13T10:04:52+01:00",
-    "by": "product",
-    "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
-    "effort": "none",
-    "harness": "product",
-    "model": "none",
-    "operation": "crossing-merge",
-    "role": "product",
-    "seat": "product",
-    "task": "261210_GUIDED-CURATION-PIPELINE"
+    "at": "2026-12-14T00:06:54+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L7",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121322-0003-4000-8000-261210000007",
+    "task": "261210-GCP"
   }
 }

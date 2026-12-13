@@ -62,6 +62,11 @@
     "file:dashboard/src/cockpit/reviewHash.ts": [
       "knowledge/dependents/DPD-PMZ21Z-docs-guides-review-page-and-explainer-md.json"
     ],
+    "file:dashboard/src/cockpit/role-launcher/ColdStartNotice.tsx": [
+      "knowledge/dependents/DPD-2B7PTY-docs-install-pi-md.json",
+      "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json",
+      "knowledge/dependents/DPD-XV7QBE-docs-install-readme-md.json"
+    ],
     "file:dashboard/src/cockpit/role-launcher/RoleLauncher.tsx": [
       "knowledge/dependents/DPD-23C91T-docs-dashboard-md.json",
       "knowledge/dependents/DPD-MQCJK4-docs-getting-started-md.json",
@@ -387,6 +392,9 @@
     "file:mcp/src/agents_remember/application/knowledge_reader/weakness_closure.py": [
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
       "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
+    ],
+    "file:mcp/src/agents_remember/application/knowledge_worklist/consolidation.py": [
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json"
     ],
     "file:mcp/src/agents_remember/application/knowledge_worklist/generated_copies.py": [
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json"
@@ -878,6 +886,11 @@
     "file:mcp/src/agents_remember/cli/role_agent_override.py": [
       "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json"
     ],
+    "file:mcp/src/agents_remember/cli/role_deferred_held.py": [
+      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
+      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
+    ],
     "file:mcp/src/agents_remember/cli/role_document_chats.py": [
       "knowledge/dependents/DPD-23C91T-docs-dashboard-md.json"
     ],
@@ -904,6 +917,11 @@
     ],
     "file:mcp/src/agents_remember/cli/role_launch_admission.py": [
       "knowledge/dependents/DPD-W0T9V9-l188-docs-reference-settings-json-md.json"
+    ],
+    "file:mcp/src/agents_remember/cli/role_launch_cold.py": [
+      "knowledge/dependents/DPD-2B7PTY-docs-install-pi-md.json",
+      "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json",
+      "knowledge/dependents/DPD-XV7QBE-docs-install-readme-md.json"
     ],
     "file:mcp/src/agents_remember/cli/role_launch_confirmation.py": [
       "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json",
@@ -951,10 +969,13 @@
     "file:mcp/src/agents_remember/cli/role_launch_routes.py": [
       "knowledge/dependents/DPD-21GMJ5-docs-install-cursor-md.json",
       "knowledge/dependents/DPD-23C91T-docs-dashboard-md.json",
+      "knowledge/dependents/DPD-2B7PTY-docs-install-pi-md.json",
       "knowledge/dependents/DPD-6528VF-docs-install-openclaw-md.json",
       "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
       "knowledge/dependents/DPD-GHEXS9-docs-install-hermes-md.json",
-      "knowledge/dependents/DPD-PMZ21Z-docs-guides-review-page-and-explainer-md.json"
+      "knowledge/dependents/DPD-PMZ21Z-docs-guides-review-page-and-explainer-md.json",
+      "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json",
+      "knowledge/dependents/DPD-XV7QBE-docs-install-readme-md.json"
     ],
     "file:mcp/src/agents_remember/cli/role_launch_workspace.py": [
       "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json",
@@ -964,6 +985,21 @@
     "file:mcp/src/agents_remember/cli/role_message_files.py": [
       "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
       "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
+    ],
+    "file:mcp/src/agents_remember/cli/role_pipeline_dispatch.py": [
+      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
+      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
+    ],
+    "file:mcp/src/agents_remember/cli/role_pipeline_intake.py": [
+      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
+      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
+    ],
+    "file:mcp/src/agents_remember/cli/role_pipeline_seat.py": [
+      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
+      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
     ],
     "file:mcp/src/agents_remember/cli/role_registry_recovery.py": [
       "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json"
@@ -1034,8 +1070,10 @@
       "knowledge/dependents/DPD-W0T9V9-l188-docs-reference-settings-json-md.json"
     ],
     "file:mcp/src/agents_remember/kernel/_agentic_settings_core.py": [
+      "knowledge/dependents/DPD-1DXK6Q-docs-guides-cost-aware-bootstrap-md.json",
       "knowledge/dependents/DPD-3E9E2R-docs-install-claude-code-md.json",
       "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
+      "knowledge/dependents/DPD-GHEXS9-docs-install-hermes-md.json",
       "knowledge/dependents/DPD-PMZ21Z-docs-guides-review-page-and-explainer-md.json",
       "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json",
       "knowledge/dependents/DPD-W0T9V9-l188-docs-reference-settings-json-md.json",
@@ -1046,10 +1084,12 @@
       "knowledge/dependents/DPD-W0T9V9-l188-docs-reference-settings-json-md.json"
     ],
     "file:mcp/src/agents_remember/kernel/_agentic_settings_sections.py": [
+      "knowledge/dependents/DPD-1DXK6Q-docs-guides-cost-aware-bootstrap-md.json",
       "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json",
       "knowledge/dependents/DPD-W0T9V9-l188-docs-reference-settings-json-md.json"
     ],
     "file:mcp/src/agents_remember/kernel/agentic_settings.py": [
+      "knowledge/dependents/DPD-1DXK6Q-docs-guides-cost-aware-bootstrap-md.json",
       "knowledge/dependents/DPD-3E9E2R-docs-install-claude-code-md.json",
       "knowledge/dependents/DPD-GHEXS9-docs-install-hermes-md.json",
       "knowledge/dependents/DPD-PMZ21Z-docs-guides-review-page-and-explainer-md.json",

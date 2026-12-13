@@ -10,7 +10,7 @@ Name the role agents, the document each works on, how a start happens and who co
 
 ## Code Commentary
 
-The page lists the nine launcher roles, with Bootstrap first and taskless. Every role starts from the dashboard's role launcher, which gives the seat its own bound `agents-remember-task` server; no harness registration is an install step. The page describes the role's start handover, its messages and where developer questions reach the user.
+The page lists the nine roles, with Bootstrap as the taskless first-run role, and explains starting them from the dashboard's role launcher or a parent role agent. Paseo-hosted role chats each receive a bound `agents-remember-task` seat server, `.handover.*` launch files, held-message steering, and dashboard Revive, whereas a Curator configured with the user-layer `"curator-pipeline"` harness runs as a detached `_curate-execution` process with `pipelineLaunchSpec`, verified Reviewer intake, no Paseo chat or seat server, and no Revive. The page also describes coordination order, consolidation tasks, inter-agent messages, turn-end rules, and where developer questions reach the user.
 
 ## Invariants And Boundaries
 

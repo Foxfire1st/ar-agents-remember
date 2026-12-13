@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
-        "content": "sha256:29633dddb693d50096d70645c3997d3777bdd802aa5346938a84df5b410d8c0c",
+        "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+        "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
         "locator": {
           "kind": "symbol",
           "name": "send_role_message"
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
-        "content": "sha256:706f8b1ea380cd7f3f45bf976d8b610e0cfd667620beb3dbe4d619f55dbcb074",
+        "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+        "content": "sha256:5741386a9026e30fe007cb6492d76ff8e787712068d8fca4f15987852ac178bd",
         "locator": {
           "kind": "file"
         }
@@ -70,7 +70,7 @@
         "handoffEntry": "INV-1ZKP4R",
         "leaf": "260928-MIK-L184"
       },
-      "rationale": "This module builds the tool answer a limited recipient's message returns.",
+      "rationale": "This module detects provider limits in _deliver_or_hold, persists limited_until holds via _hold_for_seat -> hold_at_receipt, and delegates tool-answer construction to role_held_answers.answer_post_drain_hold.",
       "role": "enforcement"
     },
     {
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
-        "content": "sha256:daef90c0f9d06e08dccd06b9464e4472cf8402ecaafe4e26473a29ed6c09607f",
+        "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+        "content": "sha256:cd70481d4ef33c24f9b492eee923e812917a0393e53ca72c0ea9ed3fabd846fa",
         "locator": {
           "kind": "symbol",
           "name": "_deliver_or_hold"
@@ -202,8 +202,8 @@
     },
     {
       "anchor": {
-        "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
-        "content": "sha256:29633dddb693d50096d70645c3997d3777bdd802aa5346938a84df5b410d8c0c",
+        "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+        "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
         "locator": {
           "kind": "symbol",
           "name": "send_role_message"
@@ -220,8 +220,8 @@
     },
     {
       "anchor": {
-        "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
-        "content": "sha256:daef90c0f9d06e08dccd06b9464e4472cf8402ecaafe4e26473a29ed6c09607f",
+        "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+        "content": "sha256:cd70481d4ef33c24f9b492eee923e812917a0393e53ca72c0ea9ed3fabd846fa",
         "locator": {
           "kind": "symbol",
           "name": "_deliver_or_hold"
@@ -238,8 +238,8 @@
     },
     {
       "anchor": {
-        "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
-        "content": "sha256:daef90c0f9d06e08dccd06b9464e4472cf8402ecaafe4e26473a29ed6c09607f",
+        "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+        "content": "sha256:cd70481d4ef33c24f9b492eee923e812917a0393e53ca72c0ea9ed3fabd846fa",
         "locator": {
           "kind": "symbol",
           "name": "_deliver_or_hold"
@@ -274,8 +274,8 @@
     },
     {
       "anchor": {
-        "blob": "33eeeb20619a9eac55f315c32d4f4a57f6669fee",
-        "content": "sha256:29633dddb693d50096d70645c3997d3777bdd802aa5346938a84df5b410d8c0c",
+        "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+        "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
         "locator": {
           "kind": "symbol",
           "name": "send_role_message"

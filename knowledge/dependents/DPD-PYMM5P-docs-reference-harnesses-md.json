@@ -1,27 +1,12 @@
 {
   "confirmed": {
-    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
-    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
+    "codeTree": "eda7dca6150baa3b2b8a26f17c455b666112e667",
+    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
     "role": "curator",
-    "statement": "Verified docs/reference/harnesses.md at candidate tree b0a9c5e7: L1 changes in mcp/src/agents_remember/kernel/_agentic_settings_core.py, mcp/src/agents_remember/kernel/agentic_settings.py (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
-    "task": "261210-GCP-L1",
+    "statement": "Verified docs/reference/harnesses.md at candidate tree eda7dca6150b: lines 190-195 and 232-263 accurately describe cold Bootstrap host provisioning on viewing launcher options and launchable Example settings with spawn.harness inheritance, and lines 14-18, 72-77, 109, and 154-155 accurately document user-layer curator-pipeline admission, resolving DFR-QM15DE.",
+    "task": "261210-GCP-L7",
     "uncommitted": true
   },
-  "deferrals": [
-    {
-      "condition": {
-        "file": "docs/reference/harnesses.md",
-        "note": "Update lines 180-181 and 240-241 to match cold Bootstrap host provisioning on viewing launcher options, then confirm DPD-PYMM5P."
-      },
-      "createdAt": "2026-12-12T09:40:29.004242Z",
-      "createdByLeaf": "261210-GCP-L3",
-      "fileBlob": "9a1c3e361c65c97b146ebe136807e0dc208b3b01",
-      "id": "DFR-QM15DE",
-      "owner": "261210-GCP-L3",
-      "passage": "docs/reference/harnesses.md lines 180-181 and 240-241 (claims Bootstrap takes the host's default when the launcher lists none because the host does not run yet)",
-      "reason": "Pre-base factual contradiction verified against role_launch_routes.py:234-326, role_launch_cold.py:1-54, and ColdStartNotice.tsx:1-3 (cold Bootstrap options view provisions the host and waits for the real catalog or refuses with HTTP 409). 261210-GCP-L3 did not edit docs/reference/harnesses.md, so DPD-PYMM5P is deferred rather than confirmed."
-    }
-  ],
   "document": "docs/reference/harnesses.md",
   "id": "DPD-PYMM5P",
   "origin": {
@@ -32,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 15,
+  "revision": 16,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,17 +26,17 @@
       "path": "mcp/src/agents_remember/kernel/harnesses.py"
     },
     {
-      "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+      "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
     {
-      "blob": "6ba6c37faa5d2a7804380148c4cf5a3d851febc2",
+      "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
     {
-      "blob": "9c254c77ef570d89c9a32e66bd3e83f22204317d",
+      "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_sections.py"
     },
@@ -66,7 +51,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_defaults.py"
     },
     {
-      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+      "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
@@ -81,7 +66,7 @@
       "path": "mcp/src/agents_remember/cli/role_agent_override.py"
     },
     {
-      "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+      "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
@@ -111,7 +96,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
     {
-      "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+      "blob": "e835d8d43a436b0740e33ecc51810187c2bce0bc",
       "kind": "file",
       "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
     },
@@ -119,17 +104,32 @@
       "blob": "793fb486660e158a1e889c23b0ca1cb1f8576501",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog_reader.py"
+    },
+    {
+      "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+    },
+    {
+      "blob": "7c8621c26be3393a79cec92bf2b3b4907eff40e2",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/role_launch_cold.py"
+    },
+    {
+      "blob": "d8fd40b830cf7ef8760757c6447ee2e1bdf21483",
+      "kind": "file",
+      "path": "dashboard/src/cockpit/role-launcher/ColdStartNotice.tsx"
     }
   ],
   "writer": {
-    "at": "2026-12-12T10:40:25+01:00",
+    "at": "2026-12-14T00:06:54+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L3",
+    "leaf": "261210-GCP-L7",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121203-0001-4000-8000-261212000002",
+    "seat": "26121322-0003-4000-8000-261210000007",
     "task": "261210-GCP"
   }
 }

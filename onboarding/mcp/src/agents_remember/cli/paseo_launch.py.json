@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
-        "content": "sha256:ab75b2d64b7dd54d817e58d064c93a86e43697961fd92190f468fab3f3e4075d",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "content": "sha256:c64b85a120746798c228b0f6c1e19b6f8ae8ab43bdb39ad78c85b29f14f4c6ff",
         "locator": {
           "kind": "file"
         }
@@ -165,8 +165,8 @@
     },
     {
       "anchor": {
-        "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
-        "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
         "locator": {
           "kind": "symbol",
           "name": "build_launch_call"
@@ -220,8 +220,8 @@
     },
     {
       "anchor": {
-        "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
-        "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
         "locator": {
           "kind": "symbol",
           "name": "build_launch_call"
@@ -256,8 +256,8 @@
     },
     {
       "anchor": {
-        "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
-        "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
         "locator": {
           "kind": "symbol",
           "name": "build_launch_call"
@@ -269,7 +269,7 @@
         "handoffEntry": "L71-CURRENT242-W-08",
         "leaf": "260928-MIK-L71"
       },
-      "rationale": "build_launch_call supplies the seat's own server only in the accepts_tool_servers branch and writes the applicable provider grant to the saved agent definition. A provider explicitly lacking server support gets no definition or harness-file fallback.",
+      "rationale": "build_launch_call emits agent.mcpServers and agent.toolPolicy via preapproval_policy only when SeatLaunch.tool_server is not None (gated upstream by seat_launch on accepts_tool_servers), with no harness-file fallback for unsupported providers.",
       "role": "enforcement"
     },
     {
@@ -346,8 +346,8 @@
     },
     {
       "anchor": {
-        "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
-        "content": "sha256:f5b23d2a54fb55c4650bd0fd8874cf775664c7ff11f84ee750f86d01887aef96",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
         "locator": {
           "kind": "symbol",
           "name": "build_launch_call"
@@ -472,8 +472,8 @@
     },
     {
       "anchor": {
-        "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
-        "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
         "locator": {
           "kind": "symbol",
           "name": "build_launch_call"
@@ -485,7 +485,7 @@
         "handoffEntry": "PNT-R04@v1 §1 / F1",
         "leaf": "260928-MIK-L90"
       },
-      "rationale": "The saved call retains the one supported task-server definition only when the provider accepts tool servers; unsupported providers have no definition and no harness-configuration fallback. The record is not host-actual suppression evidence.",
+      "rationale": "Persists the one supported task-server definition under agent.mcpServers iff SeatLaunch.tool_server is not None (gated upstream by seat_launch on accepts_tool_servers); unsupported providers receive no definition and no harness-configuration fallback. The record is not host-actual suppression evidence.",
       "role": "propagation-persistence"
     },
     {
@@ -562,8 +562,8 @@
     },
     {
       "anchor": {
-        "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
-        "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
         "locator": {
           "kind": "symbol",
           "name": "build_launch_call"
@@ -580,11 +580,11 @@
     },
     {
       "anchor": {
-        "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
-        "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "content": "sha256:c8f61edf97cb4d010fedaa19042b7ade71a432931f81378ac28b727085e35280",
         "locator": {
           "kind": "symbol",
-          "name": "build_launch_call"
+          "name": "seat_launch"
         }
       },
       "id": "RLZ-SJA3AH",
@@ -593,13 +593,13 @@
         "handoffEntry": "BUG-R14@v2 rule 1",
         "leaf": "261112-BUG-L14"
       },
-      "rationale": "Puts the definition into the host's create call only when the runtime reports that the provider accepts tool servers, so a provider that takes none receives no `mcpServers` entry.",
+      "rationale": "Gates tool_server_definition construction on launch.accepts_tool_servers so a provider that takes no tool server carries tool_server=None into build_launch_call and receives no mcpServers entry.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "6695183ebd951889bdd41a14946acf6912d4e06a",
-        "content": "sha256:01fed5d2eeddde3134ab7146e476c343abcf5902fa3eae25b7c515906798ef0d",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
         "locator": {
           "kind": "symbol",
           "name": "build_launch_call"

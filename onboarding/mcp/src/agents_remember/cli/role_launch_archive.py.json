@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
-        "content": "sha256:099ae13426b846fc9cd067b0f58b6ca0b0df89e69dc5d65a00f0d6661b4d6278",
+        "blob": "2e0ddb05a4af2c4a06fd6a8ec7cfd2d64072eb8c",
+        "content": "sha256:f2bff26cdcfff4e59c7860c2783e43825e1e45b9221f08050563734c391a6734",
         "locator": {
           "kind": "symbol",
           "name": "ArchiveAttempt._settle_target"
@@ -453,8 +453,8 @@
     },
     {
       "anchor": {
-        "blob": "b83b982ed3e47ab37bb05f4630361dca75c19fb0",
-        "content": "sha256:9f56b6132efebf1ce92dbfbfcef3d01993016fd25f9829f1716276b5f51bb509",
+        "blob": "2e0ddb05a4af2c4a06fd6a8ec7cfd2d64072eb8c",
+        "content": "sha256:f531132119beed6f6ee646e0efbedf46565e8e18acdf9c02c84ca5877dce28c0",
         "locator": {
           "kind": "symbol",
           "name": "ArchiveAttempt.preview"
@@ -466,7 +466,7 @@
         "handoffEntry": "L58-INV-VPXD65",
         "leaf": "261112-BUG-L58"
       },
-      "rationale": "Reports uncreated deferred held seats as gone in dry-run preview without issuing host agent-state calls while gating _pending_creation (heldOpenPending, pendingRetryAgentId, or starting/unknown leafCreateEntered) launches into _preview_debt so dry-run reports host-observed debt blockers even before leafArchive.closing is persisted.",
+      "rationale": "Skips uncreated deferred held seats as settled in dry-run preview without issuing host agent-state calls or owed entries while gating _target_pending_creation (heldOpenPending, pendingRetryAgentId, or starting/unknown leafCreateEntered) launches into _preview_debt so dry-run reports host-observed debt blockers even before leafArchive.closing is persisted.",
       "role": "enforcement"
     }
   ],

@@ -13,13 +13,13 @@
         "file": "docs/install/README.md",
         "note": "Retire this dependent record once a ruling says how a record named by older history rows leaves the tree, or re-point it if the page returns."
       },
-      "createdAt": "2026-12-01T00:31:48.694015Z",
-      "createdByLeaf": "261112-BUG-L77",
-      "fileBlob": "a2abf4825f14447af6db4fa80c1c1ed7e47736c5",
-      "id": "DFR-HDS6BB",
+      "createdAt": "2026-12-13T23:06:57.348317Z",
+      "createdByLeaf": "261210-GCP-L7",
+      "fileBlob": "a08ea80ed093f37d2b261acb5ef066b4181fc508",
+      "id": "DFR-C7BKQ1",
       "owner": "261112-BUG",
       "passage": "The whole page: docs/install/cursor.md no longer exists at the candidate; 261130-FEA-L1 (bdcd9ade0) deleted it when every seat began to start from the dashboard.",
-      "reason": "The record cannot be confirmed (its document is gone) and cannot be removed here: removal makes the history rows of earlier leaves that name it (261112-BUG-L10, L18, L19 and others) name no record, which the landing route refuses (R09). Marked for the Manager and the Architect to rule how the record is retired."
+      "reason": "docs/install/README.md was updated for cold Bootstrap provisioning in 261210-GCP-L7 while docs/install/cursor.md remains deleted since 261130-FEA-L1 (bdcd9ade0) and cannot be confirmed or deleted without breaking historical R09 references; re-deferred onto the candidate docs/install/README.md blob pending a retirement ruling."
     }
   ],
   "document": "docs/install/cursor.md",
@@ -32,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 18,
+  "revision": 19,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -72,17 +72,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T09:54:06+01:00",
+    "at": "2026-12-14T00:06:54+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L25",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L7",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "74036d4a-a811-4e30-9ef4-b79b74628600",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "26121322-0003-4000-8000-261210000007",
+    "task": "261210-GCP"
   }
 }

@@ -1,27 +1,12 @@
 {
   "confirmed": {
-    "codeTree": "5391f9b7919d310ac72fba1eba397f48f28600eb",
-    "commit": "7d7c27e1f8d01a77d990fccc828acdcd566d4247",
+    "codeTree": "eda7dca6150baa3b2b8a26f17c455b666112e667",
+    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
     "role": "curator",
-    "statement": "Audited docs/guides/cost-aware-bootstrap.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): the changed content still supports its bootstrap cost and role-model guidance; its links keep the old paths where the content stays and name the new port modules (paseo_catalog_reader.py) where the content moved.",
-    "task": "261125-DEP-L25",
+    "statement": "Verified docs/guides/cost-aware-bootstrap.md at candidate tree eda7dca6150b: lines 68-73, 95-97, and 135-138 now accurately document the user-layer synthetic curator-pipeline harness exception for curator and include Consolidator in counted step-up roles, resolving DFR-TVZNYB.",
+    "task": "261210-GCP-L7",
     "uncommitted": true
   },
-  "deferrals": [
-    {
-      "condition": {
-        "file": "docs/guides/cost-aware-bootstrap.md",
-        "note": "Update docs/guides/cost-aware-bootstrap.md lines 64-70, 92-93, and 131-132 to document user-layer synthetic curator-pipeline and consolidator step-up, then confirm DPD-1DXK6Q."
-      },
-      "createdAt": "2026-12-12T23:41:55.659574Z",
-      "createdByLeaf": "261210-GCP-L4",
-      "fileBlob": "30baf289e1213a1269c4acffb9814842cb5b2f28",
-      "id": "DFR-TVZNYB",
-      "owner": "261210-GCP-L4",
-      "passage": "docs/guides/cost-aware-bootstrap.md lines 64-70, 92-93, and 131-132 ('So a row names only what the host offers', 'A role can use only a harness that the host offers', and omitting consolidator from step-up roles)",
-      "reason": "Contradicted by 261210-GCP-L4 synthetic user-layer 'curator-pipeline' harness admitted outside host catalogs (paseo_catalog.py, _agentic_settings_core.py, _agentic_settings_sections.py) and pre-base consolidator step-up admission; 261210-GCP-L4 non-goals exclude public doc edits, so DPD-1DXK6Q is deferred."
-    }
-  ],
   "document": "docs/guides/cost-aware-bootstrap.md",
   "id": "DPD-1DXK6Q",
   "origin": {
@@ -32,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 14,
+  "revision": 15,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -61,7 +46,7 @@
       "path": "mcp/src/agents_remember/memory/baseline.py"
     },
     {
-      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
+      "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
@@ -79,17 +64,32 @@
       "blob": "793fb486660e158a1e889c23b0ca1cb1f8576501",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog_reader.py"
+    },
+    {
+      "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
+    },
+    {
+      "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/kernel/_agentic_settings_sections.py"
+    },
+    {
+      "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     }
   ],
   "writer": {
-    "at": "2026-12-13T00:41:53+01:00",
+    "at": "2026-12-14T00:06:54+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L4",
+    "leaf": "261210-GCP-L7",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121204-0001-4000-8000-261212000003",
+    "seat": "26121322-0003-4000-8000-261210000007",
     "task": "261210-GCP"
   }
 }

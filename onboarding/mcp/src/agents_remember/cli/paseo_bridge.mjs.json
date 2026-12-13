@@ -243,12 +243,11 @@
     },
     {
       "anchor": {
-        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
-        "content": "sha256:07da0822e9c263b96c934e4d1057b59aada3bba410b1cb2c267752819263bb89",
+        "blob": "1423e4ad7a129c82003753d64cf980681fe89525",
+        "content": "sha256:754ea1cf14f513e25a4597921fb99cbe4db6fea0c56b9b5c04c3c1429cb7f79e",
         "locator": {
-          "end": 641,
-          "kind": "line_range",
-          "start": 622
+          "kind": "symbol",
+          "name": "listRoleAgentSubagents"
         }
       },
       "id": "RLZ-HFGK3E",
