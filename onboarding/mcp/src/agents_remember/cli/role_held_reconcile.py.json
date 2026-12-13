@@ -4,6 +4,24 @@
     {
       "anchor": {
         "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "content": "sha256:f62c21a7d8e6c41ec8be3ed75e3c895bd192f5e65766936dca5e0cc0fd769c4c",
+        "locator": {
+          "kind": "symbol",
+          "name": "reconcile_unresolved_held_open"
+        }
+      },
+      "id": "RLZ-03EYME",
+      "invariant": "INV-XTCCWY",
+      "origin": {
+        "handoffEntry": "L6-R2",
+        "leaf": "261210-GCP-L6"
+      },
+      "rationale": "Returns None immediately for guided-pipeline receipts so unresolved held-open reconciliation never calls Paseo host probes for a non-Paseo Curator seat.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
         "content": "sha256:9e06005aca2cf019ea63833e8c42a244352c8be5037f36dc9f182b2de7606a67",
         "locator": {
           "kind": "symbol",
@@ -111,8 +129,8 @@
     },
     {
       "anchor": {
-        "blob": "ae67127c725087db9ae5b7cd9d3eeba09eb28751",
-        "content": "sha256:9284eea127d71609debe84eeb350a4b5ab9655fc7d769fff0908e48172f1f923",
+        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "content": "sha256:f62c21a7d8e6c41ec8be3ed75e3c895bd192f5e65766936dca5e0cc0fd769c4c",
         "locator": {
           "kind": "symbol",
           "name": "reconcile_unresolved_held_open"
@@ -125,6 +143,24 @@
         "leaf": "261112-BUG-L91"
       },
       "rationale": "Keeps heldOpenPending and pendingRetryAgentId fenced past stale-claim expiry and reconciles every live or absent candidate before adopting, settling seat-lost, or reopening.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "content": "sha256:e52c7b5addb107ec4b2c595e069cbab84affb312f2bcd04a9b75e01736696f0c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_pending_ordinary_retry_target"
+        }
+      },
+      "id": "RLZ-GJYS3W",
+      "invariant": "INV-XTCCWY",
+      "origin": {
+        "handoffEntry": "L6-R2",
+        "leaf": "261210-GCP-L6"
+      },
+      "rationale": "Returns None for guided-pipeline receipts so crashed ordinary retry reconciliation never adopts a guided-pipeline receipt as a Paseo retry seat.",
       "role": "enforcement"
     },
     {

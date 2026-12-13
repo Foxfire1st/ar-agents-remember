@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b5bc9eb62e931b5d279ae5e0dc39b5dcb2745498",
-        "content": "sha256:640a7b2d8ba041cf2539d7f31ae1fae5141c3bf977c288a601328207df32d79c",
+        "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+        "content": "sha256:2737e1daeb331ced4e9b9c3ef0225bf72e986ddf08e814ee6e57742ee1bd90ac",
         "locator": {
           "kind": "symbol",
           "name": "open_held_seat"

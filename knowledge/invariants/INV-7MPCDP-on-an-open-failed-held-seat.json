@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guarded by TestGuidedPipelineHeldGuards::test_guided_pipeline_held_guards and prevents missing or unreadable non-guided receipts from falsely failing with host-unreachable via error-text substring matching while ensuring readable guided-pipeline open failures refuse explicitly."
+  },
+  "applicability": "Open-failed held-seat drain answers evaluated by answer_finished_hold and _refuse_pipeline_open_failed in role_held_answers.py.",
+  "conditions": [
+    "When send.recipient.receipt is not a dict, _refuse_pipeline_open_failed falls back to _read_receipt(ref.receipt_path) and treats HTTPException read failures as None.",
+    "Only receipts matching is_guided_pipeline_receipt(receipt) raise _Refused('host-unreachable', ...); missing, corrupt, or ordinary receipts return None so answer_post_drain_hold takes the ordinary open-failed hold path regardless of drain detail text."
+  ],
+  "exclusions": [
+    "Non-open-failed drain outcomes (delivered, opened, seat-lost, recipient-gone, recipient-archived, recipient-generation-closed, permission-pending).",
+    "Paseo-hosted deferred held seats whose receipts do not carry the guided-pipeline execution kind."
+  ],
+  "id": "INV-7MPCDP",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_deferred_held_seat.py::TestGuidedPipelineHeldGuards::test_guided_pipeline_held_guards"
+      ],
+      "path": "261210-GCP-L6-curation"
+    },
+    "handoffEntry": "L6-R1",
+    "leaf": "261210-GCP-L6",
+    "task": "261210-GCP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "On an open-failed held-seat drain, _refuse_pipeline_open_failed raises host-unreachable only when the receipt is a readable guided-pipeline receipt and lets missing or unreadable receipts take the ordinary open-failed hold path without substring-matching drain detail text.",
+  "supersedes": [],
+  "title": "Guided-pipeline open-failed refusal uses schema without prose fallback",
+  "writer": {
+    "at": "2026-12-13T19:47:02+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L6",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121318-0003-4000-8000-261210000006",
+    "task": "261210-GCP"
+  }
+}

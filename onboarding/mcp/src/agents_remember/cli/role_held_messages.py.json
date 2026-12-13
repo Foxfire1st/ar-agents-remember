@@ -309,6 +309,24 @@
     },
     {
       "anchor": {
+        "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+        "content": "sha256:8ba78a4967372d923533311c7fd640b2b9169eeeea11916b4585d59ec5f12e8b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_apply_drain_result"
+        }
+      },
+      "id": "RLZ-N1M2H0",
+      "invariant": "INV-XTCCWY",
+      "origin": {
+        "handoffEntry": "L6-R2",
+        "leaf": "261210-GCP-L6"
+      },
+      "rationale": "Preserves guided-pipeline receipt status and hostAgentExists on opened drains instead of overwriting them with Paseo running state.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
         "blob": "ad5b10e90e01aa36ea098d18bef80555a5ab238b",
         "content": "sha256:c539236032322492374f2b7e17952dc1df5c22015cf49a754016529e54edfae6",
         "locator": {

@@ -1,0 +1,266 @@
+{
+  "closed": true,
+  "leaf": "261210-GCP-L6",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-13T19:55:09+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261210-GCP-L6",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26121318-0003-4000-8000-261210000006",
+      "task": "261210-GCP"
+    },
+    "reviewer": {
+      "at": "2026-12-13T19:55:09+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261210-GCP-L6",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26121318-0002-4000-8000-261210000006",
+      "task": "261210-GCP"
+    },
+    "round": 1,
+    "tree": "42081d76ea5abbf373286f0a9c4602f1d9dfe65b",
+    "verdictRef": "notes/reports/reviewer/26121318-0002-4000-8000-261210000006/role-launch/261210-GCP-L6-reviewer-memory-r1-verdict.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "content": "sha256:2737e1daeb331ced4e9b9c3ef0225bf72e986ddf08e814ee6e57742ee1bd90ac",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "before": {
+            "blob": "b5bc9eb62e931b5d279ae5e0dc39b5dcb2745498",
+            "content": "sha256:640a7b2d8ba041cf2539d7f31ae1fae5141c3bf977c288a601328207df32d79c",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "id": "RLZ-59PWQ7"
+        },
+        {
+          "after": {
+            "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+            "content": "sha256:6852c2fe68e05e43935a431ba567b574a225e23ce3e3705c239ed0bcd869a983",
+            "locator": {
+              "kind": "symbol",
+              "name": "answer_finished_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_answers.py"
+          },
+          "before": {
+            "blob": "d2dd5300e6a7c75f994b9822e3392e3246d70db4",
+            "content": "sha256:5cc3513661cdf34df2dfe3fd372934f39cf5530dcef92b75a313b676837d1fc6",
+            "locator": {
+              "kind": "symbol",
+              "name": "answer_finished_hold"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_answers.py"
+          },
+          "id": "RLZ-D5SPTE"
+        },
+        {
+          "after": {
+            "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+            "content": "sha256:f62c21a7d8e6c41ec8be3ed75e3c895bd192f5e65766936dca5e0cc0fd769c4c",
+            "locator": {
+              "kind": "symbol",
+              "name": "reconcile_unresolved_held_open"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_reconcile.py"
+          },
+          "before": {
+            "blob": "ae67127c725087db9ae5b7cd9d3eeba09eb28751",
+            "content": "sha256:9284eea127d71609debe84eeb350a4b5ab9655fc7d769fff0908e48172f1f923",
+            "locator": {
+              "kind": "symbol",
+              "name": "reconcile_unresolved_held_open"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_reconcile.py"
+          },
+          "id": "RLZ-EN2CHM"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-7EDWV9",
+      "items": [
+        "sha256:23bd0f5fd15191b0931da0c6655760e61e7cc3757352a93e34393bb1d74bcbbe"
+      ],
+      "reason": "Re-anchored RLZ-D5SPTE (role_held_answers.py::answer_finished_hold), RLZ-59PWQ7 (role_held_opening.py::open_held_seat), and RLZ-EN2CHM (role_held_reconcile.py::reconcile_unresolved_held_open) at candidate C; removing the prose-sniffing fallback in _refuse_pipeline_open_failed and keeping the guided-pipeline bypass guards preserve INV-RTQCXN's Paseo deferred held-seat rules verbatim (guided-pipeline seats remain excluded).",
+      "revision": 5,
+      "subject": "INV-RTQCXN"
+    },
+    {
+      "considered": [
+        "FAM-KCAAMM",
+        "FAM-Q20PAQ"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-K8MVWK",
+      "items": [
+        "sha256:34879a2ddff5f0cee012f10418d1ac17cce31bdfa43a0eb53c2318302ab71cab"
+      ],
+      "reason": "FAM-KCAAMM governs Paseo-hosted deferred held seats (explicitly excluding guided-pipeline seats in INV-RTQCXN) and FAM-Q20PAQ governs in-process guided curation pipeline execution rather than Paseo drain-answer exclusion guards; INV-7MPCDP stands as a standalone boundary invariant.",
+      "revision": 1,
+      "subject": "membership:INV-7MPCDP"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-AJKQV2",
+          "revision": 2
+        },
+        {
+          "id": "INV-EQAWP7",
+          "revision": 1
+        },
+        {
+          "id": "INV-RTQCXN",
+          "revision": 5
+        },
+        {
+          "id": "INV-VPXD65",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-NC1YY5",
+      "items": [
+        "sha256:2aed6a7ca8f4676f703484a8f091981ac8a78bb29885edc26b1d834628cfcb50"
+      ],
+      "reason": "Examined all four FAM-KCAAMM members (INV-AJKQV2, INV-EQAWP7, INV-RTQCXN, INV-VPXD65) at their current revisions: removing the prose-sniffing fallback in _refuse_pipeline_open_failed routes missing or unreadable receipts to the ordinary open-failed hold path and leaves the deferred held-seat family guarantee unchanged.",
+      "revision": 1,
+      "subject": "FAM-KCAAMM"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PJBM9C",
+      "items": [
+        "sha256:1006af9d7138c8e69ee4151eea25dff0bbffb9feb392d7386cc2a12451600d52"
+      ],
+      "reason": "Reviewed mcp/tests/overview.md; adding TestGuidedPipelineHeldGuards to already-governed unit-regression module test_deferred_held_seat.py changes no lane membership, catalog structure, or route-level testing boundary.",
+      "sources": [
+        {
+          "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
+          "path": "mcp/tests/test_deferred_held_seat.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "considered": [
+        "FAM-KCAAMM",
+        "FAM-Q20PAQ"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-RP94Y8",
+      "items": [
+        "sha256:9424410552173d856286022208dce4d686f831beeff5a1185c75aa9fb6d7bc3c"
+      ],
+      "reason": "FAM-KCAAMM governs Paseo-hosted deferred held seats (excluding guided-pipeline seats) and FAM-Q20PAQ governs in-process guided curation pipeline execution rather than Paseo reconcile/retry/drain bypass guards; INV-XTCCWY stands as a standalone cross-module boundary invariant.",
+      "revision": 1,
+      "subject": "membership:INV-XTCCWY"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RSX6PE",
+      "items": [
+        "sha256:53c5107bf357fc9b39a3197fdfe599ebf3e0b317fa1f4cef6ab791f2e5e3f6ba"
+      ],
+      "reason": "Reviewed mcp/overview.md line 172 summary of cli/role_held_answers.py post-drain response construction; removing the prose-sniffing fallback in _refuse_pipeline_open_failed changes no route-level architecture or ownership claim.",
+      "sources": [
+        {
+          "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+          "path": "mcp/src/agents_remember/cli/role_held_answers.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SCMEB7",
+      "items": [
+        "sha256:19df13a4b7f764959a60954e8326d29ec0f72d9b9491b35ae6b5b80a9210aa7b",
+        "sha256:1a874105c93440a810a51f755d9e73cd83f0fbae68523e11c94b1460bdaede66",
+        "sha256:3e8e1f6256229252a84131f888d0d929d2166d05d5f3e2548d9adfeea713f1fd",
+        "sha256:5c4f93b1f4bf01b934b45e04066bda111d1a12f9fc17401bd61685acca75ce91",
+        "sha256:709d39c31983ae9d9ca8301273559f0683034026dfccba44703bd956d5a38b7b",
+        "sha256:74ae792d7dadac3d66a19c87d5f2bee73d6a9e1e9443f7b1a21c861fa1fd68c5",
+        "sha256:7c79b9ca444251224749a0495fb2fcf642b71b67821dfcfcbc06cf412a7444af",
+        "sha256:7ea5bf253dcf236f1324a4f50386447fd7725af026ab3a1f2ca5e2c6364b2a92"
+      ],
+      "reason": "Documented TestGuidedPipelineHeldGuards and its four direct hermetic subtests covering reconcile_unresolved_held_open, _pending_ordinary_retry_target, _apply_drain_result, and _refuse_pipeline_open_failed, updated code-under-test relationships, and refreshed all sidecar reference anchors via citation_fix.",
+      "sources": [
+        {
+          "blob": "11a4ea0b235f11cbf45c52afcdc4872407a9e12b",
+          "path": "mcp/tests/test_deferred_held_seat.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_deferred_held_seat.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YZ7VBY",
+      "items": [
+        "sha256:18891143b2d461ee3e836fecc24d516b22a4bcba6b52ba1e39d0ee97b8017fb4"
+      ],
+      "reason": "Documented _refuse_pipeline_open_failed schema-only guided-pipeline check with HTTPException-guarded _read_receipt fallback and ordinary open-failed hold path, updated dependencies/tests, and refreshed all sidecar reference anchors via citation_fix.",
+      "sources": [
+        {
+          "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+          "path": "mcp/src/agents_remember/cli/role_held_answers.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_held_answers.py"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:baec90dc6422303415d3023b00def5e7921d000b21af92d62e13f0888abcb359",
+      "record": "INV-7MPCDP",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-13T19:47:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121318-0003-4000-8000-261210000006",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:62e8b2c23a93786e20eeb4e1c7200640529b745c3444943d570625e3373cfe41",
+      "record": "INV-XTCCWY",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-13T19:47:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121318-0003-4000-8000-261210000006",
+        "task": "261210-GCP"
+      }
+    }
+  ]
+}
