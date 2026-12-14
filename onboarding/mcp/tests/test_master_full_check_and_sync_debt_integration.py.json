@@ -1,0 +1,141 @@
+{
+  "path": "mcp/tests/test_master_full_check_and_sync_debt_integration.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "9b4970b53a2c0f0c40700044e2509d69d9c0cc65",
+        "content": "sha256:3e780ea63c64d6ea2930f452dcfa50fc17b5d1fc3d7ba15fe92a4bc4de928ea3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r4_sync_rlz_prf_debt_propagation_and_followup_leaf_worklist"
+        }
+      },
+      "facet": "Proves sync-staled RLZ-*/PRF-* entries persist in sync-stale-entries.json, surface in memoryRepairDebt, propagate via production leaf_worklist into follow-up leaves, and prune once repaired.",
+      "id": "PRF-1W5855",
+      "invariant": "INV-HWDFV1",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R4",
+        "leaf": "261112-BUG-L92"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9b4970b53a2c0f0c40700044e2509d69d9c0cc65",
+        "content": "sha256:3e9124a3092fb3933e24337d7fb505768df9190e2285bc1c3c70957e6d05309a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r3_producer_isolated_clone_memory_cap_retention_and_push_hooks"
+        }
+      },
+      "facet": "Proves isolated-clone Dagger full-check production with memoryCapBytes and manifest retention, real code and memory git push hook enforcement with admitted profile and profile-drift refusal, and leaf-branch exemption.",
+      "id": "PRF-5403ZT",
+      "invariant": "INV-DRZP78",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R3",
+        "leaf": "261112-BUG-L92"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9b4970b53a2c0f0c40700044e2509d69d9c0cc65",
+        "content": "sha256:d96c5c3a663402d7ae039b38293ae96d2730773bf31c2b6a77666e0d14390284",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r2_pre_pr_master_preview_pure_read_only_toggle_off_and_on"
+        }
+      },
+      "facet": "Proves standalone PR worktree_integrate(dry_run=True) executes with zero writes and zero fetch, separates final vs checkpoint intents, enforces MIK-R09 when disabled, and requires a matching full attestation when enabled.",
+      "id": "PRF-Y3A6P7",
+      "invariant": "INV-ERVK94",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R2",
+        "leaf": "261112-BUG-L92"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9b4970b53a2c0f0c40700044e2509d69d9c0cc65",
+        "content": "sha256:208fcefc0aa558f4b2ac055eee546222307a4dcbc6eb546c895b9642e374c07c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r5_unpushed_default_branch_sync_guard_real_git"
+        }
+      },
+      "facet": "Proves real-Git code-only ahead, memory-only ahead, and 1-ahead/1-behind diverged default branches refuse both contract-line and repository-default syncs before mutation while repositories without an upstream remain allowed.",
+      "id": "PRF-YK8DTN",
+      "invariant": "INV-62HJRB",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R5",
+        "leaf": "261112-BUG-L92"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`test_r2_pre_pr_master_preview_pure_read_only_toggle_off_and_on` proves zero-write/zero-fetch standalone PR previews, `MIK-R09` enforcement when disabled, `final`-vs-`checkpoint` separation, and full-attestation gating when enabled. [1]",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b4970b53a2c0f0c40700044e2509d69d9c0cc65",
+            "content": "sha256:d96c5c3a663402d7ae039b38293ae96d2730773bf31c2b6a77666e0d14390284",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r2_pre_pr_master_preview_pure_read_only_toggle_off_and_on"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "`test_r3_producer_isolated_clone_memory_cap_retention_and_push_hooks` proves isolated-clone Dagger full-check production with `memoryCapBytes` and manifest retention, real code and memory pre-push hooks, profile-drift refusal, and leaf-branch exemption. [2]",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b4970b53a2c0f0c40700044e2509d69d9c0cc65",
+            "content": "sha256:3e9124a3092fb3933e24337d7fb505768df9190e2285bc1c3c70957e6d05309a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r3_producer_isolated_clone_memory_cap_retention_and_push_hooks"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "`test_r4_sync_rlz_prf_debt_propagation_and_followup_leaf_worklist` proves real `worktree_sync` sidecar persistence, `memoryRepairDebt` reporting, production `leaf_worklist` propagation via `stale_entry_paths_for_leaf`, and pruning once repaired. [3]",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b4970b53a2c0f0c40700044e2509d69d9c0cc65",
+            "content": "sha256:3e780ea63c64d6ea2930f452dcfa50fc17b5d1fc3d7ba15fe92a4bc4de928ea3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r4_sync_rlz_prf_debt_propagation_and_followup_leaf_worklist"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "`test_r5_unpushed_default_branch_sync_guard_real_git` proves real-Git code-only ahead, memory-only ahead, and 1-ahead/1-behind diverged default branches refuse sync before mutation while no-upstream repos stay allowed. [4]",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b4970b53a2c0f0c40700044e2509d69d9c0cc65",
+            "content": "sha256:208fcefc0aa558f4b2ac055eee546222307a4dcbc6eb546c895b9642e374c07c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r5_unpushed_default_branch_sync_guard_real_git"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

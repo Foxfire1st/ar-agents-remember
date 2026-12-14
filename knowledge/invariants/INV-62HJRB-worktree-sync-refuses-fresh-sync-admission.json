@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans sync_transaction_sources default-branch upstream verification and sync_transaction pre-mutation admission, preventing unpushed local default-branch commits from bleeding across masters and guarded by real-Git tests."
+  },
+  "applicability": "Fresh worktree_sync admission on both sync_source='repository-default' and contract-line syncs whose selected source branch is the repository default branch.",
+  "conditions": [
+    "Upstream tracking is resolved via kernel.git_freshness.upstream_ref and compared with ahead_behind before any stash, ref pin, or worktree mutation.",
+    "Whenever a local code or participating memory default branch is ahead of or diverged from its configured upstream (or ancestry cannot be verified), admission refuses with state='sync-source-unpushed' and code='sync-source-unpushed'."
+  ],
+  "exclusions": [
+    "Repositories without a configured upstream ref (upstream_ref is None), non-default branches, memory-skipped sides, and in-flight continue/cancel resumptions."
+  ],
+  "id": "INV-62HJRB",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_master_full_check_and_sync_debt_integration.py::test_r5_unpushed_default_branch_sync_guard_real_git"
+      ],
+      "path": "l92-final-curation"
+    },
+    "handoffEntry": "BUG-R92@v3 R5",
+    "leaf": "261112-BUG-L92",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "worktree_sync refuses fresh sync admission with sync-source-unpushed before mutating the worktree whenever a selected repository default branch (on repository-default or contract-line default syncs) is ahead of or diverged from its configured Git upstream, while allowing repositories without a configured upstream.",
+  "supersedes": [],
+  "title": "Unpushed or diverged default-branch sync refusal before mutation",
+  "writer": {
+    "at": "2026-12-14T06:26:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L92",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
+  }
+}

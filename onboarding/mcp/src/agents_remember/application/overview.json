@@ -2901,7 +2901,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:6b948cc0a0a6cfabb5116fc3fabbb632de3c30b476b462856555207593d221e0",
             "locator": {
               "kind": "symbol",
@@ -3358,12 +3358,12 @@
         },
         {
           "anchor": {
-            "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
+            "blob": "52b43cb11d1713341abf16e0e26d42da5224e43b",
             "content": "sha256:de5f1accf54aee06c2ed765ab5a05273dddebce8973c798c3f8d32b3ec9f5db5",
             "locator": {
-              "end": 471,
+              "end": 475,
               "kind": "line_range",
-              "start": 460
+              "start": 464
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf.py"
           },
@@ -3861,12 +3861,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
             "content": "sha256:c980fe23b2ebd29a6ccd59a6d87b48418d3cae8a0ad9c75c163f0188d45f9891",
             "locator": {
-              "end": 308,
+              "end": 310,
               "kind": "line_range",
-              "start": 308
+              "start": 310
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
@@ -3874,12 +3874,12 @@
         },
         {
           "anchor": {
-            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
             "content": "sha256:ed847b9296ba6e853e462fb019fb44c0e70235c5c522d5fd47c5a5e0313eeaa9",
             "locator": {
-              "end": 315,
+              "end": 317,
               "kind": "line_range",
-              "start": 308
+              "start": 310
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
@@ -3892,7 +3892,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
+            "blob": "52b43cb11d1713341abf16e0e26d42da5224e43b",
             "content": "sha256:99b15b43198323ca8643ac652f1978df4a7ca581ba73ef74534e8d413af007d1",
             "locator": {
               "kind": "symbol",
@@ -4003,7 +4003,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
             "content": "sha256:819d4ad74e6b71226fe3f393197fc02580e6a65b1b529af46a6679bf8904538b",
             "locator": {
               "kind": "symbol",
@@ -5005,12 +5005,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
             "content": "sha256:a12f2f4bc93c468769da2b1e491607bff591b2bc41d8393114142721eefa1e65",
             "locator": {
-              "end": 294,
+              "end": 296,
               "kind": "line_range",
-              "start": 293
+              "start": 295
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
@@ -5018,12 +5018,12 @@
         },
         {
           "anchor": {
-            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
             "content": "sha256:b1b5e98a567fa263e759a3ee2db771eed5e96ba3bf800b4dcc83494ea7d4b9bc",
             "locator": {
-              "end": 332,
+              "end": 334,
               "kind": "line_range",
-              "start": 316
+              "start": 318
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
@@ -5281,8 +5281,8 @@
         },
         {
           "anchor": {
-            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
-            "content": "sha256:b2de0591d2b866341fa86584c086174b028db9766adc0479108751c4f30d6149",
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
+            "content": "sha256:e85ffae51eff04e6fb0b8b8bff8caa7dec13ea3c157e2c853de7f0bdf9a0879c",
             "locator": {
               "kind": "file"
             },
@@ -5455,12 +5455,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
+            "blob": "52b43cb11d1713341abf16e0e26d42da5224e43b",
             "content": "sha256:97acc2831bd82ea10acfbeaaed87481203334298f9d7df37f5bf31244fa7b8f8",
             "locator": {
-              "end": 493,
+              "end": 497,
               "kind": "line_range",
-              "start": 460
+              "start": 464
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf.py"
           },
@@ -5468,7 +5468,7 @@
         },
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:850a2319a8785535fd245d221d37bfcc366ae3bb91862f477a7b9df038743ed1",
             "locator": {
               "end": 262,
@@ -5512,8 +5512,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
-            "content": "sha256:b2de0591d2b866341fa86584c086174b028db9766adc0479108751c4f30d6149",
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
+            "content": "sha256:e85ffae51eff04e6fb0b8b8bff8caa7dec13ea3c157e2c853de7f0bdf9a0879c",
             "locator": {
               "kind": "file"
             },
@@ -5603,7 +5603,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "62c867961074e1ad58962d1e3ad6af57d2fa8fb0",
+            "blob": "390337809892d952298876732b5dba9e29d9b37b",
             "content": "sha256:852afda0bb7d68f782a5b912eee61463df5b0d4bfe5eef55dd7af4e8ee64e2b3",
             "locator": {
               "kind": "symbol",
@@ -7827,12 +7827,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
             "content": "sha256:00c302e8103ee8cc817ac44cbe9d1d4a511d0241580660098086d60e6c523dc7",
             "locator": {
-              "end": 347,
+              "end": 349,
               "kind": "line_range",
-              "start": 319
+              "start": 321
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
@@ -8989,7 +8989,7 @@
       ]
     },
     "544": {
-      "note": "`KnowledgeSide.record_file_changed` and the three worklist comparison sites (`knowledge_changes`, `_Evaluation._record_file_trigger`, `touched_record_items`) treat canonical state-conversion-only record JSON diffs as untouched while preserving move, sidecar, non-legacy status, writer, and formatting detection.\n\nAnchor: `record_file_changed`",
+      "note": "`KnowledgeSide.record_file_changed` and the three worklist comparison sites (`knowledge_changes`, `_Evaluation._record_file_trigger`, `touched_record_items`) treat canonical state-conversion-only record JSON diffs as untouched while preserving move, sidecar, non-legacy status, writer, and formatting detection.",
       "targets": [
         {
           "anchor": {
@@ -9004,8 +9004,8 @@
         },
         {
           "anchor": {
-            "blob": "62c867961074e1ad58962d1e3ad6af57d2fa8fb0",
-            "content": "sha256:19193e97b88017f8136256dab82bd6536b0e1ac95edfd6e233aca791723a6f6a",
+            "blob": "390337809892d952298876732b5dba9e29d9b37b",
+            "content": "sha256:a2a282727cde1781bf9c416174830807aaf266a511c54f1c94467fad78b4e61e",
             "locator": {
               "kind": "file"
             },

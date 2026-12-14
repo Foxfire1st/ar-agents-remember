@@ -12,7 +12,7 @@ Build the answer of a completed sync pass, live at finalization or replayed from
 
 `completed_sync_result` reloads the contract and refuses with `SyncGitProofError` unless its base pair equals the strategy's target bases. The state is `sync-pass-completed-memory-skipped` when memory was skipped, `sync-pass-completed-source-moved-again` when a recorded source branch no longer points at the commit the sync pulled, and `synced` otherwise, with the strategy's `synced_summary` for a clean pass. The payload carries both side payloads, the bases, the strategy's result keys (`syncSource` for a repository-default sync), the fetch evidence and the crossing summaries; an unfinished state adds `sync_source_lineage` guidance whose dry-run arguments select the same source again.
 
-`_source_moved_again` reads the source branches the sync recorded, never a re-resolved name. `successful_crossings` returns the `crossing_summary` of each side's journaled crossing report in side order; one report is answered as `crossing`, several as a list. `_name_memory_repair_debt` adds `memoryRepairDebt` (side, rule IDs, the statement and the result head) when the memory side journaled repair debt.
+`_source_moved_again` reads the source branches the sync recorded, never a re-resolved name. `successful_crossings` returns the `crossing_summary` of each side's journaled crossing report in side order; one report is answered as `crossing`, several as a list. `_name_memory_repair_debt` adds `memoryRepairDebt` when the memory side journaled validator repair debt (`side`, `rules`, `statement`, `resultHead`) and/or when `matching_sync_stale_entries` finds sync-staled `RLZ-*`/`PRF-*` debt in `<enclosure>/sync-stale-entries.json` (`staleEntries`, `staleEntryCount`, `staleEntriesUnreadable`), emitting `memoryRepairDebt` even when validator `repairDebt` is empty.
 
 ## Relationships
 
@@ -20,10 +20,15 @@ Build the answer of a completed sync pass, live at finalization or replayed from
 
 ## Evidence
 
+
 - The answer refuses a contract pair that is not the finalized one and names state, sources and debt. [1]
+
 - "Moved again" reads the recorded source branches. [2]
 - Crossing summaries come from the journaled reports. [3]
-- Journaled memory repair debt is named with its rules and statement. [4]
+
+- Journaled validator memory repair debt and matching sync-staled `RLZ-*`/`PRF-*` entries from `<enclosure>/sync-stale-entries.json` are named under `memoryRepairDebt`. [4]
+
+
 
 
 - Finalization publishes its terminal record, cleans residue and builds the completed result. The settled, changed persistent memory side can add a brief refresh advisory before recomputing the worklist. [5]

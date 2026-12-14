@@ -8,13 +8,16 @@ The current source facts below are the operative account. Original paragraphs, e
 - Current assets include shipped `docs/`, user-owned directories, and leftover removed-store reporting (`removedPartStores`, which includes `providers`, `logs/providers`, and `logs/observer/providers`). Removed-store discovery and report formatting are imported from the shared `install/removed_stores.py` owner; this installer defines no second store/gate/lock inventory and performs no automatic deletion.
 - Every accepted install removes the retired coordinator startup files `AGENTS.md`, `system/AGENTS.md` and `tasks/AGENTS.md`, selected experiment or not, and writes none of them.
 - The `runtime_install` result carries `mcpSettings`: the one-time copy of the workspace's `.claude/mcp/agents-remember-settings.json` to the user's MCP settings file (`install/mcp_settings.py`), reported as `copied`, `would-copy`, `already-present`, `no-source`, `permission` or `refused`.
+- `install_runtime_from_config` also provisions the managed memory-repository `pre-push` hook (`kernel.memory_init.provision_memory_pre_push_hook`) for each configured repository whose external `memory_root/.git` exists, reporting per-repository outcomes under `memoryPrePushHooks` when non-empty.
 - The explicit upgrade copies the complete settings bytes and metadata to an exclusively created user file before removing the old file. R137 then closes file permissions to0444 and its folder to0555; permission bits are deliberately normalized, not preserved unchanged. Closure OSError leaves the completed move and a permissionsNote/protection report. Dry-run performs no transfer or closure. This read does not run an upgrade or edit the user file.
 
 - Every accepted install removes the three retired coordinator startup files. [19]
 
 
 
+
 - The install result carries the MCP settings copy outcome. [20]
+
 
 
 
@@ -24,9 +27,9 @@ The current source facts below are the operative account. Original paragraphs, e
 
 ### Source and authority bounds
 
-- Source comparison: `mcp/src/agents_remember/install/runtime.py:242-286` (`upgrade_user_settings`).
-- Source comparison: `mcp/src/agents_remember/install/runtime.py:589-666` (`_install_assets` / `_install_runtime`).
-- Source comparison: `mcp/src/agents_remember/install/runtime.py:669-736` (`install_runtime_from_config`).
+- Source comparison: `mcp/src/agents_remember/install/runtime.py:244-288` (`upgrade_user_settings`).
+- Source comparison: `mcp/src/agents_remember/install/runtime.py:591-668` (`_install_assets` / `_install_runtime`).
+- Source comparison: `mcp/src/agents_remember/install/runtime.py:671-746` (`install_runtime_from_config`).
 
 Source inspection supplies no new test, native-host, whole-build, landing or memory acceptance. Retained internal services and historical fixtures do not re-advertise deleted MCP tools. Numbered references retain historical custody and may include disclosed inherited stale targets; currentness or proof truth is not inferred from them.
 

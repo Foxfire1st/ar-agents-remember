@@ -94,12 +94,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
             "content": "sha256:bc7530d259c8e27158086e8395c83f398aaf9c3dc2569ad4995f3c5a428785db",
             "locator": {
-              "end": 310,
+              "end": 312,
               "kind": "line_range",
-              "start": 308
+              "start": 310
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
@@ -107,12 +107,12 @@
         },
         {
           "anchor": {
-            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
             "content": "sha256:6bc3601a3acc15488d835cf66bf0737e1f2564b23f64418cbc6aec5c7d045281",
             "locator": {
-              "end": 333,
+              "end": 335,
               "kind": "line_range",
-              "start": 332
+              "start": 334
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
@@ -120,12 +120,12 @@
         },
         {
           "anchor": {
-            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
             "content": "sha256:ed847b9296ba6e853e462fb019fb44c0e70235c5c522d5fd47c5a5e0313eeaa9",
             "locator": {
-              "end": 315,
+              "end": 317,
               "kind": "line_range",
-              "start": 308
+              "start": 310
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },

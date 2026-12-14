@@ -90,6 +90,8 @@ Task-fact projection receives exact canonical JSON-path/document pairs, includin
 
 The `integration_gate` module owns pre-publication invariant admission for preview and apply via `integration_gate_check` / `landing_gate_verdict`: exact leaf-pair rejudgment or master validator/staleness/history plus chain proof, surfacing rule-grouped refusals (`ruleTotals`, `findings`, non-silently bounded `detail` / `fullDetail`) and non-refusing `inheritedOpenHistory`. Refused admission persists neither contract nor worklist. Recorded landing (`record_landing.py`) verifies both code and external-memory target reachability and judges supplied landed endpoints rather than mutable tips. For a final series recording (`checkpoint=False`), once validator (`hard_refusal is None`), dual reachability, and independent chain proof pass, a debt-only verdict (`STALE_AT_LANDING` and/or verifiable `DEPENDENTS_STALE`) is staged atomically in fsynced `<enclosure>/post-landing-debt.json` (with verified `prePrGate` and `repairRoute`) before `landing_record.py` publishes `integration_status="completed"` (while clean final landings clear stale sidecars and `contract.stale_entries`); `checkpoint=True` acknowledges a standing master's partial landing in `partial-landings.json` before contract publication without closing it, and `unrecorded_landing_refusal` enforces `landing-unrecorded` across `start.py`, `sync.py` (pre- and post-fetch), and `integrate.py`. Pre-merge `worktree_integrate`, leaf `worktree_record_landing`, validator errors, `UNVERIFIABLE_AT_LANDING`, `RUN_INCOMPLETE`, mixed findings, and chain failures all remain hard refusals. Series cleanup names the recording route for an already-landed master; leaf cleanup retains integration guidance. Git object/ancestry unreadability is a named refusal, never absence. On final series landings (`integration_gate.py` outside `worktree_checkpoint_landing`) and recorded series landings (`record_landing.py`), the `LandingGateRequest` carries `master_end=True` and `document_base=master_document_base(...)` (checkpoints pass `master_end=False` and `document_base=None`) so master-end dependent-document staleness judges only this master's own debt.
 
+[quality/master_full_check.py](quality/master_full_check.py.md) and [quality/master_full_check_attestation.py](quality/master_full_check_attestation.py.md) own the pure read-only standalone `pull-request` pre-PR preview (`pre_pr_master_preview`, routed from [integrate.py](integrate.py.md) before `integration_targets` for `dry_run=True` only, separating `final` vs `checkpoint` intents and enforcing `MIK-R09` + optional `masterFullCheck` attestation), the local closed-series toggle gate (`local_series_master_full_check_gate`), isolated-clone Dagger full-mode attestation production with certifying manifest retention under `outside_scratch.root/master-full-check/` (`produce_master_full_check`), and read-only pre-push verification (`verify_master_push_target`). [args.py](args.py.md) adds `landing_workflow: str | None = None` to `WorktreeArgs`.
+
 ## Invariants And Boundaries
 
 The worktree argument contract carries accepted inputs to synchronous closeout and integration. Direct landing owns its own exact-generation journal controls.
@@ -164,7 +166,9 @@ These superseded descriptions retain their historical wording; the current accou
 
 - Retained reference account (no fresh execution or acceptance inferred): Record landing probes first, then asks the gate over the landed commit. Anchor: `_line_converted` `_knowledge_gate_refusal` [2]
 
+
 - Retained reference account (no fresh execution or acceptance inferred): Master and checkpoint landing wait for valid, current knowledge. [3]
+
 
 - Parent resolution validates the named or exact folder master and refuses a missing leaf, master or matching row; standalone completion is not an admitted fallback. [4]
 
@@ -266,11 +270,17 @@ These superseded descriptions retain their historical wording; the current accou
 
 - Fresh approval claim precedes code output, then external-memory output; journal-authorized resume uses its recorded claim. [65]
 
+
 - Integration/checkpoint apply shares handover and knowledge admission before ancestry proof and preview/apply split. [69]
+
+
 
 - Series landing uses the landing gate; leaf landing uses the precise conversion/cutover predicate. [70]
 
+
+
 - Protected publication rereads contract/source identity, delegates exact pair ref movement, and runs advisory `briefs/` refresh. [71]
+
 
 - Carryover proves both named code and memory ancestries; missing carryover routes to a recovery-leaf plan. [73]
 

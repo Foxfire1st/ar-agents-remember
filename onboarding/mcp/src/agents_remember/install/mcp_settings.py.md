@@ -27,4 +27,5 @@ Copies the workspace's old MCP settings file (`.claude/mcp/agents-remember-setti
 
 
 
+
 - The install result carries the copy report. [6]

@@ -363,7 +363,7 @@ Four unit-regression modules — `test_organizational_completion_repair.py`, `te
 
 - Source cases retain committed leaf deltas and exclude files already present in an updated base.
 
-The source-file regression exercises the synchronous public quality route with Git fixture repositories. It checks uncited listing and size/count cases, then readable citation mutation and unavailable link/large-file reasons. The current root selected-case ceilings are 10500 unit and 2000 integration; test_memory_quality_source_files.py is declared in integration without weakening the collection guard.
+The source-file regression exercises the synchronous public quality route with Git fixture repositories. It checks uncited listing and size/count cases, then readable citation mutation and unavailable link/large-file reasons. The current root selected-case ceilings are 10500 unit and 2000 integration; test_memory_quality_source_files.py is declared in integration without weakening the collection guard. `test_master_full_check_and_sync_debt_unit.py` (unit-regression, 4 `unittest.TestCase` methods using `subTest`) and `test_master_full_check_and_sync_debt_integration.py` (integration, registered in `evidence-lifecycle.toml` and `REPOSITORY_TEST_INPUT_CONSUMERS[CERTIFICATION_PROFILE_PATH]`) prove user-layer `masterFullCheck` validation, pure read-only pre-PR previews, local closed-series gating, isolated Dagger attestation retention and code/memory `pre-push` hooks, sync-time `RLZ-*`/`PRF-*` debt propagation via `leaf_worklist`, and real-Git `sync-source-unpushed` refusals.
 
 - **The fixture and the governed contract it is registered under.**
 
@@ -1217,30 +1217,57 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - Under harness roots, `open-held`, empty roots, and without `/proc`, a launch confirms on the forwarder's attached record and detached records under roots or of other seats neither confirm nor refuse; in create mode with non-empty roots and no attached record, `TestDetachedExternalSpawnerConfirmation` proves exact-1 outside-roots detached confirmation after a 1.0 s settle window (`external-mcp-spawner-detached-seat`). [1929]
 - `test_global_state_isolation.py` runs every loaded reset row, the seat's handed-over children (with exact non-blocking child waits) and the serving way included. [1926]
 
+
 - mcp/tests/test_family_row_writer_gate_alignment.py exercises BUG-R57@v1 writer-gate family-row alignment (empty-family examined admission and departed-member base-revision fallback) and is registered in unit-regression and the lifecycle catalog's four consumer rows. [1901]
+
+
 
 - The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1902]
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1903]
+
+
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1904]
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1905]
+
+
 
 - The evidence registry has twelve exact-consumer rows that name mcp/tests/test_terminal_blocker_reasons.py. [1906]
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1907]
+
+
 
 - The current lifecycle catalog declares test_landing_report.py as an exact consumer of _user_settings_guard.py, curator_coherence_test_support.py, fixtures/repository_profiles/node/package-lock.json, and landing_report_test_support.py. [1909]
 
+
+
 - The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. [1910]
+
+
 
 - mcp/tests/test_githooks_l29_repairs.py and mcp/tests/test_sync_commit_check.py are selected in unit-regression and declared as exact consumers in the evidence lifecycle catalog. [1911]
 
+
+
 - mcp/tests/test_master_end_document_staleness.py exercises BUG-R56@v1 master-end document staleness across real repositories and is registered in unit-regression and the lifecycle catalog's settings-guard and Node-lockfile consumer rows. [1912]
+
+
 
 - The current unit-regression lane selects test_knowledge_leaf_read.py and the lifecycle catalog declares it as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1921]
 
+
+
 - mcp/tests/test_provider_limit_suppression.py exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in unit-regression and the lifecycle catalog's three consumer rows. [1922]
+
+
 
 - `test_cli_curate.py` and the fourteen `test_curation_pipeline_*.py` suites (`backends`, `core`, `regressions`, `review_repair`, `scoped_repair`, `settings`, `stage1_cards`, `stage1_guards`, `stage2a_knowledge`, `stage2b_records`, `stage2b_relations`, `stage3_commit`, `stage3_mqc_coherence`, `writer_parity`) are registered in `unit-regression` and declared as exact consumers in `evidence-lifecycle.toml` (with `curation_pipeline_test_support.py` and `curation_pipeline_repair_fixtures.py` declared as permanent shared-support artifacts). [1931]

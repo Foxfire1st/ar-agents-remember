@@ -12,7 +12,7 @@ instead of a loosely typed `argparse.Namespace`.
 
 The internal transport carries one normalized code/memory closeout input and the actual landed code/memory-content commits. Integration has no separate ledger commit message, and PR landing has no ledger commit argument. Consumer-cache data never enters the Git output tuple.
 
-`WorktreeArgs` retains an optional `certification_profile: Path | None` for callers with an explicit profile reference. This field does not establish a worker or automatic certification step for ordinary closeout and integration.
+`WorktreeArgs` retains an optional `certification_profile: Path | None` for callers with an explicit profile reference and optional `landing_workflow: str | None = None` (forwarded by `worktree_integrate_tool` for standalone `pull-request` pre-PR preview routing). This field does not establish a worker or automatic certification step for ordinary closeout and integration.
 
 `WorktreeArgs` carries plane-owned operation identity, candidate-tree and progress fields. Direct landing can supply its generation and callback. Ordinary synchronous adapters leave the operation callback unset. `report_operation_progress` transitions the current tool call's named phase as well as the plane-owned callback, so closeout, integration and direct-landing phase changes reach the call's progress and timing rows.
 
@@ -81,7 +81,9 @@ No configured external source applies.
 
 ### Repo-Internal References
 
+
 - `WorktreeArgs` implements the retained boundary described above. The following current source boundaries establish the ledger-retirement behavior. [10]
+
 
 The following current source boundaries establish the ledger-retirement behavior.
 
@@ -89,7 +91,9 @@ The following current source boundaries establish the ledger-retirement behavior
 
 - Public sync choice and resolution-action vocabularies are owned once by the worktree model. [14]
 
+
 - Worktree CLI builds argparse namespaces that this DTO adapts via `from_namespace`. [16]
+
 
 - Gate delegation policy model (kernel-owned since L9). [17]
 
@@ -114,7 +118,9 @@ operation, process, lease, or approval identifiers.
 The current source seams include `WorktreeArgs`, `report_operation_progress`. This module remains a public execution adapter over closed admission and exact mutation-owner reread; it does not duplicate reader exception families or lifecycle authority.
 ### Reconciled Source Evidence
 
+
 - Inputs shared by the worktree application layer, CLI, and domain functions. [11]
+
 
 - Direct-landing arguments carry the optional journal callback. Ordinary operation arguments describe the synchronous tool call. [12]
 

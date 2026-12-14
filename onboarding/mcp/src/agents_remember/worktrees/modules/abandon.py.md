@@ -106,9 +106,13 @@ No relevant external documentation found.
 
 > Retained earlier citation wording: - `remove_registered_worktree` (from cleanup), `delete_branch_if_merged`, `delete_branch_force` (from `terminal_branch_retirement`), and `remove_empty_dir` are reused through the terminal owners.
 
+
 - `WorktreeArgs` types the abandon input. [6]
 
+
+
 - `WorktreeArgs` types the abandon input. [15]
+
 
 - The closeout registrar exposes `worktree_abandon` with `force` forwarded from the MCP layer. [7]
 - Series reports-tree preservation is decided by the legacy child-enclosure guard imported from terminal validation. [8]

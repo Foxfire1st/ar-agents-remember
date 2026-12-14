@@ -3477,12 +3477,12 @@
         },
         {
           "anchor": {
-            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
             "content": "sha256:aa63ccba3ea2b5e7409a67bc1c6ccaf0c5f79798662529f30f726c821c9d3d2b",
             "locator": {
-              "end": 612,
+              "end": 618,
               "kind": "line_range",
-              "start": 556
+              "start": 562
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },

@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans worktree_tools wiring, integrate.py routing, master_full_check.py evaluation, and landing_answer_shapes projection, is guarded by integration tests, and provides the MCP pre-PR gate in the master full-check family."
+  },
+  "applicability": "worktree_integrate(dry_run=True) on standalone pull-request series contracts and local non-checkpoint closed series integrations.",
+  "conditions": [
+    "Standalone pull-request dry_run=True routes after require_series_contract_authority and before integration_targets with zero file writes and zero git fetch, separating final (require_all=True, master_end=True) vs checkpoint (require_all=False, zero active unintegrated leaf enclosures, master_end=False) release intents.",
+    "MIK-R09 is always enforced regardless of orchestration.qualityGate.masterFullCheck; when enabled, profile admission and a matching outside-scratch attestation are required and a checkpoint attestation never satisfies final.",
+    "Local closed series integrations enforce the same toggle while preserving INV-F029P2 baseline parity when disabled on dry_run=False and never emitting prePrPreview on local refusals."
+  ],
+  "exclusions": [
+    "dry_run=False apply on standalone pull-request series (which still refuses integration-branch authority), leaf integrations, and unclosed local masters."
+  ],
+  "id": "INV-ERVK94",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_master_full_check_and_sync_debt_integration.py::test_r2_pre_pr_master_preview_pure_read_only_toggle_off_and_on"
+      ],
+      "path": "l92-final-curation"
+    },
+    "handoffEntry": "BUG-R92@v3 R2",
+    "leaf": "261112-BUG-L92",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "worktree_integrate(dry_run=True) on a standalone pull-request series executes a pure read-only pre-PR gate with zero mutations and zero git fetch, separates final vs checkpoint release intents, enforces MIK-R09 regardless of toggle, and enforces masterFullCheck attestation when enabled; local closed series landings enforce the same toggle.",
+  "supersedes": [],
+  "title": "Pure read-only pre-PR master preview and local closed-series toggle gate",
+  "writer": {
+    "at": "2026-12-14T06:26:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L92",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
+  }
+}

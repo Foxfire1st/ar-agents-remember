@@ -107,9 +107,13 @@ The following current source boundaries establish the ledger-retirement behavior
 - The cell, code/memory commit pair, and strategy this function writes are declared here. (`integration_strategy`; `integrated_code_commit`; `integrated_memory_content_commit`) [3]
 - The landed facts this writer now takes as one frozen record. (`LandedIntegration`) [4]
 
+
 - The local final route calls this writer instead of amending the contract inline. (`_integrated_result`) [5]
 
+
+
 - The local checkpoint route calls the same writer with `checkpoint=True`. (`_checkpoint_result`) [6]
+
 
 - The pull-request route calls the same writer. (`record_landed_integration(`) [7]
 

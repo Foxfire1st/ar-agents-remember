@@ -45,7 +45,7 @@ re-anchored, and which K_B families' records changed. Since MIK-R14 it also clas
   path, class, anchor, both blobs, both resolutions, the hitting hunks, `renamed_to`, `unique_match` and optional mechanical `reason`.
   `contents()` is the per-side content identity used in item IDs (`absent` where unresolved);
   `to_document()` is its facts form.
-- The classifier memoizes: each entry is classified once per run (`classify`, `classified`).
+- The classifier memoizes: each entry is classified once per run (`classify`, `classified`). `Classifier.is_stale_at_base(entry_id)` checks whether a K_B entry is currently stale at `(B, K_B)` without recording it in `_done`, allowing `compute._Run._first_entries` to prune propagated sync-stale paths once repaired at base.
 - **Knowledge-side changes** (`knowledge_changes`):
   - an invariant of K_B changed when `base.record_file_changed(candidate, invariant)` is true (path moved/absent, or bytes differ beyond `state_conversion_only`);
   - an entry ID only in K_C is `added` to its invariant; an entry ID only in K_B is `retired`; an entry that
@@ -116,7 +116,9 @@ No configured live documentation source was available for this pass.
 - The writer's carry-forward is not a re-anchor. [8]
 - A re-anchor is a change unless a covering class or the carry explains it; since MIK-L33 `_reanchor` asks the public `reanchored`, which asks `carried_mechanically`. [10]
 
+
 - One entry's class and facts; the per-side content identity. [3]
+
 - Added, retired and changed-record invariants and changed families, delegating record-file change detection to `KnowledgeSide.record_file_changed`. [9]
 - The link anchor triggers on `touched` and `moved_or_absent` and joins no entries. [11]
 - Stale takes precedence. [12]

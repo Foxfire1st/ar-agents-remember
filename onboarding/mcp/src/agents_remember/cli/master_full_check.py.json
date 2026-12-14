@@ -1,0 +1,42 @@
+{
+  "path": "mcp/src/agents_remember/cli/master_full_check.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "a3455e6a641a2fb8e1a452ba63ab8f1eada78242",
+        "content": "sha256:fce39f1e99ee034f8a1493b4e75ccfb8c25c79a2b96993017f8ef45fcf158b40",
+        "locator": {
+          "kind": "symbol",
+          "name": "main"
+        }
+      },
+      "id": "RLZ-4FH3B6",
+      "invariant": "INV-DRZP78",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R3",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Exposes the producer as a standalone python -m module without adding any build_parser subcommand.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`main` binds configured services and invokes `produce_master_full_check` as a standalone CLI module without registering a `build_parser` subcommand.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a3455e6a641a2fb8e1a452ba63ab8f1eada78242",
+            "content": "sha256:fce39f1e99ee034f8a1493b4e75ccfb8c25c79a2b96993017f8ef45fcf158b40",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

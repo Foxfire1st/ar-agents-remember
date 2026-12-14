@@ -581,12 +581,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
             "content": "sha256:c37e22cd9045bf316672d3f14d7db587ddb38016375cc167cbb8505504c2f669",
             "locator": {
-              "end": 646,
+              "end": 652,
               "kind": "line_range",
-              "start": 646
+              "start": 652
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },
@@ -734,8 +734,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
-            "content": "sha256:f5edb307e390fe5bd85ccb54cbe8968eed804c2d5d4c98872579dcb438e49a78",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
             "locator": {
               "kind": "file"
             },
@@ -1658,8 +1658,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
-            "content": "sha256:f5edb307e390fe5bd85ccb54cbe8968eed804c2d5d4c98872579dcb438e49a78",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
             "locator": {
               "kind": "file"
             },
@@ -1691,8 +1691,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
-            "content": "sha256:f5edb307e390fe5bd85ccb54cbe8968eed804c2d5d4c98872579dcb438e49a78",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
             "locator": {
               "kind": "file"
             },
@@ -1707,8 +1707,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
-            "content": "sha256:f5edb307e390fe5bd85ccb54cbe8968eed804c2d5d4c98872579dcb438e49a78",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
             "locator": {
               "kind": "file"
             },

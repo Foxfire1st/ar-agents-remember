@@ -165,12 +165,12 @@
         },
         {
           "anchor": {
-            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
             "content": "sha256:e9c68c85d51f15af539883120fb1aa0e851df4b37046d63398a13c77df8c9b45",
             "locator": {
-              "end": 556,
+              "end": 563,
               "kind": "line_range",
-              "start": 537
+              "start": 544
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
@@ -1215,12 +1215,12 @@
         },
         {
           "anchor": {
-            "blob": "c2627cd47a36240a0e5edd89ccceb161755d0d5c",
+            "blob": "f000ea801173b3de33bbd20528b40e55a74af0b0",
             "content": "sha256:ce637e309f39d9b2f42d45e9eb8751592f1fc897100b47a09b863bc6c4c282c0",
             "locator": {
-              "end": 409,
+              "end": 414,
               "kind": "line_range",
-              "start": 396
+              "start": 401
             },
             "path": "CONTRIBUTING.md"
           },
@@ -1250,8 +1250,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c2627cd47a36240a0e5edd89ccceb161755d0d5c",
-            "content": "sha256:723f0d7d8eaa7eaf111db591fd121c081269370bbabd07a6b7214268186e2e47",
+            "blob": "f000ea801173b3de33bbd20528b40e55a74af0b0",
+            "content": "sha256:d6f7e449c891f584d22bde5cbca3ca24f2bfd1fab65c1b47987fdbcdbde69b3b",
             "locator": {
               "kind": "file"
             },
@@ -1418,12 +1418,12 @@
         },
         {
           "anchor": {
-            "blob": "c2627cd47a36240a0e5edd89ccceb161755d0d5c",
+            "blob": "f000ea801173b3de33bbd20528b40e55a74af0b0",
             "content": "sha256:a987f35360e6c923130e35e738e51fe98cdeea1499aa0eab7ea4e391d72ba5ec",
             "locator": {
-              "end": 411,
+              "end": 416,
               "kind": "line_range",
-              "start": 404
+              "start": 409
             },
             "path": "CONTRIBUTING.md"
           },
@@ -2040,12 +2040,12 @@
         },
         {
           "anchor": {
-            "blob": "81d0835e29e069f9ba1dc94ec0249b30ecee232a",
+            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
             "content": "sha256:8539ec83a002a3698b451d43d528a3b408606904ab4070b8963853d6556c312e",
             "locator": {
-              "end": 599,
+              "end": 600,
               "kind": "line_range",
-              "start": 595
+              "start": 596
             },
             "path": "mcp/src/agents_remember/install/runtime.py"
           },
@@ -2053,12 +2053,12 @@
         },
         {
           "anchor": {
-            "blob": "81d0835e29e069f9ba1dc94ec0249b30ecee232a",
-            "content": "sha256:39690552a232cfb7b56ac517f0ace1b76b6a4d743ff60441242be8bac4ac467f",
+            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "content": "sha256:1e2e8a05991deae9bf69e15f1144503d75492cfc5b2234dfe1f411bd582c6bb1",
             "locator": {
-              "end": 726,
+              "end": 736,
               "kind": "line_range",
-              "start": 723
+              "start": 733
             },
             "path": "mcp/src/agents_remember/install/runtime.py"
           },
@@ -4808,7 +4808,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c2627cd47a36240a0e5edd89ccceb161755d0d5c",
+            "blob": "f000ea801173b3de33bbd20528b40e55a74af0b0",
             "content": "sha256:c2562d02499dd78554bc93ae2959260d4c9021af9f7dcf5c8e3fa9330f94b754",
             "locator": {
               "end": 169,
@@ -4932,11 +4932,11 @@
       ]
     },
     "374": {
-      "note": "Authored word ceilings remain recorded in `skills/l-01-agent-lifecycles/capsule-budgets-current.json` (Architect 5,500 words; Manager 4,600; Curator 4,537; Reviewer 4,200; Bootstrap 4,000; Orchestrator 3,800; other roles 3,742), while live Turn-1 wire-token and compiled-capsule token ceilings live in `WIRE_TOKEN_CEILINGS` and `COMPILED_CAPSULE_TOKEN_CEILINGS` in `mcp/src/agents_remember/application/role_capsules/wire_budget.py`. `decision.measuredCurrentRenewalBug08` records D821’s removal of per-item budgets in favor of growth under the applicable ceiling and D822’s named role ceilings. Its preceding renewal account is `measuredCurrentRenewalBug07`. The current facts under `derived.current_measurements` cover 37 capsules and 45 declared step details; the separately delivered every-role digest measures 352 words, and `reference/coordination/shared/master-state.md` measures 451 words. The older `measuredCurrentRenewalWaitsAndCodingGuidelines.limitRule` describes the superseded per-item regime, not present growth policy. The live guard checks renewed measurements and `COMPILED_CAPSULE_TOKEN_CEILINGS` (with siloed word-ceiling enforcement retired), authenticates the frozen `capsule-budgets.json` history by hash, checks its retained handover token rows and prints its provisional measurements as historical diagnostics. These are stored declarations and source-defined checks, not a new compilation or test run.",
+      "note": "Authored word ceilings remain recorded in `skills/l-01-agent-lifecycles/capsule-budgets-current.json` (Architect 5,500 words; Manager 4,600; Curator 4,537; Reviewer 4,200; Bootstrap 4,000; Orchestrator 3,800; other roles 3,742), while live Turn-1 wire-token and compiled-capsule token ceilings live in `WIRE_TOKEN_CEILINGS` and `COMPILED_CAPSULE_TOKEN_CEILINGS` in `mcp/src/agents_remember/application/role_capsules/wire_budget.py`. `decision.measuredCurrentRenewalBug08` records D821’s removal of per-item budgets in favor of growth under the applicable ceiling and D822’s named role ceilings. Its preceding renewal account is `measuredCurrentRenewalBug07`. The current facts under `derived.current_measurements` cover 37 capsules and 45 declared step details; the separately delivered every-role digest measures 352 words, and `reference/coordination/shared/master-state.md` measures 848 words. The older `measuredCurrentRenewalWaitsAndCodingGuidelines.limitRule` describes the superseded per-item regime, not present growth policy. The live guard checks renewed measurements and `COMPILED_CAPSULE_TOKEN_CEILINGS` (with siloed word-ceiling enforcement retired), authenticates the frozen `capsule-budgets.json` history by hash, checks its retained handover token rows and prints its provisional measurements as historical diagnostics. These are stored declarations and source-defined checks, not a new compilation or test run.",
       "targets": [
         {
           "anchor": {
-            "blob": "64505ca7e88e21a8c3d0a74385b5b9331a0dd8c1",
+            "blob": "22a1570b86a7c38725a17a36dcbab99f51e1b97d",
             "content": "sha256:1556b38430b0b91643d0aca13936052e01cf50233bcb7f447833531577dd9011",
             "locator": {
               "end": 15,
@@ -4949,7 +4949,7 @@
         },
         {
           "anchor": {
-            "blob": "64505ca7e88e21a8c3d0a74385b5b9331a0dd8c1",
+            "blob": "22a1570b86a7c38725a17a36dcbab99f51e1b97d",
             "content": "sha256:c50f9e867d6d8ecfd6d01aba46170a274d11249ebb6817911173b74efc6ebea7",
             "locator": {
               "end": 5111,
@@ -4962,7 +4962,7 @@
         },
         {
           "anchor": {
-            "blob": "64505ca7e88e21a8c3d0a74385b5b9331a0dd8c1",
+            "blob": "22a1570b86a7c38725a17a36dcbab99f51e1b97d",
             "content": "sha256:64d7c18f32e28d717e83fb4725458739aa602cf372efabe5206861527a152c6e",
             "locator": {
               "end": 5398,
@@ -4975,7 +4975,7 @@
         },
         {
           "anchor": {
-            "blob": "64505ca7e88e21a8c3d0a74385b5b9331a0dd8c1",
+            "blob": "22a1570b86a7c38725a17a36dcbab99f51e1b97d",
             "content": "sha256:b2be9a0963c3d515736b3fa6c6d0f7787c9991de763d98e82c80b1f1cae1bf90",
             "locator": {
               "end": 6178,
@@ -4988,8 +4988,8 @@
         },
         {
           "anchor": {
-            "blob": "64505ca7e88e21a8c3d0a74385b5b9331a0dd8c1",
-            "content": "sha256:3cc1a6f72db01ecaf34930ae5440a4af7afbd7e84725ea2dc6e44fcabd2b2fab",
+            "blob": "22a1570b86a7c38725a17a36dcbab99f51e1b97d",
+            "content": "sha256:4825c7556cd868d9b54ebd6f4c4dcc72a70022bd9ea94c489a96957e9b85d774",
             "locator": {
               "end": 6275,
               "kind": "line_range",
@@ -5100,8 +5100,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c2627cd47a36240a0e5edd89ccceb161755d0d5c",
-            "content": "sha256:723f0d7d8eaa7eaf111db591fd121c081269370bbabd07a6b7214268186e2e47",
+            "blob": "f000ea801173b3de33bbd20528b40e55a74af0b0",
+            "content": "sha256:d6f7e449c891f584d22bde5cbca3ca24f2bfd1fab65c1b47987fdbcdbde69b3b",
             "locator": {
               "kind": "file"
             },
@@ -5892,12 +5892,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
             "content": "sha256:1de87e10c1c92b8b3716abb5bac549dcdac11dc0d46a195e17f3db7e5f94ff0a",
             "locator": {
-              "end": 814,
+              "end": 822,
               "kind": "line_range",
-              "start": 800
+              "start": 808
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },

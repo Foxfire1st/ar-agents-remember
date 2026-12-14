@@ -1,0 +1,92 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check_attestation.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "da7600bac8b929e43d3092581c17132f91930433",
+        "content": "sha256:cbcbf6ab49116fff260e182d0484cca13d9f2a6e89a2d30d5a22e56cef1fd95d",
+        "locator": {
+          "kind": "symbol",
+          "name": "retain_certifying_artifacts"
+        }
+      },
+      "id": "RLZ-KSQ9Z3",
+      "invariant": "INV-DRZP78",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R3",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Copies verified certifying manifest, result, and report artifacts under outside_scratch.root/master-full-check/ with symlink guards before temporary clone cleanup.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "da7600bac8b929e43d3092581c17132f91930433",
+        "content": "sha256:89e9881d263ae72df03dec2d91098fb582cadffcf494f625ed93e49f556b3e83",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_master_attestation"
+        }
+      },
+      "id": "RLZ-QJP9DQ",
+      "invariant": "INV-DRZP78",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R3",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Verifies exact releaseIntent, commits, trees, bases, profile digest/selection, and retained manifest SHA-256 read-only with symlink refusal.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`retain_certifying_artifacts` copies verified certifying manifest and report files under `outside_scratch.root/master-full-check/` with symlink guards before temp cleanup.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "da7600bac8b929e43d3092581c17132f91930433",
+            "content": "sha256:cbcbf6ab49116fff260e182d0484cca13d9f2a6e89a2d30d5a22e56cef1fd95d",
+            "locator": {
+              "kind": "symbol",
+              "name": "retain_certifying_artifacts"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`verify_master_attestation` checks exact pair identity, `releaseIntent`, profile digests, and retained manifest SHA-256 read-only.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "da7600bac8b929e43d3092581c17132f91930433",
+            "content": "sha256:89e9881d263ae72df03dec2d91098fb582cadffcf494f625ed93e49f556b3e83",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_master_attestation"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_is_verified_outside_scratch_entry` and `iter_outside_scratch_attestations` enforce retained-manifest verification for `mode=\"full\"` entries consumed by recorded landings.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "da7600bac8b929e43d3092581c17132f91930433",
+            "content": "sha256:343521624856177439eaab59e2d75717a3527f228a46e7321662a9cb16a7489f",
+            "locator": {
+              "kind": "symbol",
+              "name": "iter_outside_scratch_attestations"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

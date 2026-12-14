@@ -1,0 +1,145 @@
+{
+  "path": "mcp/tests/test_master_full_check_and_sync_debt_unit.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+        "content": "sha256:6b38c7a22d7c98fda1da22595a5ea96edc7155962596b755c82e58eb8eb9192f",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestMasterFullCheckAndSyncDebtUnit.test_r2_r3_attestation_verification_intent_separation_and_answer_shapes"
+        }
+      },
+      "facet": "Proves CLI coordination-root precedence, fail-closed profile refusal, checkpoint-vs-final attestation separation, retained manifest integrity checks in sidecar verification, and local closed-series gate behaviors.",
+      "id": "PRF-1PWF0M",
+      "invariant": "INV-DRZP78",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R3",
+        "leaf": "261112-BUG-L92"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+        "content": "sha256:002d4e0a4bbdd47bcbefc1d8cfc2461c17523fa337a5be701a4c40bc7a3e28b4",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestMasterFullCheckAndSyncDebtUnit.test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning"
+        }
+      },
+      "facet": "Proves atomic sidecar preservation across already-current syncs, unreadable evaluation distinction, bounded memoryRepairDebt projection, and Classifier.is_stale_at_base pruning.",
+      "id": "PRF-SW15GV",
+      "invariant": "INV-HWDFV1",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R4",
+        "leaf": "261112-BUG-L92"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+        "content": "sha256:e43481bd1f128c7447e2adae276b985a6978be53bed266256e79b936d520eee0",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestMasterFullCheckAndSyncDebtUnit.test_r1_master_full_check_settings_validation_and_user_layer_only"
+        }
+      },
+      "facet": "Proves masterFullCheck defaults to false, enforces strict boolean parsing, refuses repository-layer declarations before merge, and wires memoryCapBytes into full-mode QualityGatePlan.",
+      "id": "PRF-WD3D2E",
+      "invariant": "INV-V0BQ4S",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R1",
+        "leaf": "261112-BUG-L92"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+        "content": "sha256:dcea4d130a715d174349778113c9104c5b0bb72f5614d49e9cea20bc1c07ddaf",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestMasterFullCheckAndSyncDebtUnit.test_r5_unpushed_default_source_refusal_policy"
+        }
+      },
+      "facet": "Proves unpushed_default_source_refusal policy across repository-default, contract-line default, non-default, skip-memory, and missing-upstream cases.",
+      "id": "PRF-XNRZZZ",
+      "invariant": "INV-62HJRB",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R5",
+        "leaf": "261112-BUG-L92"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`test_r1_master_full_check_settings_validation_and_user_layer_only` verifies strict boolean user-layer-only `masterFullCheck` parsing and full-mode `memoryCapBytes` wiring. [1]\n\nAnchor: `TestMasterFullCheckAndSyncDebtUnit.test_r1_master_full_check_settings_validation_and_user_layer_only`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+            "content": "sha256:e43481bd1f128c7447e2adae276b985a6978be53bed266256e79b936d520eee0",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 107
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "`test_r2_r3_attestation_verification_intent_separation_and_answer_shapes` and its five helpers verify attestation lifecycle, pre-PR answer shapes, `verify_pre_pr_attestation` final/manifest integrity, CLI coordination-root precedence and fail-closed profile refusal, and local closed-series gate parity. [2]\n\nAnchor: `TestMasterFullCheckAndSyncDebtUnit.test_r2_r3_attestation_verification_intent_separation_and_answer_shapes`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+            "content": "sha256:40a542ca38de4fb849e46a37ac9af04eca2e8ab85b8b5a468dcc1bfaf1a89634",
+            "locator": {
+              "end": 589,
+              "kind": "line_range",
+              "start": 189
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "`test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning` verifies atomic no-symlink sidecar persistence, unreadable-evaluation distinction, inline bounding, and `Classifier.is_stale_at_base` pruning. [3]\n\nAnchor: `TestMasterFullCheckAndSyncDebtUnit.test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+            "content": "sha256:18452ae12363052025d1b291a3a4274b705ff67a9287f75d5a8e4fe156d6e80a",
+            "locator": {
+              "end": 776,
+              "kind": "line_range",
+              "start": 591
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "`test_r5_unpushed_default_source_refusal_policy` verifies `unpushed_default_source_refusal` across repository-default, contract-line, non-default, memory-skipped, diverged, and no-upstream cases. [4]\n\nAnchor: `TestMasterFullCheckAndSyncDebtUnit.test_r5_unpushed_default_source_refusal_policy`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+            "content": "sha256:08f344c70a69072f164cd7aa6189592bdbc0fcb78a797a031589cbc820d552a7",
+            "locator": {
+              "end": 861,
+              "kind": "line_range",
+              "start": 778
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

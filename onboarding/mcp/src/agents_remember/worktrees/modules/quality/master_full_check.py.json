@@ -1,0 +1,178 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+        "content": "sha256:a60cee1c7a2be4543145cdaca444644b595c592cecf7207cafed47172ca25aa9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_isolated_dagger_full_check"
+        }
+      },
+      "id": "RLZ-3NGWYN",
+      "invariant": "INV-V0BQ4S",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R1",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Forwards settings.quality_gate.memory_cap_bytes into QualityGatePlan(mode='full', memory_cap_bytes=...) during full-mode master certification (closing WKN-D8S4JM).",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+        "content": "sha256:05942a455f87f4050112be5d1a277b2f0ba8fa1e869fdff815678bc1e7ab8a61",
+        "locator": {
+          "kind": "symbol",
+          "name": "pre_pr_master_preview"
+        }
+      },
+      "id": "RLZ-4AR5F0",
+      "invariant": "INV-ERVK94",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R2",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Runs the pure read-only pre-PR gate validating default branches, clean worktrees, zero active unintegrated leaf enclosures, releaseIntent, ancestry without fetch, MIK-R09, and attestation.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+        "content": "sha256:69aabd488b8998fd3eae39ebb0700717e60197ffe0cf832f162e9cf40441dc64",
+        "locator": {
+          "kind": "symbol",
+          "name": "produce_master_full_check"
+        }
+      },
+      "id": "RLZ-67GRJ9",
+      "invariant": "INV-DRZP78",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R3",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Runs MIK-R09 and optional isolated-clone Dagger full certification with zero host fallback, then writes the atomic attestation.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+        "content": "sha256:e4d69c6be0a519b378f96670abfcc225e32a917a5567ca8914e21a9e7ce66681",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_master_push_target"
+        }
+      },
+      "id": "RLZ-79XFET",
+      "invariant": "INV-DRZP78",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R3",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Verifies pushed series master branch commits against paired local tips and matching attestations while leaving leaf branches untouched.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+        "content": "sha256:759d2987ac5a8131d98032b74d8bbf8e3aeb23baa985858a06f5634eb8a43f03",
+        "locator": {
+          "kind": "symbol",
+          "name": "local_series_master_full_check_gate"
+        }
+      },
+      "id": "RLZ-ZF8463",
+      "invariant": "INV-ERVK94",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R2",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Enforces orchestration.qualityGate.masterFullCheck on local closed series integrations while preserving disabled-mode response parity.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`pre_pr_master_preview` runs the pure read-only standalone PR gate separating `final` vs `checkpoint`, enforcing `MIK-R09` and `masterFullCheck` attestation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "content": "sha256:05942a455f87f4050112be5d1a277b2f0ba8fa1e869fdff815678bc1e7ab8a61",
+            "locator": {
+              "kind": "symbol",
+              "name": "pre_pr_master_preview"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_run_isolated_dagger_full_check` forwards `settings.quality_gate.memory_cap_bytes` into `QualityGatePlan(mode=\"full\")` inside an isolated clone and retains certifying artifacts before cleanup.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "content": "sha256:a60cee1c7a2be4543145cdaca444644b595c592cecf7207cafed47172ca25aa9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_isolated_dagger_full_check"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`produce_master_full_check` runs `MIK-R09`, optional isolated Dagger certification, and atomic attestation persistence.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "content": "sha256:69aabd488b8998fd3eae39ebb0700717e60197ffe0cf832f162e9cf40441dc64",
+            "locator": {
+              "kind": "symbol",
+              "name": "produce_master_full_check"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`local_series_master_full_check_gate` enforces `masterFullCheck` on local closed series integrations while preserving disabled-mode parity and stripping `prePrPreview`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "content": "sha256:759d2987ac5a8131d98032b74d8bbf8e3aeb23baa985858a06f5634eb8a43f03",
+            "locator": {
+              "kind": "symbol",
+              "name": "local_series_master_full_check_gate"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`_resolve_push_profile_expectation` and `verify_master_push_target` fail closed without an admitted profile and verify paired branch tips and attestations.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "content": "sha256:e4d69c6be0a519b378f96670abfcc225e32a917a5567ca8914e21a9e7ce66681",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_master_push_target"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

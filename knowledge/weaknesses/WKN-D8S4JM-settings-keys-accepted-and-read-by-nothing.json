@@ -1,6 +1,6 @@
 {
   "anchor": {
-    "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+    "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
     "content": "sha256:0fe315602c5e49c609c0f4551bb1b2ba10553895b424931005e166831ca4dbd8",
     "locator": {
       "kind": "symbol",
@@ -18,23 +18,23 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-weakness/v1",
   "seen": {
     "role": "worker",
     "task": "260928-MIK-L97"
   },
   "state": "open",
-  "statement": "The loaders accept settings keys that nothing reads: benchmarksEnabled here and orchestration.qualityGate.memoryCapBytes; paseoRuntime.version is accepted and ignored, and further keys load and are only reported as unused.",
+  "statement": "The loaders accept settings keys that nothing reads: benchmarksEnabled here; paseoRuntime.version is accepted and ignored, and further keys load and are only reported as unused (orchestration.qualityGate.memoryCapBytes is now forwarded into QualityGatePlan(mode='full') during master full-check certification).",
   "writer": {
-    "at": "2026-11-25T22:16:56+01:00",
+    "at": "2026-12-14T06:26:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L2",
+    "leaf": "261112-BUG-L92",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "2424643a-91e9-4c95-ab58-87443229a30b",
-    "task": "261125-DEP"
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
   }
 }

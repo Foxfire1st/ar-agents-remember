@@ -16,17 +16,20 @@ The loader still rereads the guarded user file plus optional repository layer an
 
 Current role model/effort strings are shape-checked here and catalog-validated at native launch. Legacy harness execution fields remain accepted-unused; this loader builds no executable registry mappings or paste commands.
 
-### Optional Quality-Gate Memory Cap
+### Quality-Gate Settings (`memoryCapBytes` and User-Layer `masterFullCheck`)
 
-The loader parses `orchestration.qualityGate.memoryCapBytes`:
+The loader parses `orchestration.qualityGate` (`memoryCapBytes` and `masterFullCheck`):
 `KNOWN_ORCHESTRATION_FIELDS` (core) includes `qualityGate`, `_parse_orchestration`
 wires `_parse_quality_gate(raw.get("qualityGate"), source=source)` into
 `AgenticSettings.quality_gate`, and the facade re-exports `QualityGateSettings`,
 `KNOWN_QUALITY_GATE_FIELDS` and
-`_parse_quality_gate` through `__all__`. The value is the settings-owned
-optional hard cap for full-wrapper runs at the master integration gate; an absent key
-keeps RAM and swap host-managed, unknown keys fail loud like every other orchestration
-family, and a JSON `null` at the family key is refused.
+`_parse_quality_gate` through `__all__`. `memoryCapBytes` is the optional hard cap
+for full-mode Dagger runs at the master certification gate (absent keeps RAM and swap
+host-managed), and `masterFullCheck` defaults to `False` and is user-layer only:
+`_refuse_repository_role_authority` rejects `orchestration.qualityGate.masterFullCheck`
+in repository-local `system/settings.json` before layer merge so a repository branch
+cannot disarm the user's pre-PR full-check gate. Unknown keys fail loud like every other
+orchestration family, and a JSON `null` at the family key is refused.
 
 
 ## Logic
@@ -68,7 +71,9 @@ canonical role.
 
 - Origin attachment skips removed role rows in flat and per-level tables [12]
 
+
 - The repository-authority refusal skips removed role rows [13]
+
 
 
 
@@ -106,7 +111,7 @@ load_agentic_settings still resolves the single guarded user file plus optional 
 
 _step_up_row_origins records the alternative envelope and each authored field/feature with exact file/key/provider/model/rank. A changed alternative provider does not inherit the base model binding. _with_role_origins installs the envelope’s exact source/key into RoleStepUp for both flat and altitude rows.
 
-_refuse_repository_role_authority now rejects any stepUp key in flat or altitude repository role rows, alongside mode/notes, permission-bearing features, and any `orchestration.curatorPipeline` block (user-layer only, so repositories cannot direct pipeline endpoints, API-key env vars, or harness subscriptions). Optional alternatives and curated-pipeline profiles are user-owned; a repository cannot silently author their policy.
+_refuse_repository_role_authority rejects any stepUp key in flat or altitude repository role rows, alongside mode/notes, permission-bearing features, any `orchestration.curatorPipeline` block, and `orchestration.qualityGate.masterFullCheck` (all user-layer only, so repositories cannot direct pipeline endpoints, API-key env vars, harness subscriptions, or disarm the master full-check gate). Optional alternatives, curated-pipeline profiles, and `masterFullCheck` are user-owned; a repository cannot silently author their policy.
 
 `_parse_orchestration` delegates `raw.get("curatorPipeline")` to `_parse_curator_pipeline` in `kernel._agentic_settings_curator`, and `__all__` re-exports `CuratorProfileSettings` and `KernelCuratorPipelineSettings`.
 
@@ -120,14 +125,18 @@ Re-exports `CURATOR_PIPELINE_HARNESS`, refuses `curator-pipeline` in repository-
 ## Evidence
 
 
+
 - Per-use layering validates role features and effective alternative distinctness. [2]
+
 
 
 - Exact envelope source/key survives typed projection. [3]
 - Field origins bind provider/model and authored alternative path. [4]
 
 
+
 - Repository alternatives are refused, including altitude rows; rows keyed by a removed role name are skipped. [5]
+
 
 
 
@@ -140,13 +149,17 @@ Re-exports `CURATOR_PIPELINE_HARNESS`, refuses `curator-pipeline` in repository-
 
 
 
+
 - Typed settings retain their independent defaults. [9]
 
 
 
 
 
+
+
 - Only effective IDs and accepted-unused execution keys remain. [10]
+
 
 
 

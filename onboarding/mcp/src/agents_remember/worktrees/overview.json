@@ -232,7 +232,7 @@
         },
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:624ffdbd4e52571befa2c524625adc8a838315b3a6486214d997874477c7ae07",
             "locator": {
               "end": 23,
@@ -301,7 +301,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:7a96bb46a3d3643fdf890df1a79cc3e6f1655af03cbd8d46df01d80843e57b25",
             "locator": {
               "kind": "symbol",
@@ -353,12 +353,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
-            "content": "sha256:59c1c4ea48912f2598c838d15805d709585383e3888acabba22ee01281118819",
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
+            "content": "sha256:3401f2f91ab76ec7f4f9b52fe61723f033a00f9b2a8e9de0f336ca87a14dca47",
             "locator": {
-              "end": 110,
+              "end": 112,
               "kind": "line_range",
-              "start": 80
+              "start": 83
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -483,7 +483,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:89c63e8664870024116df52d3db364a8fbb851c4c7fe69e27c4a93358f2c8c5e",
             "locator": {
               "kind": "symbol",
@@ -696,7 +696,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:ce81740d2e4cb263c942716af0d464e2cbb0d81cb98bf15d04ba52d79ae18843",
             "locator": {
               "kind": "symbol",
@@ -708,7 +708,7 @@
         },
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:3fce0f446e84a30cefa7d3cb960ba443023ed4a0f53dd572c5c21a9be7b3715c",
             "locator": {
               "kind": "symbol",
@@ -720,7 +720,7 @@
         },
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:7a96bb46a3d3643fdf890df1a79cc3e6f1655af03cbd8d46df01d80843e57b25",
             "locator": {
               "kind": "symbol",
@@ -732,7 +732,7 @@
         },
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:420bba6070f930e9f28cc012c50608dc342c1eceec049eb67436eb236f2ead87",
             "locator": {
               "kind": "symbol",
@@ -744,12 +744,12 @@
         },
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:9f7bc4c1786d28b29375278133304bef75efdf33d88e49c6492d00d8ed92979a",
             "locator": {
-              "end": 531,
+              "end": 547,
               "kind": "line_range",
-              "start": 510
+              "start": 526
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction.py"
           },
@@ -757,8 +757,8 @@
         },
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:01185a1eb8c8aded72479561c20b04eb07be7b232eae51532db6edc6844ec07b",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "content": "sha256:cf99ec56396df31b61c6dcc6fe8a8530428f887af4731007fe0f485b00229730",
             "locator": {
               "kind": "file"
             },
@@ -773,12 +773,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
             "content": "sha256:d74213ca3a35f9ea8fedc15c9e4e70fa2bd9985de2a2135a5ef02a4a6501ce15",
             "locator": {
-              "end": 192,
+              "end": 196,
               "kind": "line_range",
-              "start": 143
+              "start": 147
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -786,12 +786,12 @@
         },
         {
           "anchor": {
-            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
             "content": "sha256:444d17161f68e749e5db42f23b58cd06eecfb7566f09ac3f42dfb4f13f559144",
             "locator": {
-              "end": 501,
+              "end": 505,
               "kind": "line_range",
-              "start": 410
+              "start": 414
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -816,7 +816,7 @@
         },
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:36e8e6e3886d04112e9ee640f0ce775ab12ab51e902fa8086f496bd5abdeacf6",
             "locator": {
               "kind": "symbol",
@@ -828,7 +828,7 @@
         },
         {
           "anchor": {
-            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
             "content": "sha256:4c14ef1128e8d76827f7b5aad6fdd4f416ba99102bb37715a114928c26fcb5a9",
             "locator": {
               "kind": "symbol",
@@ -1160,8 +1160,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:01185a1eb8c8aded72479561c20b04eb07be7b232eae51532db6edc6844ec07b",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "content": "sha256:cf99ec56396df31b61c6dcc6fe8a8530428f887af4731007fe0f485b00229730",
             "locator": {
               "kind": "file"
             },
@@ -1245,7 +1245,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:1f775cd7d27d6b71943203bee865b1a0c0ae96164412b093ae0fe1604703fbfa",
             "locator": {
               "kind": "symbol",
@@ -1280,8 +1280,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:01185a1eb8c8aded72479561c20b04eb07be7b232eae51532db6edc6844ec07b",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "content": "sha256:cf99ec56396df31b61c6dcc6fe8a8530428f887af4731007fe0f485b00229730",
             "locator": {
               "kind": "file"
             },
@@ -1358,7 +1358,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:8f96680898f7f47505195bd2aa85e34b5d6ac2fa29060e19da8ebdc618203b6f",
             "locator": {
               "kind": "symbol",
@@ -1370,7 +1370,7 @@
         },
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:10d81f79abdf38659f44010a5b9c65c7a311ee40ed2b6ad9be2937df7577de6a",
             "locator": {
               "kind": "symbol",
@@ -1382,7 +1382,7 @@
         },
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:bbcaa73b855c3188b4a8b6d415c7e2d516caaa06c5048e7ef7b2782b8996ae9d",
             "locator": {
               "kind": "symbol",
@@ -1444,7 +1444,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:1f775cd7d27d6b71943203bee865b1a0c0ae96164412b093ae0fe1604703fbfa",
             "locator": {
               "kind": "symbol",
@@ -1461,12 +1461,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
             "content": "sha256:7926ebf7315e7bd723648ace8311a8f8b0f7d5a3c8d533cc284ee6b8e21bf7ca",
             "locator": {
-              "end": 140,
+              "end": 144,
               "kind": "line_range",
-              "start": 111
+              "start": 115
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -1496,7 +1496,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:78c2fc03754e60799b7b340e453b7d27c2a418c9e2c5107fd7eabba637286785",
             "locator": {
               "kind": "symbol",
@@ -1508,7 +1508,7 @@
         },
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:c589198488aae3fba7f0728df8cb78c599fbc4fa68ae434456c7908c9274782d",
             "locator": {
               "kind": "symbol",
@@ -1727,7 +1727,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:2527a4d11ca52461bb1a4f6b05b8286bdc4245b510af0e60973d189fc3cc3ac6",
             "locator": {
               "end": 218,
@@ -1740,10 +1740,10 @@
         },
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
-            "content": "sha256:7f9926533621b4e5b17172f46ed00c2f7b9112ab9763dfeabd73a821f8caeecb",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
+            "content": "sha256:3ea532cad10bb5815392b3ba2e76727454fa62f46b2ef5cda24c6da92de94fb6",
             "locator": {
-              "end": 375,
+              "end": 420,
               "kind": "line_range",
               "start": 247
             },
@@ -1823,8 +1823,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:01185a1eb8c8aded72479561c20b04eb07be7b232eae51532db6edc6844ec07b",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "content": "sha256:cf99ec56396df31b61c6dcc6fe8a8530428f887af4731007fe0f485b00229730",
             "locator": {
               "kind": "file"
             },
@@ -1890,7 +1890,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:7f7658aef8f8814a4f38488dc3f46c8ca272521cc949289aed2959d643702830",
             "locator": {
               "kind": "symbol",
@@ -2068,7 +2068,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:1f775cd7d27d6b71943203bee865b1a0c0ae96164412b093ae0fe1604703fbfa",
             "locator": {
               "kind": "symbol",
@@ -2080,7 +2080,7 @@
         },
         {
           "anchor": {
-            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:506257b234cbbabfe64905d418fd35ac3ab358a20b4556072508343d390d258c",
             "locator": {
               "kind": "symbol",
@@ -2159,12 +2159,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:eb212c867f6cfd09d4439893f9934f7753a0e26d6a2b6742c2421c6b2d7a4e20",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "content": "sha256:d38289432b6ae1f7fccb8ff3c54e032e95a565217d5c43106eddf910ecd0a2ee",
             "locator": {
-              "end": 352,
+              "end": 368,
               "kind": "line_range",
-              "start": 272
+              "start": 273
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction.py"
           },
@@ -2212,12 +2212,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
-            "content": "sha256:72e1daefa7f77ec7c67f11f3c2135bd6b08185a42ccb1e3d6caf76b103dacbc9",
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
+            "content": "sha256:f8ca24b9fa65d8de4192e6d649b38a133247aa9aff0e7559072d999606804892",
             "locator": {
-              "end": 140,
+              "end": 145,
               "kind": "line_range",
-              "start": 80
+              "start": 83
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -2503,12 +2503,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
             "content": "sha256:16d9dbfad51d3d48ed7234febafe76993641fd112772fbd2c3c6015625fb254c",
             "locator": {
-              "end": 193,
+              "end": 197,
               "kind": "line_range",
-              "start": 144
+              "start": 148
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -2516,12 +2516,12 @@
         },
         {
           "anchor": {
-            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
             "content": "sha256:d57164490669f38413798ff8d2ab2f1e15501f8930e89ff4c8bc3e5d80008b99",
             "locator": {
-              "end": 327,
+              "end": 331,
               "kind": "line_range",
-              "start": 238
+              "start": 242
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -2529,12 +2529,12 @@
         },
         {
           "anchor": {
-            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
             "content": "sha256:cd5f24b323cf43e17229ab47d2bd65765fd087beae322ddf91046453d73a1cff",
             "locator": {
-              "end": 388,
+              "end": 392,
               "kind": "line_range",
-              "start": 367
+              "start": 371
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },

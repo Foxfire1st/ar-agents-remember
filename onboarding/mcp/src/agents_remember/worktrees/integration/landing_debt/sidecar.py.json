@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+        "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
         "content": "sha256:93c7a7277e707df8920ca0d29258e4857c247f7cab1f0456b07c6256cc58b910",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
-        "content": "sha256:f965a16e396639e29359835d584851b849a2397fd395e6be6a2a4a4de4870154",
+        "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+        "content": "sha256:1a0a596b84c0d33281c86b958e770a0fc75fee5008ec7782b47ca82810afb7f1",
         "locator": {
           "kind": "symbol",
           "name": "verify_pre_pr_attestation"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+        "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
         "content": "sha256:5730e4fb48390e9c3e7c6f7d712bb125691f38c577483e68e348004831363c66",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+        "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+        "content": "sha256:1a0a596b84c0d33281c86b958e770a0fc75fee5008ec7782b47ca82810afb7f1",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_pre_pr_attestation"
+        }
+      },
+      "id": "RLZ-S52R24",
+      "invariant": "INV-DRZP78",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R3",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Recognizes matching outside-scratch master full-check attestations so recorded landings report prePrGate='passed'.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
         "content": "sha256:adefe3b074ca60dfa4942749b44977eca3b173d2e24c81ef4e33e3878ef60c18",
         "locator": {
           "kind": "symbol",
@@ -80,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
             "content": "sha256:adefe3b074ca60dfa4942749b44977eca3b173d2e24c81ef4e33e3878ef60c18",
             "locator": {
               "kind": "symbol",
@@ -91,7 +109,7 @@
         },
         {
           "anchor": {
-            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
             "content": "sha256:9bd13b0fa72d384961ad5305b290b211fea62cc8930c0938629a2de8b1bdb91b",
             "locator": {
               "kind": "symbol",
@@ -103,26 +121,14 @@
       ]
     },
     "2": {
-      "note": "`verify_pre_pr_attestation` validates canonical hex commit OIDs against landed commits, trees, or merged PR parents (`parts[2:]`, excluding first-parent base and symbolic refs).",
+      "note": "`verify_pre_pr_attestation` validates canonical hex commit OIDs against landed commits, trees, or merged PR parents (`parts[2:]`, excluding first-parent base and symbolic refs) and recognizes verified outside-scratch `ar-master-full-check-attestation/v1` `final` records (enforcing `mode == \"full\"` and retained manifest integrity when `masterFullCheck` is enabled).\n\nAnchor: `verify_pre_pr_attestation`; `_attested_side_matches`",
       "targets": [
         {
           "anchor": {
-            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
-            "content": "sha256:f965a16e396639e29359835d584851b849a2397fd395e6be6a2a4a4de4870154",
+            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+            "content": "sha256:cb914a6ebbe9feccd0a63df74797f626b2504c7e4fe66cbfe1715f91e34b714d",
             "locator": {
-              "kind": "symbol",
-              "name": "verify_pre_pr_attestation"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
-            "content": "sha256:3f93796ffcef60d43fa36001fba69588a66adc0760f0ad461bcf9f1461ca0ca8",
-            "locator": {
-              "kind": "symbol",
-              "name": "_attested_side_matches"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -134,7 +140,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
             "content": "sha256:5730e4fb48390e9c3e7c6f7d712bb125691f38c577483e68e348004831363c66",
             "locator": {
               "kind": "symbol",
@@ -150,7 +156,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
             "content": "sha256:93c7a7277e707df8920ca0d29258e4857c247f7cab1f0456b07c6256cc58b910",
             "locator": {
               "kind": "symbol",
@@ -161,7 +167,7 @@
         },
         {
           "anchor": {
-            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
             "content": "sha256:25befda53edb8ee3700a901098188230c4d0a0e1809befbefeab8e12e0c65a17",
             "locator": {
               "kind": "symbol",

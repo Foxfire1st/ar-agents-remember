@@ -57,6 +57,8 @@ Terminal evidence reading and archive publication have separate owners. The read
 
 Finalization resolves task targets and unresolved-work blockers, performs or verifies cleanup, and only then reconciles task documents. Cleanup refusal leaves documents unchanged. Successful reconciliation completes the bound leaf and its immediate parent row; it does not infer that the parent master is completed. Series finalization has explicit master/sprint target machinery. Terminal atomic-series activation release precedes root-task archival in that finalization flow; release failure blocks archival and preserves the canonical identity needed to retry.
 
+The nested subpackage `sync_debt/` ([sync_debt/stale_entries.py](sync_debt/stale_entries.py.md)) owns atomic no-symlink persistence of sync-staled `RLZ-*`/`PRF-*` debt in `<enclosure>/sync-stale-entries.json` (preserving unresolved debt across `already-current` syncs) and ancestry-bound `stale_entry_paths_for_leaf` union across leaf and parent-master sidecars for follow-up leaf worklists. [landing_debt/sidecar.py](landing_debt/sidecar.py.md) additionally recognizes verified outside-scratch `ar-master-full-check-attestation/v1` `final` attestations (requiring `mode == "full"` and verified retained manifests when `masterFullCheck` is enabled) in `verify_pre_pr_attestation`.
+
 ## Invariants And Boundaries
 
 - Configured/native host roots do not authorize replacement topology, shared code/memory repository identity, protected-ref shortcuts or weakened canonical task identity. The inherited native Paseo launch/replay and independent model/effort/tier validation account belongs to its launch owners; this route's configured authority proves repository/task roots, not every host launch predicate.
@@ -118,7 +120,9 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 - Configured authority returns checked roots while preserving task/repository separation and optional candidate checks. [15]
 - Preview parent admission requires explicit dry run, an absent nonsymlink path and the same series identity proof. [16]
 
+
 - Public integration evaluates handover and converted knowledge before ancestry preview/apply. [17]
+
 
 - Landing admits two outputs and performs ordered CAS, retaining partial code landing on memory race. Anchor: `IntegratedCommits` `prepare_integration_ref_move` `merge_integrated_commits` [18]
 
@@ -148,7 +152,9 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 
 - Direct memory writes exclude the consumer cache. [11]
 
-- Landing and finalization have separate reclamation/task-publication owners; application integration has configurable seat effects.  Anchor: `_integrated_result` `finalize_result` [26]
+
+- Landing and finalization have separate reclamation/task-publication owners; application integration has configurable seat effects. Anchor: `_integrated_result` `finalize_result` [26]
+
 
 - Locator-manifest-journal authority and all publication I/O/state transitions. [3]
 

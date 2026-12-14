@@ -118,4 +118,5 @@ absolute task root is the one ICR-R12/R13 own for the generation record and ICR-
 No cross-repo reference row is recorded here because no cited range proves a repository or external-system
 boundary.
 
+
 - The sync tool's projection point, where the write half is attached after the Git work has finished. [25]

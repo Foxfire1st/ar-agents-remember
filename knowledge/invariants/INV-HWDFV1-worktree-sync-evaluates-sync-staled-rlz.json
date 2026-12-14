@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans KnowledgeGatePort sync_stale evaluation, worktrees/integration/sync_debt sidecar persistence, sync_transaction_completion reporting, and knowledge_worklist leaf propagation and pruning, guarded by unit and integration tests."
+  },
+  "applicability": "Finalized converted-memory worktree_sync passes and subsequent non-maintenance leaf worklists under synced leaves or parent masters.",
+  "conditions": [
+    "KnowledgeGatePort.sync_stale_entries evaluates RLZ-*/PRF-* currentness across changed code paths, changed onboarding sidecar paths, and carried prior paths, distinguishing unreadable evaluations from zero debt.",
+    "finalize_sync atomically persists unresolved entries without symlinks to <enclosure>/sync-stale-entries.json (preserving prior unresolved debt across already-current syncs) and completed_sync_result emits memoryRepairDebt even when validator repairDebt is empty (capped inline at 10 entries).",
+    "leaf_worklist unions ancestry-bound leaf and parent-master sidecar paths into extra_stale_paths and Classifier.is_stale_at_base prunes entries already current at (B, K_B)."
+  ],
+  "exclusions": [
+    "Unconverted memory repositories and maintenance-scope worklists, which already scan every base entry."
+  ],
+  "id": "INV-HWDFV1",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_master_full_check_and_sync_debt_integration.py::test_r4_sync_rlz_prf_debt_propagation_and_followup_leaf_worklist"
+      ],
+      "path": "l92-final-curation"
+    },
+    "handoffEntry": "BUG-R92@v3 R4",
+    "leaf": "261112-BUG-L92",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "worktree_sync evaluates sync-staled RLZ-* and PRF-* entries over code and memory sidecar changes via KnowledgeGatePort, persists them atomically to sync-stale-entries.json (preserving across already-current syncs), surfaces them in memoryRepairDebt, and propagates them into fresh follow-up leaf worklists until current at base.",
+  "supersedes": [],
+  "title": "Sync-time RLZ-*/PRF-* debt persistence and follow-up leaf propagation",
+  "writer": {
+    "at": "2026-12-14T06:26:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L92",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
+  }
+}

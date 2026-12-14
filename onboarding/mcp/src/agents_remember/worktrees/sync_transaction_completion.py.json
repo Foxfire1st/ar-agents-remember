@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a3944a10acef72f6ac7b30c4c6930bc7b9b80718",
+        "blob": "22fad2cc870a42276fd31a71f3215d1c6844b29d",
+        "content": "sha256:bc0dad5b79c2b85431abba8f0f60c1fb8084b976a5d7d2df29eaca61fbd6f1a0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_name_memory_repair_debt"
+        }
+      },
+      "id": "RLZ-4NV5HG",
+      "invariant": "INV-HWDFV1",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R4",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Emits memoryRepairDebt carrying staleEntries, staleEntryCount, and staleEntriesUnreadable even when validator anchor repairDebt is empty.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "22fad2cc870a42276fd31a71f3215d1c6844b29d",
         "content": "sha256:9c9d7e056784adfff83fdf82fda66eaaa7f05197e219889d6d2e163e2675e83e",
         "locator": {
           "kind": "symbol",
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "a3944a10acef72f6ac7b30c4c6930bc7b9b80718",
-        "content": "sha256:b3bd5873fb021e12afb48c83cc6f97b54115b6b28692752069559aeb4fa85fdf",
+        "blob": "22fad2cc870a42276fd31a71f3215d1c6844b29d",
+        "content": "sha256:ac6d3b808aa72bf66b4ddf2285e31bafbe107e9670ba80efacae03aac0458897",
         "locator": {
           "kind": "symbol",
           "name": "completed_sync_result"
@@ -40,15 +58,14 @@
   ],
   "references": {
     "1": {
-      "note": "The answer refuses a contract pair that is not the finalized one and names state, sources and debt.",
+      "note": "The answer refuses a contract pair that is not the finalized one and names state, sources and debt.\n\nAnchor: `completed_sync_result`",
       "targets": [
         {
           "anchor": {
-            "blob": "a3944a10acef72f6ac7b30c4c6930bc7b9b80718",
-            "content": "sha256:b3bd5873fb021e12afb48c83cc6f97b54115b6b28692752069559aeb4fa85fdf",
+            "blob": "22fad2cc870a42276fd31a71f3215d1c6844b29d",
+            "content": "sha256:1f6fc774cdaa6e1d6e320992bbac86bdbe9ace179d3e58a4e43e6bf42a4a432b",
             "locator": {
-              "kind": "symbol",
-              "name": "completed_sync_result"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -60,7 +77,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a3944a10acef72f6ac7b30c4c6930bc7b9b80718",
+            "blob": "22fad2cc870a42276fd31a71f3215d1c6844b29d",
             "content": "sha256:1859b831b42ec2f372057fda10db992903b053dc8152dace101df46a905b069a",
             "locator": {
               "kind": "symbol",
@@ -76,7 +93,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a3944a10acef72f6ac7b30c4c6930bc7b9b80718",
+            "blob": "22fad2cc870a42276fd31a71f3215d1c6844b29d",
             "content": "sha256:9c9d7e056784adfff83fdf82fda66eaaa7f05197e219889d6d2e163e2675e83e",
             "locator": {
               "kind": "symbol",
@@ -88,15 +105,14 @@
       ]
     },
     "4": {
-      "note": "Journaled memory repair debt is named with its rules and statement.",
+      "note": "Journaled validator memory repair debt and matching sync-staled `RLZ-*`/`PRF-*` entries from `<enclosure>/sync-stale-entries.json` are named under `memoryRepairDebt`.\n\nAnchor: `_name_memory_repair_debt`",
       "targets": [
         {
           "anchor": {
-            "blob": "a3944a10acef72f6ac7b30c4c6930bc7b9b80718",
-            "content": "sha256:85526802ec869191c99308acdb85f87ce90898485233bdda31161e4c90b400d1",
+            "blob": "22fad2cc870a42276fd31a71f3215d1c6844b29d",
+            "content": "sha256:1f6fc774cdaa6e1d6e320992bbac86bdbe9ace179d3e58a4e43e6bf42a4a432b",
             "locator": {
-              "kind": "symbol",
-              "name": "_name_memory_repair_debt"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -108,12 +124,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
-            "content": "sha256:5efa82de6d0d3e84e5c095af5e805234fe01270be2441dfc5bc0c0a9ebed87e8",
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
+            "content": "sha256:3401f2f91ab76ec7f4f9b52fe61723f033a00f9b2a8e9de0f336ca87a14dca47",
             "locator": {
-              "end": 108,
+              "end": 112,
               "kind": "line_range",
-              "start": 80
+              "start": 83
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },

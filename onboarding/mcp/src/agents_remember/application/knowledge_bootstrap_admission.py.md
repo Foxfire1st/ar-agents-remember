@@ -110,7 +110,9 @@ None recorded.
 
 
 
+
 - The memory initializer this module's authority document is shared with (since MIK-R24 it also writes `knowledge/layout.json` for a brand-new root, and never for an existing one). [50]
+
 
 - `bootstrap_scope` owns the current boundary described above. [29]
 - `_source_revisions` owns the current boundary described above. [30]

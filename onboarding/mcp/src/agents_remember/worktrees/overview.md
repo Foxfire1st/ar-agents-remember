@@ -97,7 +97,7 @@ The landing chain includes ordinary and merge commits. Final uses every canonica
 
 Task authoring and publication permission belong to tasks/application task-document owners, upstream of disposable scheduling and activation. Activation and queue state must not veto authoring; canonical source publication retains owner-specific source identity and rollback checks, without a claim that the deleted task-publication lock survives. Public MCP transport/schema translation belongs to registration/tools. Ordinary closeout keeps approval and paired commit evidence with its transaction owner. Ordinary integration revalidates both source branches and requires fast-forward ancestry. A source tip that changes during admission returns `source-moved-during-preflight` and asks for a fresh integration preview. An ancestry failure returns `blocked-non-ff` and directs the caller to sync, settle any conflict and close out again before retrying integration. A policy-gated direct landing serves an explicitly selected unenclosed leaf and keeps its own generation.
 
-The mandatory invariant gate enforces exact structured knowledge-maintenance judgments; it is not report-only and does not substitute for Curator semantic judgment. Converted applicability comes from knowledge/layout.json in the relevant candidate/base/official/landed trees. The validator refuses missing paired code or missing validator capability. Landing combines exact-tree validation and the gate port's leaf-history/master-staleness judgment, including unverifiable changed-current entries. Leaf integration's local `_leaf_landing_lock` rejudges the actual closeout CODE/MEMORY commit pair when the landed memory commit or parent memory tip is converted. `_closeout_pair_refusal` uses that parent tip as base and calls `leaf_pair_refusal(..., persist_worklist=False)`; missing parent authority and unreadable sides/bases refuse by name. With no memory output there is no memory landing judgment; nonconverted sides fall through to the cutover lock. This local pair gate does not automatically run full code quality, certification, Curator semantic judgment or independent review. For master-end dependent-document staleness, `knowledge_gate.master_document_base` walks `contract.sync_log` newest to oldest for the latest synced pair whose code and memory commits are both ancestors of the judged pair (using `(codeSourceCommit, memorySourceCommit or memoryBaseTo)` on `repository-default` entries and `(codeBaseTo, memoryBaseTo)` otherwise, falling back to `original_base_pair`), and `landing_document_answer(..., master_end=True)` supplies `series_contract` and that standing `document_base` alongside the gate's own request.
+The mandatory invariant gate enforces exact structured knowledge-maintenance judgments; it is not report-only and does not substitute for Curator semantic judgment. Converted applicability comes from knowledge/layout.json in the relevant candidate/base/official/landed trees. The validator refuses missing paired code or missing validator capability. Landing combines exact-tree validation and the gate port's leaf-history/master-staleness judgment, including unverifiable changed-current entries. Leaf integration's local `_leaf_landing_lock` rejudges the actual closeout CODE/MEMORY commit pair when the landed memory commit or parent memory tip is converted. `_closeout_pair_refusal` uses that parent tip as base and calls `leaf_pair_refusal(..., persist_worklist=False)`; missing parent authority and unreadable sides/bases refuse by name. With no memory output there is no memory landing judgment; nonconverted sides fall through to the cutover lock. This local pair gate does not automatically run full code quality, certification, Curator semantic judgment or independent review. For master-end dependent-document staleness, `knowledge_gate.master_document_base` walks `contract.sync_log` newest to oldest for the latest synced pair whose code and memory commits are both ancestors of the judged pair (using `(codeSourceCommit, memorySourceCommit or memoryBaseTo)` on `repository-default` entries and `(codeBaseTo, memoryBaseTo)` otherwise, falling back to `original_base_pair`), and `landing_document_answer(..., master_end=True)` supplies `series_contract` and that standing `document_base` alongside the gate's own request. On managed syncs, `sync_transaction_sources.unpushed_default_source_refusal` guards fresh admission against unpushed or diverged local default branches (`sync-source-unpushed`), `services.KnowledgeGatePort.sync_stale_entries` evaluates sync-time `RLZ-*`/`PRF-*` debt persisted by `sync_transaction_recovery.finalize_sync` into `<enclosure>/sync-stale-entries.json`, and `sync_transaction_completion._name_memory_repair_debt` surfaces that debt in `memoryRepairDebt`.
 
 > **Retained historical source account — superseded by the current route account:**
 > When all relevant sides are unconverted, the current public routes refuse legacy operational input unconditionally, including never-converted repositories. The shared `legacy-format` detail names crossing sync with `merge-memory` from a converted source or first conversion. Converted-location probes word the recovery message rather than decide permission. A failed Git probe keeps its named error; a definite non-repository or absent repository path is a distinct local no-repository case, not permission on an actual legacy line. A converting candidate proceeds to the converted gate. Fresh managed sync performs its exact-side preflight before selecting reconciling; no memory side, skip and already-current shapes do not invent a memory movement, and existing continue/cancel recovery retains its owner. Legacy card reads remain available with no knowledge section, but card writers require converted memory; citation_migrate and memory-citations --migrate are unregistered. DEC-FCNRNT and DEC-VMMJDN retain superseded historical choices, not current permissions.
@@ -279,7 +279,9 @@ The explainer reads canonical reports from the selected leaf's execution receipt
 
 - Retained reference account (no fresh execution or acceptance inferred): Reopen resolves a leaf naming none through the same helper. [58]
 
+
 - Retained reference account (no fresh execution or acceptance inferred): The port, the landing request and the direct verdict. [63]
+
 
 - The unconditional legacy-input refusal and its recovery wording. [65]
 - Task recovery guidance never invokes removed get: an established safe leaf can offer task_doc.replace with the exact slug, contract and fields, while an unknown leaf or parent path offers file repair without a guessed mutation. Launch copies contain the own leaf plus declared local requirements, name missing sources without failing launch solely for absence, and refresh/reclaim on canonical publication under the existing rollback and copy budgets. Status copy drift is informational; missing notice is not universal byte equality. Packet-owned refusal presentation preserves the central conversion sentence and single probe-made case, with exact sync args or quoted separate first-conversion argv and no step for unknown. These accounts change neither canonical-file authority, checkpoint/pause distinction, cleanup/reclamation eligibility, paired source lineage nor sync behavior. [99]
@@ -301,12 +303,16 @@ The explainer reads canonical reports from the selected leaf's execution receipt
 
 - The retained repository-lock account checks local marker blobs and working-tree marker files and distinguishes absent paths from non-repositories. [107]
 
+
 - **Retained historical source account — superseded by the current route account:** Sync lock skips absent, already-current and skip sides; moving candidates alone park [82]
+
 - **Retained historical source account — superseded by the current route account:** Report selection does not include aligned-card count alone [83]
 
 - **Retained historical source account — superseded by the current route account:** Memory merge validates exact staged tree before commit and proves pinned parents [84]
 
+
 - **Retained historical source account — superseded by the current route account:** Completion publishes journal before cleanup; worklist failures omit summary [85]
+
 
 - **Retained historical source account — superseded by the current route account:** Malformed explicitly selected copy contracts raise; indeterminate failures depend on own refresh [86]
 - **Retained historical source account — superseded by the current route account:** Checkpoint captures its own refs and rechecks them at publication [87]
@@ -349,21 +355,31 @@ The explainer reads canonical reports from the selected leaf's execution receipt
 - The worktree layer probes whether the converted leaf gate applies, refuses an unbound gate, and defines closeout's separate owner-history write. [60]
 - Direct apply selects the history source, closes it, then judges the retained closed tree with restore on refusal; exact retry reuses the retained generation. [64]
 
+
 - Persistent sync uses its settled committed content before asking for a full brief refresh. The reply keeps a brief advisory if the refresh has a problem. [119]
+
 
 - Live converted-memory sync and its scratch proof share the generated ignore-rule settlement. They remove the canonical briefs stanza, terminate nonempty authored stages with a newline if needed, and restore the stanza after a clean three-way merge. Authored conflicts and owner edits to the conflict file remain for resolution. [120]
 
 - The continued code-side commit is bounded and its stop keeps the staged merge. [121]
 
+
 - Retained reference account (no fresh execution or acceptance inferred): The driver maps the refusal to its own state with a recovery line. [45]
+
+
 
 - Retained reference account (no fresh execution or acceptance inferred): The managed sync asks the lock at admission. [67]
 
+
 - Only a retained merge commit failure enters hook diagnosis. [111]
+
 
 - Retained reference account (no fresh execution or acceptance inferred): The sync driver retains content conflicts for continuation, permits only continue or cancel as resolution actions, and validates a staged retained merge before completing it; knowledge content is resolved in the memory worktree, not through an authored-reconcile action. [16]
 
+
+
 - Retained reference account (no fresh execution or acceptance inferred): Continue/cancel inputs and specific old-journal read tolerance. [40]
+
 
 - Supported staged continuation and cancellation guidance. [41]
 

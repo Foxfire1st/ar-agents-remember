@@ -39,15 +39,14 @@
       ]
     },
     "3": {
-      "note": "The settings model for `orchestration.qualityGate`, including the host-managed `None` default.",
+      "note": "The settings model for `orchestration.qualityGate`, including the host-managed `None` default.\n\nAnchor: `QualityGateSettings`",
       "targets": [
         {
           "anchor": {
-            "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
-            "content": "sha256:03829c752c94d00eb53e1a7551f173ec68abd5427893bec8e5f16d1683c42422",
+            "blob": "4b4f77a811022df3aff9df3682d2fd8abed66210",
+            "content": "sha256:9e233a18b71a6bb1f1251eb3caf27d2cd02e55c19246eb295667b66a7b6b5173",
             "locator": {
-              "kind": "symbol",
-              "name": "QualityGateSettings"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
           },
@@ -56,15 +55,14 @@
       ]
     },
     "4": {
-      "note": "The fail-loud parser for `orchestration.qualityGate`: unknown keys are refused, and an absent or empty block leaves the memory cap unset (executor runtime-managed).",
+      "note": "The fail-loud parser for `orchestration.qualityGate`: unknown keys are refused, and an absent or empty block leaves the memory cap unset (executor runtime-managed).\n\nAnchor: `_parse_quality_gate`",
       "targets": [
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
-            "content": "sha256:8fdbcaaf6a99933f672ff5d4406ec2337b503ff1d389c1d07165222ccaadf2e6",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
+            "content": "sha256:2e936adb003c468ea0637f3d25533aa407ffbaf6b83bb3a171cd6cfd397f273f",
             "locator": {
-              "kind": "symbol",
-              "name": "_parse_quality_gate"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/_agentic_settings_sections.py"
           },

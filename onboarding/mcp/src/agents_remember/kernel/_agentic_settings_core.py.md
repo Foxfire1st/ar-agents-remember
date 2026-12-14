@@ -16,7 +16,7 @@ Defines role defaults and LandingSettings.commit_check_timeout_seconds=900 with 
 
 `KNOWN_ORCHESTRATION_FIELDS` admits `roleMessageLimit`, and `AgenticSettings.role_message_limit` uses the shared `DEFAULT_ROLE_MESSAGE_LIMIT` of 1000. This bound counts role-message wake text, not sender/file pointer lines or full-file payloads. The core owns the typed setting/default; the loader validates it and the message facade reads the effective limit per call.
 
-`KNOWN_QUALITY_GATE_FIELDS` contains only `memoryCapBytes`, and `QualityGateSettings` carries only `memory_cap_bytes` -- executor identity belongs to the repository certification profile, not to agentic settings.
+`KNOWN_QUALITY_GATE_FIELDS` contains `memoryCapBytes` and `masterFullCheck`, and `QualityGateSettings` carries `memory_cap_bytes: int | None = None` and `master_full_check: bool = False` -- executor identity belongs to the repository certification profile, not to agentic settings.
 
 `KNOWN_ORCHESTRATION_FIELDS` also admits `curatorPipeline` (user-layer only). This core module owns its five single-statement default constants (`DEFAULT_HARNESS_OVERHEAD_TOKENS = 32_768`, `DEFAULT_MAX_TOKENS = 16_384`, `DEFAULT_TIMEOUT_SECONDS = 300.0`, `DEFAULT_MAX_ITEMS_PER_BATCH_OPENAI = 4`, `DEFAULT_MAX_ITEMS_PER_BATCH_HOST_SEAT = 16`, imported by rank-2 `models.curation_pipeline.profiles` so the kernel never imports models), closed field vocabularies (`KNOWN_CURATOR_PIPELINE_FIELDS`, `KNOWN_CURATOR_PROFILE_FIELDS` including `maxTokens` and `maxItemsPerBatch`), kernel-local frozen dataclasses (`CuratorProfileSettings` with `reuse_session: bool = True` and `max_items_per_batch: int | None = None`, `KernelCuratorPipelineSettings`), and `AgenticSettings.curator_pipeline`. `KNOWN_ROLE_KNOB_FIELDS` and `default_agentic_settings_seed()` stay untouched. `_require_string` rejects empty or whitespace-only strings (`not raw.strip()`).
 
@@ -26,7 +26,7 @@ Defines role defaults and LandingSettings.commit_check_timeout_seconds=900 with 
 - `LoopSettings`
 - `RoleKnobs`
 - `ConcurrencySettings`
-- `QualityGateSettings` (optional `orchestration.qualityGate.memoryCapBytes`; absent means host-managed RAM and swap; no `executor` field -- the profile owns the adapter)
+- `QualityGateSettings` (optional `orchestration.qualityGate.memoryCapBytes` and user-layer-only `orchestration.qualityGate.masterFullCheck: bool = False`; absent `memoryCapBytes` means host-managed RAM and swap; no `executor` field -- the profile owns the adapter)
 - `AgenticSettings`
 - `agentic_settings_path`
 - `default_agentic_settings_seed`
@@ -46,9 +46,8 @@ RoleKnobs now carries optional service_tier. resolved_role_knobs merges tier ind
 ## Quality-Gate Settings
 
 The module owns the `orchestration.qualityGate` family:
-`KNOWN_QUALITY_GATE_FIELDS` contains only `memoryCapBytes`; the frozen `QualityGateSettings` model uses `None` for the adapter-runtime-managed
-default; and the generated settings seed deliberately omits the family. An explicit positive
-integer remains available for a constrained full-gate run. Unknown keys fail loud through
+`KNOWN_QUALITY_GATE_FIELDS` contains `memoryCapBytes` and `masterFullCheck`; the frozen `QualityGateSettings` model uses `None` for the adapter-runtime-managed `memory_cap_bytes` default and `False` for `master_full_check`; and the generated settings seed deliberately omits the family. An explicit positive
+integer remains available for a constrained full-gate run, and `masterFullCheck` is user-layer only. Unknown keys fail loud through
 the shared `_refuse_unknown` machinery exactly like every other orchestration
 family.
 
@@ -83,7 +82,9 @@ Defines synthetic `CURATOR_PIPELINE_HARNESS = 'curator-pipeline'` (never in `HAR
 
 
 
+
 - Effective flat/altitude merge rechecks distinctness. [6]
+
 
 
 
@@ -114,7 +115,9 @@ The module's own top-level surface is listed in Code Commentary; no cross-file c
 
 
 
+
 - `AgenticSettings` is the merged, typed agentic settings value for one read (global <- local). [2]
+
 
 
 
@@ -140,5 +143,6 @@ The review budget uses the settings number `orchestration.loops.defaults.maxRoun
 
 
 - `CAPABILITY_IDS` names the non-seat capabilities that carry a launch block (`review-presenter`): their choices live under `orchestration.roles.<capability>` with the same per-field provenance and refusal rules as a seat, while the capsule, dispatch and level tables stay seat-only. [11]
+
 
 - Single-owned curated-pipeline default constants (5 defaults), closed profile vocabularies, and kernel-local `CuratorProfileSettings` (`reuse_session=True`, `max_items_per_batch`) / `KernelCuratorPipelineSettings` dataclasses hang off `AgenticSettings.curator_pipeline` without importing `models.curation_pipeline`. [15]

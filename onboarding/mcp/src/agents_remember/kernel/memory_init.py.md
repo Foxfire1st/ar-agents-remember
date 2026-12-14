@@ -13,9 +13,9 @@ by the `memory_init` MCP tool.
 
 ### Logic
 
-`initialize_memory` (mcp/src/agents_remember/kernel/memory_init.py:217-330) resolves the repo through
-`McpRuntimeConfig`, plans or creates the external memory root, establishes its Git authority, then
-creates the standard `system/`, `onboarding/`, and `docs/` folders and seed system files.
+`initialize_memory` resolves the repo through
+`McpRuntimeConfig`, plans or creates the external memory root via `_memory_layout_plan`, establishes its Git authority, then
+creates the standard `system/`, `onboarding/`, and `docs/` folders and seed system files, and calls `_maybe_provision_hook` -> `provision_memory_pre_push_hook` to idempotently install the fail-closed AR `hooks/pre-push` script (marked with `MEMORY_PRE_PUSH_HOOK_MARKER`, invoking `python -m agents_remember.cli.verify_master_push` and failing closed naming `runtime_install` when unavailable) while preserving custom non-AR hooks and refusing symlinks.
 
 Before L4, `_git_init_result` ran that initialization through the package's one
 git runner with `run_git(memory_root, ["init"])`, replacing the local

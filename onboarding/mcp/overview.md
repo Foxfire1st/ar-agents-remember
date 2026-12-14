@@ -318,6 +318,10 @@ Full memory-quality source reading is per check and bounded, with Git owning the
 
 `cli/curate.py` (`add_arguments`, `run`, `EXIT_REFUSED = 2`) is registered by `cli/__main__.py._register_curation_commands` under `_run_finite_command` to run one leaf's 4-stage guided curation in-process against a configured `orchestration.curatorPipeline` profile without starting an MCP server, writing receipts under `--out` and updating the leaf memory worktree (exit `0` closed, `1` stopped/failed, `2` invocation refused).
 
+## Standalone pre-PR master full-check CLIs
+
+[cli/master_full_check.py](src/agents_remember/cli/master_full_check.py.md) (`python -m agents_remember.cli.master_full_check`) and [cli/verify_master_push.py](src/agents_remember/cli/verify_master_push.py.md) (`python -m agents_remember.cli.verify_master_push`) expose the isolated Dagger master full-check attestation producer and pure read-only pre-push verifier as standalone runnable modules without adding `build_parser()` subcommands (`INV-SJ6T7P`). `orchestration.qualityGate.masterFullCheck: bool = False` is user-layer only (refused in repository settings before merge) and `memoryCapBytes` forwards into `QualityGatePlan(mode="full")`.
+
 Superseded card wording retained for custody (not the current source locator or capture account):
 
 > Ordinary development supports isolated host pytest, including focused/serial investigation, without certifying authority. The root declaration is 10,000 unit and 2,000 integration cases (`pyproject.toml:333-334`). The earlier D226 4,000-to-5,000 epoch and L54's D299 5,000-to-6,000 raise are historical; D460 raised only the unit ceiling and left integration unchanged at that time; D579 subsequently raises integration from 1000 to 2000, retaining guard behavior. A configured ceiling is not a collected or executed population. Distinct user-operation/failure/regression protection justifies cases; unused support and duplicate matrices are not restored for coverage. Coverage is diagnostic, production CRAP 20 is a review trigger, and Radon reports do not enforce acceptance. Lint, formatting, typing, structural rules, and test failures remain enforcing; diagnostic execution errors remain visible. Certifying claims require genuine pinned Dagger admission and the existing lifecycle publication owners, exact candidate/process identity, disposable state, and credential isolation. A copied report, host pass, sync result, or use of Dagger alone is insufficient.
@@ -805,7 +809,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - Opening brief identity self-check and Paseo plugin `IDENTITY MISMATCH:` turn-end interception forward the verbatim mismatch line directly to the parent without waking the seat. [428]
 - Public closeout payload delegates the current task-bound request. [165]
 
+
 - The runtime synchronizer declares two targets (benchmarks, system) without docs; retained packaged tool details do not add a third generator target. Target: mcp/src/agents_remember/package_data/runtime/docs/tool-details.md. [429]
+
 
 - A seat server registers once as `mcp-seat` and writes a detached binding record, and removes both when serving returns. [432]
 - A forwarder writes its own binding record from the greeted server's summary; launch confirmation requires attached records under harness roots, on `open-held`, without roots, and without `/proc`, and only falls back in create mode to a 1.0 s settled detached seat server outside harness roots. [433]

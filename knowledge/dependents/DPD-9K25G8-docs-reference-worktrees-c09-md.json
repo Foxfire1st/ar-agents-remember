@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "7cb867a7a76982bd296f36de56335ed65363bf60",
-    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
+    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
+    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
     "role": "curator",
-    "statement": "Confirmed docs/reference/worktrees-c09.md accurately documents pre-merge integrate vs post-merge record_landing debt staging, dual reachability, checkpoint=true standing-master acknowledgement, landing-unrecorded enforcement, inheritedOpenHistory, rule-grouped refusals, and retire_master postLandingDebt carryover.",
-    "task": "261112-BUG-L93",
+    "statement": "Verified docs/reference/worktrees-c09.md against L92 pre-PR master preview, masterFullCheck toggle reporting, sync-source-unpushed, and sync-stale-entries.json / memoryRepairDebt behavior.",
+    "task": "261112-BUG-L92",
     "uncommitted": true
   },
   "document": "docs/reference/worktrees-c09.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 25,
+  "revision": 26,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "anchor": {
-        "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
+        "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
         "content": "sha256:7e0afbd8d9e318e9847056e83dfe8a8bc0e578ad69976f341a823b0ae146dbc4",
         "locator": {
           "kind": "symbol",
@@ -104,7 +104,7 @@
     },
     {
       "anchor": {
-        "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
+        "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
         "content": "sha256:834b50635720414156aad7ce60d8689a5d5c0077188e1d782679d4b640d55ddd",
         "locator": {
           "kind": "symbol",
@@ -239,7 +239,7 @@
       "path": "skills/l-01-agent-lifecycles/operations/implementation.md"
     },
     {
-      "blob": "371d414024d0a171ede1993ca7f87f96d9a16e7f",
+      "blob": "d7d4a8ebfe5cab9f670fbdaae8718f505e643d3d",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/worktree_tools.py"
     },
@@ -289,7 +289,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/document_staleness.py"
     },
     {
-      "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+      "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
     },
@@ -319,20 +319,20 @@
       "path": "mcp/src/agents_remember/application/task_docs/task_master_retirement.py"
     },
     {
-      "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+      "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/services.py"
     }
   ],
   "writer": {
-    "at": "2026-12-14T02:20:19+01:00",
+    "at": "2026-12-14T06:26:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L93",
+    "leaf": "261112-BUG-L92",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121322-0004-4000-8000-261112000093",
+    "seat": "26121402-0003-4000-8000-261112000092",
     "task": "261112-BUG"
   }
 }

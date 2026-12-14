@@ -1,0 +1,23 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/integration/sync_debt/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The package re-exports the seven sync-stale sidecar constants and functions in `__all__` from `sync_debt.stale_entries`. [1]",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "bd37535de8e7932f90f587c97526e25a7c95e75b",
+            "content": "sha256:ebf6e7b6d44d0980ccdf774e9eff876f1e22f2cc68e16959bcbd6ca740c57261",
+            "locator": {
+              "kind": "symbol",
+              "name": "__all__"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

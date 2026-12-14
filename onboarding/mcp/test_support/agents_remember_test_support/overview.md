@@ -93,7 +93,9 @@ Retained earlier citation wording, outside its current number: - Root configurat
 
 
 
+
 - Consumer-only catalog changes preserve old and new consumers; repository inputs use explicit consumer declarations. [12]
+
 
 
 

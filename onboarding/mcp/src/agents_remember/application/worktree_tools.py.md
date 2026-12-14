@@ -7,7 +7,7 @@ The current source facts below replace the former operative inventory. The separ
 - Current start performs no provider setup and writes no provider lifecycle settings; `StartExecution` carries only `dry_run` and `lifecycle_finalize_task_tool` accepts no `teardown_providers` flag.
 - Worktree start/attach no longer adopt or switch an ambient lifecycle, and an already-bound session supplies no start refusal. lifecycleId remains stable contract/event-scope identity; native task-stage publication has its own owner.
 
-Ordinary closeout apply and integration enter their worktree owners synchronously and return the reached result. `worktree_record_landing_tool` accepts `checkpoint: bool = False` and forwards it to `WorktreeArgs` for standing-master partial-landing acknowledgement without closing an ongoing master. Worktree status reads retained operation rows. Only a direct-landing generation supports executable journal controls. Sync admission, the sync tool call and its review rebinding, and closeout admission, input, transaction and receipt each run inside a named progress phase, so their durations reach the daily tool log.
+Ordinary closeout apply and integration enter their worktree owners synchronously and return the reached result. `worktree_integrate_tool` wires `code_repository_name`, `certification_profile`, and resolved `landing_workflow` (`publication_admission.landing_workflow`) into `WorktreeArgs` so standalone `pull-request` previews and local closed series landings enforce pre-PR and `masterFullCheck` gates. `worktree_record_landing_tool` accepts `checkpoint: bool = False` and forwards it to `WorktreeArgs` for standing-master partial-landing acknowledgement without closing an ongoing master. Worktree status reads retained operation rows. Only a direct-landing generation supports executable journal controls. Sync admission, the sync tool call and its review rebinding, and closeout admission, input, transaction and receipt each run inside a named progress phase, so their durations reach the daily tool log.
 
 After a successful non-dry-run integration the tool also asks the process's review-prewarm worker for the master's next base index and discards the answer, so the landing's own result and duration never depend on the prewarm.
 
@@ -494,5 +494,6 @@ field is additive: a caller that does not read it sees the sync result it always
 - Worktree response models define the public tool envelopes and context summary, including activation/admission fields and the checkpoint-landing envelope.  Anchor: `WorktreeSummary` `WorktreeCheckpointLandingResponse` [8]
 
 - Sync admission, the sync tool call and its review rebinding, and closeout admission, input, transaction and receipt run inside named progress phases. [27]
+
 
 - Closeout apply and integration call their synchronous transaction owners. The separate direct-landing recovery route retains the accepted generation. [1]

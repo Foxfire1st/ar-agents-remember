@@ -64,7 +64,9 @@ The exact source declarations below establish the current behavior; this invento
 
 
 
+
 - The declaration carries its own canonical profile digest. [3]
+
 
 
 
@@ -72,7 +74,9 @@ The exact source declarations below establish the current behavior; this invento
 
 - Full/targeted/local selections and explicit applicability. [5]
 
+
 - Current source-owned selector configuration digest [6]
+
 
 ### Cross-Repo References
 

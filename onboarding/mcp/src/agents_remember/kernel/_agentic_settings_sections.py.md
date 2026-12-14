@@ -16,7 +16,7 @@ Parses role/default and other agentic settings sections.
 
 `_parse_harnesses` returns two parts: the effective harness IDs (the built-in ID prefix followed by settings-added IDs) and each harness's `extraArgs` entries, which are handed on beside the IDs rather than folded into them. Entries must remain objects with known legacy execution keys, but those fields are not read or validated as execution choices. `_parse_roles` likewise admits unused legacy launch/session keys without placing them in `RoleKnobs`, and it admits a role's `extraArgs` only where `_require_extra_args_place` allows it: never for a confined capability, and never for a named harness that takes no extra arguments in this build. The host catalog validates actual launch choices later; neither retained vocabulary nor ignored input is a native adapter fallback.
 
-`_parse_quality_gate` rejects any `executor` key as an unknown key (fail loud via the shared machinery) and returns `QualityGateSettings(memory_cap_bytes=...)` only -- executor identity belongs to the repository certification profile.
+`_parse_quality_gate` rejects any `executor` key as an unknown key (fail loud via the shared machinery) and returns `QualityGateSettings(memory_cap_bytes=..., master_full_check=...)` -- validating `masterFullCheck` strictly with `isinstance(raw, bool)` (default `False`, refusing integers, strings, and `null`); executor identity belongs to the repository certification profile.
 
 - `_parse_loops`
 - `_parse_loop_defaults`
@@ -32,8 +32,8 @@ Parses role/default and other agentic settings sections.
 - `_resolve_role_keys`
 - `_parse_spawn`
 - `_parse_quality_gate` (`orchestration.qualityGate`,
-  absent/empty means adapter-runtime-managed, fail-loud unknown keys, positive-int
-  `memoryCapBytes` when present; no `executor` key)
+  absent/empty means adapter-runtime-managed memory cap and `master_full_check=False`, fail-loud unknown keys, positive-int
+  `memoryCapBytes` and strict boolean `masterFullCheck` when present; no `executor` key)
 
 ### Role Runtime and Scope
 
@@ -43,9 +43,9 @@ _parse_service_tier accepts only a nonempty string when serviceTier is present; 
 ## Quality-Gate Parser
 
 `_parse_quality_gate` parses `orchestration.qualityGate` into
-`QualityGateSettings`: an absent family/key keeps `memory_cap_bytes=None`, unknown keys
-fail loud via `_refuse_unknown(block, KNOWN_QUALITY_GATE_FIELDS, ...)`, and
-`memoryCapBytes` must be a positive integer (`_require_positive_int`). `executor` is not a
+`QualityGateSettings`: an absent family/key keeps `memory_cap_bytes=None` and `master_full_check=False`, unknown keys
+fail loud via `_refuse_unknown(block, KNOWN_QUALITY_GATE_FIELDS, ...)`,
+`memoryCapBytes` must be a positive integer (`_require_positive_int`), and `masterFullCheck` must be a strict boolean (`isinstance(raw, bool)`). `executor` is not a
 known field: any value under it is rejected as an unknown key. A `null` at the
 family key is refused by `_refuse_null_families` before this parser runs.
 
@@ -61,7 +61,7 @@ _parse_step_up admits only ordinary KNOWN_ROLE_LAUNCH_FIELDS plus afterTries. af
 
 Choice shape remains nonempty harness/model/effort strings, optional mode/notes text and boolean/nonempty-option feature values. Host capability validation and effective no-op checks remain later boundaries; repository stepUp authority is refused by the loader, not silently honored by this parser.
 
-Loop budgets, quality memoryCapBytes-only parser, landing timeout and accepted-unused legacy execution keys retain their existing distinct contracts.
+Loop budgets, quality-gate parser (`memoryCapBytes` + strict boolean `masterFullCheck`), landing timeout and accepted-unused legacy execution keys retain their existing distinct contracts.
 
 `_parse_roles` skips a row keyed by a removed role name (`UNUSED_ROLES`: `designer`, `strategist`) without checking its shape, so it never becomes `RoleKnobs`; `_parse_loop_levels` drops a `portfolio` posture of `strategist` and keeps every other nonempty posture string.
 
@@ -75,12 +75,16 @@ Passes `allow_curator_pipeline=(role == 'curator')` only on user-layer role bloc
 
 
 
+
 - Existing role parsing attaches one typed alternative. [4]
 
 
 
 
+
+
 - Ordinary shape parsing is shared without adding a new execution adapter. [5]
+
 
 
 
@@ -103,7 +107,7 @@ The module's own top-level surface is listed in Code Commentary; no cross-file c
 
 ## Quality Executor Ownership
 
-The quality section parses only optional `memoryCapBytes`; every `executor` key is refused as unknown. Executor identity is profile-owned, not a parser-selected adapter.
+The quality section parses optional `memoryCapBytes` and strict-boolean `masterFullCheck`; every `executor` key is refused as unknown. Executor identity is profile-owned, not a parser-selected adapter.
 
 ## Dagger-Only Settings Refusal
 
@@ -126,7 +130,9 @@ The one earlier role key and canonical Investigator key are compared within each
 ## Refreshed current evidence
 
 
+
 - `_parse_roles` resolves the role keys, skips removed role rows and builds one `RoleKnobs` per role. [2]
+
 
 
 

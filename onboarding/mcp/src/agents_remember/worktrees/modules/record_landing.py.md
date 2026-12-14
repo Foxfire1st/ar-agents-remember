@@ -136,7 +136,9 @@ The following current source boundaries establish the ledger-retirement behavior
 
 - The shared writer this route calls, and the cell it publishes. (`record_landed_integration`) Anchor: `record_landed_integration` [6]
 
+
 - The local route that already recorded its own landing. (`_integrated_result`) [7]
+
 
 - Cleanup refuses until the cell this route sets reads completed. (`integration_status`) [10]
 

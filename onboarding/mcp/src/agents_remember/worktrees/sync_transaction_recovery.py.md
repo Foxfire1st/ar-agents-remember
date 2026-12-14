@@ -18,7 +18,7 @@ After terminal publication and cleanup, the completed result can carry an adviso
 ### Logic
 
 `finalize_sync` re-reads and validates the contract and completed work branches, writes the new base
-pair plus sync log including actual `codeHeadTo`/`memoryHeadTo` produced heads for landing-chain merge admission, publishes the terminal journal first, then removes temporary worktrees and refs, and
+pair plus sync log including actual `codeHeadTo`/`memoryHeadTo` produced heads for landing-chain merge admission, publishes the terminal journal first, removes temporary worktrees and refs, invokes `evaluate_and_persist_sync_stale_entries(current, record)` to persist sync-staled `RLZ-*`/`PRF-*` debt in `<enclosure>/sync-stale-entries.json`, and
 finally returns the completed result through `with_recomputed_worklist`. What it writes comes from the source strategy (`sync_source_strategy`): a repository-default sync keeps the base pair and writes only its sync-log entry, which also names the source branches and incoming tips; the entry is appended once, because an entry a dead finalization already wrote is recognised as this generation's own (`finalized`, through `owns_log_entry`).
 `_require_completed_branches` proves each final branch head is the exact operation-created head, and
 performs no ledger re-judgement: a completed memory side is proved as Git history, and the derived
@@ -95,7 +95,9 @@ No external Domain Documentation entries are configured. Source and test asserti
 
 
 
+
 - Finalization refuses while a side still parks its candidate. Cancellation clears a conflicted reapply, rolls back and restores the parked candidate, or returns a typed manual-repair result. [4]
+
 
 
 

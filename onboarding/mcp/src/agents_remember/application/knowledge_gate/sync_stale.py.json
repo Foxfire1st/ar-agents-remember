@@ -1,0 +1,42 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_gate/sync_stale.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "64c600093fa944c44b52efe2ee6c562de84aed31",
+        "content": "sha256:9b19974064f26d52b65bae54929971abf540a1007650e113fa3681b0f69cbe7f",
+        "locator": {
+          "kind": "symbol",
+          "name": "evaluate_sync_stale_entries"
+        }
+      },
+      "id": "RLZ-XPWV55",
+      "invariant": "INV-HWDFV1",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R4",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Evaluates RLZ-*/PRF-* currentness on paths touched by code or onboarding sidecars during sync and distinguishes unreadable evaluations from zero debt.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`evaluate_sync_stale_entries` evaluates `RLZ-*` and `PRF-*` entries across code diffs, memory sidecar changes, and carried `extra_paths`, separating unreadable errors from zero debt.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "64c600093fa944c44b52efe2ee6c562de84aed31",
+            "content": "sha256:9b19974064f26d52b65bae54929971abf540a1007650e113fa3681b0f69cbe7f",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_sync_stale_entries"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

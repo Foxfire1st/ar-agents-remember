@@ -346,15 +346,14 @@
       ]
     },
     "15": {
-      "note": "`WorktreeArgs` types the abandon input.",
+      "note": "`WorktreeArgs` types the abandon input.\n\nAnchor: `WorktreeArgs`",
       "targets": [
         {
           "anchor": {
-            "blob": "a6b96ecff8ae50ead34a076cb11ca8c59094e244",
-            "content": "sha256:bbf6b1cc593ab4bdbd6ed0437623daf45c885b086d0149bd798d6cbb11371315",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
+            "content": "sha256:f499beb71388c8210f251f4e5676760acb5dbbdbff539be48190396242c0967f",
             "locator": {
-              "kind": "symbol",
-              "name": "WorktreeArgs"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/args.py"
           },
@@ -530,15 +529,14 @@
       ]
     },
     "6": {
-      "note": "`WorktreeArgs` types the abandon input.",
+      "note": "`WorktreeArgs` types the abandon input.\n\nAnchor: `WorktreeArgs`",
       "targets": [
         {
           "anchor": {
-            "blob": "a6b96ecff8ae50ead34a076cb11ca8c59094e244",
-            "content": "sha256:bbf6b1cc593ab4bdbd6ed0437623daf45c885b086d0149bd798d6cbb11371315",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
+            "content": "sha256:f499beb71388c8210f251f4e5676760acb5dbbdbff539be48190396242c0967f",
             "locator": {
-              "kind": "symbol",
-              "name": "WorktreeArgs"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/args.py"
           },

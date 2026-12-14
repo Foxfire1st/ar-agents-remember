@@ -204,7 +204,9 @@ No external Domain Documentation source is configured for this memory repo.
 
 - The bridge releases only an exact selected series and reports durable release failure. [3]
 
+
 - Defines the `WorktreeArgs` dataclass that types the `cleanup_result` input. [4]
+
 
 - **Retained historical source account — superseded by the current contract:** `cleanup_result` hard-guards on `carryover_done` (imported from here) and reuses `status_payload`. [5]
 - **Retained historical source account — superseded by the current contract:** Series reports-tree preservation is decided by the legacy child-enclosure guard imported from terminal validation. [6]

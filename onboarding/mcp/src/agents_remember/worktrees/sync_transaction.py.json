@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+        "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
         "content": "sha256:89c63e8664870024116df52d3db364a8fbb851c4c7fe69e27c4a93358f2c8c5e",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+        "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
         "content": "sha256:849c53df8d91f249fc9b491d8b17d75313302bd31c5244886b8edae6c8f54172",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,25 @@
     },
     {
       "anchor": {
-        "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+        "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+        "content": "sha256:3444ed77247c751f9074e11f9aaa6834bb40d5db0a637c73ea908596e0c0b972",
+        "locator": {
+          "kind": "symbol",
+          "name": "_admit_and_run"
+        }
+      },
+      "id": "RLZ-FV5YHX",
+      "invariant": "INV-62HJRB",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R5",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Enforces unpushed_default_source_refusal before any worktree mutation, returning state='sync-source-unpushed' and code='sync-source-unpushed'.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
         "content": "sha256:78ec671f9f04e0c8745334e638174a2546df4c01a2fc0534524866a08a657fcd",
         "locator": {
           "kind": "symbol",
@@ -58,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+        "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
         "content": "sha256:6964c31aea8dcd1eaf734faa0adbd3b10dbef51ef2017c86083c46ae0dbb7f9e",
         "locator": {
           "kind": "symbol",
@@ -76,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+        "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
         "content": "sha256:7a96bb46a3d3643fdf890df1a79cc3e6f1655af03cbd8d46df01d80843e57b25",
         "locator": {
           "kind": "symbol",
@@ -94,8 +112,8 @@
     },
     {
       "anchor": {
-        "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-        "content": "sha256:01185a1eb8c8aded72479561c20b04eb07be7b232eae51532db6edc6844ec07b",
+        "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+        "content": "sha256:cf99ec56396df31b61c6dcc6fe8a8530428f887af4731007fe0f485b00229730",
         "locator": {
           "kind": "file"
         }
@@ -116,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:ce81740d2e4cb263c942716af0d464e2cbb0d81cb98bf15d04ba52d79ae18843",
             "locator": {
               "kind": "symbol",
@@ -127,7 +145,7 @@
         },
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:420bba6070f930e9f28cc012c50608dc342c1eceec049eb67436eb236f2ead87",
             "locator": {
               "kind": "symbol",
@@ -157,23 +175,12 @@
       ]
     },
     "2": {
-      "note": "Dirty moving candidates are parked and restored under their own recorded stash.",
+      "note": "Dirty moving candidates are parked and restored under their own recorded stash.\n\nAnchor: `_park_participating_wip`",
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:92d23997eb86530bb097cff3f3ccffdddc4f2a505247fc200d8f337aa83443bf",
-            "locator": {
-              "kind": "symbol",
-              "name": "_park_participating_wip"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:01185a1eb8c8aded72479561c20b04eb07be7b232eae51532db6edc6844ec07b",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "content": "sha256:cf99ec56396df31b61c6dcc6fe8a8530428f887af4731007fe0f485b00229730",
             "locator": {
               "kind": "file"
             }
@@ -187,7 +194,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:62aba0b180a8f1b6001cffa1b31603f3265ea4feb0fe7c169651b20c8e8d88af",
             "locator": {
               "kind": "symbol",
@@ -203,7 +210,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:36e8e6e3886d04112e9ee640f0ce775ab12ab51e902fa8086f496bd5abdeacf6",
             "locator": {
               "kind": "symbol",
@@ -215,23 +222,12 @@
       ]
     },
     "35": {
-      "note": "The validator's refusal is mapped to its own state with a recovery line, on the automatic path and the retained-conflict continuation.",
+      "note": "The validator's refusal is mapped to its own state with a recovery line, on the automatic path and the retained-conflict continuation.\n\nAnchor: `_knowledge_validation_refused`",
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:82c6d7eb7c3e2f115405f8cf3889199508b3c167a3bed2e2423c1e6d7692aeca",
-            "locator": {
-              "kind": "symbol",
-              "name": "_knowledge_validation_refused"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:01185a1eb8c8aded72479561c20b04eb07be7b232eae51532db6edc6844ec07b",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "content": "sha256:cf99ec56396df31b61c6dcc6fe8a8530428f887af4731007fe0f485b00229730",
             "locator": {
               "kind": "file"
             }
@@ -241,23 +237,12 @@
       ]
     },
     "36": {
-      "note": "The side run names the crossing owner (leaf or master, and the task ID) and journals the crossing report path.",
+      "note": "The side run names the crossing owner (leaf or master, and the task ID) and journals the crossing report path.\n\nAnchor: `_run_side`",
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:b007ef249fd9624020a05d6679af89a60455d7bd726bb439bdc7be01ff8869d2",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_side"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:01185a1eb8c8aded72479561c20b04eb07be7b232eae51532db6edc6844ec07b",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "content": "sha256:cf99ec56396df31b61c6dcc6fe8a8530428f887af4731007fe0f485b00229730",
             "locator": {
               "kind": "file"
             }
@@ -271,7 +256,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:97b81cfa5cd6e45aa35d1ff91ce30f43bf8612d3fed020071686df908aa1eefc",
             "locator": {
               "kind": "symbol",
@@ -304,7 +289,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:66f1907419c78fceb9cc49ea83d87125315e740fd76bcf790c5fab51376e788a",
             "locator": {
               "kind": "symbol",
@@ -316,23 +301,12 @@
       ]
     },
     "4": {
-      "note": "Validator refusal retains the repair state.",
+      "note": "Validator refusal retains the repair state.\n\nAnchor: `_knowledge_validation_refused`",
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:82c6d7eb7c3e2f115405f8cf3889199508b3c167a3bed2e2423c1e6d7692aeca",
-            "locator": {
-              "kind": "symbol",
-              "name": "_knowledge_validation_refused"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:01185a1eb8c8aded72479561c20b04eb07be7b232eae51532db6edc6844ec07b",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "content": "sha256:cf99ec56396df31b61c6dcc6fe8a8530428f887af4731007fe0f485b00229730",
             "locator": {
               "kind": "file"
             }
@@ -363,48 +337,48 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:a40c02202996c5392b3c97d7b5fc62421a46ff4db0d5a0db71efe9cbbbddc531",
             "locator": {
-              "end": 193,
+              "end": 194,
               "kind": "line_range",
-              "start": 155
+              "start": 156
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:a2835db793598c17c1d03081029d4c3d33e237ad6052b022bfad951acbe17841",
             "locator": {
-              "end": 650,
+              "end": 666,
               "kind": "line_range",
-              "start": 637
+              "start": 653
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:d710d404da64c8f2ed146b55ab99bb94bc865e85f4f3e9f191fb6e540fc3f4af",
             "locator": {
-              "end": 688,
+              "end": 704,
               "kind": "line_range",
-              "start": 677
+              "start": 693
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
-            "content": "sha256:5efa82de6d0d3e84e5c095af5e805234fe01270be2441dfc5bc0c0a9ebed87e8",
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
+            "content": "sha256:3401f2f91ab76ec7f4f9b52fe61723f033a00f9b2a8e9de0f336ca87a14dca47",
             "locator": {
-              "end": 108,
+              "end": 112,
               "kind": "line_range",
-              "start": 80
+              "start": 83
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -412,12 +386,12 @@
         },
         {
           "anchor": {
-            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
-            "content": "sha256:d74213ca3a35f9ea8fedc15c9e4e70fa2bd9985de2a2135a5ef02a4a6501ce15",
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
+            "content": "sha256:28115cd5db4aade305660e56cafd3da16918023e55e228f3d7ff74f703dc0c05",
             "locator": {
-              "end": 192,
+              "end": 200,
               "kind": "line_range",
-              "start": 143
+              "start": 151
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -425,12 +399,12 @@
         },
         {
           "anchor": {
-            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
-            "content": "sha256:02d4c1b7b9aed8051fbe1d5465a8ab5a3e6f2322a9994c54e75c1f1c4dd937c2",
+            "blob": "0b30b6e8417bc61aca981aa71dfb06bc97c66584",
+            "content": "sha256:398220eb9e6ee9ea9c88e955fa5df762da3da4dc06e2acf5cd03aca99fabd704",
             "locator": {
-              "end": 480,
+              "end": 488,
               "kind": "line_range",
-              "start": 410
+              "start": 418
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -460,7 +434,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:b7ed29f9cf9266098f274714d356259c5ec9b6e3ab80cef7c5f9a333d349c52c",
             "locator": {
               "kind": "symbol",
@@ -476,24 +450,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:014d77063b1026da79799b7df9202e2b3b4b41d23a9b41fd8660668d8619a276",
             "locator": {
-              "end": 134,
+              "end": 135,
               "kind": "line_range",
-              "start": 125
+              "start": 126
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:acc855fe5d75e72a8ca098aa863a98c24a403411eb429660cf0e4172abdaf9f8",
             "locator": {
-              "end": 133,
+              "end": 134,
               "kind": "line_range",
-              "start": 124
+              "start": 125
             }
           },
           "kind": "code"
@@ -505,24 +479,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:99095d287c043c28135de915a791ee18daa955fa8630be9bb9d867a11e54f0e2",
             "locator": {
-              "end": 906,
+              "end": 922,
               "kind": "line_range",
-              "start": 900
+              "start": 916
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:4caaaa389f18cf48a1a623f92f8eb4ba77a07ad24b324f34e93105d1a7a61d00",
             "locator": {
-              "end": 902,
+              "end": 918,
               "kind": "line_range",
-              "start": 896
+              "start": 912
             }
           },
           "kind": "code"
@@ -530,23 +504,12 @@
       ]
     },
     "47": {
-      "note": "The driver uses one paired-code/owner context for merge and resumed capture.",
+      "note": "The driver uses one paired-code/owner context for merge and resumed capture.\n\nAnchor: `_run_side`",
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:b007ef249fd9624020a05d6679af89a60455d7bd726bb439bdc7be01ff8869d2",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_side"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:01185a1eb8c8aded72479561c20b04eb07be7b232eae51532db6edc6844ec07b",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "content": "sha256:cf99ec56396df31b61c6dcc6fe8a8530428f887af4731007fe0f485b00229730",
             "locator": {
               "kind": "file"
             }
@@ -560,7 +523,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:6964c31aea8dcd1eaf734faa0adbd3b10dbef51ef2017c86083c46ae0dbb7f9e",
             "locator": {
               "kind": "symbol",
@@ -572,23 +535,12 @@
       ]
     },
     "5": {
-      "note": "Structural report paths survive retained conflicts/conversion. No canonical row conflict, accepted decision list or reconcile-cycling state is authored.",
+      "note": "Structural report paths survive retained conflicts/conversion. No canonical row conflict, accepted decision list or reconcile-cycling state is authored.\n\nAnchor: `_run_side`",
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:b007ef249fd9624020a05d6679af89a60455d7bd726bb439bdc7be01ff8869d2",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_side"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:01185a1eb8c8aded72479561c20b04eb07be7b232eae51532db6edc6844ec07b",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "content": "sha256:cf99ec56396df31b61c6dcc6fe8a8530428f887af4731007fe0f485b00229730",
             "locator": {
               "kind": "file"
             }
@@ -602,7 +554,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:7a96bb46a3d3643fdf890df1a79cc3e6f1655af03cbd8d46df01d80843e57b25",
             "locator": {
               "kind": "symbol",
@@ -618,7 +570,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:89c63e8664870024116df52d3db364a8fbb851c4c7fe69e27c4a93358f2c8c5e",
             "locator": {
               "kind": "symbol",
@@ -634,7 +586,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:78ec671f9f04e0c8745334e638174a2546df4c01a2fc0534524866a08a657fcd",
             "locator": {
               "kind": "symbol",
@@ -650,7 +602,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:97b81cfa5cd6e45aa35d1ff91ce30f43bf8612d3fed020071686df908aa1eefc",
             "locator": {
               "kind": "symbol",
@@ -662,34 +614,12 @@
       ]
     },
     "9": {
-      "note": "`_continue_resolution` selects the retained side and finishes the staged merge or parked reapply before automatic progress resumes.",
+      "note": "`_continue_resolution` selects the retained side and finishes the staged merge or parked reapply before automatic progress resumes.\n\nAnchor: `_continue_resolution`; `_finish_retained_merge`",
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:3fce0f446e84a30cefa7d3cb960ba443023ed4a0f53dd572c5c21a9be7b3715c",
-            "locator": {
-              "kind": "symbol",
-              "name": "_continue_resolution"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:7a96bb46a3d3643fdf890df1a79cc3e6f1655af03cbd8d46df01d80843e57b25",
-            "locator": {
-              "kind": "symbol",
-              "name": "_finish_retained_merge"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
-            "content": "sha256:01185a1eb8c8aded72479561c20b04eb07be7b232eae51532db6edc6844ec07b",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
+            "content": "sha256:cf99ec56396df31b61c6dcc6fe8a8530428f887af4731007fe0f485b00229730",
             "locator": {
               "kind": "file"
             }

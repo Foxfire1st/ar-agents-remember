@@ -19,6 +19,7 @@ services.
 - `direct_verdict(contract, *, code_commit, memory_tree)` delegates to `direct.direct_verdict`.
 - `landing_refusal(request)` delegates to `landing.landing_refusal`.
 - `landing_verdict(request)` delegates to `landing.landing_verdict`, returning the typed `LandingGateVerdict` (structured findings, stale entries, stale documents, and inherited open history) across `KnowledgeGatePort`.
+- `sync_stale_entries(request)` delegates to `sync_stale.evaluate_sync_stale_entries`, returning a typed `SyncStaleEntriesResult` for finalized sync pairs.
 
 ### Conventions
 

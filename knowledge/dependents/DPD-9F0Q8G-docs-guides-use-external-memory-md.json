@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
-    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
+    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
     "role": "curator",
-    "statement": "Audited docs/guides/use-external-memory.md at this leaf's candidate: the guide now reaches Bootstrap through the Bootstrap start.",
-    "task": "261130-FEA-L1",
+    "statement": "Verified docs/guides/use-external-memory.md remains accurate on settled code tree dc280f44f0f7 after L92 changes to its referenced modules.",
+    "task": "261112-BUG-L92",
     "uncommitted": true
   },
   "document": "docs/guides/use-external-memory.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 11,
+  "revision": 12,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,7 +41,7 @@
       "path": "mcp/src/agents_remember/memory/baseline.py"
     },
     {
-      "blob": "0789f3ccacb2b41e5dd90b05efda788cbd713c23",
+      "blob": "7561a22168aa55196dbf16cc07bef9ddfac74131",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/memory_init.py"
     },
@@ -65,5 +65,16 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/application/worktree_tool_requests.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-14T06:26:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L92",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
+  }
 }

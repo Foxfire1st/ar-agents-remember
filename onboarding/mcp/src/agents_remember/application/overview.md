@@ -269,6 +269,10 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 
 [backends/preflight.py](curation_pipeline/backends/preflight.py.md) owns exact profile resolution, Claude-only `host_seat` `serverExclusion` verification on pinned Paseo, and the read-only `ar-curate-check/v1` pre-flight check. [lease.py](curation_pipeline/lease.py.md) owns the unified resolved-`memory_root` writer lease pathname (`<coordination_root>/locks/curation-<sha256[:16]>.lease`) shared across CLI `curate` and detached `_curate-execution` plus the 30 s `SIGTERM` commit deferral guard used by `ar_bridge.py` and `orchestrator.py`.
 
+### Sync-Time Stale Entry Evaluation and Leaf Propagation
+
+[knowledge_gate/sync_stale.py](knowledge_gate/sync_stale.py.md) (`evaluate_sync_stale_entries`, bound through [knowledge_gate/adapter.py](knowledge_gate/adapter.py.md)) evaluates sync-time `RLZ-*`/`PRF-*` currentness across code diffs and onboarding sidecar changes. [knowledge_worklist/leaf.py](knowledge_worklist/leaf.py.md) gathers ancestry-bound unresolved `extra_stale_paths` from leaf and parent-master `sync-stale-entries.json` sidecars via `stale_entry_paths_for_leaf`, and [knowledge_worklist/classify.py](knowledge_worklist/classify.py.md) (`is_stale_at_base`) plus [knowledge_worklist/compute.py](knowledge_worklist/compute.py.md) (`_first_entries`) prune entries already repaired at `(B, K_B)`. [landing_answer_shapes.py](landing_answer_shapes.py.md) bounds inline `memoryRepairDebt.staleEntries` at 10 (`_bound_sync_repair_debt`), attaches pre-PR preview/masterFullCheck keys (`_attach_pre_pr_integrate_keys`), and preserves `master-full-check-{not-attested,unconfigured,failed}` refusal detail; [worktree_tools.py](worktree_tools.py.md) wires `code_repository_name`, `certification_profile`, and `landing_workflow` into `WorktreeArgs`.
+
 ## Evidence
 
 - The one state function.
@@ -947,7 +951,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 
 - `knowledge_gate/document_staleness.py` classifies incremental and master-end dependent-document staleness, attributing own-leaf debt, checking post-landing parent repairs, filtering tip-only unverifiable links, and rendering per-kind answers and refusal messages. [543]
 
+
 - `KnowledgeSide.record_file_changed` and the three worklist comparison sites (`knowledge_changes`, `_Evaluation._record_file_trigger`, `touched_record_items`) treat canonical state-conversion-only record JSON diffs as untouched while preserving move, sidecar, non-legacy status, writer, and formatting detection. [544]
+
 
 - Task application authoring is distinct from observation: removed get/read_steps return operation-removed and canonical-file guidance, while surviving linkage_report writes its facts report and delivers counts/location. Ordinary writes and review mutations have phrase/reviewState delivery separate from their whole identity, preview and synchronization records. The by-file input branch reads one absolute regular UTF-8 input once before checking its measured byte budget. Role launch preparation supplies the own leaf and declared requirements with explicit missingCopies; later publication refreshes that set transactionally. None of these adapters moves canonical task, approval, projection, observer or coherence authority. [487]
 
@@ -956,11 +962,15 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - **The comparison's expansion seam is now a delegation, so this route has one implementation of "what did these two trees change".** [252]
 - Step 5 of the run. [300]
 - **Historical source-bound reference account, not an operative override:** The leaf route settles uncovered items and keeps needed rows. [330]
+
 - The worklist and reviewer share `change_hunks` for text hunks and file-level changes. The worklist uses `non_text_linked` for file-level linkage. [360]
+
 
 - The leaf worklist accepts exact candidate trees. Direct landing supplies its own explicit sides to the same worklist composition. [368]
 
+
 - The symmetric linkage. [369]
+
 - **The pane that reads the partition instead of recomputing it, with every count scoped or reasoned.** [420]
 - **Historical source-bound reference account, not an operative override:** The one observation both the review's inventory and the comparison's expansion read, with the two Git questions it asks. [432]
 

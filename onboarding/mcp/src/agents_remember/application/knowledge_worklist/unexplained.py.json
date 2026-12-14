@@ -242,12 +242,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
+            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
             "content": "sha256:c17b8624cd8e44089fba046bc184e0c2fd2e998a7d1305e8eb0c7c3def6f283e",
             "locator": {
-              "end": 360,
+              "end": 362,
               "kind": "line_range",
-              "start": 310
+              "start": 312
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
