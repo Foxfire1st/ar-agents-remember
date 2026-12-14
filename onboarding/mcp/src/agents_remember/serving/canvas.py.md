@@ -10,7 +10,7 @@ Hosts retained generated revisions and their bounded frame-message sessions. The
 
 ## Code Commentary
 
-- `page` and `page_asset` serve only the document and admitted assets of the live session's own revision, with the existing policy headers. `_frame_scope` refuses a missing named frame directory instead of substituting another frame.
+- `page` and `page_asset` serve only the document and admitted assets of the live session's own revision, with the existing policy headers. `page_asset` also answers a `Range` request: it advertises `Accept-Ranges: bytes`, returns a 206 slice with `Content-Range` and the slice's own `Content-Length`, or a 416 with `Content-Range: bytes */<total>` and an empty body when the range cannot be satisfied. A missing asset or an unknown session is still refused before any range is read, and the policy headers ride on every range response. `_frame_scope` refuses a missing named frame directory instead of substituting another frame.
 - `open_session` accepts the explicit target from the body or nested route parameters, with supplied body values taking precedence. An explicit positive revision opens that revision's retained manifest; without one, the saved ready revision opens. Neither viewing path starts a model.
 - Explicit-revision sessions are pinned. Opening one replaces only channels matching repository, leaf, frame, revision and slot; opening without an explicit revision keeps whole-frame replacement. Distinct retained revisions can therefore remain open for comparison. Revocation clears the named channel's pin/slot bookkeeping.
 - A pinned channel resolves evidence from its own retained manifest and remains current for its own revision while that manifest exists. An unpinned channel keeps the prior ready-pointer checks, so a moved ready revision refuses its old display messages and evidence lookup rather than borrowing the new revision.
@@ -30,6 +30,7 @@ Hosts retained generated revisions and their bounded frame-message sessions. The
 - A selection offer preserves its text in one replaceable revision-scoped explainer pick and starts no model. [7]
 - An explanation request returns its full question in a removable explainer pick without sending or starting. [8]
 - A missing named frame directory refuses before another frame can supply bytes. [9]
+- A `Range` request on a page asset answers a bounded 206 slice with `Content-Range`, or a 416 naming the whole asset, and never bypasses the session, containment or policy checks.
 - Evidence lookup reads the pinned revision's manifest or requires the unpinned ready revision to match. [10]
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/canvas.py::page - the bytes it recorded now occur 19 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/serving/canvas.py::register_canvas_routes - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/serving/canvas.py::generate - the recorded locator no longer resolves at the candidate: the name is present in the file but not as the definition the note cited, so the anchor cannot be re-pointed by resemblance. Retired means the anchor no longer stands, not that the cited subject was deleted.

@@ -1,0 +1,202 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L94",
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-34VSEW",
+      "items": [
+        "sha256:0a12a02486c8888d60bf825ec4f3c992d84b346b1d9cffcb66c2eb7fb8fb56c5",
+        "sha256:691c24328f64f7adb08b42ff4555d9180fbee35e5317ba6e8cced0a0b4d7cd98",
+        "sha256:ab70809618604e0add531f97779d6039314c571ab179440bae081c7ed91f8269",
+        "sha256:dea15c4e4a7e1dbe22a8961ed098d65bedea4fa24510ca75a5acc5466747786c"
+      ],
+      "reason": "New `PageAssetRangeTests` class covers full 200, partial 206, unsatisfiable 416, empty assets and 404/410 precedence on the page asset route.",
+      "sources": [
+        {
+          "blob": "0c20107050ab30891df405ce5c8ecb634b4a1dc4",
+          "path": "mcp/tests/test_canvas_serving.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_canvas_serving.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8Q99SS",
+      "items": [
+        "sha256:42b1dd1c1b0dd09689b14273bee1c304e4fec17ca3daa7fbd3312f890fe71fb2"
+      ],
+      "reason": "Single-line import of RangeNotSatisfiable/parse_range is helper plumbing for byte-range handling; imports are explicitly excluded from attach and author, and it carries no cross-location guarantee of its own.",
+      "subject": "hunk:sha256:42b1dd1c1b0dd09689b14273bee1c304e4fec17ca3daa7fbd3312f890fe71fb2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0c20107050ab30891df405ce5c8ecb634b4a1dc4",
+            "content": "sha256:1441fb15ae9d27fb9f3bf08a68e2a42789f9339bed0b71bb3c3215e7ad03f803",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_session_serves_its_own_document_and_assets_only"
+            },
+            "path": "mcp/tests/test_canvas_serving.py"
+          },
+          "before": {
+            "blob": "6d8fd0d782e18ac1eeb7b0a1ad89b5d80891c76a",
+            "content": "sha256:1441fb15ae9d27fb9f3bf08a68e2a42789f9339bed0b71bb3c3215e7ad03f803",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_session_serves_its_own_document_and_assets_only"
+            },
+            "path": "mcp/tests/test_canvas_serving.py"
+          },
+          "id": "PRF-C9GKBD"
+        },
+        {
+          "after": {
+            "blob": "273307a25c15405c8bf7dfc0046cc68e70741902",
+            "content": "sha256:2bb96e9e690ee9822b039bd4d62cea397b842a64db0715db60f2ba0f5bdbd8bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_frame_scope"
+            },
+            "path": "mcp/src/agents_remember/serving/canvas.py"
+          },
+          "before": {
+            "blob": "ef1bbd4c6b36c763b8b0a0b5610c848f26f08b88",
+            "content": "sha256:2bb96e9e690ee9822b039bd4d62cea397b842a64db0715db60f2ba0f5bdbd8bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_frame_scope"
+            },
+            "path": "mcp/src/agents_remember/serving/canvas.py"
+          },
+          "id": "RLZ-5NMPAC"
+        },
+        {
+          "after": {
+            "blob": "273307a25c15405c8bf7dfc0046cc68e70741902",
+            "content": "sha256:7f4dfd760289add670b9abd4cce8d0b9dd456adcd1c9688c5bfdd9728b9d4522",
+            "locator": {
+              "kind": "symbol",
+              "name": "page_asset"
+            },
+            "path": "mcp/src/agents_remember/serving/canvas.py"
+          },
+          "before": {
+            "blob": "ef1bbd4c6b36c763b8b0a0b5610c848f26f08b88",
+            "content": "sha256:17aea5ff747614e2a6b2588edb0ef41af9832efd5a1c67fd56c3b968be501dbc",
+            "locator": {
+              "kind": "symbol",
+              "name": "page_asset"
+            },
+            "path": "mcp/src/agents_remember/serving/canvas.py"
+          },
+          "id": "RLZ-J1ENSJ"
+        },
+        {
+          "after": {
+            "blob": "273307a25c15405c8bf7dfc0046cc68e70741902",
+            "content": "sha256:d3c3819011a2e43a99bdbafcefb139400f600f4e0fb407eec4760e9a7ddbcf85",
+            "locator": {
+              "kind": "symbol",
+              "name": "page"
+            },
+            "path": "mcp/src/agents_remember/serving/canvas.py"
+          },
+          "before": {
+            "blob": "ef1bbd4c6b36c763b8b0a0b5610c848f26f08b88",
+            "content": "sha256:d3c3819011a2e43a99bdbafcefb139400f600f4e0fb407eec4760e9a7ddbcf85",
+            "locator": {
+              "kind": "symbol",
+              "name": "page"
+            },
+            "path": "mcp/src/agents_remember/serving/canvas.py"
+          },
+          "id": "RLZ-KF8FZP"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DK1HJP",
+      "items": [
+        "sha256:9dd0a1c1b101b71bd5f564b8fa33582ac32eec38bebb3acc5343364a5eff678b"
+      ],
+      "reason": "Anchors shifted without any change to the invariant's meaning: page_asset now slices and status-codes byte-range requests but still returns the policy-built headers on every 200/206/416 asset response, and the session/revision containment and sandbox policy are untouched. The new range test class is not in the verified nodeid list, so no new proof entry is emitted; the existing proof and realization entries are re-anchored by cover only.",
+      "revision": 2,
+      "subject": "INV-K302DH"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PBZEF6",
+      "items": [
+        "sha256:28a2ba10c876e9c00a76065dd32d4303283f06be797b1965e7c9809926d9b17c"
+      ],
+      "reason": "Adds the canvas page-asset route's new HTTP byte-range behavior (200/206/416) and the rule that session/containment refusals precede range handling.; Added a new Evidence citation for the canvas page-asset HTTP byte-range behavior and its added test case.",
+      "sources": [
+        {
+          "blob": "273307a25c15405c8bf7dfc0046cc68e70741902",
+          "path": "mcp/src/agents_remember/serving/canvas.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PWRE91",
+      "items": [
+        "sha256:309baa26e28b216d0686fe9d7ca07a0bf028674775749822e65d3e3c09da7d6a"
+      ],
+      "reason": "Adds the served page asset's new HTTP byte-range behavior and its `PageAssetRangeTests` coverage to the canvas-suite account.; Card already states the served page asset's HTTP byte-range behavior and the new PageAssetRangeTests.",
+      "sources": [
+        {
+          "blob": "0c20107050ab30891df405ce5c8ecb634b4a1dc4",
+          "path": "mcp/tests/test_canvas_serving.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TW8TRS",
+      "items": [
+        "sha256:fc3fe699a1d00c1a00433245def8f9cae9e847fb60dbd97b3ac70f0b7a445b3f"
+      ],
+      "reason": "`page_asset` gained HTTP byte-range handling: `Accept-Ranges`, 206 slices with `Content-Range`, and 416 for unsatisfiable ranges.",
+      "sources": [
+        {
+          "blob": "273307a25c15405c8bf7dfc0046cc68e70741902",
+          "path": "mcp/src/agents_remember/serving/canvas.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/canvas.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-ZCCSRY",
+      "items": [],
+      "reason": "The dependent's document describes the canvas host's asset route, which this task changed: page_asset now serves HTTP byte ranges (206 partial, 416 unsatisfiable, Accept-Ranges) without altering the session, containment or policy guarantees the document states. Confirm the standing on mcp/src/agents_remember/serving/canvas.py and add an anchor to page_asset so the range behaviour is precisely reachable from the record.",
+      "revision": 16,
+      "subject": "DPD-7YCJ2B"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:37e9011d9b1e41e3b5d8343263808e8c03b5586660f7956dc2ec81d2a709c9a6",
+      "record": "DPD-7YCJ2B",
+      "revision": 16,
+      "writer": {
+        "at": "2026-12-14T08:34:27+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L94",
+        "model": "gemini-4-neon-high",
+        "role": "reviewer",
+        "seat": "3c91108a-f1d2-5be0-8d30-e78986447d03",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "dc5eba2c4e61d015fcfdd144700700120090bb20",
-    "commit": "5671b85ed6cde77fc481d9d9551670e5f23e05de",
+    "codeTree": "655729a1109cba613429cbe655b202b90baecbfd",
+    "commit": "954bd3d5206ec2254b847932208e79360271ef4c",
     "role": "curator",
-    "statement": "Audited docs/design/canvas-host.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): the explainer-authoring, settings_role_launch and explainer-seat-config-unapplied sentences still hold at the files they name, and its links stay on the same paths.",
-    "task": "261125-DEP-L25",
+    "statement": "The canvas host still serves a session's exact admitted revision through page_asset in mcp/src/agents_remember/serving/canvas.py. That route now also answers byte-range requests: a satisfiable range returns 206 with 'Content-Range: bytes <start>-<end>/<total>' and the chunk's length, an unsatisfiable or unsupported range returns 416 with 'Content-Range: bytes */<total>' and an empty body, and a request with no or blank Range returns the whole asset as 200. Every response keeps the session binding, path containment and the policy headers the document lists, and a missing asset (404) or unknown session (410) is still refused before any range is read, so the document's description of the page surface holds.",
+    "task": "261112-BUG-L94",
     "uncommitted": true
   },
   "document": "docs/design/canvas-host.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 15,
+  "revision": 16,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": "mcp/src/agents_remember/serving/app.py"
     },
     {
-      "blob": "ef1bbd4c6b36c763b8b0a0b5610c848f26f08b88",
+      "blob": "273307a25c15405c8bf7dfc0046cc68e70741902",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/canvas.py"
     },
@@ -158,20 +158,29 @@
         "path": "mcp/src/agents_remember/application/review_frame_usage.py"
       },
       "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "273307a25c15405c8bf7dfc0046cc68e70741902",
+        "content": "sha256:7f4dfd760289add670b9abd4cce8d0b9dd456adcd1c9688c5bfdd9728b9d4522",
+        "locator": {
+          "kind": "symbol",
+          "name": "page_asset"
+        },
+        "path": "mcp/src/agents_remember/serving/canvas.py"
+      },
+      "kind": "anchor"
     }
   ],
   "writer": {
-    "at": "2026-12-01T13:18:52+01:00",
+    "at": "2026-12-14T08:34:27+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L25",
-    "model": "opencode-go:deepseek-v4.1-flash",
-    "role": "curator",
-    "seat": "16161359-23ca-4cdb-b152-fe8ac6cf40f7",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L94",
+    "model": "gemini-4-neon-high",
+    "role": "reviewer",
+    "seat": "3c91108a-f1d2-5be0-8d30-e78986447d03",
+    "task": "261112-BUG"
   }
 }

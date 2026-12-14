@@ -1071,6 +1071,41 @@
         }
       ]
     },
+    "159": {
+      "note": "The added case walks full 200, empty 200/416, partial 206 (bounded, open-ended, suffix, clamped), unsatisfiable 416 and the 404/410 precedence, asserting the security headers on each branch; source inspection establishes its assertions, not a fresh execution.\n\nAnchor: `class PageAssetRangeTests`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0c20107050ab30891df405ce5c8ecb634b4a1dc4",
+            "content": "sha256:34a222124d61871ddcc1e5ac97ab1bb58c5fb38f5aede99ad713fc4e34b2df1d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_page_asset_http_byte_ranges"
+            },
+            "path": "mcp/tests/test_canvas_serving.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "160": {
+      "note": "The page-asset route reads the stored payload once, advertises `Accept-Ranges: bytes`, and answers 200 with `Content-Length` only when the `Range` header is absent or blank (including for a 0-byte empty asset), 206 with `Content-Range: bytes start-end/total` for a bounded, open-ended, suffix or end-clamped range, and 416 with `Content-Range: bytes */total` and an empty body when the `Range` is malformed, multi-range, out-of-bounds, inverted, wrong-unit, or sent against an empty asset; session and containment refusals are decided before the `Range` header is read, and every answer keeps the asset's media type, isolation policy and origin headers, with `asset_headers` adding `Content-Security-Policy: default-src 'none'; sandbox` only for `text/html` and `image/svg+xml` assets.\n\nAnchor: `def page_asset(`; `parse_range`; `RangeNotSatisfiable`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "273307a25c15405c8bf7dfc0046cc68e70741902",
+            "content": "sha256:81b05dff4ee88507407e8fd7f98169ea6f3083efe29e8bd665f1b2a3f5917583",
+            "locator": {
+              "end": 558,
+              "kind": "line_range",
+              "start": 518
+            },
+            "path": "mcp/src/agents_remember/serving/canvas.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "21": {
       "note": "The shared naming primitive appends the same physical lock suffix.",
       "targets": [
