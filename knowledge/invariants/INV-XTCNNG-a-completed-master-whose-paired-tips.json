@@ -1,0 +1,50 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized across landing_debt/unrecorded.py, landing_debt/sidecar.py, worktrees/modules/{sync,start,integrate}.py, and master-state.md, guarded by Git integration proofs, required for FAM-GE1MEV, and prevents merged masters from being silently absorbed without recording or deadlocking standing-master partial releases."
+  },
+  "applicability": "Every worktree_sync (pre-fetch and post-fetch), worktree_start, worktree_integrate (series and child leaf), and worktree_record_landing call under a master series contract.",
+  "conditions": [
+    "A final completed master (task status Completed or every canonical non-abandoned subtask Completed) whose paired work tips are ahead of base and already ancestors of origin/<default> without integration_status='completed' refuses worktree_sync, worktree_start, and worktree_integrate with code landing-unrecorded.",
+    "A standing master with remaining non-abandoned incomplete leaves allows worktree_sync, accepts repeatable worktree_record_landing(checkpoint=True) acknowledgements staged in bounded ancestor-pruned partial-landings.json before contract publication, and refuses unacknowledged worktree_start or worktree_integrate with landing-unrecorded.",
+    "Once a previously checkpointed standing master becomes final-completed, worktree_record_landing(checkpoint=False) promotes it to completed even on the same landed commit pair.",
+    "Imported source sync positions (work tip == base), single-leg merges, sync_log-covered pairs, and active sync continue/cancel resumes are preserved without false refusal."
+  ],
+  "exclusions": [
+    "Already completed, abandoned, cleaned-up, or reopened series contracts are exempt from landing-unrecorded.",
+    "Leaf contracts refuse worktree_record_landing(checkpoint=True) with contract-not-a-series."
+  ],
+  "id": "INV-XTCNNG",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/pytest -n0 -m '' -q mcp/tests/test_master_landing_retirement_r93_integration.py mcp/tests/test_master_landing_r93_repairs_integration.py (Freeze R3 clean copy)"
+      ],
+      "path": "curator-write-261112-BUG-L93"
+    },
+    "handoffEntry": "BUG-R93@v3 R4b-unrecorded-landing-policy",
+    "leaf": "261112-BUG-L93",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A completed master whose paired tips already landed upstream without integration_status='completed' refuses worktree_sync (both pre-fetch and post-fetch), worktree_start, and worktree_integrate (including leaf integration) with code landing-unrecorded, while standing masters with remaining open leaves allow worktree_sync, accept bounded repeatable checkpoint=True partial-landing acknowledgements staged before contract publication, and allow same-pair promotion from checkpointed to completed once final-completed.",
+  "supersedes": [],
+  "title": "Final unrecorded landings refuse work while standing masters ack partials",
+  "writer": {
+    "at": "2026-12-14T02:20:19+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L93",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
+  }
+}

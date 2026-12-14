@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "897bd6aacbdf45456f66d17841fe265cb716e0c9",
-    "commit": "abe8c9b51eb795869de5009cd06919ecfdc8fea8",
+    "codeTree": "7cb867a7a76982bd296f36de56335ed65363bf60",
+    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
     "role": "curator",
-    "statement": "Verified docs/design/python-evidence-system.md after L5 test-catalog additions; 7-lane and lifecycle inventory descriptions remain accurate.",
-    "task": "261210-GCP-L5",
+    "statement": "Confirmed docs/design/python-evidence-system.md 7-lane and lifecycle-catalog design remains exact after appending three new test modules as consumers.",
+    "task": "261112-BUG-L93",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 51,
+  "revision": 52,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "87aa06ece86fb831f454e658f497c589c0f49e87",
+      "blob": "78fcee8b0d3ed1ded08d547280914538bac2f25b",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "00fbdbd36c3bc711b56eb59a2e725e1b63f2d0b6",
+      "blob": "235b6639f902cd7f4439156a83cf446f7bd29dd7",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-13T18:03:25+01:00",
+    "at": "2026-12-14T02:20:19+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L5",
+    "leaf": "261112-BUG-L93",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121315-0002-4000-8000-261210000001",
-    "task": "261210-GCP"
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
   }
 }

@@ -33,7 +33,7 @@ tool surface (issue #62): closeout is worktree-only.
 `worktree_checkpoint_landing_payload` (260831-LOCR-L30) forwards `contract_path`, the typed
 `strategy`, and `dry_run` to `worktree_checkpoint_landing_tool`, the
 partial-master landing route; like its integrate sibling it is transport-thin and owns no authority
-or completion decision of its own.
+or completion decision of its own. `worktree_record_landing_payload` likewise forwards `checkpoint: bool = False` unchanged to `worktree_record_landing_tool`.
 
 At the MCP payload boundary, four builders convert their narrow typed domain errors into structured
 `{ok: False, code: ...}` refusal envelopes (routed through `_tool_payload`) so agents receive

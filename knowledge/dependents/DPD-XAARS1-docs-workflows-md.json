@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
-    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
+    "codeTree": "7cb867a7a76982bd296f36de56335ed65363bf60",
+    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
     "role": "curator",
-    "statement": "Confirmed docs/workflows.md at candidate tree c27ebe074b79: internal capture_candidate_side/persist=False support in leaf.py preserves all workflow descriptions in docs/workflows.md.",
-    "task": "261204-CUR-L1",
+    "statement": "Confirmed docs/workflows.md accurately documents dual reachability, standing-master checkpoint=true partial releases, pre-merge vs post-merge debt staging and retirement carryover, rule-grouped refusals, and landing-unrecorded enforcement.",
+    "task": "261112-BUG-L93",
     "uncommitted": true
   },
   "document": "docs/workflows.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 22,
+  "revision": 23,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,7 +66,7 @@
       "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
     },
     {
-      "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
+      "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
     },
@@ -96,7 +96,7 @@
       "path": "mcp/src/agents_remember/worktrees/direct_landing.py"
     },
     {
-      "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
+      "blob": "371d414024d0a171ede1993ca7f87f96d9a16e7f",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/worktree_tools.py"
     },
@@ -121,7 +121,7 @@
       "path": "system/defaults/examples/memory-repo/task-publication.md"
     },
     {
-      "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
+      "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
     },
@@ -154,17 +154,37 @@
       "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf.py"
+    },
+    {
+      "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+    },
+    {
+      "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/format.py"
+    },
+    {
+      "blob": "6a07c951f0c1739f61c7cd8c847fb105da251acc",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+    },
+    {
+      "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/task_docs/task_master_retirement.py"
     }
   ],
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-14T02:20:19+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261112-BUG-L93",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
-    "task": "261204-CUR"
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
   }
 }

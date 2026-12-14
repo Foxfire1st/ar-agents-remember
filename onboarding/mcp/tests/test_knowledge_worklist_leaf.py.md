@@ -153,12 +153,7 @@ and in `test_the_memory_quality_controller_persists_the_worklist_and_renders_it_
 
 - The census-derived consumer row. In merged A3 this reference cites all 2 artifact blocks whose exact consumers list names this module. The earlier occurrence count and first-occurrence wording described unrelated narrow text, already unrelated in the parked source, and did not establish this module's consumer membership. Those targets are replaced by this complete membership set. Former member identity is not recovered or claimed. [Past-epoch source caption, detached from live reference 40. Recorded citation custody: mcp/tests/evidence-lifecycle.toml; historical event commit not identified. No historical event or intent inferred.]
 
-
-
-
-
 - The tool case counts two onboarding items. [25]
 - The tool and the checklist section. [32]
-
 
 - The lifecycle catalog lists mcp/tests/test_knowledge_worklist_leaf.py as an exact consumer of mcp/tests/_user_settings_guard.py and mcp/tests/fixtures/repository_profiles/node/package-lock.json. [43]

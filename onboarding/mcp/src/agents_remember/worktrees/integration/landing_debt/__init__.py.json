@@ -1,0 +1,23 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The package re-exports the four pure refusal and stale-entry formatting symbols in `__all__` from `landing_debt.format` without importing sidecar or unrecorded modules.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e2bdaada4bfbcd9de072370d1eb0ffdd61c3a9cd",
+            "content": "sha256:5fca564da70b85054e9239f46efd8ea8f483d05b3c9416177680f8daed3add56",
+            "locator": {
+              "kind": "symbol",
+              "name": "__all__"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -7,6 +7,20 @@
     "task": "261210-GCP-L5",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "README.md"
+      },
+      "createdAt": "2026-12-14T01:48:06.356370Z",
+      "createdByLeaf": "261112-BUG-L93",
+      "fileBlob": "34273f3de0cf70bd6308f8d2f7250824e2426c9f",
+      "id": "DFR-K0QSVR",
+      "owner": "261112-BUG",
+      "passage": "README.md lines 80-82 ('Each role is filled by a role agent that the host, Paseo, runs in a harness such as Claude Code or Codex'): pre-base unqualified Paseo-only role-host claim omits detached native guided-pipeline seats (mirroring DFR-QXXGCM on docs/features.md and DFR-JPPZKA on docs/roles.md).",
+      "reason": "261112-BUG-L93 made no edits to README.md; whole-document OM-6 audit confirmed README.md lines 80-82 carry the same pre-base unqualified Paseo-only role-host claim deferred on docs/features.md (DPD-EG5TYT), so unedited confirmation is replaced with a deferral-only write."
+    }
+  ],
   "document": "README.md",
   "id": "DPD-CZBR1Q",
   "origin": {
@@ -17,7 +31,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 35,
+  "revision": 36,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -87,14 +101,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-13T18:03:25+01:00",
+    "at": "2026-12-14T02:48:03+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L5",
+    "leaf": "261112-BUG-L93",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121315-0002-4000-8000-261210000001",
-    "task": "261210-GCP"
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
   }
 }

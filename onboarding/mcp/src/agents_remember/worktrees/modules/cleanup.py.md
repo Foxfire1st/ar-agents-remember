@@ -204,9 +204,7 @@ No external Domain Documentation source is configured for this memory repo.
 
 - The bridge releases only an exact selected series and reports durable release failure. [3]
 
-
 - Defines the `WorktreeArgs` dataclass that types the `cleanup_result` input. [4]
-
 
 - **Retained historical source account — superseded by the current contract:** `cleanup_result` hard-guards on `carryover_done` (imported from here) and reuses `status_payload`. [5]
 - **Retained historical source account — superseded by the current contract:** Series reports-tree preservation is decided by the legacy child-enclosure guard imported from terminal validation. [6]
@@ -219,21 +217,13 @@ No external Domain Documentation source is configured for this memory repo.
 
 - `_remote_git` runs both remote-talking calls with `run_git` plus `GIT_REMOTE_TIMEOUT_SECONDS`, passed as `GitRunnerOptions(timeout=...)`. [11]
 
-
 - `CleanupStatus`, `ContractCells` and `amend_contract` — the vocabulary the `completed` stamp belongs to and the typed write it takes. [12]
-
 
 > Retained earlier citation wording: - `CleanupStatus`, `ContractCells` and `amend_contract` — the vocabulary the `completed` stamp belongs to and the typed write it takes. [17]
 
-
 - The bundle the cleanup outputs are validated through, and the builder that refuses a blockage with no reason. [13]
 
-
-
-
 - Leftover <group>/provider-runtime directories are removed directly during cleanup, and an unremovable provider-runtime directory blocks cleanup with its own permission-denied reason. [14]
-
-
 
 - Worktree tests cover cleanup preconditions and completed cleanup state. [15]
 
@@ -241,12 +231,9 @@ No external Domain Documentation source is configured for this memory repo.
 
 This file owns no ambient cross-repository authority. Any external-memory repository it reaches remains explicitly contract-addressed.
 
-
 > Retained earlier citation wording: - **Retained historical source account — superseded by the current contract:** A cleanup repeated after its terminal archive was written carries no rejudged record: the archive-ready branch binds `kept_line = None` and invents no `landedTips`.
 
-
 - **Retained historical source account — superseded by the current contract:** The dry-run repeat of an archive-ready cleanup finishes with no invented `landedTips`. [23]
-
 
 - **Retained historical source account — superseded by the current contract:** The real-run and branch-gone repeats complete the contract and the terminal authority re-reads `cleanup-completed`. [24]
 
@@ -296,24 +283,16 @@ Rule 5 terminal cases: branch retirement primitives moved whole into `terminal_b
 
 `cleanup_result` is now a thin wrapper that returns `with_outside_scratch_reconcile(_cleanup_result(args), dry_run=args.dry_run)`, so every run also sweeps the product parent and carries `outsideScratchReconcile` on the payload when the sweep removed or reported a root. `terminal_group.py` includes `outside_scratch.removal_entry_for(contract, dry_run=dry_run)` under the `outside_scratch` key on both leaf and series paths, removing the recorded root and reporting `would_remove` on preview. `_already_completed_cleanup` takes `dry_run` and delegates residue reclamation to `retry_terminal_group`; any remaining blocker (task folder, live seat, checkout, or outside scratch root) returns return code 2 with state `blocked`, summary "Cleanup is already recorded but its task resources could not be removed.", `directories`, `blockers`, and optional `agentArchive` or `outsideScratch`. After the completed contract is published and read back, `_publish_cleanup` calls `write_completion_record(contract, updated, operation="worktree_cleanup")`, the completion evidence a successor's sweep reads in place of the contract the group takes away.
 
-
 - `CleanupStatus`, `ContractCells` and `amend_contract` — the vocabulary the `completed` stamp belongs to and the typed write it takes. [17]
-
-
-
 
 - **Retained historical source account — superseded by the current contract:** Successful cleanup and exact terminal replay pass through the terminal activation-release bridge. [2]
 
-
-
 - **Retained historical source account — superseded by the current contract:** A cleanup repeated after its terminal archive was written carries no rejudged record: the archive-ready branch binds `kept_line = None` and invents no `landedTips`. [22]
-
 
 - Cleanup preserves its check order and no-remains handling. Dry and real calls both return blocked/coded answers for terminal blockers. Incomplete integration returns integration-incomplete with worktree_record_landing guidance for a series and worktree_integrate guidance for a leaf; a recognized missing carryover returns carryover-required. Cleanup gains no force override from shared blocker wording. The archive-ready kept_line=None/no-rejudgment/no-invented-landedTips policy is now owned by _cleanup_terminal_branch and returned to cleanup_result; its earlier failure narrative is historical. Unrecognized exceptions remain named failures. [25]
 
 - **Retained historical source account — superseded by the current contract:** Terminal mutation capability binds every removable worktree and local/remote branch to the validated contract before cleanup delegates to the lowest writers.  Anchor: `_terminal_mutation_authority` [7]
 
 - `delete_branch_force` and `remove_registered_worktree(force=...)` are reused by abandon. [9]
-
 
 - Cleanup keeps leaf call lines through `terminal_group.py` before removing the task folder and carries the keep outcome on `directories.logs`. [27]

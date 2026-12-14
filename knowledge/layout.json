@@ -382,6 +382,9 @@
     "file:mcp/src/agents_remember/application/knowledge_gate/predicates.py": [
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json"
     ],
+    "file:mcp/src/agents_remember/application/knowledge_integrity_answer.py": [
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json"
+    ],
     "file:mcp/src/agents_remember/application/knowledge_reader/marks.py": [
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
       "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
@@ -566,8 +569,11 @@
       "knowledge/dependents/DPD-W34WCW-docs-reference-execution-topology-md.json"
     ],
     "file:mcp/src/agents_remember/application/task_docs/task_master_retirement.py": [
+      "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json",
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
       "knowledge/dependents/DPD-W34WCW-docs-reference-execution-topology-md.json",
-      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json",
+      "knowledge/dependents/DPD-XAARS1-docs-workflows-md.json"
     ],
     "file:mcp/src/agents_remember/application/task_docs/task_review_step_up.py": [
       "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json"
@@ -1492,6 +1498,11 @@
     "file:mcp/src/agents_remember/memory_quality/knowledge_validator/rules_decisions.py": [
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json"
     ],
+    "file:mcp/src/agents_remember/memory_quality/knowledge_validator/rules_history.py": [
+      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json"
+    ],
     "file:mcp/src/agents_remember/memory_quality/knowledge_validator/rules_link_targets.py": [
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json"
     ],
@@ -2012,6 +2023,22 @@
     "file:mcp/src/agents_remember/worktrees/integration/integration_resolution_handoff.py": [
       "knowledge/dependents/DPD-XAARS1-docs-workflows-md.json"
     ],
+    "file:mcp/src/agents_remember/worktrees/integration/landing_debt/format.py": [
+      "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json",
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json",
+      "knowledge/dependents/DPD-XAARS1-docs-workflows-md.json"
+    ],
+    "file:mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py": [
+      "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json",
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json",
+      "knowledge/dependents/DPD-XAARS1-docs-workflows-md.json"
+    ],
+    "file:mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py": [
+      "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json",
+      "knowledge/dependents/DPD-XAARS1-docs-workflows-md.json"
+    ],
     "file:mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_enclosure_terminal.py": [
       "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
       "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json",
@@ -2069,6 +2096,9 @@
       "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json",
       "knowledge/dependents/DPD-EG5TYT-docs-features-md.json",
       "knowledge/dependents/DPD-XAARS1-docs-workflows-md.json"
+    ],
+    "file:mcp/src/agents_remember/worktrees/modules/integration_gate.py": [
+      "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json"
     ],
     "file:mcp/src/agents_remember/worktrees/modules/landing.py": [
       "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
@@ -2176,6 +2206,9 @@
     "file:mcp/src/agents_remember/worktrees/series_merge_admission.py": [
       "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json"
     ],
+    "file:mcp/src/agents_remember/worktrees/services.py": [
+      "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json"
+    ],
     "file:mcp/src/agents_remember/worktrees/sync_source_strategy.py": [
       "knowledge/dependents/DPD-XAARS1-docs-workflows-md.json"
     ],
@@ -2191,6 +2224,9 @@
     ],
     "file:mcp/src/agents_remember/worktrees/task_resolver.py": [
       "knowledge/dependents/DPD-86HJGF-docs-architecture-md.json"
+    ],
+    "file:mcp/src/agents_remember/worktrees/task_retirement.py": [
+      "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json"
     ],
     "file:mcp/src/agents_remember/worktrees/worktree_contract.py": [
       "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",

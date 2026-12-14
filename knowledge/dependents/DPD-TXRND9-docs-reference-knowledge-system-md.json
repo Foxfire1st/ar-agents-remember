@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "eda7dca6150baa3b2b8a26f17c455b666112e667",
-    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
+    "codeTree": "c8d20284117afa9a45b9da96340fae33210407d1",
+    "commit": "f4d22db3baa4b2016037bde56b4f79531ef6e8ea",
     "role": "curator",
-    "statement": "Verified docs/reference/knowledge-system.md at candidate tree eda7dca6150b: lines 136-140 now include WKN-/DPD- record row subjects and dependent deferral dispositions (deferred, re_deferred, deferral_lifted) and lines 254-260 include the 15th worklist item kind consolidation_target, resolving DFR-QMTK4Y.",
-    "task": "261210-GCP-L7",
+    "statement": "Confirmed docs/reference/knowledge-system.md at synced code tree c8d20284117a: combines 261210-GCP-L7 WKN-/DPD-/deferral/consolidation_target updates (resolving DFR-QMTK4Y) with 261112-BUG-L93 R93-crossing-closed, inheritedOpenHistory, rule-grouped refusal, and post-landing debt sections (lines 320-366).",
+    "task": "261112-BUG-L93",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 30,
+  "revision": 31,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
     },
     {
-      "blob": "a66a0efb754a042a105cbe00911b5f50228c6e09",
+      "blob": "a9c8feabf9afdfa2d5f409a812aee3236f1cf8b4",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
     },
@@ -112,7 +112,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
     },
     {
-      "blob": "cdb62f2fa2af3cd915c48d34108d0a57b6d1bb98",
+      "blob": "af50b84c3bb022f65ab1395c0a83873939794448",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
     },
@@ -262,7 +262,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
     },
     {
-      "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
+      "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
     },
@@ -464,17 +464,42 @@
       "blob": "1ef48e5ed015b83bc141cfabb06cc251bedccfdd",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_worklist/consolidation.py"
+    },
+    {
+      "blob": "d5ff95165ff9cbbddb100cfe4115ff178e96be29",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_history.py"
+    },
+    {
+      "blob": "8191d522e1a5b8613b8a582d224d5d045b3f57e5",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/knowledge_integrity_answer.py"
+    },
+    {
+      "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+    },
+    {
+      "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/format.py"
+    },
+    {
+      "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/task_docs/task_master_retirement.py"
     }
   ],
   "writer": {
-    "at": "2026-12-14T00:06:54+01:00",
+    "at": "2026-12-14T02:02:00+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L7",
+    "leaf": "261112-BUG-L93",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121322-0003-4000-8000-261210000007",
-    "task": "261210-GCP"
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
   }
 }

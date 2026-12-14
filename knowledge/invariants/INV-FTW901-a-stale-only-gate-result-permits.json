@@ -5,13 +5,14 @@
     ],
     "justification": "The real public dry/apply regression case catches an invalid master chain being mistaken for permitted stale-entry debt."
   },
-  "applicability": "External converted master recording when the ordinary gate returns a complete stale-only result.",
+  "applicability": "External converted master worktree_record_landing when the typed landing gate returns a debt-only verdict.",
   "conditions": [
-    "The gate result may proceed to independent landed_chain_refusal; it cannot bypass that proof.",
-    "A chain refusal takes precedence over stale-only debt, in dry run and apply."
+    "Validator failures (LandingGateOutcome.hard_refusal) remain an independent hard veto that never classifies as post-landing debt.",
+    "Both code and external-memory target reachability checks and independent landed_chain_refusal must pass before post-landing debt is accepted.",
+    "A validator, reachability, or chain refusal takes precedence over stale-entry or stale-document debt in both dry run and apply."
   ],
   "exclusions": [
-    "No mixed-finding waiver or converted-leaf exception is introduced."
+    "No mixed-finding waiver, unverifiable-debt waiver, pre-merge integrate exception, or converted-leaf exception is introduced."
   ],
   "id": "INV-FTW901",
   "origin": {
@@ -25,27 +26,20 @@
     "leaf": "261112-BUG-L3",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "A stale-only gate result permits recording landing debt only after the independent landed-chain check passes.",
+  "statement": "A debt-only LandingGateVerdict (stale entries and/or verifiable master-end stale documents) permits recording final master landing debt only after the independent validator hard veto, both code and external-memory target reachability checks, and the independent landed-chain check pass.",
   "supersedes": [],
+  "title": "Post-merge landing debt requires validator, dual reachability, and chain proof",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L3",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-14T02:20:19+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L93",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
   }
 }

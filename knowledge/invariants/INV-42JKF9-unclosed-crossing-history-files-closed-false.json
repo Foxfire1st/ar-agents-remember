@@ -1,0 +1,50 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized across rules_history.py, context_builder.py, trees.py, and validator.py, guarded by unit and Git route integration proofs, required for FAM-NQQP2T's landing-pair guarantee, and prevents unmanaged open crossing files from landing silently on Day 0."
+  },
+  "applicability": "Every converted memory tree validated at commit, sync fast-forward, sync merge, closeout, direct landing, checkpoint landing, or no-base integrity checks.",
+  "conditions": [
+    "Registered validator rule R93-crossing-closed (writer_reports=True, merge_reports=False) refuses any knowledge/history/*.json crossing file with closed: false.",
+    "An already-present open crossing file is exempt only when byte-identical to bases[0] (the authoritative pre-publication target base), never bases[1:].",
+    "Inside a parked .sync/memory resolution worktree, only the single active journal-owned crossing path named by SyncOperationRecord.memory.crossingHistoryOwner (in memory-resolution-required phase) is exempt, and commit-backed trees never receive this exemption.",
+    "A closed crossing history file (closed: true) with rows: [] and valid sharedRevisions remains structurally valid."
+  ],
+  "exclusions": [
+    "Standalone conversion runs (conversion=True) skip R93-crossing-closed.",
+    "Unrelated open crossing files inside a parked .sync/memory worktree remain refused."
+  ],
+  "id": "INV-42JKF9",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/pytest -n0 -m '' -q mcp/tests/test_landing_debt_and_crossing_unit.py mcp/tests/test_master_landing_retirement_r93_integration.py mcp/tests/test_master_landing_r93_repairs_integration.py (Freeze R3 clean copy)"
+      ],
+      "path": "curator-write-261112-BUG-L93"
+    },
+    "handoffEntry": "BUG-R93@v3 R1",
+    "leaf": "261112-BUG-L93",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Unclosed crossing history files (closed: false) are refused on Day 0 by validator rule R93-crossing-closed across every commit and validation route, exempting only byte-identical target-base (bases[0]) files and the single active journal-owned crossing file inside a parked .sync/memory worktree.",
+  "supersedes": [],
+  "title": "Unclosed crossing history files are refused on Day 0 across every route",
+  "writer": {
+    "at": "2026-12-14T02:48:03+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L93",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
+  }
+}

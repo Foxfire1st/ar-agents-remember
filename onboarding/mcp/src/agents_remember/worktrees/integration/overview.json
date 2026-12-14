@@ -272,12 +272,12 @@
       ]
     },
     "17": {
-      "note": "Public integration evaluates handover and converted knowledge before ancestry preview/apply.\n\nAnchor: `_handover_or_apply_integration`",
+      "note": "Public integration evaluates handover and converted knowledge before ancestry preview/apply.",
       "targets": [
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:6f6f6d597843fd099835010dd62809fb039dfd7b4309f06d275143700dfe076d",
+            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
+            "content": "sha256:f5edb307e390fe5bd85ccb54cbe8968eed804c2d5d4c98872579dcb438e49a78",
             "locator": {
               "kind": "file"
             },
@@ -513,7 +513,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
+            "blob": "371d414024d0a171ede1993ca7f87f96d9a16e7f",
             "content": "sha256:3d0849c889d58c090cf88c69dbc773bfb7dc65d726aa07f911e4a98f74201fe2",
             "locator": {
               "end": 373,
@@ -556,7 +556,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:1f775cd7d27d6b71943203bee865b1a0c0ae96164412b093ae0fe1604703fbfa",
             "locator": {
               "kind": "symbol",
@@ -678,12 +678,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
-            "content": "sha256:ab53844328620871d7158937a5bdfc2830bccb901f7f81fe1a3fbca62d45d276",
+            "blob": "371d414024d0a171ede1993ca7f87f96d9a16e7f",
+            "content": "sha256:53151a56bd7e9c8c0abcbaf8cf60b1d5bd617c7a07d18a842f3ffa9b513d5a57",
             "locator": {
-              "end": 497,
+              "end": 522,
               "kind": "line_range",
-              "start": 460
+              "start": 453
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },
@@ -691,10 +691,10 @@
         },
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:6f6f6d597843fd099835010dd62809fb039dfd7b4309f06d275143700dfe076d",
+            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
+            "content": "sha256:f5edb307e390fe5bd85ccb54cbe8968eed804c2d5d4c98872579dcb438e49a78",
             "locator": {
-              "end": 1115,
+              "end": 1134,
               "kind": "line_range",
               "start": 1
             },

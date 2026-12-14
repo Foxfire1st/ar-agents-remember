@@ -24,7 +24,7 @@ Optional explainer_root scopes task-owned environment retirement. None means lea
 
 Since MIK-R09, `KnowledgeValidationPort.leaf_refusal(...)` judges a commit that publishes a leaf (closeout, direct landing, a leaf's recorded landing): the leaf's own history file is re-anchor-checked whatever its `closed` flag (review R1 F1), unless it is closed in a base or in a frozen commit; `memory_commit_refusal` chooses it when `leaf_publication` is set. Since L37 it takes a `LeafPublication(candidate_tree, bases, frozen=())` in place of the tree and the bases. `frozen` are the commits the candidate sits on when they are not bases: a history file closed there was closed by an earlier closeout of the same leaf that was not integrated, and stays frozen (decision record DEC-0AEQ28). `LandingGateRequest.frozen` carries the same commits for a recorded landing; the caller names them only for the memory commit the leaf's contract records as its completed closeout.
 
-**`KnowledgeGatePort`.** Composition binds the exact-tree gate. `leaf_refusal` takes `persist_worklist=True`; landing refusal callers set it false. `direct_verdict` and `direct_source` take optional `leaf_id`, so named ownership survives the port rather than being inferred independently. `LandingGateRequest` carries memory bases, paired code and code base, optional leaf owner, frozen commits and optional `series_contract`. Since MIK-R124 it also carries `master_end` — true only for the landing that finishes a master, so that landing refuses the documents its own tasks made stale and examines every document, while a checkpoint reports and refuses nothing — and `document_base`, the contract's original code/memory pair, kept apart from the validator's comparison bases so cumulative document debt is measured from where the master began. The series contract identifies the owner population for every newly closed history file. Recorded leaf landing requires the named memory base; recorded master landing uses its series code base for net staleness. A recorded closeout's parent-frozen files remain frozen when the judged commit descends from that closeout; a hand-closed unrelated commit freezes nothing.
+**`KnowledgeGatePort`.** Composition binds the exact-tree gate. `leaf_refusal` takes `persist_worklist=True`; landing refusal callers set it false. `direct_verdict` and `direct_source` take optional `leaf_id`, so named ownership survives the port rather than being inferred independently. `landing_verdict(request)` returns a typed `LandingGateVerdict` (`findings: tuple[LandingGateFinding, ...]`, `stale_entries: tuple[StaleEntryDebt, ...]`, `stale_documents: StaleDocumentsDebt | None`, `inherited_open_history: tuple[str, ...]`) whose `has_non_debt_findings` and `is_debt_only` properties classify findings strictly against `POST_LANDING_DEBT_CODES = frozenset({STALE_AT_LANDING_CODE, DEPENDENTS_STALE_CODE})` (with `UNVERIFIABLE_AT_LANDING_CODE` and every other code kept outside debt). `LandingGateRequest` carries memory bases, paired code and code base, optional leaf owner, frozen commits and optional `series_contract`. Since MIK-R124 it also carries `master_end` — true only for the landing that finishes a master, so pre-merge final landing refuses the documents its own tasks made stale and post-merge final `worktree_record_landing` stages verifiable stale documents as debt while still refusing uncomputable/unverifiable reads, whereas a checkpoint reports and refuses nothing — and `document_base`, the contract's standing code/memory pair, kept apart from the validator's comparison bases so cumulative document debt is measured from the standing base. The series contract identifies the owner population for every newly closed history file. Recorded leaf landing requires the named memory base; recorded master landing uses its series code base for net staleness. A recorded closeout's parent-frozen files remain frozen when the judged commit descends from that closeout; a hand-closed unrelated commit freezes nothing.
 
 The worktree layer reaches it through `worktrees/knowledge_gate.py`. `CandidateTrees` holds the exact code and memory trees and the optional judged memory commit. The marker probe and recorded-base checks decide the applicability and ancestry inputs.
 
@@ -91,9 +91,7 @@ The protocols establish the downward dependency boundary and the application sup
 - Registry population and task/memory observations have distinct service ports. [7]
 The removed certification continuation is not a current service capability; surviving gate and validation ports retain their own owners and refusal boundaries.
 
-
 - WorktreeServices carries optional validation, crossing, worklist, review cleanup, gate, archival and file-brief capabilities beside its required memory-quality and citation ports. [9]
-
 
 - Bind the composition-provided services for this process. [10]
 
@@ -101,9 +99,7 @@ The removed certification continuation is not a current service capability; surv
 
 - The bound service lookup returns the current bundle or builds and retains it from the supplied callback. Without either, it raises the unbound-services error. [12]
 
-
 - The default bundle binds memory and citation services, rail definitions, validator and base converter, crossing, worklist, gate, review cleanup, optional archive and file briefs. [13]
-
 
 - The route helper refuses a converted commit when the port is unbound. [14]
 
@@ -131,10 +127,6 @@ The prepared-memory certification service and continuation were removed. Retaine
 - `worktree_services` owns the corresponding behavior described above. [21]
 
 The default application composition installs no `PreparedCloseoutContinuation` or `PreparedMemoryCertificationAdapter`. Its remaining mandatory gate/validation ports keep their own missing-port refusals; binding is not execution or certification evidence.
-
-
-
-
 
 - The worktree refresh port supplies the selected memory root and exact code pair to the composed brief service. [27]
 

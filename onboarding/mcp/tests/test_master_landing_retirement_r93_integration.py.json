@@ -1,0 +1,211 @@
+{
+  "path": "mcp/tests/test_master_landing_retirement_r93_integration.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+        "content": "sha256:72defa6db183337cc01ce481173d915691176e7a67bfa8d6e9c139ff5081b08e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r4_post_merge_mixed_debt_and_pre_pr_attestation"
+        }
+      },
+      "facet": "Proves dual reachability, mixed STALE_AT_LANDING + DEPENDENTS_STALE debt staging, and canonical pre-PR attestation pass vs bypassed classification.",
+      "id": "PRF-10HFD9",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+        "content": "sha256:265615a3a5e3bca0a4c44f6cbfa51c5918a3cc0fb76a4a6eebea6dea59528480",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r4_final_master_unrecorded_landing_policy"
+        }
+      },
+      "facet": "Proves final completed unrecorded masters refuse worktree_sync, worktree_start, and both series and leaf worktree_integrate with landing-unrecorded while preserving imported base and single-leg merges.",
+      "id": "PRF-5R7MQ8",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R4b-unrecorded-landing-policy",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+        "content": "sha256:8c40837656d9e2339af98813e9244c2b2eb85f3e108cb66d88ae529628ff4871",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r3_non_silent_rule_grouped_refusal_and_log_round_trip"
+        }
+      },
+      "facet": "Proves 31+1+1 refusal delivery keeps all rule totals inline and persists all 33 complete structured findings in the durable tool log.",
+      "id": "PRF-DDYVVG",
+      "invariant": "INV-WJWSZ9",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R3",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+        "content": "sha256:0cae6018c754b1b0a716c504a32a9f06460930eecd838d962814d0155e2fc47c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r4_post_merge_crash_recovery_on_both_sides_of_landing_record"
+        }
+      },
+      "facet": "Proves crash recovery on both sides of record_landed_integration reconciles staged post-landing-debt.json consistently.",
+      "id": "PRF-KEMW6Z",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+        "content": "sha256:d7e6db284ce37f2ef68763775a1f3dd40d7c284b308c595cf4c0ab8be6729ce6",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r1_routes_fast_forward_parked_sync_and_no_base_kic"
+        }
+      },
+      "facet": "Proves fast-forward sync refusal, parked .sync/memory journal-owned KIC exemption vs unrelated open refusal, and no-base KIC Day-0 refusal over real Git repos.",
+      "id": "PRF-P5JRGZ",
+      "invariant": "INV-42JKF9",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R1",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+        "content": "sha256:49dbae3b96c6c539271d85b834a47e8f70458abb1ca6f227c72f081dcb9a3a3b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r2_base_unchanged_foreign_open_history_excluded_and_surfaced"
+        }
+      },
+      "facet": "Proves untouched foreign open history byte-identical to bases[0] is excluded from rule-5 refusal and surfaced in inheritedOpenHistory while modified open history refuses.",
+      "id": "PRF-R44JE9",
+      "invariant": "INV-3FA4VG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-3FA4VG",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+        "content": "sha256:46a535d19adabe611a34ec597181cf6c3f420c7e76afbedcc865b5e7736b0283",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r4_retire_master_carries_post_landing_debt_standalone_and_sprint"
+        }
+      },
+      "facet": "Proves standalone and sprint retire_master carry postLandingDebt through survey, proof, answers, and retry while omitting it when absent.",
+      "id": "PRF-RDS4HY",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+        "content": "sha256:da046e12f1d9762efad188ef18c861966222e1a594be3e54b0c1a0c50250c483",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r4_leaf_record_landing_still_hard_refuses_stale_entries"
+        }
+      },
+      "facet": "Proves converted-leaf worktree_record_landing continues to hard-refuse stale entries without entering the master post-landing debt path.",
+      "id": "PRF-RM2A19",
+      "invariant": "INV-FTW901",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-FTW901",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+        "content": "sha256:0bf2bb6d8aee24109ab9a897e8eb1392ac75083485ddb05c4f3159f6997b8c20",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r4_standing_master_partial_releases_and_checkpoint_ack"
+        }
+      },
+      "facet": "Proves standing masters allow worktree_sync and repeatable checkpoint=True acknowledgements across consecutive partial releases without marking the master completed.",
+      "id": "PRF-X0TWR5",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R4b-unrecorded-landing-policy",
+        "leaf": "261112-BUG-L93"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The module covers end-to-end Git integration proofs for crossing routes, `inheritedOpenHistory`, post-merge mixed debt and crash recovery, `retire_master` `postLandingDebt` carryover, rule-grouped log round-trips, final-vs-standing master unrecorded-landing policy, and leaf hard-refusal preservation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+            "content": "sha256:d7e6db284ce37f2ef68763775a1f3dd40d7c284b308c595cf4c0ab8be6729ce6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r1_routes_fast_forward_parked_sync_and_no_base_kic"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+            "content": "sha256:0cae6018c754b1b0a716c504a32a9f06460930eecd838d962814d0155e2fc47c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r4_post_merge_crash_recovery_on_both_sides_of_landing_record"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+            "content": "sha256:46a535d19adabe611a34ec597181cf6c3f420c7e76afbedcc865b5e7736b0283",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r4_retire_master_carries_post_landing_debt_standalone_and_sprint"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+            "content": "sha256:265615a3a5e3bca0a4c44f6cbfa51c5918a3cc0fb76a4a6eebea6dea59528480",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r4_final_master_unrecorded_landing_policy"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

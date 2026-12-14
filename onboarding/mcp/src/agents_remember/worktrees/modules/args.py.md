@@ -32,7 +32,6 @@ instance via `replace`. This tolerates argparse subparsers that only populate th
 arguments they declare and tests that construct partial namespaces, so any field
 the namespace omits keeps its dataclass default rather than raising.
 
-
 `stale_base_choice: str | None = None`: the stale-base preflight
 recovery selector for worktree start — `fast-forward` (ff stale local source
 branches, then proceed) or `proceed-stale` (explicit override); `None` means
@@ -61,6 +60,8 @@ threads through to `_build_start_contract`, which stamps it into the contract's
 `gate_policy: GatePolicy = DEFAULT_GATE_POLICY` is the parsed
 server-side gate delegation policy threaded from MCP config into worktree
 closeout. Existing CLI/tests that omit it keep the all-human default.
+
+`checkpoint: bool = False` selects nonterminal standing-master partial-landing acknowledgement on `worktree_record_landing` without marking the ongoing master `completed`.
 ### Conventions
 
 Accepted input, exact Git facts, and typed owner results stay distinct from disposable projections.
@@ -88,9 +89,7 @@ The following current source boundaries establish the ledger-retirement behavior
 
 - Public sync choice and resolution-action vocabularies are owned once by the worktree model. [14]
 
-
 - Worktree CLI builds argparse namespaces that this DTO adapts via `from_namespace`. [16]
-
 
 - Gate delegation policy model (kernel-owned since L9). [17]
 
@@ -120,7 +119,6 @@ The current source seams include `WorktreeArgs`, `report_operation_progress`. Th
 - Direct-landing arguments carry the optional journal callback. Ordinary operation arguments describe the synchronous tool call. [12]
 
 ## Current Landed Composition
-
 
 - `report_operation_progress` transitions the current tool call's named phase as well as the plane-owned callback. [18]
 

@@ -173,8 +173,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cccd81fa3fd4617162592eed504a9eafc91a3503",
-            "content": "sha256:42b9f1f622b674871030148b042028464ecf0ea485ff31b17c261ed469ef167d",
+            "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
+            "content": "sha256:61e51e2c462e1a26634aa3080b3b77f685a6a326c6e2981a48bce554a8788c3d",
             "locator": {
               "kind": "symbol",
               "name": "integration_gate_block"
@@ -185,8 +185,8 @@
         },
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:ac0b39ce3721759dd94efed02968b3c39744d3de1aca760a22df4ef0f6aaeb73",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
             "locator": {
               "kind": "symbol",
               "name": "_landing_request"
@@ -198,7 +198,7 @@
       ]
     },
     "106": {
-      "note": "`finalize._readiness` routes PR-landed standalone masters through `standalone_master_status` and `pr_landed_standalone_blockers`, and `record_landing_result` refuses abandoned contracts with `contract-abandoned` before the `already-recorded` short-circuit.\n\nAnchor: `_readiness`; `record_landing_result`",
+      "note": "`finalize._readiness` routes PR-landed standalone masters through `standalone_master_status` and `pr_landed_standalone_blockers`, and `record_landing_result` refuses abandoned contracts with `contract-abandoned` before the `already-recorded` short-circuit.",
       "targets": [
         {
           "anchor": {
@@ -213,8 +213,8 @@
         },
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:048290356b8761cb0e03a382bda2ad54d0663c0fe6a0657e13187a21ed04ef03",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:4613d696902845cb75e0562a24c6a10062e30d74b846d3813199f3c30bca2ec6",
             "locator": {
               "kind": "file"
             },
@@ -470,8 +470,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:fa77810c4763bdad630925b17db42d1962c9f5e839a09b5a25fe043d41511f2b",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
             "locator": {
               "kind": "symbol",
               "name": "_knowledge_gate_refusal"
@@ -581,12 +581,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
+            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
             "content": "sha256:c37e22cd9045bf316672d3f14d7db587ddb38016375cc167cbb8505504c2f669",
             "locator": {
-              "end": 643,
+              "end": 646,
               "kind": "line_range",
-              "start": 643
+              "start": 646
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },
@@ -594,7 +594,7 @@
         },
         {
           "anchor": {
-            "blob": "16d8b616821e1aa040d5330711c395d9b81db861",
+            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
             "content": "sha256:6b07e133e66d9ec197e2e3653376660ad025d9a1d1bfeaf57ce417de960562d5",
             "locator": {
               "end": 41,
@@ -629,7 +629,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a6b918f958924fab74a58bd5c2ba8f119c3d9ff4",
+            "blob": "d2208d73d4062c2583751dbacc5882f558fbab77",
             "content": "sha256:04d86805fe7f02d3596ffcbcad248910dc1ddcfb56a5a965023c98a8413cc9e2",
             "locator": {
               "end": 332,
@@ -642,7 +642,7 @@
         },
         {
           "anchor": {
-            "blob": "a6b918f958924fab74a58bd5c2ba8f119c3d9ff4",
+            "blob": "d2208d73d4062c2583751dbacc5882f558fbab77",
             "content": "sha256:6ec06a7803b29cd2a5ce32ccef80a6b0cfefd4478eb4d47b67604f7075e795a4",
             "locator": {
               "end": 47,
@@ -734,8 +734,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:6f6f6d597843fd099835010dd62809fb039dfd7b4309f06d275143700dfe076d",
+            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
+            "content": "sha256:f5edb307e390fe5bd85ccb54cbe8968eed804c2d5d4c98872579dcb438e49a78",
             "locator": {
               "kind": "file"
             },
@@ -1297,12 +1297,12 @@
       ]
     },
     "52": {
-      "note": "`_leaf_landing_lock` rejudges a converted landed or landing-line memory pair and falls back to `leaf_cutover_refusal` only when neither side is converted.\n\nAnchor: `_leaf_landing_lock`",
+      "note": "`_leaf_landing_lock` rejudges a converted landed or landing-line memory pair and falls back to `leaf_cutover_refusal` only when neither side is converted.",
       "targets": [
         {
           "anchor": {
-            "blob": "cccd81fa3fd4617162592eed504a9eafc91a3503",
-            "content": "sha256:468a4db1b3107bd44495a096322a9ec06f9535efaba3488bcf3694f129de351c",
+            "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
+            "content": "sha256:f42bf7ef77754e40b6c80c938fa5d6a95041447fc4ffa51bdb598ebe43a50233",
             "locator": {
               "kind": "file"
             },
@@ -1317,8 +1317,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:fa77810c4763bdad630925b17db42d1962c9f5e839a09b5a25fe043d41511f2b",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
             "locator": {
               "kind": "symbol",
               "name": "_knowledge_gate_refusal"
@@ -1654,12 +1654,12 @@
       ]
     },
     "69": {
-      "note": "Integration/checkpoint apply shares handover and knowledge admission before ancestry proof and preview/apply split.\n\nAnchor: `_handover_or_apply_integration`",
+      "note": "Integration/checkpoint apply shares handover and knowledge admission before ancestry proof and preview/apply split.",
       "targets": [
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:6f6f6d597843fd099835010dd62809fb039dfd7b4309f06d275143700dfe076d",
+            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
+            "content": "sha256:f5edb307e390fe5bd85ccb54cbe8968eed804c2d5d4c98872579dcb438e49a78",
             "locator": {
               "kind": "file"
             },
@@ -1691,8 +1691,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:6f6f6d597843fd099835010dd62809fb039dfd7b4309f06d275143700dfe076d",
+            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
+            "content": "sha256:f5edb307e390fe5bd85ccb54cbe8968eed804c2d5d4c98872579dcb438e49a78",
             "locator": {
               "kind": "file"
             },
@@ -1703,12 +1703,12 @@
       ]
     },
     "71": {
-      "note": "Protected publication rereads contract/source identity, delegates exact pair ref movement, and runs advisory `briefs/` refresh.\n\nAnchor: `_publish_integration_edge`",
+      "note": "Protected publication rereads contract/source identity, delegates exact pair ref movement, and runs advisory `briefs/` refresh.",
       "targets": [
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:6f6f6d597843fd099835010dd62809fb039dfd7b4309f06d275143700dfe076d",
+            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
+            "content": "sha256:f5edb307e390fe5bd85ccb54cbe8968eed804c2d5d4c98872579dcb438e49a78",
             "locator": {
               "kind": "file"
             },
@@ -1723,8 +1723,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:fa77810c4763bdad630925b17db42d1962c9f5e839a09b5a25fe043d41511f2b",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
             "locator": {
               "kind": "symbol",
               "name": "_knowledge_gate_refusal"
@@ -1735,8 +1735,8 @@
         },
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:ac0b39ce3721759dd94efed02968b3c39744d3de1aca760a22df4ef0f6aaeb73",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
             "locator": {
               "kind": "symbol",
               "name": "_landing_request"
@@ -2149,7 +2149,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3bb5d924395576bd1c20255c99968d9bcd7f885d",
+            "blob": "898eb15cb3a967cad202e8c0ee27d58aa6e245d9",
             "content": "sha256:295af77a79ed7e289b35fc237245cb18d60a6292d73281a552b45bf7434d458c",
             "locator": {
               "kind": "symbol",
@@ -2161,7 +2161,7 @@
         },
         {
           "anchor": {
-            "blob": "3bb5d924395576bd1c20255c99968d9bcd7f885d",
+            "blob": "898eb15cb3a967cad202e8c0ee27d58aa6e245d9",
             "content": "sha256:8a6c7608e9e87c98b5ac0e93c4e5be5596fc6d3dd5c132964926ce89e02c0ae2",
             "locator": {
               "kind": "symbol",
@@ -2173,7 +2173,7 @@
         },
         {
           "anchor": {
-            "blob": "3bb5d924395576bd1c20255c99968d9bcd7f885d",
+            "blob": "898eb15cb3a967cad202e8c0ee27d58aa6e245d9",
             "content": "sha256:9ba4e862fe0f5132658fdeb769f1c9e98939478fd2e2143fd854a320668552de",
             "locator": {
               "kind": "symbol",
@@ -2185,7 +2185,7 @@
         },
         {
           "anchor": {
-            "blob": "3bb5d924395576bd1c20255c99968d9bcd7f885d",
+            "blob": "898eb15cb3a967cad202e8c0ee27d58aa6e245d9",
             "content": "sha256:57380391a2464786fd255bb6f564c24f4af215513cb146389724293577264c50",
             "locator": {
               "kind": "symbol",

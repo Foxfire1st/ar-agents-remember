@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
+        "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
         "content": "sha256:8b942d37948d9ea6ee056b247a1ed2487ebaa8d4801c9a75ab91b8b76ff5fd5f",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
+        "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
+        "content": "sha256:8f1c2c5ab5d248b40ba93df841459084b6e5e792357d3526b942aad3e2131ac7",
+        "locator": {
+          "kind": "symbol",
+          "name": "_survey_contract"
+        }
+      },
+      "id": "RLZ-193VH7",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Reads commit-matched post-landing debt on the master's own contract, appends sidecar bytes to readiness evidence, and refuses corrupt sidecars.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
         "content": "sha256:f0645cbf5ebcd04807840b1e129ecdb6d3e5c1083a52f797a5760741e06591d1",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
+        "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
         "content": "sha256:e60c61c498338df3205d76894dd5b09a3e1005cc97e593f5cd557a2b1947fd5e",
         "locator": {
           "kind": "symbol",
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
-        "content": "sha256:8c1e9770cbb0bd51d7bb9f1e75c123ae56fc5ba570bee5e5f3f9694d6d58b040",
+        "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
+        "content": "sha256:df80c9bd63a764390fa231b4b0ef7e6f769a69895312f9fafd92ce3a6d6a28cc",
         "locator": {
           "kind": "symbol",
           "name": "require_master_retirement_ready"
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
+        "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
         "content": "sha256:e60c61c498338df3205d76894dd5b09a3e1005cc97e593f5cd557a2b1947fd5e",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
+        "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
         "content": "sha256:e60c61c498338df3205d76894dd5b09a3e1005cc97e593f5cd557a2b1947fd5e",
         "locator": {
           "kind": "symbol",
@@ -111,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
+        "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
         "content": "sha256:e60c61c498338df3205d76894dd5b09a3e1005cc97e593f5cd557a2b1947fd5e",
         "locator": {
           "kind": "symbol",
@@ -129,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
+        "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
         "content": "sha256:f0645cbf5ebcd04807840b1e129ecdb6d3e5c1083a52f797a5760741e06591d1",
         "locator": {
           "kind": "symbol",
@@ -147,7 +165,7 @@
     },
     {
       "anchor": {
-        "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
+        "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
         "content": "sha256:8b942d37948d9ea6ee056b247a1ed2487ebaa8d4801c9a75ab91b8b76ff5fd5f",
         "locator": {
           "kind": "symbol",
@@ -187,8 +205,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
-            "content": "sha256:8c1e9770cbb0bd51d7bb9f1e75c123ae56fc5ba570bee5e5f3f9694d6d58b040",
+            "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
+            "content": "sha256:df80c9bd63a764390fa231b4b0ef7e6f769a69895312f9fafd92ce3a6d6a28cc",
             "locator": {
               "kind": "symbol",
               "name": "require_master_retirement_ready"
@@ -203,12 +221,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
+            "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
             "content": "sha256:e60c61c498338df3205d76894dd5b09a3e1005cc97e593f5cd557a2b1947fd5e",
             "locator": {
-              "end": 447,
+              "end": 469,
               "kind": "line_range",
-              "start": 362
+              "start": 384
             }
           },
           "kind": "code"
@@ -220,7 +238,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
+            "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
             "content": "sha256:8eae2d5b012e85d5bdfeb6c0696ac07fad4edc7810e23514f9d8f6b8a2a67ea6",
             "locator": {
               "kind": "symbol",
@@ -236,7 +254,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
+            "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
             "content": "sha256:50bcfd9c2110013f981a0612b2505c26b77b79d56a70423f8ea1794c214f95ec",
             "locator": {
               "kind": "symbol",

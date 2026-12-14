@@ -37,7 +37,7 @@ The closeout/direct-landing registrar adds the launch-bound architect direct_exe
 | `seat_retirement.py` | Native receipt-tracked `retire_child`; sessions.py and dispatch_agent are removed. |
 | `memory.py` | `memory_quality_check`, `citation_fix`, `citation_note_revision`, `route_index_refresh`, `memory_init`, baseline status/adoption, and carryover planning/apply. |
 | `worktrees.py` | Start, enclosure adoption, attach, status, sync, and pause. |
-| `closeout.py` | Direct landing, `direct_execution_grant`, closeout preview/apply, integration, checkpoint publication, landing recording, operation control, cleanup, and abandonment. |
+| `closeout.py` | Direct landing, `direct_execution_grant`, closeout preview/apply, integration, checkpoint publication, landing recording (`worktree_record_landing` with `checkpoint: bool = False` and `checkpointed` state for standing-master partial landings), operation control, cleanup, and abandonment. |
 | `tasks.py` | Reopen, lifecycle finalization, task-document authoring, curator coherence, and closeout projection inspection/rebuild. |
 | `capsule_serving.py` | Builds the SEP-2640 `SkillsExtension` (`build_skills_extension`) carrying `skill://` resources and extension declaration before `MCPServer` construction; no tools. |
 | `role_agents.py` | `role_start` (with injected `Context`), Manager-owned `role_start_set`, `user_settings_init`, and `role_message`, in that order. |
@@ -194,25 +194,13 @@ The mounted `knowledge_read` registration describes the `writers` view as per-wr
  mcp/src/agents_remember/models/tools/public_roster.py — code file; mcp/src/agents_remember/mcp/registration/tasks.py — code file; mcp/src/agents_remember/mcp/registration/worktrees.py — code file; mcp/src/agents_remember/mcp/registration/closeout.py — code file; mcp/src/agents_remember/mcp/registration/role_agents.py — code file
  mcp/src/agents_remember/mcp/registration/role_agents.py — symbol register_role_agent_tools
 
-
 - The role-agent registrar mounts `role_start`, `role_start_set`, `user_settings_init`, and `role_message`; the callables preserve their declared argument shapes and delegate to their application payload owners. [24]
-
-
 
 - The task registrar composes closeout queue, curator coherence, task reopen and finalizer tools with task_doc registration; the shared task_doc description names write operations and alignmentSweep. [33]
 
-
-
-
 - The current composed ordinary source has 44 public names, including the mounted user_settings_init, explainer_control and citation_note_revision. Family registrars keep their existing request/response/application owners while using compact descriptions and docs/reference/mcp-tools.md for the longer account. Task write operations accept forwarded fields_file/section_body_file inputs; removed reads guide canonical file reading. Sync accepts the exact continue/cancel action and the repository-default sync source, not a knowledge_resolution input; memory content resolution remains file-authored and staged under its transaction owner. Reachable task-state refusals and role outcomes are bounded answers, not new authority from a docstring or a finished tool turn. [38]
 
-
-
-
-
 - register_role_agent_tools owns the mounted role-agent declarations and dispatches them to their existing application payload owners. [40]
-
-
 
 - One registered citation operation forwards the extended signature. [42]
 
@@ -223,13 +211,9 @@ The mounted `knowledge_read` registration describes the `writers` view as per-wr
 - Current composed PUBLIC_TOOLS declares 44 ordinary names; the 41-name predecessor membership is historical. This is source declaration only, not runtime advertisement or execution. [29]
 [2] mcp/src/agents_remember/mcp/registration/knowledge.py — lines 95-97
 
-
-
 - The integrity registrar mounts `knowledge_integrity_check` for converted-tree validation and leaf worklist reporting. [6]
 
-
 - \[6] mcp/src/agents_remember/mcp/registration/knowledge.py — symbol _register_knowledge_integrity_check [7]
-
 
 - The shared MCP adapter declares _tool_payload and forwards the whole tool result, optional projection and optional fitter into response completion. [9]
 
@@ -252,21 +236,12 @@ The mounted `knowledge_read` registration describes the `writers` view as per-wr
 - \[10] mcp/src/agents_remember/models/tools/public_roster.py — symbol PUBLIC_TOOLS; mcp/src/agents_remember/mcp/tools/base.py — symbol __all__ The root PLR0913 exception supports the flat MCP registration signatures; it is not itself the PUBLIC_TOOLS or __all__ declaration. [11]
 - `citation_fix` repairs moved citation anchors and authors sidecar references in a leaf memory worktree. [23]
 
-
-
-
-
-
 - The ordered ordinary registrar tuple includes explainer control, and the same server adds the bound explainer surface only for a launch that bound it as an explainer seat. [41]
-
 
 - `_register_knowledge_read` binds `knowledge_read` with `view` before optional `memoryRoot` and delegates to `tools.knowledge_read_payload`. [3]
 
-
 - `knowledge_read` accepts nullable `compact: bool \| None = None` alongside its pairing and query selectors. [4]
 
-
 - `knowledge_read`'s docstring advertises all twelve views (including `curation_bundle`), compact defaults, optional `memoryRoot`, and both CLI writer commands inside the 500-character raw description ceiling. [5]
-
 
 - The mounted knowledge tool registrar delegates read, diff, integrity and writing to their distinct registrations. [22]

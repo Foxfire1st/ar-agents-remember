@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a859c1d6aff2fde3e0c03f1c2815ce08937811e0",
-    "commit": "f5d68b26b8b287434c2022cd3317b7c1aa4c581d",
+    "codeTree": "7cb867a7a76982bd296f36de56335ed65363bf60",
+    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
     "role": "curator",
-    "statement": "Verified docs/guides/review-page-and-explainer.md remains accurate against updated role_launch_routes.py, paseo_catalog.py, agentic_settings.py, and _agentic_settings_core.py.",
-    "task": "261210-GCP-L4",
+    "statement": "Confirmed docs/guides/review-page-and-explainer.md remains accurate after adding is_open_history helper to models/knowledge_files/history.py.",
+    "task": "261112-BUG-L93",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 33,
+  "revision": 34,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -206,7 +206,7 @@
       "path": "mcp/src/agents_remember/application/master_architect_record.py"
     },
     {
-      "blob": "a66a0efb754a042a105cbe00911b5f50228c6e09",
+      "blob": "a9c8feabf9afdfa2d5f409a812aee3236f1cf8b4",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
     },
@@ -350,14 +350,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-13T00:14:41+01:00",
+    "at": "2026-12-14T02:20:19+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L4",
+    "leaf": "261112-BUG-L93",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121204-0001-4000-8000-261212000003",
-    "task": "261210-GCP"
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
   }
 }

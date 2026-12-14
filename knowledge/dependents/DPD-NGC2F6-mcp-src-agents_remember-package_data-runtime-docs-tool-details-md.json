@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "eda7dca6150baa3b2b8a26f17c455b666112e667",
-    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
+    "codeTree": "c8d20284117afa9a45b9da96340fae33210407d1",
+    "commit": "f4d22db3baa4b2016037bde56b4f79531ef6e8ea",
     "role": "curator",
-    "statement": "Verified packaged runtime mirror mcp/src/agents_remember/package_data/runtime/docs/tool-details.md at candidate tree eda7dca6150b: byte-identical to docs/tool-details.md, with retire_child (lines 505-516) and role_start_set (lines 543-550) accurately documenting host-free retirement and on-disk held reservation (hostAgentExists: false), resolving DFR-XP0M59.",
-    "task": "261210-GCP-L7",
+    "statement": "Confirmed packaged runtime mirror mcp/src/agents_remember/package_data/runtime/docs/tool-details.md at synced code tree c8d20284117a: byte-identical to docs/tool-details.md, combining 261210-GCP-L7 retire_child/role_start_set updates (resolving DFR-XP0M59) with 261112-BUG-L93 R93-crossing-closed documentation at line 210.",
+    "task": "261112-BUG-L93",
     "uncommitted": true
   },
   "document": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 35,
+  "revision": 36,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -55,7 +55,7 @@
       "revision": 2
     },
     {
-      "blob": "c70b319d15d3b0e3978b24b0400487ec6d2541a9",
+      "blob": "9a31edb4fcb919767573b8e08ab9414b03502b58",
       "kind": "file",
       "path": "docs/tool-details.md"
     },
@@ -417,17 +417,22 @@
       "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+    },
+    {
+      "blob": "d5ff95165ff9cbbddb100cfe4115ff178e96be29",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_history.py"
     }
   ],
   "writer": {
-    "at": "2026-12-14T00:06:54+01:00",
+    "at": "2026-12-14T02:02:00+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L7",
+    "leaf": "261112-BUG-L93",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121322-0003-4000-8000-261210000007",
-    "task": "261210-GCP"
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
   }
 }

@@ -14,7 +14,7 @@
 
 - `is_excluded_from_knowledge(relative)` recognizes generated `*.index.json` route-index caches. Dot-prefixed filenames and directory components under either knowledge root remain visible. `cli/knowledge_format.py` shares the cache predicate and owns its directory-operand traversal.
 - `is_knowledge_path` adds the `knowledge/` or `onboarding/` prefix.
-- `knowledge_tree_from_directory` walks both roots with `os.walk`, including dot directories, and reads the bytes of each regular file selected by the shared path predicate.
+- `knowledge_tree_from_directory` walks both roots with `os.walk`, including dot directories, reads the bytes of each regular file selected by the shared path predicate, and records `source_directory=root.resolve()` on the returned `KnowledgeTree` (Git-backed trees leave `source_directory=None` so parked `.sync/memory` crossing exemptions never leak to commit-tree checks).
 - `knowledge_tree_from_git` resolves the tree-ish with `rev-parse --verify`, selects regular files (`100644`/`100755` blobs) under both roots using the shared path predicate, and reads all selected blobs through one `kernel.git_command.read_git_blobs_bytes` call. The result keeps their exact bytes and line endings.
 - `code_tree_from_git` returns a `CodePathSet` of regular Git paths. The standalone working-tree validator uses `code_tree_from_working_directory`: Git cached and ordinary untracked, nonignored paths filtered to current regular non-symlink files. The separate raw `CodeDirectory` answers direct filesystem `has_file`; it is not this Git-visible input owner.
 - `has_directory` (MIK-R04): `CodePathSet` derives a cached `directories` set, every directory that holds a file of the set at any depth, and answers the root route `.` (`ROOT_ROUTE_PATH`) as always present; `CodeDirectory` answers with `is_dir()`, which also holds for `.`. The empty string and a file path are not directories.
@@ -58,20 +58,16 @@ No configured live documentation source was available for this pass.
 The predicate, the tree types and the two readers.
 
 - The shared exclusion predicate recognizes generated route-index caches. [1]
+
 - A tree is converted exactly when it holds the layout marker. [2]
-
-
 
 - The code-tree protocol and its two implementations, each answering file and directory existence.  Anchor: `CodeTree` `CodePathSet` `CodeDirectory` [3]
 
-
 - Both code trees answer directory existence, the root route included. [4]
+
 - The directory reader includes dot directories under both memory roots and excludes route-index caches. [5]
 
-
-
 - Git tree selection keeps regular blobs, and the knowledge reader reads their exact bytes in one batch. [6]
-
 
 - The formatter uses the shared cache predicate and includes dot directories under converted knowledge and onboarding roots. [7]
 
@@ -79,18 +75,13 @@ The predicate, the tree types and the two readers.
 
 - Git and directory snapshots both retain the workflow card and sidecar, exclude the cache, and expose the card’s missing reference to validation. [9]
 
-
-
-
 - The history reader loads only files under knowledge/history/. [10]
-
 
 ### Cross-Repo References
 
 No meaningful cross-repo references found: the validator reads one memory tree and one paired code tree, both addressed explicitly by the caller.
 
 No cross-repo boundary is crossed by this file.
-
 
 - The working-directory validator input is Git-visible current regular non-symlink files, with named listing failure. [11]
 

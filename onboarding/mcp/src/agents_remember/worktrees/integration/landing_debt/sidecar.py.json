@@ -1,0 +1,177 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+        "content": "sha256:93c7a7277e707df8920ca0d29258e4857c247f7cab1f0456b07c6256cc58b910",
+        "locator": {
+          "kind": "symbol",
+          "name": "record_partial_landing"
+        }
+      },
+      "id": "RLZ-7JAAH2",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R4b-unrecorded-landing-policy",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Records bounded, ancestor-pruned nonterminal partial-landing acknowledgements beside series-contract.md so standing masters remain open across consecutive partial releases.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+        "content": "sha256:f965a16e396639e29359835d584851b849a2397fd395e6be6a2a4a4de4870154",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_pre_pr_attestation"
+        }
+      },
+      "id": "RLZ-HZG1JZ",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Verifies canonical hex pre-PR head attestations against landed commit, merged PR parents (parts[2:], excluding first-parent base and symbolic refs), or tree.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+        "content": "sha256:5730e4fb48390e9c3e7c6f7d712bb125691f38c577483e68e348004831363c66",
+        "locator": {
+          "kind": "symbol",
+          "name": "post_landing_debt_for_retirement"
+        }
+      },
+      "id": "RLZ-P3T4TS",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Reads commit-matched post-landing-debt.json into PostLandingDebt for retire_master so stale sidecars never inject phantom debt.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+        "content": "sha256:adefe3b074ca60dfa4942749b44977eca3b173d2e24c81ef4e33e3878ef60c18",
+        "locator": {
+          "kind": "symbol",
+          "name": "stage_post_landing_debt"
+        }
+      },
+      "id": "RLZ-WPKJP8",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Atomically writes and fsyncs post-landing-debt.json keyed to exact landed commits and base commits before contract publication.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`stage_post_landing_debt`, `clear_post_landing_debt`, and `matching_post_landing_debt` manage atomic fsynced `ar-post-landing-debt/v1` sidecars keyed to exact landed commits and base commits.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+            "content": "sha256:adefe3b074ca60dfa4942749b44977eca3b173d2e24c81ef4e33e3878ef60c18",
+            "locator": {
+              "kind": "symbol",
+              "name": "stage_post_landing_debt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+            "content": "sha256:9bd13b0fa72d384961ad5305b290b211fea62cc8930c0938629a2de8b1bdb91b",
+            "locator": {
+              "kind": "symbol",
+              "name": "clear_post_landing_debt"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`verify_pre_pr_attestation` validates canonical hex commit OIDs against landed commits, trees, or merged PR parents (`parts[2:]`, excluding first-parent base and symbolic refs).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+            "content": "sha256:f965a16e396639e29359835d584851b849a2397fd395e6be6a2a4a4de4870154",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_pre_pr_attestation"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+            "content": "sha256:3f93796ffcef60d43fa36001fba69588a66adc0760f0ad461bcf9f1461ca0ca8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attested_side_matches"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`post_landing_debt_for_retirement` requires commit-pair agreement before surfacing `PostLandingDebt` and evidence bytes to retirement readiness, preventing phantom debt on clean landings.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+            "content": "sha256:5730e4fb48390e9c3e7c6f7d712bb125691f38c577483e68e348004831363c66",
+            "locator": {
+              "kind": "symbol",
+              "name": "post_landing_debt_for_retirement"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`record_partial_landing` and `is_partial_landing_acknowledged` maintain bounded ancestor-pruned `ar-partial-landings/v1` acknowledgements (`MAX_PARTIAL_LANDING_ACKS = 32`) alongside checkpointed ancestor coverage.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+            "content": "sha256:93c7a7277e707df8920ca0d29258e4857c247f7cab1f0456b07c6256cc58b910",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_partial_landing"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+            "content": "sha256:25befda53edb8ee3700a901098188230c4d0a0e1809befbefeab8e12e0c65a17",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_partial_landing_acknowledged"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

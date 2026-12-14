@@ -45,15 +45,12 @@ two objects, because a model-typed tool parameter would republish `task_doc` as 
 
 ### Repo-Internal References
 
-
 - The application entry point this builder forwards to.
-
-
-
 
 - The shared validation/emission choke point. Anchor: `_tool_payload` [2]
 
 - The application entry point this builder forwards to. Anchor: `task_doc_tool` [1]
 
 - The response model the payload validates against, including boundary refusal responses (`ok=False` with `code` and `error`). [3]
+
 - `task_doc_payload` catches `TaskDocError` and translates it via `_task_doc_refusal_code` into a structured refusal while letting unexpected exceptions propagate. [4]

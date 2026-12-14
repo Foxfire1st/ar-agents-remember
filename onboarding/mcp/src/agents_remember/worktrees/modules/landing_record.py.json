@@ -4,8 +4,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "16d8b616821e1aa040d5330711c395d9b81db861",
-        "content": "sha256:6c69b6755059a46ac6180139896fe88378dbf18f9e19851c66b97799af31de7e",
+        "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
+        "content": "sha256:a1a24add919a12c56ef687ae74e3908f7d6f0160079e1108dd08adc9723e30c3",
+        "locator": {
+          "kind": "symbol",
+          "name": "record_landed_integration"
+        }
+      },
+      "id": "RLZ-CTZSSV",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Passes stale_entries directly (including empty tuple) on final landings so clean landings clear prior checkpoint stale_entries.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
+        "content": "sha256:a1a24add919a12c56ef687ae74e3908f7d6f0160079e1108dd08adc9723e30c3",
         "locator": {
           "kind": "symbol",
           "name": "record_landed_integration"
@@ -27,7 +45,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "16d8b616821e1aa040d5330711c395d9b81db861",
+            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
             "content": "sha256:f46a3881ddbfcf3bcca5dc6fc2e6126e4965b6d8371fe02cd53c5c4e658f3f81",
             "locator": {
               "kind": "symbol",
@@ -43,8 +61,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "16d8b616821e1aa040d5330711c395d9b81db861",
-            "content": "sha256:6c69b6755059a46ac6180139896fe88378dbf18f9e19851c66b97799af31de7e",
+            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
+            "content": "sha256:a1a24add919a12c56ef687ae74e3908f7d6f0160079e1108dd08adc9723e30c3",
             "locator": {
               "kind": "symbol",
               "name": "record_landed_integration"
@@ -54,8 +72,8 @@
         },
         {
           "anchor": {
-            "blob": "16d8b616821e1aa040d5330711c395d9b81db861",
-            "content": "sha256:d15488b50ce08547c0c757ce2420201370ceaeb3e96bc0f245f34d25a9256081",
+            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
+            "content": "sha256:257e118e96448a59223151c2e99fb055cbceb4b967244c6e2cec442c8a631f67",
             "locator": {
               "kind": "file"
             }
@@ -86,7 +104,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "16d8b616821e1aa040d5330711c395d9b81db861",
+            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
             "content": "sha256:f46a3881ddbfcf3bcca5dc6fc2e6126e4965b6d8371fe02cd53c5c4e658f3f81",
             "locator": {
               "kind": "symbol",
@@ -98,12 +116,12 @@
       ]
     },
     "5": {
-      "note": "The local final route calls this writer instead of amending the contract inline. (`_integrated_result`)\n\nAnchor: `_integrated_result`",
+      "note": "The local final route calls this writer instead of amending the contract inline. (`_integrated_result`)",
       "targets": [
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:6f6f6d597843fd099835010dd62809fb039dfd7b4309f06d275143700dfe076d",
+            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
+            "content": "sha256:f5edb307e390fe5bd85ccb54cbe8968eed804c2d5d4c98872579dcb438e49a78",
             "locator": {
               "kind": "file"
             },
@@ -114,12 +132,12 @@
       ]
     },
     "6": {
-      "note": "The local checkpoint route calls the same writer with `checkpoint=True`. (`_checkpoint_result`)\n\nAnchor: `_checkpoint_result`",
+      "note": "The local checkpoint route calls the same writer with `checkpoint=True`. (`_checkpoint_result`)",
       "targets": [
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:6f6f6d597843fd099835010dd62809fb039dfd7b4309f06d275143700dfe076d",
+            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
+            "content": "sha256:f5edb307e390fe5bd85ccb54cbe8968eed804c2d5d4c98872579dcb438e49a78",
             "locator": {
               "kind": "file"
             },
@@ -134,8 +152,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:048290356b8761cb0e03a382bda2ad54d0663c0fe6a0657e13187a21ed04ef03",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:4613d696902845cb75e0562a24c6a10062e30d74b846d3813199f3c30bca2ec6",
             "locator": {
               "kind": "file"
             },

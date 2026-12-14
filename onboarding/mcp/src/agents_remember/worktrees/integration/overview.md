@@ -33,7 +33,7 @@ The landing implementation records the integration fact and leaves reclamation t
 
 Direct code intent/proof resolves the checkout actually holding the series work branch. Create and interrupted memory convergence retain one accepted generation; ordinary integration preserves dirty-checkout refusal and additionally names the active direct leaf when present.
 
-`integration_branch_authority.py` derives protected default, sprint-super and atomic-integration surfaces from repository identity and canonical task topology. It prevents ordinary workbench writes or retirement from treating those protected surfaces as ordinary branches, exposes `standalone_master_status` to prove when no sprint commands a series master, and admits pull-request-landed standalone masters to `worktree_cleanup` before `Completed` when their shared readiness blockers are empty. `standalone_pr_landing.py` owns that shared PR-landed standalone master boundary (`PR_STRATEGY`, `CONTRACT_ABANDONED_CODE`, `is_pr_landed_standalone_candidate`, `pr_landed_standalone_blockers`, and `abandoned_contract_reason`) across `finalize.py`, `integration_branch_authority.py`, and `record_landing.py`. A completed atomic task retains ownership of its canonical branch name until archival, even when cleanup deletes the ref. `atomic_series_landing.py` checks current canonical series collisions without persisting a blocker; an exact declared parent whose owned targets equal the leaf's landing targets is the intended exception. Present unreadable, nonregular or noncanonical series authority refuses rather than being ignored.
+`integration_branch_authority.py` derives protected default, sprint-super and atomic-integration surfaces from repository identity and canonical task topology. It prevents ordinary workbench writes or retirement from treating those protected surfaces as ordinary branches, exposes `standalone_master_status` to prove when no sprint commands a series master, and admits pull-request-landed standalone masters to `worktree_cleanup` before `Completed` when their shared readiness blockers are empty. `standalone_pr_landing.py` owns that shared PR-landed standalone master boundary (`PR_STRATEGY`, `CONTRACT_ABANDONED_CODE`, `is_pr_landed_standalone_candidate`, `pr_landed_standalone_blockers`, and `abandoned_contract_reason`) across `finalize.py`, `integration_branch_authority.py`, and `record_landing.py`. Nested subpackage `landing_debt/` (`__init__.py`, `format.py`, `sidecar.py`, `unrecorded.py`) owns rule-grouped non-silent refusal formatting (`format_landing_refusal`, `bound_unstructured_refusal`, `rule_totals_dict`, `stale_entries_answer`), crash-safe atomic sidecars beside `series-contract.md` (`post-landing-debt.json`, `pre-pr-attestation.json` verification, bounded `partial-landings.json` acks, and commit-matched `post_landing_debt_for_retirement`), and final-vs-standing master `landing-unrecorded` enforcement (`unrecorded_landing_refusal`, `is_master_final_completed`). A completed atomic task retains ownership of its canonical branch name until archival, even when cleanup deletes the ref. `atomic_series_landing.py` checks current canonical series collisions without persisting a blocker; an exact declared parent whose owned targets equal the leaf's landing targets is the intended exception. Present unreadable, nonregular or noncanonical series authority refuses rather than being ignored.
 
 Preview parent admission is narrow. `require_parent_series` reloads an existing artifact. Only explicit dry run may use a supplied exact-path preview parent when the canonical path neither exists nor is a symlink; the same series identity predicate still applies. Organizational direct-super work retains its separate topology route. This is not a general missing-parent loader or durable-publication bypass.
 
@@ -118,9 +118,7 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 - Configured authority returns checked roots while preserving task/repository separation and optional candidate checks. [15]
 - Preview parent admission requires explicit dry run, an absent nonsymlink path and the same series identity proof. [16]
 
-
 - Public integration evaluates handover and converted knowledge before ancestry preview/apply. [17]
-
 
 - Landing admits two outputs and performs ordered CAS, retaining partial code landing on memory race. Anchor: `IntegratedCommits` `prepare_integration_ref_move` `merge_integrated_commits` [18]
 
@@ -130,11 +128,7 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 
 - Ordinary closeout and integration run in their tools. Direct landings keep generation-bound journal controls. [21]
 
-
-
 - Default services bind the current memory/gate ports without a prepared producer or continuation; separately, explicit core finalization authority requires exact green Gates 1–5 and current Gate-5 memory inputs. These contracts do not make certification an ordinary closeout prerequisite. [22]
-
-
 
 - Memory cache exclusion occurs in isolated tree capture; direct publication stages the exact judged tree. [23]
 
@@ -154,9 +148,7 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 
 - Direct memory writes exclude the consumer cache. [11]
 
-
 - Landing and finalization have separate reclamation/task-publication owners; application integration has configurable seat effects.  Anchor: `_integrated_result` `finalize_result` [26]
-
 
 - Locator-manifest-journal authority and all publication I/O/state transitions. [3]
 

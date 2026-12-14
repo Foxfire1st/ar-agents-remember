@@ -10,7 +10,7 @@ The registered closeout and integration tools advertise transaction previews and
 closeout apply validates explicit approval, candidate/source identity, and Git safety before
 committing code, refreshing and committing attributed external memory, and refreshing the
 consumer ledger cache when possible.
-Integration rejudges a converted leaf's closeout-cell pair before refs move in preview and apply. Master final, checkpoint and recorded routes run validator, net staleness, actual-endpoint chain proof and new-history ownership. Recorded leaf landing runs the shared leaf-pair judgment and keeps the closed-history check. Direct landing accepts `leaf_id`, or infers the sole open owner. These descriptions do not add broad quality/certification/review gates.
+Integration rejudges a converted leaf's closeout-cell pair before refs move in preview and apply. Master final, checkpoint and recorded routes run validator, net staleness, actual-endpoint chain proof and new-history ownership. `worktree_record_landing` exposes `checkpoint: bool = False` (standing-master partial-landing acknowledgement without closing the ongoing master) and documents `checkpointed` alongside `recorded`, `already-recorded`, `would-record`, and `blocked`. Recorded leaf landing runs the shared leaf-pair judgment and keeps the closed-history check. Direct landing accepts `leaf_id`, or infers the sole open owner. These descriptions do not add broad quality/certification/review gates.
 Neither public route promises or invokes strict code quality, memory quality, selected
 certification, curator coherence, or independent review during normal execution; full suites are
 only an explicit developer request. The older altitude-ladder wording below is historical
@@ -206,7 +206,6 @@ The closeout preview and apply descriptions state that worktree closeout checks 
 
 - Closeout docstrings name invariant-gate checking of candidate trees and `knowledge-gate-refused` findings. [13]
 
-
 ## Evidence
 
 ### Docs References
@@ -225,8 +224,6 @@ Finding: Registered direct/ordinary closeout and integration tools expose no led
 Anchor:
 
 Source: mcp/src/agents_remember/mcp/registration/closeout.py
-
-
 
 - `CloseoutCommitMessages` and `CloseoutApproval` remain distinct request concepts. [4]
 - Refuse to stage anywhere except a task's own throwaway worktree. [5]
@@ -272,7 +269,6 @@ Worktree closeout and direct landing expose optional message fields syntacticall
 
 - The registrar composes four command groups and mounts task-addressed control with retired-journal guidance. Enclosure adoption belongs to the separate worktree registrar. [10]
 
-
 ## 260821-CLIVE Final Closeout Tool Descriptions
 
 > **Retained historical source account — superseded by the current contract:**
@@ -306,11 +302,10 @@ Source: mcp/src/agents_remember/mcp/registration/closeout.py
 
 - Registered direct/ordinary closeout and integration tools expose no ledger message or landed-ledger argument. [1]
 
-
 - This registrar delegates transaction eligibility and execution to their established payload owners. Compact descriptions name reached states and blocked/refused outcomes; converted-memory closeout descriptions name invariant-gate checking of candidate trees and `knowledge-gate-refused` findings. Descriptions alone grant no transaction authority or execution proof. [11]
-
 
 - Closeout, integration and reclamation signatures keep their declared requests while payload builders and DirectLandingRequest load only inside the call. [12]
 
 - The payload builders these forward to. [2]
+
 - The checkpoint-landing tool declaration and the payload builder it forwards to. [3]

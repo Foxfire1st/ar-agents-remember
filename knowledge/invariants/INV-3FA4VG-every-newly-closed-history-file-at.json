@@ -6,12 +6,14 @@
     ],
     "justification": "A fabricated closed file could replace the durable judgments supposedly made by its named owner."
   },
-  "applicability": "Newly closed history files at converted master-level landings.",
+  "applicability": "History files at converted master-level landings and knowledge_integrity_check answers.",
   "conditions": [
-    "Every file not held closed by a base has an admitted publication owner and exact publication bytes."
+    "Every history file not held closed by a comparison base—except a valid ar-history/v1 file still closed: false and byte-identical to bases[0]—must have an admitted publication owner and exact publication bytes.",
+    "Untouched valid closed: false files byte-identical to bases[0] surface only in the non-refusing inheritedOpenHistory diagnostic (validator, KIC, worktree_integrate, worktree_checkpoint_landing, worktree_record_landing) and never trigger refusal.",
+    "Corrupt or non-ar-history/v1 JSON, any modification, deletion, or unauthorized closure remains strictly refused."
   ],
   "exclusions": [
-    "Base-held closed history is frozen.",
+    "Base-held closed history remains frozen including deletion.",
     "With no new history, owner enclosure/journal reads are unnecessary."
   ],
   "id": "INV-3FA4VG",
@@ -26,27 +28,20 @@
     "leaf": "260928-MIK-L52",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Every newly-closed history file at a master landing names an accounted owner (landed leaf, recorded direct landing, admitted crossing sync) and matches its publication byte-identically.",
+  "statement": "Every newly-closed history file at a master landing names an accounted owner (landed leaf, recorded direct landing, admitted crossing sync) and matches its publication byte-identically, while untouched valid ar-history/v1 files with closed: false that are byte-identical to bases[0] are excluded from newly-closed ownership refusal and surfaced only as non-refusing inheritedOpenHistory diagnostics.",
   "supersedes": [],
+  "title": "Master landings check closed history; base-unchanged open is diagnostic",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L52",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-14T02:20:19+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L93",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
   }
 }

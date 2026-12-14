@@ -7,6 +7,20 @@
     "task": "261112-BUG-L85",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/features.md"
+      },
+      "createdAt": "2026-12-14T01:20:25.864874Z",
+      "createdByLeaf": "261112-BUG-L93",
+      "fileBlob": "7d0147c5f1043bb128dab2526401d730fda3eeaa",
+      "id": "DFR-QXXGCM",
+      "owner": "261112-BUG",
+      "passage": "docs/features.md lines 287-289 and 305-306 ('A role agent is a chat of a harness that runs in one of nine roles... The host runs the role agents and shows their chats. It is Paseo'): pre-base unqualified Paseo-only claim omits native guided-pipeline seat hosting (mirroring DFR-JPPZKA on docs/roles.md).",
+      "reason": "261112-BUG-L93 made no edits to docs/features.md (its integrate.py landing prose at lines 245-250 remains accurate); whole-document OM-6 audit found the pre-base Paseo-only role-host wording at lines 287-289 and 305-306, so unedited confirmation is replaced with a deferral-only write."
+    }
+  ],
   "document": "docs/features.md",
   "id": "DPD-EG5TYT",
   "origin": {
@@ -17,7 +31,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 52,
+  "revision": 53,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -300,14 +314,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-05T23:29:21+01:00",
+    "at": "2026-12-14T02:20:19+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L85",
+    "leaf": "261112-BUG-L93",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+    "seat": "26121322-0004-4000-8000-261112000093",
     "task": "261112-BUG"
   }
 }

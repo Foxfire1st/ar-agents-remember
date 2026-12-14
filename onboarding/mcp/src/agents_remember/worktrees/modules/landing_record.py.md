@@ -24,7 +24,7 @@ the one that matters when someone later decides a half-finished master's work wa
 
 ### Logic
 
-The shared landing record contains strategy, code commit, and optional memory-content commit. The contract writer persists exactly those real outputs for both final and checkpoint landings; the downstream ledger is not an additional landed ref or an integration-completion cell. A nonempty `stale_entries` argument amends the contract with the named debt for either landing state; the default empty tuple passes no amendment and preserves existing debt. The argument is separate from the three-field `LandedIntegration` output record.
+The shared landing record contains strategy, code commit, and optional memory-content commit. The contract writer persists exactly those real outputs for both final and checkpoint landings; the downstream ledger is not an additional landed ref or an integration-completion cell. On a checkpoint (`checkpoint=True`), a nonempty `stale_entries` amends the contract while an empty tuple passes `None` and leaves prior debt untouched; on a final landing (`checkpoint=False`), `stale_entries` is passed directly (including an empty tuple) so a clean final landing explicitly clears prior checkpoint `stale_entries` instead of leaking phantom debt. The argument is separate from the three-field `LandedIntegration` output record.
 
 The landed facts travel as one frozen record,
 `LandedIntegration(strategy, code_commit, memory_content_commit="")`
@@ -52,10 +52,10 @@ the cleanup guard checks carryover separately and refuses until it is done, so a
 here is not an assertion that memory was carried.
 
 Three callers reach it and no others: the local final integration result
-cit:(["def _integrated_result("], mcp/src/agents_remember/worktrees/modules/integrate.py:643-693), the local
-checkpoint result cit:(["def _checkpoint_result("], mcp/src/agents_remember/worktrees/modules/integrate.py:1014-1058),
+cit:(["def _integrated_result("], mcp/src/agents_remember/worktrees/modules/integrate.py:646-696), the local
+checkpoint result cit:(["def _checkpoint_result("], mcp/src/agents_remember/worktrees/modules/integrate.py:1048-1092),
 and the pull-request entry point, which since MIK-R09 first checks the landed memory commit on converted memory
-cit:([`record_landing_result`], mcp/src/agents_remember/worktrees/modules/record_landing.py:603-702).
+cit:([`record_landing_result`], mcp/src/agents_remember/worktrees/modules/record_landing.py:949-985).
 `LandedIntegration` is why the signature could gain `checkpoint` at all: threading a fifth keyword
 onto the writer would have pushed it past the enabled argument-count rule, and bundling the landed
 facts keeps the one writer the single definition of "landed" that this module exists to be.
@@ -102,30 +102,16 @@ The following current source boundaries establish the ledger-retirement behavior
 
 - `LandedIntegration` contains strategy, code commit, and optional memory-content commit. [1]
 
-
-
 - `record_landed_integration` writes the same actual outputs for final and checkpoint landing states. Anchor: `record_landed_integration` [2]
-
-
-
 
 - The cell, code/memory commit pair, and strategy this function writes are declared here. (`integration_strategy`; `integrated_code_commit`; `integrated_memory_content_commit`) [3]
 - The landed facts this writer now takes as one frozen record. (`LandedIntegration`) [4]
 
-
 - The local final route calls this writer instead of amending the contract inline. (`_integrated_result`) [5]
-
-
-
 
 - The local checkpoint route calls the same writer with `checkpoint=True`. (`_checkpoint_result`) [6]
 
-
-
-
 - The pull-request route calls the same writer. (`record_landed_integration(`) [7]
-
-
 
 > Retained earlier citation wording: - Cleanup refuses until this cell reads completed — which is what keeps a checkpoint from being reclaimed. (`integration_status`) [8]
 
@@ -137,7 +123,5 @@ This is an in-process contract write with no separate repository or external-sys
 there is no cross-repository protocol to cite.
 
 No additional cross-repository evidence applies.
-
-
 
 - Cleanup refuses until this cell reads completed — which is what keeps a checkpoint from being reclaimed. (`integration_status`) [8]

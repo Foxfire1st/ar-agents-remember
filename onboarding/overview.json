@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eb85333add4e0f3876db3cb49183aec90ddd296e",
+            "blob": "c0c52c086e437a9aad9082aef35501295d0d7092",
             "content": "sha256:4e77b2a1a88bc765ec36507e0e735caefa2e8b5fc79ab93ed78346ea10fddc65",
             "locator": {
               "kind": "symbol",
@@ -116,7 +116,7 @@
         },
         {
           "anchor": {
-            "blob": "786b46b32cf604678b808116b59655f9c560e8a4",
+            "blob": "d25d45beb3cba52e7e01ba0043771e0673778aae",
             "content": "sha256:07e59c65c5430767c76109861c5eaef995023ac8f34cc8974a1431e76830beb9",
             "locator": {
               "end": 321,
@@ -1574,12 +1574,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d0b8631c4767dc39bc91de9a15e935fb22210771",
+            "blob": "d87264bd93a54d81d40ae2491ff127b7eae14cc2",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
-              "end": 105,
+              "end": 108,
               "kind": "line_range",
-              "start": 105
+              "start": 108
             },
             "path": "docs/reference/mcp-tools.md"
           },
@@ -1886,12 +1886,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d0b8631c4767dc39bc91de9a15e935fb22210771",
+            "blob": "d87264bd93a54d81d40ae2491ff127b7eae14cc2",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
-              "end": 105,
+              "end": 108,
               "kind": "line_range",
-              "start": 105
+              "start": 108
             },
             "path": "docs/reference/mcp-tools.md"
           },
@@ -4936,7 +4936,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6d892f71410c61a7b3a67ffbce3a3891f96c7729",
+            "blob": "64505ca7e88e21a8c3d0a74385b5b9331a0dd8c1",
             "content": "sha256:1556b38430b0b91643d0aca13936052e01cf50233bcb7f447833531577dd9011",
             "locator": {
               "end": 15,
@@ -4949,7 +4949,7 @@
         },
         {
           "anchor": {
-            "blob": "6d892f71410c61a7b3a67ffbce3a3891f96c7729",
+            "blob": "64505ca7e88e21a8c3d0a74385b5b9331a0dd8c1",
             "content": "sha256:c50f9e867d6d8ecfd6d01aba46170a274d11249ebb6817911173b74efc6ebea7",
             "locator": {
               "end": 5111,
@@ -4962,7 +4962,7 @@
         },
         {
           "anchor": {
-            "blob": "6d892f71410c61a7b3a67ffbce3a3891f96c7729",
+            "blob": "64505ca7e88e21a8c3d0a74385b5b9331a0dd8c1",
             "content": "sha256:64d7c18f32e28d717e83fb4725458739aa602cf372efabe5206861527a152c6e",
             "locator": {
               "end": 5398,
@@ -4975,7 +4975,7 @@
         },
         {
           "anchor": {
-            "blob": "6d892f71410c61a7b3a67ffbce3a3891f96c7729",
+            "blob": "64505ca7e88e21a8c3d0a74385b5b9331a0dd8c1",
             "content": "sha256:b2be9a0963c3d515736b3fa6c6d0f7787c9991de763d98e82c80b1f1cae1bf90",
             "locator": {
               "end": 6178,
@@ -4988,8 +4988,8 @@
         },
         {
           "anchor": {
-            "blob": "6d892f71410c61a7b3a67ffbce3a3891f96c7729",
-            "content": "sha256:c6ff3371723f218a57bb446d1b9dc6614a0aeb23bfc0ff42536fa1afdf853642",
+            "blob": "64505ca7e88e21a8c3d0a74385b5b9331a0dd8c1",
+            "content": "sha256:3cc1a6f72db01ecaf34930ae5440a4af7afbd7e84725ea2dc6e44fcabd2b2fab",
             "locator": {
               "end": 6275,
               "kind": "line_range",
@@ -5335,12 +5335,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d0b8631c4767dc39bc91de9a15e935fb22210771",
+            "blob": "d87264bd93a54d81d40ae2491ff127b7eae14cc2",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
-              "end": 105,
+              "end": 108,
               "kind": "line_range",
-              "start": 105
+              "start": 108
             },
             "path": "docs/reference/mcp-tools.md"
           },
@@ -5501,7 +5501,7 @@
         },
         {
           "anchor": {
-            "blob": "fd5e20551878e6879499c95f830954e025243fc0",
+            "blob": "2824d37450f043dad01784fc899019a00feb27fc",
             "content": "sha256:4546a0d7a1ed0c18c9aebed2654f6954e56203867d89a8aacc49fe5b55170bac",
             "locator": {
               "end": 8,
@@ -5892,12 +5892,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
+            "blob": "10b4224a51bee2dd64e1de609da375901448ee93",
             "content": "sha256:1de87e10c1c92b8b3716abb5bac549dcdac11dc0d46a195e17f3db7e5f94ff0a",
             "locator": {
-              "end": 808,
+              "end": 814,
               "kind": "line_range",
-              "start": 794
+              "start": 800
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },

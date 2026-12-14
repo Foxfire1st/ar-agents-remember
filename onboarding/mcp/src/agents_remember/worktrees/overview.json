@@ -206,12 +206,12 @@
         },
         {
           "anchor": {
-            "blob": "3bb5d924395576bd1c20255c99968d9bcd7f885d",
+            "blob": "898eb15cb3a967cad202e8c0ee27d58aa6e245d9",
             "content": "sha256:9ba4e862fe0f5132658fdeb769f1c9e98939478fd2e2143fd854a320668552de",
             "locator": {
-              "end": 582,
+              "end": 585,
               "kind": "line_range",
-              "start": 559
+              "start": 562
             },
             "path": "mcp/src/agents_remember/worktrees/modules/start.py"
           },
@@ -219,12 +219,12 @@
         },
         {
           "anchor": {
-            "blob": "3bb5d924395576bd1c20255c99968d9bcd7f885d",
+            "blob": "898eb15cb3a967cad202e8c0ee27d58aa6e245d9",
             "content": "sha256:57380391a2464786fd255bb6f564c24f4af215513cb146389724293577264c50",
             "locator": {
-              "end": 602,
+              "end": 605,
               "kind": "line_range",
-              "start": 585
+              "start": 588
             },
             "path": "mcp/src/agents_remember/worktrees/modules/start.py"
           },
@@ -232,7 +232,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:624ffdbd4e52571befa2c524625adc8a838315b3a6486214d997874477c7ae07",
             "locator": {
               "end": 23,
@@ -318,7 +318,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:0e914c4a4201a736995ead4f69844f263ebd65ab903cd81574d71f63a6a2364b",
             "locator": {
               "kind": "symbol",
@@ -517,7 +517,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:38dbd20072dcad40d19bd830a9e0aec031ccd25198b0bd473931e7be4e741b0d",
             "locator": {
               "kind": "symbol",
@@ -529,7 +529,7 @@
         },
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:1dc6f2f24e5bab62fc6c0e7867ad5b32ddcf8beab9f504b32c1e843967994deb",
             "locator": {
               "kind": "symbol",
@@ -1245,7 +1245,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:1f775cd7d27d6b71943203bee865b1a0c0ae96164412b093ae0fe1604703fbfa",
             "locator": {
               "kind": "symbol",
@@ -1358,7 +1358,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:8f96680898f7f47505195bd2aa85e34b5d6ac2fa29060e19da8ebdc618203b6f",
             "locator": {
               "kind": "symbol",
@@ -1370,7 +1370,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:10d81f79abdf38659f44010a5b9c65c7a311ee40ed2b6ad9be2937df7577de6a",
             "locator": {
               "kind": "symbol",
@@ -1382,7 +1382,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:bbcaa73b855c3188b4a8b6d415c7e2d516caaa06c5048e7ef7b2782b8996ae9d",
             "locator": {
               "kind": "symbol",
@@ -1444,7 +1444,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:1f775cd7d27d6b71943203bee865b1a0c0ae96164412b093ae0fe1604703fbfa",
             "locator": {
               "kind": "symbol",
@@ -1496,7 +1496,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:78c2fc03754e60799b7b340e453b7d27c2a418c9e2c5107fd7eabba637286785",
             "locator": {
               "kind": "symbol",
@@ -1508,7 +1508,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:c589198488aae3fba7f0728df8cb78c599fbc4fa68ae434456c7908c9274782d",
             "locator": {
               "kind": "symbol",
@@ -1621,12 +1621,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:b466f42e795fd802dbae6bb00d8fe62989057fedd2564d75ba324d84b6819d44",
             "locator": {
-              "end": 131,
+              "end": 135,
               "kind": "line_range",
-              "start": 120
+              "start": 124
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },
@@ -1634,12 +1634,12 @@
         },
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:eef13987a34229cd649ed3696f96e29fac806a2224f5b4e826951aa8a4314f2b",
             "locator": {
-              "end": 244,
+              "end": 248,
               "kind": "line_range",
-              "start": 194
+              "start": 198
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },
@@ -1647,12 +1647,12 @@
         },
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:0e914c4a4201a736995ead4f69844f263ebd65ab903cd81574d71f63a6a2364b",
             "locator": {
-              "end": 538,
+              "end": 572,
               "kind": "line_range",
-              "start": 499
+              "start": 533
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },
@@ -1665,12 +1665,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:a5c147627fe1f8cf5e8db8ff55b1c3f722040ac28b8e516b13dad98b58e66c5e",
             "locator": {
-              "end": 244,
+              "end": 248,
               "kind": "line_range",
-              "start": 208
+              "start": 212
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },
@@ -1678,12 +1678,12 @@
         },
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
-            "content": "sha256:67d47854920238903c844bd4769263945e3ecae17cf2d940b09799639597a8b1",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
+            "content": "sha256:467a6069782d42dd247f136c7203a1a2a47526e93a0b69fabbe70b7e741e506f",
             "locator": {
-              "end": 358,
+              "end": 392,
               "kind": "line_range",
-              "start": 319
+              "start": 324
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },
@@ -1696,12 +1696,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:c351efa9becd539c801fd23c19f12f8370d06cff61a95c16223fd9b8ef700f61",
             "locator": {
-              "end": 647,
+              "end": 681,
               "kind": "line_range",
-              "start": 598
+              "start": 632
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },
@@ -1709,12 +1709,12 @@
         },
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:3f096993a949203bf87250d0259c65b473c2499c874f4f9aa284b5e067c0f2c1",
             "locator": {
-              "end": 681,
+              "end": 715,
               "kind": "line_range",
-              "start": 654
+              "start": 688
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },
@@ -1723,11 +1723,11 @@
       ]
     },
     "63": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The port, the landing request and the direct verdict. Anchor: `KnowledgeGatePort` `LandingGateRequest` `DirectGateVerdict`",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): The port, the landing request and the direct verdict.",
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:2527a4d11ca52461bb1a4f6b05b8286bdc4245b510af0e60973d189fc3cc3ac6",
             "locator": {
               "end": 218,
@@ -1740,10 +1740,10 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
-            "content": "sha256:65c64a27e1d8a7facd0ba297b0872f1ba80b9d5b356e45c103628f04e832321c",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
+            "content": "sha256:7f9926533621b4e5b17172f46ed00c2f7b9112ab9763dfeabd73a821f8caeecb",
             "locator": {
-              "end": 300,
+              "end": 375,
               "kind": "line_range",
               "start": 247
             },
@@ -1805,12 +1805,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:4b6eedf47c266ae734b7843bd3a80f23fc9b2b2e766072cdd51f79400b1d0333",
             "locator": {
-              "end": 174,
+              "end": 178,
               "kind": "line_range",
-              "start": 156
+              "start": 160
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },
@@ -1839,7 +1839,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:6b4c04dfd9b35b403d74935df75e70d266ec4abe29546e36f92139e9313e049e",
             "locator": {
               "kind": "symbol",
@@ -1873,7 +1873,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:7e62f02406a1bca57e4306035af6d5886206e02c2f674f2f64628597fec7b90e",
             "locator": {
               "kind": "symbol",
@@ -1890,7 +1890,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:7f7658aef8f8814a4f38488dc3f46c8ca272521cc949289aed2959d643702830",
             "locator": {
               "kind": "symbol",
@@ -2009,8 +2009,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
-            "content": "sha256:8c1e9770cbb0bd51d7bb9f1e75c123ae56fc5ba570bee5e5f3f9694d6d58b040",
+            "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
+            "content": "sha256:df80c9bd63a764390fa231b4b0ef7e6f769a69895312f9fafd92ce3a6d6a28cc",
             "locator": {
               "kind": "symbol",
               "name": "require_master_retirement_ready"
@@ -2068,7 +2068,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:1f775cd7d27d6b71943203bee865b1a0c0ae96164412b093ae0fe1604703fbfa",
             "locator": {
               "kind": "symbol",
@@ -2080,7 +2080,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:506257b234cbbabfe64905d418fd35ac3ab358a20b4556072508343d390d258c",
             "locator": {
               "kind": "symbol",
@@ -2123,12 +2123,12 @@
         },
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:3f096993a949203bf87250d0259c65b473c2499c874f4f9aa284b5e067c0f2c1",
             "locator": {
-              "end": 681,
+              "end": 715,
               "kind": "line_range",
-              "start": 654
+              "start": 688
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },
@@ -2331,7 +2331,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:7e62f02406a1bca57e4306035af6d5886206e02c2f674f2f64628597fec7b90e",
             "locator": {
               "kind": "symbol",
@@ -2343,7 +2343,7 @@
         },
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:9055645ff3ba79a95ca391f43fa641ca8854b33ff9d2eebacc5fb23fb7d03327",
             "locator": {
               "kind": "symbol",
@@ -2355,7 +2355,7 @@
         },
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:6b4c04dfd9b35b403d74935df75e70d266ec4abe29546e36f92139e9313e049e",
             "locator": {
               "kind": "symbol",
@@ -2367,7 +2367,7 @@
         },
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:0e914c4a4201a736995ead4f69844f263ebd65ab903cd81574d71f63a6a2364b",
             "locator": {
               "kind": "symbol",
@@ -2433,12 +2433,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b49b32625b84c6f4a34ea0f1c7b30c6425c923da",
+            "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
             "content": "sha256:e60c61c498338df3205d76894dd5b09a3e1005cc97e593f5cd557a2b1947fd5e",
             "locator": {
-              "end": 447,
+              "end": 469,
               "kind": "line_range",
-              "start": 362
+              "start": 384
             },
             "path": "mcp/src/agents_remember/worktrees/task_retirement.py"
           },

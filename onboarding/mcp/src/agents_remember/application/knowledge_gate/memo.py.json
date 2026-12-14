@@ -326,12 +326,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "498b820bd6494307859bca60adaa0683064ffd10",
+            "blob": "042c77f5f728abd4ecace6152121e53f85b6ac13",
             "content": "sha256:c0f9f92b5354e3fece40cef0b8a7ba1b77998cdb24310a6150cd2dccbf30dedb",
             "locator": {
-              "end": 40,
+              "end": 41,
               "kind": "line_range",
-              "start": 25
+              "start": 26
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/adapter.py"
           },

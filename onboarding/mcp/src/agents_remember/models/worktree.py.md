@@ -26,7 +26,7 @@ WorktreeSummary is the strict context summary, distinct from flexible command en
 > **Retained historical source account — superseded by the current contract:**
 > The next-move triple (`nextAction`/`nextTool`/`nextArgs`) is declared on `WorktreeCommandResponse` and enforced by membership in `PUBLIC_TOOLS`, which lives in `models` as a zero-import leaf (a `models → mcp` import would violate `layers.toml`). `WorktreeSummary.nextAction` stays a single-value literal because its one producer hard-codes `developer-decision`. Absent is the shape for `nextTool`/`nextArgs`/`nextRequiredArgs`: the projection reports what the producer wrote and never fills a hole. `unknownContractCells` is a report, not a state: it coexists with `state="active"` as notice that a cell was substituted.
 
-`WorktreeCheckpointLandingResponse` carries `integrationStrategy`, `integratedCodeCommit`, and `integratedMemoryContentCommit` — the two real branch outputs of the checkpoint, no ledger field. `WorktreePauseResponse` declares exactly one own field, `paused`, claimed only by the route that releases the master's selection. Every advertised public worktree tool's response envelope is declared here and registered in `models/tools/tool_registry.py`.
+`WorktreeCheckpointLandingResponse` carries `integrationStrategy`, `integratedCodeCommit`, and `integratedMemoryContentCommit` — the two real branch outputs of the checkpoint, no ledger field. `WorktreePauseResponse` declares exactly one own field, `paused`, claimed only by the route that releases the master's selection. `WorktreeCommandResponse.detail` carries no 8,192-character wire `max_length` cap (`str | None = None`) so unbounded validator or gate refusals pass envelope validation and reach durable daily logging before inline shaping. Every advertised public worktree tool's response envelope is declared here and registered in `models/tools/tool_registry.py`.
 
 ## Evidence
 
@@ -52,14 +52,9 @@ The following source-backed definitions and producer seams retain the broader re
 
 - **Retained historical source account — superseded by the current contract:** WorkflowKind is the shared chat-task/light-task wire vocabulary. [122]
 
-
-
 - **Retained historical source account — superseded by the current contract:** The guidance module imports NextOperation, NextTool and WorktreePhase from the model and obtains guidance by calling lifecycle_guidance(contract). Recovery aliases remain separate. [123]
 
-
-
 - **Retained historical source account — superseded by the current contract:** TaskDocResponse is a ToolResponse rather than a WorktreeCommandResponse and declares nextTool as str or None; the worktree roster validator does not govern this class.
-
 
 - **Retained historical source account — superseded by the current contract:** SourceLineageEdge, SourceLineageRecovery and SourceLineageProjection expose the typed source-lineage boundary. [126]
 
@@ -75,22 +70,9 @@ The following source-backed definitions and producer seams retain the broader re
 
 - finalize_tool_response validates one declared response, applies optional caller enrichment, and counts tokens. [132]
 
-
 - **Retained historical source account — superseded by the current contract:** TOOL_RESPONSE_MODELS maps each tool name to its declared response model. [133]
 
-
-
-
-
-
-
-
-
-
-
-
 - **Retained historical source account — superseded by the current contract:** FlexibleResponseModel is the extra-allowing base class for provider-native diagnostic payloads. [135]
-
 
 - **Retained historical source account — superseded by the current contract:** The membership validator refuses a next move outside the advertised roster. [136]
 
@@ -104,13 +86,9 @@ The following source-backed definitions and producer seams retain the broader re
 
 - **Retained historical source account — superseded by the current contract:** The terminal-status projector distinguishes terminal-cleanup-completed from terminal-archive-ready and emits the archive cleanup operation as the next tool only when cleanup remains. Anchor: `_project_terminal_contract_status` [141]
 
-
 - **Retained historical source account — superseded by the current contract:** The wire-vocabulary module retains its R10 doctrine docstring; this range is doctrine text, not proof that any executor ran. [142]
 
-
-
 - **Retained historical source account — superseded by the current contract:** RecoveryOperation is a separate guidance recovery vocabulary, not the context-facing NextOperation alias. [143]
-
 
 - **Retained historical source account — superseded by the current contract:** RecoveryTool is a separate guidance recovery vocabulary, not the context-facing NextTool alias. [144]
 - **Retained historical source account — superseded by the current contract:** WorktreeSummary.nextRequiredArgs is an optional list of strings, defaulting to None. [145]
@@ -162,24 +140,18 @@ The following source-backed definitions and producer seams retain the broader re
 
 - **Retained historical source account — superseded by the current contract:** WorktreeSummary.nextAction is the optional single-value developer-decision literal.  Anchor: `WorktreeSummary` [138]
 
-
 - Cleanup completes the terminal guard with updated-contract publication and old-contract rollback; failed publication returns blocked evidence. [139]
-
-
 
 - **Retained historical source account — superseded by the current contract:** Abandon completes the terminal guard with updated-contract publication and old-contract rollback; failed publication returns abandon-blocked evidence. [140]
 
-
-
 - **Retained historical source account — superseded by the current contract:** WorktreeCommandResponse declares the next-move triple: nextAction, nextTool and nextArgs. [147]
-
 
 - WorktreeCommandResponse declares the next-move triple, while WorktreeSyncResponse and WorktreeOperationControlResponse narrow nextTool. [163]
 
 - WorktreeSummary is the strict context summary, distinct from flexible command envelopes. Its optional taskDocumentCopies string carries a notice only when the copy checker emits one. Absence means no notice, not exhaustive byte equality or acceptance of every copy. Existing state and source-lineage fields retain their own domain meanings. [164]
 
 - TaskDocResponse permits omitted document identity for structured boundary refusals (ok=False with nonblank code). [124]
-- WorktreeStatusResponse carries the status operation literal, the complete lifecycle operation list and its count, and the sync projection. The saved result retains the full list. The compact answer keeps the count and gives a live sentence for a queued or running direct landing. [134]
 
+- WorktreeStatusResponse carries the status operation literal, the complete lifecycle operation list and its count, and the sync projection. The saved result retains the full list. The compact answer keeps the count and gives a live sentence for a queued or running direct landing. [134]
 
 - worktree_sync_tool admits its configured contract, delegates to the worktree manager and forwards resolution.action as resolution_action and resolution.source as sync_source. [125]

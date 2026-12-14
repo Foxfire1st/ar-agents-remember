@@ -10,7 +10,7 @@
   "conditions": [
     "Final requires all canonical non-abandoned leaves; checkpoint/recorded routes select already landed leaves.",
     "Recorded landing uses the supplied endpoints and the recorded series code base.",
-    "For non-leaf recording only, a complete stale-entry-only finding set may remain as named debt after reachability and the independent landed-chain proof pass; mixed findings and chain failures still refuse. This exception does not apply to converted-leaf pair judgment."
+    "For final non-leaf recording (checkpoint=False) only, a complete debt-only verdict (STALE_AT_LANDING and/or verifiable DEPENDENTS_STALE) may be staged as named post-landing debt after validator, dual code and external-memory target reachability, and independent landed-chain proof pass; mixed findings, unverifiable debt, validator errors, and chain failures still refuse. This exception does not apply to pre-merge worktree_integrate or converted-leaf pair judgment."
   ],
   "exclusions": [
     "Legacy sync records without produced heads retain their explicit admission.",
@@ -28,27 +28,20 @@
     "leaf": "260928-MIK-L52",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
   "statement": "Final, checkpoint and recorded master landings run validator, staleness, the landing chain proof over landed leaves, and rule 5; merges must be sync heads, leaf history, or parent line; foreign commits are named.",
   "supersedes": [],
+  "title": "Master landings run validator, staleness, chain proof, and rule 5",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L3",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-14T02:20:19+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L93",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
   }
 }

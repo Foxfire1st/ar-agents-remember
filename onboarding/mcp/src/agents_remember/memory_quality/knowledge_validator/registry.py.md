@@ -24,6 +24,9 @@
   when they are not comparison bases: a leaf's base is its parent line's tip, so a leaf that continues after a
   closeout that was not integrated sits on a commit that is no base. `closed_before` is the bases plus `frozen`:
   every tree whose closed history files are frozen. The freeze rule and the re-anchor rule read it.
+- `ValidationContext.exempt_open_crossing: str | None = None` carries the repository-relative path of the single
+  active journal-owned open crossing file when validating a parked `.sync/memory` resolution worktree, read by
+  `rules_history.check_open_crossings` (`R93-crossing-closed`).
 
 ### Conventions
 
@@ -59,13 +62,7 @@ No configured live documentation source was available for this pass.
 
 The registry, the context and the carried-anchor computation.
 
-
-
-
 - The refusing route rules are reported inside the writer, and still refuse in `validate_tree`. [4]
-
-
-
 
 ### Cross-Repo References
 
@@ -80,21 +77,13 @@ No cross-repo boundary is crossed by this file.
 
 - The anchor comparison key and the base anchors. [5]
 
-
-
 - The shared frozen `ValidationContext` includes `is_sync_merge`, `artifacts` (`ValidationArtifacts`), and `migration_state` over census and actual onboarding routes, beside candidate/bases/code/publication. [6]
-
 
 - The flag a leaf-publication commit sets (MIK-R09). [7]
 - Every registered check runs; per-finding report/refuse depends on sync-merge/standalone-conversion context or carried debt and migration completeness, never a blanket report-only registration. [8]
 
-
 - The context's frozen trees, and every tree whose closed history files are frozen. [9]
 
-
-
 - Migration completeness uses the lower census reader and the same actual-route/status union. [11]
-
-
 
 - Rule-local carried-only merge reporting and shared per-validation family states remain separate from writer reporting. [12]

@@ -74,7 +74,7 @@ The field is classified as normative intent and participates in task-intent proj
 
 ### Sprint Linkage And Retirement
 
-`task_sprint_linkage.py` dispatches five operations: attach, detach, retire, archive sprint, and linkage report. `archive_sprint` delegates to its sibling sprint-archive owner. `task_doc.retire_master` archives an individual master, whether or not a sprint commands it; `task_doc.archive_sprint` is the separate whole-sprint route.
+`task_sprint_linkage.py` dispatches five operations: attach, detach, retire, archive sprint, and linkage report. `archive_sprint` delegates to its sibling sprint-archive owner. `task_doc.retire_master` archives an individual master, whether or not a sprint commands it, threading any commit-matched `postLandingDebt` from `RetirementReadiness` into `MasterRetirementProof` (omitted when `None`), top-level `postLandingDebt` answers, and preview/apply/retry `detail` notices without forgiving debt; `task_doc.archive_sprint` is the separate whole-sprint route.
 
 Whole-sprint archiving surveys every still-live commanded master at readiness admission and names all readiness refusals together. Pending previews report masters without a row and row/document status differences without repairing either. `task_sprint_archive.py` finds moving masters’ enclosure contracts in their current live or archived folder and delegates removal to abandonment with `force=False`; staying masters are left alone, and missing, unreadable or refused enclosures receive named outcomes. Preview uses the same retirement plan without removal, including the directories still pending after a resumed archive; apply runs enclosure retirement after the master folders have moved. Enclosure outcomes are reported separately from review-artifact hook failures.
 
@@ -135,26 +135,11 @@ A newly created subTask with no supplied `intentReview` receives `pending`. The 
 
 ## Evidence
 
-
-
-
-
 - Source preparation and central publication use the repository lock, exclude nested publication and validate accepted bytes; the unbound-subTask guard reads its actual master and matching row number rather than only path existence.
-
-
 
 - task_doc authoring no longer exposes successful get/read_steps projections or step_payloads. The early operation-removed answer guides canonical JSON/rendered-file reading. Ordinary writes deliver bounded phrases, create retains renderedPath, changed reviewState stays visible, and dry answers carry wouldLose/diff with independently retained locations; rich identity/preview/masterSync remains whole-result custody and a validly addressed parent-sync failure is an answered refusal. Invalid caller master references are refused by the shared master_json_path_from_ref resolver with TaskDocError during candidate validation after retirement-proof comparison, before publication; a changed or Order-refreshed parent must also pass the in-place document guard. Linkage reporting writes its facts JSON and delivers counts/location; attach/detach retain per-document previews internally. Shared task_doc_phrases owns the actual mutable allowlist, excluding seriesContractPath/enclosures. Publication refreshes the own leaf plus declared requirement copies with rollback, without turning copies into task authority. Strict model facts come from models/task_doc.py; no historical pending-model statement certifies a live session.
 
-
-
-
 - Task authoring defaults and preserves the intent-review answer; its candidate guard checks caller and stage. The existing archive hook carries the task-derived explainer root and retains cleanup failures.
-
-
-
-
-
-
 
 - The shared set-field allowlist includes the knowledge-effect declaration and belongs to the phrase owner. [5]
 
@@ -169,5 +154,7 @@ A newly created subTask with no supplied `intentReview` receives `pending`. The 
 - A generic `record_review` call validates supplied memory `verdictRef` values through `require_bound_memory_verdict_ref` and can publish a route BLOCK when it records a sanctioned code addition through `addedFindings` and prior route evidence exists. [26]
 
 - Source preparation and central publication use the repository lock, exclude nested publication and validate accepted bytes; the unbound-subTask guard reads its actual master and matching row number rather than only path existence. [13]
+
 - task_doc authoring no longer exposes successful get/read_steps projections or step_payloads. The early operation-removed answer guides canonical JSON/rendered-file reading. Ordinary writes deliver bounded phrases, create retains renderedPath, changed reviewState stays visible, and dry answers carry wouldLose/diff with independently retained locations; rich identity/preview/masterSync remains whole-result custody and a validly addressed parent-sync failure is an answered refusal. Invalid caller master references are refused by the shared master_json_path_from_ref resolver with TaskDocError during candidate validation after retirement-proof comparison, before publication; a changed or Order-refreshed parent must also pass the in-place document guard. Linkage reporting writes its facts JSON and delivers counts/location; attach/detach retain per-document previews internally. Shared task_doc_phrases owns the actual mutable allowlist, excluding seriesContractPath/enclosures. Publication refreshes the own leaf plus declared requirement copies with rollback, without turning copies into task authority. Strict model facts come from models/task_doc.py; no historical pending-model statement certifies a live session. [15]
+
 - Task authoring defaults and preserves the intent-review answer; its candidate guard checks caller and stage. The existing archive hook carries the task-derived explainer root and retains cleanup failures. [18]

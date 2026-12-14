@@ -22,12 +22,7 @@ the worktree layer through `memory_commit_refusal`, the one route entry point ev
 
 ### Logic
 
-- **`landing_refusal`** collects `_findings` and joins them under "the mandatory invariant gate (MIK-R09) refuses
-  this landing of memory commit …"; a `SubprocessError` anywhere is one `knowledge-worklist-incomplete [git]` finding
-  ("the landing is blocked until the trees can be read"). When a stale or unverifiable entry is among them, it names
-  the remedy: a knowledge-maintenance leaf within this master (`knowledgeMaintenanceScope: true`) whose rows and
-  re-anchors make them current. For `UNVERIFIABLE_AT_LANDING` on master-end dependents, `_findings` directs callers to
-  `knowledge_read view=dependent, compact=false` so full per-link `unverifiable` reasons are returned.
+- **`landing_verdict`** and **`landing_refusal`**: `landing_verdict(request)` collects `_evaluate_verdict` into a typed `LandingGateVerdict` carrying structured `findings`, `stale_entries` (from `_net_stale_entries_detailed`), `stale_documents` (from `_documents_debt`), and `inherited_open_history` (from `_master_history_ownership_check`); a `SubprocessError` anywhere produces one `knowledge-worklist-incomplete [git]` finding ("the landing is blocked until the trees can be read"). `landing_refusal(request)` delegates to `landing_verdict` and formats non-empty findings through `landing_debt.format.format_landing_refusal` (grouped by rule code, structural blockers before bulk `knowledge-stale-at-landing`, with explicit log pointers and the `knowledgeMaintenanceScope: true` remedy when stale/unverifiable entries are present). Constants `STALE_AT_LANDING`, `UNVERIFIABLE_AT_LANDING`, and `DEPENDENTS_STALE` alias the shared codes in `worktrees/services.py`. For `UNVERIFIABLE_AT_LANDING` on master-end dependents, `_evaluate_verdict` directs callers to `knowledge_read view=dependent, compact=false` so full per-link `unverifiable` reasons are returned.
 - **`_history_closed`** (a request with `leaf_owner`): reads `knowledge/history/<leaf>.json` at the landed commit. A
   listed blob that cannot be read is an unreadable input, never "absent"; an absent or open file is
   `knowledge-history-not-closed` ("this commit is not a closed-out leaf's").
@@ -46,7 +41,7 @@ the worktree layer through `memory_commit_refusal`, the one route entry point ev
 
 ### Conventions
 
-- A master's recorded landing uses the recorded series code base for net staleness. All master landing routes authenticate each newly closed owner history file against a landed leaf enclosure, recorded direct publication, or admitted crossing sync. The converted review-facts companion is outside that check because no owner closes it. The candidate file must be closed and byte-identical to that owner's publication; one failed file yields its named reason. A base-held closed file stays frozen, and no new history means no owner-contract/journal read. Unreadable enclosures, journals and Git inputs refuse.
+- A master's recorded landing uses the recorded series code base for net staleness. All master landing routes authenticate each newly closed owner history file against a landed leaf enclosure, recorded direct publication, or admitted crossing sync via `_master_history_ownership_check` (wrapped by `_master_history_ownership`). The converted review-facts companion is outside that check because no owner closes it. Valid `ar-history/v1` files that are still `closed: false` (`is_open_history`) and byte-identical to `bases[0]` are excluded from newly-closed ownership refusal and surfaced only in non-refusing `inherited_open_history`, while corrupt JSON, modified files, or newly closed foreign files remain strictly refused. A base-held closed file stays frozen, and no new history means no owner-contract/journal read. Unreadable enclosures, journals and Git inputs refuse.
 - The request type, `LandingGateRequest`, lives in `worktrees/services.py`; the unconverted exemption is decided by the
   worktree layer's marker probe before it asks.
 
@@ -107,27 +102,20 @@ present, and per-kind sections (`refusedSinceBase`, `refusedByOwnLeaf` with `lea
 returns `state: "uncomputable"` and `detail` in place of the count, and an unverifiable one returns
 `state: "unverifiable"`, `detail`, `count`, and `documents`.
 
-Only a master's end refuses. `_findings` adds `DEPENDENTS_STALE` (`knowledge-dependents-stale-at-master-end`) carrying
+Only a master's end produces dependent-staleness findings. `_evaluate_verdict` adds `DEPENDENTS_STALE` (`knowledge-dependents-stale-at-master-end`) carrying
 `staleness.refusal_message()` — which names since-base, own-leaf (with leaf IDs and the `confirmed.commit` remedy),
-parent-repaired, and base-stale kinds apart — or `RUN_INCOMPLETE` (`knowledge-worklist-incomplete`) when the result is
+parent-repaired, and base-stale kinds apart — and attaches typed `StaleDocumentsDebt` via `_documents_debt`, or adds `RUN_INCOMPLETE` (`knowledge-worklist-incomplete`) when the result is
 uncomputable, or `UNVERIFIABLE_AT_LANDING` (`knowledge-unverifiable-at-landing`) when tip-only links cannot be
-observed. A checkpoint and an ordinary landing disclose the same facts in their answer and refuse nothing (rule 4;
+observed. Pre-merge `worktree_integrate` hard-refuses `DEPENDENTS_STALE`, whereas post-merge final `worktree_record_landing(checkpoint=False)` can stage verifiable `DEPENDENTS_STALE` debt in `post-landing-debt.json` (while still refusing `RUN_INCOMPLETE` and `UNVERIFIABLE_AT_LANDING`). A checkpoint and an ordinary landing disclose the same facts in their answer and refuse nothing (rule 4;
 rule 8).
 
 ## Evidence
 
 - Master landing authenticates newly closed owner history and excludes the converted review-facts companion. [9]
+
 - The landing selects dependents by changed source paths or linked record identities. [10]
 
-- `landing.py` re-exports `DocumentStaleness`, `document_staleness`, and `_changed_paths` from `document_staleness.py` and delegates master-end dependent refusal wording in `_findings` to `staleness.refusal_message()`. [11]
-
-
-
-
-
-
-
-
+- `landing.py` re-exports `DocumentStaleness`, `document_staleness`, and `_changed_paths` from `document_staleness.py` and delegates master-end dependent refusal wording in `_evaluate_verdict` to `staleness.refusal_message()`. [11]
 
 ### Docs References
 
@@ -139,30 +127,17 @@ No configured live documentation source was available for this pass.
 
 ### Repo-Internal References
 
-
 - The module docstring: master routes and record landing. [1]
 
 - The finding codes. [2]
 
-
-
-
-- The refusal and the named remedy. Anchor: `landing_refusal` `_findings` [3]
-
-
-
+- The refusal and the named remedy. Anchor: `landing_refusal` `_evaluate_verdict` [3]
 
 - The closed history file in the landed commit. [4]
 
-
 - Entry currentness at changed paths: master landing uses the merge-base diff; leaf closeout uses the recorded code base directly. [5]
 
-
-
-
 - The master route test. [6]
-
-
 
 - The leaf's latest history file in the landed commit; an unlistable directory is an unreadable input. [7]
 - Record landing refuses when the landed history cannot be listed. [8]

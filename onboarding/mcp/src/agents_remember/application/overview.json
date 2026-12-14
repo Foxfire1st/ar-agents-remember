@@ -2340,12 +2340,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d0b8631c4767dc39bc91de9a15e935fb22210771",
+            "blob": "d87264bd93a54d81d40ae2491ff127b7eae14cc2",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
-              "end": 105,
+              "end": 108,
               "kind": "line_range",
-              "start": 105
+              "start": 108
             },
             "path": "docs/reference/mcp-tools.md"
           },
@@ -2901,7 +2901,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:6b948cc0a0a6cfabb5116fc3fabbb632de3c30b476b462856555207593d221e0",
             "locator": {
               "kind": "symbol",
@@ -4685,12 +4685,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d0b8631c4767dc39bc91de9a15e935fb22210771",
+            "blob": "d87264bd93a54d81d40ae2491ff127b7eae14cc2",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
-              "end": 105,
+              "end": 108,
               "kind": "line_range",
-              "start": 105
+              "start": 108
             },
             "path": "docs/reference/mcp-tools.md"
           },
@@ -5468,7 +5468,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "99056e45910f6a5dab6a3d2c16b622c6f7489933",
             "content": "sha256:850a2319a8785535fd245d221d37bfcc366ae3bb91862f477a7b9df038743ed1",
             "locator": {
               "end": 262,

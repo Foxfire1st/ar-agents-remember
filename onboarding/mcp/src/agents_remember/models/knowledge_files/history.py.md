@@ -79,7 +79,9 @@ checks that compare a row with facts the caller reads from the base (K_B) and ca
   unique, so a file holds at most one row per subject (`row_about`). `closed_copy` and
   `empty_history(..., closed=True)` produce what the closeout writes.
 - `is_closed_history` reads only `schema` and `closed` from raw bytes, so a closed file holding a
-  row kind registered later is still recognized. `frozen_history_violation(bases, candidate)` is
+  row kind registered later is still recognized. `is_open_history` applies the symmetric strict check:
+  it returns `True` only when raw bytes decode to valid `ar-history/v1` JSON with `closed is False`,
+  so corrupt or foreign-schema JSON is never misclassified as open history. `frozen_history_violation(bases, candidate)` is
   true when the file is closed on any base side (K_B or any merge parent) and the candidate bytes
   differ, including deletion and reformatting.
 - Writer support: `reanchor_mismatches` (each `after` equals the entry's K_C anchor, `absent`

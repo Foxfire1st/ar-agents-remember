@@ -1,0 +1,166 @@
+{
+  "path": "mcp/tests/test_master_landing_r93_repairs_integration.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "content": "sha256:e2988e7e5acda7ca63f0767a41a27d21ac41cfefc7497043494399e2cf90d674",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r2_corrupt_history_excluded_and_inherited_open_surfaces_on_landings"
+        }
+      },
+      "facet": "Proves corrupt JSON is never classified as inheritedOpenHistory and valid inheritedOpenHistory surfaces on worktree_integrate and worktree_record_landing payloads.",
+      "id": "PRF-030J7T",
+      "invariant": "INV-3FA4VG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-3FA4VG",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "content": "sha256:38d047a7db3b84aa93bc66ec012a355b7005b9d229548932268fffa66f020cdf",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r4_sync_post_fetch_refuses_newly_fetched_unrecorded_completed_master"
+        }
+      },
+      "facet": "Proves _sync_live re-checks unrecorded_landing_refusal after fetch_source_upstreams updates origin/<default>.",
+      "id": "PRF-114K6K",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R4b-unrecorded-landing-policy",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "content": "sha256:9379ccda62280b77ad91e91f53964473193ac3d2215833267e49164a6679bc61",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r1_fail_closed_kic_leaf_closeout_direct_and_checkpoint_routes"
+        }
+      },
+      "facet": "Proves fail-closed KIC on unregistered parked .sync/memory and R93-crossing-closed enforcement across leaf closeout, direct landing, and checkpoint landing routes.",
+      "id": "PRF-3M7TKA",
+      "invariant": "INV-42JKF9",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R1",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "content": "sha256:6b1df14732bfe1cb76fcdec39fa08e4e298872b81040a762c41edd0694073a25",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r4_checkpoint_merge_crash_same_pair_promotion_and_symbolic_ref_rejection"
+        }
+      },
+      "facet": "Proves pre-publication partial-landings.json crash safety, same-pair checkpointed-to-completed promotion on final completion, and symbolic ref rejection.",
+      "id": "PRF-AEJFGR",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R4b-unrecorded-landing-policy",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "content": "sha256:8dd132e735beb0c3f074a50cfc7189146879c9951600c8fd175fa3da780b4487",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r1_parked_sync_knowledge_write_and_two_parent_merge_close"
+        }
+      },
+      "facet": "Proves parked .sync/memory knowledge_write permits only the journal-owned crossing and 2-parent merge closes own crossing while refusing an incoming bases[1] open crossing.",
+      "id": "PRF-RB4BBX",
+      "invariant": "INV-42JKF9",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R1",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "content": "sha256:cf66dfd00cde95bca39533a70634e85747829ba09b2f90d421e7ee9c913823d3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r3_integrate_checkpoint_refusal_delivery_and_large_validator_detail"
+        }
+      },
+      "facet": "Proves worktree_integrate and worktree_checkpoint_landing retain detail, summary, code, and ruleTotals inline without overflow drop and log >8192-char validator refusals without ValidationError.",
+      "id": "PRF-VT2Q1H",
+      "invariant": "INV-WJWSZ9",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R3",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "content": "sha256:1871e666e4b4ff95a4ac9041e76dd63adee98d595fe1c22a15503ce21ae4736c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r4_clean_final_landing_clears_stale_sidecar_and_prevents_phantom_debt"
+        }
+      },
+      "facet": "Proves clean final landings remove stale post-landing-debt.json, clear contract.stale_entries, and produce debt-free byte-identical MasterRetirementProof.",
+      "id": "PRF-Y4CPGV",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The module provides seven Git-backed integration proofs covering refusal delivery, post-fetch unrecorded-landing enforcement, clean debt clearing, checkpoint crash/promotion, parked-sync and commit-route crossing checks, and `inheritedOpenHistory` landing payloads.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+            "content": "sha256:cf66dfd00cde95bca39533a70634e85747829ba09b2f90d421e7ee9c913823d3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r3_integrate_checkpoint_refusal_delivery_and_large_validator_detail"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+            "content": "sha256:8dd132e735beb0c3f074a50cfc7189146879c9951600c8fd175fa3da780b4487",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r1_parked_sync_knowledge_write_and_two_parent_merge_close"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+            "content": "sha256:e2988e7e5acda7ca63f0767a41a27d21ac41cfefc7497043494399e2cf90d674",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r2_corrupt_history_excluded_and_inherited_open_surfaces_on_landings"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

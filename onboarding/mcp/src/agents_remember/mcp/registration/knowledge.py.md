@@ -128,23 +128,11 @@ No configured domain documentation could be checked.
 
 ### Repo-Internal References
 
-
-
-
-
-
-
-
-
 - The integrity registrar and handler report validator counts and violations and add a leaf's latest worklist when contractPath is named; runId, inputDigest and compatible are not fields of the current registered contract. [15]
-
 
 - The request value objects and payload builders this module delegates to, imported rather than re-declared here. [16]
 
-
 - The registry registering the knowledge family in TOOL_REGISTRARS (before register_explainer_tools) and the live-registration test that compares the resulting order against the advertised roster. [17]
-
-
 
 - The three advertised names this registrar publishes, appended at the roster tail in the same order the handlers are registered in. [18]
 
@@ -156,47 +144,20 @@ No cross-repository behavior is implemented in this file. It declares one tool f
 
 No meaningful cross-repo references found.
 
-
-
-
-
-
-
-
-
-
-
-
-
 - The comparison registrar forwards the selected trees and scope to the comparison handler. The mounted response names counts, bounded decision records and the full report. [14]
-
-
-
-
 
 - The shared registrar tuple lists this family before the explainer. Its entry point registers read, diff, integrity and write in that order. The initial three-operation description remains in the module docstring. [9]
 
-
-
-
-
 - The read response carries its projected view. The diff response names the report for changed files. The integrity response carries validation and the persisted worklist when the caller names a leaf. [20]
-
-
 
 - The statement of what the runtime configuration supplies to this family — the workspace root a read falls back to as a **default repository**, never half of a resolution pair, and the coordination root under which a converted memory tree's derived index is cached — and the configuration type whose `workspace_root` is the first value. [10]
 
-
 - The four registered handlers: the read registrar that forwards the caller's own root, the configured workspace root, configured repositories, and coordination root, the write and diff registrars that take the configuration beside the server, and the integrity registrar that takes the server alone. [11]
-
 
 - The registered reader names all twelve views (`source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal`, `curation_bundle`), optional `memoryRoot`, default compact `impact`/`dependent`, and both writer CLI commands within 473 raw characters. [12]
 
-
 - The family entry point as the package door's contract requires it: one `register_*_tools(server, config)` public function for this family, delegating to the payload builders. [13]
 
-
 - Knowledge read/write/diff/integrity handlers resolve the existing request classes and payload builders through the lazy tools adapter at call time. No second writer or schema is introduced. [22]
-
 
 - The registration keeps all twelve views (including `consolidation_proposal` with `masterId` and `curation_bundle` with `contractPath`), auto-paired code-tree arguments, and zero added parameters. [23]

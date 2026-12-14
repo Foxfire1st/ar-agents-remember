@@ -339,7 +339,6 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): Integration proves exact memory source ancestry independently of cache rows. [52]
 
-
 - A fuller naming reply can carry governing locations, measured states and rule text. Compact rows can keep a pointer whose saved brief is missing. Source, card and overview bodies stay in their files. [61]
 
 - Git exempts generated dashboard chunks from trailing-whitespace checks and vendored Paseo server fixtures from whitespace checks. The tokenizer vocabulary is marked as non-text, and Git union-merges the two test catalogs. [69]
@@ -462,7 +461,6 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Source charters distinguish strict dependency order from future package construction and the named sequencing deviation. [327]
 
-
 - Retrieval uses `read_ar_files` for up to twenty paths. Fuller rows can carry rule text. Use native file tools for current saved briefs and named source files. [311]
 
 - Landing rows are report-only: no refusing findings/actionable count; unreadable memory-base input is named. [333]
@@ -486,8 +484,6 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 - Canonical skills have one generated packaged serving destination. [355]
 
 - The public source roster includes the settings initializer among 44 names. Anchor: `PUBLIC_TOOLS` [356]
-
-
 
 - The current 44-name roster carries the settings initializer and the mounted knowledge writer, and retains the native grant, retire_child and role_start_set boundaries; source declaration is not fresh live advertisement. [332]
 
@@ -527,13 +523,11 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): The hook gate's tiers. [122]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): The source checkout distinguishes installed runtime work from sibling-repo work and keeps implementation approval separate from commit approval. [275]
 
 - Retained reference account (no fresh execution or acceptance inferred): Skill synchronization treats root `skills/` as canonical and exposes a check form. [277]
 
 - Role-stage selection, precise authoring, narrow own-step completion and independent recorded memory lane; source declarations, no execution acceptance. [339]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): Repository instructions define certifying delivery, enforcing checks, and diagnostic-only coverage and production CRAP. [34]
 
@@ -559,8 +553,6 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Role-stage selection, precise authoring, narrow own-step completion and independent recorded memory lane; source declarations, no execution acceptance. [351]
 
-
-
 - Contributor guidance routes instruction renewal through one command and keeps authored ceilings separate from measured facts. [369]
 
 - **Historical source-bound reference account, not an operative override:** Retained reference account (no fresh execution or acceptance inferred): The launcher seam: AR resolves the role hierarchy, task capsule and report scope, Paseo owns the agent session, and the receipt retains the execution reference and does not update task, review, curation or Git state. [137]
@@ -577,7 +569,6 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): The worklist kind for an invariant that was already stale at the base. [105]
 
-
 - A fuller naming reply can carry governing locations, measured states and rule text. Compact rows can keep a pointer whose saved brief is missing. Source, card and overview bodies stay in their files. [293]
 
 - **Historical source-bound reference account, not an operative override:** Git reads disable optional locks; supplied input is distinct from the default DEVNULL transport boundary. [323]
@@ -593,8 +584,6 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 - Context freshness is opt-in, and ContextPacketV2 composes repo, paths, memory, worktree, drift and freshness with no providers block. [322]
 
 - The source roster contains 44 public tools, including knowledge_write and user_settings_init. Converted memory quality replies show cut and added counts with bounded first rows. The whole result holds the complete lists, and the detail log exposes them when it was retained. [358]
-
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The source checkout separates installed-runtime work from work on this repository and keeps implementation approval separate from commit approval. Anchor: `It is not the live` [33]
 - **Historical source-bound reference account, not an operative override:** Retained reference account (no fresh execution or acceptance inferred): A candidate tree is captured through a private index. Anchor: `worktree_candidate_tree` [126]
@@ -624,7 +613,6 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): The closeout preview asks the mandatory gate and answers with the refusal when the gate refuses. [75]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): The hand-off ingestion template's writer input section. [21]
 
 - Canonical source-bound onboarding and separate row domains. [331]
@@ -644,10 +632,6 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Independent memory review inspects the quality result's removed-text and added-file reports: text removed without a named change, and a file added outside the knowledge without a place in the task's requirement, are findings. [316]
 
-
-
-
-
 - In task_doc construction, _build_doc refuses kind="light" with a TaskDocError directing the caller to a master or subTask; when kind is omitted, a leaf contract selects subTask and otherwise the default is master. [98]
 
 - The docs index owns the start-here, install, operational and reference map. [276]
@@ -659,7 +643,6 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 - Host preparation reads and conditionally creates the MCP-file authority, distinct from developer user settings. [357]
 
 - `build_parser` requires a subcommand, registers `dashboard`, and delegates memory, knowledge, curation, and runtime/settings command registration to four helpers. `main` parses the public command arguments and calls the selected handler; its internal leaf-enclosure entry is handled before that public parser. [139]
-
 
 - The registrar mounts the knowledge read, diff, integrity and write operations; change and project are removed. [30]
 

@@ -91,7 +91,6 @@ is unchanged.
 
 No external Domain Documentation source is configured for this memory repo.
 
-
 > Retained earlier citation wording: - Successful abandon and exact terminal replay are wrapped with exact source-pair release.
 
 - The terminal bridge preserves missing, unreadable, or different selection and never clears a newer owner. [2]
@@ -99,24 +98,17 @@ No relevant external documentation found.
 
 ### Repo-Internal References
 
-
-
 - Abandon passes its dry-run flag into terminal result validation. [3]
 
 - `remove_registered_worktree` (from cleanup), `delete_branch_if_merged`, `delete_branch_force` (from `terminal_branch_retirement`), and `remove_empty_dir` are reused through the terminal owners. [5]
 
 - `remove_registered_worktree` (from cleanup), `delete_branch_if_merged`, `delete_branch_force` (from `terminal_branch_retirement`), and `remove_empty_dir` are reused through the terminal owners. [13]
 
-
 > Retained earlier citation wording: - `remove_registered_worktree` (from cleanup), `delete_branch_if_merged`, `delete_branch_force` (from `terminal_branch_retirement`), and `remove_empty_dir` are reused through the terminal owners.
-
 
 - `WorktreeArgs` types the abandon input. [6]
 
-
-
 - `WorktreeArgs` types the abandon input. [15]
-
 
 - The closeout registrar exposes `worktree_abandon` with `force` forwarded from the MCP layer. [7]
 - Series reports-tree preservation is decided by the legacy child-enclosure guard imported from terminal validation. [8]
@@ -167,10 +159,7 @@ Rule 5 no-remains exception: with no locator, no worktree folder, no work branch
 
 > Retained earlier citation wording: - Abandon evaluates terminal blockers for dry run as well as apply. A blocked preview returns abandon-blocked/blocked with the original coded blockers rather than would-abandon where the real call refuses. Force keeps its existing discard override; explicit approval, check order and unrecognized fail-closed exceptions retain their owners. Recognized terminal-state failures are answered before mutation, not generalized to every RuntimeError. [16]
 
-
-
 - No-remains abandon validates task-stage authority before teardown. [17]
-
 
 > Retained earlier citation wording: - The normal publication returns shared task/contract projection effects. [18]
 
@@ -180,30 +169,18 @@ Rule 5 no-remains exception: with no locator, no worktree folder, no work branch
 
 `abandon_result` is now a wrapper that returns `with_outside_scratch_reconcile(_abandon_result(args), dry_run=args.dry_run)`, so an abandon run also sweeps the product parent and carries `outsideScratchReconcile` when the sweep removed or reported a root. `terminal_group.py` publishes `outside_scratch.removal_entry_for(contract, dry_run=dry_run)` under the `outside_scratch` key for both leaf and series abandon paths (`_abandon_directories` keeps it for the directory-only sprint-archive helper). `_already_abandoned` takes `dry_run` and delegates residue reclamation to `retry_terminal_group`; any remaining blocker returns return code 2 with state `abandon-blocked`, summary "Abandon is already recorded but its task resources could not be removed.", `directories`, `blockers`, and optional `agentArchive` or `outsideScratch`. After the abandoned contract and task row are published and read back, `_publish_abandon` calls `write_completion_record(contract, updated, operation="worktree_abandon")`.
 
-
 - Successful abandon and exact terminal replay retain terminal atomic-series release in their admitted paths. The outer wrapper reconciles outside scratch and attaches a successful ancestry-based landed-work observation. Anchor: `abandon_result` [1]
-
 
 - The typed amendment helper preserves unspecified cells and applies supplied vocabulary values. [11]
 
-
 - The current module exposes `abandon_result` at this ownership boundary.  Anchor: `abandon_result` [12]
-
-
 
 - `remove_registered_worktree` (from cleanup), `delete_branch_if_merged` and `delete_branch_force` (from `terminal_branch_retirement`), and `remove_terminal_group` (from `terminal_group`) are reused through the terminal owners; `remove_empty_dir` remains only for `_abandon_directories`. [14]
 
-
-
 - Abandon evaluates terminal blockers for dry run as well as apply. A blocked preview returns abandon-blocked/blocked with the original coded blockers rather than would-abandon where the real call refuses. Force keeps its existing discard override; explicit approval, check order and unrecognized fail-closed exceptions retain their owners. Recognized terminal-state failures are answered before mutation, not generalized to every RuntimeError. [16]
-
-
 
 - The normal publication returns shared task/contract projection effects. [18]
 
-
 - The cleanup vocabulary includes abandoned and reopened as declared terminal/reopen states. [9]
-
-
 
 - Both leaf abandon paths preserve the leaf call lines before deleting the folder that contains the log. [21]

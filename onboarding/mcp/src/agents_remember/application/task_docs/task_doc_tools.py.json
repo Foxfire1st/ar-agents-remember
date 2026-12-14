@@ -578,12 +578,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eb85333add4e0f3876db3cb49183aec90ddd296e",
+            "blob": "c0c52c086e437a9aad9082aef35501295d0d7092",
             "content": "sha256:bf5acec652c95bfd9f6bcd4a65b6552acfd85e5daaa3d61da73bdec1228bc8ec",
             "locator": {
-              "end": 173,
+              "end": 177,
               "kind": "line_range",
-              "start": 173
+              "start": 177
             },
             "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
           },
@@ -591,12 +591,12 @@
         },
         {
           "anchor": {
-            "blob": "eb85333add4e0f3876db3cb49183aec90ddd296e",
+            "blob": "c0c52c086e437a9aad9082aef35501295d0d7092",
             "content": "sha256:1d6e7d0990e843d357c7d547d9a1a175a67b015180df4a504c907f1710f0bf9d",
             "locator": {
-              "end": 175,
+              "end": 179,
               "kind": "line_range",
-              "start": 175
+              "start": 179
             },
             "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
           },

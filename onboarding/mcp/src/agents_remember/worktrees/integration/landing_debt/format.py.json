@@ -1,0 +1,103 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/format.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+        "content": "sha256:272b5d80922e1e610c069ff5f204b324950020f166cd9135b5b362dc838dce34",
+        "locator": {
+          "kind": "symbol",
+          "name": "format_landing_refusal"
+        }
+      },
+      "id": "RLZ-4E502D",
+      "invariant": "INV-WJWSZ9",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R3",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Formats non-silent rule-grouped landing refusals with [code]-first lines, water-filled first-finding budgets, structural-first ordering, and explicit log-pointer omission lines within MCP shaped bounds.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+        "content": "sha256:120428098e9db38ca3bd847ce508a1c0455fd4ad4ea09d57ca83f5a3c3a4926b",
+        "locator": {
+          "kind": "symbol",
+          "name": "bound_unstructured_refusal"
+        }
+      },
+      "id": "RLZ-YDV8W7",
+      "invariant": "INV-WJWSZ9",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R3",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Bounds raw validator and leaf-pair refusals (including single-line >760-char inputs) non-silently for inline delivery while fullDetail preserves the complete refusal in the durable tool log.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`format_landing_refusal` groups findings with structural blockers ahead of bulk `knowledge-stale-at-landing`, water-fills first-finding budgets with `[code]`-first lines, and emits explicit log pointers for omitted findings within `DEFAULT_MAX_REFUSAL_CHARS`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+            "content": "sha256:272b5d80922e1e610c069ff5f204b324950020f166cd9135b5b362dc838dce34",
+            "locator": {
+              "kind": "symbol",
+              "name": "format_landing_refusal"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`bound_unstructured_refusal` detects first-line and multi-line truncation on raw validator or leaf refusals, appends an explicit log pointer, and reports `was_bounded` so callers keep `fullDetail` in the durable log.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+            "content": "sha256:120428098e9db38ca3bd847ce508a1c0455fd4ad4ea09d57ca83f5a3c3a4926b",
+            "locator": {
+              "kind": "symbol",
+              "name": "bound_unstructured_refusal"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`rule_totals_dict` and `stale_entries_answer` produce the structured per-code totals and typed stale-entry debt payloads used across refusal and recorded-landing answers.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+            "content": "sha256:cc89d3d4043184f73e47f2fefbbd99d813e35420f516e79850de3779ca0454c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "rule_totals_dict"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+            "content": "sha256:9f09ffaf5b862b912f4a46dc4f086029f149fb239657b4ee68ea8b644408d049",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_entries_answer"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

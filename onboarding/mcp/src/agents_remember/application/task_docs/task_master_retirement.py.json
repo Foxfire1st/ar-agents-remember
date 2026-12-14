@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "030a9c583f38ba2151341a9a2c7218f88f6be12f",
+        "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
         "content": "sha256:feb831cade98c724ded5fa5ef7e62f6c0c1fb801d7f3de4f6e527c0058f053b6",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "030a9c583f38ba2151341a9a2c7218f88f6be12f",
+        "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
         "content": "sha256:273af7842e60162207bf4e08eaa7a2feaf8541855231d71133a98f2b165eb2d0",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "030a9c583f38ba2151341a9a2c7218f88f6be12f",
+        "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
+        "content": "sha256:8f7cd9838d7e36deac9df80cc28645541004ce42ca49b95af32e491f0e8dd53e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_record_in_folder"
+        }
+      },
+      "id": "RLZ-FCD4QJ",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Serializes standalone MasterRetirementProof omitting postLandingDebt when None to preserve byte-identical debt-free proofs.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
         "content": "sha256:6da45b3e93df2ddd7452fdd635f89268ca6dbdc10e9905ef8576848c2ac3653c",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,25 @@
     },
     {
       "anchor": {
-        "blob": "030a9c583f38ba2151341a9a2c7218f88f6be12f",
+        "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
+        "content": "sha256:8ea1409708370c6873fcaef2f90017eb8357e92a657c85b2f554608c30b8d179",
+        "locator": {
+          "kind": "symbol",
+          "name": "_admit_fresh"
+        }
+      },
+      "id": "RLZ-JS80R7",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Passes full RetirementReadiness including post_landing_debt into MasterRetirementProof construction.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
         "content": "sha256:a3513e0ae48124cdc2f33560fed1d38b11351728d897298e96fe022fcf0d7f81",
         "locator": {
           "kind": "symbol",
@@ -80,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "030a9c583f38ba2151341a9a2c7218f88f6be12f",
+            "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
             "content": "sha256:a3513e0ae48124cdc2f33560fed1d38b11351728d897298e96fe022fcf0d7f81",
             "locator": {
               "kind": "symbol",
@@ -96,7 +132,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab94d5a7e944c04b295e26387f0b58fbfc58b97f",
+            "blob": "5da993773c88a6892b2ffddcefd9b0d7ac187993",
             "content": "sha256:539f0a22c83de560fbbb2972acaee82541981a82967ec1e998d85062f6e7a707",
             "locator": {
               "kind": "symbol",
@@ -113,7 +149,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "030a9c583f38ba2151341a9a2c7218f88f6be12f",
+            "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
             "content": "sha256:feb831cade98c724ded5fa5ef7e62f6c0c1fb801d7f3de4f6e527c0058f053b6",
             "locator": {
               "kind": "symbol",
@@ -129,7 +165,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab94d5a7e944c04b295e26387f0b58fbfc58b97f",
+            "blob": "5da993773c88a6892b2ffddcefd9b0d7ac187993",
             "content": "sha256:a3ab0fce529e11c6463ec77d41094f3ac331ffb662ab08436d79ac588a378294",
             "locator": {
               "kind": "symbol",
@@ -146,7 +182,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "030a9c583f38ba2151341a9a2c7218f88f6be12f",
+            "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
             "content": "sha256:2cf4d5d3a831fc9b9b19a5370f10e9bc6350b2864c3355ec41f498e2a7a802a6",
             "locator": {
               "kind": "symbol",

@@ -8,8 +8,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
-            "content": "sha256:19edd83cd339ae79dfda59760f928474d121cbe02b9ff9e75180dec801e67a6b",
+            "blob": "a6b96ecff8ae50ead34a076cb11ca8c59094e244",
+            "content": "sha256:bbf6b1cc593ab4bdbd6ed0437623daf45c885b086d0149bd798d6cbb11371315",
             "locator": {
               "kind": "symbol",
               "name": "WorktreeArgs"
@@ -24,8 +24,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
-            "content": "sha256:19edd83cd339ae79dfda59760f928474d121cbe02b9ff9e75180dec801e67a6b",
+            "blob": "a6b96ecff8ae50ead34a076cb11ca8c59094e244",
+            "content": "sha256:bbf6b1cc593ab4bdbd6ed0437623daf45c885b086d0149bd798d6cbb11371315",
             "locator": {
               "kind": "symbol",
               "name": "WorktreeArgs"
@@ -40,7 +40,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "blob": "a6b96ecff8ae50ead34a076cb11ca8c59094e244",
             "content": "sha256:05a8f5fcc597541718b8833bc858543888e4825e4f4a9a7c4a5292fadbba755a",
             "locator": {
               "kind": "symbol",
@@ -51,12 +51,12 @@
         },
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "blob": "a6b96ecff8ae50ead34a076cb11ca8c59094e244",
             "content": "sha256:09e7e97cdc9a53ffd53f0941e62111c19473c3dc044d1e966ea5f10bd1d861fa",
             "locator": {
-              "end": 93,
+              "end": 94,
               "kind": "line_range",
-              "start": 82
+              "start": 83
             }
           },
           "kind": "code"
@@ -68,7 +68,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "blob": "a6b96ecff8ae50ead34a076cb11ca8c59094e244",
             "content": "sha256:05a8f5fcc597541718b8833bc858543888e4825e4f4a9a7c4a5292fadbba755a",
             "locator": {
               "kind": "symbol",
@@ -79,12 +79,12 @@
         },
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "blob": "a6b96ecff8ae50ead34a076cb11ca8c59094e244",
             "content": "sha256:09e7e97cdc9a53ffd53f0941e62111c19473c3dc044d1e966ea5f10bd1d861fa",
             "locator": {
-              "end": 93,
+              "end": 94,
               "kind": "line_range",
-              "start": 82
+              "start": 83
             }
           },
           "kind": "code"
@@ -96,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a6b918f958924fab74a58bd5c2ba8f119c3d9ff4",
+            "blob": "d2208d73d4062c2583751dbacc5882f558fbab77",
             "content": "sha256:2b9aaf2cbc302df9659dd78655d80e3d18ea666700ab8dad26b007b8bc118b93",
             "locator": {
               "kind": "symbol",
@@ -108,7 +108,7 @@
         },
         {
           "anchor": {
-            "blob": "a6b918f958924fab74a58bd5c2ba8f119c3d9ff4",
+            "blob": "d2208d73d4062c2583751dbacc5882f558fbab77",
             "content": "sha256:5e9062f0836ba065be875d6c3d8cfcf6f6212150edf3daacd4322b2654482cd7",
             "locator": {
               "kind": "symbol",
@@ -148,8 +148,8 @@
         },
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
-            "content": "sha256:e32c67c58898daccc4599075f9a3249f859edc03955652527cc7495bcde78615",
+            "blob": "a6b96ecff8ae50ead34a076cb11ca8c59094e244",
+            "content": "sha256:7a67ab9aa8c6c7442d6e608346c0cbc8177b4f24df1087a5799b7e460cc471af",
             "locator": {
               "kind": "file"
             }
@@ -192,7 +192,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "blob": "a6b96ecff8ae50ead34a076cb11ca8c59094e244",
             "content": "sha256:05a8f5fcc597541718b8833bc858543888e4825e4f4a9a7c4a5292fadbba755a",
             "locator": {
               "kind": "symbol",

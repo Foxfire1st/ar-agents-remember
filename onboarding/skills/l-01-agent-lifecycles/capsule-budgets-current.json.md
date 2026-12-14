@@ -26,9 +26,6 @@ not the active renewal or a new source measurement.
 
 ## Evidence
 
-
-
-
 - Generated approved source sizes record the Manager brief at 1,560 words and its exact source SHA-256; current generated measurements include ordinary linked templates. [3]
 
 - Authored role, detail and digest ceilings are separate from generated measurements. [4]
@@ -39,16 +36,10 @@ not the active renewal or a new source measurement.
 
 - Budget checks read current measurements and authored ceilings. [7]
 
-
 - The generated template measurement for `curator-handoff-ingestion.md` records 4,669 words and the current source digest. [11]
-
 
 - The decision block retains authority and frozen historical registry and predecessor identities. [1]
 
-
-
 - The generated size record holds the current curation capsule (456 Curator, 727 Manager) and judgment detail (674) measurements. [8]
-
-
 
 - Generated measurements cover current capsules, declared details and the shared digest without individual item limits. [2]

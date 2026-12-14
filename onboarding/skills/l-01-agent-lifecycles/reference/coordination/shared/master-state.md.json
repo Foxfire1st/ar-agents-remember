@@ -3,8 +3,27 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "422d9a0dadc19e581343bb29193cb56157bae866",
-        "content": "sha256:5bf2d41cefaf5915e5c788a1281b9f1554196c09dcf18e592697ed4a1e722ccd",
+        "blob": "12ba9b592e7aabbd6136bf45f77988c0b729de67",
+        "content": "sha256:12a7bd6954285fc4c9b5417db49ce4ca5808ebab4ad8196e5a746d36e069ebab",
+        "locator": {
+          "end": 26,
+          "kind": "line_range",
+          "start": 23
+        }
+      },
+      "id": "RLZ-8E5YNK",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R4b-unrecorded-landing-policy",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Documents standing-master partial-release sync and checkpoint=true acknowledgement versus terminal landing-unrecorded enforcement.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "12ba9b592e7aabbd6136bf45f77988c0b729de67",
+        "content": "sha256:950925bd3b050c826929fbc670c45c29ed34455a0a7bf706fcf0c8a07934292e",
         "locator": {
           "end": 21,
           "kind": "line_range",
@@ -22,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "422d9a0dadc19e581343bb29193cb56157bae866",
+        "blob": "12ba9b592e7aabbd6136bf45f77988c0b729de67",
         "content": "sha256:0d7c24a180dc9b2dcd3a4ed271ee4a4fa6f0ce034982e071f1f3d7c2bae4d23f",
         "locator": {
           "end": 7,
@@ -41,12 +60,12 @@
     },
     {
       "anchor": {
-        "blob": "422d9a0dadc19e581343bb29193cb56157bae866",
-        "content": "sha256:16d05995c074e31a892ee77b7a892e2e7f1010cf965762324f4d4a505f17eb4d",
+        "blob": "12ba9b592e7aabbd6136bf45f77988c0b729de67",
+        "content": "sha256:8d9000483c3143cc08e576ad16e87552567ba22705c0464673e9929666994cfe",
         "locator": {
-          "end": 27,
+          "end": 31,
           "kind": "line_range",
-          "start": 27
+          "start": 31
         }
       },
       "id": "RLZ-F5HVF3",
@@ -60,12 +79,12 @@
     },
     {
       "anchor": {
-        "blob": "422d9a0dadc19e581343bb29193cb56157bae866",
+        "blob": "12ba9b592e7aabbd6136bf45f77988c0b729de67",
         "content": "sha256:4b90784759aa880ab30a8adc36938ee57795ec74602b8250496f554ee27fa9f2",
         "locator": {
-          "end": 25,
+          "end": 29,
           "kind": "line_range",
-          "start": 25
+          "start": 29
         }
       },
       "id": "RLZ-M2JNVX",
@@ -79,12 +98,12 @@
     },
     {
       "anchor": {
-        "blob": "422d9a0dadc19e581343bb29193cb56157bae866",
-        "content": "sha256:16d05995c074e31a892ee77b7a892e2e7f1010cf965762324f4d4a505f17eb4d",
+        "blob": "12ba9b592e7aabbd6136bf45f77988c0b729de67",
+        "content": "sha256:8d9000483c3143cc08e576ad16e87552567ba22705c0464673e9929666994cfe",
         "locator": {
-          "end": 27,
+          "end": 31,
           "kind": "line_range",
-          "start": 27
+          "start": 31
         }
       },
       "id": "RLZ-TQAGWQ",
@@ -103,7 +122,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "422d9a0dadc19e581343bb29193cb56157bae866",
+            "blob": "12ba9b592e7aabbd6136bf45f77988c0b729de67",
             "content": "sha256:eab722bceff756ba4eab4142f9702ea0310a4d27386fa9e8bd580f73882e7c54",
             "locator": {
               "end": 7,
@@ -120,7 +139,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "422d9a0dadc19e581343bb29193cb56157bae866",
+            "blob": "12ba9b592e7aabbd6136bf45f77988c0b729de67",
             "content": "sha256:40bb7f4187504fe187678aa2104e83e95709f0cc3b2589447273c39ba9573411",
             "locator": {
               "end": 13,
@@ -133,12 +152,12 @@
       ]
     },
     "4": {
-      "note": "`## End a standalone master` prescribes `worktree_record_landing`, `lifecycle_finalize_task` without prior `set_status`, and `task_doc retire_master` (dry run first) because finalization never archives a series master.\n\nAnchor: `End a standalone master`",
+      "note": "`## End a standalone master` prescribes `worktree_record_landing`, `lifecycle_finalize_task` without prior `set_status`, and `task_doc retire_master` (dry run first) because finalization never archives a series master.",
       "targets": [
         {
           "anchor": {
-            "blob": "422d9a0dadc19e581343bb29193cb56157bae866",
-            "content": "sha256:5bf2d41cefaf5915e5c788a1281b9f1554196c09dcf18e592697ed4a1e722ccd",
+            "blob": "12ba9b592e7aabbd6136bf45f77988c0b729de67",
+            "content": "sha256:950925bd3b050c826929fbc670c45c29ed34455a0a7bf706fcf0c8a07934292e",
             "locator": {
               "end": 21,
               "kind": "line_range",

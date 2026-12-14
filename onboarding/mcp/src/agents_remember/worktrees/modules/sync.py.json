@@ -4,8 +4,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
-        "content": "sha256:cdf79ec88d5fcf6e412bf346b493a5930e0212408c7fa100ab0432734d91e3f0",
+        "blob": "95956219be4416e3f3e297886c9fa68290122d02",
+        "content": "sha256:f6004080e0743b50c8751b916207aea284439d0db4487834f02ce3fce35fdae8",
+        "locator": {
+          "kind": "symbol",
+          "name": "_sync_live"
+        }
+      },
+      "id": "RLZ-1DVK7M",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R4b-unrecorded-landing-policy",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Re-evaluates unrecorded_landing_refusal after fetch_source_upstreams updates remote-tracking refs so stale local origin refs cannot bypass enforcement.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "95956219be4416e3f3e297886c9fa68290122d02",
+        "content": "sha256:bf1ee906a9f464322c3d225ddd419ec5b51bcc8af72c4f15b8003918505d181b",
         "locator": {
           "kind": "symbol",
           "name": "sync_result"
@@ -22,12 +40,12 @@
     },
     {
       "anchor": {
-        "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
+        "blob": "95956219be4416e3f3e297886c9fa68290122d02",
         "content": "sha256:21bc356d0623960dd82b5203678e506b608bed36f7e7d074075ebbfa2e93f895",
         "locator": {
-          "end": 98,
+          "end": 115,
           "kind": "line_range",
-          "start": 98
+          "start": 115
         }
       },
       "id": "RLZ-MV8F7D",
@@ -41,8 +59,26 @@
     },
     {
       "anchor": {
-        "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
-        "content": "sha256:9aeb32b36470ac6c73cc9b630d2a729a6a6c9203a38a859f2df70104818824ed",
+        "blob": "95956219be4416e3f3e297886c9fa68290122d02",
+        "content": "sha256:2f822ae63da461d99afbd2ea4305e5ea66c49ff037f0531d2dc4ec277a990bb5",
+        "locator": {
+          "kind": "symbol",
+          "name": "_sync_preflight_refusal"
+        }
+      },
+      "id": "RLZ-NH8SKX",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R4b-unrecorded-landing-policy",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Runs pre-fetch unrecorded_landing_refusal during sync validation before remote fetch or mutation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "95956219be4416e3f3e297886c9fa68290122d02",
+        "content": "sha256:f6004080e0743b50c8751b916207aea284439d0db4487834f02ce3fce35fdae8",
         "locator": {
           "kind": "symbol",
           "name": "_sync_live"
@@ -64,8 +100,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
-            "content": "sha256:cdf79ec88d5fcf6e412bf346b493a5930e0212408c7fa100ab0432734d91e3f0",
+            "blob": "95956219be4416e3f3e297886c9fa68290122d02",
+            "content": "sha256:bf1ee906a9f464322c3d225ddd419ec5b51bcc8af72c4f15b8003918505d181b",
             "locator": {
               "kind": "symbol",
               "name": "sync_result"
@@ -75,8 +111,8 @@
         },
         {
           "anchor": {
-            "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
-            "content": "sha256:9aeb32b36470ac6c73cc9b630d2a729a6a6c9203a38a859f2df70104818824ed",
+            "blob": "95956219be4416e3f3e297886c9fa68290122d02",
+            "content": "sha256:f6004080e0743b50c8751b916207aea284439d0db4487834f02ce3fce35fdae8",
             "locator": {
               "kind": "symbol",
               "name": "_sync_live"
@@ -86,8 +122,8 @@
         },
         {
           "anchor": {
-            "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
-            "content": "sha256:3b9a4ed3a7aea754798ef7a2d1dc90fb29e70e385e5457889b7275468af9c027",
+            "blob": "95956219be4416e3f3e297886c9fa68290122d02",
+            "content": "sha256:77871aa91645167beaed52ca5ccce0c85115b12bfca75c0c686b53f83e4ab0a0",
             "locator": {
               "kind": "file"
             }
@@ -351,8 +387,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
-            "content": "sha256:cdf79ec88d5fcf6e412bf346b493a5930e0212408c7fa100ab0432734d91e3f0",
+            "blob": "95956219be4416e3f3e297886c9fa68290122d02",
+            "content": "sha256:bf1ee906a9f464322c3d225ddd419ec5b51bcc8af72c4f15b8003918505d181b",
             "locator": {
               "kind": "symbol",
               "name": "sync_result"

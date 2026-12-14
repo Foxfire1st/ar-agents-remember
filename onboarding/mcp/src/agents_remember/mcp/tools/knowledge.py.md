@@ -6,9 +6,6 @@
 
 ## Current source contract evidence
 
-
-
-
 ## Purpose
 
 Payload builders for four mounted knowledge operations over converted trees: read, diff, integrity check and write. The writer route shapes the validated full payload via `write_answer` (attaching `recordsSummary` and `evidenceSummary` on `planned`/`written` runs) and delivers a bounded inline answer via `compact_write_answer` (`COMPACT_WRITE_LIST_MAX = 3`-entry caps on problems, violations, notes, written, and removed with exact total counts, truncation flags, grouped `problemsByField`/`violationsByRule`, adaptive refusal bounds, 140-char note shortening, `recordsSummary` capped at 15, `evidenceSummary`, and the full report path).
@@ -119,7 +116,6 @@ threshold; the rules below are L03's and are unchanged.
 right after the selection (a two-line seam), so every such response is a page cut to the shared token
 threshold, and its `continuation` is the shared token that also resumes the published-intent block's walks.
 
-
 - **`_tree_extras(selected)`** is a per-page factory `(subject, walk code tree, candidate rows) -> (payload ->
   extras)`: it computes `proofs` (MIK-R28) and `WalkCurrentness` (MIK-R03) once, and returns each candidate
   page's additions, so both count toward the threshold (architect ruling F3, 2026-09-29 20:40:40).
@@ -201,9 +197,7 @@ No cross-repository contract is established by this file.
 
 - The flat read request's optional source-path seed, beside the unnamed-by-default ordering MIK-R02 introduced. [76]
 
-
 - The whole selected comparison is filed before the answer names both trees, counts and bounded decision records with their total; no carried comparison body. [2]
-
 
 - The strict integrity model carries validator totals, bounded violations and the optional persisted leaf worklist, not a CODE/currentness verdict. [51]
 
@@ -215,19 +209,13 @@ No cross-repository contract is established by this file.
 
 - Cutover refusal helpers, worktree candidate capture and contract loading are imported at the operation branches that need them; existing legacy-format and root-selector refusals remain. [83]
 
-
 - The writer route publishes a full validated response via `write_answer` and a bounded inline answer via `compact_write_answer` (3-entry caps with total counts, grouped summaries, and report path). [86]
-
-
 
 - The public read projects names from its selected rich page; code-source observation and internally prepared proof/currentness extras remain distinct. [1]
 
-
 - A converted tree's read is handed to the paged tree read right after selection. [68]
 
-
 - A refused read states the threshold block beside its refusal code and detail; a page states the same block in its own answer. [70]
-
 
 - The mounted reader dispatches `BUNDLE_VIEW` (`curation_bundle`), `QUERY_VIEWS` (`records`, `impact`, `search`), writers aggregate, record, and mark views through `_one_view`. [79]
 

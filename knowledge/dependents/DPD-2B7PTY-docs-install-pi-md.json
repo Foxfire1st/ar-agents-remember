@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "eda7dca6150baa3b2b8a26f17c455b666112e667",
-    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
+    "codeTree": "c8d20284117afa9a45b9da96340fae33210407d1",
+    "commit": "f4d22db3baa4b2016037bde56b4f79531ef6e8ea",
     "role": "curator",
-    "statement": "Verified docs/install/pi.md at candidate tree eda7dca6150b: lines 17-20 and 34-37 now accurately describe cold Bootstrap host provisioning and catalog discovery on viewing launcher options before Start, resolving DFR-3Q5YBR.",
-    "task": "261210-GCP-L7",
+    "statement": "Confirmed docs/install/pi.md at synced code tree c8d20284117a: L93 changes to application/landing_answer_shapes.py (landing/retirement answer keys) do not affect any Pi install, host provider, cold Bootstrap, or harness claims.",
+    "task": "261112-BUG-L93",
     "uncommitted": true
   },
   "document": "docs/install/pi.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 18,
+  "revision": 19,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -61,7 +61,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/named_choices.py"
     },
     {
-      "blob": "3d79c2cb1b0b4cee4c33d92d9aebef545b09fed7",
+      "blob": "76c582e10ccee8b3b7631fddc07e3131d75c5bd6",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
     },
@@ -87,14 +87,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T00:06:54+01:00",
+    "at": "2026-12-14T03:10:30+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L7",
+    "leaf": "261112-BUG-L93",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121322-0003-4000-8000-261210000007",
-    "task": "261210-GCP"
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
   }
 }
