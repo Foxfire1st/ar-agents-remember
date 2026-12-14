@@ -12,8 +12,17 @@ the tree it produces, but a row edited by hand, or left behind by a direct sidec
 The same two MIK-R07 writer-support checks therefore also run as validator rules, and so at every commit route: every
 row's subject names a record of the candidate (`unknown_subjects`), and every covered entry's `after` anchor equals
 that entry's anchor in the candidate (`reanchor_mismatches` over `sidecar_entry_anchors`, MIK-R07 rule 4).
-`validator.py` imports the module, which registers `R09-history-rows` (refusing, `writer_reports`) and
-`R09-history-rows-merged` (`merge_reports`, not plain report-only).
+`validator.py` imports the module, which registers `R09-history-rows` (refusing, `writer_reports`),
+`R09-history-rows-merged` (`merge_reports`, not plain report-only), `R48-family-judgment` (refusing), and
+`R93-crossing-closed` (`OPEN_CROSSING_RULE`, refusing, `writer_reports=True`, `merge_reports=False`).
+
+- **Day-0 unclosed crossing guard (`R93-crossing-closed`, `check_open_crossings`):** Skipped only under
+  `conversion=True`. For every parsed history file with `history.crossing is not None` and `not history.closed`,
+  refuses publication unless the file is either (1) already byte-identical in the authoritative pre-publication
+  target base (`context.bases[0]` only — never `bases[1:]`, so incoming sync fast-forward or 2-parent merge
+  commits can never exempt an incoming open crossing), or (2) the single active journal-owned crossing path named
+  by `context.exempt_open_crossing` inside a parked `.sync/memory` resolution worktree. The refusal message
+  directs parked sync conflict resolution to complete with `worktree_sync(resolution_action='continue')`.
 
 ## Code Commentary
 
@@ -136,8 +145,6 @@ invalid items for any file its base does not hold closed, and skips a file its b
 
 ## Evidence
 
-
-
 ### Docs References
 
 No domain documentation source is configured for this repository (`system/sources.md` carries no
@@ -148,21 +155,13 @@ No configured live documentation source was available for this pass.
 
 ### Repo-Internal References
 
-
 - The module docstring: the two checks, which files, frozen attempts, the governing changed row, rows the merge moved, and the one scope the item check now shares. [1]
-
 
 - The files the re-anchor check reads. [2]
 
 - A merge parent's rows, read only when a row disagrees. [3]
 
 - Every disagreeing row that no later attempt of its owner answers again, and whether the merge moved it. [4]
-
-
-
-
-
-
 
 - The context flag a leaf publication sets. [8]
 - A ghost subject in a closed file is refused at master landing. [9]
@@ -174,19 +173,9 @@ No configured live documentation source was available for this pass.
 - A later row of another disposition that would replace the leaf's changed row. [14]
 - The refusal names the changed row it replaces. [15]
 
-
-
 - Changed row remains governing in every attempt. [16]
 
-
-
-
-
-
 - Parent-line change may be answered by any later row. [17]
-
-
-
 
 ### Cross-Repo References
 
@@ -197,16 +186,10 @@ No cross-repo boundary is crossed by this file.
 - Moved-row findings are bounded `merge_reports` at non-publication sync merges; the finding's message explains the deferral and names the next refusing publication or landing. [6]
 - The history-row registrations: `R09-history-rows` carries `writer_reports=True` while `R09-history-rows-merged` carries `merge_reports=True`, not plain report-only. [7]
 
-
-
 - Current source delta inspected statically: Extend subject resolution and bounded merge reporting; keep R52 leaf refusal, frozen-attempt scope, independent retention and gate-owned currentness. [20]
-
-
 
 - Leaf publication refuses every merged-row mismatch, while the `merge_reports` finding defers only at a non-publication sync merge and names the next refusing publication or landing. [19]
 
-
 - Item tokens are judged only in the files the re-anchor check reads; a closed file outside that population is not item-judged here. [21]
-
 
 - The refusing check rejects all mismatches at a leaf publication and only unmoved mismatches at a non-publication merge. [5]

@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "Together the user-layer settings toggle (R1), pure read-only pre-PR preview and local closed-series gate (R2), and isolated Dagger producer plus code/memory pre-push hook enforcement (R3) guarantee unbypassable end-to-end pre-PR master certification that none of the three invariants delivers alone."
+  },
+  "guarantee": "A user-layer-only orchestration.qualityGate.masterFullCheck toggle (default false, refused in repository settings before merge, with memoryCapBytes forwarded to Dagger full mode) governs standalone pull-request pre-PR previews, local closed series landings, isolated-clone Dagger attestation production with certifying manifest retention under outside_scratch.root/master-full-check/, and mechanical code and memory pre-push verification across paired branch tips and final-vs-checkpoint release intents while always enforcing MIK-R09 without adding MCP tools or build_parser subcommands.",
+  "id": "FAM-6KN7Z1",
+  "members": [
+    "INV-V0BQ4S",
+    "INV-ERVK94",
+    "INV-DRZP78"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "l92-final-curation"
+    },
+    "handoffEntry": "fam-master-full-check",
+    "leaf": "261112-BUG-L92",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "routes": [
+    "mcp/src/agents_remember/application",
+    "mcp/src/agents_remember/cli",
+    "mcp/src/agents_remember/install",
+    "mcp/src/agents_remember/kernel",
+    "mcp/src/agents_remember/worktrees/integration/landing_debt",
+    "mcp/src/agents_remember/worktrees/modules"
+  ],
+  "schema": "ar-family/v1",
+  "title": "Pre-PR master full-check gate, attestation, and push enforcement",
+  "writer": {
+    "at": "2026-12-14T06:26:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L92",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
+  }
+}

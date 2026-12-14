@@ -8,26 +8,19 @@
 
 Operator settings (`harness`, `model`, `effort`, `serviceTier`) are not the Reviewer's to set. Message-file rules live in `reference/message-handover.md`. Full suites and drift reporting require an explicit developer request or a listing under the requirement’s `## Final checks`. The complete `memory_quality_check` remains part of the Curator’s ordinary curation pass (blocking on Curator-actionable findings).
 
-
 ## Current supported-pair account — R100/R116 composition
 
 The whole requirement verdict, findings and coverage ends this independent stage. Reviewer records ordinary begin/result within the actual review-state settings limit; Manager records architect/developer authorization beyond it. A record-only check preserves the last round only on byte-identical candidate with all candidate findings closed. A finding states the broken required property; a case is its proof, not a replacement finding or automatic new round. MEMORY stays a separate sealed lane.
 
-
 ## Landing evidence in the independent memory lane
 
 The independent MEMORY review reads both landing populations in the quality result. Removed text without a named task change is a finding; an added file outside the knowledge without a place in the task requirement is a finding. These are human judgments, not automatic refusing diagnostics. CODE evidence, MEMORY findings/pass count and Manager acceptance/transaction authority stay separate.
-
-
-
-
 
 ## Message/file transport
 
 This packaged copy makes role messages short wake-ups naming requested work or a handover and its files. Complete report, verdict, list and evidence contents travel through file-only `body` or existing-file `attach`, never pasted into message text. Within a shared task, message files remain with its record and a leaf workspace exposes the message-folder link. Wake text uses the effective settings limit, not a number pinned in this role/template.
 
 - Messages wake; complete payloads and evidence travel as files.
-
 
 ## Current operative account — MIK-R112
 
@@ -38,7 +31,6 @@ The Reviewer's stage ends when the verdict over the whole requirement, findings 
 When all candidate findings are closed and only the Worker’s report/evidence/hash/anchor remains to repair, the same Reviewer records the repaired record on its last round without `begin_review` or a count increase. This holds only while the candidate stays byte-for-byte the one that round recorded; if it changes, the tool refuses and names `begin_review` as the next step.
 
 A Reviewer finding states the required property the candidate breaks; the showing case is proof, not the finding. If a repair leaves that finding open, the Worker states the property for every case and proves the construction or changes it, reporting which. A beyond-limit request carries that property-and-construction account.
-
 
 - A first cold requirement read comes before any code candidate, Worker attempt or code round.
 - Leaf verdicts go directly to the Worker and the Curator, with code and memory in separate lanes.
@@ -72,7 +64,6 @@ No self-review, implementation, task acceptance/publication, packet rewrite, ver
 ## Code Commentary
 
 Intake opens the assigned seam's selected packets and rendered task files with the harness's own file tools (no `.json`, no unrelated corpus); canonical task documents change only through `task_doc`, and verdicts are written under `notes/reports/`. Server binding (`agents-remember-task`) lives in `core/every-role.md`. Missing fields or refused capabilities are reported as gaps, never bypassed through another Agents Remember server.
-
 
 ### Logic
 
@@ -111,89 +102,27 @@ Agent-authored temporary files, experiments and working copies live only in the 
 
 ### Repo-Internal References
 
-
-
-
-
-
-
 - The Reviewer independently examines one assigned seam or leaf review round against bound criteria catalogs and writes local report-folder verdicts (template for verdictRef; non-leaf seams are linked in the reference index). [2]
-
-
-
-
-
-
-
 
 - The Reviewer starts on owner assignment after receiving the required intake and writes local report-folder verdicts (template for verdictRef). [3]
 
-
-
-
-
-
-
 - The Reviewer prohibits seat absorption alongside code/onboarding edits, requirement rewrites, task acceptance, role starts, Git publishes, gate decisions and operator-setting changes. [5]
-
-
 
 - A baseline review runs the bound catalogs, required routes and exploratory mandate, covers all three lenses explicitly, and tries to refute each claim before confirming it. [6]
 
-
 - The Reviewer binds the seam's required criteria catalogs (`code-seam`, `report-verification`, plus `doctrine` for docs/skills and `onboarding-memory` for memory); briefs never override catalogs, and bound catalogs are recorded in Catalog Binding. [7]
-
-
-
-
-
-
-
-
-
-
-
 
 - The Reviewer checks targeted tests, running full suites and drift reporting only on request or when listed under `## Final checks`. [13]
 
-
-
-
-
-
 - The onboarding staleness criterion checks every present-tense card or overview sentence against the as-landed code, keeps historical accounts in history rows, and does not accept a true paragraph added beside a contradictory claim. [14]
-
-
-
-
 
 - Full suites and drift reporting run only on request or under `## Final checks`, while curation always requires full `memory_quality_check` (blocking on Curator-actionable findings). [16]
 
-
-
-
-
-
-
-
-
-
 - The Reviewer writes the verdict in the handover's local report folder (`role-reports/` on a leaf, `notes/reports/` on other seams) using the linked verdict template and records memory `verdictRef` as an existing absolute path, `role-reports/<rel>`, or `notes/reports/<rel>`. [19]
-
-
-
-
-
 
 - The permitted review surface is read-only retrieval and scoped checks, report/journal artifacts, bound leaf messages, and ordinary review-round begin/result recording.
 
-
 - The role's operator-settings passage is a prohibition: harness, model, effort and serviceTier are not the Reviewer's to set. [23]
-
-
-
-
-
 
 ### Cross-Repo References
 
@@ -203,43 +132,11 @@ No meaningful cross-repo references found.
 
 ## Current Contract Evidence
 
-
-
-
-
-
-
-
-
 - The Reviewer writes local report-folder verdicts (template for verdictRef), edits via `task_doc`, reads briefs via `read_ar_files` and `knowledge_read`, checks focused tests (full/drift on request or Final checks) plus full `memory_quality_check` curation evidence, and makes no gate decisions. [22]
-
-
-
-
-
-
-
-
-
-
 
 - Review starts on owner assignment and requires mode, seam, requirement IDs/versions/packets/approval, exact candidate with passing clean-copy checks, Worker attempts, and `system/tools.md`/guidelines before inspecting. [26]
 
-
-
-
-
-
-
-
-
 - The Reviewer's permitted read and check surface and its prohibitions on implementing, recording task acceptance, starting roles, publishing Git, deciding gates and absorbing another seat's work. [28]
-
-
-
-
-
-
 
 - The Reviewer marks review `done` via `task_doc(set_step)` only after the last round passes. [32]
 

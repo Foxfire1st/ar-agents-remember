@@ -97,7 +97,6 @@ No Domain Documentation source is configured for this memory root.
 
 - The heal runs the ordinary public sync result for the owning contract. [7]
 
-
 ### Cross-Repo References
 
 No cross-repository source is configured for this memory root.

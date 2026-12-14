@@ -598,12 +598,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
+            "blob": "52b43cb11d1713341abf16e0e26d42da5224e43b",
             "content": "sha256:18ee4b1d0c09a23dfc1a56cf10714819955eb03c6ce71eda3a90eac8eb2324b8",
             "locator": {
-              "end": 192,
+              "end": 195,
               "kind": "line_range",
-              "start": 183
+              "start": 186
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf.py"
           },

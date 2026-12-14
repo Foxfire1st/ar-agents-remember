@@ -14,11 +14,11 @@ is compared with this proof.
 
 ### Logic
 
-`MasterRetirementProof` (version `master-retirement/v1`, `extra="forbid"`) holds the master's reference and the archive
+`PostLandingDebt` (`extra="forbid"`) captures durable post-merge knowledge debt carried from `<series-enclosure>/post-landing-debt.json` into retirement (`codeCommit`, `memoryContentCommit`, `codeBase`, `memoryBase`, `prePrGate: Literal["passed", "bypassed"]`, `staleEntries`, `staleEntryCount`, `staleDocuments`, `staleDocumentCount`, `refusedSinceBase`, `refusedByOwnLeaf`, and `repairRoute`). `MasterRetirementProof` (version `master-retirement/v1`, `extra="forbid"`) holds the master's reference and the archive
 reference `0_archive/<folder>/task.json`, the trimmed nonblank reason, the retirement time (`retiredAt`, which must carry
 a timezone), the removed `orchestrates` entries, the number of removed graph nodes, the removed edges
-(`SprintExecutionEdge`), the edges the request affirmed, and the SHA-256 of the master's JSON and, when it exists, its
-Markdown. `RetirementEdgeSelection` is one predecessor and successor pair, each a document reference or an endpoint.
+(`SprintExecutionEdge`), the edges the request affirmed, the SHA-256 of the master's JSON and, when it exists, its
+Markdown, and optional `postLandingDebt: PostLandingDebt | None = None` (omitted via `exclude_none=True` when absent, preserving byte-identity for debt-free proofs). `RetirementEdgeSelection` is one predecessor and successor pair, each a document reference or an endpoint.
 
 ### Conventions
 
@@ -36,4 +36,5 @@ Markdown. `RetirementEdgeSelection` is one predecessor and successor pair, each 
 - The proof records the master, the archive, the reason, the time, the removed linkage, the affirmed edges and the master's source digests. [1]
 
 - The reason is trimmed and a blank one is refused; the time must carry a timezone. [2]
+
 - An edge selection names one predecessor and one successor. [3]

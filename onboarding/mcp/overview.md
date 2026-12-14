@@ -318,10 +318,13 @@ Full memory-quality source reading is per check and bounded, with Git owning the
 
 `cli/curate.py` (`add_arguments`, `run`, `EXIT_REFUSED = 2`) is registered by `cli/__main__.py._register_curation_commands` under `_run_finite_command` to run one leaf's 4-stage guided curation in-process against a configured `orchestration.curatorPipeline` profile without starting an MCP server, writing receipts under `--out` and updating the leaf memory worktree (exit `0` closed, `1` stopped/failed, `2` invocation refused).
 
+## Standalone pre-PR master full-check CLIs
+
+[cli/master_full_check.py](src/agents_remember/cli/master_full_check.py.md) (`python -m agents_remember.cli.master_full_check`) and [cli/verify_master_push.py](src/agents_remember/cli/verify_master_push.py.md) (`python -m agents_remember.cli.verify_master_push`) expose the isolated Dagger master full-check attestation producer and pure read-only pre-push verifier as standalone runnable modules without adding `build_parser()` subcommands (`INV-SJ6T7P`). `orchestration.qualityGate.masterFullCheck: bool = False` is user-layer only (refused in repository settings before merge) and `memoryCapBytes` forwards into `QualityGatePlan(mode="full")`.
+
 Superseded card wording retained for custody (not the current source locator or capture account):
 
 > Ordinary development supports isolated host pytest, including focused/serial investigation, without certifying authority. The root declaration is 10,000 unit and 2,000 integration cases (`pyproject.toml:333-334`). The earlier D226 4,000-to-5,000 epoch and L54's D299 5,000-to-6,000 raise are historical; D460 raised only the unit ceiling and left integration unchanged at that time; D579 subsequently raises integration from 1000 to 2000, retaining guard behavior. A configured ceiling is not a collected or executed population. Distinct user-operation/failure/regression protection justifies cases; unused support and duplicate matrices are not restored for coverage. Coverage is diagnostic, production CRAP 20 is a review trigger, and Radon reports do not enforce acceptance. Lint, formatting, typing, structural rules, and test failures remain enforcing; diagnostic execution errors remain visible. Certifying claims require genuine pinned Dagger admission and the existing lifecycle publication owners, exact candidate/process identity, disposable state, and credential isolation. A copied report, host pass, sync result, or use of Dagger alone is insufficient.
-
 
 ### Native Guided-Pipeline Curator Seat Modules
 
@@ -375,9 +378,6 @@ Five cohesive CLI modules integrate guided curation into native role lifecycle r
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:240-242 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit de5a7adbb21b2f6f22c3ced0eed9dd7189fe93c7; mcp/src/agents_remember/cli/dashboard.py:144-153 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 3104b78bb309a8e1a912503557adb08599b52ef0; mcp/src/agents_remember/cli/investigator_receipts.py:1-218 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit a1b7c898ab896c00cffe68d31efb643b65538e06; mcp/src/agents_remember/kernel/reviewer_worklist_process.py:1-26 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit c702e1c2e111ec6e07c6b68a78a5d05add8aceab; mcp/src/agents_remember/kernel/reviewer_worklist_process.py:53-75 - the region it cited is not in the file at the candidate and no re-point was possible; mcp/src/agents_remember/cli/developer_delivery.py:98-279 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 10e466b17feee2530c06b2670fef496c6c9e755f; mcp/src/agents_remember/serving/review_trees.py::ReviewTreesSelection - the bytes it recorded now occur 4 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/memory/knowledge_index/cache.py::KnowledgeIndexCache - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/application/review_tree_comparison.py::live_review_trees - the bytes it recorded now occur 3 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/kernel/reviewer_worklist_process.py::_launch - the bytes it recorded now occur 5 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/kernel/recorded_reads.py::changed_observations - the bytes it recorded now occur 3 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/mcp/server.py::create_server - the bytes it recorded now occur 3 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/cli/dashboard_review_reads.py:205-223 - moved-destination-unverified at the fifth freeze d59c3493: the module became mcp/src/agents_remember/application/review_answer_preparation.py, but this region is not present there verbatim, so the destination is named and the carry is not claimed; mcp/src/agents_remember/cli/dashboard_review_reads.py:266-287 - moved-not-carried at the fifth freeze d59c3493: the module became mcp/src/agents_remember/application/review_answer_preparation.py, where this region is present verbatim, and the anchor was not carried with it. Retired means the anchor no longer stands, not that the cited subject was deleted.
 
-
-
-
 ## Retirements
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/paseo_launch.py:396-430 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 26057e5040a55f0a6f900433839b5113ee89b48f. Retired means the anchor no longer stands, not that the cited subject was deleted.
@@ -408,95 +408,25 @@ Custody: the preceding sentence is detached from live reference 103; its origina
 
 - **Historical dispatch account:** In the retired `dispatch_agent` route, `AgentsRememberMCP.list_tools` closed the advertised schema at lines 64–65, and `AgentsRememberMCP.call_tool` rejected undeclared inputs before delegation at lines 79–85. The source is `mcp/src/agents_remember/mcp/server.py` at pre-removal commit `cd2eefebed80d19e29b785fdc36f8d1bf79f6a64`, blob `0e5fca4f5809ae7204baa1edf8daee0d1048fdee` (historical marker 411).
 
-
-
-
-
-
-
-
-
-
-
 > Retained earlier citation wording: - **Retained historical source account — superseded by the current route account:** The owner resolves each requirement endpoint; unresolved is reported. [40] [270]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 > - **Retained historical source account — superseded by the current route account:** The compiler the port is bound to, including the eve path that reads the admitted workspace back out of the carrier. [161] [274]
 
 > Retained earlier citation wording: - **Retained historical source account — superseded by the current route account:** The shared collaborators bind the knowledge-review and entry-list ports and the listed source-content port. [268]
 
-
-
-
-
-
-
-
-
-
-
-
 > - **Retained historical source account — superseded by the current route account:** Current imported source owns this scoped route boundary. [228] [229] [230] [231]
 Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:252-252 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit c702e1c2e111ec6e07c6b68a78a5d05add8aceab. Retired means the anchor no longer stands, not that the cited subject was deleted [241]
 
-
 > Retained earlier citation wording: - **Retained historical source account — superseded by the current route account:** The contract loader reads through the recorder. [249]
-
-
 
 > Retained earlier citation wording: - **Retained historical source account — superseded by the current route account:** Knowledge ingest is the contract-scoped converted file writer; unconverted memory is refused with conversion guidance, not a callable prior-task database publication route. [198] [203]
 
-
-
-
-
-
-
 > Retained earlier citation wording: - **Retained historical source account — superseded by the current route account:** Finalization delegates task-document resolution/publication and checks blockers before cleanup/publication [308]
-
 
 Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:240-242 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit de5a7adbb21b2f6f22c3ced0eed9dd7189fe93c7. Retired means the anchor no longer stands, not that the cited subject was deleted [361]
 Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:240-242 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit de5a7adbb21b2f6f22c3ced0eed9dd7189fe93c7; mcp/src/agents_remember/cli/dashboard.py:155-195 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 3104b78bb309a8e1a912503557adb08599b52ef0. Retired means the anchor no longer stands, not that the cited subject was deleted [362]
 
-
-
-
-
-
-
-
 Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:150-150 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 3104b78bb309a8e1a912503557adb08599b52ef0. Retired means the anchor no longer stands, not that the cited subject was deleted [371]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:226-248 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit ce4594231eac0b18950d22d6aee0d3b9f3eba3db. Retired means the anchor no longer stands, not that the cited subject was deleted [344]
 
@@ -703,12 +633,10 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - **Retained historical source account — superseded by the current route account:** Skills registrar installs resources and mandatory methods; no tools or capability grant [289]
 - **Retained historical source account — superseded by the current route account:** Ingest plans by default, writes files only, and refuses unconverted memory [294]
 - **Retained historical source account — superseded by the current route account:** Worklist scope is one-pass and insertion/deletion linkage is side-specific [295]
+
 - Integration and checkpoint preview and apply share the knowledge-gate boundary in `integration_gate_block`, while leaf and series predicates differ. [298]
+
 - **Retained historical source account — superseded by the current route account:** Investigator refuses leaf selection and validates canonical topology [301]
-
-
-
-
 
 - **Retained historical source account — superseded by the current route account:** Leaf sibling handover supplies canonical role/task arguments. [302]
 - **Retained historical source account — superseded by the current route account:** Git includes a fourth bulk-remote timeout and fixed parsed-diff options [307]
@@ -787,14 +715,10 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - Obsolete terminal lock cleanup requires a complete canonical-contract census and preserves any subject not proved terminal. [328]
 - The current declared pair is 10500 unit and 2000 integration selected cases. Earlier unit-only raises kept their integration ceiling unchanged at that time. [329]
 
-
 - User alternatives select by manual, prior or threshold facts. Mode comes from the alternative row, and other scope-bound choices are cleared across scopes. [330]
 - Worker code and Curator memory failures count independently; incomplete history stays unknown. [331]
 - Step-up launch metadata is reconciled through the canonical task writer. [333]
 - Frozen detail identities and bytes are checked rather than recomputed. [334]
-
-
-
 
 - The response requires judgment and retains knowledge/source identity without the removed supporting-record fields. [337]
 - Selected-subject history and membership rows are rendered in attempt order, with proof entries supplied separately and explicit none/unavailable states. [338]
@@ -828,12 +752,8 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - A delete-only hunk is linked only by a K_B range (and, since MIK-R09, an insertion-only hunk only by a K_C range). Anchor: "def _linked("; "hunk.new_count > 0 and any(hits_new(hunk, span) for span in candidate_spans)" The Anchor caption above records the historical `_linked`/`candidate_spans` spelling. Current enforcement is `linkage._classify_hunk`: the before and after comprehensions require changed lines on their own side (`old_count > 0` with `hits_old`, and `new_count > 0` with `hits_new`). [31]
 - The root configuration declares the current selected-case ceilings of 10500 unit and 2000 integration; deliberate raises update the declaration and its independent screens together. [287]
 
-
-
 - **Retained historical source account — superseded by the current route account:** Interactive catalog names missing authority without eligibility. [153]
 - **Retained historical source account — superseded by the current route account:** Raw quality status and combined coherence readiness remain distinct; a coherence refusal retains its code and next action [299]
-
-
 
 - The direct options route requests its exact pair. The pane reuses that answer, and Start validation uses a separate operation-local memo. Saved-only display reads skip discovery. [391]
 
@@ -871,17 +791,13 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 
 - Fresh create checks the reported provider and requested model, effort and features. Create and adoption record the normalized host mode alongside the request. [407]
 
-
-
 - A step-up row contributes its mode on its effective harness. An explicit launcher mode wins, and if no named mode applies the host default requires known modes and an advertised value. Otherwise no mode is sent. [408]
-
 
 - Known offerings govern rejection of unsupported non-mode selections. Start-call feature authority is checked independently, and an unlisted mode passes to the host. [409]
 - `git_command_spec` supplies the sanctioned Git argv without spawning, and the shared commit-check runner owns the hook session and log. [424]
 - The continued sync commit and the landing share one bounded runner. [425]
 
 - **Retained historical source account — superseded by the current route account:** The memory-quality dispatch between the two gates. [60]
-
 
 - **Retained historical source account — superseded by the current route account:** Exact contract scope, full check and curator worklist publication. [152]
 
@@ -892,7 +808,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - `register_server_binding` writes per-PID binding/ancestry records under `runtime/server-bindings/`, `live_server_bindings` reclaims dead/recycled records, `harness_root_pids` locates root harness PIDs via `/proc`, and `check_record_ancestors_for_foreign_seat` inspects recorded ancestors with PID-reuse, capability-protected same-UID skip (`skipped_ancestors`), and fail-closed guards. [426]
 - Opening brief identity self-check and Paseo plugin `IDENTITY MISMATCH:` turn-end interception forward the verbatim mismatch line directly to the parent without waking the seat. [428]
 - Public closeout payload delegates the current task-bound request. [165]
-
 
 
 - The runtime synchronizer declares two targets (benchmarks, system) without docs; retained packaged tool details do not add a third generator target. Target: mcp/src/agents_remember/package_data/runtime/docs/tool-details.md. [429]
@@ -917,9 +832,7 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - Every `server_info` answer carries the `serving` field. [446]
 - Fallbacks and rejoined threads add one line each to `logs/seat-serving.jsonl`, which keeps its newest 500 lines. [447]
 
-
 - The family-complete internal leaf selection accepts path and family seeds. The mounted reader's public leaf reply projects naming rows from the selection. [45]
-
 
 - **Retained historical source account — superseded by the current route account:** The CLI subcommand. [66]
 

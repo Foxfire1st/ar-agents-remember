@@ -153,7 +153,6 @@ Earlier thirteen-canvas registration account:
 
 >  The current unit-regression lane declares sixteen canvas case modules. The lifecycle catalog declares canvas_host_test_support.py with affected cadence and a shared-builder rationale: host, presenter and route cases use one task, packet, published-revision and comparison shape. Membership and support declarations establish no execution or acceptance.
 
-
 Registers `mcp/tests/test_curator_pipeline_routing.py` in the `unit-regression` lane.
 
 ## Evidence
@@ -286,31 +285,6 @@ Membership selects evidence without proving invocation.
 
 - `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 505 (757 unit-regression, 917 total). [936]
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 - Lane lists retain one path per module, with the worktree-environment guard `test_worktree_own_environment.py` registered in unit-regression. [941]
 - Five seat tool-server modules are declared once in `unit-regression`. [942]
 - Three seat tool-server modules are declared once in `integration`, beside the tool-server start module. [943]
@@ -318,16 +292,25 @@ Membership selects evidence without proving invocation.
 
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [925]
 
+
+
 - The current lane catalog declares test populations; no invocation or pass is implied. [926]
+
+
 
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [927]
 
+
+
 - The seven lane identities remain declared; this is membership, not execution. [928]
+
+
 
 - The four DEP-R07 type-checker defect regression modules are declared once each in unit-regression in canonical order; membership selects evidence and certifies no invocation. [933]
 
-- The parsed catalog declares each module path once across the seven lanes (including `test_cli_curate.py` and the fourteen `test_curation_pipeline_*.py` modules in `unit-regression`, adding `test_curation_pipeline_review_repair.py` and `test_curation_pipeline_scoped_repair.py`). [938]
 
+
+- The parsed catalog declares each module path once across the seven lanes (including `test_cli_curate.py` and the fourteen `test_curation_pipeline_*.py` modules in `unit-regression`, adding `test_curation_pipeline_review_repair.py` and `test_curation_pipeline_scoped_repair.py`). [938]
 
 
 - `mcp/tests/test_curation_pipeline_core.py` is registered once in `unit-regression` in canonical order; membership selects evidence and certifies no invocation. [945]

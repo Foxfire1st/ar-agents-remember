@@ -12,7 +12,7 @@ instead of a loosely typed `argparse.Namespace`.
 
 The internal transport carries one normalized code/memory closeout input and the actual landed code/memory-content commits. Integration has no separate ledger commit message, and PR landing has no ledger commit argument. Consumer-cache data never enters the Git output tuple.
 
-`WorktreeArgs` retains an optional `certification_profile: Path | None` for callers with an explicit profile reference. This field does not establish a worker or automatic certification step for ordinary closeout and integration.
+`WorktreeArgs` retains an optional `certification_profile: Path | None` for callers with an explicit profile reference and optional `landing_workflow: str | None = None` (forwarded by `worktree_integrate_tool` for standalone `pull-request` pre-PR preview routing). This field does not establish a worker or automatic certification step for ordinary closeout and integration.
 
 `WorktreeArgs` carries plane-owned operation identity, candidate-tree and progress fields. Direct landing can supply its generation and callback. Ordinary synchronous adapters leave the operation callback unset. `report_operation_progress` transitions the current tool call's named phase as well as the plane-owned callback, so closeout, integration and direct-landing phase changes reach the call's progress and timing rows.
 
@@ -31,7 +31,6 @@ the namespace actually defines (`hasattr` guard), and applies them onto a defaul
 instance via `replace`. This tolerates argparse subparsers that only populate the
 arguments they declare and tests that construct partial namespaces, so any field
 the namespace omits keeps its dataclass default rather than raising.
-
 
 `stale_base_choice: str | None = None`: the stale-base preflight
 recovery selector for worktree start — `fast-forward` (ff stale local source
@@ -61,6 +60,8 @@ threads through to `_build_start_contract`, which stamps it into the contract's
 `gate_policy: GatePolicy = DEFAULT_GATE_POLICY` is the parsed
 server-side gate delegation policy threaded from MCP config into worktree
 closeout. Existing CLI/tests that omit it keep the all-human default.
+
+`checkpoint: bool = False` selects nonterminal standing-master partial-landing acknowledgement on `worktree_record_landing` without marking the ongoing master `completed`.
 ### Conventions
 
 Accepted input, exact Git facts, and typed owner results stay distinct from disposable projections.
@@ -80,7 +81,9 @@ No configured external source applies.
 
 ### Repo-Internal References
 
+
 - `WorktreeArgs` implements the retained boundary described above. The following current source boundaries establish the ledger-retirement behavior. [10]
+
 
 The following current source boundaries establish the ledger-retirement behavior.
 
@@ -115,12 +118,13 @@ operation, process, lease, or approval identifiers.
 The current source seams include `WorktreeArgs`, `report_operation_progress`. This module remains a public execution adapter over closed admission and exact mutation-owner reread; it does not duplicate reader exception families or lifecycle authority.
 ### Reconciled Source Evidence
 
+
 - Inputs shared by the worktree application layer, CLI, and domain functions. [11]
+
 
 - Direct-landing arguments carry the optional journal callback. Ordinary operation arguments describe the synchronous tool call. [12]
 
 ## Current Landed Composition
-
 
 - `report_operation_progress` transitions the current tool call's named phase as well as the plane-owned callback. [18]
 

@@ -4,26 +4,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-        "content": "sha256:a860b6c17292ff917c3fba3bedb37f615f6ef52184d8e29ef2e3e90d13f56a73",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:c5255f2033bc6e0d530cbb636deccf367504e2ee704caf23b8b1593016a901e1",
         "locator": {
           "kind": "symbol",
-          "name": "_master_recorded_refusal"
+          "name": "_master_chain_or_conversion_refusal"
         }
       },
-      "id": "RLZ-0418KE",
+      "id": "RLZ-33CZ6Z",
       "invariant": "INV-FTW901",
       "origin": {
-        "handoffEntry": "L3-W6-chain",
-        "leaf": "261112-BUG-L3"
+        "handoffEntry": "BUG-R93@v3 INV-FTW901",
+        "leaf": "261112-BUG-L93"
       },
-      "rationale": "The master recording precondition preserves the chain refusal before stale-entry debt can be accepted.",
-      "role": "primary-authority"
+      "rationale": "Runs the independent landed_chain_refusal proof before any debt-only verdict can proceed in dry run or apply.",
+      "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-        "content": "sha256:887048c71b23bcacf8f405651831462d3ec9b8c5961831fbfb658a4b1e8fa250",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
         "locator": {
           "kind": "symbol",
           "name": "record_landing_result"
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-        "content": "sha256:887048c71b23bcacf8f405651831462d3ec9b8c5961831fbfb658a4b1e8fa250",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
         "locator": {
           "kind": "symbol",
           "name": "record_landing_result"
@@ -58,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
         "content": "sha256:455130952fa8445077398d7bf51ae2a5d132a0ba5d56b830e0569c1888f109d3",
         "locator": {
           "kind": "symbol",
@@ -76,8 +76,26 @@
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-        "content": "sha256:34faeaedf44113beebc1a00bb92135a45d33b4d28f199753f19827c528670b23",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:14b228b732da468732859a66d16f33897b46dd47d9cfbc2f9525cd9cd9b914c3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_evaluate_knowledge_gate"
+        }
+      },
+      "id": "RLZ-6DS8SF",
+      "invariant": "INV-FTW901",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-FTW901",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Dispatches leaf vs master recorded gate evaluation and keeps converted-leaf recordings hard-refused.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:59a4fe4fee8af4b702649d4cc248ec30b123ef54cfb72f2e4791870c347b3356",
         "locator": {
           "kind": "symbol",
           "name": "_record_preconditions"
@@ -94,8 +112,8 @@
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-        "content": "sha256:887048c71b23bcacf8f405651831462d3ec9b8c5961831fbfb658a4b1e8fa250",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
         "locator": {
           "kind": "symbol",
           "name": "record_landing_result"
@@ -112,8 +130,8 @@
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-        "content": "sha256:887048c71b23bcacf8f405651831462d3ec9b8c5961831fbfb658a4b1e8fa250",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
         "locator": {
           "kind": "symbol",
           "name": "record_landing_result"
@@ -130,8 +148,8 @@
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-        "content": "sha256:ac0b39ce3721759dd94efed02968b3c39744d3de1aca760a22df4ef0f6aaeb73",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
         "locator": {
           "kind": "symbol",
           "name": "_landing_request"
@@ -148,8 +166,8 @@
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-        "content": "sha256:fa77810c4763bdad630925b17db42d1962c9f5e839a09b5a25fe043d41511f2b",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
         "locator": {
           "kind": "symbol",
           "name": "_knowledge_gate_refusal"
@@ -166,7 +184,25 @@
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:b56d5c4053474c8a5b20196ea6b418de56be00f6aae1bcd4d5c31c0e20d3f350",
+        "locator": {
+          "kind": "symbol",
+          "name": "_reachability_refusal"
+        }
+      },
+      "id": "RLZ-E5CDA4",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Verifies both code and external-memory target branch reachability before admitting a recorded landing.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
         "content": "sha256:455130952fa8445077398d7bf51ae2a5d132a0ba5d56b830e0569c1888f109d3",
         "locator": {
           "kind": "symbol",
@@ -184,25 +220,25 @@
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-        "content": "sha256:14a1d6808ecfef93dc9cb354f21cc6ab32139ed298e07446b4f376c6eac08b12",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:cf2d4c323236ec89354e29501b35e9c572da2779c9592d316d71462f2fd4e630",
         "locator": {
           "kind": "symbol",
-          "name": "_stale_only_findings"
+          "name": "_publish_recorded_landing"
         }
       },
-      "id": "RLZ-KDAS0M",
+      "id": "RLZ-K5TZWQ",
       "invariant": "INV-6H0QQG",
       "origin": {
-        "handoffEntry": "L3-W5-03",
-        "leaf": "261112-BUG-L3"
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
       },
-      "rationale": "The recording route decides here whether a gate refusal is stale-entry-only and therefore debt rather than a refusal.",
+      "rationale": "Stages fsynced post-landing-debt.json (or clears stale sidecars on clean final landings) before record_landed_integration publishes completed status.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
         "content": "sha256:f613a6a61432a27bece004bb66cd25454ac696b02f272e41fe210b34cd52ca7f",
         "locator": {
           "kind": "symbol",
@@ -220,8 +256,8 @@
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-        "content": "sha256:887048c71b23bcacf8f405651831462d3ec9b8c5961831fbfb658a4b1e8fa250",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
         "locator": {
           "kind": "symbol",
           "name": "record_landing_result"
@@ -238,30 +274,30 @@
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-        "content": "sha256:fbd40047a32f8b9c92ad60db2919eb1a9e4b3f8376d0b2ef3e57be044f3ef986",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:854b5d2086e0d2cb6b0942a7454531a5eb099fc86e4a58de6296f5a790f85774",
         "locator": {
           "kind": "symbol",
-          "name": "_stale_answer"
+          "name": "_master_recorded_evaluation"
         }
       },
-      "id": "RLZ-WAS449",
-      "invariant": "INV-6H0QQG",
+      "id": "RLZ-XEEF33",
+      "invariant": "INV-FTW901",
       "origin": {
-        "handoffEntry": "L3-W5-03",
-        "leaf": "261112-BUG-L3"
+        "handoffEntry": "BUG-R93@v3 INV-FTW901",
+        "leaf": "261112-BUG-L93"
       },
-      "rationale": "The named debt reaches the caller through this answer shape, which is what a later reader checks against.",
-      "role": "presentation"
+      "rationale": "Checks independent validator hard_refusal, landed_chain_refusal, and typed verdict.is_debt_only before admitting post-landing debt.",
+      "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-        "content": "sha256:673ea2bc1b9ccd163ab2403332c8f4695e70f987ef2e85072d63fec96e70df75",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:3b2a90cb32395dc1a1c7b3701617509140f1eb431089229b29b3fcfcc10eb899",
         "locator": {
-          "end": 406,
+          "end": 496,
           "kind": "line_range",
-          "start": 402
+          "start": 490
         }
       },
       "id": "RLZ-XJG9AA",
@@ -327,10 +363,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c54a0ae8a4a789429e0d7029f29033d94d82e86f",
-            "content": "sha256:009a4b46dd944bf1649016055e513d7df7b930ab08daf8c3b9bcf2048faeb18f",
+            "blob": "7cf6d64eaf52fa8b97a4f8cc7740ea26a21d6983",
+            "content": "sha256:3db63da6b1ecd01d9f9561a646cbf2af97763a1c96f20b16e1cf67bb8b22cce3",
             "locator": {
-              "end": 166,
+              "end": 168,
               "kind": "line_range",
               "start": 149
             },
@@ -340,10 +376,10 @@
         },
         {
           "anchor": {
-            "blob": "9ce9ad213c0cd0176930e4545f5635173970f6f1",
-            "content": "sha256:4b08a1f122026f5d3ce5012d93a4796f8b12aa73ec9c93b654ceace8e0b7b5e8",
+            "blob": "deff71d9358429d7a45cc9509cfbee5e29b8e9f5",
+            "content": "sha256:b71a1e94de2abbfbcd3f9114c4ba6b6864591e0dbc810add361873df6b616124",
             "locator": {
-              "end": 309,
+              "end": 311,
               "kind": "line_range",
               "start": 294
             },
@@ -358,8 +394,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
-            "content": "sha256:a80c928b9b90ede0a248d30f8fc52e8d63feaf13b076be23e1e59b361ec36a5a",
+            "blob": "d7d4a8ebfe5cab9f670fbdaae8718f505e643d3d",
+            "content": "sha256:88b8ed9f6241894728f71234427b7fd4890cad95457fff6140ff03af4e8d82f3",
             "locator": {
               "kind": "symbol",
               "name": "worktree_record_landing_tool"
@@ -375,8 +411,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:fa77810c4763bdad630925b17db42d1962c9f5e839a09b5a25fe043d41511f2b",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
             "locator": {
               "kind": "symbol",
               "name": "_knowledge_gate_refusal"
@@ -391,7 +427,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
             "content": "sha256:f613a6a61432a27bece004bb66cd25454ac696b02f272e41fe210b34cd52ca7f",
             "locator": {
               "kind": "symbol",
@@ -407,8 +443,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:ac0b39ce3721759dd94efed02968b3c39744d3de1aca760a22df4ef0f6aaeb73",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
             "locator": {
               "kind": "symbol",
               "name": "_landing_request"
@@ -419,12 +455,12 @@
       ]
     },
     "20": {
-      "note": "`record_landing_result` refuses abandoned contracts and abandoned task documents with `CONTRACT_ABANDONED_CODE` (`contract-abandoned`) before the `already-recorded` short-circuit without overwriting `cleanup: abandoned`.\n\nAnchor: `record_landing_result`; `abandoned_contract_reason`",
+      "note": "`record_landing_result` refuses abandoned contracts and abandoned task documents with `CONTRACT_ABANDONED_CODE` (`contract-abandoned`) before the `already-recorded` short-circuit without overwriting `cleanup: abandoned`.",
       "targets": [
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:048290356b8761cb0e03a382bda2ad54d0663c0fe6a0657e13187a21ed04ef03",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:4613d696902845cb75e0562a24c6a10062e30d74b846d3813199f3c30bca2ec6",
             "locator": {
               "kind": "file"
             }
@@ -445,12 +481,12 @@
       ]
     },
     "21": {
-      "note": "Advisory post-recording `briefs/` refresh attaches `briefsProblem` on recorded PR landings.\n\nAnchor: `record_landing_result`",
+      "note": "Advisory post-recording `briefs/` refresh attaches `briefsProblem` on recorded PR landings.",
       "targets": [
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:048290356b8761cb0e03a382bda2ad54d0663c0fe6a0657e13187a21ed04ef03",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:4613d696902845cb75e0562a24c6a10062e30d74b846d3813199f3c30bca2ec6",
             "locator": {
               "kind": "file"
             }
@@ -464,12 +500,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:ec49cf69bc052498158732feb26df4f6e5dff3f40fcde33cac4e595bdac989b9",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
             "locator": {
-              "end": 702,
-              "kind": "line_range",
-              "start": 695
+              "kind": "symbol",
+              "name": "record_landing_result"
             }
           },
           "kind": "code"
@@ -481,8 +516,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "16d8b616821e1aa040d5330711c395d9b81db861",
-            "content": "sha256:6c69b6755059a46ac6180139896fe88378dbf18f9e19851c66b97799af31de7e",
+            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
+            "content": "sha256:a1a24add919a12c56ef687ae74e3908f7d6f0160079e1108dd08adc9723e30c3",
             "locator": {
               "kind": "symbol",
               "name": "record_landed_integration"
@@ -493,8 +528,8 @@
         },
         {
           "anchor": {
-            "blob": "16d8b616821e1aa040d5330711c395d9b81db861",
-            "content": "sha256:d15488b50ce08547c0c757ce2420201370ceaeb3e96bc0f245f34d25a9256081",
+            "blob": "dfdfeffb95010a28626dfc932bd9b09131fadefb",
+            "content": "sha256:257e118e96448a59223151c2e99fb055cbceb4b967244c6e2cec442c8a631f67",
             "locator": {
               "kind": "file"
             },
@@ -505,12 +540,12 @@
       ]
     },
     "7": {
-      "note": "The local route that already recorded its own landing. (`_integrated_result`)\n\nAnchor: `_integrated_result`",
+      "note": "The local route that already recorded its own landing. (`_integrated_result`)",
       "targets": [
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:6f6f6d597843fd099835010dd62809fb039dfd7b4309f06d275143700dfe076d",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
             "locator": {
               "kind": "file"
             },
@@ -525,8 +560,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:048290356b8761cb0e03a382bda2ad54d0663c0fe6a0657e13187a21ed04ef03",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:4613d696902845cb75e0562a24c6a10062e30d74b846d3813199f3c30bca2ec6",
             "locator": {
               "kind": "file"
             }
@@ -540,8 +575,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-            "content": "sha256:048290356b8761cb0e03a382bda2ad54d0663c0fe6a0657e13187a21ed04ef03",
+            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "content": "sha256:4613d696902845cb75e0562a24c6a10062e30d74b846d3813199f3c30bca2ec6",
             "locator": {
               "kind": "file"
             }

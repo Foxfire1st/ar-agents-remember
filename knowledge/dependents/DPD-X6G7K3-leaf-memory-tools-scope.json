@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "eee811c663923d17a5a1e39538cd2d1235618ab5",
-    "commit": "3843b411aee6a4249246c81ef1acb33fbb515ce4",
+    "codeTree": "7cb867a7a76982bd296f36de56335ed65363bf60",
+    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
     "role": "curator",
-    "statement": "Confirmed docs/reference/mcp-tools.md at candidate tree eee811c66392: adding LazyToolLookupError in registration/lazy.py and suppress(ImportError) around post-call heap_diag trim in mcp/server.py changes no public tool name, argument schema, or tool-contract description.",
-    "task": "261112-BUG-L85",
+    "statement": "Confirmed docs/reference/mcp-tools.md accurately documents worktree_record_landing checkpoint=false, dual reachability, post-landing-debt.json and retire_master postLandingDebt carryover, staleDocuments.count, checkpointed cut fields, and ok=false ruleTotals cut rows while pre-existing L49-62 curator_coherence rows omission remains re-deferred.",
+    "task": "261112-BUG-L93",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "docs/reference/mcp-tools.md"
       },
-      "createdAt": "2026-12-06T00:04:06.969174Z",
-      "createdByLeaf": "261112-BUG-L86",
-      "fileBlob": "d0b8631c4767dc39bc91de9a15e935fb22210771",
-      "id": "DFR-Q7PSPR",
+      "createdAt": "2026-12-14T01:20:25.289451Z",
+      "createdByLeaf": "261112-BUG-L93",
+      "fileBlob": "d87264bd93a54d81d40ae2491ff127b7eae14cc2",
+      "id": "DFR-GF3885",
       "owner": "261112-BUG",
-      "passage": "docs/reference/mcp-tools.md ## Tool answers _DECLARED_FIELDS table (lines 49-59): omits the new curator_coherence (ok=true and ok=false) declared short-form field rows added in 261112-BUG-L86.",
-      "reason": "261112-BUG-L86 scoped only Python source/test files with no public documentation edits, leaving the _DECLARED_FIELDS table in docs/reference/mcp-tools.md missing the two curator_coherence rows; deferred for the next task editing docs/reference/mcp-tools.md under 261112-BUG."
+      "passage": "docs/reference/mcp-tools.md ## Tool answers _DECLARED_FIELDS table (lines 49-62): omits the new curator_coherence (ok=true and ok=false) declared short-form field rows added in 261112-BUG-L86.",
+      "reason": "261112-BUG-L93 expanded the _DECLARED_FIELDS table (lines 49-62) only for worktree_record_landing/worktree_integrate/worktree_checkpoint_landing rows and left the deferred curator_coherence rows unedited, so DFR-Q7PSPR is re-deferred onto the candidate blob with updated table range 49-62."
     }
   ],
   "document": "docs/reference/mcp-tools.md",
@@ -31,7 +31,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 53,
+  "revision": 54,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -67,7 +67,7 @@
       "path": "mcp/src/agents_remember/mcp/registration/capsule_serving.py"
     },
     {
-      "blob": "c54a0ae8a4a789429e0d7029f29033d94d82e86f",
+      "blob": "7cf6d64eaf52fa8b97a4f8cc7740ea26a21d6983",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/registration/closeout.py"
     },
@@ -152,17 +152,17 @@
       "path": "mcp/src/agents_remember/application/role_launch_context.py"
     },
     {
-      "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+      "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
     {
-      "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
+      "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_liveness.py"
     },
     {
-      "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
+      "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
@@ -182,7 +182,7 @@
       "path": "mcp/src/agents_remember/application/task_docs/task_doc_tools.py"
     },
     {
-      "blob": "030a9c583f38ba2151341a9a2c7218f88f6be12f",
+      "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/task_docs/task_master_retirement.py"
     },
@@ -292,7 +292,7 @@
       "path": "mcp/src/agents_remember/worktrees/integration/master_review_gate.py"
     },
     {
-      "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
+      "blob": "a97ed8a50a246ded7bb066053e5517b9c9c2730c",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/tool_response.py"
     },
@@ -332,14 +332,14 @@
       "path": "mcp/src/agents_remember/worktrees/modules/abandon.py"
     },
     {
-      "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
+      "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
     },
     {
       "anchor": {
-        "blob": "28b2083aaed7052541bd5c4ad1d27458a6f1c017",
-        "content": "sha256:9bfc3dc0a03ede235ffacd9b7022d894b039b115264c8b05e0e28a88faf14559",
+        "blob": "2824d37450f043dad01784fc899019a00feb27fc",
+        "content": "sha256:0f9e0533916dcc053743c6fd2bd9f5c0fb15f3517d1faeae6160b2a859455269",
         "locator": {
           "kind": "symbol",
           "name": "declared_short_fields"
@@ -386,7 +386,7 @@
     },
     {
       "anchor": {
-        "blob": "3d79c2cb1b0b4cee4c33d92d9aebef545b09fed7",
+        "blob": "76c582e10ccee8b3b7631fddc07e3131d75c5bd6",
         "content": "sha256:17a7d71678f73331b855d34651afd5b6d482dcd202ef6c383205ab26fc74adc2",
         "locator": {
           "kind": "symbol",
@@ -398,7 +398,7 @@
     },
     {
       "anchor": {
-        "blob": "3d79c2cb1b0b4cee4c33d92d9aebef545b09fed7",
+        "blob": "76c582e10ccee8b3b7631fddc07e3131d75c5bd6",
         "content": "sha256:b25c16c7bc27c73169c837588029ceb3db014eb77358974ce7fa09959e2b6cf1",
         "locator": {
           "kind": "symbol",
@@ -473,8 +473,8 @@
     },
     {
       "anchor": {
-        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
-        "content": "sha256:dc95e96176f01e6bcada328216101bed75241c3e41d44ffe620a082e005b9b2d",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
         "locator": {
           "kind": "symbol",
           "name": "build_launch_call"
@@ -485,7 +485,7 @@
     },
     {
       "anchor": {
-        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -594,7 +594,7 @@
       "path": "mcp/src/agents_remember/serving/server_bindings.py"
     },
     {
-      "blob": "f0e0cf27344a28d068085c44203acd67caee7520",
+      "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/stands_on_patch.py"
     },
@@ -607,17 +607,27 @@
       "blob": "dd5f6a24b362d23cde1a41d10bd88b272f53ef43",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_prepared.py"
+    },
+    {
+      "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+    },
+    {
+      "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/format.py"
     }
   ],
   "writer": {
-    "at": "2026-12-06T01:04:04+01:00",
+    "at": "2026-12-14T02:20:19+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L86",
+    "leaf": "261112-BUG-L93",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "f2c6e045-7b2c-4c43-8d8e-120523540001",
+    "seat": "26121322-0004-4000-8000-261112000093",
     "task": "261112-BUG"
   }
 }

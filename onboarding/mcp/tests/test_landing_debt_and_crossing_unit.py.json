@@ -1,0 +1,76 @@
+{
+  "path": "mcp/tests/test_landing_debt_and_crossing_unit.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "8b8aa5bbd46614efe7c661d077a7cccc0deaa531",
+        "content": "sha256:8ccf050d7b9d41855242516c9f1cfab9365379e9a55c68b45009ad5898789d51",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingDebtAndCrossingUnitTests.test_r4_typed_verdict_debt_classification_and_proof_schema"
+        }
+      },
+      "facet": "Proves typed LandingGateVerdict.is_debt_only classification, PostLandingDebt/MasterRetirementProof serialization, AUDIT field effects, and short-field declarations.",
+      "id": "PRF-KYCW64",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8b8aa5bbd46614efe7c661d077a7cccc0deaa531",
+        "content": "sha256:10ace25c5f80e650bffc7cad7b7598ab3db75d4ed91fd1ec128464821d4a225a",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingDebtAndCrossingUnitTests.test_r1_unclosed_crossing_validator_rule"
+        }
+      },
+      "facet": "Proves R93-crossing-closed refuses open crossings on no-base and bases[1] incoming commits while exempting byte-identical bases[0], journal-owned parked crossings, closed empty-rows crossings, and conversion=True.",
+      "id": "PRF-NDS9T8",
+      "invariant": "INV-42JKF9",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R1",
+        "leaf": "261112-BUG-L93"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8b8aa5bbd46614efe7c661d077a7cccc0deaa531",
+        "content": "sha256:975311b27220b189770021dc146c40b8356129d326e731b37ea48926cf66232f",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingDebtAndCrossingUnitTests.test_r3_rule_grouped_refusal_format_and_overflow_delivery"
+        }
+      },
+      "facet": "Proves 31+1+1 and 7-code [code]-first rule-grouped formatting, shaped overflow delivery, and >8192-char single-line bound_unstructured_refusal with fullDetail preservation.",
+      "id": "PRF-PDYZ1T",
+      "invariant": "INV-WJWSZ9",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R3",
+        "leaf": "261112-BUG-L93"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`LandingDebtAndCrossingUnitTests` packages unit coverage for crossing validation, rule-grouped refusal formatting/overflow, typed debt classification/proof schema, and sidecar persistence in four `subTest`-based methods.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8b8aa5bbd46614efe7c661d077a7cccc0deaa531",
+            "content": "sha256:2df7fe92f6dd439708d1040069a7a780d893c291f8f064040652cdcfdf4d932c",
+            "locator": {
+              "kind": "symbol",
+              "name": "LandingDebtAndCrossingUnitTests"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

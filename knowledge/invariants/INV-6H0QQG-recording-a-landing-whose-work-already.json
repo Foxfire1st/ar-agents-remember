@@ -5,14 +5,17 @@
     ],
     "justification": "The helper tests catch accidental mixed/truncated waivers, while the nearest-boundary transport proof catches loss of already admitted named debt at payload, log, public projection or persistence."
   },
-  "applicability": "External non-leaf recorded landings whose supplied code is already reachable on a local admitted landing target.",
+  "applicability": "External final series worktree_record_landing (checkpoint=False) and subsequent task_doc(retire_master) calls whose supplied code and external-memory commits are already reachable on admitted landing targets.",
   "conditions": [
-    "Every gate finding is shown and is knowledge-stale-at-landing; an empty or truncated set is not admitted as debt.",
-    "The independent landed-chain proof, reachability and every other admission predicate pass before stale-only debt is accepted.",
-    "For admitted stale debt, the projection before list shaping and the cut retains complete staleEntries, as does the saved result. Apply persists non-empty record keys through the shared writer. The cut answer delivers the count and capped record keys only when each fits."
+    "Validator (hard_refusal is None), both code and external-memory target reachabilities, and the independent landed-chain proof pass, and every remaining verdict finding is in POST_LANDING_DEBT_CODES (STALE_AT_LANDING and/or verifiable DEPENDENTS_STALE).",
+    "Atomic fsynced post-landing-debt.json (keyed to codeCommit, memoryContentCommit, codeBase, memoryBase, prePrGate, repairRoute) is staged BEFORE record_landed_integration publishes completed status and reconciled on already-recorded retries; clean final landings unlink stale sidecars and clear contract.stale_entries.",
+    "Pre-PR head attestation requires canonical hex commit OIDs matching landed commits, merged PR parents (parts[2:], excluding first-parent base), or exact trees, or a verified outside-scratch ar-master-full-check-attestation/v1 final attestation (requiring mode='full' and verified retained certifying manifest integrity when user-layer masterFullCheck is enabled); missing, checkpoint-only, tampered, or mismatched attestations record prePrGate='bypassed'.",
+    "task_doc(retire_master) carries commit-matched postLandingDebt into MasterRetirementProof across standalone and sprint preview, apply, and retry without forgiving debt; when absent, standalone proof serialization omits postLandingDebt via exclude={'postLandingDebt'} (preserving nullable masterMarkdownSha256: null for byte-identical debt-free proofs) while sprint retirement rows serialize with exclude_none=True and top-level result['postLandingDebt'] is omitted.",
+    "Short answers retain fitting declared staleEntries.count, staleDocuments.count (int), and capped staleEntries.record keys across recorded, would-record, already-recorded, and checkpointed states."
   ],
   "exclusions": [
-    "Converted-leaf pair judgment, mixed findings, missing targets, unreachable commits and invalid master history remain refusals."
+    "Pre-merge worktree_integrate, leaf worktree_record_landing (contract.kind == 'leaf'), validator errors, mixed debt+non-debt findings, UNVERIFIABLE_AT_LANDING, staleness.uncomputable, missing targets, unreachable code or memory commits, and invalid master history remain hard refusals.",
+    "checkpoint=True standing-master acknowledgements never stage final post-landing-debt.json."
   ],
   "id": "INV-6H0QQG",
   "origin": {
@@ -27,27 +30,20 @@
     "leaf": "261112-BUG-L3",
     "task": "261112-BUG"
   },
-  "revision": 2,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "Recording a landing whose work already stands on its source line does not refuse for stale entries. The complete tool result names those entries, and the master’s record keeps them as debt. A short answer keeps only the declared debt fields that fit.",
+  "statement": "Recording a final master landing whose code and external-memory commits already stand on their target branches stages verifiable stale-entry and master-end stale-document debt in post-landing-debt.json before contract publication (clearing stale sidecars and contract stale_entries on clean final landings), verifies canonical hex pre-PR head attestations, carries commit-matched debt unchanged into MasterRetirementProof.postLandingDebt without forgiving it, and keeps fitting declared debt fields in short answers.",
   "supersedes": [],
+  "title": "Post-merge master landing stages stale debt and carries it into retirement",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L18",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-14T06:26:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L92",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
   }
 }

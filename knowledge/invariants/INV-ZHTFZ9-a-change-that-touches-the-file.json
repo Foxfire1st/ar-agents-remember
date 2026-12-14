@@ -8,7 +8,8 @@
   "applicability": "Every leaf, checkpoint and master landing whose code delta touches a recorded weakness anchor or a document that has a dependent record, and every read of that landing's answer.",
   "conditions": [
     "The base memory holds the weakness or the dependent; a record this task itself authors is new and raises nothing.",
-    "A staleness answer exists only when the landing names a code base."
+    "A staleness answer exists only when the landing names a code base.",
+    "Post-merge final master recording (checkpoint=False) stages verifiable master-end stale documents in post-landing-debt.json and carries them into MasterRetirementProof.postLandingDebt without forgiving them, while uncomputable and tip-only-unverifiable states remain hard refusals."
   ],
   "exclusions": [
     "A closed weakness, whose cause is gone and whose file no longer raises a fresh obligation.",
@@ -27,27 +28,20 @@
     "leaf": "260928-MIK-L118",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "A change that touches the file of an open weakness raises one advisory row asking whether it still stands, a change to a document that has a record owes its confirmation and only the confirmed record answers it, and a landing's answer names the documents it made stale: an ordinary landing and a checkpoint refuse nothing for them, while a final master's end refuses for the documents this master made stale and for a state it could not compute or observe.",
+  "statement": "A change that touches the file of an open weakness raises one advisory row asking whether it still stands, a change to a document that has a record owes its confirmation and only the confirmed record answers it, and a landing's answer names the documents it made stale: an ordinary landing and a checkpoint refuse nothing for them, pre-merge final master integration refuses for the documents this master made stale, post-merge final master recording stages verifiable master-end stale documents as durable post-landing debt carried into retirement once validator, dual reachability, and chain proof pass, and every final master route refuses a state it could not compute or observe.",
   "supersedes": [],
+  "title": "Weakness rows stay advisory; edited docs owe confirmation; master debt splits",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L118",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-14T02:20:19+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L93",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
   }
 }

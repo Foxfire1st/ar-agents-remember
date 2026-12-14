@@ -103,12 +103,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "87aa06ece86fb831f454e658f497c589c0f49e87",
+            "blob": "4d5c1192684ad4f906e6daf2f79a1784fe6ea602",
             "content": "sha256:732f1903a69af76a07aa2cbdff538529f00d9eecb4145aa164f538dc6a461b59",
             "locator": {
-              "end": 847,
+              "end": 852,
               "kind": "line_range",
-              "start": 847
+              "start": 852
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -178,12 +178,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "87aa06ece86fb831f454e658f497c589c0f49e87",
+            "blob": "4d5c1192684ad4f906e6daf2f79a1784fe6ea602",
             "content": "sha256:732f1903a69af76a07aa2cbdff538529f00d9eecb4145aa164f538dc6a461b59",
             "locator": {
-              "end": 847,
+              "end": 852,
               "kind": "line_range",
-              "start": 847
+              "start": 852
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -196,7 +196,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c54a0ae8a4a789429e0d7029f29033d94d82e86f",
+            "blob": "7cf6d64eaf52fa8b97a4f8cc7740ea26a21d6983",
             "content": "sha256:dd4591e3746df8c3a9f5b823b6fdb213526ad5e41b980a90ffff5a815c5498a8",
             "locator": {
               "end": 147,
@@ -425,12 +425,12 @@
         },
         {
           "anchor": {
-            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
+            "blob": "d7d4a8ebfe5cab9f670fbdaae8718f505e643d3d",
             "content": "sha256:a8768b1add6b6636c56184ec2fc8ee90c3210ab32314cb7477c3ff41aad2379c",
             "locator": {
-              "end": 468,
+              "end": 474,
               "kind": "line_range",
-              "start": 419
+              "start": 425
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },

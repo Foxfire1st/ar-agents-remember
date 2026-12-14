@@ -7,7 +7,7 @@ The current source facts below replace the former operative inventory. The separ
 - Current start performs no provider setup and writes no provider lifecycle settings; `StartExecution` carries only `dry_run` and `lifecycle_finalize_task_tool` accepts no `teardown_providers` flag.
 - Worktree start/attach no longer adopt or switch an ambient lifecycle, and an already-bound session supplies no start refusal. lifecycleId remains stable contract/event-scope identity; native task-stage publication has its own owner.
 
-Ordinary closeout apply and integration enter their worktree owners synchronously and return the reached result. Worktree status reads retained operation rows. Only a direct-landing generation supports executable journal controls. Sync admission, the sync tool call and its review rebinding, and closeout admission, input, transaction and receipt each run inside a named progress phase, so their durations reach the daily tool log.
+Ordinary closeout apply and integration enter their worktree owners synchronously and return the reached result. `worktree_integrate_tool` wires `code_repository_name`, `certification_profile`, and resolved `landing_workflow` (`publication_admission.landing_workflow`) into `WorktreeArgs` so standalone `pull-request` previews and local closed series landings enforce pre-PR and `masterFullCheck` gates. `worktree_record_landing_tool` accepts `checkpoint: bool = False` and forwards it to `WorktreeArgs` for standing-master partial-landing acknowledgement without closing an ongoing master. Worktree status reads retained operation rows. Only a direct-landing generation supports executable journal controls. Sync admission, the sync tool call and its review rebinding, and closeout admission, input, transaction and receipt each run inside a named progress phase, so their durations reach the daily tool log.
 
 After a successful non-dry-run integration the tool also asks the process's review-prewarm worker for the master's next base index and discards the answer, so the landing's own result and duration never depend on the prewarm.
 
@@ -342,9 +342,7 @@ Certification refusals use the same projector when a `routeReview` finding is pr
 all original findings and gate-start facts. The catches remain narrow (`RouteReviewError` and
 `CertificationContractError`); no broad fallback or task-document mutation occurs in this adapter.
 
-
 - Public status observes the stable journal through the canonical locator and preserves it in the result. [2]
-
 
 - The checkpoint landing entry point admits the contract and delegates the whole decision to the worktree layer. [4]
 
@@ -352,16 +350,9 @@ all original findings and gate-start facts. The catches remain narrow (`RouteRev
 
 - Stable sync projection is read from the enclosure-root journal. [6]
 
-
 - Worktree service behavior is owned by the worktree manager and its worktree modules, which this manager module re-exports. [7]
 
-
 > Retained earlier citation wording: - Worktree response models define the public tool envelopes and context summary, including activation/admission fields and the checkpoint-landing envelope. [8]
-
-
-
-
-
 
 - **The closeout preview and closeout apply return paths now carry this leaf's final-output projection (ICR-R21@v1): the preview is decorated with the selected comparison generation and `prepared_is_reviewed_candidate`, the apply with the recorded receipt, and integration with the refs it landed — all attached after the Git transaction, so none of them can gate it.** [10]
 - Worktree service behavior is owned by the worktree manager and modules. [11]
@@ -373,10 +364,7 @@ all original findings and gate-start facts. The catches remain narrow (`RouteRev
 
 > Retained earlier citation wording: - The finalizer behind `lifecycle_finalize_task`: it refuses a disabled contract, answers the contract's readiness blockers, verifies cleanup, then reconciles the task documents and returns the finalized result. [21]
 
-
 - Worktree service behavior is owned by the worktree modules, which this manager module re-exports. [22]
-
-
 
 ## Series-Contract Notes
 
@@ -418,13 +406,9 @@ The current source seams include `TaskIdentity`, `TaskBases`, `StartExecution`. 
 
 ### Reconciled Source Evidence
 
-
 - The facade's start entry point consumes the extracted task-start request types at this boundary. [24]
 
-
-
 - The start entry point: it refuses a direct leaf start and answers the worktree manager's start result with the start eligibility. [25]
-
 
 ## 260821-CLIVE Final Public Worktree Boundary
 

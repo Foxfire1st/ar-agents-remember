@@ -27,20 +27,20 @@
     "leaf": "261125-DEP-L26",
     "task": "261125-DEP"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "The certification profile's declared test consumers are exactly the tests the source observes reading it (198 after adding mcp/tests/test_l2_it2_coherence.py, with selectors[0].configurationDigest and profileDigest refreshed and all 28 lockDigest values preserved), so the ownership graph resolves the declaration instead of refusing it as lifecycle-consumer-mismatch.",
+  "statement": "The certification profile's declared test consumers are exactly the tests the source observes reading it (201 after adding mcp/tests/test_master_full_check_and_sync_debt_integration.py, mcp/tests/test_master_landing_r93_repairs_integration.py, and mcp/tests/test_master_landing_retirement_r93_integration.py, with selectors[0].configurationDigest refreshed to 98c5b62034b5991050f6871f793244a38bec913e42383542b57ab2568ed200b2, profileDigest refreshed to d95ab1bce850030bc864331e83de6a0ac6ffb815b32a9bc1f863846e446d3c46, and all 28 lockDigest values preserved), so the ownership graph resolves the declaration instead of refusing it as lifecycle-consumer-mismatch.",
   "supersedes": [],
   "title": "Certification-profile consumers equal the source-observed set",
   "writer": {
-    "at": "2026-12-05T06:46:48+01:00",
+    "at": "2026-12-14T06:26:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L2",
+    "leaf": "261112-BUG-L92",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
-    "task": "261204-CUR"
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
   }
 }

@@ -4,15 +4,14 @@
   "realizes": [],
   "references": {
     "10": {
-      "note": "`WorktreeArgs` implements the retained boundary described above. The following current source boundaries establish the ledger-retirement behavior.",
+      "note": "`WorktreeArgs` implements the retained boundary described above. The following current source boundaries establish the ledger-retirement behavior.\n\nAnchor: `WorktreeArgs`",
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
-            "content": "sha256:19edd83cd339ae79dfda59760f928474d121cbe02b9ff9e75180dec801e67a6b",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
+            "content": "sha256:f499beb71388c8210f251f4e5676760acb5dbbdbff539be48190396242c0967f",
             "locator": {
-              "kind": "symbol",
-              "name": "WorktreeArgs"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -20,15 +19,14 @@
       ]
     },
     "11": {
-      "note": "Inputs shared by the worktree application layer, CLI, and domain functions.",
+      "note": "Inputs shared by the worktree application layer, CLI, and domain functions.\n\nAnchor: `WorktreeArgs`",
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
-            "content": "sha256:19edd83cd339ae79dfda59760f928474d121cbe02b9ff9e75180dec801e67a6b",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
+            "content": "sha256:f499beb71388c8210f251f4e5676760acb5dbbdbff539be48190396242c0967f",
             "locator": {
-              "kind": "symbol",
-              "name": "WorktreeArgs"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -40,7 +38,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
             "content": "sha256:05a8f5fcc597541718b8833bc858543888e4825e4f4a9a7c4a5292fadbba755a",
             "locator": {
               "kind": "symbol",
@@ -51,12 +49,12 @@
         },
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
             "content": "sha256:09e7e97cdc9a53ffd53f0941e62111c19473c3dc044d1e966ea5f10bd1d861fa",
             "locator": {
-              "end": 93,
+              "end": 95,
               "kind": "line_range",
-              "start": 82
+              "start": 84
             }
           },
           "kind": "code"
@@ -68,7 +66,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
             "content": "sha256:05a8f5fcc597541718b8833bc858543888e4825e4f4a9a7c4a5292fadbba755a",
             "locator": {
               "kind": "symbol",
@@ -79,12 +77,12 @@
         },
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
             "content": "sha256:09e7e97cdc9a53ffd53f0941e62111c19473c3dc044d1e966ea5f10bd1d861fa",
             "locator": {
-              "end": 93,
+              "end": 95,
               "kind": "line_range",
-              "start": 82
+              "start": 84
             }
           },
           "kind": "code"
@@ -96,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a6b918f958924fab74a58bd5c2ba8f119c3d9ff4",
+            "blob": "d2208d73d4062c2583751dbacc5882f558fbab77",
             "content": "sha256:2b9aaf2cbc302df9659dd78655d80e3d18ea666700ab8dad26b007b8bc118b93",
             "locator": {
               "kind": "symbol",
@@ -108,7 +106,7 @@
         },
         {
           "anchor": {
-            "blob": "a6b918f958924fab74a58bd5c2ba8f119c3d9ff4",
+            "blob": "d2208d73d4062c2583751dbacc5882f558fbab77",
             "content": "sha256:5e9062f0836ba065be875d6c3d8cfcf6f6212150edf3daacd4322b2654482cd7",
             "locator": {
               "kind": "symbol",
@@ -121,20 +119,8 @@
       ]
     },
     "16": {
-      "note": "Worktree CLI builds argparse namespaces that this DTO adapts via `from_namespace`.",
+      "note": "Worktree CLI builds argparse namespaces that this DTO adapts via `from_namespace`.\n\nAnchor: `build_parser`",
       "targets": [
-        {
-          "anchor": {
-            "blob": "59b413fbad44a9ba295725852b4742e20c0dbf45",
-            "content": "sha256:5ae31df91151511c403bc1199ce7c93f5f4883f9f2c413520f01d98461ef33b0",
-            "locator": {
-              "kind": "symbol",
-              "name": "build_parser"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/cli.py"
-          },
-          "kind": "code"
-        },
         {
           "anchor": {
             "blob": "59b413fbad44a9ba295725852b4742e20c0dbf45",
@@ -148,8 +134,8 @@
         },
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
-            "content": "sha256:e32c67c58898daccc4599075f9a3249f859edc03955652527cc7495bcde78615",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
+            "content": "sha256:f499beb71388c8210f251f4e5676760acb5dbbdbff539be48190396242c0967f",
             "locator": {
               "kind": "file"
             }
@@ -192,7 +178,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
             "content": "sha256:05a8f5fcc597541718b8833bc858543888e4825e4f4a9a7c4a5292fadbba755a",
             "locator": {
               "kind": "symbol",

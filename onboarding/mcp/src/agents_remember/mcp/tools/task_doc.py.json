@@ -60,8 +60,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c3452e520b58b90c3587ba6a9876053a60d57609",
-            "content": "sha256:7f5e1418e5af38ff42ae7bc1cf15ba22e01ebfc2ef1fd1db300e1c5055e04ed6",
+            "blob": "89ce72c246d1e5845830c37a6f158006b1a2d210",
+            "content": "sha256:0bfc48ad40ac58b115582152a4586a6c2f9a271736e5fce827210a2d40ccc3f3",
             "locator": {
               "kind": "symbol",
               "name": "TaskDocResponse"

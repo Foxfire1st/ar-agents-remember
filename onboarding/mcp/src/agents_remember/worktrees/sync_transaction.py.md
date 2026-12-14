@@ -29,7 +29,7 @@ an agent resolves conflicts between calls.
 
 Admission resolves actual code/memory source tips through `resolve_sync_sources` (the contract's own
 source line, or with `sync_source="repository-default"` each repository's default branch; a default it
-cannot resolve answers `sync-source-unavailable` and nothing moves) and builds typed `SyncSideRecord`
+cannot resolve answers `sync-source-unavailable` and nothing moves), then checks `unpushed_default_source_refusal` before any mutation (refusing with `state="sync-source-unpushed"` and `code="sync-source-unpushed"` whenever a selected repository default branch on either `repository-default` or contract-line default syncs is ahead of or diverged from its configured Git upstream), and builds typed `SyncSideRecord`
 plans for already-current, fast-forward, merge, or skip behavior. It performs no ledger mapping
 preflight. `_already_current_result` uses the recorded bases and participating branch ancestry,
 independently of cached rows; a repository-default sync keeps the contract's base pair, so only the
@@ -163,7 +163,9 @@ No external Domain Documentation entries are configured. Source and test asserti
 
 
 
+
 - Terminal finalization/cancellation and damaged-journal recovery are delegated. [42]
+
 
 
 
@@ -194,12 +196,26 @@ No additional configured cross-repository contract is asserted.
 
 - Retained merge classifies the hook only after a failed commit command and retains comparison diagnostics. [50]
 
+
 - Dirty moving candidates are parked and restored under their own recorded stash. [2]
+
+
 - The validator's refusal is mapped to its own state with a recovery line, on the automatic path and the retained-conflict continuation. [35]
+
+
 - The side run names the crossing owner (leaf or master, and the task ID) and journals the crossing report path. [36]
+
+
 - Validator refusal retains the repair state. [4]
+
+
 - The driver uses one paired-code/owner context for merge and resumed capture. [47]
+
+
 - Structural report paths survive retained conflicts/conversion. No canonical row conflict, accepted decision list or reconcile-cycling state is authored. [5]
+
+
 - `_continue_resolution` selects the retained side and finishes the staged merge or parked reapply before automatic progress resumes. [9]
+
 
 - The automatic driver reports its code side, memory side, memory knowledge validation and finalization as named progress phases. [53]

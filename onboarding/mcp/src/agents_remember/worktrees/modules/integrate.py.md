@@ -12,7 +12,7 @@ Land an accepted code/memory pair into its named source branches, or checkpoint 
 
 ### Current Contract
 
-Integration preserves invariant judgment and ref-publication order. Handover-gate blockers and incomplete closeout preconditions are answered in both dry and real calls; checkpoint on a non-series contract returns contract-not-a-series, and recognized CloseoutQueueError retains its code/sentence. Checkpoints keep a still-open master open. No arbitrary RuntimeError is silently converted and no bounded next-step presentation grants publication. After final or checkpoint contract finalization, `_publish_integration_edge` runs an advisory `briefs/` refresh through `refresh_integrated_memory_briefs` against the landed code/memory commits and branch; any refresh problem is attached as `briefsProblem` on the returned payload without altering `returncode` or reversing the landing.
+Integration preserves invariant judgment and ref-publication order. At entry, `integrate_result` invokes `unrecorded_landing_refusal(contract, operation="worktree_integrate")` (after disabled-mode checks) so both series and leaf integration into an unrecorded completed master—or an unacknowledged standing-master partial merge—refuses with `code="landing-unrecorded"`. For `series` contracts, after `require_series_contract_authority` and before `integration_targets`, `integrate_result` checks `should_route_standalone_pr_preview(contract, args)` and routes standalone `pull-request` `dry_run=True` calls to `pre_pr_master_preview` (never authorizing `dry_run=False`). `_handover_or_apply_integration` delegates to `integration_gate.integration_gate_check`, runs `local_series_master_full_check_gate` on non-checkpoint local `series` integrations after `_require_memory_ancestry`, and attaches non-empty `inheritedOpenHistory` and optional `masterFullCheck` via `_attach_integration_extras`. Handover-gate blockers and incomplete closeout preconditions are answered in both dry and real calls; checkpoint on a non-series contract returns contract-not-a-series, and recognized CloseoutQueueError retains its code/sentence. Checkpoints keep a still-open master open. No arbitrary RuntimeError is silently converted and no bounded next-step presentation grants publication. After final or checkpoint contract finalization, `_publish_integration_edge` runs an advisory `briefs/` refresh through `refresh_integrated_memory_briefs` against the landed code/memory commits and branch; any refresh problem is attached as `briefsProblem` on the returned payload without altering `returncode` or reversing the landing.
 
 ### Logic
 
@@ -62,34 +62,27 @@ No domain-documentation source is configured for this slice. The behavior descri
 
 These current source spans identify the implementation owners and the specific assertions supporting the file's behavior. A test definition is evidence of its assertions, not an execution or certification receipt.
 
-
 - Ordinary admission requires the accepted code/memory work heads and substantive cleanliness. [1]
 
-
 - Source snapshots and replay/lineage decisions retain current Git facts. [2]
-
 
 - Checkpoint capture, route output selection, and shared memory ancestry. [3]
 
 - **Retained historical source account — superseded by the current contract:** Addressed handover gates and publication preserve the operation's real identity. [4]
 
+
 - Admission before ancestry and publication judges leaf or master pairs in `integration_gate_block` without writing refused state. [5]
+
+
+
 - **Retained historical source account — superseded by the current contract:** Final and checkpoint result publication differ without performing reclamation. [6]
-
-
 
 
 - **Retained historical source account — superseded by the current contract:** The shared writer records the two accepted output commits. Anchor: `LandedIntegration` `record_landed_integration` [7]
 
-
-
-
-
 - **Retained historical source account — superseded by the current contract:** The converted leaf rejudges its exact closeout pair; unconverted memory keeps the cutover lock. [8]
 
 - `integration_gate_block` dispatches leaf pair judgment or master validator, net-staleness, document-staleness, history, and chain judgment. [9]
-
-
 
 ### Cross-Repo References
 
@@ -97,4 +90,7 @@ The operation and fixture boundaries described here are defined by same-reposito
 
 
 - Integration preserves invariant judgment and ref-publication order. Handover-gate blockers and incomplete closeout preconditions are answered in both dry and real calls; checkpoint on a non-series contract returns contract-not-a-series, and recognized CloseoutQueueError retains its code/sentence. Checkpoints keep a still-open master open. No arbitrary RuntimeError is silently converted and no bounded next-step presentation grants publication. [10]
+
+
+
 - Advisory post-finalization `briefs/` refresh attaches `briefsProblem` without failing the landing. [11]

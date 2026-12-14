@@ -1,0 +1,80 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6a07c951f0c1739f61c7cd8c847fb105da251acc",
+        "content": "sha256:441fa9d92be46f5559827f0aa0c16e20e4a1930091dc180bc60bdeee8533579d",
+        "locator": {
+          "kind": "symbol",
+          "name": "unrecorded_landing_refusal"
+        }
+      },
+      "id": "RLZ-BSKQW3",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R4b-unrecorded-landing-policy",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Enforces the final-completed vs standing-master unrecorded-landing policy while preserving imported sync positions, single-leg PRs, and in-flight sync resume/cancel.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`unrecorded_landing_refusal` enforces final-vs-standing `landing-unrecorded` refusals while preserving completed/abandoned series, active sync resume/cancel, imported base positions, single-leg PRs, and `sync_log`-covered pairs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6a07c951f0c1739f61c7cd8c847fb105da251acc",
+            "content": "sha256:441fa9d92be46f5559827f0aa0c16e20e4a1930091dc180bc60bdeee8533579d",
+            "locator": {
+              "kind": "symbol",
+              "name": "unrecorded_landing_refusal"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6a07c951f0c1739f61c7cd8c847fb105da251acc",
+            "content": "sha256:9597a9ab22edc972ed82fa3f3d3cf5f082f9d458733a6fe0f6d0836c4817db3b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_upstream_pair_ahead"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`is_master_final_completed` classifies a master as final-completed only when its status is `Completed` or every non-abandoned subtask in `task.json` is `Completed`, separating terminal refusal from standing-master partial acknowledgement.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6a07c951f0c1739f61c7cd8c847fb105da251acc",
+            "content": "sha256:b5e159d5a80ed6dfab1e5758392145fc1aa668ae12fe1540cc1f5cd3a4b156c3",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_master_final_completed"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6a07c951f0c1739f61c7cd8c847fb105da251acc",
+            "content": "sha256:d11651f979c76fe479130a98d889f27d8371f9e2b38458f5bf6ed42b073fde3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_standing_master_refusal"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

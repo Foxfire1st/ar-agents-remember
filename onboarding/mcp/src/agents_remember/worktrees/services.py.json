@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2ad2a23552148688996614f65656234af1887037",
+        "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
         "content": "sha256:184497dd1a5dcd316c2adf6e9301e23dff3bd0ee0988e2d09ce9d096079a0ef7",
         "locator": {
           "end": 25,
@@ -23,12 +23,12 @@
     },
     {
       "anchor": {
-        "blob": "2ad2a23552148688996614f65656234af1887037",
-        "content": "sha256:aa28708458da2eb89b583df885fdfccd6eb688218cf56d50bfe8df38774e0cd6",
+        "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
+        "content": "sha256:b24cdb7c4e93cf99cb80f60bff0c9c012abc258a2f2b8f49b105e121a10186b5",
         "locator": {
-          "end": 356,
+          "end": 431,
           "kind": "line_range",
-          "start": 344
+          "start": 419
         }
       },
       "id": "RLZ-2GEQDM",
@@ -42,7 +42,25 @@
     },
     {
       "anchor": {
-        "blob": "2ad2a23552148688996614f65656234af1887037",
+        "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
+        "content": "sha256:dff52349d4ca611630f6581b77a40bb0c8ce8dc3cbe48c69b7fc9a0cb2c5c1a3",
+        "locator": {
+          "kind": "symbol",
+          "name": "KnowledgeGatePort"
+        }
+      },
+      "id": "RLZ-53BZG6",
+      "invariant": "INV-WJWSZ9",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R3",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Declares landing_verdict(request) -> LandingGateVerdict across the downward worktree service port.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
         "content": "sha256:78c2fc03754e60799b7b340e453b7d27c2a418c9e2c5107fd7eabba637286785",
         "locator": {
           "kind": "symbol",
@@ -60,7 +78,25 @@
     },
     {
       "anchor": {
-        "blob": "2ad2a23552148688996614f65656234af1887037",
+        "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
+        "content": "sha256:8081a7763c9f52afd0497601d3512de1c5687e8ea10c4482b9a72c50637a1698",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingGateVerdict"
+        }
+      },
+      "id": "RLZ-T9C226",
+      "invariant": "INV-WJWSZ9",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 R3",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Defines the typed verdict, structured findings, stale-entry and stale-document debt carriers, and is_debt_only predicate across the KnowledgeGatePort boundary.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
         "content": "sha256:a9b728af32b4fb0b021e4cf2ff82001c5e58e7e5ecdd5ab6047dab5213bc4819",
         "locator": {
           "kind": "symbol",
@@ -83,7 +119,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:a6c3917c2a7bab1ff8ea341e5efd03e011ebd87f80dc1d856da5ad5cc730dea9",
             "locator": {
               "kind": "symbol",
@@ -112,7 +148,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:184497dd1a5dcd316c2adf6e9301e23dff3bd0ee0988e2d09ce9d096079a0ef7",
             "locator": {
               "end": 25,
@@ -155,7 +191,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:184497dd1a5dcd316c2adf6e9301e23dff3bd0ee0988e2d09ce9d096079a0ef7",
             "locator": {
               "end": 25,
@@ -185,7 +221,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:184497dd1a5dcd316c2adf6e9301e23dff3bd0ee0988e2d09ce9d096079a0ef7",
             "locator": {
               "end": 25,
@@ -236,7 +272,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:94b5762e662261abdc0a369bd05a51506fe04a310aa8179e24ccc891e10b34ba",
             "locator": {
               "end": 63,
@@ -253,7 +289,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:a6c3917c2a7bab1ff8ea341e5efd03e011ebd87f80dc1d856da5ad5cc730dea9",
             "locator": {
               "kind": "symbol",
@@ -299,7 +335,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:184497dd1a5dcd316c2adf6e9301e23dff3bd0ee0988e2d09ce9d096079a0ef7",
             "locator": {
               "end": 25,
@@ -316,7 +352,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:6b948cc0a0a6cfabb5116fc3fabbb632de3c30b476b462856555207593d221e0",
             "locator": {
               "kind": "symbol",
@@ -366,7 +402,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:7f7658aef8f8814a4f38488dc3f46c8ca272521cc949289aed2959d643702830",
             "locator": {
               "kind": "symbol",
@@ -378,11 +414,11 @@
       ]
     },
     "23": {
-      "note": "The mandatory gate's port, its landing request and the direct-landing verdict (MIK-R09).",
+      "note": "The mandatory gate's port (`KnowledgeGatePort`, including `sync_stale_entries`), its landing request, and the direct-landing verdict (MIK-R09).",
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:2527a4d11ca52461bb1a4f6b05b8286bdc4245b510af0e60973d189fc3cc3ac6",
             "locator": {
               "end": 218,
@@ -394,10 +430,10 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
-            "content": "sha256:65c64a27e1d8a7facd0ba297b0872f1ba80b9d5b356e45c103628f04e832321c",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
+            "content": "sha256:3ea532cad10bb5815392b3ba2e76727454fa62f46b2ef5cda24c6da92de94fb6",
             "locator": {
-              "end": 300,
+              "end": 420,
               "kind": "line_range",
               "start": 247
             }
@@ -411,7 +447,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:184497dd1a5dcd316c2adf6e9301e23dff3bd0ee0988e2d09ce9d096079a0ef7",
             "locator": {
               "end": 25,
@@ -423,12 +459,12 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:78c2fc03754e60799b7b340e453b7d27c2a418c9e2c5107fd7eabba637286785",
             "locator": {
-              "end": 320,
+              "end": 439,
               "kind": "line_range",
-              "start": 303
+              "start": 422
             }
           },
           "kind": "code"
@@ -479,7 +515,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:1f775cd7d27d6b71943203bee865b1a0c0ae96164412b093ae0fe1604703fbfa",
             "locator": {
               "kind": "symbol",
@@ -490,7 +526,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:506257b234cbbabfe64905d418fd35ac3ab358a20b4556072508343d390d258c",
             "locator": {
               "kind": "symbol",
@@ -526,11 +562,11 @@
       ]
     },
     "3": {
-      "note": "The mandatory gate's port, its landing request and the direct-landing verdict (MIK-R09).",
+      "note": "The mandatory gate's port (`KnowledgeGatePort`, including `sync_stale_entries`), its landing request, and the direct-landing verdict (MIK-R09).",
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:2527a4d11ca52461bb1a4f6b05b8286bdc4245b510af0e60973d189fc3cc3ac6",
             "locator": {
               "end": 218,
@@ -542,10 +578,10 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
-            "content": "sha256:65c64a27e1d8a7facd0ba297b0872f1ba80b9d5b356e45c103628f04e832321c",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
+            "content": "sha256:3ea532cad10bb5815392b3ba2e76727454fa62f46b2ef5cda24c6da92de94fb6",
             "locator": {
-              "end": 300,
+              "end": 420,
               "kind": "line_range",
               "start": 247
             }
@@ -559,7 +595,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:8f96680898f7f47505195bd2aa85e34b5d6ac2fa29060e19da8ebdc618203b6f",
             "locator": {
               "kind": "symbol",
@@ -570,7 +606,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:10d81f79abdf38659f44010a5b9c65c7a311ee40ed2b6ad9be2937df7577de6a",
             "locator": {
               "kind": "symbol",
@@ -581,7 +617,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:bbcaa73b855c3188b4a8b6d415c7e2d516caaa06c5048e7ef7b2782b8996ae9d",
             "locator": {
               "kind": "symbol",
@@ -592,7 +628,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:3c0a49966defd93bf2f76f0c9bbcf4957f62541bcf017a4eae790453fb02e023",
             "locator": {
               "kind": "symbol",
@@ -608,7 +644,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:dd9a78a4fbf03c811f8f8e5d96b0bafd292bce2f185852f5341647eb488726fb",
             "locator": {
               "kind": "symbol",
@@ -619,7 +655,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:eebf6be79926cafc14e80f1697222416ac5bb4feab957d496c66825fb29a4ed5",
             "locator": {
               "kind": "symbol",
@@ -635,7 +671,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:78c2fc03754e60799b7b340e453b7d27c2a418c9e2c5107fd7eabba637286785",
             "locator": {
               "kind": "symbol",
@@ -646,7 +682,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:c589198488aae3fba7f0728df8cb78c599fbc4fa68ae434456c7908c9274782d",
             "locator": {
               "kind": "symbol",
@@ -662,7 +698,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:a212c7111dbf9117ae0a0e11f6bc291daaae081db2bee63090634e0260d9e1e6",
             "locator": {
               "kind": "symbol",
@@ -673,7 +709,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:7c22d91e6252549ff5ff5b8f63dbc7bd68f9eb0498b32b119f296e52cc962e5d",
             "locator": {
               "kind": "symbol",
@@ -689,7 +725,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:1f775cd7d27d6b71943203bee865b1a0c0ae96164412b093ae0fe1604703fbfa",
             "locator": {
               "kind": "symbol",

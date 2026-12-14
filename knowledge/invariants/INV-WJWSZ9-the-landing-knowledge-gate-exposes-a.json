@@ -1,0 +1,50 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized across worktrees/services.py, landing_debt/format.py, models/worktree.py, knowledge_gate/landing.py, worktrees/knowledge_gate.py, and integration_gate.py, proved by unit and Git integration tests, required for FAM-NQQP2T, and prevents silent tail truncation or wire crashes from hiding blocking landing findings."
+  },
+  "applicability": "Every converted-memory landing refusal emitted by worktree_integrate, worktree_checkpoint_landing, and worktree_record_landing.",
+  "conditions": [
+    "KnowledgeGatePort.landing_verdict returns a typed LandingGateVerdict (findings, stale_entries, stale_documents, inherited_open_history) while memory_commit_refusal remains an independent hard veto in LandingGateOutcome.hard_refusal.",
+    "format_landing_refusal orders structural and rare rule codes ahead of bulk knowledge-stale-at-landing, puts [code] first with water-filled per-code budgets inside DEFAULT_MAX_REFUSAL_CHARS, and appends explicit log-pointer omission lines.",
+    "bound_unstructured_refusal non-silently bounds single-line and multi-line raw validator or leaf refusals with a log pointer and was_bounded=True while callers preserve fullDetail in the durable log and WorktreeCommandResponse.detail has no 8192-char wire ceiling.",
+    "Complete structured findings are persisted in the durable tool log before answer projection, and verdict-scoped findings and ruleTotals appear only when the typed verdict is the actual blocker."
+  ],
+  "exclusions": [
+    "Non-landing tool refusals keep their own response shaping.",
+    "Validator hard vetoes and landed-chain refusals never emit stale-only ruleTotals or enter the post-landing debt path."
+  ],
+  "id": "INV-WJWSZ9",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/pytest -n0 -m '' -q mcp/tests/test_landing_debt_and_crossing_unit.py mcp/tests/test_master_landing_retirement_r93_integration.py mcp/tests/test_master_landing_r93_repairs_integration.py (Freeze R3 clean copy)"
+      ],
+      "path": "curator-write-261112-BUG-L93"
+    },
+    "handoffEntry": "BUG-R93@v3 R3",
+    "leaf": "261112-BUG-L93",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The landing knowledge gate exposes a typed LandingGateVerdict across KnowledgeGatePort (keeping memory_commit_refusal as an independent hard veto), formats refusals grouped by rule code with [code]-first lines, structural blockers ahead of bulk stale-at-landing entries, and explicit omission pointers fitting MCP shaped bounds across integrate, checkpoint, and record_landing, and persists complete structured findings or full raw validator refusals in the durable tool log without wire max_length crashes.",
+  "supersedes": [],
+  "title": "Landing refusals use typed verdicts and non-silent rule-grouped delivery",
+  "writer": {
+    "at": "2026-12-14T02:20:19+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L93",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121322-0004-4000-8000-261112000093",
+    "task": "261112-BUG"
+  }
+}

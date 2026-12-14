@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "055646852c4bf5b15a501cd897ba650c449477da",
+        "blob": "8191d522e1a5b8613b8a582d224d5d045b3f57e5",
         "content": "sha256:5f102ede4482334f52891251e316a97bb0cbd002b53c72c01c84d5d7d17d6492",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "055646852c4bf5b15a501cd897ba650c449477da",
+        "blob": "8191d522e1a5b8613b8a582d224d5d045b3f57e5",
         "content": "sha256:ca90b406b62174906b95ee6fdab8a674b4700a1aaad0192cf79b777278e178bb",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "055646852c4bf5b15a501cd897ba650c449477da",
-        "content": "sha256:5539b6ef8050ba33710cfc60fc08ce1ccddde6ff5e18b108b596384cd213f83d",
+        "blob": "8191d522e1a5b8613b8a582d224d5d045b3f57e5",
+        "content": "sha256:f45cc779d9cd167078f8d6945ea04d6eb098dd99e8247617aa89fe3709a1b7ab",
         "locator": {
           "kind": "symbol",
           "name": "integrity_answer"
@@ -54,6 +54,24 @@
       },
       "rationale": "Produces the compact inline integrity answer while preserving full route rows and worklist items in the logged whole payload.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "8191d522e1a5b8613b8a582d224d5d045b3f57e5",
+        "content": "sha256:c1ab337bcbd6eb2d97bde957c22fc2a393641e0b082e462c0cac7903ed2d1578",
+        "locator": {
+          "kind": "symbol",
+          "name": "_inherited_open_history"
+        }
+      },
+      "id": "RLZ-VZFGC6",
+      "invariant": "INV-3FA4VG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-3FA4VG",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Detects base-unchanged valid open history files against bases[0] and attaches inheritedOpenHistory on KIC answers for any Mapping input.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -62,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "055646852c4bf5b15a501cd897ba650c449477da",
+            "blob": "8191d522e1a5b8613b8a582d224d5d045b3f57e5",
             "content": "sha256:ca90b406b62174906b95ee6fdab8a674b4700a1aaad0192cf79b777278e178bb",
             "locator": {
               "kind": "symbol",
@@ -78,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "055646852c4bf5b15a501cd897ba650c449477da",
+            "blob": "8191d522e1a5b8613b8a582d224d5d045b3f57e5",
             "content": "sha256:5f102ede4482334f52891251e316a97bb0cbd002b53c72c01c84d5d7d17d6492",
             "locator": {
               "kind": "symbol",
@@ -94,8 +112,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "055646852c4bf5b15a501cd897ba650c449477da",
-            "content": "sha256:5539b6ef8050ba33710cfc60fc08ce1ccddde6ff5e18b108b596384cd213f83d",
+            "blob": "8191d522e1a5b8613b8a582d224d5d045b3f57e5",
+            "content": "sha256:f45cc779d9cd167078f8d6945ea04d6eb098dd99e8247617aa89fe3709a1b7ab",
             "locator": {
               "kind": "symbol",
               "name": "integrity_answer"

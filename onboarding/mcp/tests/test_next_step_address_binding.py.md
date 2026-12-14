@@ -32,7 +32,6 @@ The current source docstring independently records the L10 correction. The two a
 
 - **The contract-derived hint, which is why no global cursor can reach a caller.** [4]
 
-
 - One addressed contract, with the closeout state its hint is derived from. [6]
 
 - The address-carrying envelope of the carrier D-13 was measured on. [7]
@@ -49,8 +48,6 @@ Current source: The current test asserts TaskDocResponse declares neither contra
 - An own-address hint is retained by identity. [14]
 - Two contract-addressed calls yield distinct isolated hints. [15]
 - An addressless response withholds guidance rather than passing it unchecked. [16]
-
-
 
 - The `unit-regression` lane selects `mcp/tests/test_next_step_address_binding.py`. [12]
 

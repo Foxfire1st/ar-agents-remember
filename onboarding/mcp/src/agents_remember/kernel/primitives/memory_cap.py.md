@@ -72,11 +72,15 @@ No relevant external documentation is configured for the memory-cap module.
 - Preview reports the selected resource mode and planned command. [1]
 - Execution follows the selected capped or uncapped command plan. [2]
 
+
 - The settings model for `orchestration.qualityGate`, including the host-managed `None` default. [3]
 
 
 
+
+
 - The fail-loud parser for `orchestration.qualityGate`: unknown keys are refused, and an absent or empty block leaves the memory cap unset (executor runtime-managed). [4]
+
 
 
 ### Cross-Repo References

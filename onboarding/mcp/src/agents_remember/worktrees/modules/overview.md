@@ -88,7 +88,9 @@ Task-fact projection receives exact canonical JSON-path/document pairs, includin
 
 `code_object_retention.py` reads/releases historical retained-code pins; it creates no new pin or frozen canonical generation. Custody counts only explicitly named durable tips and recorded commits, not a history walk or an arbitrary feature branch. A deeper historical copy therefore remains conservatively retained. Object absence is a distinct observation. Explicit release measures custody, refuses a moved ref, deletes only the recorded expected commit, and converges when the ref is already absent. The caller owns release policy and durable unavailable-history publication.
 
-The integration_gate module owns pre-publication invariant admission for preview and apply: exact leaf-pair rejudgment or master validator/staleness/history plus chain proof. Refused admission persists neither contract nor worklist. Recorded landing judges supplied landed endpoints rather than mutable tips. For a non-leaf already reachable on its source line, only a complete stale-entry-only finding set may be retained as explicit debt after the independent chain proof passes. The answer transports its finding sentences and record keys; the shared writer persists the keys. Mixed findings, strict leaf judgment and chain failures remain refusals. Series cleanup names the recording route for an already-landed master; leaf cleanup retains integration guidance. Git object/ancestry unreadability is a named refusal, never absence. On final series landings (`integration_gate.py` outside `worktree_checkpoint_landing`) and recorded series landings (`record_landing.py`), the `LandingGateRequest` carries `master_end=True` and `document_base=master_document_base(...)` (checkpoints pass `master_end=False` and `document_base=None`) so only a master's end refuses dependent-document debt its own work created.
+The `integration_gate` module owns pre-publication invariant admission for preview and apply via `integration_gate_check` / `landing_gate_verdict`: exact leaf-pair rejudgment or master validator/staleness/history plus chain proof, surfacing rule-grouped refusals (`ruleTotals`, `findings`, non-silently bounded `detail` / `fullDetail`) and non-refusing `inheritedOpenHistory`. Refused admission persists neither contract nor worklist. Recorded landing (`record_landing.py`) verifies both code and external-memory target reachability and judges supplied landed endpoints rather than mutable tips. For a final series recording (`checkpoint=False`), once validator (`hard_refusal is None`), dual reachability, and independent chain proof pass, a debt-only verdict (`STALE_AT_LANDING` and/or verifiable `DEPENDENTS_STALE`) is staged atomically in fsynced `<enclosure>/post-landing-debt.json` (with verified `prePrGate` and `repairRoute`) before `landing_record.py` publishes `integration_status="completed"` (while clean final landings clear stale sidecars and `contract.stale_entries`); `checkpoint=True` acknowledges a standing master's partial landing in `partial-landings.json` before contract publication without closing it, and `unrecorded_landing_refusal` enforces `landing-unrecorded` across `start.py`, `sync.py` (pre- and post-fetch), and `integrate.py`. Pre-merge `worktree_integrate`, leaf `worktree_record_landing`, validator errors, `UNVERIFIABLE_AT_LANDING`, `RUN_INCOMPLETE`, mixed findings, and chain failures all remain hard refusals. Series cleanup names the recording route for an already-landed master; leaf cleanup retains integration guidance. Git object/ancestry unreadability is a named refusal, never absence. On final series landings (`integration_gate.py` outside `worktree_checkpoint_landing`) and recorded series landings (`record_landing.py`), the `LandingGateRequest` carries `master_end=True` and `document_base=master_document_base(...)` (checkpoints pass `master_end=False` and `document_base=None`) so master-end dependent-document staleness judges only this master's own debt.
+
+[quality/master_full_check.py](quality/master_full_check.py.md) and [quality/master_full_check_attestation.py](quality/master_full_check_attestation.py.md) own the pure read-only standalone `pull-request` pre-PR preview (`pre_pr_master_preview`, routed from [integrate.py](integrate.py.md) before `integration_targets` for `dry_run=True` only, separating `final` vs `checkpoint` intents and enforcing `MIK-R09` + optional `masterFullCheck` attestation), the local closed-series toggle gate (`local_series_master_full_check_gate`), isolated-clone Dagger full-mode attestation production with certifying manifest retention under `outside_scratch.root/master-full-check/` (`produce_master_full_check`), and read-only pre-push verification (`verify_master_push_target`). [args.py](args.py.md) adds `landing_workflow: str | None = None` to `WorktreeArgs`.
 
 ## Invariants And Boundaries
 
@@ -170,9 +172,7 @@ These superseded descriptions retain their historical wording; the current accou
 
 - Parent resolution validates the named or exact folder master and refuses a missing leaf, master or matching row; standalone completion is not an admitted fallback. [4]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): The folder master through the master sync's helper, with the named-master checks. [5]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The placement guard on the leaf and on every master read. [6]
 
@@ -198,21 +198,13 @@ These superseded descriptions retain their historical wording; the current accou
 
 - Retained reference account (no fresh execution or acceptance inferred): Real release guards over refs and named custody. [19]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): The package is imported through the public worktree manager facade. [20]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): Focused worktree tests exercise the facade and operation payloads. [21]
 
-
 - Historical MIK-R38 reference account, not the current R55.9 permission: the earlier tests included standalone success. Current missing-master/row cases assert refusal before any write; no test execution is inferred here. [22]
 
-
-
-
 - Reclamation belongs to finalization (260831-LOCR-L31): it runs the terminal cleanup procedure and shapes a real successful reclamation through the pure report shaper, deliberately not on a dry run or a nonzero return code. A completed cleanup cell still archives its recorded terminal agents. [23]
-
-
 
 - Retained reference account (no fresh execution or acceptance inferred): Integration lands the refs through the shared writer and stops, promising reclamation only at the task edge. [24]
 
@@ -236,9 +228,7 @@ These superseded descriptions retain their historical wording; the current accou
 
 - Retained reference account (no fresh execution or acceptance inferred): All runnable sibling rails retain observed terminal facts. [35]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): Executed outcomes distinguish unavailable streams and retain exact bytes/files. [36]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): Bound artifact metadata names actual observed producer bytes. [37]
 
@@ -252,21 +242,18 @@ These superseded descriptions retain their historical wording; the current accou
 
 - Retained reference account (no fresh execution or acceptance inferred): Integration recovery requires exact authority-ref convergence and exact journaled memory-content proof. [43]
 
-
 - Start helpers live below the dedicated startup package marker. [109]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): Selected execution recomputes canonical reuse, validates exact green retained prefix publications, and refuses Dagger starts outside code gates 1–4. [45]
 
 - Retained reference account (no fresh execution or acceptance inferred): Retained transport membership and byte limits come from frozen producer declarations. [46]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): The prepared sandbox reobserves actual comparison source selection before manifest publication. [47]
-
 
 - `_leaf_landing_lock` rejudges a converted landed or landing-line memory pair and falls back to `leaf_cutover_refusal` only when neither side is converted. [52]
 
 - Record landing probes conversion first and freezes parents only for recorded closed-out output. [72]
+
 - `integration_gate_block` and `record_landing._landing_request` supply `master_document_base(...)` as `document_base` on master-end series requests and `None` on checkpoints or leaves. [104]
 
 - Historical unconverted-memory lock account. Current record landing probes the source line and recorded base, but admits a converted supplied memory output to its own leaf/master judgment even when those prior inputs are unconverted; otherwise the central legacy-format refusal applies. [53]
@@ -275,21 +262,25 @@ These superseded descriptions retain their historical wording; the current accou
 
 - Retained reference account (no fresh execution or acceptance inferred): The validator and the mandatory gate over the leaf's exact memory output. [55]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): Series finalization selects the master and any proven typed or correlated seat row; absent or ambiguous correlation is reported as skipped unless a parent was asserted. [58]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The selected master-only or master-plus-sprint documents are previewed or published atomically after source rechecks. [59]
 
 - Retained reference account (no fresh execution or acceptance inferred): The finalization result carries the archive step's skip for a series contract. [60]
 
-
-
 - Fresh approval claim precedes code output, then external-memory output; journal-authorized resume uses its recorded claim. [65]
 
+
 - Integration/checkpoint apply shares handover and knowledge admission before ancestry proof and preview/apply split. [69]
+
+
+
 - Series landing uses the landing gate; leaf landing uses the precise conversion/cutover predicate. [70]
+
+
+
 - Protected publication rereads contract/source identity, delegates exact pair ref movement, and runs advisory `briefs/` refresh. [71]
+
 
 - Carryover proves both named code and memory ancestries; missing carryover routes to a recovery-leaf plan. [73]
 
@@ -299,11 +290,7 @@ These superseded descriptions retain their historical wording; the current accou
 
 - Master folders are retained through the archive owner's series skip. [78]
 
-
-
 - Admitted terminal transactions reread archive authority and run `prepare_terminal_group` (folder preview, seat archival/blocking, and move-out) before destructive outputs. [79]
-
-
 
 - Abandon authority includes carried memory resources even under the removed mode. [80]
 
@@ -370,16 +357,13 @@ These superseded descriptions retain their historical wording; the current accou
 
 - The packet-owned landing and terminal routes preserve domain predicates, check order and refusal-before-write while returning recognized task-state failures as state/code/sentence answers. Dry abandon, cleanup and refused closeout agree with the blocked real call rather than promising success; recognized CloseoutQueueError retains its original code. Cleanup's archive-ready/non-rejudgment branch is now factored through _cleanup_terminal_branch, not a new cleanup permission or force override. Integration distinguishes unfinished checkpoint from completed master. Record landing's conversion next step consumes one central probe-made case: exact merge-memory arguments for a converted line, actual first-conversion argv plus shlex.join display for never-converted input, none for unknown. Unrecognized caller/I/O/internal errors remain fail-closed exceptions, and this presentation changes neither sync nor publication authority. [86]
 
-
 - Closeout asks the converted candidate gate before publication, then rereads authority/candidate inside the publication owner. [64]
 
 - Fresh leaf closeout checks unconverted-memory cutover, closes owner history, commits or reuses the admitted memory output, and refreshes the cache. Converted recovery separately gates an already recorded output. [66]
 - The validator and mandatory gate judge the exact converted memory output, including recovered output. [67]
 - Memory publication rechecks the admitted tip and judged tree. A failure before publication returns restores its owned preparations where their bytes still match. Proof of the published commit runs afterwards. [68]
 
-
 - The terminal keep owner copies exact leaf call lines to the master report ahead of log removal. [99]
-
 
 - Before capturing the exact memory tree, the memory leg prepares the cache and brief ignore lines. A newly committed closeout reports an advisory if the derived brief refresh returns a problem. [100]
 
@@ -387,7 +371,6 @@ These superseded descriptions retain their historical wording; the current accou
 
 - The landing check prepares and cleans up lockfile-matched `dashboard/node_modules` borrowing pre-spawn and delegates its hook run to `commit_check_process`. [102]
 - Pre-spawn `dashboard/node_modules` borrowing requires primary directory presence, byte-identical `dashboard/package-lock.json`, and gitignored candidate target, refusing as `unrunnable` otherwise. [103]
-
 
 - `finalize._readiness` routes PR-landed standalone masters through `standalone_master_status` and `pr_landed_standalone_blockers`, and `record_landing_result` refuses abandoned contracts with `contract-abandoned` before the `already-recorded` short-circuit. [106]
 

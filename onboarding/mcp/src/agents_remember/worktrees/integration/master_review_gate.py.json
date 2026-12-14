@@ -24,8 +24,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:aaf23b3f05a648c8e098cb89f6a5d58f19d78f7297731bf47fa896739fcdd377",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:836eb0494cdc81877f5c94bf185e7d1b76ad80fd0667d14147f18fe35af73bdb",
             "locator": {
               "kind": "symbol",
               "name": "integrate_result"
@@ -36,12 +36,12 @@
         },
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:132eb9ddfc25f3b4d0c1574329a014f578fad923df34723c7325319efa5759e2",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:1060f4de9fc3c7c213205eee7efc56cf82506548ce2385f4bbc8d8bdc37f09d7",
             "locator": {
-              "end": 759,
+              "end": 781,
               "kind": "line_range",
-              "start": 734
+              "start": 756
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },
@@ -49,12 +49,12 @@
         },
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:3249dbb0ff88d2c80bcd1498f1496059e1e5209bf73c980bcf8c51ee3ae1c211",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:c8e20a76fda07daa1148b00f83db75bc177d66c1906e028631ea4db64bf04f5f",
             "locator": {
-              "end": 945,
+              "end": 1014,
               "kind": "line_range",
-              "start": 940
+              "start": 1009
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },
@@ -88,25 +88,12 @@
         },
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:a283edb0f7b8943e6f00d0cc2a6b5f9061d4f75e5ed377f43a6bc97f1e9c770f",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:d9e929d8258c75d1b7a73677018bdc7415c80a0b9d6ea6a471a4e19148f6e5b2",
             "locator": {
-              "end": 708,
+              "end": 1027,
               "kind": "line_range",
-              "start": 683
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:a70e3dd0249da1955a18319a2292cc5577d441b1a228975167f8cc6729ca0369",
-            "locator": {
-              "end": 958,
-              "kind": "line_range",
-              "start": 954
+              "start": 1023
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },
@@ -122,6 +109,17 @@
               "start": 70
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },
           "kind": "code"
         }

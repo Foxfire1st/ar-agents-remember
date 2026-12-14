@@ -129,7 +129,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
+            "blob": "52b43cb11d1713341abf16e0e26d42da5224e43b",
             "content": "sha256:47d34ec02ba7efc6da6518bb94a9e1f563b607a6d9f65bc77b7f75f35d8ad15d",
             "locator": {
               "kind": "symbol",
@@ -141,12 +141,12 @@
         },
         {
           "anchor": {
-            "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
+            "blob": "52b43cb11d1713341abf16e0e26d42da5224e43b",
             "content": "sha256:9288d7cfad8d974a86997e11ad38a36711719704df57881dabb0d879d89f7d43",
             "locator": {
-              "end": 377,
+              "end": 380,
               "kind": "line_range",
-              "start": 349
+              "start": 352
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf.py"
           },

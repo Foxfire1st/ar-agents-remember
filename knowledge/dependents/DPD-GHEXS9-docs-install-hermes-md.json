@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "eda7dca6150baa3b2b8a26f17c455b666112e667",
-    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
+    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
+    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
     "role": "curator",
-    "statement": "Verified docs/install/hermes.md at candidate tree eda7dca6150b: lines 86-88 now accurately state that repository settings refuse mode and any featureValues entry other than service_tier and fast_mode, resolving DFR-E4SNN8.",
-    "task": "261210-GCP-L7",
+    "statement": "Verified docs/install/hermes.md remains accurate on settled code tree dc280f44f0f7 after L92 changes to its referenced modules.",
+    "task": "261112-BUG-L92",
     "uncommitted": true
   },
   "document": "docs/install/hermes.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 31,
+  "revision": 33,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": "mcp/src/agents_remember/observer/acp_providers.py"
     },
     {
-      "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+      "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
@@ -96,7 +96,7 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/background_wait.ts"
     },
     {
-      "blob": "3d79c2cb1b0b4cee4c33d92d9aebef545b09fed7",
+      "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
     },
@@ -121,20 +121,20 @@
       "path": "mcp/src/agents_remember/serving/server_bindings.py"
     },
     {
-      "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
+      "blob": "4b4f77a811022df3aff9df3682d2fd8abed66210",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     }
   ],
   "writer": {
-    "at": "2026-12-14T00:06:54+01:00",
+    "at": "2026-12-14T06:26:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L7",
+    "leaf": "261112-BUG-L92",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121322-0003-4000-8000-261210000007",
-    "task": "261210-GCP"
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
   }
 }

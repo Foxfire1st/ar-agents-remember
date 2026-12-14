@@ -274,12 +274,12 @@
         },
         {
           "anchor": {
-            "blob": "3bb5d924395576bd1c20255c99968d9bcd7f885d",
+            "blob": "898eb15cb3a967cad202e8c0ee27d58aa6e245d9",
             "content": "sha256:8f25449d997df461b0c1138e2adf5e075306c3cefa95ef17d36a48265d8bcaa8",
             "locator": {
-              "end": 232,
+              "end": 235,
               "kind": "line_range",
-              "start": 211
+              "start": 214
             },
             "path": "mcp/src/agents_remember/worktrees/modules/start.py"
           },

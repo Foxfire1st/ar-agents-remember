@@ -1,0 +1,76 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/integration/sync_debt/stale_entries.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "bfd2580466cfa7582b19dd0605324e83fb89dff6",
+        "content": "sha256:f77be40902a5cef40ea44e8d4d2b6e01be318109000cbae8448b623a018046fd",
+        "locator": {
+          "kind": "symbol",
+          "name": "evaluate_and_persist_sync_stale_entries"
+        }
+      },
+      "id": "RLZ-7BJ7QE",
+      "invariant": "INV-HWDFV1",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R4",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Persists sync stale entries atomically without symlinks, preserves unresolved debt across already-current syncs, and carries prior paths forward.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "bfd2580466cfa7582b19dd0605324e83fb89dff6",
+        "content": "sha256:f20b3c38fb87bd335d67cc41c4868f7d502567fc16587771730ee4eb78d2029b",
+        "locator": {
+          "kind": "symbol",
+          "name": "stale_entry_paths_for_leaf"
+        }
+      },
+      "id": "RLZ-9GT2S4",
+      "invariant": "INV-HWDFV1",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R4",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Unions ancestry-bound leaf and parent-master sync-stale sidecar paths for follow-up leaf worklists.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`evaluate_and_persist_sync_stale_entries` evaluates sync-time `RLZ-*`/`PRF-*` debt via `KnowledgeGatePort` and persists `<enclosure>/sync-stale-entries.json` atomically without symlinks.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "bfd2580466cfa7582b19dd0605324e83fb89dff6",
+            "content": "sha256:f77be40902a5cef40ea44e8d4d2b6e01be318109000cbae8448b623a018046fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_and_persist_sync_stale_entries"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`stale_entry_paths_for_leaf` unions ancestry-bound stale paths from leaf and parent-master sidecars for follow-up leaf worklists.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "bfd2580466cfa7582b19dd0605324e83fb89dff6",
+            "content": "sha256:f20b3c38fb87bd335d67cc41c4868f7d502567fc16587771730ee4eb78d2029b",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_entry_paths_for_leaf"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

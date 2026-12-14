@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "eda7dca6150baa3b2b8a26f17c455b666112e667",
-    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
+    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
+    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
     "role": "curator",
-    "statement": "Verified docs/reference/harnesses.md at candidate tree eda7dca6150b: lines 190-195 and 232-263 accurately describe cold Bootstrap host provisioning on viewing launcher options and launchable Example settings with spawn.harness inheritance, and lines 14-18, 72-77, 109, and 154-155 accurately document user-layer curator-pipeline admission, resolving DFR-QM15DE.",
-    "task": "261210-GCP-L7",
+    "statement": "Verified docs/reference/harnesses.md remains accurate on settled code tree dc280f44f0f7 after L92 changes to its referenced modules.",
+    "task": "261112-BUG-L92",
     "uncommitted": true
   },
   "document": "docs/reference/harnesses.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 16,
+  "revision": 17,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,17 +26,17 @@
       "path": "mcp/src/agents_remember/kernel/harnesses.py"
     },
     {
-      "blob": "14c9c5340e77265f224444b9e6665a9d77f91dec",
+      "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
     {
-      "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
+      "blob": "4b4f77a811022df3aff9df3682d2fd8abed66210",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
     {
-      "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+      "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_sections.py"
     },
@@ -122,14 +122,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T00:06:54+01:00",
+    "at": "2026-12-14T06:26:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L7",
+    "leaf": "261112-BUG-L92",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121322-0003-4000-8000-261210000007",
-    "task": "261210-GCP"
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
   }
 }

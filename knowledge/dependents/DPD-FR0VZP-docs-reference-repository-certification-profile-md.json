@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
-    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
+    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
+    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
     "role": "curator",
-    "statement": "Verified docs/reference/repository-certification-profile.md at candidate tree b0a9c5e7: L1 changes in mcp/certification-profile-v1.json, mcp/pyproject.toml, mcp/src/agents_remember/errors.py (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
-    "task": "261210-GCP-L1",
+    "statement": "Verified docs/reference/repository-certification-profile.md against L92 user-layer orchestration.qualityGate.masterFullCheck, memoryCapBytes forwarding, and refreshed mcp/certification-profile-v1.json.",
+    "task": "261112-BUG-L92",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 28,
+  "revision": 29,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "9c6432dff02563e69246a68c44e14c8578dfd7c5",
+      "blob": "d824d7c166a3c3387d8acda29e4c8809c3874e35",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
+      "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-12-10T20:07:18+01:00",
+    "at": "2026-12-14T06:26:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L1",
+    "leaf": "261112-BUG-L92",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121003-0001-4000-8000-261210000001",
-    "task": "261210-GCP"
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
   }
 }

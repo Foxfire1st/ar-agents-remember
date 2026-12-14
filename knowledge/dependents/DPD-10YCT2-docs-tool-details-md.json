@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "eda7dca6150baa3b2b8a26f17c455b666112e667",
-    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
+    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
+    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
     "role": "curator",
-    "statement": "Verified docs/tool-details.md at candidate tree eda7dca6150b: retire_child (lines 505-516) now documents host-free retirement of uncreated deferred held seats and native guided-pipeline Curator seats, and role_start_set (lines 543-550) documents on-disk held reservation (hostAgentExists: false) and Agents Remember opening Paseo vs detached curator-pipeline seats on first qualifying message, resolving DFR-V9CCXV.",
-    "task": "261210-GCP-L7",
+    "statement": "Verified docs/tool-details.md against L92 worktree_sync sync-stale-entries.json / memoryRepairDebt.staleEntries and sync-source-unpushed behavior.",
+    "task": "261112-BUG-L92",
     "uncommitted": true
   },
   "document": "docs/tool-details.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 33,
+  "revision": 35,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -108,7 +108,7 @@
       "path": "mcp/src/agents_remember/mcp/tools/core.py"
     },
     {
-      "blob": "81d0835e29e069f9ba1dc94ec0249b30ecee232a",
+      "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
       "kind": "file",
       "path": "mcp/src/agents_remember/install/runtime.py"
     },
@@ -450,17 +450,22 @@
       "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+    },
+    {
+      "blob": "d5ff95165ff9cbbddb100cfe4115ff178e96be29",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_history.py"
     }
   ],
   "writer": {
-    "at": "2026-12-14T00:06:54+01:00",
+    "at": "2026-12-14T06:26:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L7",
+    "leaf": "261112-BUG-L92",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121322-0003-4000-8000-261210000007",
-    "task": "261210-GCP"
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
   }
 }

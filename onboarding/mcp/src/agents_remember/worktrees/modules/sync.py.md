@@ -18,7 +18,7 @@ atomic-series selection plus synchronization to their focused transaction owners
 `sync_result(args)` loads the configured contract and applies the sync-worktree admission rule.
 Only leaf contracts require their ordinary code worktree to exist; a series transaction may create
 operation-owned temporary `.sync` worktrees instead. It rejects invalid resolution, memory-choice and sync-source
-inputs before any fetch, selector, ref, or journal mutation. Each facade step runs inside a named
+inputs before any fetch, selector, ref, or journal mutation, and runs `_sync_preflight_refusal` (invoking `unrecorded_landing_refusal(contract, operation="worktree_sync", resolution_action=args.resolution_action)` while preserving active sync `continue`/`cancel` and standing-master syncs). Each facade step runs inside a named
 progress phase: `sync-validate` around contract loading and input refusal, `sync-fetch-source`
 around the upstream refresh or the preview's skipped-preview evidence, and `sync-transaction`
 around the delegated transaction.
@@ -28,7 +28,7 @@ journal residue. It reports `skipped-preview` fetch evidence and asks the transa
 exact read-only projection. A live call refreshes code and external-memory upstreams outside the
 integration-authority lock (with `sync_source="repository-default"`, the upstreams of each
 repository's default branch, which are the lines that sync will pull), then `_sync_live` re-reads and compares the complete contract under the
-lock. If it changed during refresh, the result is `sync-contract-changed-retry` with the current
+lock and re-runs `unrecorded_landing_refusal` post-fetch so newly fetched `origin/<default>` refs cannot silently absorb an unrecorded completed master. If it changed during refresh, the result is `sync-contract-changed-retry` with the current
 canonical contract path; the function never mutates against the stale object.
 
 Under authority, series contracts delegate to
@@ -79,7 +79,6 @@ No external Domain Documentation source is configured for this memory repo.
 
 ### Repo-Internal References
 
-
 - The public facade validates input, keeps preview mutation-free, refreshes outside the lock, rereads under authority (a changed contract answers a retry hint that repeats the caller's sync source), and dispatches by contract kind. [1]
 
 - Shared upstream refresh reports per-side evidence without treating the remote as local mutation authority. [2]
@@ -90,7 +89,6 @@ No external Domain Documentation source is configured for this memory repo.
 - Stable status and recovery evidence lives at the enclosure-root journal, not in the queue. [5]
 
 - Current source authority case: a pure fast-forward sync advances both sides and the contract. [6]
-
 
 ### Cross-Repo References
 

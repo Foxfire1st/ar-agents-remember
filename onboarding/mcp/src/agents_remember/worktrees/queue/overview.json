@@ -120,12 +120,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
+            "blob": "d7d4a8ebfe5cab9f670fbdaae8718f505e643d3d",
             "content": "sha256:cf58cc0256d90a4890876d33d0545cbeb4029c462716d4ae6b2fa17c35424e5a",
             "locator": {
-              "end": 350,
+              "end": 351,
               "kind": "line_range",
-              "start": 335
+              "start": 336
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },

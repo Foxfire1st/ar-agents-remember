@@ -58,13 +58,13 @@ Every row in the table below is `git-blob-set-v1` over that row's own evidence p
 | Light Task Artifact                 | `git-blob-set-v1` | `sha256:63a8e6da15f88f4a7d1a9b955b8d61506da8febfd594894ffc9fc680605b6c51` | `skills/l-01-agent-lifecycles/core/loop.md`; `skills/l-01-agent-lifecycles/reference/tasks/document-authoring.md`; `skills/l-01-agent-lifecycles/templates/leaf-task.md`; `skills/l-01-agent-lifecycles/templates/master-task.md`; `skills/l-01-agent-lifecycles/templates/requirement-packet.md`                                                                                                                                                                                               |
 | External Memory Ledger              | `git-blob-set-v1` | `sha256:ae9f9e1ce8058a5a14e069c1d6581094b49a8c91c847412ee802565d3c9b4f1a` | `mcp/src/agents_remember/kernel/memory_attribution.py`; `mcp/src/agents_remember/kernel/memory_cache.py`; `mcp/src/agents_remember/kernel/memory_ledger.py`; `mcp/src/agents_remember/worktrees/ledger_projection.py` |
 | Sprint Closeout Queue               | `git-blob-set-v1` | `sha256:64878b4088ef649c89ac7b7e37549bab9b5f2a42e6f1de6bf62f3b8ce8a81c70` | `mcp/src/agents_remember/controlplane/closeout_queue_store.py`; `mcp/src/agents_remember/models/closeout/projection.py`; `mcp/src/agents_remember/models/queue/closeout_queue.py`; `mcp/src/agents_remember/worktrees/queue/closeout_projection.py`; `mcp/src/agents_remember/worktrees/queue/closeout_projection_members.py`; `mcp/src/agents_remember/worktrees/queue/closeout_projection_publication.py`; `mcp/src/agents_remember/worktrees/queue/closeout_queue.py` |
-| Closeout Effective Input | `git-blob-set-v1` | `sha256:9f86b6ecf0e76d82eca93c95ad2cba03b66f1ed9e46023fc46667e57586a7fbc` | `mcp/src/agents_remember/application/worktree_tools.py`; `mcp/src/agents_remember/mcp/registration/closeout.py`; `mcp/src/agents_remember/models/closeout/input.py`; `mcp/src/agents_remember/worktrees/closeout_input.py`; `mcp/src/agents_remember/worktrees/direct_landing.py`; `mcp/src/agents_remember/worktrees/integration/closeout/operation_admission.py`; `mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_candidate.py`; `mcp/src/agents_remember/worktrees/modules/future_code_candidate.py` |
+| Closeout Effective Input | `git-blob-set-v1` | `sha256:72026219621eade47e74c04293e6be7e92e2a4fb6250838741503440f6e7d267` | `mcp/src/agents_remember/application/worktree_tools.py`; `mcp/src/agents_remember/mcp/registration/closeout.py`; `mcp/src/agents_remember/models/closeout/input.py`; `mcp/src/agents_remember/worktrees/closeout_input.py`; `mcp/src/agents_remember/worktrees/direct_landing.py`; `mcp/src/agents_remember/worktrees/integration/closeout/operation_admission.py`; `mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_candidate.py`; `mcp/src/agents_remember/worktrees/modules/future_code_candidate.py` |
 | Curator Coherence Authority         | `git-blob-set-v1` | `sha256:37ebb5f10b47067d2320b55ee6962ca41a8f2b848096381db93f86c3a18f2345` | `mcp/src/agents_remember/application/curator_coherence.py`; `mcp/src/agents_remember/models/lifecycles/curator_coherence.py`; `mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py`; `mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_judgments.py`; `mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py`; `mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_render.py`; `mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_records.py`; `mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_paths.py`; `mcp/src/agents_remember/worktrees/integration/closeout/curator_assessment_evidence.py` |
 | Closeout Mutation Evidence | `git-blob-set-v1` | `sha256:994be0feb23046a214b1a6049ef5253f3b9ea9b55c952e29141613b77125a643` | `mcp/src/agents_remember/models/lifecycles/mutation_evidence.py`; `mcp/src/agents_remember/models/lifecycles/operation.py`; `mcp/src/agents_remember/worktrees/integration/closeout/recovery_projection.py`; `mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_store.py`; `mcp/src/agents_remember/worktrees/integration/mutation_evidence.py`; `mcp/src/agents_remember/worktrees/modules/closeout_external.py`; `mcp/src/agents_remember/worktrees/queue/closeout_recovery.py`; `mcp/src/agents_remember/worktrees/direct_landing.py` |
 | Memory Baseline Adoption            | `git-blob-set-v1` | `sha256:b2d8b21af95946c1478ec0e87679521ae82565fa5113d0620392fc8bdcba4ad2` | `docs/guides/adopt-existing-memory.md`; `mcp/src/agents_remember/memory/baseline.py`                                                                                                                                                                                                                                                                                  |
-| Worktree Contract | `git-blob-set-v1` | `sha256:9cf1087ac103a3b2d54f14f89cbe964bed7b610062ff80400a0bac29986305c9` | `docs/reference/worktrees-c09.md`; `mcp/src/agents_remember/worktrees/modules/closeout.py`; `mcp/src/agents_remember/worktrees/modules/guidance.py`; `mcp/src/agents_remember/worktrees/modules/integrate.py`; `mcp/src/agents_remember/worktrees/worktree_contract.py` |
-| Source Lineage | `git-blob-set-v1` | `sha256:d81967b467a6fff010ef06139c4885993d6359d601138fa0c7eb7e3b5ffb67d4` | `dashboard/src/panels/engine-room/DiagnosticsPanel.tsx`; `mcp/src/agents_remember/models/worktree.py`; `mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md`; `mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/templates/curator-brief.md`; `mcp/src/agents_remember/worktrees/modules/closeout.py`; `mcp/src/agents_remember/worktrees/modules/integrate.py`; `mcp/src/agents_remember/worktrees/source_lineage.py` |
-| Worktree Integration | `git-blob-set-v1` | `sha256:5342efade3027e01ea72b5e5d92351d75e124dba7833321bc0c40a7c46d4558a` | `docs/reference/worktrees-c09.md`; `mcp/src/agents_remember/worktrees/modules/cleanup.py`; `mcp/src/agents_remember/worktrees/modules/integrate.py` |
+| Worktree Contract | `git-blob-set-v1` | `sha256:266cc11d4a8fc2dd897af88257b950e37dd8c9552ed703629d76db79118dd638` | `docs/reference/worktrees-c09.md`; `mcp/src/agents_remember/worktrees/modules/closeout.py`; `mcp/src/agents_remember/worktrees/modules/guidance.py`; `mcp/src/agents_remember/worktrees/modules/integrate.py`; `mcp/src/agents_remember/worktrees/worktree_contract.py` |
+| Source Lineage | `git-blob-set-v1` | `sha256:85519faf0a52dc1427b9dc736be20df0f6347342a43df9d6895fd388020a9afe` | `dashboard/src/panels/engine-room/DiagnosticsPanel.tsx`; `mcp/src/agents_remember/models/worktree.py`; `mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md`; `mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/templates/curator-brief.md`; `mcp/src/agents_remember/worktrees/modules/closeout.py`; `mcp/src/agents_remember/worktrees/modules/integrate.py`; `mcp/src/agents_remember/worktrees/source_lineage.py` |
+| Worktree Integration | `git-blob-set-v1` | `sha256:fe7fa82d1a72fa03982951e3c44d9a0e566ddace7b08b18eb2985377fa6c12b9` | `docs/reference/worktrees-c09.md`; `mcp/src/agents_remember/worktrees/modules/cleanup.py`; `mcp/src/agents_remember/worktrees/modules/integrate.py` |
 | Branch-Gated Cross-Repo Source      | `git-blob-set-v1` | `sha256:3dc79c7472c01e1e77f68cd4a3f1219fe07d7e59da4e91e3e099cfe21c0f55c0` | `mcp/src/agents_remember/kernel/coordination_context/cross_repo.py`; `mcp/src/agents_remember/kernel/coordination_context_resolver.py`                                                                                                                                                                                                                                                 |
 | Seat Binding Identity | `git-blob-set-v1` | `sha256:74ce22e1f2ab7789c33a0648f4b84add0ccf100fb727399b3188165815b64105` | `mcp/src/agents_remember/application/role_launch_context.py`; `mcp/src/agents_remember/cli/role_launch_receipts.py`; `mcp/src/agents_remember/models/role_launcher.py`; `mcp/src/agents_remember/tasks/document_refs.py` |
 | Seat Retirement | `git-blob-set-v1` | `sha256:7892d5ddc9448421c3eac4623ef0fb74de1659996552dacb31e98f1b0dcbe6a8` | `mcp/src/agents_remember/cli/role_retire.py`; `mcp/src/agents_remember/cli/role_launch_liveness.py`; `mcp/src/agents_remember/models/structural/agent.py` |
@@ -213,10 +213,7 @@ Closeout readiness and recovery bind the actual code/memory candidate, task inte
 
 - The cache derives only attributed history. [1]
 
-
-
 - Cache materialization reports unavailable without publishing Git; the separate preparation owner excludes the cache from memory-content staging and may refuse preparation. [2]
-
 
 - The source reader does not import cached rows. [3]
 
@@ -264,10 +261,7 @@ The ledger cache is not an enabledness choice or an input message. The retained 
 
 - A direct record binds the accepted effective input without a closeout door or canonical task intent. [15]
 
-
 - Direct recovery continues that accepted input and settles the kept closing receipt. [16]
-
-
 
 ### Curator Coherence Authority
 
@@ -325,8 +319,6 @@ states below belong to direct-landing journals and records retained from earlier
 | Source References | `mcp/src/agents_remember/models/lifecycles/mutation_evidence.py`; `mcp/src/agents_remember/worktrees/integration/closeout/recovery_projection.py`; `mcp/src/agents_remember/worktrees/integration/mutation_evidence.py` |
 | Migration Notes | CLIVE introduced journaled mutation evidence and direct-landing recovery. The LCA retirement removes ledger intent and commit/recovery cells; both actual output proofs remain. Memory-domain snapshots retain raw HEAD/tree identity while excluding root `memory.md` from substantive content. Prepared reuse independently binds the existing raw tree and its certified content tree; cache-only changes do not require a mutation. |
 
-
-
 #### Current Source Evidence
 
 - Raw Git facts and the filtered memory-content head are separate fields. [5]
@@ -352,13 +344,7 @@ An existing legacy root returns legacy-format before drift/adopt processing. Una
 
 #### Current Source Evidence
 
-
-
-
 - Adoption publishes or reuses the validated memory-content output, returns its actual identity and refreshes the disposable cache; adopted status derives from attributed Git history. [8]
-
-
-
 
 ### Branch-Gated Cross-Repo Source
 
@@ -531,7 +517,6 @@ CCR cumulative source verification: Current contract publication additionally re
 
 #### Current Source Evidence
 
-
 > Retained earlier citation wording: - The contract stores the actual two outputs and informational cache location. [10]
 
 > Retained earlier citation wording: - One normalizer/validator owns contract serialization. [11]
@@ -593,12 +578,7 @@ The earlier cumulative certification/aggregate-quality account is historical and
 
 #### Current Source Evidence
 
-
-
-
 - Admission checks actual sources, ancestry and content before refs move. [12]
-
-
 
 - Carryover/cleanup readiness proves both outputs reached their official sources. [13]
 
@@ -608,7 +588,6 @@ The earlier cumulative certification/aggregate-quality account is historical and
 - Memory repos use `system/*` guidance files rather than root-level `AGENTS.md` files.
 - Roadmap specs are cataloged only where they define active current design concepts that explain the repository's direction.
 - Legacy roadmap specs remain historical context where they disagree with the implemented memory/coordination split.
-
 
 ### Ledger-Retirement Fingerprint Follow-Up
 
@@ -708,38 +687,19 @@ The external canonical-leaf record identifies its giver and grant time; it is no
 
 Committed-source inventory admission is deferred until the owning code transaction records a real commit containing these new source files. This definition and the maintained proposed obligations are current candidate evidence, not a committed fingerprint or completed catalogue-inventory admission.
 
-
 - Canonical task edits and by-file input/report answers, informational task-copy drift, Git-source lineage and recognized pre-write integration refusals retain separate owners; compact reporting does not transfer their authority.
 
 Past-epoch account (retained wording): Retired at the fifth freeze d59c3493: mcp/src/agents_remember/worktrees/modules/future_code_candidate.py:35-92 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 806649b91bdce18f7b915bfbbf6727967f4e7a88. Retired means the anchor no longer stands, not that the cited subject was deleted
 
 Citation custody: the inherited reference 17 marker followed the preceding retirement account, while its stored note and six targets described the separate task-edit, report, lineage and integration owners. That mismatched association is detached here; no claim is made that those targets supported the retirement sentence. The sentence retains its own named historical commit as prose. Reference 17 now belongs to the unchanged current ownership clause immediately above.
 
-
-
-
-
-
-
 - **Historical source-bound reference account, not an operative override:** Adoption status is derived from Git attribution. Source caption: `has_adopted_baseline` `ledger_status` [9]
-
-
-
-
-
 
 - First-baseline admission refuses listed old-format cards regardless of accept_drift, without replacing attributed-history ownership. [14]
 
-
 ## Evidence
 
-
-
-
 - Native task stage/activity and eventAt are produced once; planned and terminal documents take precedence over host observations. [18]
-
-
-
 
 - Declared-list order and documented-subTask master validation with absent-master fallback form cycle-safe canonical entries; other listed kinds retain guarded list placement without own-master validation. [19]
 
@@ -752,24 +712,13 @@ Old citation custody (Git blobs): skills/l-01-agent-lifecycles/roles/manager.md 
 
 - Manager guidance distinguishes native stage publication from explicit correction and organizational-master completion.
 
-
-
 - Selected operation passages and separately frozen named-step detail artifacts preserve source revisions without implying installation or new grants.
 
 Old citation custody (Git blobs): mcp/src/agents_remember/cli/role_instruction_details.py @ 9f6e5640683f5837e056f35ab36b73d582df963d; mcp/src/agents_remember/models/role_capsules/compiler.py @ 762c104a0bcdc0375416163993d106dc37c5fb18.
 
 - Selected operation passages and separately frozen named-step detail artifacts preserve source revisions without implying installation or new grants.
 
-
-
-
-
-
-
 - The contract stores the actual two outputs and informational cache location. [10]
-
-
-
 
 - One normalizer/validator owns contract serialization. [11]
 
@@ -777,17 +726,12 @@ Old citation custody (Git blobs): mcp/src/agents_remember/cli/role_instruction_d
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/worktrees/modules/future_code_candidate.py:35-92 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 806649b91bdce18f7b915bfbbf6727967f4e7a88. Retired means the anchor no longer stands, not that the cited subject was deleted.
 
+
 - Canonical task edits and by-file input/report answers, informational task-copy drift, Git-source lineage and recognized pre-write integration refusals retain separate owners; compact reporting does not transfer their authority. [17]
 
 
 - Manager guidance distinguishes native stage publication from explicit correction and organizational-master completion. [21]
 
-
-
 - Selected operation passages and separately frozen named-step detail artifacts preserve source revisions without implying installation or new grants. [22]
-
-
-
-
 
 - Ordinary memory publication and recovered-pair gating own retained output proof; metadata refresh separately updates entity fingerprints and route indexes, and no exclusive prepared-certificate continuation publishes memory. [23]

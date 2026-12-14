@@ -44,7 +44,7 @@ The current ordinary public source roster has 44 names, including mounted knowle
 
 Over-bound answers keep the exact available result locator and the final cut hint. The shared short-form fitter keeps declared whole values or fitting names and sizes for omissions. Fitting outcome and next-action fields precede the locator in the delivered answer. The guard fits error text before warning text and warning text before optional scalars. A cut warning keeps its prefix and `warningCut`, or the marker alone when no text fits. The role_start bound is 600 tokens, and the role_message exception applies a 4,000-token bound. The [declared-field helper](tools/tool_answer_short_fields.py.md) owns the tool/outcome declarations and their type checks.
 
-Recorded landing uses a 700-token answer bound and the 400-token cut. Its short declaration offers the next-step sentence and tool, stale count and capped record keys. The exact saved-result locator takes priority. The guard keeps the next step and record keys when they fit and names omitted keys when their omission notice fits.
+Recorded landing uses a 700-token answer bound and the 400-token cut. Its short declaration (`ok=True` across `recorded`, `would-record`, `already-recorded`, and `checkpointed`) offers the next-step sentence and tool, `staleEntries.count`, `staleDocuments.count` (`int`), and capped record keys, while `ok=False` declarations on `worktree_record_landing`, `worktree_integrate`, and `worktree_checkpoint_landing` retain `state`, `code`, `summary`, and `ruleTotals`. `WorktreeCommandResponse.detail` drops its 8,192-character wire cap so durable logging runs before shaping; `models/task_retirement.py` adds strict `PostLandingDebt` and optional `MasterRetirementProof.postLandingDebt` (mirrored on `TaskDocResponse.postLandingDebt`); `KnowledgeIntegrityCheckResponse` adds optional `inheritedOpenHistory`; and `models/knowledge_files/history.py` adds `is_open_history` alongside `is_closed_history`. The exact saved-result locator takes priority. The guard keeps the next step and record keys when they fit and names omitted keys when their omission notice fits.
 
 Contract guidance preserves an explicit producer `nextStep`; otherwise the application resolves the response's own contract. The two preview approval stops may use the exact same call's `contract_path` argument and remain summary-only. Actionable guidance that names a contract is withheld when the response has no address or any supplied spelling fails to identify its contract file or immediate containing directory. Guidance without an artifact address can remain. No ambient-session guidance or declared `agentNotifierBanner`/`supervisorBanner` envelope fields remain.
 
@@ -219,7 +219,6 @@ Historical citation receipt retained from reference 58 in the paired sidecar at 
 
 The stored record's writer stamp is product metadata. Owner history carries revision writes and the passing review fact, while crossing history can preserve exact side evidence. The selected tree derives revision standing from those facts, separately from each kind's lifecycle word and the authored payload seal.
 
-
 `models/role_agents.py` now admits `'completed'` and `'failed'` in `RoleStartStatus` for guided-pipeline Curator terminal occupancy and `'acknowledged-pass'` in `RoleMessageResponse.taken` for verified canonical memory PASS acknowledgements.
 
 ## Evidence
@@ -229,7 +228,6 @@ The stored record's writer stamp is product metadata. Owner history carries revi
 - **Retained historical source account — superseded by the current route account:** Capsule skill references and semantic digest exclude diagnostic output. [309]
 
 - The host port model carries the seat host's address and port and their selection rules. [350]
-
 
 - Citation responses carry optional background identity. [338]
 
@@ -319,11 +317,7 @@ The stored record's writer stamp is product metadata. Owner history carries revi
 
 - The response model that reads the roster to enforce the worktree surface's next move against `PUBLIC_TOOLS`.  Anchor: "# The next-move triple, declared here so the worktree surface's guidance is part of"; "def _require_registered_public_next_tool" [69]
 
-
-
 - The registry maps every modeled builder and the advertised public subset to response models. [70]
-
-
 
 - Contract tests prove public tool coverage and schema generation. [71] [77]
 
@@ -339,9 +333,7 @@ The stored record's writer stamp is product metadata. Owner history carries revi
 
 - Strict envelope fields retain contract guidance and answer/log accounting without notifier banners. [317]
 
-
 - Flexible envelope fields use the same current guidance/answer/log header without restoring removed declared banner fields. [318]
-
 
 - The wire-test module documents the 165-of-213 `context_packet` baseline. [82]
 
@@ -373,9 +365,7 @@ The stored record's writer stamp is product metadata. Owner history carries revi
 
 - The trust statement is a constant and a declared tool set is observed, never applied. [106]
 
-
 - The response registry maps modeled builder names to their response classes; registration and public advertisement remain separate. [107]
-
 
 - The retained graph subset is exact membership and authored role vocabulary. [109]
 
@@ -483,17 +473,11 @@ The stored record's writer stamp is product metadata. Owner history carries revi
 
 - The attempt-qualified history path. [273]
 
-
 - Current imported source owns this scoped route boundary. [275]
-
 
 - Current imported source owns this scoped route boundary. [277]
 
-
 - Current imported source owns this scoped route boundary. [278]
-
-
-
 
 - The dashboard's tokens for the codes. [280]
 
@@ -507,9 +491,7 @@ The stored record's writer stamp is product metadata. Owner history carries revi
 
 - The overload failure carries the code reviewer_busy. [285]
 
-
 - The response shape. [286]
-
 
 - `TaskReopenResponse` lives in `task_doc.py` while keeping the `WorktreeCommandResponse` shape. [287]
 
@@ -529,16 +511,11 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - Current single literal PUBLIC_TOOLS contains 44 ordinary public names (including knowledge_write, user_settings_init, citation_note_revision and explainer_control) and excludes dispatch_agent; native role, retirement and knowledge vocabulary remains. Source census only, no live advertisement, new CODE grade or MEMORY acceptance. [294]
 
-
 - One current tool-response registry: `TOOL_RESPONSE_MODELS` holds the same 44 public names as `PUBLIC_TOOLS`, including `knowledge_write`, `user_settings_init`, `citation_note_revision` and `explainer_control`, and excludes `dispatch_agent`; the former internal-compat/public split (`INTERNAL_COMPAT_TOOL_NAMES`, `PUBLIC_TOOL_RESPONSE_MODELS`) is retired and is retained as history only. This is a source-shape census, not a live advertisement or acceptance. [295]
-
 
 - Whole-result validation/enrichment precedes serialization and token finalization. [296]
 
 - Completion validates the whole result, selects a supplied/default answer and translates the selected answer's lifecycle guidance. [297]
-
-
-
 
 - Offline exact default verifies bytes before scoped cache mutation; approximate counter is separate. [300]
 
@@ -576,12 +553,9 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - History registry includes the full set of row forms. [41]
 
-
 - History registry retains unexplained and its neighboring row kinds. [53]
 
-
 - Registry includes membership and record. [266]
-
 
 - SourceBlob and bound onboarding row validation. [312]
 
@@ -609,20 +583,13 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - The settings initializer's answer shape. [333]
 
-
 - The start answer that declares the seat's continuation. [334]
-
 
 - The current literal ordinary public roster declares 44 names, including knowledge_write, user_settings_init, citation_note_revision and explainer_control; this source census is not live advertisement or acceptance. [335]
 
-
-
-
 - Launcher selections include Bootstrap, normalize the earlier system-specialist spelling to Investigator, and carry the caller harness as separate request data. [336]
 
-
 - The ordinary roster adds explainer_control, whose strict result keeps ownership, state and optional action records; admitted results validate the action and refusals retain an unknown rejected action. [337]
-
 
 - Entry-side symbol and entry memory values retain explicit path and count meanings. [330]
 
@@ -686,8 +653,6 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - The tree view's lane and file_classification fields, and the summary's attribution field. [61]
 
-
-
 - One entry on one side, and on both sides. [57]
 
 - **The refusal record the new code travels in, and the result that carries it as one of exactly two outcomes.** Anchor: `ReviewRefusal` `KnowledgeReviewResult` [2]
@@ -708,13 +673,11 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - RecordRow requires revision; effect and because keep their separate disposition-dependent and optional rules. [340]
 
-
 - Retained historical source account — superseded by the current route account: Curator coherence keeps semantic revision, attempt, immutable record, stable authority, snapshot, and action request identities separate and exact. [75]
 
 - The dashboard launcher carries modeId and role-start tool inputs omit mode. Permission-bearing start-call features still refuse. [341]
 
 - Why a row cannot govern an invariant whose revision the leaf changed. [274]
-
 
 - Both successful landing states share the short-form bound. The next step, stale-entry count and capped keys each stay only if they fit with the exact locator reserved. A fitted count stays when the keys or their omission notice are dropped. Where the count does not fit, the cut omits staleEntries and the named detail retains the whole debt. [342]
 
@@ -742,9 +705,7 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - The history file: one owner, one row per subject, a strict `closed` flag. [265]
 
-
 - The reconsideration row retains its own subject and disposition grammar. [66]
-
 
 - The models declare optional compact file briefs, optional stored titles and product start notice reports. [346]
 - `compact_tool_schema` returns a lossless, deep-copied MCP tool JSON Schema that strips only schema-level `title`, redundant `default: null`, and immediate top-level `$defs` model descriptions while preserving literal property names and all wire constraints. [343]

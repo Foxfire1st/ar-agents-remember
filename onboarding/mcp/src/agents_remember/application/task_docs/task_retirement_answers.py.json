@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c7e07f75507ace242c1610b9cb71969bc99e3ace",
-        "content": "sha256:ffbbacb22481e2e9a545e5ac8d7dc479674e1b1f37032c5fa7d776f2b8d9b1c6",
+        "blob": "9d2e75832d97420fc5d32736c25051a9719e7b5c",
+        "content": "sha256:38bde33ad09ad2daea73b692a83f64b48ad5d3cda23fcc31dddcd29bda536781",
         "locator": {
           "kind": "symbol",
           "name": "preview_answer"
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "c7e07f75507ace242c1610b9cb71969bc99e3ace",
+        "blob": "9d2e75832d97420fc5d32736c25051a9719e7b5c",
         "content": "sha256:c304c51112992e812625bb5aab27400835e75211dafa7de664274f669840165a",
         "locator": {
           "kind": "symbol",
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "c7e07f75507ace242c1610b9cb71969bc99e3ace",
-        "content": "sha256:ffbbacb22481e2e9a545e5ac8d7dc479674e1b1f37032c5fa7d776f2b8d9b1c6",
+        "blob": "9d2e75832d97420fc5d32736c25051a9719e7b5c",
+        "content": "sha256:38bde33ad09ad2daea73b692a83f64b48ad5d3cda23fcc31dddcd29bda536781",
         "locator": {
           "kind": "symbol",
           "name": "preview_answer"
@@ -55,6 +55,42 @@
       },
       "rationale": "Preview appends the hook exact explainer_line to its change list.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d2e75832d97420fc5d32736c25051a9719e7b5c",
+        "content": "sha256:61d7040c3f612f65605af07410ba818e2b0ae86c41d9baef6aa1258371b9aab6",
+        "locator": {
+          "kind": "symbol",
+          "name": "first_answer"
+        }
+      },
+      "id": "RLZ-7V0Z9K",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Surfaces top-level postLandingDebt on retire_master answers and omits None postLandingDebt from retirementProof.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "9d2e75832d97420fc5d32736c25051a9719e7b5c",
+        "content": "sha256:d346870f4e5e0f18ef59c7be961382af784637cfc74e9f583ae99fe69d4b534d",
+        "locator": {
+          "kind": "symbol",
+          "name": "_debt_notice"
+        }
+      },
+      "id": "RLZ-FPWRPN",
+      "invariant": "INV-6H0QQG",
+      "origin": {
+        "handoffEntry": "BUG-R93@v3 INV-6H0QQG",
+        "leaf": "261112-BUG-L93"
+      },
+      "rationale": "Appends carried post-landing debt notice to retire_master preview and apply detail text.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -63,8 +99,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c7e07f75507ace242c1610b9cb71969bc99e3ace",
-            "content": "sha256:41f44cbe7564fa40196b5174695b2e8a01668b5760ff5e5ba117659e1738c30a",
+            "blob": "9d2e75832d97420fc5d32736c25051a9719e7b5c",
+            "content": "sha256:87b3bc00649601ace1b6b1df5f74d2cdbe292ea8ce66ed7a3c807a8201893a6e",
             "locator": {
               "kind": "file"
             }
@@ -78,8 +114,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c7e07f75507ace242c1610b9cb71969bc99e3ace",
-            "content": "sha256:41f44cbe7564fa40196b5174695b2e8a01668b5760ff5e5ba117659e1738c30a",
+            "blob": "9d2e75832d97420fc5d32736c25051a9719e7b5c",
+            "content": "sha256:87b3bc00649601ace1b6b1df5f74d2cdbe292ea8ce66ed7a3c807a8201893a6e",
             "locator": {
               "kind": "file"
             }
@@ -93,8 +129,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c7e07f75507ace242c1610b9cb71969bc99e3ace",
-            "content": "sha256:41f44cbe7564fa40196b5174695b2e8a01668b5760ff5e5ba117659e1738c30a",
+            "blob": "9d2e75832d97420fc5d32736c25051a9719e7b5c",
+            "content": "sha256:87b3bc00649601ace1b6b1df5f74d2cdbe292ea8ce66ed7a3c807a8201893a6e",
             "locator": {
               "kind": "file"
             }
@@ -104,12 +140,12 @@
       ]
     },
     "4": {
-      "note": "Preview appends the hook exact explainer_line to its change list.\n\nAnchor: `preview_answer`",
+      "note": "Preview appends the hook exact explainer_line to its change list.",
       "targets": [
         {
           "anchor": {
-            "blob": "c7e07f75507ace242c1610b9cb71969bc99e3ace",
-            "content": "sha256:41f44cbe7564fa40196b5174695b2e8a01668b5760ff5e5ba117659e1738c30a",
+            "blob": "9d2e75832d97420fc5d32736c25051a9719e7b5c",
+            "content": "sha256:87b3bc00649601ace1b6b1df5f74d2cdbe292ea8ce66ed7a3c807a8201893a6e",
             "locator": {
               "kind": "file"
             }

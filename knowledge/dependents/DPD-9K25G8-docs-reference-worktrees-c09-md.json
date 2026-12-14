@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "897bd6aacbdf45456f66d17841fe265cb716e0c9",
-    "commit": "abe8c9b51eb795869de5009cd06919ecfdc8fea8",
+    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
+    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
     "role": "curator",
-    "statement": "Verified docs/reference/worktrees-c09.md after L5 guided-pipeline review clarifications in operations/review.md; closeout and worktree contracts remain accurate.",
-    "task": "261210-GCP-L5",
+    "statement": "Verified docs/reference/worktrees-c09.md against L92 pre-PR master preview, masterFullCheck toggle reporting, sync-source-unpushed, and sync-stale-entries.json / memoryRepairDebt behavior.",
+    "task": "261112-BUG-L92",
     "uncommitted": true
   },
   "document": "docs/reference/worktrees-c09.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 24,
+  "revision": 26,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "anchor": {
-        "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
+        "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
         "content": "sha256:7e0afbd8d9e318e9847056e83dfe8a8bc0e578ad69976f341a823b0ae146dbc4",
         "locator": {
           "kind": "symbol",
@@ -104,7 +104,7 @@
     },
     {
       "anchor": {
-        "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
+        "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
         "content": "sha256:834b50635720414156aad7ce60d8689a5d5c0077188e1d782679d4b640d55ddd",
         "locator": {
           "kind": "symbol",
@@ -116,8 +116,8 @@
     },
     {
       "anchor": {
-        "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
-        "content": "sha256:887048c71b23bcacf8f405651831462d3ec9b8c5961831fbfb658a4b1e8fa250",
+        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
         "locator": {
           "kind": "symbol",
           "name": "record_landing_result"
@@ -169,7 +169,7 @@
     },
     {
       "anchor": {
-        "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+        "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
         "content": "sha256:1dc6f2f24e5bab62fc6c0e7867ad5b32ddcf8beab9f504b32c1e843967994deb",
         "locator": {
           "kind": "symbol",
@@ -204,7 +204,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "cdb62f2fa2af3cd915c48d34108d0a57b6d1bb98",
+      "blob": "af50b84c3bb022f65ab1395c0a83873939794448",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
     },
@@ -239,7 +239,7 @@
       "path": "skills/l-01-agent-lifecycles/operations/implementation.md"
     },
     {
-      "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
+      "blob": "d7d4a8ebfe5cab9f670fbdaae8718f505e643d3d",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/worktree_tools.py"
     },
@@ -287,17 +287,52 @@
       "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/document_staleness.py"
+    },
+    {
+      "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+    },
+    {
+      "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/format.py"
+    },
+    {
+      "blob": "6a07c951f0c1739f61c7cd8c847fb105da251acc",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
+    },
+    {
+      "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/modules/integration_gate.py"
+    },
+    {
+      "blob": "a05647d4c379adae4fcedb3f4fe8afaa09039922",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/task_retirement.py"
+    },
+    {
+      "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/task_docs/task_master_retirement.py"
+    },
+    {
+      "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/services.py"
     }
   ],
   "writer": {
-    "at": "2026-12-13T18:03:25+01:00",
+    "at": "2026-12-14T06:26:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L5",
+    "leaf": "261112-BUG-L92",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121315-0002-4000-8000-261210000001",
-    "task": "261210-GCP"
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
   }
 }

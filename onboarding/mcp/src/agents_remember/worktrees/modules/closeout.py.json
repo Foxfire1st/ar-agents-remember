@@ -1147,15 +1147,14 @@
       ]
     },
     "6": {
-      "note": "Defines the `WorktreeArgs` dataclass that types every closeout entry point and helper.",
+      "note": "Defines the `WorktreeArgs` dataclass that types every closeout entry point and helper.\n\nAnchor: `WorktreeArgs`",
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
-            "content": "sha256:19edd83cd339ae79dfda59760f928474d121cbe02b9ff9e75180dec801e67a6b",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
+            "content": "sha256:f499beb71388c8210f251f4e5676760acb5dbbdbff539be48190396242c0967f",
             "locator": {
-              "kind": "symbol",
-              "name": "WorktreeArgs"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/args.py"
           },
@@ -1185,7 +1184,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
+            "blob": "d7d4a8ebfe5cab9f670fbdaae8718f505e643d3d",
             "content": "sha256:b8a8778d3caef432665c4a0fb070d7b24f84bce5c07f21d24a998b6614dab78b",
             "locator": {
               "kind": "symbol",
@@ -1197,12 +1196,12 @@
         },
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
             "content": "sha256:5bb0507ef5963e3b3d1a182caa88771e6d181d6679dbedd81c79d5453fa3302a",
             "locator": {
-              "end": 81,
+              "end": 83,
               "kind": "line_range",
-              "start": 80
+              "start": 82
             },
             "path": "mcp/src/agents_remember/worktrees/modules/args.py"
           },

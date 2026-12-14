@@ -286,12 +286,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
             "content": "sha256:eef13987a34229cd649ed3696f96e29fac806a2224f5b4e826951aa8a4314f2b",
             "locator": {
-              "end": 244,
+              "end": 248,
               "kind": "line_range",
-              "start": 194
+              "start": 198
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },

@@ -497,12 +497,12 @@
       ]
     },
     "25": {
-      "note": "The sync tool's projection point, where the write half is attached after the Git work has finished.\n\nAnchor: `worktree_sync_tool`",
+      "note": "The sync tool's projection point, where the write half is attached after the Git work has finished.",
       "targets": [
         {
           "anchor": {
-            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
-            "content": "sha256:dd1cc3279e998ff9a9c75746573506b29c9588c821bdf5e7441d6893e7386934",
+            "blob": "d7d4a8ebfe5cab9f670fbdaae8718f505e643d3d",
+            "content": "sha256:9ef7b3fa62183f52a509ba658f09d8f75eb015e4ae553d40a05201156fb91f0d",
             "locator": {
               "kind": "file"
             },

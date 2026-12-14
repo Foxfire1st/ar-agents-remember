@@ -534,8 +534,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5025308c2ae42ca651b262f83a5af2ce709f4bc4",
-            "content": "sha256:091dd6769bd361be62b05193c7e2764dd92a2795301c9097a7f288a3a0dc2ed0",
+            "blob": "8121fea1f544cb9a3ccd87b069a633537210a70e",
+            "content": "sha256:0374ae164c02b45447e871f822cae4eaa08604f16da6601ce6ad998cee8fb7dd",
             "locator": {
               "kind": "symbol",
               "name": "KnowledgeIntegrityCheckResponse"

@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans kernel settings core, section parser, and loader plus master full-check execution, is guarded by unit regressions, and establishes user-layer toggle authority for the pre-PR master full-check family."
+  },
+  "applicability": "User and repository orchestration.qualityGate settings loading and Dagger full-mode master certification.",
+  "conditions": [
+    "masterFullCheck defaults to false, accepts strict booleans only (rejecting 0, 1, strings, and null), and is refused before merge when declared in repository-layer system/settings.json.",
+    "Full-mode Dagger certification forwards settings.quality_gate.memory_cap_bytes into QualityGatePlan(mode='full', memory_cap_bytes=...)."
+  ],
+  "exclusions": [
+    "Targeted leaf certification runs and default_agentic_settings_seed() / KNOWN_ROLE_KNOB_FIELDS, which remain unchanged."
+  ],
+  "id": "INV-V0BQ4S",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_master_full_check_and_sync_debt_unit.py::TestMasterFullCheckAndSyncDebtUnit::test_r1_master_full_check_settings_validation_and_user_layer_only"
+      ],
+      "path": "l92-final-curation"
+    },
+    "handoffEntry": "BUG-R92@v3 R1",
+    "leaf": "261112-BUG-L92",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "orchestration.qualityGate.masterFullCheck defaults to false, accepts strict booleans only, is rejected in repository-layer settings before merge, and full-mode runs forward orchestration.qualityGate.memoryCapBytes into QualityGatePlan.",
+  "supersedes": [],
+  "title": "User-layer masterFullCheck toggle and full-mode memoryCapBytes wiring",
+  "writer": {
+    "at": "2026-12-14T06:26:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L92",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
+  }
+}

@@ -128,12 +128,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "81d0835e29e069f9ba1dc94ec0249b30ecee232a",
-            "content": "sha256:f45243c77133dc164ca5b7e08b2b56183a9adf5b7d8741e16f2253224c21128b",
+            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "content": "sha256:7bd157ccf56cd26f993c7db7266b5e384cf07e15337966e223a7e669bd554237",
             "locator": {
-              "end": 722,
+              "end": 730,
               "kind": "line_range",
-              "start": 708
+              "start": 716
             },
             "path": "mcp/src/agents_remember/install/runtime.py"
           },

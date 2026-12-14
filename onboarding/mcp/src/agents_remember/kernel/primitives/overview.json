@@ -617,12 +617,12 @@
       ]
     },
     "6": {
-      "note": "Agentic settings keep model, effort and service tier as separate role knobs and resolve the role-settings precedence (level override over role default).\n\nAnchor: `resolved_role_knobs`",
+      "note": "Agentic settings keep model, effort and service tier as separate role knobs and resolve the role-settings precedence (level override over role default).",
       "targets": [
         {
           "anchor": {
-            "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
-            "content": "sha256:4873b161f17be248daf5e0b93750fbab07765fa0313d2cc0fbf569b956eb04de",
+            "blob": "4b4f77a811022df3aff9df3682d2fd8abed66210",
+            "content": "sha256:9e233a18b71a6bb1f1251eb3caf27d2cd02e55c19246eb295667b66a7b6b5173",
             "locator": {
               "kind": "file"
             },
@@ -633,12 +633,12 @@
       ]
     },
     "7": {
-      "note": "Role settings parsers shape-check each independent field of a role row.\n\nAnchor: `_role_choices`",
+      "note": "Role settings parsers shape-check each independent field of a role row.",
       "targets": [
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
-            "content": "sha256:18141f8a3d61ee7c1a224cdb0c33840cfecf38fb0ad544b98d1d3cea53be29bc",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
+            "content": "sha256:2e936adb003c468ea0637f3d25533aa407ffbaf6b83bb3a171cd6cfd397f273f",
             "locator": {
               "kind": "file"
             },

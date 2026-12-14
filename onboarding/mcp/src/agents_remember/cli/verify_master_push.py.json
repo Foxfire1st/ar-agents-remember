@@ -1,0 +1,58 @@
+{
+  "path": "mcp/src/agents_remember/cli/verify_master_push.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "ca825038bc74653c5e8743237c1d28288eefb879",
+        "content": "sha256:0567e1f845371a8e444e6119e5ccfac79737ac0483e3227ed11fca1eee7ed403",
+        "locator": {
+          "kind": "symbol",
+          "name": "main"
+        }
+      },
+      "id": "RLZ-NJK3TZ",
+      "invariant": "INV-DRZP78",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R3",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Exposes the pure read-only pre-push verifier as a standalone python -m module without checkout-isolation redirection.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_env_coordination_root` and `_resolve_runtime_inputs` enforce strict coordination-root precedence (`--coordination-root` > `AR_COORDINATION_ROOT` > configured settings > ancestor walk).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ca825038bc74653c5e8743237c1d28288eefb879",
+            "content": "sha256:0cdbd4cd2024fa73bb5a3df85db1499fa3b2f2cc8387b1b16808dfa74038812b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_runtime_inputs"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`main` invokes pure read-only `verify_master_push_target` for pushed code or memory series master branches.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ca825038bc74653c5e8743237c1d28288eefb879",
+            "content": "sha256:0567e1f845371a8e444e6119e5ccfac79737ac0483e3227ed11fca1eee7ed403",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -54,9 +54,7 @@ No Domain Documentation source is configured for this memory root.
 
 - Current pause declaration is contract-addressed, publishes nothing, hands control back and identifies separate checkpoint publication. [1]
 
-
 - Current public sync takes five arguments and packs the continue/cancel action and the repository-default source into one `SyncResolutionInput`; there is no `knowledge_resolution` argument. [2]
-
 
 - **Retained historical source account — superseded by the current contract:** The start payload forwards task identity, bases and execution configuration to the application owner. [3]
 - **Retained historical source account — superseded by the current contract:** The attach payload forwards the requested worktree attachment to the application owner. [4]
@@ -70,7 +68,6 @@ No Domain Documentation source is configured for this memory root.
 - **Retained historical source account — superseded by the current contract:** `TaskRef` — the shared task locator attach and status pack. [10]
 
 - The pairing this registrar performs: `worktree_sync` builds `SyncResolutionInput(action=resolution_action, source=sync_source)` from the shared continue/cancel and repository-default vocabulary. [11]
-
 
 ### Cross-Repo References
 
@@ -89,7 +86,6 @@ The current source seams include `register_worktree_tools`. The public schema/co
 ### Reconciled Source Evidence
 
 - Current register_worktree_tools registers the existing start, address, observation and stop owners. [12]
-
 
 ## 260831-LOCR-L37 Stop Registration
 

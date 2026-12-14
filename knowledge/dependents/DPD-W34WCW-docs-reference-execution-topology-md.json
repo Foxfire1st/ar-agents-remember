@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
-    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
+    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
+    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
     "role": "curator",
-    "statement": "Confirmed docs/reference/execution-topology.md at candidate tree c27ebe074b79: the (<task-slug>/<leaf>.json) hint appended to TaskDocumentRef ValueErrors preserves all execution-topology path rules.",
-    "task": "261204-CUR-L1",
+    "statement": "Verified docs/reference/execution-topology.md remains accurate on settled code tree dc280f44f0f7 after L92 changes to its referenced modules.",
+    "task": "261112-BUG-L92",
     "uncommitted": true
   },
   "document": "docs/reference/execution-topology.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 9,
+  "revision": 11,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -46,7 +46,7 @@
       "path": "mcp/src/agents_remember/application/task_docs/task_sprint_linkage.py"
     },
     {
-      "blob": "030a9c583f38ba2151341a9a2c7218f88f6be12f",
+      "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/task_docs/task_master_retirement.py"
     },
@@ -96,7 +96,7 @@
       "path": "mcp/src/agents_remember/worktrees/modules/startup/start_contract.py"
     },
     {
-      "blob": "0789f3ccacb2b41e5dd90b05efda788cbd713c23",
+      "blob": "7561a22168aa55196dbf16cc07bef9ddfac74131",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/memory_init.py"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-14T06:26:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261112-BUG-L92",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
-    "task": "261204-CUR"
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
   }
 }

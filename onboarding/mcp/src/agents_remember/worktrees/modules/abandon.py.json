@@ -346,15 +346,14 @@
       ]
     },
     "15": {
-      "note": "`WorktreeArgs` types the abandon input.",
+      "note": "`WorktreeArgs` types the abandon input.\n\nAnchor: `WorktreeArgs`",
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
-            "content": "sha256:19edd83cd339ae79dfda59760f928474d121cbe02b9ff9e75180dec801e67a6b",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
+            "content": "sha256:f499beb71388c8210f251f4e5676760acb5dbbdbff539be48190396242c0967f",
             "locator": {
-              "kind": "symbol",
-              "name": "WorktreeArgs"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/args.py"
           },
@@ -530,15 +529,14 @@
       ]
     },
     "6": {
-      "note": "`WorktreeArgs` types the abandon input.",
+      "note": "`WorktreeArgs` types the abandon input.\n\nAnchor: `WorktreeArgs`",
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
-            "content": "sha256:19edd83cd339ae79dfda59760f928474d121cbe02b9ff9e75180dec801e67a6b",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
+            "content": "sha256:f499beb71388c8210f251f4e5676760acb5dbbdbff539be48190396242c0967f",
             "locator": {
-              "kind": "symbol",
-              "name": "WorktreeArgs"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/args.py"
           },
@@ -551,12 +549,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c54a0ae8a4a789429e0d7029f29033d94d82e86f",
+            "blob": "7cf6d64eaf52fa8b97a4f8cc7740ea26a21d6983",
             "content": "sha256:7403fc53f7d92a57cb8563f17fa2ce8a42b91877c7139744ada91dedc03874f5",
             "locator": {
-              "end": 211,
+              "end": 213,
               "kind": "line_range",
-              "start": 211
+              "start": 213
             },
             "path": "mcp/src/agents_remember/mcp/registration/closeout.py"
           },
@@ -586,7 +584,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a6b918f958924fab74a58bd5c2ba8f119c3d9ff4",
+            "blob": "d2208d73d4062c2583751dbacc5882f558fbab77",
             "content": "sha256:e092fb2568484314845a9e60f9dea7437e90fa9fe0e646662ff06051f4a2749b",
             "locator": {
               "end": 37,

@@ -336,7 +336,9 @@ No configured external source applies.
 
 The following current source boundaries establish the ledger-retirement behavior.
 
+
 - Defines the `WorktreeArgs` dataclass that types every closeout entry point and helper. [6]
+
 
 - The pure closeout-gate policy this module enforces (slice 6b). (`evaluate_gate`; `evaluate_closeout_gate`; the `GateGuard` value and `CONSUMED_APPROVAL_GATE_KINDS` it reads live in the controlplane store, `controlplane/store.py`, not here.) [7]
 
@@ -627,10 +629,7 @@ On converted memory three places of this module ask the mandatory invariant gate
 
 - Refused closeout previews include knowledge/opt-out, undecided approval as closeout-gate-blocked, and series authority as blocked with its original code/sentence. They carry coded blockers, request no commit approval, offer no would-closeout success and return nonzero. Recovery/apply also adapt recognized CloseoutQueueError results. A stored-gate refusal names STORED_GATE_WAY_OUT and no gate_list or other deciding tool; inherited nextTool/nextArgs/nextRequiredArgs are removed, while the preview retains its coded blocker and summary; an abandoned master may offer worktree_abandon; other repair advice remains prose when no single executable step exists. This changes presentation, not gate or commit authority. [38]
 
-
-
 - `ContractCells` and `amend_contract` define the contract-cell amendment API.  Anchor: `ContractCells` [19]
-
 
 - Registered calls keep the daily call record independently of closeout publication. [36]
 

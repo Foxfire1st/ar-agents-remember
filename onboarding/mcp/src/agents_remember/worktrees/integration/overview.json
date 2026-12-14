@@ -272,12 +272,12 @@
       ]
     },
     "17": {
-      "note": "Public integration evaluates handover and converted knowledge before ancestry preview/apply.\n\nAnchor: `_handover_or_apply_integration`",
+      "note": "Public integration evaluates handover and converted knowledge before ancestry preview/apply.",
       "targets": [
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:6f6f6d597843fd099835010dd62809fb039dfd7b4309f06d275143700dfe076d",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
             "locator": {
               "kind": "file"
             },
@@ -513,12 +513,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
+            "blob": "d7d4a8ebfe5cab9f670fbdaae8718f505e643d3d",
             "content": "sha256:3d0849c889d58c090cf88c69dbc773bfb7dc65d726aa07f911e4a98f74201fe2",
             "locator": {
-              "end": 373,
+              "end": 374,
               "kind": "line_range",
-              "start": 335
+              "start": 336
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },
@@ -556,7 +556,7 @@
         },
         {
           "anchor": {
-            "blob": "2ad2a23552148688996614f65656234af1887037",
+            "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
             "content": "sha256:1f775cd7d27d6b71943203bee865b1a0c0ae96164412b093ae0fe1604703fbfa",
             "locator": {
               "kind": "symbol",
@@ -674,31 +674,18 @@
       ]
     },
     "26": {
-      "note": "Landing and finalization have separate reclamation/task-publication owners; application integration has configurable seat effects.  Anchor: `_integrated_result` `finalize_result`",
+      "note": "Landing and finalization have separate reclamation/task-publication owners; application integration has configurable seat effects. Anchor: `_integrated_result` `finalize_result`",
       "targets": [
         {
           "anchor": {
-            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
-            "content": "sha256:ab53844328620871d7158937a5bdfc2830bccb901f7f81fe1a3fbca62d45d276",
+            "blob": "d7d4a8ebfe5cab9f670fbdaae8718f505e643d3d",
+            "content": "sha256:53151a56bd7e9c8c0abcbaf8cf60b1d5bd617c7a07d18a842f3ffa9b513d5a57",
             "locator": {
-              "end": 497,
+              "end": 528,
               "kind": "line_range",
-              "start": 460
+              "start": 459
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:6f6f6d597843fd099835010dd62809fb039dfd7b4309f06d275143700dfe076d",
-            "locator": {
-              "end": 1115,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
           },
           "kind": "code"
         },
@@ -714,6 +701,17 @@
             "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
           },
           "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
+          },
+          "kind": "code"
         }
       ]
     },
@@ -722,7 +720,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "5389172260053edcba5766cb59d0e344f90e7d83",
             "content": "sha256:ce81740d2e4cb263c942716af0d464e2cbb0d81cb98bf15d04ba52d79ae18843",
             "locator": {
               "kind": "symbol",

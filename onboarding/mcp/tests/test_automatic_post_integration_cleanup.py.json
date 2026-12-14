@@ -60,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cae272c1a777ea531e91667371a9226b5145229c",
+            "blob": "19b299c22b8ce453da771dd17139ff4e64671760",
             "content": "sha256:7563e9fddebd3b6233c4bff75d8bbaf9be3e65bf0f01dd625cbb0983ed38b2a3",
             "locator": {
               "end": 79,
@@ -122,12 +122,12 @@
       ]
     },
     "4": {
-      "note": "The landing route whose no-reclamation the cases assert, including the payload's untouched `cleanup` cell.\n\nAnchor: `_integrated_result`",
+      "note": "The landing route whose no-reclamation the cases assert, including the payload's untouched `cleanup` cell.",
       "targets": [
         {
           "anchor": {
-            "blob": "89079681f7bff9aebbe95d76acb34ac65a2bfb78",
-            "content": "sha256:6f6f6d597843fd099835010dd62809fb039dfd7b4309f06d275143700dfe076d",
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:899e75ebd55afc6bd0c8117ce4201033a56e1ea4390c08d4acf9ceaa5458c2a3",
             "locator": {
               "kind": "file"
             },
@@ -159,7 +159,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
+            "blob": "d7d4a8ebfe5cab9f670fbdaae8718f505e643d3d",
             "content": "sha256:2168526df675af4e03f114b9201b7219844679cab9a794f483c8a74e89c80131",
             "locator": {
               "kind": "symbol",

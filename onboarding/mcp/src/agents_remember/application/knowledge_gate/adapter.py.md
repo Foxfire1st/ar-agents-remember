@@ -18,6 +18,8 @@ services.
 - `leaf_refusal(contract, candidate, *, parent_memory_tip, persist_worklist=True)` forwards the captured trees, optional judged memory commit and persistence choice to the leaf gate, with the parent memory tip the caller read. It returns the gate refusal or `None` when the gate passes or does not apply.
 - `direct_verdict(contract, *, code_commit, memory_tree)` delegates to `direct.direct_verdict`.
 - `landing_refusal(request)` delegates to `landing.landing_refusal`.
+- `landing_verdict(request)` delegates to `landing.landing_verdict`, returning the typed `LandingGateVerdict` (structured findings, stale entries, stale documents, and inherited open history) across `KnowledgeGatePort`.
+- `sync_stale_entries(request)` delegates to `sync_stale.evaluate_sync_stale_entries`, returning a typed `SyncStaleEntriesResult` for finalized sync pairs.
 
 ### Conventions
 

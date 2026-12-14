@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+        "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
         "content": "sha256:f1a18a3d630238ea6ef4ac73c9cffd2b3972e5c779f2113e7dd9d8f5a087a4a1",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+        "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
+        "content": "sha256:5c3d741091641bbe2989f555a1a26ed10847d78da9c1778511a173387cfaaa19",
+        "locator": {
+          "kind": "symbol",
+          "name": "_parse_quality_gate"
+        }
+      },
+      "id": "RLZ-MHPVGR",
+      "invariant": "INV-V0BQ4S",
+      "origin": {
+        "handoffEntry": "BUG-R92@v3 R1",
+        "leaf": "261112-BUG-L92"
+      },
+      "rationale": "Enforces strict isinstance(raw, bool) parsing for masterFullCheck, refusing integers, strings, and null.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
         "content": "sha256:8ffec67f726651697c8882e50eac2baf77d2bd3ffba57b245e890797603f1361",
         "locator": {
           "kind": "symbol",
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
-        "content": "sha256:18141f8a3d61ee7c1a224cdb0c33840cfecf38fb0ad544b98d1d3cea53be29bc",
+        "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
+        "content": "sha256:2e936adb003c468ea0637f3d25533aa407ffbaf6b83bb3a171cd6cfd397f273f",
         "locator": {
           "kind": "file"
         }
@@ -61,7 +79,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
             "content": "sha256:1f3717367e05643747bb649a0f1b85ab934558c626be9ffc1e1bf0d4674677d0",
             "locator": {
               "kind": "symbol",
@@ -77,7 +95,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
             "content": "sha256:635537a1b3ad46eb5e1d2dbd83bad77fe1a72122015ab7e4afa657be5c08ef27",
             "locator": {
               "kind": "symbol",
@@ -93,7 +111,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
             "content": "sha256:44129bb9cf0c67e981456267aae428d418d4bceba835173f29bce3d4311a4757",
             "locator": {
               "end": 171,
@@ -110,7 +128,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
             "content": "sha256:f1a18a3d630238ea6ef4ac73c9cffd2b3972e5c779f2113e7dd9d8f5a087a4a1",
             "locator": {
               "kind": "symbol",
@@ -122,12 +140,12 @@
       ]
     },
     "2": {
-      "note": "`_parse_roles` resolves the role keys, skips removed role rows and builds one `RoleKnobs` per role.\n\nAnchor: `_parse_roles`",
+      "note": "`_parse_roles` resolves the role keys, skips removed role rows and builds one `RoleKnobs` per role.",
       "targets": [
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
-            "content": "sha256:18141f8a3d61ee7c1a224cdb0c33840cfecf38fb0ad544b98d1d3cea53be29bc",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
+            "content": "sha256:2e936adb003c468ea0637f3d25533aa407ffbaf6b83bb3a171cd6cfd397f273f",
             "locator": {
               "kind": "file"
             }
@@ -141,7 +159,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
             "content": "sha256:f1a18a3d630238ea6ef4ac73c9cffd2b3972e5c779f2113e7dd9d8f5a087a4a1",
             "locator": {
               "kind": "symbol",
@@ -157,7 +175,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
             "content": "sha256:2f3922023563cb1e12e2735009cfb0bf1b684e2557b8c20f789ab869a04bdd35",
             "locator": {
               "kind": "symbol",
@@ -168,7 +186,7 @@
         },
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
             "content": "sha256:0f94d76e10d7e1075e2d6b386ef38ea806d5c133eb101d55fa12ff430ce15c46",
             "locator": {
               "end": 186,
@@ -180,8 +198,8 @@
         },
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
-            "content": "sha256:18141f8a3d61ee7c1a224cdb0c33840cfecf38fb0ad544b98d1d3cea53be29bc",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
+            "content": "sha256:2e936adb003c468ea0637f3d25533aa407ffbaf6b83bb3a171cd6cfd397f273f",
             "locator": {
               "kind": "file"
             }
@@ -191,12 +209,12 @@
       ]
     },
     "5": {
-      "note": "Ordinary shape parsing is shared without adding a new execution adapter.\n\nAnchor: `_role_choices`",
+      "note": "Ordinary shape parsing is shared without adding a new execution adapter.",
       "targets": [
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
-            "content": "sha256:18141f8a3d61ee7c1a224cdb0c33840cfecf38fb0ad544b98d1d3cea53be29bc",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
+            "content": "sha256:2e936adb003c468ea0637f3d25533aa407ffbaf6b83bb3a171cd6cfd397f273f",
             "locator": {
               "kind": "file"
             }
@@ -210,7 +228,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
             "content": "sha256:2f3922023563cb1e12e2735009cfb0bf1b684e2557b8c20f789ab869a04bdd35",
             "locator": {
               "kind": "symbol",
@@ -243,7 +261,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "918405dd548f4a4f51ffea6c54f478dec2275622",
+            "blob": "4b4f77a811022df3aff9df3682d2fd8abed66210",
             "content": "sha256:f20ed00d27338637e8f7a84bdd816ab4bcbcc115e2ed530f1992d85a96462a51",
             "locator": {
               "kind": "symbol",
@@ -260,7 +278,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9be7ebed713a9309769bf3da92d3c41a49b50a51",
+            "blob": "5b503748dfc552c49c78b91513ab9ffbc0aa0ab8",
             "content": "sha256:f1a18a3d630238ea6ef4ac73c9cffd2b3972e5c779f2113e7dd9d8f5a087a4a1",
             "locator": {
               "kind": "symbol",

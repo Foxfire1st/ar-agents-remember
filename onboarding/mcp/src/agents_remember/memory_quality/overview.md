@@ -89,6 +89,8 @@ All history-row record subjects must resolve, including retired records. Re-anch
 
 The additional `R48-family-judgment` rule requires new/edited changed family judgments in published history files to carry their own revision and authored effect. Authored revisions must agree with the candidate family. Exact rows already recorded in bases or closed frozen histories retain the historical exemption; merely reusing an ID or setting the candidate closed flag does not create that authority. This rule is refusing and has no writer-report flag.
 
+The registered `R93-crossing-closed` rule (`rules_history.py::OPEN_CROSSING_RULE`, `writer_reports=True`, `merge_reports=False`, skipped only under `conversion=True`) refuses any unclosed crossing history file (`history.crossing is not None and not history.closed`) at every commit, fast-forward, merge, and no-base integrity check unless it is already byte-identical in the target base (`bases[0]` only, never `bases[1:]`) or matches `ValidationContext.exempt_open_crossing` (the single active journal-owned crossing resolved from a directory-backed `KnowledgeTree.source_directory` inside a parked `.sync/memory` worktree). `ValidationReport` also surfaces base-unchanged open history files from `bases[0]` in `inherited_open_history` (`inheritedOpenHistory` in `to_document()`).
+
 Overview rules require the first level-two section after an optional Governing Overview to be `Purpose`, `What This Repo Is` or `What This Area Is`; reject leaf/date section headings; and place numbered citation lines together in the final section's trailing citation region. The rules parse ATX headings outside fences and marker syntax outside escaped/code forms. Once that region begins, only citation lines, blanks and fenced-code lines are permitted. These checks remain refusing and imported into the same registry, but return during standalone conversion or outside leaf publication. Leaf closeout/direct or recorded landing activates them; baseline adoption/status, census and ordinary writer validation do not. Curation conforms adopted scaffold stubs before publication rather than blocking their adoption.
 
 Full converted quality’s reference census reports a code/test anchor current only when it names the exact paired code blob and its locator resolves to the recorded content identity (`observations_of`, `check_references`, and `fix_references` enter `repository_language_set_scope` and `extents.definition_scope()` once per traversal with strictly per-call local read/blob/lines/definitions caches while keeping full `actual_content == recorded_content` verification on same-blob anchors). In that strict census, a moved blob, changed content, absent path, or ambiguous/unresolved locator is stale. The registered R198 rule refuses that debt in full quality and publication, while writer and sync-merge routes report it for repair. Mechanical fixing re-records only unchanged-content movement, requires unique exact-byte recovery for moved ranges, and never rewrites stale claim meaning, notes or target lists. One-sidecar scope restricts the reported population. The application `citation_fix` composition also accepts named-document batches: each converted card is authored and mechanically refreshed separately, refused cards remain excluded from refresh, and a missing name refuses that card without stopping independent siblings. This batching changes scope and transport, not authority to rewrite stale meaning. Authoring-refused sidecars are excluded from mechanical refresh/write so refused card bytes remain preserved while independent siblings can proceed. The exclusion is checked after sidecar enumeration/parsing; it is not a promise that excluded sidecars are never read.
@@ -150,16 +152,13 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 
 - Retained reference account (no fresh execution or acceptance inferred): The missing-onboarding checker catches newly added worktree files before code commit. [4]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): The context-packet application entry point that returns `DriftSummaryPacket` from its drift seam. [6]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): Memory candidate identity excludes consumer cache availability. [8]
 - Retained reference account (no fresh execution or acceptance inferred): Complete catalog items become deterministic memory-domain rails and a population-bound configuration digest. [15]
 - Core certificate issuance consumes an exact admitted result manifest and earlier-gate prefix and refuses non-green or diagnostic promotion; the interactive complete-catalog projection remains finalization-ineligible. [17]
 
 - Retained reference account (no fresh execution or acceptance inferred): The package's module map and public API. [30]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The single registry. [31]
 
@@ -173,15 +172,9 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 
 - Retained reference account (no fresh execution or acceptance inferred): Stale references are report-only. [41]
 
-
-
 - The converted run's one validator and reference-state check, `knowledge.converted`. [42]
 
-
-
-
 - Retained reference account (no fresh execution or acceptance inferred): The runner's dispatch by format.  Anchor: `_converted_check` [43]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The commit route's optional base converter. [44]
 - Retained reference account (no fresh execution or acceptance inferred): The escaping rule on the validator's grammar. [45]
@@ -210,11 +203,7 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 
 - The converted check's bases: HEAD first and, during a merge, MERGE_HEAD too, each kept only when converted. [73]
 
-
 - The re-recording scoped to one sidecar. [74]
-
-
-
 
 - Retained reference account (no fresh execution or acceptance inferred): A history file closed in a base or a frozen commit is left out of the re-anchor check. [75]
 
@@ -222,14 +211,9 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 - Retained reference account (no fresh execution or acceptance inferred): The drift item of a converted tree is the converted check's result. [77]
 - Adoption-only card discovery scans sorted onboarding Markdown, including dot-directory cards. It skips I/O read errors. Invalid UTF-8 raises a decoding error. [78]
 
-
 - Mechanical refresh skips sidecars refused by citation authoring before refresh/write. [79]
 
-
-
-
 - One registry includes the working-tree overview rules; applicable commit calls refuse failing reports without a subset parameter. [82]
-
 
 - Purpose heading, leaf/date heading and trailing citation rules refuse at leaf publication, with standalone-conversion exemptions. Their implementation is tracked in the frozen code tree. [83]
 
@@ -238,10 +222,7 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 - Decision governs is a refusing rule. [58]
 - Converted summary names measured counts and unreadable sidecars; report/snapshot writes are conditional. [86]
 
-
 - The retained `check_references` helper reports mechanical currentness. Full converted quality and publication separately refuse stale reference anchors through R198. Scoped fixing excludes refused sidecars before refresh/write, after parsing. [87]
-
-
 
 - Family judgments newly published or edited require authored effect and their actual revision; exact historical rows are exempt. [88]
 - An explicit certificate requires a green certifying result bound to its admitted plan; core finalization authority requires exact green Gates 1–5 and current memory inputs. Readiness alone supplies no certificate. [92]
@@ -257,23 +238,15 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 - Membership, record and onboarding fact rendering. [96]
 - Converted snapshot identity uses all stale findings rather than the sampled packet and is withheld for unreadable sidecars; legacy snapshots hash their complete actionable rows, independently of snapshot time. [97]
 
-
 - report-only landing measurement with separate read-summary scope [80]
-
 
 - The per-check reader bounds file reads, preserves citation verification and reports skipped sources. [98]
 
-
 - Named converted-base refusal depends on the supplied port; no-port HEAD reads can yield no bases; reported base failure withholds anchor-path refusals.  Anchor: `_comparison_bases` `converted_knowledge_check` [81]
-
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The MCP application entry point builds drift context, including temporary leaf-base provenance, and calls the package runner.  Anchor: `run_memory_quality_request` `_execute_memory_quality` [1]
 
-
-
 - The memory registrar exposes `memory_quality_check` to agents and routes it to the start, poll or whole-run payload. Anchor: `memory_quality_check_payload` [2]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The application surface projects readiness with no affected-closure plan. [16]
 - Interactive catalog projection supplies no affected-closure plan and does not claim certification eligibility. [89]
@@ -287,7 +260,6 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 
 - Finite command handlers enter definition_scope; parser registration leaves the dashboard handler unwrapped. [102]
 
-
 - The background quality worker starts in a fresh context and opens its own request memo and definition scopes for the computation. [103]
 
 - Retained reference account (no fresh execution or acceptance inferred): The refusing and the merge-reported rule. [67]
@@ -297,6 +269,5 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 - `definition_scope` owns call-local definition results keyed by path, grammar, active provider version, and lines, joins nested scopes, enters `parsing_scope`, and clears retained values on exit. [99]
 
 - `parsing_scope` retains diagnostic parse trees and declarative `tests.scm` call sites only within the active call and clears them on exit. [100]
-
 
 - TypeScript anchor parsing reuses exact inputs and unresolved answers within one native request, keyed by active provider version. Unscoped callers use the separate process memo on the default `LanguageSet`. Anchor: `typescript_anchor_identifier`, `_process_typescript_anchor_identifier` [104]

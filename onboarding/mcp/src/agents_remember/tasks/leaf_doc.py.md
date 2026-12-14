@@ -139,7 +139,6 @@ too; correctly placed documents pass unchanged (review R2's read-only sweep of t
 
 - The summary read that projects the full pass and a path-directed read through one canonical source builder, with full bodies read on demand. [15]
 
-
 ## 260815-DAG-L3 Governed Lifecycle Restamp
 
 `restamp_leaf_doc_lifecycle` retains an injected-writer API, but has no current production or
@@ -213,7 +212,6 @@ those 16 are pre-existing and the rail was already red before this change set ex
 untouched, and there is no `# noqa`, per-file ignore or widened limit anywhere in the resolution.
 
 - Post-contract start revalidates and publishes the lifecycle restamp through the task-first mutation owner.  Anchor: `_create_start_enclosure` [4]
-
 
 - Start's read-only terminal-blocker preflight calls `plan_leaf_doc_lifecycle_restamp`; the unused restamp publisher also calls that planner internally. [7]
 

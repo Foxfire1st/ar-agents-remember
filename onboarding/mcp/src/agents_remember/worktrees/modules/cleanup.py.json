@@ -480,15 +480,14 @@
       ]
     },
     "4": {
-      "note": "Defines the `WorktreeArgs` dataclass that types the `cleanup_result` input.",
+      "note": "Defines the `WorktreeArgs` dataclass that types the `cleanup_result` input.\n\nAnchor: `WorktreeArgs`",
       "targets": [
         {
           "anchor": {
-            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
-            "content": "sha256:19edd83cd339ae79dfda59760f928474d121cbe02b9ff9e75180dec801e67a6b",
+            "blob": "00c3c323d99c2d2d448f4a50806a06fcfe158820",
+            "content": "sha256:f499beb71388c8210f251f4e5676760acb5dbbdbff539be48190396242c0967f",
             "locator": {
-              "kind": "symbol",
-              "name": "WorktreeArgs"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/args.py"
           },

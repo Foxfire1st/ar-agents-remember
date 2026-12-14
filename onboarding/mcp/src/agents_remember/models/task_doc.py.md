@@ -59,9 +59,9 @@ Since the master full-gate repair (260815-DAG, commit e5cb139f) `TaskDocResponse
 (`attach_master`, `detach_master`, `retire_master`, `linkage_report`, `author_execution_graph`): `subtaskNumber`,
 `state`, `sprintTaskDocumentRef`, `masterRef`, `graphNode`, `executionNatureAsserted`, `documents`,
 `removedOrchestrates`, `removedGraphNodes`, `masterResolved`, `linkageFacts`, `bootstrapped`,
-`retirementRow`, `retirementProof`, `retirementResumed`, `removedEdges`, `taskArchive` (the `retire_master` answer:
+`retirementRow`, `retirementProof`, `retirementResumed`, `removedEdges`, `taskArchive`, `postLandingDebt` (the `retire_master` answer:
 the plain row kept on a sprint, the proof of a master retired on its own, whether the call resumed a recorded
-retirement, the edges removed, and the archive state with the hook report),
+retirement, the edges removed, the archive state with the hook report, and any carried post-landing knowledge debt),
 `appliedMutations`, `executionWaves`, `leafPlacementFacts`, `numberingHints`. These ops publish
 inside their own functions and return raw operation payloads; without the declaration the
 `extra="forbid"` envelope REJECTED the real payloads after their writes — exactly the
@@ -85,7 +85,6 @@ inside their own functions and return raw operation payloads; without the declar
 ## Current Contract
 
 TaskDocResponse additionally declares optional memoryReviewState and reviewKind restricted to code or memory. They admit the producer's independent lane result without making the response model the persisted task schema or a complete displayed answer. Bounded answer projection conditionally retains both states and the kind for review operations. Existing strict undeclared-field refusal and removed-read exception remain unchanged.
-
 
 The governing workflow opens an independent memory review after CODE PASS on the same task using begin_review/record_review with reviewKind=memory. It has its own immutable baseline and shrinking IDs, under the same settings limit and extra-round approval rule, and never resets code reviewState. The signed rollout applies only to memory reviews begun after L88 lands; already-underway reviews (L168, L56, L57, L59) finish with their sealed-report workflow, with no migration/backfill. This describes the candidate contract, not a claim that the serving build already supports it.
 
@@ -112,7 +111,6 @@ TaskDocResponse adds optional alignmentSweep. Its strict nested model declares t
 
 - The persisted task-document model this response describes (not returns), whose class body now ends at its integration-branch normaliser. [3]
 
-
 Retained authoring-row wording:
 
 Finding: The application entry point builds the optional `masterSync` payload for real and dry-run leaf writes.
@@ -121,9 +119,7 @@ Anchor:
 
 Source: mcp/src/agents_remember/application/task_docs/task_doc_tools.py; mcp/src/agents_remember/application/task_docs/task_doc_tools.py:363-376
 
-
 - The special-op identity merge that pairs with the declared wire fields. [5]
-
 
 Retained authoring-row wording:
 
@@ -132,7 +128,6 @@ Finding: The response model declares optional retirement record, state, readines
 Anchor:
 
 Source: mcp/src/agents_remember/models/task_doc.py; mcp/src/agents_remember/models/task_doc.py:152-287
-
 
 ## 260815-DAG Master Full-Gate Repair
 
@@ -170,7 +165,6 @@ was retired; these model and application owners remain the current contract auth
 > below it in this class. Pinned by
 > `mcp/tests/test_tool_response_conformance.py::test_task_doc_read_steps_validates_and_returns_the_checklist`.
 
-
 Retained authoring-row wording:
 
 Finding: TaskDocResponse remains the strict rich producer/result model, not a promise that every field appears in the bounded delivered answer. Structured boundary refusals (`ok=False` with a nonblank `code`, including `operation-removed`, `review-target-slug-required`, `review-target-mismatch`, `task-doc-slug-mismatch`, `task-doc-repo-mismatch`, and translated `TaskDocError` codes) may omit parsed document identity via `_identity_or_removed_refusal`; successful writes still require identity. TaskDocStepRead/TaskDocSubStepRead/steps are removed. Optional `masterSync` carries its error, masterDocPath and renderedPath fields; updated/inputFile/inputFileSha256 and factKinds/reportPath support the surviving authoring/reporting routes. Generic undeclared fields remain refused.
@@ -179,8 +173,6 @@ Anchor:
 
 Source: mcp/src/agents_remember/models/task_doc.py
 
-
-
 - The strict response accepts optional warning text. [14]
 
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [8]
@@ -188,6 +180,9 @@ Source: mcp/src/agents_remember/models/task_doc.py
 - The application entry point builds the optional `masterSync` payload for real and dry-run leaf writes. [4]
 
 - The response model declares optional retirement record, state, readiness, preview and archive-result fields for `retire_master`. [6]
+
 - `TaskDocResponse` permits omitted document identity for any structured boundary refusal (`ok=False` with a nonblank `code`) via `_identity_or_removed_refusal`, while successful writes still require identity and undeclared fields remain refused. [7]
+
 - File-local implementation of the strict `TaskDocResponse` identity and refusal-validation contract; caller-owned effects and governing workflow are separate evidence. [11]
+
 - Optional `rowSurvey` and `taskArchive` admit the archive producers' survey and enclosure outcomes. [13]

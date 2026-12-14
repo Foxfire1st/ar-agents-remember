@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans standalone CLI modules, attestation retention/verification, memory_init and runtime_install hook provisioning, and landing_debt sidecar interop, guarded by unit and integration tests, completing the end-to-end pre-PR master full-check family."
+  },
+  "applicability": "Standalone agents_remember.cli.master_full_check and agents_remember.cli.verify_master_push modules, outside-scratch master attestations, and code/memory pre-push hooks on refs/heads/ar/* series master branches.",
+  "conditions": [
+    "Producer and verifier are exposed only as standalone python -m modules with zero new build_parser subcommands (preserving PUBLIC_TOOLS == 44 and INV-SJ6T7P).",
+    "mode='full' executes strictly through Dagger inside an isolated temporary clone with zero host fallback and retains verified certifying manifests under outside_scratch.root/master-full-check/ before temp cleanup.",
+    "Code .githooks/pre-push and provisioned external-memory hooks/pre-push verify paired local branch tips and matching attestations (failing closed with master-full-check-unconfigured when no profile resolves and naming runtime_install when the verifier is absent or outdated) while leaving leaf branches untouched."
+  ],
+  "exclusions": [
+    "Leaf branch pushes (refs/heads/ar/* matching leaf contracts) and custom non-AR external memory pre-push hooks, which remain untouched."
+  ],
+  "id": "INV-DRZP78",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_master_full_check_and_sync_debt_integration.py::test_r3_producer_isolated_clone_memory_cap_retention_and_push_hooks"
+      ],
+      "path": "l92-final-curation"
+    },
+    "handoffEntry": "BUG-R92@v3 R3",
+    "leaf": "261112-BUG-L92",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Standalone runnable modules agents_remember.cli.master_full_check and agents_remember.cli.verify_master_push produce and verify Dagger-only isolated-clone attestations under outside_scratch.root/master-full-check/ with certifying manifest retention before temp cleanup, enforced mechanically by code and memory pre-push hooks that fail closed naming runtime_install when the verifier is unavailable.",
+  "supersedes": [],
+  "title": "Standalone master full-check CLI, manifest retention, and pre-push hooks",
+  "writer": {
+    "at": "2026-12-14T06:26:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L92",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121402-0003-4000-8000-261112000092",
+    "task": "261112-BUG"
+  }
+}
