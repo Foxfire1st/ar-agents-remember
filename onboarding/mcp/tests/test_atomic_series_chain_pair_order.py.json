@@ -1,5 +1,58 @@
 {
   "path": "mcp/tests/test_atomic_series_chain_pair_order.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "81007d624a41bd7ff85fa0f08c890035e89c4cf8",
+        "content": "sha256:3f940d5da3511977b7b08ed5c55bd2cbe570c3a143bb8005f4bf8f0ea4f2ff4b",
+        "locator": {
+          "kind": "symbol",
+          "name": "AtomicSeriesLeafSyncPositionTests.test_a_position_that_descends_from_a_step_does_not_vacate_it"
+        }
+      },
+      "facet": "Proves descending sync positions do not vacate earlier steps and foreign commits or forged merges above B (including forged merges with arbitrary payload followed by a later descendant leaf worktree_sync) refuse under checkpoint=True.",
+      "id": "PRF-7BTYJZ",
+      "invariant": "INV-0GV8PA",
+      "origin": {
+        "handoffEntry": "L97-INV-0GV8PA",
+        "leaf": "261112-BUG-L97"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "81007d624a41bd7ff85fa0f08c890035e89c4cf8",
+        "content": "sha256:13aed1d6d05c13f6c131853fd344764ce6289755b233889ce8b36d5fc2c7cff1",
+        "locator": {
+          "kind": "symbol",
+          "name": "AtomicSeriesLeafSyncPositionTests.test_a_pair_recorded_twice_by_two_nonempty_landings_is_refused"
+        }
+      },
+      "facet": "Proves duplicate nonempty pair rejection, incomparable pair handling, and pending-only empty pair proof remain enforced under an active checkpoint cutoff B.",
+      "id": "PRF-CZA9FF",
+      "invariant": "INV-3BGCAT",
+      "origin": {
+        "handoffEntry": "L97-INV-3BGCAT",
+        "leaf": "261112-BUG-L97"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "81007d624a41bd7ff85fa0f08c890035e89c4cf8",
+        "content": "sha256:bb06a0372b1eef05bf00f81021fef88e46987b9bffec7bb31a97fc86d482dc2d",
+        "locator": {
+          "kind": "symbol",
+          "name": "AtomicSeriesLeafSyncPositionTests.test_a_leaf_level_sync_position_is_admitted_and_a_silent_one_is_refused"
+        }
+      },
+      "facet": "Proves paired upstream-verified cutoff B, off-upstream fallback, proven-absent vs broken/local-remote='.'/padded/missing tracking config discrimination, Git error surfacing, and straddling/asymmetric boundary proofs.",
+      "id": "PRF-WNWGRA",
+      "invariant": "INV-0GV8PA",
+      "origin": {
+        "handoffEntry": "L97-INV-0GV8PA",
+        "leaf": "261112-BUG-L97"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "14": {
@@ -7,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4916f04b8b3de1b829daa61ae1fdaebcd4d9266b",
+            "blob": "81007d624a41bd7ff85fa0f08c890035e89c4cf8",
             "content": "sha256:cc61008f5855a7d8490d9ed8fe245842ec06d5b0cb5e09267ae0b5995a0c0cff",
             "locator": {
               "kind": "symbol",
@@ -23,7 +76,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4916f04b8b3de1b829daa61ae1fdaebcd4d9266b",
+            "blob": "81007d624a41bd7ff85fa0f08c890035e89c4cf8",
             "content": "sha256:dd0e53609352d59d13ed98110d4757a650181e7ceb59c9a7d4a25fe3f8e244ed",
             "locator": {
               "kind": "symbol",
@@ -39,7 +92,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4916f04b8b3de1b829daa61ae1fdaebcd4d9266b",
+            "blob": "81007d624a41bd7ff85fa0f08c890035e89c4cf8",
             "content": "sha256:36e06fb30bd621d854fa58cb53ed10f09dd0f2b0d69648870b2c18a79760ddab",
             "locator": {
               "kind": "symbol",
@@ -55,7 +108,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4916f04b8b3de1b829daa61ae1fdaebcd4d9266b",
+            "blob": "81007d624a41bd7ff85fa0f08c890035e89c4cf8",
             "content": "sha256:e0a272752735430eefe7719a9389533b370228166de8c8049366c60aa6f02cb4",
             "locator": {
               "kind": "symbol",
@@ -67,14 +120,27 @@
       ]
     },
     "18": {
-      "note": "Leaf-level sync positions admitted, silent ones refused\n\nAnchor: `AtomicSeriesLeafSyncPositionTests`",
+      "note": "Leaf-level sync positions and checkpoint verified-official-base cutoff `subTest` matrices (reopened historical cutoff vs off-upstream `B`, tracking-config/remote-ref discrimination, straddling/asymmetric boundaries, prefix order, and forged merges above `B` with descendant sync).",
       "targets": [
         {
           "anchor": {
-            "blob": "4916f04b8b3de1b829daa61ae1fdaebcd4d9266b",
-            "content": "sha256:0b338c822941b12225cd603622e90638d7dd9692c21eb8e32d41352b71e7b5f1",
+            "blob": "81007d624a41bd7ff85fa0f08c890035e89c4cf8",
+            "content": "sha256:530a1542be28390dd58461a7ea7721d1b45b7e2bda963a11589cab4ab357cf22",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "AtomicSeriesLeafSyncPositionTests"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "81007d624a41bd7ff85fa0f08c890035e89c4cf8",
+            "content": "sha256:39deefa6c1394b933ddc3582ddd380e93e497ea5a564c1fb27c671306efa0bde",
+            "locator": {
+              "end": 1176,
+              "kind": "line_range",
+              "start": 270
             }
           },
           "kind": "test"

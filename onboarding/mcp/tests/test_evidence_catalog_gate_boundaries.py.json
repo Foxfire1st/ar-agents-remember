@@ -75,7 +75,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4d5c1192684ad4f906e6daf2f79a1784fe6ea602",
+            "blob": "ba23abda3c1880cb3a9c7c564c3f8806a68e5fa1",
             "content": "sha256:1d0174394ac949359d686292321739390d691490cf94038d9e8f95e831d8624a",
             "locator": {
               "end": 185,
@@ -93,7 +93,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4d5c1192684ad4f906e6daf2f79a1784fe6ea602",
+            "blob": "ba23abda3c1880cb3a9c7c564c3f8806a68e5fa1",
             "content": "sha256:1d0174394ac949359d686292321739390d691490cf94038d9e8f95e831d8624a",
             "locator": {
               "end": 185,
@@ -111,7 +111,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "406ab10d757a1848defb1f2e48e05a598798320d",
+            "blob": "8c78a4d3a8a38970a931eb8b7d9148b3a47769f2",
             "content": "sha256:1d0174394ac949359d686292321739390d691490cf94038d9e8f95e831d8624a",
             "locator": {
               "end": 21,

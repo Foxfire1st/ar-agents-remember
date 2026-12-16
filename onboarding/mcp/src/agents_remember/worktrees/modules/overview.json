@@ -173,7 +173,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
+            "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
             "content": "sha256:61e51e2c462e1a26634aa3080b3b77f685a6a326c6e2981a48bce554a8788c3d",
             "locator": {
               "kind": "symbol",
@@ -185,7 +185,7 @@
         },
         {
           "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
             "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
             "locator": {
               "kind": "symbol",
@@ -198,8 +198,20 @@
       ]
     },
     "106": {
-      "note": "`finalize._readiness` routes PR-landed standalone masters through `standalone_master_status` and `pr_landed_standalone_blockers`, and `record_landing_result` refuses abandoned contracts with `contract-abandoned` before the `already-recorded` short-circuit.",
+      "note": "`finalize._readiness` routes PR-landed standalone masters through `standalone_master_status` and `pr_landed_standalone_blockers`, and `record_landing_result` refuses abandoned contracts with `contract-abandoned` before the `already-recorded` short-circuit.\n\nAnchor: `_readiness`",
       "targets": [
+        {
+          "anchor": {
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "content": "sha256:08e76557fb4ca3feab53bfdd51a8e60b349caa2db39ac500f6c97f636a96af27",
+            "locator": {
+              "kind": "symbol",
+              "name": "_early_record_state"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "kind": "code"
+        },
         {
           "anchor": {
             "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
@@ -208,17 +220,6 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
-            "content": "sha256:4613d696902845cb75e0562a24c6a10062e30d74b846d3813199f3c30bca2ec6",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
           },
           "kind": "code"
         }
@@ -470,7 +471,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
             "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
             "locator": {
               "kind": "symbol",
@@ -1301,10 +1302,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
-            "content": "sha256:f42bf7ef77754e40b6c80c938fa5d6a95041447fc4ffa51bdb598ebe43a50233",
+            "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
+            "content": "sha256:24d7192cf2a23f2fb4db1d2286bcde370e7e67fe20194f37934b87ad17ddb87e",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_leaf_landing_lock"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/integration_gate.py"
           },
@@ -1317,7 +1319,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
             "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
             "locator": {
               "kind": "symbol",
@@ -1723,7 +1725,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
             "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
             "locator": {
               "kind": "symbol",
@@ -1735,7 +1737,7 @@
         },
         {
           "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
             "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
             "locator": {
               "kind": "symbol",

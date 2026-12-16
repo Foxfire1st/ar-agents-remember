@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164",
-    "commit": "798da9a9cc7e123825cb7a63fd92db26bac5980a",
+    "codeTree": "ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e",
+    "commit": "d4b5f3ec6c2e7a17f10ae5e457e95ff72d48185f",
     "role": "curator",
-    "statement": "Confirmed docs/design/python-evidence-system.md remains accurate at final Code R3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164: only five derived consumer registrations for test_master_landing_r93_repairs_integration.py were added in mcp/tests/evidence-lifecycle.toml without altering evidence-system semantics.",
-    "task": "261112-BUG-L96",
+    "statement": "Verified docs/design/python-evidence-system.md remains accurate on Freeze 2 tree ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e: registering test_checkpoint_base_cutoff_integration.py in test-evidence-lanes.toml and on four existing support consumer lists in evidence-lifecycle.toml preserves all evidence-system contracts and 133 governed artifacts.",
+    "task": "261112-BUG-L97",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 55,
+  "revision": 56,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "4d5c1192684ad4f906e6daf2f79a1784fe6ea602",
+      "blob": "ba23abda3c1880cb3a9c7c564c3f8806a68e5fa1",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "406ab10d757a1848defb1f2e48e05a598798320d",
+      "blob": "8c78a4d3a8a38970a931eb8b7d9148b3a47769f2",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-16T20:15:45+01:00",
+    "at": "2026-12-16T21:57:53+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L96",
+    "leaf": "261112-BUG-L97",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121618-0002-4000-8000-261112000096",
+    "seat": "26121620-0002-4000-8000-261112000097",
     "task": "261112-BUG"
   }
 }

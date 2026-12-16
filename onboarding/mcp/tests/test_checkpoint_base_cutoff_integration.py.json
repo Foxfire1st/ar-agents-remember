@@ -1,0 +1,64 @@
+{
+  "path": "mcp/tests/test_checkpoint_base_cutoff_integration.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "d4c17c4a5b6fd2d74b4cac6e4eeefe375cc2bf30",
+        "content": "sha256:2942ff3c8528114461613878d13932fca4b4e6bfa16716720eb2364e5fd65de8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r97_checkpoint_producer_preview_push_gate_and_record_landing"
+        }
+      },
+      "facet": "Proves explicit checkpoint=True passes producer, read-only preview, push gate, integration gate, and record landing atop pre-synced historical leaves under B while checkpoint=False final and recorded-final routes still refuse.",
+      "id": "PRF-7535W1",
+      "invariant": "INV-3BGCAT",
+      "origin": {
+        "handoffEntry": "L97-INV-3BGCAT",
+        "leaf": "261112-BUG-L97"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "End-to-end checkpoint producer, read-only preview, push gate, integration gate, and record landing assertions contrast explicit `checkpoint=True` cutoff admission against unchanged `checkpoint=False` final refusal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d4c17c4a5b6fd2d74b4cac6e4eeefe375cc2bf30",
+            "content": "sha256:2942ff3c8528114461613878d13932fca4b4e6bfa16716720eb2364e5fd65de8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r97_checkpoint_producer_preview_push_gate_and_record_landing"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "d4c17c4a5b6fd2d74b4cac6e4eeefe375cc2bf30",
+            "content": "sha256:ef74b45bb9ef2ceec100d8531c597849c1b72fa9c20df3038f305edfd36a0143",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assert_producer_preview_push_and_final"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "d4c17c4a5b6fd2d74b4cac6e4eeefe375cc2bf30",
+            "content": "sha256:d433f045abb9cee6e50a73661c422263168c255a07582e46e41e2b8b0419c9a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assert_gate_and_record_landing"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

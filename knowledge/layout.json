@@ -2135,6 +2135,9 @@
       "knowledge/dependents/DPD-6ZHCCN-docs-design-python-test-evidence-md.json",
       "knowledge/dependents/DPD-FR0VZP-docs-reference-repository-certification-profile-md.json"
     ],
+    "file:mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py": [
+      "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json"
+    ],
     "file:mcp/src/agents_remember/worktrees/modules/record_landing.py": [
       "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json",
       "knowledge/dependents/DPD-CZBR1Q-readme-md.json",
@@ -2201,7 +2204,8 @@
       "knowledge/dependents/DPD-W34WCW-docs-reference-execution-topology-md.json"
     ],
     "file:mcp/src/agents_remember/worktrees/series_closeout.py": [
-      "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json"
+      "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json",
+      "knowledge/dependents/DPD-XAARS1-docs-workflows-md.json"
     ],
     "file:mcp/src/agents_remember/worktrees/series_merge_admission.py": [
       "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json"
@@ -2519,6 +2523,13 @@
     "record:INV-033XSD": [
       "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
       "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
+    ],
+    "record:INV-0GV8PA": [
+      "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json"
+    ],
+    "record:INV-3BGCAT": [
+      "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json",
+      "knowledge/dependents/DPD-XAARS1-docs-workflows-md.json"
     ],
     "record:INV-QR6DSA": [
       "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",

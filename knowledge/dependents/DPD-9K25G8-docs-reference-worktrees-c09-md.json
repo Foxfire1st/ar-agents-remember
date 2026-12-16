@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164",
-    "commit": "798da9a9cc7e123825cb7a63fd92db26bac5980a",
+    "codeTree": "ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e",
+    "commit": "d4b5f3ec6c2e7a17f10ae5e457e95ff72d48185f",
     "role": "curator",
-    "statement": "Verified docs/reference/worktrees-c09.md lines 313 and 367 accurately document .ar-sidecars/post-landing-debt.json and <contract_dir>/.ar-sidecars/sync-stale-entries.json at final Code R3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164.",
-    "task": "261112-BUG-L96",
+    "statement": "Verified docs/reference/worktrees-c09.md lines 359-373 accurately document the explicit checkpoint verified-official-base cutoff B, tracking-config fallback rules, joint ordered prefix and per-side incoming proof, and unchanged checkpoint=False final and recorded-final chain proof on Freeze 2 tree ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e.",
+    "task": "261112-BUG-L97",
     "uncommitted": true
   },
   "document": "docs/reference/worktrees-c09.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 27,
+  "revision": 28,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -116,7 +116,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
         "locator": {
           "kind": "symbol",
@@ -151,13 +151,13 @@
       "kind": "anchor"
     },
     {
-      "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+      "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
     },
     {
       "anchor": {
-        "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+        "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
         "content": "sha256:c36da453316d436b3ebbb3488e291a057c854abb7981bfee29526ea82006b71b",
         "locator": {
           "kind": "symbol",
@@ -304,7 +304,7 @@
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/unrecorded.py"
     },
     {
-      "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
+      "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/integration_gate.py"
     },
@@ -322,17 +322,55 @@
       "blob": "b9dca07944aa5361ad29ba4ec836e695696449f1",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/services.py"
+    },
+    {
+      "anchor": {
+        "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+        "content": "sha256:529a12770ab3e8f1cace9868dd73aab0f568c9e9883c0459e4e9b31d78e124f0",
+        "locator": {
+          "kind": "symbol",
+          "name": "landed_chain_refusal"
+        },
+        "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+      },
+      "heading": "Pre-PR master gate and sync debt propagation",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+        "content": "sha256:ae2a8d1913eccf76245566e146a9c0ed2d53f09daf9760427dc48b98a0c9f749",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_master_mik_r09"
+        },
+        "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py"
+      },
+      "heading": "Pre-PR master gate and sync debt propagation",
+      "kind": "anchor"
+    },
+    {
+      "heading": "Pre-PR master gate and sync debt propagation",
+      "id": "INV-3BGCAT",
+      "kind": "record",
+      "revision": 4
+    },
+    {
+      "heading": "Pre-PR master gate and sync debt propagation",
+      "id": "INV-0GV8PA",
+      "kind": "record",
+      "revision": 2
     }
   ],
   "writer": {
-    "at": "2026-12-16T20:15:45+01:00",
+    "at": "2026-12-16T21:57:53+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L96",
+    "leaf": "261112-BUG-L97",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121618-0002-4000-8000-261112000096",
+    "seat": "26121620-0002-4000-8000-261112000097",
     "task": "261112-BUG"
   }
 }

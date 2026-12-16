@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
         "content": "sha256:c45d08541822829df3854e488e60e9655f5080211e4ce86a0100bec539341221",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
         "content": "sha256:8d235b17c2a547da047b40605439e923547a7316e2e2252bd68bc27a0bad731a",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+        "content": "sha256:7eaa1866848c6833a4a39f5e2f9358fb7f115380e654fa195a8a20d9ae6c245e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_resolve_official_cutoff_ref"
+        }
+      },
+      "id": "RLZ-6737V1",
+      "invariant": "INV-0GV8PA",
+      "origin": {
+        "handoffEntry": "L97-INV-0GV8PA",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Normalizes source_branch and probes branch.<source>.remote and branch.<source>.merge directly via git config --get to separate proven absence from broken config, local-repo self-tracking (remote='.'), missing tracking refs, and Git read errors with zero git fetch.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
         "content": "sha256:820d1a4a117feeb9aeb35042e6d03589d26e9d2390e6abe5c3d64dbe44b5053c",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
         "content": "sha256:893a15caf74c8e14259ae76259c76d9611fad0259eb2b745aaf3cde121186150",
         "locator": {
           "kind": "symbol",
@@ -75,8 +93,44 @@
     },
     {
       "anchor": {
-        "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
-        "content": "sha256:2a716e31a2ea3f762db1ac27bb48fa17db1e7aa6b99e449836fdc3d0e3dacadf",
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+        "content": "sha256:466d2e5b0dce539731fd60d8075a42ee3c60960166743195679f07f79a4b778d",
+        "locator": {
+          "kind": "symbol",
+          "name": "_partition_cutoff_prefix"
+        }
+      },
+      "id": "RLZ-FY23ZP",
+      "invariant": "INV-0GV8PA",
+      "origin": {
+        "handoffEntry": "L97-INV-0GV8PA",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Validates that leaves covered wholly at or below paired cutoff B on both sides form a contiguous prefix of the totally ordered landing chain, returning None to retain full proof if prefix order is uncertain.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+        "content": "sha256:a70b2f182e22370f7ff95a0025c478a85f91ac4f21c0190c8d8e841dd5fed908",
+        "locator": {
+          "kind": "symbol",
+          "name": "_MergeAdmission"
+        }
+      },
+      "id": "RLZ-H3DG95",
+      "invariant": "INV-0GV8PA",
+      "origin": {
+        "handoffEntry": "L97-INV-0GV8PA",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Carries cutoff_base alongside sync heads, leaf ranges, authority ranges, official positions, legacy flag, and landing workflow so legacy sync filtering enforces the cutoff boundary.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+        "content": "sha256:a5614505333f4c6babc45e11ea4a88c7fa4282dc0fbee13ed96eb7baba02859c",
         "locator": {
           "kind": "symbol",
           "name": "_require_admitted_merges"
@@ -93,7 +147,97 @@
     },
     {
       "anchor": {
-        "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+        "content": "sha256:44fd2df84c2b00a670643616c3bb5a5d624b40530dd328e29aaa092e27b9811c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_verified_checkpoint_base_cutoff"
+        }
+      },
+      "id": "RLZ-KGP11X",
+      "invariant": "INV-0GV8PA",
+      "origin": {
+        "handoffEntry": "L97-INV-0GV8PA",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Evaluates readability, tip ancestry, and official-line ancestry on both code and external memory unconditionally so paired cutoff B is trusted only when both legs verify and any Git read failure surfaces directly.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+        "content": "sha256:bf943248e1df4c72a470b38e27bd298c077a038c67740009ab18f1b1233efdd4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_merge_is_admitted"
+        }
+      },
+      "id": "RLZ-M8HMJH",
+      "invariant": "INV-0GV8PA",
+      "origin": {
+        "handoffEntry": "L97-INV-0GV8PA",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Requires leaf-range merge admission to satisfy merge != base and restricts position ancestry checks to step_positions inside the current step rather than chain-wide admission.positions.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+        "content": "sha256:585f8fec6332b625a873a04850e3998c7afab242b598ec6612649d736b6b11b6",
+        "locator": {
+          "kind": "symbol",
+          "name": "_resolve_remote_tracking_ref"
+        }
+      },
+      "id": "RLZ-NCFM75",
+      "invariant": "INV-0GV8PA",
+      "origin": {
+        "handoffEntry": "L97-INV-0GV8PA",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Verifies branch@{upstream} resolves symbolically under refs/remotes/ before reading its commit OID so local branch tracking never qualifies as a remote upstream ref.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+        "content": "sha256:9a0b1a9fa8612189de89d09d70b847b029794f24970580f843f523bc999b4252",
+        "locator": {
+          "kind": "symbol",
+          "name": "_merge_admission"
+        }
+      },
+      "id": "RLZ-RZQPHV",
+      "invariant": "INV-0GV8PA",
+      "origin": {
+        "handoffEntry": "L97-INV-0GV8PA",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Threads optional cutoff_base from cutoff spine walks into _MergeAdmission while retaining full series and leaf sync evidence.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+        "content": "sha256:1dc260de151e9f16366ce74555fb11f7a4b04b4750319a19769f1e5d816e83d8",
+        "locator": {
+          "kind": "symbol",
+          "name": "_filter_legacy_merges"
+        }
+      },
+      "id": "RLZ-XTCCAF",
+      "invariant": "INV-0GV8PA",
+      "origin": {
+        "handoffEntry": "L97-INV-0GV8PA",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Prevents legacy pre-cutoff sync-log entries without recorded produced heads from excusing forged merges above cutoff_base via later descendant landings or positions.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
         "content": "sha256:e2ae2889c0197430d3e553b425e27d87601682bd772af055d021a6e9cdf0c7a3",
         "locator": {
           "kind": "symbol",
@@ -112,12 +256,12 @@
   ],
   "references": {
     "1": {
-      "note": "Merge admission collects heads, leaf ranges, authority ranges, positions and the workflow.",
+      "note": "Merge admission collects heads, leaf ranges, authority ranges, positions, workflow and optional checkpoint `cutoff_base`.",
       "targets": [
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
-            "content": "sha256:436d9e228418b317e88d4eae1e50dff4a0a5b1e59bba63538c0b13f4ef7222c8",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+            "content": "sha256:9a0b1a9fa8612189de89d09d70b847b029794f24970580f843f523bc999b4252",
             "locator": {
               "kind": "symbol",
               "name": "_merge_admission"
@@ -132,7 +276,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:c45d08541822829df3854e488e60e9655f5080211e4ce86a0100bec539341221",
             "locator": {
               "kind": "symbol",
@@ -148,7 +292,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:c594bbfaf8e1bf47119844ca9d5e4b68fa8eeb98e2196aa4a271db97ef28e4db",
             "locator": {
               "kind": "symbol",
@@ -164,7 +308,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:8d235b17c2a547da047b40605439e923547a7316e2e2252bd68bc27a0bad731a",
             "locator": {
               "kind": "symbol",
@@ -180,7 +324,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:e2ae2889c0197430d3e553b425e27d87601682bd772af055d021a6e9cdf0c7a3",
             "locator": {
               "kind": "symbol",
@@ -192,15 +336,37 @@
       ]
     },
     "6": {
-      "note": "Every merge in the step needs an admission; foreign merges are named.",
+      "note": "Every merge in the step needs an admission through sync heads, publication shape, strict leaf range (`merge != base`), or step-scoped positions (`step_positions`), with legacy sync entries never excusing merges above `cutoff_base`; foreign merges are named.",
       "targets": [
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
-            "content": "sha256:2a716e31a2ea3f762db1ac27bb48fa17db1e7aa6b99e449836fdc3d0e3dacadf",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+            "content": "sha256:a5614505333f4c6babc45e11ea4a88c7fa4282dc0fbee13ed96eb7baba02859c",
             "locator": {
               "kind": "symbol",
               "name": "_require_admitted_merges"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+            "content": "sha256:1dc260de151e9f16366ce74555fb11f7a4b04b4750319a19769f1e5d816e83d8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_filter_legacy_merges"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+            "content": "sha256:bf943248e1df4c72a470b38e27bd298c077a038c67740009ab18f1b1233efdd4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_merge_is_admitted"
             }
           },
           "kind": "code"
@@ -212,7 +378,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:4f63e633d75e176adcb78d8b1dd40cbac935e991382fa7dae5ba995b46a3f594",
             "locator": {
               "kind": "symbol",
@@ -228,11 +394,60 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:893a15caf74c8e14259ae76259c76d9611fad0259eb2b745aaf3cde121186150",
             "locator": {
               "kind": "symbol",
               "name": "_sync_entry_pairs"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "Paired upstream-verified checkpoint cutoff `B` probes `branch.<source>.remote`/`.merge` with zero `git fetch`, rejects `remote=\".\"` and non-`refs/remotes/` upstreams, and validates contiguous joint ordered prefix partitioning.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+            "content": "sha256:44fd2df84c2b00a670643616c3bb5a5d624b40530dd328e29aaa092e27b9811c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verified_checkpoint_base_cutoff"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+            "content": "sha256:7eaa1866848c6833a4a39f5e2f9358fb7f115380e654fa195a8a20d9ae6c245e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_official_cutoff_ref"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+            "content": "sha256:585f8fec6332b625a873a04850e3998c7afab242b598ec6612649d736b6b11b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_remote_tracking_ref"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+            "content": "sha256:466d2e5b0dce539731fd60d8075a42ee3c60960166743195679f07f79a4b778d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_partition_cutoff_prefix"
             }
           },
           "kind": "code"

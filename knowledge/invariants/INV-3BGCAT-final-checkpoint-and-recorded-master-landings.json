@@ -10,10 +10,11 @@
   "conditions": [
     "Final requires all canonical non-abandoned leaves; checkpoint/recorded routes select already landed leaves.",
     "Recorded landing uses the supplied endpoints and the recorded series code base.",
-    "For final non-leaf recording (checkpoint=False) only, a complete debt-only verdict (STALE_AT_LANDING and/or verifiable DEPENDENTS_STALE) may be staged as named post-landing debt after validator, dual code and external-memory target reachability, and independent landed-chain proof pass; mixed findings, unverifiable debt, validator errors, and chain failures still refuse. This exception does not apply to pre-merge worktree_integrate or converted-leaf pair judgment."
+    "For final non-leaf recording (checkpoint=False) only, a complete debt-only verdict (STALE_AT_LANDING and/or verifiable DEPENDENTS_STALE) may be staged as named post-landing debt after validator, dual code and external-memory target reachability, and independent landed-chain proof pass; mixed findings, unverifiable debt, validator errors, and chain failures still refuse. This exception does not apply to pre-merge worktree_integrate or converted-leaf pair judgment.",
+    "landed_chain_refusal accepts explicit checkpoint: bool = False threaded from master_full_check (pair.release_intent == 'checkpoint'), integration_gate (operation == 'worktree_checkpoint_landing'), and record_landing (checkpoint=checkpoint) without proxying require_all=False; only checkpoint=True may apply paired upstream-verified cutoff B, proving the incoming interval above B separately on each side (B -> tip when pending is empty, explicit step 0 B -> pending[0].base when B <= pending[0].base, or straddling boundary from historical[-1] / chain origin otherwise) while checkpoint=False final and recorded-final proofs stay unchanged."
   ],
   "exclusions": [
-    "Legacy sync records without produced heads retain their explicit admission.",
+    "Legacy sync records without produced heads retain their explicit compatibility admission when no checkpoint cutoff is active; when an active checkpoint cutoff B applies, that admission is bounded at or below B and never excuses merges above B.",
     "Abandoned rows retain their separately governed policy."
   ],
   "id": "INV-3BGCAT",
@@ -28,20 +29,20 @@
     "leaf": "260928-MIK-L52",
     "task": "260928-MIK"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "Final, checkpoint and recorded master landings run validator, staleness, the landing chain proof over landed leaves, and rule 5; merges must be sync heads, leaf history, or parent line; foreign commits are named.",
+  "statement": "Final, checkpoint and recorded master landings run validator, staleness, the landing chain proof over landed leaves, and rule 5; explicit checkpoint=True routes may apply a paired upstream-verified contract base cutoff B while proving every commit and merge above B per side, checkpoint=False final and recorded-final routes keep the full historical proof unchanged, merges must be sync heads, leaf history, or step-scoped parent line, and foreign commits are named.",
   "supersedes": [],
   "title": "Master landings run validator, staleness, chain proof, and rule 5",
   "writer": {
-    "at": "2026-12-14T02:20:19+01:00",
+    "at": "2026-12-16T22:18:13+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L93",
+    "leaf": "261112-BUG-L97",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121322-0004-4000-8000-261112000093",
+    "seat": "26121620-0002-4000-8000-261112000097",
     "task": "261112-BUG"
   }
 }

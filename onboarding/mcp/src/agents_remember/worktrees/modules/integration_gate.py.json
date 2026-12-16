@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
-        "content": "sha256:c8d5b5aecaf73fc566804b7b0aba4443b1d463e942cda2cadb3195422091479e",
+        "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
+        "content": "sha256:9ce5250a46783aa34da2970f53e3e1ad1178c354acb6c01bb1d78ea9fd3f520c",
         "locator": {
           "kind": "symbol",
           "name": "integration_gate_check"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
+        "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
         "content": "sha256:61e51e2c462e1a26634aa3080b3b77f685a6a326c6e2981a48bce554a8788c3d",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
+        "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
         "content": "sha256:24d7192cf2a23f2fb4db1d2286bcde370e7e67fe20194f37934b87ad17ddb87e",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
+        "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
+        "content": "sha256:cc0ccdee89594cee76fa423294831f458bcabd61ebbf676f600f3f6351fd84c3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_series_chain_refusal"
+        }
+      },
+      "id": "RLZ-740WVN",
+      "invariant": "INV-3BGCAT",
+      "origin": {
+        "handoffEntry": "L97-INV-3BGCAT",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Threads explicit checkpoint=(operation == 'worktree_checkpoint_landing') from integration_gate_check into landed_chain_refusal so worktree_integrate final landings remain checkpoint=False.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
         "content": "sha256:61e51e2c462e1a26634aa3080b3b77f685a6a326c6e2981a48bce554a8788c3d",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
+        "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
         "content": "sha256:24d7192cf2a23f2fb4db1d2286bcde370e7e67fe20194f37934b87ad17ddb87e",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
+        "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
         "content": "sha256:61e51e2c462e1a26634aa3080b3b77f685a6a326c6e2981a48bce554a8788c3d",
         "locator": {
           "kind": "symbol",
@@ -116,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
+            "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
             "content": "sha256:61e51e2c462e1a26634aa3080b3b77f685a6a326c6e2981a48bce554a8788c3d",
             "locator": {
               "kind": "symbol",
@@ -132,11 +150,38 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ec4aec53e90ed9ee30dff7613533f96f3ce1b71",
+            "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
             "content": "sha256:c506cf487d705b7c737c62e4efae3ee3f6b7ace3b5011aa31df484fb80afe5b7",
             "locator": {
               "kind": "symbol",
               "name": "_closeout_pair_refusal"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`integration_gate_check` threads explicit `checkpoint=(operation == \"worktree_checkpoint_landing\")` through `_series_chain_refusal` into `landed_chain_refusal`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
+            "content": "sha256:9ce5250a46783aa34da2970f53e3e1ad1178c354acb6c01bb1d78ea9fd3f520c",
+            "locator": {
+              "kind": "symbol",
+              "name": "integration_gate_check"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "baa7bd232cf72c5190b9e4bf121dac3e65d4e633",
+            "content": "sha256:cc0ccdee89594cee76fa423294831f458bcabd61ebbf676f600f3f6351fd84c3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_series_chain_refusal"
             }
           },
           "kind": "code"

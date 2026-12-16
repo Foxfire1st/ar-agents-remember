@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+        "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
         "content": "sha256:a60cee1c7a2be4543145cdaca444644b595c592cecf7207cafed47172ca25aa9",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+        "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
         "content": "sha256:05942a455f87f4050112be5d1a277b2f0ba8fa1e869fdff815678bc1e7ab8a61",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+        "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
         "content": "sha256:69aabd488b8998fd3eae39ebb0700717e60197ffe0cf832f162e9cf40441dc64",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+        "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
         "content": "sha256:e4d69c6be0a519b378f96670abfcc225e32a917a5567ca8914e21a9e7ce66681",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,25 @@
     },
     {
       "anchor": {
-        "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+        "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+        "content": "sha256:ae2a8d1913eccf76245566e146a9c0ed2d53f09daf9760427dc48b98a0c9f749",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_master_mik_r09"
+        }
+      },
+      "id": "RLZ-MRDD3P",
+      "invariant": "INV-3BGCAT",
+      "origin": {
+        "handoffEntry": "L97-INV-3BGCAT",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Threads checkpoint=(pair.release_intent == 'checkpoint') into landed_chain_refusal so only explicit checkpoint intents opt into cutoff verification while final and unknown intents remain checkpoint=False.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
         "content": "sha256:759d2987ac5a8131d98032b74d8bbf8e3aeb23baa985858a06f5634eb8a43f03",
         "locator": {
           "kind": "symbol",
@@ -98,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
             "content": "sha256:05942a455f87f4050112be5d1a277b2f0ba8fa1e869fdff815678bc1e7ab8a61",
             "locator": {
               "kind": "symbol",
@@ -114,7 +132,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
             "content": "sha256:a60cee1c7a2be4543145cdaca444644b595c592cecf7207cafed47172ca25aa9",
             "locator": {
               "kind": "symbol",
@@ -130,7 +148,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
             "content": "sha256:69aabd488b8998fd3eae39ebb0700717e60197ffe0cf832f162e9cf40441dc64",
             "locator": {
               "kind": "symbol",
@@ -146,7 +164,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
             "content": "sha256:759d2987ac5a8131d98032b74d8bbf8e3aeb23baa985858a06f5634eb8a43f03",
             "locator": {
               "kind": "symbol",
@@ -162,11 +180,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
             "content": "sha256:e4d69c6be0a519b378f96670abfcc225e32a917a5567ca8914e21a9e7ce66681",
             "locator": {
               "kind": "symbol",
               "name": "verify_master_push_target"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "`_run_master_mik_r09` threads explicit `checkpoint=(pair.release_intent == \"checkpoint\")` into `landed_chain_refusal` alongside `require_all=master_end`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+            "content": "sha256:ae2a8d1913eccf76245566e146a9c0ed2d53f09daf9760427dc48b98a0c9f749",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_master_mik_r09"
             }
           },
           "kind": "code"

@@ -344,12 +344,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:3ff9bea0e28f74c006cebecdeb7b3209b9ca2c462d8b8109f8d33b995f304eba",
             "locator": {
-              "end": 243,
+              "end": 248,
               "kind": "line_range",
-              "start": 212
+              "start": 217
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -357,12 +357,12 @@
         },
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:d20baf102c103562275f1f962c9d56908d2ac73c7dd825b2278c0def63765742",
             "locator": {
-              "end": 139,
+              "end": 144,
               "kind": "line_range",
-              "start": 122
+              "start": 127
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -370,12 +370,12 @@
         },
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:07229aa77c8ab114fdaec02b9727db24f57bbf6a46a10e29499164424e162043",
             "locator": {
-              "end": 260,
+              "end": 265,
               "kind": "line_range",
-              "start": 246
+              "start": 251
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -383,7 +383,7 @@
         },
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:3ff9bea0e28f74c006cebecdeb7b3209b9ca2c462d8b8109f8d33b995f304eba",
             "locator": {
               "kind": "symbol",
@@ -395,12 +395,12 @@
         },
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:7035edc8e6d7e094ede23abea8d651f3bd60e3a32126466b70f33aaf0f081dd8",
             "locator": {
-              "end": 124,
+              "end": 129,
               "kind": "line_range",
-              "start": 107
+              "start": 112
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },

@@ -22,15 +22,15 @@ Successful PR recording adds emptyLanding=true for a pair equal to recorded base
 
 The PR landing path forwards only the supplied landed code and memory-content commits into the shared `LandedIntegration` writer. It requests no ledger commit and cannot turn cache refresh into evidence that a remote landing occurred.
 
-`record_landing_result(args)`, which also asks the mandatory gate on converted memory (section below), cit:([`record_landing_result`], mcp/src/agents_remember/worktrees/modules/record_landing.py:949-985)
+`record_landing_result(args)`, which also asks the mandatory gate on converted memory (section below), cit:([`record_landing_result`], mcp/src/agents_remember/worktrees/modules/record_landing.py:952-988)
 refuses unless the call is approved or a dry run
-cit:(["recording a landing requires explicit developer approval"], mcp/src/agents_remember/worktrees/modules/record_landing.py:951-951),
-loads the contract, refuses disabled contracts first (`is_disabled_contract`), and then calls `abandoned_contract_reason(contract)` (lines 796-805) **before** the `already-recorded` short-circuit: when `contract.cleanup == "abandoned"` or the contract's own task document reads `"abandoned"`, it returns `state_refusal_result(..., state="refused", code=CONTRACT_ABANDONED_CODE, error=abandoned_reason)` (`"contract-abandoned"`) in both dry run and apply without overwriting `cleanup: abandoned`, while leaving missing or unreadable task documents to the existing checks. For non-abandoned contracts, it short-circuits to `already-recorded` when the cell already records a
+cit:(["recording a landing requires explicit developer approval"], mcp/src/agents_remember/worktrees/modules/record_landing.py:954-954),
+loads the contract, refuses disabled contracts first (`is_disabled_contract`), and then calls `abandoned_contract_reason(contract)` (lines 799-806) **before** the `already-recorded` short-circuit: when `contract.cleanup == "abandoned"` or the contract's own task document reads `"abandoned"`, it returns `state_refusal_result(..., state="refused", code=CONTRACT_ABANDONED_CODE, error=abandoned_reason)` (`"contract-abandoned"`) in both dry run and apply without overwriting `cleanup: abandoned`, while leaving missing or unreadable task documents to the existing checks. For non-abandoned contracts, it short-circuits to `already-recorded` when the cell already records a
 landed integration — `completed` or open `checkpointed`
-cit:(["already-recorded"], mcp/src/agents_remember/worktrees/modules/record_landing.py:752-752) —
+cit:(["already-recorded"], mcp/src/agents_remember/worktrees/modules/record_landing.py:755-755) —
 so a repeat is idempotent rather than a second write.
 
-It then requires the landed commit cit:(["requires landed_code_commit"], mcp/src/agents_remember/worktrees/modules/record_landing.py:589-589)
+It then requires the landed commit cit:(["requires landed_code_commit"], mcp/src/agents_remember/worktrees/modules/record_landing.py:592-592)
 and resolves the branches that commit may legitimately have landed on. Both shapes occur: a master
 integrates into its recorded source branch (the super branch), while a task whose branch was merged
 straight to the protected default bypasses super entirely — which is what happened to
@@ -40,7 +40,7 @@ targets that are actually present.
 
 The anti-fabrication check verifies reachability against target branches on **both** code (`_landing_targets`) and external-memory (`_memory_landing_targets`, via `_reachability_refusal`): a commit pair that landed on only one side or nowhere cannot set the cell. A `dry_run` reports `would-record` and writes nothing. The real path records `strategy=PR_STRATEGY` through `_publish_recorded_landing` and `record_landed_integration`. With `checkpoint=True` (valid only on a series contract; leaves refuse with `contract-not-a-series`), the route acknowledges a standing master's partial landing by staging `.ar-sidecars/partial-landings.json` via `record_partial_landing` **before** calling `record_landed_integration(..., checkpoint=True)`, returning `state="checkpointed"` without closing the ongoing master or staging final debt. With `checkpoint=False`, a final completed master stages fsynced `.ar-sidecars/post-landing-debt.json` (when debt is present) or clears any stale sidecar (`clear_post_landing_debt`, legacy-first, when clean) **before** calling `record_landed_integration(..., checkpoint=False)`.
 
-The result payload is built by `_identity_payload` cit:([`_identity_payload`], mcp/src/agents_remember/worktrees/modules/record_landing.py:522-528)
+The result payload is built by `_identity_payload` cit:([`_identity_payload`], mcp/src/agents_remember/worktrees/modules/record_landing.py:525-531)
 rather than by `status_payload`. That is deliberate: this operation has no worktree or provider state
 to report, and avoiding the status payload keeps the operation callable and unit-testable without
 bound worktree services.
@@ -58,7 +58,7 @@ Recording publishes no Git commit. Converted pair judgment precedes new dry-run 
   makes a converted candidate legacy or grants an exemption for an unreadable commit.
 - **A converted line must name its memory commit** (`_unnamed_memory_commit_refusal`).
 - **The leaf pair.** Converted leaf recording requires the contract's memory base by name; no landed-parent fallback replaces a missing base. The actual landed memory commit is judged by `leaf_pair_refusal` with a recomputed worklist over its exact tree. Code is the recorded closeout code commit when the landed commit contains it, otherwise the landed code commit. An unreadable recorded object/ancestry refuses rather than silently selecting another pair. The latest leaf history file must remain closed.
-- **The master pair.** Recorded master landing also runs validator, net staleness from the series code base, newly closed history ownership, and the full admitted code/memory chain up to the supplied landed commits, not today's branch tips. For a final series recording (`checkpoint=False`), `_landing_request` sets `master_end=True` and `document_base=master_document_base(contract, code_commit=code, memory_commit=memory_commit)` (whereas `checkpoint=True` passes `master_end=False`, keeping `document_base=None`) so dependent-document staleness checks only this master's own work against the standing base and exempts documents already repaired on the parent line after landing. A converted route refuses unreadable inputs before either dry-run or apply recording; recording publishes no memory commit or ref.
+- **The master pair.** Recorded master landing also runs validator, net staleness from the series code base, newly closed history ownership, and the admitted code/memory chain up to the supplied landed commits, not today's branch tips. `_master_recorded_evaluation` threads `checkpoint=checkpoint` explicitly into `_master_chain_or_conversion_refusal` and `landed_chain_refusal(..., require_all=False, checkpoint=checkpoint)`, so final recorded landings (`checkpoint=False`, `require_all=False`) never inherit the checkpoint base cutoff. For a final series recording (`checkpoint=False`), `_landing_request` sets `master_end=True` and `document_base=master_document_base(contract, code_commit=code, memory_commit=memory_commit)` (whereas `checkpoint=True` passes `master_end=False`, keeping `document_base=None`) so dependent-document staleness checks only this master's own work against the standing base and exempts documents already repaired on the parent line after landing. A converted route refuses unreadable inputs before either dry-run or apply recording; recording publishes no memory commit or ref.
 - **Tests:** `test_record_landing_checks_the_landed_memory_commit_is_closed_and_valid`,
   `test_record_landing_refuses_through_its_route_entry`, and
   `test_a_hand_closed_leaf_file_is_refused_at_closeout_validation_and_record_landing` (F1); real data `closeout.txt`
@@ -125,9 +125,7 @@ The following current source boundaries establish the ledger-retirement behavior
 - The handler consults the landing preconditions before dry/apply publication and retains the actual code and memory facts. [5]
 
 - The `already-recorded` guard covers `completed` contracts and still-open `checkpointed` standing masters (via `_checkpointed_is_already_recorded`), while permitting a final-completed `checkpointed` master to upgrade to `completed` via `checkpoint=False` and an open standing master to advance via a new `checkpoint=True` pair. [8]
-
 - The checkpointed summary preserves its still-open state and names `worktree_integrate` as its completion route. [9]
-
 - `record_landing_result` refuses abandoned contracts and abandoned task documents with `CONTRACT_ABANDONED_CODE` (`contract-abandoned`) before the `already-recorded` short-circuit without overwriting `cleanup: abandoned`. [20]
 
 - `_landing_request` sets `master_end=True` and `document_base=master_document_base(contract, code_commit=code, memory_commit=memory_commit)` for final series recordings (`checkpoint=False`, or default when `master_end is None`), and `master_end=False` / `document_base=None` for leaves or `checkpoint=True` partial landings. [19]
@@ -153,6 +151,7 @@ The following current source boundaries establish the ledger-retirement behavior
 - Recording probes the source line and recorded base first; a converted supplied memory output reaches its leaf/master judgment even when those prior inputs are unconverted. Anchor: `_knowledge_gate_refusal` [15]
 
 - Advisory post-recording `briefs/` refresh attaches `briefsProblem` on recorded PR landings. [21]
+- `_master_recorded_evaluation` threads explicit `checkpoint=checkpoint` through `_master_chain_or_conversion_refusal` into `landed_chain_refusal(..., require_all=False, checkpoint=checkpoint)`. [22]
 
 ### Cross-Repo References
 
