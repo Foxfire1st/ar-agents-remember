@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
-    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
+    "codeTree": "65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164",
+    "commit": "798da9a9cc7e123825cb7a63fd92db26bac5980a",
     "role": "curator",
-    "statement": "Verified packaged mcp/src/agents_remember/package_data/runtime/docs/tool-details.md matches canonical docs/tool-details.md after renew-instructions.",
-    "task": "261112-BUG-L92",
+    "statement": "Verified packaged mcp/src/agents_remember/package_data/runtime/docs/tool-details.md matches canonical docs/tool-details.md after renew-instructions at final Code R3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164.",
+    "task": "261112-BUG-L96",
     "uncommitted": true
   },
   "document": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 37,
+  "revision": 38,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -55,7 +55,7 @@
       "revision": 2
     },
     {
-      "blob": "5b1623dabe1248df22d0f7faf5ee420eae2d1ddb",
+      "blob": "c8ef234ec6663b0dccc9c3b1c658772aa6c7cc3c",
       "kind": "file",
       "path": "docs/tool-details.md"
     },
@@ -425,14 +425,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T06:26:59+01:00",
+    "at": "2026-12-16T20:15:45+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L92",
+    "leaf": "261112-BUG-L96",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121402-0003-4000-8000-261112000092",
+    "seat": "26121618-0002-4000-8000-261112000096",
     "task": "261112-BUG"
   }
 }

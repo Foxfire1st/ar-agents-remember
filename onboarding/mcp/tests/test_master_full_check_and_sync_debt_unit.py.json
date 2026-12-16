@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
         "content": "sha256:bc5cb042c667a42bec6d3b425233f20622542cadac53a21850864a386a7c0a6b",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,24 @@
     },
     {
       "anchor": {
-        "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+        "content": "sha256:002d4e0a4bbdd47bcbefc1d8cfc2461c17523fa337a5be701a4c40bc7a3e28b4",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestMasterFullCheckAndSyncDebtUnit.test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning"
+        }
+      },
+      "facet": "Proves sync-stale-entries.json routes to <contract_dir>/.ar-sidecars/sync-stale-entries.json via canonical_sidecar_path.",
+      "id": "PRF-6PXVME",
+      "invariant": "INV-H16QAS",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §2",
+        "leaf": "261112-BUG-L96"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
         "content": "sha256:bc5cb042c667a42bec6d3b425233f20622542cadac53a21850864a386a7c0a6b",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,24 @@
     },
     {
       "anchor": {
-        "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+        "content": "sha256:002d4e0a4bbdd47bcbefc1d8cfc2461c17523fa337a5be701a4c40bc7a3e28b4",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestMasterFullCheckAndSyncDebtUnit.test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning"
+        }
+      },
+      "facet": "Proves os.lstat ENOENT-only fallback refuses ENOTDIR parents, symlinks on canonical/legacy parents and files, and malformed canonical files, and preserves canonical writes on legacy cleanup failure.",
+      "id": "PRF-9A9SV0",
+      "invariant": "INV-39NKRX",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §3",
+        "leaf": "261112-BUG-L96"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
         "content": "sha256:002d4e0a4bbdd47bcbefc1d8cfc2461c17523fa337a5be701a4c40bc7a3e28b4",
         "locator": {
           "kind": "symbol",
@@ -54,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
         "content": "sha256:e43481bd1f128c7447e2adae276b985a6978be53bed266256e79b936d520eee0",
         "locator": {
           "kind": "symbol",
@@ -71,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
         "content": "sha256:bc5cb042c667a42bec6d3b425233f20622542cadac53a21850864a386a7c0a6b",
         "locator": {
           "kind": "symbol",
@@ -88,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
         "content": "sha256:dcea4d130a715d174349778113c9104c5b0bb72f5614d49e9cea20bc1c07ddaf",
         "locator": {
           "kind": "symbol",
@@ -111,12 +145,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+            "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
             "content": "sha256:e43481bd1f128c7447e2adae276b985a6978be53bed266256e79b936d520eee0",
             "locator": {
-              "end": 191,
+              "end": 198,
               "kind": "line_range",
-              "start": 111
+              "start": 118
             }
           },
           "kind": "test"
@@ -124,12 +158,12 @@
       ]
     },
     "2": {
-      "note": "`test_r2_r3_attestation_verification_intent_separation_and_answer_shapes` and its six helpers verify attestation lifecycle, pre-PR answer shapes, `verify_pre_pr_attestation` final/manifest integrity, CLI coordination-root precedence and fail-closed profile refusal, and local closed-series gate parity.\n\nAnchor: `TestMasterFullCheckAndSyncDebtUnit.test_r2_r3_attestation_verification_intent_separation_and_answer_shapes`",
+      "note": "`test_r2_r3_attestation_verification_intent_separation_and_answer_shapes` and its six helpers verify attestation lifecycle, pre-PR answer shapes, `verify_pre_pr_attestation` final/manifest integrity, CLI coordination-root precedence and fail-closed profile refusal, and local closed-series gate parity.",
       "targets": [
         {
           "anchor": {
-            "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
-            "content": "sha256:ef81874838a06f14050a495fda006126949aaabe075013a62cd0696243798b3c",
+            "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+            "content": "sha256:2c1b1e18a8b39d51412fa625213691644e1056f13c5adbfa63bdad29918d11d9",
             "locator": {
               "kind": "file"
             }
@@ -139,16 +173,16 @@
       ]
     },
     "3": {
-      "note": "`test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning` verifies atomic no-symlink sidecar persistence, unreadable-evaluation distinction, inline bounding, and `Classifier.is_stale_at_base` pruning. [3]\n\nAnchor: `TestMasterFullCheckAndSyncDebtUnit.test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning`",
+      "note": "`test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning` verifies atomic no-symlink sidecar persistence, unreadable-evaluation distinction, inline bounding, and `Classifier.is_stale_at_base` pruning.",
       "targets": [
         {
           "anchor": {
-            "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
-            "content": "sha256:18452ae12363052025d1b291a3a4274b705ff67a9287f75d5a8e4fe156d6e80a",
+            "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+            "content": "sha256:d3ebaef4c5a2203fa183542ffa795e0d9845374352a4d9f38e4e9f62332cce89",
             "locator": {
-              "end": 901,
+              "end": 991,
               "kind": "line_range",
-              "start": 716
+              "start": 723
             }
           },
           "kind": "test"
@@ -160,12 +194,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+            "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
             "content": "sha256:08f344c70a69072f164cd7aa6189592bdbc0fcb78a797a031589cbc820d552a7",
             "locator": {
-              "end": 986,
+              "end": 1077,
               "kind": "line_range",
-              "start": 903
+              "start": 994
             }
           },
           "kind": "test"
@@ -173,12 +207,12 @@
       ]
     },
     "5": {
-      "note": "`_assert_non_string_code_answer_projection` pins that dict, list and `None` `code` values pass through `project_landing_answer` without a `TypeError`, that `detail` is dropped on non-gate refusals while `state == \"knowledge-gate-refused\"` keeps it, and that `_is_worklist_quality_failure` narrows non-string codes before the set lookup.\n\nAnchor: `TestMasterFullCheckAndSyncDebtUnit._assert_non_string_code_answer_projection`",
+      "note": "`_assert_non_string_code_answer_projection` pins that dict, list and `None` `code` values pass through `project_landing_answer` without a `TypeError`, that `detail` is dropped on non-gate refusals while `state == \"knowledge-gate-refused\"` keeps it, and that `_is_worklist_quality_failure` narrows non-string codes before the set lookup.",
       "targets": [
         {
           "anchor": {
-            "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
-            "content": "sha256:ef81874838a06f14050a495fda006126949aaabe075013a62cd0696243798b3c",
+            "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+            "content": "sha256:2c1b1e18a8b39d51412fa625213691644e1056f13c5adbfa63bdad29918d11d9",
             "locator": {
               "kind": "file"
             }

@@ -7,7 +7,7 @@
 ## Purpose
 
 **MIK-R09@v2's evidence: the currentness rules, the packet's examples, the per-kind dispatch, and the gate at each
-route (18 top-level test definitions and 1,361 physical source lines by static inspection, not fresh pytest collection).** The fixture is a converted leaf on real Git repositories: two invariants of
+route (18 top-level test definitions and 1,355 physical source lines by static inspection, not fresh pytest collection).** The fixture is a converted leaf on real Git repositories: two invariants of
 one family (`INV-AAAAAA` with entries on `land` and `keep` in `pkg/a.py`, `INV-BBBBBB` with `sibling` in `pkg/b.py`),
 the official `main` line in both repositories and the leaf's own `leaf` branches, so the parent line's memory tip and
 the leaf's own memory commits are different commits. The fixture world is module-local, by the dependency-ownership census's rule (a
@@ -18,7 +18,7 @@ separate support module was an unregistered evidence artifact on the worker's fi
 
 ### Logic
 
-- **The fixture world (`Gated`, `build_gated`).** `contract_path` writes the leaf's series contract; helpers write
+- **The fixture world (`Gated`, `build_gated`).** `build_gated` places synthetic `task_root` under `tmp_path/tasks/agents-remember/task` so strict task-document confinement passes; `contract_path` writes the leaf's series contract; helpers write
   history rows (`invariant_row`, `family_row`, `trace_rows(world, ...)`), re-anchor entries after a code edit
   (`reanchor`), and evaluate `gate()` with or without a tip. `trace_rows` recomputes the worklist and
   fills `sources` from each trace item's `sourceBlobs`; `_open` maps findings by their head.
@@ -69,7 +69,7 @@ separate support module was an unregistered evidence artifact on the worker's fi
 ### Conventions
 
 - Real Git repositories under `tmp_path`, with a pinned environment (`git` helper); no network.
-- Static source population: 18 top-level test definitions and 1,361 physical lines. Earlier 17-definition/18-case/1,206-line figures are historical; no pytest collection, execution or limit enforcement was performed here.
+- Static source population: 18 top-level test definitions and 1,355 physical lines. Earlier 17-definition/18-case/1,206-line figures are historical; no pytest collection, execution or limit enforcement was performed here.
 
 ### Invariants And Boundaries
 
@@ -136,5 +136,5 @@ No cross-repo boundary is crossed by this file.
 - Rule 2 examples: a new edit reopens four items, including source-bound file/route traces. [3]
 - New invariants, recompute, incomplete runs and registry dispatch; added R53 predicate assertions cover source/membership/record currency. [4]
 - The closeout validator and the closeout memory commit. [6]
-- The `unit-regression` lane selects `mcp/tests/test_knowledge_closeout_gate.py` (`mcp/tests/test-evidence-lanes.toml:223`). [10]
+- The `unit-regression` lane selects `mcp/tests/test_knowledge_closeout_gate.py` (`mcp/tests/test-evidence-lanes.toml:261`). [10]
 - The closeout test answers the code commit's items with recomputed source-bound trace rows, then checks closure/restore and reaching the mutation seam, not a successful product memory commit. [11]

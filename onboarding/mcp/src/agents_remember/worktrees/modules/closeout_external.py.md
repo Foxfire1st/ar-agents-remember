@@ -68,8 +68,13 @@ and `test_the_closeout_s_exact_tree_re_anchor_checks_the_file_it_has_just_closed
   memory worktree's current tree and writes nothing. It answers `None` (pass), the refusal text, or
   `GATE_NOT_APPLICABLE` when the invariant gate does not govern; legacy external memory instead receives its format refusal, including the series format verdict before publication authority.
   When the gate passes, the same verdict asks the memory refresh's own refusals through
-  `candidate_memory_refresh_refusal` (see the L176 section below), so one refusal can stop the candidate before the
-  approval claim and before either side is committed.
+  `candidate_memory_refresh_refusal` (see the L176 section below) and then validates leaf review-fact
+  document identity via `_candidate_review_fact_refusal(contract)` (refusing non-`task-document-not-found`
+  `TaskDocumentRefError` before claiming approval or publishing code), so one refusal can stop the candidate
+  before the approval claim and before either side is committed. If a `TaskDocumentRefError` still occurs
+  during `external_closeout_commits` after code publication (for example, a second-read vanish or mid-closeout
+  corruption), `except (RuntimeError, TaskDocumentRefError)` routes it through `_published_code_commit_detail`
+  so reruns complete the pair without a duplicate code commit.
   `refuse_ungated_candidate` raises that refusal for the apply's preflight; the preview reads the same verdict.
 - **`require_gated_recovery(contract, code_commit, memory_commit)`** judges the tree of a memory commit that a
   resumed closeout recovered, before `external_closeout_commits` resumes with it. A commit the gate passed passes
@@ -140,9 +145,11 @@ enforcement cannot disagree.
 
 - Every catalog row is evidence-checked against the candidate tree, planned or not; absent evidence is the unconditional check, while an unsupported algorithm and a missing value are diagnosed from the plan's rows. [50]
 
-- `candidate_gate_verdict` supplies the exact current transaction boundary above. [29]
+- `candidate_gate_verdict` composes the converted-memory gate, `candidate_memory_refresh_refusal`, and pre-publication `_candidate_review_fact_refusal` before approval or code publication. [29]
+
 - External refresh updates only entity fingerprints and generated indexes; card/overview refreshed lists are empty. [35]
-- The one verdict the preview and the apply's preflight read. [40]
+
+- The single `candidate_gate_verdict` read by closeout preview and apply preflight, including `_candidate_review_fact_refusal`. [40]
 - Card and route-overview refreshed lists are empty; actual derived work is entity fingerprints and generated indexes. [48]
 
 - The one verdict the preview and the apply's preflight read also asks the memory refresh's own refusals over the code candidate tree and the memory worktree. [49]
@@ -218,22 +225,13 @@ historical evidence. Ledger refresh reports its disposable cache result separate
 
 
 
-- External closeout closes history with the qualifying review fact before refreshing derived files. A failed refresh calls the history closing's restore operation. [30]
+- External closeout closes history with the qualifying review fact before refreshing derived files, restores owned closing on failed refresh, and catches `(RuntimeError, TaskDocumentRefError)` to report truthful published-code recovery. [30]
 
-
-
-
-- The closeout rejudges recovered memory output. Fresh leaf output closes history and refreshes derived files before recording the memory output and refreshing its cache. [33]
-
-
-
+- The closeout rejudges recovered memory output, closes history with strict review-fact propagation, refreshes derived files, and routes `(RuntimeError, TaskDocumentRefError)` after code commit through `_published_code_commit_detail`. [33]
 
 - Closeout reuses clean memory or publishes the exact judged tree with the root ledger excluded. Before a successful publish return it takes back only unchanged owned preparation bytes. [34]
 
-
-
-
-- `external_closeout_commits` supplies the exact current transaction boundary above. [23]
+- `external_closeout_commits` owns the external-memory closeout leg and wraps post-code-commit `(RuntimeError, TaskDocumentRefError)` failures via `_published_code_commit_detail`. [23]
 
 
 

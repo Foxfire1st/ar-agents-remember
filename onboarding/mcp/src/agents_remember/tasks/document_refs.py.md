@@ -16,7 +16,16 @@ parsing as an identity model.
 
 `TaskDocumentTopology` indexes real task documents, normalizes repository-qualified references,
 checks level and containment, and walks leaf→master→sprint without synthesizing anchors. Typed
-`TaskDocumentRefError` failures distinguish malformed, missing, mismatched, and ambiguous topology.
+`TaskDocumentRefError` failures distinguish malformed, missing, vanished, mismatched, and ambiguous topology.
+In `ref_for_id`, each listed `*.json` entry first passes `_inspect_listed_json_entry` (which uses `os.lstat`
+to fail closed with `task-document-vanished` on mid-walk disappearance and `task-document-invalid` on symlinks
+or non-regular files), then `_is_skippable_legacy_sidecar` skips an entry **only** when
+`kernel.coordination_context.contract_sidecars.is_reserved_legacy_sidecar` confirms a confined regular
+non-symlink file matching one of the four reserved `(basename, schema)` contract sidecars (honoring
+`self._accepted_sources` CAS snapshots, with zero `tasks -> worktrees` import); unknown, schemaless, or
+corrupted JSONs still fail closed with `task-document-invalid`, and a resolved document that disappears
+between listing and resolution raises `task-document-vanished` rather than `task-document-not-found`
+(which is reserved for a completed zero-match search).
 
 For execution topology, `validate_execution_topology` resolves every sprint `orchestrates` alias to
 exactly one commanded master, requires graph *master* membership (`graph.master_refs()`) to equal
@@ -103,7 +112,7 @@ None.
 ### Repo-Internal References
 
 
-- Task document topology is centralized in one typed resolver. [1]
+- Task document topology is centralized in one typed resolver (`TaskDocumentTopology`), with `ref_for_id` refusing symlinks/non-regular/vanished JSON entries and skipping only confined regular non-symlink reserved `(basename, schema)` legacy contract sidecars. [1]
 
 - The shared atomic segment-node-kind refusal used by the final validator and the authoring draft check (L15-R8 F6 / L15-FIX-1). [3]
 - Leaf placement builds its blocking set from terminal masters (`Completed` or `abandoned`) through the shared readiness judgement. [4]

@@ -59,4 +59,5 @@ No Domain Documentation sources are configured; the evidence below is repository
 
 - Ordinary results project a nonnegative non-Boolean proof count and a bounded-key cache-build summary with a list-derived buildErrorCount. [6]
 
+
 - A non-string answer `code` is narrowed before the worklist-failure code test, so only the `knowledgeWorklist`/`knowledgeGate` state legs can mark a quality failure. [7]

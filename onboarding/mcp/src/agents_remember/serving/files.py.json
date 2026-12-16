@@ -219,14 +219,16 @@
       ]
     },
     "7": {
-      "note": "The leaf-enclosure contract enumerator the catalog walks.\n\nAnchor: `iter_leaf_enclosure_contracts`",
+      "note": "The leaf-enclosure contract enumerator the catalog walks.",
       "targets": [
         {
           "anchor": {
-            "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
-            "content": "sha256:3efba6b9c78b72fd1ff131c6f8f274da87a1ece4c8b1ea4715235f9ad48f5162",
+            "blob": "87438828c80a2f9ff628a13ed71110178d548623",
+            "content": "sha256:04f26229530e4c97131639b9f2e1201764c9b59bc84295f052a13b9bc75d9228",
             "locator": {
-              "kind": "file"
+              "end": 356,
+              "kind": "line_range",
+              "start": 340
             },
             "path": "mcp/src/agents_remember/tasks/task_paths.py"
           },
@@ -234,12 +236,10 @@
         },
         {
           "anchor": {
-            "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
-            "content": "sha256:04f26229530e4c97131639b9f2e1201764c9b59bc84295f052a13b9bc75d9228",
+            "blob": "87438828c80a2f9ff628a13ed71110178d548623",
+            "content": "sha256:c87be9b349732e8f12a6bac60682cfbd6dad266ec0c4581a75cb78d7426bfad8",
             "locator": {
-              "end": 353,
-              "kind": "line_range",
-              "start": 337
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/tasks/task_paths.py"
           },

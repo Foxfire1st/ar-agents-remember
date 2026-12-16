@@ -473,12 +473,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:182a12a341a97c4b5960eff651b8e356bdecaad0f4fa29123c64b60c55d961ef",
             "locator": {
-              "end": 530,
+              "end": 552,
               "kind": "line_range",
-              "start": 502
+              "start": 524
             },
             "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
           },
@@ -486,12 +486,12 @@
         },
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:3e22d398f99072599657b0eb648c6ae1cbd7dd15c54a6e8ed712d7c3de83c441",
             "locator": {
-              "end": 634,
+              "end": 656,
               "kind": "line_range",
-              "start": 533
+              "start": 555
             },
             "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
           },
@@ -499,12 +499,12 @@
         },
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:10ce5b547e465ec1531e4b6cd70f0cd3cfa872e71008466f7b03f79cd2bde23d",
             "locator": {
-              "end": 698,
+              "end": 720,
               "kind": "line_range",
-              "start": 677
+              "start": 699
             },
             "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
           },
@@ -512,8 +512,8 @@
         },
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-            "content": "sha256:598dbf99bec6cfd1f9321e5a070310d09812d3ac0ecec56456682d04ec087e5e",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:73e9e1ed2173c82ce6b6c0c6eb0c3b4b78e5accff2f3444f80527c60aa8c9e8b",
             "locator": {
               "kind": "file"
             },

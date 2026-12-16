@@ -136,7 +136,9 @@ rejected, never silently re-rooted).
 - The repo allow-list authority guard (`require_repo` → `RepositoryScope`). [5]
 - `McpRuntimeConfig` (`allowed_repo_ids`, `repositories`) + the `path_is_relative_to` guard. [6]
 
+
 - The leaf-enclosure contract enumerator the catalog walks. [7]
+
 
 > Retained earlier citation wording: - The `WorktreeContract` (`code_worktree`, `worktree_group`, `cleanup`) + `load_contract`/`ContractError`.
 

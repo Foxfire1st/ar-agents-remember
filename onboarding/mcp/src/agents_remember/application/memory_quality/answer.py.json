@@ -191,7 +191,7 @@
       ]
     },
     "7": {
-      "note": "A non-string answer `code` is narrowed before the worklist-failure code test, so only the `knowledgeWorklist`/`knowledgeGate` state legs can mark a quality failure.\n\nAnchor: `_is_worklist_quality_failure`; `_WORKLIST_QUALITY_FAILURE_CODES`",
+      "note": "A non-string answer `code` is narrowed before the worklist-failure code test, so only the `knowledgeWorklist`/`knowledgeGate` state legs can mark a quality failure.",
       "targets": [
         {
           "anchor": {
@@ -205,8 +205,8 @@
         },
         {
           "anchor": {
-            "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
-            "content": "sha256:ef81874838a06f14050a495fda006126949aaabe075013a62cd0696243798b3c",
+            "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+            "content": "sha256:2c1b1e18a8b39d51412fa625213691644e1056f13c5adbfa63bdad29918d11d9",
             "locator": {
               "kind": "file"
             },

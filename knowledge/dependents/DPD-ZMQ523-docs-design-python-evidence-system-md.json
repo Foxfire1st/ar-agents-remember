@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "af073f2289687263d3b0caecd37037236816d3c3",
-    "commit": "af6eeedcb99d120f05a6fc7a061396822e9afc1b",
+    "codeTree": "65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164",
+    "commit": "798da9a9cc7e123825cb7a63fd92db26bac5980a",
     "role": "curator",
-    "statement": "docs/design/python-evidence-system.md still stands unchanged for this leaf: the only touched stands_on target is mcp/tests/evidence-lifecycle.toml, where a single derived `consumers` line for mcp/tests/test_master_full_check_and_sync_debt_integration.py was added. The documented lane registry, certifying versus non-accepting altitude, lifecycle metadata and validation rules, canonical catalog form, and dependency-owned selection semantics are untouched, so all seventeen existing links are kept verbatim and no new ownership edge is claimed.",
-    "task": "261112-BUG-L95",
+    "statement": "Confirmed docs/design/python-evidence-system.md remains accurate at final Code R3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164: only five derived consumer registrations for test_master_landing_r93_repairs_integration.py were added in mcp/tests/evidence-lifecycle.toml without altering evidence-system semantics.",
+    "task": "261112-BUG-L96",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 54,
+  "revision": 55,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -71,7 +71,7 @@
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "b87550c25a7b99394bf18f12d6090fbfeaa4873e",
+      "blob": "406ab10d757a1848defb1f2e48e05a598798320d",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-15T03:46:31+01:00",
+    "at": "2026-12-16T20:15:45+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L95",
+    "leaf": "261112-BUG-L96",
     "model": "gemini-4-neon-high",
-    "role": "manager",
-    "seat": "26121406-0002-4000-8000-261112000094",
+    "role": "curator",
+    "seat": "26121618-0002-4000-8000-261112000096",
     "task": "261112-BUG"
   }
 }

@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "blob": "efc1249f76eb8145ad3e5a874fad6e9061da43a7",
         "content": "sha256:e2988e7e5acda7ca63f0767a41a27d21ac41cfefc7497043494399e2cf90d674",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "blob": "efc1249f76eb8145ad3e5a874fad6e9061da43a7",
         "content": "sha256:38d047a7db3b84aa93bc66ec012a355b7005b9d229548932268fffa66f020cdf",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "blob": "efc1249f76eb8145ad3e5a874fad6e9061da43a7",
         "content": "sha256:9379ccda62280b77ad91e91f53964473193ac3d2215833267e49164a6679bc61",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "blob": "efc1249f76eb8145ad3e5a874fad6e9061da43a7",
         "content": "sha256:6b1df14732bfe1cb76fcdec39fa08e4e298872b81040a762c41edd0694073a25",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "blob": "efc1249f76eb8145ad3e5a874fad6e9061da43a7",
         "content": "sha256:8dd132e735beb0c3f074a50cfc7189146879c9951600c8fd175fa3da780b4487",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,24 @@
     },
     {
       "anchor": {
-        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "blob": "efc1249f76eb8145ad3e5a874fad6e9061da43a7",
+        "content": "sha256:1ad40612794a6adf412cb213442d7f8ef68e1faa2b960ae2734bd25d9d019ede",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_r96_master_sync_leaf_closeout_review_bound_and_finalize_pass"
+        }
+      },
+      "facet": "Proves end-to-end master worktree_sync persisting .ar-sidecars/sync-stale-entries.json allows leaf closeout with bound review fact and lifecycle_finalize_task PASS.",
+      "id": "PRF-T80QZ3",
+      "invariant": "INV-DJSJFP",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §5",
+        "leaf": "261112-BUG-L96"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "efc1249f76eb8145ad3e5a874fad6e9061da43a7",
         "content": "sha256:cf66dfd00cde95bca39533a70634e85747829ba09b2f90d421e7ee9c913823d3",
         "locator": {
           "kind": "symbol",
@@ -105,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
+        "blob": "efc1249f76eb8145ad3e5a874fad6e9061da43a7",
         "content": "sha256:1871e666e4b4ff95a4ac9041e76dd63adee98d595fe1c22a15503ce21ae4736c",
         "locator": {
           "kind": "symbol",
@@ -124,37 +141,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The module provides seven Git-backed integration proofs covering refusal delivery, post-fetch unrecorded-landing enforcement, clean debt clearing, checkpoint crash/promotion, parked-sync and commit-route crossing checks, and `inheritedOpenHistory` landing payloads.",
+      "note": "The module provides eight Git-backed integration proofs covering refusal delivery, post-fetch unrecorded-landing enforcement, clean debt clearing, checkpoint crash/promotion, parked-sync and commit-route crossing checks, `inheritedOpenHistory` landing payloads, and end-to-end `.ar-sidecars/` sync/closeout/finalize review-fact binding.\n\nAnchor: `test_r3_integrate_checkpoint_refusal_delivery_and_large_validator_detail`; `test_r1_parked_sync_knowledge_write_and_two_parent_merge_close`; `test_r2_corrupt_history_excluded_and_inherited_open_surfaces_on_landings`; `test_r96_master_sync_leaf_closeout_review_bound_and_finalize_pass`",
       "targets": [
         {
           "anchor": {
-            "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
-            "content": "sha256:cf66dfd00cde95bca39533a70634e85747829ba09b2f90d421e7ee9c913823d3",
+            "blob": "efc1249f76eb8145ad3e5a874fad6e9061da43a7",
+            "content": "sha256:0c70fc0bfd57afb505cb46e9af3cb139a26a1a1bd52df26371cf26269103525e",
             "locator": {
-              "kind": "symbol",
-              "name": "test_r3_integrate_checkpoint_refusal_delivery_and_large_validator_detail"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
-            "content": "sha256:8dd132e735beb0c3f074a50cfc7189146879c9951600c8fd175fa3da780b4487",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_r1_parked_sync_knowledge_write_and_two_parent_merge_close"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "7bb1e579d3561deb03dfc94406ede4dff6f567f3",
-            "content": "sha256:e2988e7e5acda7ca63f0767a41a27d21ac41cfefc7497043494399e2cf90d674",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_r2_corrupt_history_excluded_and_inherited_open_surfaces_on_landings"
+              "kind": "file"
             }
           },
           "kind": "test"

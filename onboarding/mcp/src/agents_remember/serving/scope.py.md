@@ -92,7 +92,9 @@ modules.
 
 
 
+
 - The catalog uses the notes/archive-excluding iterator and names foreign positional nonmembers before liveness filters. Anchor: `_iter_active_contracts` `iter_leaf_enclosure_contracts` [6]
+
 
 
 

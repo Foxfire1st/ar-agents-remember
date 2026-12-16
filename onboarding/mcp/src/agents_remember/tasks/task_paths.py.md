@@ -43,8 +43,12 @@ task folders (the direct children of `tasks/<repository>/`, the archive segment 
 `task_folder_steps` for the steps rather than walking the tree itself, and
 `_enclosure_contracts` reads `enclosures/<leaf>/series-contract.md` in each of them. One walk therefore
 answers "which folders are tasks", and no lookup walks the tree itself, so a copy under `notes/`,
-`requirements/` or a deeper folder is never met; `canonical_contract_place` states the depth rule for a
-contract and `scan_stray_task_files` is the one scan that reads such copies, and only to report them.
+`requirements/` or a deeper folder is never met; `canonical_task_document_place` additionally returns `False`
+whenever any path segment below `tasks` starts with `"."` (excluding `.ar-sidecars/<sidecar>.json` and
+`.other/task.json` from canonical places), `canonical_contract_place` states the depth rule for a
+contract, and `scan_stray_task_files` is the one scan that reads non-canonical copies (without
+blanket-pruning dot-directories, so `.other/task.json` remains visible as a stray while
+`.ar-sidecars/<sidecar>.json` is neither canonical nor stray), and only to report them.
 
 The iterator does not parse or certify a yielded contract. Consumers use
 `is_foreign_enclosure_contract` to reject a task artifact outside the repository tasks folder
@@ -97,7 +101,7 @@ No external source is required for this repository-owned path vocabulary.
 - The layout constants and slug rule decide enclosure directory names. [1]
 - The two path builders the derived-master-link binding calls. [2]
 
-- The archive/enclosure-position predicates remain, while the iterator excludes notes and archives before descent. [3]
+- `canonical_task_document_place` excludes leading-dot segments below `tasks` while archive/enclosure-position predicates and `iter_leaf_enclosure_contracts` keep canonical enclosure positions. [3]
 
 
 
@@ -108,7 +112,7 @@ No external source is required for this repository-owned path vocabulary.
 - The armed rail step that measures it. [7]
 
 
-- The traversal prunes notes and archive descent but preserves a leaf directory named notes. [8]
+- `scan_stray_task_files` reports stray `task.json` / `series-contract.md` copies without blanket-pruning dot-directories (keeping `.other/task.json` visible while `.ar-sidecars/<sidecar>.json` stays non-stray), and enclosure traversal preserves a leaf directory named `notes`. [8]
 
 - Physical, filesystem-resolved task membership rejects foreign artifacts and resolution failures. [9]
 

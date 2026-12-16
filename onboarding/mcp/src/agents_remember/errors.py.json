@@ -4,7 +4,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+        "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
+        "content": "sha256:24ea1ac3666acbbe24c9b6cd64e4788f5f3836e1bfb9e6beb7fcf12fb7d597a9",
+        "locator": {
+          "kind": "symbol",
+          "name": "ContractSidecarError"
+        }
+      },
+      "id": "RLZ-1B09X9",
+      "invariant": "INV-39NKRX",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §3",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Defines the typed domain error (subclassing AgentsRememberError and OSError) raised on contract sidecar lstat, symlink, ENOTDIR, schema, migration, or clear failures.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
         "content": "sha256:322cba383cabcc56eb1300b5c21591f491ae84ae97c21f2b92c5df869353c699",
         "locator": {
           "kind": "symbol",
@@ -22,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+        "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
         "content": "sha256:e2216195d8085c983ff217ba81885c96a212495fb3edea777e139cdd7cb19068",
         "locator": {
           "kind": "symbol",
@@ -40,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+        "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
         "content": "sha256:da02ebc34a2466e69e65a8d00ce8e7a419d340a55763cb3c9d4a3c1e79f0dfe9",
         "locator": {
           "kind": "symbol",
@@ -58,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+        "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
         "content": "sha256:82c65c5e15a3220034920eaae08d3a9082d4468616fc2b534dda8c15f713cca1",
         "locator": {
           "kind": "symbol",
@@ -76,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+        "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
         "content": "sha256:cfeb3a9fb26e42a2a1460fcd544ec554025f682de35eac9241b9fc236965f0ee",
         "locator": {
           "kind": "symbol",
@@ -94,7 +112,7 @@
     },
     {
       "anchor": {
-        "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+        "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
         "content": "sha256:56f8ee7b3e7b6935e99b7b8ac28d27a10144b95a9d30fdf9903e64b9f1bc5ef4",
         "locator": {
           "kind": "symbol",
@@ -117,7 +135,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:dc992d040683b2873cecb086737b750032f8eb26dd30a337b7bb2c4351aa9a56",
             "locator": {
               "kind": "symbol",
@@ -209,7 +227,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:7fc67760be9cfb9f3453772e1556d7797ac94bfc409a5d79b76024421a75b6a2",
             "locator": {
               "kind": "symbol",
@@ -327,7 +345,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:b7615ab567c713d32568ce712ed02006e9e5bf8c13d4170ce888a635d33f60bd",
             "locator": {
               "kind": "symbol",
@@ -343,7 +361,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:8d2cdc2c8974142bc9972b5768feccd855dacd33a33b7ed6cc31a21a9fdaf4bd",
             "locator": {
               "end": 206,
@@ -360,7 +378,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:6f59dd1ce2de981f4831d18db96083f8b33665595c83a8a5042db183f0a47d72",
             "locator": {
               "kind": "symbol",
@@ -376,7 +394,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:40dffc28ab77ec0131cea0d37f8c28fd5b0ba94936a0ed8641b31051a64d67df",
             "locator": {
               "kind": "symbol",
@@ -387,7 +405,7 @@
         },
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:20138553bfc237359e9e717145f5ecc510725b338b47059fe0f328195717a6da",
             "locator": {
               "kind": "symbol",
@@ -398,7 +416,7 @@
         },
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:a4f4dc343910c520e407231e186984bb19f38636d4c6ed4393cbd229b399c8e7",
             "locator": {
               "kind": "symbol",
@@ -409,7 +427,7 @@
         },
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:624cf37eadec463d1bd72482537e11e9aa4798e2465b42ec15783ade0e6773e5",
             "locator": {
               "kind": "symbol",
@@ -420,7 +438,7 @@
         },
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:dd5ad70ba4ed060a38eeff6462e479b0bc9b884ddba49babc06cc35dbdcbdb31",
             "locator": {
               "kind": "symbol",
@@ -506,14 +524,15 @@
       ]
     },
     "24": {
-      "note": "The shared named host failure and its code/step/message/detail fields. Anchor: `PaseoRuntimeFailure`",
+      "note": "The shared named host failure and its code/step/message/detail fields.",
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
-            "content": "sha256:6cc502bc311c127cfa00f21282c1dc7fb4fee7240bddc0c8fe6e9b521ad05651",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
+            "content": "sha256:086c224f29c32acd0f9013d6ea94b9d62052256af4900c6e589b908a83ccc69f",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "PaseoRuntimeFailure"
             }
           },
           "kind": "code"
@@ -525,7 +544,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:2fbd4d64bbf9b09efd486a8a6d4c18402694e094dc316efd4eb65e770942e114",
             "locator": {
               "kind": "symbol",
@@ -541,11 +560,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:aa71dfb72b3b6c6bb35afcfa97618efcc9b3ab62dec61518ec82fa08e656b101",
             "locator": {
               "kind": "symbol",
               "name": "CurationBackendError"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "27": {
+      "note": "`ContractSidecarError` subclasses both `AgentsRememberError` and `OSError` for contract-sidecar `lstat`, symlink, `ENOTDIR`, schema, migration, and clear refusals.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
+            "content": "sha256:24ea1ac3666acbbe24c9b6cd64e4788f5f3836e1bfb9e6beb7fcf12fb7d597a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "ContractSidecarError"
             }
           },
           "kind": "code"
@@ -557,7 +592,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:6f1220f8f9166eee1fc869acfe697fce278ba83f4f9456319ffc45c6c1f27058",
             "locator": {
               "kind": "symbol",
@@ -568,7 +603,7 @@
         },
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:5e155909f967090104b6ca4b7a6e1e2ac5b312123e545b1ff457c74980192291",
             "locator": {
               "kind": "symbol",
@@ -584,7 +619,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:19c0771a1ddc7d8ffad7afb3def409368cd2ea9d14be6fc91dc7ff516d20f28e",
             "locator": {
               "kind": "symbol",
@@ -595,7 +630,7 @@
         },
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:33ca044e158e16f295e4d5fb3fed2af01912bf82f753bd272e8b67fb11371add",
             "locator": {
               "kind": "symbol",
@@ -606,7 +641,7 @@
         },
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:49d0a452e7a7405a128aebb6e670ed3d36f87b8a29f72cd8176ff3b9807b8fb9",
             "locator": {
               "kind": "symbol",
@@ -617,7 +652,7 @@
         },
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:9cee9ba7902d3e4d03157f45240e574229edbbe6457d3f59ec792a3d611739b4",
             "locator": {
               "kind": "symbol",
@@ -629,14 +664,26 @@
       ]
     },
     "5": {
-      "note": "The tokenizer vocabulary and the grammar an install cannot supply: the counter's missing vendored vocabulary and a citation check's missing grammar, each raised rather than downloaded or approximated.** Current anchors: `TokenizerVocabularyError`, `GrammarUnavailableError`. The earlier `ConversationCompositionError`, `HarnessAdapterDisconnectedError` and `NativeHistoryLimitExceeded` names are historical, not classes in this source.",
+      "note": "The tokenizer vocabulary and grammar integrity failures raised rather than downloaded or approximated (`TokenizerVocabularyError`, `GrammarUnavailableError`; removed historical harness names are not classes in this source).",
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
-            "content": "sha256:6cc502bc311c127cfa00f21282c1dc7fb4fee7240bddc0c8fe6e9b521ad05651",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
+            "content": "sha256:04d03b51a0e2def2231844a1f5415c5289fedb25fe94f50ca32bcfbdb7fd163e",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "TokenizerVocabularyError"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
+            "content": "sha256:639443448331608ab113faef337c20f4a2aefb97e439def85a6755e30fd45882",
+            "locator": {
+              "kind": "symbol",
+              "name": "GrammarUnavailableError"
             }
           },
           "kind": "code"
@@ -683,7 +730,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:b455239473b006be03beff93864429921efbe0b4fd2402ee452a6276939eff44",
             "locator": {
               "kind": "symbol",
@@ -699,7 +746,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:75bfdb3bdf4b9a82ea89850c55be6be6e3713700c9ab9dbe22dc9b58940efe79",
             "locator": {
               "kind": "symbol",
@@ -710,7 +757,7 @@
         },
         {
           "anchor": {
-            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
             "content": "sha256:352ee2208b6afea6cb4c3b75274c4d656eeb3f44e99e08e8fbf0e8859a3275ce",
             "locator": {
               "kind": "symbol",

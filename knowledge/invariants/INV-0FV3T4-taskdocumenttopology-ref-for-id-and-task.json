@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans kernel/coordination_context/contract_sidecars.py, tasks/document_refs.py, and application/task_docs/task_doc_review_target.py with unit tests preventing pre-migration legacy sidecars from breaking task scanners while failing closed on malformed task documents."
+  },
+  "applicability": "TaskDocumentTopology.ref_for_id and task_doc_review_target._sibling_leaf_files scanning *.json entries in a task folder.",
+  "conditions": [
+    "is_reserved_legacy_sidecar lives in kernel/coordination_context/contract_sidecars.py (zero tasks -> worktrees import) and returns True only for a confined regular non-symlink file matching one of the four reserved (basename, schema) pairs.",
+    "TaskDocumentTopology.ref_for_id honors accepted_sources CAS snapshots, refuses symlinks/non-regular entries/mid-walk disappearance (task-document-vanished), and fails closed on unknown, schemaless, or corrupted JSONs.",
+    "_sibling_leaf_files keeps the omitted-slug guard for real sibling leaves and delegates non-sidecar JSONs to _validate_sibling_task_doc (failing closed with task-document-invalid or task-document-outside-root)."
+  ],
+  "exclusions": [
+    "Files inside hidden directories such as .ar-sidecars/, which are already excluded from task_root/*.json scans and non-canonical per INV-P2NJA4."
+  ],
+  "id": "INV-0FV3T4",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_task_document.py::SprintCensusDocumentScopeTests::test_a_symlinked_task_folder_is_not_another_task_document"
+      ],
+      "path": "261112-BUG-L96-curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R96@v3 §4",
+    "leaf": "261112-BUG-L96",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "TaskDocumentTopology.ref_for_id and task_doc_review_target._sibling_leaf_files skip a *.json file only when it is a confined regular non-symlink file matching an exact reserved (basename, schema) pair from the four contract sidecars, failing closed with task-document-invalid on unknown, schemaless, symlinked, or corrupted JSONs without any tasks-to-worktrees import.",
+  "supersedes": [],
+  "title": "Task scanners skip only confined reserved legacy sidecars and fail closed",
+  "writer": {
+    "at": "2026-12-16T19:53:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L96",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121618-0002-4000-8000-261112000096",
+    "task": "261112-BUG"
+  }
+}

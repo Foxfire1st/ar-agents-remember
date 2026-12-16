@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7039a0c62bb98c0960cf234bf83643b76adc2b66",
+        "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+        "content": "sha256:5362b929e98767c15c8bc8a5a9bf1ae311a52f7767a2bcbcb4cc0d7ec18dbe9d",
+        "locator": {
+          "kind": "symbol",
+          "name": "_review_fact"
+        }
+      },
+      "id": "RLZ-2G8FW1",
+      "invariant": "INV-DJSJFP",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §5",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Propagates second-read FileNotFoundError as task-document-vanished and read/parse failures as task-document-invalid instead of returning None.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
         "content": "sha256:44b4f94a2799693e4a1946ca7a8118463e54f17e8fdabf8885c978b1446d6f62",
         "locator": {
           "kind": "symbol",
@@ -21,8 +39,26 @@
     },
     {
       "anchor": {
-        "blob": "7039a0c62bb98c0960cf234bf83643b76adc2b66",
-        "content": "sha256:e81b9f57f79fff45eaa27a7bba9737834deacfd9803d5a370da1c9f74323881a",
+        "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+        "content": "sha256:91c58418fbc59efd938b5036aa39ae8695adf448dd924c14de7b877c76f16122",
+        "locator": {
+          "kind": "symbol",
+          "name": "owner_review_fact"
+        }
+      },
+      "id": "RLZ-QQ4QP1",
+      "invariant": "INV-DJSJFP",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §5",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Returns None solely when ref_for_id reports completed zero-match task-document-not-found and propagates all other TaskDocumentRefError failures.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+        "content": "sha256:91c58418fbc59efd938b5036aa39ae8695adf448dd924c14de7b877c76f16122",
         "locator": {
           "kind": "symbol",
           "name": "owner_review_fact"
@@ -44,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7039a0c62bb98c0960cf234bf83643b76adc2b66",
+            "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
             "content": "sha256:d22ffdf50b1d404388965867ce2f010b210b430bd30626f960f240f3cd3a06b3",
             "locator": {
               "kind": "symbol",
@@ -56,12 +92,12 @@
       ]
     },
     "2": {
-      "note": "`_review_fact` maps the usable `verdictRef` through `collected_verdict_ref` (preserving unmappable pre-existing references) and preserves recorded attribution with reasoned unknown values where an older review did not capture them.",
+      "note": "`_review_fact` fails closed on second-read disappearance (`task-document-vanished`) or read/parse failure (`task-document-invalid`), maps usable `verdictRef` through `collected_verdict_ref`, and preserves recorded attribution with reasoned unknown values.",
       "targets": [
         {
           "anchor": {
-            "blob": "7039a0c62bb98c0960cf234bf83643b76adc2b66",
-            "content": "sha256:44762ef6e77cdb1c7bd460a7370a3ed0ba9eeb92f60727ea22a36e6471bf1891",
+            "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+            "content": "sha256:5362b929e98767c15c8bc8a5a9bf1ae311a52f7767a2bcbcb4cc0d7ec18dbe9d",
             "locator": {
               "kind": "symbol",
               "name": "_review_fact"
@@ -72,12 +108,12 @@
       ]
     },
     "3": {
-      "note": "`owner_review_fact` forwards the bound contract's `worktree_group` and `task_root` into `_review_fact` for both closeout and direct landing.",
+      "note": "`owner_review_fact` returns `None` solely on `task-document-not-found`, propagates all other `TaskDocumentRefError` failures, and forwards `worktree_group` and `task_root` into `_review_fact` for both closeout and direct landing.",
       "targets": [
         {
           "anchor": {
-            "blob": "7039a0c62bb98c0960cf234bf83643b76adc2b66",
-            "content": "sha256:e81b9f57f79fff45eaa27a7bba9737834deacfd9803d5a370da1c9f74323881a",
+            "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+            "content": "sha256:91c58418fbc59efd938b5036aa39ae8695adf448dd924c14de7b877c76f16122",
             "locator": {
               "kind": "symbol",
               "name": "owner_review_fact"

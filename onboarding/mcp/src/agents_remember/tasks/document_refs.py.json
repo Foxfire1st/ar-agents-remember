@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
-        "content": "sha256:76321fe013755208406f51b2919f00181be275ec94d76eb82bcd62488d3e9a84",
+        "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
+        "content": "sha256:e64222aaa8a5cbe4dbe8c948dff2211d4f8de5aedf2d1b84792ef00be15d71ec",
         "locator": {
           "kind": "symbol",
           "name": "TaskDocumentTopology"
@@ -18,18 +18,48 @@
       },
       "rationale": "The master-document census is the lookup whose recursive walk admitted historical copies as live masters; taking its documents from the walker is what closes that.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
+        "content": "sha256:e44875a036cbce7affa902c33c2400233aa7170bd7a6c11c3eeda2f927a9e662",
+        "locator": {
+          "kind": "symbol",
+          "name": "TaskDocumentTopology.ref_for_id"
+        }
+      },
+      "id": "RLZ-JA9MEG",
+      "invariant": "INV-0FV3T4",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §4",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Refuses symlinks and non-regular JSON entries, skips only reserved legacy sidecars while respecting accepted_sources CAS snapshots, and distinguishes mid-walk disappearance from zero matches.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "Task document topology is centralized in one typed resolver.\n\nAnchor: `TaskDocumentTopology`",
+      "note": "Task document topology is centralized in one typed resolver (`TaskDocumentTopology`), with `ref_for_id` refusing symlinks/non-regular/vanished JSON entries and skipping only confined regular non-symlink reserved `(basename, schema)` legacy contract sidecars.",
       "targets": [
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
-            "content": "sha256:6128cde80120b1453092e64570b36beec886f302204e049e82779bc2277c9489",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
+            "content": "sha256:e64222aaa8a5cbe4dbe8c948dff2211d4f8de5aedf2d1b84792ef00be15d71ec",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "TaskDocumentTopology"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
+            "content": "sha256:e44875a036cbce7affa902c33c2400233aa7170bd7a6c11c3eeda2f927a9e662",
+            "locator": {
+              "kind": "symbol",
+              "name": "ref_for_id"
             }
           },
           "kind": "code"
@@ -41,7 +71,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
             "content": "sha256:5bce6b9ce41fe7631cf2be0eee58b5d851724ce7375516e4cbd22c12af20bd5e",
             "locator": {
               "kind": "symbol",
@@ -57,7 +87,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
             "content": "sha256:7a3cd98085341a7f1d0a301fcd2964ae52220a312e940f27207ebb4f77146ad7",
             "locator": {
               "kind": "symbol",
@@ -73,7 +103,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
             "content": "sha256:642419e94cd714e906607e971fc0160b7367c3de3fab5ef8baaa629ae9ebce88",
             "locator": {
               "kind": "symbol",
@@ -84,7 +114,7 @@
         },
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
             "content": "sha256:5bce6b9ce41fe7631cf2be0eee58b5d851724ce7375516e4cbd22c12af20bd5e",
             "locator": {
               "kind": "symbol",
@@ -95,7 +125,7 @@
         },
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
             "content": "sha256:e22c5d645704895490e6d5492552357382ce2922f8530d460dce1e5c5e6f4692",
             "locator": {
               "kind": "symbol",
@@ -106,36 +136,36 @@
         },
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
             "content": "sha256:83e7a8ecbdfd3af4083b3f78cd1384fd731c424f5af32974fdaa99dca82a433b",
             "locator": {
-              "end": 45,
+              "end": 51,
               "kind": "line_range",
-              "start": 40
+              "start": 46
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
             "content": "sha256:79c19cfd0d98ace831ea3fe271d253380d1ce64c29f540eb5acd6e73c08a887a",
             "locator": {
-              "end": 77,
+              "end": 83,
               "kind": "line_range",
-              "start": 60
+              "start": 66
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
             "content": "sha256:07e0ed222f80cd3ef8b7a5185269f4a4efbd1708623316ddd712bd5da232821b",
             "locator": {
-              "end": 84,
+              "end": 90,
               "kind": "line_range",
-              "start": 80
+              "start": 86
             }
           },
           "kind": "code"
@@ -147,12 +177,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
             "content": "sha256:b5e5be056ece9b84830d072460358ae5d5902ad179a968446d12a2991e37e364",
             "locator": {
-              "end": 672,
+              "end": 729,
               "kind": "line_range",
-              "start": 612
+              "start": 669
             }
           },
           "kind": "code"

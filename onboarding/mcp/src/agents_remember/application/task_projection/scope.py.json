@@ -428,50 +428,14 @@
       ]
     },
     "7": {
-      "note": "The topology owner that decides whether a reference resolves and which altitude may carry the seat.\n\nAnchor: `TaskDocumentTopology` `TaskDocumentRefError` `TaskAltitude`",
+      "note": "The topology owner that decides whether a reference resolves and which altitude may carry the seat.\n\nAnchor: `TaskDocumentTopology`; `TaskDocumentRefError`; `TaskAltitude`",
       "targets": [
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
-            "content": "sha256:6128cde80120b1453092e64570b36beec886f302204e049e82779bc2277c9489",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
+            "content": "sha256:fbd1cb26354fba4f1f9c1b68453c0a935780c52c1105472243ec2392dc604ebc",
             "locator": {
               "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/tasks/document_refs.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
-            "content": "sha256:76321fe013755208406f51b2919f00181be275ec94d76eb82bcd62488d3e9a84",
-            "locator": {
-              "kind": "symbol",
-              "name": "TaskDocumentTopology"
-            },
-            "path": "mcp/src/agents_remember/tasks/document_refs.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
-            "content": "sha256:642419e94cd714e906607e971fc0160b7367c3de3fab5ef8baaa629ae9ebce88",
-            "locator": {
-              "kind": "symbol",
-              "name": "TaskDocumentRefError"
-            },
-            "path": "mcp/src/agents_remember/tasks/document_refs.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
-            "content": "sha256:c183cac20e62cc80dbfacbff47df1c44dc14cf0da50cbaed25aedc93f553b288",
-            "locator": {
-              "kind": "symbol",
-              "name": "TaskAltitude"
             },
             "path": "mcp/src/agents_remember/tasks/document_refs.py"
           },

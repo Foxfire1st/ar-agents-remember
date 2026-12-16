@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
-    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
+    "codeTree": "65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164",
+    "commit": "798da9a9cc7e123825cb7a63fd92db26bac5980a",
     "role": "curator",
-    "statement": "Verified docs/reference/worktrees-c09.md against L92 pre-PR master preview, masterFullCheck toggle reporting, sync-source-unpushed, and sync-stale-entries.json / memoryRepairDebt behavior.",
-    "task": "261112-BUG-L92",
+    "statement": "Verified docs/reference/worktrees-c09.md lines 313 and 367 accurately document .ar-sidecars/post-landing-debt.json and <contract_dir>/.ar-sidecars/sync-stale-entries.json at final Code R3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164.",
+    "task": "261112-BUG-L96",
     "uncommitted": true
   },
   "document": "docs/reference/worktrees-c09.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 26,
+  "revision": 27,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -51,8 +51,8 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-        "content": "sha256:5294aa5786f684669c8cd1b735ec12b7a227be127bf85ee98de9ba85c2adfce2",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+        "content": "sha256:f5521cd8458c820092a73d06bbd06024173f49d118affe2e0869a1ec8936d644",
         "locator": {
           "kind": "symbol",
           "name": "candidate_gate_verdict"
@@ -289,7 +289,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/document_staleness.py"
     },
     {
-      "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+      "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
     },
@@ -325,14 +325,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T06:26:59+01:00",
+    "at": "2026-12-16T20:15:45+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L92",
+    "leaf": "261112-BUG-L96",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121402-0003-4000-8000-261112000092",
+    "seat": "26121618-0002-4000-8000-261112000096",
     "task": "261112-BUG"
   }
 }

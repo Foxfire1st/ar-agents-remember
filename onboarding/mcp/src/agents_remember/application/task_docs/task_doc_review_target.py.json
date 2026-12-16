@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8af4cee0d192e98c8a3384847fcbdbf474d287ca",
+        "blob": "6796a84b5ed612b412671ec807943a9950c71130",
+        "content": "sha256:814a40ff32fd15af0520662ac45507fe833743ec6c138a407925f89045580ce0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_sibling_leaf_files"
+        }
+      },
+      "id": "RLZ-2MJVPH",
+      "invariant": "INV-0FV3T4",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §4",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Skips only confined regular non-symlink reserved legacy sidecars while keeping the omitted-slug guard for real siblings and raising TaskDocError(code='task-document-invalid') on invalid sibling JSONs.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6796a84b5ed612b412671ec807943a9950c71130",
         "content": "sha256:d6e15498f42f9c6682cf235285070272c3908b8ca21a94cf5334d5d21e6a3a03",
         "locator": {
           "kind": "symbol",
@@ -26,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8af4cee0d192e98c8a3384847fcbdbf474d287ca",
+            "blob": "6796a84b5ed612b412671ec807943a9950c71130",
             "content": "sha256:66889e1e927f253a9ca581c1c837c1f8ac6923f68b98d4ad5936c23180c2ecbc",
             "locator": {
               "kind": "symbol",
@@ -42,11 +60,38 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8af4cee0d192e98c8a3384847fcbdbf474d287ca",
+            "blob": "6796a84b5ed612b412671ec807943a9950c71130",
             "content": "sha256:d6e15498f42f9c6682cf235285070272c3908b8ca21a94cf5334d5d21e6a3a03",
             "locator": {
               "kind": "symbol",
               "name": "enforce_review_target"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_sibling_leaf_files` skips only confined regular non-symlink reserved `(basename, schema)` legacy sidecars and delegates remaining sibling JSONs to `_validate_sibling_task_doc` to fail closed with `task-document-invalid` or `task-document-outside-root`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6796a84b5ed612b412671ec807943a9950c71130",
+            "content": "sha256:814a40ff32fd15af0520662ac45507fe833743ec6c138a407925f89045580ce0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_sibling_leaf_files"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6796a84b5ed612b412671ec807943a9950c71130",
+            "content": "sha256:ada2724bbe71ad2e139d6c701ee1f6f0f3bc27677f01ac2bb6d9bbb550205fe6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_sibling_task_doc"
             }
           },
           "kind": "code"

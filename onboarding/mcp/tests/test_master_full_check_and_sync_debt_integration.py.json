@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
-        "content": "sha256:3e780ea63c64d6ea2930f452dcfa50fc17b5d1fc3d7ba15fe92a4bc4de928ea3",
+        "blob": "5c8be929d1450ca7270061087b532d73bc7af827",
+        "content": "sha256:714e5611d6231c3c78d9f2d043a4b2d92fbb5bce4c008eeef88bfb86834f38c5",
         "locator": {
           "kind": "symbol",
           "name": "test_r4_sync_rlz_prf_debt_propagation_and_followup_leaf_worklist"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
+        "blob": "5c8be929d1450ca7270061087b532d73bc7af827",
         "content": "sha256:3e9124a3092fb3933e24337d7fb505768df9190e2285bc1c3c70957e6d05309a",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
+        "blob": "5c8be929d1450ca7270061087b532d73bc7af827",
         "content": "sha256:1cd8aba0d792fd5440bd9b1fe0e77bbef9a3f517289084ec8293d623eb698fc7",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
+        "blob": "5c8be929d1450ca7270061087b532d73bc7af827",
         "content": "sha256:d96c5c3a663402d7ae039b38293ae96d2730773bf31c2b6a77666e0d14390284",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
+        "blob": "5c8be929d1450ca7270061087b532d73bc7af827",
         "content": "sha256:208fcefc0aa558f4b2ac055eee546222307a4dcbc6eb546c895b9642e374c07c",
         "locator": {
           "kind": "symbol",
@@ -94,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
+            "blob": "5c8be929d1450ca7270061087b532d73bc7af827",
             "content": "sha256:d96c5c3a663402d7ae039b38293ae96d2730773bf31c2b6a77666e0d14390284",
             "locator": {
               "kind": "symbol",
@@ -110,7 +110,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
+            "blob": "5c8be929d1450ca7270061087b532d73bc7af827",
             "content": "sha256:3e9124a3092fb3933e24337d7fb505768df9190e2285bc1c3c70957e6d05309a",
             "locator": {
               "kind": "symbol",
@@ -122,15 +122,14 @@
       ]
     },
     "3": {
-      "note": "`test_r4_sync_rlz_prf_debt_propagation_and_followup_leaf_worklist` proves real `worktree_sync` sidecar persistence, `memoryRepairDebt` reporting, production `leaf_worklist` propagation via `stale_entry_paths_for_leaf`, and pruning once repaired. [3]",
+      "note": "`test_r4_sync_rlz_prf_debt_propagation_and_followup_leaf_worklist` proves real `worktree_sync` sidecar persistence, `memoryRepairDebt` reporting, production `leaf_worklist` propagation via `stale_entry_paths_for_leaf`, and pruning once repaired.\n\nAnchor: `test_r4_sync_rlz_prf_debt_propagation_and_followup_leaf_worklist`",
       "targets": [
         {
           "anchor": {
-            "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
-            "content": "sha256:3e780ea63c64d6ea2930f452dcfa50fc17b5d1fc3d7ba15fe92a4bc4de928ea3",
+            "blob": "5c8be929d1450ca7270061087b532d73bc7af827",
+            "content": "sha256:a8e535dda4143a995b2d5e5007f25634dea0e6978042c4bed8025fcb8752c1ea",
             "locator": {
-              "kind": "symbol",
-              "name": "test_r4_sync_rlz_prf_debt_propagation_and_followup_leaf_worklist"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -142,7 +141,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
+            "blob": "5c8be929d1450ca7270061087b532d73bc7af827",
             "content": "sha256:208fcefc0aa558f4b2ac055eee546222307a4dcbc6eb546c895b9642e374c07c",
             "locator": {
               "kind": "symbol",
@@ -154,12 +153,12 @@
       ]
     },
     "5": {
-      "note": "A reconciling repository-default sync refusal carrying a dict `code` projects through the landing answer and the full MCP boundary without `TypeError`, keeps retry `nextArgs` and repair debt, and the second pass activates the atomic series with no lost debt.\n\nAnchor: `test_r95_reconciling_repository_default_sync_two_pass_answer_projection`; `project_landing_answer`; `complete_tool_response`",
+      "note": "A reconciling repository-default sync refusal carrying a dict `code` projects through the landing answer and the full MCP boundary without `TypeError`, keeps retry `nextArgs` and repair debt, and the second pass activates the atomic series with no lost debt.",
       "targets": [
         {
           "anchor": {
-            "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
-            "content": "sha256:422496852fa1012a8c04e3369c2e1fbc83fc59cdfef6fad974b4bc1a2607299e",
+            "blob": "5c8be929d1450ca7270061087b532d73bc7af827",
+            "content": "sha256:a8e535dda4143a995b2d5e5007f25634dea0e6978042c4bed8025fcb8752c1ea",
             "locator": {
               "kind": "file"
             }

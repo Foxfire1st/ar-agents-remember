@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans kernel/coordination_context/contract_sidecars.py, sync_debt/stale_entries.py, and landing_debt/sidecar.py with unit tests preventing non-task JSON sidecars in task_root from breaking TaskDocumentTopology."
+  },
+  "applicability": "All four contract-owned JSON sidecars (sync-stale-entries.json, post-landing-debt.json, partial-landings.json, pre-pr-attestation.json) across both series and enclosure contracts.",
+  "conditions": [
+    "canonical_sidecar_path in kernel/coordination_context/contract_sidecars.py places all four sidecars under <contract_dir>/.ar-sidecars/<filename> without adding modules to worktrees/integration/.",
+    "Outside-scratch ar-master-full-check-attestation/v1 and worktree_group/reports/pre-pr-attestation.json lookup routes remain preserved."
+  ],
+  "exclusions": [
+    "Frozen historical artifacts outside contract sidecar ownership (such as notes/l94-evidence/sync-stale-entries.json.bak)."
+  ],
+  "id": "INV-H16QAS",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_landing_debt_and_crossing_unit.py::LandingDebtAndCrossingUnitTests::test_r4_sidecar_staging_and_partial_landing_store"
+      ],
+      "path": "261112-BUG-L96-curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R96@v3 §2",
+    "leaf": "261112-BUG-L96",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "All four contract-owned JSON sidecars (sync-stale-entries.json, post-landing-debt.json, partial-landings.json, pre-pr-attestation.json) route through one shared kernel helper placing canonical files at <contract_dir>/.ar-sidecars/<filename> for both series and enclosure contracts while preserving outside-scratch and reports/ attestation lookups.",
+  "supersedes": [],
+  "title": "Contract JSON sidecars route to .ar-sidecars/ via shared kernel helper",
+  "writer": {
+    "at": "2026-12-16T19:53:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L96",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121618-0002-4000-8000-261112000096",
+    "task": "261112-BUG"
+  }
+}

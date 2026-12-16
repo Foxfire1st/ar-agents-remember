@@ -139,7 +139,9 @@ sources.
 - The seat is derived from the document's altitude and the role string is validated against it, never used as authority. [2]
 - The admitted revision is the digest of the JSON bytes the task store handed over. [3]
 
+
 - The role/altitude rule the operation checks against. [4]
+
 
 - Selection comes from the manifest, and the declared skill `source` is the admitted path while the `uri` is provenance. [5]
 

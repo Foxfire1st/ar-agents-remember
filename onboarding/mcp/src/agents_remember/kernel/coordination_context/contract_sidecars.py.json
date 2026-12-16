@@ -1,0 +1,184 @@
+{
+  "path": "mcp/src/agents_remember/kernel/coordination_context/contract_sidecars.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "5d0f8558df09de7fbe21bbb1402c1b035fa72c23",
+        "content": "sha256:fdd4d43e6a6f1ec18890b3cb1e178ea5750e5efff967a7c7e6adf417cbc787b6",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_reserved_legacy_sidecar"
+        }
+      },
+      "id": "RLZ-DW316S",
+      "invariant": "INV-0FV3T4",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §4",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Implements the narrow confined regular non-symlink (basename, schema) match predicate at kernel rank so tasks and application share it with zero worktrees import.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "5d0f8558df09de7fbe21bbb1402c1b035fa72c23",
+        "content": "sha256:96edcc6d82ac7232974b3c9757720fe7abf727303e27dd638fed1130eb33c452",
+        "locator": {
+          "kind": "symbol",
+          "name": "clear_contract_sidecar"
+        }
+      },
+      "id": "RLZ-H17376",
+      "invariant": "INV-39NKRX",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §3",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Unlinks verified legacy copies before unlinking the canonical .ar-sidecars/<name> copy so a crash mid-clear cannot resurrect old debt.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "5d0f8558df09de7fbe21bbb1402c1b035fa72c23",
+        "content": "sha256:9dd64ccf072e753e5ef526dcb744294ddeccb360f8c2f884ae6fa724126e0361",
+        "locator": {
+          "kind": "symbol",
+          "name": "read_contract_sidecar_with_bytes"
+        }
+      },
+      "id": "RLZ-MHQ8Q5",
+      "invariant": "INV-39NKRX",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §3",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Enforces os.lstat ENOENT-only legacy fallback across canonical and legacy parents and files, refusing symlinks, ENOTDIR, non-regular entries, and malformed JSON without falling back.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "5d0f8558df09de7fbe21bbb1402c1b035fa72c23",
+        "content": "sha256:ef2026d4e49d01998cc8c7b8a7d77aca070ccda36088bb07f6f7ec525a6a9fb8",
+        "locator": {
+          "kind": "symbol",
+          "name": "canonical_sidecar_path"
+        }
+      },
+      "id": "RLZ-SAV7SF",
+      "invariant": "INV-H16QAS",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §2",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Defines the single canonical <contract_dir>/.ar-sidecars/<filename> path rule shared by sync_debt, landing_debt, and task scanners.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "5d0f8558df09de7fbe21bbb1402c1b035fa72c23",
+        "content": "sha256:9f8014a413f7f9a572affc315289c67438b21fc294fbd6a39493a9490a757e1a",
+        "locator": {
+          "kind": "symbol",
+          "name": "write_contract_sidecar"
+        }
+      },
+      "id": "RLZ-ZBE7FZ",
+      "invariant": "INV-39NKRX",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §3",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Atomically writes and fsyncs the canonical .ar-sidecars/<name> file before unlinking a verified legacy copy, preserving canonical bytes with retry guidance if legacy cleanup fails.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Canonical `.ar-sidecars/<filename>` path rule and reserved `(basename, schema)` registry shared across kernel, tasks, worktrees, and application.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d0f8558df09de7fbe21bbb1402c1b035fa72c23",
+            "content": "sha256:ef2026d4e49d01998cc8c7b8a7d77aca070ccda36088bb07f6f7ec525a6a9fb8",
+            "locator": {
+              "kind": "symbol",
+              "name": "canonical_sidecar_path"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`os.lstat` ENOENT-only legacy fallback with `O_NOFOLLOW` regular-file reads refusing symlinks, `ENOTDIR`, non-regular files, and schema mismatches.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d0f8558df09de7fbe21bbb1402c1b035fa72c23",
+            "content": "sha256:9dd64ccf072e753e5ef526dcb744294ddeccb360f8c2f884ae6fa724126e0361",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_contract_sidecar_with_bytes"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5d0f8558df09de7fbe21bbb1402c1b035fa72c23",
+            "content": "sha256:5ec15430016eb8151c4e3181758e79eeb495f844959628b43a9399e05b435bb2",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_single_sidecar_with_bytes"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Crash-safe atomic write migration preserves canonical `.ar-sidecars/` writes if legacy cleanup fails, and legacy-first clear removes verified legacy copies before canonical.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d0f8558df09de7fbe21bbb1402c1b035fa72c23",
+            "content": "sha256:9f8014a413f7f9a572affc315289c67438b21fc294fbd6a39493a9490a757e1a",
+            "locator": {
+              "kind": "symbol",
+              "name": "write_contract_sidecar"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5d0f8558df09de7fbe21bbb1402c1b035fa72c23",
+            "content": "sha256:96edcc6d82ac7232974b3c9757720fe7abf727303e27dd638fed1130eb33c452",
+            "locator": {
+              "kind": "symbol",
+              "name": "clear_contract_sidecar"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Narrow confined regular non-symlink `(basename, schema)` legacy-sidecar predicate shared by task scanners with optional preloaded CAS bytes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d0f8558df09de7fbe21bbb1402c1b035fa72c23",
+            "content": "sha256:fdd4d43e6a6f1ec18890b3cb1e178ea5750e5efff967a7c7e6adf417cbc787b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_reserved_legacy_sidecar"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

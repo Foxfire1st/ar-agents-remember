@@ -1,14 +1,33 @@
 {
   "path": "mcp/src/agents_remember/worktrees/direct_history_closing.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "341b748f0c5266abbf66b8b3147bbe49086b2ed4",
+        "content": "sha256:7bea07b5192c015ac809ea6b81b65a6d74312065167d70fc616581b649732d5e",
+        "locator": {
+          "kind": "symbol",
+          "name": "reviewed_closing"
+        }
+      },
+      "id": "RLZ-Q8ZQFA",
+      "invariant": "INV-DJSJFP",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §5",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Converts TaskDocumentRefError into DirectLandingError before any writes so direct_landing_execution recovery handles it cleanly without editing direct_landing.py.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
-      "note": "Direct landing resolves the review fact at selection time and carries a deferred history closing.",
+      "note": "`reviewed_closing` resolves `owner_review_fact` before any writes, converts `TaskDocumentRefError` into `DirectLandingError(\"direct-landing-review-fact-unreadable\", ...)`, and returns a deferred `close_owner_history` closure.",
       "targets": [
         {
           "anchor": {
-            "blob": "a70741594984d3835e1cb75d361d5da843f9ef76",
-            "content": "sha256:c8f9b828cbec08b9398574b3e1bb83cc02c6ec697130126e5bd104f2f2f8bfce",
+            "blob": "341b748f0c5266abbf66b8b3147bbe49086b2ed4",
+            "content": "sha256:7bea07b5192c015ac809ea6b81b65a6d74312065167d70fc616581b649732d5e",
             "locator": {
               "kind": "symbol",
               "name": "reviewed_closing"

@@ -3,8 +3,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
-        "content": "sha256:93c7a7277e707df8920ca0d29258e4857c247f7cab1f0456b07c6256cc58b910",
+        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "content": "sha256:a102c8322e377fe74a32260762ab60165e09a49defe35941b5233747747e711e",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_pre_pr_attestation"
+        }
+      },
+      "id": "RLZ-307GF6",
+      "invariant": "INV-H16QAS",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §2",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Reads pre-pr-attestation.json from canonical .ar-sidecars/ with genuine-absence legacy fallback while preserving reports/ and outside-scratch attestation routes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "content": "sha256:09679d2914c711e14f2e70f404cb1c97cea4010af291160b6ad138bedd0175b3",
+        "locator": {
+          "kind": "symbol",
+          "name": "debt_sidecar_path"
+        }
+      },
+      "id": "RLZ-3Y2W43",
+      "invariant": "INV-H16QAS",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §2",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Routes post-landing-debt.json placement through canonical_sidecar_path under .ar-sidecars/.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "content": "sha256:8d5b2cf076305652b9141a3769b78836a22e21aaa68eaf61ad8e05de63f09d87",
         "locator": {
           "kind": "symbol",
           "name": "record_partial_landing"
@@ -21,8 +57,26 @@
     },
     {
       "anchor": {
-        "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
-        "content": "sha256:1a0a596b84c0d33281c86b958e770a0fc75fee5008ec7782b47ca82810afb7f1",
+        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "content": "sha256:8d5b2cf076305652b9141a3769b78836a22e21aaa68eaf61ad8e05de63f09d87",
+        "locator": {
+          "kind": "symbol",
+          "name": "record_partial_landing"
+        }
+      },
+      "id": "RLZ-AX3T1H",
+      "invariant": "INV-39NKRX",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §3",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Seeds partial-landing acknowledgements from legacy partial-landings.json only when canonical .ar-sidecars/partial-landings.json is genuinely absent (ENOENT).",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "content": "sha256:a102c8322e377fe74a32260762ab60165e09a49defe35941b5233747747e711e",
         "locator": {
           "kind": "symbol",
           "name": "verify_pre_pr_attestation"
@@ -39,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
-        "content": "sha256:5730e4fb48390e9c3e7c6f7d712bb125691f38c577483e68e348004831363c66",
+        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "content": "sha256:ce3efd4d610c5eaaa0d7d4982b473eb2a94d4eb3113c371c69519a48263a96ed",
         "locator": {
           "kind": "symbol",
           "name": "post_landing_debt_for_retirement"
@@ -57,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
-        "content": "sha256:1a0a596b84c0d33281c86b958e770a0fc75fee5008ec7782b47ca82810afb7f1",
+        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "content": "sha256:a102c8322e377fe74a32260762ab60165e09a49defe35941b5233747747e711e",
         "locator": {
           "kind": "symbol",
           "name": "verify_pre_pr_attestation"
@@ -75,8 +129,26 @@
     },
     {
       "anchor": {
-        "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
-        "content": "sha256:adefe3b074ca60dfa4942749b44977eca3b173d2e24c81ef4e33e3878ef60c18",
+        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "content": "sha256:5652dce6a2a573411d978a779d1b41aace9f7fe0316b59896ee5b8c4a7436243",
+        "locator": {
+          "kind": "symbol",
+          "name": "clear_post_landing_debt"
+        }
+      },
+      "id": "RLZ-WGXWM2",
+      "invariant": "INV-39NKRX",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §3",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Delegates post-landing debt cleanup to legacy-first clear_contract_sidecar covering both <contract_dir> and worktree_group legacy copies before canonical.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "content": "sha256:1f4601612430ac072253357526ec29db3f866ac170fab78a491d33300cba3217",
         "locator": {
           "kind": "symbol",
           "name": "stage_post_landing_debt"
@@ -90,16 +162,34 @@
       },
       "rationale": "Atomically writes and fsyncs post-landing-debt.json keyed to exact landed commits and base commits before contract publication.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+        "content": "sha256:b35f0d9ff9c98424777f2fc0bb4d0fd5d6b25fbbf927eaa2f4ee80c50378349c",
+        "locator": {
+          "kind": "symbol",
+          "name": "partial_landings_path"
+        }
+      },
+      "id": "RLZ-Z3EAHA",
+      "invariant": "INV-H16QAS",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §2",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Routes partial-landings.json placement through canonical_sidecar_path under .ar-sidecars/.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
     "1": {
-      "note": "`stage_post_landing_debt`, `clear_post_landing_debt`, and `matching_post_landing_debt` manage atomic fsynced `ar-post-landing-debt/v1` sidecars keyed to exact landed commits and base commits.",
+      "note": "`stage_post_landing_debt`, `clear_post_landing_debt`, and `matching_post_landing_debt` manage atomic fsynced `.ar-sidecars/post-landing-debt.json` sidecars with `os.lstat` ENOENT-only legacy fallback, write migration, and legacy-first clear.",
       "targets": [
         {
           "anchor": {
-            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
-            "content": "sha256:adefe3b074ca60dfa4942749b44977eca3b173d2e24c81ef4e33e3878ef60c18",
+            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "content": "sha256:1f4601612430ac072253357526ec29db3f866ac170fab78a491d33300cba3217",
             "locator": {
               "kind": "symbol",
               "name": "stage_post_landing_debt"
@@ -109,11 +199,22 @@
         },
         {
           "anchor": {
-            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
-            "content": "sha256:9bd13b0fa72d384961ad5305b290b211fea62cc8930c0938629a2de8b1bdb91b",
+            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "content": "sha256:5652dce6a2a573411d978a779d1b41aace9f7fe0316b59896ee5b8c4a7436243",
             "locator": {
               "kind": "symbol",
               "name": "clear_post_landing_debt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "content": "sha256:f57f75134ba04d2221aa0e881f54c2afb3c1707c0e12d58ffb4d1dd39fbbe6b3",
+            "locator": {
+              "kind": "symbol",
+              "name": "matching_post_landing_debt"
             }
           },
           "kind": "code"
@@ -121,14 +222,15 @@
       ]
     },
     "2": {
-      "note": "`verify_pre_pr_attestation` validates canonical hex commit OIDs against landed commits, trees, or merged PR parents (`parts[2:]`, excluding first-parent base and symbolic refs) and recognizes verified outside-scratch `ar-master-full-check-attestation/v1` `final` records (enforcing `mode == \"full\"` and retained manifest integrity when `masterFullCheck` is enabled).\n\nAnchor: `verify_pre_pr_attestation`; `_attested_side_matches`",
+      "note": "`verify_pre_pr_attestation` validates `.ar-sidecars/pre-pr-attestation.json` (ENOENT-only legacy fallback, `lstat`-checked `reports/` route, canonical hex OIDs against landed commits/trees/merged parents `parts[2:]`) and verified outside-scratch `ar-master-full-check-attestation/v1` `final` records.",
       "targets": [
         {
           "anchor": {
-            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
-            "content": "sha256:cb914a6ebbe9feccd0a63df74797f626b2504c7e4fe66cbfe1715f91e34b714d",
+            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "content": "sha256:a102c8322e377fe74a32260762ab60165e09a49defe35941b5233747747e711e",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "verify_pre_pr_attestation"
             }
           },
           "kind": "code"
@@ -136,12 +238,12 @@
       ]
     },
     "3": {
-      "note": "`post_landing_debt_for_retirement` requires commit-pair agreement before surfacing `PostLandingDebt` and evidence bytes to retirement readiness, preventing phantom debt on clean landings.",
+      "note": "`post_landing_debt_for_retirement` uses `read_contract_sidecar_with_bytes` and requires commit-pair agreement before surfacing `PostLandingDebt` and evidence bytes to retirement readiness.",
       "targets": [
         {
           "anchor": {
-            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
-            "content": "sha256:5730e4fb48390e9c3e7c6f7d712bb125691f38c577483e68e348004831363c66",
+            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "content": "sha256:ce3efd4d610c5eaaa0d7d4982b473eb2a94d4eb3113c371c69519a48263a96ed",
             "locator": {
               "kind": "symbol",
               "name": "post_landing_debt_for_retirement"
@@ -152,12 +254,12 @@
       ]
     },
     "4": {
-      "note": "`record_partial_landing` and `is_partial_landing_acknowledged` maintain bounded ancestor-pruned `ar-partial-landings/v1` acknowledgements (`MAX_PARTIAL_LANDING_ACKS = 32`) alongside checkpointed ancestor coverage.",
+      "note": "`record_partial_landing` and `is_partial_landing_acknowledged` maintain bounded ancestor-pruned `.ar-sidecars/partial-landings.json` acknowledgements (`MAX_PARTIAL_LANDING_ACKS = 32`, legacy seeding only on canonical `ENOENT`) alongside checkpointed ancestor coverage.",
       "targets": [
         {
           "anchor": {
-            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
-            "content": "sha256:93c7a7277e707df8920ca0d29258e4857c247f7cab1f0456b07c6256cc58b910",
+            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "content": "sha256:8d5b2cf076305652b9141a3769b78836a22e21aaa68eaf61ad8e05de63f09d87",
             "locator": {
               "kind": "symbol",
               "name": "record_partial_landing"
@@ -167,8 +269,8 @@
         },
         {
           "anchor": {
-            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
-            "content": "sha256:25befda53edb8ee3700a901098188230c4d0a0e1809befbefeab8e12e0c65a17",
+            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "content": "sha256:697e843ab2287119011eb2a55f9e53bd307721863b1b4faabfd03663d0008d49",
             "locator": {
               "kind": "symbol",
               "name": "is_partial_landing_acknowledged"

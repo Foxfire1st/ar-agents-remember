@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:eec23d0a589b6e08051d8a5982c568e5dc3410d87da42d6acb66aa6e6716f015",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,26 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-        "content": "sha256:6c839cffdf3fc3afcbfb759887708c643b039372681af57d2d2a8082b24f7d53",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+        "content": "sha256:11266e1eef1f3619455a41c0c17fb7564fdda17e0bd524c7ef0e8e588efceaf9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_candidate_review_fact_refusal"
+        }
+      },
+      "id": "RLZ-17F2T6",
+      "invariant": "INV-DJSJFP",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §5",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Validates leaf review-fact document identity during candidate_gate_verdict before closeout claims approval or publishes a code commit.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+        "content": "sha256:d88f695204cbb6188e107278b5607c82724dbaf10c57be9c476746d78b384082",
         "locator": {
           "kind": "symbol",
           "name": "external_closeout_commits"
@@ -39,7 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+        "content": "sha256:d88f695204cbb6188e107278b5607c82724dbaf10c57be9c476746d78b384082",
+        "locator": {
+          "kind": "symbol",
+          "name": "external_closeout_commits"
+        }
+      },
+      "id": "RLZ-4HGZD5",
+      "invariant": "INV-DJSJFP",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §5",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Catches (RuntimeError, TaskDocumentRefError) and routes post-code-commit failures through _published_code_commit_detail so reruns complete the pair without duplicate commits.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:3e22d398f99072599657b0eb648c6ae1cbd7dd15c54a6e8ed712d7c3de83c441",
         "locator": {
           "kind": "symbol",
@@ -57,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:95b1e048662c9e14e5330b8215d4889f0e5c7918fe87b41740c3401391c2a471",
         "locator": {
           "kind": "symbol",
@@ -75,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-        "content": "sha256:6c839cffdf3fc3afcbfb759887708c643b039372681af57d2d2a8082b24f7d53",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+        "content": "sha256:d88f695204cbb6188e107278b5607c82724dbaf10c57be9c476746d78b384082",
         "locator": {
           "kind": "symbol",
           "name": "external_closeout_commits"
@@ -93,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:8a3a6ff9abc63a8fa6a28328037c4df71f4cd71c4a4f75f369e714295c8f636a",
         "locator": {
           "kind": "symbol",
@@ -111,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:3e22d398f99072599657b0eb648c6ae1cbd7dd15c54a6e8ed712d7c3de83c441",
         "locator": {
           "kind": "symbol",
@@ -129,7 +165,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:3e22d398f99072599657b0eb648c6ae1cbd7dd15c54a6e8ed712d7c3de83c441",
         "locator": {
           "kind": "symbol",
@@ -147,7 +183,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:2e6b71f194f95ae3a119d49987ce890f73f507d3bc12bc37744e49d9eef068f6",
         "locator": {
           "kind": "symbol",
@@ -165,7 +201,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:3e22d398f99072599657b0eb648c6ae1cbd7dd15c54a6e8ed712d7c3de83c441",
         "locator": {
           "kind": "symbol",
@@ -183,7 +219,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:8a3a6ff9abc63a8fa6a28328037c4df71f4cd71c4a4f75f369e714295c8f636a",
         "locator": {
           "kind": "symbol",
@@ -201,7 +237,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:3e22d398f99072599657b0eb648c6ae1cbd7dd15c54a6e8ed712d7c3de83c441",
         "locator": {
           "kind": "symbol",
@@ -219,7 +255,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:8b005244c058f89a5173a0a1d8c6a01fcba28076d5dd37dc456d66ade779e9e5",
         "locator": {
           "kind": "symbol",
@@ -237,8 +273,8 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-        "content": "sha256:5294aa5786f684669c8cd1b735ec12b7a227be127bf85ee98de9ba85c2adfce2",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+        "content": "sha256:f5521cd8458c820092a73d06bbd06024173f49d118affe2e0869a1ec8936d644",
         "locator": {
           "kind": "symbol",
           "name": "candidate_gate_verdict"
@@ -255,7 +291,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:3e22d398f99072599657b0eb648c6ae1cbd7dd15c54a6e8ed712d7c3de83c441",
         "locator": {
           "kind": "symbol",
@@ -273,7 +309,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:de0378335937c87f8c461adc352207ef562d860dc1e63f6cbafa60e6f76dcaf4",
         "locator": {
           "kind": "symbol",
@@ -291,7 +327,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:3e22d398f99072599657b0eb648c6ae1cbd7dd15c54a6e8ed712d7c3de83c441",
         "locator": {
           "kind": "symbol",
@@ -309,7 +345,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:3e22d398f99072599657b0eb648c6ae1cbd7dd15c54a6e8ed712d7c3de83c441",
         "locator": {
           "kind": "symbol",
@@ -327,8 +363,8 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-        "content": "sha256:6c839cffdf3fc3afcbfb759887708c643b039372681af57d2d2a8082b24f7d53",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+        "content": "sha256:d88f695204cbb6188e107278b5607c82724dbaf10c57be9c476746d78b384082",
         "locator": {
           "kind": "symbol",
           "name": "external_closeout_commits"
@@ -345,7 +381,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:3e22d398f99072599657b0eb648c6ae1cbd7dd15c54a6e8ed712d7c3de83c441",
         "locator": {
           "kind": "symbol",
@@ -363,8 +399,8 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-        "content": "sha256:5294aa5786f684669c8cd1b735ec12b7a227be127bf85ee98de9ba85c2adfce2",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+        "content": "sha256:f5521cd8458c820092a73d06bbd06024173f49d118affe2e0869a1ec8936d644",
         "locator": {
           "kind": "symbol",
           "name": "candidate_gate_verdict"
@@ -381,7 +417,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:3e22d398f99072599657b0eb648c6ae1cbd7dd15c54a6e8ed712d7c3de83c441",
         "locator": {
           "kind": "symbol",
@@ -399,7 +435,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:6733de358d09058db7ab9672204df11f721366208bfd9ed54924fe325d71e265",
         "locator": {
           "kind": "symbol",
@@ -417,7 +453,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:de0378335937c87f8c461adc352207ef562d860dc1e63f6cbafa60e6f76dcaf4",
         "locator": {
           "kind": "symbol",
@@ -435,7 +471,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:114c7734fd039866458154c2993f9471f0cde61c7e1beff80d8e65761105932b",
         "locator": {
           "kind": "symbol",
@@ -453,7 +489,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:eec23d0a589b6e08051d8a5982c568e5dc3410d87da42d6acb66aa6e6716f015",
         "locator": {
           "kind": "symbol",
@@ -471,7 +507,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:3e22d398f99072599657b0eb648c6ae1cbd7dd15c54a6e8ed712d7c3de83c441",
         "locator": {
           "kind": "symbol",
@@ -489,8 +525,8 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-        "content": "sha256:598dbf99bec6cfd1f9321e5a070310d09812d3ac0ecec56456682d04ec087e5e",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+        "content": "sha256:73e9e1ed2173c82ce6b6c0c6eb0c3b4b78e5accff2f3444f80527c60aa8c9e8b",
         "locator": {
           "kind": "file"
         }
@@ -506,7 +542,7 @@
     },
     {
       "anchor": {
-        "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+        "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
         "content": "sha256:182a12a341a97c4b5960eff651b8e356bdecaad0f4fa29123c64b60c55d961ef",
         "locator": {
           "kind": "symbol",
@@ -525,16 +561,15 @@
   ],
   "references": {
     "23": {
-      "note": "`external_closeout_commits` supplies the exact current transaction boundary above.",
+      "note": "`external_closeout_commits` owns the external-memory closeout leg and wraps post-code-commit `(RuntimeError, TaskDocumentRefError)` failures via `_published_code_commit_detail`.",
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-            "content": "sha256:6c839cffdf3fc3afcbfb759887708c643b039372681af57d2d2a8082b24f7d53",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:d88f695204cbb6188e107278b5607c82724dbaf10c57be9c476746d78b384082",
             "locator": {
-              "end": 143,
-              "kind": "line_range",
-              "start": 80
+              "kind": "symbol",
+              "name": "external_closeout_commits"
             }
           },
           "kind": "code"
@@ -546,12 +581,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:3e22d398f99072599657b0eb648c6ae1cbd7dd15c54a6e8ed712d7c3de83c441",
             "locator": {
-              "end": 634,
+              "end": 656,
               "kind": "line_range",
-              "start": 533
+              "start": 555
             }
           },
           "kind": "code"
@@ -563,7 +598,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:d6b2cc5edcc679b09f7bea7166af1fe1f654aeacc7d82c0ac11fc86295067b56",
             "locator": {
               "kind": "symbol",
@@ -579,7 +614,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:de0378335937c87f8c461adc352207ef562d860dc1e63f6cbafa60e6f76dcaf4",
             "locator": {
               "kind": "symbol",
@@ -595,7 +630,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:6733de358d09058db7ab9672204df11f721366208bfd9ed54924fe325d71e265",
             "locator": {
               "kind": "symbol",
@@ -611,7 +646,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:182a12a341a97c4b5960eff651b8e356bdecaad0f4fa29123c64b60c55d961ef",
             "locator": {
               "kind": "symbol",
@@ -623,15 +658,26 @@
       ]
     },
     "29": {
-      "note": "`candidate_gate_verdict` supplies the exact current transaction boundary above.",
+      "note": "`candidate_gate_verdict` composes the converted-memory gate, `candidate_memory_refresh_refusal`, and pre-publication `_candidate_review_fact_refusal` before approval or code publication.",
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-            "content": "sha256:5294aa5786f684669c8cd1b735ec12b7a227be127bf85ee98de9ba85c2adfce2",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:f5521cd8458c820092a73d06bbd06024173f49d118affe2e0869a1ec8936d644",
             "locator": {
               "kind": "symbol",
               "name": "candidate_gate_verdict"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:11266e1eef1f3619455a41c0c17fb7564fdda17e0bd524c7ef0e8e588efceaf9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_candidate_review_fact_refusal"
             }
           },
           "kind": "code"
@@ -639,16 +685,15 @@
       ]
     },
     "30": {
-      "note": "External closeout closes history with the qualifying review fact before refreshing derived files. A failed refresh calls the history closing's restore operation.",
+      "note": "External closeout closes history with the qualifying review fact before refreshing derived files, restores owned closing on failed refresh, and catches `(RuntimeError, TaskDocumentRefError)` to report truthful published-code recovery.",
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-            "content": "sha256:2a4be6e94a4a05b3e3658837dd6d6cdd442b16cc741cbc8dfd04bf4b51e2d63f",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:d88f695204cbb6188e107278b5607c82724dbaf10c57be9c476746d78b384082",
             "locator": {
-              "end": 143,
-              "kind": "line_range",
-              "start": 100
+              "kind": "symbol",
+              "name": "external_closeout_commits"
             }
           },
           "kind": "code"
@@ -660,7 +705,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:cca6c023e9edb39ea6c2f2c46f00c83c67ed8c2c81bc0f273185f18259a6064b",
             "locator": {
               "kind": "symbol",
@@ -676,7 +721,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:d6b2cc5edcc679b09f7bea7166af1fe1f654aeacc7d82c0ac11fc86295067b56",
             "locator": {
               "kind": "symbol",
@@ -688,40 +733,15 @@
       ]
     },
     "33": {
-      "note": "The closeout rejudges recovered memory output. Fresh leaf output closes history and refreshes derived files before recording the memory output and refreshing its cache.",
+      "note": "The closeout rejudges recovered memory output, closes history with strict review-fact propagation, refreshes derived files, and routes `(RuntimeError, TaskDocumentRefError)` after code commit through `_published_code_commit_detail`.",
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-            "content": "sha256:c3fa3d484048aa5ac1156a6ea2faab803a07edf479e7fd07e56651799f774c43",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:d88f695204cbb6188e107278b5607c82724dbaf10c57be9c476746d78b384082",
             "locator": {
-              "end": 143,
-              "kind": "line_range",
-              "start": 91
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-            "content": "sha256:182a12a341a97c4b5960eff651b8e356bdecaad0f4fa29123c64b60c55d961ef",
-            "locator": {
-              "end": 530,
-              "kind": "line_range",
-              "start": 502
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-            "content": "sha256:45915d913312c5ffa7e7673e6e83bc4461b41f8380b550a28215e135731b31e0",
-            "locator": {
-              "end": 667,
-              "kind": "line_range",
-              "start": 647
+              "kind": "symbol",
+              "name": "external_closeout_commits"
             }
           },
           "kind": "code"
@@ -733,12 +753,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:a9ba49695bfc78615648dfe201e7d89d7071e68d388a80a2e39590cd871398af",
             "locator": {
-              "end": 645,
+              "end": 667,
               "kind": "line_range",
-              "start": 533
+              "start": 555
             }
           },
           "kind": "code"
@@ -750,7 +770,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:10ce5b547e465ec1531e4b6cd70f0cd3cfa872e71008466f7b03f79cd2bde23d",
             "locator": {
               "kind": "symbol",
@@ -766,7 +786,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:aacbed3245544671ec9cdbebb43e65a9a21ee5fe355233a9cd58e98b7552b899",
             "locator": {
               "kind": "symbol",
@@ -782,12 +802,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:05b14339967bc0958df9f14520ca47a7238428e8f28adc7f5f86ed1933d3adad",
             "locator": {
-              "end": 114,
+              "end": 115,
               "kind": "line_range",
-              "start": 80
+              "start": 81
             }
           },
           "kind": "code"
@@ -799,7 +819,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:6733de358d09058db7ab9672204df11f721366208bfd9ed54924fe325d71e265",
             "locator": {
               "kind": "symbol",
@@ -815,7 +835,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:8b005244c058f89a5173a0a1d8c6a01fcba28076d5dd37dc456d66ade779e9e5",
             "locator": {
               "kind": "symbol",
@@ -827,12 +847,12 @@
       ]
     },
     "40": {
-      "note": "The one verdict the preview and the apply's preflight read.",
+      "note": "The single `candidate_gate_verdict` read by closeout preview and apply preflight, including `_candidate_review_fact_refusal`.",
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-            "content": "sha256:5294aa5786f684669c8cd1b735ec12b7a227be127bf85ee98de9ba85c2adfce2",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:f5521cd8458c820092a73d06bbd06024173f49d118affe2e0869a1ec8936d644",
             "locator": {
               "kind": "symbol",
               "name": "candidate_gate_verdict"
@@ -847,7 +867,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:2e6b71f194f95ae3a119d49987ce890f73f507d3bc12bc37744e49d9eef068f6",
             "locator": {
               "kind": "symbol",
@@ -863,7 +883,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:182a12a341a97c4b5960eff651b8e356bdecaad0f4fa29123c64b60c55d961ef",
             "locator": {
               "kind": "symbol",
@@ -879,7 +899,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:de0378335937c87f8c461adc352207ef562d860dc1e63f6cbafa60e6f76dcaf4",
             "locator": {
               "kind": "symbol",
@@ -895,7 +915,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:d6b2cc5edcc679b09f7bea7166af1fe1f654aeacc7d82c0ac11fc86295067b56",
             "locator": {
               "kind": "symbol",
@@ -963,7 +983,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:10ce5b547e465ec1531e4b6cd70f0cd3cfa872e71008466f7b03f79cd2bde23d",
             "locator": {
               "kind": "symbol",
@@ -979,7 +999,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:eec23d0a589b6e08051d8a5982c568e5dc3410d87da42d6acb66aa6e6716f015",
             "locator": {
               "kind": "symbol",
@@ -1029,7 +1049,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:114c7734fd039866458154c2993f9471f0cde61c7e1beff80d8e65761105932b",
             "locator": {
               "kind": "symbol",
@@ -1045,7 +1065,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7039a0c62bb98c0960cf234bf83643b76adc2b66",
+            "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
             "content": "sha256:d22ffdf50b1d404388965867ce2f010b210b430bd30626f960f240f3cd3a06b3",
             "locator": {
               "kind": "symbol",
@@ -1079,7 +1099,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:95b1e048662c9e14e5330b8215d4889f0e5c7918fe87b41740c3401391c2a471",
             "locator": {
               "kind": "symbol",
@@ -1095,12 +1115,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:061ffd638423d4f2ed18aef028ccf0e7f9bebcaf0c115a5147e5a91e0b8c55cb",
             "locator": {
-              "end": 158,
+              "end": 159,
               "kind": "line_range",
-              "start": 146
+              "start": 147
             }
           },
           "kind": "code"
