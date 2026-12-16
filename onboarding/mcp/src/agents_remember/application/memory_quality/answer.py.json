@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "72fad5ad8140e0adc760eba5ac437f54aa9d7907",
+        "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
+        "content": "sha256:2bc27be36cbf47bdbe24c572a370f4f85708ea1372706aeba95040fb5112150b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_is_worklist_quality_failure"
+        }
+      },
+      "id": "RLZ-2NFW0W",
+      "invariant": "INV-DC238B",
+      "origin": {
+        "handoffEntry": "call-0009-L95-R1",
+        "leaf": "261112-BUG-L95"
+      },
+      "rationale": "The same narrowing (`isinstance(code, str) and code in _WORKLIST_QUALITY_FAILURE_CODES`) keeps the quality-answer failure classification from raising on a non-string code, so the failed quality answer still projects its status, error and nextAction.",
+      "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
         "content": "sha256:4bd4ef79f73c5a6af6edec1b2f83d5c38761b83d6adf291c8d91f29e75997bda",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "72fad5ad8140e0adc760eba5ac437f54aa9d7907",
+        "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
+        "content": "sha256:2bc27be36cbf47bdbe24c572a370f4f85708ea1372706aeba95040fb5112150b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_is_worklist_quality_failure"
+        }
+      },
+      "id": "RLZ-JAPQ0H",
+      "invariant": "INV-1V9ARB",
+      "origin": {
+        "handoffEntry": "call-0013-ENT-L95-MQCODE-GUARD",
+        "leaf": "261112-BUG-L95"
+      },
+      "rationale": "_is_worklist_quality_failure decides whether carry_failed_quality_reason appends the \"memory-quality-worklist\" refusal reference to answer[\"guidance\"] (not whether takeover occurs); narrowing code with isinstance(code, str) before the _WORKLIST_QUALITY_FAILURE_CODES frozenset lookup prevents TypeError on unhashable non-string codes so carry_failed_quality_reason completes and retains its owner code, error, and nextAction.",
+      "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
         "content": "sha256:e8df6fefff046eb0a151b93b772c1cf4915783cce287a4ae829913e1be2a441b",
         "locator": {
           "kind": "symbol",
@@ -39,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "72fad5ad8140e0adc760eba5ac437f54aa9d7907",
+        "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
         "content": "sha256:e8c02dcbb292dfc550326df780db04870a11b5eec075e4b8a283f6523a1ff890",
         "locator": {
           "kind": "symbol",
@@ -62,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72fad5ad8140e0adc760eba5ac437f54aa9d7907",
+            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
             "content": "sha256:e8df6fefff046eb0a151b93b772c1cf4915783cce287a4ae829913e1be2a441b",
             "locator": {
               "kind": "symbol",
@@ -78,7 +114,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72fad5ad8140e0adc760eba5ac437f54aa9d7907",
+            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
             "content": "sha256:8cf0e6948a1268685845bbd393532f5ca73e22855d222a1425c0101e0f0d8465",
             "locator": {
               "kind": "symbol",
@@ -94,7 +130,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72fad5ad8140e0adc760eba5ac437f54aa9d7907",
+            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
             "content": "sha256:bbe02821ea1e0cccf888d4befb1cb1115c3afe2100eec175dd4a33eb670d4978",
             "locator": {
               "kind": "symbol",
@@ -110,7 +146,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72fad5ad8140e0adc760eba5ac437f54aa9d7907",
+            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
             "content": "sha256:e7decea95606a3baf358ae71e46158e5d89ef98f60f478f768b3b7e2b97f6df3",
             "locator": {
               "kind": "symbol",
@@ -126,7 +162,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72fad5ad8140e0adc760eba5ac437f54aa9d7907",
+            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
             "content": "sha256:8231a631e68b412e798b03b24e7915a6b33ebada2442887e77644d07b14f53bd",
             "locator": {
               "kind": "symbol",
@@ -142,7 +178,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72fad5ad8140e0adc760eba5ac437f54aa9d7907",
+            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
             "content": "sha256:eb4e6fad4f7ad943ed02d0ecac8c2b4a29ec1770abcca9d02921177158e7b390",
             "locator": {
               "end": 348,
@@ -151,6 +187,32 @@
             }
           },
           "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "A non-string answer `code` is narrowed before the worklist-failure code test, so only the `knowledgeWorklist`/`knowledgeGate` state legs can mark a quality failure.\n\nAnchor: `_is_worklist_quality_failure`; `_WORKLIST_QUALITY_FAILURE_CODES`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
+            "content": "sha256:0b6116a43b6e47578aacec043dcb1ab34922a7a376645143f8a0e13a02cd71f5",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+            "content": "sha256:ef81874838a06f14050a495fda006126949aaabe075013a62cd0696243798b3c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_master_full_check_and_sync_debt_unit.py"
+          },
+          "kind": "test"
         }
       ]
     }

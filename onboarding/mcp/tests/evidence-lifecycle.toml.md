@@ -1198,3 +1198,5 @@ Historical BUG-R03 observation: the BUG-R03 candidate catalog declared `test_spr
 
 
 - The lifecycle catalog declares `mcp/tests/curation_pipeline_test_support.py` as a permanent shared-support artifact and lists `mcp/tests/test_curation_pipeline_core.py` on `_user_settings_guard.py`, `curation_pipeline_test_support.py`, and portable Node `package-lock.json`. [598]
+
+- The catalog's exact consumer list gains `mcp/tests/test_master_full_check_and_sync_debt_integration.py` in canonical ascending order between `mcp/tests/test_lifecycle_playthrough_end_to_end.py` and `mcp/tests/test_master_landing_r93_repairs_integration.py`; no contract or artifact row changes, and membership is dependency accounting rather than execution. [599]

@@ -1229,7 +1229,10 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1903]
+
+
 
 
 
@@ -1237,7 +1240,11 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1905]
+
+
 
 
 
@@ -1245,7 +1252,10 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1907]
+
 
 
 
@@ -1253,7 +1263,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. [1910]
+
 
 
 

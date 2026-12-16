@@ -153,4 +153,4 @@ The module has **393 physical lines** and **nine source test definitions**. Its 
 - The lane manifest declares test_terminal_blocker_reasons.py in integration. Membership selects evidence and establishes no invocation. [25]
 
 
-- Twelve exact artifact consumer lists in the lifecycle catalog name this module. The dependency-ownership reader consumes the catalog for selection. [28]
+- Twelve exact artifact consumer lists in the lifecycle catalog name this module; the dependency-ownership reader consumes that catalog for selection. [28]

@@ -1970,19 +1970,8 @@
       ]
     },
     "313": {
-      "note": "Current source literal PUBLIC_TOOLS has 44 names; converted MQC status answers carry cut-card and added-file counts and bounded first rows. Complete lists are log data when retained, not a promise that an overflow kept the whole result. Static source census, no fresh live-advertisement or CODE execution.",
+      "note": "Current source literal PUBLIC_TOOLS has 44 names; converted MQC status answers carry cut-card and added-file counts and bounded first rows. Complete lists are log data when retained, not a promise that an overflow kept the whole result. Static source census, no fresh live-advertisement or CODE execution.\n\nAnchor: `PUBLIC_TOOLS`",
       "targets": [
-        {
-          "anchor": {
-            "blob": "72fad5ad8140e0adc760eba5ac437f54aa9d7907",
-            "content": "sha256:d0f8a1512a89724eac11ad13483800837e3401a730100aa77080b300d4916fc7",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
-          },
-          "kind": "code"
-        },
         {
           "anchor": {
             "blob": "d0b0ddd9f150e32116b430ecc74907fcf68fee97",
@@ -1991,6 +1980,17 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/models/tools/public_roster.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
+            "content": "sha256:0b6116a43b6e47578aacec043dcb1ab34922a7a376645143f8a0e13a02cd71f5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
           },
           "kind": "code"
         }
@@ -4267,7 +4267,7 @@
         },
         {
           "anchor": {
-            "blob": "72fad5ad8140e0adc760eba5ac437f54aa9d7907",
+            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
             "content": "sha256:8231a631e68b412e798b03b24e7915a6b33ebada2442887e77644d07b14f53bd",
             "locator": {
               "end": 270,

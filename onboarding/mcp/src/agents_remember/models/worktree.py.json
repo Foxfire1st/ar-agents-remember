@@ -666,16 +666,15 @@
       ]
     },
     "134": {
-      "note": "WorktreeStatusResponse carries the status operation literal, the complete lifecycle operation list and its count, and the sync projection. The saved result retains the full list. The compact answer keeps the count and gives a live sentence for a queued or running direct landing.",
+      "note": "WorktreeStatusResponse carries the status operation literal, the complete lifecycle operation list and its count, and the sync projection. The saved result retains the full list. The compact answer keeps the count and gives a live sentence for a queued or running direct landing.\n\nAnchor: `WorktreeStatusResponse`; `worktree_status`",
       "targets": [
         {
           "anchor": {
-            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
-            "content": "sha256:84e0aafb0377b49f8864f204560ab94de105261c0e1317fd3ea41f8a6e04829f",
+            "blob": "d2208d73d4062c2583751dbacc5882f558fbab77",
+            "content": "sha256:1057fccc9330b5cdb3ac51c4f6ef33442248993197fb1588c49274f428f2a7e0",
             "locator": {
               "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+            }
           },
           "kind": "code"
         },
