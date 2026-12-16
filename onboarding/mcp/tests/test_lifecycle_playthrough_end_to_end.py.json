@@ -181,7 +181,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8c78a4d3a8a38970a931eb8b7d9148b3a47769f2",
+            "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
               "end": 529,
@@ -194,7 +194,7 @@
         },
         {
           "anchor": {
-            "blob": "8c78a4d3a8a38970a931eb8b7d9148b3a47769f2",
+            "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
               "end": 1231,
@@ -207,7 +207,7 @@
         },
         {
           "anchor": {
-            "blob": "8c78a4d3a8a38970a931eb8b7d9148b3a47769f2",
+            "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
               "end": 1468,
@@ -220,12 +220,12 @@
         },
         {
           "anchor": {
-            "blob": "8c78a4d3a8a38970a931eb8b7d9148b3a47769f2",
+            "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 3288,
+              "end": 3306,
               "kind": "line_range",
-              "start": 3288
+              "start": 3306
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -233,12 +233,12 @@
         },
         {
           "anchor": {
-            "blob": "8c78a4d3a8a38970a931eb8b7d9148b3a47769f2",
+            "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 5765,
+              "end": 5786,
               "kind": "line_range",
-              "start": 5765
+              "start": 5786
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

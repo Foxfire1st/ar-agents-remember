@@ -7,13 +7,13 @@
       "targets": [
         {
           "anchor": {
-            "blob": "559bbeb50b0aecaaa329b97805dfa8743778ea2f",
-            "content": "sha256:6c0878c081b3cce4fc26689cf02034cb19d362d95152b2480ff947ab3c580940",
+            "blob": "2f66b3691502408ff50dc04d4a07874e68c65a5b",
+            "content": "sha256:1d9d6873efc84dee16e32fce31224df3ce4bb3097a095f8831356f64fcde2c08",
             "locator": {
               "kind": "file"
             }
           },
-          "kind": "code"
+          "kind": "test"
         }
       ]
     }

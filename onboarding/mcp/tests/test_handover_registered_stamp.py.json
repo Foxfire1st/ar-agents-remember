@@ -1,5 +1,24 @@
 {
   "path": "mcp/tests/test_handover_registered_stamp.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "844dd0858c2cb2f47fb9763e3792273549ed46f7",
+        "content": "sha256:dd28155b6ddd12e02d26d0ce0579cfabf52d437ab18e3caecfe322d3f5f25c23",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_foreign_receipt_beside_the_real_one_leaves_the_real_one_named"
+        }
+      },
+      "facet": "Proves registered handover stamps read truthful curator-pipeline and profileModel from detached receipts while keeping unconfigured effort unknown.",
+      "id": "PRF-G1R7DZ",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -7,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "27189e7b7a950004aaec3f5bc9ff321e03463df1",
+            "blob": "844dd0858c2cb2f47fb9763e3792273549ed46f7",
             "content": "sha256:9c14a2566002543161fe194e81ed80abcb0fbee9831b0d8a254410f01aceab9d",
             "locator": {
               "kind": "symbol",
@@ -23,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "27189e7b7a950004aaec3f5bc9ff321e03463df1",
+            "blob": "844dd0858c2cb2f47fb9763e3792273549ed46f7",
             "content": "sha256:b8857b1051f9b403835c04d3f74511362899f60b8ccbe826b999fb8ea97cbbec",
             "locator": {
               "kind": "symbol",
@@ -39,7 +58,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "27189e7b7a950004aaec3f5bc9ff321e03463df1",
+            "blob": "844dd0858c2cb2f47fb9763e3792273549ed46f7",
             "content": "sha256:6dd3b56766cae925f2571495c1e15f81b3787e816fd6a3cf48f054467386bbb5",
             "locator": {
               "kind": "symbol",

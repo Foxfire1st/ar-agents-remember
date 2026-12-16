@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
-    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
+    "codeTree": "ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4",
+    "commit": "7b6ab24eeb3cd41cb629270f6b88a6fc9fc5a92a",
     "role": "curator",
-    "statement": "Verified docs/reference/runtime-layout.md remains accurate on settled code tree dc280f44f0f7 after L92 changes to its referenced modules.",
-    "task": "261112-BUG-L92",
+    "statement": "Verified docs/reference/runtime-layout.md remains accurate at candidate tree ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4: line 189 accurately states role-agents.json holds each registered role agent's role, task, and report path written by Agents Remember's Python registration and dashboard reconciliation after L98 detached seat publish/recovery/unpublish.",
+    "task": "261112-BUG-L98",
     "uncommitted": true
   },
   "document": "docs/reference/runtime-layout.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 25,
+  "revision": 26,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/tool_reports.py"
     },
     {
-      "blob": "181aa50525655219a506be03191d7c72a2a5354d",
+      "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_plugin_files.py"
     },
@@ -102,7 +102,7 @@
     },
     {
       "anchor": {
-        "blob": "181aa50525655219a506be03191d7c72a2a5354d",
+        "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
         "content": "sha256:faba0990269151d16328f42510bfcf2e1e0d071b3ecb1e869ed6f0c1f3920a15",
         "locator": {
           "kind": "symbol",
@@ -114,8 +114,8 @@
     },
     {
       "anchor": {
-        "blob": "69ea0bde5e999474770d3f140a2db859c7bfcfb6",
-        "content": "sha256:218969c7d396f01a1a62100433669467423db84be689a08fda57b8750483b2ae",
+        "blob": "1800c5918a1c89d40b710039e25b41b325426884",
+        "content": "sha256:4af1665860307367e16bf53ae3dec6cd5fb341944f3f0f551230a9dde3397537",
         "locator": {
           "kind": "symbol",
           "name": "registration_facts"
@@ -366,14 +366,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T06:26:59+01:00",
+    "at": "2026-12-16T23:33:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L92",
+    "leaf": "261112-BUG-L98",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121402-0003-4000-8000-261112000092",
+    "seat": "26121622-0002-4000-8000-261112000098",
     "task": "261112-BUG"
   }
 }

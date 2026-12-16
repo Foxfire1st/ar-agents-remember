@@ -2674,12 +2674,12 @@
         },
         {
           "anchor": {
-            "blob": "f4fed959a08e8098c90109b487e9251059382239",
-            "content": "sha256:334c3016ebb9b3e44f23bd75183abe9215f91636a073430aaddd8d8ffd300056",
+            "blob": "d79d6805c28ff48eb14fc304a37ee67829041dbb",
+            "content": "sha256:3842777f2ce83dba4c2727bb4f5c80af8360ea8c12027bb8e76d85091307e524",
             "locator": {
-              "end": 158,
+              "end": 166,
               "kind": "line_range",
-              "start": 100
+              "start": 101
             },
             "path": "mcp/src/agents_remember/cli/role_retire.py"
           },

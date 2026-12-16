@@ -4,7 +4,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "181aa50525655219a506be03191d7c72a2a5354d",
+        "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
+        "content": "sha256:6f2a069ff75434c1035f3637708773a728cf6ca519a9810263054f5fe7533cc3",
+        "locator": {
+          "kind": "symbol",
+          "name": "unpublish_role_agent"
+        }
+      },
+      "id": "RLZ-EDV7HH",
+      "invariant": "INV-GW6Y2E",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.2",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Atomically removes exactly one agentId from role-agents.json under exclusive_file_lock without disturbing sibling or replacement entries.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
         "content": "sha256:faba0990269151d16328f42510bfcf2e1e0d071b3ecb1e869ed6f0c1f3920a15",
         "locator": {
           "kind": "symbol",
@@ -22,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "181aa50525655219a506be03191d7c72a2a5354d",
+        "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
         "content": "sha256:7a0eb7c4ac0aa52cd82bc5407efa804259f78defd4fa11ed0799c3c847d1a087",
         "locator": {
           "kind": "symbol",
@@ -40,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "181aa50525655219a506be03191d7c72a2a5354d",
+        "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
         "content": "sha256:ee06b2b03bd796be16575ee98ce0da0a8a7db2ce5796b7bc5fa109638311c65c",
         "locator": {
           "kind": "symbol",
@@ -58,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "181aa50525655219a506be03191d7c72a2a5354d",
+        "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
         "content": "sha256:faba0990269151d16328f42510bfcf2e1e0d071b3ecb1e869ed6f0c1f3920a15",
         "locator": {
           "end": 223,
@@ -82,7 +100,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "181aa50525655219a506be03191d7c72a2a5354d",
+            "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
             "content": "sha256:e3d77c2abcfa749bb54917053d4a7912ccb7856d26e6383a6c667489509e7a02",
             "locator": {
               "kind": "symbol",

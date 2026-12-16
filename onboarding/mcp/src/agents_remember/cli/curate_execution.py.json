@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
-        "content": "sha256:c5276bd2016cd3cbfaea8f14b92e7f88e991389105a8702d4e2297ad0b40c614",
+        "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+        "content": "sha256:c5ede42a47575c61c6b264c75ec6168cea20886442d29f1223a648ce8c23ac15",
+        "locator": {
+          "kind": "symbol",
+          "name": "execute_pipeline_receipt"
+        }
+      },
+      "id": "RLZ-3QE242",
+      "invariant": "INV-K84ZWM",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4A.2",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Runs authorized identity validation prior to baseline or pipeline writes and wraps baseline capture, pipeline execution, and delivery inside _bound_curator_environment.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+        "content": "sha256:c5ede42a47575c61c6b264c75ec6168cea20886442d29f1223a648ce8c23ac15",
         "locator": {
           "kind": "symbol",
           "name": "execute_pipeline_receipt"
@@ -21,8 +39,62 @@
     },
     {
       "anchor": {
-        "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
-        "content": "sha256:c5276bd2016cd3cbfaea8f14b92e7f88e991389105a8702d4e2297ad0b40c614",
+        "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+        "content": "sha256:e8f667165aadf0b11e5be334fc08ebfbc3c2bd8f85e6705765e33e9d9a9d2223",
+        "locator": {
+          "kind": "symbol",
+          "name": "_verify_profile_identity"
+        }
+      },
+      "id": "RLZ-6H64BV",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Revalidates profileEffort alongside profileKind, profileTarget, and profileModel so profile effort drift between launch and resume fails closed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+        "content": "sha256:55c8f6506d9dff84ad027866bdb87bcc3e059795440a5f08ba08a862efa7a6d0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_bound_curator_environment"
+        }
+      },
+      "id": "RLZ-J69R4N",
+      "invariant": "INV-K84ZWM",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4A.2",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Applies the receipt's Curator AgentBinding environment and removes AR_EXPLAINER_BINDING during execution, restoring exact prior os.environ entries on both normal return and exceptions.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+        "content": "sha256:6f3f00507ba688e6d95661b116f19223191f4964725400c52035e096b103fb6e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_validate_authorized_receipt_identity"
+        }
+      },
+      "id": "RLZ-P2FRXG",
+      "invariant": "INV-K84ZWM",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4A.2",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Refuses non-pipeline, wrong-role, non-UUID, closing, retired, non-runnable, daemon PID-mismatched, or repair-verdict-mismatched receipts before acquiring leases or writing files.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+        "content": "sha256:c5ede42a47575c61c6b264c75ec6168cea20886442d29f1223a648ce8c23ac15",
         "locator": {
           "kind": "symbol",
           "name": "execute_pipeline_receipt"
@@ -44,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
+            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
             "content": "sha256:593ed23fd7767ed54d2a5020277873f7afa7d28e690e04988652584f9a457128",
             "locator": {
               "kind": "symbol",
@@ -55,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
+            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
             "content": "sha256:88be44d6e42c0aef2401591806b8af3bc8fbfa4c83bb65ae92185360a1bf5cdf",
             "locator": {
               "kind": "symbol",
@@ -71,7 +143,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
+            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
             "content": "sha256:f53fc3373a5ca56512bdb1ef3cc50b8d5016a6c09d70d53d4613156fc50d4c3b",
             "locator": {
               "kind": "symbol",
@@ -82,7 +154,7 @@
         },
         {
           "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
+            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
             "content": "sha256:d1a8840dcd872fb87e1b511cac73cbf9960f046ff47e7a76213b613c634f6fec",
             "locator": {
               "kind": "symbol",
@@ -93,7 +165,7 @@
         },
         {
           "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
+            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
             "content": "sha256:a7e835c2791d7e2f6e6c901decd6e2705387f694343ae67d4af27d5bf909a90b",
             "locator": {
               "kind": "symbol",
@@ -104,7 +176,7 @@
         },
         {
           "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
+            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
             "content": "sha256:e896421517e431a53f901a9ba22b9cd8319d129e111462fe0a618774af65a831",
             "locator": {
               "kind": "symbol",
@@ -115,8 +187,8 @@
         },
         {
           "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
-            "content": "sha256:c5276bd2016cd3cbfaea8f14b92e7f88e991389105a8702d4e2297ad0b40c614",
+            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+            "content": "sha256:c5ede42a47575c61c6b264c75ec6168cea20886442d29f1223a648ce8c23ac15",
             "locator": {
               "kind": "symbol",
               "name": "execute_pipeline_receipt"

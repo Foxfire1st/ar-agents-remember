@@ -8,10 +8,10 @@
   },
   "applicability": "Dashboard startup and qualifying host activity input that reconcile the product role-agent registry.",
   "conditions": [
-    "Restore positively observed unarchived role agents with usable receipts.",
-    "Exact reclamation requires a complete usable reply, and exact absence also requires an absent or settled receipt and a matching registry row under the lock.",
+    "Restore positively observed unarchived role agents with usable receipts, and when baseline is empty restore allowlisted live detached guided-pipeline seats (DetachedRegistrationFacts.detached) without admitting ordinary starting or replayable seats.",
+    "Exact reclamation requires a complete usable reply, and exact absence also requires an absent or settled receipt (or a detached receipt outside the explicit positive live-state allowlist) and a matching registry row under the lock.",
     "A positive archive must be newer than a usable registration timestamp. The writer also admits positive archive for a legacy row with no usable registration timestamp.",
-    "A complete history permits exact reads of registered canonical IDs omitted from its inventory. Receipt enumeration before exact reads can also identify unfinished receipt-backed IDs to look up. Enumeration triggered only by an exact null judges absence without adding more IDs."
+    "A complete history permits exact reads of registered canonical IDs omitted from its inventory. Receipt enumeration before exact reads can also identify unfinished receipt-backed host IDs to look up when missing is non-empty, while empty baseline reads facts with find_active=False and non-empty baseline with empty missing performs zero receipt scans. Enumeration triggered only by an exact null judges absence without adding more IDs."
   ],
   "exclusions": [
     "A listing omission, cut or malformed exact reply cannot authorize removal.",
@@ -31,27 +31,20 @@
     "leaf": "261112-BUG-L20",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Dashboard startup and qualifying host activity restore receipt-backed live role records before activity reconciliation. An incomplete attempt waits for independent input. An unchanged row can be reclaimed on a qualifying archive or confirmed exact absence. Starting and replayable receipts preserve a row on exact absence.",
+  "statement": "Dashboard startup and qualifying host activity restore receipt-backed live role records before activity reconciliation, including empty-registry recovery of verified live detached guided-pipeline Curator seats without scanning receipts when a non-empty baseline has no missing host agents. An incomplete attempt waits for independent input. An unchanged row can be reclaimed on a qualifying archive or confirmed exact absence. Ordinary starting/replayable receipts and explicitly allowlisted live detached pipeline receipts (held, non-stranded starting, PID-triple-alive running, or completed; excluding failed, stranded, dead/reused, stopped, rejected, retired, closing, and history rows) preserve a row on exact absence.",
   "supersedes": [],
+  "title": "Role-agent registry recovery restores host and live detached seats",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L20",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-16T23:33:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L98",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121622-0002-4000-8000-261112000098",
+    "task": "261112-BUG"
   }
 }

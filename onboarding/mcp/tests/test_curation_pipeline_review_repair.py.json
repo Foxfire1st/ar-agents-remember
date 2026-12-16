@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "56843d21bf29cc0aecb7913d78f68e6867ad119f",
+        "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
+        "content": "sha256:ab27a9771142a2d8c92a15d9bcc56db33d2d445ac91725987249f41f99e5c355",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+        }
+      },
+      "facet": "Proves repair-wake running receipts publish choices.agent.observedValue='curator-pipeline', choices.model.observedValue=profileModel, and omit unconfigured effort.",
+      "id": "PRF-5N0QCH",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
         "content": "sha256:24132f6909b3510d660236e1d7b19116664ccd0707ac809f26b13a26f1edde74",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "56843d21bf29cc0aecb7913d78f68e6867ad119f",
+        "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
         "content": "sha256:b7d3d4d5fac334e600d34de0df515db8e5b8e47a9d462b0b3dae259ef7b6cdf5",
         "locator": {
           "kind": "symbol",
@@ -37,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "56843d21bf29cc0aecb7913d78f68e6867ad119f",
-        "content": "sha256:0ee1a6ebf0f623c764e5f892ae7549e8a6facdf934f87b5c53385bd965d759b0",
+        "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
+        "content": "sha256:ab27a9771142a2d8c92a15d9bcc56db33d2d445ac91725987249f41f99e5c355",
         "locator": {
           "kind": "symbol",
           "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
@@ -60,13 +77,13 @@
       "targets": [
         {
           "anchor": {
-            "blob": "56843d21bf29cc0aecb7913d78f68e6867ad119f",
-            "content": "sha256:f8240f3c0ec92b5677ee6e262462383400c5ac00fa7b3a9b0942c1f9328d456a",
+            "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
+            "content": "sha256:dfa0c5fe5cd869613bdf6a9931b941e48643a62de5466b7a070f083738184cc1",
             "locator": {
               "kind": "file"
             }
           },
-          "kind": "code"
+          "kind": "test"
         }
       ]
     }

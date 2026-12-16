@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
-        "content": "sha256:6838d5c2ff6f0b50c710401926393fcb83cfa12e5983d3cda8a572bf674492b5",
+        "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+        "content": "sha256:4d041fcb6c4a9e6a84714deeed2429e2f9367614a840dd9e191c1b0aa1449dc0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_launch_direct_pipeline_seat"
+        }
+      },
+      "id": "RLZ-A8AW4G",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Invokes apply_observed_pipeline_choices under the receipt lock when publishing direct-start running identity.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+        "content": "sha256:42389276c9100fbd3b9ce53e3b8b2c7ad13f70197d15ceca39e9879a163b03f2",
         "locator": {
           "kind": "symbol",
           "name": "start_pipeline_curator_execution"
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
+        "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
         "content": "sha256:5a79692d656fa44285c9e121bc4eaab4aef975aa084ed9cabc915a5c63db7112",
         "locator": {
           "kind": "symbol",
@@ -36,6 +54,42 @@
       },
       "rationale": "Clears effort, serviceTier, mode, featureValues, and extraArgs for curator-pipeline while isolating explicit Paseo overrides.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+        "content": "sha256:42389276c9100fbd3b9ce53e3b8b2c7ad13f70197d15ceca39e9879a163b03f2",
+        "locator": {
+          "kind": "symbol",
+          "name": "start_pipeline_curator_execution"
+        }
+      },
+      "id": "RLZ-W2P51Z",
+      "invariant": "INV-J22HKR",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.1",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Publishes detached Curator agentId into role-agents.json on held start, direct start, and running publication so Worker and Reviewer ID-addressed waits resolve immediately.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+        "content": "sha256:8ab7ea8869d203285e557f5e69901b059ae56fa165a44cfe347f62b08f6471c3",
+        "locator": {
+          "kind": "symbol",
+          "name": "reconcile_pipeline_leaf_occupancy"
+        }
+      },
+      "id": "RLZ-WQYNHR",
+      "invariant": "INV-GW6Y2E",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.2",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Unpublishes the superseded predecessor detached Curator agentId after replacement retirement settles or on already-retired archival.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -44,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
+            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
             "content": "sha256:5a79692d656fa44285c9e121bc4eaab4aef975aa084ed9cabc915a5c63db7112",
             "locator": {
               "kind": "symbol",
@@ -55,7 +109,7 @@
         },
         {
           "anchor": {
-            "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
+            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
             "content": "sha256:7eea7c8f770aefb302edf56229de6b8901b526a5ea94775a3d8027005de9d465",
             "locator": {
               "kind": "symbol",
@@ -66,7 +120,7 @@
         },
         {
           "anchor": {
-            "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
+            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
             "content": "sha256:563966aac0123a82cf76fb6e421cdc8d8308d384f9fd9564c4526c34654cf3cb",
             "locator": {
               "kind": "symbol",
@@ -82,8 +136,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
-            "content": "sha256:6838d5c2ff6f0b50c710401926393fcb83cfa12e5983d3cda8a572bf674492b5",
+            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+            "content": "sha256:42389276c9100fbd3b9ce53e3b8b2c7ad13f70197d15ceca39e9879a163b03f2",
             "locator": {
               "kind": "symbol",
               "name": "start_pipeline_curator_execution"
@@ -93,7 +147,7 @@
         },
         {
           "anchor": {
-            "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
+            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
             "content": "sha256:7e6c67d3c6e4b8a1894db869994b4aaa5e641e47fef78bda02c5ff764a815719",
             "locator": {
               "kind": "symbol",
@@ -104,8 +158,8 @@
         },
         {
           "anchor": {
-            "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
-            "content": "sha256:295051490c8b73b83c5eaa1afe5a2d048e2b66a98ca32bb6eec5703b31d55596",
+            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+            "content": "sha256:8ab7ea8869d203285e557f5e69901b059ae56fa165a44cfe347f62b08f6471c3",
             "locator": {
               "kind": "symbol",
               "name": "reconcile_pipeline_leaf_occupancy"

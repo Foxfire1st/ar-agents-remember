@@ -731,7 +731,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 
 
 
+
 - **Retained historical source account — superseded by the current route account:** Native sibling preparation, held delivery and starter-owned retirement stay distinct from task acceptance. Anchor: `_launch_prepared_role_session`, `dispatch_leaf_set` [480]
+
 
 
 

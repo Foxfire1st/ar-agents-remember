@@ -69,6 +69,8 @@ Configuration identity, admitted watch/reference roots, read availability, deliv
 
 - The daemon, status and stop commands delegate to the dashboard daemon adapter with this module's host observe and host start. [73]
 
+
 - The dashboard binds a registry-aware activity reader. A qualifying attempt checks role records before reading the activity snapshot. [74]
+
 
 - The composition root binds the process agent host with `bind_host_port(PaseoHost)` and wires the `host_port()` explainer adapter, application ports and the master contract locator into serving. Anchor: `bind_host_port` [72]

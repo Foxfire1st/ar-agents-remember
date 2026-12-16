@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "508c9df8fdd357818e7b3b874d2dd15d9c5ab308",
-        "content": "sha256:a295bd1a93e99f14385ab2e6629a4c25d0c5853e0a8239b4c7ac4b9a86c823eb",
+        "blob": "58dbc3686f2a27816e64127edb201a2781514bc3",
+        "content": "sha256:50a647411de2621a743a54a676355c99149b9f4df7ab56f8bc0cddb994d902eb",
+        "locator": {
+          "kind": "symbol",
+          "name": "_spawn_repair_worker"
+        }
+      },
+      "id": "RLZ-6QT2PK",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Invokes apply_observed_pipeline_choices under the receipt lock when publishing repair-wake running identity.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "58dbc3686f2a27816e64127edb201a2781514bc3",
+        "content": "sha256:21a60481d58e4999957925946e50a24a06b6a58f737702b55ff7d01826d788cf",
         "locator": {
           "kind": "symbol",
           "name": "handle_pipeline_block_message"
@@ -26,8 +44,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "508c9df8fdd357818e7b3b874d2dd15d9c5ab308",
-            "content": "sha256:22b3e87afac89162356dd717a31f4246b061af949b5b766b487fb233ac094d79",
+            "blob": "58dbc3686f2a27816e64127edb201a2781514bc3",
+            "content": "sha256:6883424ce71537a14d2bd7c0619012bf9a9e8a0954a51c3df1d0f2b945ad06bb",
             "locator": {
               "kind": "file"
             }

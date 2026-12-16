@@ -3,8 +3,80 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "36991e01529dced88d005b9123c08f853c7edee6",
-        "content": "sha256:02949f78b96607a79d3909852eccd9cc14a1377ef79e4b62c77d68b4c75b1637",
+        "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+        "content": "sha256:7088538618efcb898f0db325e786cd6bbeac37958425d96e157a77182ef12ffa",
+        "locator": {
+          "kind": "symbol",
+          "name": "pipeline_receipt_environment"
+        }
+      },
+      "id": "RLZ-03F180",
+      "invariant": "INV-3F222J",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4A.1",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Builds a copied child environment from the receipt's Curator AgentBinding, clears inherited CLEARED_SEAT_VARIABLES, and deletes AR_EXPLAINER_BINDING without mutating os.environ.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+        "content": "sha256:01dafbf195d82815747b5b3d02642105ed34183866f3928987dd71614c302556",
+        "locator": {
+          "kind": "symbol",
+          "name": "apply_observed_pipeline_choices"
+        }
+      },
+      "id": "RLZ-3EP62F",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Single helper writing choices.agent.observedValue='curator-pipeline', choices.model.observedValue from non-blank profileModel, and choices.effort.observedValue only when profileEffort is explicitly set.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+        "content": "sha256:7b2b5e896e260058dd6c07e23c67c46b2b4d3393062cdd31b6b380a01e9d40a2",
+        "locator": {
+          "kind": "symbol",
+          "name": "spawn_pipeline_execution"
+        }
+      },
+      "id": "RLZ-6TKE1H",
+      "invariant": "INV-3F222J",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4A.1",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Passes pipeline_receipt_environment(receipt) explicitly to subprocess.Popen so detached _curate-execution children never inherit a caller Reviewer or Manager identity.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+        "content": "sha256:b77599b606fdb94668e1f0ffd1fb3d5da6f9a0577799fa3c557f635b8de922d2",
+        "locator": {
+          "kind": "symbol",
+          "name": "pipeline_profile_observed_effort"
+        }
+      },
+      "id": "RLZ-WKZW0V",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Extracts an explicit non-blank effort from host_seat.effort or openai_compatible.extra_body['reasoning_effort'] and returns None when unset so INV-BNB5P1 never fabricates effort.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+        "content": "sha256:7b2b5e896e260058dd6c07e23c67c46b2b4d3393062cdd31b6b380a01e9d40a2",
         "locator": {
           "kind": "symbol",
           "name": "spawn_pipeline_execution"
@@ -21,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "36991e01529dced88d005b9123c08f853c7edee6",
-        "content": "sha256:02949f78b96607a79d3909852eccd9cc14a1377ef79e4b62c77d68b4c75b1637",
+        "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+        "content": "sha256:7b2b5e896e260058dd6c07e23c67c46b2b4d3393062cdd31b6b380a01e9d40a2",
         "locator": {
           "kind": "symbol",
           "name": "spawn_pipeline_execution"
@@ -44,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
             "content": "sha256:d33876a10a68448f04a3b15eb12759220eb66c6eef334de28cb25bb034bd8f48",
             "locator": {
               "kind": "symbol",
@@ -55,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
             "content": "sha256:796a122ff4009e11fd8845a76dcc41e7f5260322c5f5d91e8d440ec9c1b5b2a6",
             "locator": {
               "kind": "symbol",
@@ -66,7 +138,7 @@
         },
         {
           "anchor": {
-            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
             "content": "sha256:fabf7f2dbb55e2412d3668d32bea940e1915c3b4a321af4ea173bd5b64930873",
             "locator": {
               "kind": "symbol",
@@ -77,7 +149,7 @@
         },
         {
           "anchor": {
-            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
             "content": "sha256:366c796ffd851ed5fdddb4cc3b2494e3fdf094152c837971b1b25b6c172d6fcc",
             "locator": {
               "kind": "symbol",
@@ -88,7 +160,7 @@
         },
         {
           "anchor": {
-            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
             "content": "sha256:a3057c8e1a0a325f8509ad85b31945cdc54e2443f5c1c82312393572c2a6af7f",
             "locator": {
               "kind": "symbol",
@@ -104,8 +176,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
-            "content": "sha256:02949f78b96607a79d3909852eccd9cc14a1377ef79e4b62c77d68b4c75b1637",
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+            "content": "sha256:7b2b5e896e260058dd6c07e23c67c46b2b4d3393062cdd31b6b380a01e9d40a2",
             "locator": {
               "kind": "symbol",
               "name": "spawn_pipeline_execution"
@@ -115,7 +187,7 @@
         },
         {
           "anchor": {
-            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
             "content": "sha256:064bcaa4b3e4c92e80ed6b85c0421024bfa3caa3322a1a64334ab36c9f319886",
             "locator": {
               "kind": "symbol",
@@ -126,7 +198,7 @@
         },
         {
           "anchor": {
-            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
             "content": "sha256:fb5473e48d06bc9dc3a1ecd01eae5036340c75c39682f2c82dddccf22016909f",
             "locator": {
               "kind": "symbol",
@@ -137,7 +209,7 @@
         },
         {
           "anchor": {
-            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
             "content": "sha256:9cf2008ee379dbc6eef92daee1a40d2977e8a670572ec9a63d33b81c6f10bc11",
             "locator": {
               "kind": "symbol",
@@ -148,7 +220,7 @@
         },
         {
           "anchor": {
-            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
             "content": "sha256:c599354dcb639666dd95e7267d2bca9328fa99faee8fd4619bae479cbe406716",
             "locator": {
               "kind": "symbol",

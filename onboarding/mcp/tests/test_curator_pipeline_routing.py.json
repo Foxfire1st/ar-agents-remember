@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
+        "content": "sha256:4d20fca76d409323aa2e4923466bb2384bbe30d78f41c7ab279887522c82dbaa",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
+        }
+      },
+      "facet": "Proves spawn_pipeline_execution and delivery strip caller Reviewer AR_* and AR_EXPLAINER_BINDING without mutating caller os.environ.",
+      "id": "PRF-22HJ55",
+      "invariant": "INV-3F222J",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4A.1",
+        "leaf": "261112-BUG-L98"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
         "content": "sha256:578be54df3c2c04bcfde7a37f5c50209fc633c977ae3d888bd9ea2ebd12c1943",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
         "content": "sha256:ecfdfc4b4b2277269ca4296e267cdabe604a02076539531bf61eac5872ef2a8b",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
         "content": "sha256:30c2066e5eb91805cf12959fc3a0b2749fd6c36bbe1e7f616de2d9aec8f7a811",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,41 @@
     },
     {
       "anchor": {
-        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
+        "content": "sha256:4d20fca76d409323aa2e4923466bb2384bbe30d78f41c7ab279887522c82dbaa",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
+        }
+      },
+      "facet": "Proves execute_pipeline_receipt rejects unauthorized/closing/retired/non-UUID/PID-mismatched/verdict-mismatched receipts pre-write, restores caller os.environ on exit and exception, and keeps inner HostSeatBackend launches isolated.",
+      "id": "PRF-J0BQVG",
+      "invariant": "INV-K84ZWM",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4A.2",
+        "leaf": "261112-BUG-L98"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
+        "content": "sha256:4d20fca76d409323aa2e4923466bb2384bbe30d78f41c7ab279887522c82dbaa",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
+        }
+      },
+      "facet": "Proves pipeline_profile_observed_effort, apply_observed_pipeline_choices, and _verify_profile_identity effort drift refusal.",
+      "id": "PRF-MP3XY3",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
         "content": "sha256:4df2afad7305dd43c2b3cef7df69665712d2081b558248fb866a7f4f019e062e",
         "locator": {
           "kind": "symbol",
@@ -71,8 +122,8 @@
     },
     {
       "anchor": {
-        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
-        "content": "sha256:7264f6250d5795f4b0e9a5a5e73dcfaadd74fdcecfbc11a007eb29f44ab0322d",
+        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
+        "content": "sha256:4d20fca76d409323aa2e4923466bb2384bbe30d78f41c7ab279887522c82dbaa",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
@@ -88,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
         "content": "sha256:a0eb2175f20159615eb7a5a3bfc473ed8667570ec21f7b739a7c4377fd60fca9",
         "locator": {
           "kind": "symbol",
@@ -105,7 +156,24 @@
     },
     {
       "anchor": {
-        "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
+        "content": "sha256:4d20fca76d409323aa2e4923466bb2384bbe30d78f41c7ab279887522c82dbaa",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
+        }
+      },
+      "facet": "Proves generation-safe unpublish across retire_child (including process-already-gone), replacement reconciliation, and spawn failure.",
+      "id": "PRF-WGPTDB",
+      "invariant": "INV-GW6Y2E",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.2",
+        "leaf": "261112-BUG-L98"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
         "content": "sha256:a8131bdc2b5edb263252bb279f5edb35b2e8202ada5ac7d88a613b1a1ed3ceef",
         "locator": {
           "kind": "symbol",
@@ -128,7 +196,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
             "content": "sha256:a0eb2175f20159615eb7a5a3bfc473ed8667570ec21f7b739a7c4377fd60fca9",
             "locator": {
               "kind": "symbol",
@@ -139,7 +207,7 @@
         },
         {
           "anchor": {
-            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
             "content": "sha256:4df2afad7305dd43c2b3cef7df69665712d2081b558248fb866a7f4f019e062e",
             "locator": {
               "kind": "symbol",
@@ -150,7 +218,7 @@
         },
         {
           "anchor": {
-            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
             "content": "sha256:ecfdfc4b4b2277269ca4296e267cdabe604a02076539531bf61eac5872ef2a8b",
             "locator": {
               "kind": "symbol",
@@ -166,7 +234,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
             "content": "sha256:30c2066e5eb91805cf12959fc3a0b2749fd6c36bbe1e7f616de2d9aec8f7a811",
             "locator": {
               "kind": "symbol",
@@ -177,7 +245,7 @@
         },
         {
           "anchor": {
-            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
             "content": "sha256:578be54df3c2c04bcfde7a37f5c50209fc633c977ae3d888bd9ea2ebd12c1943",
             "locator": {
               "kind": "symbol",
@@ -188,7 +256,7 @@
         },
         {
           "anchor": {
-            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
             "content": "sha256:a8131bdc2b5edb263252bb279f5edb35b2e8202ada5ac7d88a613b1a1ed3ceef",
             "locator": {
               "kind": "symbol",
@@ -199,8 +267,8 @@
         },
         {
           "anchor": {
-            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
-            "content": "sha256:7264f6250d5795f4b0e9a5a5e73dcfaadd74fdcecfbc11a007eb29f44ab0322d",
+            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
+            "content": "sha256:4d20fca76d409323aa2e4923466bb2384bbe30d78f41c7ab279887522c82dbaa",
             "locator": {
               "kind": "symbol",
               "name": "test_dashboard_options_api_paseo_down_and_detached_report"

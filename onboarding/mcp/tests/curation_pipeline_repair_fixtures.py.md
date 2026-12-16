@@ -18,4 +18,5 @@ Shared test fixture helper imported by `test_curation_pipeline_review_repair.py`
 
 ## Evidence
 
+
 - `build_leaf_world`, `sample_checkpoint`, `setup_block_auth_world`, `build_paseo_impact_fixture`, and `make_repair_receipt_fixture` supply hermetic fixtures for review-repair, scoped-repair, and isolated Paseo impact tests. [1]

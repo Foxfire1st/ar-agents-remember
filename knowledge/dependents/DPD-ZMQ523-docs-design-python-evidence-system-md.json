@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e",
-    "commit": "d4b5f3ec6c2e7a17f10ae5e457e95ff72d48185f",
+    "codeTree": "ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4",
+    "commit": "7b6ab24eeb3cd41cb629270f6b88a6fc9fc5a92a",
     "role": "curator",
-    "statement": "Verified docs/design/python-evidence-system.md remains accurate on Freeze 2 tree ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e: registering test_checkpoint_base_cutoff_integration.py in test-evidence-lanes.toml and on four existing support consumer lists in evidence-lifecycle.toml preserves all evidence-system contracts and 133 governed artifacts.",
-    "task": "261112-BUG-L97",
+    "statement": "Verified docs/design/python-evidence-system.md remains accurate at candidate tree ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4: registering curator_pipeline_identity_support.py and updating exact consumers of paseo_runtime_test_support.py in evidence-lifecycle.toml preserves all evidence-system contracts (134 governed artifacts).",
+    "task": "261112-BUG-L98",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 56,
+  "revision": 57,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -71,7 +71,7 @@
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "8c78a4d3a8a38970a931eb8b7d9148b3a47769f2",
+      "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-16T21:57:53+01:00",
+    "at": "2026-12-16T23:33:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L97",
+    "leaf": "261112-BUG-L98",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121620-0002-4000-8000-261112000097",
+    "seat": "26121622-0002-4000-8000-261112000098",
     "task": "261112-BUG"
   }
 }

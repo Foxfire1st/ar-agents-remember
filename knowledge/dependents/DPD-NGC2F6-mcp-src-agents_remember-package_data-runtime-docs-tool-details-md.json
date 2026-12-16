@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164",
-    "commit": "798da9a9cc7e123825cb7a63fd92db26bac5980a",
+    "codeTree": "ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4",
+    "commit": "7b6ab24eeb3cd41cb629270f6b88a6fc9fc5a92a",
     "role": "curator",
-    "statement": "Verified packaged mcp/src/agents_remember/package_data/runtime/docs/tool-details.md matches canonical docs/tool-details.md after renew-instructions at final Code R3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164.",
-    "task": "261112-BUG-L96",
+    "statement": "Verified packaged mcp/src/agents_remember/package_data/runtime/docs/tool-details.md is byte-identical (sha256:3282d86929a5) to canonical docs/tool-details.md and remains accurate at candidate tree ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4.",
+    "task": "261112-BUG-L98",
     "uncommitted": true
   },
   "document": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 38,
+  "revision": 39,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -125,7 +125,7 @@
       "path": "mcp/src/agents_remember/mcp/registration/memory.py"
     },
     {
-      "blob": "f4fed959a08e8098c90109b487e9251059382239",
+      "blob": "d79d6805c28ff48eb14fc304a37ee67829041dbb",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_retire.py"
     },
@@ -404,17 +404,17 @@
       "path": "mcp/src/agents_remember/cli/role_deferred_held.py"
     },
     {
-      "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+      "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
     },
     {
-      "blob": "7c8d2be636143483b9c1ef18ed5eb461e379cdd8",
+      "blob": "217c01b1a89a3d0498400cec956d3c668dece9c5",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
     },
     {
-      "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
+      "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
     },
@@ -425,14 +425,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-16T20:15:45+01:00",
+    "at": "2026-12-16T23:33:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L96",
+    "leaf": "261112-BUG-L98",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121618-0002-4000-8000-261112000096",
+    "seat": "26121622-0002-4000-8000-261112000098",
     "task": "261112-BUG"
   }
 }

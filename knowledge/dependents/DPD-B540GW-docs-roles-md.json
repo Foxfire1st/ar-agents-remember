@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "eda7dca6150baa3b2b8a26f17c455b666112e667",
-    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
+    "codeTree": "ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4",
+    "commit": "7b6ab24eeb3cd41cb629270f6b88a6fc9fc5a92a",
     "role": "curator",
-    "statement": "Verified docs/roles.md at candidate tree eda7dca6150b: lines 3-6, 171-185, 246-311, 414-420, and 560-565 now accurately distinguish native guided-pipeline Curator seats (_curate-execution, pipelineLaunchSpec, verified Reviewer intake, no Paseo chat or Revive) from Paseo-hosted role chats, resolving DFR-JPPZKA.",
-    "task": "261210-GCP-L7",
+    "statement": "Verified docs/roles.md remains accurate at candidate tree ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4: lines 3-6, 171-185, 304-311, 414-420, and 560-565 accurately describe detached native guided-pipeline Curator seats (_curate-execution, pipelineLaunchSpec, hostAgentExists: false, Reviewer intake/delivery, and retire_child/replacement) without conflict with L98 env isolation, observed choices, or role-agents.json registration/unpublish.",
+    "task": "261112-BUG-L98",
     "uncommitted": true
   },
   "document": "docs/roles.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 34,
+  "revision": 35,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -51,7 +51,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
     {
-      "blob": "f4fed959a08e8098c90109b487e9251059382239",
+      "blob": "d79d6805c28ff48eb14fc304a37ee67829041dbb",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_retire.py"
     },
@@ -176,7 +176,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
     {
-      "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
+      "blob": "2958e9fc66111b3d3ba161f0cf1a57afad9023f6",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_registry.py"
     },
@@ -196,17 +196,17 @@
       "path": "mcp/src/agents_remember/cli/role_held_answers.py"
     },
     {
-      "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
+      "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
     },
     {
-      "blob": "7c8d2be636143483b9c1ef18ed5eb461e379cdd8",
+      "blob": "217c01b1a89a3d0498400cec956d3c668dece9c5",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
     },
     {
-      "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+      "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
     },
@@ -217,14 +217,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T00:06:54+01:00",
+    "at": "2026-12-16T23:33:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L7",
+    "leaf": "261112-BUG-L98",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121322-0003-4000-8000-261210000007",
-    "task": "261210-GCP"
+    "seat": "26121622-0002-4000-8000-261112000098",
+    "task": "261112-BUG"
   }
 }

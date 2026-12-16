@@ -1,14 +1,51 @@
 {
   "path": "mcp/src/agents_remember/cli/role_registry_recovery.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "1800c5918a1c89d40b710039e25b41b325426884",
+        "content": "sha256:1d4451761375d2b167bf6de0332e9177f9ea1f2c17e6e60ab4b9b854e73eb8ae",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_live_detached_pipeline_receipt"
+        }
+      },
+      "id": "RLZ-6N9DKT",
+      "invariant": "INV-J22HKR",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.1",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Defines the explicit positive allowlist for live detached curator-pipeline receipts (non-history, minted UUID, not retired or closing, status held/completed, non-stranded starting, or PID-triple-alive running).",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "1800c5918a1c89d40b710039e25b41b325426884",
+        "content": "sha256:4af1665860307367e16bf53ae3dec6cd5fb341944f3f0f551230a9dde3397537",
+        "locator": {
+          "kind": "symbol",
+          "name": "registration_facts"
+        }
+      },
+      "id": "RLZ-A39WGV",
+      "invariant": "INV-J22HKR",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.1",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Places only allowlisted live detached pipeline seats into DetachedRegistrationFacts.detached and in_flight while excluding failed, stranded, stopped, rejected, retired, and history receipts and never probing Paseo for detached seats.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
-      "note": "Inventory admits receipt-backed recovery and requires usable exact evidence for reclamation.\n\nAnchor: `recover_role_registry`",
+      "note": "Inventory admits receipt-backed recovery and requires usable exact evidence for reclamation.",
       "targets": [
         {
           "anchor": {
-            "blob": "69ea0bde5e999474770d3f140a2db859c7bfcfb6",
-            "content": "sha256:45c398f0a31c06b04d04e6cb5121c1010bda690dcfeac91d7bcc9ea6f347ed63",
+            "blob": "1800c5918a1c89d40b710039e25b41b325426884",
+            "content": "sha256:f81e4ceee78fca54974137bc81815d3a9fcbe306cc76613089bc7fd49084f202",
             "locator": {
               "kind": "file"
             }
@@ -18,12 +55,12 @@
       ]
     },
     "2": {
-      "note": "A failed inventory qualification returns before a snapshot can publish the attempt's next input.\n\nAnchor: `RoleRegistryActivityReader`",
+      "note": "A failed inventory qualification returns before a snapshot can publish the attempt's next input.",
       "targets": [
         {
           "anchor": {
-            "blob": "69ea0bde5e999474770d3f140a2db859c7bfcfb6",
-            "content": "sha256:45c398f0a31c06b04d04e6cb5121c1010bda690dcfeac91d7bcc9ea6f347ed63",
+            "blob": "1800c5918a1c89d40b710039e25b41b325426884",
+            "content": "sha256:f81e4ceee78fca54974137bc81815d3a9fcbe306cc76613089bc7fd49084f202",
             "locator": {
               "kind": "file"
             }
@@ -37,7 +74,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "181aa50525655219a506be03191d7c72a2a5354d",
+            "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
             "content": "sha256:ee06b2b03bd796be16575ee98ce0da0a8a7db2ce5796b7bc5fa109638311c65c",
             "locator": {
               "kind": "symbol",

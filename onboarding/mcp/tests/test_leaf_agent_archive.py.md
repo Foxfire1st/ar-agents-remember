@@ -23,7 +23,10 @@ truth after restart; the existing observer archiving terminal debt without a per
 recovery; empty, unreadable and conflicting records being named without host calls; host budget and
 receipt settlement bounded at two scales; the automatic scan bounded and not starving the tail; a
 preview or rejected admission archiving nobody; a repeated finalize reporting outcomes without
-changing the task again; and admitted cleanup and abandon archiving before destructive outputs.
+changing the task again; admitted cleanup and abandon archiving before destructive outputs; and
+generation-safe `unpublish_role_agent` for detached guided-pipeline Curator seats on confirmed
+archive settlement and replay (never on preview, owed inner-seat cleanup, failed settlement, or a
+replacement generation).
 
 Recovery runtime fixtures carry a real BackgroundLedger. The lifespan case parks warmup-watch explicitly and asserts it beside the four other started owners (`archive-recovery`, `held-delivery`, `projection`, `river-compaction`), retaining the recovery interval and settlement/failure/cancellation assertions. These are fixture obligations, not a new archival policy or real-host witness.
 
@@ -50,17 +53,36 @@ Recovery runtime fixtures carry a real BackgroundLedger. The lifespan case parks
 
 - Admitted cleanup and abandon archive before destructive outputs. [14]
 
+
 - A rejected terminal archive never calls the host or removes worktrees. [15]
+
 
 
 - Recovery runtime fixtures carry a real BackgroundLedger. The lifespan case parks warmup-watch explicitly and asserts it beside the four other started owners (`archive-recovery`, `held-delivery`, `projection`, `river-compaction`), retaining the recovery interval and settlement/failure/cancellation assertions. These are fixture obligations, not a new archival policy or real-host witness.
 
+
 - Same-request replay of a marked receipt refuses without creation and keeps debt. [2]
+
+
 - The mark covers other prepared roles before host calls. [3]
+
+
 - Stale publication keeps the archive and only the exact leaf mark refuses. [4]
+
+
 - Current, history and retry selection preserve every artifact. Anchor: file [5]
+
+
 - Predecessor debt survives host failure and automatic recovery advances it. [6]
+
+
 - Debt-write failure recovers from terminal truth after restart. [7]
+
+
 - Empty, unreadable and conflicting records are named without host calls. [9]
+
+
 - Host budget and receipt settlement stay bounded at two scales. [10]
+
+
 - A repeated finalize reports outcomes without changing the task again. [13]

@@ -566,7 +566,7 @@ The recorded-base suite tests inheritance across an untrailed memory merge, exac
 
 ### Guided-Pipeline Curator Routing Regression Suite
 
-[test_curator_pipeline_routing.py](test_curator_pipeline_routing.py.md) and its three shared subtest modules ([curator_pipeline_audit_support.py](curator_pipeline_audit_support.py.md), [curator_pipeline_lifecycle_support.py](curator_pipeline_lifecycle_support.py.md), [curator_pipeline_routing_support.py](curator_pipeline_routing_support.py.md)) cover user-layer `curator-pipeline` authority, `curate --check`, unified writer lease, double-fork EOF abort, SIGTERM deferral, checked Reviewer intake, terminal occupancy, Cloud inner-seat owed debt, direct Reviewer delivery, canonical memory PASS verification, and Dashboard options/Paseo-down fallback.
+[test_curator_pipeline_routing.py](test_curator_pipeline_routing.py.md) and its four shared subtest modules ([curator_pipeline_audit_support.py](curator_pipeline_audit_support.py.md), [curator_pipeline_identity_support.py](curator_pipeline_identity_support.py.md), [curator_pipeline_lifecycle_support.py](curator_pipeline_lifecycle_support.py.md), [curator_pipeline_routing_support.py](curator_pipeline_routing_support.py.md)) cover user-layer `curator-pipeline` authority, `curate --check`, unified writer lease, double-fork EOF abort, SIGTERM deferral, detached Curator `AgentBinding` env isolation, observed receipt choices and `profileEffort` drift checks, pre-first-message `role-agents.json` publish and generation-safe unpublish, checked Reviewer intake, terminal occupancy, Cloud inner-seat owed debt, direct Reviewer delivery, canonical memory PASS verification, and Dashboard options/Paseo-down fallback.
 
 ## Evidence
 
@@ -1222,7 +1222,10 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - mcp/tests/test_family_row_writer_gate_alignment.py exercises BUG-R57@v1 writer-gate family-row alignment (empty-family examined admission and departed-member base-revision fallback) and is registered in unit-regression and the lifecycle catalog's four consumer rows. [1901]
+
+
 
 
 
@@ -1235,7 +1238,11 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1903]
+
+
 
 
 
@@ -1251,7 +1258,11 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1905]
+
+
 
 
 
@@ -1267,7 +1278,11 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1907]
+
+
 
 
 
@@ -1281,7 +1296,11 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
 - The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. [1910]
+
+
 
 
 
@@ -1294,7 +1313,11 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
 - mcp/tests/test_master_end_document_staleness.py exercises BUG-R56@v1 master-end document staleness across real repositories and is registered in unit-regression and the lifecycle catalog's settings-guard and Node-lockfile consumer rows. [1912]
+
+
 
 
 
@@ -1306,7 +1329,11 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
 - mcp/tests/test_provider_limit_suppression.py exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in unit-regression and the lifecycle catalog's three consumer rows. [1922]
+
+
 
 
 
