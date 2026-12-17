@@ -1,0 +1,545 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L103",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-17T07:57:48+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L103",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26121706-0003-4000-8000-261112000103",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-17T07:57:48+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L103",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26121706-0002-4000-8000-261112000103",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "e4407cd16d5ba81ea1ca126fc28a9e2ec0871797",
+    "verdictRef": "notes/reports/reviewer/26121706-0002-4000-8000-261112000103/261112-BUG-L103-memory-review-verdict-r1.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "584a24e3b9b52021ec156a612712a93ffea97685",
+            "content": "sha256:d6623e6b0c554c9a5dfad24723597f47cb512e635ccaa7656a44bb0f0b245019",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "before": {
+            "blob": "19b299c22b8ce453da771dd17139ff4e64671760",
+            "content": "sha256:824977393276eab81d0c3dd5715f712be284cdd477469dbef9bd174ba0d3ab8c",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "id": "RLZ-0D0535"
+        },
+        {
+          "after": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:c96435b1766f31ba8932c079232b2162b708ca4f6b96e3b861d0324048781c91",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:30b7946009697b297437e5ea77aeaa6a37fb008e94015db416fd0907e5d96aa9",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        },
+        {
+          "after": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:57396a38cc2ca5d5fb105e2501872358994b96ac1873d827bf1e22a7790ea5d5",
+            "locator": {
+              "end": 3183,
+              "kind": "line_range",
+              "start": 3183
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:138674cdc24a4476ff4ecd638a2259aadefa8ea50ac93de0923d24c124933dde",
+            "locator": {
+              "end": 3183,
+              "kind": "line_range",
+              "start": 3183
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-NWT7HW"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1704QX",
+      "items": [
+        "sha256:893a10ea40b2562a4340bf52c76e5b038e2d09470bad6ce1ba8a429983f0b5b6"
+      ],
+      "reason": "Verified INV-FRMTDQ against 261112-BUG-L103 Freeze #1 tree f3cb3494afb7; registering mcp/tests/test_checkpoint_base_cutoff_integration.py in REPOSITORY_TEST_INPUT_CONSUMERS[CERTIFICATION_PROFILE_PATH] brings the declared certification-profile consumers to all 202 source-observed tests with synchronized selectors[0].configurationDigest (f80be254...) and canonical profileDigest (dfb53dba...), satisfying the durable rev-5 statement without changing invariant meaning; updated RLZ-0D0535 rationale in place from 201 to 202 tests.",
+      "revision": 5,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:1127e8c6e382b85c8d6f81b7a7ab6786434e1b5bdd1a17b6be7788e9606e416b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:df4c5bad98411d27159a284ccfe4a5f9eae30892b2652d4ae65f4b0b525a90c0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3CVDTN",
+      "items": [
+        "sha256:ff8b3811cffa5b7c2b116e2c9e791a38d2c03cff9e562d70b20b7c04c7d4534a"
+      ],
+      "reason": "Verified INV-Y2SXDZ against 261112-BUG-L103 Freeze #1 tree f3cb3494afb7; mcp/certification-profile-v1.json changed only selectors[0].configurationDigest and profileDigest, leaving Python 3.14 and uv minor verification rules untouched.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-73H0WT",
+      "items": [
+        "sha256:a2a9ba1447445824dfdcb657ad471c6066b77ea567734e2583162cd6944060cd"
+      ],
+      "reason": "Reviewed onboarding/mcp/test_support/agents_remember_test_support/code_quality/overview.md against 261112-BUG-L103 Freeze #1 tree f3cb3494afb7; overview prose remains accurate after refreshing six moved dependency_ownership.py range anchors.",
+      "sources": [
+        {
+          "blob": "584a24e3b9b52021ec156a612712a93ffea97685",
+          "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/code_quality/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-CW4GMM",
+      "items": [],
+      "reason": "Confirmed docs/design/python-evidence-system.md remains accurate after registering test_checkpoint_base_cutoff_integration.py in dependency_ownership.py with all existing links kept unchanged.",
+      "revision": 60,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:1127e8c6e382b85c8d6f81b7a7ab6786434e1b5bdd1a17b6be7788e9606e416b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:df4c5bad98411d27159a284ccfe4a5f9eae30892b2652d4ae65f4b0b525a90c0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J2KBFH",
+      "items": [
+        "sha256:328a3f54dd2b4dc591e07234f052bbe8d8ffe10da3329b0e7b0231d4594f8628"
+      ],
+      "reason": "Verified INV-BXWQRD against 261112-BUG-L103 Freeze #1 tree f3cb3494afb7; mcp/certification-profile-v1.json renewed selectors[0].configurationDigest and canonical profileDigest against the updated ownership source without altering the surviving rail list or lane catalogs.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:c96435b1766f31ba8932c079232b2162b708ca4f6b96e3b861d0324048781c91",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:30b7946009697b297437e5ea77aeaa6a37fb008e94015db416fd0907e5d96aa9",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:07669527c7e9edc9e97007ea1a3de81e827744c85b33c4de9d92e0b3122c87c1",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:07669527c7e9edc9e97007ea1a3de81e827744c85b33c4de9d92e0b3122c87c1",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-JWJ499",
+      "items": [
+        "sha256:6239f4c6bd9ba22898b232f0c88175d8943783775b05fe4d475d0bb299213df3"
+      ],
+      "reason": "Verified INV-JFXH4G against 261112-BUG-L103 Freeze #1 tree f3cb3494afb7; all 28 rail runtimeInputs.lockDigest entries remain byte-identical to base eb876b8dda30 while outer profileDigest was canonically recomputed for the refreshed selector configurationDigest.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "584a24e3b9b52021ec156a612712a93ffea97685",
+            "content": "sha256:d6623e6b0c554c9a5dfad24723597f47cb512e635ccaa7656a44bb0f0b245019",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "before": {
+            "blob": "19b299c22b8ce453da771dd17139ff4e64671760",
+            "content": "sha256:824977393276eab81d0c3dd5715f712be284cdd477469dbef9bd174ba0d3ab8c",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "id": "RLZ-JEMM0K"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KKXHKP",
+      "items": [
+        "sha256:f6d6928a20c702d1fe3ad3c5c700e22ac19edbf9babad4517fb6ca77eb5493a5"
+      ],
+      "reason": "Verified INV-YYFPVG against 261112-BUG-L103 Freeze #1 tree f3cb3494afb7; adding mcp/tests/test_checkpoint_base_cutoff_integration.py to REPOSITORY_TEST_INPUT_CONSUMERS[CERTIFICATION_PROFILE_PATH] shifts the table span by +1 line while leaving the LAYERS_CONTRACT_PATH four-consumer declaration unchanged.",
+      "revision": 1,
+      "subject": "INV-YYFPVG"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:1127e8c6e382b85c8d6f81b7a7ab6786434e1b5bdd1a17b6be7788e9606e416b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:df4c5bad98411d27159a284ccfe4a5f9eae30892b2652d4ae65f4b0b525a90c0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DJZTEV"
+        },
+        {
+          "after": {
+            "blob": "584a24e3b9b52021ec156a612712a93ffea97685",
+            "content": "sha256:d6623e6b0c554c9a5dfad24723597f47cb512e635ccaa7656a44bb0f0b245019",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "before": {
+            "blob": "19b299c22b8ce453da771dd17139ff4e64671760",
+            "content": "sha256:824977393276eab81d0c3dd5715f712be284cdd477469dbef9bd174ba0d3ab8c",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "id": "RLZ-JBJ4SQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KWA1SP",
+      "items": [
+        "sha256:b586d93ca3dd1d70f8d1268abd2bccd1f76bd2125c202aedfd187c980b2a22e7"
+      ],
+      "reason": "Verified INV-CNQYHW against 261112-BUG-L103 Freeze #1 tree f3cb3494afb7; adding mcp/tests/test_checkpoint_base_cutoff_integration.py to REPOSITORY_TEST_INPUT_CONSUMERS[CERTIFICATION_PROFILE_PATH] preserves test_l2_it2_coherence.py registration, refreshes selectors[0].configurationDigest and canonical profileDigest, and leaves all 28 rail lockDigest values and Curator ingestion doctrine untouched.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QXZSV4",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "Reviewed onboarding/mcp/certification-profile-v1.json.md against 261112-BUG-L103 Freeze #1 tree f3cb3494afb7; card prose carries no hardcoded digest literals and remains accurate after refreshing moved anchors and re-anchoring [3] and [6].",
+      "sources": [
+        {
+          "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RP08KW",
+      "items": [
+        "sha256:b785886aa88295a4cbfef6ef276604026136b328cee68476227813aea0e1cafb"
+      ],
+      "reason": "Reviewed onboarding/mcp/overview.md against 261112-BUG-L103 Freeze #1 tree f3cb3494afb7; overview prose contains no stale certification-profile digest or consumer-count claim and remains accurate.",
+      "sources": [
+        {
+          "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-RVG773",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md remains accurate against refreshed mcp/certification-profile-v1.json (selectors[0].configurationDigest and profileDigest updated for L103 consumer registration) with all existing links kept unchanged.",
+      "revision": 70,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:1127e8c6e382b85c8d6f81b7a7ab6786434e1b5bdd1a17b6be7788e9606e416b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:df4c5bad98411d27159a284ccfe4a5f9eae30892b2652d4ae65f4b0b525a90c0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TPA0WD",
+      "items": [
+        "sha256:a40cd24dc9bdf3cabeb32987b2997937ab95bb221847cc9a92d7297c5c6446c2"
+      ],
+      "reason": "Verified INV-8B9XTK against 261112-BUG-L103 Freeze #1 tree f3cb3494afb7; mcp/certification-profile-v1.json changed only selectors[0].configurationDigest and canonical profileDigest, leaving the Gate-1 python-typecheck Pyrefly rail declaration unchanged.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VDE0TR",
+      "items": [
+        "sha256:9a5d4163d186dc5f44312c8c34f03eec6e91890f4cec60a34fb56977ac2644ca"
+      ],
+      "reason": "Reviewed onboarding/mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py.md against 261112-BUG-L103 Freeze #1 tree f3cb3494afb7; card prose remains accurate without hardcoded consumer counts, and sidecar reference [7] was upgraded from a whole-file anchor to symbol REPOSITORY_TEST_INPUT_CONSUMERS alongside refreshing moved anchors [2], [3], [5], and [6].",
+      "sources": [
+        {
+          "blob": "584a24e3b9b52021ec156a612712a93ffea97685",
+          "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-WQ767B",
+      "items": [],
+      "reason": "Confirmed docs/reference/repository-certification-profile.md remains accurate against refreshed mcp/certification-profile-v1.json (selectors[0].configurationDigest and profileDigest updated for L103) with all existing links kept unchanged.",
+      "revision": 32,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:1127e8c6e382b85c8d6f81b7a7ab6786434e1b5bdd1a17b6be7788e9606e416b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:df4c5bad98411d27159a284ccfe4a5f9eae30892b2652d4ae65f4b0b525a90c0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-KGQVY0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XWX5P9",
+      "items": [
+        "sha256:5c447fabd626b4ee482abc4fa68126386c931fe31bf5de04b5dc2f4d5d693740"
+      ],
+      "reason": "Verified INV-EKZD14 against 261112-BUG-L103 Freeze #1 tree f3cb3494afb7; mcp/certification-profile-v1.json recomputed canonical profileDigest for the refreshed selector configurationDigest while leaving all 28 rail lockDigest values and Playwright image identities untouched.",
+      "revision": 1,
+      "subject": "INV-EKZD14"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-YH7SZD",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Re-examined all four members of FAM-Z69A94 (INV-7VGMWY, INV-XG226D, INV-XWNDYE, INV-Y2SXDZ) against 261112-BUG-L103 Freeze #1 tree f3cb3494afb7; registering test_checkpoint_base_cutoff_integration.py and refreshing certification-profile selector/profile digests leave the Python 3.14 and uv 0.13 runtime guarantee unchanged.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:78ce1f8048e9dbe98e1f255c3f02dac70ffd51ad708199bc641c0b69f442a9f4",
+      "record": "DPD-78737N",
+      "revision": 70,
+      "writer": {
+        "at": "2026-12-17T07:48:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L103",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121706-0003-4000-8000-261112000103",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:83fcb0fc6be623f6d59e40bdf0a95f774c107712b83034355442b5321c48e902",
+      "record": "DPD-FR0VZP",
+      "revision": 32,
+      "writer": {
+        "at": "2026-12-17T07:48:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L103",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121706-0003-4000-8000-261112000103",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:32e62501d00b3db0dcfd0cb2e2bb7199957cac6a76a3f13693be9035f50a6d9b",
+      "record": "DPD-ZMQ523",
+      "revision": 60,
+      "writer": {
+        "at": "2026-12-17T07:48:53+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L103",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121706-0003-4000-8000-261112000103",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

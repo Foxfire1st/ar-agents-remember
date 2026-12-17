@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
-    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
+    "codeTree": "f3cb3494afb72466851d86c45d741775bb0db5a7",
+    "commit": "eb876b8dda30be570f400ffb4a0b9c01322d6754",
     "role": "curator",
-    "statement": "Verified docs/design/python-evidence-system.md remains accurate after adding test_curator_pipeline_observer_integration.py to test-evidence-lanes.toml and evidence-lifecycle.toml.",
-    "task": "261112-BUG-L101",
+    "statement": "Confirmed docs/design/python-evidence-system.md remains accurate against updated dependency_ownership.py (registering test_checkpoint_base_cutoff_integration.py in REPOSITORY_TEST_INPUT_CONSUMERS[CERTIFICATION_PROFILE_PATH] without altering DependencyOwnershipGraph semantics) with all 17 existing stands_on links kept unchanged.",
+    "task": "261112-BUG-L103",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 59,
+  "revision": 60,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,7 +41,7 @@
       "path": "mcp/test_support/agents_remember_test_support/testing/cadence_runner.py"
     },
     {
-      "blob": "19b299c22b8ce453da771dd17139ff4e64671760",
+      "blob": "584a24e3b9b52021ec156a612712a93ffea97685",
       "kind": "file",
       "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T05:04:56+01:00",
+    "at": "2026-12-17T07:48:53+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L101",
+    "leaf": "261112-BUG-L103",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121703-0002-4000-8000-261112000101",
+    "seat": "26121706-0003-4000-8000-261112000103",
     "task": "261112-BUG"
   }
 }
