@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "64e9c857090318c67daf383d822489f68b645ca0",
+        "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
         "content": "sha256:81daaa547d86a77e9b2297192c0f1311e87e8c346c4748f58ade86076bde4c07",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "64e9c857090318c67daf383d822489f68b645ca0",
+        "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
         "content": "sha256:268da458062b0e17a37fd4dd6ddc3b581dd824b091d7dd728b06397503bb3e8c",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "64e9c857090318c67daf383d822489f68b645ca0",
+        "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
         "content": "sha256:1165ec658e571b7fd4e9f052dd2dbaf36841dde480215e3356c044f4b2fdbb4e",
         "locator": {
           "kind": "symbol",
@@ -54,6 +54,24 @@
       },
       "rationale": "Serializes in-process threads, claims intents under lock, checks host/held-store/delivered-terminal-line proofs before resending uncertain deliveries, preserves held and permission-pending (including wait=False heldReason='permission-pending') without resending, preserves uncertain state on transport exceptions, and enforces retry backoff.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+        "content": "sha256:fbe9f220e3cab4854a54f0697da03b9c8b17e9b08267089ab37f872e67ef2b10",
+        "locator": {
+          "kind": "symbol",
+          "name": "_record_intent_outcome"
+        }
+      },
+      "id": "RLZ-YPA021",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Emits delivery_updated journal rows outside the receipt lock whenever Manager or Reviewer delivery state changes.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
@@ -62,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64e9c857090318c67daf383d822489f68b645ca0",
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
             "content": "sha256:3e77cb6d090fdb339c4942b4c46c2e1b59a43b47b97d609461c9fee99d08d823",
             "locator": {
               "kind": "symbol",
@@ -73,7 +91,7 @@
         },
         {
           "anchor": {
-            "blob": "64e9c857090318c67daf383d822489f68b645ca0",
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
             "content": "sha256:a6890234deb5f374855f955d5cd12c92d136bde11b47c0ad5e41549fbf802b5a",
             "locator": {
               "kind": "symbol",
@@ -89,7 +107,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64e9c857090318c67daf383d822489f68b645ca0",
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
             "content": "sha256:d88eba972ca11a8fb9ec07ac495999e3c927597c14401df8dd85ba4b6f712358",
             "locator": {
               "kind": "symbol",
@@ -100,7 +118,7 @@
         },
         {
           "anchor": {
-            "blob": "64e9c857090318c67daf383d822489f68b645ca0",
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
             "content": "sha256:e92b3b45a5a0c6ed2b7f3bb1c358c046b76b3e0239f6c5c8d6662860674c640e",
             "locator": {
               "kind": "symbol",
@@ -111,7 +129,7 @@
         },
         {
           "anchor": {
-            "blob": "64e9c857090318c67daf383d822489f68b645ca0",
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
             "content": "sha256:1165ec658e571b7fd4e9f052dd2dbaf36841dde480215e3356c044f4b2fdbb4e",
             "locator": {
               "kind": "symbol",
@@ -127,7 +145,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64e9c857090318c67daf383d822489f68b645ca0",
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
             "content": "sha256:268da458062b0e17a37fd4dd6ddc3b581dd824b091d7dd728b06397503bb3e8c",
             "locator": {
               "kind": "symbol",
@@ -138,7 +156,7 @@
         },
         {
           "anchor": {
-            "blob": "64e9c857090318c67daf383d822489f68b645ca0",
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
             "content": "sha256:81daaa547d86a77e9b2297192c0f1311e87e8c346c4748f58ade86076bde4c07",
             "locator": {
               "kind": "symbol",

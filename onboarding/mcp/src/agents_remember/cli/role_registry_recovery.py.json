@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1800c5918a1c89d40b710039e25b41b325426884",
-        "content": "sha256:1d4451761375d2b167bf6de0332e9177f9ea1f2c17e6e60ab4b9b854e73eb8ae",
+        "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+        "content": "sha256:40899c31caa415379913e7649be50dca61c20ff59c69eec37acb1b42483bc6c9",
         "locator": {
           "kind": "symbol",
           "name": "is_live_detached_pipeline_receipt"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "1800c5918a1c89d40b710039e25b41b325426884",
-        "content": "sha256:4af1665860307367e16bf53ae3dec6cd5fb341944f3f0f551230a9dde3397537",
+        "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+        "content": "sha256:5abe583d508dc9e8daed324fe1c97aed89ecbd8e64bdc1d15b050b21d30d5224",
         "locator": {
           "kind": "symbol",
           "name": "registration_facts"
@@ -36,16 +36,34 @@
       },
       "rationale": "Places only allowlisted live detached pipeline seats into DetachedRegistrationFacts.detached and in_flight while excluding failed, stranded, stopped, rejected, retired, and history receipts and never probing Paseo for detached seats.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+        "content": "sha256:40899c31caa415379913e7649be50dca61c20ff59c69eec37acb1b42483bc6c9",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_live_detached_pipeline_receipt"
+        }
+      },
+      "id": "RLZ-V1YTBN",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Enforces mutual exclusion by excluding hostAgentExists=True observer receipts from the host-free detached set.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "Inventory admits receipt-backed recovery and requires usable exact evidence for reclamation.",
+      "note": "Inventory admits receipt-backed recovery, enforces mutual exclusion between host-free detached pipeline seats and `hostAgentExists=True` observer seats in `is_live_detached_pipeline_receipt` and `registration_facts`, and requires usable exact evidence for reclamation.\n\nAnchor: `is_live_detached_pipeline_receipt`; `registration_facts`",
       "targets": [
         {
           "anchor": {
-            "blob": "1800c5918a1c89d40b710039e25b41b325426884",
-            "content": "sha256:f81e4ceee78fca54974137bc81815d3a9fcbe306cc76613089bc7fd49084f202",
+            "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+            "content": "sha256:15d49e4c7690cc979ae2896bb29eff1ff3ab40fee74b7ac400e8628025d24fff",
             "locator": {
               "kind": "file"
             }
@@ -55,12 +73,12 @@
       ]
     },
     "2": {
-      "note": "A failed inventory qualification returns before a snapshot can publish the attempt's next input.",
+      "note": "A failed inventory qualification returns before a snapshot can publish the attempt's next input.\n\nAnchor: `registration_facts`",
       "targets": [
         {
           "anchor": {
-            "blob": "1800c5918a1c89d40b710039e25b41b325426884",
-            "content": "sha256:f81e4ceee78fca54974137bc81815d3a9fcbe306cc76613089bc7fd49084f202",
+            "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+            "content": "sha256:15d49e4c7690cc979ae2896bb29eff1ff3ab40fee74b7ac400e8628025d24fff",
             "locator": {
               "kind": "file"
             }

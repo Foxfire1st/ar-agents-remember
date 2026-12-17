@@ -14,7 +14,8 @@
     "Child _curate-execution receives isolated Curator AgentBinding env (CLEARED_SEAT_VARIABLES cleared, AR_EXPLAINER_BINDING removed), validates receipt/child identity pre-write, runs under a save/restore env context manager, and aborts with zero writes unless the parent registers the published generation in the bounded recovery index and writes RELEASE_BYTE b'G' after publishing the child's verified (pid, startTicks, bootId, buildIdentity) and observed choices.",
     "Every terminal transition (overall_ok=False, setup/lease/post-run BaseException or TerminationRequested, pre-PID spawn_failed, dead-PID/stranded settlement) and successful managed round validates exact (requestId, agentId, heldStoreGeneration, repairRound, pipelineProcess) occupancy under lock and commits durable per-recipient pending delivery intents (deliveryId=None) before non-fatal _try_write_report calls and binds deterministic UUIDv5 deliveryId under lock before transport, resolving live master Manager strictly from exact master selection (no blind parentAgentId fallback), leaving standalone-dashboard seats not-applicable, delegating authority_mismatch to trusted supervisor reconciliation, and draining crashes and pending deliveries via PipelineRecoveryPort without resending held or permission-pending messages.",
     "Terminal seats (completed/failed) hold occupancy until retired or explicitly replaced with replacesAgentId, a free leaf memory writer lease, and zero remaining owed innerSeatIds (uncertain Cloud creations stay owed on host absence), and confirmed retirement, replacement, spawn failure, or leaf archival unpublishes only the exact settled agentId from role-agents.json while replacement suppresses obsolete pending deliveries and clears the recovery index.",
-    "Canonical memoryReviewState PASS acknowledgement checks live Reviewer sender, verdict in ('pass', 'pass-with-notes'), exact candidate and live memory tree SHA, and consumes once without claiming closeout-ready."
+    "Canonical memoryReviewState PASS acknowledgement checks live Reviewer sender, verdict in ('pass', 'pass-with-notes'), exact candidate and live memory tree SHA, and consumes once without claiming closeout-ready.",
+    "Opened guided-pipeline seats attach one foreground ar-curator-observer Paseo chat before releasing compute when Paseo is reachable (retaining Paseo-down Local headless fallback per Developer 2026-12-16 ruling) and settle outer observer archival separately from Claude innerSeatIds across retire, replacement, and leaf archive."
   ],
   "exclusions": [
     "Scoped Reviewer MF-* finding repair loop automation is governed separately by INV-K478W9, INV-JFZFKH, and INV-AJHPRF in FAM-Q20PAQ."
@@ -31,20 +32,20 @@
     "leaf": "261210-GCP-L4",
     "task": "261210-GCP"
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-invariant/v1",
   "statement": "Native guided-pipeline Curator seats separate host-free held reservation from Reviewer-checked code PASS intake (verifying reviewState closure, live candidateIdentity, explicit PASS verdictRef, and producer-list confirmation, or explicit standalone-dashboard disclosure on Reviewer-less vacant leaves), synchronize with CLI curate via one shared resolved-memoryRoot writer lease, spawn detached _curate-execution via double-fork with explicit isolated Curator AgentBinding env (clearing CLEARED_SEAT_VARIABLES and AR_EXPLAINER_BINDING without mutating caller os.environ), build-identity verification, pre-release registration in the bounded pipeline recovery index, and a positive release byte after PID-triple publication, validate authorized Curator receipt/child identity pre-write and bind Curator env with save/restore and profileEffort drift checks in execute_pipeline_receipt, publish truthful choices.*.observedValue ('curator-pipeline', non-blank profileModel, and explicit profileEffort only per INV-BNB5P1), register idempotently in role-agents.json pre-first-message and unpublish generation-safely across retirement, replacement, spawn failure, and leaf archive, defer SIGTERM up to 30 s during transactional commits with a 35 s retirement grace, commit durable per-recipient terminal failure intents (to the live master Manager resolved strictly from exact master selection with zero blind parentAgentId fallback and to a live waiting leaf Reviewer without opening held Reviewers, marking standalone-dashboard and masterless seats not-applicable) and atomic pending candidate-handoff intents before non-fatal _try_write_report calls (pending intents with deliveryId=None, binding deterministic UUIDv5 deliveryId under lock before transport), never-resend held/permission-pending rules, supervisor authority_mismatch reconciliation, and bounded PipelineRecoveryPort lifespan recovery, hold terminal occupancy until retired or replaced with zero owed Cloud innerSeatIds and a free writer lease, write one canonical notes/reports/role-launch summary report, deliver completed candidates directly to live Reviewer using the same isolated Curator env, and verify canonical memoryReviewState PASS once while leaving closeout-ready reporting strictly to Reviewer.",
   "supersedes": [],
   "title": "Native guided-pipeline Curator reservation, intake, lease, and delivery",
   "writer": {
-    "at": "2026-12-17T02:59:11+01:00",
+    "at": "2026-12-17T05:04:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
+    "leaf": "261112-BUG-L101",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
+    "seat": "26121703-0002-4000-8000-261112000101",
     "task": "261112-BUG"
   }
 }

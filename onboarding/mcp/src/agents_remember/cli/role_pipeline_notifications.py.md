@@ -19,5 +19,5 @@ Composes and re-exports [role_pipeline_delivery_state.py](role_pipeline_delivery
 ## Evidence
 
 - Formats failure notices with structured leaf/seat/stage/cleanup/recovery fields and verifies uncertain deliveries across held-store waiting rows, confirmed delivered vs withdrawn terminal lines, and host message existence. [1]
-- Claims in-process and receipt-locked delivery slots with deterministic IDs, enforces retry backoff and `permission-pending`/`held` no-resend rules, and drains failure and candidate-handoff intents without holding locks during transport. [2]
+- Claims in-process and receipt-locked delivery slots with deterministic IDs, enforces retry backoff and `permission-pending`/`held` no-resend rules, emits `delivery_updated` journal rows outside receipt locks in `_record_intent_outcome`, and drains failure and candidate-handoff intents without holding locks during transport. [2]
 - Performs trusted supervisor `authority_mismatch` reconciliation and atomic pre-PID `spawn_failed` settlement, unpublishing, and notification across all spawn paths. [3]

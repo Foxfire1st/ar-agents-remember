@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
-    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
+    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
+    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
     "role": "curator",
-    "statement": "Verified docs/design/python-evidence-system.md remains accurate at candidate tree d9a0dc5a5714: adding the two R100 integration test modules to test-evidence-lanes.toml and updating consumers in evidence-lifecycle.toml preserves all seven accepting lanes, diagnostic semantics, and canonical lifecycle catalog validation (134 governed artifacts).",
-    "task": "261112-BUG-L100",
+    "statement": "Verified docs/design/python-evidence-system.md remains accurate after adding test_curator_pipeline_observer_integration.py to test-evidence-lanes.toml and evidence-lifecycle.toml.",
+    "task": "261112-BUG-L101",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 58,
+  "revision": 59,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
+      "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "7ea73e105c6e0273631bf993cf5823a764a5eece",
+      "blob": "026e28ac81dc67b387523688fd99be52e98f1835",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T02:27:09+01:00",
+    "at": "2026-12-17T05:04:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
+    "leaf": "261112-BUG-L101",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
+    "seat": "26121703-0002-4000-8000-261112000101",
     "task": "261112-BUG"
   }
 }

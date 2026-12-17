@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
-        "content": "sha256:ab27a9771142a2d8c92a15d9bcc56db33d2d445ac91725987249f41f99e5c355",
+        "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
+        "content": "sha256:44b39a93b77f334bab2376942d8f370cc3e41f7ab1e2b0d53581781007ecb39b",
         "locator": {
           "kind": "symbol",
           "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
+        "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
         "content": "sha256:24132f6909b3510d660236e1d7b19116664ccd0707ac809f26b13a26f1edde74",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
+        "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
         "content": "sha256:b7d3d4d5fac334e600d34de0df515db8e5b8e47a9d462b0b3dae259ef7b6cdf5",
         "locator": {
           "kind": "symbol",
@@ -54,8 +54,25 @@
     },
     {
       "anchor": {
-        "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
-        "content": "sha256:ab27a9771142a2d8c92a15d9bcc56db33d2d445ac91725987249f41f99e5c355",
+        "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
+        "content": "sha256:44b39a93b77f334bab2376942d8f370cc3e41f7ab1e2b0d53581781007ecb39b",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+        }
+      },
+      "facet": "Exercises unit observer journal sanitization, torn-tail repair, provider isolation, and detached mutual exclusion via _assert_observer_unit_invariants.",
+      "id": "PRF-WQBJP1",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
+        "content": "sha256:44b39a93b77f334bab2376942d8f370cc3e41f7ab1e2b0d53581781007ecb39b",
         "locator": {
           "kind": "symbol",
           "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
@@ -73,12 +90,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`CurationPipelineReviewRepairTests` proves post-MQC checkpoint drift guards, canonical BLOCK authentication and round-budget enforcement, cumulative verdict parsing, and isolated Paseo 0.17.4 impact reads.",
+      "note": "`CurationPipelineReviewRepairTests` proves post-MQC checkpoint drift guards, canonical BLOCK authentication and round-budget enforcement, cumulative verdict parsing, observer provider/journal/detached-exclusion unit invariants (`_assert_observer_unit_invariants`), and isolated Paseo 0.17.4 impact reads.\n\nAnchor: `CurationPipelineReviewRepairTests`",
       "targets": [
         {
           "anchor": {
-            "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
-            "content": "sha256:dfa0c5fe5cd869613bdf6a9931b941e48643a62de5466b7a070f083738184cc1",
+            "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
+            "content": "sha256:713abc22e3f976cde5efd188ad610d5a42c23fd9eedac7eaa5aaa84b5d6a209d",
             "locator": {
               "kind": "file"
             }

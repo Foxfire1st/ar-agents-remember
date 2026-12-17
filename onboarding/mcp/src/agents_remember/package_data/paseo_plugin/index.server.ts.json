@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6e18511522c13b788d0e816048572920e1b61bbe",
-        "content": "sha256:6f9debf8323aeec75a6945a00d84741e7f185424c71622eb7ebf376915fb71b1",
+        "blob": "280eca703d3a86c5f37d9f1824a01f68a6f00902",
+        "content": "sha256:9734696744789469d3e1b939be81c635bcff9c3ad0395fec700d0430ec9b6c13",
         "locator": {
           "kind": "file"
         }
@@ -17,6 +17,23 @@
       },
       "rationale": "This is the plugin's one handler for both calls, so the number crosses the boundary here.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "280eca703d3a86c5f37d9f1824a01f68a6f00902",
+        "content": "sha256:9734696744789469d3e1b939be81c635bcff9c3ad0395fec700d0430ec9b6c13",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-WD048N",
+      "invariant": "INV-CBAE78",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R1",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Registers ar-curator-observer on the Paseo plugin server and attaches the shared paseo client on agent.open.before and agent lifecycle hooks independent of host-activity subscription init.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -25,12 +42,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6e18511522c13b788d0e816048572920e1b61bbe",
+            "blob": "280eca703d3a86c5f37d9f1824a01f68a6f00902",
             "content": "sha256:35ecc2899a8c36630d942bdebe99144e8e526d74f6e49718f19a83d8009715dd",
             "locator": {
-              "end": 45,
+              "end": 46,
               "kind": "line_range",
-              "start": 42
+              "start": 43
             }
           },
           "kind": "code"

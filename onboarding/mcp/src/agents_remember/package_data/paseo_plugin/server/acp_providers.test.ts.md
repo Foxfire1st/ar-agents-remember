@@ -8,7 +8,7 @@ The package test for the provider verdict: it drives the loader over a recorded 
 
 ## What it establishes
 
-The test supplies a copied Paseo installation and a temporary `<PASEO_HOME>/config.json`. Discovery reads the installed server package metadata, provider registry, provider manifest and imported provider classes. A resolved class is ACP when its ancestry reaches `ACPAgentClient`. The plugin uses the in-memory verdict for wake decisions and publishes the per-provider results to `<PASEO_HOME>/agents-remember/acp-providers.json`. The test reads that product output. Role launch reads the publication and adds the helper-wait instruction for a provider marked ACP.
+The test supplies a copied Paseo installation and a temporary `<PASEO_HOME>/config.json`. Discovery reads the installed server package metadata, provider registry, provider manifest and imported provider classes. A resolved class is ACP when its ancestry reaches `ACPAgentClient`, while `ar-curator-observer` is explicitly classified non-ACP (`reason: "plugin-provider"`) and never unread even when configured. The plugin uses the in-memory verdict for wake decisions and publishes the per-provider results to `<PASEO_HOME>/agents-remember/acp-providers.json`. The test reads that product output. Role launch reads the publication and adds the helper-wait instruction for a provider marked ACP.
 
 The fixture under `server/fixtures/paseo-0-17/` supplies the provider classes, `plugin-process.js`, and the provider manifest. The integrity case checks the recorded host version, each copied file's size and SHA-256, and that all copied files appear in `fixture.json`.
 

@@ -1,0 +1,94 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed Option 1 pure read-only observation against deferred Option 3 (Row 835) human-triggered repair/takeover and binds future composer interaction design."
+  },
+  "alternatives": [
+    {
+      "option": "Option 1: Pure read-only observer composer where prompt.steer and delivery:auto return an inline read-only progress status, session.interrupt is unconditionally display-only without signaling _curate-execution, work and Reviewer BLOCKs arrive strictly through AR role_message, and real cancellation remains with AR retirement or replacement.",
+      "reason": "Keeps detached _curate-execution as the sole writer, lease holder, and 30 s SIGTERM commit-deferral owner without adding an unauthenticated interactive control plane over guided curation.",
+      "status": "chosen"
+    },
+    {
+      "option": "Option 3 (Row 835): Human-triggered repair or interactive takeover from the curator-pipeline Paseo chat composer, allowing the Developer after a run stops to record an explicit finding or instruction that triggers a scoped repair round or hands off to an interactive Curator under an explicit authorization contract.",
+      "reason": "Deferred by Developer 2026-12-16 18:21 CET ruling so 261112-BUG-L101 ships pure read-only observation first while explicitly persisting Option 3 (Row 835) in ar-agents-remember memory alongside INV-0F6N9Y and FAM-Q20PAQ for revisit.",
+      "reconsider_when": "The Developer wants direct interactive control from the curator-pipeline Paseo chat composer to record a finding or instruction after a run stops and trigger a scoped repair round or hand off to an interactive Curator under an explicit authorization contract (Backlog Row 835).",
+      "status": "deferred"
+    }
+  ],
+  "consequences": [
+    "ar-curator-observer keeps pure read-only prompt/steer and display-only interrupt semantics.",
+    "Option 3 (Row 835) stays recorded in memory linked to INV-0F6N9Y, FAM-Q20PAQ, and curator_provider.ts so it surfaces whenever pipeline chat controls are revisited."
+  ],
+  "context": "Surfacing curator-pipeline as a live foreground Paseo chat seat beside Worker and Reviewer (BUG-R101@v2, Row 834) required deciding how the ar-curator-observer chat composer responds when a human types a message or clicks Stop.",
+  "decider": "Developer (2026-12-16 18:21 CET ruling recorded in 261112-BUG-L101 Intent Review and Decision Log)",
+  "id": "DEC-TJX3BY",
+  "links": [
+    {
+      "relation": "explains",
+      "target": "INV-0F6N9Y"
+    },
+    {
+      "relation": "explains",
+      "target": "FAM-Q20PAQ"
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-2E37XZ"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "dd9a63a0b6d4bec7adc76b4dc9e05a484663a590",
+        "content": "sha256:fdf0d666bf7daf3ca4fdfc7f40965ef96f03408c1e21840a0b25e720c88ccbb6",
+        "locator": {
+          "kind": "symbol",
+          "name": "createCuratorObserverProvider"
+        },
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/curator_provider.ts"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "dd9a63a0b6d4bec7adc76b4dc9e05a484663a590",
+        "content": "sha256:fdf0d666bf7daf3ca4fdfc7f40965ef96f03408c1e21840a0b25e720c88ccbb6",
+        "locator": {
+          "kind": "symbol",
+          "name": "createCuratorObserverProvider"
+        },
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/curator_provider.ts"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "261112-BUG-L101 task document Intent Review and Decision Log item (2)(c) requiring Curator persistence of Row 835 / Option 3 revisit in INV-0F6N9Y / FAM-Q20PAQ"
+      ],
+      "path": "l101-curator-handoff"
+    },
+    "handoffEntry": "BUG-R101@v2 / Row 835 (Option 3 revisit)",
+    "leaf": "261112-BUG-L101",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-17T05:04:56+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L101",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121703-0002-4000-8000-261112000101",
+    "task": "261112-BUG"
+  }
+}

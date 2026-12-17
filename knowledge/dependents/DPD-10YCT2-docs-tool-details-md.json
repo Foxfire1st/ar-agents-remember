@@ -7,6 +7,21 @@
     "task": "261112-BUG-L100",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/tool-details.md",
+        "note": "Update retire_child (lines 511-515) and role_start_set (lines 549-552) to reflect foreground ar-curator-observer attachment and outer observer archival."
+      },
+      "createdAt": "2026-12-17T04:04:59.420875Z",
+      "createdByLeaf": "261112-BUG-L101",
+      "fileBlob": "c8ef234ec6663b0dccc9c3b1c658772aa6c7cc3c",
+      "id": "DFR-XYSWZ1",
+      "owner": "261112-BUG-L101",
+      "passage": "docs/tool-details.md lines 511-515 ('A native guided-pipeline Curator seat likewise retires without a Paseo chat') and lines 549-552 ('spawns the detached pipeline process directly without creating a host chat or turn')",
+      "reason": "261112-BUG-L101 changed opened curator-pipeline seats to attach a foreground ar-curator-observer Paseo chat when Paseo is reachable and settle outer observer archival separately from inner host_seat seats during retire_child; docs/tool-details.md was outside L101's code edits and requires doc reconciliation."
+    }
+  ],
   "document": "docs/tool-details.md",
   "id": "DPD-10YCT2",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 38,
+  "revision": 39,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -458,14 +473,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T02:27:09+01:00",
+    "at": "2026-12-17T05:04:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
+    "leaf": "261112-BUG-L101",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
+    "seat": "26121703-0002-4000-8000-261112000101",
     "task": "261112-BUG"
   }
 }

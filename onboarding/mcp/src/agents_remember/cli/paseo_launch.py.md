@@ -90,7 +90,7 @@ The launch outcome carries `workspace_preparation` (`created`, `found` or `opene
 - `planned_serving` maps this product's forwarder file to `seat server`, the plain module to `own server` and every other command to `unknown`. [16]
 - The seat server's socket is named from the socket folder, the seat, the settings file and the loaded build identity. [17]
 - A launch's tool-server definition starts one server for two threads of the seat, which answers as `seat server` with the launch's binding. [18]
-- The launch record keeps server-exclusion metadata. The outbound agent payload applies it and marks saved native Antigravity calls existing-only. [12]
+- The launch record keeps server-exclusion metadata, defines `CURATOR_OBSERVER_PROVIDER = "ar-curator-observer"` and its dedicated `curator_observer_role_start_refusal()` (`curator-observer-role-start-refused`), and marks saved native Antigravity calls existing-only. [12]
 
 - `build_launch_call` preserves the selected provider, session choices, seat binding, `LAUNCH_IDEMPOTENCY_PREFIX` idempotency key, and first-message state for creation. [2]
 - The repeatable call binds the selected provider, session choices, workspace, configured tool-server identity, and deterministic `LAUNCH_IDEMPOTENCY_PREFIX` idempotency key. [10]

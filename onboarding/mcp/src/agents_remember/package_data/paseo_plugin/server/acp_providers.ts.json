@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0446dd3579fe4f1a02575958621c9b3ea7676610",
+        "blob": "be97b7b902c929aacb5288eaac942f23c932f1b3",
         "content": "sha256:d84fef2cbab992c590657650e8f5666964187e8b07e246f5988bdd4d0f7efef5",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,24 @@
     },
     {
       "anchor": {
-        "blob": "0446dd3579fe4f1a02575958621c9b3ea7676610",
+        "blob": "be97b7b902c929aacb5288eaac942f23c932f1b3",
+        "content": "sha256:1e12fb01ebee813014b4ccf9bb4bed9905d0bbeb1f25c25e47e4f463b42e4833",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-GD2FVY",
+      "invariant": "INV-CBAE78",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R1",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Explicitly classifies ar-curator-observer as non-ACP (reason=plugin-provider) so it is never reported unread.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "be97b7b902c929aacb5288eaac942f23c932f1b3",
         "content": "sha256:d84fef2cbab992c590657650e8f5666964187e8b07e246f5988bdd4d0f7efef5",
         "locator": {
           "kind": "symbol",
@@ -44,7 +61,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0446dd3579fe4f1a02575958621c9b3ea7676610",
+            "blob": "be97b7b902c929aacb5288eaac942f23c932f1b3",
             "content": "sha256:d84fef2cbab992c590657650e8f5666964187e8b07e246f5988bdd4d0f7efef5",
             "locator": {
               "kind": "symbol",
@@ -60,7 +77,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0446dd3579fe4f1a02575958621c9b3ea7676610",
+            "blob": "be97b7b902c929aacb5288eaac942f23c932f1b3",
             "content": "sha256:3c5e0f14e3f46347eb6c8a9ba534f95e73bb51ed1463124219e5454b04b93883",
             "locator": {
               "kind": "symbol",
@@ -72,15 +89,14 @@
       ]
     },
     "3": {
-      "note": "The resolution order — built-in, configured, extends ACP, extends a built-in, unread — with a reason per verdict.",
+      "note": "The resolution order — `ar-curator-observer` (`plugin-provider`, non-ACP), built-in, configured, extends ACP, extends a built-in, unread — with a reason per verdict.\n\nAnchor: `CURATOR_OBSERVER_PROVIDER_ID`",
       "targets": [
         {
           "anchor": {
-            "blob": "0446dd3579fe4f1a02575958621c9b3ea7676610",
-            "content": "sha256:4309f6e040232912a9114d976015a9f067b788d3956d7d954a524a299ac33cc6",
+            "blob": "be97b7b902c929aacb5288eaac942f23c932f1b3",
+            "content": "sha256:1e12fb01ebee813014b4ccf9bb4bed9905d0bbeb1f25c25e47e4f463b42e4833",
             "locator": {
-              "kind": "symbol",
-              "name": "resolveProvider"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -92,12 +108,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0446dd3579fe4f1a02575958621c9b3ea7676610",
+            "blob": "be97b7b902c929aacb5288eaac942f23c932f1b3",
             "content": "sha256:5cf9f5ace41696dd40bae3bde22aea7b92e8d15c42f452ca4bcf3d7bb7644bda",
             "locator": {
-              "end": 528,
+              "end": 532,
               "kind": "line_range",
-              "start": 524
+              "start": 528
             }
           },
           "kind": "code"
@@ -109,12 +125,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0446dd3579fe4f1a02575958621c9b3ea7676610",
+            "blob": "be97b7b902c929aacb5288eaac942f23c932f1b3",
             "content": "sha256:54c6aa79836ad42d0a037adba2dafd6728d844b265cde5f3c53ec28d5da426a6",
             "locator": {
-              "end": 559,
+              "end": 563,
               "kind": "line_range",
-              "start": 552
+              "start": 556
             }
           },
           "kind": "code"

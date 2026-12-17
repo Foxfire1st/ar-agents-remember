@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d8d42e528e50d3495967461d16576dc8590be06c",
+        "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
         "content": "sha256:2c05bf5e4fc38dbc066e444d82e685f3b47e3e1a7e615ebd744d5c8a9103639d",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,26 @@
     },
     {
       "anchor": {
-        "blob": "d8d42e528e50d3495967461d16576dc8590be06c",
-        "content": "sha256:21a60481d58e4999957925946e50a24a06b6a58f737702b55ff7d01826d788cf",
+        "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
+        "content": "sha256:b81bee9affe384e12a2de7db90c560706e22f03dff2ea1037c8f43ffb02fd396",
+        "locator": {
+          "kind": "symbol",
+          "name": "handle_pipeline_block_message"
+        }
+      },
+      "id": "RLZ-A9ZXYP",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Re-confirms foreground observer after canonical BLOCK verification and before _admit_repair_under_lock consumes repairTriggersHandled.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
+        "content": "sha256:b81bee9affe384e12a2de7db90c560706e22f03dff2ea1037c8f43ffb02fd396",
         "locator": {
           "kind": "symbol",
           "name": "handle_pipeline_block_message"
@@ -40,12 +58,12 @@
   ],
   "references": {
     "1": {
-      "note": "`handle_pipeline_completed_message`, `verify_memory_block_trigger`, `_check_review_round_budget`, `_write_repair_verdict_artifact`, and `_admit_repair_under_lock` authenticate canonical Reviewer PASS/BLOCK messages and spawn immutable budget-checked scoped repairs.",
+      "note": "`handle_pipeline_completed_message`, `_acknowledge_memory_pass` (emitting `message_received`), `verify_memory_block_trigger`, `handle_pipeline_block_message` (re-confirming the foreground observer outside locks before consuming `repairTriggersHandled`), `_check_review_round_budget`, `_write_repair_verdict_artifact`, and `_admit_repair_under_lock` authenticate canonical Reviewer PASS/BLOCK messages and spawn immutable budget-checked scoped repairs.\n\nAnchor: `handle_pipeline_block_message`; `_admit_repair_under_lock`; `_acknowledge_memory_pass`",
       "targets": [
         {
           "anchor": {
-            "blob": "d8d42e528e50d3495967461d16576dc8590be06c",
-            "content": "sha256:49d53805af89f8f6bf800d77a76cf0cbcfcb735316b919e33d51cd12805ed138",
+            "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
+            "content": "sha256:0978e7f4c16257ee2aab7947edad1f45f51cbe30580c3a58d04fb613c224c710",
             "locator": {
               "kind": "file"
             }

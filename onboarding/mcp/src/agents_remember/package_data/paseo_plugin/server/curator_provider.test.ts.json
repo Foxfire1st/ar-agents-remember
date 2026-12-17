@@ -1,0 +1,128 @@
+{
+  "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/curator_provider.test.ts",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "6cce4652e26793e43ccd71294927e2d70053f71c",
+        "content": "sha256:7cd154347c1fe728285243d9d350b9c7d7022670c19aa9f6ad1bfeccf329519b",
+        "locator": {
+          "kind": "symbol",
+          "name": "curator_provider unbound manual open refuses journal attachment and emits advisory read-only notice"
+        }
+      },
+      "facet": "Proves unbound manual Paseo opens refuse journal attachment and emit an advisory read-only notice.",
+      "id": "PRF-3PG5QS",
+      "invariant": "INV-CBAE78",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R1",
+        "leaf": "261112-BUG-L101"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "6cce4652e26793e43ccd71294927e2d70053f71c",
+        "content": "sha256:24cb204ffef16f341f9f73cafcabf86e7161ff5f36f38290fc88d2a7e1fb0302",
+        "locator": {
+          "kind": "symbol",
+          "name": "curator_events enforces state-root containment, rejects symlinks, handles torn tails and corruption"
+        }
+      },
+      "facet": "Proves plugin-side AR state-root containment, symlink rejection, torn-tail pause, and internal line corruption reporting.",
+      "id": "PRF-6G6MYW",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "6cce4652e26793e43ccd71294927e2d70053f71c",
+        "content": "sha256:bfd328a546a79c7c34f96b309ffa3fcdd30b15737ae92e162ab08f7100918a7e",
+        "locator": {
+          "kind": "symbol",
+          "name": "curator_provider reconciles historyPrimed partial history (0, 1, multi-page backlog, offline finish)"
+        }
+      },
+      "facet": "Proves paginated historyPrimed catch-up across 0 prior rows, 1 committed row, multi-page backlogs, and offline completion.",
+      "id": "PRF-9RY9AV",
+      "invariant": "INV-2E37XZ",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R4",
+        "leaf": "261112-BUG-L101"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "6cce4652e26793e43ccd71294927e2d70053f71c",
+        "content": "sha256:4ee4b23ea046ca4aa2d34fd5822f8f1e497369f93402b4d3cb032573c5a065b4",
+        "locator": {
+          "kind": "symbol",
+          "name": "curator_provider defers history:replay until paseoClient attaches, avoids overlapping turns on delivery:auto, and gates receipt synthesis on !hasMore"
+        }
+      },
+      "facet": "Proves deferred history:replay reconciliation, non-overlapping delivery:auto steering, and !hasMore receipt terminal synthesis gating.",
+      "id": "PRF-F2YQX7",
+      "invariant": "INV-2E37XZ",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R4",
+        "leaf": "261112-BUG-L101"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "6cce4652e26793e43ccd71294927e2d70053f71c",
+        "content": "sha256:9e12ecc1280b60df45e3b6fef79680248cad4eeea27c6c4b77e9a9e8d87e61d6",
+        "locator": {
+          "kind": "symbol",
+          "name": "curator_provider handles prompt.steer inline, unconditional display-only interrupt, and idle interrupt without fake canceled turn"
+        }
+      },
+      "facet": "Proves Option 1 read-only prompt.steer inline reply, unconditionally display-only interrupt, and idle interrupt without a fake canceled turn.",
+      "id": "PRF-ZQF3K9",
+      "invariant": "INV-2E37XZ",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R4",
+        "leaf": "261112-BUG-L101"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Proves state-root containment, symlink refusal, torn-tail/corruption handling, and provider-owned committed eventId extraction.\n\nAnchor: `curator_events enforces state-root containment, rejects symlinks, handles torn tails and corruption`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6cce4652e26793e43ccd71294927e2d70053f71c",
+            "content": "sha256:e23ac5817e28ba2ad24354663b9e6664aabe9ee411a53a71d1001cf009fba43e",
+            "locator": {
+              "end": 192,
+              "kind": "line_range",
+              "start": 114
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Proves historyPrimed partial-history reconciliation, pure read-only steer/interrupt/idle-interrupt behavior, unbound manual-open refusal, and deferred replay + delivery:auto + !hasMore synthesis gating.\n\nAnchor: `curator_provider reconciles historyPrimed partial history (0, 1, multi-page backlog, offline finish)`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6cce4652e26793e43ccd71294927e2d70053f71c",
+            "content": "sha256:2afde00981ef4e8a04666e35a8b583ff208f9059eca5c26d6d14769e09708ae2",
+            "locator": {
+              "end": 608,
+              "kind": "line_range",
+              "start": 193
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -14,11 +14,11 @@ When `--daemonize` is passed, `_daemonize_and_await_release` performs a double-f
 
 ## Relationships
 
-Dispatched solely by [__main__.py](__main__.py.md) (`COMMAND = "_curate-execution"`) so `host_port` is always bound before `main` runs. Spawned by [role_pipeline_seat.py](role_pipeline_seat.py.md), delegates terminal intent attachment and delivery draining to [role_pipeline_notifications.py](role_pipeline_notifications.py.md), and hands completed memory candidates to [role_pipeline_intake.py](role_pipeline_intake.py.md).
+Dispatched solely by [__main__.py](__main__.py.md) (`COMMAND = "_curate-execution"`) so `host_port` is always bound before `main` runs. Spawned by [role_pipeline_seat.py](role_pipeline_seat.py.md), wires `journal_writer_for_receipt` into `PipelineConfig.event_sink` and `HostSeatBackend.set_event_callback` and emits four-flag `run_terminal` journal rows via [role_pipeline_chat.py](role_pipeline_chat.py.md), delegates terminal intent attachment and delivery draining to [role_pipeline_notifications.py](role_pipeline_notifications.py.md), and hands completed memory candidates to [role_pipeline_intake.py](role_pipeline_intake.py.md).
 
 ## Evidence
 
 - Double-forks to PID 1, publishes process+build identity on `id_fd`, aborts with zero writes unless `RELEASE_BYTE` arrives on `go_fd`, and redirects stderr to the enclosure scratch crash log. [1]
 
 
-- Renders canonical cumulative reports and verifies coordination root, contract, checked code-lane closure, and profile identity before running the bound pipeline, committing terminal receipt and durable delivery intents, and draining Reviewer/Manager delivery notifications. [2]
+- Renders canonical cumulative reports, wires `PipelineJournalWriter` into `PipelineConfig.event_sink` and `HostSeatBackend`, emits four-flag `run_terminal` journal rows on completion/failure, and verifies coordination root, contract, checked code-lane closure, and profile identity before committing terminal receipts and draining notifications. [2]

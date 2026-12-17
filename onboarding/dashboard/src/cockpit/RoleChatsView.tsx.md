@@ -27,20 +27,15 @@ The frame's shown-chat report is separate from the launcher's current execution.
 
 
 
-For native guided-curation-pipeline Curator seats (`executionKind === 'guided-curation-pipeline'`), `useRoleChatsPresentation` invokes `usePipelineExecutionPolling` to poll `/api/role-launch/result` every 2500 ms while `starting` or `running`, surviving reload and repair restarts and calling `onRefreshOptions` on HTTP 409 conflicts.
+For native guided-curation-pipeline Curator seats (`executionKind === 'guided-curation-pipeline'`), `useRoleChatsPresentation` derives `selectedLeafTaskSignal(tasks, documentScope)` from the selected leaf's stage, activity, event time, step counts, and waiting seats and passes it to `usePipelineExecutionPolling` so `starting`/`running` seats poll every 2500 ms and `held`/`completed` seats refresh on external held-to-open or completed-to-repair transitions, surviving reload and repair restarts and calling `onRefreshOptions` on HTTP 409 conflicts.
 
 ## Evidence
 
 
 
 
-- The view uses matching saved or settled metadata, asks for the shown pair, and keeps eligible Start available on saved inventory. It omits nonfresh feature values for new Start and composes the shared launcher, native frame, conditional dock and report reader. [1]
-
-
-
-
-
-- The presentation hook supplies the frame target and scope through chatFrameTarget/chatFrameScope, preferring the named chat and otherwise using the current scoped execution and document selection; this request is separate from observed shown-chat identity. [2]
+- The view uses matching saved or settled metadata, derives `selectedLeafTaskSignal` for `usePipelineExecutionPolling`, asks for the shown pair, keeps eligible Start available on saved inventory, omits nonfresh feature values for new Start, and composes the shared launcher, native frame, conditional dock, and report reader. [1]
+- The presentation hook supplies the frame target and scope through `chatFrameTarget`/`chatFrameScope` (routing attached observer pipeline seats to their live Paseo tab and keeping held/headless seats null), separate from observed shown-chat identity. [2]
 
 
 - The Chats pane publishes only the agent ID its active, unbound frame reports showing. Until a string report arrives, and while a report takeover or bound launcher owns the surface, it publishes no shown-chat identity. [3]

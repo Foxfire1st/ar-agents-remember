@@ -14,11 +14,11 @@ Enforces checked Reviewer code-PASS intake and explicit standalone-dashboard dis
 
 ## Relationships
 
-Called by [role_pipeline_dispatch.py](role_pipeline_dispatch.py.md), [role_held_opening.py](role_held_opening.py.md), [paseo_role_tools.py](paseo_role_tools.py.md), [curate_execution.py](curate_execution.py.md), and [role_pipeline_notifications.py](role_pipeline_notifications.py.md). Delegates Manager lookup, spawn-failure settlement, and standalone classification to [role_pipeline_notifications.py](role_pipeline_notifications.py.md). Reads `candidate_identity_for_review` from `application/task_docs/task_doc_route_review.py` and `worktree_candidate_tree` from `worktrees/modules/git.py`.
+Called by [role_pipeline_dispatch.py](role_pipeline_dispatch.py.md), [role_held_opening.py](role_held_opening.py.md), [paseo_role_tools.py](paseo_role_tools.py.md), [curate_execution.py](curate_execution.py.md), and [role_pipeline_notifications.py](role_pipeline_notifications.py.md). Delegates foreground observer attachment and journal emission to [role_pipeline_chat.py](role_pipeline_chat.py.md), and Manager lookup, spawn-failure settlement, and standalone classification to [role_pipeline_notifications.py](role_pipeline_notifications.py.md). Reads `candidate_identity_for_review` from `application/task_docs/task_doc_route_review.py` and `worktree_candidate_tree` from `worktrees/modules/git.py`.
 
 ## Evidence
 
 - Verifies code `reviewState` closure, live `candidateIdentity`, explicit PASS verdict file, and producer-list confirmation for direct starts, held preflight, and `standalone-dashboard` classification. [1]
 
 
-- Opens held pipeline seats under the held-store closing fence, delivers completed candidates to live Reviewer with stable message_id (marking standalone runs without a Reviewer as not-applicable and otherwise recording pendingDelivery with live-Manager fallback), and verifies canonical memoryReviewState PASS messages once. [2]
+- Opens held pipeline seats under the held-store closing fence, attaches the foreground `ar-curator-observer` before spawning while preserving `execution.kind='paseo-agent'` during PID publication (`_spawn_opened_pipeline`) and open return (reverting to `held` on `ObserverAttachError`), emits `message_received` journal rows, delivers completed candidates to live Reviewer with stable `message_id`, and verifies canonical `memoryReviewState` PASS messages once. [2]

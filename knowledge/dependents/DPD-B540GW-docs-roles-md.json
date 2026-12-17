@@ -7,6 +7,21 @@
     "task": "261112-BUG-L100",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/roles.md",
+        "note": "Update lines 304-309 to describe foreground ar-curator-observer Paseo chat tabs (hostAgentExists: true when Paseo is reachable) alongside held and Paseo-down Local headless fallback."
+      },
+      "createdAt": "2026-12-17T04:04:59.407060Z",
+      "createdByLeaf": "261112-BUG-L101",
+      "fileBlob": "9e9d0efe1b37da993b8f5fbc21d66b046959c6f7",
+      "id": "DFR-EA5RP3",
+      "owner": "261112-BUG-L101",
+      "passage": "docs/roles.md lines 304-309 ('A native guided-pipeline Curator (\"curator-pipeline\") receives no Paseo chat ... records hostAgentExists: false')",
+      "reason": "261112-BUG-L101 changed opened curator-pipeline seats to attach a foreground ar-curator-observer Paseo chat with hostAgentExists: true and execution.kind='paseo-agent' when Paseo is reachable (keeping hostAgentExists: false only for held reservations and Paseo-down Local headless fallback); docs/roles.md was outside L101's code edits and requires doc reconciliation."
+    }
+  ],
   "document": "docs/roles.md",
   "id": "DPD-B540GW",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 36,
+  "revision": 37,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -217,14 +232,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T02:27:09+01:00",
+    "at": "2026-12-17T05:04:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
+    "leaf": "261112-BUG-L101",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
+    "seat": "26121703-0002-4000-8000-261112000101",
     "task": "261112-BUG"
   }
 }

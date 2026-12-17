@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "e863d3422f29c023e7d227329025928736b9f89f",
+        "blob": "def7665259e4d05fb04db99b5cc6e23ded4e183d",
         "content": "sha256:50da321d78daac16144dd200e773d04f85c3bb74442d234bf2615d65fe197ca9",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "e863d3422f29c023e7d227329025928736b9f89f",
+        "blob": "def7665259e4d05fb04db99b5cc6e23ded4e183d",
         "content": "sha256:985bd7c20233c6bfad17d076a221059f577fa464dd2c20689c67b4032ea4fc06",
         "locator": {
           "kind": "symbol",
@@ -43,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e863d3422f29c023e7d227329025928736b9f89f",
+            "blob": "def7665259e4d05fb04db99b5cc6e23ded4e183d",
             "content": "sha256:87bdcc5c8cea13fe74dc494a3d4c0e7407d8c756c98ec52e7b0e259bb044746e",
             "locator": {
               "end": 210,
@@ -56,14 +56,14 @@
       ]
     },
     "2": {
-      "note": "Verifies compact running/alert rendering, null `chatFrameTarget`, 2500 ms live polling and abort/error termination, Mode-2 modelOptions freshness, and hidden `ModeOverrideSelect` with `catalogDiscovery.warning`.\n\nAnchor: `curator-pipeline execution status, frame target, and live polling`",
+      "note": "Verifies compact running/alert rendering, attached-observer vs held/headless `chatFrameTarget`, 2500 ms live polling, taskSignal/focus refresh on held/completed seats, abort/error termination, Mode-2 modelOptions freshness, and hidden `ModeOverrideSelect` with `catalogDiscovery.warning`.\n\nAnchor: `returns paseo-agent target for attached observer seats and null for held or headless pipeline seats`",
       "targets": [
         {
           "anchor": {
-            "blob": "e863d3422f29c023e7d227329025928736b9f89f",
-            "content": "sha256:e9e6a37dd70c6a5c94f8895c95b91de67e8de62d3d02e63391073820fef381ee",
+            "blob": "def7665259e4d05fb04db99b5cc6e23ded4e183d",
+            "content": "sha256:57ccb0ff904767355e2933e548f45748f6537f84f8ca3dd1f3dd6b279c3134a7",
             "locator": {
-              "end": 616,
+              "end": 665,
               "kind": "line_range",
               "start": 212
             }

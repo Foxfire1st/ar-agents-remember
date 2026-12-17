@@ -1,0 +1,151 @@
+{
+  "path": "mcp/src/agents_remember/cli/role_pipeline_journal.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6e4675f6bf77c1595a7ea04c966e9e7c7fd65aba",
+        "content": "sha256:254616e720303122a1ac3251b13b6786b3d533ce1b552f00e2c593e0eaf3d626",
+        "locator": {
+          "kind": "symbol",
+          "name": "PipelineJournalWriter"
+        }
+      },
+      "id": "RLZ-A39C95",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Writes allowlist-sanitized 0o600 ar-pipeline-chat-event/v1 JSONL rows under AR state root with safe ID checks, symlink/O_NOFOLLOW refusal, torn-tail repair, and zero unapproved auto-deletion.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Enforces AR state-root placement, safe single-segment IDs, symlink-chain refusal, and private directory/file permissions.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6e4675f6bf77c1595a7ea04c966e9e7c7fd65aba",
+            "content": "sha256:6304926761520bece44294cd3e1cda631d3e2a2e52bcbaa6581017fe9ae69db5",
+            "locator": {
+              "kind": "symbol",
+              "name": "ar_state_root"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e4675f6bf77c1595a7ea04c966e9e7c7fd65aba",
+            "content": "sha256:bb1f14763945f62df69c1bac4d42a61eb5efd24c0cb5ef8e4210a78f64dd5af2",
+            "locator": {
+              "kind": "symbol",
+              "name": "require_safe_id"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e4675f6bf77c1595a7ea04c966e9e7c7fd65aba",
+            "content": "sha256:cee2a10442de9adc707cec4121a5655065f8817ed11db90b89c7f86ac334923d",
+            "locator": {
+              "kind": "symbol",
+              "name": "reject_symlink_chain"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e4675f6bf77c1595a7ea04c966e9e7c7fd65aba",
+            "content": "sha256:7240455e0e965cb0717cbd64f2488cfb75af3136aeb978c60f3711b80e18c45d",
+            "locator": {
+              "kind": "symbol",
+              "name": "pipeline_journal_path"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Writes and closes observer bindings and removes artifacts only for refused initial opens with zero archival auto-deletion.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6e4675f6bf77c1595a7ea04c966e9e7c7fd65aba",
+            "content": "sha256:b9301c3e08840bdf8ed9cb8e15833a77307a629d6892e8faa0468a55b910d5dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "write_observer_binding"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e4675f6bf77c1595a7ea04c966e9e7c7fd65aba",
+            "content": "sha256:33812276c5ec3d67fafebb452508260723a929cfdb03fc2259b4ba78af85df82",
+            "locator": {
+              "kind": "symbol",
+              "name": "mark_observer_binding_closed"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e4675f6bf77c1595a7ea04c966e9e7c7fd65aba",
+            "content": "sha256:4e8a702be9255a81d586035ca442b60b5e8c9742edc3ccafecb2025366e62420",
+            "locator": {
+              "kind": "symbol",
+              "name": "remove_refused_observer_artifacts"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Appends allowlist-sanitized 0o600 JSONL rows with O_NOFOLLOW, torn-tail newline repair, monotonic seq, and receipt helpers.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6e4675f6bf77c1595a7ea04c966e9e7c7fd65aba",
+            "content": "sha256:41ad5b819ec73828e0ac6558cdb8afb2fd1991dc6bbcd8561f6ea6a90c251c9f",
+            "locator": {
+              "kind": "symbol",
+              "name": "sanitize_journal_event"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e4675f6bf77c1595a7ea04c966e9e7c7fd65aba",
+            "content": "sha256:254616e720303122a1ac3251b13b6786b3d533ce1b552f00e2c593e0eaf3d626",
+            "locator": {
+              "kind": "symbol",
+              "name": "PipelineJournalWriter"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6e4675f6bf77c1595a7ea04c966e9e7c7fd65aba",
+            "content": "sha256:6432cd61ab10697ba787facdd8eaf92ec81892226bb909dfa2043dadc62e3004",
+            "locator": {
+              "kind": "symbol",
+              "name": "journal_writer_for_receipt"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

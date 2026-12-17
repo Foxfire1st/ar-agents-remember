@@ -12,10 +12,12 @@
   "conditions": [
     "Synthetic curator-pipeline option appears only for role=='curator' when user settings declare at least one profile, with Paseo-down fallback returning local openai_compatible profiles plus a warning.",
     "Profile selection uses exact case-sensitive ID matching, disables Start on unavailable non-Claude host_seat profiles and held/occupied terminal seats, and hides ModeOverrideSelect.",
-    "Polling runs every 2500 ms while starting or running, aborts on unmount/scope/request change, survives reload and repair restarts, and stops on terminal receipt, 404, 409, or 3 consecutive errors."
+    "chatFrameTarget routes attached guided-curation-pipeline observer seats (hostAgentExists !== false, status outside held/rejected/unknown, execution.kind === 'paseo-agent') through paseoAgentTarget to the live Paseo Curator tab while returning null for held, rejected, unknown, and headless receipts.",
+    "Polling runs every 2500 ms while starting or running (aborting on unmount/scope/request change, surviving reload and repair restarts, and stopping on terminal receipt, 404, 409, or 3 consecutive errors), while held and completed pipeline seats refresh on leaf taskSignal change or window focus/visibility without continuous idle polling."
   ],
   "exclusions": [
-    "No Dashboard settings editor UI is added."
+    "No Dashboard settings editor UI is added.",
+    "Human-triggered repair or interactive takeover from the curator-pipeline Paseo chat composer (Row 835 / Option 3) is excluded under Option 1 pure read-only observation and persisted for future revisit in DEC-TJX3BY."
   ],
   "id": "INV-0F6N9Y",
   "origin": {
@@ -29,20 +31,20 @@
     "leaf": "261210-GCP-L4",
     "task": "261210-GCP"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "For Curator launches, /api/role-launch/options appends the synthetic 'curator-pipeline' ('Guided pipeline') agent option with exact case-sensitive profile IDs, actionable unavailableReason on non-Claude host_seat profiles, and Paseo-down local profile resilience; the Dashboard launcher hides ModeOverrideSelect, enforces exact profile matching via matchesModelChoice, disables Start with explanatory title on held or occupied terminal seats, returns null chatFrameTarget to avoid PaseoChatFrame navigation, renders compact running/alert status, opens the canonical notes/reports/role-launch summary via Result, and polls /api/role-launch/result every 2500 ms keyed by (requestId, scope, repairRound) until terminal state, 404/409, or 3 consecutive errors.",
+  "statement": "For Curator launches, /api/role-launch/options appends the synthetic 'curator-pipeline' ('Guided pipeline') agent option with exact case-sensitive profile IDs, actionable unavailableReason on non-Claude host_seat profiles, and Paseo-down local profile resilience; the Dashboard launcher hides ModeOverrideSelect, enforces exact profile matching via matchesModelChoice, disables Start with explanatory title on held or occupied terminal seats, routes attached foreground ar-curator-observer seats (hostAgentExists !== false and execution.kind === 'paseo-agent') directly to their live PaseoChatFrame Curator tab while returning null chatFrameTarget for held, rejected, unknown, and headless (hostAgentExists === false) receipts, renders compact running/alert status, opens the canonical notes/reports/role-launch summary via Result, polls /api/role-launch/result every 2500 ms keyed by (requestId, scope, repairRound) while starting or running until terminal state, 404/409, or 3 consecutive errors, and refreshes held or completed pipeline receipts on leaf taskSignal changes or window focus without continuous idle polling.",
   "supersedes": [],
   "title": "Dashboard Guided-pipeline Curator selector, status, and scoped polling",
   "writer": {
-    "at": "2026-12-13T00:14:41+01:00",
+    "at": "2026-12-17T05:09:50+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L4",
+    "leaf": "261112-BUG-L101",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121204-0001-4000-8000-261212000003",
-    "task": "261210-GCP"
+    "seat": "26121703-0002-4000-8000-261112000101",
+    "task": "261112-BUG"
   }
 }

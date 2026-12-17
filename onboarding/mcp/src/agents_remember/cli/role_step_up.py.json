@@ -157,12 +157,12 @@
         },
         {
           "anchor": {
-            "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
+            "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
             "content": "sha256:2baede07c957bb2eddbc558b107f9183d4553607c089e5ca0dab47bac06e3337",
             "locator": {
-              "end": 227,
+              "end": 233,
               "kind": "line_range",
-              "start": 221
+              "start": 227
             },
             "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
           },
@@ -195,12 +195,12 @@
         },
         {
           "anchor": {
-            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
             "content": "sha256:6daac49a83eb0b7c79bbe4dbb277ed6a341c659a431857dd52bba3517cb57c5d",
             "locator": {
-              "end": 385,
+              "end": 399,
               "kind": "line_range",
-              "start": 365
+              "start": 379
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -208,12 +208,12 @@
         },
         {
           "anchor": {
-            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
             "content": "sha256:cec2848662b116aa16ccfc4e988a9d9375ccdf665f777f63378bbcfa958fd9a5",
             "locator": {
-              "end": 455,
+              "end": 469,
               "kind": "line_range",
-              "start": 443
+              "start": 457
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -221,12 +221,12 @@
         },
         {
           "anchor": {
-            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
             "content": "sha256:fc3b182dbc53f58a15f50d78898120b350a083ade0d375d33991919d9c063b5e",
             "locator": {
-              "end": 575,
+              "end": 589,
               "kind": "line_range",
-              "start": 550
+              "start": 564
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },

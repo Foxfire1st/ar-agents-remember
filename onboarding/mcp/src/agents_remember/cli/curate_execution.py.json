@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
         "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
         "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
         "content": "sha256:e8f667165aadf0b11e5be334fc08ebfbc3c2bd8f85e6705765e33e9d9a9d2223",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
         "content": "sha256:55c8f6506d9dff84ad027866bdb87bcc3e059795440a5f08ba08a862efa7a6d0",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,25 @@
     },
     {
       "anchor": {
-        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
+        "content": "sha256:da40d6efa33dd214402b37303c20eeee64de81086a8f64edc59375765aafc5eb",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_bound_pipeline"
+        }
+      },
+      "id": "RLZ-NX92MS",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Wires PipelineJournalWriter into PipelineConfig.event_sink and HostSeatBackend and emits four-flag run_terminal rows on exit.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
         "content": "sha256:6f3f00507ba688e6d95661b116f19223191f4964725400c52035e096b103fb6e",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
         "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
         "locator": {
           "kind": "symbol",
@@ -111,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
         "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
         "locator": {
           "kind": "symbol",
@@ -134,7 +152,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+            "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
             "content": "sha256:593ed23fd7767ed54d2a5020277873f7afa7d28e690e04988652584f9a457128",
             "locator": {
               "kind": "symbol",
@@ -145,7 +163,7 @@
         },
         {
           "anchor": {
-            "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+            "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
             "content": "sha256:88be44d6e42c0aef2401591806b8af3bc8fbfa4c83bb65ae92185360a1bf5cdf",
             "locator": {
               "kind": "symbol",
@@ -157,12 +175,12 @@
       ]
     },
     "2": {
-      "note": "Renders canonical cumulative reports and verifies coordination root, contract, checked code-lane closure, and profile identity before running the bound pipeline, committing terminal receipt and durable delivery intents, and draining Reviewer/Manager delivery notifications.\n\nAnchor: `_render_cumulative_report`; `_verify_execution_authority`; `_run_bound_pipeline`; `_commit_and_deliver`; `execute_pipeline_receipt`",
+      "note": "Renders canonical cumulative reports, wires `PipelineJournalWriter` into `PipelineConfig.event_sink` and `HostSeatBackend`, emits four-flag `run_terminal` journal rows on completion/failure, and verifies coordination root, contract, checked code-lane closure, and profile identity before committing terminal receipts and draining notifications.\n\nAnchor: `_run_bound_pipeline`; `_commit_and_deliver`; `_record_terminal_failure`",
       "targets": [
         {
           "anchor": {
-            "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
-            "content": "sha256:c7e216f2ea464430ca3633009626fd754c0e102d4d3e46a43761708ea1612411",
+            "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
+            "content": "sha256:9d26578141cb97d7ad3bfebb9debe93651e2c02b4d9d176e5c2f0170ca4b9375",
             "locator": {
               "kind": "file"
             }

@@ -2674,7 +2674,7 @@
         },
         {
           "anchor": {
-            "blob": "d79d6805c28ff48eb14fc304a37ee67829041dbb",
+            "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
             "content": "sha256:3842777f2ce83dba4c2727bb4f5c80af8360ea8c12027bb8e76d85091307e524",
             "locator": {
               "end": 166,
@@ -4495,12 +4495,12 @@
         },
         {
           "anchor": {
-            "blob": "1423e4ad7a129c82003753d64cf980681fe89525",
+            "blob": "ab2c3079fa0dfbb319903446c1c65e6af771f3d2",
             "content": "sha256:1a6e6dc9976bc5cb33ad76b970e2d99db586205bfdf736f01e6ab77c0bcf5901",
             "locator": {
-              "end": 945,
+              "end": 946,
               "kind": "line_range",
-              "start": 906
+              "start": 907
             },
             "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
           },

@@ -14,10 +14,10 @@ Authenticates canonical Reviewer memory PASS and sealed BLOCK wake-up messages f
 
 ## Relationships
 
-Delegated to from [role_pipeline_intake.py](role_pipeline_intake.py.md) (`handle_pipeline_role_message`); calls `role_pipeline_seat.spawn_pipeline_execution`, delegates recovery registration and spawn-failure notification to [role_pipeline_notifications.py](role_pipeline_notifications.py.md), and reads `post_mqc_checkpoint.py` artifacts.
+Delegated to from [role_pipeline_intake.py](role_pipeline_intake.py.md) (`handle_pipeline_role_message`); calls [role_pipeline_chat.py](role_pipeline_chat.py.md) (`reconfirm_observer_for_repair_round` before `_admit_repair_under_lock`, `apply_observer_outcome_to_receipt` under lock, and `emit_journal_event_for_receipt` on PASS acknowledgement), `role_pipeline_seat.spawn_pipeline_execution`, delegates recovery registration and spawn-failure notification to [role_pipeline_notifications.py](role_pipeline_notifications.py.md), and reads `post_mqc_checkpoint.py` artifacts.
 
 ## Evidence
 
 
 
-- `handle_pipeline_completed_message`, `verify_memory_block_trigger`, `_check_review_round_budget`, `_write_repair_verdict_artifact`, and `_admit_repair_under_lock` authenticate canonical Reviewer PASS/BLOCK messages and spawn immutable budget-checked scoped repairs. [1]
+- `handle_pipeline_completed_message`, `_acknowledge_memory_pass` (emitting `message_received`), `verify_memory_block_trigger`, `handle_pipeline_block_message` (re-confirming the foreground observer outside locks before consuming `repairTriggersHandled`), `_check_review_round_budget`, `_write_repair_verdict_artifact`, and `_admit_repair_under_lock` authenticate canonical Reviewer PASS/BLOCK messages and spawn immutable budget-checked scoped repairs. [1]

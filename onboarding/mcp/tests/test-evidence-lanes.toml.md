@@ -291,7 +291,10 @@ Membership selects evidence without proving invocation.
 
 
 
+
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [925]
+
+
 
 
 
@@ -303,7 +306,11 @@ Membership selects evidence without proving invocation.
 
 
 
+
+
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [927]
+
+
 
 
 
@@ -315,13 +322,18 @@ Membership selects evidence without proving invocation.
 
 
 
+
+
 - The four DEP-R07 type-checker defect regression modules are declared once each in unit-regression in canonical order; membership selects evidence and certifies no invocation. [933]
 
 
 
 
 
+
+
 - The parsed catalog declares each module path once across the seven lanes (including `test_cli_curate.py` and the fourteen `test_curation_pipeline_*.py` modules in `unit-regression`, adding `test_curation_pipeline_review_repair.py` and `test_curation_pipeline_scoped_repair.py`). [938]
+
 
 
 

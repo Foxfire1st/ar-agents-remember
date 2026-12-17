@@ -1,10 +1,29 @@
 {
   "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/index.server.test.ts",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "f291333a7fdbb6ea77c18cb795e9f255942be441",
+        "content": "sha256:08bf88ff0c129caa75cbddf7d80bc5bb76c4e7c5b44c0291a588994d8a732cd2",
+        "locator": {
+          "kind": "symbol",
+          "name": "contribute registers ar-curator-observer with zero-config shape and hooks even when host activity init fails"
+        }
+      },
+      "facet": "Proves zero-config ar-curator-observer registration and unconditional hook attachment independent of host-activity init.",
+      "id": "PRF-BVCVXR",
+      "invariant": "INV-CBAE78",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R1",
+        "leaf": "261112-BUG-L101"
+      }
+    }
+  ],
   "realizes": [
     {
       "anchor": {
-        "blob": "1feaf9cddfb02ca39232096810cd92e54b5192f3",
-        "content": "sha256:20d60986ee955e126d25f54c38d7d69932dbcd2da79bc5bdfecbd204843cd70e",
+        "blob": "f291333a7fdbb6ea77c18cb795e9f255942be441",
+        "content": "sha256:5ba0a8b8d04bed135a812f54a5d74f2c4b3aa0e7ec37dd2482b3fbeccc525d6c",
         "locator": {
           "kind": "file"
         }

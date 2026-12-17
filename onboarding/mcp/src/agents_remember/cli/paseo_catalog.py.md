@@ -84,7 +84,9 @@ Exempts `curator-pipeline` from Paseo-offered provider refusals in `launcher_opt
 
 - The digest excludes an empty feature override map. [12]
 
-- The metadata reader shares its answer within an operation. Start validation memoizes selected-pair answers. The direct model-options branch queries its supplied pair and the pane keeps its answer. [1]
+`is_role_launch_provider_offered` excludes both `CURATOR_OBSERVER_PROVIDER` (`ar-curator-observer`) and `host_port().unoffered_role_providers()` from `runnable_harnesses`, saved catalogs, and launcher pickers; `_refuse_unoffered_provider` raises `curator_observer_role_start_refusal()` for `ar-curator-observer` ahead of the native Antigravity refusal.
+
+- The metadata reader shares its answer within an operation, filters unoffered providers including `ar-curator-observer` from `runnable_harnesses` and pickers, and routes observer-specific refusals via `_refuse_unoffered_provider`. [1]
 
 - Launcher options expose metadata, resolved sources and any configured step-up alternative. [6]
 

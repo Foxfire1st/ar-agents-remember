@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
-    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
+    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
+    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
     "role": "curator",
-    "statement": "Verified docs/guides/review-page-and-explainer.md remains accurate at candidate tree d9a0dc5a5714: L100 decoupled guided-pipeline predecessor binding in role_launch_routes.py and curator-pipeline step-up origin fallback in agentic_settings.py leave review-presenter settings and all review-page/explainer workflows unchanged.",
-    "task": "261112-BUG-L100",
+    "statement": "Verified docs/guides/review-page-and-explainer.md remains accurate after excluding internal ar-curator-observer in paseo_catalog.py and paseo_host.py.",
+    "task": "261112-BUG-L101",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 36,
+  "revision": 37,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -256,7 +256,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
     {
-      "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+      "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
@@ -334,7 +334,7 @@
       "path": "mcp/src/agents_remember/cli/explainer_seat_launch.py"
     },
     {
-      "blob": "008b4488eb079f4265a3413a86e85053b51eed40",
+      "blob": "2dfaa61174c294342a761b6f3024e9e38e656d45",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_host.py"
     },
@@ -350,14 +350,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T02:27:09+01:00",
+    "at": "2026-12-17T05:04:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
+    "leaf": "261112-BUG-L101",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
+    "seat": "26121703-0002-4000-8000-261112000101",
     "task": "261112-BUG"
   }
 }

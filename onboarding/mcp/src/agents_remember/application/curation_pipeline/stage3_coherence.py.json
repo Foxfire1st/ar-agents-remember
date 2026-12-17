@@ -1,14 +1,33 @@
 {
   "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "06215c2ab2ce82134d34da400ce9f39080032a35",
+        "content": "sha256:2d550c6eff023998f9c707f79a2232c6e6a62177427f63bccbe6365282392298",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_coherence"
+        }
+      },
+      "id": "RLZ-P03TM2",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Emits curator_coherence gate_checked events with candidate and judgment counts.",
+      "role": "propagation-persistence"
+    }
+  ],
   "references": {
     "1": {
-      "note": "`_run_coherence`, `_judge_coherence_batches`, `_validate_coherence_evidence_ref`, `_publish_coherence`, and `_repair_publish_refusal` close `curator_coherence` with AR-verified `evidenceRef` bindings.\n\nAnchor: `_run_coherence`; `_judge_coherence_batches`; `_validate_coherence_evidence_ref`; `_publish_coherence`; `_repair_publish_refusal`",
+      "note": "`_run_coherence`, `_judge_coherence_batches`, `_validate_coherence_evidence_ref`, `_publish_coherence`, and `_repair_publish_refusal` close `curator_coherence` with AR-verified `evidenceRef` bindings and emit `gate_checked` telemetry.\n\nAnchor: `_run_coherence`",
       "targets": [
         {
           "anchor": {
-            "blob": "b9ee69c26794466c2c71b8306b7ca5ee473b9c8f",
-            "content": "sha256:970fd90401a7e9375e7df4cb6829f8074609b774d087ae77c9ae9f8236f818c3",
+            "blob": "06215c2ab2ce82134d34da400ce9f39080032a35",
+            "content": "sha256:4d04d7d9c4434b4df2e55ce1ab2391c8a1a4e928088507416e07380a54e7fef2",
             "locator": {
               "kind": "file"
             }

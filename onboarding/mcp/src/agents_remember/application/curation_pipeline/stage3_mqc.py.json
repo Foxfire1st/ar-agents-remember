@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "76ba710d6fffd7def53b6ad423f6cf1d223a4977",
+        "blob": "67ed7ae7057fcf009a80fa1b09594aefdffd3658",
+        "content": "sha256:bac8adf84846a54743faf71b96c1fbe4de9020fe7b3b56bb2978ec7bb6261b72",
+        "locator": {
+          "kind": "symbol",
+          "name": "_check_mqc"
+        }
+      },
+      "id": "RLZ-C218BC",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Emits memory_quality_check gate_checked events with blocking count and checklist status.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "67ed7ae7057fcf009a80fa1b09594aefdffd3658",
         "content": "sha256:acd97539912baa028d9a49e058cb5d0d74e6f2042c655073188b6a6adc5599da",
         "locator": {
           "kind": "symbol",
@@ -22,12 +40,12 @@
   ],
   "references": {
     "1": {
-      "note": "`_run_prewrite_alignments`, `_run_mqc_gate`, `_pack_mqc_finding_batches`, `_stage_and_commit_mqc_patch`, and `_try_added_covers_guard` enforce structured MQC closure, transactional incremental commits, and flip-ban-safe alignments.\n\nAnchor: `_run_prewrite_alignments`; `_run_mqc_gate`; `_pack_mqc_finding_batches`; `_stage_and_commit_mqc_patch`; `_try_added_covers_guard`",
+      "note": "`_run_prewrite_alignments`, `_run_mqc_gate`, `_check_mqc` (emitting `gate_checked`), `_pack_mqc_finding_batches`, `_stage_and_commit_mqc_patch`, and `_try_added_covers_guard` enforce structured MQC closure, transactional incremental commits, and flip-ban-safe alignments.\n\nAnchor: `_check_mqc`; `_run_mqc_gate`",
       "targets": [
         {
           "anchor": {
-            "blob": "76ba710d6fffd7def53b6ad423f6cf1d223a4977",
-            "content": "sha256:eb406b924c53fe61a9aa2e22c87588106ac301b566abe28870e4356ba9b249b1",
+            "blob": "67ed7ae7057fcf009a80fa1b09594aefdffd3658",
+            "content": "sha256:35c50c86510d8ad5f2dc895a3f0b18725385d190e570cdabbb9267a2ed863af4",
             "locator": {
               "kind": "file"
             }

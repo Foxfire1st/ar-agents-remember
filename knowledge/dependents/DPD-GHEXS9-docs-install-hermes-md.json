@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
-    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
+    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
+    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
     "role": "curator",
-    "statement": "Verified docs/install/hermes.md remains accurate at candidate tree d9a0dc5a5714: L100 internal message_id threading in paseo_role_tools.py, Curator step-up catalog/origin handling in role_launch_preparation.py and agentic_settings.py, and pipeline predecessor binding in role_launch_routes.py do not alter Hermes ACP provisioning, permission modes, gateway confirmation, or held-message behavior.",
-    "task": "261112-BUG-L100",
+    "statement": "Verified docs/install/hermes.md remains accurate after adding ar-curator-observer exclusion/refusal and read-only agent-has-event bridge command.",
+    "task": "261112-BUG-L101",
     "uncommitted": true
   },
   "document": "docs/install/hermes.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 35,
+  "revision": 36,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -51,12 +51,12 @@
       "path": "mcp/src/agents_remember/cli/role_launch_first_run.py"
     },
     {
-      "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+      "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+      "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
@@ -66,7 +66,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
     {
-      "blob": "1423e4ad7a129c82003753d64cf980681fe89525",
+      "blob": "ab2c3079fa0dfbb319903446c1c65e6af771f3d2",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
     },
@@ -106,7 +106,7 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
     },
     {
-      "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
+      "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     },
@@ -127,14 +127,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T02:27:09+01:00",
+    "at": "2026-12-17T05:04:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
+    "leaf": "261112-BUG-L101",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
+    "seat": "26121703-0002-4000-8000-261112000101",
     "task": "261112-BUG"
   }
 }

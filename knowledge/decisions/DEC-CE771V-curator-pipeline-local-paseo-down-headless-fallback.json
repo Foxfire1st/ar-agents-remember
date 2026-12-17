@@ -1,0 +1,87 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed preserving Paseo-down Local headless fallback against a host-down refusal gate and constrains observer attachment and repair fallback across role_pipeline_chat.py."
+  },
+  "alternatives": [
+    {
+      "option": "Preserve INV-0F6N9Y Paseo-down Local headless fallback (hostAgentExists=false, execution={kind:'guided-curation-pipeline', agentId}, receipt warning, chatFrameTarget=null when Paseo is unconfigured or unreachable on an initial Local start; require confirmed foreground observer whenever Paseo is reachable; preserve existing hostAgentExists=true, execution.kind='paseo-agent', journalPath, and observerBindingPath on degraded Local repair fallback).",
+      "reason": "Keeps offline Local openai_compatible curation, catalog discovery, agents-remember curate, and --check functional when Paseo is down while guaranteeing foreground live observation whenever Paseo is reachable and preventing outer observer leaks across degraded repair rounds.",
+      "status": "chosen"
+    },
+    {
+      "option": "Add a host-down refusal gate refusing Local openai_compatible curator-pipeline starts whenever Paseo is unreachable.",
+      "reason": "Rejected by Developer 2026-12-16 18:30 CET ruling because Local openai_compatible compute does not require Paseo and must retain degraded headless operation.",
+      "reconsider_when": "The Developer decides that every managed Local curator-pipeline start must require a live Paseo daemon and forbids degraded headless fallback.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "ensure_pipeline_observer degrades to headless only for non-host_seat profiles when Paseo is unconfigured or unreachable, and fails closed whenever Paseo is reachable or profileKind is host_seat.",
+    "apply_observer_outcome_to_receipt preserves existing hostAgentExists=True, execution.kind=paseo-agent, journalPath, and observerBindingPath across degraded Local repair fallback."
+  ],
+  "context": "Requiring a confirmed foreground ar-curator-observer Paseo chat tab before releasing compute (BUG-R101@v2) raised whether Local openai_compatible curator-pipeline starts should refuse when Paseo is unreachable or keep INV-0F6N9Y degraded headless fallback.",
+  "decider": "Developer (2026-12-16 18:30 CET ruling recorded in 261112-BUG-L101 Intent Review and Decision Log)",
+  "id": "DEC-CE771V",
+  "links": [
+    {
+      "relation": "explains",
+      "target": "INV-0F6N9Y"
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-2DTB4P"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+        "content": "sha256:5d99abf02011ba455ca9efefca05e6c9c1332e246c1858e1af8fa28c8ef3ca1f",
+        "locator": {
+          "kind": "symbol",
+          "name": "ensure_pipeline_observer"
+        },
+        "path": "mcp/src/agents_remember/cli/role_pipeline_chat.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+        "content": "sha256:5d99abf02011ba455ca9efefca05e6c9c1332e246c1858e1af8fa28c8ef3ca1f",
+        "locator": {
+          "kind": "symbol",
+          "name": "ensure_pipeline_observer"
+        },
+        "path": "mcp/src/agents_remember/cli/role_pipeline_chat.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "l101-curator-handoff"
+    },
+    "handoffEntry": "dec-paseo-down-local-fallback",
+    "leaf": "261112-BUG-L101",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-17T05:04:56+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L101",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121703-0002-4000-8000-261112000101",
+    "task": "261112-BUG"
+  }
+}

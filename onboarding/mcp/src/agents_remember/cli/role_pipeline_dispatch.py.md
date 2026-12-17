@@ -14,13 +14,10 @@ Native dispatch, catalog enrichment, override isolation, and leaf-occupancy repl
 
 ## Relationships
 
-Called by [paseo_catalog.py](paseo_catalog.py.md), [role_launch_routes.py](role_launch_routes.py.md), [role_launch_admission.py](role_launch_admission.py.md), [role_start_execution.py](role_start_execution.py.md), and [role_launch_liveness.py](role_launch_liveness.py.md). Delegates intake checks to [role_pipeline_intake.py](role_pipeline_intake.py.md), process/inner-seat mechanics to [role_pipeline_seat.py](role_pipeline_seat.py.md), host-free defaults and step-up selection to [role_launch_defaults.py](role_launch_defaults.py.md) and [role_step_up_runtime.py](role_step_up_runtime.py.md), and durable notifications/recovery suppression to [role_pipeline_notifications.py](role_pipeline_notifications.py.md).
+Called by [paseo_catalog.py](paseo_catalog.py.md), [role_launch_routes.py](role_launch_routes.py.md), [role_launch_admission.py](role_launch_admission.py.md), [role_start_execution.py](role_start_execution.py.md), and [role_launch_liveness.py](role_launch_liveness.py.md). Delegates foreground observer attachment and archival to [role_pipeline_chat.py](role_pipeline_chat.py.md), intake checks to [role_pipeline_intake.py](role_pipeline_intake.py.md), process/inner-seat mechanics to [role_pipeline_seat.py](role_pipeline_seat.py.md), host-free defaults and step-up selection to [role_launch_defaults.py](role_launch_defaults.py.md) and [role_step_up_runtime.py](role_step_up_runtime.py.md), and durable notifications/recovery suppression to [role_pipeline_notifications.py](role_pipeline_notifications.py.md).
 
 ## Evidence
 
 
-- Resolves EffectiveCuratorDecision (including step-up and override isolation) for curator-pipeline selections and enriches Curator launcher options including Paseo-down local fallback without auto-substituting when the effective decision targets an interactive harness. [1]
-
-
-
-- Reserves held pipeline seats host-free, launches direct pipeline seats with PID-triple publication using the effective Curator decision, archives replaced Paseo predecessors, enforces explicit replacesAgentId terminal occupancy, and suppresses pending delivery intents while clearing the recovery index on replacement. [2]
+- Resolves `EffectiveCuratorDecision` (including step-up and override isolation) for `curator-pipeline` selections and enriches Curator launcher options including Paseo-down local fallback without auto-substituting when the effective decision targets an interactive harness. [1]
+- Records observer workspace/title/labels in `pipelineLaunchSpec`, reserves held pipeline seats host-free, attaches the foreground `ar-curator-observer` before direct launch (`_attach_direct_pipeline_observer`), launches with PID-triple publication, settles outer observer archival before replacement (`_verify_pipeline_replacement_clear`), archives replaced Paseo predecessors, enforces explicit `replacesAgentId` terminal occupancy, and suppresses pending delivery intents while clearing the recovery index on replacement. [2]

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
         "content": "sha256:0659701cb631ebb0bede7b4a77c2252f01920b1d9464c70cc4c257a9964f1f76",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
-        "content": "sha256:f4af8bb74d827fc25b1e9778f48c3514f017e34a4fec62c8027ba615900acaf2",
+        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+        "content": "sha256:01c3f9de33d1660672aa96c5765f12fa24597837e5064c708c7e32b01396ff3d",
         "locator": {
           "kind": "symbol",
           "name": "HostSeatBackend._seat_for"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
         "content": "sha256:b5b223c4a4b9a98b8ff3c098217d95dddd1e4bbb2071536c35bf87318a10d37a",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
-        "content": "sha256:cef6f424c85e4f152b8fc5804a7a1a534c494da94566d65e4fc80a8140f80253",
+        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+        "content": "sha256:3d5dced10fbee595b607335dce770a27bc1a11571087b29a9bf9d441967dd272",
         "locator": {
           "kind": "symbol",
           "name": "HostSeatBackend.complete_json"
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
         "content": "sha256:2a50c9c12639d3735d5c5262d1fff8b306f44464add2445f2884635c90487ce6",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
         "content": "sha256:a2dd50fc686ddc733a7950f6c5df2774634e9b11c819584d30abdf985a5d15b6",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
         "content": "sha256:3af6a1bfee3180f5a89bbe504f5dd34fcce9fbe5d0749873181a5a4d9bdc2876",
         "locator": {
           "kind": "symbol",
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
         "content": "sha256:86ba5643af84c34d03a5ebca9112c50392407bb956c7b880345fcfdf22f286f3",
         "locator": {
           "kind": "symbol",
@@ -147,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
         "content": "sha256:8f1da12c8bd8d990eb6f292af9f05e29ebcb1a866c87d8ce0a27b7727b9ca939",
         "locator": {
           "kind": "symbol",
@@ -165,7 +165,7 @@
     },
     {
       "anchor": {
-        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
         "content": "sha256:408b36ce7252388f5173b6fe1579bba28483e28d2dbe3c8b25e4faa75277028c",
         "locator": {
           "kind": "symbol",
@@ -183,7 +183,7 @@
     },
     {
       "anchor": {
-        "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
         "content": "sha256:26684a734a760b88ae84cc50283587b85897ed16fbee6fbbc3d3c8d0d293a6c6",
         "locator": {
           "kind": "symbol",
@@ -198,16 +198,34 @@
       },
       "rationale": "Delegates to compute_prompt_budget charging profile.harness_overhead_tokens only on host_seat.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+        "content": "sha256:7153d962ad9bb4c76b147bcfcba78c4a8e5a9371496e5033eacac363661fac68",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend._emit_seat_rotation"
+        }
+      },
+      "id": "RLZ-X0AWGH",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Emits seat_rotated events carrying rotation count, retainedTokens, and billedTokens.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
     "1": {
-      "note": "`HostSeatBackend` enforces `HostPort`-only access, idle `prompt=None` launch in the single reusable `0o700` scratch folder, verified `serverExclusion`, fail-closed `prompt_budget()`, `reuse_session=True` Turn-1 prefix dedup with dual retained/billed accounting, proactive pre-turn rotation, single mid-leaf recovery retry, and per-seat prompt-file cleanup plus seat archival on every exit.",
+      "note": "`HostSeatBackend` enforces `HostPort`-only access, idle `prompt=None` launch in the single reusable `0o700` scratch folder, verified `serverExclusion`, fail-closed `prompt_budget()`, `reuse_session=True` Turn-1 prefix dedup with dual retained/billed accounting, proactive pre-turn rotation with `_emit_seat_rotation` telemetry, single mid-leaf recovery retry, and per-seat prompt-file cleanup plus seat archival on every exit.\n\nAnchor: `HostSeatBackend`",
       "targets": [
         {
           "anchor": {
-            "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
-            "content": "sha256:5afa4f8fa1f52c41ce71551bce2c6ca2c0ed27f41fbf90fa465f642415d1635b",
+            "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+            "content": "sha256:981c5fcd95614f1da27f6cde3c6142c7e636bea78f07221682f7c702a1715edf",
             "locator": {
               "kind": "file"
             }
@@ -221,7 +239,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+            "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
             "content": "sha256:3e1bdfb5d3a4341f9c2e3e211397b5aef96dacaf3d1bd267a3d664f284c9a382",
             "locator": {
               "kind": "symbol",

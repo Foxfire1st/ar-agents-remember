@@ -48,7 +48,9 @@ Leaf revival (`_verify_leaf_revival_scope`, `_revival_contract_path`, `_recorded
 
 
 
+
 - The shared preparer resolves launch choices before workspace preparation, then compiles the bound task readers and handover. [1]
+
 
 
 
@@ -61,7 +63,7 @@ Leaf revival (`_verify_leaf_revival_scope`, `_revival_contract_path`, `_recorded
 
 
 
-- Selection validation and the native Antigravity refusal run before workspace and enclosure preparation. [11]
+- Selection validation refuses `ar-curator-observer` via `curator_observer_role_start_refusal()` ahead of the native Antigravity refusal before workspace and enclosure preparation. [11]
 
 
 

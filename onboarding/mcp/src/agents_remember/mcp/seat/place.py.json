@@ -405,12 +405,12 @@
         },
         {
           "anchor": {
-            "blob": "613f80125dc184c289bb2e68884f195b921d25bc",
+            "blob": "e1f71026e1c2b2665a88b7a161a8df48a766c243",
             "content": "sha256:348fadea3439ab3f96dd374d23bb7cbd546d7dcef0e0ff8875a00afab2fe6502",
             "locator": {
-              "end": 388,
+              "end": 392,
               "kind": "line_range",
-              "start": 380
+              "start": 384
             },
             "path": "docs/host.md"
           },

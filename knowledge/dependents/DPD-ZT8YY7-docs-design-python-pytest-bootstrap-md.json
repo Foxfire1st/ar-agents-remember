@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
-    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
+    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
+    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
     "role": "curator",
-    "statement": "Verified docs/design/python-pytest-bootstrap.md remains accurate at candidate tree d9a0dc5a5714: appending the two R100 integration suites to test-evidence-lanes.toml preserves default non-integration selection, marker projection, case budgets (10500/2000), and test isolation rules.",
-    "task": "261112-BUG-L100",
+    "statement": "Verified docs/design/python-pytest-bootstrap.md remains accurate after adding test_curator_pipeline_observer_integration.py to test-evidence-lanes.toml.",
+    "task": "261112-BUG-L101",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 72,
+  "revision": 73,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
+      "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,8 +103,8 @@
     },
     {
       "anchor": {
-        "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
-        "content": "sha256:c66495d1e95a07e6e144328388b9414d4eb77135091032047f83c078f1bc0ac1",
+        "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+        "content": "sha256:9be722d0b75b636403a3b7196e81361dec82a3510aa4ebdb3ff6b14913bed64c",
         "locator": {
           "end": 929,
           "kind": "line_range",
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T02:27:09+01:00",
+    "at": "2026-12-17T05:04:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
+    "leaf": "261112-BUG-L101",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
+    "seat": "26121703-0002-4000-8000-261112000101",
     "task": "261112-BUG"
   }
 }

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
-        "content": "sha256:f4a24554b6250e9dee4e5d9c8be008807ce0b4842c1eea655f996962f03bb12b",
+        "blob": "b17326c3f066c45c163454d75a6be879b3bce853",
+        "content": "sha256:9c87f7e36b164a826b37da73af9036b78a5cdad82fb1667fb36d817cb2f3cd45",
         "locator": {
           "kind": "symbol",
           "name": "_spawn_opened_pipeline"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
+        "blob": "b17326c3f066c45c163454d75a6be879b3bce853",
         "content": "sha256:8a71780116fe8411f17e9540685731e3437ce3d2b2128b7ebf6a5ff9c9989d55",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
+        "blob": "b17326c3f066c45c163454d75a6be879b3bce853",
+        "content": "sha256:c42792480ed7c8598e00da29f50b975befcfe804a97549f590c06eedfc5027b2",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_held_pipeline_seat"
+        }
+      },
+      "id": "RLZ-G1K5TM",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Attaches foreground observer before spawning held-to-open curation and preserves execution.kind='paseo-agent' during PID publication and open return.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "b17326c3f066c45c163454d75a6be879b3bce853",
         "content": "sha256:dbbf3e8bae77e092a47e9183d7a846bcdd80344fb6f6e1df027ae50c0aeb3599",
         "locator": {
           "kind": "symbol",
@@ -62,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
+            "blob": "b17326c3f066c45c163454d75a6be879b3bce853",
             "content": "sha256:9c0942cef0a33756bc324688760ef9f058fd1db9d68734d0622af02e617cdca2",
             "locator": {
               "kind": "symbol",
@@ -73,7 +91,7 @@
         },
         {
           "anchor": {
-            "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
+            "blob": "b17326c3f066c45c163454d75a6be879b3bce853",
             "content": "sha256:8a71780116fe8411f17e9540685731e3437ce3d2b2128b7ebf6a5ff9c9989d55",
             "locator": {
               "kind": "symbol",
@@ -84,7 +102,7 @@
         },
         {
           "anchor": {
-            "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
+            "blob": "b17326c3f066c45c163454d75a6be879b3bce853",
             "content": "sha256:754b34ac7ebe2717f0c32b58c4691b238fcbaefbec3ee5148f1bad635bd400a4",
             "locator": {
               "kind": "symbol",
@@ -95,7 +113,7 @@
         },
         {
           "anchor": {
-            "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
+            "blob": "b17326c3f066c45c163454d75a6be879b3bce853",
             "content": "sha256:b803a8d77c395374b4b5236d6dd7386ccf742bdf49e157bd4beadf2cf1b6ca0a",
             "locator": {
               "kind": "symbol",
@@ -107,12 +125,12 @@
       ]
     },
     "2": {
-      "note": "Opens held pipeline seats under the held-store closing fence, delivers completed candidates to live Reviewer with stable message_id (marking standalone runs without a Reviewer as not-applicable and otherwise recording pendingDelivery with live-Manager fallback), and verifies canonical memoryReviewState PASS messages once.\n\nAnchor: `open_held_pipeline_seat`; `deliver_candidate_to_reviewer`; `handle_pipeline_role_message`",
+      "note": "Opens held pipeline seats under the held-store closing fence, attaches the foreground `ar-curator-observer` before spawning while preserving `execution.kind='paseo-agent'` during PID publication (`_spawn_opened_pipeline`) and open return (reverting to `held` on `ObserverAttachError`), emits `message_received` journal rows, delivers completed candidates to live Reviewer with stable `message_id`, and verifies canonical `memoryReviewState` PASS messages once.\n\nAnchor: `open_held_pipeline_seat`; `_spawn_opened_pipeline`",
       "targets": [
         {
           "anchor": {
-            "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
-            "content": "sha256:c993cc1498ce7e3ae564f9743b2d9ea3c44273a09cb0ed3318e89876bc14147b",
+            "blob": "b17326c3f066c45c163454d75a6be879b3bce853",
+            "content": "sha256:9ec194637fd1c9fed6a544fec16d29bff533a2ce4fd1ed6f6221e6eae8034faf",
             "locator": {
               "kind": "file"
             }

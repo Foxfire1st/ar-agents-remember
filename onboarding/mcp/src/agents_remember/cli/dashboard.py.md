@@ -73,7 +73,9 @@ Configuration identity, admitted watch/reference roots, read availability, deliv
 
 
 
+
 - The dashboard binds a registry-aware activity reader. A qualifying attempt checks role records before reading the activity snapshot. [74]
+
 
 
 

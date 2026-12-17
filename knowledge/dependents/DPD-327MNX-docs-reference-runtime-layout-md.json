@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
-    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
+    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
+    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
     "role": "curator",
-    "statement": "Verified docs/reference/runtime-layout.md remains accurate at candidate tree d9a0dc5a5714: _app_lifespan.py bounded temp/pipeline-recovery-index.json startup/tick recovery fits under the documented coordination-root temp/ working-files entry and role_launch_preparation.py leaves skill-corpus and role-launch layouts unchanged.",
-    "task": "261112-BUG-L100",
+    "statement": "Verified docs/reference/runtime-layout.md existing statements remain accurate after adding ar-curator-observer refusal in role_launch_preparation.py and hostAgentExists mutual exclusion in role_registry_recovery.py.",
+    "task": "261112-BUG-L101",
     "uncommitted": true
   },
   "document": "docs/reference/runtime-layout.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 27,
+  "revision": 28,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -36,7 +36,7 @@
       "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
     },
     {
-      "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
+      "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     },
@@ -114,8 +114,8 @@
     },
     {
       "anchor": {
-        "blob": "1800c5918a1c89d40b710039e25b41b325426884",
-        "content": "sha256:4af1665860307367e16bf53ae3dec6cd5fb341944f3f0f551230a9dde3397537",
+        "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+        "content": "sha256:5abe583d508dc9e8daed324fe1c97aed89ecbd8e64bdc1d15b050b21d30d5224",
         "locator": {
           "kind": "symbol",
           "name": "registration_facts"
@@ -366,14 +366,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T02:27:09+01:00",
+    "at": "2026-12-17T05:04:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
+    "leaf": "261112-BUG-L101",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
+    "seat": "26121703-0002-4000-8000-261112000101",
     "task": "261112-BUG"
   }
 }
