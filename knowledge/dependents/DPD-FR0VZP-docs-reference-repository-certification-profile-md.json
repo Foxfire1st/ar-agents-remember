@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164",
-    "commit": "798da9a9cc7e123825cb7a63fd92db26bac5980a",
+    "codeTree": "14c28eeb1d973c29a3dea0483383601b92bec508",
+    "commit": "3ce9b61019acccc6baf7df8bffe2a8cc32a14487",
     "role": "curator",
-    "statement": "Confirmed docs/reference/repository-certification-profile.md remains accurate at final Code R3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164: errors.py only appended ContractSidecarError without changing certification profile schema or contracts.",
-    "task": "261112-BUG-L96",
+    "statement": "Verified docs/reference/repository-certification-profile.md against refreshed mcp/certification-profile-v1.json (all 28 rail lockDigest entries and canonical profileDigest updated for 3.6.0 mcp/uv.lock); schema and canonical digest guidance remain accurate.",
+    "task": "261112-BUG-L102",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 30,
+  "revision": 31,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "d824d7c166a3c3387d8acda29e4c8809c3874e35",
+      "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
+      "blob": "466025645482c78362e956c7148e84a5bab11595",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-12-16T20:15:45+01:00",
+    "at": "2026-12-17T07:05:03+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L96",
+    "leaf": "261112-BUG-L102",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121618-0002-4000-8000-261112000096",
+    "seat": "26121705-0003-4000-8000-261112000102",
     "task": "261112-BUG"
   }
 }

@@ -1,0 +1,725 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L102",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-17T07:13:53+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L102",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26121705-0003-4000-8000-261112000102",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-17T07:13:53+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L102",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26121705-0002-4000-8000-261112000102",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "56fc787108acc10934a3291c90eda237467c5b48",
+    "verdictRef": "notes/reports/reviewer/26121705-0002-4000-8000-261112000102/role-launch/261112-BUG-L102-memory-review-verdict-r1.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-2AK3Z9",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "Updated onboarding/mcp/pyproject.toml.md evidence lines [19], [20], and [21] and sidecar notes from 3.5.0 to 3.6.0 and refreshed all moved anchors for 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97.",
+      "sources": [
+        {
+          "blob": "466025645482c78362e956c7148e84a5bab11595",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-3TS59B",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Re-examined all four members of FAM-Z69A94 (INV-XG226D, INV-7VGMWY, INV-Y2SXDZ, INV-XWNDYE) against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; the 3.6.0 package version bump and certification-profile lockDigest/profileDigest refresh leave the Python 3.14 and uv 0.13 runtime guarantee unchanged.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-42JD13",
+      "items": [],
+      "reason": "Confirmed docs/reference/repository-certification-profile.md remains accurate against refreshed mcp/certification-profile-v1.json (lockDigest and profileDigest updated for 3.6.0 mcp/uv.lock) with all existing links kept unchanged.",
+      "revision": 31,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dd3fca73bb2a9a09bc1104134de58db09ff32cef",
+            "content": "sha256:0ccad555866fbffa64975bbb16dd316d5d6967db1d661b683ac687160a29e163",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "before": {
+            "blob": "34273f3de0cf70bd6308f8d2f7250824e2426c9f",
+            "content": "sha256:32152f34889703b4b044627be93f74f09399fae3d2044d00899cc50ea0da029a",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "id": "RLZ-5R1WWT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-49DYE6",
+      "items": [
+        "sha256:7e6c27f986688387f30fe5d5857f647731bb659dff3cfaf018ca6937cb6135f8"
+      ],
+      "reason": "Verified INV-MG3HK1 against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; README.md Status section now states version 3.6.0 matching mcp/pyproject.toml with zero check-public-docs.py findings.",
+      "revision": 4,
+      "subject": "INV-MG3HK1"
+    },
+    {
+      "deferralIds": [
+        "DFR-T2GGH7"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-6AGHA5",
+      "items": [
+        "sha256:1ed4730aa97c84250ec7872f4443735aac1a036798afa30a1d4aa75a8c75794b"
+      ],
+      "reason": "Confirmed README.md Status section updated to 3.6.0 matching mcp/pyproject.toml, version.py, and mcp/uv.lock, and re-deferred DFR-K0QSVR (lines 80-82 untouched by L102) onto the new candidate blob.",
+      "revision": 37,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7YHT6J",
+      "items": [
+        "sha256:780545b5bb02aac68a6c511d1b9812c1a58de3839de19322485c30fa464ef198"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/kernel/primitives/version.py.md fallback version prose from 3.5.0 to 3.6.0 and refreshed symbol anchors [1] and [2] for 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97.",
+      "sources": [
+        {
+          "blob": "94d666a0ce30c47faae8b60cae6375ff06688fa8",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/version.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:df4c5bad98411d27159a284ccfe4a5f9eae30892b2652d4ae65f4b0b525a90c0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "d824d7c166a3c3387d8acda29e4c8809c3874e35",
+            "content": "sha256:d728b21e0b1e1f49387d06f2bac6ba8500a30cc2c76d77cd1b6d9346331b3a1f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DJZTEV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9X0N4D",
+      "items": [
+        "sha256:97579836db79500b66fb91077bbf13067779a13f53d8e3f9abd648bc4f7a374f"
+      ],
+      "reason": "Verified INV-CNQYHW against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; L102 refreshed certification-profile lockDigest and profileDigest values for the 3.6.0 uv.lock change under INV-JFXH4G without altering Curator ingestion doctrine, budgets, or consumer registrations.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:df4c5bad98411d27159a284ccfe4a5f9eae30892b2652d4ae65f4b0b525a90c0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "d824d7c166a3c3387d8acda29e4c8809c3874e35",
+            "content": "sha256:d728b21e0b1e1f49387d06f2bac6ba8500a30cc2c76d77cd1b6d9346331b3a1f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-KGQVY0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AXR88F",
+      "items": [
+        "sha256:ef317eefe354137e1837d161b5e9e312847ad966d1b6dd2297249af436eda5aa"
+      ],
+      "reason": "Verified INV-EKZD14 against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; all 28 rail lockDigest values and outer profileDigest were recomputed from the moved runtime lockfile bytes while keeping Playwright image identities intact.",
+      "revision": 1,
+      "subject": "INV-EKZD14"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "content": "sha256:9502b5ca51b99c8168024488dcde21007925e4b610ae479662a493427424a7d4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
+            "content": "sha256:f2529e436399b5d07b843f9900dc02717cee05ccfac6b321ef5ce92ce930bc31",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+            "content": "sha256:253c143e608c428fa8ac5897d9a028669faac9bbc98a5114002c3eef98b167c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
+            "content": "sha256:0dd463b46c694c426cd714c5e7198e536009dc4d647b84a2df9ee44f8707b21f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+            "content": "sha256:253c143e608c428fa8ac5897d9a028669faac9bbc98a5114002c3eef98b167c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
+            "content": "sha256:0dd463b46c694c426cd714c5e7198e536009dc4d647b84a2df9ee44f8707b21f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-B8A6T8",
+      "items": [
+        "sha256:cd95617ef15d3f4d007e20f513b001d656d46b1587837199a92d34cc348d97e6"
+      ],
+      "reason": "Verified INV-DY0898 against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; mcp/pyproject.toml and mcp/uv.lock changed only agents-remember-mcp version 3.5.0 -> 3.6.0, preserving the mcp>=2.3.0,<3 floor and locked 2.x resolution.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-BF4ZYD",
+      "items": [
+        "sha256:e2fd6554c7848563004e6e367823881ffa129bca98bcb1f793cd69c1fbbfd7a1"
+      ],
+      "reason": "Reviewed onboarding/mcp/src/agents_remember/kernel/primitives/overview.md against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; overview prose uses version-agnostic description of version.py and remains accurate.",
+      "sources": [
+        {
+          "blob": "94d666a0ce30c47faae8b60cae6375ff06688fa8",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:30b7946009697b297437e5ea77aeaa6a37fb008e94015db416fd0907e5d96aa9",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "d824d7c166a3c3387d8acda29e4c8809c3874e35",
+            "content": "sha256:9b9f1209650433b75d89fbf2efe69f298f9f4db57d6ac383275c36eefc74026b",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-C0TNAP",
+      "items": [
+        "sha256:3c89cf5dd2b321ca0b0375aedfda5441c7daa54e35bf5e2de799d245427af534"
+      ],
+      "reason": "Removed superseded L92 snapshot digest/count literals (profileDigest d95ab1bc..., count 201, and preserved-lockDigest note) from INV-FRMTDQ statement after L102 refreshed all 28 lockDigest values and recomputed canonical profileDigest to f1d3306b... at line 112; the durable consumer-exactness and digest-derivation rule remains unchanged (pre-existing base drift from unregistered test_checkpoint_base_cutoff_integration.py stays tracked as an out-of-scope pre-CI advisory).",
+      "revision": 5,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:df4c5bad98411d27159a284ccfe4a5f9eae30892b2652d4ae65f4b0b525a90c0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "d824d7c166a3c3387d8acda29e4c8809c3874e35",
+            "content": "sha256:d728b21e0b1e1f49387d06f2bac6ba8500a30cc2c76d77cd1b6d9346331b3a1f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CDP7C6",
+      "items": [
+        "sha256:65cdab5f7f3e3982ce0e3425f70020c196bd3e55bce6b809e6fc3b050ef6de78"
+      ],
+      "reason": "Verified INV-Y2SXDZ against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; mcp/certification-profile-v1.json changed only lockDigest and profileDigest values, preserving Python 3.14 and uv minor verification rules.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:df4c5bad98411d27159a284ccfe4a5f9eae30892b2652d4ae65f4b0b525a90c0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "d824d7c166a3c3387d8acda29e4c8809c3874e35",
+            "content": "sha256:d728b21e0b1e1f49387d06f2bac6ba8500a30cc2c76d77cd1b6d9346331b3a1f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ESZHA3",
+      "items": [
+        "sha256:f6798a5ab832e4174459ab44e5742101b39bee4f6a2a21c3d0d6a72696eb2492"
+      ],
+      "reason": "Verified INV-BXWQRD against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; mcp/certification-profile-v1.json renewed its 28 lockDigest values and canonical profileDigest against the moved 3.6.0 uv.lock without altering the surviving rail list or lane catalogs.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:df4c5bad98411d27159a284ccfe4a5f9eae30892b2652d4ae65f4b0b525a90c0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "d824d7c166a3c3387d8acda29e4c8809c3874e35",
+            "content": "sha256:d728b21e0b1e1f49387d06f2bac6ba8500a30cc2c76d77cd1b6d9346331b3a1f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-G3GQC2",
+      "items": [
+        "sha256:46a30f50b2a4d8713cabaab815100fded2cccfa26de1240629e1619d331765f4"
+      ],
+      "reason": "Verified INV-8B9XTK against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; mcp/certification-profile-v1.json changed only lockDigest and profileDigest values, leaving the python-typecheck Pyrefly rail declaration unchanged.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+            "content": "sha256:6969a41558f29f264758661ad3318bcc6280f019a793662a0ad149ac5c9c0c2e",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
+            "content": "sha256:cad3de3fafd07985034fab42a4ec5b4546b056a138d79d3d8fb31aa0d746befd",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-7M3P2R"
+        },
+        {
+          "after": {
+            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "content": "sha256:3f61f37ab28c5333f7289b3819d2fa3c7893cea7073f5b36ff305e5ed4d20311",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
+            "content": "sha256:e4f462093c216a27fd6d4b43858c0657228e9ae48673f5438b2c060319b44592",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-A4TZZ0"
+        },
+        {
+          "after": {
+            "blob": "94d666a0ce30c47faae8b60cae6375ff06688fa8",
+            "content": "sha256:d0fa69014308ace7b3dbe8764b7d76061bf44adacc4ad6d0dadc44bf976fe1d5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "before": {
+            "blob": "d240b56590af44bf831d40c8e1117278a9915f95",
+            "content": "sha256:9044f71936fc3cac7aff56dd3ea9e766f7371751bff9b0877d78776b29c9b627",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "id": "RLZ-YGKGJR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-JYD0A2",
+      "items": [
+        "sha256:fd2cb4d14d0b5cf401338c9e5b4ae97183fdec1d1c44efd3205cfd4c18935b15"
+      ],
+      "reason": "Verified INV-BQFZCR against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; all three package-identity carriers (mcp/pyproject.toml, mcp/uv.lock, and version.py::_resolve_server_version) moved cleanly together from 3.5.0 to 3.6.0, keeping the invariant statement unchanged.",
+      "revision": 4,
+      "subject": "INV-BQFZCR"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:30b7946009697b297437e5ea77aeaa6a37fb008e94015db416fd0907e5d96aa9",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "d824d7c166a3c3387d8acda29e4c8809c3874e35",
+            "content": "sha256:9b9f1209650433b75d89fbf2efe69f298f9f4db57d6ac383275c36eefc74026b",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+            "content": "sha256:07669527c7e9edc9e97007ea1a3de81e827744c85b33c4de9d92e0b3122c87c1",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "d824d7c166a3c3387d8acda29e4c8809c3874e35",
+            "content": "sha256:3bd2c33c81681e912ef9e75c85dc92ef00b39030343960bb7b4af7cf15334077",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-NQ7EX4",
+      "items": [
+        "sha256:153c214fb9b6eb2b62fe243dc70c517b8998cbf2747d429826499780d2271103"
+      ],
+      "reason": "Verified INV-JFXH4G against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; all 28 rail runtimeInputs.lockDigest values (7a6ed01a...) and outer profileDigest (f1d3306b...) were regenerated with the product certification-profile models over dashboard/package-lock.json and 3.6.0 mcp/uv.lock.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QQK8BA",
+      "items": [
+        "sha256:f1c613c2e1202635f9257a4ded9d9f6390f2b0d6271ce2edf9788fe73a8a2dad"
+      ],
+      "reason": "Reviewed onboarding/mcp/overview.md against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; overview prose remains accurate after refreshing moved pyproject.toml anchor.",
+      "sources": [
+        {
+          "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "466025645482c78362e956c7148e84a5bab11595",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RYYW39",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "Reviewed onboarding/mcp/certification-profile-v1.json.md against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; card prose carries no hardcoded digest literals and remains accurate after refreshing moved anchors.",
+      "sources": [
+        {
+          "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+            "content": "sha256:253c143e608c428fa8ac5897d9a028669faac9bbc98a5114002c3eef98b167c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
+            "content": "sha256:0dd463b46c694c426cd714c5e7198e536009dc4d647b84a2df9ee44f8707b21f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "content": "sha256:9502b5ca51b99c8168024488dcde21007925e4b610ae479662a493427424a7d4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
+            "content": "sha256:f2529e436399b5d07b843f9900dc02717cee05ccfac6b321ef5ce92ce930bc31",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ST10JT",
+      "items": [
+        "sha256:258b585e4dedb2a2a339f4dbabc8de3f21e0785c79ae27ffaabeb1adadd78d43"
+      ],
+      "reason": "Verified INV-41H1CS against 261112-BUG-L102 Freeze #2 tree 14c28eeb1d97; mcp/pyproject.toml and mcp/uv.lock changed only agents-remember-mcp version 3.5.0 -> 3.6.0 with zero dependency upgrades, so all range and lockfile obligations remain unchanged.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Z52MJB",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md remains accurate against refreshed mcp/certification-profile-v1.json (lockDigest and profileDigest updated for 3.6.0 mcp/uv.lock) with all existing links kept unchanged.",
+      "revision": 69,
+      "subject": "DPD-78737N"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:c0b0cb59ebda375e54ba71a533d7bb1ce95cc2645a0323388da4ac15b9a7eb74",
+      "record": "DPD-78737N",
+      "revision": 69,
+      "writer": {
+        "at": "2026-12-17T07:05:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L102",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121705-0003-4000-8000-261112000102",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:9f4d9c43016af9f3f1691973520783435fe0e8ac2dbac8889f7f6626847bbe54",
+      "record": "DPD-CZBR1Q",
+      "revision": 37,
+      "writer": {
+        "at": "2026-12-17T07:05:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L102",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121705-0003-4000-8000-261112000102",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:db5abbc59cda1780de8f8026ec0a5629db06764e145c254d2bc23d2dbf8efca9",
+      "record": "DPD-FR0VZP",
+      "revision": 31,
+      "writer": {
+        "at": "2026-12-17T07:05:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L102",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121705-0003-4000-8000-261112000102",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c65f3974caa49f30fb9d2fef9b234d45f333488464efa9f56ca21635db71a6d1",
+      "record": "INV-FRMTDQ",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-17T07:05:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L102",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121705-0003-4000-8000-261112000102",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

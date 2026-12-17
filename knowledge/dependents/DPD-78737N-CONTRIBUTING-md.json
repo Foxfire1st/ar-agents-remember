@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
-    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
+    "codeTree": "14c28eeb1d973c29a3dea0483383601b92bec508",
+    "commit": "3ce9b61019acccc6baf7df8bffe2a8cc32a14487",
     "role": "curator",
-    "statement": "Verified CONTRIBUTING.md remains accurate after registering test_curator_pipeline_observer_integration.py in mcp/tests/test-evidence-lanes.toml.",
-    "task": "261112-BUG-L101",
+    "statement": "Verified CONTRIBUTING.md against refreshed mcp/certification-profile-v1.json (all 28 rail lockDigest entries and canonical profileDigest updated for 3.6.0 mcp/uv.lock); all certification profile references remain accurate.",
+    "task": "261112-BUG-L102",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 68,
+  "revision": 69,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "d824d7c166a3c3387d8acda29e4c8809c3874e35",
+      "blob": "a07b4910185c3de3182d3c9dffdb2d5e4e94a494",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T05:04:56+01:00",
+    "at": "2026-12-17T07:05:03+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L101",
+    "leaf": "261112-BUG-L102",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121703-0002-4000-8000-261112000101",
+    "seat": "26121705-0003-4000-8000-261112000102",
     "task": "261112-BUG"
   }
 }

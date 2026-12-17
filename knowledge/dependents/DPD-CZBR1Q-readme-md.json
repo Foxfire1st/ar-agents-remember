@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "897bd6aacbdf45456f66d17841fe265cb716e0c9",
-    "commit": "abe8c9b51eb795869de5009cd06919ecfdc8fea8",
+    "codeTree": "14c28eeb1d973c29a3dea0483383601b92bec508",
+    "commit": "3ce9b61019acccc6baf7df8bffe2a8cc32a14487",
     "role": "curator",
-    "statement": "Verified README.md Status section updated to 3.5.0 matching pyproject.toml, version.py, and uv.lock; all other claims remain accurate.",
-    "task": "261210-GCP-L5",
+    "statement": "Verified README.md Status section updated to 3.6.0 matching mcp/pyproject.toml, version.py, and mcp/uv.lock; deferred passage DFR-K0QSVR (lines 80-82) was untouched by L102 and is re-deferred onto this leaf's candidate blob.",
+    "task": "261112-BUG-L102",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "README.md"
       },
-      "createdAt": "2026-12-14T01:48:06.356370Z",
-      "createdByLeaf": "261112-BUG-L93",
-      "fileBlob": "34273f3de0cf70bd6308f8d2f7250824e2426c9f",
-      "id": "DFR-K0QSVR",
+      "createdAt": "2026-12-17T06:05:05.341069Z",
+      "createdByLeaf": "261112-BUG-L102",
+      "fileBlob": "dd3fca73bb2a9a09bc1104134de58db09ff32cef",
+      "id": "DFR-T2GGH7",
       "owner": "261112-BUG",
       "passage": "README.md lines 80-82 ('Each role is filled by a role agent that the host, Paseo, runs in a harness such as Claude Code or Codex'): pre-base unqualified Paseo-only role-host claim omits detached native guided-pipeline seats (mirroring DFR-QXXGCM on docs/features.md and DFR-JPPZKA on docs/roles.md).",
-      "reason": "261112-BUG-L93 made no edits to README.md; whole-document OM-6 audit confirmed README.md lines 80-82 carry the same pre-base unqualified Paseo-only role-host claim deferred on docs/features.md (DPD-EG5TYT), so unedited confirmation is replaced with a deferral-only write."
+      "reason": "261112-BUG-L102 changed README.md only at line 187 (3.5.0 -> 3.6.0 package version bump) outside the deferred lines 80-82 role-host passage; re-defer onto this leaf's candidate blob."
     }
   ],
   "document": "README.md",
@@ -31,16 +31,16 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 36,
+  "revision": 37,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
+      "blob": "466025645482c78362e956c7148e84a5bab11595",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+      "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -95,20 +95,20 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
     },
     {
-      "blob": "161ed6eaaf9a19429339f172240b48f3e9c530ab",
+      "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
     }
   ],
   "writer": {
-    "at": "2026-12-14T02:48:03+01:00",
+    "at": "2026-12-17T07:05:03+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L93",
+    "leaf": "261112-BUG-L102",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121322-0004-4000-8000-261112000093",
+    "seat": "26121705-0003-4000-8000-261112000102",
     "task": "261112-BUG"
   }
 }

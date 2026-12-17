@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "34273f3de0cf70bd6308f8d2f7250824e2426c9f",
-        "content": "sha256:32152f34889703b4b044627be93f74f09399fae3d2044d00899cc50ea0da029a",
+        "blob": "dd3fca73bb2a9a09bc1104134de58db09ff32cef",
+        "content": "sha256:0ccad555866fbffa64975bbb16dd316d5d6967db1d661b683ac687160a29e163",
         "locator": {
           "end": 187,
           "kind": "line_range",
@@ -27,7 +27,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "34273f3de0cf70bd6308f8d2f7250824e2426c9f",
+            "blob": "dd3fca73bb2a9a09bc1104134de58db09ff32cef",
             "content": "sha256:b12b7a0d62b351726c4377249d0b5bf0b95cd984581059e373f6e52de355d867",
             "locator": {
               "end": 36,
@@ -44,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "34273f3de0cf70bd6308f8d2f7250824e2426c9f",
+            "blob": "dd3fca73bb2a9a09bc1104134de58db09ff32cef",
             "content": "sha256:a7dd2f1db2a5663f0d50ab1d69dc32bbd97bf4ba40e533fe36bf190216a02752",
             "locator": {
               "end": 112,
@@ -61,8 +61,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "34273f3de0cf70bd6308f8d2f7250824e2426c9f",
-            "content": "sha256:073a15c83d3487f1545721fe9991b18fa1239cb816257bd5034e0ab22c5d2a71",
+            "blob": "dd3fca73bb2a9a09bc1104134de58db09ff32cef",
+            "content": "sha256:875038ba765354704b62078300d83da072d1bdea7624ed7e7f886c896aaa9954",
             "locator": {
               "kind": "file"
             }
@@ -72,12 +72,12 @@
       ]
     },
     "4": {
-      "note": "The Status section gives package version 3.5.0 and Python 3.14, then directs readers to the release notes before installation.",
+      "note": "The Status section gives package version 3.6.0 and Python 3.14, then directs readers to the release notes before installation.",
       "targets": [
         {
           "anchor": {
-            "blob": "34273f3de0cf70bd6308f8d2f7250824e2426c9f",
-            "content": "sha256:508c1797bad51bc69d797853adaa1365826edf748284602d10c24006222cb8f1",
+            "blob": "dd3fca73bb2a9a09bc1104134de58db09ff32cef",
+            "content": "sha256:a49aa7446c8380adf6926672c7652152655110fa0e20eefb63e0de6fd50f5327",
             "locator": {
               "end": 193,
               "kind": "line_range",
