@@ -4,8 +4,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "307074fc887e0808e788b690d984e5fa81792fdd",
-        "content": "sha256:df3fee876d23131fa9913a04b6eca49d05bd0946723160d86a150189a410c3f2",
+        "blob": "9d9d753cbb6a7a17354ea3cfe28efc4ccfc86581",
+        "content": "sha256:8c774ae086934e4b990be0831b2b52cc8eca4f88a511d9270a509fe335e5e5c0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_maybe_start_curator_pipeline"
+        }
+      },
+      "id": "RLZ-66GXE6",
+      "invariant": "INV-YEBSZN",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.1-2.2.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Evaluates the effective Curator decision after request-id reuse checks so stepped-up Curator starts bypass pipeline execution and enter the hosted launch path.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d9d753cbb6a7a17354ea3cfe28efc4ccfc86581",
+        "content": "sha256:ba7946d281e3c5499a43a342adaa99507b1664899d09152bcf10a65e9c129cc0",
         "locator": {
           "kind": "symbol",
           "name": "start_execution"
@@ -27,8 +45,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "307074fc887e0808e788b690d984e5fa81792fdd",
-            "content": "sha256:4e90e1b3fcfe56021b8321b5f2bfa1945a2806bdd5f4d1839ed07e146b6a2a71",
+            "blob": "9d9d753cbb6a7a17354ea3cfe28efc4ccfc86581",
+            "content": "sha256:fdb753ad95bd97e7f527ac6214cf5af89a177dd902cd6c84934ad565d6e2ef14",
             "locator": {
               "kind": "file"
             }
@@ -55,15 +73,14 @@
       ]
     },
     "3": {
-      "note": "Validated alternatives may infer a base holder without interrupt permission.",
+      "note": "Validated alternatives may infer a base holder without interrupt permission, except an active (starting/running) guided-pipeline holder is never implicitly inferred or interrupted without an explicit matching replaces_agent_id.\n\nAnchor: `step_up_request`",
       "targets": [
         {
           "anchor": {
-            "blob": "464367d79e94a7a295a878f3b2464a4776f24f4e",
-            "content": "sha256:28ed3ba379a84204cd2fd43dab3275fa460762586c4add5b10e2be722bf94101",
+            "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
+            "content": "sha256:6d144b5fcb99d44276198972dec463a259c559a1c4d38803e9400905491590ca",
             "locator": {
-              "kind": "symbol",
-              "name": "step_up_request"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/cli/role_step_up_runtime.py"
           },

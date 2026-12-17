@@ -1,0 +1,165 @@
+{
+  "path": "mcp/tests/test_curator_pipeline_r100_integration.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
+        "content": "sha256:cc58f97769c9e0e15184122b52cd8332fcf5e617ad263bedc060a1692ead2eb0",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100IntegrationTests.test_part1_spawn_failures_dead_pid_lifespan_recovery_and_handoff_idempotency"
+        }
+      },
+      "facet": "Proves host-proof deduplication of uncertain candidate handoffs, permission-pending no-resend, unreadable-Manager debt recovery, and _classify_product_answer mapping.",
+      "id": "PRF-7E4G83",
+      "invariant": "INV-Q6NNJ6",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
+        "content": "sha256:3a879838470ede82c451514d68627fbc9fa8db02cc6830118d96b64b28145f03",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100IntegrationTests.test_part2_row832_step_up_routing_across_all_four_seams_and_predecessor_binding"
+        }
+      },
+      "facet": "Proves active-pipeline no-implicit-interrupt, writer-lease refusal on replacement, host-free predecessor binding and predecessorReports, and successor_prompt disclosure with zero phantom host archive.",
+      "id": "PRF-B8N832",
+      "invariant": "INV-Q2BQJR",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.4",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
+        "content": "sha256:3a879838470ede82c451514d68627fbc9fa8db02cc6830118d96b64b28145f03",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100IntegrationTests.test_part2_row832_step_up_routing_across_all_four_seams_and_predecessor_binding"
+        }
+      },
+      "facet": "Proves explicit step_up, afterTries, retained leaf step-up, INV-N7G6M8 override precedence, INV-BNB5P1 self-pipeline ban, omitted stepUp.harness fallback to spawnHarness, and enrich_curator_launcher_options including Paseo-down.",
+      "id": "PRF-E16BMF",
+      "invariant": "INV-YEBSZN",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.1-2.2.3",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
+        "content": "sha256:34c55c095036b0a68e350cb838ae127802e026b3049724123211e72ef3b31ffb",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100IntegrationTests.test_part1_terminal_failure_notifications_and_delivery_semantics"
+        }
+      },
+      "facet": "Proves atomic terminal failure intent commit on overall_ok=False and memory_writer_busy despite report-write OSError, zero child notices on retired/closing or authority_mismatch receipts, and idempotent re-drain.",
+      "id": "PRF-FTNPSX",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
+        "content": "sha256:cc58f97769c9e0e15184122b52cd8332fcf5e617ad263bedc060a1692ead2eb0",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100IntegrationTests.test_part1_spawn_failures_dead_pid_lifespan_recovery_and_handoff_idempotency"
+        }
+      },
+      "facet": "Proves pre-PID spawn_failed atomic commit and notification across direct, held-open, and repair spawn paths and replacement supersession preserving prior-round evidence.",
+      "id": "PRF-MNSS8G",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
+        "content": "sha256:cc58f97769c9e0e15184122b52cd8332fcf5e617ad263bedc060a1692ead2eb0",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100IntegrationTests.test_part1_spawn_failures_dead_pid_lifespan_recovery_and_handoff_idempotency"
+        }
+      },
+      "facet": "Proves dead-PID settlement and Manager/Reviewer wake via _held_delivery_tick without browser visits.",
+      "id": "PRF-T9C77Q",
+      "invariant": "INV-TKVHEJ",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3.4",
+        "leaf": "261112-BUG-L100"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Declares `CuratorPipelineR100IntegrationTests` with Part 1 durable terminal failure notification, spawn-failure, dead-PID lifespan recovery, and candidate-handoff crash-proof deduplication integration tests.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
+            "content": "sha256:c33251b55076dddf6003011c82ffa29fd2979c286274b6912333684388ae297f",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorPipelineR100IntegrationTests"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
+            "content": "sha256:34c55c095036b0a68e350cb838ae127802e026b3049724123211e72ef3b31ffb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_part1_terminal_failure_notifications_and_delivery_semantics"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
+            "content": "sha256:cc58f97769c9e0e15184122b52cd8332fcf5e617ad263bedc060a1692ead2eb0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_part1_spawn_failures_dead_pid_lifespan_recovery_and_handoff_idempotency"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Declares Part 2 integration tests covering 4-seam Curator `step_up` routing, `INV-BNB5P1`/`INV-N7G6M8` precedence, omitted `stepUp.harness` fallback, writer-lease/inner-seat replacement checks, and decoupled detached-predecessor binding.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
+            "content": "sha256:3a879838470ede82c451514d68627fbc9fa8db02cc6830118d96b64b28145f03",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_part2_row832_step_up_routing_across_all_four_seams_and_predecessor_binding"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

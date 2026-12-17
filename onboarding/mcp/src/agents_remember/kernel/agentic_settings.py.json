@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
-        "content": "sha256:0a1670994e38e873f8f095b863357748f9d4a45277376158f64c4e313af2243b",
+        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+        "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
         "locator": {
           "kind": "file"
         }
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
+        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
         "content": "sha256:0d103e02ed985c3879d828d8cba6b80a800b5ab7b0f1de2956169db41fb0e785",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
+        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+        "content": "sha256:8dbe8ba4ab28a972176139717a0b77521f93b88789045b370579375ecb9eb6e9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_step_up_row_origins"
+        }
+      },
+      "id": "RLZ-58PRQM",
+      "invariant": "INV-YEBSZN",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.1-2.2.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Resolves stepUp rows that omit harness under a curator-pipeline base to orchestration.spawn.harness without leaking curator-pipeline or pipeline profile names.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
         "content": "sha256:aa04686b8ec6eae9b81fd097111828d8c34d926975a2ea86afa18916ba71c2de",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
+        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
         "content": "sha256:b9ec186ad74ceb6cd65c779d7a70f6cbf9eff21a22eb8cf63e5a17d1c73db372",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
+        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
         "content": "sha256:b9ec186ad74ceb6cd65c779d7a70f6cbf9eff21a22eb8cf63e5a17d1c73db372",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
+        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
         "content": "sha256:4c5220ce1159d02119e6b4cc4f52f67b92e0c81a41c786667cecb61be8636d80",
         "locator": {
           "kind": "symbol",
@@ -111,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
+        "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
         "content": "sha256:b9ec186ad74ceb6cd65c779d7a70f6cbf9eff21a22eb8cf63e5a17d1c73db372",
         "locator": {
           "kind": "symbol",
@@ -150,7 +168,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
+            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
             "content": "sha256:833dac15b9c2e137a8263beb2a2a62193b51da4cceec9705db33bb7e1ff2c2ce",
             "locator": {
               "kind": "symbol",
@@ -166,7 +184,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
+            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
             "content": "sha256:4c5220ce1159d02119e6b4cc4f52f67b92e0c81a41c786667cecb61be8636d80",
             "locator": {
               "kind": "symbol",
@@ -182,8 +200,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
-            "content": "sha256:0a1670994e38e873f8f095b863357748f9d4a45277376158f64c4e313af2243b",
+            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+            "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
             "locator": {
               "kind": "file"
             }
@@ -197,8 +215,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
-            "content": "sha256:0a1670994e38e873f8f095b863357748f9d4a45277376158f64c4e313af2243b",
+            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+            "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
             "locator": {
               "kind": "file"
             }
@@ -212,7 +230,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
+            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
             "content": "sha256:11c25713eedfff4a37e06ce5cce7318f395e7d40b6cca3a796b8c0bc55e019ef",
             "locator": {
               "kind": "symbol",
@@ -224,15 +242,14 @@
       ]
     },
     "4": {
-      "note": "Field origins bind provider/model and authored alternative path.",
+      "note": "Field origins bind provider/model and authored alternative path, falling back to spawn_provider and clearing inherited model when the base row uses curator-pipeline.\n\nAnchor: `_step_up_row_origins`",
       "targets": [
         {
           "anchor": {
-            "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
-            "content": "sha256:90e67f339d06a4509906d3a8949d1655eea987a519d61673979c752150005722",
+            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+            "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
             "locator": {
-              "kind": "symbol",
-              "name": "_step_up_row_origins"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -244,8 +261,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
-            "content": "sha256:0a1670994e38e873f8f095b863357748f9d4a45277376158f64c4e313af2243b",
+            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+            "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
             "locator": {
               "kind": "file"
             }

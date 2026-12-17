@@ -11,6 +11,7 @@
   "conditions": [
     "derive_repair_target_scope derives allowed onboarding cards, knowledge record IDs, history subjects, and authorized INV-* rejudgment subjects strictly from sealed finding descriptions and exact word-boundary latest-round verdict excerpts.",
     "check_patch_target_confinement, check_merged_work_confinement, and verify_memory_diff_confinement refuse off-target edits, while restore_memory_bytes_snapshot rolls back the memory worktree (preserving .git) on any failure.",
+    "_format_scoped_record_errors preserves each attempt's validator where path, matching entry ID or history subject, field-accurate accepted JSON shape guidance, concrete target array example, and known observed JSON kind without echoing raw rejected values or touching application/knowledge_writer/handoff.py.",
     "run_scoped_review_repair routes Reviewer-directed INV-* changes through finding-tagged fresh Stage-2A rejudgment, fails closed on zero net memory tree change (repair_no_progress), and renews full MQC, fresh coherence, and in-process knowledge_integrity_check delta verification before returning to Reviewer."
   ],
   "exclusions": [],
@@ -26,20 +27,20 @@
     "leaf": "261210-GCP-L5",
     "task": "261210-GCP"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Scoped review repair derives allowed targets strictly from sealed finding descriptions and verdict references, enforces patch-level and working-tree diff confinement across cards/overviews, knowledge/history/OM-6 DPD-* deferrals, and route indexes, routes Reviewer-directed INV-* changes through finding-tagged fresh Stage-2A rejudgment, fails closed on zero net memory tree change (repair_no_progress), and renews full MQC, fresh coherence, and in-process knowledge_integrity_check before returning to Reviewer.",
+  "statement": "Scoped review repair derives allowed targets strictly from sealed finding descriptions and verdict references, enforces patch-level and working-tree diff confinement across cards/overviews, knowledge/history/OM-6 DPD-* deferrals, and route indexes, formats sanitized field-accurate schema reask and post-reask REPAIR_EXHAUSTED diagnostics preserving validator where, matching entry ID, concrete single-target JSON array example, and observed JSON kind only when known without raw rejected values, auto-coercion, or editing application/knowledge_writer/handoff.py, routes Reviewer-directed INV-* changes through finding-tagged fresh Stage-2A rejudgment, fails closed on zero net memory tree change (repair_no_progress), and renews full MQC, fresh coherence, and in-process knowledge_integrity_check before returning to Reviewer.",
   "supersedes": [],
   "title": "Target-confined scoped MF-* repair, rollback, and KIC/MQC renewal",
   "writer": {
-    "at": "2026-12-13T18:03:25+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L5",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121315-0002-4000-8000-261210000001",
-    "task": "261210-GCP"
+    "seat": "26121700-0001-4000-8000-261112000100",
+    "task": "261112-BUG"
   }
 }

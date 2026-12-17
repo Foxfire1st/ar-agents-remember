@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
-        "content": "sha256:4d041fcb6c4a9e6a84714deeed2429e2f9367614a840dd9e191c1b0aa1449dc0",
+        "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+        "content": "sha256:7cddb65d6e24fa0f928afcf395807bb458de2dd7a3a4916750d248109afe2b59",
+        "locator": {
+          "kind": "symbol",
+          "name": "reconcile_pipeline_leaf_occupancy"
+        }
+      },
+      "id": "RLZ-7637SN",
+      "invariant": "INV-Q2BQJR",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.4",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Verifies inner-seat archival clearance and leaf memory writer lease availability before retiring and suppressing pending deliveries for a replaced pipeline Curator.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+        "content": "sha256:629525d83d30ff74b77b0326abb625ea77a99d515857907905afc4a523740284",
         "locator": {
           "kind": "symbol",
           "name": "_launch_direct_pipeline_seat"
@@ -21,8 +39,26 @@
     },
     {
       "anchor": {
-        "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
-        "content": "sha256:42389276c9100fbd3b9ce53e3b8b2c7ad13f70197d15ceca39e9879a163b03f2",
+        "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+        "content": "sha256:3766b1cf3b74a9645c75e2462de6f12413c673b5ad5e02427e932d3e294be09a",
+        "locator": {
+          "kind": "symbol",
+          "name": "request_targets_pipeline"
+        }
+      },
+      "id": "RLZ-D7Z07Q",
+      "invariant": "INV-YEBSZN",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.1-2.2.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Resolves launch context under tolerate_unreadable_review() and preserves INV-N7G6M8 override precedence even in the fallback path.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+        "content": "sha256:f8046ca2009a7f2c4abee8444ebed197d61181718ff35cfede06a247e9c0f46b",
         "locator": {
           "kind": "symbol",
           "name": "start_pipeline_curator_execution"
@@ -39,7 +75,25 @@
     },
     {
       "anchor": {
-        "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+        "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+        "content": "sha256:f6f0cdbf62cbf497da3889ae8878491c6f08135676bffbdab20aae88abdbae25",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolve_effective_curator_decision"
+        }
+      },
+      "id": "RLZ-FHW6X7",
+      "invariant": "INV-YEBSZN",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.1-2.2.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Computes the single host-free effective Curator decision from host_free_role_defaults, selected_defaults, and agent_override for dispatch, admission, and options enrichment.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
         "content": "sha256:5a79692d656fa44285c9e121bc4eaab4aef975aa084ed9cabc915a5c63db7112",
         "locator": {
           "kind": "symbol",
@@ -57,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
-        "content": "sha256:42389276c9100fbd3b9ce53e3b8b2c7ad13f70197d15ceca39e9879a163b03f2",
+        "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+        "content": "sha256:f8046ca2009a7f2c4abee8444ebed197d61181718ff35cfede06a247e9c0f46b",
         "locator": {
           "kind": "symbol",
           "name": "start_pipeline_curator_execution"
@@ -75,8 +129,8 @@
     },
     {
       "anchor": {
-        "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
-        "content": "sha256:8ab7ea8869d203285e557f5e69901b059ae56fa165a44cfe347f62b08f6471c3",
+        "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+        "content": "sha256:7cddb65d6e24fa0f928afcf395807bb458de2dd7a3a4916750d248109afe2b59",
         "locator": {
           "kind": "symbol",
           "name": "reconcile_pipeline_leaf_occupancy"
@@ -94,37 +148,14 @@
   ],
   "references": {
     "1": {
-      "note": "Resolves `curator-pipeline` selections with override isolation and enriches Curator launcher options including Paseo-down local fallback.",
+      "note": "Resolves EffectiveCuratorDecision (including step-up and override isolation) for curator-pipeline selections and enriches Curator launcher options including Paseo-down local fallback without auto-substituting when the effective decision targets an interactive harness.\n\nAnchor: `resolve_pipeline_choice`; `_paseo_down_options_fallback`; `enrich_curator_launcher_options`",
       "targets": [
         {
           "anchor": {
-            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
-            "content": "sha256:5a79692d656fa44285c9e121bc4eaab4aef975aa084ed9cabc915a5c63db7112",
+            "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+            "content": "sha256:a45505d379fe2fdc268e13e64743a0fd23e2a959edb8c5e93d0b49b2490a6016",
             "locator": {
-              "kind": "symbol",
-              "name": "resolve_pipeline_choice"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
-            "content": "sha256:7eea7c8f770aefb302edf56229de6b8901b526a5ea94775a3d8027005de9d465",
-            "locator": {
-              "kind": "symbol",
-              "name": "_paseo_down_options_fallback"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
-            "content": "sha256:563966aac0123a82cf76fb6e421cdc8d8308d384f9fd9564c4526c34654cf3cb",
-            "locator": {
-              "kind": "symbol",
-              "name": "enrich_curator_launcher_options"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -132,37 +163,14 @@
       ]
     },
     "2": {
-      "note": "Reserves held pipeline seats host-free, launches direct pipeline seats with PID-triple publication, archives replaced Paseo predecessors, and enforces explicit `replacesAgentId` terminal occupancy.",
+      "note": "Reserves held pipeline seats host-free, launches direct pipeline seats with PID-triple publication using the effective Curator decision, archives replaced Paseo predecessors, enforces explicit replacesAgentId terminal occupancy, and suppresses pending delivery intents while clearing the recovery index on replacement.\n\nAnchor: `start_pipeline_curator_execution`; `_settle_replaced_paseo_predecessor`; `reconcile_pipeline_leaf_occupancy`",
       "targets": [
         {
           "anchor": {
-            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
-            "content": "sha256:42389276c9100fbd3b9ce53e3b8b2c7ad13f70197d15ceca39e9879a163b03f2",
+            "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+            "content": "sha256:a45505d379fe2fdc268e13e64743a0fd23e2a959edb8c5e93d0b49b2490a6016",
             "locator": {
-              "kind": "symbol",
-              "name": "start_pipeline_curator_execution"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
-            "content": "sha256:7e6c67d3c6e4b8a1894db869994b4aaa5e641e47fef78bda02c5ff764a815719",
-            "locator": {
-              "kind": "symbol",
-              "name": "_settle_replaced_paseo_predecessor"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
-            "content": "sha256:8ab7ea8869d203285e557f5e69901b059ae56fa165a44cfe347f62b08f6471c3",
-            "locator": {
-              "kind": "symbol",
-              "name": "reconcile_pipeline_leaf_occupancy"
+              "kind": "file"
             }
           },
           "kind": "code"

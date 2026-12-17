@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4",
-    "commit": "7b6ab24eeb3cd41cb629270f6b88a6fc9fc5a92a",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Verified docs/design/python-evidence-system.md remains accurate at candidate tree ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4: registering curator_pipeline_identity_support.py and updating exact consumers of paseo_runtime_test_support.py in evidence-lifecycle.toml preserves all evidence-system contracts (134 governed artifacts).",
-    "task": "261112-BUG-L98",
+    "statement": "Verified docs/design/python-evidence-system.md remains accurate at candidate tree d9a0dc5a5714: adding the two R100 integration test modules to test-evidence-lanes.toml and updating consumers in evidence-lifecycle.toml preserves all seven accepting lanes, diagnostic semantics, and canonical lifecycle catalog validation (134 governed artifacts).",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 57,
+  "revision": 58,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "ba23abda3c1880cb3a9c7c564c3f8806a68e5fa1",
+      "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
+      "blob": "7ea73e105c6e0273631bf993cf5823a764a5eece",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-16T23:33:18+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L98",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121622-0002-4000-8000-261112000098",
+    "seat": "26121700-0001-4000-8000-261112000100",
     "task": "261112-BUG"
   }
 }

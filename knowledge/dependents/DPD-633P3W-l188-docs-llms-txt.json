@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
-    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Verified docs/llms.txt at candidate tree b0a9c5e7: L1 changes in mcp/pyproject.toml (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
-    "task": "261210-GCP-L1",
+    "statement": "Verified docs/llms.txt remains accurate at candidate tree d9a0dc5a5714: adding pipeline_recovery to dashboard.serving_collaborators alters no product summary, dashboard port/tabs, install step, or linked documentation entry.",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "docs/llms.txt",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 29,
+  "revision": 30,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -33,12 +33,12 @@
       "kind": "anchor"
     },
     {
-      "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
+      "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+      "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -69,14 +69,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-10T20:07:18+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L1",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121003-0001-4000-8000-261210000001",
-    "task": "261210-GCP"
+    "seat": "26121700-0001-4000-8000-261112000100",
+    "task": "261112-BUG"
   }
 }

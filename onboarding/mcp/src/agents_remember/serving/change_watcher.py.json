@@ -993,7 +993,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "750f1f6c4dd89688cf818b3712be14e01294450d",
+            "blob": "52aec92f5f955dcea959d21e3a3b681cc692a487",
             "content": "sha256:a06e67fbffa96fd7f1399df0a3fc48ebf4fac70da33ce5046b280463fbc4a0c5",
             "locator": {
               "kind": "symbol",
@@ -1010,7 +1010,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
             "content": "sha256:eb6f401953d49f14f1c50c66561b40696f88a73c9a7dbf83581a4eef68dce241",
             "locator": {
               "kind": "symbol",
@@ -1022,12 +1022,12 @@
         },
         {
           "anchor": {
-            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
             "content": "sha256:b75cc646f53bc1b2b24ca8a4f0ac2e42fb2a9c2dae2b3ca4de3906703f4fe627",
             "locator": {
-              "end": 729,
+              "end": 733,
               "kind": "line_range",
-              "start": 695
+              "start": 699
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },
@@ -1035,8 +1035,8 @@
         },
         {
           "anchor": {
-            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
-            "content": "sha256:255dfa4725767fd739c4f1ed4ec5c03e4b102fc8dd78f0a06e62d78e5c5a99c2",
+            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "content": "sha256:b7c9dc44043c1e89fb741ba05fa07043eda2d3724cb034c0854b5a3f793b70d8",
             "locator": {
               "kind": "file"
             },

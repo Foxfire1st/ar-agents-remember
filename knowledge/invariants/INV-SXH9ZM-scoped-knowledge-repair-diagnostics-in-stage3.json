@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guarded by CurationPipelineScopedRepairTests subtests, preventing silent schema-reask exhaustion on small models without editing protected handoff.py or leaking untrusted raw values."
+  },
+  "applicability": "Scoped guided-pipeline knowledge/history repair schema validation reasks and post-reask REPAIR_EXHAUSTED failure diagnostics in stage3_review_repair.py.",
+  "conditions": [
+    "_format_one_scoped_record_error and _format_scoped_record_errors preserve the canonical validator where path, matching entry ID or history subject, field-accurate accepted JSON shape guidance, a concrete valid single-target JSON array example for target, and the observed JSON kind only when known from the submitted item.",
+    "Formatted diagnostics sanitize paths via sanitize_prompt_text, never echo untrusted raw rejected values, never auto-wrap or auto-coerce invalid patches, keep each attempt's own error list separate across reask and terminal failure, and keep protected application/knowledge_writer/handoff.py untouched."
+  ],
+  "exclusions": [
+    "Direct canonical handoff.py error strings emitted outside stage3_review_repair.py."
+  ],
+  "id": "INV-SXH9ZM",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest mcp/tests/test_curation_pipeline_scoped_repair.py (3 passed, 14 subtests passed) + pytest mcp/tests/test_handoff_check.py mcp/tests/test_knowledge_writer.py (PASS) | role-reports/worker/26121622-0001-4000-8000-261112000100/role-launch/261112-BUG-L100-worker-26121622-0001-4000-8000-261112000100.md"
+      ],
+      "path": "261112-BUG-L100-curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R100@v2 §3",
+    "leaf": "261112-BUG-L100",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Scoped knowledge repair diagnostics in stage3_review_repair preserve the validator where location, matching entry ID, field-accurate accepted shapes, a concrete valid single-target JSON array example, and the observed JSON kind only when known without echoing raw rejected values or auto-coercing patches, while keeping application/knowledge_writer/handoff.py untouched.",
+  "supersedes": [],
+  "title": "Scoped repair reask preserves where, entry ID, field shapes, and observed kind",
+  "writer": {
+    "at": "2026-12-17T02:27:09+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L100",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121700-0001-4000-8000-261112000100",
+    "task": "261112-BUG"
+  }
+}

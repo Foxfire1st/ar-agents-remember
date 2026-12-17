@@ -432,7 +432,7 @@
         },
         {
           "anchor": {
-            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+            "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
             "content": "sha256:9d0b1ed70dd545899d2317f069e96833e13c1514db3321cf5556af445a36c61a",
             "locator": {
               "end": 290,
@@ -639,12 +639,12 @@
         },
         {
           "anchor": {
-            "blob": "cb9e560291de989692e3124f74421da1d1fd592a",
+            "blob": "f928d1cab5a1dffa84ffd1fd326a0b29dd5d93b7",
             "content": "sha256:af56bd1828bf5bab8bb58518a671be4a4ed128dc74c06fb075bfae604adfbd20",
             "locator": {
-              "end": 169,
+              "end": 179,
               "kind": "line_range",
-              "start": 139
+              "start": 149
             },
             "path": "mcp/src/agents_remember/cli/role_step_up.py"
           },

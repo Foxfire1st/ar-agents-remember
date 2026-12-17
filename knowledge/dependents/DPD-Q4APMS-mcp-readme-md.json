@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164",
-    "commit": "798da9a9cc7e123825cb7a63fd92db26bac5980a",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Confirmed mcp/README.md remains accurate at final Code R3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164: docs/reference/mcp-tools.md only updated .ar-sidecars/post-landing-debt.json with PUBLIC_TOOLS unchanged at 44.",
-    "task": "261112-BUG-L96",
+    "statement": "Verified mcp/README.md remains accurate at candidate tree d9a0dc5a5714: wiring pipeline_recovery in dashboard.serving_collaborators alters no CLI command, port, install step, or registered MCP tool group (PUBLIC_TOOLS == 44).",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "mcp/README.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 52,
+  "revision": 53,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+      "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -62,14 +62,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-16T20:15:45+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L96",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121618-0002-4000-8000-261112000096",
+    "seat": "26121700-0001-4000-8000-261112000100",
     "task": "261112-BUG"
   }
 }

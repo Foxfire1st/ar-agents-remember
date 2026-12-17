@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e",
-    "commit": "d4b5f3ec6c2e7a17f10ae5e457e95ff72d48185f",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Verified docs/design/python-pytest-bootstrap.md remains accurate on Freeze 2 tree ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e: registering test_checkpoint_base_cutoff_integration.py in the integration lane of test-evidence-lanes.toml does not alter pytest bootstrap or lane selection semantics.",
-    "task": "261112-BUG-L97",
+    "statement": "Verified docs/design/python-pytest-bootstrap.md remains accurate at candidate tree d9a0dc5a5714: appending the two R100 integration suites to test-evidence-lanes.toml preserves default non-integration selection, marker projection, case budgets (10500/2000), and test isolation rules.",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 71,
+  "revision": 72,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "ba23abda3c1880cb3a9c7c564c3f8806a68e5fa1",
+      "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,8 +103,8 @@
     },
     {
       "anchor": {
-        "blob": "ba23abda3c1880cb3a9c7c564c3f8806a68e5fa1",
-        "content": "sha256:1ab65c17b3f995989357048a4c71d832a11083bc2de472c721033958450e42ad",
+        "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
+        "content": "sha256:c66495d1e95a07e6e144328388b9414d4eb77135091032047f83c078f1bc0ac1",
         "locator": {
           "end": 929,
           "kind": "line_range",
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-16T21:57:53+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L97",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121620-0002-4000-8000-261112000097",
+    "seat": "26121700-0001-4000-8000-261112000100",
     "task": "261112-BUG"
   }
 }

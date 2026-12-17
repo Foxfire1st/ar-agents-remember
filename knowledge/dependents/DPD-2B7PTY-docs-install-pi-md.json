@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "af073f2289687263d3b0caecd37037236816d3c3",
-    "commit": "af6eeedcb99d120f05a6fc7a061396822e9afc1b",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Re-checked docs/install/pi.md against the changed landing-answer projection: the page states only Pi install steps, role-agent harness selection, Pi trust behaviour and the single bound tool server `agents-remember-task`. It asserts nothing about refusal `code` typing, gate-detail retention or `worktree_sync` answer projection, so the non-string `code` narrowing in `project_landing_answer` leaves every claim on this page intact and all thirteen whole-file stands-on links (including `mcp/src/agents_remember/application/landing_answer_shapes.py`) still hold unchanged.",
-    "task": "261112-BUG-L95",
+    "statement": "Verified docs/install/pi.md remains accurate at candidate tree d9a0dc5a5714: decoupled guided-pipeline predecessor binding in role_launch_routes.py:_reserve_message_binding_projection leaves Pi provider registration, cold Bootstrap catalog loading, permission-mode omission, and .pi/npm guidance unchanged.",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "docs/install/pi.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 21,
+  "revision": 22,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -71,7 +71,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog_reader.py"
     },
     {
-      "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+      "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
@@ -87,14 +87,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-15T03:46:31+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L95",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
-    "role": "manager",
-    "seat": "26121406-0002-4000-8000-261112000094",
+    "role": "curator",
+    "seat": "26121700-0001-4000-8000-261112000100",
     "task": "261112-BUG"
   }
 }

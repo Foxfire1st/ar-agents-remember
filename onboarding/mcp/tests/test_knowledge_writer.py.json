@@ -4,6 +4,23 @@
     {
       "anchor": {
         "blob": "042c575f57f750ca2d1cccd06e44daa16b4dc7ba",
+        "content": "sha256:df7b0f7bbd6e53f82c71e1491b6c6852fd05957bf6b0afcd8254672bd50ac25c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_producer_and_writer_keep_identical_field_refusals"
+        }
+      },
+      "facet": "Proves producer and writer retain identical canonical field refusal contracts with handoff.py untouched.",
+      "id": "PRF-X6MXVZ",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §3",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "042c575f57f750ca2d1cccd06e44daa16b4dc7ba",
         "content": "sha256:6c7cbd73e32d6bf4ffb6c62b50cb78bdafcae2eca6040400f369d53261122034",
         "locator": {
           "kind": "symbol",

@@ -189,16 +189,16 @@
       ]
     },
     "7": {
-      "note": "Step-up reason admission and threshold govern choice of an alternative. An alternative takes mode from its own settings row. It inherits omitted launch fields only when its provider and model both match the role defaults.",
+      "note": "Step-up reason admission and threshold govern choice of an alternative. An alternative takes mode from its own settings row, falls back to spawnHarness (never inheriting curator-pipeline or its profile) when stepping up from a pipeline base, and inherits omitted launch fields only when the base is non-pipeline and both provider and model match the role defaults.",
       "targets": [
         {
           "anchor": {
-            "blob": "cb9e560291de989692e3124f74421da1d1fd592a",
-            "content": "sha256:2fa2d4d15f3995e5fec3b3228c3c38e953b1c3e14aca6ed7c0ec0b4c66cbd557",
+            "blob": "f928d1cab5a1dffa84ffd1fd326a0b29dd5d93b7",
+            "content": "sha256:b55b3508c078ef83efa9d5e277f592fb6956b67ff6e9cacd25180ad1881bcdff",
             "locator": {
-              "end": 87,
+              "end": 97,
               "kind": "line_range",
-              "start": 23
+              "start": 27
             },
             "path": "mcp/src/agents_remember/cli/role_step_up.py"
           },

@@ -596,12 +596,12 @@
         },
         {
           "anchor": {
-            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "blob": "36bd4068726be3d2d2eb5b37d13f57519971251b",
             "content": "sha256:534e8c5d19cd9ae7bbaf33a304ce7c82129863fcd1a579c78c8bb0b387256beb",
             "locator": {
-              "end": 694,
+              "end": 724,
               "kind": "line_range",
-              "start": 684
+              "start": 714
             },
             "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
           },

@@ -207,8 +207,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4765985b111fd19109c43f94df0e6e295aff800c",
-            "content": "sha256:604204d7b11776ccb918bb3864a39a390ccafcc5a13111bd29dce715bfbcc378",
+            "blob": "2c795230a488e31ddb68e29285dce1df9b92d754",
+            "content": "sha256:69cc040d21ead37f40516ed1125d87423f3ad9fbcbddccda45a7e6282183bc38",
             "locator": {
               "kind": "file"
             },
@@ -219,12 +219,12 @@
       ]
     },
     "8": {
-      "note": "Public first-run preparation leaves that existing execution alone.\n\nAnchor: `prepare_first_run_for`",
+      "note": "Public first-run preparation leaves that existing execution alone.",
       "targets": [
         {
           "anchor": {
-            "blob": "4765985b111fd19109c43f94df0e6e295aff800c",
-            "content": "sha256:604204d7b11776ccb918bb3864a39a390ccafcc5a13111bd29dce715bfbcc378",
+            "blob": "2c795230a488e31ddb68e29285dce1df9b92d754",
+            "content": "sha256:69cc040d21ead37f40516ed1125d87423f3ad9fbcbddccda45a7e6282183bc38",
             "locator": {
               "kind": "file"
             },

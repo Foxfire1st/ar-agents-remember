@@ -1,0 +1,182 @@
+{
+  "path": "mcp/tests/test_curator_pipeline_r100_edge_integration.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+        "content": "sha256:70de2f8b2ce19fd2673985a3cba983a11f7f2def6c29f651d5d35a79adf6d7be",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100EdgeIntegrationTests.test_f5_f9_f10_seam1_replay_warnings_level_precedence_and_pre_mutation"
+        }
+      },
+      "facet": "Proves real start_execution pre-mutation refusal when hosted step-up offerings are unavailable, preserving predecessor receipt bytes untouched.",
+      "id": "PRF-0C5G64",
+      "invariant": "INV-Q2BQJR",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.4",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+        "content": "sha256:f90c502ed06a4c520bbf4e3d2fbebcf7efa9decb02c50f7c0bedd0642843ac17",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100EdgeIntegrationTests.test_f1_f2_f3_f4_standalone_authority_sweep_and_cs6_recovery"
+        }
+      },
+      "facet": "Proves standalone-dashboard receipts carrying masterDocumentRef record deliveryState='not-applicable' with zero Manager or Reviewer messages.",
+      "id": "PRF-5W4MNF",
+      "invariant": "INV-Q6NNJ6",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+        "content": "sha256:405ed4a696a54cf231f2122051be7949ece03442c5c9d69143b85c9f3a682734",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100EdgeIntegrationTests.test_f6_f7_f8_delivery_semantics_concurrency_termination_and_p1_gaps"
+        }
+      },
+      "facet": "Proves delivered-vs-withdrawn terminal-line proofs, wait=False permission-pending classification, two-thread concurrent drain exclusion, uncertain preservation on handoff exceptions, and split Manager/Reviewer draining.",
+      "id": "PRF-8986PM",
+      "invariant": "INV-Q6NNJ6",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+        "content": "sha256:70de2f8b2ce19fd2673985a3cba983a11f7f2def6c29f651d5d35a79adf6d7be",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100EdgeIntegrationTests.test_f5_f9_f10_seam1_replay_warnings_level_precedence_and_pre_mutation"
+        }
+      },
+      "facet": "Proves Seam-1 start_execution routing, rolesPerLevel.leaf.curator precedence, unreadable-review INV-N7G6M8 precedence, stepUpWarning persistence, and end-to-end hosted replay under removed stepUp.",
+      "id": "PRF-8SF7GA",
+      "invariant": "INV-YEBSZN",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.1-2.2.3",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+        "content": "sha256:f90c502ed06a4c520bbf4e3d2fbebcf7efa9decb02c50f7c0bedd0642843ac17",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100EdgeIntegrationTests.test_f1_f2_f3_f4_standalone_authority_sweep_and_cs6_recovery"
+        }
+      },
+      "facet": "Proves 256-entry index cap, fair oldest-checked rotation across >16 entries, multi-size tick reclamation to empty, and multi-cycle backoff quiescence with unchanged mtimes and zero .undelivered.md accumulation.",
+      "id": "PRF-9QG8PV",
+      "invariant": "INV-TKVHEJ",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3.4",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+        "content": "sha256:405ed4a696a54cf231f2122051be7949ece03442c5c9d69143b85c9f3a682734",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100EdgeIntegrationTests.test_f6_f7_f8_delivery_semantics_concurrency_termination_and_p1_gaps"
+        }
+      },
+      "facet": "Proves TerminationRequested SIGTERM commit, late Round-1 rejection against on-disk Round-2, and crash-before-send candidate-handoff recovery.",
+      "id": "PRF-AHH085",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+        "content": "sha256:f90c502ed06a4c520bbf4e3d2fbebcf7efa9decb02c50f7c0bedd0642843ac17",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100EdgeIntegrationTests.test_f1_f2_f3_f4_standalone_authority_sweep_and_cs6_recovery"
+        }
+      },
+      "facet": "Proves trusted supervisor authority_mismatch reconciliation and held-message sweep non-clobber of failed guided-pipeline receipts.",
+      "id": "PRF-FB4KE6",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Declares `CuratorPipelineR100EdgeIntegrationTests` proving standalone Dashboard discrimination, supervisor `authority_mismatch` reconciliation, held-sweep non-clobber, recovery-index cap/rotation/quiescence/reclamation, terminal-line proofs, concurrent drain fencing, and `TerminationRequested` commit.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+            "content": "sha256:2b105c2f024631c86a957aacd294e8a6163587f2a2f1d1e0fa5755dd4c86a4af",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorPipelineR100EdgeIntegrationTests"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+            "content": "sha256:f90c502ed06a4c520bbf4e3d2fbebcf7efa9decb02c50f7c0bedd0642843ac17",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_f1_f2_f3_f4_standalone_authority_sweep_and_cs6_recovery"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+            "content": "sha256:405ed4a696a54cf231f2122051be7949ece03442c5c9d69143b85c9f3a682734",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_f6_f7_f8_delivery_semantics_concurrency_termination_and_p1_gaps"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Declares end-to-end Seam-1 `start_execution` pre-mutation refusal, hosted stepped-up exact-request replay under changed settings, unreadable-review `INV-N7G6M8` precedence, `stepUpWarning` persistence, and `rolesPerLevel` precedence proofs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+            "content": "sha256:70de2f8b2ce19fd2673985a3cba983a11f7f2def6c29f651d5d35a79adf6d7be",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_f5_f9_f10_seam1_replay_warnings_level_precedence_and_pre_mutation"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

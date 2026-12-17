@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4",
-    "commit": "7b6ab24eeb3cd41cb629270f6b88a6fc9fc5a92a",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Verified docs/roles.md remains accurate at candidate tree ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4: lines 3-6, 171-185, 304-311, 414-420, and 560-565 accurately describe detached native guided-pipeline Curator seats (_curate-execution, pipelineLaunchSpec, hostAgentExists: false, Reviewer intake/delivery, and retire_child/replacement) without conflict with L98 env isolation, observed choices, or role-agents.json registration/unpublish.",
-    "task": "261112-BUG-L98",
+    "statement": "Verified docs/roles.md remains accurate at candidate tree d9a0dc5a5714: detached curator-pipeline seat lifecycle, Reviewer PASS/BLOCK intake, direct Reviewer candidate delivery with pendingDelivery and live-Manager fallback, and mandatory retire_child or explicit replacesAgentId replacement remain accurately described.",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "docs/roles.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 35,
+  "revision": 36,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -46,7 +46,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_role_caller.py"
     },
     {
-      "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+      "blob": "36bd4068726be3d2d2eb5b37d13f57519971251b",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
@@ -61,7 +61,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_workspace.py"
     },
     {
-      "blob": "a94fd176a0dc6b132c2e3d0e27951820141dc694",
+      "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     },
@@ -171,7 +171,7 @@
       "path": "skills/l-01-agent-lifecycles/operations/implementation.md"
     },
     {
-      "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+      "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
@@ -191,22 +191,22 @@
       "path": "mcp/src/agents_remember/serving/server_bindings.py"
     },
     {
-      "blob": "e904afecb8f85eff9a8fdf1e7b1e0e8793476e2b",
+      "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_held_answers.py"
     },
     {
-      "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+      "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
     },
     {
-      "blob": "217c01b1a89a3d0498400cec956d3c668dece9c5",
+      "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
     },
     {
-      "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+      "blob": "4ba753bb94acc8ec28ef67e8937e79dcbece8091",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
     },
@@ -217,14 +217,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-16T23:33:18+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L98",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121622-0002-4000-8000-261112000098",
+    "seat": "26121700-0001-4000-8000-261112000100",
     "task": "261112-BUG"
   }
 }

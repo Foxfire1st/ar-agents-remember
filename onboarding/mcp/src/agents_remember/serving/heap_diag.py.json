@@ -27,12 +27,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
             "content": "sha256:81939dd35f5d6f385a67f306affb51114302d250fa126965be46657b7907d66f",
             "locator": {
-              "end": 522,
+              "end": 540,
               "kind": "line_range",
-              "start": 514
+              "start": 532
             },
             "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
           },
@@ -40,12 +40,12 @@
         },
         {
           "anchor": {
-            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
             "content": "sha256:9f91f08e1abd86715bc1d8eadca91c9dc43002d75ef4ddf6056d6d0a460aef6d",
             "locator": {
-              "end": 215,
+              "end": 233,
               "kind": "line_range",
-              "start": 215
+              "start": 233
             },
             "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
           },

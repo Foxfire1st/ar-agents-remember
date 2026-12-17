@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e",
-    "commit": "d4b5f3ec6c2e7a17f10ae5e457e95ff72d48185f",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Verified CONTRIBUTING.md remains accurate on Freeze 2 tree ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e: adding test_checkpoint_base_cutoff_integration.py to the integration lane in test-evidence-lanes.toml preserves all seven lane rules and both case budgets (10,499/10,500 unit and 1,536/2,000 integration).",
-    "task": "261112-BUG-L97",
+    "statement": "Verified CONTRIBUTING.md remains accurate at candidate tree d9a0dc5a5714: registering test_curator_pipeline_r100_integration.py and test_curator_pipeline_r100_edge_integration.py in the integration lane of mcp/tests/test-evidence-lanes.toml preserves all seven lane definitions, marker rules, and case budgets (10500 unit / 2000 integration).",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 66,
+  "revision": 67,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "ba23abda3c1880cb3a9c7c564c3f8806a68e5fa1",
+      "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-16T21:57:53+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L97",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121620-0002-4000-8000-261112000097",
+    "seat": "26121700-0001-4000-8000-261112000100",
     "task": "261112-BUG"
   }
 }

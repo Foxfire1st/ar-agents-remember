@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans role_pipeline_delivery_state.py, curate_execution.py, role_pipeline_notifications.py, and role_held_messages.py, guarded by R100 integration proofs, preventing silent Curator failure deadlocks and held-sweep status clobbering."
+  },
+  "applicability": "Every guided-pipeline Curator terminal transition (overall_ok=False, setup/lease/post-run exceptions, TerminationRequested, pre-PID spawn_failed, dead-PID/stranded settlement, and authority_mismatch) and every successful managed round.",
+  "conditions": [
+    "Lock-held occupancy validation enforces exact (requestId, agentId, heldStoreGeneration, repairRound, pipelineProcess) matching, requiring status=='starting' and pipelineProcess is None for pre-PID failures and rejecting closing, retired, or retireIntent receipts.",
+    "Terminal failure and candidate-handoff intents commit atomically before any best-effort report write or transport call; committed-None and authority_mismatch emit zero child notices, with trusted supervisor reconciliation committing authority_mismatch intents under lock and draining them outside the lock.",
+    "Held-message sweeps never probe Paseo or overwrite non-held guided-pipeline receipts to stopped."
+  ],
+  "exclusions": [
+    "Ordinary Paseo-hosted role launches outside the guided-curation-pipeline execution kind."
+  ],
+  "id": "INV-B7AVHC",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest -m integration mcp/tests/test_curator_pipeline_r100_edge_integration.py mcp/tests/test_curator_pipeline_r100_integration.py (6 passed, 16 subtests passed) | role-reports/worker/26121622-0001-4000-8000-261112000100/role-launch/261112-BUG-L100-worker-26121622-0001-4000-8000-261112000100.md"
+      ],
+      "path": "261112-BUG-L100-curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+    "leaf": "261112-BUG-L100",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Every guided-pipeline Curator terminal transition (including SIGTERM/TerminationRequested and setup/post-run exceptions) and successful managed round atomically commits durable per-recipient delivery intents under the receipt lock after validating exact requestId, agentId, heldStoreGeneration, repairRound, and pipelineProcess occupancy, never emitting stale child notifications on committed-None or authority_mismatch (where trusted supervisor reconciliation commits and drains notices), never clobbering terminal pipeline failures during held-message sweeps, and never letting report-write failures preempt terminal commitment.",
+  "supersedes": [],
+  "title": "Pipeline terminal and handoff intents commit atomically under lock",
+  "writer": {
+    "at": "2026-12-17T02:59:11+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L100",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121700-0001-4000-8000-261112000100",
+    "task": "261112-BUG"
+  }
+}

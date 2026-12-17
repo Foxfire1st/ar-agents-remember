@@ -6,7 +6,7 @@
 
 ## Purpose
 
-The canonical evidence-lane catalog: which test modules belong to which lane, so a leaf's checks can name the population they ran. Membership declares the selected population, never that an invocation ran or passed. The current parsed catalog declares the unit-regression lane (including `test_wave1a_tool_inspections.py` alongside `test_multi_language_catalog_soundness.py`, `test_developer_messages_taskless.py`, `test_language_catalog_and_lazy_cache.py`, `test_language_set_and_tags_engine.py`, `test_code_quality_dashboard_lint_scope.py`, `test_family_row_writer_gate_alignment.py`, `test_fast_reference_anchor_validation.py`, `test_crossing_merge_writer_stamp.py`, `test_dependent_deferrals.py`, `test_dependent_deferrals_gate_and_replay.py`, `test_held_reset_delivery.py`, `test_kno_r07_briefs_and_pairing.py`, `test_kno_r07_knowledge_queries.py`, `test_knowledge_index_parse_cache.py`, `test_knowledge_read_defaults.py`, `test_knowledge_read_fast_dependent.py`, `test_knowledge_state_conversion_verdict_ref.py`, `test_launch_identity_brief.py`, `test_launch_identity_confirmation.py`, `test_master_end_document_staleness.py`, `test_memory_verdict_ref.py`, `test_provider_limit_suppression.py`, `test_review_master_claim.py`, `test_review_prewarm.py`, `test_review_open_stages.py`, `test_review_side_build.py`, `test_server_bindings.py`, `test_state_conversion_worklist.py`, and `test_unified_tree_sitter_highlights.py`), the public-contract and integration lanes (including `test_standalone_master_pr_finalize.py`), and the architecture-fitness and stress-durability lanes; stress-durability selects the native stdio memory regression, provider-conformance selects only the opt-in live-host module `test_paseo_live_host_evidence.py`, and migration is empty. No module sits in two lanes, no lane repeats a module, and every named module exists on this tree. The `unit-regression` lane also declares `test_curation_pipeline_backends.py`, `test_curation_pipeline_core.py`, `test_curation_pipeline_settings.py`, `test_l2_it2_writer_shorthand.py`, `test_l2_it3_authoring_fixes.py`, `test_paseo_role_messages_wait.py`, `test_retried_held_store_callers.py`, `test_retried_held_store_migration.py`, and `test_retried_held_store_remediation.py` (source declarations, not execution), and the `integration` lane declares `test_checkpoint_base_cutoff_integration.py`, `test_l2_it2_coherence.py`, `test_closed_held_store.py`, and `test_role_launch_terminal_publication.py`.
+The canonical evidence-lane catalog: which test modules belong to which lane, so a leaf's checks can name the population they ran. Membership declares the selected population, never that an invocation ran or passed. The current parsed catalog declares the unit-regression lane (including `test_wave1a_tool_inspections.py` alongside `test_multi_language_catalog_soundness.py`, `test_developer_messages_taskless.py`, `test_language_catalog_and_lazy_cache.py`, `test_language_set_and_tags_engine.py`, `test_code_quality_dashboard_lint_scope.py`, `test_family_row_writer_gate_alignment.py`, `test_fast_reference_anchor_validation.py`, `test_crossing_merge_writer_stamp.py`, `test_dependent_deferrals.py`, `test_dependent_deferrals_gate_and_replay.py`, `test_held_reset_delivery.py`, `test_kno_r07_briefs_and_pairing.py`, `test_kno_r07_knowledge_queries.py`, `test_knowledge_index_parse_cache.py`, `test_knowledge_read_defaults.py`, `test_knowledge_read_fast_dependent.py`, `test_knowledge_state_conversion_verdict_ref.py`, `test_launch_identity_brief.py`, `test_launch_identity_confirmation.py`, `test_master_end_document_staleness.py`, `test_memory_verdict_ref.py`, `test_provider_limit_suppression.py`, `test_review_master_claim.py`, `test_review_prewarm.py`, `test_review_open_stages.py`, `test_review_side_build.py`, `test_server_bindings.py`, `test_state_conversion_worklist.py`, and `test_unified_tree_sitter_highlights.py`), the public-contract and integration lanes (including `test_standalone_master_pr_finalize.py`), and the architecture-fitness and stress-durability lanes; stress-durability selects the native stdio memory regression, provider-conformance selects only the opt-in live-host module `test_paseo_live_host_evidence.py`, and migration is empty. No module sits in two lanes, no lane repeats a module, and every named module exists on this tree. The `unit-regression` lane also declares `test_curation_pipeline_backends.py`, `test_curation_pipeline_core.py`, `test_curation_pipeline_settings.py`, `test_l2_it2_writer_shorthand.py`, `test_l2_it3_authoring_fixes.py`, `test_paseo_role_messages_wait.py`, `test_retried_held_store_callers.py`, `test_retried_held_store_migration.py`, and `test_retried_held_store_remediation.py` (source declarations, not execution), and the `integration` lane declares `test_checkpoint_base_cutoff_integration.py`, `test_curator_pipeline_r100_edge_integration.py`, `test_curator_pipeline_r100_integration.py`, `test_l2_it2_coherence.py`, `test_closed_held_store.py`, and `test_role_launch_terminal_publication.py` (source declarations, not execution).
 
 The integration lane selects the crossing dependent writer test once. It checks that the mounted dry plan uses the settled code tree and that the branch name resolves to its commit.
 
@@ -40,7 +40,7 @@ test_sync_reapply_merge.py is declared once in unit-regression; lane membership 
 
 ## Seat tool-server module registration
 
-`test_explainer_seat_tool_server.py` (line 198), `test_launch_seat_server_records.py` (line 374), `test_seat_folder_bounds.py`, `test_seat_forwarder_parts.py` and `test_seat_identity_reader.py` (lines 643-645) are each declared once in `unit-regression`. `test_seat_forwarder_fallback.py`, `test_seat_forwarder_processes.py` and `test_seat_server_sessions.py` (lines 872-874) are each declared once in `integration`, beside `test_paseo_tool_server_start.py` (line 852). The integration members start real forwarder and seat server processes, or run the seat server on a real socket. Membership selects evidence and claims no execution result.
+`test_explainer_seat_tool_server.py` (line 198), `test_launch_seat_server_records.py` (line 374), `test_seat_folder_bounds.py`, `test_seat_forwarder_parts.py` and `test_seat_identity_reader.py` (lines 643-645) are each declared once in `unit-regression`. `test_seat_forwarder_fallback.py`, `test_seat_forwarder_processes.py` and `test_seat_server_sessions.py` (lines 874-876) are each declared once in `integration`, beside `test_paseo_tool_server_start.py` (line 854). The integration members start real forwarder and seat server processes, or run the seat server on a real socket. Membership selects evidence and claims no execution result.
 
 ## Code Commentary
 
@@ -283,14 +283,17 @@ Membership selects evidence without proving invocation.
 
 - `mcp/tests/test_kno_r07_briefs_and_pairing.py` and `mcp/tests/test_kno_r07_knowledge_queries.py` are declared once each in `unit-regression` in canonical order; membership selects evidence and certifies no invocation. [934]
 
-- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 509 (761 unit-regression, 925 total). [936]
+- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 509 (761 unit-regression, 927 total). [936]
 
 - Lane lists retain one path per module, with the worktree-environment guard `test_worktree_own_environment.py` registered in unit-regression. [941]
 - Five seat tool-server modules are declared once in `unit-regression`. [942]
 - Three seat tool-server modules are declared once in `integration`, beside the tool-server start module. [943]
 
 
+
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [925]
+
+
 
 
 
@@ -298,7 +301,11 @@ Membership selects evidence without proving invocation.
 
 
 
+
+
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [927]
+
+
 
 
 
@@ -306,11 +313,16 @@ Membership selects evidence without proving invocation.
 
 
 
+
+
 - The four DEP-R07 type-checker defect regression modules are declared once each in unit-regression in canonical order; membership selects evidence and certifies no invocation. [933]
 
 
 
+
+
 - The parsed catalog declares each module path once across the seven lanes (including `test_cli_curate.py` and the fourteen `test_curation_pipeline_*.py` modules in `unit-regression`, adding `test_curation_pipeline_review_repair.py` and `test_curation_pipeline_scoped_repair.py`). [938]
+
 
 
 - `mcp/tests/test_curation_pipeline_core.py` is registered once in `unit-regression` in canonical order; membership selects evidence and certifies no invocation. [945]

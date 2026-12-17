@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4",
-    "commit": "7b6ab24eeb3cd41cb629270f6b88a6fc9fc5a92a",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Verified docs/tool-details.md remains accurate at candidate tree ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4: retire_child (lines 496-526) and role_start_set (lines 529-568) accurately describe guided-pipeline Curator retirement and held/opening seat behavior after L98 env isolation, observed choices, and generation-safe role-agents.json unpublish.",
-    "task": "261112-BUG-L98",
+    "statement": "Verified docs/tool-details.md remains accurate at candidate tree d9a0dc5a5714: retire_child and role_start_set still accurately describe guided-pipeline Curator retirement, held pipelineLaunchSpec seats, and Reviewer code-review PASS opening after L100 durable notification, recovery-index, and step-up routing changes.",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "docs/tool-details.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 37,
+  "revision": 38,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -437,17 +437,17 @@
       "path": "mcp/src/agents_remember/cli/role_deferred_held.py"
     },
     {
-      "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+      "blob": "4ba753bb94acc8ec28ef67e8937e79dcbece8091",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
     },
     {
-      "blob": "217c01b1a89a3d0498400cec956d3c668dece9c5",
+      "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
     },
     {
-      "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+      "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
     },
@@ -458,14 +458,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-16T23:33:18+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L98",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121622-0002-4000-8000-261112000098",
+    "seat": "26121700-0001-4000-8000-261112000100",
     "task": "261112-BUG"
   }
 }

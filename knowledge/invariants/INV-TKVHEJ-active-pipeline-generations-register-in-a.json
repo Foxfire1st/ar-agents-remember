@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans role_pipeline_recovery_index.py, serving/_app_common.py, serving/_app_lifespan.py, and role_pipeline_seat.py with zero new serving-to-cli imports, guarded by R100 integration proofs."
+  },
+  "applicability": "Serving startup and periodic background ticks reconciling active, crashed, stranded, authority-mismatched, or pending-delivery guided-pipeline Curator seats.",
+  "conditions": [
+    "Active generations register in <coordination_root>/temp/pipeline-recovery-index.json (capped at 256 entries, rebuilt from receipts at startup up to 512) before RELEASE_BYTE is written to the child.",
+    "recover_pipeline_seats_tick rotates fairly by oldest lastCheckedAt up to 16 entries per tick, skips backed-off entries with zero lock or disk writes, batches index writes without no-op churn, and forgets settled or replaced entries.",
+    "serving/_app_common.py defines PipelineRecoveryPort bound by cli/dashboard.py so serving/_app_lifespan.py runs startup and tick recovery with zero new serving-to-cli imports."
+  ],
+  "exclusions": [
+    "Rerunning failed curation pipelines automatically; recovery settles dead/stranded seats and drains notices without re-executing curation."
+  ],
+  "id": "INV-TKVHEJ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest -m integration mcp/tests/test_curator_pipeline_r100_edge_integration.py mcp/tests/test_curator_pipeline_r100_integration.py (6 passed, 16 subtests passed) + pytest mcp/tests/test_provider_limit_layering.py mcp/tests/test_layering.py (PASS) | role-reports/worker/26121622-0001-4000-8000-261112000100/role-launch/261112-BUG-L100-worker-26121622-0001-4000-8000-261112000100.md"
+      ],
+      "path": "261112-BUG-L100-curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R100@v2 §1.3.4",
+    "leaf": "261112-BUG-L100",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Active pipeline generations register in a bounded durable recovery index before child release and are reconciled on server startup and bounded fair-rotating background ticks with backoff quiescence and no-op write suppression through PipelineRecoveryPort with zero new serving-to-cli layering edges, reclaiming settled or replaced seats without full-tree per-tick scans.",
+  "supersedes": [],
+  "title": "Bounded durable pipeline recovery index drains seats via PipelineRecoveryPort",
+  "writer": {
+    "at": "2026-12-17T02:59:11+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L100",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121700-0001-4000-8000-261112000100",
+    "task": "261112-BUG"
+  }
+}

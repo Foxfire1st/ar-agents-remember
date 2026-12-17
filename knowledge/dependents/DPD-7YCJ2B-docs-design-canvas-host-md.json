@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "655729a1109cba613429cbe655b202b90baecbfd",
-    "commit": "954bd3d5206ec2254b847932208e79360271ef4c",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "The canvas host still serves a session's exact admitted revision through page_asset in mcp/src/agents_remember/serving/canvas.py. That route now also answers byte-range requests: a satisfiable range returns 206 with 'Content-Range: bytes <start>-<end>/<total>' and the chunk's length, an unsatisfiable or unsupported range returns 416 with 'Content-Range: bytes */<total>' and an empty body, and a request with no or blank Range returns the whole asset as 200. Every response keeps the session binding, path containment and the policy headers the document lists, and a missing asset (404) or unknown session (410) is still refused before any range is read, so the document's description of the page surface holds.",
-    "task": "261112-BUG-L94",
+    "statement": "Verified docs/design/canvas-host.md remains accurate at candidate tree d9a0dc5a5714: forwarding pipeline_recovery inside serving/app.py:_build_serving_runtime leaves canvas page/API routes, CSP/sandbox/write-guard headers, protocol operations, session limits, and review-presenter contracts unchanged.",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "docs/design/canvas-host.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 16,
+  "revision": 17,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -71,7 +71,7 @@
       "path": "mcp/src/agents_remember/canvas/explainer_server.py"
     },
     {
-      "blob": "487f9afa871958242080a39090bd721e91189b70",
+      "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/app.py"
     },
@@ -173,14 +173,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T08:34:27+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L94",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
-    "role": "reviewer",
-    "seat": "3c91108a-f1d2-5be0-8d30-e78986447d03",
+    "role": "curator",
+    "seat": "26121700-0001-4000-8000-261112000100",
     "task": "261112-BUG"
   }
 }

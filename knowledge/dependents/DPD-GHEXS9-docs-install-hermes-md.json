@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "af073f2289687263d3b0caecd37037236816d3c3",
-    "commit": "af6eeedcb99d120f05a6fc7a061396822e9afc1b",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Confirmed after L95: docs/install/hermes.md still stands on all 21 linked files. The change narrows non-string refusal `code` values before set lookup in `project_landing_answer` and `_is_worklist_quality_failure`, which does not alter any behaviour the Hermes install page documents (ACP provider entry, permission-mode mapping, tool-name clamping, session-local MCP tool timeout, held messages), so no link is added, removed or updated.",
-    "task": "261112-BUG-L95",
+    "statement": "Verified docs/install/hermes.md remains accurate at candidate tree d9a0dc5a5714: L100 internal message_id threading in paseo_role_tools.py, Curator step-up catalog/origin handling in role_launch_preparation.py and agentic_settings.py, and pipeline predecessor binding in role_launch_routes.py do not alter Hermes ACP provisioning, permission modes, gateway confirmation, or held-message behavior.",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "docs/install/hermes.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 34,
+  "revision": 35,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,7 +41,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
     {
-      "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+      "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
@@ -61,7 +61,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
     {
-      "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+      "blob": "36bd4068726be3d2d2eb5b37d13f57519971251b",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
@@ -76,7 +76,7 @@
       "path": "mcp/src/agents_remember/observer/acp_providers.py"
     },
     {
-      "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
+      "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
@@ -106,7 +106,7 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
     },
     {
-      "blob": "a94fd176a0dc6b132c2e3d0e27951820141dc694",
+      "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     },
@@ -127,14 +127,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-15T03:46:31+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L95",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
-    "role": "manager",
-    "seat": "26121406-0002-4000-8000-261112000094",
+    "role": "curator",
+    "seat": "26121700-0001-4000-8000-261112000100",
     "task": "261112-BUG"
   }
 }

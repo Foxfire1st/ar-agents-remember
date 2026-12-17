@@ -4,6 +4,23 @@
     {
       "anchor": {
         "blob": "ab6db740139511d16dc6e33dcf320c7f505d9895",
+        "content": "sha256:5f46971883794a6617fdd8d825271e9a0cb7ab8cb07f5f3270007f4d4610ca4b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_archive_renews_predecessor_read_on_every_recovery"
+        }
+      },
+      "facet": "Proves existing step-up predecessor recovery and retry semantics remain intact.",
+      "id": "PRF-1SF7NR",
+      "invariant": "INV-YEBSZN",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.1-2.2.3",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ab6db740139511d16dc6e33dcf320c7f505d9895",
         "content": "sha256:991b888d4b19beebccdf8690c2a372058ea500cfb6be0addd6b5f6996bd09979",
         "locator": {
           "kind": "symbol",

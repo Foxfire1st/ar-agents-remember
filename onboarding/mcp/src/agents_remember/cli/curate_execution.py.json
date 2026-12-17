@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
-        "content": "sha256:c5ede42a47575c61c6b264c75ec6168cea20886442d29f1223a648ce8c23ac15",
+        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+        "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
         "locator": {
           "kind": "symbol",
           "name": "execute_pipeline_receipt"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
-        "content": "sha256:c5ede42a47575c61c6b264c75ec6168cea20886442d29f1223a648ce8c23ac15",
+        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+        "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
         "locator": {
           "kind": "symbol",
           "name": "execute_pipeline_receipt"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
         "content": "sha256:e8f667165aadf0b11e5be334fc08ebfbc3c2bd8f85e6705765e33e9d9a9d2223",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
         "content": "sha256:55c8f6506d9dff84ad027866bdb87bcc3e059795440a5f08ba08a862efa7a6d0",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
         "content": "sha256:6f3f00507ba688e6d95661b116f19223191f4964725400c52035e096b103fb6e",
         "locator": {
           "kind": "symbol",
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
-        "content": "sha256:c5ede42a47575c61c6b264c75ec6168cea20886442d29f1223a648ce8c23ac15",
+        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+        "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
         "locator": {
           "kind": "symbol",
           "name": "execute_pipeline_receipt"
@@ -108,6 +108,24 @@
       },
       "rationale": "Dispatches --repair-verdict runs to run_scoped_review_repair under the shared memoryRoot writer lease and updates the single cumulative report with Prior Rounds and checkpoint links.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+        "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
+        "locator": {
+          "kind": "symbol",
+          "name": "execute_pipeline_receipt"
+        }
+      },
+      "id": "RLZ-R0EBKB",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Guards the full execution lifecycle (setup, lease acquisition, pipeline run, post-run commit, and BaseException/TerminationRequested) so terminal status and intents commit atomically under lock before non-fatal report writes, while marking authority_mismatch for supervisor reconciliation with zero child notices.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -116,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+            "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
             "content": "sha256:593ed23fd7767ed54d2a5020277873f7afa7d28e690e04988652584f9a457128",
             "locator": {
               "kind": "symbol",
@@ -127,7 +145,7 @@
         },
         {
           "anchor": {
-            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+            "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
             "content": "sha256:88be44d6e42c0aef2401591806b8af3bc8fbfa4c83bb65ae92185360a1bf5cdf",
             "locator": {
               "kind": "symbol",
@@ -139,59 +157,14 @@
       ]
     },
     "2": {
-      "note": "Renders canonical cumulative reports and verifies coordination root, contract, checked code-lane closure, and profile identity before running the bound pipeline and committing terminal/delivery state.",
+      "note": "Renders canonical cumulative reports and verifies coordination root, contract, checked code-lane closure, and profile identity before running the bound pipeline, committing terminal receipt and durable delivery intents, and draining Reviewer/Manager delivery notifications.\n\nAnchor: `_render_cumulative_report`; `_verify_execution_authority`; `_run_bound_pipeline`; `_commit_and_deliver`; `execute_pipeline_receipt`",
       "targets": [
         {
           "anchor": {
-            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
-            "content": "sha256:f53fc3373a5ca56512bdb1ef3cc50b8d5016a6c09d70d53d4613156fc50d4c3b",
+            "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+            "content": "sha256:c7e216f2ea464430ca3633009626fd754c0e102d4d3e46a43761708ea1612411",
             "locator": {
-              "kind": "symbol",
-              "name": "_render_cumulative_report"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
-            "content": "sha256:d1a8840dcd872fb87e1b511cac73cbf9960f046ff47e7a76213b613c634f6fec",
-            "locator": {
-              "kind": "symbol",
-              "name": "_verify_execution_authority"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
-            "content": "sha256:a7e835c2791d7e2f6e6c901decd6e2705387f694343ae67d4af27d5bf909a90b",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_bound_pipeline"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
-            "content": "sha256:e896421517e431a53f901a9ba22b9cd8319d129e111462fe0a618774af65a831",
-            "locator": {
-              "kind": "symbol",
-              "name": "_commit_and_deliver"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
-            "content": "sha256:c5ede42a47575c61c6b264c75ec6168cea20886442d29f1223a648ce8c23ac15",
-            "locator": {
-              "kind": "symbol",
-              "name": "execute_pipeline_receipt"
+              "kind": "file"
             }
           },
           "kind": "code"

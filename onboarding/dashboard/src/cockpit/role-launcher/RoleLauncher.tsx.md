@@ -112,4 +112,5 @@ Ordinary singleton and Projects bound rows still adopt an open request and disab
 
 
 
-- The backend checks the explicit reason and the configured failed-review threshold. A step-up reads mode from its own settings row. Other launch fields follow the same-harness and model inheritance rule. [12]
+
+- The backend checks the explicit reason and the configured failed-review threshold. A step-up reads mode from its own settings row, falls back to spawnHarness when stepping up from curator-pipeline without inheriting pipeline fields, and otherwise follows the same-harness and model inheritance rule. [12]

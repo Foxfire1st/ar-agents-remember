@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
-    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Verified docs/reference/harnesses.md remains accurate on settled code tree dc280f44f0f7 after L92 changes to its referenced modules.",
-    "task": "261112-BUG-L92",
+    "statement": "Verified docs/reference/harnesses.md remains accurate at candidate tree d9a0dc5a5714: host_free_role_defaults and spawnHarness in role_launch_defaults.py, non-inheritance of curator-pipeline harness/profile on step-up in agentic_settings.py and role_step_up.py, and decoupled predecessor binding in role_launch_routes.py preserve all documented role-setting precedence, curator-pipeline, and step-up rules.",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "docs/reference/harnesses.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 17,
+  "revision": 18,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/kernel/harnesses.py"
     },
     {
-      "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
+      "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
@@ -46,7 +46,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/user_settings_location.py"
     },
     {
-      "blob": "c2d971a768b5292a551f383c37214ca5b5bb31fb",
+      "blob": "19755cfe13d82c91f546d7a67ccc5b5b420b8f01",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_defaults.py"
     },
@@ -56,7 +56,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "cb9e560291de989692e3124f74421da1d1fd592a",
+      "blob": "f928d1cab5a1dffa84ffd1fd326a0b29dd5d93b7",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_step_up.py"
     },
@@ -106,7 +106,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog_reader.py"
     },
     {
-      "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+      "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
@@ -122,14 +122,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T06:26:59+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L92",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121402-0003-4000-8000-261112000092",
+    "seat": "26121700-0001-4000-8000-261112000100",
     "task": "261112-BUG"
   }
 }

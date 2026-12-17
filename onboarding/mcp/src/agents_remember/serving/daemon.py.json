@@ -81,12 +81,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
             "content": "sha256:38409c107f8114307c4aa61909f095a291191bfe0be3a0a79a25bd351a165f19",
             "locator": {
-              "end": 817,
+              "end": 821,
               "kind": "line_range",
-              "start": 793
+              "start": 797
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },

@@ -1,5 +1,24 @@
 {
   "path": "mcp/tests/test_role_step_up.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "60ebcf4382a97ab14887db042bc8c49f1387cca3",
+        "content": "sha256:7b94019fd42f5d78d818ce805b2e152ef841a33fa72600c2fc4455951f55a834",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_step_up_selection_uses_own_choices_and_never_steps_down"
+        }
+      },
+      "facet": "Proves existing step-up selection semantics and override precedence remain intact.",
+      "id": "PRF-1B1TDY",
+      "invariant": "INV-YEBSZN",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.1-2.2.3",
+        "leaf": "261112-BUG-L100"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {

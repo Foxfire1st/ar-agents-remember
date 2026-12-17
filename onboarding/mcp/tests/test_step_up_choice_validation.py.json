@@ -17,6 +17,23 @@
         "handoffEntry": "curate-w7-dashboard-mode-wire",
         "leaf": "261112-BUG-L11"
       }
+    },
+    {
+      "anchor": {
+        "blob": "db0d5e2cd86525ccd3c45ad8690fee6dfa330d90",
+        "content": "sha256:51dbb31df36dcee7a4f08ca266497400c1fcf62a16e8b663fa11ab254cd36964",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_step_up_feature_refusal_names_authored_key_before_retirement"
+        }
+      },
+      "facet": "Proves authored step-up choice validation refuses invalid selections before predecessor retirement.",
+      "id": "PRF-YCC7BV",
+      "invariant": "INV-YEBSZN",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.1-2.2.3",
+        "leaf": "261112-BUG-L100"
+      }
     }
   ],
   "realizes": [],

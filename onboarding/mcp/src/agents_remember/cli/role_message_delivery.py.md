@@ -43,6 +43,6 @@ In `_live_agents` / `_candidate_state`, guided-pipeline receipts (`is_guided_pip
 
 ## Current shared file publisher
 
-`_filing_seat_lock` wraps `open_held_store` across `_file_message` so lock-setup `OSError` failures refuse the send as `message-file-failed` before delivery while `HeldSeatClosed` continues to propagate.
+`_filing_seat_lock` wraps `open_held_store` across `_file_message` so lock-setup `OSError` failures refuse the send as `message-file-failed` before delivery while `HeldSeatClosed` continues to propagate. `_MessageParties` accepts optional `message_id: str | None = None`, and `_file_message` preserves a non-empty caller-supplied `parties.message_id` (falling back to `uuid.uuid4()`) in both the filed artifact and returned `messageId` metadata.
 
 - The composed facade calls this shared publisher to render/store the whole message; storage failure discards message-owned attachment copies and refuses before native send, while success returns the filed identity and wake payload. [5]

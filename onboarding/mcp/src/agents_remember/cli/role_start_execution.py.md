@@ -17,14 +17,18 @@ It refuses reused request IDs, carries an explicit step-up reason (and, for a pa
 The context-local fallback permits broken review evidence to be read diagnostically, preserves its raw bytes on incidental publication and does not relax other task facts or ordinary task/review readers. No extra review round, finding reset, settings write or second execution store is created.
 
 
-Routes Curator starts resolving `curator-pipeline` to `role_pipeline_dispatch.start_pipeline_curator_execution` before Paseo launch preparation.
+`_maybe_start_curator_pipeline` computes one host-free `EffectiveCuratorDecision` via `resolve_effective_curator_decision(..., step_up=request.step_up, agent_override=request.agent_override)` after exact-request replay checks: only when `decision.targets_pipeline` is true does it delegate to `role_pipeline_dispatch.start_pipeline_curator_execution(..., decision=decision)`, otherwise requiring Paseo (`route._require_paseo_runtime`) and falling through to hosted `prepare_role_handover` so stepped-up or explicitly overridden Curators never bypass into `curator-pipeline`.
 
 ## Evidence
 
 
 - The diagnostic scope resets on exit. [2]
-- Validated alternatives may infer a base holder without interrupt permission. [3]
+
+- Validated alternatives may infer a base holder without interrupt permission, except an active (starting/running) guided-pipeline holder is never implicitly inferred or interrupted without an explicit matching replaces_agent_id. [3]
+
+
 
 - Exact replay precedes fresh preparation (including `owning_architect_id` lookup for a parented Manager) and validated successor reservation. [1]
+
 
 - Canonical malformed review source test preserves task bytes and strict ordinary reads. [4]

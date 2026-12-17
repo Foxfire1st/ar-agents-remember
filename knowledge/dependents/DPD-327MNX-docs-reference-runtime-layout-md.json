@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4",
-    "commit": "7b6ab24eeb3cd41cb629270f6b88a6fc9fc5a92a",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Verified docs/reference/runtime-layout.md remains accurate at candidate tree ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4: line 189 accurately states role-agents.json holds each registered role agent's role, task, and report path written by Agents Remember's Python registration and dashboard reconciliation after L98 detached seat publish/recovery/unpublish.",
-    "task": "261112-BUG-L98",
+    "statement": "Verified docs/reference/runtime-layout.md remains accurate at candidate tree d9a0dc5a5714: _app_lifespan.py bounded temp/pipeline-recovery-index.json startup/tick recovery fits under the documented coordination-root temp/ working-files entry and role_launch_preparation.py leaves skill-corpus and role-launch layouts unchanged.",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "docs/reference/runtime-layout.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 26,
+  "revision": 27,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,12 +31,12 @@
       "path": "mcp/src/agents_remember/install/mcp_settings.py"
     },
     {
-      "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+      "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
     },
     {
-      "blob": "a94fd176a0dc6b132c2e3d0e27951820141dc694",
+      "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     },
@@ -366,14 +366,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-16T23:33:18+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L98",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121622-0002-4000-8000-261112000098",
+    "seat": "26121700-0001-4000-8000-261112000100",
     "task": "261112-BUG"
   }
 }

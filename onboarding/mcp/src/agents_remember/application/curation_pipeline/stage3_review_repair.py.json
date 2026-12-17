@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7b23a9b99dc55f8d49016f31fb0ce6a0d9ad11aa",
+        "blob": "0dfe32c9030dc997d06ae6f61e156b6cbf7e8f12",
+        "content": "sha256:7d0346e5e1ff05084c402b884bd28d5d8bcdf6bafe51698b49de67e0ed7a88c6",
+        "locator": {
+          "kind": "symbol",
+          "name": "_format_one_scoped_record_error"
+        }
+      },
+      "id": "RLZ-KV93KM",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Renders each canonical validator problem with its where path, resolved entry ID, field-accurate accepted shape guidance, concrete target array example, and sanitized observed JSON kind when known.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "0dfe32c9030dc997d06ae6f61e156b6cbf7e8f12",
         "content": "sha256:80512bf66d37622402144b5f149d7639fc91fd894e27ef1362fd8d9cc781c0a1",
         "locator": {
           "kind": "symbol",
@@ -18,16 +36,52 @@
       },
       "rationale": "Executes target-confined card/knowledge/route-index repair, finding-tagged fresh Stage-2A rejudgment, repair_no_progress detection, full MQC + fresh coherence + knowledge_integrity_check renewal, and next-round checkpoint writing.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "0dfe32c9030dc997d06ae6f61e156b6cbf7e8f12",
+        "content": "sha256:75fc4003010d69f523a3c7bcae589ca52bb06b42477767541b609d93321ce167",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_scoped_knowledge_patch"
+        }
+      },
+      "id": "RLZ-SN3AJW",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Feeds Attempt 1 formatted diagnostics into the single scoped reask prompt and preserves Attempt 2 formatted diagnostics on terminal HarnessAbort while keeping confinement and rollback unchanged.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "0dfe32c9030dc997d06ae6f61e156b6cbf7e8f12",
+        "content": "sha256:4c01efc4af70c5fe0c19e1a85cfb2e7639c5d43ec52ac91132e2beb77b2c619b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_format_scoped_record_errors"
+        }
+      },
+      "id": "RLZ-Y03WS0",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Aggregates all formatted scoped record diagnostics for one attempt without collapsing where paths or mixing attempt error lists.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`run_scoped_review_repair`, `_execute_scoped_repair`, `_run_scoped_card_repairs`, `_run_scoped_knowledge_patch`, and `_assert_post_repair_integrity` execute target-confined Reviewer finding repairs with full rollback and renewed MQC, coherence, and KIC gates.",
+      "note": "run_scoped_review_repair, _execute_scoped_repair, _run_scoped_card_repairs, _run_scoped_knowledge_patch (with sanitized, field-shape-specific schema reask formatting via _format_scoped_record_errors), and _assert_post_repair_integrity execute target-confined Reviewer finding repairs with full rollback and renewed MQC, coherence, and KIC gates.",
       "targets": [
         {
           "anchor": {
-            "blob": "7b23a9b99dc55f8d49016f31fb0ce6a0d9ad11aa",
-            "content": "sha256:30446d689e4bcb7e84e777d3b70bbf7a28f0a398c8bd28cdb9c56974eca3c402",
+            "blob": "0dfe32c9030dc997d06ae6f61e156b6cbf7e8f12",
+            "content": "sha256:e7c55ca9cc14387870b0c3c4912bc289db1c1ef7454a4918ca784164974a973b",
             "locator": {
               "kind": "file"
             }

@@ -50,12 +50,12 @@
         },
         {
           "anchor": {
-            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
             "content": "sha256:74cd97abd5406b17a2c7a00a502a873c545bfd7c790ef3cf3225bc0e788103e3",
             "locator": {
-              "end": 724,
+              "end": 728,
               "kind": "line_range",
-              "start": 704
+              "start": 708
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },
@@ -63,12 +63,12 @@
         },
         {
           "anchor": {
-            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
             "content": "sha256:cd162c9dc16ebab0c70a9b30b436d0b395dca696a73594d90cc13757e6fed8dd",
             "locator": {
-              "end": 826,
+              "end": 830,
               "kind": "line_range",
-              "start": 820
+              "start": 824
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },
