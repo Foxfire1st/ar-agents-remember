@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+        "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
         "content": "sha256:2275990937dfa92410255670037a0b06bef7d50e493d6a803e4593388abff099",
         "locator": {
-          "end": 687,
+          "end": 729,
           "kind": "line_range",
-          "start": 663
+          "start": 705
         }
       },
       "id": "RLZ-885QVF",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
-        "content": "sha256:47db652ec19b2c6f4e0b1ce68068f711fbcdc78231cb5d1722f2f848b2fd470e",
+        "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+        "content": "sha256:529a12770ab3e8f1cace9868dd73aab0f568c9e9883c0459e4e9b31d78e124f0",
         "locator": {
           "kind": "symbol",
           "name": "landed_chain_refusal"
@@ -35,17 +35,17 @@
         "handoffEntry": "MIK-R52@v1 rule 4 master-chain-proof",
         "leaf": "260928-MIK-L52"
       },
-      "rationale": "The chain proof both master routes call, including merge admission.",
+      "rationale": "Owns the public landing-chain refusal signature and routes explicit checkpoint=True calls into verified base cutoff evaluation while keeping checkpoint=False on the unchanged full historical chain proof.",
       "role": "unclassified"
     },
     {
       "anchor": {
-        "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+        "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
         "content": "sha256:d0cbf7274f9d4e2a164e01fd15618aa503584460c9008245ee883105b2165109",
         "locator": {
-          "end": 660,
+          "end": 702,
           "kind": "line_range",
-          "start": 605
+          "start": 647
         }
       },
       "id": "RLZ-AF4GAN",
@@ -59,7 +59,43 @@
     },
     {
       "anchor": {
-        "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+        "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+        "content": "sha256:1b8b72e6c5c766945ffe617c64f8592047f34401ffa94dd2a27f86ee34bdef94",
+        "locator": {
+          "kind": "symbol",
+          "name": "_require_cutoff_spine_side"
+        }
+      },
+      "id": "RLZ-J21A2A",
+      "invariant": "INV-3BGCAT",
+      "origin": {
+        "handoffEntry": "L97-INV-3BGCAT",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Proves each spine side independently from verified cutoff B (for zero pending leaves or explicit step 0) or from the straddling boundary through all pending steps to tip while retaining full sync evidence.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+        "content": "sha256:aa6bbe1ae50b6d6814fbcff660f41e3a9c14441cf3674c8dac0319f9092234b9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_require_cutoff_entry_boundary"
+        }
+      },
+      "id": "RLZ-KCBY2Z",
+      "invariant": "INV-3BGCAT",
+      "origin": {
+        "handoffEntry": "L97-INV-3BGCAT",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Enforces explicit step 0 from verified cutoff B into pending[0].base when B <= pending[0].base and preserves straddling boundary proof from historical[-1] or chain origin when pending[0].base is below or incomparable to B.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
         "content": "sha256:49c602e01283961e6f7755e92a616c4d2d56e8b60987929ddf49050892694f4b",
         "locator": {
           "kind": "symbol",
@@ -77,7 +113,25 @@
     },
     {
       "anchor": {
-        "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+        "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+        "content": "sha256:6fe4a430c58e0a895fc13755a0f5218983ac8951b1dfdde240ddea07083dff19",
+        "locator": {
+          "kind": "symbol",
+          "name": "_prove_landed_chain"
+        }
+      },
+      "id": "RLZ-RE0GH0",
+      "invariant": "INV-3BGCAT",
+      "origin": {
+        "handoffEntry": "L97-INV-3BGCAT",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Dispatches explicit checkpoint=True calls through paired upstream-verified base cutoff B and prefix partitioning, falling back to the full historical chain proof when checkpoint=False, B is unverified, or prefix order is uncertain.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
         "content": "sha256:16fc544308ab645d09349c7bba5fe3555374b5a1957b65069a9c7c7a41a16cff",
         "locator": {
           "kind": "symbol",
@@ -100,7 +154,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:9b508bd2cd220a82612812e77fedbc7a331615324897be8cde91d78b935cc659",
             "locator": {
               "kind": "symbol",
@@ -116,7 +170,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:a7819073bdd4a44d9d573fcb998aa980753410dbfc254b1d356bfc7d04073afd",
             "locator": {
               "kind": "symbol",
@@ -132,11 +186,60 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:14cfa593af63ec991db2751acc96aba8ca4662b7742e4d139ceeb389d12faa93",
             "locator": {
               "kind": "symbol",
               "name": "_require_atomic_master_complete"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "Explicit `checkpoint: bool = False` gates the paired upstream-verified base cutoff `B` and per-side incoming spine proof (explicit step `0` and straddling boundary) while leaving `checkpoint=False` unchanged.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "content": "sha256:529a12770ab3e8f1cace9868dd73aab0f568c9e9883c0459e4e9b31d78e124f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "landed_chain_refusal"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "content": "sha256:6fe4a430c58e0a895fc13755a0f5218983ac8951b1dfdde240ddea07083dff19",
+            "locator": {
+              "kind": "symbol",
+              "name": "_prove_landed_chain"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "content": "sha256:aa6bbe1ae50b6d6814fbcff660f41e3a9c14441cf3674c8dac0319f9092234b9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_cutoff_entry_boundary"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "content": "sha256:1b8b72e6c5c766945ffe617c64f8592047f34401ffa94dd2a27f86ee34bdef94",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_cutoff_spine_side"
             }
           },
           "kind": "code"
@@ -148,24 +251,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:3ac41c041d874284f11a9734da21dad08b464c9bee055d5a290d1c0e86a48ea7",
             "locator": {
-              "end": 119,
+              "end": 124,
               "kind": "line_range",
-              "start": 110
+              "start": 115
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:3ff9bea0e28f74c006cebecdeb7b3209b9ca2c462d8b8109f8d33b995f304eba",
             "locator": {
-              "end": 243,
+              "end": 248,
               "kind": "line_range",
-              "start": 212
+              "start": 217
             }
           },
           "kind": "code"
@@ -177,7 +280,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:6d5715eb1e130695cd587653b7ce684c1e13e0ef342229b15e9286ed2d860094",
             "locator": {
               "kind": "symbol",
@@ -188,7 +291,7 @@
         },
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:aa888b639bd57bbdd614d758145f6cb75118af7e864d2b7d8355353d09651e05",
             "locator": {
               "kind": "symbol",
@@ -199,7 +302,7 @@
         },
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:e39a41a7b20da63f3bb85226bd14e56016249b5e1812abe3a8c59fc10040c835",
             "locator": {
               "kind": "symbol",
@@ -210,7 +313,7 @@
         },
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:5781bc1005ec1f1bacf2001bc1e12ac40f7aeb15a4b030a9c76e80889ce96a27",
             "locator": {
               "kind": "symbol",
@@ -226,7 +329,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:d0cbf7274f9d4e2a164e01fd15618aa503584460c9008245ee883105b2165109",
             "locator": {
               "kind": "symbol",
@@ -237,7 +340,7 @@
         },
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:c594bbfaf8e1bf47119844ca9d5e4b68fa8eeb98e2196aa4a271db97ef28e4db",
             "locator": {
               "kind": "symbol",
@@ -254,7 +357,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:16fc544308ab645d09349c7bba5fe3555374b5a1957b65069a9c7c7a41a16cff",
             "locator": {
               "kind": "symbol",
@@ -265,7 +368,7 @@
         },
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:3ff9bea0e28f74c006cebecdeb7b3209b9ca2c462d8b8109f8d33b995f304eba",
             "locator": {
               "kind": "symbol",
@@ -281,7 +384,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:d0cbf7274f9d4e2a164e01fd15618aa503584460c9008245ee883105b2165109",
             "locator": {
               "kind": "symbol",
@@ -292,7 +395,7 @@
         },
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:c594bbfaf8e1bf47119844ca9d5e4b68fa8eeb98e2196aa4a271db97ef28e4db",
             "locator": {
               "kind": "symbol",
@@ -304,7 +407,7 @@
         },
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:8d235b17c2a547da047b40605439e923547a7316e2e2252bd68bc27a0bad731a",
             "locator": {
               "kind": "symbol",
@@ -316,7 +419,7 @@
         },
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:826da13463152e650d3ae44dc245f95e3fe24d44946643bd8232a7951acc0597",
             "locator": {
               "kind": "symbol",
@@ -333,7 +436,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:6d5715eb1e130695cd587653b7ce684c1e13e0ef342229b15e9286ed2d860094",
             "locator": {
               "kind": "symbol",
@@ -349,7 +452,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:238f18f0c375539eb04b278e8345c34cf815fd4f3b02e0489531cff4b8b59bdb",
             "locator": {
               "kind": "symbol",
@@ -365,7 +468,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:d0cbf7274f9d4e2a164e01fd15618aa503584460c9008245ee883105b2165109",
             "locator": {
               "kind": "symbol",
@@ -376,7 +479,7 @@
         },
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:a7819073bdd4a44d9d573fcb998aa980753410dbfc254b1d356bfc7d04073afd",
             "locator": {
               "kind": "symbol",

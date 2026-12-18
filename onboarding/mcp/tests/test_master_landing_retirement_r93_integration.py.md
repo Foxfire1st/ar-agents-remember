@@ -22,4 +22,5 @@ Registered in `mcp/tests/test-evidence-lanes.toml` (`integration`) and `mcp/test
 
 ## Evidence
 
+
 - The module covers end-to-end Git integration proofs for crossing routes, `inheritedOpenHistory`, post-merge mixed debt and crash recovery, `retire_master` `postLandingDebt` carryover, rule-grouped log round-trips, final-vs-standing master unrecorded-landing policy, and leaf hard-refusal preservation. [1]

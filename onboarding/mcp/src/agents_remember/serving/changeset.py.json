@@ -789,12 +789,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
+            "blob": "87438828c80a2f9ff628a13ed71110178d548623",
             "content": "sha256:9792f685f08793a87aa8c143a837175994a984bbfa1e16d878aa5195cfd1daed",
             "locator": {
-              "end": 256,
+              "end": 259,
               "kind": "line_range",
-              "start": 253
+              "start": 256
             },
             "path": "mcp/src/agents_remember/tasks/task_paths.py"
           },

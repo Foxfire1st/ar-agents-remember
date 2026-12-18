@@ -417,12 +417,12 @@
         },
         {
           "anchor": {
-            "blob": "a71d51c67d36c3b5e645f8ff7b70b19e2c2935de",
+            "blob": "06cab560f92f19973cbd539251fa8e5b996377d0",
             "content": "sha256:7556ec0f88db5a5175a8efe27c8b387e879fd6126b8e538cdabc5bef781155d2",
             "locator": {
-              "end": 703,
+              "end": 827,
               "kind": "line_range",
-              "start": 659
+              "start": 783
             },
             "path": "mcp/tests/test_task_document.py"
           },

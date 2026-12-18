@@ -1,18 +1,54 @@
 {
   "path": "mcp/src/agents_remember/cli/role_step_up_runtime.py",
   "proves": [],
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
+        "content": "sha256:4f8baae7e260b142cb791c53b882c2c53cf575ed26bdc2105f996c169b7658ed",
+        "locator": {
+          "kind": "symbol",
+          "name": "bind_step_up_predecessor"
+        }
+      },
+      "id": "RLZ-EKYD8B",
+      "invariant": "INV-Q2BQJR",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.4",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Extracts pipeline predecessor from.agent='curator-pipeline', from.model=pipelineProfile, from.effort, observedModel, and profileKind for guided-pipeline receipts.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
+        "content": "sha256:0e276e024bdb21728f3c67f800131ef20e992fb293c9caffc89df1570ad00099",
+        "locator": {
+          "kind": "symbol",
+          "name": "step_up_request"
+        }
+      },
+      "id": "RLZ-Z1CZ9R",
+      "invariant": "INV-Q2BQJR",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.4",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Refuses to auto-fill replaces_agent_id for starting or running guided-pipeline receipts while preserving explicit caller-supplied replaces_interrupt_turn.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
-      "note": "Only non-taskless roles with an effective task inspect singleton receipt/prior decision; review-count warnings and explicit/prior choices remain qualified.",
+      "note": "Only non-taskless roles with an effective task inspect singleton receipt/prior decision; review-count warnings and explicit/prior choices remain qualified.\n\nAnchor: `selected_defaults`",
       "targets": [
         {
           "anchor": {
-            "blob": "464367d79e94a7a295a878f3b2464a4776f24f4e",
-            "content": "sha256:a68f9ef6a66c36fc95a21040caffb65dea0ddcae3e0677d74e25b3bddee43c77",
+            "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
+            "content": "sha256:6d144b5fcb99d44276198972dec463a259c559a1c4d38803e9400905491590ca",
             "locator": {
-              "kind": "symbol",
-              "name": "selected_defaults"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -24,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "464367d79e94a7a295a878f3b2464a4776f24f4e",
+            "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
             "content": "sha256:9af36c7d4a34a347aa94d2b86549816fd39b2d07fdc01f46eef16535decf3934",
             "locator": {
               "kind": "symbol",
@@ -40,7 +76,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "464367d79e94a7a295a878f3b2464a4776f24f4e",
+            "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
             "content": "sha256:218c7d412e411945a9eecc271b2cf7c7f260622f8f469bdd89bab73403dcee23",
             "locator": {
               "kind": "symbol",
@@ -51,7 +87,7 @@
         },
         {
           "anchor": {
-            "blob": "464367d79e94a7a295a878f3b2464a4776f24f4e",
+            "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
             "content": "sha256:24c41159328b24a785f0978417cc1243ca9b7d2f484f483829f2739c0d699bb7",
             "locator": {
               "kind": "symbol",
@@ -83,7 +119,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "464367d79e94a7a295a878f3b2464a4776f24f4e",
+            "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
             "content": "sha256:19f0b2d54abe469139c35d7e46ab45cabc8658507a73477a92eba4d22d2087b4",
             "locator": {
               "kind": "symbol",
@@ -95,15 +131,14 @@
       ]
     },
     "3": {
-      "note": "Actual receipt choices supply the from record.",
+      "note": "Actual receipt choices supply the from record, using pipelineProfile/profileName, observed model/effort, and profileKind under the curator-pipeline harness when stepping up from a guided-pipeline receipt.\n\nAnchor: `bind_step_up_predecessor`",
       "targets": [
         {
           "anchor": {
-            "blob": "464367d79e94a7a295a878f3b2464a4776f24f4e",
-            "content": "sha256:c2b99195f5406bef5b293e55aeedcf24b3483558753a8c269633a57cc7b6ba9d",
+            "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
+            "content": "sha256:6d144b5fcb99d44276198972dec463a259c559a1c4d38803e9400905491590ca",
             "locator": {
-              "kind": "symbol",
-              "name": "bind_step_up_predecessor"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -111,15 +146,14 @@
       ]
     },
     "4": {
-      "note": "The handover names immutable takeover bytes and retains predecessor report paths.",
+      "note": "The handover names immutable takeover bytes and retains predecessor report paths.\n\nAnchor: `successor_prompt`",
       "targets": [
         {
           "anchor": {
-            "blob": "464367d79e94a7a295a878f3b2464a4776f24f4e",
-            "content": "sha256:55960d73c74f2174fdaa484e88861d8b45424474b845b6f4ec7ee100d59fb36d",
+            "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
+            "content": "sha256:6d144b5fcb99d44276198972dec463a259c559a1c4d38803e9400905491590ca",
             "locator": {
-              "kind": "symbol",
-              "name": "successor_prompt"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -131,7 +165,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "464367d79e94a7a295a878f3b2464a4776f24f4e",
+            "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
             "content": "sha256:24c41159328b24a785f0978417cc1243ca9b7d2f484f483829f2739c0d699bb7",
             "locator": {
               "kind": "symbol",
@@ -147,7 +181,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "464367d79e94a7a295a878f3b2464a4776f24f4e",
+            "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
             "content": "sha256:7998a078526b6c4c21559a2299cd2b37508a9b4fa0e61aa3f8080dc68a8d10db",
             "locator": {
               "kind": "symbol",
@@ -179,12 +213,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "464367d79e94a7a295a878f3b2464a4776f24f4e",
+            "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
             "content": "sha256:f68073ba94c0f4577e44356d7970516e1a568fa3fb3de643f241278febfaef08",
             "locator": {
-              "end": 41,
+              "end": 45,
               "kind": "line_range",
-              "start": 37
+              "start": 41
             }
           },
           "kind": "code"
@@ -196,7 +230,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "464367d79e94a7a295a878f3b2464a4776f24f4e",
+            "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
             "content": "sha256:f80be3ae41b9a612ac51ba416568e2532146e70c3fa469e9c44b98e8bfdc5b5e",
             "locator": {
               "kind": "symbol",

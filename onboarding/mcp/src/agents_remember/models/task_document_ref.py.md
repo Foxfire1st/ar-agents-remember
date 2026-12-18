@@ -52,7 +52,9 @@ TaskScopedReaderContext is extra-forbid/frozen and carries task_document_ref plu
 - The frozen model validates, hashes, and serializes the canonical document reference. [1]
 
 
+
 - Topology resolves the reference against real task documents. [2]
+
 
 
 ### Cross-Repo References

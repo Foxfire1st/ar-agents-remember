@@ -11,9 +11,9 @@
     "The folder is a direct child of tasks/<repository>/ and is not the archive segment."
   ],
   "exclusions": [
-    "A file under notes/, requirements/, a dot-directory or a deeper folder is never a task document or a contract; only the stray scan reads it, and only to report it.",
+    "A file under notes/, requirements/, any leading-dot segment below tasks (such as .ar-sidecars/ or .other/), or a deeper folder is never a canonical task document or contract; scan_stray_task_files does not blanket-prune dot-directories so .other/task.json stays reported as a stray while .ar-sidecars/<sidecar>.json is non-stray.",
     "The archive segment is invisible to every lookup.",
-    "A canonical place that cannot be read is refused by name, never skipped."
+    "A canonical place that cannot be read is refused by name, never skipped; in TaskDocumentTopology.ref_for_id, only confined regular non-symlink reserved (basename, schema) legacy contract sidecars are skipped while symlinks, non-regular files, mid-walk vanishings, and malformed JSONs fail closed."
   ],
   "id": "INV-P2NJA4",
   "origin": {
@@ -29,27 +29,20 @@
     "leaf": "260928-MIK-L73",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "One walker yields a repository's live task folders and every lookup enumerates only their canonical places, so a copy of a task document or a contract under notes/, requirements/ or any deeper folder is never obeyed and is reported as a stray by the linkage report.",
+  "statement": "One walker yields a repository's live task folders and every lookup enumerates only their canonical places (excluding any path with a leading-dot segment below tasks such as .ar-sidecars/ or .other/), so a copy of a task document or a contract under notes/, requirements/, a dot-directory, or any deeper folder is never obeyed and scan_stray_task_files retains dot-directory visibility to report copies such as .other/task.json as strays while .ar-sidecars/<sidecar>.json stays neither canonical nor stray.",
   "supersedes": [],
+  "title": "Canonical task places exclude dot-segments while keeping stray visibility",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L73",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-16T19:53:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L96",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121618-0002-4000-8000-261112000096",
+    "task": "261112-BUG"
   }
 }

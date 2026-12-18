@@ -105,7 +105,7 @@
       ]
     },
     "4": {
-      "note": "Journaled validator memory repair debt and matching sync-staled `RLZ-*`/`PRF-*` entries from `<enclosure>/sync-stale-entries.json` are named under `memoryRepairDebt`.\n\nAnchor: `_name_memory_repair_debt`",
+      "note": "Journaled validator memory repair debt and matching sync-staled `RLZ-*`/`PRF-*` entries from `<contract_dir>/.ar-sidecars/sync-stale-entries.json` are named under `memoryRepairDebt`.\n\nAnchor: `_name_memory_repair_debt`",
       "targets": [
         {
           "anchor": {

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "cb9e560291de989692e3124f74421da1d1fd592a",
-        "content": "sha256:951325c463387b0dd30128b645f36e079fb2632a40035df2eda6b6ff5a70886f",
+        "blob": "f928d1cab5a1dffa84ffd1fd326a0b29dd5d93b7",
+        "content": "sha256:217c452e6b57485df34ebcd29a0d2f86ddb0a1f3c6b8d7b185257f75ae02a6d8",
         "locator": {
           "kind": "symbol",
           "name": "select_step_up"
@@ -18,6 +18,24 @@
       },
       "rationale": "Resolves counted/requested step-up choices and their origins before the launch.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f928d1cab5a1dffa84ffd1fd326a0b29dd5d93b7",
+        "content": "sha256:217c452e6b57485df34ebcd29a0d2f86ddb0a1f3c6b8d7b185257f75ae02a6d8",
+        "locator": {
+          "kind": "symbol",
+          "name": "select_step_up"
+        }
+      },
+      "id": "RLZ-PRQ1AQ",
+      "invariant": "INV-YEBSZN",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.1-2.2.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Prevents step-up selection from inheriting curator-pipeline as the stepped-up harness or inheriting a pipeline profile name as a hosted model.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -26,12 +44,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cb9e560291de989692e3124f74421da1d1fd592a",
-            "content": "sha256:f557f97d230fde1f2693d3780c8176288b020c33587cb3dff931ae466d4efb52",
+            "blob": "f928d1cab5a1dffa84ffd1fd326a0b29dd5d93b7",
+            "content": "sha256:217c452e6b57485df34ebcd29a0d2f86ddb0a1f3c6b8d7b185257f75ae02a6d8",
             "locator": {
-              "end": 114,
+              "end": 125,
               "kind": "line_range",
-              "start": 32
+              "start": 36
             }
           },
           "kind": "code"
@@ -43,7 +61,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cb9e560291de989692e3124f74421da1d1fd592a",
+            "blob": "f928d1cab5a1dffa84ffd1fd326a0b29dd5d93b7",
             "content": "sha256:e67063904a03911799ff1da6808c97b1946ce5547c6c7c8e55572ade67f8411c",
             "locator": {
               "kind": "symbol",
@@ -59,7 +77,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cb9e560291de989692e3124f74421da1d1fd592a",
+            "blob": "f928d1cab5a1dffa84ffd1fd326a0b29dd5d93b7",
             "content": "sha256:af56bd1828bf5bab8bb58518a671be4a4ed128dc74c06fb075bfae604adfbd20",
             "locator": {
               "kind": "symbol",
@@ -126,12 +144,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "307074fc887e0808e788b690d984e5fa81792fdd",
-            "content": "sha256:c919b9ba5111b8d720f06e9eb401ce7f97a550797a610175f2994b86e9d3a00f",
+            "blob": "9d9d753cbb6a7a17354ea3cfe28efc4ccfc86581",
+            "content": "sha256:c55b6c1a0535f953c8a25f66e8fb8b461b07edb45c0d82d4e3b00c74677c2210",
             "locator": {
-              "end": 108,
+              "end": 139,
               "kind": "line_range",
-              "start": 88
+              "start": 119
             },
             "path": "mcp/src/agents_remember/cli/role_start_execution.py"
           },
@@ -139,12 +157,12 @@
         },
         {
           "anchor": {
-            "blob": "a94fd176a0dc6b132c2e3d0e27951820141dc694",
+            "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
             "content": "sha256:2baede07c957bb2eddbc558b107f9183d4553607c089e5ca0dab47bac06e3337",
             "locator": {
-              "end": 227,
+              "end": 233,
               "kind": "line_range",
-              "start": 221
+              "start": 227
             },
             "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
           },
@@ -152,24 +170,24 @@
         },
         {
           "anchor": {
-            "blob": "cb9e560291de989692e3124f74421da1d1fd592a",
-            "content": "sha256:45c14a3a984936634088d098d4a94d833017537623d05eb3b0e925b88ad1846d",
+            "blob": "f928d1cab5a1dffa84ffd1fd326a0b29dd5d93b7",
+            "content": "sha256:7c3e6066aaf1d06b9aa8a58180c04cd6fb3bbbb69bc524c660a2dd6e56591979",
             "locator": {
-              "end": 88,
+              "end": 98,
               "kind": "line_range",
-              "start": 71
+              "start": 74
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
-            "content": "sha256:194d1b7b154648b320a7be0b7e0f5e63bfed7f43d41e01ee812d9781c1bb81fb",
+            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+            "content": "sha256:8dbe8ba4ab28a972176139717a0b77521f93b88789045b370579375ecb9eb6e9",
             "locator": {
-              "end": 385,
+              "end": 397,
               "kind": "line_range",
-              "start": 364
+              "start": 366
             },
             "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
           },
@@ -177,12 +195,12 @@
         },
         {
           "anchor": {
-            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
             "content": "sha256:6daac49a83eb0b7c79bbe4dbb277ed6a341c659a431857dd52bba3517cb57c5d",
             "locator": {
-              "end": 385,
+              "end": 399,
               "kind": "line_range",
-              "start": 365
+              "start": 379
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -190,12 +208,12 @@
         },
         {
           "anchor": {
-            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
             "content": "sha256:cec2848662b116aa16ccfc4e988a9d9375ccdf665f777f63378bbcfa958fd9a5",
             "locator": {
-              "end": 455,
+              "end": 469,
               "kind": "line_range",
-              "start": 443
+              "start": 457
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -203,12 +221,12 @@
         },
         {
           "anchor": {
-            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
             "content": "sha256:fc3b182dbc53f58a15f50d78898120b350a083ade0d375d33991919d9c063b5e",
             "locator": {
-              "end": 575,
+              "end": 589,
               "kind": "line_range",
-              "start": 550
+              "start": 564
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },

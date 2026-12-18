@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans role_registry_recovery.py, paseo_role_registry.py, and role_pipeline_dispatch.py with Python and TypeScript tests to prevent false turn-end missing-agent alerts on detached Curator waits while keeping dead or historical seats out of role-agents.json."
+  },
+  "applicability": "Publishing detached guided-pipeline Curator seats into role-agents.json across dispatch, intake, and repair, and reconciling or recovering them in registration_facts and recover_role_registry.",
+  "conditions": [
+    "Detached seats publish idempotently into role-agents.json before any first role_message (keeping hostAgentExists=False).",
+    "is_live_detached_pipeline_receipt admits only current non-history guided-pipeline receipts with minted UUID, no retiredBy, not leafArchive.closing, and status in {'held', 'completed'}, non-stranded 'starting', or PID-triple-alive 'running' (excluding failed, stranded, dead/reused, stopped, rejected, retired, and history rows).",
+    "recover_role_registry reads receipt facts when baseline is empty to restore verified live detached seats without admitting ordinary starting/replayable seats and without scanning receipts when baseline is non-empty and missing is empty.",
+    "Mutual exclusion with foreground observer seats: is_live_detached_pipeline_receipt rejects receipts with hostAgentExists is True, and registration_facts includes hostAgentExists is True guided-pipeline receipts in active host lookup rather than treating them as host-free detached seats."
+  ],
+  "exclusions": [
+    "Protected models/host/port.py and paseo_plugin/server/turn_ended.ts remain unmodified."
+  ],
+  "id": "INV-J22HKR",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_paseo_role_agents.py::test_dashboard_heals_from_receipts_before_snapshot_and_does_not_probe_finished_gaps"
+      ],
+      "path": "261112-BUG-L98-curator-handoff"
+    },
+    "handoffEntry": "BUG-R98@v3 §4C.1",
+    "leaf": "261112-BUG-L98",
+    "task": "261112-BUG"
+  },
+  "revision": 2,
+  "schema": "ar-invariant/v1",
+  "statement": "Detached curator-pipeline seats publish idempotently into role-agents.json before any first message across dispatch, intake, and repair, and an explicit positive allowlist in is_live_detached_pipeline_receipt and registration_facts preserves and empty-registry-recovers only live host-free detached seats (excluding hostAgentExists=True foreground observer seats, which participate in host active lookup instead) while preserving no-unneeded-scan without editing models/host/port.py or turn_ended.ts.",
+  "supersedes": [],
+  "title": "Detached seats publish pre-message and recover via positive allowlist",
+  "writer": {
+    "at": "2026-12-17T05:04:56+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L101",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121703-0002-4000-8000-261112000101",
+    "task": "261112-BUG"
+  }
+}

@@ -1,12 +1,27 @@
 {
   "confirmed": {
-    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
-    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Verified docs/tool-details.md against L92 worktree_sync sync-stale-entries.json / memoryRepairDebt.staleEntries and sync-source-unpushed behavior.",
-    "task": "261112-BUG-L92",
+    "statement": "Verified docs/tool-details.md remains accurate at candidate tree d9a0dc5a5714: retire_child and role_start_set still accurately describe guided-pipeline Curator retirement, held pipelineLaunchSpec seats, and Reviewer code-review PASS opening after L100 durable notification, recovery-index, and step-up routing changes.",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/tool-details.md",
+        "note": "Update retire_child (lines 511-515) and role_start_set (lines 549-552) to reflect foreground ar-curator-observer attachment and outer observer archival."
+      },
+      "createdAt": "2026-12-17T04:04:59.420875Z",
+      "createdByLeaf": "261112-BUG-L101",
+      "fileBlob": "c8ef234ec6663b0dccc9c3b1c658772aa6c7cc3c",
+      "id": "DFR-XYSWZ1",
+      "owner": "261112-BUG-L101",
+      "passage": "docs/tool-details.md lines 511-515 ('A native guided-pipeline Curator seat likewise retires without a Paseo chat') and lines 549-552 ('spawns the detached pipeline process directly without creating a host chat or turn')",
+      "reason": "261112-BUG-L101 changed opened curator-pipeline seats to attach a foreground ar-curator-observer Paseo chat when Paseo is reachable and settle outer observer archival separately from inner host_seat seats during retire_child; docs/tool-details.md was outside L101's code edits and requires doc reconciliation."
+    }
+  ],
   "document": "docs/tool-details.md",
   "id": "DPD-10YCT2",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 35,
+  "revision": 39,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -168,7 +183,7 @@
       "path": "mcp/src/agents_remember/mcp/registration/memory.py"
     },
     {
-      "blob": "f4fed959a08e8098c90109b487e9251059382239",
+      "blob": "d79d6805c28ff48eb14fc304a37ee67829041dbb",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_retire.py"
     },
@@ -437,17 +452,17 @@
       "path": "mcp/src/agents_remember/cli/role_deferred_held.py"
     },
     {
-      "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+      "blob": "4ba753bb94acc8ec28ef67e8937e79dcbece8091",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
     },
     {
-      "blob": "7c8d2be636143483b9c1ef18ed5eb461e379cdd8",
+      "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
     },
     {
-      "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
+      "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
     },
@@ -458,14 +473,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T06:26:59+01:00",
+    "at": "2026-12-17T05:04:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L92",
+    "leaf": "261112-BUG-L101",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121402-0003-4000-8000-261112000092",
+    "seat": "26121703-0002-4000-8000-261112000101",
     "task": "261112-BUG"
   }
 }

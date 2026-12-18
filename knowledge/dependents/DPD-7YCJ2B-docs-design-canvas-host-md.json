@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "dc5eba2c4e61d015fcfdd144700700120090bb20",
-    "commit": "5671b85ed6cde77fc481d9d9551670e5f23e05de",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Audited docs/design/canvas-host.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): the explainer-authoring, settings_role_launch and explainer-seat-config-unapplied sentences still hold at the files they name, and its links stay on the same paths.",
-    "task": "261125-DEP-L25",
+    "statement": "Verified docs/design/canvas-host.md remains accurate at candidate tree d9a0dc5a5714: forwarding pipeline_recovery inside serving/app.py:_build_serving_runtime leaves canvas page/API routes, CSP/sandbox/write-guard headers, protocol operations, session limits, and review-presenter contracts unchanged.",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "docs/design/canvas-host.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 15,
+  "revision": 17,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -71,12 +71,12 @@
       "path": "mcp/src/agents_remember/canvas/explainer_server.py"
     },
     {
-      "blob": "487f9afa871958242080a39090bd721e91189b70",
+      "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/app.py"
     },
     {
-      "blob": "ef1bbd4c6b36c763b8b0a0b5610c848f26f08b88",
+      "blob": "273307a25c15405c8bf7dfc0046cc68e70741902",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/canvas.py"
     },
@@ -158,20 +158,29 @@
         "path": "mcp/src/agents_remember/application/review_frame_usage.py"
       },
       "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "273307a25c15405c8bf7dfc0046cc68e70741902",
+        "content": "sha256:7f4dfd760289add670b9abd4cce8d0b9dd456adcd1c9688c5bfdd9728b9d4522",
+        "locator": {
+          "kind": "symbol",
+          "name": "page_asset"
+        },
+        "path": "mcp/src/agents_remember/serving/canvas.py"
+      },
+      "kind": "anchor"
     }
   ],
   "writer": {
-    "at": "2026-12-01T13:18:52+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L25",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L100",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "16161359-23ca-4cdb-b152-fe8ac6cf40f7",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "26121700-0001-4000-8000-261112000100",
+    "task": "261112-BUG"
   }
 }

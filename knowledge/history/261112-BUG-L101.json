@@ -1,0 +1,3151 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L101",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-17T05:43:15+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L101",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26121703-0002-4000-8000-261112000101",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-17T05:43:15+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L101",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26121703-0001-4000-8000-261112000101",
+      "task": "261112-BUG"
+    },
+    "round": 2,
+    "tree": "4d46af5796470a70e259003d8ce0a0c0bef8825d",
+    "verdictRef": "notes/reports/reviewer/26121703-0001-4000-8000-261112000101/role-launch/261112-BUG-L101-memory-review-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-0613YS",
+      "items": [
+        "sha256:f6020a007be473760c6d12d042c5f015531f506022c5cbec570c1f1441f00724"
+      ],
+      "reason": "Updated card and citation for memory_quality_check gate_checked event emission.",
+      "sources": [
+        {
+          "blob": "67ed7ae7057fcf009a80fa1b09594aefdffd3658",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_mqc.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3_mqc.py"
+    },
+    {
+      "deferralIds": [
+        "DFR-EA5RP3"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-0HJP4J",
+      "items": [],
+      "reason": "Deferred docs/roles.md lines 304-309 where unedited prose still states curator-pipeline seats receive no Paseo chat and record hostAgentExists: false.",
+      "revision": 37,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0NNTQX",
+      "items": [
+        "sha256:6289b2187aff65657f7cd4aee32dceba22254d1a14da65ccdffcfc50c0f6bdc0"
+      ],
+      "reason": "Updated card and citation for PipelineJournalWriter wiring into event_sink/HostSeatBackend and four-flag run_terminal emission.",
+      "sources": [
+        {
+          "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
+          "path": "mcp/src/agents_remember/cli/curate_execution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/curate_execution.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-1G7R16",
+      "items": [],
+      "reason": "Confirmed docs/design/python-pytest-bootstrap.md after adding test_curator_pipeline_observer_integration.py to test-evidence-lanes.toml.",
+      "revision": 73,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1JE9VF",
+      "items": [
+        "sha256:e1bad977e4574adf029dc67978687e878fdcb37877939bbe5fe3867d482d66fd"
+      ],
+      "reason": "Import and _emit_repair / _renew_mqc_coherence_and_integrity / _assert_post_repair_integrity telemetry helpers supporting INV-T15CA9.",
+      "subject": "hunk:sha256:e1bad977e4574adf029dc67978687e878fdcb37877939bbe5fe3867d482d66fd"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1JK59P",
+      "items": [
+        "sha256:ff2746cc37d1dc551f710f98634ff134bd2e285902c1d4ca3281e189f6f13ac7"
+      ],
+      "reason": "Updated Guided-Pipeline Curator Routing Regression Suite overview adding test_curator_pipeline_observer_integration.py; rebound source trace to Freeze 3 tree 400ca2d9629ac11dc0156bcd3fd73ae22217ba4d after 1-line test-only Pyrefly annotation at line 356 (L101-PC-F1).",
+      "sources": [
+        {
+          "blob": "026e28ac81dc67b387523688fd99be52e98f1835",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
+          "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+        },
+        {
+          "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+          "path": "mcp/tests/test_curator_pipeline_observer_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1WPF9E",
+      "items": [
+        "sha256:3ca450bc603f9cac46b1ee0659d4736254e0301569819664b3c08d2e38b09752"
+      ],
+      "reason": "Created new onboarding file card documenting private 0o600 AR state-root JSONL journal and observer-binding persistence with symlink/O_NOFOLLOW refusal and torn-tail repair.",
+      "sources": [
+        {
+          "blob": "6e4675f6bf77c1595a7ea04c966e9e7c7fd65aba",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_journal.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_journal.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1X2WHP",
+      "items": [
+        "sha256:e5e2cc7314a1dc1679b850b28567b8c0d7a4b3862a2f717a7a49a622f6a8beba"
+      ],
+      "reason": "Observer workspace/title/labels launch_spec fields, _attach_direct_pipeline_observer helper, and outer observer settlement in _verify_pipeline_replacement_clear supporting INV-2DTB4P.",
+      "subject": "hunk:sha256:e5e2cc7314a1dc1679b850b28567b8c0d7a4b3862a2f717a7a49a622f6a8beba"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-2KRJHJ",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md after adding test_curator_pipeline_observer_integration.py to test-evidence-lanes.toml.",
+      "revision": 68,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
+            "content": "sha256:51c15fd97a6cffa399f7614dd7e2eb3bc4023ba6eb91311f3bee6cfb3e44e389",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
+            "content": "sha256:6919ff0f33de384a23bbe512a8a481db2e20d0fa4478bf649c502676fbd70d8f",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-73WGEA"
+        },
+        {
+          "after": {
+            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "content": "sha256:b8960563c908271d51b52568aa11cab6da2496a7263b4d33972df98237114d63",
+            "locator": {
+              "kind": "symbol",
+              "name": "launcher_options"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "before": {
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:91c4dc8d2c235adc7e6ccf14aeb213f636bc669dcf1166048c76e650cdee84b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "launcher_options"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "id": "RLZ-AGKMMW"
+        },
+        {
+          "after": {
+            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "content": "sha256:5b404a49929fc19a10b38350ae37837abde8de375894dd39675c7cd62c14df6f",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_role_launch_provider_offered"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "before": {
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:3339a3db9101c439194afee1535745cb29d55120f11aef1279ac5450801865f1",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_role_launch_provider_offered"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "id": "RLZ-X8Q4M5"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3JMKSV",
+      "items": [
+        "sha256:a428a1271ba4018cbcbf4f7f8f8446b1bc02f4f2dd21ee6d8edd49bf3649126a"
+      ],
+      "reason": "Native Antigravity omission, ACP offering, and native start refusal preserved unchanged; is_role_launch_provider_offered additionally excludes internal ar-curator-observer.",
+      "revision": 1,
+      "subject": "INV-RVQGY8"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-43QVZH",
+      "items": [
+        "sha256:13eb59f906add12982a0d7aaef5044836e23ace91263924ccc41cb070dfa8e2f",
+        "sha256:206b8d7516317006f4a499872214c3b7f941c45858883ecd10f7760b2e960d3a",
+        "sha256:47e0c96747e11ecffd0c9627ff92e0a53648fd59fb07176c4c61f2e2c04b6859",
+        "sha256:855f301e76d842106e2bcb6e24cfdbc7fb475d0044c1249f71a9ea2528626de8",
+        "sha256:bf6dd68d29691717480af3dc5e3c2a8a050197974024c9cbb8dff7e18a4c7f5a"
+      ],
+      "reason": "Updated test card and citation for _assert_observer_unit_invariants and _assert_immutable_verdict_and_replay refactoring.",
+      "sources": [
+        {
+          "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
+          "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_review_repair.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4577WE",
+      "items": [
+        "sha256:045f7fa2b3fa5dc5a1a9607ea5fdc3a9a88da2387eb8d04b5d8d6445e80dcbc2"
+      ],
+      "reason": "Updated card for CURATOR_OBSERVER_PROVIDER constant and dedicated curator_observer_role_start_refusal().",
+      "sources": [
+        {
+          "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+          "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_launch.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4SR06D",
+      "items": [
+        "sha256:fc57e84acf6b44e6dd076cc052c85648227b9814337b5b5d53f397b697bd6570"
+      ],
+      "reason": "Imports and four-flag run_terminal journal emission in _record_terminal_failure and _commit_and_deliver supporting INV-T15CA9.",
+      "subject": "hunk:sha256:fc57e84acf6b44e6dd076cc052c85648227b9814337b5b5d53f397b697bd6570"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4W4A7T",
+      "items": [
+        "sha256:6bfa5d85d86e9822f6902a4dea188205a41c01958a56572c49232fe05d98ea9e"
+      ],
+      "reason": "Import and _emit_repair / _renew_mqc_coherence_and_integrity / _assert_post_repair_integrity telemetry helpers supporting INV-T15CA9.",
+      "subject": "hunk:sha256:6bfa5d85d86e9822f6902a4dea188205a41c01958a56572c49232fe05d98ea9e"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4WA4M7",
+      "items": [
+        "sha256:10286a3d7a075943c4f6742c37c2909c01e796a9a437d00efac62227ce66e7f3"
+      ],
+      "reason": "Updated card and citation for curator_observer_role_start_refusal() ahead of native Antigravity refusal.",
+      "sources": [
+        {
+          "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
+          "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_preparation.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+            "content": "sha256:8ab74a1c208cfd58db8cf54722b59ec3606c2423ac874643036d31f52c920b04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "before": {
+            "blob": "d79d6805c28ff48eb14fc304a37ee67829041dbb",
+            "content": "sha256:1e65319f7a08282f455a1bd3abef52304935bf7f29b04d126964b38ba6cbead9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "id": "RLZ-2NT148"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-55VP5Q",
+      "items": [
+        "sha256:19e183538845a56ece7657c9860269170b4178f9c54c6bd64b6830f776582adf"
+      ],
+      "reason": "Centralized refusal_references URI registry unchanged; role_retire.py adds settle_outer_observer_seat after inner Cloud seat archival.",
+      "revision": 1,
+      "subject": "INV-7CZVBD"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-MGGEBY",
+          "revision": 2
+        },
+        {
+          "id": "INV-VDWN33",
+          "revision": 5
+        },
+        {
+          "id": "INV-WQ8YGE",
+          "revision": 2
+        },
+        {
+          "id": "INV-X0KED3",
+          "revision": 3
+        },
+        {
+          "id": "INV-XZYGEB",
+          "revision": 3
+        },
+        {
+          "id": "INV-YK0D2W",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z0BXKJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-5W8FMT",
+      "items": [
+        "sha256:6bc61485bac5a8a09b77cf48ce9095e1ff0c8e3a3a4a037cd1e0a6307e754ec0"
+      ],
+      "reason": "Examined all 7 members after INV-VDWN33's whole-file anchor on index.server.ts changed to register ar-curator-observer; native task stage and host-activity publication guarantees remain unchanged.",
+      "revision": 5,
+      "subject": "FAM-14NZRC"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5WH8V3",
+      "items": [
+        "sha256:23fb5b1281ba3076ec18bcda79742992294cff080d5abf2df531d49262a014b4"
+      ],
+      "reason": "Updated test card for ar-curator-observer zero-nudge/zero-parent-line test coverage.",
+      "sources": [
+        {
+          "blob": "dcd298f5fc76ed749280bb961784bda3989f7113",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6E6S65",
+      "items": [
+        "sha256:d77c4383a2e5a7fd17527681dacd540417fc0123e3c3aaa54ebf4878e4121b54"
+      ],
+      "reason": "Module-local NON_HOST_PIPELINE_STATUSES constant supporting INV-0F6N9Y's chatFrameTarget observer routing.",
+      "subject": "hunk:sha256:d77c4383a2e5a7fd17527681dacd540417fc0123e3c3aaa54ebf4878e4121b54"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-7518JD",
+      "items": [],
+      "reason": "Confirmed docs/install/hermes.md after observer provider exclusion and read-only agent-has-event bridge command.",
+      "revision": 36,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-79FF02",
+      "items": [
+        "sha256:07509af1c0045d1988e1913f0959e4d4504e2dc90cb838b345fb82e79274d46a"
+      ],
+      "reason": "Import of CURATOR_OBSERVER_PROVIDER and curator_observer_role_start_refusal supporting INV-CBAE78's picker exclusion and observer refusal.",
+      "subject": "hunk:sha256:07509af1c0045d1988e1913f0959e4d4504e2dc90cb838b345fb82e79274d46a"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7C7VQT",
+      "items": [
+        "sha256:4e35df08c837119c015cd5587fe942c9c7afb0b94735e873478b76a43e746e18"
+      ],
+      "reason": "Updated card and citation for on_event/set_event_callback and _emit_seat_rotation telemetry.",
+      "sources": [
+        {
+          "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8F63XS",
+      "items": [
+        "sha256:3d3080255002da69988659b2c96b8745d27f9d0e71e392dab2f75a1e57fc48fb"
+      ],
+      "reason": "Rebound onboarding/mcp/tests/test_curator_pipeline_observer_integration.py.json reference anchors to Freeze 3 tree 400ca2d9629ac11dc0156bcd3fd73ae22217ba4d after behavior-preserving 1-line Pyrefly type annotation at line 356 (L101-PC-F1); card prose remains current.",
+      "sources": [
+        {
+          "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+          "path": "mcp/tests/test_curator_pipeline_observer_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curator_pipeline_observer_integration.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8GS9DZ",
+      "items": [
+        "sha256:5ef40fb58c42a0038d32317739398d87e18521b3092ba8112f75ab9b651c931e"
+      ],
+      "reason": "Updated card and citation for observerWorkspace/title/labels persistence, _attach_direct_pipeline_observer, and outer observer settlement before replacement.",
+      "sources": [
+        {
+          "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8JVKZ8",
+      "items": [
+        "sha256:a4f2134f803602de4c1b55631bc63e820c026f456eebc3f349517ed5db7bf4e8"
+      ],
+      "reason": "Import, event_sink field, and _emit_call_completed helper supporting INV-T15CA9's BatchModelClient.call_json live telemetry.",
+      "subject": "hunk:sha256:a4f2134f803602de4c1b55631bc63e820c026f456eebc3f349517ed5db7bf4e8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
+            "content": "sha256:44b39a93b77f334bab2376942d8f370cc3e41f7ab1e2b0d53581781007ecb39b",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+            },
+            "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+          },
+          "before": {
+            "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
+            "content": "sha256:ab27a9771142a2d8c92a15d9bcc56db33d2d445ac91725987249f41f99e5c355",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+            },
+            "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+          },
+          "id": "PRF-5N0QCH"
+        },
+        {
+          "after": {
+            "blob": "b17326c3f066c45c163454d75a6be879b3bce853",
+            "content": "sha256:9c87f7e36b164a826b37da73af9036b78a5cdad82fb1667fb36d817cb2f3cd45",
+            "locator": {
+              "kind": "symbol",
+              "name": "_spawn_opened_pipeline"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+          },
+          "before": {
+            "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
+            "content": "sha256:f4a24554b6250e9dee4e5d9c8be008807ce0b4842c1eea655f996962f03bb12b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_spawn_opened_pipeline"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+          },
+          "id": "RLZ-7E5MJV"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-8QNFDN",
+      "items": [
+        "sha256:e938daca5bc34cb41d8bb44160723fdc7e39dc9f5a357a90d4136915c5e0bb5e"
+      ],
+      "reason": "Observed choices and profileEffort drift checks unchanged; _spawn_opened_pipeline guards overwriting execution when hostAgentExists is True.",
+      "revision": 1,
+      "subject": "INV-W8ZTCV"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
+            "content": "sha256:bcdf71be987b36514836e7fdf2884bbe378da98f89cfb6cbbf3beaef0e55b164",
+            "locator": {
+              "kind": "symbol",
+              "name": "registerParentWakeEvents"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "before": {
+            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+            "content": "sha256:05a4d19b129290a19fa5447d3e70b29cba084690b816e892186a23d89427bc72",
+            "locator": {
+              "kind": "symbol",
+              "name": "registerParentWakeEvents"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "id": "RLZ-HAGFJ4"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-919X9K",
+      "items": [
+        "sha256:f5cdbcbec2c62b37b79803cd123b10e3157d19414056de4285d8ed433bf28067"
+      ],
+      "reason": "Ended-turn timeline.refetch behavior unchanged; turn_events.ts only short-circuits ar-curator-observer hooks before timeline reads.",
+      "revision": 3,
+      "subject": "INV-HERZ7X"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9E79R8",
+      "items": [
+        "sha256:dd4d46dc47dfdf4f6b4beda77bfe212ebedaff9286eed7e505014cb54dbb1943"
+      ],
+      "reason": "Import and _emit_repair / _renew_mqc_coherence_and_integrity / _assert_post_repair_integrity telemetry helpers supporting INV-T15CA9.",
+      "subject": "hunk:sha256:dd4d46dc47dfdf4f6b4beda77bfe212ebedaff9286eed7e505014cb54dbb1943"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+            "content": "sha256:ca8904fe2c245348f487dfd87b994af4d3407f3507818510a29040270862f509",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
+            "content": "sha256:1f091b57675c5ec7c79e86fbf930dbd5b21c731f2899a4740d57e69fa45f5d75",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-9EG8RM",
+      "items": [
+        "sha256:5a79cc52b9647d4d94fce5c1d2d019258c274fbc8eb9149673c0190f4aeeffae"
+      ],
+      "reason": "Test lane catalog validity preserved; test-evidence-lanes.toml registers existing integration module test_curator_pipeline_observer_integration.py.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9KBQ28",
+      "items": [],
+      "reason": "Confirmed docs/guides/cost-aware-bootstrap.md after excluding ar-curator-observer from paseo_catalog.py.",
+      "revision": 18,
+      "subject": "DPD-1DXK6Q"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9VVXQN",
+      "items": [
+        "sha256:81c8cb7c9620adc4c56a7e908966b108b89c21d61e641aba813adf59bdcc959b"
+      ],
+      "reason": "Observer workspace/title/labels launch_spec fields, _attach_direct_pipeline_observer helper, and outer observer settlement in _verify_pipeline_replacement_clear supporting INV-2DTB4P.",
+      "subject": "hunk:sha256:81c8cb7c9620adc4c56a7e908966b108b89c21d61e641aba813adf59bdcc959b"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A0YKD3",
+      "items": [
+        "sha256:d70959c173b3e0cca343a8f2b2f8d91706a3bee25875ff8595646861b068dfe3"
+      ],
+      "reason": "Updated card and citation for CURATOR_OBSERVER_PROVIDER in PaseoHost.unoffered_role_providers().",
+      "sources": [
+        {
+          "blob": "2dfaa61174c294342a761b6f3024e9e38e656d45",
+          "path": "mcp/src/agents_remember/cli/paseo_host.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_host.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-A3W90X",
+      "items": [
+        "sha256:f74aece184debcf9bd3b4dd0d39ac02d70a1713ed9e70a93d1e004b9f2b8f98f"
+      ],
+      "reason": "Import and _timed stage_started/stage_completed event emission wrapper supporting INV-T15CA9's live telemetry without changing stage execution.",
+      "subject": "hunk:sha256:f74aece184debcf9bd3b4dd0d39ac02d70a1713ed9e70a93d1e004b9f2b8f98f"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ADZ59P",
+      "items": [
+        "sha256:fdb7e5ef9af23ef6a692321374425119042d677189744b075437837b6c703ad9"
+      ],
+      "reason": "Updated card for ar-curator-observer registration, agent.open.before and unconditional ATTACH_HOOKS client attachment, and unload stop().",
+      "sources": [
+        {
+          "blob": "280eca703d3a86c5f37d9f1824a01f68a6f00902",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/index.server.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/index.server.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AWMGFA",
+      "items": [
+        "sha256:d8d25bfa150e475d01d4d57350991bea1dc1abc8426d61ea7fed6f3f8d41d6fe"
+      ],
+      "reason": "Outer observer preview_outer_observer_debt helper call in _preview_pipeline_target supporting INV-2DTB4P's non-mutating archive preview.",
+      "subject": "hunk:sha256:d8d25bfa150e475d01d4d57350991bea1dc1abc8426d61ea7fed6f3f8d41d6fe"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-BDN099",
+      "items": [
+        "sha256:d7ba402afe2e3782c76c35e4ad0d584251c3228882b00123a5c5c3ebd72df50f"
+      ],
+      "reason": "Confirmed RoleChatsView.tsx after adding selectedLeafTaskSignal forwarding to usePipelineExecutionPolling.",
+      "revision": 6,
+      "subject": "DPD-99CBY7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2dfaa61174c294342a761b6f3024e9e38e656d45",
+            "content": "sha256:8cf14bd1a7081fe66163a1a367b0b7a134f236dc529a62044dedcd2f3663bcab",
+            "locator": {
+              "kind": "symbol",
+              "name": "PaseoHost"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_host.py"
+          },
+          "before": {
+            "blob": "008b4488eb079f4265a3413a86e85053b51eed40",
+            "content": "sha256:088baf0f93dd5f863fc6889bf9d24ff4d4027e5340855dc0179bbf0457566a77",
+            "locator": {
+              "kind": "symbol",
+              "name": "PaseoHost"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_host.py"
+          },
+          "id": "RLZ-B6DBYE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-BHPP4E",
+      "items": [
+        "sha256:b363b1344b4ea93d0ca9db1ca0f573da92ca84752b87f8bfa8ee15ba0f16215e"
+      ],
+      "reason": "HostPort boundary unchanged; PaseoHost.unoffered_role_providers adds CURATOR_OBSERVER_PROVIDER alongside NATIVE_ANTIGRAVITY.",
+      "revision": 1,
+      "subject": "INV-7W8HBG"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "content": "sha256:4af932516e6c0b2c3c971c500c2b186c95621c6c67c6fcf179e4bfdd5989b3cf",
+            "locator": {
+              "end": 193,
+              "kind": "line_range",
+              "start": 146
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "before": {
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:2970d47600e2b77243137ce93e969f19f8169ce09e657af6d27f116e32ae8576",
+            "locator": {
+              "end": 193,
+              "kind": "line_range",
+              "start": 146
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "id": "RLZ-PBVSKD"
+        },
+        {
+          "after": {
+            "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
+            "content": "sha256:06a49818ae110f831f914507de15313dd6bba6126a0137f98ddf1d0a3391afdc",
+            "locator": {
+              "end": 223,
+              "kind": "line_range",
+              "start": 133
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "before": {
+            "blob": "8ffbf44a688810bb5ddff39323c8ac41750c35a4",
+            "content": "sha256:e8d89c5291c740c6cabccc7cd2c3175b32eac53030c3215259c63bae2e27c3cc",
+            "locator": {
+              "end": 223,
+              "kind": "line_range",
+              "start": 133
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "id": "RLZ-XFZP5T"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-BYNY6Q",
+      "items": [
+        "sha256:94a10b78706824169e287737ba3e28c098f0a035f721dae0fee717cfdac0ba72"
+      ],
+      "reason": "Model/receipt unavailable-option handling unchanged; RoleChatsView adds taskSignal prop and paseo_catalog routes unoffered-provider refusal through _refuse_unoffered_provider.",
+      "revision": 1,
+      "subject": "INV-1DBF74"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C44TKG",
+      "items": [
+        "sha256:d10e503a6b587b73c4a70a3a80492525f29fd69b40f1f4e1a065b683819a75ba"
+      ],
+      "reason": "Observer workspace/title/labels launch_spec fields, _attach_direct_pipeline_observer helper, and outer observer settlement in _verify_pipeline_replacement_clear supporting INV-2DTB4P.",
+      "subject": "hunk:sha256:d10e503a6b587b73c4a70a3a80492525f29fd69b40f1f4e1a065b683819a75ba"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C7JV9T",
+      "items": [
+        "sha256:520a8ae8517323f6ec77c6faa4967c7984f2f6eea54f8ab4a7220d1d9872e115"
+      ],
+      "reason": "Updated Guided-Pipeline Curator Selector overview prose for observer PaseoChatFrame routing and taskSignal/focus refresh.",
+      "sources": [
+        {
+          "blob": "def7665259e4d05fb04db99b5cc6e23ded4e183d",
+          "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.curatorPipeline.test.tsx"
+        },
+        {
+          "blob": "125d76e773475139830852a4ecb795bb97514add",
+          "path": "dashboard/src/cockpit/role-launcher/usePipelineExecutionPolling.ts"
+        },
+        {
+          "blob": "c2f857a2e5727ec843bf8a4e044cfe6d2e5befca",
+          "path": "dashboard/src/cockpit/roleChatTarget.test.ts"
+        },
+        {
+          "blob": "f205a43fd6692da7aa29600d23bf24a7185bec9b",
+          "path": "dashboard/src/cockpit/roleChatTarget.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CQWC2N",
+      "items": [
+        "sha256:f379ae0fb443f41f3e69119bb222fdfc5a126d4e38950be5c3b415ec2ff5feec"
+      ],
+      "reason": "Updated card and citation for optional event_sink and live call_started/call_completed emission.",
+      "sources": [
+        {
+          "blob": "2c7e7083492a3f832a58877e24103f922e9f40ac",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/batching.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/batching.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+            "content": "sha256:ca8904fe2c245348f487dfd87b994af4d3407f3507818510a29040270862f509",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
+            "content": "sha256:1f091b57675c5ec7c79e86fbf930dbd5b21c731f2899a4740d57e69fa45f5d75",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "026e28ac81dc67b387523688fd99be52e98f1835",
+            "content": "sha256:412fe6b02f37c7235730c27ea389451c8dd8311b85fc56558fa79ff5465411a8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "7ea73e105c6e0273631bf993cf5823a764a5eece",
+            "content": "sha256:12cb39eb1ec853ea2a4d481d1ac031a204efeaaf894017c9c72bdad30fd8ef2f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-D1STEN",
+      "items": [
+        "sha256:7d381ff44879872698994ce74d56794f17f90a4790fc75c8e6ffe48f9de0910f"
+      ],
+      "reason": "Per-enclosure outside scratch root contract unchanged; TOML catalogs only add test_curator_pipeline_observer_integration.py.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-DA089G",
+      "items": [],
+      "reason": "Confirmed docs/install/pi.md after excluding ar-curator-observer from paseo_catalog.py.",
+      "revision": 23,
+      "subject": "DPD-2B7PTY"
+    },
+    {
+      "because": [
+        "DEC-CE771V"
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+            "content": "sha256:40899c31caa415379913e7649be50dca61c20ff59c69eec37acb1b42483bc6c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_live_detached_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
+          },
+          "before": {
+            "blob": "1800c5918a1c89d40b710039e25b41b325426884",
+            "content": "sha256:1d4451761375d2b167bf6de0332e9177f9ea1f2c17e6e60ab4b9b854e73eb8ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_live_detached_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
+          },
+          "id": "RLZ-6N9DKT"
+        },
+        {
+          "after": {
+            "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+            "content": "sha256:5abe583d508dc9e8daed324fe1c97aed89ecbd8e64bdc1d15b050b21d30d5224",
+            "locator": {
+              "kind": "symbol",
+              "name": "registration_facts"
+            },
+            "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
+          },
+          "before": {
+            "blob": "1800c5918a1c89d40b710039e25b41b325426884",
+            "content": "sha256:4af1665860307367e16bf53ae3dec6cd5fb341944f3f0f551230a9dde3397537",
+            "locator": {
+              "kind": "symbol",
+              "name": "registration_facts"
+            },
+            "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
+          },
+          "id": "RLZ-A39WGV"
+        },
+        {
+          "after": {
+            "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
+            "content": "sha256:b7f95615768204b351748ffa1307d5153f7a6724a0bd59197769cee71ab0ecd6",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_pipeline_curator_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "before": {
+            "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+            "content": "sha256:f8046ca2009a7f2c4abee8444ebed197d61181718ff35cfede06a247e9c0f46b",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_pipeline_curator_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "id": "RLZ-W2P51Z"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-DHQBHA",
+      "items": [
+        "sha256:d1a88cd440ba168cea8b40570bbae691d0e7653849706b17efc4523f49a1dbe6"
+      ],
+      "reason": "Clarified INV-J22HKR mutual exclusion: hostAgentExists=True foreground observer receipts are excluded from is_live_detached_pipeline_receipt and included in active host lookup in registration_facts.",
+      "revision": 2,
+      "subject": "INV-J22HKR"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-DKR1TC",
+      "items": [],
+      "reason": "Confirmed docs/reference/runtime-layout.md after ar-curator-observer refusal and hostAgentExists mutual exclusion.",
+      "revision": 28,
+      "subject": "DPD-327MNX"
+    },
+    {
+      "deferralIds": [
+        "DFR-CXT0TR"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-DKWVZW",
+      "items": [
+        "sha256:dbd7c159c1db0e3e12e6dd52b9babdb0e06896eeeea2e050cdad8453ad8190b0"
+      ],
+      "reason": "Confirmed docs/host.md foreground ar-curator-observer documentation, added observer source links, and re-deferred pre-base DFR-CY26MD onto candidate blob.",
+      "revision": 39,
+      "subject": "DPD-K2QMWQ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
+            "content": "sha256:920c3b0ab95adcc6bc392f16c778b457d9df2162b7bd70740e869839f749e664",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_stages"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "before": {
+            "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+            "content": "sha256:c6585768255dfa39599716caa1e6c5ac20962004b6860606d7344fb186c9dd40",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_stages"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "id": "RLZ-1DY7TM"
+        },
+        {
+          "after": {
+            "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
+            "content": "sha256:544b78898afce90b8605cd6c6e7b149431614df720eb7b27e61391e79f868015",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_curation_pipeline"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "before": {
+            "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+            "content": "sha256:4144b9bd37ff1d53dfb480b4da3e24cd3b505eb323306657c4e4221c40e7ea32",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_curation_pipeline"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "id": "RLZ-HGVRGH"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-DTXW8T",
+      "items": [
+        "sha256:85485ff04f2b3611fa2cb793f4b7ad7ce6542fdb66fb01146a6d019515eb7550"
+      ],
+      "reason": "In-process Stages 0-3 execution, CLI wiring, writer lease, SIGTERM deferral, and unconditional receipt flush unchanged; orchestrator only emits optional PipelineEventSink telemetry.",
+      "revision": 3,
+      "subject": "INV-4C4TPB"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-E3F6FX",
+      "items": [],
+      "reason": "Confirmed docs/guides/review-page-and-explainer.md after excluding ar-curator-observer in paseo_catalog.py and paseo_host.py.",
+      "revision": 37,
+      "subject": "DPD-PMZ21Z"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-F9E2D5",
+      "items": [
+        "sha256:05c2ae804b10abe8ac9790937efc73892bf13b965cdb09ef9f97ddc41c2a5890",
+        "sha256:8f7a9a30e078d4a893aca83e9a84978182eb3b92fe9d5944bbcd393f2b4c8b3d"
+      ],
+      "reason": "Updated test card for ar-curator-observer explicit non-ACP test coverage.",
+      "sources": [
+        {
+          "blob": "250aba187cb79a310d19b82f37715ed0194a7ce9",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.test.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.test.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-FK2B4C",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Reviewed onboarding:mcp/tests/test-evidence-lanes.toml: TOML catalog only added test_curator_pipeline_observer_integration.py registration; card prose remains current without contract change.",
+      "sources": [
+        {
+          "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FPM0EF",
+      "items": [
+        "sha256:f618b6a59e4fa5e7a842dbe19216f5fb8de67d4777b75f18b5611664e4f54101"
+      ],
+      "reason": "Updated card and citation for run_started, stage_started/stage_completed, and round_finished event_sink emissions.",
+      "sources": [
+        {
+          "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FVAFJT",
+      "items": [
+        "sha256:a7251786ae0300bdd6e4d0791b376ed6d46771fb3084aa4b0f56d0284eb47843"
+      ],
+      "reason": "Optional on_event field and set_event_callback setter supporting INV-T15CA9's best-effort seat_rotated telemetry without changing backend semantics.",
+      "subject": "hunk:sha256:a7251786ae0300bdd6e4d0791b376ed6d46771fb3084aa4b0f56d0284eb47843"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FVBQ7W",
+      "items": [
+        "sha256:6a9398a5c1503795d01a909e1c5b6438c02562fff3ae0751b13a1465e5d8188f"
+      ],
+      "reason": "Updated test card for ar-curator-observer registration and hook-attachment test coverage.",
+      "sources": [
+        {
+          "blob": "f291333a7fdbb6ea77c18cb795e9f255942be441",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/index.server.test.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/index.server.test.ts"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 2
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 2
+        },
+        {
+          "id": "INV-2DTB4P",
+          "revision": 1
+        },
+        {
+          "id": "INV-2E37XZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 3
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 2
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-CBAE78",
+          "revision": 1
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 2
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 3
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 1
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 1
+        },
+        {
+          "id": "INV-T15CA9",
+          "revision": 1
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 1
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 5
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-FYC9EC",
+      "items": [
+        "sha256:3cfc07661fcb138da860ca74952a9993b1a9a65d9a6bb33ca6c24d493d5fc932",
+        "sha256:52d56c6d80841c95e8d75d404f26298fee481d5c85d3516319e0a8e35acf2ba9"
+      ],
+      "reason": "Added BUG-R101@v2 foreground ar-curator-observer invariants (INV-CBAE78, INV-2DTB4P, INV-T15CA9, INV-2E37XZ) and mcp/src/agents_remember/package_data/paseo_plugin route; updated guarantee for live observer tab streaming, Dashboard PaseoChatFrame navigation + taskSignal/focus refresh, Paseo-down Local fallback preservation, 3-route outer observer archive, and deferred Row 835 / Option 3 revisit (DEC-TJX3BY).",
+      "revision": 7,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
+            "content": "sha256:995ad07953e22724dff6eebe434e103137bf0d8aee0a3432e8dbb7677f2e6f4b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_repair_run"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "before": {
+            "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+            "content": "sha256:ff21a4831bbff0587020d4fa15f1b96f351a445b96c548e2de19e0454ce050cb",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_repair_run"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "id": "RLZ-5T9ZWW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-GCRZR6",
+      "items": [
+        "sha256:bb276961577786c7234af568f1724cfae98f05e7c0a9ace34d277d948b08efc4"
+      ],
+      "reason": "Post-MQC checkpoint and live-tree drift guard unchanged; _finalize_repair_run only emits optional best-effort round_finished telemetry.",
+      "revision": 1,
+      "subject": "INV-K478W9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GFR0MB",
+      "items": [
+        "sha256:42f4e64a9b394dbd8522cf3c9b4c21986605036de42ae6dedefa3f095e05cba7"
+      ],
+      "reason": "Import and _timed stage_started/stage_completed event emission wrapper supporting INV-T15CA9's live telemetry without changing stage execution.",
+      "subject": "hunk:sha256:42f4e64a9b394dbd8522cf3c9b4c21986605036de42ae6dedefa3f095e05cba7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GNT3E4",
+      "items": [
+        "sha256:3f04b724834e5d38fc5f95369ebd835d0424e86c09944f45f8bb1204ed75854f"
+      ],
+      "reason": "Replaced stale null-only chatFrameTarget prose with attached observer PaseoChatFrame routing and NON_HOST_PIPELINE_STATUSES guard.",
+      "sources": [
+        {
+          "blob": "f205a43fd6692da7aa29600d23bf24a7185bec9b",
+          "path": "dashboard/src/cockpit/roleChatTarget.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/roleChatTarget.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GZQJ3J",
+      "items": [
+        "sha256:a5da7e7f996906c64c5f5f7ffd7e4d2cd4e4811567bb5171cbd46cb3a98e2df7"
+      ],
+      "reason": "Updated card for delivery_updated journal emission outside receipt locks in _record_intent_outcome.",
+      "sources": [
+        {
+          "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_notifications.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_notifications.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4a982ca78df9493c345d09e71a3504d3cb45aa96",
+            "content": "sha256:99553062bd34e3bd0bdeb8ea5a80a0d8e301d62c2282921b67be0117a48d6d0a",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_scoped_review_repair"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_review_repair.py"
+          },
+          "before": {
+            "blob": "0dfe32c9030dc997d06ae6f61e156b6cbf7e8f12",
+            "content": "sha256:80512bf66d37622402144b5f149d7639fc91fd894e27ef1362fd8d9cc781c0a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_scoped_review_repair"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_review_repair.py"
+          },
+          "id": "RLZ-NKKJE0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-HAMQ0A",
+      "items": [
+        "sha256:e80451752708278b92ac889b9f70af212ccaf1fc7416062861c2e1ab11d61121"
+      ],
+      "reason": "Target-confined scoped MF-* repair, rollback, and KIC/MQC renewal unchanged; stage3_review_repair.py passes optional event_sink to BatchModelClient.",
+      "revision": 2,
+      "subject": "INV-AJHPRF"
+    },
+    {
+      "because": [
+        "DEC-CE771V"
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
+            "content": "sha256:b7f95615768204b351748ffa1307d5153f7a6724a0bd59197769cee71ab0ecd6",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_pipeline_curator_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "before": {
+            "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+            "content": "sha256:f8046ca2009a7f2c4abee8444ebed197d61181718ff35cfede06a247e9c0f46b",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_pipeline_curator_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "id": "RLZ-D915YY"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-HHJA93",
+      "items": [
+        "sha256:f41288a2a852c7d09ec6384c8290940c4cc91a8be77643be6055e03b4cf73f94"
+      ],
+      "reason": "Clarified INV-XQVGGW for foreground ar-curator-observer attachment when Paseo is reachable, Paseo-down Local headless fallback preservation, and separate outer observer archival.",
+      "revision": 5,
+      "subject": "INV-XQVGGW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-J6MKS6",
+      "items": [
+        "sha256:f31ce48ec18c34ab04d71e0734ab223d0021322c5e1b0c968d979458b8e6a553"
+      ],
+      "reason": "Updated card and citation for CURATOR_OBSERVER_PROVIDER_ID non-ACP plugin-provider verdict.",
+      "sources": [
+        {
+          "blob": "be97b7b902c929aacb5288eaac942f23c932f1b3",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-J77N2J",
+      "items": [
+        "sha256:3d93e57581b2c94a9dab77e986b0e3feeae99c1f30818d1f40dbd9f0aefb5056"
+      ],
+      "reason": "Updated card and citation for pre-admission reconfirm_observer_for_repair_round, apply_observer_outcome_to_receipt, and PASS message_received journal emission.",
+      "sources": [
+        {
+          "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_repair.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "280eca703d3a86c5f37d9f1824a01f68a6f00902",
+            "content": "sha256:9734696744789469d3e1b939be81c635bcff9c3ad0395fec700d0430ec9b6c13",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/index.server.ts"
+          },
+          "before": {
+            "blob": "6e18511522c13b788d0e816048572920e1b61bbe",
+            "content": "sha256:6f9debf8323aeec75a6945a00d84741e7f185424c71622eb7ebf376915fb71b1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/index.server.ts"
+          },
+          "id": "RLZ-4RGXR2"
+        },
+        {
+          "after": {
+            "blob": "f291333a7fdbb6ea77c18cb795e9f255942be441",
+            "content": "sha256:5ba0a8b8d04bed135a812f54a5d74f2c4b3aa0e7ec37dd2482b3fbeccc525d6c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/index.server.test.ts"
+          },
+          "before": {
+            "blob": "1feaf9cddfb02ca39232096810cd92e54b5192f3",
+            "content": "sha256:20d60986ee955e126d25f54c38d7d69932dbcd2da79bc5bdfecbd204843cd70e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/index.server.test.ts"
+          },
+          "id": "RLZ-TEPAXC"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-JDQ8CX",
+      "items": [
+        "sha256:c6770801e70e056130ab1a24f83f4f36faf9444997aefff1298e215c521abd93"
+      ],
+      "reason": "Native task stage and host-activity publication unchanged; index.server.ts registers ar-curator-observer and attaches shared paseoClient via agent.open.before and ATTACH_HOOKS.",
+      "revision": 5,
+      "subject": "INV-VDWN33"
+    },
+    {
+      "deferralIds": [
+        "DFR-E7M66C"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-JH54VM",
+      "items": [],
+      "reason": "Deferred runtime copy mcp/src/agents_remember/package_data/runtime/docs/tool-details.md lines 511-515 and 549-552 pending docs/tool-details.md update and sync.",
+      "revision": 41,
+      "subject": "DPD-NGC2F6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
+            "content": "sha256:51c15fd97a6cffa399f7614dd7e2eb3bc4023ba6eb91311f3bee6cfb3e44e389",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
+            "content": "sha256:6919ff0f33de384a23bbe512a8a481db2e20d0fa4478bf649c502676fbd70d8f",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-0ZG5YM"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-JSPQE1",
+      "items": [
+        "sha256:b23a56e01ae04756ed8a40990e27f10fb582d5d65ba83874dc1208042c888e56"
+      ],
+      "reason": "Leaf enclosure preparation unchanged; prepare_role_handover adds a specific ar-curator-observer refusal ahead of unoffered_role_providers.",
+      "revision": 4,
+      "subject": "INV-5ATS9T"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:621bf37ffee23734e96379c5af4ccdbd197ab5e3a8eec8adac8961113d82e398",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+            "content": "sha256:c64b85a120746798c228b0f6c1e19b6f8ae8ab43bdb39ad78c85b29f14f4c6ff",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-2GJ47Y"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-JSWDG3",
+      "items": [
+        "sha256:d590e8354d57e33a14280768bbd10d24fa86cd390c33205bc71777f5ac32491d"
+      ],
+      "reason": "Extra harness arguments unchanged; paseo_launch.py defines CURATOR_OBSERVER_PROVIDER and curator_observer_role_start_refusal.",
+      "revision": 2,
+      "subject": "INV-9DMNQS"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-BNB5P1",
+          "revision": 2
+        },
+        {
+          "id": "INV-BP59VR",
+          "revision": 2
+        },
+        {
+          "id": "INV-H2CWNN",
+          "revision": 2
+        },
+        {
+          "id": "INV-H744ZT",
+          "revision": 3
+        },
+        {
+          "id": "INV-JD22A4",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZKDE8P",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-K4JM44",
+      "items": [
+        "sha256:d05daa72b5e0f03114f001d16e5d8fe974dd0806f5fbd7f28fdf91c588991ad5"
+      ],
+      "reason": "Examined all 6 members after INV-H744ZT added optional _emit_seat_rotation telemetry; user-layer authority, Claude-only exclusion, and backend prompt budgets remain unchanged.",
+      "revision": 3,
+      "subject": "FAM-KF97NV"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
+            "content": "sha256:3514b436b8440a716df57e5322bcbefcd36e8bd99686014306df654bbe8a1a76",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
+            "content": "sha256:abd761e9204a3dc19b82c2607d28aa2b7045eb416011d735632632e4bf5bbfd4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-T0T191"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KTDP8N",
+      "items": [
+        "sha256:db7926bc0c2e896a45f3ff404e67619b0f71db75ef1e4dc56ff8683e6aeb666c"
+      ],
+      "reason": "Atomic immutable handover text/JSON pair unchanged; role_launch_preparation.py only imports and checks curator_observer_role_start_refusal.",
+      "revision": 3,
+      "subject": "INV-X9GE8J"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
+            "content": "sha256:50124003a81d461064b16079746505c0660f2ba60ed2307c96826b9f12c929b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "before": {
+            "blob": "8ffbf44a688810bb5ddff39323c8ac41750c35a4",
+            "content": "sha256:a179537d5b86403886c630a156d73f7745576d3980a879f28db8e1cf97f801a3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
+          },
+          "id": "RLZ-5Y0T30"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-M8WJ3Q",
+      "items": [
+        "sha256:312fe0f0cbe638ecb9bf83399a0de501e100259b726fef34521b245cd5146057"
+      ],
+      "reason": "Shown-chat identity publication unchanged; RoleChatsView passes selectedLeafTaskSignal to usePipelineExecutionPolling without writing observed-chat identity.",
+      "revision": 1,
+      "subject": "INV-AE8ZGP"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "content": "sha256:b95c8157a1db1c195dcbf1f9fd11ac42e7b184b3c576213af699a4e0900bcda5",
+            "locator": {
+              "kind": "symbol",
+              "name": "runnable_harnesses"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "before": {
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:db6a4fd306ac5854b943d2eff9c5f857b28bc34ddb2cd0fdd64177088cdbc46c",
+            "locator": {
+              "kind": "symbol",
+              "name": "runnable_harnesses"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "id": "RLZ-0V5GSP"
+        },
+        {
+          "after": {
+            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "content": "sha256:b8960563c908271d51b52568aa11cab6da2496a7263b4d33972df98237114d63",
+            "locator": {
+              "kind": "symbol",
+              "name": "launcher_options"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "before": {
+            "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+            "content": "sha256:91c4dc8d2c235adc7e6ccf14aeb213f636bc669dcf1166048c76e650cdee84b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "launcher_options"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+          },
+          "id": "RLZ-4FRACE"
+        },
+        {
+          "after": {
+            "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
+            "content": "sha256:51c15fd97a6cffa399f7614dd7e2eb3bc4023ba6eb91311f3bee6cfb3e44e389",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
+            "content": "sha256:6919ff0f33de384a23bbe512a8a481db2e20d0fa4478bf649c502676fbd70d8f",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-8N10TZ"
+        },
+        {
+          "after": {
+            "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
+            "content": "sha256:51c15fd97a6cffa399f7614dd7e2eb3bc4023ba6eb91311f3bee6cfb3e44e389",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
+            "content": "sha256:6919ff0f33de384a23bbe512a8a481db2e20d0fa4478bf649c502676fbd70d8f",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-DFH2HW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MEWEKG",
+      "items": [
+        "sha256:e2d5afbd0e0864497dfcecc371a5710fe0c0a3b6f14742f6c26dda77f61ebf87"
+      ],
+      "reason": "Paseo catalog caching and selection unchanged; runnable_harnesses filters unoffered providers and _refuse_unoffered_provider distinguishes ar-curator-observer.",
+      "revision": 4,
+      "subject": "INV-RQ2ZB8"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MHMWER",
+      "items": [
+        "sha256:a6d9091dfa1890a8a877a02b805e2855da16e5e76f268be20230a883bc3a346a"
+      ],
+      "reason": "Updated card and citation for settle_outer_observer_seat after process exit and inner Cloud seat archival.",
+      "sources": [
+        {
+          "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+          "path": "mcp/src/agents_remember/cli/role_retire.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_retire.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MMT2AC",
+      "items": [
+        "sha256:a8b95133516598eb3ec44f64a2c3dc8027c7ca4e8b4fe0a762849da4d069789d"
+      ],
+      "reason": "Local helper isExternallyWakeablePipelineExecution supporting INV-0F6N9Y's taskSignal/focus refresh on held and completed guided-pipeline seats.",
+      "subject": "hunk:sha256:a8b95133516598eb3ec44f64a2c3dc8027c7ca4e8b4fe0a762849da4d069789d"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MS7ZA8",
+      "items": [
+        "sha256:72104ec86304f9dcae5473c0dc35f0716ba814a06f55e71a9fc9d136ca409df0"
+      ],
+      "reason": "Updated card and citation for ar-curator-observer exclusion from runnable_harnesses/pickers and _refuse_unoffered_provider.",
+      "sources": [
+        {
+          "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+          "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_catalog.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-N0X898",
+      "items": [
+        "sha256:ae701cba3e8c90d84acc4db4317785b0de8e4e29ddb66791f17ca3ed4f62daa0"
+      ],
+      "reason": "Updated card and citation for isExternallyWakeablePipelineExecution, taskSignal, and window focus refresh on held/completed seats.",
+      "sources": [
+        {
+          "blob": "125d76e773475139830852a4ecb795bb97514add",
+          "path": "dashboard/src/cockpit/role-launcher/usePipelineExecutionPolling.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/role-launcher/usePipelineExecutionPolling.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-N1N2YF",
+      "items": [
+        "sha256:148ec971dfde5612ce1159eb852c0174018612f58ccce140cf4f269bdb59c9aa",
+        "sha256:4a0c2669ce713ec2cafdc9f0bff9d090b07ca647c8af48f201a5b97da477f14f",
+        "sha256:4afeaca914648c12902e8348b9bf5a26d22c67603e8e67da727789d191065229",
+        "sha256:d7b481a2ff29cf233aef801cbcb8b8c763a33afe31741e5bb5b6ffb13cb419cf",
+        "sha256:f6758724bf522e30089d585cee257cff517b9f397668549bddf624eda736dbc0"
+      ],
+      "reason": "Updated test card and citation for attached-observer chatFrameTarget and taskSignal/focus refresh coverage.",
+      "sources": [
+        {
+          "blob": "def7665259e4d05fb04db99b5cc6e23ded4e183d",
+          "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.curatorPipeline.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/role-launcher/RoleLauncher.curatorPipeline.test.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-N8VGMX",
+      "items": [
+        "sha256:1b6c26fb73d44f08be36f3b327ccff3b37335237d75658e8f92a536125830482"
+      ],
+      "reason": "Created new onboarding file card documenting AR state-root containment, bounded JSONL pagination, timeline rendering, provider-owned committed eventId extraction, and read-only status formatting.",
+      "sources": [
+        {
+          "blob": "5405de849b03cecde843705c3f5dad4e4dc25d36",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/curator_events.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/curator_events.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NSC7H9",
+      "items": [
+        "sha256:3a477f3dadbcf3565cd005872ea8ec73256799fca94c9a4eddb6ea5d4f7af08f"
+      ],
+      "reason": "Updated card and citation for CURATOR_OBSERVER_PROVIDER_ID hook short-circuit excluding observer turns from silent-end nudges and parent wakes.",
+      "sources": [
+        {
+          "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-P1RQ80",
+      "items": [
+        "sha256:caf340c8376bdd894e526003c4d0db0f02c288180eec7ce1833f9f15fabb5996"
+      ],
+      "reason": "Updated Guided curation pipeline core overview for PipelineEventSink and stage/call/gate/rotation telemetry wiring.",
+      "sources": [
+        {
+          "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+        },
+        {
+          "blob": "2c7e7083492a3f832a58877e24103f922e9f40ac",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/batching.py"
+        },
+        {
+          "blob": "93422734e14358c28d0f6bb6258a6d033fe75e94",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/config.py"
+        },
+        {
+          "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+        },
+        {
+          "blob": "06215c2ab2ce82134d34da400ce9f39080032a35",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py"
+        },
+        {
+          "blob": "67ed7ae7057fcf009a80fa1b09594aefdffd3658",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_mqc.py"
+        },
+        {
+          "blob": "4a982ca78df9493c345d09e71a3504d3cb45aa96",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_review_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PB2GT3",
+      "items": [
+        "sha256:f07bc8acc3661083c87e8ed13d66f2352b522460a90c8edd44d15b8218cf3a06"
+      ],
+      "reason": "Updated Native Guided-Pipeline Curator Seat Modules overview from eight to ten CLI modules adding role_pipeline_chat.py and role_pipeline_journal.py.",
+      "sources": [
+        {
+          "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
+          "path": "mcp/src/agents_remember/cli/curate_execution.py"
+        },
+        {
+          "blob": "ab2c3079fa0dfbb319903446c1c65e6af771f3d2",
+          "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+        },
+        {
+          "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+          "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+        },
+        {
+          "blob": "2dfaa61174c294342a761b6f3024e9e38e656d45",
+          "path": "mcp/src/agents_remember/cli/paseo_host.py"
+        },
+        {
+          "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+          "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+        },
+        {
+          "blob": "58a19530aa2d1c303dc54aa597433644da204d17",
+          "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+        },
+        {
+          "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
+          "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+        },
+        {
+          "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_chat.py"
+        },
+        {
+          "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+        },
+        {
+          "blob": "b17326c3f066c45c163454d75a6be879b3bce853",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+        },
+        {
+          "blob": "6e4675f6bf77c1595a7ea04c966e9e7c7fd65aba",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_journal.py"
+        },
+        {
+          "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_notifications.py"
+        },
+        {
+          "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+        },
+        {
+          "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+          "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
+        },
+        {
+          "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+          "path": "mcp/src/agents_remember/cli/role_retire.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PCEVFA",
+      "items": [
+        "sha256:0b7cec90c28b6fe36a1c35486b179e4040dc4b527ee680c5c37740c1dbca0886"
+      ],
+      "reason": "Imports and four-flag run_terminal journal emission in _record_terminal_failure and _commit_and_deliver supporting INV-T15CA9.",
+      "subject": "hunk:sha256:0b7cec90c28b6fe36a1c35486b179e4040dc4b527ee680c5c37740c1dbca0886"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PEMSM8",
+      "items": [
+        "sha256:866184a205dfb1376542a811f2fed41be59a2e32daf6a7eda57de549f568e5fc"
+      ],
+      "reason": "PASS message_received journal emission in _acknowledge_memory_pass and observer_outcome wiring in _admit_repair_under_lock supporting INV-2DTB4P and INV-JFZFKH.",
+      "subject": "hunk:sha256:866184a205dfb1376542a811f2fed41be59a2e32daf6a7eda57de549f568e5fc"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PNV7Q8",
+      "items": [
+        "sha256:48ffa44efdb043688a25e117c4d4ef1828456a24b084a28f2312085c50ab2978"
+      ],
+      "reason": "Observer workspace/title/labels launch_spec fields, _attach_direct_pipeline_observer helper, and outer observer settlement in _verify_pipeline_replacement_clear supporting INV-2DTB4P.",
+      "subject": "hunk:sha256:48ffa44efdb043688a25e117c4d4ef1828456a24b084a28f2312085c50ab2978"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
+            "content": "sha256:bcdf71be987b36514836e7fdf2884bbe378da98f89cfb6cbbf3beaef0e55b164",
+            "locator": {
+              "kind": "symbol",
+              "name": "registerParentWakeEvents"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "before": {
+            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+            "content": "sha256:05a4d19b129290a19fa5447d3e70b29cba084690b816e892186a23d89427bc72",
+            "locator": {
+              "kind": "symbol",
+              "name": "registerParentWakeEvents"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "id": "RLZ-X67Y54"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PWF96R",
+      "items": [
+        "sha256:41833a44c4ffb1d742f9360c136529b302ed55d3d16d8127597afa7a692a00cc"
+      ],
+      "reason": "Closed-seat parent-line preservation and archive rebind unchanged; turn_events.ts only short-circuits ar-curator-observer hooks.",
+      "revision": 1,
+      "subject": "INV-TD175J"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-PWY94S",
+      "items": [
+        "sha256:a438d854a13d15e90c2d6be4a222b94b33901ed089ef06e1ac1ae607fa49eeac"
+      ],
+      "reason": "Confirmed docs/reference/harnesses.md ar-curator-observer documentation and added observer/refusal source links.",
+      "revision": 19,
+      "subject": "DPD-PYMM5P"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+            "content": "sha256:01c3f9de33d1660672aa96c5765f12fa24597837e5064c708c7e32b01396ff3d",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostSeatBackend._seat_for"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+          },
+          "before": {
+            "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+            "content": "sha256:f4af8bb74d827fc25b1e9778f48c3514f017e34a4fec62c8027ba615900acaf2",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostSeatBackend._seat_for"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+          },
+          "id": "RLZ-4XP6V5"
+        },
+        {
+          "after": {
+            "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+            "content": "sha256:3d5dced10fbee595b607335dce770a27bc1a11571087b29a9bf9d441967dd272",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostSeatBackend.complete_json"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+          },
+          "before": {
+            "blob": "7601695361b9d4f7a2ec200ca69c0e6909285943",
+            "content": "sha256:cef6f424c85e4f152b8fc5804a7a1a534c494da94566d65e4fc80a8140f80253",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostSeatBackend.complete_json"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+          },
+          "id": "RLZ-9BQW0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-Q0GZRM",
+      "items": [
+        "sha256:23313f465af02b0be4f998e4891534f2ca179650abd146e725e7f7cc578fceb2"
+      ],
+      "reason": "HostSeatBackend idle launch, send_message/read_turn, rotation, and archival unchanged; rotations only emit optional best-effort _emit_seat_rotation telemetry.",
+      "revision": 3,
+      "subject": "INV-H744ZT"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QDQ44P",
+      "items": [
+        "sha256:bf74b3693a689dac47b0ba0caed59e1fcb80b8b3282a8630e70b1f2d6315fef5"
+      ],
+      "reason": "Created new onboarding file card documenting stateless command-less ar-curator-observer provider registration, deferred paginated historyPrimed catch-up, Option 1 pure read-only composer, and display-only session.interrupt.",
+      "sources": [
+        {
+          "blob": "dd9a63a0b6d4bec7adc76b4dc9e05a484663a590",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/curator_provider.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/curator_provider.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+            "content": "sha256:8ab74a1c208cfd58db8cf54722b59ec3606c2423ac874643036d31f52c920b04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "before": {
+            "blob": "d79d6805c28ff48eb14fc304a37ee67829041dbb",
+            "content": "sha256:1e65319f7a08282f455a1bd3abef52304935bf7f29b04d126964b38ba6cbead9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "id": "RLZ-FRTZHC"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-QF6CQ9",
+      "items": [
+        "sha256:80588cfdfb7eb9e603c520e527a933ec400b7b60ae8c977a2a94775b133de96f"
+      ],
+      "reason": "Any-role retirement uniqueness, scope, and interruption checks unchanged; _stop_pipeline_for_retire settles outer observer archival after process exit and inner seats.",
+      "revision": 3,
+      "subject": "INV-ECNV2S"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QJYAHD",
+      "items": [
+        "sha256:8133fe32eb2f230ee863d44e0666e0d3aa7b6df3e4ebb60a1a55c001e3805756"
+      ],
+      "reason": "Optional on_event field and set_event_callback setter supporting INV-T15CA9's best-effort seat_rotated telemetry without changing backend semantics.",
+      "subject": "hunk:sha256:8133fe32eb2f230ee863d44e0666e0d3aa7b6df3e4ebb60a1a55c001e3805756"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QQE336",
+      "items": [
+        "sha256:fff49145a39680a88021f69072cc830a9d3fdac49d6b8db17253da560a72c6bf"
+      ],
+      "reason": "Import, event_sink field, and _emit_call_completed helper supporting INV-T15CA9's BatchModelClient.call_json live telemetry.",
+      "subject": "hunk:sha256:fff49145a39680a88021f69072cc830a9d3fdac49d6b8db17253da560a72c6bf"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QX98D7",
+      "items": [
+        "sha256:87f8b87e8ea8b830f2aeeff3cb161950b4e20dfcb41701b50d26fdfe4d42bed8"
+      ],
+      "reason": "Created new onboarding file card documenting foreground ar-curator-observer attachment, pre-compute readback, between-round repair resume, Local Paseo-down fallback, and 3-route outer observer archival.",
+      "sources": [
+        {
+          "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_chat.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_chat.py"
+    },
+    {
+      "because": [
+        "DEC-CE771V"
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
+            "content": "sha256:44b39a93b77f334bab2376942d8f370cc3e41f7ab1e2b0d53581781007ecb39b",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+            },
+            "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+          },
+          "before": {
+            "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
+            "content": "sha256:ab27a9771142a2d8c92a15d9bcc56db33d2d445ac91725987249f41f99e5c355",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+            },
+            "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+          },
+          "id": "PRF-Z1ZJDE"
+        },
+        {
+          "after": {
+            "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
+            "content": "sha256:b81bee9affe384e12a2de7db90c560706e22f03dff2ea1037c8f43ffb02fd396",
+            "locator": {
+              "kind": "symbol",
+              "name": "handle_pipeline_block_message"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+          },
+          "before": {
+            "blob": "d8d42e528e50d3495967461d16576dc8590be06c",
+            "content": "sha256:21a60481d58e4999957925946e50a24a06b6a58f737702b55ff7d01826d788cf",
+            "locator": {
+              "kind": "symbol",
+              "name": "handle_pipeline_block_message"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+          },
+          "id": "RLZ-V1PA6R"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-QZ5G19",
+      "items": [
+        "sha256:d2f531e4c33d1984443a63d78a2d5e8603ae639c9ca40ddd926bc4316efc180a"
+      ],
+      "reason": "Clarified INV-JFZFKH for between-round foreground observer re-confirmation/resume outside receipt locks before consuming repairTriggersHandled, preserving attachment on degraded Local fallback.",
+      "revision": 3,
+      "subject": "INV-JFZFKH"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-R7FXM2",
+      "items": [
+        "sha256:53239a0a931f3c8ce059ad7ffe794288d77ab73e45be0dbc5e0b88232c3241dd"
+      ],
+      "reason": "Updated card and citation for hostAgentExists=True mutual exclusion in is_live_detached_pipeline_receipt and registration_facts.",
+      "sources": [
+        {
+          "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+          "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_registry_recovery.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RC7A4N",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Reviewed onboarding:mcp/tests/evidence-lifecycle.toml: TOML catalog only added test_curator_pipeline_observer_integration.py registration; card prose remains current without contract change.",
+      "sources": [
+        {
+          "blob": "026e28ac81dc67b387523688fd99be52e98f1835",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "because": [
+        "DEC-TJX3BY"
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
+            "content": "sha256:bcdf71be987b36514836e7fdf2884bbe378da98f89cfb6cbbf3beaef0e55b164",
+            "locator": {
+              "kind": "symbol",
+              "name": "registerParentWakeEvents"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "before": {
+            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+            "content": "sha256:05a4d19b129290a19fa5447d3e70b29cba084690b816e892186a23d89427bc72",
+            "locator": {
+              "kind": "symbol",
+              "name": "registerParentWakeEvents"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "id": "RLZ-1HAN2T"
+        },
+        {
+          "after": {
+            "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
+            "content": "sha256:0112f4f385e292af099b549dd2c221757415be40e9112bd32c5cf50bb1366cda",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "before": {
+            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+            "content": "sha256:03fe8c6175045544f45b34cc7bc2ecabb767901fbc1d0af4220b0a851567cf5a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "id": "RLZ-55H239"
+        },
+        {
+          "after": {
+            "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+            "content": "sha256:ca8904fe2c245348f487dfd87b994af4d3407f3507818510a29040270862f509",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
+            "content": "sha256:1f091b57675c5ec7c79e86fbf930dbd5b21c731f2899a4740d57e69fa45f5d75",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "026e28ac81dc67b387523688fd99be52e98f1835",
+            "content": "sha256:412fe6b02f37c7235730c27ea389451c8dd8311b85fc56558fa79ff5465411a8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "7ea73e105c6e0273631bf993cf5823a764a5eece",
+            "content": "sha256:12cb39eb1ec853ea2a4d481d1ac031a204efeaaf894017c9c72bdad30fd8ef2f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        },
+        {
+          "after": {
+            "blob": "dcd298f5fc76ed749280bb961784bda3989f7113",
+            "content": "sha256:60184e2ca4138d48c4aab2b637dde2616c016e44fb6feac736ac638a1c30c624",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts"
+          },
+          "before": {
+            "blob": "77c788e5189f8ff5004b1a7fdbc900cfb46c2ab2",
+            "content": "sha256:e54d22f4564a51a8f536393d1a148a0daa045dd8ecf095c625b3c88b8cfeded8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts"
+          },
+          "id": "RLZ-H55V5C"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-RMMZW2",
+      "items": [
+        "sha256:f66237830d8c6bc364941029678d9639a0364309c487a8ce05d3de451964c434"
+      ],
+      "reason": "Clarified INV-1ZKP4R exclusions for ar-curator-observer short-circuit in turn_events.ts (zero send-back nudges and zero parent-line wakes; turn_ended.ts untouched).",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RTYK38",
+      "items": [
+        "sha256:957a9b56d499d8d420798890f4fb0747e57e94cd5f1eec15bc6b5d96fbad1dc7"
+      ],
+      "reason": "PASS message_received journal emission in _acknowledge_memory_pass and observer_outcome wiring in _admit_repair_under_lock supporting INV-2DTB4P and INV-JFZFKH.",
+      "subject": "hunk:sha256:957a9b56d499d8d420798890f4fb0747e57e94cd5f1eec15bc6b5d96fbad1dc7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RX95EK",
+      "items": [
+        "sha256:0236a557deb6371009a8b01ec2190a289f48031d5f567a198e6d634129d6f4de"
+      ],
+      "reason": "Updated plugin overview for curator_provider.ts, curator_events.ts, curator_provider.test.ts, non-ACP classification, and turn_events.ts exclusion.",
+      "sources": [
+        {
+          "blob": "280eca703d3a86c5f37d9f1824a01f68a6f00902",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/index.server.ts"
+        },
+        {
+          "blob": "250aba187cb79a310d19b82f37715ed0194a7ce9",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.test.ts"
+        },
+        {
+          "blob": "be97b7b902c929aacb5288eaac942f23c932f1b3",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.ts"
+        },
+        {
+          "blob": "5405de849b03cecde843705c3f5dad4e4dc25d36",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/curator_events.ts"
+        },
+        {
+          "blob": "6cce4652e26793e43ccd71294927e2d70053f71c",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/curator_provider.test.ts"
+        },
+        {
+          "blob": "dd9a63a0b6d4bec7adc76b4dc9e05a484663a590",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/curator_provider.ts"
+        },
+        {
+          "blob": "f291333a7fdbb6ea77c18cb795e9f255942be441",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/index.server.test.ts"
+        },
+        {
+          "blob": "dcd298f5fc76ed749280bb961784bda3989f7113",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts"
+        },
+        {
+          "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T19HP0",
+      "items": [
+        "sha256:6beb6e9eaa362a170d05f910c4d8a768bedbf69454b40dceabe335e4728c89e7"
+      ],
+      "reason": "Import and _timed stage_started/stage_completed event emission wrapper supporting INV-T15CA9's live telemetry without changing stage execution.",
+      "subject": "hunk:sha256:6beb6e9eaa362a170d05f910c4d8a768bedbf69454b40dceabe335e4728c89e7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TZ3FSQ",
+      "items": [
+        "sha256:597f548f85a44ab21ea3b033bdcfbcb30b4813a02aa3a2a709f378af6561c11a",
+        "sha256:7054fed3b3095bba227792357747a7df646d27c019f18ee2c92eb8ffa6e15042"
+      ],
+      "reason": "Updated test card for attached observer vs held/headless guided-pipeline chatFrameTarget assertions.",
+      "sources": [
+        {
+          "blob": "c2f857a2e5727ec843bf8a4e044cfe6d2e5befca",
+          "path": "dashboard/src/cockpit/roleChatTarget.test.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/roleChatTarget.test.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V24Y7Q",
+      "items": [
+        "sha256:7304e4d618ac79e484e33ff56be192c9619823ddc5be6fe8617abd670a3e8259",
+        "sha256:875068d373c729b469f117285feef6857bc1e91a2e2de011d750914f34115773",
+        "sha256:c1c8c972dc0f27bc42565f1e65ebca4d61d92ccf7ba6708acf4721aa2047243f",
+        "sha256:fd2698eefcd3a5f99681aac9e9c2f92872c5752f7de2a2a81274cfaf769f9476"
+      ],
+      "reason": "Updated card and citation for curator_coherence gate_checked event emission.",
+      "sources": [
+        {
+          "blob": "06215c2ab2ce82134d34da400ce9f39080032a35",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3_coherence.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-V7HGWT",
+      "items": [
+        "sha256:78a6799acbfcc4487853adf785d841d15f8888b95091affb9d637bf5765f9cbf"
+      ],
+      "reason": "Import of emit_pipeline_event supporting INV-T15CA9's _check_mqc gate_checked telemetry.",
+      "subject": "hunk:sha256:78a6799acbfcc4487853adf785d841d15f8888b95091affb9d637bf5765f9cbf"
+    },
+    {
+      "because": [
+        "DEC-TJX3BY",
+        "DEC-CE771V"
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "125d76e773475139830852a4ecb795bb97514add",
+            "content": "sha256:3519eb50c3adb2ac871422a0ee48f4ec84b1f4462ea6463cc401163bccb2ffc3",
+            "locator": {
+              "kind": "symbol",
+              "name": "usePipelineExecutionPolling"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/usePipelineExecutionPolling.ts"
+          },
+          "before": {
+            "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
+            "content": "sha256:f03c122cc8e38bba2733c740599cb0b462ba8725fbc1e46cdea9e5bc9c7f34c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "usePipelineExecutionPolling"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/usePipelineExecutionPolling.ts"
+          },
+          "id": "RLZ-FM8A4G"
+        },
+        {
+          "after": {
+            "blob": "f205a43fd6692da7aa29600d23bf24a7185bec9b",
+            "content": "sha256:adc79868a594a538e17f90f8e7b9382986bee122452bb1891af303ded96678ef",
+            "locator": {
+              "kind": "symbol",
+              "name": "chatFrameTarget"
+            },
+            "path": "dashboard/src/cockpit/roleChatTarget.ts"
+          },
+          "before": {
+            "blob": "4e8ab36346755e8d734b299e2a0e2d6ccd082dbb",
+            "content": "sha256:70c21d015d9586989535521cfcc4b3258f06c6afd8d33035f966185476940ce5",
+            "locator": {
+              "kind": "symbol",
+              "name": "chatFrameTarget"
+            },
+            "path": "dashboard/src/cockpit/roleChatTarget.ts"
+          },
+          "id": "RLZ-X66TF9"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-VDTRQR",
+      "items": [
+        "sha256:53b115a33eccd8e9105386c734541b1d667af8ed98a448e4c630d6106669e1f4"
+      ],
+      "reason": "Reconciled INV-0F6N9Y with BUG-R101@v2 R5: chatFrameTarget routes attached foreground ar-curator-observer receipts to their live Paseo tab (null only for held/rejected/unknown/headless), usePipelineExecutionPolling refreshes held/completed seats on leaf taskSignal or focus, and Option 3 (Row 835) is persisted in exclusions (DEC-TJX3BY).",
+      "revision": 2,
+      "subject": "INV-0F6N9Y"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VEBC84",
+      "items": [
+        "sha256:01982124429397193244d7685d39d5b953e0c2f3aac80119bd5be4b2fc481491"
+      ],
+      "reason": "Import and _emit_repair / _renew_mqc_coherence_and_integrity / _assert_post_repair_integrity telemetry helpers supporting INV-T15CA9.",
+      "subject": "hunk:sha256:01982124429397193244d7685d39d5b953e0c2f3aac80119bd5be4b2fc481491"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VV3ECF",
+      "items": [
+        "sha256:d4bf62889279e644fde313ec9e65ac6da085381a64873b1f071c5baf069973a7"
+      ],
+      "reason": "Import, event_sink field, and _emit_call_completed helper supporting INV-T15CA9's BatchModelClient.call_json live telemetry.",
+      "subject": "hunk:sha256:d4bf62889279e644fde313ec9e65ac6da085381a64873b1f071c5baf069973a7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W5G8WE",
+      "items": [
+        "sha256:d24c38899a9ed0ba98638cfeee79687b07a1c414bc74c3a3228d6d886139a325"
+      ],
+      "reason": "Updated card and citation for repair round_started, stage_started/completed, and KIC gate_checked event emissions.",
+      "sources": [
+        {
+          "blob": "4a982ca78df9493c345d09e71a3504d3cb45aa96",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_review_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3_review_repair.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WV2V9W",
+      "items": [
+        "sha256:b3d5fcdb8b19f685dd063e6d0606c01599d3286364be3e8069b4d29673779a85"
+      ],
+      "reason": "PASS message_received journal emission in _acknowledge_memory_pass and observer_outcome wiring in _admit_repair_under_lock supporting INV-2DTB4P and INV-JFZFKH.",
+      "subject": "hunk:sha256:b3d5fcdb8b19f685dd063e6d0606c01599d3286364be3e8069b4d29673779a85"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WZ46JF",
+      "items": [
+        "sha256:e7a1375ba916d26aab018b80f0bb930d0a9dbafb10668448d2912cea75afc6e7"
+      ],
+      "reason": "Outer observer preview_outer_observer_debt helper call in _preview_pipeline_target supporting INV-2DTB4P's non-mutating archive preview.",
+      "subject": "hunk:sha256:e7a1375ba916d26aab018b80f0bb930d0a9dbafb10668448d2912cea75afc6e7"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7GVWYD",
+          "revision": 4
+        },
+        {
+          "id": "INV-AE8ZGP",
+          "revision": 1
+        },
+        {
+          "id": "INV-G71Q09",
+          "revision": 1
+        },
+        {
+          "id": "INV-JD110F",
+          "revision": 1
+        },
+        {
+          "id": "INV-K9B8G8",
+          "revision": 1
+        },
+        {
+          "id": "INV-ME6CA1",
+          "revision": 4
+        },
+        {
+          "id": "INV-PH90HV",
+          "revision": 3
+        },
+        {
+          "id": "INV-TA1XAA",
+          "revision": 1
+        },
+        {
+          "id": "INV-YNWH01",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZPRPXZ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-X7RKV1",
+      "items": [
+        "sha256:41dfb59c885afe9e3b764f04127b85e6ce4fd1fcdb86db0d347d923cd53e82ac"
+      ],
+      "reason": "Examined all 10 members after INV-AE8ZGP's whole-file anchor on RoleChatsView.tsx added selectedLeafTaskSignal for pipeline polling; Operations attention and shown-chat identity guarantees remain unchanged.",
+      "revision": 7,
+      "subject": "FAM-57TZPE"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XJ851G",
+      "items": [
+        "sha256:6077985a6c365c5bb5c9efd9dc563880357b998aef0cedbadf07f8121d6ba530"
+      ],
+      "reason": "Observer workspace/title/labels launch_spec fields, _attach_direct_pipeline_observer helper, and outer observer settlement in _verify_pipeline_replacement_clear supporting INV-2DTB4P.",
+      "subject": "hunk:sha256:6077985a6c365c5bb5c9efd9dc563880357b998aef0cedbadf07f8121d6ba530"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "026e28ac81dc67b387523688fd99be52e98f1835",
+            "content": "sha256:412fe6b02f37c7235730c27ea389451c8dd8311b85fc56558fa79ff5465411a8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "7ea73e105c6e0273631bf993cf5823a764a5eece",
+            "content": "sha256:12cb39eb1ec853ea2a4d481d1ac031a204efeaaf894017c9c72bdad30fd8ef2f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+            "content": "sha256:ca8904fe2c245348f487dfd87b994af4d3407f3507818510a29040270862f509",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
+            "content": "sha256:1f091b57675c5ec7c79e86fbf930dbd5b21c731f2899a4740d57e69fa45f5d75",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-YDCB1T",
+      "items": [
+        "sha256:57be9b35848086d4d3f5556a8da492e6a527d5f0b63f9b709cb2b6666f353b71"
+      ],
+      "reason": "Evidence catalogs retain exact current consumers and lane registrations after adding test_curator_pipeline_observer_integration.py.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "deferralIds": [
+        "DFR-XYSWZ1"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-YPW4VN",
+      "items": [],
+      "reason": "Deferred docs/tool-details.md lines 511-515 and 549-552 where unedited prose still states curator-pipeline seats open and retire without a Paseo chat.",
+      "revision": 39,
+      "subject": "DPD-10YCT2"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YTBCH5",
+      "items": [],
+      "reason": "Confirmed docs/design/python-evidence-system.md after adding test_curator_pipeline_observer_integration.py to evidence TOML catalogs.",
+      "revision": 59,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZDDX3S",
+      "items": [
+        "sha256:1dea039707876da01903d0c92a19195384c54b2af86c5921ea51617e9632438a",
+        "sha256:320928de94b86e9ce6bb55cd17fd281cac2f437ac3662083d668b7e619e49e42",
+        "sha256:471e76fb6b9428411306fd4ad298eaa0f47efd89da93320a1ff32f68ae64e577",
+        "sha256:718db056d57d97174a049668f5f9349299bcdca36a351b34bba34f8b9831b767",
+        "sha256:816cfdcc9161318b064a98baf8837050de72f623a0258ae6c072719b3c878147",
+        "sha256:af0c4fd4d06ea7cee3d7359d5c745b2258e7812a3babbd8dcf5058f9a3600010",
+        "sha256:b246040e250ca37e9a95b5b54dc9547ffa76a7093803744eb6e7a226c173b7bd"
+      ],
+      "reason": "Updated card and citation for narrow optional PipelineEventSink Protocol, emit_pipeline_event, and PipelineConfig.event_sink.",
+      "sources": [
+        {
+          "blob": "93422734e14358c28d0f6bb6258a6d033fe75e94",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/config.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/config.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZR73SM",
+      "items": [
+        "sha256:30ad9f3fef87fc4870c33259cb76752d42812e5f727794735d6e9f26ed03a78c"
+      ],
+      "reason": "Imports and four-flag run_terminal journal emission in _record_terminal_failure and _commit_and_deliver supporting INV-T15CA9.",
+      "subject": "hunk:sha256:30ad9f3fef87fc4870c33259cb76752d42812e5f727794735d6e9f26ed03a78c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZRYF62",
+      "items": [
+        "sha256:ac607aac29d761c3899ef31ec42b16033f483509d0f8aefb55b103410e7f5441"
+      ],
+      "reason": "Updated card for preview_outer_observer_debt and separate settle_outer_observer_seat in archive preview and settlement.",
+      "sources": [
+        {
+          "blob": "58a19530aa2d1c303dc54aa597433644da204d17",
+          "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_archive.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZW0NC7",
+      "items": [
+        "sha256:cb9f4e48fa2e18f34772061474a763d44c45679fbcbde4922af1a7d0eccca65d"
+      ],
+      "reason": "Updated card and citation for foreground observer attachment before held-to-open spawn preserving execution.kind='paseo-agent' across PID publication.",
+      "sources": [
+        {
+          "blob": "b17326c3f066c45c163454d75a6be879b3bce853",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_intake.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZZC8J5",
+      "items": [
+        "sha256:af59bba9c36ddee617eaff00036542789cbf201f6003a7574895d568b1e9e95d"
+      ],
+      "reason": "Created new onboarding file card documenting unit tests for curator_events.ts and curator_provider.ts.",
+      "sources": [
+        {
+          "blob": "6cce4652e26793e43ccd71294927e2d70053f71c",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/curator_provider.test.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/curator_provider.test.ts"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:bd943427b47b54d4d22a2e759311d1f1d7ebd83573c729cd52d3c3547b929e18",
+      "record": "DEC-CE771V",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:cd5650cc0dfe85b9231467e2ba8706ff63346a08a495516d6d4eb197379b7406",
+      "record": "DEC-TJX3BY",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:fc9edb711367a9dd68a0828313734a798488cb68cbdf18cd803eb5e310d9fdfd",
+      "record": "DPD-10YCT2",
+      "revision": 39,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6a528b8417c0d4182df469c59c8efd2d7b91e9341889cea64c76068da9e200d5",
+      "record": "DPD-1DXK6Q",
+      "revision": 18,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:8fabb3c16d9c59a11164ba677831e8e970dab9964155067524816c2fd3d31498",
+      "record": "DPD-2B7PTY",
+      "revision": 23,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:4d018d0bbc0fc72b681c0976a7e6f369290f73057badf6fcebce34f6df6f3e10",
+      "record": "DPD-327MNX",
+      "revision": 28,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:086d7d86aabbe8bdcc33230bbf5c9ef0f67f16efabe4f02b5629b0b0422ea1f3",
+      "record": "DPD-78737N",
+      "revision": 68,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a38fcb702a5fb28e85fa859b7af2ce89c04912d41950a7995f315dadf605d4e8",
+      "record": "DPD-99CBY7",
+      "revision": 6,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:27e45755bfaf3aadc16ccb6d16bb82015ac65a6eab04707615b112e5e64ed02e",
+      "record": "DPD-B540GW",
+      "revision": 37,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e6887b2131064d5ec0b42d0a97999213212d865915c003b3db8aecc5c4d8ee32",
+      "record": "DPD-GHEXS9",
+      "revision": 36,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b4a8374f575203640a9847222589e6dbc2128fbc27f117f872573769b3bea495",
+      "record": "DPD-K2QMWQ",
+      "revision": 39,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a9e3a341e962a80e14db8e0d53c237da0585687e8b29f26afac1b3dd5b76e5d8",
+      "record": "DPD-NGC2F6",
+      "revision": 41,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:bb97984e834f8c589f7b3fcb93bb055a2af63c67224c5b7653be7e2498bde119",
+      "record": "DPD-PMZ21Z",
+      "revision": 37,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:539a0089f029b95fe57f67711f0c90590f3a5a7818c4111c4077cc6340337ff7",
+      "record": "DPD-PYMM5P",
+      "revision": 19,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b5f3605b3229775a66c64d7e3c879f801e7da72b22903fc50c30bed787bebec9",
+      "record": "DPD-ZMQ523",
+      "revision": 59,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d0680d541b30e8359c45c52870f482b8d2fc691f0980be9880ec22294e53b96c",
+      "record": "DPD-ZT8YY7",
+      "revision": 73,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:335dc4266da477569c2fc59d231f1ffd81f2aa3f6abe9b4033fd7662f65116f3",
+      "record": "FAM-Q20PAQ",
+      "revision": 7,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:9f7aa4491f54a730f32f7b17eb793f9c90de319a7e855c8e335e17d3814cf825",
+      "record": "INV-0F6N9Y",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-17T05:09:50+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ef7d7354098c3af8130e00f5a082a4599f0df08d4ca10cd68e3e41489c8bf9bb",
+      "record": "INV-1ZKP4R",
+      "revision": 13,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:71163b1c39830c445a2efbe9fd3339df9f88a5d067886d688fc069a812d7867e",
+      "record": "INV-2DTB4P",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:1e9e7413e964b25dc3c11eb73b4c4a9e05212450ab63a8863ab5fc55c240e75b",
+      "record": "INV-2E37XZ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:3662f1e376e7f4981d06ef06155b3907e3eda871acf48a3f98622fbf561a2aaa",
+      "record": "INV-CBAE78",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c14d4c3155a187333f7e1cfa0d0de3dcc1354ddfb89b3c658e6eafc680b57a37",
+      "record": "INV-J22HKR",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:67340df7429d0a95c27e3c8c14613c1a6564d35c93f3224a08a68346135ea5fc",
+      "record": "INV-JFZFKH",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:8f7a36f0f60ab5c7df3bd9fd6c9f4d798844302e02c5d554fd10428a0348cb42",
+      "record": "INV-T15CA9",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:5fdf518a6c20abbcf74347acd76c97aaefe1effb815d30db56c914db1c9f3ebf",
+      "record": "INV-XQVGGW",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-17T05:04:56+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L101",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121703-0002-4000-8000-261112000101",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

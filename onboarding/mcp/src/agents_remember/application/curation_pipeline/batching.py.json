@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e6d22f516046556da82d6341b5ce8de36d94db6f",
+        "blob": "2c7e7083492a3f832a58877e24103f922e9f40ac",
         "content": "sha256:fb5b2471de0ba217c4f223afff1829fbbe51aee12a6883d3fd25aa8615bca828",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "e6d22f516046556da82d6341b5ce8de36d94db6f",
+        "blob": "2c7e7083492a3f832a58877e24103f922e9f40ac",
+        "content": "sha256:319232750920d43fc3809e4d0b4fcb38b0237695f8306ec7c589255c2040caff",
+        "locator": {
+          "kind": "symbol",
+          "name": "BatchModelClient.call_json"
+        }
+      },
+      "id": "RLZ-3RK021",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Emits nonterminal call_started before backend.complete_json and call_completed with token, elapsed, and retry telemetry afterward.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "2c7e7083492a3f832a58877e24103f922e9f40ac",
         "content": "sha256:60f6735b0b23a953938bf585ee2e6453d7d0c25d52a353c07a7ae33da0842a22",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "e6d22f516046556da82d6341b5ce8de36d94db6f",
+        "blob": "2c7e7083492a3f832a58877e24103f922e9f40ac",
         "content": "sha256:beb42a9e52ef914a08cab544c317ae9b2f58ecdea9ea47ae22aed1c91b75f0a4",
         "locator": {
           "kind": "symbol",
@@ -58,12 +76,12 @@
   ],
   "references": {
     "1": {
-      "note": "`pack_batches`, `pack_heading_ranges`, `validate_quote_grounding`, `BatchModelClient`, and `execute_batched_items` enforce dual-bound coarse batching, substring-exact quote grounding, fail-closed `SLICE_OVERFLOW`, and sanitized single-item re-asks.\n\nAnchor: `pack_batches`; `pack_heading_ranges`; `validate_quote_grounding`; `BatchModelClient`; `execute_batched_items`",
+      "note": "`pack_batches`, `pack_heading_ranges`, `validate_quote_grounding`, `BatchModelClient` (including `call_started`/`call_completed` event emission), and `execute_batched_items` enforce dual-bound coarse batching, substring-exact quote grounding, fail-closed `SLICE_OVERFLOW`, and sanitized single-item re-asks.\n\nAnchor: `BatchModelClient`; `pack_batches`",
       "targets": [
         {
           "anchor": {
-            "blob": "e6d22f516046556da82d6341b5ce8de36d94db6f",
-            "content": "sha256:19ad8cf78a8daeddec1735204c4bec4e18f07b01b97c7198b1da7ead3a6fe1ef",
+            "blob": "2c7e7083492a3f832a58877e24103f922e9f40ac",
+            "content": "sha256:c1d92fb9aa5b96e232f2d38aea91929fb4d2b68979e2ef24455fed2accdfa6dc",
             "locator": {
               "kind": "file"
             }

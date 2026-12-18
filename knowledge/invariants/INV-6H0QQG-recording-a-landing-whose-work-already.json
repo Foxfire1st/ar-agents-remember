@@ -8,8 +8,8 @@
   "applicability": "External final series worktree_record_landing (checkpoint=False) and subsequent task_doc(retire_master) calls whose supplied code and external-memory commits are already reachable on admitted landing targets.",
   "conditions": [
     "Validator (hard_refusal is None), both code and external-memory target reachabilities, and the independent landed-chain proof pass, and every remaining verdict finding is in POST_LANDING_DEBT_CODES (STALE_AT_LANDING and/or verifiable DEPENDENTS_STALE).",
-    "Atomic fsynced post-landing-debt.json (keyed to codeCommit, memoryContentCommit, codeBase, memoryBase, prePrGate, repairRoute) is staged BEFORE record_landed_integration publishes completed status and reconciled on already-recorded retries; clean final landings unlink stale sidecars and clear contract.stale_entries.",
-    "Pre-PR head attestation requires canonical hex commit OIDs matching landed commits, merged PR parents (parts[2:], excluding first-parent base), or exact trees, or a verified outside-scratch ar-master-full-check-attestation/v1 final attestation (requiring mode='full' and verified retained certifying manifest integrity when user-layer masterFullCheck is enabled); missing, checkpoint-only, tampered, or mismatched attestations record prePrGate='bypassed'.",
+    "Atomic fsynced <contract_dir>/.ar-sidecars/post-landing-debt.json (keyed to codeCommit, memoryContentCommit, codeBase, memoryBase, prePrGate, repairRoute) is staged via write_contract_sidecar BEFORE record_landed_integration publishes completed status and reconciled via os.lstat ENOENT-only legacy fallback on already-recorded retries; clean final landings run legacy-first clear_post_landing_debt (unlinking verified <contract_dir> and worktree_group legacy copies before canonical) and clear contract.stale_entries.",
+    "Pre-PR head attestation reads canonical .ar-sidecars/pre-pr-attestation.json with os.lstat ENOENT-only legacy fallback (refusing symlinks/ENOTDIR on canonical, legacy, and reports/ paths), requires canonical hex commit OIDs matching landed commits, merged PR parents (parts[2:], excluding first-parent base), or exact trees, or a verified outside-scratch ar-master-full-check-attestation/v1 final attestation (requiring mode='full' and verified retained certifying manifest integrity when user-layer masterFullCheck is enabled); missing, checkpoint-only, tampered, or mismatched attestations record prePrGate='bypassed'.",
     "task_doc(retire_master) carries commit-matched postLandingDebt into MasterRetirementProof across standalone and sprint preview, apply, and retry without forgiving debt; when absent, standalone proof serialization omits postLandingDebt via exclude={'postLandingDebt'} (preserving nullable masterMarkdownSha256: null for byte-identical debt-free proofs) while sprint retirement rows serialize with exclude_none=True and top-level result['postLandingDebt'] is omitted.",
     "Short answers retain fitting declared staleEntries.count, staleDocuments.count (int), and capped staleEntries.record keys across recorded, would-record, already-recorded, and checkpointed states."
   ],
@@ -30,20 +30,20 @@
     "leaf": "261112-BUG-L3",
     "task": "261112-BUG"
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-invariant/v1",
-  "statement": "Recording a final master landing whose code and external-memory commits already stand on their target branches stages verifiable stale-entry and master-end stale-document debt in post-landing-debt.json before contract publication (clearing stale sidecars and contract stale_entries on clean final landings), verifies canonical hex pre-PR head attestations, carries commit-matched debt unchanged into MasterRetirementProof.postLandingDebt without forgiving it, and keeps fitting declared debt fields in short answers.",
+  "statement": "Recording a final master landing whose code and external-memory commits already stand on their target branches stages verifiable stale-entry and master-end stale-document debt in <contract_dir>/.ar-sidecars/post-landing-debt.json (with os.lstat ENOENT-only legacy fallback, crash-safe write migration, and legacy-first clear before contract publication on clean final landings), verifies canonical hex pre-PR head attestations under .ar-sidecars/pre-pr-attestation.json (ENOENT-only legacy fallback and lstat-checked reports/ route), carries commit-matched debt unchanged into MasterRetirementProof.postLandingDebt without forgiving it, and keeps fitting declared debt fields in short answers.",
   "supersedes": [],
   "title": "Post-merge master landing stages stale debt and carries it into retirement",
   "writer": {
-    "at": "2026-12-14T06:26:59+01:00",
+    "at": "2026-12-16T19:53:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L92",
+    "leaf": "261112-BUG-L96",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121402-0003-4000-8000-261112000092",
+    "seat": "26121618-0002-4000-8000-261112000096",
     "task": "261112-BUG"
   }
 }

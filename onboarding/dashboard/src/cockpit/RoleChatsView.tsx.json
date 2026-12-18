@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8ffbf44a688810bb5ddff39323c8ac41750c35a4",
-        "content": "sha256:a179537d5b86403886c630a156d73f7745576d3980a879f28db8e1cf97f801a3",
+        "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
+        "content": "sha256:50124003a81d461064b16079746505c0660f2ba60ed2307c96826b9f12c929b5",
         "locator": {
           "kind": "file"
         }
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "8ffbf44a688810bb5ddff39323c8ac41750c35a4",
+        "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
         "content": "sha256:79b9c4f7e05d7510a2bbbe85ca53a13faefb2b29437a77738ad872cca309aaa6",
         "locator": {
           "kind": "symbol",
@@ -38,8 +38,8 @@
     },
     {
       "anchor": {
-        "blob": "8ffbf44a688810bb5ddff39323c8ac41750c35a4",
-        "content": "sha256:e8d89c5291c740c6cabccc7cd2c3175b32eac53030c3215259c63bae2e27c3cc",
+        "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
+        "content": "sha256:06a49818ae110f831f914507de15313dd6bba6126a0137f98ddf1d0a3391afdc",
         "locator": {
           "end": 223,
           "kind": "line_range",
@@ -58,40 +58,26 @@
   ],
   "references": {
     "1": {
-      "note": "The view uses matching saved or settled metadata, asks for the shown pair, and keeps eligible Start available on saved inventory. It omits nonfresh feature values for new Start and composes the shared launcher, native frame, conditional dock and report reader.",
+      "note": "The view uses matching saved or settled metadata, derives `selectedLeafTaskSignal` for `usePipelineExecutionPolling`, asks for the shown pair, keeps eligible Start available on saved inventory, omits nonfresh feature values for new Start, and composes the shared launcher, native frame, conditional dock, and report reader.",
       "targets": [
         {
           "anchor": {
-            "blob": "8ffbf44a688810bb5ddff39323c8ac41750c35a4",
-            "content": "sha256:2f1bfcf70900003dbdf23aa2a61398641c9985ac62c1b6f6f50c4b2d0411779b",
+            "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
+            "content": "sha256:b63ea686b06919a05fa0545940e32a4d95f972d6f6bb4357a0ac08aa2c53ce30",
             "locator": {
-              "end": 170,
-              "kind": "line_range",
-              "start": 135
+              "kind": "symbol",
+              "name": "selectedLeafTaskSignal"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "8ffbf44a688810bb5ddff39323c8ac41750c35a4",
-            "content": "sha256:87a0f26b88a41181f873350219828d24946201082a3ded31c5188d2ab3e8a398",
+            "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
+            "content": "sha256:906ddc130dc1892b72c20d8bbd8c2de975bc7ec2ec09e5d4059f2c987a61a2e7",
             "locator": {
-              "end": 231,
-              "kind": "line_range",
-              "start": 176
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8ffbf44a688810bb5ddff39323c8ac41750c35a4",
-            "content": "sha256:be29792394200530f08cfae2b6d589458e2ae90abdbf76e5e04edf8118de1ad0",
-            "locator": {
-              "end": 286,
-              "kind": "line_range",
-              "start": 259
+              "kind": "symbol",
+              "name": "useRoleChatsPresentation"
             }
           },
           "kind": "code"
@@ -99,16 +85,27 @@
       ]
     },
     "2": {
-      "note": "The presentation hook supplies the frame target and scope through chatFrameTarget/chatFrameScope, preferring the named chat and otherwise using the current scoped execution and document selection; this request is separate from observed shown-chat identity.",
+      "note": "The presentation hook supplies the frame target and scope through `chatFrameTarget`/`chatFrameScope` (routing attached observer pipeline seats to their live Paseo tab and keeping held/headless seats null), separate from observed shown-chat identity.",
       "targets": [
         {
           "anchor": {
-            "blob": "4e8ab36346755e8d734b299e2a0e2d6ccd082dbb",
-            "content": "sha256:1775a43c0d7331f800be9f5652f19bf4603e48756fb6878f44c080aeb5e490bd",
+            "blob": "f205a43fd6692da7aa29600d23bf24a7185bec9b",
+            "content": "sha256:adc79868a594a538e17f90f8e7b9382986bee122452bb1891af303ded96678ef",
             "locator": {
-              "end": 102,
-              "kind": "line_range",
-              "start": 74
+              "kind": "symbol",
+              "name": "chatFrameTarget"
+            },
+            "path": "dashboard/src/cockpit/roleChatTarget.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f205a43fd6692da7aa29600d23bf24a7185bec9b",
+            "content": "sha256:4adf74d12afc26f1fd0975b6a917796d7355bac4c369debda3f6aa91945ffa10",
+            "locator": {
+              "kind": "symbol",
+              "name": "chatFrameScope"
             },
             "path": "dashboard/src/cockpit/roleChatTarget.ts"
           },
@@ -121,12 +118,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ffbf44a688810bb5ddff39323c8ac41750c35a4",
+            "blob": "45b1779656790ff69b0cc6d6951b4eddaa2e0d3e",
             "content": "sha256:82b99de25fefeed78c7446ed82c86f3830a8800aacf91ad8f102da168e291f32",
             "locator": {
-              "end": 264,
+              "end": 280,
               "kind": "line_range",
-              "start": 240
+              "start": 256
             }
           },
           "kind": "code"

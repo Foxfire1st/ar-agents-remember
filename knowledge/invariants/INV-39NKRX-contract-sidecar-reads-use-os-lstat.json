@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans errors.py, contract_sidecars.py, and landing_debt/sidecar.py with unit tests preventing ENOTDIR/symlink conflation with ENOENT absence and preventing mid-clear crashes from resurrecting old debt."
+  },
+  "applicability": "All contract-owned JSON sidecar reads, atomic write migrations, partial-landings legacy seeding, and sidecar clears in contract_sidecars.py, stale_entries.py, and sidecar.py.",
+  "conditions": [
+    "Reads use os.lstat on both canonical and legacy parents and entries and open regular files with O_NOFOLLOW + os.fstat, falling back to legacy (or seeding partial-landings.json) strictly on genuine ENOENT absence while raising ContractSidecarError on ENOTDIR, symlinks, non-regular entries, malformed JSON, schema mismatches, or I/O errors.",
+    "Writes atomically write and fsync .ar-sidecars/<filename> before unlinking a verified matching legacy copy, preserving canonical bytes with retry guidance on cleanup failure.",
+    "Clears unlink verified legacy copies (contract_dir and worktree_group) before removing the canonical .ar-sidecars/<filename> file."
+  ],
+  "exclusions": [
+    "Outside-scratch master-full-check attestation directories, which keep their own attestation store contract."
+  ],
+  "id": "INV-39NKRX",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_master_full_check_and_sync_debt_unit.py::TestMasterFullCheckAndSyncDebtUnit::test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning"
+      ],
+      "path": "261112-BUG-L96-curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R96@v3 §3",
+    "leaf": "261112-BUG-L96",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Contract sidecar reads use os.lstat on canonical and legacy parents and entries to allow legacy fallback and partial-landings seeding only on genuine ENOENT absence while refusing ENOTDIR, symlinks, wrong file types, malformed JSON, and I/O errors; writes migrate verified legacy copies while preserving canonical writes on cleanup failure; clears remove verified legacy copies before removing the canonical sidecar.",
+  "supersedes": [],
+  "title": "Contract sidecars enforce lstat ENOENT fallback and legacy-first clear",
+  "writer": {
+    "at": "2026-12-16T19:53:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L96",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121618-0002-4000-8000-261112000096",
+    "task": "261112-BUG"
+  }
+}

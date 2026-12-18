@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f4fed959a08e8098c90109b487e9251059382239",
-        "content": "sha256:4febc84199b6380505e89f592fddd69fba4b47832a4b5d65e2364f79d54264b4",
+        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+        "content": "sha256:8ab74a1c208cfd58db8cf54722b59ec3606c2423ac874643036d31f52c920b04",
         "locator": {
           "kind": "file"
         }
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "f4fed959a08e8098c90109b487e9251059382239",
-        "content": "sha256:17034141a46513dc7e75f4fe8d9a9f2973b53095d057544791ae0066569e9447",
+        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+        "content": "sha256:e163b9e7cd4fe4db080460f7588205368f73a93bb750c009fa7ec22c60e0b287",
         "locator": {
           "kind": "symbol",
           "name": "_retire_seat"
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "f4fed959a08e8098c90109b487e9251059382239",
+        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+        "content": "sha256:bb2cab9d2886d223c95670f1ea537d02aaa6d96351d130f774f582177b474e3a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_stop_pipeline_for_retire"
+        }
+      },
+      "id": "RLZ-A2A7C7",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Settles outer observer archival in strict order after process exit and innerSeatIds archival during retire_child.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
         "content": "sha256:3267675a8d33405402df76ac127eed0e18cb7e7904a308d02975f820614f5b32",
         "locator": {
           "kind": "symbol",
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "f4fed959a08e8098c90109b487e9251059382239",
-        "content": "sha256:4febc84199b6380505e89f592fddd69fba4b47832a4b5d65e2364f79d54264b4",
+        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+        "content": "sha256:8ab74a1c208cfd58db8cf54722b59ec3606c2423ac874643036d31f52c920b04",
         "locator": {
           "kind": "file"
         }
@@ -74,7 +92,7 @@
     },
     {
       "anchor": {
-        "blob": "f4fed959a08e8098c90109b487e9251059382239",
+        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
         "content": "sha256:1a7e89431c0e75a80d3ded10338a12aa844516ec681f322f80278d8abc878c4c",
         "locator": {
           "kind": "symbol",
@@ -92,7 +110,25 @@
     },
     {
       "anchor": {
-        "blob": "f4fed959a08e8098c90109b487e9251059382239",
+        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+        "content": "sha256:23f47d429224590e90816bb90f16705506907aeb699d42ac7dbfb54b12494237",
+        "locator": {
+          "kind": "symbol",
+          "name": "_retire_pipeline_seat"
+        }
+      },
+      "id": "RLZ-Q0QWM9",
+      "invariant": "INV-GW6Y2E",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.2",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Unpublishes the retired detached Curator agentId after confirmed retirement settlement and on already-retired replay, including when the process is already gone.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
         "content": "sha256:bf5a11ca8bcc9cc4dcab22f4f70424c09aedecc3ebab5987520ab434408f84f5",
         "locator": {
           "kind": "symbol",
@@ -110,7 +146,7 @@
     },
     {
       "anchor": {
-        "blob": "f4fed959a08e8098c90109b487e9251059382239",
+        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
         "content": "sha256:535213604e3ec8a67ea3f314c680bc12ecdfa47879c98b00a4d916cc034d07d4",
         "locator": {
           "kind": "symbol",
@@ -133,8 +169,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f4fed959a08e8098c90109b487e9251059382239",
-            "content": "sha256:17034141a46513dc7e75f4fe8d9a9f2973b53095d057544791ae0066569e9447",
+            "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+            "content": "sha256:e163b9e7cd4fe4db080460f7588205368f73a93bb750c009fa7ec22c60e0b287",
             "locator": {
               "kind": "symbol",
               "name": "_retire_seat"
@@ -149,7 +185,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f4fed959a08e8098c90109b487e9251059382239",
+            "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
             "content": "sha256:1a7e89431c0e75a80d3ded10338a12aa844516ec681f322f80278d8abc878c4c",
             "locator": {
               "kind": "symbol",
@@ -161,57 +197,12 @@
       ]
     },
     "3": {
-      "note": "`_archive_retiree` checks open children (including unclosed deferred held children without host reads), settles uncreated deferred held seats locally with zero host calls, checks interruption for host-backed seats, records `retireIntent` via `hold_retirement` before `_archive_on_host`, clears definitive refusals, and settles via `_finish_retirement` with retryable `retire-record-failed` custody.",
+      "note": "`_archive_retiree` and `_stop_pipeline_for_retire` check open children, settle uncreated deferred held seats locally, stop pipeline processes and archive inner Cloud seats then outer observer seats in strict order, and settle via `_finish_retirement` with retryable `retire-record-failed` custody.\n\nAnchor: `_stop_pipeline_for_retire`; `_archive_retiree`",
       "targets": [
         {
           "anchor": {
-            "blob": "f4fed959a08e8098c90109b487e9251059382239",
-            "content": "sha256:a897110ec81f108a6ed10bc90d03f77c18cf923901d7199152e15e6b9cd199f3",
-            "locator": {
-              "kind": "symbol",
-              "name": "_archive_retiree"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f4fed959a08e8098c90109b487e9251059382239",
-            "content": "sha256:5d1aa0df3a92eeb53e4a2fac95b36a9c1c908780a66944991e58d85a2e8eec72",
-            "locator": {
-              "kind": "symbol",
-              "name": "_finish_retirement"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f4fed959a08e8098c90109b487e9251059382239",
-            "content": "sha256:bf5a11ca8bcc9cc4dcab22f4f70424c09aedecc3ebab5987520ab434408f84f5",
-            "locator": {
-              "kind": "symbol",
-              "name": "_require_no_open_children"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f4fed959a08e8098c90109b487e9251059382239",
-            "content": "sha256:e59fa5e3685a3513a4dc04a36ee56dc797aa7bb4f96fe796faf6501e03564456",
-            "locator": {
-              "end": 339,
-              "kind": "line_range",
-              "start": 293
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f4fed959a08e8098c90109b487e9251059382239",
-            "content": "sha256:4febc84199b6380505e89f592fddd69fba4b47832a4b5d65e2364f79d54264b4",
+            "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+            "content": "sha256:8ab74a1c208cfd58db8cf54722b59ec3606c2423ac874643036d31f52c920b04",
             "locator": {
               "kind": "file"
             }

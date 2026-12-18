@@ -1,14 +1,33 @@
 {
   "path": "mcp/src/agents_remember/cli/role_launch_admission.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "2c795230a488e31ddb68e29285dce1df9b92d754",
+        "content": "sha256:f07ca3c50808eb8798e8b824dee944f1376d8ea7016f9ec77deeb3b655ab0d42",
+        "locator": {
+          "kind": "symbol",
+          "name": "prepare_first_run_for"
+        }
+      },
+      "id": "RLZ-8JEE16",
+      "invariant": "INV-YEBSZN",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.1-2.2.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Bypasses request_targets_pipeline for all exact-request replays (both guided-pipeline and hosted stepped-up receipts) under changed settings while requiring Paseo runtime for hosted replays.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
       "note": "The three decisions and their order.",
       "targets": [
         {
           "anchor": {
-            "blob": "4765985b111fd19109c43f94df0e6e295aff800c",
-            "content": "sha256:604204d7b11776ccb918bb3864a39a390ccafcc5a13111bd29dce715bfbcc378",
+            "blob": "2c795230a488e31ddb68e29285dce1df9b92d754",
+            "content": "sha256:69cc040d21ead37f40516ed1125d87423f3ad9fbcbddccda45a7e6282183bc38",
             "locator": {
               "kind": "file"
             }
@@ -22,7 +41,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4765985b111fd19109c43f94df0e6e295aff800c",
+            "blob": "2c795230a488e31ddb68e29285dce1df9b92d754",
             "content": "sha256:b6e948813228eeb9f0de8be006ee2b88911f1151421bfccfc15342f75566aa18",
             "locator": {
               "kind": "symbol",

@@ -1,0 +1,172 @@
+{
+  "path": "mcp/src/agents_remember/cli/role_pipeline_notifications.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+        "content": "sha256:81daaa547d86a77e9b2297192c0f1311e87e8c346c4748f58ade86076bde4c07",
+        "locator": {
+          "kind": "symbol",
+          "name": "commit_and_notify_spawn_failure"
+        }
+      },
+      "id": "RLZ-1VS4Q2",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Atomically settles pre-PID spawn_failed transitions across direct, held-open, and repair launch paths while unpublishing the failed seat and draining failure intents.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+        "content": "sha256:268da458062b0e17a37fd4dd6ddc3b581dd824b091d7dd728b06397503bb3e8c",
+        "locator": {
+          "kind": "symbol",
+          "name": "reconcile_authority_mismatch_receipt"
+        }
+      },
+      "id": "RLZ-KMA4KV",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Performs trusted supervisor-side reconciliation under lock for authority_mismatch receipts by attaching terminal failure intents, clearing supervisorReconcilePending, and unpublishing the failed seat.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+        "content": "sha256:1165ec658e571b7fd4e9f052dd2dbaf36841dde480215e3356c044f4b2fdbb4e",
+        "locator": {
+          "kind": "symbol",
+          "name": "drain_pipeline_delivery_intents"
+        }
+      },
+      "id": "RLZ-QYDX7K",
+      "invariant": "INV-Q6NNJ6",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Serializes in-process threads, claims intents under lock, checks host/held-store/delivered-terminal-line proofs before resending uncertain deliveries, preserves held and permission-pending (including wait=False heldReason='permission-pending') without resending, preserves uncertain state on transport exceptions, and enforces retry backoff.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+        "content": "sha256:fbe9f220e3cab4854a54f0697da03b9c8b17e9b08267089ab37f872e67ef2b10",
+        "locator": {
+          "kind": "symbol",
+          "name": "_record_intent_outcome"
+        }
+      },
+      "id": "RLZ-YPA021",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Emits delivery_updated journal rows outside the receipt lock whenever Manager or Reviewer delivery state changes.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Formats failure notices with structured leaf/seat/stage/cleanup/recovery fields and verifies uncertain deliveries across held-store waiting rows, confirmed delivered vs withdrawn terminal lines, and host message existence.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+            "content": "sha256:3e77cb6d090fdb339c4942b4c46c2e1b59a43b47b97d609461c9fee99d08d823",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compose_failure_notice"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+            "content": "sha256:a6890234deb5f374855f955d5cd12c92d136bde11b47c0ad5e41549fbf802b5a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_uncertain_delivery_proof"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Claims in-process and receipt-locked delivery slots with deterministic IDs, enforces retry backoff and `permission-pending`/`held` no-resend rules, and drains failure and candidate-handoff intents without holding locks during transport.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+            "content": "sha256:d88eba972ca11a8fb9ec07ac495999e3c927597c14401df8dd85ba4b6f712358",
+            "locator": {
+              "kind": "symbol",
+              "name": "_claim_intent_for_transport"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+            "content": "sha256:e92b3b45a5a0c6ed2b7f3bb1c358c046b76b3e0239f6c5c8d6662860674c640e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_drain_single_intent"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+            "content": "sha256:1165ec658e571b7fd4e9f052dd2dbaf36841dde480215e3356c044f4b2fdbb4e",
+            "locator": {
+              "kind": "symbol",
+              "name": "drain_pipeline_delivery_intents"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Performs trusted supervisor `authority_mismatch` reconciliation and atomic pre-PID `spawn_failed` settlement, unpublishing, and notification across all spawn paths.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+            "content": "sha256:268da458062b0e17a37fd4dd6ddc3b581dd824b091d7dd728b06397503bb3e8c",
+            "locator": {
+              "kind": "symbol",
+              "name": "reconcile_authority_mismatch_receipt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+            "content": "sha256:81daaa547d86a77e9b2297192c0f1311e87e8c346c4748f58ade86076bde4c07",
+            "locator": {
+              "kind": "symbol",
+              "name": "commit_and_notify_spawn_failure"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,4144 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L100",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-17T03:05:44+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L100",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26121700-0001-4000-8000-261112000100",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-17T03:05:44+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L100",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26121623-0001-4000-8000-261112000100",
+      "task": "261112-BUG"
+    },
+    "round": 2,
+    "tree": "1f2ce127ea331fa72c93fd5c771300683e1c8ca5",
+    "verdictRef": "notes/reports/reviewer/26121623-0001-4000-8000-261112000100/role-launch/261112-BUG-L100-memory-review-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-02KQX4",
+      "items": [
+        "sha256:8df2e5eb13232e8f5c666a3b8ab0d31677ad6fa493b8b41c00187e776001b6ba"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-152,2 +185,10)",
+      "subject": "hunk:sha256:8df2e5eb13232e8f5c666a3b8ab0d31677ad6fa493b8b41c00187e776001b6ba"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0H6753",
+      "items": [
+        "sha256:0c3b86774915dd5d3fddd1929944196c13df691b3f36520f9c17e7850a50aecd"
+      ],
+      "reason": "Updated select_step_up commentary and sidecar for curator-pipeline omitted stepUp.harness fallback to spawnHarness with same_scope=False.",
+      "sources": [
+        {
+          "blob": "f928d1cab5a1dffa84ffd1fd326a0b29dd5d93b7",
+          "path": "mcp/src/agents_remember/cli/role_step_up.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_step_up.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+            "content": "sha256:84a143da4d14f1c62d9166823bd998ec54913daf488f02be69ffdc35cdb996c5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "before": {
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "content": "sha256:34c808a52bdac1b4a612108ef100839a1df569d836394767d29b285f13fa0203",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "id": "RLZ-8MGWMB"
+        },
+        {
+          "after": {
+            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "content": "sha256:b7c9dc44043c1e89fb741ba05fa07043eda2d3724cb034c0854b5a3f793b70d8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "before": {
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "content": "sha256:255dfa4725767fd739c4f1ed4ec5c03e4b102fc8dd78f0a06e62d78e5c5a99c2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "id": "RLZ-DDMK3M"
+        },
+        {
+          "after": {
+            "blob": "19755cfe13d82c91f546d7a67ccc5b5b420b8f01",
+            "content": "sha256:7ee3af03002ac44404a05c9837e03d574be8f14d8010d95f8ffaf2362eab6b4d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_defaults.py"
+          },
+          "before": {
+            "blob": "c2d971a768b5292a551f383c37214ca5b5bb31fb",
+            "content": "sha256:a5b3adeaf8778bc7c7a0f98ee3af010911d46c0950bb353369b89686d69ee0d0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_defaults.py"
+          },
+          "id": "RLZ-S0CK5Z"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0J6ED0",
+      "items": [
+        "sha256:894652c642c7cdbc23e71a2da0903ff1b224f4ebc0e57d05a4fb06f9cdc38ac6"
+      ],
+      "reason": "Added PipelineRecoveryPort in serving/_app_common.py bound from cli/dashboard.py and host_free_role_defaults in role_launch_defaults.py, introducing zero new upward serving-to-cli imports.",
+      "revision": 1,
+      "subject": "INV-QBWBNV"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0NSFFW",
+          "revision": 1
+        },
+        {
+          "id": "INV-1F0XGE",
+          "revision": 1
+        },
+        {
+          "id": "INV-3XG15P",
+          "revision": 1
+        },
+        {
+          "id": "INV-84PT5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-AD1MRN",
+          "revision": 1
+        },
+        {
+          "id": "INV-BMZ47D",
+          "revision": 2
+        },
+        {
+          "id": "INV-BY8XBH",
+          "revision": 1
+        },
+        {
+          "id": "INV-D0551J",
+          "revision": 3
+        },
+        {
+          "id": "INV-FKE909",
+          "revision": 2
+        },
+        {
+          "id": "INV-GDTTHF",
+          "revision": 1
+        },
+        {
+          "id": "INV-GP90VQ",
+          "revision": 2
+        },
+        {
+          "id": "INV-H9TEKD",
+          "revision": 1
+        },
+        {
+          "id": "INV-RGGEX3",
+          "revision": 1
+        },
+        {
+          "id": "INV-RJWTW8",
+          "revision": 1
+        },
+        {
+          "id": "INV-RQNDH6",
+          "revision": 2
+        },
+        {
+          "id": "INV-S8GHB9",
+          "revision": 1
+        },
+        {
+          "id": "INV-TMY6DW",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-17VHVZ",
+      "items": [
+        "sha256:8b53edc9366cdee24cc3aeb9640937d7160a8a28e34e69732a29870e9dc044d8"
+      ],
+      "reason": "Examined all members after INV-BMZ47D moved anchor in serving/app.py; truthful paced dashboard background-work guarantee is unchanged.",
+      "revision": 5,
+      "subject": "FAM-CAG581"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1K76F3",
+      "items": [
+        "sha256:40d1a14f313fbf5dca52040a0f66b057748e923b2a73916912f30e3168a32b10"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-331,18 +385,1)",
+      "subject": "hunk:sha256:40d1a14f313fbf5dca52040a0f66b057748e923b2a73916912f30e3168a32b10"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1KWKD0",
+      "items": [
+        "sha256:07ee71f3ac27f5164b9845435291b1fe63de5cd19cb5763a78811527553338b9"
+      ],
+      "reason": "Recovery-index registration helper, strict process-triple/repairRound matching helpers, and dead/stranded pipelineOutcome + failure-intent attachment supporting INV-B7AVHC, INV-TKVHEJ, and INV-XQVGGW; no separate standalone invariant. (-756,0 +788,1)",
+      "subject": "hunk:sha256:07ee71f3ac27f5164b9845435291b1fe63de5cd19cb5763a78811527553338b9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1TSXNA",
+      "items": [
+        "sha256:bbd71e22d4eb6a1176752c65d0f919c688248e63c0c8385f776c894e33adf060"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-311,0 +343,23)",
+      "subject": "hunk:sha256:bbd71e22d4eb6a1176752c65d0f919c688248e63c0c8385f776c894e33adf060"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
+            "content": "sha256:1f091b57675c5ec7c79e86fbf930dbd5b21c731f2899a4740d57e69fa45f5d75",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "ba23abda3c1880cb3a9c7c564c3f8806a68e5fa1",
+            "content": "sha256:1fb7fff61a8913ee1b3ba7358cc96c9fc0274796122507d7db30690e391d7526",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "7ea73e105c6e0273631bf993cf5823a764a5eece",
+            "content": "sha256:12cb39eb1ec853ea2a4d481d1ac031a204efeaaf894017c9c72bdad30fd8ef2f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
+            "content": "sha256:3ab76e74edc6cec0a24520533693f48af09cf6079f76def546f2cb8a3df7c916",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-23WGB2",
+      "items": [
+        "sha256:2cdff72a6491f194bb36da03bc32c4404c952414d0963367f5086d83eeee341b"
+      ],
+      "reason": "Whole-file anchors moved in evidence-lifecycle.toml and test-evidence-lanes.toml by registering two R100 integration suites; per-enclosure private /var/tmp/agents-remember scratch root derivation is unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-2CHQB6",
+      "items": [],
+      "reason": "Verified docs/design/python-pytest-bootstrap.md remains accurate at candidate tree d9a0dc5a5714: appending the two R100 integration suites to test-evidence-lanes.toml preserves default non-integration selection, marker projection, case budgets (10500/2000), and test isolation rules.",
+      "revision": 72,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9d9d753cbb6a7a17354ea3cfe28efc4ccfc86581",
+            "content": "sha256:ba7946d281e3c5499a43a342adaa99507b1664899d09152bcf10a65e9c129cc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_execution.py"
+          },
+          "before": {
+            "blob": "307074fc887e0808e788b690d984e5fa81792fdd",
+            "content": "sha256:df3fee876d23131fa9913a04b6eca49d05bd0946723160d86a150189a410c3f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_execution.py"
+          },
+          "id": "RLZ-JPEXMT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2D1XET",
+      "items": [
+        "sha256:a5441c7080b2b40e3ce577db4eed3530faf95f49c836d75db727122636e52089"
+      ],
+      "reason": "start_execution extracted _maybe_start_curator_pipeline for Curator step-up routing before hosted preparation; parented developer-question and peer routing are unchanged.",
+      "revision": 7,
+      "subject": "INV-8AMSGV"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2M8BKP",
+      "items": [
+        "sha256:972c3073a9d214d4482d861fc74602552c3c5cbb86b0c1ed80472089592bced7"
+      ],
+      "reason": "Pre-PID pipelineProcess is None check in _same_repair_starting_seat and unused import cleanup supporting INV-B7AVHC and INV-JFZFKH; no separate standalone invariant. (-725,0 +723,1)",
+      "subject": "hunk:sha256:972c3073a9d214d4482d861fc74602552c3c5cbb86b0c1ed80472089592bced7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2QRR2D",
+      "items": [
+        "sha256:5ef40fb58c42a0038d32317739398d87e18521b3092ba8112f75ab9b651c931e"
+      ],
+      "reason": "Updated card and sidecar for EffectiveCuratorDecision, resolve_effective_curator_decision, unreadable-review fallback, stepUpWarning persistence, direct spawn-failure notification, writer-lease replacement verification, delivery suppression, and recovery-index reclamation.",
+      "sources": [
+        {
+          "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-2YGTTR",
+      "items": [
+        "sha256:18891143b2d461ee3e836fecc24d516b22a4bcba6b52ba1e39d0ee97b8017fb4"
+      ],
+      "reason": "Reviewed role_held_answers.py: only added optional stable_message_id: str | None = None pass-through field on internal _MessageSend dataclass with no behavior change; existing card prose remains accurate.",
+      "sources": [
+        {
+          "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
+          "path": "mcp/src/agents_remember/cli/role_held_answers.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_held_answers.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-333QXF",
+      "items": [
+        "sha256:e33a1dd0ba626f236d322ab7a09f8e1f6b593fcb38ca2d95438f1ba22e4332aa"
+      ],
+      "reason": "Updated _step_up_row_origins commentary and sidecar for spawn_provider fallback and non-inheritance of pipeline profile names when base harness is curator-pipeline.",
+      "sources": [
+        {
+          "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+          "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/agentic_settings.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-3GM9FA",
+      "items": [],
+      "reason": "Verified docs/install/README.md remains accurate at candidate tree d9a0dc5a5714: L100 pipeline_recovery collaborator wiring in dashboard.py and guided-pipeline predecessor binding in role_launch_routes.py do not alter platforms, explainer-browser fetch, cold Bootstrap launcher steps, or harness IDs.",
+      "revision": 25,
+      "subject": "DPD-XV7QBE"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-3Q2N2J",
+      "items": [],
+      "reason": "Verified docs/guides/cost-aware-bootstrap.md remains accurate at candidate tree d9a0dc5a5714: updating _step_up_row_origins in agentic_settings.py so an omitted stepUp.harness on curator-pipeline falls back to spawn_provider without inheriting the pipeline harness or profile preserves every documented role, curator-pipeline, and stepUp claim.",
+      "revision": 17,
+      "subject": "DPD-1DXK6Q"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7FMDAS",
+          "revision": 2
+        },
+        {
+          "id": "INV-82ZTHK",
+          "revision": 3
+        },
+        {
+          "id": "INV-8AMSGV",
+          "revision": 7
+        },
+        {
+          "id": "INV-9S49CW",
+          "revision": 3
+        },
+        {
+          "id": "INV-HGSFJ8",
+          "revision": 5
+        }
+      ],
+      "id": "ROW-3RA6P8",
+      "items": [
+        "sha256:000a4e18a5de4c639f3274a3d1076eee420a3114a92e7ff4c3f739ac2ccf17c1"
+      ],
+      "reason": "Examined all members after INV-8AMSGV moved anchor in role_start_execution.py; developer-question chain guarantee is unchanged.",
+      "revision": 3,
+      "subject": "FAM-7AEA19"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+            "content": "sha256:7cddb65d6e24fa0f928afcf395807bb458de2dd7a3a4916750d248109afe2b59",
+            "locator": {
+              "kind": "symbol",
+              "name": "reconcile_pipeline_leaf_occupancy"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "before": {
+            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+            "content": "sha256:8ab7ea8869d203285e557f5e69901b059ae56fa165a44cfe347f62b08f6471c3",
+            "locator": {
+              "kind": "symbol",
+              "name": "reconcile_pipeline_leaf_occupancy"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "id": "RLZ-WQYNHR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4JPW8H",
+      "items": [
+        "sha256:fe44b801a084d97c234e5f34806c4ec96d0c3ca2b4d5d72cef1c369bac77741f"
+      ],
+      "reason": "reconcile_pipeline_leaf_occupancy extracted _verify_pipeline_replacement_clear (adding writer-lease check), suppressed pending deliveries, and forgot recovery-index path while preserving generation-safe unpublish_receipt_role_agent across all routes.",
+      "revision": 1,
+      "subject": "INV-GW6Y2E"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4R01N9",
+      "items": [
+        "sha256:423e7ff6e64e01689fd8fc56cf940c886ef68ac488fca1b8162a9ce392549b8f"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-633,4 +665,25)",
+      "subject": "hunk:sha256:423e7ff6e64e01689fd8fc56cf940c886ef68ac488fca1b8162a9ce392549b8f"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4SPJCZ",
+      "items": [
+        "sha256:6289b2187aff65657f7cd4aee32dceba22254d1a14da65ccdffcfc50c0f6bdc0"
+      ],
+      "reason": "Updated card and sidecar for BaseException/TerminationRequested lifecycle commit guards, atomic terminal failure and candidate-handoff intent attachment, supervisorReconcilePending on authority_mismatch, non-fatal report writes, and drain_pipeline_delivery_intents.",
+      "sources": [
+        {
+          "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+          "path": "mcp/src/agents_remember/cli/curate_execution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/curate_execution.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4VZ73S",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Updated card and sidecar citations for exact consumer declarations of test_curator_pipeline_r100_edge_integration.py and test_curator_pipeline_r100_integration.py on three existing support/fixture rows.",
+      "sources": [
+        {
+          "blob": "7ea73e105c6e0273631bf993cf5823a764a5eece",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4CJ7H0",
+          "revision": 1
+        },
+        {
+          "id": "INV-8WCSQ7",
+          "revision": 1
+        },
+        {
+          "id": "INV-9VQQ7W",
+          "revision": 2
+        },
+        {
+          "id": "INV-AJKQV2",
+          "revision": 2
+        },
+        {
+          "id": "INV-F1TY2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-FEB6Y6",
+          "revision": 2
+        },
+        {
+          "id": "INV-GM5MS3",
+          "revision": 1
+        },
+        {
+          "id": "INV-HBMPXC",
+          "revision": 1
+        },
+        {
+          "id": "INV-K43DJZ",
+          "revision": 3
+        },
+        {
+          "id": "INV-PRP52X",
+          "revision": 1
+        },
+        {
+          "id": "INV-VPXD65",
+          "revision": 2
+        },
+        {
+          "id": "INV-W41C85",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-505DPK",
+      "items": [
+        "sha256:b6ec190da2cecd1cb3b1ed8e06b6ce3c1b5a1eb7369e526747e903c4f5e410e6"
+      ],
+      "reason": "Examined all members after INV-GM5MS3 moved anchor in paseo_role_tools.py; closing-task archival and store-settlement guarantee is unchanged.",
+      "revision": 3,
+      "subject": "FAM-VNK792"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-531YHZ",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Updated card and sidecar citations for integration-lane declarations of test_curator_pipeline_r100_edge_integration.py and test_curator_pipeline_r100_integration.py.",
+      "sources": [
+        {
+          "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "36bd4068726be3d2d2eb5b37d13f57519971251b",
+            "content": "sha256:239de79d6ce81bf8ca62e1cefa8848cb503ecb2cb2bb12cca7a4a99afadbbeed",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "content": "sha256:5741386a9026e30fe007cb6492d76ff8e787712068d8fca4f15987852ac178bd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-4AJ94X"
+        },
+        {
+          "after": {
+            "blob": "828cbe8df7835d41ad985938b858d959015eac7c",
+            "content": "sha256:0d8a1800ad5443bef472d3f2c0755c260060b4dd24a21b1a15e4f6c30170357f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+          },
+          "before": {
+            "blob": "90e7eed785e4f996d59d2b75f071db7cdcd8113d",
+            "content": "sha256:d17f32683817de935007d748e1d2bce8df012835b5afcc0b867ea6a51a34b7d0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+          },
+          "id": "RLZ-83E20B"
+        },
+        {
+          "after": {
+            "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
+            "content": "sha256:1f091b57675c5ec7c79e86fbf930dbd5b21c731f2899a4740d57e69fa45f5d75",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "ba23abda3c1880cb3a9c7c564c3f8806a68e5fa1",
+            "content": "sha256:1fb7fff61a8913ee1b3ba7358cc96c9fc0274796122507d7db30690e391d7526",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "7ea73e105c6e0273631bf993cf5823a764a5eece",
+            "content": "sha256:12cb39eb1ec853ea2a4d481d1ac031a204efeaaf894017c9c72bdad30fd8ef2f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
+            "content": "sha256:3ab76e74edc6cec0a24520533693f48af09cf6079f76def546f2cb8a3df7c916",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-55KR74",
+      "items": [
+        "sha256:abcdccb63648f0a81367e1a3f7e00ffc3231204458ce60ffb420bc44b09411a8"
+      ],
+      "reason": "Whole-file anchors moved after optional message_id pass-through in paseo_role_tools.py, guided-pipeline non-clobber guard in role_held_messages.py, and two R100 integration test registrations in evidence TOMLs; silent role-agent turn-end wake policy is unchanged.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-57V425",
+      "items": [
+        "sha256:6e46496da7de5143962473dd49bff887a2f55b18a88394653eb7c779ccebbec2"
+      ],
+      "reason": "Created onboarding card and sidecar for new integration test suite proving BUG-R100 Part 1 durable notifications/recovery and Part 2 4-seam step_up routing and predecessor binding.",
+      "sources": [
+        {
+          "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
+          "path": "mcp/tests/test_curator_pipeline_r100_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curator_pipeline_r100_integration.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5PQHXP",
+      "items": [
+        "sha256:4abdbd1d1f37879ccf9b4258a661112f39cd040affdf37d7709865f019bb9ad1"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-889,0 +1020,1)",
+      "subject": "hunk:sha256:4abdbd1d1f37879ccf9b4258a661112f39cd040affdf37d7709865f019bb9ad1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5QFQC8",
+      "items": [
+        "sha256:19559c3b8b5ef0da57ae9b68fb30ec362d06e70e2c9866946e5da7d9bfa5b377"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-701,0 +768,1)",
+      "subject": "hunk:sha256:19559c3b8b5ef0da57ae9b68fb30ec362d06e70e2c9866946e5da7d9bfa5b377"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-624BAC",
+      "items": [
+        "sha256:4c6acd5b540e2fd50244411ccc4530d73064ec886679c85bdab2ee661d045f4d"
+      ],
+      "reason": "Optional stable_message_id field on internal _MessageSend dataclass carrying deterministic delivery IDs governed by INV-Q6NNJ6; no separate standalone invariant. (-45,0 +46,1)",
+      "subject": "hunk:sha256:4c6acd5b540e2fd50244411ccc4530d73064ec886679c85bdab2ee661d045f4d"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-69FQKA",
+      "items": [
+        "sha256:efa6ce4752db62db828cf8220e1618d82d69f47d25903144b5fac615e43bb939"
+      ],
+      "reason": "Updated ServingCollaborators and _ServingRuntime commentary and sidecar for PipelineRecoveryPort protocol and pipeline_recovery field.",
+      "sources": [
+        {
+          "blob": "52aec92f5f955dcea959d21e3a3b681cc692a487",
+          "path": "mcp/src/agents_remember/serving/_app_common.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/_app_common.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d8d42e528e50d3495967461d16576dc8590be06c",
+            "content": "sha256:2c05bf5e4fc38dbc066e444d82e685f3b47e3e1a7e615ebd744d5c8a9103639d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_spawn_repair_worker"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+          },
+          "before": {
+            "blob": "58dbc3686f2a27816e64127edb201a2781514bc3",
+            "content": "sha256:50a647411de2621a743a54a676355c99149b9f4df7ab56f8bc0cddb994d902eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "_spawn_repair_worker"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+          },
+          "id": "RLZ-6QT2PK"
+        },
+        {
+          "after": {
+            "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
+            "content": "sha256:f4a24554b6250e9dee4e5d9c8be008807ce0b4842c1eea655f996962f03bb12b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_spawn_opened_pipeline"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+          },
+          "before": {
+            "blob": "217c01b1a89a3d0498400cec956d3c668dece9c5",
+            "content": "sha256:3b5e9b31ad4faee33c07bb1300352560c715af2771c723bde9f953540f6131cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_spawn_opened_pipeline"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+          },
+          "id": "RLZ-7E5MJV"
+        },
+        {
+          "after": {
+            "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+            "content": "sha256:629525d83d30ff74b77b0326abb625ea77a99d515857907905afc4a523740284",
+            "locator": {
+              "kind": "symbol",
+              "name": "_launch_direct_pipeline_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "before": {
+            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+            "content": "sha256:4d041fcb6c4a9e6a84714deeed2429e2f9367614a840dd9e191c1b0aa1449dc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_launch_direct_pipeline_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "id": "RLZ-A8AW4G"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6AMJN1",
+      "items": [
+        "sha256:0ecbf06aca547f2a43126f26888283b84f2a0fdf9a8e21432e93943c1592af90"
+      ],
+      "reason": "Direct, held-open, and repair spawn paths delegated pre-PID spawn_failed settlement/notification to commit_and_notify_spawn_failure and recovery-index registration while preserving truthful choices.*.observedValue and profileEffort drift rules.",
+      "revision": 1,
+      "subject": "INV-W8ZTCV"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6N5FSB",
+      "items": [
+        "sha256:bec5ca6df613b3c8ae761e4afb19426ff04e746e77555386fb055ad909f97f00"
+      ],
+      "reason": "Optional message_id field on _MessageParties and pass-through in _file_message carrying deterministic delivery IDs governed by INV-Q6NNJ6; no separate standalone invariant. (-108,0 +109,1)",
+      "subject": "hunk:sha256:bec5ca6df613b3c8ae761e4afb19426ff04e746e77555386fb055ad909f97f00"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
+            "content": "sha256:416163f89c4269a9b13fdc7329ccc9403dc3376973116341d2bcc6fb7897d5fd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+          },
+          "before": {
+            "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+            "content": "sha256:7892dcbd7664f4fa6f4f30338a8d1c46189d3abcccc005d81b9c5aa77460826a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+          },
+          "id": "RLZ-QQR1B1"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6XGEED",
+      "items": [
+        "sha256:c10746fa217dfb22541046ca4290d083f508fb5038b8153f6ed915785a787d83"
+      ],
+      "reason": "Whole-file anchor moved in role_launch_routes.py for decoupled guided-pipeline predecessor binding in _reserve_message_binding_projection; permission-mode precedence and modeId omission rules are unchanged.",
+      "revision": 4,
+      "subject": "INV-7DMXZ3"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+            "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/curate_execution.py"
+          },
+          "before": {
+            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+            "content": "sha256:c5ede42a47575c61c6b264c75ec6168cea20886442d29f1223a648ce8c23ac15",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/curate_execution.py"
+          },
+          "id": "RLZ-3QE242"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6ZG24V",
+      "items": [
+        "sha256:eb5980600da858233aef4ae0851cef30a82cbb0a8c1c7d34ff94aa525f542f0c"
+      ],
+      "reason": "execute_pipeline_receipt extracted _load_execution_inputs and _run_leased_pipeline with BaseException terminal failure commit guards while preserving pre-write receipt/child identity validation and save/restore Curator env binding.",
+      "revision": 1,
+      "subject": "INV-K84ZWM"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-71GP06",
+      "items": [
+        "sha256:45babc710f36983875b4b661eeb0152dd4565ba4d86959cb83c9c5730824e844"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-734,2 +798,0)",
+      "subject": "hunk:sha256:45babc710f36983875b4b661eeb0152dd4565ba4d86959cb83c9c5730824e844"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-73PEW2",
+      "items": [
+        "sha256:495d30c9098c8b9fd19ce0898013e0491ce1c199aff7c1dfcf4f0cdc019ee92d"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-170,2 +211,2)",
+      "subject": "hunk:sha256:495d30c9098c8b9fd19ce0898013e0491ce1c199aff7c1dfcf4f0cdc019ee92d"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-75GTR7",
+      "items": [
+        "sha256:9976b8bc83b67c64d10f9388686c7675af36e4a53cc6886d1c2520380787d843"
+      ],
+      "reason": "Updated role_defaults commentary for include_host_extra_args, spawnHarness, and host_free_role_defaults helper.",
+      "sources": [
+        {
+          "blob": "19755cfe13d82c91f546d7a67ccc5b5b420b8f01",
+          "path": "mcp/src/agents_remember/cli/role_launch_defaults.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_defaults.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-764HE1",
+      "items": [
+        "sha256:0e0251f44737ded96db56166246ba94ac575947c6fab6d6ceb261552a4f2c33f"
+      ],
+      "reason": "Recovery-index registration helper, strict process-triple/repairRound matching helpers, and dead/stranded pipelineOutcome + failure-intent attachment supporting INV-B7AVHC, INV-TKVHEJ, and INV-XQVGGW; no separate standalone invariant. (-782,0 +825,19)",
+      "subject": "hunk:sha256:0e0251f44737ded96db56166246ba94ac575947c6fab6d6ceb261552a4f2c33f"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+            "content": "sha256:a49316791d4a4af5b1187f3f7b5f1e134dead4c52b3019d13c7db65af9820619",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_delivery_loop"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "before": {
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "content": "sha256:f329c5916aefcec8442985e4c684a8c4935b0bc9695f72c594dcd8f283b2dc06",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_delivery_loop"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "id": "RLZ-2B19GK"
+        },
+        {
+          "after": {
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+            "content": "sha256:4f8b1736a699487c4fb8c6193ab11fe14af4190719e8852727f2ee68e4906afb",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_delivery_tick"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "before": {
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "content": "sha256:128a8e69511553c6697798f681669afa61210c7a76cd3e405cadf04c33757a65",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_delivery_tick"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "id": "RLZ-MQ79S4"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-7EA0QH",
+      "items": [
+        "sha256:e44eb0e3b1f792b2c5fbaf5f269ae0b4c2232d5d06bdc98ab8e196d4e6cd6d44"
+      ],
+      "reason": "Added optional pipeline_recovery startup and per-tick invocation inside _held_delivery_loop and _held_delivery_tick; turn-end and provider-limit held delivery semantics and unstamped dedup are unchanged.",
+      "revision": 6,
+      "subject": "INV-4DQMNE"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "content": "sha256:a478a59a1ded0d2dd0b34e37af4960996f36f4d490e949bc2fbdc32dfb90dd7e",
+            "locator": {
+              "end": 151,
+              "kind": "line_range",
+              "start": 97
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "before": {
+            "blob": "487f9afa871958242080a39090bd721e91189b70",
+            "content": "sha256:b4ce1b48c863a7328372012785d67b5f36cff7a2e64c6becbd4e3b8452f96987",
+            "locator": {
+              "end": 151,
+              "kind": "line_range",
+              "start": 97
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "id": "RLZ-K8504A"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-7HW0CF",
+      "items": [
+        "sha256:2dad91f8cfd5bf170a2d9e44c330622af9cfc4e3b052f34ca30ab46963b0db5e"
+      ],
+      "reason": "_build_serving_runtime forwards optional pipeline_recovery onto _ServingRuntime; landing refresher subscriber binding and probe admission are unchanged.",
+      "revision": 2,
+      "subject": "INV-BMZ47D"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+            "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "before": {
+            "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
+            "content": "sha256:0a1670994e38e873f8f095b863357748f9d4a45277376158f64c4e313af2243b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+          },
+          "id": "RLZ-0941ZP"
+        },
+        {
+          "after": {
+            "blob": "19755cfe13d82c91f546d7a67ccc5b5b420b8f01",
+            "content": "sha256:7ee3af03002ac44404a05c9837e03d574be8f14d8010d95f8ffaf2362eab6b4d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_defaults.py"
+          },
+          "before": {
+            "blob": "c2d971a768b5292a551f383c37214ca5b5bb31fb",
+            "content": "sha256:a5b3adeaf8778bc7c7a0f98ee3af010911d46c0950bb353369b89686d69ee0d0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_defaults.py"
+          },
+          "id": "RLZ-AX1K8P"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-82V3X3",
+      "items": [
+        "sha256:31395b9dc40f1195ad2499ef867c0ff0b22216af0b7db8abbd6e0aaaf5d5e4fc"
+      ],
+      "reason": "role_defaults added include_host_extra_args and spawnHarness plus host_free_role_defaults wrapper, and _step_up_row_origins added spawn_provider fallback for curator-pipeline bases; extraArgs overlay and capability rules are unchanged.",
+      "revision": 2,
+      "subject": "INV-9DMNQS"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-85MTG2",
+      "items": [
+        "sha256:a539178cd290db7d04cbd1b145c62fe31a182aab4ff76fe3b290fd224b6ad45a"
+      ],
+      "reason": "Import/prompt-sanitization plumbing in stage3_review_repair.py supporting scoped reask diagnostics governed by INV-SXH9ZM and INV-AJHPRF; no separate standalone invariant. (-61,1 +62,6)",
+      "subject": "hunk:sha256:a539178cd290db7d04cbd1b145c62fe31a182aab4ff76fe3b290fd224b6ad45a"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-86EBMQ",
+      "items": [
+        "sha256:3d93e57581b2c94a9dab77e986b0e3feeae99c1f30818d1f40dbd9f0aefb5056"
+      ],
+      "reason": "Updated _same_repair_starting_seat and _spawn_repair_worker commentary for pipelineProcess is None check, recovery-index registration, and commit_and_notify_spawn_failure delegation.",
+      "sources": [
+        {
+          "blob": "d8d42e528e50d3495967461d16576dc8590be06c",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_repair.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8KYNGV",
+      "items": [
+        "sha256:11ca92b6b219c32620f78b4b24314c6ce4d896164e7fb5df9e38488259350e71"
+      ],
+      "reason": "Import/prompt-sanitization plumbing in stage3_review_repair.py supporting scoped reask diagnostics governed by INV-SXH9ZM and INV-AJHPRF; no separate standalone invariant. (-288,0 +295,5)",
+      "subject": "hunk:sha256:11ca92b6b219c32620f78b4b24314c6ce4d896164e7fb5df9e38488259350e71"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
+            "content": "sha256:1f091b57675c5ec7c79e86fbf930dbd5b21c731f2899a4740d57e69fa45f5d75",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "ba23abda3c1880cb3a9c7c564c3f8806a68e5fa1",
+            "content": "sha256:1fb7fff61a8913ee1b3ba7358cc96c9fc0274796122507d7db30690e391d7526",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8XVBP5",
+      "items": [
+        "sha256:16c27de39ec76762494137d4ddd4896460f493857e102fccaba73384969a5582"
+      ],
+      "reason": "Whole-file anchor moved in test-evidence-lanes.toml by registering two existing R100 integration test modules; surviving-operation catalog alignment is unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-95GEM7",
+      "items": [],
+      "reason": "Verified docs/reference/harnesses.md remains accurate at candidate tree d9a0dc5a5714: host_free_role_defaults and spawnHarness in role_launch_defaults.py, non-inheritance of curator-pipeline harness/profile on step-up in agentic_settings.py and role_step_up.py, and decoupled predecessor binding in role_launch_routes.py preserve all documented role-setting precedence, curator-pipeline, and step-up rules.",
+      "revision": 18,
+      "subject": "DPD-PYMM5P"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-97SQ35",
+      "items": [
+        "sha256:c98f6fdc51ea909731225a76ad45e7913d757bc316f75d95db7eb710423b2bba"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-623,3 +632,1)",
+      "subject": "hunk:sha256:c98f6fdc51ea909731225a76ad45e7913d757bc316f75d95db7eb710423b2bba"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9BJ05C",
+      "items": [
+        "sha256:23e8e080de6759e75f7c9044343424da83cef45b2faf5025419c4aa15b2d1219"
+      ],
+      "reason": "Created onboarding card and sidecar for new role_pipeline_recovery_index.py module owning the bounded durable recovery index, startup rebuild, fair-rotating backoff tick, and PipelineRecoveryAdapter.",
+      "sources": [
+        {
+          "blob": "a2aa73ea5b624fa5ffd7e5e4b4c8c7d630e117e4",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_recovery_index.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_recovery_index.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9C8JRS",
+      "items": [
+        "sha256:889fd363c38bdd69e6d3edfc8ed4e469d8234edde25ac3ef6c228db0a266bcff"
+      ],
+      "reason": "Updated serving_collaborators commentary and sidecar for pipeline_recovery=pipeline_recovery_ports() wiring without serving-to-cli imports.",
+      "sources": [
+        {
+          "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+          "path": "mcp/src/agents_remember/cli/dashboard.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/dashboard.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9H82BX",
+      "items": [
+        "sha256:928c614b418c1c86181cfcb8d5ecea4d5b3209bea906f5e1c9696703af1ea36e"
+      ],
+      "reason": "Updated send_role_message and _hold_for_seat commentary for optional deterministic message_id pass-through into filing and held-store admission.",
+      "sources": [
+        {
+          "blob": "36bd4068726be3d2d2eb5b37d13f57519971251b",
+          "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_role_tools.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9P02ZJ",
+      "items": [
+        "sha256:a8bc0c45fefb94ea714e56346745ccc896221fe8665d1811d8d6f4fb917d435b"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-676,0 +762,6)",
+      "subject": "hunk:sha256:a8bc0c45fefb94ea714e56346745ccc896221fe8665d1811d8d6f4fb917d435b"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9RHG95",
+      "items": [],
+      "reason": "Verified docs/design/canvas-host.md remains accurate at candidate tree d9a0dc5a5714: forwarding pipeline_recovery inside serving/app.py:_build_serving_runtime leaves canvas page/API routes, CSP/sandbox/write-guard headers, protocol operations, session limits, and review-presenter contracts unchanged.",
+      "revision": 17,
+      "subject": "DPD-7YCJ2B"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9ZVM32",
+      "items": [],
+      "reason": "Verified CONTRIBUTING.md remains accurate at candidate tree d9a0dc5a5714: registering test_curator_pipeline_r100_integration.py and test_curator_pipeline_r100_edge_integration.py in the integration lane of mcp/tests/test-evidence-lanes.toml preserves all seven lane definitions, marker rules, and case budgets (10500 unit / 2000 integration).",
+      "revision": 67,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-A3EFBK",
+      "items": [
+        "sha256:a336f8fcbe246e8e7f6d3d94a49fa5a2ac9201864645541ba478e4847c81131d"
+      ],
+      "reason": "CandidateArtifacts.message_id field, deliver_candidate_artifacts_to_reviewer delegation, permission-pending classification, resolve_live_manager_id delegation, and unused import cleanup supporting INV-Q6NNJ6 and INV-XQVGGW; no separate standalone invariant. (-838,1 +844,4)",
+      "subject": "hunk:sha256:a336f8fcbe246e8e7f6d3d94a49fa5a2ac9201864645541ba478e4847c81131d"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A4KS4N",
+      "items": [
+        "sha256:5b1f0a91958d26b59a890c53eed96a8228d336f7731912c6a73d3ea99b182bf1"
+      ],
+      "reason": "Created onboarding card and sidecar for new edge integration test suite proving standalone Dashboard discrimination, authority_mismatch reconciliation, held-sweep non-clobber, CS-6 recovery bounds, terminal-line proofs, concurrent drain fencing, SIGTERM commit, hosted replay, and Seam-1 pre-mutation refusal.",
+      "sources": [
+        {
+          "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+          "path": "mcp/tests/test_curator_pipeline_r100_edge_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curator_pipeline_r100_edge_integration.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-8XCZY1",
+          "revision": 1
+        },
+        {
+          "id": "INV-K03WFZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-N70HF0",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z0DCW1",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z1HWDF",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-A847NQ",
+      "items": [
+        "sha256:2f362fd1d941cf4b60b74a52db902f75df89a749e5a22be918392ab95e170d8b"
+      ],
+      "reason": "Examined all members after INV-Z0DCW1 moved anchor in paseo_role_tools.py; report-collection-before-folder-removal guarantee is unchanged.",
+      "revision": 2,
+      "subject": "FAM-2BRZW7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AFBC9V",
+      "items": [
+        "sha256:9e334c40fcbf54fdf6c0f49cebb97cd7d7884dc976d05097fa2f44cec81fe7c1"
+      ],
+      "reason": "Optional message_id field on _MessageParties and pass-through in _file_message carrying deterministic delivery IDs governed by INV-Q6NNJ6; no separate standalone invariant. (-500,1 +505,1)",
+      "subject": "hunk:sha256:9e334c40fcbf54fdf6c0f49cebb97cd7d7884dc976d05097fa2f44cec81fe7c1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AGDFNB",
+      "items": [
+        "sha256:6f882fbacddc0823847d9fd1fbcdc951edd4594e08f77eb72a81988139e94335"
+      ],
+      "reason": "CandidateArtifacts.message_id field, deliver_candidate_artifacts_to_reviewer delegation, permission-pending classification, resolve_live_manager_id delegation, and unused import cleanup supporting INV-Q6NNJ6 and INV-XQVGGW; no separate standalone invariant. (-830,1 +836,1)",
+      "subject": "hunk:sha256:6f882fbacddc0823847d9fd1fbcdc951edd4594e08f77eb72a81988139e94335"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+            "content": "sha256:4f8b1736a699487c4fb8c6193ab11fe14af4190719e8852727f2ee68e4906afb",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_delivery_tick"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "before": {
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "content": "sha256:128a8e69511553c6697798f681669afa61210c7a76cd3e405cadf04c33757a65",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_delivery_tick"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "id": "RLZ-GY7QM8"
+        },
+        {
+          "after": {
+            "blob": "52aec92f5f955dcea959d21e3a3b681cc692a487",
+            "content": "sha256:9169364ed00905f90b811a56085a812918918b9f4117b80c6c0ac83397594da9",
+            "locator": {
+              "kind": "symbol",
+              "name": "ServingCollaborators"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_common.py"
+          },
+          "before": {
+            "blob": "750f1f6c4dd89688cf818b3712be14e01294450d",
+            "content": "sha256:c777148e0b688c64232775c9ab0f49dd9985c7db41494f735dd2fccd6ee22058",
+            "locator": {
+              "kind": "symbol",
+              "name": "ServingCollaborators"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_common.py"
+          },
+          "id": "RLZ-M5DREV"
+        },
+        {
+          "after": {
+            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "content": "sha256:31275230d730eefcf2625af5086a45ff806240c2e0b4d96a8edaa95026642eda",
+            "locator": {
+              "kind": "symbol",
+              "name": "serving_collaborators"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "before": {
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "content": "sha256:c1521271aa21513e2c1a9e289011b93889531edabfa0e934609709d967b827d9",
+            "locator": {
+              "kind": "symbol",
+              "name": "serving_collaborators"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "id": "RLZ-XKDX4F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AGNT1E",
+      "items": [
+        "sha256:579e08c78bf3990576a9bea5ad860b3a1f3febdb2b3f3c73ddfd24c3041c3a30"
+      ],
+      "reason": "Added optional PipelineRecoveryPort field and collaborator wiring beside explainer watcher ports in dashboard.py, _app_common.py, and _app_lifespan.py; process-shared moved watcher comparison, cooldown, and shutdown rules are unchanged.",
+      "revision": 1,
+      "subject": "INV-15M226"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "36bd4068726be3d2d2eb5b37d13f57519971251b",
+            "content": "sha256:659d096e8b5e2d0ec6ba75b9377779a959dd775cfdf92ad333c607fa70c798ff",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-V2YZGK"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AHGG4X",
+      "items": [
+        "sha256:fd3d0a61d20c1c7cb56c9aef87817b02875ca2ca248cc0856cca604c93ce8128"
+      ],
+      "reason": "send_role_message added optional message_id pass-through; read-only options/status/result projection and non-blocking report collection on delivery are unchanged.",
+      "revision": 1,
+      "subject": "INV-Z0DCW1"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-AKJ2CJ",
+      "items": [],
+      "reason": "Verified docs/design/python-evidence-system.md remains accurate at candidate tree d9a0dc5a5714: adding the two R100 integration test modules to test-evidence-lanes.toml and updating consumers in evidence-lifecycle.toml preserves all seven accepting lanes, diagnostic semantics, and canonical lifecycle catalog validation (134 governed artifacts).",
+      "revision": 58,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "covers": [],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-AN9QH2",
+      "items": [],
+      "reason": "Clarified INV-BNB5P1 (r1 -> r2) for BUG-R100@v2: step_up, automatic afterTries, and retained leaf step-up route out of curator-pipeline via one host-free effective Curator decision (resolving omitted stepUp.harness to orchestration.spawn.harness without inheriting pipeline profile names and preserving INV-N7G6M8 override precedence) while keeping authored stepUp.harness=='curator-pipeline' strictly banned.",
+      "revision": 2,
+      "subject": "INV-BNB5P1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AW6QKT",
+      "items": [
+        "sha256:dfe867104e7add62515060720a6ffe3104624395435af9219b2a8f2f969427db"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-667,0 +733,2)",
+      "subject": "hunk:sha256:dfe867104e7add62515060720a6ffe3104624395435af9219b2a8f2f969427db"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AZCAMZ",
+      "items": [
+        "sha256:3c9537b37d9897525178547323d4f46494d99a6e760c756b364b4e0b966c9f61"
+      ],
+      "reason": "Recovery-index registration helper, strict process-triple/repairRound matching helpers, and dead/stranded pipelineOutcome + failure-intent attachment supporting INV-B7AVHC, INV-TKVHEJ, and INV-XQVGGW; no separate standalone invariant. (-759,1 +791,5)",
+      "subject": "hunk:sha256:3c9537b37d9897525178547323d4f46494d99a6e760c756b364b4e0b966c9f61"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B4JDT9",
+      "items": [
+        "sha256:ccfdfe5977c1728c12a9df034bb37ce35d14ea7b646df94ec13abbef8a08707a"
+      ],
+      "reason": "Updated prepare_first_run_for commentary for exact-request replay bypassing current-settings request_targets_pipeline for both pipeline and hosted receipts.",
+      "sources": [
+        {
+          "blob": "2c795230a488e31ddb68e29285dce1df9b92d754",
+          "path": "mcp/src/agents_remember/cli/role_launch_admission.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_admission.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BDDDH2",
+      "items": [
+        "sha256:e57dfb00f00541e9fa8d02b655406a0db709ab0e97c773cf3835e411ef0e3f21"
+      ],
+      "reason": "CandidateArtifacts.message_id field, deliver_candidate_artifacts_to_reviewer delegation, permission-pending classification, resolve_live_manager_id delegation, and unused import cleanup supporting INV-Q6NNJ6 and INV-XQVGGW; no separate standalone invariant. (-780,0 +768,7)",
+      "subject": "hunk:sha256:e57dfb00f00541e9fa8d02b655406a0db709ab0e97c773cf3835e411ef0e3f21"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BE8HTJ",
+      "items": [
+        "sha256:79199ab7f985a91b00833691bdbcfa5664926e6b60f96498f593a7d4df221e15"
+      ],
+      "reason": "Recovery-index registration helper, strict process-triple/repairRound matching helpers, and dead/stranded pipelineOutcome + failure-intent attachment supporting INV-B7AVHC, INV-TKVHEJ, and INV-XQVGGW; no separate standalone invariant. (-820,0 +888,19)",
+      "subject": "hunk:sha256:79199ab7f985a91b00833691bdbcfa5664926e6b60f96498f593a7d4df221e15"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BJ3NC1",
+      "items": [
+        "sha256:243a03f7ca04e2b50b1e29191ebd9a627e65bad98399e48fe2056c6dc00e60d9"
+      ],
+      "reason": "Import/prompt-sanitization plumbing in stage3_review_repair.py supporting scoped reask diagnostics governed by INV-SXH9ZM and INV-AJHPRF; no separate standalone invariant. (-284,2 +290,2)",
+      "subject": "hunk:sha256:243a03f7ca04e2b50b1e29191ebd9a627e65bad98399e48fe2056c6dc00e60d9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1d9711ebf8757b662d6c9a80e197a9cde70552f2",
+            "content": "sha256:3f8bd3de32c506d1433ca43c27b3492a09f414237e51da9b2a66eea60147b9fc",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationPipelineScopedRepairTests.test_scoped_repair_rollback_kic_delta_merged_confinement_and_renewal"
+            },
+            "path": "mcp/tests/test_curation_pipeline_scoped_repair.py"
+          },
+          "before": {
+            "blob": "41606263ad509e6b87d9dace5d3affc3a200e3dd",
+            "content": "sha256:f53bcd574d5a733fa823394ab98c946cc67d9e0ffdd1bea2fab2c183ffa4034e",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationPipelineScopedRepairTests.test_scoped_repair_rollback_kic_delta_merged_confinement_and_renewal"
+            },
+            "path": "mcp/tests/test_curation_pipeline_scoped_repair.py"
+          },
+          "id": "PRF-ETB9A6"
+        },
+        {
+          "after": {
+            "blob": "1d9711ebf8757b662d6c9a80e197a9cde70552f2",
+            "content": "sha256:50bead8856eecbb3ef017e2a8b5376df6e23a962cdc17441f7d727561797de0a",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationPipelineScopedRepairTests.test_exact_word_boundary_verdict_scoping_and_confinement_guards"
+            },
+            "path": "mcp/tests/test_curation_pipeline_scoped_repair.py"
+          },
+          "before": {
+            "blob": "41606263ad509e6b87d9dace5d3affc3a200e3dd",
+            "content": "sha256:7fc23f39d0e5e9a94cb4965d1417369e7bc383b88d4b5ea1a2ea4037d34092fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationPipelineScopedRepairTests.test_exact_word_boundary_verdict_scoping_and_confinement_guards"
+            },
+            "path": "mcp/tests/test_curation_pipeline_scoped_repair.py"
+          },
+          "id": "PRF-KMGKMY"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-BW74NB",
+      "items": [
+        "sha256:319d30760451b092723080b217d82c1173c6305f19a480fde1566892ff62ee41"
+      ],
+      "reason": "Clarified INV-AJHPRF (r1 -> r2) for BUG-R100@v2: scoped repair reasks and post-reask REPAIR_EXHAUSTED diagnostics preserve validator where, matching entry/subject ID, field-accurate accepted JSON shape guidance, concrete target array example, and known observed JSON kind without raw rejected values, auto-coercion, or editing application/knowledge_writer/handoff.py.",
+      "revision": 2,
+      "subject": "INV-AJHPRF"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C7A6R2",
+      "items": [
+        "sha256:5c85a7397cfcd5517cd3cba8070abb6540208201a46d47d918aabe1e6d9503a1"
+      ],
+      "reason": "Recovery-index registration helper, strict process-triple/repairRound matching helpers, and dead/stranded pipelineOutcome + failure-intent attachment supporting INV-B7AVHC, INV-TKVHEJ, and INV-XQVGGW; no separate standalone invariant. (-752,0 +783,1)",
+      "subject": "hunk:sha256:5c85a7397cfcd5517cd3cba8070abb6540208201a46d47d918aabe1e6d9503a1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CWCY7F",
+      "items": [
+        "sha256:daa04daed0f95bb68bc88498d791828d36952e6deda3d195d43863cca7d81181"
+      ],
+      "reason": "Recovery-index registration helper, strict process-triple/repairRound matching helpers, and dead/stranded pipelineOutcome + failure-intent attachment supporting INV-B7AVHC, INV-TKVHEJ, and INV-XQVGGW; no separate standalone invariant. (-498,0 +500,17)",
+      "subject": "hunk:sha256:daa04daed0f95bb68bc88498d791828d36952e6deda3d195d43863cca7d81181"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D7KS2K",
+      "items": [
+        "sha256:9ad76c18cdbec601e9a78fa7f0099e6f6b4819dfbbced83ea06e2954c60c512d"
+      ],
+      "reason": "Updated omitted step-up harness fallback for curator-pipeline bases and expanded Native Guided-Pipeline Curator Seat Modules from five to eight modules with links to role_pipeline_delivery_state.py, role_pipeline_notifications.py, and role_pipeline_recovery_index.py.",
+      "sources": [
+        {
+          "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+          "path": "mcp/src/agents_remember/cli/curate_execution.py"
+        },
+        {
+          "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+          "path": "mcp/src/agents_remember/cli/dashboard.py"
+        },
+        {
+          "blob": "36bd4068726be3d2d2eb5b37d13f57519971251b",
+          "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+        },
+        {
+          "blob": "1879017ded53cbd05ec71f00d668558d8846e834",
+          "path": "mcp/src/agents_remember/cli/product_messages.py"
+        },
+        {
+          "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
+          "path": "mcp/src/agents_remember/cli/role_held_answers.py"
+        },
+        {
+          "blob": "828cbe8df7835d41ad985938b858d959015eac7c",
+          "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+        },
+        {
+          "blob": "2c795230a488e31ddb68e29285dce1df9b92d754",
+          "path": "mcp/src/agents_remember/cli/role_launch_admission.py"
+        },
+        {
+          "blob": "19755cfe13d82c91f546d7a67ccc5b5b420b8f01",
+          "path": "mcp/src/agents_remember/cli/role_launch_defaults.py"
+        },
+        {
+          "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
+          "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+        },
+        {
+          "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
+          "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+        },
+        {
+          "blob": "9a3c529e7c5b62738c09724acf7f875ef1edc040",
+          "path": "mcp/src/agents_remember/cli/role_message_delivery.py"
+        },
+        {
+          "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_delivery_state.py"
+        },
+        {
+          "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+        },
+        {
+          "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+        },
+        {
+          "blob": "64e9c857090318c67daf383d822489f68b645ca0",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_notifications.py"
+        },
+        {
+          "blob": "a2aa73ea5b624fa5ffd7e5e4b4c8c7d630e117e4",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_recovery_index.py"
+        },
+        {
+          "blob": "d8d42e528e50d3495967461d16576dc8590be06c",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+        },
+        {
+          "blob": "4ba753bb94acc8ec28ef67e8937e79dcbece8091",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+        },
+        {
+          "blob": "9d9d753cbb6a7a17354ea3cfe28efc4ccfc86581",
+          "path": "mcp/src/agents_remember/cli/role_start_execution.py"
+        },
+        {
+          "blob": "f928d1cab5a1dffa84ffd1fd326a0b29dd5d93b7",
+          "path": "mcp/src/agents_remember/cli/role_step_up.py"
+        },
+        {
+          "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
+          "path": "mcp/src/agents_remember/cli/role_step_up_runtime.py"
+        },
+        {
+          "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+          "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 2
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 1
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-DXA43Q",
+      "items": [
+        "sha256:55e51f70baa02702642d94df2f5de2f8ad1595cf9cfa9163bd74310aeb158786"
+      ],
+      "reason": "Examined all members after INV-9Z6T69 moved anchor in product_messages.py; file-brief and start-notice guarantee is unchanged.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EARHY0",
+      "items": [
+        "sha256:f6953057f941e30d217f9f047733171157eaab115078ce492cb7550f0cd3ea1c"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-885,0 +1015,1)",
+      "subject": "hunk:sha256:f6953057f941e30d217f9f047733171157eaab115078ce492cb7550f0cd3ea1c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EBF1Q6",
+      "items": [
+        "sha256:a95ca9e64e956c195c47bfe05d9d709a60bae9ddadcba005fe1175f830357f81"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-293,1 +340,3)",
+      "subject": "hunk:sha256:a95ca9e64e956c195c47bfe05d9d709a60bae9ddadcba005fe1175f830357f81"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EMEM5Z",
+      "items": [
+        "sha256:178842ecfaf62954b4ef43226f82568d78130b5399574cfeae2b6c4199d17d6c"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-374,29 +411,1)",
+      "subject": "hunk:sha256:178842ecfaf62954b4ef43226f82568d78130b5399574cfeae2b6c4199d17d6c"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2KVT5S",
+          "revision": 1
+        },
+        {
+          "id": "INV-2PVK9H",
+          "revision": 1
+        },
+        {
+          "id": "INV-41J2Q6",
+          "revision": 1
+        },
+        {
+          "id": "INV-6ZZXV3",
+          "revision": 2
+        },
+        {
+          "id": "INV-795NRN",
+          "revision": 2
+        },
+        {
+          "id": "INV-ESZKHN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JDZG62",
+          "revision": 1
+        },
+        {
+          "id": "INV-KM9V3K",
+          "revision": 1
+        },
+        {
+          "id": "INV-SDEXYK",
+          "revision": 1
+        },
+        {
+          "id": "INV-VEGPXX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XN49FH",
+          "revision": 1
+        },
+        {
+          "id": "INV-YEQENJ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-EP0PSQ",
+      "items": [
+        "sha256:ed0d776840c4b8f2629d92eb69ca318cc1f3354b465b09e8f8562ce94040d0e3"
+      ],
+      "reason": "Examined all members after INV-JDZG62 and INV-KM9V3K moved anchors in serving/_app_lifespan.py; early limit-reset and suppression guarantee is unchanged.",
+      "revision": 2,
+      "subject": "FAM-FD58VB"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EX82RC",
+      "items": [
+        "sha256:a32f021bb43c6e32725b2b3ed3664fb0397e53c55b7b26637668d2e61220e104"
+      ],
+      "reason": "Recovery-index registration helper, strict process-triple/repairRound matching helpers, and dead/stranded pipelineOutcome + failure-intent attachment supporting INV-B7AVHC, INV-TKVHEJ, and INV-XQVGGW; no separate standalone invariant. (-762,0 +799,5, -788,0 +850,5)",
+      "subject": "hunk:sha256:a32f021bb43c6e32725b2b3ed3664fb0397e53c55b7b26637668d2e61220e104"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EYJFAR",
+      "items": [
+        "sha256:eac47e204893e105a3aab103ec986d16b3cdb0255af9c972997c04a520a464cc"
+      ],
+      "reason": "Updated stage3_review_repair.py summary in Guided curation pipeline core with sanitized field-shape-specific schema reask diagnostics.",
+      "sources": [
+        {
+          "blob": "0dfe32c9030dc997d06ae6f61e156b6cbf7e8f12",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_review_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "36bd4068726be3d2d2eb5b37d13f57519971251b",
+            "content": "sha256:ed2e57eeff81d23c30ba31c1e34c3d776351164c3ff0bfbd25ea1f73b6522771",
+            "locator": {
+              "kind": "symbol",
+              "name": "_hold_for_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "content": "sha256:40ce46255a4c947e3d4595ab1f98c343ae51c7593928af18bed95d7515d002ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "_hold_for_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-GHFC8D"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-F0GB0D",
+      "items": [
+        "sha256:ccdff0c5f0e64a21cdbc4fe62de3711596e2191da98bbafb2c044306eb64c79b"
+      ],
+      "reason": "_hold_for_seat passes resolved_attempted_id = attempted_message_id or send.stable_message_id into HeldMessage; fail-safe refusal_references URI registry and refusal handling are unchanged.",
+      "revision": 1,
+      "subject": "INV-7CZVBD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-F7W2MB",
+      "items": [
+        "sha256:a5da7e7f996906c64c5f5f7ffd7e4d2cd4e4811567bb5171cbd46cb3a98e2df7"
+      ],
+      "reason": "Created onboarding card and sidecar for new role_pipeline_notifications.py facade owning failure notices, three-source uncertain proofs, lock-free-during-transport draining, authority_mismatch reconciliation, and pre-PID spawn_failed settlement.",
+      "sources": [
+        {
+          "blob": "64e9c857090318c67daf383d822489f68b645ca0",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_notifications.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_notifications.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-F81GXB",
+      "items": [
+        "sha256:10286a3d7a075943c4f6742c37c2909c01e796a9a437d00efac62227ce66e7f3"
+      ],
+      "reason": "Updated _launcher_catalog commentary for Curator selected_defaults application and refreshed sidecar citations.",
+      "sources": [
+        {
+          "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
+          "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_preparation.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+            "content": "sha256:4f8b1736a699487c4fb8c6193ab11fe14af4190719e8852727f2ee68e4906afb",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_delivery_tick"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "before": {
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "content": "sha256:128a8e69511553c6697798f681669afa61210c7a76cd3e405cadf04c33757a65",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_delivery_tick"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "id": "RLZ-199TFH"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-F9XBRX",
+      "items": [
+        "sha256:2aa87a45a10680bd6d0938105e222f52dc7e5fe68ae0b99ea2e1968e6781da0b"
+      ],
+      "reason": "_held_delivery_tick invokes optional pipeline_recovery.tick after sweep_held_messages; no-trigger zero-usage-read guarantee is unchanged.",
+      "revision": 1,
+      "subject": "INV-KM9V3K"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FB7WC5",
+      "items": [
+        "sha256:65b079fec5cb1fd5e56294503c45350a8381adf14085630571cbdff700543909"
+      ],
+      "reason": "Updated Guided-Pipeline Curator Routing Regression Suite with links to test_curator_pipeline_r100_integration.py and test_curator_pipeline_r100_edge_integration.py plus scoped reask subtests.",
+      "sources": [
+        {
+          "blob": "7ea73e105c6e0273631bf993cf5823a764a5eece",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "1d9711ebf8757b662d6c9a80e197a9cde70552f2",
+          "path": "mcp/tests/test_curation_pipeline_scoped_repair.py"
+        },
+        {
+          "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+          "path": "mcp/tests/test_curator_pipeline_r100_edge_integration.py"
+        },
+        {
+          "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
+          "path": "mcp/tests/test_curator_pipeline_r100_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-FCM64E",
+      "items": [],
+      "reason": "Verified docs/llms.txt remains accurate at candidate tree d9a0dc5a5714: adding pipeline_recovery to dashboard.serving_collaborators alters no product summary, dashboard port/tabs, install step, or linked documentation entry.",
+      "revision": 30,
+      "subject": "DPD-633P3W"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+            "content": "sha256:a49316791d4a4af5b1187f3f7b5f1e134dead4c52b3019d13c7db65af9820619",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_delivery_loop"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "before": {
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "content": "sha256:f329c5916aefcec8442985e4c684a8c4935b0bc9695f72c594dcd8f283b2dc06",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_delivery_loop"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "id": "RLZ-HF0XRJ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FRHWFA",
+      "items": [
+        "sha256:9e9750eccc93c691e09a0d5e468810c17b6fe60fa1a477305ba04044a1447b14"
+      ],
+      "reason": "Anchor shifted/extended inside serving/_app_lifespan.py:_held_delivery_loop to wire optional pipeline_recovery.startup and pass pipeline_recovery to _held_delivery_tick; reset-index durability and independent wake scheduler semantics are unchanged.",
+      "revision": 2,
+      "subject": "INV-0SSZQM"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FRMK5M",
+      "items": [
+        "sha256:1ac6cfb73e7934c0b0a2c604f5d8f70846b728abcb5c8ae42c0a4f9b157e3559"
+      ],
+      "reason": "Updated _build_serving_runtime commentary for forwarding pipeline_recovery onto _ServingRuntime.",
+      "sources": [
+        {
+          "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+          "path": "mcp/src/agents_remember/serving/app.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/app.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4e419d34b702ec4770c05a1dabc7c6b5179a6922",
+            "content": "sha256:abd761e9204a3dc19b82c2607d28aa2b7045eb416011d735632632e4bf5bbfd4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "a94fd176a0dc6b132c2e3d0e27951820141dc694",
+            "content": "sha256:f7496e8d815b0d138adeacd7768e6ba3952f564b72fc07dfca32b7f3b610077d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-T0T191"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-G5DHFM",
+      "items": [
+        "sha256:3d6f8270fda436615f514e2f5dce01a4a94ebcdbd981fd6280ef607634757879"
+      ],
+      "reason": "Whole-file anchor moved in role_launch_preparation.py after applying selected_defaults for Curator in _launcher_catalog; immutable read-only .handover.txt/.handover.json publication is unchanged.",
+      "revision": 3,
+      "subject": "INV-X9GE8J"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "content": "sha256:b7c9dc44043c1e89fb741ba05fa07043eda2d3724cb034c0854b5a3f793b70d8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "before": {
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "content": "sha256:255dfa4725767fd739c4f1ed4ec5c03e4b102fc8dd78f0a06e62d78e5c5a99c2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "id": "RLZ-HPJZAR"
+        },
+        {
+          "after": {
+            "blob": "52aec92f5f955dcea959d21e3a3b681cc692a487",
+            "content": "sha256:ff1bf5b79e8d77b2628d809890b1c81770b3bcaa2a883916a348407d86c61ce1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_common.py"
+          },
+          "before": {
+            "blob": "750f1f6c4dd89688cf818b3712be14e01294450d",
+            "content": "sha256:31447c320a06d62e8fd806fb8db640ab627638c025d0798da3659aec29de772a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_common.py"
+          },
+          "id": "RLZ-N1YKT8"
+        },
+        {
+          "after": {
+            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+            "content": "sha256:2c73fd0de10a1ef8aa6c2e276e0e8957662810e2f00400009611ffce12050b9c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "before": {
+            "blob": "487f9afa871958242080a39090bd721e91189b70",
+            "content": "sha256:43c8deff717d4a9d9e29a8adb983f34dba31c37819dcfac898404ee1eaf8622f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "id": "RLZ-Y1MRCM"
+        },
+        {
+          "after": {
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+            "content": "sha256:84a143da4d14f1c62d9166823bd998ec54913daf488f02be69ffdc35cdb996c5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "before": {
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "content": "sha256:34c808a52bdac1b4a612108ef100839a1df569d836394767d29b285f13fa0203",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "id": "RLZ-Z58FSG"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-G9WA0G",
+      "items": [
+        "sha256:fbcd5424f8560111618c377ee7b957d50da6844143d1d0e7e9714f07949555e2"
+      ],
+      "reason": "Whole-file anchors moved in dashboard.py, _app_common.py, app.py, and _app_lifespan.py to wire optional PipelineRecoveryPort; host usage report limit-creation and suppression rules are unchanged.",
+      "revision": 3,
+      "subject": "INV-BCXFH9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GG3XKJ",
+      "items": [
+        "sha256:233ea91c00152512924a67da9c77f305810549b31f84daf2ef73b0ce952c14cd"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-814,0 +914,31)",
+      "subject": "hunk:sha256:233ea91c00152512924a67da9c77f305810549b31f84daf2ef73b0ce952c14cd"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GMJA0T",
+      "items": [
+        "sha256:d4b283565d1fb6b226d0f0c75b83a403b2a08c2eaf1c3959a55aa66bea26b93b"
+      ],
+      "reason": "Recovery-index registration helper, strict process-triple/repairRound matching helpers, and dead/stranded pipelineOutcome + failure-intent attachment supporting INV-B7AVHC, INV-TKVHEJ, and INV-XQVGGW; no separate standalone invariant. (-775,3 +816,1)",
+      "subject": "hunk:sha256:d4b283565d1fb6b226d0f0c75b83a403b2a08c2eaf1c3959a55aa66bea26b93b"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GQ9YH8",
+      "items": [
+        "sha256:137a1eeb95c6e3c33c96d101aa1673d1504dc5a2f1149510895cae0babffd1d3"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-627,0 +637,19)",
+      "subject": "hunk:sha256:137a1eeb95c6e3c33c96d101aa1673d1504dc5a2f1149510895cae0babffd1d3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GQG0WX",
+      "items": [
+        "sha256:dc05c6169199a8643215828aca4ca5ddde76f93599d89887c728ead7a1d3ab94"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-175,1 +216,1)",
+      "subject": "hunk:sha256:dc05c6169199a8643215828aca4ca5ddde76f93599d89887c728ead7a1d3ab94"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GY0N8F",
+      "items": [
+        "sha256:797b9fa044261c5fac60f7904dab760dfd8df7026a2dd2bb0b9fd3c9edb18bdb"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-304,6 +306,35)",
+      "subject": "hunk:sha256:797b9fa044261c5fac60f7904dab760dfd8df7026a2dd2bb0b9fd3c9edb18bdb"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-H38XMW",
+      "items": [
+        "sha256:d24c38899a9ed0ba98638cfeee79687b07a1c414bc74c3a3228d6d886139a325"
+      ],
+      "reason": "Updated card and sidecar for sanitized field-shape-specific schema reask formatting (_FIELD_SHAPE_GUIDANCE, _format_scoped_record_errors) across reask prompts and post-reask REPAIR_EXHAUSTED refusal details.",
+      "sources": [
+        {
+          "blob": "0dfe32c9030dc997d06ae6f61e156b6cbf7e8f12",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_review_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage3_review_repair.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-H56TPG",
+      "items": [],
+      "reason": "Verified docs/install/pi.md remains accurate at candidate tree d9a0dc5a5714: decoupled guided-pipeline predecessor binding in role_launch_routes.py:_reserve_message_binding_projection leaves Pi provider registration, cold Bootstrap catalog loading, permission-mode omission, and .pi/npm guidance unchanged.",
+      "revision": 22,
+      "subject": "DPD-2B7PTY"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H5Y4WQ",
+      "items": [
+        "sha256:c8f662ff93afdb5951de4cd5dc26fdddfc5f3f007d3228465622101e48dc70e8"
+      ],
+      "reason": "Optional message_id field on _MessageParties and pass-through in _file_message carrying deterministic delivery IDs governed by INV-Q6NNJ6; no separate standalone invariant. (-514,1 +519,1)",
+      "subject": "hunk:sha256:c8f662ff93afdb5951de4cd5dc26fdddfc5f3f007d3228465622101e48dc70e8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H75D7C",
+      "items": [
+        "sha256:a6ce236fb865ef1a4a5d5445b255927a28226a48b705962e204bd92db320f40f"
+      ],
+      "reason": "Recovery-index registration helper, strict process-triple/repairRound matching helpers, and dead/stranded pipelineOutcome + failure-intent attachment supporting INV-B7AVHC, INV-TKVHEJ, and INV-XQVGGW; no separate standalone invariant. (-740,0 +759,12)",
+      "subject": "hunk:sha256:a6ce236fb865ef1a4a5d5445b255927a28226a48b705962e204bd92db320f40f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HPT88X",
+      "items": [
+        "sha256:f37d28fde6ed4561cb50eab82d5e37c7cad6a25dd083f8c77f4768566406ce28"
+      ],
+      "reason": "CandidateArtifacts.message_id field, deliver_candidate_artifacts_to_reviewer delegation, permission-pending classification, resolve_live_manager_id delegation, and unused import cleanup supporting INV-Q6NNJ6 and INV-XQVGGW; no separate standalone invariant. (-827,0 +828,6)",
+      "subject": "hunk:sha256:f37d28fde6ed4561cb50eab82d5e37c7cad6a25dd083f8c77f4768566406ce28"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+            "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/curate_execution.py"
+          },
+          "before": {
+            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+            "content": "sha256:c5ede42a47575c61c6b264c75ec6168cea20886442d29f1223a648ce8c23ac15",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/curate_execution.py"
+          },
+          "id": "RLZ-480YSV"
+        },
+        {
+          "after": {
+            "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+            "content": "sha256:f8046ca2009a7f2c4abee8444ebed197d61181718ff35cfede06a247e9c0f46b",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_pipeline_curator_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "before": {
+            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+            "content": "sha256:42389276c9100fbd3b9ce53e3b8b2c7ad13f70197d15ceca39e9879a163b03f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_pipeline_curator_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "id": "RLZ-D915YY"
+        },
+        {
+          "after": {
+            "blob": "4ba753bb94acc8ec28ef67e8937e79dcbece8091",
+            "content": "sha256:3ea019e94bd82a79a5047e40c6a6c214d8df52fe56063911afc18cb0fb70a0bb",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn_pipeline_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+          },
+          "before": {
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+            "content": "sha256:7b2b5e896e260058dd6c07e23c67c46b2b4d3393062cdd31b6b380a01e9d40a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn_pipeline_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+          },
+          "id": "RLZ-WPNEYK"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-HTXT7N",
+      "items": [
+        "sha256:9e2e30c07aeffce3ac28a911a5c7671ccd3ab76505343c9065cbad59f7b020b0"
+      ],
+      "reason": "Strengthened INV-XQVGGW for BUG-R100@v2: durable Manager/Reviewer terminal failure notifications and atomic candidate-handoff pending intents (deliveryId=None) committed under lock before non-fatal _try_write_report calls, deterministic UUIDv5 deliveryId bound under lock before transport, exact master-selection Manager resolution without blind parentAgentId fallback, standalone-dashboard not-applicable, supervisor authority_mismatch reconciliation, pre-release recovery-index registration, PipelineRecoveryPort lifespan draining, and writer-lease/delivery-suppression checks on replacement.",
+      "revision": 4,
+      "subject": "INV-XQVGGW"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-J3WC9R",
+      "items": [],
+      "reason": "Verified docs/install/hermes.md remains accurate at candidate tree d9a0dc5a5714: L100 internal message_id threading in paseo_role_tools.py, Curator step-up catalog/origin handling in role_launch_preparation.py and agentic_settings.py, and pipeline predecessor binding in role_launch_routes.py do not alter Hermes ACP provisioning, permission modes, gateway confirmation, or held-message behavior.",
+      "revision": 35,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-J4XQV9",
+      "items": [
+        "sha256:6bf95385e15333192f717e01599b75131b756eb4a5819cbf5e4b4a2c9e85cc4d"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-732,1 +795,3)",
+      "subject": "hunk:sha256:6bf95385e15333192f717e01599b75131b756eb4a5819cbf5e4b4a2c9e85cc4d"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+            "content": "sha256:4f8b1736a699487c4fb8c6193ab11fe14af4190719e8852727f2ee68e4906afb",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_delivery_tick"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "before": {
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "content": "sha256:128a8e69511553c6697798f681669afa61210c7a76cd3e405cadf04c33757a65",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_delivery_tick"
+            },
+            "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+          },
+          "id": "RLZ-53JBP0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J6ST71",
+      "items": [
+        "sha256:9ff30e17f4862285e7359f89e942b578d0e8773d084ebe4e209efd8125564f09"
+      ],
+      "reason": "_held_delivery_tick invokes optional pipeline_recovery.tick after sweep_held_messages; due usage-read-before-delivery limit clearing is unchanged.",
+      "revision": 1,
+      "subject": "INV-JDZG62"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JM4Z42",
+      "items": [
+        "sha256:116f25b3dc9c88f061869a4337e00eab9c7231cd3352e1f16fe1bde6d233fb5f",
+        "sha256:c5853e7ad4c4d5e871aea04429cb0f55b633542044d183a2cd3fb19a3a54acdd",
+        "sha256:ea4571cde609247b00d68dcfc7a6b09c54b227be2c8ca4e40eccf62f7d1d09f3"
+      ],
+      "reason": "Updated card and sidecar for _assert_scoped_reask_formatting and _assert_scoped_reask_roundtrip subtests.",
+      "sources": [
+        {
+          "blob": "1d9711ebf8757b662d6c9a80e197a9cde70552f2",
+          "path": "mcp/tests/test_curation_pipeline_scoped_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_scoped_repair.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-JNBYJA",
+      "items": [],
+      "reason": "Verified docs/roles.md remains accurate at candidate tree d9a0dc5a5714: detached curator-pipeline seat lifecycle, Reviewer PASS/BLOCK intake, direct Reviewer candidate delivery with pendingDelivery and live-Manager fallback, and mandatory retire_child or explicit replacesAgentId replacement remain accurately described.",
+      "revision": 36,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-JNEFYJ",
+      "items": [],
+      "reason": "Verified docs/README.md remains accurate at candidate tree d9a0dc5a5714: adding pipeline_recovery to dashboard.serving_collaborators alters no documented install step, CLI invocation, or documentation index link.",
+      "revision": 24,
+      "subject": "DPD-06057Y"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JPR66Z",
+      "items": [
+        "sha256:68076fce9e32e1cbd04ea027c11817e6a9afac08096c6a8064efe4209855c396"
+      ],
+      "reason": "Recovery-index registration helper, strict process-triple/repairRound matching helpers, and dead/stranded pipelineOutcome + failure-intent attachment supporting INV-B7AVHC, INV-TKVHEJ, and INV-XQVGGW; no separate standalone invariant. (-754,1 +785,1)",
+      "subject": "hunk:sha256:68076fce9e32e1cbd04ea027c11817e6a9afac08096c6a8064efe4209855c396"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "97cb73e85a7851f8a517e7adbac7c0c50919de99",
+            "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/curate_execution.py"
+          },
+          "before": {
+            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+            "content": "sha256:c5ede42a47575c61c6b264c75ec6168cea20886442d29f1223a648ce8c23ac15",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/curate_execution.py"
+          },
+          "id": "RLZ-QX6ANG"
+        },
+        {
+          "after": {
+            "blob": "4ba753bb94acc8ec28ef67e8937e79dcbece8091",
+            "content": "sha256:3ea019e94bd82a79a5047e40c6a6c214d8df52fe56063911afc18cb0fb70a0bb",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn_pipeline_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+          },
+          "before": {
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+            "content": "sha256:7b2b5e896e260058dd6c07e23c67c46b2b4d3393062cdd31b6b380a01e9d40a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn_pipeline_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+          },
+          "id": "RLZ-X690JR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-JYYY21",
+      "items": [
+        "sha256:8c07ecca1972ce5beff764a8bef3ce63b5145fbf23878c8f24352f257ff607c9"
+      ],
+      "reason": "execute_pipeline_receipt wrapped setup/lease/run/commit in BaseException/TerminationRequested terminal commit guards and spawn_pipeline_execution added pre-release recovery-index registration; canonical Reviewer BLOCK auth, round budget, and repair spawn protocol are unchanged.",
+      "revision": 2,
+      "subject": "INV-JFZFKH"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-K03YM7",
+      "items": [
+        "sha256:e771d712aa7f6c2c0e6361bc548766f3176d4be734fee418da1098c3cdf50431"
+      ],
+      "reason": "Updated card and sidecar for pre-release _register_published_generation, strict repairRound/retireIntent/_same_process_triple reconciliation, and terminal pipelineOutcome + failure intents on dead-PID/stranded settlement.",
+      "sources": [
+        {
+          "blob": "4ba753bb94acc8ec28ef67e8937e79dcbece8091",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_seat.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-GV3NYM",
+          "revision": 1
+        },
+        {
+          "id": "INV-HJ790A",
+          "revision": 1
+        },
+        {
+          "id": "INV-J8FGWF",
+          "revision": 1
+        },
+        {
+          "id": "INV-M7BT2R",
+          "revision": 1
+        },
+        {
+          "id": "INV-R850AZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-XX08QF",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-KBP6PS",
+      "items": [
+        "sha256:cce0576bc7921240af07639c3d816efcc8284e6a451be0028cf08c2c09b06f95"
+      ],
+      "reason": "Examined all members after INV-GV3NYM moved anchors in product_messages.py; closed-seat held-store fence guarantee is unchanged.",
+      "revision": 1,
+      "subject": "FAM-TE2628"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KFEJBP",
+      "items": [
+        "sha256:c98221f9b9547210db302eddd14088606e04f570ac2571def56e3ee02dc2d776"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-285,1 +332,1)",
+      "subject": "hunk:sha256:c98221f9b9547210db302eddd14088606e04f570ac2571def56e3ee02dc2d776"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7ea73e105c6e0273631bf993cf5823a764a5eece",
+            "content": "sha256:12cb39eb1ec853ea2a4d481d1ac031a204efeaaf894017c9c72bdad30fd8ef2f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
+            "content": "sha256:3ab76e74edc6cec0a24520533693f48af09cf6079f76def546f2cb8a3df7c916",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "e834ce66c70740f858ed473edf20498cf99498c9",
+            "content": "sha256:1f091b57675c5ec7c79e86fbf930dbd5b21c731f2899a4740d57e69fa45f5d75",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "ba23abda3c1880cb3a9c7c564c3f8806a68e5fa1",
+            "content": "sha256:1fb7fff61a8913ee1b3ba7358cc96c9fc0274796122507d7db30690e391d7526",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KK32PW",
+      "items": [
+        "sha256:3309ab37eb3abb982f58cc2619dcda33dc209094bd0f828898b11b6fe9d239d3"
+      ],
+      "reason": "Whole-file anchors moved in evidence-lifecycle.toml and test-evidence-lanes.toml by adding two R100 integration test registrations with unique canonical identities; evidence-catalog integrity rules are unchanged.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1879017ded53cbd05ec71f00d668558d8846e834",
+            "content": "sha256:51fad32cab2bb9aaae164461879c1e273e218590874b3080768c8a98b46fc90c",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_product_message"
+            },
+            "path": "mcp/src/agents_remember/cli/product_messages.py"
+          },
+          "before": {
+            "blob": "37d9a8acf6e7d28de71d95053f0105f70e84703d",
+            "content": "sha256:ec42d7a551087a715add90f8fe6d60528533e6b54d751f7c2de44f6d418916e2",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_product_message"
+            },
+            "path": "mcp/src/agents_remember/cli/product_messages.py"
+          },
+          "id": "RLZ-0CMYDV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KNYZBV",
+      "items": [
+        "sha256:03b983fefeeee85cb2b08547ea2e28505c865a273cece90080a76c137ac77119"
+      ],
+      "reason": "send_product_message added optional body, message_id, and suppress_undelivered_on_transient on ProductMessage; Paseo-hosted Reviewer/Curator start notices and guided-pipeline exemption are unchanged.",
+      "revision": 2,
+      "subject": "INV-9Z6T69"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-M78T4C",
+      "items": [
+        "sha256:fcc72d9794118ad19071cf8de8d9fa664668626c7d1d657192c20480e414fc52"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-639,0 +693,11)",
+      "subject": "hunk:sha256:fcc72d9794118ad19071cf8de8d9fa664668626c7d1d657192c20480e414fc52"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MFA8DH",
+      "items": [
+        "sha256:4da7998974e7ead30795dca8836fd057c167983b578dcc162ae8a35c7c9bfb6d"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-716,15 +785,9)",
+      "subject": "hunk:sha256:4da7998974e7ead30795dca8836fd057c167983b578dcc162ae8a35c7c9bfb6d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MQ6QB2",
+      "items": [
+        "sha256:9719e2fb85c036327fcc866dc537ab1da6bf0134306a8241786ce2b3460b007f"
+      ],
+      "reason": "Import/prompt-sanitization plumbing in stage3_review_repair.py supporting scoped reask diagnostics governed by INV-SXH9ZM and INV-AJHPRF; no separate standalone invariant. (-23,1 +24,1)",
+      "subject": "hunk:sha256:9719e2fb85c036327fcc866dc537ab1da6bf0134306a8241786ce2b3460b007f"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "36bd4068726be3d2d2eb5b37d13f57519971251b",
+            "content": "sha256:659d096e8b5e2d0ec6ba75b9377779a959dd775cfdf92ad333c607fa70c798ff",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-NJAC7Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-MVMZF8",
+      "items": [
+        "sha256:0a512c37b4bf36ca8620f9706f54ccd09247889edb78f9947a032bba27e2e8af"
+      ],
+      "reason": "send_role_message added optional message_id pass-through; startup adoption of saved provider-limited held waits is unchanged.",
+      "revision": 1,
+      "subject": "INV-GV3950"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-N9VFFH",
+      "items": [],
+      "reason": "Verified docs/reference/runtime-layout.md remains accurate at candidate tree d9a0dc5a5714: _app_lifespan.py bounded temp/pipeline-recovery-index.json startup/tick recovery fits under the documented coordination-root temp/ working-files entry and role_launch_preparation.py leaves skill-corpus and role-launch layouts unchanged.",
+      "revision": 27,
+      "subject": "DPD-327MNX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NC9PHH",
+      "items": [
+        "sha256:8cb3887520a98c3e3c52b56abaeffe0cbc9e8f53b49a538919573fb36b00eed1"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-300,0 +350,1)",
+      "subject": "hunk:sha256:8cb3887520a98c3e3c52b56abaeffe0cbc9e8f53b49a538919573fb36b00eed1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f928d1cab5a1dffa84ffd1fd326a0b29dd5d93b7",
+            "content": "sha256:217c452e6b57485df34ebcd29a0d2f86ddb0a1f3c6b8d7b185257f75ae02a6d8",
+            "locator": {
+              "kind": "symbol",
+              "name": "select_step_up"
+            },
+            "path": "mcp/src/agents_remember/cli/role_step_up.py"
+          },
+          "before": {
+            "blob": "cb9e560291de989692e3124f74421da1d1fd592a",
+            "content": "sha256:951325c463387b0dd30128b645f36e079fb2632a40035df2eda6b6ff5a70886f",
+            "locator": {
+              "kind": "symbol",
+              "name": "select_step_up"
+            },
+            "path": "mcp/src/agents_remember/cli/role_step_up.py"
+          },
+          "id": "RLZ-6P74BN"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-NF94PS",
+      "items": [
+        "sha256:fed5a8232b07180eac2a9aba8ed5962ef35dff7e4d692a3544302d353edebc8b"
+      ],
+      "reason": "Clarified INV-N7G6M8 (r3 -> r4) condition 4 for BUG-R100@v2: when the base role defaults' harness is synthetic curator-pipeline and a stepUp row omits harness, the effective harness falls back to orchestration.spawn.harness with same_scope=False so neither curator-pipeline nor a pipeline profile name leaks onto a hosted step-up.",
+      "revision": 4,
+      "subject": "INV-N7G6M8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NMPPMT",
+      "items": [
+        "sha256:02807de0cf6235403ef99af1b37bc4ba7c0c667325d06ec939d4a9acb6140f04"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-281,1 +328,1)",
+      "subject": "hunk:sha256:02807de0cf6235403ef99af1b37bc4ba7c0c667325d06ec939d4a9acb6140f04"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-19P897",
+          "revision": 1
+        },
+        {
+          "id": "INV-BBPPS5",
+          "revision": 3
+        },
+        {
+          "id": "INV-HHZP57",
+          "revision": 1
+        },
+        {
+          "id": "INV-PKBCZ0",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z2HVKA",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-NX77V6",
+      "items": [
+        "sha256:f61af7cf7dd3a7fdc8e9e555bf6e44bc8509928792b4b30ab95b1597620081a5"
+      ],
+      "reason": "Examined all members after INV-HHZP57 moved anchor in cli/dashboard.py; reviewer leaf-wide worklist child-process guarantee is unchanged.",
+      "revision": 1,
+      "subject": "FAM-TYKA3T"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NZ8PMK",
+      "items": [
+        "sha256:711441747a64d31868692ef48603e75850cbf8dead4a17c581963edb64145ff8"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-714,1 +781,3)",
+      "subject": "hunk:sha256:711441747a64d31868692ef48603e75850cbf8dead4a17c581963edb64145ff8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P5PAVB",
+      "items": [
+        "sha256:91c7722a31e66f6c49ebc451bb68ace20126db587fdb375ee56d9bc4c2ec3144"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-698,3 +765,2)",
+      "subject": "hunk:sha256:91c7722a31e66f6c49ebc451bb68ace20126db587fdb375ee56d9bc4c2ec3144"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PC2ZX0",
+      "items": [
+        "sha256:434635c83e19549e29154d689cfa4b6116acf29c379d5bff95af146aa86e366f"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-932,0 +1089,2)",
+      "subject": "hunk:sha256:434635c83e19549e29154d689cfa4b6116acf29c379d5bff95af146aa86e366f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PDKNMS",
+      "items": [
+        "sha256:41fc6e698de2484cefae9be66f7d045fa64f3924ac5d853c9230604be3b2e93d"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-302,1 +302,3)",
+      "subject": "hunk:sha256:41fc6e698de2484cefae9be66f7d045fa64f3924ac5d853c9230604be3b2e93d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PE655N",
+      "items": [
+        "sha256:c06cf321faced4887e3c7c33ebca2eac7f85a23c26ccdebf70bc7aa1463a8cd3"
+      ],
+      "reason": "CandidateArtifacts.message_id field, deliver_candidate_artifacts_to_reviewer delegation, permission-pending classification, resolve_live_manager_id delegation, and unused import cleanup supporting INV-Q6NNJ6 and INV-XQVGGW; no separate standalone invariant. (-730,22 +723,2)",
+      "subject": "hunk:sha256:c06cf321faced4887e3c7c33ebca2eac7f85a23c26ccdebf70bc7aa1463a8cd3"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-PFD0GZ",
+      "items": [],
+      "reason": "Verified docs/tool-details.md remains accurate at candidate tree d9a0dc5a5714: retire_child and role_start_set still accurately describe guided-pipeline Curator retirement, held pipelineLaunchSpec seats, and Reviewer code-review PASS opening after L100 durable notification, recovery-index, and step-up routing changes.",
+      "revision": 38,
+      "subject": "DPD-10YCT2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q1BFXS",
+      "items": [
+        "sha256:5f1f29d60369b85fefe2cbd25eb0575074bb808a999e5add589623c2eec3f6c6"
+      ],
+      "reason": "CandidateArtifacts.message_id field, deliver_candidate_artifacts_to_reviewer delegation, permission-pending classification, resolve_live_manager_id delegation, and unused import cleanup supporting INV-Q6NNJ6 and INV-XQVGGW; no separate standalone invariant. (-24,4 +24,1)",
+      "subject": "hunk:sha256:5f1f29d60369b85fefe2cbd25eb0575074bb808a999e5add589623c2eec3f6c6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q8SZWV",
+      "items": [
+        "sha256:418e608ca3c806e9be777c981002a224af9f8128c06aca8f88d1189eb2b6baf4"
+      ],
+      "reason": "Recovery-index registration helper, strict process-triple/repairRound matching helpers, and dead/stranded pipelineOutcome + failure-intent attachment supporting INV-B7AVHC, INV-TKVHEJ, and INV-XQVGGW; no separate standalone invariant. (-780,0 +820,3)",
+      "subject": "hunk:sha256:418e608ca3c806e9be777c981002a224af9f8128c06aca8f88d1189eb2b6baf4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QC1W4A",
+      "items": [
+        "sha256:1205e594778d87e5c9094898e31e85f96fee6719f8605a6b6c0cdd318695fd56"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-626,0 +634,2)",
+      "subject": "hunk:sha256:1205e594778d87e5c9094898e31e85f96fee6719f8605a6b6c0cdd318695fd56"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QMZ2HH",
+      "items": [
+        "sha256:ce06d3d16a39883fea56fd5449a6db55caf6055824161a7f1e4524d29a3af4ec"
+      ],
+      "reason": "Updated _reserve_message_binding_projection commentary and sidecar for decoupled detached guided-pipeline predecessor binding and predecessorReports agentId without phantom host archive.",
+      "sources": [
+        {
+          "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
+          "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_routes.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QSNA1X",
+      "items": [
+        "sha256:d4a4317003d9219e2651734e06fa1457fd644df6fa08a2468cd8fa7e897cac0b"
+      ],
+      "reason": "Import/prompt-sanitization plumbing in stage3_review_repair.py supporting scoped reask diagnostics governed by INV-SXH9ZM and INV-AJHPRF; no separate standalone invariant. (-19,0 +20,1)",
+      "subject": "hunk:sha256:d4a4317003d9219e2651734e06fa1457fd644df6fa08a2468cd8fa7e897cac0b"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QX1N15",
+      "items": [
+        "sha256:9a21a3b2502d779042925c81cb36472034bb978fbc39ac05a1b228d3efd5b85d"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-656,0 +721,1)",
+      "subject": "hunk:sha256:9a21a3b2502d779042925c81cb36472034bb978fbc39ac05a1b228d3efd5b85d"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-R833WN",
+      "items": [
+        "sha256:303e8def883c7e720430e5eea93be497b0cd48f130874621fda42e27eab7dabb"
+      ],
+      "reason": "Updated _MessageParties and _file_message commentary for caller-supplied deterministic message_id preservation.",
+      "sources": [
+        {
+          "blob": "9a3c529e7c5b62738c09724acf7f875ef1edc040",
+          "path": "mcp/src/agents_remember/cli/role_message_delivery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_message_delivery.py"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-RHDFBB",
+      "items": [
+        "sha256:ff729b4556cc7d0f5bb81265e8492efdd643a37e88a95fbab0b7bff29c192939"
+      ],
+      "reason": "INV-7DMXZ3 had a moved-only history row because role_launch_routes.py:_reserve_message_binding_projection decoupled detached guided-pipeline predecessor binding; launch permission-mode resolution and Paseo mode ownership are unchanged, so alternative 1's reconsideration condition is not met.",
+      "subject": "reconsider:DEC-6BZSX5#1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RJPHRJ",
+      "items": [
+        "sha256:2ce207f8d5ebe81087ff593145d97816768d292ba0e8e943acd6c5668dce62ce"
+      ],
+      "reason": "Updated ProductMessage, file_product_message, and send_product_message commentary for optional body, deterministic message_id binding, and suppress_undelivered_on_transient.",
+      "sources": [
+        {
+          "blob": "1879017ded53cbd05ec71f00d668558d8846e834",
+          "path": "mcp/src/agents_remember/cli/product_messages.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/product_messages.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RNCRZ6",
+      "items": [
+        "sha256:fcc085869920c94acf54ab2d036dc34c70ddaa7d1abec9398d8bd16adb92ff3a"
+      ],
+      "reason": "Import of CURATOR_PIPELINE_HARNESS constant in role_step_up.py supporting INV-YEBSZN and INV-N7G6M8; no separate standalone invariant. (-10,1 +10,4)",
+      "subject": "hunk:sha256:fcc085869920c94acf54ab2d036dc34c70ddaa7d1abec9398d8bd16adb92ff3a"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "content": "sha256:31275230d730eefcf2625af5086a45ff806240c2e0b4d96a8edaa95026642eda",
+            "locator": {
+              "kind": "symbol",
+              "name": "serving_collaborators"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "before": {
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "content": "sha256:c1521271aa21513e2c1a9e289011b93889531edabfa0e934609709d967b827d9",
+            "locator": {
+              "kind": "symbol",
+              "name": "serving_collaborators"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "id": "RLZ-9D25GS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RNEDZ8",
+      "items": [
+        "sha256:c20afc448df71bf0be411d1f3cbd48099e88e53c40d9070f4adc1d5c1a409cf0"
+      ],
+      "reason": "serving_collaborators added pipeline_recovery=pipeline_recovery_ports() alongside worklist child-process shutdown wiring; worklist child lifetime and teardown guarantees are unchanged.",
+      "revision": 1,
+      "subject": "INV-HHZP57"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RX2AK8",
+      "items": [
+        "sha256:fc2785563f470df081646ee77b97680fb19afa341dd69ce7928a4e6dc598928b"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-242,3 +283,9)",
+      "subject": "hunk:sha256:fc2785563f470df081646ee77b97680fb19afa341dd69ce7928a4e6dc598928b"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-S61MR3",
+      "items": [
+        "sha256:a1ed18ba5d3a7a39a9bf239a33bdb3d05e1c5c273da5bb72c69b852a2bce7b47"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-712,1 +779,1)",
+      "subject": "hunk:sha256:a1ed18ba5d3a7a39a9bf239a33bdb3d05e1c5c273da5bb72c69b852a2bce7b47"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-S7YBKX",
+      "items": [
+        "sha256:6b4b6f31773d507951cad53c1e30ca3e3b2a614d2f7dee670eef673e7e193db3"
+      ],
+      "reason": "Optional message_id field on _MessageParties and pass-through in _file_message carrying deterministic delivery IDs governed by INV-Q6NNJ6; no separate standalone invariant. (-482,1 +483,5)",
+      "subject": "hunk:sha256:6b4b6f31773d507951cad53c1e30ca3e3b2a614d2f7dee670eef673e7e193db3"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4ba753bb94acc8ec28ef67e8937e79dcbece8091",
+            "content": "sha256:3ea019e94bd82a79a5047e40c6a6c214d8df52fe56063911afc18cb0fb70a0bb",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn_pipeline_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+          },
+          "before": {
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+            "content": "sha256:7b2b5e896e260058dd6c07e23c67c46b2b4d3393062cdd31b6b380a01e9d40a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn_pipeline_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+          },
+          "id": "RLZ-6TKE1H"
+        },
+        {
+          "after": {
+            "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
+            "content": "sha256:dbbf3e8bae77e092a47e9183d7a846bcdd80344fb6f6e1df027ae50c0aeb3599",
+            "locator": {
+              "kind": "symbol",
+              "name": "deliver_candidate_to_reviewer"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+          },
+          "before": {
+            "blob": "217c01b1a89a3d0498400cec956d3c668dece9c5",
+            "content": "sha256:1328d7b1650e3426cfe7466cf65dc495a6e8586b9a99c6532948ac9c9ddbf42a",
+            "locator": {
+              "kind": "symbol",
+              "name": "deliver_candidate_to_reviewer"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+          },
+          "id": "RLZ-QFCGHV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SAYTNP",
+      "items": [
+        "sha256:74ea06dc3269246f307e02c82442a4d3a2638b0ff67b1df8772dc1c5c0f6e638"
+      ],
+      "reason": "spawn_pipeline_execution added pre-release recovery-index registration and deliver_candidate_to_reviewer delegated through deliver_candidate_artifacts_to_reviewer with stable message_id and standalone not-applicable handling; isolated Curator AgentBinding env construction is unchanged.",
+      "revision": 1,
+      "subject": "INV-3F222J"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-8AMSGV",
+          "revision": 7
+        },
+        {
+          "id": "INV-A6GAKX",
+          "revision": 1
+        },
+        {
+          "id": "INV-CAJ09X",
+          "revision": 2
+        },
+        {
+          "id": "INV-NFV5VJ",
+          "revision": 3
+        },
+        {
+          "id": "INV-P2WRNQ",
+          "revision": 2
+        },
+        {
+          "id": "INV-PEVJ6G",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-SBGH0N",
+      "items": [
+        "sha256:dc916577af44079d2f445ca8021fa35713bd5996ea87bb740e2797003ab8b193"
+      ],
+      "reason": "Examined all members after INV-8AMSGV moved anchor in role_start_execution.py; coordinating-agent hierarchy guarantee is unchanged.",
+      "revision": 6,
+      "subject": "FAM-PNH1QS"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SKCPX0",
+      "items": [
+        "sha256:06605e0f37b7f973432b96fdebc712cbef6bfbd3e785414e96276e52f567711b"
+      ],
+      "reason": "CandidateArtifacts.message_id field, deliver_candidate_artifacts_to_reviewer delegation, permission-pending classification, resolve_live_manager_id delegation, and unused import cleanup supporting INV-Q6NNJ6 and INV-XQVGGW; no separate standalone invariant. (-725,3 +719,2)",
+      "subject": "hunk:sha256:06605e0f37b7f973432b96fdebc712cbef6bfbd3e785414e96276e52f567711b"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SM0577",
+      "items": [
+        "sha256:1f2fbd1facfbfc10e3d3bab2747e1b6772b6c8ca325bfce4e04e6013bd2b3494",
+        "sha256:360abf566bdaacfffebf20047556d369e0345ffabee1b8c77cb26982f31c90d4",
+        "sha256:3be08b5948558a6425582b75967f588f933a2d219c6606f709baa4a3ef77f92a",
+        "sha256:6ca903f19702c078988f6ac1b040d5866fe3e4ef346e68279df653d38cdb4677",
+        "sha256:9b8eb8ad7a3b636d7da9060060de4ef26b30072c7cec236f20a36ff72387289c",
+        "sha256:a6aafbc13e372a89b0d0e2ea1d667bb5fcf9f873eea0fffa9cd5338cd7901fbf",
+        "sha256:c439910a5c418f8097e6877e626b4e5e58d402cd7e79404afc8d836c018c43e3",
+        "sha256:c9fdef96da5a25930959b5a2f74066d407ff20ada943d8233b62887010fd8812"
+      ],
+      "reason": "Updated step_up_request, bind_step_up_predecessor, and successor_prompt commentary and sidecar for active-pipeline no-implicit-interrupt and detached pipeline predecessor provenance.",
+      "sources": [
+        {
+          "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
+          "path": "mcp/src/agents_remember/cli/role_step_up_runtime.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_step_up_runtime.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SM56CA",
+      "items": [
+        "sha256:37d9dc943087c54dd035587dee1f2562daaf244dfd00a2b5a8d46b9b158a237d"
+      ],
+      "reason": "Optional body, message_id, and suppress_undelivered_on_transient fields on ProductMessage dataclass carrying deterministic delivery metadata governed by INV-Q6NNJ6; no separate standalone invariant. (-66,0 +67,3)",
+      "subject": "hunk:sha256:37d9dc943087c54dd035587dee1f2562daaf244dfd00a2b5a8d46b9b158a237d"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SMT5NW",
+      "items": [
+        "sha256:feb51b4cd247f462945f5e309df2c5e3a3ad9606ebc4b97627002d2403ff2ffa"
+      ],
+      "reason": "Updated _held_delivery_loop and _held_delivery_tick commentary and sidecar for optional pipeline_recovery.startup and pipeline_recovery.tick invocation.",
+      "sources": [
+        {
+          "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+          "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/_app_lifespan.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T2WMYP",
+      "items": [
+        "sha256:f58b044bacf4a25bd061346dec4e06509ae5dd7ab0d3f67ee7d2618a6c1f7e70"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-298,1 +347,1)",
+      "subject": "hunk:sha256:f58b044bacf4a25bd061346dec4e06509ae5dd7ab0d3f67ee7d2618a6c1f7e70"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-002A1G",
+          "revision": 1
+        },
+        {
+          "id": "INV-1Q4W04",
+          "revision": 1
+        },
+        {
+          "id": "INV-7DMXZ3",
+          "revision": 4
+        },
+        {
+          "id": "INV-AFTG56",
+          "revision": 2
+        },
+        {
+          "id": "INV-N9D91D",
+          "revision": 4
+        },
+        {
+          "id": "INV-VKTCC4",
+          "revision": 1
+        },
+        {
+          "id": "INV-WT3VCM",
+          "revision": 1
+        },
+        {
+          "id": "INV-YDDMGJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-T36NPV",
+      "items": [
+        "sha256:f5b1713baabdcdc5e886ca8084e7d3dfc292c91123bfa331b9d8a6b6189677be"
+      ],
+      "reason": "Examined all members after INV-7DMXZ3 moved anchor in role_launch_routes.py; host-offering choice resolution guarantee is unchanged.",
+      "revision": 6,
+      "subject": "FAM-N17BB4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T4NNQH",
+      "items": [
+        "sha256:2fcbf63bfa8aa77c8abb7582f5cd3f0336f36f4712a61c7dca8a380b0b22dda6"
+      ],
+      "reason": "Recovery-index registration helper, strict process-triple/repairRound matching helpers, and dead/stranded pipelineOutcome + failure-intent attachment supporting INV-B7AVHC, INV-TKVHEJ, and INV-XQVGGW; no separate standalone invariant. (-818,0 +883,3)",
+      "subject": "hunk:sha256:2fcbf63bfa8aa77c8abb7582f5cd3f0336f36f4712a61c7dca8a380b0b22dda6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T5TF78",
+      "items": [
+        "sha256:933e19ca1e73a4d088f0fd4adb99a89f6de6a75a25f96b3b54d8974e386cf6ca"
+      ],
+      "reason": "CandidateArtifacts.message_id field, deliver_candidate_artifacts_to_reviewer delegation, permission-pending classification, resolve_live_manager_id delegation, and unused import cleanup supporting INV-Q6NNJ6 and INV-XQVGGW; no separate standalone invariant. (-772,0 +758,3)",
+      "subject": "hunk:sha256:933e19ca1e73a4d088f0fd4adb99a89f6de6a75a25f96b3b54d8974e386cf6ca"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TAVX6Y",
+      "items": [
+        "sha256:b5ae7593a94611913cf4afac18ec137f1fda946694b1e1a21be63fbdb24925df"
+      ],
+      "reason": "Updated _check_drain_readiness commentary for non-deferred guided-pipeline receipt guard preventing Paseo probes and terminal status clobbering during sweeps.",
+      "sources": [
+        {
+          "blob": "828cbe8df7835d41ad985938b858d959015eac7c",
+          "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_held_messages.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1879017ded53cbd05ec71f00d668558d8846e834",
+            "content": "sha256:51fad32cab2bb9aaae164461879c1e273e218590874b3080768c8a98b46fc90c",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_product_message"
+            },
+            "path": "mcp/src/agents_remember/cli/product_messages.py"
+          },
+          "before": {
+            "blob": "37d9a8acf6e7d28de71d95053f0105f70e84703d",
+            "content": "sha256:ec42d7a551087a715add90f8fe6d60528533e6b54d751f7c2de44f6d418916e2",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_product_message"
+            },
+            "path": "mcp/src/agents_remember/cli/product_messages.py"
+          },
+          "id": "RLZ-ABPR61"
+        },
+        {
+          "after": {
+            "blob": "1879017ded53cbd05ec71f00d668558d8846e834",
+            "content": "sha256:97d2dba1c54624cd36e4573c663f6a3e1db7629cf5cb7f90749f98af3dc1240b",
+            "locator": {
+              "kind": "symbol",
+              "name": "file_product_message"
+            },
+            "path": "mcp/src/agents_remember/cli/product_messages.py"
+          },
+          "before": {
+            "blob": "37d9a8acf6e7d28de71d95053f0105f70e84703d",
+            "content": "sha256:01288bd85a76b68b269de5b86b6c73dae8cab6e338c1469ddb63cc1fff1b6fcc",
+            "locator": {
+              "kind": "symbol",
+              "name": "file_product_message"
+            },
+            "path": "mcp/src/agents_remember/cli/product_messages.py"
+          },
+          "id": "RLZ-TFYB68"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TD8H5S",
+      "items": [
+        "sha256:0b8f38128cf2b6de9439bf36326a122100a78f370f0432005996a2b18b876e20"
+      ],
+      "reason": "file_product_message and send_product_message added optional body, message_id, and transient .undelivered.md unlink while preserving _message_seats and HeldSeatClosed -> recipient-archived refusal before filing.",
+      "revision": 1,
+      "subject": "INV-GV3NYM"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-TPXMCX",
+      "items": [],
+      "reason": "Verified SECURITY.md remains accurate at candidate tree d9a0dc5a5714: wiring pipeline_recovery=pipeline_recovery_ports() through dashboard.serving_collaborators and serving/app.py:_build_serving_runtime leaves all loopback listeners, Host/Origin/Sec-Fetch-Site guards, embed rules, socket permissions, and secret handling unchanged.",
+      "revision": 33,
+      "subject": "DPD-8PE0G9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TWF4Y8",
+      "items": [
+        "sha256:a8486b6cba10d64efaef93eb5ec79a86293bf23f482ee23385717d7ef2c6b498"
+      ],
+      "reason": "CandidateArtifacts.message_id field, deliver_candidate_artifacts_to_reviewer delegation, permission-pending classification, resolve_live_manager_id delegation, and unused import cleanup supporting INV-Q6NNJ6 and INV-XQVGGW; no separate standalone invariant. (-834,1 +840,1)",
+      "subject": "hunk:sha256:a8486b6cba10d64efaef93eb5ec79a86293bf23f482ee23385717d7ef2c6b498"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 1
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 2
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 3
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 2
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 1
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 2
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 1
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 1
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 1
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 4
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-TX9N9D",
+      "items": [
+        "sha256:294bce72fc71cf23e55781fd39629ae939261fd8d37e707fb190496b16799444",
+        "sha256:dc0d5a3ef3fd155066838b7cbb27495d077f4c836e7fe88902324a7d2af8b6f4"
+      ],
+      "reason": "Examined all 13 existing members (including strengthened INV-XQVGGW and clarified INV-AJHPRF r2), admitted the 4 new BUG-R100@v2 durable terminal/handoff notification, recovery-index (with zero new serving-to-cli imports via PipelineRecoveryPort), and scoped-reask invariants, widened route mcp/src/agents_remember/serving/paseo to mcp/src/agents_remember/serving, and strengthened the family guarantee.",
+      "revision": 6,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V21C0B",
+      "items": [
+        "sha256:50e84b541706fc9ca1ead9db4eb8a6b5ff07f1cfa3dd84fc542cca3d3b143d71"
+      ],
+      "reason": "Updated Hot Path Summary for optional PipelineRecoveryPort startup and tick invocation inside _held_delivery_loop/_held_delivery_tick.",
+      "sources": [
+        {
+          "blob": "52aec92f5f955dcea959d21e3a3b681cc692a487",
+          "path": "mcp/src/agents_remember/serving/_app_common.py"
+        },
+        {
+          "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+          "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
+        },
+        {
+          "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
+          "path": "mcp/src/agents_remember/serving/app.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VA7RG0",
+      "items": [
+        "sha256:8d39d6fd05736ac0aaedbd90fa70df12eb182102130110f7498f96304a0ba8d2"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-322,8 +373,0)",
+      "subject": "hunk:sha256:8d39d6fd05736ac0aaedbd90fa70df12eb182102130110f7498f96304a0ba8d2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VMTED1",
+      "items": [
+        "sha256:b6837e834641a44a200d918f446d089b3b08d8c3d2efee605332d07783bf4af8"
+      ],
+      "reason": "Internal EffectiveCuratorDecision wiring, stepUpWarning helper, writer-lease replacement helper, delete-only cleanup, and __all__ export plumbing supporting INV-YEBSZN and INV-Q2BQJR; no separate standalone invariant. (-304,5 +354,4)",
+      "subject": "hunk:sha256:b6837e834641a44a200d918f446d089b3b08d8c3d2efee605332d07783bf4af8"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-W0SMTG",
+      "items": [],
+      "reason": "Verified docs/guides/review-page-and-explainer.md remains accurate at candidate tree d9a0dc5a5714: L100 decoupled guided-pipeline predecessor binding in role_launch_routes.py and curator-pipeline step-up origin fallback in agentic_settings.py leave review-presenter settings and all review-page/explainer workflows unchanged.",
+      "revision": 36,
+      "subject": "DPD-PMZ21Z"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W2B1NB",
+      "items": [
+        "sha256:9ef840931ec1be71bbbb6b0187d53f8ad4e7639b6275a260bda3b66d99a506b0"
+      ],
+      "reason": "CandidateArtifacts.message_id field, deliver_candidate_artifacts_to_reviewer delegation, permission-pending classification, resolve_live_manager_id delegation, and unused import cleanup supporting INV-Q6NNJ6 and INV-XQVGGW; no separate standalone invariant. (-807,0 +804,4)",
+      "subject": "hunk:sha256:9ef840931ec1be71bbbb6b0187d53f8ad4e7639b6275a260bda3b66d99a506b0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W3RDAX",
+      "items": [
+        "sha256:95db827434257398e71ce569ee427237407a81b7cde210749acd96e11ff20297"
+      ],
+      "reason": "CandidateArtifacts.message_id field, deliver_candidate_artifacts_to_reviewer delegation, permission-pending classification, resolve_live_manager_id delegation, and unused import cleanup supporting INV-Q6NNJ6 and INV-XQVGGW; no separate standalone invariant. (-799,0 +795,1)",
+      "subject": "hunk:sha256:95db827434257398e71ce569ee427237407a81b7cde210749acd96e11ff20297"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W5PQB5",
+      "items": [
+        "sha256:91595ba5ab68839ec6cb9cc724d7d732559954e068bf3da365aad6eb67c76083"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-630,1 +658,5)",
+      "subject": "hunk:sha256:91595ba5ab68839ec6cb9cc724d7d732559954e068bf3da365aad6eb67c76083"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WBK41Y",
+      "items": [
+        "sha256:2b70d74ea204a13d7b5216af3bba0a9b4c0f6988fa580e0e331b4260b826b1f4"
+      ],
+      "reason": "Recovery-index registration helper, strict process-triple/repairRound matching helpers, and dead/stranded pipelineOutcome + failure-intent attachment supporting INV-B7AVHC, INV-TKVHEJ, and INV-XQVGGW; no separate standalone invariant. (-812,3 +878,1)",
+      "subject": "hunk:sha256:2b70d74ea204a13d7b5216af3bba0a9b4c0f6988fa580e0e331b4260b826b1f4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
+            "content": "sha256:f8046ca2009a7f2c4abee8444ebed197d61181718ff35cfede06a247e9c0f46b",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_pipeline_curator_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "before": {
+            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+            "content": "sha256:42389276c9100fbd3b9ce53e3b8b2c7ad13f70197d15ceca39e9879a163b03f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_pipeline_curator_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "id": "RLZ-W2P51Z"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WVHJC4",
+      "items": [
+        "sha256:23cc7cb3c3ce9fa4bd2dd26699c7a0fffb1d0db656d9c39d053c2ea095123ae6"
+      ],
+      "reason": "start_pipeline_curator_execution now accepts EffectiveCuratorDecision and stamps stepUpWarning while preserving idempotent pre-first-message role-agents.json publish and positive-allowlist recovery.",
+      "revision": 1,
+      "subject": "INV-J22HKR"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-X3VGSJ",
+      "items": [
+        "sha256:2b3ae1256437485b2af4b7c3201b12df385d45fe6bfa35a6cd1d270fe13eaee6"
+      ],
+      "reason": "Pre-PID pipelineProcess is None check in _same_repair_starting_seat and unused import cleanup supporting INV-B7AVHC and INV-JFZFKH; no separate standalone invariant. (-29,4 +29,1)",
+      "subject": "hunk:sha256:2b3ae1256437485b2af4b7c3201b12df385d45fe6bfa35a6cd1d270fe13eaee6"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y3GNAS",
+      "items": [
+        "sha256:032f373c07949f7d3d7d0b7293ddeab9d48279d779d83ade2cc76f007e52d0a8"
+      ],
+      "reason": "Updated card and sidecar for _maybe_start_curator_pipeline evaluating EffectiveCuratorDecision before hosted handover preparation.",
+      "sources": [
+        {
+          "blob": "9d9d753cbb6a7a17354ea3cfe28efc4ccfc86581",
+          "path": "mcp/src/agents_remember/cli/role_start_execution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_start_execution.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Y4GTDY",
+      "items": [
+        "sha256:fdb9fc6d145d3b093e01d5f5187e77a78156dd05f25109b23a20ee5782f9c370"
+      ],
+      "reason": "CandidateArtifacts.message_id field, deliver_candidate_artifacts_to_reviewer delegation, permission-pending classification, resolve_live_manager_id delegation, and unused import cleanup supporting INV-Q6NNJ6 and INV-XQVGGW; no separate standalone invariant. (-760,0 +734,1)",
+      "subject": "hunk:sha256:fdb9fc6d145d3b093e01d5f5187e77a78156dd05f25109b23a20ee5782f9c370"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y51GNN",
+      "items": [
+        "sha256:cb9f4e48fa2e18f34772061474a763d44c45679fbcbde4922af1a7d0eccca65d"
+      ],
+      "reason": "Updated card and sidecar for held-open recovery registration and commit_and_notify_spawn_failure, delegated resolve_live_manager_id, standalone not-applicable, stable message_id handoff, uncertain transport exception state, and permission-pending classification.",
+      "sources": [
+        {
+          "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_intake.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YB94P0",
+      "items": [],
+      "reason": "Verified packaged mcp/src/agents_remember/package_data/runtime/docs/tool-details.md is byte-identical to canonical docs/tool-details.md and remains accurate at candidate tree d9a0dc5a5714 after L100 guided-pipeline changes.",
+      "revision": 40,
+      "subject": "DPD-NGC2F6"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-BNB5P1",
+          "revision": 2
+        },
+        {
+          "id": "INV-BP59VR",
+          "revision": 2
+        },
+        {
+          "id": "INV-H2CWNN",
+          "revision": 2
+        },
+        {
+          "id": "INV-H744ZT",
+          "revision": 3
+        },
+        {
+          "id": "INV-JD22A4",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZKDE8P",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-YFB40M",
+      "items": [],
+      "reason": "Examined all 6 members including clarified INV-BNB5P1 (r2); the family guarantee on user-layer curator-pipeline backend configuration, hijack blocking, and fail-closed backend execution remains accurate unchanged.",
+      "revision": 3,
+      "subject": "FAM-KF97NV"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YG5FQ0",
+      "items": [],
+      "reason": "Verified mcp/README.md remains accurate at candidate tree d9a0dc5a5714: wiring pipeline_recovery in dashboard.serving_collaborators alters no CLI command, port, install step, or registered MCP tool group (PUBLIC_TOOLS == 44).",
+      "revision": 53,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-N7G6M8",
+          "revision": 4
+        },
+        {
+          "id": "INV-Q2BQJR",
+          "revision": 1
+        },
+        {
+          "id": "INV-X0685D",
+          "revision": 1
+        },
+        {
+          "id": "INV-YEBSZN",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-YHZ8VE",
+      "items": [
+        "sha256:744bd4c2361f28ef2049d928705e8e9342ea752ba17b00a277e55c3770329b5f"
+      ],
+      "reason": "Examined INV-N7G6M8 (clarified r4) and INV-X0685D, admitted the 2 new BUG-R100@v2 Curator step_up 4-seam routing and decoupled detached-predecessor invariants under existing cli/kernel routes, and strengthened the family guarantee.",
+      "revision": 3,
+      "subject": "FAM-B7GVSN"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YVETEZ",
+      "items": [
+        "sha256:2c80825cd7e4d54298ff84787313893deffbfe67cf41c2512a4e73f11f2065aa"
+      ],
+      "reason": "CandidateArtifacts.message_id field, deliver_candidate_artifacts_to_reviewer delegation, permission-pending classification, resolve_live_manager_id delegation, and unused import cleanup supporting INV-Q6NNJ6 and INV-XQVGGW; no separate standalone invariant. (-826,1 +826,1)",
+      "subject": "hunk:sha256:2c80825cd7e4d54298ff84787313893deffbfe67cf41c2512a4e73f11f2065aa"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0SSZQM",
+          "revision": 2
+        },
+        {
+          "id": "INV-6NJ5ZH",
+          "revision": 1
+        },
+        {
+          "id": "INV-E27J2R",
+          "revision": 3
+        },
+        {
+          "id": "INV-GV3950",
+          "revision": 1
+        },
+        {
+          "id": "INV-W48HES",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-Z87MSM",
+      "items": [
+        "sha256:f43bb0a2f82123202c134839f6e858eab51a6497b042777a583bc3d26273d170"
+      ],
+      "reason": "Examined all members after INV-0SSZQM and INV-GV3950 moved anchors in _app_lifespan.py and paseo_role_tools.py; provider-limited reset-delivery guarantee is unchanged.",
+      "revision": 1,
+      "subject": "FAM-Y44NA4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Z8GMMW",
+      "items": [
+        "sha256:ec9775b7adc956f4b8b2b9af1a56f182eae129a0086feda3ef2c8cdd8228fd75"
+      ],
+      "reason": "Created onboarding card and sidecar for new role_pipeline_delivery_state.py module owning execution matching, strict recipient resolution, deterministic delivery IDs, and durable intent attachment/summary projection.",
+      "sources": [
+        {
+          "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_delivery_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_delivery_state.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "36bd4068726be3d2d2eb5b37d13f57519971251b",
+            "content": "sha256:659d096e8b5e2d0ec6ba75b9377779a959dd775cfdf92ad333c607fa70c798ff",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "before": {
+            "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+            "content": "sha256:8fe16e8213699ef0cec14c49d8e9bc05d11157ac8d24a6a16087df69042b2a10",
+            "locator": {
+              "kind": "symbol",
+              "name": "send_role_message"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "id": "RLZ-3DKDAC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZCWFV3",
+      "items": [
+        "sha256:6b1eb5a7321ccd2abb690bcdffa12b29842196df92c43a1ace51a11eb8680a2f"
+      ],
+      "reason": "send_role_message added optional message_id pass-through; archive settlement, request-ID reconciliation, and archived-recipient refusal semantics are unchanged.",
+      "revision": 1,
+      "subject": "INV-GM5MS3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZN1QYB",
+      "items": [
+        "sha256:c22b93aca77727082ee1fd7b5a91f513ac0a0a90b534c9f93773e8c165d66764"
+      ],
+      "reason": "Helper extraction, report/intent delegation, and dead _update_delivery_on_receipt removal in curate_execution.py supporting atomic terminal/handoff intent commit governed by INV-B7AVHC and INV-XQVGGW; no separate standalone invariant. (-847,0 +911,65)",
+      "subject": "hunk:sha256:c22b93aca77727082ee1fd7b5a91f513ac0a0a90b534c9f93773e8c165d66764"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:9f537138f03dde3290428e827c3dd196b8f71307788180679f1116e7d65de02b",
+      "record": "DPD-06057Y",
+      "revision": 24,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6b9a7aa9e2633077b69b40e85189f4ab80f32e0b84487921cfab1436320c3b2a",
+      "record": "DPD-10YCT2",
+      "revision": 38,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:604c35f912c17892f1ef6f863ef64fe349be33e114d08203940c88b64e882c70",
+      "record": "DPD-1DXK6Q",
+      "revision": 17,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:997d4a859c1b4a94f008fa89b0ef9e1369035def2e3aebead9be46c8e1152804",
+      "record": "DPD-2B7PTY",
+      "revision": 22,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7285bd8e44fe18e06d1c003f9785f34b62c7d41814d79cf4e74da4d6378c17d2",
+      "record": "DPD-327MNX",
+      "revision": 27,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:063bd07fe74a1f913a2b9bb342ac9e58a3266b7f60aad0ea0d5e49caf983f280",
+      "record": "DPD-633P3W",
+      "revision": 30,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6c5cf5ded4ab762c7b80aa4db0d69e5db0929b02f64d6dc33bc65b4cda04f2fa",
+      "record": "DPD-78737N",
+      "revision": 67,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:44c384ca6e15eabecf9cf4ee6ccea597d9e207f41ba492c781529339cb70afcd",
+      "record": "DPD-7YCJ2B",
+      "revision": 17,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:40dac3a2f63b4bdc5e2fb72491017b06ce0f831cae9d3ea1d8b5aabf0f0ab451",
+      "record": "DPD-8PE0G9",
+      "revision": 33,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e40b88bc592448a9f587d8265f85c982e27bc69de2f20d42f390499f1ee4de4a",
+      "record": "DPD-B540GW",
+      "revision": 36,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:279845f85e2499b093188fd15bbe6f6d76d6fc2a6e13ec89114ec8a35ccf6254",
+      "record": "DPD-GHEXS9",
+      "revision": 35,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:074fdd4a70e7be57f889c9ae473f062d1a01805501b421a875714fa87e857180",
+      "record": "DPD-NGC2F6",
+      "revision": 40,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b2b70c2497d195b03610a0b2033ced78953b25875fdcfba13f48d41709d156cd",
+      "record": "DPD-PMZ21Z",
+      "revision": 36,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:0969fba801f88deab12a8f6e0cf405940062862a965f4d780a935f2b1695f06a",
+      "record": "DPD-PYMM5P",
+      "revision": 18,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:76e6b4c435da7f55a82b9c20b3ae8f25943f9c9947c99b4cb0c76a8a9b5b779a",
+      "record": "DPD-Q4APMS",
+      "revision": 53,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ceb683df4eca470028f70da8fcdc542f3b9baaf870558eada612784d336e445d",
+      "record": "DPD-XV7QBE",
+      "revision": 25,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:30c130e65c2f247a105744ddfc76cc9bab63140ab666fb69620afaf0f51cc4a4",
+      "record": "DPD-ZMQ523",
+      "revision": 58,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6b0e4bedc00728403ea62dc64ccf39d5d2c046d2992895bb122a55344ca00f3e",
+      "record": "DPD-ZT8YY7",
+      "revision": 72,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ec0063e705d11624162bf6220c0facd9bdc3397b83831617224309bb0aa5a7fd",
+      "record": "FAM-B7GVSN",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:efd251dc32a5ee2d54f2100afa54c242e2b17fb812c3eef391ea5d14c40c7e94",
+      "record": "FAM-Q20PAQ",
+      "revision": 6,
+      "writer": {
+        "at": "2026-12-17T02:59:11+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:f3f9a4595f14ccd4853293be44ead842e346f08dbbb007502ae4c60a9d51c003",
+      "record": "INV-AJHPRF",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ce1e454910099f94bde79a80a6d61b45c82513093e6291ba7d911ccd1cda87a6",
+      "record": "INV-B7AVHC",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-17T02:59:11+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:3a4212a2a57098c8ea77721e37f00e991a334ba40b6b33963d98e69cca348b12",
+      "record": "INV-BNB5P1",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:f95c60f136b1cbe31503d5411682fdc097b0f8416a1fa9872790c2a1fe492b72",
+      "record": "INV-N7G6M8",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d6f1f5d7eaf40f34eeb582774c1a1cb4eb270f6f85deed3e70ca994c3919b275",
+      "record": "INV-Q2BQJR",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-17T02:59:11+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d6c118b7962445f3feb37d6905bedb249595a35ce9639ff61ac3f45cb18240e1",
+      "record": "INV-Q6NNJ6",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:507cf3d1659430070b6bdb84fe8e2bb9e907b700ac6c534c8f36747050584831",
+      "record": "INV-SXH9ZM",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-17T02:27:09+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7a5f0c7060caebca1207049b4fb522086726e6f1f77f80f2033e2bbe29f348e9",
+      "record": "INV-TKVHEJ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-17T02:59:11+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6a4ac32e74161ee5e77b32aacf5cf9e10f3058c4d804a08fcfc76aa20f7bd5a4",
+      "record": "INV-XQVGGW",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-17T02:59:11+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:256af144f59e29d14674f56c10dcbfad39cebc34d451973030141de682dbde25",
+      "record": "INV-YEBSZN",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-17T02:59:11+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L100",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121700-0001-4000-8000-261112000100",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

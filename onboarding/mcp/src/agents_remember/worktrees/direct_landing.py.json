@@ -382,15 +382,14 @@
       ]
     },
     "18": {
-      "note": "Review proof is read before direct landing mutates the checkout and passed to the deferred closing.",
+      "note": "Review proof is read before direct landing mutates the checkout and passed to the deferred closing.\n\nAnchor: `reviewed_closing`",
       "targets": [
         {
           "anchor": {
-            "blob": "a70741594984d3835e1cb75d361d5da843f9ef76",
-            "content": "sha256:c8f9b828cbec08b9398574b3e1bb83cc02c6ec697130126e5bd104f2f2f8bfce",
+            "blob": "341b748f0c5266abbf66b8b3147bbe49086b2ed4",
+            "content": "sha256:a711b5239d371dd75d9fe614f687efe5a98cc29efbfca5ea224dba534a968faa",
             "locator": {
-              "kind": "symbol",
-              "name": "reviewed_closing"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/direct_history_closing.py"
           },

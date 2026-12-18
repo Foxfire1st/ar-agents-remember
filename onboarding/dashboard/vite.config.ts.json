@@ -53,12 +53,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ef1bbd4c6b36c763b8b0a0b5610c848f26f08b88",
+            "blob": "273307a25c15405c8bf7dfc0046cc68e70741902",
             "content": "sha256:70868f60b1a65677945a14ad65d71111c8e3734600fffbbf0cee228562683b85",
             "locator": {
-              "end": 184,
+              "end": 185,
               "kind": "line_range",
-              "start": 163
+              "start": 164
             },
             "path": "mcp/src/agents_remember/serving/canvas.py"
           },

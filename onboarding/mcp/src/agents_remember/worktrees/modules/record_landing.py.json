@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
-        "content": "sha256:c5255f2033bc6e0d530cbb636deccf367504e2ee704caf23b8b1593016a901e1",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "content": "sha256:900019be1d0e8cd3668d8194228c8c37b314d5e51b49c2935cf4c783f1f3d3b6",
         "locator": {
           "kind": "symbol",
           "name": "_master_chain_or_conversion_refusal"
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
         "locator": {
           "kind": "symbol",
@@ -58,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:455130952fa8445077398d7bf51ae2a5d132a0ba5d56b830e0569c1888f109d3",
         "locator": {
           "kind": "symbol",
@@ -76,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:14b228b732da468732859a66d16f33897b46dd47d9cfbc2f9525cd9cd9b914c3",
         "locator": {
           "kind": "symbol",
@@ -94,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:59a4fe4fee8af4b702649d4cc248ec30b123ef54cfb72f2e4791870c347b3356",
         "locator": {
           "kind": "symbol",
@@ -112,7 +112,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
         "locator": {
           "kind": "symbol",
@@ -130,7 +130,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
         "locator": {
           "kind": "symbol",
@@ -148,7 +148,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
         "locator": {
           "kind": "symbol",
@@ -166,7 +166,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
         "locator": {
           "kind": "symbol",
@@ -184,7 +184,25 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "content": "sha256:900019be1d0e8cd3668d8194228c8c37b314d5e51b49c2935cf4c783f1f3d3b6",
+        "locator": {
+          "kind": "symbol",
+          "name": "_master_chain_or_conversion_refusal"
+        }
+      },
+      "id": "RLZ-D7WS2D",
+      "invariant": "INV-3BGCAT",
+      "origin": {
+        "handoffEntry": "L97-INV-3BGCAT",
+        "leaf": "261112-BUG-L97"
+      },
+      "rationale": "Threads explicit checkpoint=checkpoint alongside require_all=False so recorded final landings (checkpoint=False, require_all=False) never inherit the checkpoint cutoff.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:b56d5c4053474c8a5b20196ea6b418de56be00f6aae1bcd4d5c31c0e20d3f350",
         "locator": {
           "kind": "symbol",
@@ -202,7 +220,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:455130952fa8445077398d7bf51ae2a5d132a0ba5d56b830e0569c1888f109d3",
         "locator": {
           "kind": "symbol",
@@ -220,7 +238,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:cf2d4c323236ec89354e29501b35e9c572da2779c9592d316d71462f2fd4e630",
         "locator": {
           "kind": "symbol",
@@ -238,7 +256,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:f613a6a61432a27bece004bb66cd25454ac696b02f272e41fe210b34cd52ca7f",
         "locator": {
           "kind": "symbol",
@@ -256,7 +274,7 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
         "locator": {
           "kind": "symbol",
@@ -274,8 +292,8 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
-        "content": "sha256:854b5d2086e0d2cb6b0942a7454531a5eb099fc86e4a58de6296f5a790f85774",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+        "content": "sha256:4345c2c58f5c54041cbf932abe94f765dfb6578d54ccb671a37deffb0bf832d9",
         "locator": {
           "kind": "symbol",
           "name": "_master_recorded_evaluation"
@@ -292,12 +310,12 @@
     },
     {
       "anchor": {
-        "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+        "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
         "content": "sha256:3b2a90cb32395dc1a1c7b3701617509140f1eb431089229b29b3fcfcc10eb899",
         "locator": {
-          "end": 496,
+          "end": 499,
           "kind": "line_range",
-          "start": 490
+          "start": 493
         }
       },
       "id": "RLZ-XJG9AA",
@@ -411,7 +429,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
             "content": "sha256:e755817176f285259f40da49c59a069925350df23868821353b0de8a056dbc85",
             "locator": {
               "kind": "symbol",
@@ -427,7 +445,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
             "content": "sha256:f613a6a61432a27bece004bb66cd25454ac696b02f272e41fe210b34cd52ca7f",
             "locator": {
               "kind": "symbol",
@@ -443,7 +461,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
             "content": "sha256:326a494c3245552c34b4945757d3f1615c7994280ba3f8e88240b15dc99e2086",
             "locator": {
               "kind": "symbol",
@@ -455,14 +473,15 @@
       ]
     },
     "20": {
-      "note": "`record_landing_result` refuses abandoned contracts and abandoned task documents with `CONTRACT_ABANDONED_CODE` (`contract-abandoned`) before the `already-recorded` short-circuit without overwriting `cleanup: abandoned`.",
+      "note": "`record_landing_result` refuses abandoned contracts and abandoned task documents with `CONTRACT_ABANDONED_CODE` (`contract-abandoned`) before the `already-recorded` short-circuit without overwriting `cleanup: abandoned`.\n\nAnchor: `abandoned_contract_reason`",
       "targets": [
         {
           "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
-            "content": "sha256:4613d696902845cb75e0562a24c6a10062e30d74b846d3813199f3c30bca2ec6",
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "content": "sha256:08e76557fb4ca3feab53bfdd51a8e60b349caa2db39ac500f6c97f636a96af27",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_early_record_state"
             }
           },
           "kind": "code"
@@ -485,10 +504,38 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
-            "content": "sha256:4613d696902845cb75e0562a24c6a10062e30d74b846d3813199f3c30bca2ec6",
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "record_landing_result"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "22": {
+      "note": "`_master_recorded_evaluation` threads explicit `checkpoint=checkpoint` through `_master_chain_or_conversion_refusal` into `landed_chain_refusal(..., require_all=False, checkpoint=checkpoint)`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "content": "sha256:900019be1d0e8cd3668d8194228c8c37b314d5e51b49c2935cf4c783f1f3d3b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_master_chain_or_conversion_refusal"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "content": "sha256:4345c2c58f5c54041cbf932abe94f765dfb6578d54ccb671a37deffb0bf832d9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_master_recorded_evaluation"
             }
           },
           "kind": "code"
@@ -500,7 +547,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
             "content": "sha256:02b1fc2859d0b50537224f7a9f1bd4157e31c3fe684f57b37a494e827f556bf3",
             "locator": {
               "kind": "symbol",
@@ -556,14 +603,15 @@
       ]
     },
     "8": {
-      "note": "The `already-recorded` guard covers both `completed` and `checkpointed` states so a checkpointed series is never upgraded into a reclaimable integration.",
+      "note": "The `already-recorded` guard covers `completed` contracts and still-open `checkpointed` standing masters (via `_checkpointed_is_already_recorded`), while permitting a final-completed `checkpointed` master to upgrade to `completed` via `checkpoint=False` and an open standing master to advance via a new `checkpoint=True` pair.",
       "targets": [
         {
           "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
-            "content": "sha256:4613d696902845cb75e0562a24c6a10062e30d74b846d3813199f3c30bca2ec6",
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "content": "sha256:8b4f1ece1370189d6203119d5b1297a36f0e07b32fe34f7c273989f877e06480",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_checkpointed_is_already_recorded"
             }
           },
           "kind": "code"
@@ -575,10 +623,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
-            "content": "sha256:4613d696902845cb75e0562a24c6a10062e30d74b846d3813199f3c30bca2ec6",
+            "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
+            "content": "sha256:4261876746e18bb87c4b3aead11e0da85cbb6caa63d170382816f61496f0a419",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_recorded_success_result"
             }
           },
           "kind": "code"

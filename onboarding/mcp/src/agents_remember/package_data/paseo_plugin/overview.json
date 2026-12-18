@@ -241,12 +241,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
-            "content": "sha256:5e4cc22e9361afa335dbef84d586c9fc21d81ffa3edf7ba9a7ac05ae7212b3c4",
+            "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
+            "content": "sha256:43b51ed6189ca2ef8f988509878cb75b1ddd6e2d618f4c085d59547302ef8e66",
             "locator": {
-              "end": 244,
+              "end": 251,
               "kind": "line_range",
-              "start": 223
+              "start": 229
             },
             "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
           },

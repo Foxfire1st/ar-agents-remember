@@ -5,17 +5,30 @@
     ],
     "justification": "Together INV-4C4TPB (Stages 0-3 in-process bridge, orchestrator, and CLI), INV-YAWCR1 (Stage 1 AR-parser whole-card editing), and INV-0GBWN7 (Stages 2-3 dual-bound batching, AR schemas, and flip-ban guards) guarantee end-to-end AR-native guided curation without duplicated parsers, silent flips, or unlogged artifacts."
   },
-  "guarantee": "An AR-native guided curation run executes Stages 0-3 exclusively in-process over AR's canonical application routes and parsers (reading structured MQC findings directly with zero fake MCP shims or Markdown table scraping) via run_curation_pipeline, agents-remember curate (including read-only --check), and detached native _curate-execution Curator seats synchronized by one shared resolved-memoryRoot writer lease and 30 s SIGTERM commit deferral / 35 s retire grace; writes receipts strictly beneath caller-supplied or canonical notes/reports/role-launch + enclosure scratch paths while unconditionally closing backends and flushing pinned provenance with distinct computationOk/evidenceFlushed/innerSeatsArchived/handoffDelivered dimensions; separates host-free held reservation from Reviewer-checked code PASS intake (or explicit standalone-dashboard disclosure), holds terminal occupancy until retired or replaced with zero owed Cloud innerSeatIds, delivers completed candidates directly to live Reviewer and verifies canonical memoryReviewState PASS once (leaving closeout-ready strictly to Reviewer), projects truthful Dashboard Curator selector options and 2500 ms scoped live polling without PaseoChatFrame navigation, and enforces whole-card heading-anchor range editing, dual-bound coarse batching with fail-closed SLICE_OVERFLOW, verbatim quote grounding, canonical AR dependent/alignment schemas, transactional MQC commits, and a multi-round baseline-anchored disposition-flip ban; persists SHA-256 verified cross-process post-MQC checkpoints with fail-closed live code and memory tree drift verification, authenticates canonical Reviewer memoryReviewState BLOCK triggers under AR's configured review-round budget, and executes target-confined three-class scoped MF-* repairs with .git-preserving rollback and renewed MQC, coherence, and in-process KIC delta verification.",
+  "guarantee": "An AR-native guided curation run executes Stages 0-3 exclusively in-process over AR's canonical application routes and parsers (reading structured MQC findings directly with zero fake MCP shims or Markdown table scraping) via run_curation_pipeline, agents-remember curate (including read-only --check), and detached native _curate-execution Curator seats synchronized by one shared resolved-memoryRoot writer lease and 30 s SIGTERM commit deferral / 35 s retire grace; isolates detached Curator AgentBinding env across spawn, save/restore runner execution, and delivery (clearing CLEARED_SEAT_VARIABLES and AR_EXPLAINER_BINDING with pre-write receipt/child identity validation and inner HostSeatBackend isolation), publishes truthful choices.*.observedValue and drift-checked optional profileEffort at dispatch, intake, and repair, registers detached seats idempotently in role-agents.json pre-first-message with positive-allowlist empty-registry recovery and generation-safe unpublish across retire_child, replacement reconciliation, spawn failure, and leaf archival; writes receipts strictly beneath caller-supplied or canonical notes/reports/role-launch + enclosure scratch paths while unconditionally closing backends and flushing pinned provenance with distinct computationOk/evidenceFlushed/innerSeatsArchived/handoffDelivered dimensions; commits durable per-recipient terminal failure intents and atomic candidate-handoff intents under strict (requestId, agentId, heldStoreGeneration, repairRound, pipelineProcess) lock validation before non-fatal report writes or transport (resolving live master Manager strictly from exact master selection with zero blind parentAgentId fallback, scoping waiting Reviewers without opening held Reviewers, marking standalone-dashboard and masterless seats not-applicable, delegating authority_mismatch to trusted supervisor reconciliation, guarding held-message sweeps against clobbering terminal pipeline seats, binding deterministic UUIDv5 delivery IDs with three-source uncertain proofs and never-resend held/permission-pending rules, and draining crashed/stranded/pending seats via the bounded durable recovery index and serving PipelineRecoveryPort with zero new serving-to-cli imports); separates host-free held reservation from Reviewer-checked code PASS intake (or explicit standalone-dashboard disclosure), holds terminal occupancy until retired or replaced with zero owed Cloud innerSeatIds and a free writer lease, delivers completed candidates directly to live Reviewer and verifies canonical memoryReviewState PASS once (leaving closeout-ready strictly to Reviewer), attaches one foreground ar-curator-observer Paseo chat tab on the same pre-minted agentId when Paseo is reachable (registered command-less via @getpaseo/plugin/server/provider v1 with zero paseo/config.json entries, non-ACP verdict, picker exclusion with dedicated refusal, pre-compute openIntentId-bound readback over {epoch, seq} cursors, live PipelineEventSink streaming into private 0o600 AR state-root journals with zero unapproved archival auto-deletion, deferred paginated historyPrimed catch-up, Option 1 pure read-only composer with Row 835 / Option 3 human-triggered repair or interactive takeover explicitly deferred for future revisit, turn_events.ts wake exclusion leaving turn_ended.ts untouched, preserved Paseo-down Local headless fallback and degraded-repair attachment retention, between-round observer re-confirmation before consuming repair triggers, mutual exclusion with host-free detached registry rows, and separate 3-route outer observer archival), projects truthful Dashboard Curator selector options, routes attached observer receipts directly to the live PaseoChatFrame Curator tab (null only for held/rejected/unknown/headless), and runs 2500 ms scoped live polling plus taskSignal/focus refresh on held and completed seats, and enforces whole-card heading-anchor range editing, dual-bound coarse batching with fail-closed SLICE_OVERFLOW, verbatim quote grounding, canonical AR dependent/alignment schemas, transactional MQC commits, and a multi-round baseline-anchored disposition-flip ban; persists SHA-256 verified cross-process post-MQC checkpoints with fail-closed live code and memory tree drift verification, authenticates canonical Reviewer memoryReviewState BLOCK triggers under AR's configured review-round budget, and executes target-confined three-class scoped MF-* repairs with sanitized field-accurate schema reask diagnostics (keeping handoff.py untouched), .git-preserving rollback, and renewed MQC, coherence, and in-process KIC delta verification.",
   "id": "FAM-Q20PAQ",
   "members": [
-    "INV-4C4TPB",
-    "INV-YAWCR1",
-    "INV-0GBWN7",
-    "INV-XQVGGW",
     "INV-0F6N9Y",
-    "INV-K478W9",
+    "INV-0GBWN7",
+    "INV-4C4TPB",
+    "INV-AJHPRF",
     "INV-JFZFKH",
-    "INV-AJHPRF"
+    "INV-K478W9",
+    "INV-XQVGGW",
+    "INV-YAWCR1",
+    "INV-3F222J",
+    "INV-K84ZWM",
+    "INV-W8ZTCV",
+    "INV-J22HKR",
+    "INV-GW6Y2E",
+    "INV-B7AVHC",
+    "INV-Q6NNJ6",
+    "INV-TKVHEJ",
+    "INV-SXH9ZM",
+    "INV-CBAE78",
+    "INV-2DTB4P",
+    "INV-T15CA9",
+    "INV-2E37XZ"
   ],
   "origin": {
     "handoff": {
@@ -25,24 +38,26 @@
     "leaf": "261210-GCP-L2",
     "task": "261210-GCP"
   },
-  "revision": 4,
+  "revision": 7,
   "routes": [
     "dashboard/src/cockpit",
     "mcp/src/agents_remember/application/curation_pipeline",
     "mcp/src/agents_remember/cli",
-    "mcp/src/agents_remember/models"
+    "mcp/src/agents_remember/models",
+    "mcp/src/agents_remember/package_data/paseo_plugin",
+    "mcp/src/agents_remember/serving"
   ],
   "schema": "ar-family/v1",
   "title": "AR-native guided curation core runs in-process with AR parsers and flip bans",
   "writer": {
-    "at": "2026-12-13T18:03:25+01:00",
+    "at": "2026-12-17T05:04:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L5",
+    "leaf": "261112-BUG-L101",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121315-0002-4000-8000-261210000001",
-    "task": "261210-GCP"
+    "seat": "26121703-0002-4000-8000-261112000101",
+    "task": "261112-BUG"
   }
 }

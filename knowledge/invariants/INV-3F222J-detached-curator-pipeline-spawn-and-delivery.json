@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans role_pipeline_seat.py and role_pipeline_intake.py with unit tests to prevent detached Curator processes from inheriting caller Reviewer or Manager AR_* bindings and mis-stamping knowledge revisions and history."
+  },
+  "applicability": "Spawning detached _curate-execution children and delivering completed candidates to Reviewer from guided-pipeline Curator receipts.",
+  "conditions": [
+    "pipeline_receipt_environment copies os.environ (or base_env) without mutating caller os.environ.",
+    "All seven AR_* AgentBinding variables are overwritten from the Curator receipt, CLEARED_SEAT_VARIABLES are cleared, and AR_EXPLAINER_BINDING is removed.",
+    "Both spawn_pipeline_execution and deliver_candidate_to_reviewer reuse pipeline_receipt_environment as the single source of truth."
+  ],
+  "exclusions": [
+    "Ordinary Paseo-hosted role launches whose child MCP server env is managed by Paseo launch wiring."
+  ],
+  "id": "INV-3F222J",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curator_pipeline_routing.py::CuratorPipelineRoutingTests::test_dashboard_options_api_paseo_down_and_detached_report"
+      ],
+      "path": "261112-BUG-L98-curator-handoff"
+    },
+    "handoffEntry": "BUG-R98@v3 §4A.1",
+    "leaf": "261112-BUG-L98",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Detached curator-pipeline spawn and delivery build an explicit Curator AgentBinding environment that clears CLEARED_SEAT_VARIABLES and removes AR_EXPLAINER_BINDING without mutating the caller's os.environ.",
+  "supersedes": [],
+  "title": "Detached curator-pipeline spawn and delivery isolate Curator AgentBinding env",
+  "writer": {
+    "at": "2026-12-16T23:33:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L98",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121622-0002-4000-8000-261112000098",
+    "task": "261112-BUG"
+  }
+}

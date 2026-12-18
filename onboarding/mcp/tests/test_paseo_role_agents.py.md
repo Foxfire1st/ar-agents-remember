@@ -25,7 +25,7 @@ from being read as facts.
 checks the published role, task and report, `test_a_repeat_start_preserves_one_identity_and_refreshes_its_registration` checks a repeat refreshes the timestamp on one row, and `test_no_runtime_or_no_report_publishes_nothing` checks the
 hook stays silent when either prerequisite is missing.
 
-- **Recovery uses positive evidence.** The archive, exact absence and concurrent-registration cases check registration order, receipt status, and that incomplete observations leave records in place.
+- **Recovery uses positive evidence.** The archive, exact absence and concurrent-registration cases check registration order, receipt status, and that incomplete observations leave records in place. `test_dashboard_heals_from_receipts_before_snapshot_and_does_not_probe_finished_gaps` also verifies `_assert_detached_allowlist_and_empty_recovery`: detached guided-pipeline positive allowlist (`held`, non-stranded `starting`, PID-triple-live `running`, `completed` vs excluded `failed`/stranded/dead/stopped/rejected/retired/`history/`), empty-registry restart recovery while preserving `no-unneeded-scan` on non-empty baselines, and generation-safe `unpublish_role_agent`.
 - **Concurrency keeps facts.** `test_concurrent_role_registrations_preserve_each_others_facts` runs
   registrations against one published file and requires every agent's facts to survive.
 
@@ -41,7 +41,14 @@ Cases build their own `McpRuntimeConfig` in a temporary root, write the runtime 
 
 ## Evidence
 
+
 - Published facts round-trip. Same-identity republish refreshes registration time, and merging preserves other agents. [1]
+
+
 - The start hooks publish only when the runtime and the report facts exist. [2]
+
+
 - A positive archive reclaims a valid registration only when it is newer. An older archive, a close and listing omission preserve the row. [3]
+
+
 - Concurrent registrations retain every published agent's facts. [4]

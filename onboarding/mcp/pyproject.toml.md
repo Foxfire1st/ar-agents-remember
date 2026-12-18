@@ -199,8 +199,8 @@ later reader does not have to reconstruct it from a report.
 - Package data declares the general package-data tree and the canvas Markdown and JavaScript resources. Tests pin the general and Markdown patterns and check the generated capability copy against the source. [18]
 
 
-- The editable locked distribution records version 3.5.0. [19]
-- The package metadata declares version 3.5.0. [20]
-- The runtime reads package metadata and uses version 3.5.0 in an uninstalled checkout. [21]
+- The editable locked distribution records version 3.6.0. [19]
+- The package metadata declares version 3.6.0. [20]
+- The runtime reads package metadata and uses version 3.6.0 in an uninstalled checkout. [21]
 
 - `httpx>=0.29,<0.30` is declared as a base runtime dependency in `[project.dependencies]` for the curated pipeline's single local-AI HTTP plugin, complying with the `0.x` minor-line range rule. [23]

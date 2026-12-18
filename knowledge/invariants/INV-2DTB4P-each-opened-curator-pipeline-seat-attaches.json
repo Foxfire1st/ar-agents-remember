@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans observer lifecycle, Node bridge pagination, dispatch/intake/repair, registry recovery, and all three archive routes, guarded by integration tests to prevent compute release without observer confirmation or leaked outer observer seats."
+  },
+  "applicability": "Direct starts, held-to-open transitions, between-round Reviewer BLOCK repairs, registry recovery, and retire/replace/leaf-archive settlement for guided-pipeline Curator seats.",
+  "conditions": [
+    "Observer attachment opens/adopts one foreground ar-curator-observer agent on the same pre-minted agentId outside receipt locks, verifies workspaceId, reported cwd, canonical labels, post-resume open state, and fresh openIntentId-bound agent-has-event readback over {epoch, seq} cursors before releasing compute.",
+    "Opened observer receipts preserve top-level executionKind='guided-curation-pipeline' alongside execution.kind='paseo-agent' across direct start, held PID publication, and degraded Local repair fallback while excluding hostAgentExists=True seats from is_live_detached_pipeline_receipt.",
+    "handle_pipeline_block_message re-confirms or resumes the same observer before _admit_repair_under_lock consumes repairTriggersHandled; retire, replacement, and leaf archive settle outer observer debt separately from Claude innerSeatIds after process exit while preserving the journal."
+  ],
+  "exclusions": [
+    "Unopened held reservations (hostAgentExists=false, execution={}).",
+    "Local openai_compatible initial starts when Paseo is unconfigured or unreachable (governed by the Paseo-down Local headless fallback decision)."
+  ],
+  "id": "INV-2DTB4P",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curator_pipeline_observer_integration.py (6/6 pass); clean-copy pytest 72 passed, 99 subtests passed on tree e237539295f2c194c6a60818c87ddab054a80dc1; disposable Paseo 0.17.4 + Chromium live proof ok=true"
+      ],
+      "path": "l101-curator-handoff"
+    },
+    "handoffEntry": "BUG-R101@v2 R2",
+    "leaf": "261112-BUG-L101",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Each opened curator-pipeline seat attaches one foreground ar-curator-observer Paseo agent on the same pre-minted agentId with verified workspaceId/cwd/labels/post-resume open state and fresh openIntentId-bound pre-compute readback across paginated {epoch, seq} timeline cursors, preserves executionKind='guided-curation-pipeline' alongside execution.kind='paseo-agent' across direct start, held PID publication, and degraded repair fallback, re-confirms or resumes the same observer before admitting repair rounds, maintains detached mutual exclusion, and settles outer observer archival separately from Claude innerSeatIds across retire, replacement, and leaf archive.",
+  "supersedes": [],
+  "title": "Foreground curator observer attach, repair resume, and 3-route archive",
+  "writer": {
+    "at": "2026-12-17T05:04:56+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L101",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121703-0002-4000-8000-261112000101",
+    "task": "261112-BUG"
+  }
+}

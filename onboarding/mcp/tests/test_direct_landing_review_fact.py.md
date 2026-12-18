@@ -13,7 +13,9 @@ Exercises history closure and exact-tree memory review facts through converted d
 
 ## Evidence
 
+
 - The matching pass is present in the committed closed history. [1]
+
 - A pass for another tree does not attach a review fact. [2]
 
 

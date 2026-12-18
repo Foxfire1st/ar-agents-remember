@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans review_fact_source.py, closeout_external.py, and direct_history_closing.py with unit and end-to-end proofs preventing silent loss of the history review block on closeout or direct landing."
+  },
+  "applicability": "owner_review_fact, _review_fact, closeout_external candidate preflight and commit recovery, and direct_history_closing.reviewed_closing.",
+  "conditions": [
+    "owner_review_fact returns None solely on completed zero-match task-document-not-found and propagates task-document-vanished, task-document-invalid, task-document-id-ambiguous, and task-document-outside-root.",
+    "_review_fact converts second-read FileNotFoundError into TaskDocumentRefError('task-document-vanished') and read/parse failures into TaskDocumentRefError('task-document-invalid').",
+    "closeout_external refuses invalid leaf review-fact identity before code publication via _candidate_review_fact_refusal and catches (RuntimeError, TaskDocumentRefError) in external_closeout_commits to report truthful published-code recovery.",
+    "direct_history_closing.reviewed_closing converts TaskDocumentRefError into DirectLandingError('direct-landing-review-fact-unreadable') before any writes without modifying direct_landing.py."
+  ],
+  "exclusions": [
+    "A genuine completed zero-match ref_for_id search (task-document-not-found), which still returns None so owners with no task document record no review round."
+  ],
+  "id": "INV-DJSJFP",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_closeout_review_fact.py::test_the_fact_binds_the_real_reviewed_tree_and_its_verdict"
+      ],
+      "path": "261112-BUG-L96-curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R96@v3 §5",
+    "leaf": "261112-BUG-L96",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "owner_review_fact returns None only on a completed zero-match ref_for_id search and propagates mid-walk disappearance, second-read FileNotFoundError, invalid, ambiguous, and outside-root TaskDocumentRefError failures through pre-publication closeout preflight, closeout_external partial-publication recovery, and direct_history_closing DirectLandingError conversion without touching direct_landing.py.",
+  "supersedes": [],
+  "title": "Review-fact lookup propagates TaskDocumentRefError through closeout and landing",
+  "writer": {
+    "at": "2026-12-16T19:53:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L96",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121618-0002-4000-8000-261112000096",
+    "task": "261112-BUG"
+  }
+}

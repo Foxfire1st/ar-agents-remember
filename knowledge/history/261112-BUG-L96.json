@@ -1,0 +1,2780 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L96",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-16T20:39:22+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L96",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26121618-0002-4000-8000-261112000096",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-16T20:39:22+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L96",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26121618-0001-4000-8000-261112000096",
+      "task": "261112-BUG"
+    },
+    "round": 2,
+    "tree": "7000716dd249f51910f6dd030ea7811c82682073",
+    "verdictRef": "notes/reports/reviewer/26121618-0001-4000-8000-261112000096/role-launch/261112-BUG-L96-memory-r2-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-026RAN",
+      "items": [
+        "sha256:bf6dfb0a5014a6edf44830f24a2056ed5bd2792459030d5d37d992a0017e0d16"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and identity predicate supporting INV-HWDFV1/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:bf6dfb0a5014a6edf44830f24a2056ed5bd2792459030d5d37d992a0017e0d16"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-05ZDK9",
+      "items": [
+        "sha256:6d2b1b8a5f8a6706712935d3b2d86d196494c6bcb274c62b0b9fa52955893285"
+      ],
+      "reason": "Documented L96-FC-F1 synthetic task_root placement under tmp_path/tasks/agents-remember/task in build_gated and refreshed reference [2].",
+      "sources": [
+        {
+          "blob": "691964a288baf92470c4644a63478fe17568d7a4",
+          "path": "mcp/tests/test_knowledge_closeout_gate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_closeout_gate.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
+            "content": "sha256:5cd46aed55711e2fd4b9fe1fcb157df49679a78290590e940e391ea73c411405",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "22a1570b86a7c38725a17a36dcbab99f51e1b97d",
+            "content": "sha256:36fad87873994783e727e70211b29e4ee11ecef12d6242fc895175d9b1d57131",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9FX5WR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0BXEEB",
+      "items": [
+        "sha256:e91466949171459e9c10af979710f772da701a29fa2a0955aa5cf3cee10787b5"
+      ],
+      "reason": "Whole-file anchor shifted only: capsule-budgets-current.json refreshed master-state.md SHA-256 without changing budgets.",
+      "revision": 7,
+      "subject": "INV-Y6GVZ7"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-1V9SRR",
+      "items": [
+        "sha256:20b1d43a43f39d46e422f38329494edd2f1dd14923597036b7f945cafeaa88df",
+        "sha256:5104f61f49596c9fd1bb8e8cbf48e18da24624a47a6721b36ca40eccc4258a7b",
+        "sha256:d66b742a84a59d81533c807c1f2d652ae3f9e10ba532a872f9693bbda5a41349"
+      ],
+      "reason": "Existing test card remains accurate; L96 extended test_converted_direct_landing_writes_the_review_fact_into_the_closed_history for DirectLandingError conversion (+0 collected cases).",
+      "sources": [
+        {
+          "blob": "9355785eb5347e61b565cdbc01998e2b8649ffb7",
+          "path": "mcp/tests/test_direct_landing_review_fact.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_direct_landing_review_fact.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1YHB64",
+      "items": [
+        "sha256:df16f85aa78ebbbdaacaf8484f25dd31871b2a16f6402d0de6659ebc6e7ce1d7"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and identity predicate supporting INV-HWDFV1/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:df16f85aa78ebbbdaacaf8484f25dd31871b2a16f6402d0de6659ebc6e7ce1d7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-20KW5X",
+      "items": [
+        "sha256:5d691f240630b4d55220249e21edbaa200cc5d5fdb5bca4303fc2293d3317f0d"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and identity predicate supporting INV-HWDFV1/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:5d691f240630b4d55220249e21edbaa200cc5d5fdb5bca4303fc2293d3317f0d"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-23DFAF",
+      "items": [
+        "sha256:07cbdfb7b5cc00850a570b7b7e803a6250d1ecd590df53cfeba186833f8769da"
+      ],
+      "reason": "Re-confirmed docs/reference/knowledge-system.md against final Code Round 3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164 (A3 delta strictly 2 test-fixture lines in test_knowledge_closeout_gate.py).",
+      "revision": 33,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-267DEN",
+      "items": [
+        "sha256:1b81e680bff38c192757abd7c1b61567c8455c3be3e56dabc7fb3b72141138e8",
+        "sha256:32584e1b69b37e6c1119db30938b3ba0bfa4786973dc8f0b8e3d855d3c6e5312",
+        "sha256:3f5afea543f52cb922f8e19b887c6e80f294d4ade75e3202f64fa1f20ce978a1",
+        "sha256:5015b3b5e06144949f02608c2baad8faacea04b600d8852738675dbf10002595",
+        "sha256:5974065033a410a1c930fe2daa700fdde36a9cb847c2a10f6a78b1744df879e1",
+        "sha256:ccc9bf6187469e79ceea466a84e26cee9e1283e825df8d59868d32f90f35d7b5",
+        "sha256:cdd3ba5f3f736e68d7a48767147faeb956fa3ebbcd4d54b9866063995d46e7c2",
+        "sha256:fbb2864ce3e9aa9063f3a6e6700549832afe07dca8f944a63e3758808dbbf804"
+      ],
+      "reason": "Updated test_landing_debt_and_crossing_unit.py card with .ar-sidecars/, os.lstat ENOENT-only fallback, legacy-first clear, and partial-landings legacy seeding subtest coverage.",
+      "sources": [
+        {
+          "blob": "7d8f7fbc1bff5788451d448d25718565cbf5594b",
+          "path": "mcp/tests/test_landing_debt_and_crossing_unit.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_landing_debt_and_crossing_unit.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-26KY6W",
+      "items": [
+        "sha256:b46ff8182a7c65c319a7516ef042d67f0f9bc86f6f212456441c3285b96f7cc0"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and identity predicate supporting INV-HWDFV1/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:b46ff8182a7c65c319a7516ef042d67f0f9bc86f6f212456441c3285b96f7cc0"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-274BA9",
+      "items": [
+        "sha256:1cc71ad60fbb7dc00ba889fd61ef0e148d2062aa29a3458e3abbfaa795fd8587",
+        "sha256:571d306a03f805acc7546c80218ccd17907f287759362d806ae2d36246dc30ff",
+        "sha256:59f84f1195f2d40b33866c2d666ab31277347a27bbb6054fc513fab7b70f61a6",
+        "sha256:5ecf69d089407fc9681888105ae8fb0ac3fc215bf111a52f37b4a9d986e22811",
+        "sha256:b2ab77f80ceb3b9bb12ff16fe595f4e95713a2307c45c6be8f0ca830039bf989"
+      ],
+      "reason": "Updated test_master_full_check_and_sync_debt_unit.py card with .ar-sidecars/, os.lstat ENOENT-only fallback, and legacy migration subtest coverage.",
+      "sources": [
+        {
+          "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+          "path": "mcp/tests/test_master_full_check_and_sync_debt_unit.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_master_full_check_and_sync_debt_unit.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2BYDKQ",
+      "items": [
+        "sha256:684dd88da0ce4bd84030ba27c96caea7e87cba7a06824647e1bf76d90b13bdd8"
+      ],
+      "reason": "Import wiring and private sibling task-document validation helper supporting _sibling_leaf_files (realized under BUG-R96@v3 §4).",
+      "subject": "hunk:sha256:684dd88da0ce4bd84030ba27c96caea7e87cba7a06824647e1bf76d90b13bdd8"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2MAV55",
+      "items": [
+        "sha256:e1781ad8f806b9588d199e93859aed5c1a254e78f00d68cf4dab217eaed4d8ce"
+      ],
+      "reason": "Re-bound tests overview trace across all 11 changed test files including mcp/tests/test_knowledge_closeout_gate.py after refreshing shifted evidence-lifecycle.toml anchors.",
+      "sources": [
+        {
+          "blob": "406ab10d757a1848defb1f2e48e05a598798320d",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "80e39e5619227398f2995c00d46cc49c5617a368",
+          "path": "mcp/tests/test_agent_tool_surface_corrections.py"
+        },
+        {
+          "blob": "b4417bc5d2c046fb5519e176345976b7a19419bd",
+          "path": "mcp/tests/test_closeout_review_fact.py"
+        },
+        {
+          "blob": "9355785eb5347e61b565cdbc01998e2b8649ffb7",
+          "path": "mcp/tests/test_direct_landing_review_fact.py"
+        },
+        {
+          "blob": "691964a288baf92470c4644a63478fe17568d7a4",
+          "path": "mcp/tests/test_knowledge_closeout_gate.py"
+        },
+        {
+          "blob": "7d8f7fbc1bff5788451d448d25718565cbf5594b",
+          "path": "mcp/tests/test_landing_debt_and_crossing_unit.py"
+        },
+        {
+          "blob": "5c8be929d1450ca7270061087b532d73bc7af827",
+          "path": "mcp/tests/test_master_full_check_and_sync_debt_integration.py"
+        },
+        {
+          "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+          "path": "mcp/tests/test_master_full_check_and_sync_debt_unit.py"
+        },
+        {
+          "blob": "efc1249f76eb8145ad3e5a874fad6e9061da43a7",
+          "path": "mcp/tests/test_master_landing_r93_repairs_integration.py"
+        },
+        {
+          "blob": "cf833ec5b4252118d544a252d5c46ae534970114",
+          "path": "mcp/tests/test_master_landing_retirement_r93_integration.py"
+        },
+        {
+          "blob": "06cab560f92f19973cbd539251fa8e5b996377d0",
+          "path": "mcp/tests/test_task_document.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2NKB7N",
+      "items": [
+        "sha256:137cf3442aeebb27fb30f94b049452be93c68bd8d110ce23bed5ce7f15ed4f0a"
+      ],
+      "reason": "Import wiring and private sibling task-document validation helper supporting _sibling_leaf_files (realized under BUG-R96@v3 §4).",
+      "subject": "hunk:sha256:137cf3442aeebb27fb30f94b049452be93c68bd8d110ce23bed5ce7f15ed4f0a"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3RVSCB",
+      "items": [
+        "sha256:ae3e1842ecf51ab9da913a6b046cc5266692e69f95dc64b1f2b274c101854d09"
+      ],
+      "reason": "Documented TaskDocumentTopology.ref_for_id os.lstat inspection, task-document-vanished handling, and narrow reserved legacy sidecar skipping via is_reserved_legacy_sidecar, refreshing reference [1].",
+      "sources": [
+        {
+          "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
+          "path": "mcp/src/agents_remember/tasks/document_refs.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/document_refs.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-41F1JM",
+      "items": [
+        "sha256:31d04024d57387ebb9287a4fb06b4c3d67619df5a69be09467a168022cd61853",
+        "sha256:c30160f795592d5e82443f93bfb514ce4ab355d5ca6a7f001832726db268d05e"
+      ],
+      "reason": "Re-confirmed docs/reference/worktrees-c09.md against final Code Round 3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164 (A3 delta strictly 2 test-fixture lines in test_knowledge_closeout_gate.py).",
+      "revision": 27,
+      "subject": "DPD-9K25G8"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-41Y87B",
+      "items": [
+        "sha256:53a8a5472bef5c2389a3d979e44bc6f57abbf465814445afa60b42acd84798cf"
+      ],
+      "reason": "Updated worktrees/integration/overview.md landing_debt and sync_debt descriptions to <contract_dir>/.ar-sidecars/ sidecar paths.",
+      "sources": [
+        {
+          "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+          "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+        },
+        {
+          "blob": "4e95a1593d5d4c48eb98a6ff59b634a60ae79ff6",
+          "path": "mcp/src/agents_remember/worktrees/integration/sync_debt/stale_entries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-43V28W",
+      "items": [
+        "sha256:bef41a50bef6bf81163b87c1d49f90be71ae7751f051bd7ea777c69735722784"
+      ],
+      "reason": "Added contract_sidecars.py entry to ## How It Is Built in kernel/coordination_context/overview.md.",
+      "sources": [
+        {
+          "blob": "5d0f8558df09de7fbe21bbb1402c1b035fa72c23",
+          "path": "mcp/src/agents_remember/kernel/coordination_context/contract_sidecars.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/coordination_context/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-46JPVR",
+      "items": [
+        "sha256:c894835c97689263c859b37580c9c711680d97a34dbee84b6805297f18855c83"
+      ],
+      "reason": "Updated tasks/overview.md with canonical_task_document_place hidden-segment exclusion and TaskDocumentTopology.ref_for_id reserved-sidecar skip / strict lstat inspection.",
+      "sources": [
+        {
+          "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
+          "path": "mcp/src/agents_remember/tasks/document_refs.py"
+        },
+        {
+          "blob": "87438828c80a2f9ff628a13ed71110178d548623",
+          "path": "mcp/src/agents_remember/tasks/task_paths.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "06cab560f92f19973cbd539251fa8e5b996377d0",
+            "content": "sha256:6b8aba71723d8c9f72be9463606954f61dcd190867d1ed139ac84d37e7d51fde",
+            "locator": {
+              "kind": "symbol",
+              "name": "SprintCensusDocumentScopeTests.test_a_symlinked_task_folder_is_not_another_task_document"
+            },
+            "path": "mcp/tests/test_task_document.py"
+          },
+          "before": {
+            "blob": "a71d51c67d36c3b5e645f8ff7b70b19e2c2935de",
+            "content": "sha256:dd5a78522d537956a28c588b65c57078957adc1cca963abd6fdc5db27860e29b",
+            "locator": {
+              "kind": "symbol",
+              "name": "SprintCensusDocumentScopeTests.test_a_symlinked_task_folder_is_not_another_task_document"
+            },
+            "path": "mcp/tests/test_task_document.py"
+          },
+          "id": "PRF-TYYM5D"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4AC90W",
+      "items": [
+        "sha256:85481980d1cbaef72240fff7f9785235c7fc8a0be38bb8d1355244f543159a61"
+      ],
+      "reason": "Proof anchor shifted only: test_a_symlinked_task_folder_is_not_another_task_document gained reserved-sidecar subtests; sprint census direct-folder scope unchanged.",
+      "revision": 1,
+      "subject": "INV-SGG6XQ"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4D2VTA",
+      "items": [
+        "sha256:2a055738e32368b5acd893690138a30b8d54aa97c65d44eb749521d23108cf06"
+      ],
+      "reason": "Re-confirmed docs/design/python-evidence-system.md against final Code Round 3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164 (A3 delta strictly 2 test-fixture lines in test_knowledge_closeout_gate.py).",
+      "revision": 55,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:73e9e1ed2173c82ce6b6c0c6eb0c3b4b78e5accff2f3444f80527c60aa8c9e8b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+          },
+          "before": {
+            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "content": "sha256:598dbf99bec6cfd1f9321e5a070310d09812d3ac0ecec56456682d04ec087e5e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+          },
+          "id": "RLZ-ZGQHQC"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4F9HQM",
+      "items": [
+        "sha256:b5cf9e8fe3f30a432dd515fa6d685e240bcfa9ba164bb9160f3b766604f6dd38"
+      ],
+      "reason": "Clarified strict review-fact propagation: TaskDocumentRefError (except completed zero-match task-document-not-found) and second-read FileNotFoundError fail closed before closeout code publication, via truthful published-code recovery in external_closeout_commits, and via DirectLandingError before writes in reviewed_closing per BUG-R96@v3.",
+      "revision": 2,
+      "subject": "INV-AV04NY"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4G4Z88",
+      "items": [
+        "sha256:0dffd5e5d34b0263cd7b917671672d3d2fcbae08c99a8f8c78f669c167f74bd8"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and identity predicate supporting INV-HWDFV1/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:0dffd5e5d34b0263cd7b917671672d3d2fcbae08c99a8f8c78f669c167f74bd8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "content": "sha256:a102c8322e377fe74a32260762ab60165e09a49defe35941b5233747747e711e",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_pre_pr_attestation"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "before": {
+            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+            "content": "sha256:1a0a596b84c0d33281c86b958e770a0fc75fee5008ec7782b47ca82810afb7f1",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_pre_pr_attestation"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "id": "RLZ-S52R24"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4GMDAH",
+      "items": [
+        "sha256:706ae1d475d66025b67077b3bffcd870cd57c967096b343d50d655892f377c0e"
+      ],
+      "reason": "Realization anchor shifted only: verify_pre_pr_attestation routed contract pre-pr-attestation.json through .ar-sidecars/ with lstat-checked reports/ read while keeping outside-scratch master_full_check attestation and manifest retention unchanged.",
+      "revision": 1,
+      "subject": "INV-DRZP78"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5216A2",
+      "items": [
+        "sha256:6c8f2492a4e158e9c1d936ceab6ace2eecd4357c8eb29c04f4c4379baeb9b384",
+        "sha256:e9c17d354a2c0fecdfcdbeb81ba577dbeca7de0b3ff41ea28e15e7c94aaf7686"
+      ],
+      "reason": "Authored new file card and sidecar for kernel/coordination_context/contract_sidecars.py documenting .ar-sidecars/ storage, os.lstat ENOENT-only fallback, write migration, legacy-first clear, and is_reserved_legacy_sidecar.",
+      "sources": [
+        {
+          "blob": "5d0f8558df09de7fbe21bbb1402c1b035fa72c23",
+          "path": "mcp/src/agents_remember/kernel/coordination_context/contract_sidecars.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/coordination_context/contract_sidecars.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:d88f695204cbb6188e107278b5607c82724dbaf10c57be9c476746d78b384082",
+            "locator": {
+              "kind": "symbol",
+              "name": "external_closeout_commits"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+          },
+          "before": {
+            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "content": "sha256:6c839cffdf3fc3afcbfb759887708c643b039372681af57d2d2a8082b24f7d53",
+            "locator": {
+              "kind": "symbol",
+              "name": "external_closeout_commits"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+          },
+          "id": "RLZ-7ENMV3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-550J74",
+      "items": [
+        "sha256:b47a66e3ea339424a261152e19aad678d0b14c59df49b7b0b7e88987c8328fa7"
+      ],
+      "reason": "Realization anchor shifted only: external_closeout_commits widened post-code-commit exception handling; legacy-format conversion refusal unchanged.",
+      "revision": 4,
+      "subject": "INV-JT28KJ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5VPTPW",
+      "items": [
+        "sha256:ef165b847857314d8ac81d39902aacd5843ce06062a6a099c450c94a53f8cde8"
+      ],
+      "reason": "Updated application/task_docs/overview.md with _sibling_leaf_files reserved legacy sidecar skip and _validate_sibling_task_doc fail-closed validation.",
+      "sources": [
+        {
+          "blob": "6796a84b5ed612b412671ec807943a9950c71130",
+          "path": "mcp/src/agents_remember/application/task_docs/task_doc_review_target.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/task_docs/overview"
+    },
+    {
+      "considered": [
+        "FAM-GE1MEV",
+        "FAM-6KN7Z1",
+        "FAM-7NBVYB",
+        "FAM-61DY2V"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-5ZFAPG",
+      "items": [
+        "sha256:d8ff7e50917e1bdea55627ba5498a6c29f507d885f134af2904667f8c2f54595"
+      ],
+      "reason": "Cross-cutting os.lstat ENOENT-only fallback, crash-safe write migration, and legacy-first clear invariant spans kernel, errors, and landing_debt; none of the examined families owns all participating seams.",
+      "revision": 1,
+      "subject": "membership:INV-39NKRX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "406ab10d757a1848defb1f2e48e05a598798320d",
+            "content": "sha256:5c69d47412a6217641ac92e34e050083e67342bb93766cb2e4b1039e6ed26f73",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "b87550c25a7b99394bf18f12d6090fbfeaa4873e",
+            "content": "sha256:7b8aa5c1c6b74b03327e2283e36b780444d8c2d684b599fc2ff216698dc01923",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-677Q84",
+      "items": [
+        "sha256:7f09ce8f86a08c320e856e57820b1b754173b2ee41093d9a96ccbccf4acb10b9"
+      ],
+      "reason": "Whole-file anchor shifted only: mcp/tests/evidence-lifecycle.toml added consumer lines; outside-scratch generation rules unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "406ab10d757a1848defb1f2e48e05a598798320d",
+            "content": "sha256:5c69d47412a6217641ac92e34e050083e67342bb93766cb2e4b1039e6ed26f73",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "b87550c25a7b99394bf18f12d6090fbfeaa4873e",
+            "content": "sha256:7b8aa5c1c6b74b03327e2283e36b780444d8c2d684b599fc2ff216698dc01923",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-77M6H5",
+      "items": [
+        "sha256:e6e024e2f3606b2605a9bef49254bc9100e978c00f368192a7dde15cd9e112b8"
+      ],
+      "reason": "Whole-file anchor shifted only: mcp/tests/evidence-lifecycle.toml added consumer entries for test_master_landing_r93_repairs_integration.py; catalog invariant holds.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "considered": [
+        "FAM-GE1MEV",
+        "FAM-6KN7Z1",
+        "FAM-7NBVYB",
+        "FAM-61DY2V"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-7G03KQ",
+      "items": [
+        "sha256:0c1be6071079abd08f1b76b4d306a846500e0e2f1166b5d81c515f00c6f7f51b"
+      ],
+      "reason": "Cross-cutting canonical .ar-sidecars/ contract-sidecar placement spans kernel, sync_debt, and landing_debt; none of the examined families owns all participating seams.",
+      "revision": 1,
+      "subject": "membership:INV-H16QAS"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-7KP7G5",
+      "items": [
+        "sha256:d7e967686383f3a5864f7b5e8e7611556b8e01ba48f31e0b65f1bcbf738a43d4"
+      ],
+      "reason": "Top-level mcp/overview.md remains accurate: package architecture, tool roster (44), and layering boundaries did not change.",
+      "sources": [
+        {
+          "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
+          "path": "mcp/src/agents_remember/errors.py"
+        },
+        {
+          "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "c77c90d29c67042cd2a253406c0733689bea34bc",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/reference/coordination/shared/master-state.md"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-818C72",
+      "items": [
+        "sha256:33bf6518baa3b7775db91b2fe7441bdc3b60f90ef613c8280ddbcab5fb3f4326",
+        "sha256:c87810a3daac94004d37a9d4e106004811ee7f79f91c2b4d272ff0c873cf6d80"
+      ],
+      "reason": "Re-confirmed docs/reference/mcp-tools.md against final Code Round 3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164 (A3 delta strictly 2 test-fixture lines in test_knowledge_closeout_gate.py).",
+      "revision": 55,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+            "content": "sha256:91c58418fbc59efd938b5036aa39ae8695adf448dd924c14de7b877c76f16122",
+            "locator": {
+              "kind": "symbol",
+              "name": "owner_review_fact"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_fact_source.py"
+          },
+          "before": {
+            "blob": "7039a0c62bb98c0960cf234bf83643b76adc2b66",
+            "content": "sha256:e81b9f57f79fff45eaa27a7bba9737834deacfd9803d5a370da1c9f74323881a",
+            "locator": {
+              "kind": "symbol",
+              "name": "owner_review_fact"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_fact_source.py"
+          },
+          "id": "RLZ-SV4520"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-84R3Z4",
+      "items": [
+        "sha256:887aeeb1a031da027928130038a31053b4178596e808adc3c0f6086322e3684f"
+      ],
+      "reason": "Clarified that owner_review_fact returns None solely on completed zero-match task-document-not-found and fails closed on invalid, ambiguous, outside-root, or vanishing task documents (including second-read FileNotFoundError in _review_fact) per BUG-R96@v3.",
+      "revision": 2,
+      "subject": "INV-793X8F"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-89BYFP",
+      "items": [
+        "sha256:0c307a46e50d27ce875185d136c46c0485cce1fd9364ca3b6dfefa9944035fa4"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and identity predicate supporting INV-HWDFV1/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:0c307a46e50d27ce875185d136c46c0485cce1fd9364ca3b6dfefa9944035fa4"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "80e39e5619227398f2995c00d46cc49c5617a368",
+            "content": "sha256:fd764e955d942b9ee1bab5671599a3862ebb835366c3e984c4ad5950524e6477",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_stray_scan_lists_copies_outside_canonical_places"
+            },
+            "path": "mcp/tests/test_agent_tool_surface_corrections.py"
+          },
+          "before": {
+            "blob": "eb65453755e6286a4450d0f99b8092ec61dccb9d",
+            "content": "sha256:de9b5bb96b5bd2e71bc8624efe5ddc1dee53c8a91d19c76161f2439025de7b10",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_stray_scan_lists_copies_outside_canonical_places"
+            },
+            "path": "mcp/tests/test_agent_tool_surface_corrections.py"
+          },
+          "id": "PRF-HSYB3N"
+        },
+        {
+          "after": {
+            "blob": "80e39e5619227398f2995c00d46cc49c5617a368",
+            "content": "sha256:2c7dfa48924768b53ded8d2009ae366c9d9c3305768aea30809136860714db08",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_only_canonical_positions_are_a_task_document_or_a_contract"
+            },
+            "path": "mcp/tests/test_agent_tool_surface_corrections.py"
+          },
+          "before": {
+            "blob": "eb65453755e6286a4450d0f99b8092ec61dccb9d",
+            "content": "sha256:d5325a8ea05b68a91d1fdabff951a63f1940018b3b6f0ec270b8beff9ca466c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_only_canonical_positions_are_a_task_document_or_a_contract"
+            },
+            "path": "mcp/tests/test_agent_tool_surface_corrections.py"
+          },
+          "id": "PRF-SWZ12M"
+        },
+        {
+          "after": {
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
+            "content": "sha256:e64222aaa8a5cbe4dbe8c948dff2211d4f8de5aedf2d1b84792ef00be15d71ec",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocumentTopology"
+            },
+            "path": "mcp/src/agents_remember/tasks/document_refs.py"
+          },
+          "before": {
+            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
+            "content": "sha256:76321fe013755208406f51b2919f00181be275ec94d76eb82bcd62488d3e9a84",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocumentTopology"
+            },
+            "path": "mcp/src/agents_remember/tasks/document_refs.py"
+          },
+          "id": "RLZ-AD8Q4P"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8F6RJ2",
+      "items": [
+        "sha256:770845bba1f642f5ca108f109cddd78c66ad93e9886204050da9837883fb51bb"
+      ],
+      "reason": "Clarified leading-dot segment exclusion in canonical_task_document_place, preserved dot-directory stray visibility in scan_stray_task_files (.other/task.json stays stray, .ar-sidecars/<sidecar>.json is non-stray), and documented narrow reserved legacy sidecar skipping in TaskDocumentTopology.ref_for_id per BUG-R96@v3.",
+      "revision": 2,
+      "subject": "INV-P2NJA4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:d88f695204cbb6188e107278b5607c82724dbaf10c57be9c476746d78b384082",
+            "locator": {
+              "kind": "symbol",
+              "name": "external_closeout_commits"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+          },
+          "before": {
+            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "content": "sha256:6c839cffdf3fc3afcbfb759887708c643b039372681af57d2d2a8082b24f7d53",
+            "locator": {
+              "kind": "symbol",
+              "name": "external_closeout_commits"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+          },
+          "id": "RLZ-1GS7KY"
+        },
+        {
+          "after": {
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:f5521cd8458c820092a73d06bbd06024173f49d118affe2e0869a1ec8936d644",
+            "locator": {
+              "kind": "symbol",
+              "name": "candidate_gate_verdict"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+          },
+          "before": {
+            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "content": "sha256:5294aa5786f684669c8cd1b735ec12b7a227be127bf85ee98de9ba85c2adfce2",
+            "locator": {
+              "kind": "symbol",
+              "name": "candidate_gate_verdict"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+          },
+          "id": "RLZ-GHCQ9T"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-973CJZ",
+      "items": [
+        "sha256:c1ac3cd2b1e75482cbb11a22bfb370c46972dfc967f7dd567155eadcec791a2d"
+      ],
+      "reason": "Realization anchors shifted only: candidate_gate_verdict added _candidate_review_fact_refusal and external_closeout_commits widened exception handling; converted-memory closeout gating semantics unchanged.",
+      "revision": 5,
+      "subject": "INV-HWAWFT"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-982BFD",
+      "items": [
+        "sha256:26883c484cbbdc4efd39d19fce0c12c4df2b7900589fbd94690e458761084df4"
+      ],
+      "reason": "Documented _candidate_review_fact_refusal pre-publication check in candidate_gate_verdict and (RuntimeError, TaskDocumentRefError) partial-publication recovery in external_closeout_commits, refreshing references [23, 29, 30, 33, 40].",
+      "sources": [
+        {
+          "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+          "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0T84PZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-0XMNQZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-2Q8RPR",
+          "revision": 5
+        },
+        {
+          "id": "INV-49E649",
+          "revision": 5
+        },
+        {
+          "id": "INV-656CYW",
+          "revision": 2
+        },
+        {
+          "id": "INV-89A5AN",
+          "revision": 1
+        },
+        {
+          "id": "INV-9ZBTVA",
+          "revision": 1
+        },
+        {
+          "id": "INV-ANKPPE",
+          "revision": 1
+        },
+        {
+          "id": "INV-BEYEV2",
+          "revision": 1
+        },
+        {
+          "id": "INV-D2HZQ8",
+          "revision": 2
+        },
+        {
+          "id": "INV-FYZQK0",
+          "revision": 1
+        },
+        {
+          "id": "INV-G0Y4VR",
+          "revision": 2
+        },
+        {
+          "id": "INV-GSEMMW",
+          "revision": 3
+        },
+        {
+          "id": "INV-HR2JKQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HWAWFT",
+          "revision": 5
+        },
+        {
+          "id": "INV-KTMBMN",
+          "revision": 1
+        },
+        {
+          "id": "INV-MS9BMJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-N5RBFK",
+          "revision": 1
+        },
+        {
+          "id": "INV-WC2EYG",
+          "revision": 1
+        },
+        {
+          "id": "INV-WV1YQE",
+          "revision": 3
+        },
+        {
+          "id": "INV-XN0FG8",
+          "revision": 3
+        },
+        {
+          "id": "INV-YZ45D7",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZGFZXT",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-98SVKQ",
+      "items": [
+        "sha256:693614bf920d94eabefa627bb2fd720aaf1e5804c98dcbd17bca7f8db0c922b1"
+      ],
+      "reason": "Examined all 23 members: INV-HWAWFT and INV-WV1YQE are moved (anchor shifts only from _candidate_review_fact_refusal and TaskDocumentRefError handling); gated leaf publication guarantee is unchanged.",
+      "revision": 8,
+      "subject": "FAM-61DY2V"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-AJT0JR",
+      "items": [
+        "sha256:f2d5858432c3dff57460b509c237e0e23b26ceb1a51eaebcf814a06e1fd3fd5c"
+      ],
+      "reason": "Existing test card accurately summarizes canonical-place and stray-scan coverage; L96 extended assertions inside those existing tests for .ar-sidecars/ and .other/.",
+      "sources": [
+        {
+          "blob": "80e39e5619227398f2995c00d46cc49c5617a368",
+          "path": "mcp/tests/test_agent_tool_surface_corrections.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_agent_tool_surface_corrections.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-DRZP78",
+          "revision": 1
+        },
+        {
+          "id": "INV-ERVK94",
+          "revision": 1
+        },
+        {
+          "id": "INV-V0BQ4S",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-AMKF2Z",
+      "items": [
+        "sha256:0104fdf736ea5ddc136287b003c7552230fb24d888bd595905c1477e50b668d7"
+      ],
+      "reason": "Examined all 3 members: INV-DRZP78 is moved (verify_pre_pr_attestation switched contract lookup to .ar-sidecars/ while keeping outside-scratch ar-master-full-check-attestation/v1 and pre-push enforcement unchanged); family guarantee is unchanged.",
+      "revision": 1,
+      "subject": "FAM-6KN7Z1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
+            "content": "sha256:5cd46aed55711e2fd4b9fe1fcb157df49679a78290590e940e391ea73c411405",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "22a1570b86a7c38725a17a36dcbab99f51e1b97d",
+            "content": "sha256:36fad87873994783e727e70211b29e4ee11ecef12d6242fc895175d9b1d57131",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9J6CEC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-B1Q35D",
+      "items": [
+        "sha256:f2d122acf79fdac45d2f6e06ff8393625b8b9f5445511f4e8cba0b2bcedafa66"
+      ],
+      "reason": "Whole-file anchor shifted only: packaged capsule-budgets-current.json regenerated via renew-instructions with unchanged renewal semantics.",
+      "revision": 1,
+      "subject": "INV-EHJV8E"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BCHV1B",
+      "items": [
+        "sha256:1180f9097ef3d0d14a43bd52bf060fdf1de8ff996f48f2ae53f4f46ee6ec79e9"
+      ],
+      "reason": "Updated sidecar.py card to .ar-sidecars/ paths, pre_pr_attestation_path, os.lstat ENOENT-only fallback across canonical/legacy/reports/, write migration, legacy-first clear, and refreshed references [1]-[4].",
+      "sources": [
+        {
+          "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+          "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-C12RQM",
+      "items": [
+        "sha256:eaa84475644f8464896e95438ebbb086dc909d79ac5613d76ae4928804efc301"
+      ],
+      "reason": "Capsule budget card remains accurate; renew-instructions only refreshed master-state.md SHA-256 with zero word-count or ceiling change.",
+      "sources": [
+        {
+          "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2KVT5S",
+          "revision": 1
+        },
+        {
+          "id": "INV-2PVK9H",
+          "revision": 1
+        },
+        {
+          "id": "INV-41J2Q6",
+          "revision": 1
+        },
+        {
+          "id": "INV-6ZZXV3",
+          "revision": 2
+        },
+        {
+          "id": "INV-795NRN",
+          "revision": 2
+        },
+        {
+          "id": "INV-ESZKHN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JDZG62",
+          "revision": 1
+        },
+        {
+          "id": "INV-KM9V3K",
+          "revision": 1
+        },
+        {
+          "id": "INV-SDEXYK",
+          "revision": 1
+        },
+        {
+          "id": "INV-VEGPXX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XN49FH",
+          "revision": 1
+        },
+        {
+          "id": "INV-YEQENJ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-CDAN1K",
+      "items": [
+        "sha256:ed0d776840c4b8f2629d92eb69ca318cc1f3354b465b09e8f8562ce94040d0e3"
+      ],
+      "reason": "Examined all 12 members: INV-6ZZXV3 is moved (docs/reference/mcp-tools.md line 480 edit only); provider-limit reset and suppression guarantee is unchanged.",
+      "revision": 2,
+      "subject": "FAM-FD58VB"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-D78BXD",
+      "items": [
+        "sha256:2f0bd856d9cacee95193593f056ce6f664e424ab426cfa4e178ba8eeb64c26f7",
+        "sha256:440149f6abc42d5966a8df82a7b13525ff9841e552d89ce043b8791d6884f36e"
+      ],
+      "reason": "Existing test card remains accurate; L96 only updated sidecar path assertions to debt_sidecar_path(h.contract).",
+      "sources": [
+        {
+          "blob": "cf833ec5b4252118d544a252d5c46ae534970114",
+          "path": "mcp/tests/test_master_landing_retirement_r93_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_master_landing_retirement_r93_integration.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-DBSA5B",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Catalog card remains accurate; L96 only appended five consumer entries for test_master_landing_r93_repairs_integration.py.",
+      "sources": [
+        {
+          "blob": "406ab10d757a1848defb1f2e48e05a598798320d",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DK8BR6",
+      "items": [
+        "sha256:9df05b9bb0d8e903f5b0a2a9c16cc5c3dd5e41137bf139a61e7ca0b1b6d9143f"
+      ],
+      "reason": "Import wiring for os/stat and kernel contract_sidecars predicate used by TaskDocumentTopology.ref_for_id (BUG-R96@v3 §4).",
+      "subject": "hunk:sha256:9df05b9bb0d8e903f5b0a2a9c16cc5c3dd5e41137bf139a61e7ca0b1b6d9143f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ESB18D",
+      "items": [
+        "sha256:69c8e9d0983a0491643afcc73ca4ccff0e48e18dcff7284d22474123640fd90e"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and helper delegation supporting INV-6H0QQG/INV-XTCNNG/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:69c8e9d0983a0491643afcc73ca4ccff0e48e18dcff7284d22474123640fd90e"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "examined": [
+        {
+          "id": "INV-0R04WY",
+          "revision": 1
+        },
+        {
+          "id": "INV-1QE8YM",
+          "revision": 1
+        },
+        {
+          "id": "INV-5GEDEX",
+          "revision": 2
+        },
+        {
+          "id": "INV-69M737",
+          "revision": 1
+        },
+        {
+          "id": "INV-793X8F",
+          "revision": 2
+        },
+        {
+          "id": "INV-AV04NY",
+          "revision": 2
+        },
+        {
+          "id": "INV-B79B38",
+          "revision": 1
+        },
+        {
+          "id": "INV-BNDKC8",
+          "revision": 1
+        },
+        {
+          "id": "INV-CZXJCP",
+          "revision": 1
+        },
+        {
+          "id": "INV-DJSJFP",
+          "revision": 1
+        },
+        {
+          "id": "INV-G8AX2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-JAFF6J",
+          "revision": 1
+        },
+        {
+          "id": "INV-KPK1WT",
+          "revision": 2
+        },
+        {
+          "id": "INV-PD5ZD5",
+          "revision": 1
+        },
+        {
+          "id": "INV-TRMMZA",
+          "revision": 1
+        },
+        {
+          "id": "INV-X8FRT8",
+          "revision": 2
+        },
+        {
+          "id": "INV-Z0FRT0",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-F4E8FH",
+      "items": [
+        "sha256:4d689df3833836a4acca6471664b78a0d4fa61453a42b7e1c9d857651e9f08a3"
+      ],
+      "reason": "Clarified FAM-7NBVYB guarantee to include failing closed on invalid, ambiguous, outside-root, or vanishing task documents during review-fact lookup instead of silently dropping the review block, and added handoff:BUG-R96@v3 §5 alongside clarified INV-AV04NY r2 and INV-793X8F r2 (all realizations sit under existing mcp/src/agents_remember/worktrees route).",
+      "revision": 5,
+      "subject": "FAM-7NBVYB"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FE8153",
+      "items": [
+        "sha256:2b99812f195754a662337f7fb053f0530e74a63b4997902493ff1ebefc702577",
+        "sha256:5b47f276ef3f22097a56a5435c25d03900bc749a4e7bfdf14a9a0bd30fc06b44",
+        "sha256:94affdd396f8357d17fc1d6e6b71b8df6e1fd2b8818e4d355494a88baf278ae2",
+        "sha256:9e9a05376f24c633b1b3e7b811965ab37b987853e3fc346c0b2283b38a8c398a",
+        "sha256:caf2f0766f3bbad841f035f1141ce9eae1f67b7cba6c3cef8cc0a325a3476564",
+        "sha256:f25592b32366b39dfba9a2f52f3fd776a068fcca62cc9c31f03840f28fe0b3b8",
+        "sha256:f35a3b94bd18f8df6db505c6b0d795d739e69d9aa103e709918fb40b7624617b"
+      ],
+      "reason": "Documented .ar-sidecars/ paths and new 8th integration proof test_r96_master_sync_leaf_closeout_review_bound_and_finalize_pass, refreshing reference [1].",
+      "sources": [
+        {
+          "blob": "efc1249f76eb8145ad3e5a874fad6e9061da43a7",
+          "path": "mcp/tests/test_master_landing_r93_repairs_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_master_landing_r93_repairs_integration.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "406ab10d757a1848defb1f2e48e05a598798320d",
+            "content": "sha256:5c69d47412a6217641ac92e34e050083e67342bb93766cb2e4b1039e6ed26f73",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "b87550c25a7b99394bf18f12d6090fbfeaa4873e",
+            "content": "sha256:7b8aa5c1c6b74b03327e2283e36b780444d8c2d684b599fc2ff216698dc01923",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FFQ7AP",
+      "items": [
+        "sha256:703b2140253712c87c5f1cedcba8232fe02bc260590ceec7afeca1610a1edb7a"
+      ],
+      "reason": "Anchor shifted only: mcp/tests/evidence-lifecycle.toml added consumer registrations for test_master_landing_r93_repairs_integration.py; silent turn-end policy unchanged.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FXNPXZ",
+      "items": [
+        "sha256:8f612c741088fef91219e98ccd8c55b26b1cca0fb926dcac042d47bab02bb369"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and helper delegation supporting INV-6H0QQG/INV-XTCNNG/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:8f612c741088fef91219e98ccd8c55b26b1cca0fb926dcac042d47bab02bb369"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FYDZ3K",
+      "items": [
+        "sha256:195b5032bc24fb313ff11e700b9c17e572db536bebde999e7b517c5d46760611",
+        "sha256:5cdb73f8f8774c90fb9d33845ae84add4f780fc3ec07d3b3b39cd7c7b134b7bb",
+        "sha256:7cf56499803bf6e04d7a3652d5d5e4c7a95835b1da3f0093d8ba7648e3d280da"
+      ],
+      "reason": "Documented TaskDocumentRefError -> DirectLandingError('direct-landing-review-fact-unreadable') conversion in reviewed_closing and refreshed reference [1].",
+      "sources": [
+        {
+          "blob": "341b748f0c5266abbf66b8b3147bbe49086b2ed4",
+          "path": "mcp/src/agents_remember/worktrees/direct_history_closing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/direct_history_closing.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-G3RQQJ",
+      "items": [
+        "sha256:7d1dfb08f4e217802417929890209dc7e65d0b62a3743a73d87c6c81e79aa1cb",
+        "sha256:d3764ed90509bfec2eec15d3e6020659857b1a21afab8a451aa553747b3b4fcd"
+      ],
+      "reason": "Updated test_master_full_check_and_sync_debt_integration.py card to .ar-sidecars/sync-stale-entries.json.",
+      "sources": [
+        {
+          "blob": "5c8be929d1450ca7270061087b532d73bc7af827",
+          "path": "mcp/tests/test_master_full_check_and_sync_debt_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_master_full_check_and_sync_debt_integration.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-G6640X",
+      "items": [
+        "sha256:2430e7e7eef8dd17b95e5bd22b928d21d2930ed290378b2addf6a67b00484453"
+      ],
+      "reason": "Updated worktrees/modules/overview.md with .ar-sidecars/ sidecar paths and strict closeout_external.py review-fact preflight/recovery.",
+      "sources": [
+        {
+          "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+          "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:f5521cd8458c820092a73d06bbd06024173f49d118affe2e0869a1ec8936d644",
+            "locator": {
+              "kind": "symbol",
+              "name": "candidate_gate_verdict"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+          },
+          "before": {
+            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "content": "sha256:5294aa5786f684669c8cd1b735ec12b7a227be127bf85ee98de9ba85c2adfce2",
+            "locator": {
+              "kind": "symbol",
+              "name": "candidate_gate_verdict"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+          },
+          "id": "RLZ-SR7CGW"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-G8XBPG",
+      "items": [
+        "sha256:5fd285e82dc493692f21a68e037e1189fa7b44047ad81137ca7077b13800f44d"
+      ],
+      "reason": "Realization anchor shifted only: candidate_gate_verdict added _candidate_review_fact_refusal, preserving preview/apply preflight parity.",
+      "revision": 3,
+      "subject": "INV-WV1YQE"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "cf833ec5b4252118d544a252d5c46ae534970114",
+            "content": "sha256:3da371ec4bcc16da730b5f547ba15b01a212c7c530ccbd4ba288b9b5599603a0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r4_post_merge_crash_recovery_on_both_sides_of_landing_record"
+            },
+            "path": "mcp/tests/test_master_landing_retirement_r93_integration.py"
+          },
+          "before": {
+            "blob": "dd0590b88e30fa573479b7a915b291ebd003b449",
+            "content": "sha256:0cae6018c754b1b0a716c504a32a9f06460930eecd838d962814d0155e2fc47c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r4_post_merge_crash_recovery_on_both_sides_of_landing_record"
+            },
+            "path": "mcp/tests/test_master_landing_retirement_r93_integration.py"
+          },
+          "id": "PRF-KEMW6Z"
+        },
+        {
+          "after": {
+            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "content": "sha256:a102c8322e377fe74a32260762ab60165e09a49defe35941b5233747747e711e",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_pre_pr_attestation"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "before": {
+            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+            "content": "sha256:1a0a596b84c0d33281c86b958e770a0fc75fee5008ec7782b47ca82810afb7f1",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_pre_pr_attestation"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "id": "RLZ-HZG1JZ"
+        },
+        {
+          "after": {
+            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "content": "sha256:ce3efd4d610c5eaaa0d7d4982b473eb2a94d4eb3113c371c69519a48263a96ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "post_landing_debt_for_retirement"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "before": {
+            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+            "content": "sha256:5730e4fb48390e9c3e7c6f7d712bb125691f38c577483e68e348004831363c66",
+            "locator": {
+              "kind": "symbol",
+              "name": "post_landing_debt_for_retirement"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "id": "RLZ-P3T4TS"
+        },
+        {
+          "after": {
+            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "content": "sha256:1f4601612430ac072253357526ec29db3f866ac170fab78a491d33300cba3217",
+            "locator": {
+              "kind": "symbol",
+              "name": "stage_post_landing_debt"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "before": {
+            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+            "content": "sha256:adefe3b074ca60dfa4942749b44977eca3b173d2e24c81ef4e33e3878ef60c18",
+            "locator": {
+              "kind": "symbol",
+              "name": "stage_post_landing_debt"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "id": "RLZ-WPKJP8"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-GFKME9",
+      "items": [
+        "sha256:e0ce1c6bb51dc5b9f4858115eb5c469273ca956c5dbf4bc5b918526c0e4b6ff7"
+      ],
+      "reason": "Updated post-landing-debt.json and pre-pr-attestation.json contract lookups to <contract_dir>/.ar-sidecars/ via contract_sidecars with os.lstat ENOENT-only legacy fallback, write migration, and legacy-first clear per BUG-R96@v3.",
+      "revision": 5,
+      "subject": "INV-6H0QQG"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "806306f7a26eea3d132ee706efcb4659ef6b90d7",
+            "content": "sha256:a555120c3a00aaf028d10068ba958bf9ecb94c4321ced157428c6be26e779190",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "d87264bd93a54d81d40ae2491ff127b7eae14cc2",
+            "content": "sha256:d89b8a7aaaa8f1add36441f87293236261560b578aadc084cc2a926912040b68",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-Q26ZAJ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-H705D0",
+      "items": [
+        "sha256:a915b13bc2b475244b4ea35d537613609f28de0500084fa66292980c1c2b435a"
+      ],
+      "reason": "Whole-file anchor shifted only: docs/reference/mcp-tools.md updated line 480; curator ingestion doctrine budget unchanged.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "considered": [
+        "FAM-GE1MEV",
+        "FAM-6KN7Z1",
+        "FAM-7NBVYB",
+        "FAM-61DY2V"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-HCCYYF",
+      "items": [
+        "sha256:1bbed457ba2b0a55fa7972b8fce102f876b605a1209cd46547b69032c5b12614"
+      ],
+      "reason": "Cross-cutting narrow confined reserved legacy sidecar skip spans kernel, tasks, and application/task_docs; none of the examined families owns all participating seams.",
+      "revision": 1,
+      "subject": "membership:INV-0FV3T4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HCDNTG",
+      "items": [
+        "sha256:20b70f69bddf6f5ed6aef1382d81fb608858fb3f832adbed05e5bad31902507d"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and helper delegation supporting INV-6H0QQG/INV-XTCNNG/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:20b70f69bddf6f5ed6aef1382d81fb608858fb3f832adbed05e5bad31902507d"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HEWHD7",
+      "items": [
+        "sha256:65ed162a6ad115708169bdec582e3925a3678e2199ca2b0c09f9d6d5064fb5de"
+      ],
+      "reason": "Skill package overview remains accurate; master-state.md only updated post-landing-debt.json to .ar-sidecars/post-landing-debt.json.",
+      "sources": [
+        {
+          "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "c77c90d29c67042cd2a253406c0733689bea34bc",
+          "path": "skills/l-01-agent-lifecycles/reference/coordination/shared/master-state.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HFZPBD",
+      "items": [
+        "sha256:5796037aa9563960338a12103ff8b0da463363ec464c2c2e03862943a5a421fc",
+        "sha256:912a879a6b333cd625feada3d2b9c9783e31f32beb747817a4194867ce32c09f",
+        "sha256:d1b3c9e455eab093bc072b0c06025dee5ffd5a7d2257e16a0720ec38fd302f8c",
+        "sha256:d46e8950648a825efcb3799e97c5b706162df999d781ed81988557688701f5f9",
+        "sha256:e45b4fbedbffdf53fc655000b6c2955c8c2663f7c7f564b342c51669941d7a3c",
+        "sha256:ef48e2e4aae2098525a93572b53d747f06cbb5d7494eedd352efecc63371781b"
+      ],
+      "reason": "Existing test card remains accurate; L96 extended test_the_fact_binds_the_real_reviewed_tree_and_its_verdict with strict TaskDocumentRefError and recovery assertions (+0 collected cases).",
+      "sources": [
+        {
+          "blob": "b4417bc5d2c046fb5519e176345976b7a19419bd",
+          "path": "mcp/tests/test_closeout_review_fact.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_closeout_review_fact.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HQWEKV",
+      "items": [
+        "sha256:3381e6f53dfe639a92b121425d8156557bb636af5d404bcd0eb22fa275f8425f"
+      ],
+      "reason": "Audited at d1af0d5fd74e: external_closeout_commits still discards closing.restore() when _refresh_external_memory raises after a code commit (L96 only widened except RuntimeError to (RuntimeError, TaskDocumentRefError) at line 141); weakness remains open and unchanged.",
+      "revision": 2,
+      "subject": "WKN-8071KE"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "806306f7a26eea3d132ee706efcb4659ef6b90d7",
+            "content": "sha256:a555120c3a00aaf028d10068ba958bf9ecb94c4321ced157428c6be26e779190",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "d87264bd93a54d81d40ae2491ff127b7eae14cc2",
+            "content": "sha256:d89b8a7aaaa8f1add36441f87293236261560b578aadc084cc2a926912040b68",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-7YMNE5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-JN4EZS",
+      "items": [
+        "sha256:3fc716053b5326158c1f3021ee07120f3dd81b070d84eecbb28b76e37d793d9a"
+      ],
+      "reason": "Whole-file anchor shifted only: docs/reference/mcp-tools.md updated .ar-sidecars/post-landing-debt.json on line 480; provider-limit suppression documentation unchanged.",
+      "revision": 2,
+      "subject": "INV-6ZZXV3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-K5C8NP",
+      "items": [
+        "sha256:33978e1506e2a2c49ef74cb4d905243115f077036fb6ae92caa40937b75ac091"
+      ],
+      "reason": "Updated stale_entries.py card to <contract_dir>/.ar-sidecars/sync-stale-entries.json, contract_sidecars delegation, os.lstat ENOENT-only fallback, and refreshed reference [1].",
+      "sources": [
+        {
+          "blob": "4e95a1593d5d4c48eb98a6ff59b634a60ae79ff6",
+          "path": "mcp/src/agents_remember/worktrees/integration/sync_debt/stale_entries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/sync_debt/stale_entries.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-KQW0Q6",
+      "items": [
+        "sha256:3701f889d01778fde50302ee4b8bbb3faab5977fecafaf232883cb7e88ee2479"
+      ],
+      "reason": "Re-confirmed mcp/README.md against final Code Round 3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164 (A3 delta strictly 2 test-fixture lines in test_knowledge_closeout_gate.py).",
+      "revision": 52,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-M0NPSB",
+      "items": [
+        "sha256:889ad3fb9f99c51823151fe2c6ef2f1d173e83ce8908f387a222dab392c56c76"
+      ],
+      "reason": "Test-fixture path update in build_gated (L96-FC-F1): drops non-canonical tmp_path/task assignment so task_root is created under coordination_root/tasks/agents-remember/task.",
+      "subject": "hunk:sha256:889ad3fb9f99c51823151fe2c6ef2f1d173e83ce8908f387a222dab392c56c76"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ME0PC4",
+      "items": [
+        "sha256:795c6d03f328264679005d161cef599281f8d4149aba95ca355d03e196826139"
+      ],
+      "reason": "Re-confirmed docs/reference/repository-certification-profile.md against final Code Round 3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164 (A3 delta strictly 2 test-fixture lines in test_knowledge_closeout_gate.py).",
+      "revision": 30,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
+            "content": "sha256:8d5b2cf076305652b9141a3769b78836a22e21aaa68eaf61ad8e05de63f09d87",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_partial_landing"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "before": {
+            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+            "content": "sha256:93c7a7277e707df8920ca0d29258e4857c247f7cab1f0456b07c6256cc58b910",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_partial_landing"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "id": "RLZ-7JAAH2"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-N6PX1V",
+      "items": [
+        "sha256:8512ca34a688630467d2b0c4765c115a5c157c3cc64239d8a2e9aae9dea9275a"
+      ],
+      "reason": "Updated partial-landings.json path to <contract_dir>/.ar-sidecars/partial-landings.json via contract_sidecars with os.lstat ENOENT-only legacy seeding and write migration per BUG-R96@v3.",
+      "revision": 2,
+      "subject": "INV-XTCNNG"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-NDA7V6",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "Examined all 9 members: INV-3ZXAD9 is moved (whole-file doc anchors updated .ar-sidecars/ paths only); consolidator lifecycle guarantee is unchanged.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NDZTQB",
+      "items": [
+        "sha256:ff0fb44d776ca95700395309c553d8616f7c45abb37faaca1e51a0edf4a74caa"
+      ],
+      "reason": "Import wiring and private sibling task-document validation helper supporting _sibling_leaf_files (realized under BUG-R96@v3 §4).",
+      "subject": "hunk:sha256:ff0fb44d776ca95700395309c553d8616f7c45abb37faaca1e51a0edf4a74caa"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NZ6Y1T",
+      "items": [
+        "sha256:5ad791ddfdca8b0cb65e9f9a27c84b9d4620d458003eaf931b4ad082f31dc1b4"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and identity predicate supporting INV-HWDFV1/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:5ad791ddfdca8b0cb65e9f9a27c84b9d4620d458003eaf931b4ad082f31dc1b4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P8R5N0",
+      "items": [
+        "sha256:6565c1f967ba67a3cf979c9d3af5185028c7dc776e7db1f6ea503dc01795b43a"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and helper delegation supporting INV-6H0QQG/INV-XTCNNG/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:6565c1f967ba67a3cf979c9d3af5185028c7dc776e7db1f6ea503dc01795b43a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PG22SM",
+      "items": [
+        "sha256:feb77b427c94350e5a2cc1fe1ec9bd9f2d612fe63916cfab4a520fa73583a35e"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and identity predicate supporting INV-HWDFV1/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:feb77b427c94350e5a2cc1fe1ec9bd9f2d612fe63916cfab4a520fa73583a35e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PMAYBT",
+      "items": [
+        "sha256:49744afba3fac7a2e20653e7961e5350e59ffbd65535784a0339013cf7133948"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and helper delegation supporting INV-6H0QQG/INV-XTCNNG/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:49744afba3fac7a2e20653e7961e5350e59ffbd65535784a0339013cf7133948"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:d88f695204cbb6188e107278b5607c82724dbaf10c57be9c476746d78b384082",
+            "locator": {
+              "kind": "symbol",
+              "name": "external_closeout_commits"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+          },
+          "before": {
+            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "content": "sha256:6c839cffdf3fc3afcbfb759887708c643b039372681af57d2d2a8082b24f7d53",
+            "locator": {
+              "kind": "symbol",
+              "name": "external_closeout_commits"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
+          },
+          "id": "RLZ-PKGD7T"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PYKT21",
+      "items": [
+        "sha256:e4cb5b9d324d0492348d38d04e669244756f6de39acbb55b8ed3698bf33bbce5"
+      ],
+      "reason": "Realization anchor shifted only: external_closeout_commits widened except RuntimeError to (RuntimeError, TaskDocumentRefError); add-only entity fingerprint reuse unchanged.",
+      "revision": 1,
+      "subject": "INV-8RRWT2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q3C4QE",
+      "items": [
+        "sha256:a48074fc5c14572f8ff02b1871122f25c1e5eb9cbca4ef9b6c2699f5d70358ec"
+      ],
+      "reason": "Import wiring for os/stat and kernel contract_sidecars predicate used by TaskDocumentTopology.ref_for_id (BUG-R96@v3 §4).",
+      "subject": "hunk:sha256:a48074fc5c14572f8ff02b1871122f25c1e5eb9cbca4ef9b6c2699f5d70358ec"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q918WK",
+      "items": [
+        "sha256:0c7db6a81fe21a02f055913508d35c6b3bfeb69a276bdc1e12b611f12972f5f3"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and helper delegation supporting INV-6H0QQG/INV-XTCNNG/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:0c7db6a81fe21a02f055913508d35c6b3bfeb69a276bdc1e12b611f12972f5f3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Q9XJGA",
+      "items": [
+        "sha256:254a35f50ad4d8aa2e793709d7b38daedb89b9e6b8733c1e465cf7cac85b63c9"
+      ],
+      "reason": "Updated worktrees/overview.md to <contract_dir>/.ar-sidecars/sync-stale-entries.json and strict TaskDocumentRefError propagation in review_fact_source.py / direct_history_closing.py.",
+      "sources": [
+        {
+          "blob": "341b748f0c5266abbf66b8b3147bbe49086b2ed4",
+          "path": "mcp/src/agents_remember/worktrees/direct_history_closing.py"
+        },
+        {
+          "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+          "path": "mcp/src/agents_remember/worktrees/review_fact_source.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QBJ2WZ",
+      "items": [
+        "sha256:8e2be180ed5cfbd919bc04a5c5a29c3a1c9f9c769fbf9fa8ec0a30dcab54fb37"
+      ],
+      "reason": "Documented _sibling_leaf_files narrow reserved-sidecar skip and _validate_sibling_task_doc fail-closed validation with new citation reference.",
+      "sources": [
+        {
+          "blob": "6796a84b5ed612b412671ec807943a9950c71130",
+          "path": "mcp/src/agents_remember/application/task_docs/task_doc_review_target.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/task_docs/task_doc_review_target.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
+            "content": "sha256:5cd46aed55711e2fd4b9fe1fcb157df49679a78290590e940e391ea73c411405",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "22a1570b86a7c38725a17a36dcbab99f51e1b97d",
+            "content": "sha256:36fad87873994783e727e70211b29e4ee11ecef12d6242fc895175d9b1d57131",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-RHRQZQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RBQRSS",
+      "items": [
+        "sha256:d9a280ee7217b6fc91b5bdc7587c1dc1cb7352d85c36747da7f876f96cf48f96"
+      ],
+      "reason": "Whole-file anchor shifted only: capsule-budgets-current.json refreshed master-state.md digest without changing token ceilings.",
+      "revision": 3,
+      "subject": "INV-4HZG3V"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SCH0YG",
+      "items": [
+        "sha256:4b69141a13aebe2d3f1d0bf6877e7e08cf98c7a763add6b55c3065a14aa9616d"
+      ],
+      "reason": "Updated master-state.md card to .ar-sidecars/post-landing-debt.json and .ar-sidecars/partial-landings.json.",
+      "sources": [
+        {
+          "blob": "c77c90d29c67042cd2a253406c0733689bea34bc",
+          "path": "skills/l-01-agent-lifecycles/reference/coordination/shared/master-state.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/reference/coordination/shared/master-state.md"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SPXE6F",
+      "items": [
+        "sha256:e6de31d2f30b78c0910abec7089c42dece66a633273aafd9cbb25eac29f947d6"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and helper delegation supporting INV-6H0QQG/INV-XTCNNG/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:e6de31d2f30b78c0910abec7089c42dece66a633273aafd9cbb25eac29f947d6"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SRWQ09",
+      "items": [
+        "sha256:bce8a4f2916f6a00f0e3d1224b5dc4890f1d39d9b892a82356955819604ccccd"
+      ],
+      "reason": "Documented strict TaskDocumentRefError propagation in owner_review_fact and second-read FileNotFoundError -> task-document-vanished in _review_fact, refreshing references [2] and [3].",
+      "sources": [
+        {
+          "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+          "path": "mcp/src/agents_remember/worktrees/review_fact_source.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/review_fact_source.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SSJW0S",
+      "items": [
+        "sha256:dc81220abc7200886915418a27dc007fa717847dac3b54d22767ce6762fe9032"
+      ],
+      "reason": "Test-fixture path update in build_gated (L96-FC-F1): creates synthetic task_root at tmp_path/tasks/agents-remember/task so strict BUG-R96@v3 task-document confinement passes.",
+      "subject": "hunk:sha256:dc81220abc7200886915418a27dc007fa717847dac3b54d22767ce6762fe9032"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-TB9XTC",
+      "items": [
+        "sha256:401ddf2be6b0e1978996753e005d7ba35a96283b9dc6296731b9139bfbe919c8",
+        "sha256:c9fefaf311856947c5a6322dfece15eb2ab97c9e0ada8527dcde95d659f63624"
+      ],
+      "reason": "Re-confirmed docs/workflows.md against final Code Round 3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164 (A3 delta strictly 2 test-fixture lines in test_knowledge_closeout_gate.py).",
+      "revision": 25,
+      "subject": "DPD-XAARS1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TFJZSK",
+      "items": [
+        "sha256:dd4d7dbb73e41bf89b1fca2b73f246452cff971b537a711f9b43d4deb06b9399"
+      ],
+      "reason": "Documented leading-dot segment exclusion in canonical_task_document_place and preserved dot-dir stray visibility in scan_stray_task_files, refreshing references [3] and [8].",
+      "sources": [
+        {
+          "blob": "87438828c80a2f9ff628a13ed71110178d548623",
+          "path": "mcp/src/agents_remember/tasks/task_paths.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/task_paths.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "806306f7a26eea3d132ee706efcb4659ef6b90d7",
+            "content": "sha256:a555120c3a00aaf028d10068ba958bf9ecb94c4321ced157428c6be26e779190",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "d87264bd93a54d81d40ae2491ff127b7eae14cc2",
+            "content": "sha256:d89b8a7aaaa8f1add36441f87293236261560b578aadc084cc2a926912040b68",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-J6887M"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TP1529",
+      "items": [
+        "sha256:fd158c2a6840be46819293bf6fbec13848b7bdc46f6fbb5cfbdc5951444217fc"
+      ],
+      "reason": "Whole-file anchor shifted only: docs/reference/mcp-tools.md updated line 480; twelve knowledge_read views documentation unchanged.",
+      "revision": 2,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VF4MFQ",
+      "items": [
+        "sha256:618894d853aa63c432fc0a6b5eac227d9e3baba80d8ec56437d61e920119ed01"
+      ],
+      "reason": "Doc path update (.ar-sidecars/post-landing-debt.json) reflecting INV-6H0QQG r5; no new invariant required.",
+      "subject": "hunk:sha256:618894d853aa63c432fc0a6b5eac227d9e3baba80d8ec56437d61e920119ed01"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-VX2ZA4",
+      "items": [
+        "sha256:5cd918b2fac8d633627bb65bb4f1714c6a31ec183ec77dc0542154be4b07f6ce"
+      ],
+      "reason": "Re-confirmed docs/guides/use-external-memory.md against final Code Round 3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164 (A3 delta strictly 2 test-fixture lines in test_knowledge_closeout_gate.py).",
+      "revision": 13,
+      "subject": "DPD-9F0Q8G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "76f66b64e3af013e5a4445fc53bf8006c2fb6c80",
+            "content": "sha256:df4bc086c21cf1ff09990fcac2df67ed611447b3b9be793e5a22ba225f4b791b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/workflows.md"
+          },
+          "before": {
+            "blob": "d4440c899cae6c08592aece1cadeb024382c0368",
+            "content": "sha256:76f4ab2d6fc8e42506cea761317209274147d442d1e9f653fad5f1edc4529242",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/workflows.md"
+          },
+          "id": "RLZ-2AJ1MS"
+        },
+        {
+          "after": {
+            "blob": "806306f7a26eea3d132ee706efcb4659ef6b90d7",
+            "content": "sha256:a555120c3a00aaf028d10068ba958bf9ecb94c4321ced157428c6be26e779190",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "d87264bd93a54d81d40ae2491ff127b7eae14cc2",
+            "content": "sha256:d89b8a7aaaa8f1add36441f87293236261560b578aadc084cc2a926912040b68",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-C1M5FZ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-X841QM",
+      "items": [
+        "sha256:d5e40243dbf634869e43d5c9611f8bfafb04cc17e49e4777cf8ef6ce683113c9"
+      ],
+      "reason": "Whole-file doc anchors shifted only: docs/workflows.md and docs/reference/mcp-tools.md updated .ar-sidecars/ paths; 9-role/10-operation census unchanged.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-X9H04Q",
+      "items": [
+        "sha256:61ebcbd99131b416fdae9ea9dc5dd34e00b0935d11a0579af306e4fefecab285"
+      ],
+      "reason": "Documented ContractSidecarError(AgentsRememberError, OSError) and refreshed stale references [5] and [24].",
+      "sources": [
+        {
+          "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
+          "path": "mcp/src/agents_remember/errors.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/errors.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XF2V3T",
+      "items": [
+        "sha256:45a23943d160751d1b4fab96f4243a8009a51dd3fd2a74f05ab7794469a90e46"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and helper delegation supporting INV-6H0QQG/INV-XTCNNG/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:45a23943d160751d1b4fab96f4243a8009a51dd3fd2a74f05ab7794469a90e46"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XK4A06",
+      "items": [
+        "sha256:9ab748bf953e56bf2fcdb50df873926f05ffa141d31a92a1c9d12f7acfd3a22d"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and helper delegation supporting INV-6H0QQG/INV-XTCNNG/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:9ab748bf953e56bf2fcdb50df873926f05ffa141d31a92a1c9d12f7acfd3a22d"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "5c8be929d1450ca7270061087b532d73bc7af827",
+            "content": "sha256:714e5611d6231c3c78d9f2d043a4b2d92fbb5bce4c008eeef88bfb86834f38c5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r4_sync_rlz_prf_debt_propagation_and_followup_leaf_worklist"
+            },
+            "path": "mcp/tests/test_master_full_check_and_sync_debt_integration.py"
+          },
+          "before": {
+            "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
+            "content": "sha256:3e780ea63c64d6ea2930f452dcfa50fc17b5d1fc3d7ba15fe92a4bc4de928ea3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r4_sync_rlz_prf_debt_propagation_and_followup_leaf_worklist"
+            },
+            "path": "mcp/tests/test_master_full_check_and_sync_debt_integration.py"
+          },
+          "id": "PRF-1W5855"
+        },
+        {
+          "after": {
+            "blob": "4e95a1593d5d4c48eb98a6ff59b634a60ae79ff6",
+            "content": "sha256:57d0166102422067a1ad72f55082efab6d7addf78cfce990ace89efb86ee434f",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_and_persist_sync_stale_entries"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/sync_debt/stale_entries.py"
+          },
+          "before": {
+            "blob": "bfd2580466cfa7582b19dd0605324e83fb89dff6",
+            "content": "sha256:f77be40902a5cef40ea44e8d4d2b6e01be318109000cbae8448b623a018046fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_and_persist_sync_stale_entries"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/sync_debt/stale_entries.py"
+          },
+          "id": "RLZ-7BJ7QE"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-XQRM8E",
+      "items": [
+        "sha256:24093e333f95e3d35d4ad13f3422509f08c2fb0e526cbcdcf550fd286f08cedc"
+      ],
+      "reason": "Updated sync-stale-entries.json path to <contract_dir>/.ar-sidecars/sync-stale-entries.json via contract_sidecars with os.lstat ENOENT-only legacy fallback and crash-safe legacy write migration per BUG-R96@v3.",
+      "revision": 2,
+      "subject": "INV-HWDFV1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XTRSY7",
+      "items": [
+        "sha256:9d091f655de85aa9d6871db42f021646ea3b51f7ef64565037acb1338ea54d23"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and helper delegation supporting INV-6H0QQG/INV-XTCNNG/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:9d091f655de85aa9d6871db42f021646ea3b51f7ef64565037acb1338ea54d23"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-BZXP67",
+          "revision": 1
+        },
+        {
+          "id": "INV-CWFT4B",
+          "revision": 1
+        },
+        {
+          "id": "INV-H93WMT",
+          "revision": 1
+        },
+        {
+          "id": "INV-SK1G68",
+          "revision": 1
+        },
+        {
+          "id": "INV-V6R1JB",
+          "revision": 1
+        },
+        {
+          "id": "INV-XTCNNG",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-Y1ZBD4",
+      "items": [
+        "sha256:f4867a4f279a988a9c8e40c8b7c50bf57e58ee68f48ed32ba76a26fc2f9fdf03"
+      ],
+      "reason": "Examined all 6 members including INV-XTCNNG r2: relocating partial-landings.json to .ar-sidecars/ strengthens storage safety without changing the standalone PR master end-route or standing-master checkpoint guarantee.",
+      "revision": 2,
+      "subject": "FAM-GE1MEV"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YDN6NW",
+      "items": [
+        "sha256:e9cb56cb186f0ba614afe50f1d34a0fba51e4c7f34f0deb6cf21789d32768331"
+      ],
+      "reason": "Implements INV-P2NJA4 r2 clarification excluding leading-dot segments below tasks in canonical_task_document_place while keeping scan_stray_task_files dot-dir stray visibility; no separate second invariant needed.",
+      "subject": "hunk:sha256:e9cb56cb186f0ba614afe50f1d34a0fba51e4c7f34f0deb6cf21789d32768331"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YG7V0M",
+      "items": [
+        "sha256:5f65b003047081e4569265f32a55d2d2d03b07101c85e83f333b7462fda74a7a"
+      ],
+      "reason": "Import wiring, removed duplicate local atomic-write/fsync/read helpers superseded by kernel contract_sidecars, and helper delegation supporting INV-6H0QQG/INV-XTCNNG/BUG-R96@v3 §2-§3.",
+      "subject": "hunk:sha256:5f65b003047081e4569265f32a55d2d2d03b07101c85e83f333b7462fda74a7a"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Z37BZA",
+      "items": [
+        "sha256:99cc24569e75953edfac393e3d67497be75a15a996bfe21a9010c800265e79a9",
+        "sha256:f99811395d1f7004c85168637d167d9d58b15c0c15a16d9400ae0623ab0e7e34"
+      ],
+      "reason": "Re-confirmed docs/tool-details.md against final Code Round 3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164 (A3 delta strictly 2 test-fixture lines in test_knowledge_closeout_gate.py).",
+      "revision": 36,
+      "subject": "DPD-10YCT2"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R96",
+          "packet": "requirements/BUG-R96-v3-relocate-contract-sidecars-and-strict-review-fact.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v3"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ZN6APY",
+      "items": [
+        "sha256:0b4f019ab08a4574f77d5bd796fcd1a81f5cfdf915e24b12e1c1f3225f6cea55",
+        "sha256:1e5c5c3fd4004aaa64d06dbfd0450dafde55625c7fb037484ccbed2e5bb48488"
+      ],
+      "reason": "Re-confirmed mcp/src/agents_remember/package_data/runtime/docs/tool-details.md against final Code Round 3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164 (A3 delta strictly 2 test-fixture lines in test_knowledge_closeout_gate.py).",
+      "revision": 38,
+      "subject": "DPD-NGC2F6"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZW24SC",
+      "items": [
+        "sha256:19096de89afa96330ee0ca3388937c3f9f4a8d13addd03c83cafab58cd347902",
+        "sha256:4a7624e654726906134381129693e4acab00dd8b362a2640e9193885c4262f7a",
+        "sha256:4ddb7ec0539b099ee2d584bfd154750c0ce5eb63fa78df420ecb241f0b98e899",
+        "sha256:7a9497f7b7b3c5352d4563d618dd732b88036cbeb51a3a10b84a2b0f1e70b22b",
+        "sha256:811647df22e4215a6ab93124077245b47cc941af2d370d50f19e0531800ad906",
+        "sha256:935511be53fb861b14a7d857a9cccd9c6ef0dc62f6452553b77ab04a5a20045f"
+      ],
+      "reason": "Existing test card remains accurate; L96 extended SprintCensusDocumentScopeTests with reserved-sidecar skip and fail-closed scanner subtests (+0 collected cases).",
+      "sources": [
+        {
+          "blob": "06cab560f92f19973cbd539251fa8e5b996377d0",
+          "path": "mcp/tests/test_task_document.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_task_document.py"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:7e1ae32ed10bcc3ea5e6c5c8894004e8c86c33f5d2d34aa17095a9435871da2b",
+      "record": "DPD-10YCT2",
+      "revision": 36,
+      "writer": {
+        "at": "2026-12-16T20:15:45+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a9c7fcbb5be2edb254d4b0533e1cc6fab00132aabf2e193b3d67a8fa62c1ad85",
+      "record": "DPD-9F0Q8G",
+      "revision": 13,
+      "writer": {
+        "at": "2026-12-16T20:15:45+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:087f0d3ad9594bae7a9ea2e75c46331875f9d393bcb306b75a14210e6d86ce22",
+      "record": "DPD-9K25G8",
+      "revision": 27,
+      "writer": {
+        "at": "2026-12-16T20:15:45+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:830bfdc486831f200f8a6b85c105d0819a8aa80daccf2069f91b0e0f09cedacb",
+      "record": "DPD-FR0VZP",
+      "revision": 30,
+      "writer": {
+        "at": "2026-12-16T20:15:45+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:4cb44c1247b3a20fb263c125febd0fb48254b5f945b3ce82cc5c48cea4b949a1",
+      "record": "DPD-NGC2F6",
+      "revision": 38,
+      "writer": {
+        "at": "2026-12-16T20:15:45+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7dccced5699a0778d212d2848843864ad095321441379d3ac214d13efed98b78",
+      "record": "DPD-Q4APMS",
+      "revision": 52,
+      "writer": {
+        "at": "2026-12-16T20:15:45+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:82ea0d5c285c8bb94f469b9f0d7f2291e07e483b86e9d1e01c2c01e8fa0cfd17",
+      "record": "DPD-TXRND9",
+      "revision": 33,
+      "writer": {
+        "at": "2026-12-16T20:15:45+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:37fe02ebd4266545fdbc2115f4aad7957e9e6a4cf24329ec84946aa3be3dfcc0",
+      "record": "DPD-X6G7K3",
+      "revision": 55,
+      "writer": {
+        "at": "2026-12-16T20:15:45+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:cd817930db7c1008d0d2b76332930e7bc1be11da7530381e2ef98e3e6fda539b",
+      "record": "DPD-XAARS1",
+      "revision": 25,
+      "writer": {
+        "at": "2026-12-16T20:15:45+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ad6a084a17cb220a3a6f3e19bbfbdb9abbff36b65241c747484738ab8688ebed",
+      "record": "DPD-ZMQ523",
+      "revision": 55,
+      "writer": {
+        "at": "2026-12-16T20:15:45+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7eefdd3e246c620df9df1c2c7fa3e5d5a3362d99157cd053e4c50f82764283a4",
+      "record": "FAM-7NBVYB",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-16T19:53:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:85b6e31197614d21960efdf1899e826aceba495081f6ca91e1ed17e1c2d36519",
+      "record": "INV-0FV3T4",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-16T19:53:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:2c5b98b62ca0bf83336faacb5e721607142a78674486cb8254a8b9fb6cd44b44",
+      "record": "INV-39NKRX",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-16T19:53:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:427fd4fbef61b7996b6c797b5493d3d30ac3605880636904244464d1778e7b22",
+      "record": "INV-6H0QQG",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-16T19:53:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:bd7e42bcae9bcb9863b8de8bc79b53aec7f0700346f9718e200ada4b8971530f",
+      "record": "INV-793X8F",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-16T19:53:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:cb875fab58172e54395456bc51c4776a5feb6b9523a2041ac38f147e5997c567",
+      "record": "INV-AV04NY",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-16T19:53:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:45fab3af40342e7a41893dd25f8f321f51110b55cd23f91c45b20b111d4f129e",
+      "record": "INV-DJSJFP",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-16T19:53:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:868f6d03fe41206aa1a43dfb055c7af0c3ccfef80971b2cbabf154ce9e6d595d",
+      "record": "INV-H16QAS",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-16T19:53:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6c90d567f085fa3888ac02bc656e2be9f5527c3ee46a9398b57dffbeb4c6d097",
+      "record": "INV-HWDFV1",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-16T19:53:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:cf13ded2eace4294bda5a88e7dc3b09f9ae44e24aa520bf97673a414ccec7847",
+      "record": "INV-P2NJA4",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-16T19:53:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:461ffd53ee876e2d4809c5f3cc3794522daf459faef798e850bd4667a46e7275",
+      "record": "INV-XTCNNG",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-16T19:53:05+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L96",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121618-0002-4000-8000-261112000096",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

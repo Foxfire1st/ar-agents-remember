@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "bfd2580466cfa7582b19dd0605324e83fb89dff6",
-        "content": "sha256:f77be40902a5cef40ea44e8d4d2b6e01be318109000cbae8448b623a018046fd",
+        "blob": "4e95a1593d5d4c48eb98a6ff59b634a60ae79ff6",
+        "content": "sha256:57d0166102422067a1ad72f55082efab6d7addf78cfce990ace89efb86ee434f",
         "locator": {
           "kind": "symbol",
           "name": "evaluate_and_persist_sync_stale_entries"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "bfd2580466cfa7582b19dd0605324e83fb89dff6",
+        "blob": "4e95a1593d5d4c48eb98a6ff59b634a60ae79ff6",
         "content": "sha256:f20b3c38fb87bd335d67cc41c4868f7d502567fc16587771730ee4eb78d2029b",
         "locator": {
           "kind": "symbol",
@@ -36,19 +36,48 @@
       },
       "rationale": "Unions ancestry-bound leaf and parent-master sync-stale sidecar paths for follow-up leaf worklists.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "4e95a1593d5d4c48eb98a6ff59b634a60ae79ff6",
+        "content": "sha256:a6c26a5589dd3efb076cbce81687024b4f164f8a8c3616c268499fa7768169ea",
+        "locator": {
+          "kind": "symbol",
+          "name": "sync_stale_entries_path"
+        }
+      },
+      "id": "RLZ-Z5BB6H",
+      "invariant": "INV-H16QAS",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §2",
+        "leaf": "261112-BUG-L96"
+      },
+      "rationale": "Routes sync-stale-entries.json placement through canonical_sidecar_path under .ar-sidecars/.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
     "1": {
-      "note": "`evaluate_and_persist_sync_stale_entries` evaluates sync-time `RLZ-*`/`PRF-*` debt via `KnowledgeGatePort` and persists `<enclosure>/sync-stale-entries.json` atomically without symlinks.",
+      "note": "`sync_stale_entries_path` and `evaluate_and_persist_sync_stale_entries` evaluate sync-time `RLZ-*`/`PRF-*` debt via `KnowledgeGatePort` and persist `<contract_dir>/.ar-sidecars/sync-stale-entries.json` via `write_contract_sidecar` with `os.lstat` ENOENT-only legacy fallback and crash-safe legacy migration.",
       "targets": [
         {
           "anchor": {
-            "blob": "bfd2580466cfa7582b19dd0605324e83fb89dff6",
-            "content": "sha256:f77be40902a5cef40ea44e8d4d2b6e01be318109000cbae8448b623a018046fd",
+            "blob": "4e95a1593d5d4c48eb98a6ff59b634a60ae79ff6",
+            "content": "sha256:57d0166102422067a1ad72f55082efab6d7addf78cfce990ace89efb86ee434f",
             "locator": {
               "kind": "symbol",
               "name": "evaluate_and_persist_sync_stale_entries"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4e95a1593d5d4c48eb98a6ff59b634a60ae79ff6",
+            "content": "sha256:a6c26a5589dd3efb076cbce81687024b4f164f8a8c3616c268499fa7768169ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "sync_stale_entries_path"
             }
           },
           "kind": "code"
@@ -60,7 +89,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bfd2580466cfa7582b19dd0605324e83fb89dff6",
+            "blob": "4e95a1593d5d4c48eb98a6ff59b634a60ae79ff6",
             "content": "sha256:f20b3c38fb87bd335d67cc41c4868f7d502567fc16587771730ee4eb78d2029b",
             "locator": {
               "kind": "symbol",

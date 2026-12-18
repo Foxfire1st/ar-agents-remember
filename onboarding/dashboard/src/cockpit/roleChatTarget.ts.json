@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4e8ab36346755e8d734b299e2a0e2d6ccd082dbb",
-        "content": "sha256:70c21d015d9586989535521cfcc4b3258f06c6afd8d33035f966185476940ce5",
+        "blob": "f205a43fd6692da7aa29600d23bf24a7185bec9b",
+        "content": "sha256:adc79868a594a538e17f90f8e7b9382986bee122452bb1891af303ded96678ef",
         "locator": {
           "kind": "symbol",
           "name": "chatFrameTarget"

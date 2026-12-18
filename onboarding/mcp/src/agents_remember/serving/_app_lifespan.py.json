@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
-        "content": "sha256:128a8e69511553c6697798f681669afa61210c7a76cd3e405cadf04c33757a65",
+        "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+        "content": "sha256:4f8b1736a699487c4fb8c6193ab11fe14af4190719e8852727f2ee68e4906afb",
         "locator": {
           "kind": "symbol",
           "name": "_held_delivery_tick"
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
-        "content": "sha256:f329c5916aefcec8442985e4c684a8c4935b0bc9695f72c594dcd8f283b2dc06",
+        "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+        "content": "sha256:a49316791d4a4af5b1187f3f7b5f1e134dead4c52b3019d13c7db65af9820619",
         "locator": {
           "kind": "symbol",
           "name": "_held_delivery_loop"
@@ -40,8 +40,26 @@
     },
     {
       "anchor": {
-        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
-        "content": "sha256:128a8e69511553c6697798f681669afa61210c7a76cd3e405cadf04c33757a65",
+        "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+        "content": "sha256:4f8b1736a699487c4fb8c6193ab11fe14af4190719e8852727f2ee68e4906afb",
+        "locator": {
+          "kind": "symbol",
+          "name": "_held_delivery_tick"
+        }
+      },
+      "id": "RLZ-2G3063",
+      "invariant": "INV-TKVHEJ",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3.4",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Invokes the bounded pipeline recovery tick alongside held-message delivery so browser-closed runs still wake Manager and Reviewer.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+        "content": "sha256:4f8b1736a699487c4fb8c6193ab11fe14af4190719e8852727f2ee68e4906afb",
         "locator": {
           "kind": "symbol",
           "name": "_held_delivery_tick"
@@ -58,12 +76,12 @@
     },
     {
       "anchor": {
-        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+        "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
         "content": "sha256:8fb78ff2833af9ed23f3c3c93abd4227256a9ba525b7ad3152aae6c11ac48ae4",
         "locator": {
-          "end": 200,
+          "end": 216,
           "kind": "line_range",
-          "start": 190
+          "start": 206
         }
       },
       "id": "RLZ-7CD3ZX",
@@ -77,7 +95,7 @@
     },
     {
       "anchor": {
-        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+        "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
         "content": "sha256:2078006d528ed120367cdbaff430b3c8a884c697282d74206e04d1568c35b858",
         "locator": {
           "kind": "symbol",
@@ -95,8 +113,8 @@
     },
     {
       "anchor": {
-        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
-        "content": "sha256:34c808a52bdac1b4a612108ef100839a1df569d836394767d29b285f13fa0203",
+        "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+        "content": "sha256:84a143da4d14f1c62d9166823bd998ec54913daf488f02be69ffdc35cdb996c5",
         "locator": {
           "kind": "file"
         }
@@ -112,12 +130,12 @@
     },
     {
       "anchor": {
-        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+        "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
         "content": "sha256:5fd69cb92db813c555b7a72d66ab63a32b59440624cd02bf26cef7eac6bc59b9",
         "locator": {
-          "end": 557,
+          "end": 575,
           "kind": "line_range",
-          "start": 539
+          "start": 557
         }
       },
       "id": "RLZ-9KM829",
@@ -131,8 +149,8 @@
     },
     {
       "anchor": {
-        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
-        "content": "sha256:128a8e69511553c6697798f681669afa61210c7a76cd3e405cadf04c33757a65",
+        "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+        "content": "sha256:4f8b1736a699487c4fb8c6193ab11fe14af4190719e8852727f2ee68e4906afb",
         "locator": {
           "kind": "symbol",
           "name": "_held_delivery_tick"
@@ -149,8 +167,8 @@
     },
     {
       "anchor": {
-        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
-        "content": "sha256:f329c5916aefcec8442985e4c684a8c4935b0bc9695f72c594dcd8f283b2dc06",
+        "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+        "content": "sha256:a49316791d4a4af5b1187f3f7b5f1e134dead4c52b3019d13c7db65af9820619",
         "locator": {
           "kind": "symbol",
           "name": "_held_delivery_loop"
@@ -167,8 +185,8 @@
     },
     {
       "anchor": {
-        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
-        "content": "sha256:128a8e69511553c6697798f681669afa61210c7a76cd3e405cadf04c33757a65",
+        "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+        "content": "sha256:4f8b1736a699487c4fb8c6193ab11fe14af4190719e8852727f2ee68e4906afb",
         "locator": {
           "kind": "symbol",
           "name": "_held_delivery_tick"
@@ -185,8 +203,8 @@
     },
     {
       "anchor": {
-        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
-        "content": "sha256:34c808a52bdac1b4a612108ef100839a1df569d836394767d29b285f13fa0203",
+        "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+        "content": "sha256:84a143da4d14f1c62d9166823bd998ec54913daf488f02be69ffdc35cdb996c5",
         "locator": {
           "kind": "file"
         }
@@ -207,12 +225,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
             "content": "sha256:864e390c10f98eead1f7dc0962c0f5717b9f0258e66b99b4004b2e87425894bd",
             "locator": {
-              "end": 78,
+              "end": 82,
               "kind": "line_range",
-              "start": 63
+              "start": 67
             }
           },
           "kind": "code"
@@ -237,12 +255,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
             "content": "sha256:864e390c10f98eead1f7dc0962c0f5717b9f0258e66b99b4004b2e87425894bd",
             "locator": {
-              "end": 78,
+              "end": 82,
               "kind": "line_range",
-              "start": 63
+              "start": 67
             }
           },
           "kind": "code"
@@ -267,12 +285,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
             "content": "sha256:2078006d528ed120367cdbaff430b3c8a884c697282d74206e04d1568c35b858",
             "locator": {
-              "end": 102,
+              "end": 106,
               "kind": "line_range",
-              "start": 81
+              "start": 85
             }
           },
           "kind": "code"
@@ -284,7 +302,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
             "content": "sha256:5cafd1dbd1e8b89d1c41bf624f33a333c1277f69d76f47c848926863fc3941dd",
             "locator": {
               "end": 28,
@@ -296,12 +314,12 @@
         },
         {
           "anchor": {
-            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
             "content": "sha256:2078006d528ed120367cdbaff430b3c8a884c697282d74206e04d1568c35b858",
             "locator": {
-              "end": 102,
+              "end": 106,
               "kind": "line_range",
-              "start": 81
+              "start": 85
             }
           },
           "kind": "code"
@@ -309,12 +327,12 @@
       ]
     },
     "29": {
-      "note": "Held-delivery collaborators keep usage-read-before-delivery ordering, then trigger moved comparison after ended-seat delivery. The dedicated watcher task joins the owned shutdown task list.\n\nAnchor: `_held_delivery_tick`; `move_watch_task`",
+      "note": "Held-delivery collaborators keep usage-read-before-delivery ordering, trigger moved comparison after ended-seat delivery, and invoke optional pipeline_recovery.startup once on loop entry and pipeline_recovery.tick on each tick. The dedicated watcher task joins the owned shutdown task list.",
       "targets": [
         {
           "anchor": {
-            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
-            "content": "sha256:34c808a52bdac1b4a612108ef100839a1df569d836394767d29b285f13fa0203",
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
+            "content": "sha256:84a143da4d14f1c62d9166823bd998ec54913daf488f02be69ffdc35cdb996c5",
             "locator": {
               "kind": "file"
             }
@@ -328,12 +346,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "blob": "d6cf76b209b328234b3db0a57a6f5127412b1cc0",
             "content": "sha256:6cc4d66f598e4b31771bb7990fdcba539784e7849268aa6bdd052f6c1bc6ab7e",
             "locator": {
-              "end": 418,
+              "end": 436,
               "kind": "line_range",
-              "start": 403
+              "start": 421
             }
           },
           "kind": "code"

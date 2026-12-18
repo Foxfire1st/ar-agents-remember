@@ -61,12 +61,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
             "content": "sha256:628d7750e9e9c9fc28ff780210a5c4071ef85a9b86a6c05ebf811fe70ba8be29",
             "locator": {
-              "end": 677,
+              "end": 699,
               "kind": "line_range",
-              "start": 677
+              "start": 699
             },
             "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
           },

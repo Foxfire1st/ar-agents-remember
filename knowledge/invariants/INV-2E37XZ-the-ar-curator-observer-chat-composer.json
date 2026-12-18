@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans curator_provider.ts composer/replay protocol and turn_events.ts wake exclusion, guarded by plugin unit tests to prevent writer interference, overlapping display turns, or silent-end nudge loops."
+  },
+  "applicability": "All ar-curator-observer chat prompt, steer, interrupt, reconnect-replay, and Paseo turn-lifecycle hook paths.",
+  "conditions": [
+    "During an active display turn, both prompt.steer and delivery:auto steer onto activeDisplayTurnId and emit an inline read-only status assistant_message without opening an overlapping turn.",
+    "session.interrupt is unconditionally display-only (settling only an active display turn with canceled + request.completed while keeping live tailing, or returning request.completed alone when idle) and never signals _curate-execution.",
+    "history:replay defers offset-0 draining until paseoClient attaches to reconcile provider-owned committed eventIds, synthesizeReceiptTerminalEvent is gated strictly on !hasMore, and turn_events.ts short-circuits ar-curator-observer hooks with zero send-back nudges or parent wakes while leaving turn_ended.ts untouched."
+  ],
+  "exclusions": [
+    "Human-triggered repair or interactive takeover from the curator-pipeline composer (Row 835 / Option 3), explicitly deferred for future revisit."
+  ],
+  "id": "INV-2E37XZ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "paseo_plugin npm test (353/353 pass); disposable Paseo 0.17.4 live proof readOnlyComposerAndCancel + zeroTurnEndNudges=PASS"
+      ],
+      "path": "l101-curator-handoff"
+    },
+    "handoffEntry": "BUG-R101@v2 R4",
+    "leaf": "261112-BUG-L101",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The ar-curator-observer chat composer is strictly pure read-only (Option 1): both prompt.steer and delivery:auto during an active display turn steer onto the active display turn without opening an overlapping turn, session.interrupt is unconditionally display-only without signaling _curate-execution or emitting fake canceled turns when idle, receipt terminal synthesis waits for !hasMore, and turn_events.ts excludes ar-curator-observer from silent-end send-backs and parent-line wakes while leaving turn_ended.ts untouched.",
+  "supersedes": [],
+  "title": "Read-only ar-curator-observer composer and turn-end wake exclusion",
+  "writer": {
+    "at": "2026-12-17T05:04:56+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L101",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121703-0002-4000-8000-261112000101",
+    "task": "261112-BUG"
+  }
+}

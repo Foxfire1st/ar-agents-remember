@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Checks how active leaf registration identifies the Curator that handed a memory change to review.
+Checks how active leaf registration identifies the Curator that handed a memory change to review, including detached guided-pipeline Curator receipts stamping `curator-pipeline`, explicit `profileModel`, and unconfigured effort (`unknown` per `INV-BNB5P1`) through unchanged `writer_stamps.py`.
 
 ## Evidence
 

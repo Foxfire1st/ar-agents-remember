@@ -66,7 +66,7 @@ _started delegates receipt-based answer projection to role_start_answer.started_
 The role-message facade, native held ordering, recipient identity, parent containment, scope-sensitive revival and report collection are unchanged by this extraction. This module is not an independent review or task-acceptance owner.
 
 
-`send_role_message` invokes `_maybe_handle_pipeline_message` before unfinished-start holds, pre-flighting held guided-pipeline Curator wakes with `preflight_held_pipeline_intake` and routing non-held pipeline messages to `handle_pipeline_role_message`. `_deliver_or_hold` skips Paseo provider-limit holds for guided-pipeline seats, and `_answer_finished_hold` turns `outcome == 'open-failed'` into a `host-unreachable` refusal.
+`send_role_message` accepts an optional caller-supplied `message_id: str | None = None` (propagated through `_MessageParties`, `_MessageSend.stable_message_id`, `_hold_for_unresolved`, and `_hold_for_seat`'s `attempted_message_id or send.stable_message_id` so deterministic delivery IDs survive filing and held-store admission) and invokes `_maybe_handle_pipeline_message` before unfinished-start holds, pre-flighting held guided-pipeline Curator wakes with `preflight_held_pipeline_intake` and routing non-held pipeline messages to `handle_pipeline_role_message`. `_deliver_or_hold` skips Paseo provider-limit holds for guided-pipeline seats, and `_answer_finished_hold` turns `outcome == 'open-failed'` into a `host-unreachable` refusal.
 
 ## Evidence
 
@@ -134,7 +134,9 @@ Architect, Orchestrator and Manager may start Investigator only within their adm
 - Unheld native dispatch owns capacity/send/resume and invokes shared long-reply filing after its wait. [13]
 
 
+
 - Upstream held-message ordering (`_deliver_or_hold`, `_hold_for_seat`, `_refusal_answer`) holds behind pending store migrations, bypasses pre-open provider-limit holds for deferred held seats, delegates post-drain responses to `role_held_answers.answer_post_drain_hold`, and attaches readback on `seat-lost`. [14]
+
 
 
 
@@ -157,7 +159,9 @@ Architect, Orchestrator and Manager may start Investigator only within their adm
 - Readback, provenance and retry advice are extracted without changing receipt identity. [17]
 
 
+
 - Prepared launch and receipt-aware resume publish role facts before their host call. The answer builder projects the saved receipt. Best-effort publication establishes no plug-in consumption. [18]
+
 
 
 

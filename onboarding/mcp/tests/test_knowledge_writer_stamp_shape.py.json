@@ -1,5 +1,24 @@
 {
   "path": "mcp/tests/test_knowledge_writer_stamp_shape.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "90d65ca3d0bba088e57c42cff6a6e4fe8eb38392",
+        "content": "sha256:f5cd4b0ee954f875eccf841abf717dcf80b240d8bf12fbbae42f6b09ea0c62ee",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_receipt_values_prefer_the_hosts_observation_and_explain_what_is_missing"
+        }
+      },
+      "facet": "Proves unchanged writer_stamps.py stamps curator-pipeline, explicit profileModel, unknown for unset host_seat.model, and explicit vs omitted profileEffort.",
+      "id": "PRF-V00X4B",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -7,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ef610f9be96531c3bd6ad56d8d5c4ad353871855",
+            "blob": "90d65ca3d0bba088e57c42cff6a6e4fe8eb38392",
             "content": "sha256:a8126ac986dd4ed365610f754b566a4ed4c1eef58af29273aa8f3e482cd2e3c9",
             "locator": {
               "kind": "symbol",
@@ -23,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ef610f9be96531c3bd6ad56d8d5c4ad353871855",
+            "blob": "90d65ca3d0bba088e57c42cff6a6e4fe8eb38392",
             "content": "sha256:46abcf182f85a4716506f5dae716f0145a6f47be6f5e714aca94a3065174dfa4",
             "locator": {
               "kind": "symbol",
@@ -39,8 +58,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ef610f9be96531c3bd6ad56d8d5c4ad353871855",
-            "content": "sha256:621234bf02029266ed619a04463b4bedde21aca104af8228539481e22461889b",
+            "blob": "90d65ca3d0bba088e57c42cff6a6e4fe8eb38392",
+            "content": "sha256:f5cd4b0ee954f875eccf841abf717dcf80b240d8bf12fbbae42f6b09ea0c62ee",
             "locator": {
               "kind": "symbol",
               "name": "test_receipt_values_prefer_the_hosts_observation_and_explain_what_is_missing"

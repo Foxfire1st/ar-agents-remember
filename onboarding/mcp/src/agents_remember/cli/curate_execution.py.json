@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
-        "content": "sha256:c5276bd2016cd3cbfaea8f14b92e7f88e991389105a8702d4e2297ad0b40c614",
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
+        "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
+        "locator": {
+          "kind": "symbol",
+          "name": "execute_pipeline_receipt"
+        }
+      },
+      "id": "RLZ-3QE242",
+      "invariant": "INV-K84ZWM",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4A.2",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Runs authorized identity validation prior to baseline or pipeline writes and wraps baseline capture, pipeline execution, and delivery inside _bound_curator_environment.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
+        "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
         "locator": {
           "kind": "symbol",
           "name": "execute_pipeline_receipt"
@@ -21,8 +39,80 @@
     },
     {
       "anchor": {
-        "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
-        "content": "sha256:c5276bd2016cd3cbfaea8f14b92e7f88e991389105a8702d4e2297ad0b40c614",
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
+        "content": "sha256:e8f667165aadf0b11e5be334fc08ebfbc3c2bd8f85e6705765e33e9d9a9d2223",
+        "locator": {
+          "kind": "symbol",
+          "name": "_verify_profile_identity"
+        }
+      },
+      "id": "RLZ-6H64BV",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Revalidates profileEffort alongside profileKind, profileTarget, and profileModel so profile effort drift between launch and resume fails closed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
+        "content": "sha256:55c8f6506d9dff84ad027866bdb87bcc3e059795440a5f08ba08a862efa7a6d0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_bound_curator_environment"
+        }
+      },
+      "id": "RLZ-J69R4N",
+      "invariant": "INV-K84ZWM",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4A.2",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Applies the receipt's Curator AgentBinding environment and removes AR_EXPLAINER_BINDING during execution, restoring exact prior os.environ entries on both normal return and exceptions.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
+        "content": "sha256:da40d6efa33dd214402b37303c20eeee64de81086a8f64edc59375765aafc5eb",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_bound_pipeline"
+        }
+      },
+      "id": "RLZ-NX92MS",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Wires PipelineJournalWriter into PipelineConfig.event_sink and HostSeatBackend and emits four-flag run_terminal rows on exit.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
+        "content": "sha256:6f3f00507ba688e6d95661b116f19223191f4964725400c52035e096b103fb6e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_validate_authorized_receipt_identity"
+        }
+      },
+      "id": "RLZ-P2FRXG",
+      "invariant": "INV-K84ZWM",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4A.2",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Refuses non-pipeline, wrong-role, non-UUID, closing, retired, non-runnable, daemon PID-mismatched, or repair-verdict-mismatched receipts before acquiring leases or writing files.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
+        "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
         "locator": {
           "kind": "symbol",
           "name": "execute_pipeline_receipt"
@@ -36,6 +126,24 @@
       },
       "rationale": "Dispatches --repair-verdict runs to run_scoped_review_repair under the shared memoryRoot writer lease and updates the single cumulative report with Prior Rounds and checkpoint links.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
+        "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
+        "locator": {
+          "kind": "symbol",
+          "name": "execute_pipeline_receipt"
+        }
+      },
+      "id": "RLZ-R0EBKB",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Guards the full execution lifecycle (setup, lease acquisition, pipeline run, post-run commit, and BaseException/TerminationRequested) so terminal status and intents commit atomically under lock before non-fatal report writes, while marking authority_mismatch for supervisor reconciliation with zero child notices.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -44,7 +152,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
+            "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
             "content": "sha256:593ed23fd7767ed54d2a5020277873f7afa7d28e690e04988652584f9a457128",
             "locator": {
               "kind": "symbol",
@@ -55,7 +163,7 @@
         },
         {
           "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
+            "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
             "content": "sha256:88be44d6e42c0aef2401591806b8af3bc8fbfa4c83bb65ae92185360a1bf5cdf",
             "locator": {
               "kind": "symbol",
@@ -67,59 +175,14 @@
       ]
     },
     "2": {
-      "note": "Renders canonical cumulative reports and verifies coordination root, contract, checked code-lane closure, and profile identity before running the bound pipeline and committing terminal/delivery state.",
+      "note": "Renders canonical cumulative reports, wires `PipelineJournalWriter` into `PipelineConfig.event_sink` and `HostSeatBackend`, emits four-flag `run_terminal` journal rows on completion/failure, and verifies coordination root, contract, checked code-lane closure, and profile identity before committing terminal receipts and draining notifications.\n\nAnchor: `_run_bound_pipeline`; `_commit_and_deliver`; `_record_terminal_failure`",
       "targets": [
         {
           "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
-            "content": "sha256:f53fc3373a5ca56512bdb1ef3cc50b8d5016a6c09d70d53d4613156fc50d4c3b",
+            "blob": "06437d9b10af3e039be61ebc6deefc94ea72dd2a",
+            "content": "sha256:9d26578141cb97d7ad3bfebb9debe93651e2c02b4d9d176e5c2f0170ca4b9375",
             "locator": {
-              "kind": "symbol",
-              "name": "_render_cumulative_report"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
-            "content": "sha256:d1a8840dcd872fb87e1b511cac73cbf9960f046ff47e7a76213b613c634f6fec",
-            "locator": {
-              "kind": "symbol",
-              "name": "_verify_execution_authority"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
-            "content": "sha256:a7e835c2791d7e2f6e6c901decd6e2705387f694343ae67d4af27d5bf909a90b",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_bound_pipeline"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
-            "content": "sha256:e896421517e431a53f901a9ba22b9cd8319d129e111462fe0a618774af65a831",
-            "locator": {
-              "kind": "symbol",
-              "name": "_commit_and_deliver"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
-            "content": "sha256:c5276bd2016cd3cbfaea8f14b92e7f88e991389105a8702d4e2297ad0b40c614",
-            "locator": {
-              "kind": "symbol",
-              "name": "execute_pipeline_receipt"
+              "kind": "file"
             }
           },
           "kind": "code"

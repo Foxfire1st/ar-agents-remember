@@ -1,14 +1,69 @@
 {
   "path": "mcp/src/agents_remember/cli/role_registry_recovery.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+        "content": "sha256:40899c31caa415379913e7649be50dca61c20ff59c69eec37acb1b42483bc6c9",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_live_detached_pipeline_receipt"
+        }
+      },
+      "id": "RLZ-6N9DKT",
+      "invariant": "INV-J22HKR",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.1",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Defines the explicit positive allowlist for live detached curator-pipeline receipts (non-history, minted UUID, not retired or closing, status held/completed, non-stranded starting, or PID-triple-alive running).",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+        "content": "sha256:5abe583d508dc9e8daed324fe1c97aed89ecbd8e64bdc1d15b050b21d30d5224",
+        "locator": {
+          "kind": "symbol",
+          "name": "registration_facts"
+        }
+      },
+      "id": "RLZ-A39WGV",
+      "invariant": "INV-J22HKR",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.1",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Places only allowlisted live detached pipeline seats into DetachedRegistrationFacts.detached and in_flight while excluding failed, stranded, stopped, rejected, retired, and history receipts and never probing Paseo for detached seats.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+        "content": "sha256:40899c31caa415379913e7649be50dca61c20ff59c69eec37acb1b42483bc6c9",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_live_detached_pipeline_receipt"
+        }
+      },
+      "id": "RLZ-V1YTBN",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Enforces mutual exclusion by excluding hostAgentExists=True observer receipts from the host-free detached set.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
-      "note": "Inventory admits receipt-backed recovery and requires usable exact evidence for reclamation.\n\nAnchor: `recover_role_registry`",
+      "note": "Inventory admits receipt-backed recovery, enforces mutual exclusion between host-free detached pipeline seats and `hostAgentExists=True` observer seats in `is_live_detached_pipeline_receipt` and `registration_facts`, and requires usable exact evidence for reclamation.\n\nAnchor: `is_live_detached_pipeline_receipt`; `registration_facts`",
       "targets": [
         {
           "anchor": {
-            "blob": "69ea0bde5e999474770d3f140a2db859c7bfcfb6",
-            "content": "sha256:45c398f0a31c06b04d04e6cb5121c1010bda690dcfeac91d7bcc9ea6f347ed63",
+            "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+            "content": "sha256:15d49e4c7690cc979ae2896bb29eff1ff3ab40fee74b7ac400e8628025d24fff",
             "locator": {
               "kind": "file"
             }
@@ -18,12 +73,12 @@
       ]
     },
     "2": {
-      "note": "A failed inventory qualification returns before a snapshot can publish the attempt's next input.\n\nAnchor: `RoleRegistryActivityReader`",
+      "note": "A failed inventory qualification returns before a snapshot can publish the attempt's next input.\n\nAnchor: `registration_facts`",
       "targets": [
         {
           "anchor": {
-            "blob": "69ea0bde5e999474770d3f140a2db859c7bfcfb6",
-            "content": "sha256:45c398f0a31c06b04d04e6cb5121c1010bda690dcfeac91d7bcc9ea6f347ed63",
+            "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+            "content": "sha256:15d49e4c7690cc979ae2896bb29eff1ff3ab40fee74b7ac400e8628025d24fff",
             "locator": {
               "kind": "file"
             }
@@ -37,7 +92,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "181aa50525655219a506be03191d7c72a2a5354d",
+            "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
             "content": "sha256:ee06b2b03bd796be16575ee98ce0da0a8a7db2ce5796b7bc5fa109638311c65c",
             "locator": {
               "kind": "symbol",

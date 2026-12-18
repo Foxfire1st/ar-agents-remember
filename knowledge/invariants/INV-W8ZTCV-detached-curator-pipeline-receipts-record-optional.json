@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans role_pipeline_seat.py, curate_execution.py, role_pipeline_dispatch.py, role_pipeline_intake.py, and role_pipeline_repair.py with unit tests so writer and handover stamps truthfully report curator-pipeline and model/effort without fabricating unconfigured effort."
+  },
+  "applicability": "Guided-pipeline Curator launch receipts across initial creation, profile drift validation on resume, and running receipt publication at dispatch, intake, and repair.",
+  "conditions": [
+    "pipelineLaunchSpec records optional profileEffort only when explicitly configured as a non-blank host_seat.effort or openai_compatible extra_body['reasoning_effort'], and _verify_profile_identity fails closed on effort drift.",
+    "apply_observed_pipeline_choices is called at all three running publication sites (dispatch, intake, repair) to write choices.agent.observedValue='curator-pipeline', choices.model.observedValue from non-blank profileModel (omitted when blank/unset so WriterStamp records 'unknown'), and choices.effort.observedValue only when explicitly configured (INV-BNB5P1).",
+    "tasks/writer_stamps.py consumes these observed receipt values unchanged."
+  ],
+  "exclusions": [
+    "Frozen historical receipts and pre-existing history files such as 261112-BUG-L94."
+  ],
+  "id": "INV-W8ZTCV",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_knowledge_writer_stamp_shape.py::test_receipt_values_prefer_the_hosts_observation_and_explain_what_is_missing"
+      ],
+      "path": "261112-BUG-L98-curator-handoff"
+    },
+    "handoffEntry": "BUG-R98@v3 §4B",
+    "leaf": "261112-BUG-L98",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Detached curator-pipeline receipts record optional profileEffort only when explicitly configured, revalidate effort drift on resume, and publish observedValue on choices.agent, choices.model (omitted when blank or unset), and choices.effort (only when explicitly configured) at dispatch, intake, and repair without editing writer_stamps.py.",
+  "supersedes": [],
+  "title": "Detached receipts publish truthful observedValue choices and profileEffort",
+  "writer": {
+    "at": "2026-12-16T23:33:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L98",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121622-0002-4000-8000-261112000098",
+    "task": "261112-BUG"
+  }
+}

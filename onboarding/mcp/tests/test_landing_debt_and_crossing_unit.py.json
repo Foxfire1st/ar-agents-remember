@@ -3,7 +3,41 @@
   "proves": [
     {
       "anchor": {
-        "blob": "8b8aa5bbd46614efe7c661d077a7cccc0deaa531",
+        "blob": "7d8f7fbc1bff5788451d448d25718565cbf5594b",
+        "content": "sha256:b0fc19af3d60276fd23f7a372e8afa623b59a9957802fc04fdf8f219c86cc71e",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingDebtAndCrossingUnitTests.test_r4_sidecar_staging_and_partial_landing_store"
+        }
+      },
+      "facet": "Proves legacy-first clear removes legacy debt copies before canonical, partial-landings.json seeds from legacy only on canonical ENOENT, and symlinked legacy/reports pre-pr-attestation.json paths refuse.",
+      "id": "PRF-8BX2H1",
+      "invariant": "INV-39NKRX",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §3",
+        "leaf": "261112-BUG-L96"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7d8f7fbc1bff5788451d448d25718565cbf5594b",
+        "content": "sha256:b0fc19af3d60276fd23f7a372e8afa623b59a9957802fc04fdf8f219c86cc71e",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingDebtAndCrossingUnitTests.test_r4_sidecar_staging_and_partial_landing_store"
+        }
+      },
+      "facet": "Proves post-landing-debt.json, partial-landings.json, and pre-pr-attestation.json route to <contract_dir>/.ar-sidecars/ while preserving reports/ attestation lookup.",
+      "id": "PRF-JQ77JE",
+      "invariant": "INV-H16QAS",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §2",
+        "leaf": "261112-BUG-L96"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7d8f7fbc1bff5788451d448d25718565cbf5594b",
         "content": "sha256:8ccf050d7b9d41855242516c9f1cfab9365379e9a55c68b45009ad5898789d51",
         "locator": {
           "kind": "symbol",
@@ -20,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "8b8aa5bbd46614efe7c661d077a7cccc0deaa531",
+        "blob": "7d8f7fbc1bff5788451d448d25718565cbf5594b",
         "content": "sha256:10ace25c5f80e650bffc7cad7b7598ab3db75d4ed91fd1ec128464821d4a225a",
         "locator": {
           "kind": "symbol",
@@ -37,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "8b8aa5bbd46614efe7c661d077a7cccc0deaa531",
+        "blob": "7d8f7fbc1bff5788451d448d25718565cbf5594b",
         "content": "sha256:975311b27220b189770021dc146c40b8356129d326e731b37ea48926cf66232f",
         "locator": {
           "kind": "symbol",
@@ -56,15 +90,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`LandingDebtAndCrossingUnitTests` packages unit coverage for crossing validation, rule-grouped refusal formatting/overflow, typed debt classification/proof schema, and sidecar persistence in four `subTest`-based methods.",
+      "note": "`LandingDebtAndCrossingUnitTests` packages unit coverage for crossing validation, rule-grouped refusal formatting/overflow, typed debt classification/proof schema, and sidecar persistence in four `subTest`-based methods.\n\nAnchor: `LandingDebtAndCrossingUnitTests`",
       "targets": [
         {
           "anchor": {
-            "blob": "8b8aa5bbd46614efe7c661d077a7cccc0deaa531",
-            "content": "sha256:2df7fe92f6dd439708d1040069a7a780d893c291f8f064040652cdcfdf4d932c",
+            "blob": "7d8f7fbc1bff5788451d448d25718565cbf5594b",
+            "content": "sha256:2b34fd7b304ef3f987c8954ccd684f8b90255dbf3137a3e4bd0568cd01e9e998",
             "locator": {
-              "kind": "symbol",
-              "name": "LandingDebtAndCrossingUnitTests"
+              "kind": "file"
             }
           },
           "kind": "test"

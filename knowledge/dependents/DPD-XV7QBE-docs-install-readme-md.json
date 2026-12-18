@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
-    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Verified docs/install/README.md remains accurate on settled code tree dc280f44f0f7 after L92 changes to its referenced modules.",
-    "task": "261112-BUG-L92",
+    "statement": "Verified docs/install/README.md remains accurate at candidate tree d9a0dc5a5714: L100 pipeline_recovery collaborator wiring in dashboard.py and guided-pipeline predecessor binding in role_launch_routes.py do not alter platforms, explainer-browser fetch, cold Bootstrap launcher steps, or harness IDs.",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "docs/install/README.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 24,
+  "revision": 25,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+      "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -71,7 +71,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_node_paths.py"
     },
     {
-      "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+      "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
@@ -87,14 +87,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T06:26:59+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L92",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121402-0003-4000-8000-261112000092",
+    "seat": "26121700-0001-4000-8000-261112000100",
     "task": "261112-BUG"
   }
 }

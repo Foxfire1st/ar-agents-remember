@@ -246,7 +246,7 @@ For eager providers (`antigravity-acp`, `codex`, `hermes`, `pi`) launched with a
 
 Only completed failing code review rounds count for Worker; only completed failing memory review rounds count for Curator. Record-only checks of the unchanged candidate do not add a try; no legacy mixed-code row is reinterpreted as a Curator round. The optional user alternative defaults to afterTries=3 for these roles, not to extra review authority.
 
-A configured alternative is not a product-supplied model. Selecting a step-up supplies the alternative row's launch defaults. The row's effective harness is its named harness or the role's harness when the row omits one. The row supplies its own mode on that harness, with no inheritance of the base mode even when the harness and model stay the same. Once a step-up is selected, final resolution gives an explicit launcher mode priority over the applicable alternative mode, whether selection came from a request, the review threshold or a retained prior step-up. If neither applies, it uses the host-advertised default only when the selected harness's modes are known and the host advertises a default. Otherwise the start sends no mode field. A different provider or model also clears omitted features and notes from the base role. Validate alternatives before retiring the current holder. Step-up replacement retains existing starter and launcher authority. The saved-call executor rechecks a named step-up predecessor before archive and requires it to be idle and prompt-free if found and unarchived. Held-seat opening runs its saved call through a separate path.
+A configured alternative is not a product-supplied model. Selecting a step-up supplies the alternative row's launch defaults. The row's effective harness is its named harness, or the role's harness when the row omits one—except when the base Curator harness is synthetic `curator-pipeline`, where an omitted step-up `harness` falls back to `spawnHarness` (`orchestration.spawn.harness`) and forces `same_scope=False` so neither `curator-pipeline` nor a pipeline profile name is inherited onto a hosted step-up. The row supplies its own mode on that harness, with no inheritance of the base mode even when the harness and model stay the same. Once a step-up is selected, final resolution gives an explicit launcher mode priority over the applicable alternative mode, whether selection came from a request, the review threshold or a retained prior step-up. If neither applies, it uses the host-advertised default only when the selected harness's modes are known and the host advertises a default. Otherwise the start sends no mode field. A different provider or model also clears omitted features and notes from the base role. Validate alternatives before retiring the current holder. Step-up replacement retains existing starter and launcher authority. The saved-call executor rechecks a named step-up predecessor before archive and requires it to be idle and prompt-free if found and unarchived. Held-seat opening runs its saved call through a separate path.
 
 Canonical task decisions retain selected step-up provenance across later starts and receipt loss. This is a task-writer publication of launch metadata, not execution-receipt authority over review findings, rounds, limits or acceptance. Host-observed destination stays distinct from requested choices; unconfirmed receipt-loss predecessors are unknown, not today’s base defaults.
 
@@ -328,7 +328,7 @@ Superseded card wording retained for custody (not the current source locator or 
 
 ### Native Guided-Pipeline Curator Seat Modules
 
-Five cohesive CLI modules integrate guided curation into native role lifecycle routing while staying under the 1,200-line file rail: [role_pipeline_seat.py](src/agents_remember/cli/role_pipeline_seat.py.md) (process-triple liveness/pidfd signaling, double-fork spawn handshake including `--repair-verdict`, Cloud `innerSeatIds` debt settlement, synthetic catalog options), [role_pipeline_dispatch.py](src/agents_remember/cli/role_pipeline_dispatch.py.md) (user-layer override isolation, Paseo-down local options fallback, held reservation vs direct launch, terminal occupancy replacement), [role_pipeline_intake.py](src/agents_remember/cli/role_pipeline_intake.py.md) (checked Reviewer code-PASS intake with latest-round cumulative verdict parsing, `standalone-dashboard` mode, direct Reviewer candidate delivery, delegation to completed-seat message handling), [role_pipeline_repair.py](src/agents_remember/cli/role_pipeline_repair.py.md) (canonical Reviewer PASS acknowledgement and sealed BLOCK authentication, configured review-round budget enforcement, immutable `repair_verdict.json` handoff and detached scoped repair spawn), and [curate_execution.py](src/agents_remember/cli/curate_execution.py.md) (detached `_curate-execution` worker binding `host_port` + `worktree_services`, acquiring the shared writer lease, dispatching `--repair-verdict` scoped repairs, and recording cumulative `roundHistory`).
+Ten cohesive CLI modules integrate guided curation into native role lifecycle routing while staying under the 1,200-line file rail: [role_pipeline_seat.py](src/agents_remember/cli/role_pipeline_seat.py.md) (process-triple liveness/pidfd signaling, isolated Curator `AgentBinding` child/sender env clearing `CLEARED_SEAT_VARIABLES` and `AR_EXPLAINER_BINDING`, observed receipt choice/effort helpers, double-fork spawn handshake including `--repair-verdict` and pre-release recovery-index registration, Cloud `innerSeatIds` debt settlement, synthetic catalog options, and dead/stranded receipt reconciliation with terminal `pipelineOutcome` + failure intents), [role_pipeline_chat.py](src/agents_remember/cli/role_pipeline_chat.py.md) (same-UUID foreground `ar-curator-observer` Paseo chat attachment outside receipt locks with `workspaceId`/cwd/label/post-resume open-state verification and fresh `openIntentId`-bound `agent-has-event` readback before compute release, Paseo-down Local `openai_compatible` degraded headless fallback preserving existing observer attachment on degraded repair, between-round idle-reaped observer resume before consuming repair triggers, and separate 3-route outer observer archival preserving the append-only journal), [role_pipeline_journal.py](src/agents_remember/cli/role_pipeline_journal.py.md) (private `0o600` AR state-root `<AR_STATE_HOME>/pipeline-journals/` allowlist-sanitized append-only `ar-pipeline-chat-event/v1` JSONL writer and observer-binding persistence with safe single-segment IDs, symlink/`O_NOFOLLOW` refusal, torn-tail newline repair, monotonic `seq`, deterministic `eventId`, and zero unapproved byte-cap or archival auto-deletion), [role_pipeline_dispatch.py](src/agents_remember/cli/role_pipeline_dispatch.py.md) (unified host-free `EffectiveCuratorDecision` step-up routing across Curator dispatch/admission/options seams, user-layer override isolation, optional explicit `profileEffort`, Paseo-down local options fallback, observer workspace/title/labels persistence, held reservation vs direct launch with `stepUpWarning` persistence, pre-first-message `role-agents.json` publish and generation-safe unpublish on replacement/spawn-failure, terminal occupancy replacement with writer-lease and outer observer verification, delivery suppression, and recovery-index reclamation), [role_pipeline_intake.py](src/agents_remember/cli/role_pipeline_intake.py.md) (checked Reviewer code-PASS intake with latest-round cumulative verdict parsing, foreground observer attachment before held-to-open spawn retaining `execution.kind='paseo-agent'` across PID publication, `standalone-dashboard` mode, shared Curator sender env and stable `message_id` for direct Reviewer candidate delivery with `permission-pending`/`uncertain`/`not-applicable` semantics, delegation to completed-seat message handling), [role_pipeline_repair.py](src/agents_remember/cli/role_pipeline_repair.py.md) (canonical Reviewer PASS acknowledgement and sealed BLOCK authentication, between-round foreground observer re-confirmation before consuming one-shot repair triggers, configured review-round budget enforcement, immutable `repair_verdict.json` handoff and detached scoped repair spawn with observed choices, recovery registration, and pre-PID `spawn_failed` notification), [curate_execution.py](src/agents_remember/cli/curate_execution.py.md) (detached `_curate-execution` worker validating authorized Curator receipt/child identity before writes, wiring `PipelineJournalWriter` into `PipelineConfig.event_sink` and `HostSeatBackend` plus four-flag `run_terminal` journal rows, binding Curator env with save/restore and `profileEffort` drift verification, acquiring the shared writer lease, catching `BaseException`/`TerminationRequested` across setup/lease/run/commit, committing terminal failure or candidate-handoff intents atomically before non-fatal report writes, flagging `authority_mismatch` for supervisor reconciliation with zero child notices, dispatching `--repair-verdict` scoped repairs, and recording cumulative `roundHistory`), [role_pipeline_delivery_state.py](src/agents_remember/cli/role_pipeline_delivery_state.py.md) (strict `(requestId, agentId, heldStoreGeneration, repairRound, pipelineProcess)` lock validation, standalone-Dashboard and masterless discrimination, exact master-selection live Manager and waiting-Reviewer resolution without blind `parentAgentId` fallback, deterministic UUIDv5 delivery IDs, atomic failure/handoff intent attachment, replacement suppression, and delivery-summary sync), [role_pipeline_notifications.py](src/agents_remember/cli/role_pipeline_notifications.py.md) (CLI facade for durable Manager/Reviewer failure notices, `delivery_updated` journal emission outside locks, lock-free-during-transport idempotent draining with in-process thread exclusion, three-source uncertain-delivery proofs, retry backoff, supervisor `authority_mismatch` reconciliation, and atomic pre-PID `spawn_failed` settlement), and [role_pipeline_recovery_index.py](src/agents_remember/cli/role_pipeline_recovery_index.py.md) (bounded `<coordination_root>/temp/pipeline-recovery-index.json` startup rebuild, fair oldest-checked per-tick recovery with backoff quiescence and settled-entry reclamation, and `PipelineRecoveryAdapter` implementing `serving._app_common.PipelineRecoveryPort` without `serving -> cli` imports).
 
 ## Evidence
 
@@ -444,7 +444,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 
 - The current umbrella parser registers converted knowledge authoring, `curate`, and the read-only handoff-check command, and it registers no review-record-comparison command. [103]
 
+
 - The composition root's adapters for the review, the entry list, the source-content read, the tree view and the knowledge reader, each bound to this configuration. [193]
+
 - The repeatable saved launch call contains the agent identity, workspace, first-message state, parent identity and configured task tool-server binding. [229]
 - It supplies the owner's shutdown to the app. [241]
 - The host step of the install. [251]
@@ -452,7 +454,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - The bridge's internal daemon client and its first-message delivery, and the two chat routes over them: the tree's preloaded live-agent answer and the single-document read that corrects it. [310]
 - The request-head bound is 64 KiB in both foreground and reload serving. [347]
 - The seat list uses current bounded launch records and the host census, retaining incomplete-read facts. [348]
+
 - The composition root supplies the application adapters to the serving collaborators. Anchor: `ServingCollaborators` [360]
+
 
 - The previously named comparison-record CLI producer is retired; the current umbrella parser registers converted file authoring and no review-record-comparison command. [379]
 
@@ -715,7 +719,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - Obsolete terminal lock cleanup requires a complete canonical-contract census and preserves any subject not proved terminal. [328]
 - The current declared pair is 10500 unit and 2000 integration selected cases. Earlier unit-only raises kept their integration ceiling unchanged at that time. [329]
 
+
 - User alternatives select by manual, prior or threshold facts. Mode comes from the alternative row, and other scope-bound choices are cleared across scopes. [330]
+
 - Worker code and Curator memory failures count independently; incomplete history stays unknown. [331]
 - Step-up launch metadata is reconciled through the canonical task writer. [333]
 - Frozen detail identities and bytes are checked rather than recomputed. [334]
@@ -755,7 +761,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - **Retained historical source account — superseded by the current route account:** Interactive catalog names missing authority without eligibility. [153]
 - **Retained historical source account — superseded by the current route account:** Raw quality status and combined coherence readiness remain distinct; a coherence refusal retains its code and next action [299]
 
+
 - The direct options route requests its exact pair. The pane reuses that answer, and Start validation uses a separate operation-local memo. Saved-only display reads skip discovery. [391]
+
 
 - Durable parts preserve successful answers and distinguish saved from unknown after failures. [392]
 - Host names match IDs before labels, without case. [393]
@@ -777,7 +785,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - Supported code media is returned before text-size refusal and the reader renders its media state. [403]
 - Knowledge media URLs use the selected memory commit; byte delivery applies its actual16MiB bound. [404]
 - The cutover refusal applies to an all-unconverted input set. A repository probe selects the conversion guidance. [423]
+
 - The memory leg writes the qualifying review fact while closing history, then refreshes route indexes and entity fingerprints. A failed prepublication refresh restores the closing bytes. [422]
+
 - Four mounted knowledge operations are registered here: the read, the diff, the integrity check and the write. [133]
 - Fresh and recovered closeout validate the exact memory output as a leaf publication against the parent memory tip. The worklist gate uses the contract's recorded bases and exact candidate trees. A committed pair supplies the judged memory commit for the ancestry check. [297]
 - **Retained historical source account — superseded by the current route account:** Closeout invokes mandatory candidate gate before publication [296]
@@ -791,7 +801,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 
 - Fresh create checks the reported provider and requested model, effort and features. Create and adoption record the normalized host mode alongside the request. [407]
 
+
 - A step-up row contributes its mode on its effective harness. An explicit launcher mode wins, and if no named mode applies the host default requires known modes and an advertised value. Otherwise no mode is sent. [408]
+
 
 - Known offerings govern rejection of unsupported non-mode selections. Start-call feature authority is checked independently, and an unlisted mode passes to the host. [409]
 - `git_command_spec` supplies the sanctioned Git argv without spawning, and the shared commit-check runner owns the hook session and log. [424]
@@ -810,7 +822,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - Public closeout payload delegates the current task-bound request. [165]
 
 
+
 - The runtime synchronizer declares two targets (benchmarks, system) without docs; retained packaged tool details do not add a third generator target. Target: mcp/src/agents_remember/package_data/runtime/docs/tool-details.md. [429]
+
 
 
 - A seat server registers once as `mcp-seat` and writes a detached binding record, and removes both when serving returns. [432]
@@ -839,5 +853,7 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - Replayed role launch publishes receipt identity before invoking its host launch call. [326]
 - The saved-call executor rechecks the named step-up predecessor before archiving it. A found, unarchived predecessor must be idle and prompt-free. [332]
 - An eligible settled empty step-up retains its ordinary retryable call. If the recorded native Antigravity agent is absent, Retry settles the refusal and drops the call. [335]
+
 - Eager-provider binding confirmation (direct-harness precedence, external-spawner exact-1 + foreign-ancestor guard with `external-mcp-spawner`, create-mode 1.0 s settled outside-roots detached seat-server fallback with `external-mcp-spawner-detached-seat`, `skippedAncestors` receipt disclosure when non-empty, transient `roots == []` sibling deferral), single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` attached-only re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers; deferred held-seat reservation (`role_deferred_held.py`) and create-on-first-message opening (`role_held_opening.py`) defer host creation until first `role_message` and return the live `recipientAgentId` and `bindingConfirmation`. [427]
+
 - `_parse_curator_pipeline` parses user-layer-only `orchestration.curatorPipeline` profiles with closed field sets, finite positive `timeoutSeconds`, env-var-only `apiKeyEnv`, and verified `defaultProfile` membership. [452]

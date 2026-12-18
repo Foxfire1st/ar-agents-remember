@@ -10,7 +10,7 @@ Own the serving lifetime, its retained background loops and drained shutdown. Te
 
 ## Code Commentary
 
-Held-delivery collaborators keep usage-read-before-delivery ordering, then trigger moved comparison after ended-seat delivery. The dedicated watcher task joins the owned shutdown task list.
+Held-delivery collaborators (`_DeliveryCollaborators`) keep usage-read-before-delivery ordering, trigger moved comparison after ended-seat delivery, and invoke optional `pipeline_recovery: PipelineRecoveryPort | None` once on `_held_delivery_loop` startup under `OWNER_HELD_DELIVERY` (logging and continuing on failure) and on each `_held_delivery_tick` for bounded guided-pipeline crash and delivery recovery. The dedicated watcher task joins the owned shutdown task list.
 
 The lifespan first records this dashboard process in the coordination root's running-server records (`register_server(..., "dashboard")`, `runtime/servers/<pid>.json`) and removes that record first in its finally, so `runtime_install` and `server_info` can list it with its build state. Startup compacts the workspace river before projector prime, then starts projection, leaf-archive recovery, held-message delivery, optional held-reset scheduler (`reset_delivery_task` running `run_held_reset_scheduler` when `runtime.held_reset_delivery is not None`), and river-compaction tasks. Heap tracing and malloc trimming are separately opt-in. The archive loop awaits one tick through the drained thread boundary, sleeps after each completed attempt and closes its archive owner in finally; it introduces no second recovery timer. Shutdown first closes projector readiness, cancels and awaits the master-preparation task and closes master preparation, then runs the review-tree child shutdown hook as owned startup work, then cancels and awaits every background task (including `reset_delivery_task` when started). A cancelled shielded worker is awaited before cancellation is re-raised, so serving cannot return while that worker still writes. Source inspection does not supply new teardown execution.
 
@@ -20,7 +20,7 @@ The lifespan owns the refresher's lifetime, so no reaper of its own is needed. T
 
 ## Held-message delivery tick
 
-`_held_delivery_loop` runs with serving under the shared background ledger and calls `_held_delivery_tick` every `HELD_TURN_END_TICK_SECONDS` (three). Each tick reads the host's activity publication through `turn_ended_agents` and hands the agents whose turn ended to `deliver_ended_turns`, which drains only the receipts a holder named. Every `HELD_DELIVERY_SWEEP_SECONDS` (fifteen) the same tick also runs `sweep_held_messages` as the fallback for receipts no holder named. A failed tick is logged and retried on the next interval; the store keeps everything that still waits, and each tick is one accounted worker unit.
+`_held_delivery_loop` runs with serving under the shared background ledger, runs optional `runtime.pipeline_recovery.startup(runtime.config)` once under `OWNER_HELD_DELIVERY` before entering its interval loop, and calls `_held_delivery_tick` every `HELD_TURN_END_TICK_SECONDS` (three). Each tick reads the host's activity publication through `turn_ended_agents` and hands the agents whose turn ended to `deliver_ended_turns`, which drains only the receipts a holder named, and invokes `collaborators.pipeline_recovery.tick(config)` when wired. Every `HELD_DELIVERY_SWEEP_SECONDS` (fifteen) the same tick also runs `sweep_held_messages` as the fallback for receipts no holder named. A failed tick is logged and retried on the next interval; the store keeps everything that still waits, and each tick is one accounted worker unit.
 
 Before its delivery pass a tick runs one usage batch when a stamped end is new or a stored report is due for its five-minute recheck. `usage_read_batch` claims each due attempt and combines the report ids with the tick's eligible stamped agents, and the composition root's `usage_read` port performs the one bridge read. A tick with neither trigger starts no usage read, and a clear the batch records reaches this same tick's held messages.
 
@@ -50,4 +50,5 @@ This is current-source interpretation of the A9 candidate, not a new test result
 
 - The serving lifespan registers the dashboard's running-server record at start and removes it first on exit. [30]
 
-- Held-delivery collaborators keep usage-read-before-delivery ordering, then trigger moved comparison after ended-seat delivery. The dedicated watcher task joins the owned shutdown task list. [29]
+
+- Held-delivery collaborators keep usage-read-before-delivery ordering, trigger moved comparison after ended-seat delivery, and invoke optional pipeline_recovery.startup once on loop entry and pipeline_recovery.tick on each tick. The dedicated watcher task joins the owned shutdown task list. [29]

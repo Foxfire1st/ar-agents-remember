@@ -5,7 +5,7 @@
     ],
     "justification": "Writer binding, exact closeout fact recording, revision selection and reader projection together keep the credited review tied to the content that remains readable after conversion or a crossing."
   },
-  "guarantee": "The selected memory tree preserves who wrote the retained revision and awards review or consolidated credit only when that tree contains compatible review evidence for its retained meaning (including qualifying Consolidator writes and keeps), counts the five consolidation outcomes per writer of the revision read, and validates recorded memory verdictRef paths against existing files persisted in history as the durable collected notes/reports/<rel> copy (or explicitly names a pre-existing unmappable reference).",
+  "guarantee": "The selected memory tree preserves who wrote the retained revision and awards review or consolidated credit only when that tree contains compatible review evidence for its retained meaning (including qualifying Consolidator writes and keeps), counts the five consolidation outcomes per writer of the revision read, fails closed on invalid, ambiguous, outside-root, or vanishing task documents during review-fact lookup instead of silently dropping the review block, and validates recorded memory verdictRef paths against existing files persisted in history as the durable collected notes/reports/<rel> copy (or explicitly names a pre-existing unmappable reference).",
   "id": "FAM-7NBVYB",
   "members": [
     "INV-G8AX2H",
@@ -23,7 +23,8 @@
     "INV-1QE8YM",
     "INV-CZXJCP",
     "INV-JAFF6J",
-    "INV-793X8F"
+    "INV-793X8F",
+    "INV-DJSJFP"
   ],
   "origin": {
     "handoff": {
@@ -33,7 +34,7 @@
     "leaf": "261112-KNO-L3",
     "task": "261112-KNO"
   },
-  "revision": 4,
+  "revision": 5,
   "routes": [
     "dashboard/src/data",
     "dashboard/src/grammar",
@@ -57,14 +58,14 @@
   "schema": "ar-family/v1",
   "title": "Review credit follows the retained revision",
   "writer": {
-    "at": "2026-11-27T06:21:49+01:00",
+    "at": "2026-12-16T19:53:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L5",
+    "leaf": "261112-BUG-L96",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9912e621-bf86-5308-9af5-d32e5077e25a",
-    "task": "261112-KNO"
+    "seat": "26121618-0002-4000-8000-261112000096",
+    "task": "261112-BUG"
   }
 }

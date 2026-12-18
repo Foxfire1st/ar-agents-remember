@@ -46,7 +46,7 @@ The explainer uses the ordinary frame binding and browser load. Reduced-motion a
 
 ## The Pinned Kit
 
-A draft refers to a pinned kit file by a path relative to the HTML, CSS or JavaScript module that names it. `render()` resolves those paths, verifies any draft copy under `kit/`, stages the referenced files with the pinned kit's required companion and notice files, and refuses publication as `kit-problem` when `kit_result.kit_problems` reports a missing notice or kit defect; request-scoped staging, draft admission (`stage_and_begin_draft`), and finished-staging pruning (`prune_finished_staging`) stay confined inside the workspace under the task lock, surfacing path or symlink escapes as `path-held`. The page asset route reads the published assets from the live session’s revision and uses each asset's recorded media type.
+A draft refers to a pinned kit file by a path relative to the HTML, CSS or JavaScript module that names it. `render()` resolves those paths, verifies any draft copy under `kit/`, stages the referenced files with the pinned kit's required companion and notice files, and refuses publication as `kit-problem` when `kit_result.kit_problems` reports a missing notice or kit defect; request-scoped staging, draft admission (`stage_and_begin_draft`), and finished-staging pruning (`prune_finished_staging`) stay confined inside the workspace under the task lock, surfacing path or symlink escapes as `path-held`. The page asset route reads the published assets from the live session’s revision and uses each asset's recorded media type, and answers a `Range` request with a bounded 206 slice carrying `Content-Range` and the slice's `Content-Length`, or a 416 whose `Content-Range` names the whole asset with an empty body. A missing asset or an unknown session is still refused before any range is read.
 
 ## Dashboard Write Guard
 
@@ -107,7 +107,9 @@ Both static readiness (`readiness.py`) and the browser prospective load (`canvas
 - Grades, part staleness and regeneration operate on the bound evidence and immutable revision. [20]
 
 - Collecting shipped kit assets verifies each selected file against the shipped manifest and adds it under its contract path. [15]
-- Asset serving opens the live session’s revision and uses that revision’s recorded media type. [21]
+
+- Asset serving opens the live session’s revision, uses that revision’s recorded media type, and answers a `Range` request with a bounded 206 slice or a 416 naming the whole asset. [21]
+- A `Range` request on a page asset returns a bounded 206 slice with `Content-Range`, or a 416 naming the whole asset, and the session, containment and policy checks still run first. [25]
 
 - Request-scoped staging, draft admission, and pruning remain confined inside the workspace under one task lock, surfacing `PathRefused` as `path-held`, and `render()` refuses publication as `kit-problem` when kit notices are missing. [22]
 - Prospective browser loading probes rendered and script-inserted `audio`/`video` elements and reports non-conforming media faults to block publication alongside static readiness. [23]

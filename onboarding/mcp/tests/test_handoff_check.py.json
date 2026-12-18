@@ -4,6 +4,23 @@
     {
       "anchor": {
         "blob": "0848bfdf8f192a961808a05b4bf741656d0d80b2",
+        "content": "sha256:7d09f80d0fb9c93007b9dd26156bee81fd734c23e56343aaf9024e8eae97dd46",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_each_producer_shape_and_target_problem_is_named"
+        }
+      },
+      "facet": "Proves protected application/knowledge_writer/handoff.py canonical shape-error messages remain untouched.",
+      "id": "PRF-3EXJZE",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §3",
+        "leaf": "261112-BUG-L100"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0848bfdf8f192a961808a05b4bf741656d0d80b2",
         "content": "sha256:1611d765a472a76a2db9f51f7d368fe0f55f34e04ed264d341ec166a404529a5",
         "locator": {
           "kind": "symbol",

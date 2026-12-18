@@ -67,4 +67,5 @@ Two module-level helpers operate on an `McpRuntimeConfig`:
 
 - `RepositoryScope`, `McpRuntimeConfig`, `allowed_repo_ids`, `coordination_root`, and `path_is_relative_to` are defined here. [1]
 
+
 - `AuthorityError` is the authority-violation error type raised by both guards. [2]

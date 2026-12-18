@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
-        "content": "sha256:f03c122cc8e38bba2733c740599cb0b462ba8725fbc1e46cdea9e5bc9c7f34c6",
+        "blob": "125d76e773475139830852a4ecb795bb97514add",
+        "content": "sha256:3519eb50c3adb2ac871422a0ee48f4ec84b1f4462ea6463cc401163bccb2ffc3",
         "locator": {
           "kind": "symbol",
           "name": "usePipelineExecutionPolling"
@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
+            "blob": "125d76e773475139830852a4ecb795bb97514add",
             "content": "sha256:06f841477c84fc7d5b7a21efdd169fbbeeb1c51e395f82e7226e801f76a7e531",
             "locator": {
               "kind": "symbol",
@@ -37,7 +37,7 @@
         },
         {
           "anchor": {
-            "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
+            "blob": "125d76e773475139830852a4ecb795bb97514add",
             "content": "sha256:992a2c0aba35d699352c4003fa0bdf4cec477e18af47c833deb346f2ef9c3a77",
             "locator": {
               "kind": "symbol",
@@ -48,7 +48,7 @@
         },
         {
           "anchor": {
-            "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
+            "blob": "125d76e773475139830852a4ecb795bb97514add",
             "content": "sha256:50289a9b83d52c136d455130e1167ee8b1cd160c78b18b37bcc70624004a1ce4",
             "locator": {
               "kind": "symbol",
@@ -60,23 +60,23 @@
       ]
     },
     "2": {
-      "note": "Runs the `AbortController`-guarded poll loop stopping on 404, 409 (`onConflict`), terminal receipt, or 3 consecutive errors, keyed by `(polling, requestId, repairRound, scopeKey)`.",
+      "note": "Runs the `AbortController`-guarded 2500 ms poll loop while `starting`/`running` and refreshes `held`/`completed` pipeline seats on `taskSignal` change or window focus/visibility.",
       "targets": [
         {
           "anchor": {
-            "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
-            "content": "sha256:ae5c15723fc109d9bd621e630d954685290901461ad6c2729516d3dbcbd7adc9",
+            "blob": "125d76e773475139830852a4ecb795bb97514add",
+            "content": "sha256:1c75e2370670e0c6779648d08bd31a3e4e0e9903bf7174848e06a8dcdcc87815",
             "locator": {
               "kind": "symbol",
-              "name": "startPipelinePollLoop"
+              "name": "isExternallyWakeablePipelineExecution"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "847fe84d5df308b4cc9de13f095442a6464da388",
-            "content": "sha256:f03c122cc8e38bba2733c740599cb0b462ba8725fbc1e46cdea9e5bc9c7f34c6",
+            "blob": "125d76e773475139830852a4ecb795bb97514add",
+            "content": "sha256:3519eb50c3adb2ac871422a0ee48f4ec84b1f4462ea6463cc401163bccb2ffc3",
             "locator": {
               "kind": "symbol",
               "name": "usePipelineExecutionPolling"

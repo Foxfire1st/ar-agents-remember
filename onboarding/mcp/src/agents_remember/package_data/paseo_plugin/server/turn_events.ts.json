@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+        "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
         "content": "sha256:d5af98f8d88a032291d63d514857aa29a8c7f823c513b95da03c10d855d3ee95",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
-        "content": "sha256:05a4d19b129290a19fa5447d3e70b29cba084690b816e892186a23d89427bc72",
+        "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
+        "content": "sha256:bcdf71be987b36514836e7fdf2884bbe378da98f89cfb6cbbf3beaef0e55b164",
         "locator": {
           "kind": "symbol",
           "name": "registerParentWakeEvents"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
-        "content": "sha256:03fe8c6175045544f45b34cc7bc2ecabb767901fbc1d0af4220b0a851567cf5a",
+        "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
+        "content": "sha256:0112f4f385e292af099b549dd2c221757415be40e9112bd32c5cf50bb1366cda",
         "locator": {
           "kind": "file"
         }
@@ -56,7 +56,7 @@
     },
     {
       "anchor": {
-        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+        "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
         "content": "sha256:3a81f54404a2eb7a0d1f1c86bdd394d1be61542af325e73076ffeaba09f38421",
         "locator": {
           "kind": "symbol",
@@ -74,7 +74,7 @@
     },
     {
       "anchor": {
-        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+        "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
         "content": "sha256:01e300a63fc3e5ec4598ed5b7d689328c394e9ae85f6ce753592536fdd55fc20",
         "locator": {
           "kind": "symbol",
@@ -92,8 +92,25 @@
     },
     {
       "anchor": {
-        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
-        "content": "sha256:05a4d19b129290a19fa5447d3e70b29cba084690b816e892186a23d89427bc72",
+        "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
+        "content": "sha256:0112f4f385e292af099b549dd2c221757415be40e9112bd32c5cf50bb1366cda",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-GYM16N",
+      "invariant": "INV-2E37XZ",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R4",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Short-circuits turn and permission hooks for ar-curator-observer so observer display turns never trigger silent-end nudges or parent wakes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
+        "content": "sha256:bcdf71be987b36514836e7fdf2884bbe378da98f89cfb6cbbf3beaef0e55b164",
         "locator": {
           "kind": "symbol",
           "name": "registerParentWakeEvents"
@@ -110,12 +127,12 @@
     },
     {
       "anchor": {
-        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+        "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
         "content": "sha256:0f01590cc9cf555ce3f3f009f8338a06e47749c2064ae1afd0386f3977ceb6a8",
         "locator": {
-          "end": 124,
+          "end": 125,
           "kind": "line_range",
-          "start": 81
+          "start": 82
         }
       },
       "id": "RLZ-Q8M9EY",
@@ -129,8 +146,8 @@
     },
     {
       "anchor": {
-        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
-        "content": "sha256:05a4d19b129290a19fa5447d3e70b29cba084690b816e892186a23d89427bc72",
+        "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
+        "content": "sha256:bcdf71be987b36514836e7fdf2884bbe378da98f89cfb6cbbf3beaef0e55b164",
         "locator": {
           "kind": "symbol",
           "name": "registerParentWakeEvents"
@@ -148,28 +165,14 @@
   ],
   "references": {
     "1": {
-      "note": "Native host handlers register through addHook, read the ended turn through refetch and request explicit steering on sends admitted by the decision.",
+      "note": "Native host handlers register through `addHook`, short-circuit `CURATOR_OBSERVER_PROVIDER_ID` (`ar-curator-observer`) turns with zero nudges or parent wakes, read the ended turn through refetch, and request explicit steering on sends admitted by the decision.\n\nAnchor: `registerParentWakeEvents`",
       "targets": [
         {
           "anchor": {
-            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
-            "content": "sha256:2e2a5653b7678a034932e70724c31d7b973ebeb62c0359dc7502d9ae93e7ddf6",
+            "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
+            "content": "sha256:0112f4f385e292af099b549dd2c221757415be40e9112bd32c5cf50bb1366cda",
             "locator": {
-              "end": 178,
-              "kind": "line_range",
-              "start": 166
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
-            "content": "sha256:757d015b1348dca123c53406a0657dc0518a1da4266c09c475bbc08f6055131f",
-            "locator": {
-              "end": 286,
-              "kind": "line_range",
-              "start": 216
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -203,7 +206,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+            "blob": "c47e0e387f588dcea7ce78e7235061de8ea3182b",
             "content": "sha256:d5af98f8d88a032291d63d514857aa29a8c7f823c513b95da03c10d855d3ee95",
             "locator": {
               "kind": "symbol",

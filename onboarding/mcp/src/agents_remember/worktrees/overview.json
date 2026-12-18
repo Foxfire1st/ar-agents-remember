@@ -874,7 +874,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:d20baf102c103562275f1f962c9d56908d2ac73c7dd825b2278c0def63765742",
             "locator": {
               "kind": "symbol",
@@ -1053,7 +1053,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:c594bbfaf8e1bf47119844ca9d5e4b68fa8eeb98e2196aa4a271db97ef28e4db",
             "locator": {
               "kind": "symbol",
@@ -1065,7 +1065,7 @@
         },
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:c45d08541822829df3854e488e60e9655f5080211e4ce86a0100bec539341221",
             "locator": {
               "kind": "symbol",
@@ -1077,12 +1077,12 @@
         },
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:a7819073bdd4a44d9d573fcb998aa980753410dbfc254b1d356bfc7d04073afd",
             "locator": {
-              "end": 827,
+              "end": 869,
               "kind": "line_range",
-              "start": 751
+              "start": 793
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -1095,12 +1095,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:e516bed8e0b65642c58a5d3ca8a7cdda409f338e13d4f8e71763d070a0b04785",
             "locator": {
-              "end": 473,
+              "end": 527,
               "kind": "line_range",
-              "start": 415
+              "start": 469
             },
             "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
           },
@@ -1109,14 +1109,27 @@
       ]
     },
     "37": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): Both directions of the step rule are pinned by one collected case, because both lanes sit at exactly their budget, and the descending-position counter-case is untouched.\n\nAnchor: `test_a_leaf_level_sync_position_is_admitted_and_a_silent_one_is_refused` `test_a_position_that_descends_from_a_step_does_not_vacate_it`",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): Both directions of the step rule are pinned by one collected case, because both lanes sit at exactly their budget, and the descending-position counter-case is untouched.",
       "targets": [
         {
           "anchor": {
-            "blob": "4916f04b8b3de1b829daa61ae1fdaebcd4d9266b",
-            "content": "sha256:0b338c822941b12225cd603622e90638d7dd9692c21eb8e32d41352b71e7b5f1",
+            "blob": "81007d624a41bd7ff85fa0f08c890035e89c4cf8",
+            "content": "sha256:bb06a0372b1eef05bf00f81021fef88e46987b9bffec7bb31a97fc86d482dc2d",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_leaf_level_sync_position_is_admitted_and_a_silent_one_is_refused"
+            },
+            "path": "mcp/tests/test_atomic_series_chain_pair_order.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "81007d624a41bd7ff85fa0f08c890035e89c4cf8",
+            "content": "sha256:3f940d5da3511977b7b08ed5c55bd2cbe570c3a143bb8005f4bf8f0ea4f2ff4b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_position_that_descends_from_a_step_does_not_vacate_it"
             },
             "path": "mcp/tests/test_atomic_series_chain_pair_order.py"
           },
@@ -1129,12 +1142,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:28b5396779b9c7482b3532072707987d36124ac09bb8113a99ac1c2833cc859d",
             "locator": {
-              "end": 376,
+              "end": 418,
               "kind": "line_range",
-              "start": 354
+              "start": 396
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -1142,12 +1155,12 @@
         },
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:02e5731f2841807f21685490a02dc9c44e108c44bc2b3298c8233da78f6ad8c6",
             "locator": {
-              "end": 542,
+              "end": 584,
               "kind": "line_range",
-              "start": 457
+              "start": 499
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -1975,7 +1988,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:6d5715eb1e130695cd587653b7ce684c1e13e0ef342229b15e9286ed2d860094",
             "locator": {
               "kind": "symbol",
@@ -2248,12 +2261,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:24b3a17fad4bbcc5fffbcc5328cb9072ba423220282887f9f65fec19f3fca882",
             "locator": {
-              "end": 139,
+              "end": 144,
               "kind": "line_range",
-              "start": 111
+              "start": 116
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -2261,12 +2274,12 @@
         },
         {
           "anchor": {
-            "blob": "f67644c1701e0d683788944412a932744fd0bc2b",
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
             "content": "sha256:d9a7b9863ac518d6e6de0365d91ecaaa703e93a790f129b4dad54c294a6c2555",
             "locator": {
-              "end": 260,
+              "end": 265,
               "kind": "line_range",
-              "start": 212
+              "start": 217
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -2297,12 +2310,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c1fd1422c3c66140847529fbabe1c2f0c2f380e9",
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
             "content": "sha256:1b7a4b1b1b222b1be4c80250e0a1e2eb49c2b233eb02d9ededd087e8389c714b",
             "locator": {
-              "end": 473,
+              "end": 527,
               "kind": "line_range",
-              "start": 344
+              "start": 398
             },
             "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
           },

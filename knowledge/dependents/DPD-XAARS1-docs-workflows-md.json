@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
-    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
+    "codeTree": "ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e",
+    "commit": "d4b5f3ec6c2e7a17f10ae5e457e95ff72d48185f",
     "role": "curator",
-    "statement": "Verified docs/workflows.md against L92 standalone pull-request pre-PR verification order and worktree_sync sync-stale-entries.json / memoryRepairDebt propagation.",
-    "task": "261112-BUG-L92",
+    "statement": "Verified docs/workflows.md lines 291-296 accurately document explicit checkpoint routes verifying paired base B against the upstream official line without git fetch while final and recorded-final routes keep the full historical chain proof unchanged on Freeze 2 tree ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e.",
+    "task": "261112-BUG-L97",
     "uncommitted": true
   },
   "document": "docs/workflows.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 24,
+  "revision": 26,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,7 +41,7 @@
       "path": "mcp/src/agents_remember/tasks/task_intent.py"
     },
     {
-      "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
+      "blob": "87438828c80a2f9ff628a13ed71110178d548623",
       "kind": "file",
       "path": "mcp/src/agents_remember/tasks/task_paths.py"
     },
@@ -66,7 +66,7 @@
       "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
     },
     {
-      "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+      "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
     },
@@ -156,7 +156,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf.py"
     },
     {
-      "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+      "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
     },
@@ -174,17 +174,34 @@
       "blob": "a9e10fd64d2e88d967c4d754d4f56cfd89708495",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/task_docs/task_master_retirement.py"
+    },
+    {
+      "anchor": {
+        "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+        "content": "sha256:529a12770ab3e8f1cace9868dd73aab0f568c9e9883c0459e4e9b31d78e124f0",
+        "locator": {
+          "kind": "symbol",
+          "name": "landed_chain_refusal"
+        },
+        "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+      },
+      "kind": "anchor"
+    },
+    {
+      "id": "INV-3BGCAT",
+      "kind": "record",
+      "revision": 4
     }
   ],
   "writer": {
-    "at": "2026-12-14T06:26:59+01:00",
+    "at": "2026-12-16T21:57:53+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L92",
+    "leaf": "261112-BUG-L97",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121402-0003-4000-8000-261112000092",
+    "seat": "26121620-0002-4000-8000-261112000097",
     "task": "261112-BUG"
   }
 }

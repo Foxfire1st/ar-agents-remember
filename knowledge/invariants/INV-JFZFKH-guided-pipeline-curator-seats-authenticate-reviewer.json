@@ -11,7 +11,8 @@
   "conditions": [
     "handle_pipeline_block_message verifies canonical task JSON memoryReviewState (findingsRemain=True, non-empty sealed remainingFindingIds, exact candidate and live memory tree SHAs, replay protection).",
     "_check_review_round_budget enforces orchestration.loops.defaults.maxRounds plus additionalRounds without hardcoded caps or replacement resets.",
-    "spawn_pipeline_execution and execute_pipeline_receipt forward and verify immutable repairVerdictPath and repairVerdictSha256 under the shared writer lease while recording cumulative roundHistory."
+    "spawn_pipeline_execution and execute_pipeline_receipt propagate isolated Curator AgentBinding env, validate authorized receipt and repairVerdictPath identity pre-write, stamp choices.*.observedValue and sync role-agents.json on repair wake/spawn failure, and verify immutable repairVerdictPath and repairVerdictSha256 under the shared writer lease while recording cumulative roundHistory.",
+    "handle_pipeline_block_message calls reconfirm_observer_for_repair_round outside the receipt lock before _admit_repair_under_lock consumes repairTriggersHandled, preserving existing hostAgentExists=True, execution.kind='paseo-agent', journalPath, and observerBindingPath on degraded Local fallback."
   ],
   "exclusions": [],
   "id": "INV-JFZFKH",
@@ -26,20 +27,20 @@
     "leaf": "261210-GCP-L5",
     "task": "261210-GCP"
   },
-  "revision": 1,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "Guided-pipeline Curator seats authenticate Reviewer BLOCK role_message triggers strictly against canonical memoryReviewState (rejecting stale tree, zero actionable remainingFindingIds, or replay), honor AR's existing review-round budget (orchestration.loops.defaults.maxRounds + additionalRounds without hardcoded cap or replacement reset), and spawn _curate-execution --repair-verdict under the same PID-triple and positive release-byte protocol.",
+  "statement": "Guided-pipeline Curator seats authenticate Reviewer BLOCK role_message triggers strictly against canonical memoryReviewState (rejecting stale tree, zero actionable remainingFindingIds, or replay), re-confirm or resume the foreground ar-curator-observer Paseo agent on the same agentId outside the receipt lock before consuming one-shot repairTriggersHandled (preserving existing observer attachment on Local Paseo-down degraded repair fallback and failing retryably without spending round budget when host_seat cannot reach Paseo), honor AR's existing review-round budget (orchestration.loops.defaults.maxRounds + additionalRounds without hardcoded cap or replacement reset), publish the seat to role-agents.json and stamp truthful choices.*.observedValue on repair wake (unpublishing on spawn_failed), and spawn _curate-execution --repair-verdict with isolated Curator AgentBinding env, pre-write repairVerdictPath/identity validation, and the same PID-triple and positive release-byte protocol.",
   "supersedes": [],
   "title": "Canonical Reviewer BLOCK auth, round budget, and repair spawn",
   "writer": {
-    "at": "2026-12-13T18:03:25+01:00",
+    "at": "2026-12-17T05:04:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L5",
+    "leaf": "261112-BUG-L101",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121315-0002-4000-8000-261210000001",
-    "task": "261210-GCP"
+    "seat": "26121703-0002-4000-8000-261112000101",
+    "task": "261112-BUG"
   }
 }

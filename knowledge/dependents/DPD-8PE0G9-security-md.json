@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a859c1d6aff2fde3e0c03f1c2815ce08937811e0",
-    "commit": "f5d68b26b8b287434c2022cd3317b7c1aa4c581d",
+    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
+    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
     "role": "curator",
-    "statement": "Verified SECURITY.md remains accurate after role_start_answer.py added guided-pipeline terminal/stopped status handling without altering security boundaries.",
-    "task": "261210-GCP-L4",
+    "statement": "Verified SECURITY.md remains accurate at candidate tree d9a0dc5a5714: wiring pipeline_recovery=pipeline_recovery_ports() through dashboard.serving_collaborators and serving/app.py:_build_serving_runtime leaves all loopback listeners, Host/Origin/Sec-Fetch-Site guards, embed rules, socket permissions, and secret handling unchanged.",
+    "task": "261112-BUG-L100",
     "uncommitted": true
   },
   "document": "SECURITY.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 32,
+  "revision": 33,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,12 +26,12 @@
       "path": "mcp/src/agents_remember/serving/write_guard.py"
     },
     {
-      "blob": "487f9afa871958242080a39090bd721e91189b70",
+      "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/app.py"
     },
     {
-      "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+      "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -76,7 +76,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
     {
-      "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
+      "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -117,7 +117,7 @@
     },
     {
       "anchor": {
-        "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
+        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -208,14 +208,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-13T00:14:41+01:00",
+    "at": "2026-12-17T02:27:09+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L4",
+    "leaf": "261112-BUG-L100",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121204-0001-4000-8000-261212000003",
-    "task": "261210-GCP"
+    "seat": "26121700-0001-4000-8000-261112000100",
+    "task": "261112-BUG"
   }
 }

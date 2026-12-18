@@ -80,4 +80,6 @@ The header documents `presenter-transcript` as a read of up to 200 timeline entr
 
 - `agentCreation` validates optional boolean `skipToolServerWait` and `sendFirstMessage` skips the 6 s `toolServerStart()` wait when `skipToolServerWait` is true. \[11] [11]
 
-- `agentCreation` uses the selected settings role and supplies its applied options (plus `allowMissingParent` handling in `createAgent`). The bound tool server registers the general tools and four explainer tools, and checks the launched seat on calls to those four. [5]
+`agentCreation` uses the selected settings role and supplies its applied options (plus `allowMissingParent` handling in `createAgent`). `agent-has-event` (`agentHasEvent`, exported alongside `agentCreation` and `agentState`) performs read-only paginated timeline inspection across Paseo `{epoch, seq}` object cursors (`timelineCursorKey` with `seenCursors` loop protection) to verify `assistant_message.messageId` or `tool_call.metadata.arEventId` without resuming closed sessions.
+
+- `agentCreation` wires selected settings/tool server options, and `agent-has-event` (`agentHasEvent`) traverses paginated `{epoch, seq}` object cursors read-only to confirm committed observer event IDs. [5]

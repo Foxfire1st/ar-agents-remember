@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
+        "blob": "2958e9fc66111b3d3ba161f0cf1a57afad9023f6",
+        "content": "sha256:2979d70e6f33aecb4eacb3bcbab6b2b16f4d6a974b39fbe9efa93042fa33c152",
+        "locator": {
+          "kind": "symbol",
+          "name": "_registry_changes"
+        }
+      },
+      "id": "RLZ-4BHXXV",
+      "invariant": "INV-J22HKR",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.1",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Adds verified live detached seat IDs absent from baseline into role-agents.json without admitting ordinary starting or replayable seats.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "2958e9fc66111b3d3ba161f0cf1a57afad9023f6",
         "content": "sha256:466fcdf3b1be46edc0165f6cb9d4255ed26c0063898990258bb3d4c55eecd856",
         "locator": {
           "kind": "symbol",
@@ -21,8 +39,26 @@
     },
     {
       "anchor": {
-        "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
-        "content": "sha256:0d5c26d7cfd49ba4cdd374f51fb909e3c64cfc913628da52345d623a24b5ba3e",
+        "blob": "2958e9fc66111b3d3ba161f0cf1a57afad9023f6",
+        "content": "sha256:36a24bcaa26c31dec16814195f719098dee18115fd45e228d738c1e2b46625cf",
+        "locator": {
+          "kind": "symbol",
+          "name": "recover_role_registry"
+        }
+      },
+      "id": "RLZ-HRH1H1",
+      "invariant": "INV-J22HKR",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.1",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Reads receipt facts when role-agents.json baseline is empty so live detached seats recover after restart while preserving no-unneeded-scan when baseline is non-empty and missing is empty.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "2958e9fc66111b3d3ba161f0cf1a57afad9023f6",
+        "content": "sha256:36a24bcaa26c31dec16814195f719098dee18115fd45e228d738c1e2b46625cf",
         "locator": {
           "kind": "symbol",
           "name": "recover_role_registry"
@@ -44,8 +80,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
-            "content": "sha256:0d5c26d7cfd49ba4cdd374f51fb909e3c64cfc913628da52345d623a24b5ba3e",
+            "blob": "2958e9fc66111b3d3ba161f0cf1a57afad9023f6",
+            "content": "sha256:36a24bcaa26c31dec16814195f719098dee18115fd45e228d738c1e2b46625cf",
             "locator": {
               "kind": "symbol",
               "name": "recover_role_registry"
@@ -60,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
+            "blob": "2958e9fc66111b3d3ba161f0cf1a57afad9023f6",
             "content": "sha256:a576d4a44e40da64198a58f25188989135a6ddf9c996401248ee35c81bc6de0b",
             "locator": {
               "kind": "symbol",
@@ -71,7 +107,7 @@
         },
         {
           "anchor": {
-            "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
+            "blob": "2958e9fc66111b3d3ba161f0cf1a57afad9023f6",
             "content": "sha256:43b30d849d5528d53d6932cfe28fb5e6224a98e40fe938435f86cf31c3a2562d",
             "locator": {
               "end": 70,
@@ -88,7 +124,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
+            "blob": "2958e9fc66111b3d3ba161f0cf1a57afad9023f6",
             "content": "sha256:466fcdf3b1be46edc0165f6cb9d4255ed26c0063898990258bb3d4c55eecd856",
             "locator": {
               "kind": "symbol",

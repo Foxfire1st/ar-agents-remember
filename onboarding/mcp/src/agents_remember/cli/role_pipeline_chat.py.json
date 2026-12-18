@@ -1,0 +1,170 @@
+{
+  "path": "mcp/src/agents_remember/cli/role_pipeline_chat.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+        "content": "sha256:5d99abf02011ba455ca9efefca05e6c9c1332e246c1858e1af8fa28c8ef3ca1f",
+        "locator": {
+          "kind": "symbol",
+          "name": "ensure_pipeline_observer"
+        }
+      },
+      "id": "RLZ-HYQFJD",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Opens or adopts the foreground observer on Paseo without holding receipt locks, verifies workspaceId/cwd/labels/post-resume open state and fresh openIntentId-bound agent-has-event readback before releasing compute, and rolls back on refusal or leaf close.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+        "content": "sha256:4e7d254400fad8fe209fc1a5009dca78e3c5a9720956aa18e87cc43820c782ff",
+        "locator": {
+          "kind": "symbol",
+          "name": "reconfirm_observer_for_repair_round"
+        }
+      },
+      "id": "RLZ-XQ2567",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Resumes idle-reaped or re-opens foreground observers on the same agentId with identity/resume verification and fresh openIntentId readiness readback before repair triggers are consumed, while preserving attached hostAgentExists/execution/journalPath on Local Paseo-down fallback.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+        "content": "sha256:4e22eb0a48a455d553b8125fbc8e0182582071ac2821960a3906fae61a8690f8",
+        "locator": {
+          "kind": "symbol",
+          "name": "settle_outer_observer_seat"
+        }
+      },
+      "id": "RLZ-Z8995M",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Archives the outer observer seat separately from Claude innerSeatIds and closes the binding file while preserving the append-only journal.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Verifies observer workspaceId, reported cwd, canonical labels, and resumed open state before confirming attachment.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+            "content": "sha256:9e90d97ceabc22e6e8d281cefacc51b49436b33ec38fa666e876acc91ce1d0af",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_observer_agent_identity"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+            "content": "sha256:a35f410c9bb6ad22026ff899cf9d853dd1d2631dd9e6b32b3d67d3bba91202bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_ensure_observer_open_after_resume"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Opens or adopts the foreground observer outside locks with openIntentId-bound readback, Local Paseo-down headless fallback, and leaf-close rollback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+            "content": "sha256:5d99abf02011ba455ca9efefca05e6c9c1332e246c1858e1af8fa28c8ef3ca1f",
+            "locator": {
+              "kind": "symbol",
+              "name": "ensure_pipeline_observer"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+            "content": "sha256:f4977f7e7ca3946795198d472db36cdff0e34042a8d2838262cbcc7d7bde6cec",
+            "locator": {
+              "kind": "symbol",
+              "name": "commit_observer_attachment_to_receipt"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Re-confirms or resumes the same observer before repair admission while preserving existing attachment fields on degraded Local repair fallback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+            "content": "sha256:c1e2d4b26143a09b0dac2c47bfb7851cc1aa80e3ac433acf7d1d7625b07ff4fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_observer_outcome_to_receipt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+            "content": "sha256:4e7d254400fad8fe209fc1a5009dca78e3c5a9720956aa18e87cc43820c782ff",
+            "locator": {
+              "kind": "symbol",
+              "name": "reconfirm_observer_for_repair_round"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Previews and settles outer observer archival separately from Claude innerSeatIds while preserving the append-only journal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+            "content": "sha256:2db8a872c18aaa5037820fdd2b00af0977f2577d236ca4e662964fee6fce9c0b",
+            "locator": {
+              "kind": "symbol",
+              "name": "preview_outer_observer_debt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
+            "content": "sha256:4e22eb0a48a455d553b8125fbc8e0182582071ac2821960a3906fae61a8690f8",
+            "locator": {
+              "kind": "symbol",
+              "name": "settle_outer_observer_seat"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
-    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
+    "codeTree": "ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e",
+    "commit": "d4b5f3ec6c2e7a17f10ae5e457e95ff72d48185f",
     "role": "curator",
-    "statement": "Verified docs/reference/knowledge-system.md remains accurate on settled code tree dc280f44f0f7 after L92 changes to its referenced modules.",
-    "task": "261112-BUG-L92",
+    "statement": "Verified docs/reference/knowledge-system.md remains accurate on Freeze 2 tree ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e: threading explicit checkpoint=checkpoint in record_landing.py preserves all documented knowledge-gate, final recorded-landing debt, and stale-document rules.",
+    "task": "261112-BUG-L97",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 32,
+  "revision": 34,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -262,7 +262,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
     },
     {
-      "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+      "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
     },
@@ -476,7 +476,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_integrity_answer.py"
     },
     {
-      "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+      "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
     },
@@ -492,14 +492,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T06:26:59+01:00",
+    "at": "2026-12-16T21:57:53+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L92",
+    "leaf": "261112-BUG-L97",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121402-0003-4000-8000-261112000092",
+    "seat": "26121620-0002-4000-8000-261112000097",
     "task": "261112-BUG"
   }
 }

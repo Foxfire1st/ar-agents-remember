@@ -1,0 +1,136 @@
+{
+  "path": "mcp/src/agents_remember/cli/role_pipeline_recovery_index.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "a2aa73ea5b624fa5ffd7e5e4b4c8c7d630e117e4",
+        "content": "sha256:2469ce1da160860182ace9a6c6dabb0cc51bad9b402cbbaeab7122995c7fc355",
+        "locator": {
+          "kind": "symbol",
+          "name": "rebuild_pipeline_recovery_index"
+        }
+      },
+      "id": "RLZ-1ZWHF3",
+      "invariant": "INV-TKVHEJ",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3.4",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Rebuilds the capped (256-entry) durable recovery index from authoritative on-disk pipeline receipts at startup so crashes across server restarts remain recoverable.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "a2aa73ea5b624fa5ffd7e5e4b4c8c7d630e117e4",
+        "content": "sha256:c84be0e6d2f0926b5433156141cbb47270cbc43d5b4cfb955468cdb41d931100",
+        "locator": {
+          "kind": "symbol",
+          "name": "recover_pipeline_seats_tick"
+        }
+      },
+      "id": "RLZ-60WN20",
+      "invariant": "INV-TKVHEJ",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3.4",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Rotates fairly by oldest lastCheckedAt across capped per-tick slices, skips backed-off entries with zero disk writes, reconciles authority_mismatch, dead-PID, and stranded-start receipts, drains due deliveries, batches index writes, and forgets settled entries.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Registers, updates without no-op disk churn, and forgets bounded recovery-index entries (`MAX_RECOVERY_INDEX_ENTRIES = 256`) and classifies receipts requiring crash or delivery recovery.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a2aa73ea5b624fa5ffd7e5e4b4c8c7d630e117e4",
+            "content": "sha256:a634ddb20ef0985c10c8769455da634555be3e0a23164f93b211c8a36460bda4",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_pipeline_recovery_path"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a2aa73ea5b624fa5ffd7e5e4b4c8c7d630e117e4",
+            "content": "sha256:96353642ecc7e7c3aed0b21ef342d4cd2e0397277599edc2616fb25c52f08b1f",
+            "locator": {
+              "kind": "symbol",
+              "name": "forget_pipeline_recovery_path"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a2aa73ea5b624fa5ffd7e5e4b4c8c7d630e117e4",
+            "content": "sha256:9f0bb02d54d294224c19643ecf30ba1bae79ac11e66217c0ab18eddd42491178",
+            "locator": {
+              "kind": "symbol",
+              "name": "receipt_needs_recovery"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Rebuilds the durable recovery index from on-disk receipts at startup and runs fair oldest-checked per-tick recovery (`MAX_RECOVERY_PER_TICK = 16`) with backoff quiescence, dead-PID/authority settlement, delivery draining, and settled-entry reclamation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a2aa73ea5b624fa5ffd7e5e4b4c8c7d630e117e4",
+            "content": "sha256:2469ce1da160860182ace9a6c6dabb0cc51bad9b402cbbaeab7122995c7fc355",
+            "locator": {
+              "kind": "symbol",
+              "name": "rebuild_pipeline_recovery_index"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a2aa73ea5b624fa5ffd7e5e4b4c8c7d630e117e4",
+            "content": "sha256:c84be0e6d2f0926b5433156141cbb47270cbc43d5b4cfb955468cdb41d931100",
+            "locator": {
+              "kind": "symbol",
+              "name": "recover_pipeline_seats_tick"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Exposes `PipelineRecoveryAdapter` and `pipeline_recovery_ports()` implementing `PipelineRecoveryPort` for composition-root wiring without `serving -> cli` imports.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a2aa73ea5b624fa5ffd7e5e4b4c8c7d630e117e4",
+            "content": "sha256:e6de55cd443a0f71bb56c12ea98c1291d3cbf61c4fcd4ac7be297f8e9dd6ff4f",
+            "locator": {
+              "kind": "symbol",
+              "name": "PipelineRecoveryAdapter"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a2aa73ea5b624fa5ffd7e5e4b4c8c7d630e117e4",
+            "content": "sha256:282e0f9fd20de96bad20cb8068935a5f7d732248f31f8765b6ca429fa40ca6e7",
+            "locator": {
+              "kind": "symbol",
+              "name": "pipeline_recovery_ports"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

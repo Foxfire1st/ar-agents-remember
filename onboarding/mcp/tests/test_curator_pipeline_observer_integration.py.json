@@ -1,0 +1,221 @@
+{
+  "path": "mcp/tests/test_curator_pipeline_observer_integration.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+        "content": "sha256:bdf82c3cb35e2c2fef1f8557958c9c0d9e8a8775c2edbdab5d23702e0ea699cc",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_batch_client_emits_live_call_started_before_completion_and_catalog_hides_observer"
+        }
+      },
+      "facet": "Proves BatchModelClient emits nonterminal call_started to PipelineEventSink before backend.complete_json finishes.",
+      "id": "PRF-462V9M",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+        "content": "sha256:ff088728b7ba424c2e756d8a641f0a599620319776b23090f67b4ee7eb43ba04",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_observer_identity_symlink_open_intent_and_no_autodelete"
+        }
+      },
+      "facet": "Proves 0o600 state-root journal permissions, safe ID and symlink/O_NOFOLLOW refusal, and absence of unapproved archival auto-deletion.",
+      "id": "PRF-4M4WRX",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+        "content": "sha256:c75651ccca719602e74f9b1fb81875ab196b10646f9c76d82130d8630a582133",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_observer_attach_confirm_degraded_local_and_leaf_close_rollback"
+        }
+      },
+      "facet": "Proves pre-compute observer confirmation, preserved execution.kind='paseo-agent' through PID publication, Local Paseo-down fallback, and leaf-close rollback.",
+      "id": "PRF-6DJCPW",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+        "content": "sha256:ff088728b7ba424c2e756d8a641f0a599620319776b23090f67b4ee7eb43ba04",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_observer_identity_symlink_open_intent_and_no_autodelete"
+        }
+      },
+      "facet": "Proves workspaceId/cwd/label/post-resume open-state verification and fresh openIntentId-bound opening event IDs.",
+      "id": "PRF-C9JDTT",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+        "content": "sha256:0fa05e09aaa790f1c664427bdc2a9feb300c4a694f43875404b609faa37fef70",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_outer_observer_archive_tracks_debt_separately_and_preserves_journal"
+        }
+      },
+      "facet": "Proves 3-route retirement, replacement, and leaf archive settle outer observer separately from Claude innerSeatIds while preserving the journal.",
+      "id": "PRF-QWV83Q",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+        "content": "sha256:7b869ee7352ff16132f63ced82a9962981476e26236c591dcb00f1c755f8438d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_repair_round_reconfirms_idle_reaped_observer_and_preserves_budget_on_host_down"
+        }
+      },
+      "facet": "Proves idle-reaped observer resume on same agentId before consuming repair triggers, retryable host_seat failure, and degraded Local repair preserving attachment.",
+      "id": "PRF-SMWYSA",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+        "content": "sha256:6cd0c4ca079df6658e33d65c0f68683b204639b4fe74ebf3078e4b5171b0555a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_bridge_agent_has_event_multipage_object_cursor_pagination"
+        }
+      },
+      "facet": "Proves real Node paseo_bridge.mjs::agentHasEvent multi-page {epoch, seq} object-cursor traversal and duplicate-cursor loop protection.",
+      "id": "PRF-V6D55V",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+        "content": "sha256:bdf82c3cb35e2c2fef1f8557958c9c0d9e8a8775c2edbdab5d23702e0ea699cc",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_batch_client_emits_live_call_started_before_completion_and_catalog_hides_observer"
+        }
+      },
+      "facet": "Proves ar-curator-observer is hidden from runnable_harnesses/catalogs and raises curator-observer-role-start-refused ahead of Antigravity refusal.",
+      "id": "PRF-Y988XK",
+      "invariant": "INV-CBAE78",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R1",
+        "leaf": "261112-BUG-L101"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Proves observer attach/confirm, Local Paseo-down fallback, leaf-close rollback, between-round repair resume, and 3-route outer observer archive preserving the journal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+            "content": "sha256:c75651ccca719602e74f9b1fb81875ab196b10646f9c76d82130d8630a582133",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_observer_attach_confirm_degraded_local_and_leaf_close_rollback"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+            "content": "sha256:7b869ee7352ff16132f63ced82a9962981476e26236c591dcb00f1c755f8438d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_repair_round_reconfirms_idle_reaped_observer_and_preserves_budget_on_host_down"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+            "content": "sha256:0fa05e09aaa790f1c664427bdc2a9feb300c4a694f43875404b609faa37fef70",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_outer_observer_archive_tracks_debt_separately_and_preserves_journal"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Proves live pre-completion call_started streaming, catalog/refusal isolation, identity/symlink/openIntentId/no-autodelete invariants, and real Node bridge {epoch, seq} cursor pagination.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+            "content": "sha256:bdf82c3cb35e2c2fef1f8557958c9c0d9e8a8775c2edbdab5d23702e0ea699cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_batch_client_emits_live_call_started_before_completion_and_catalog_hides_observer"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+            "content": "sha256:ff088728b7ba424c2e756d8a641f0a599620319776b23090f67b4ee7eb43ba04",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_observer_identity_symlink_open_intent_and_no_autodelete"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+            "content": "sha256:6cd0c4ca079df6658e33d65c0f68683b204639b4fe74ebf3078e4b5171b0555a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_bridge_agent_has_event_multipage_object_cursor_pagination"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

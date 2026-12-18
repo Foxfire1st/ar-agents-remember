@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans role_launch_routes.py, role_step_up_runtime.py, and role_pipeline_dispatch.py, guarded by R100 integration proofs preventing implicit interruption, pre-mutation drift, writer-lease races, and phantom host archive calls."
+  },
+  "applicability": "Stepping up from or replacing an existing detached guided-pipeline Curator seat with a hosted Curator seat.",
+  "conditions": [
+    "step_up_request never implicitly infers replaces_agent_id or interrupts an active (starting/running) guided-pipeline receipt without explicit matching replaces_agent_id; unavailable hosted offerings refuse before mutating the predecessor receipt.",
+    "reconcile_pipeline_leaf_occupancy refuses replacement with HTTP 409 while owed Cloud innerSeatIds or the leaf memory writer lease remain held, and suppresses unsent pending deliveries while clearing the recovery index on confirmed replacement.",
+    "_reserve_message_binding_projection decouples predecessor identity binding (bind_step_up_predecessor setting from.agent='curator-pipeline', from.model=pipelineProfile, from.effort, observedModel, profileKind) and predecessorReports (including agentId) from host-archive extraction so zero phantom host archive calls occur."
+  ],
+  "exclusions": [
+    "Replacing Paseo-hosted seats with real host agents, which continue to archive their host seat normally."
+  ],
+  "id": "INV-Q2BQJR",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest -m integration mcp/tests/test_curator_pipeline_r100_edge_integration.py mcp/tests/test_curator_pipeline_r100_integration.py (6 passed, 16 subtests passed) | role-reports/worker/26121622-0001-4000-8000-261112000100/role-launch/261112-BUG-L100-worker-26121622-0001-4000-8000-261112000100.md"
+      ],
+      "path": "261112-BUG-L100-curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R100@v2 §2.2.4",
+    "leaf": "261112-BUG-L100",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Stepping up from a guided-pipeline Curator never implicitly interrupts a live running pipeline without explicit replacement, refuses replacement while owed inner seats or the leaf memory writer lease remain active, refuses unavailable hosted step-up choices before mutating the pipeline predecessor, and binds predecessor identity and predecessorReports independently of host-archive target extraction with zero phantom host archive calls.",
+  "supersedes": [],
+  "title": "Pipeline step-up validates replacement safety and decouples predecessor binding",
+  "writer": {
+    "at": "2026-12-17T02:59:11+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L100",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121700-0001-4000-8000-261112000100",
+    "task": "261112-BUG"
+  }
+}

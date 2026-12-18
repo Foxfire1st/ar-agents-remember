@@ -5,11 +5,13 @@
     ],
     "justification": "Selection correctness alone cannot preserve replay identity; the member obligations jointly bind admitted instruction/choice selection to its immutable durable delivery."
   },
-  "guarantee": "A failed-review threshold or explicit reason selects the user-configured alternative with fieldwise precedence for the same-start agent, model and effort overrides. The launch validates the non-mode choices governed by known offerings before replacing the earlier role. The step-up mode uses the applicable row for the selected harness and yields to an explicit dashboard mode. If no mode applies, a known mode listing can supply the advertised host default. Otherwise the create request omits modeId. The durable transition preserves exact retry identity and the existing review limits for both lanes.",
+  "guarantee": "A failed-review threshold or explicit reason selects the user-configured alternative with fieldwise precedence for the same-start agent, model and effort overrides (including through one host-free effective Curator decision across dispatch, admission, and options that routes step_up out of synthetic curator-pipeline, falls back to orchestration.spawn.harness when stepUp omits harness without inheriting curator-pipeline or pipeline profile names, preserves INV-BNB5P1's ban on authored stepUp.harness=='curator-pipeline', and preserves exact-request replay under changed settings). The launch validates the non-mode choices governed by known offerings before replacing the earlier role, refuses implicit interruption or replacement of active or lease/inner-seat-held guided-pipeline predecessors, and decouples detached pipeline predecessor identity and predecessorReports binding from host-archive extraction with zero phantom host archive calls. The step-up mode uses the applicable row for the selected harness and yields to an explicit dashboard mode. If no mode applies, a known mode listing can supply the advertised host default. Otherwise the create request omits modeId. The durable transition preserves exact retry identity and the existing review limits for both lanes.",
   "id": "FAM-B7GVSN",
   "members": [
     "INV-N7G6M8",
-    "INV-X0685D"
+    "INV-X0685D",
+    "INV-YEBSZN",
+    "INV-Q2BQJR"
   ],
   "origin": {
     "handoff": {
@@ -19,7 +21,7 @@
     "leaf": "260928-MIK-L88",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "routes": [
     "mcp/src/agents_remember/cli",
     "mcp/src/agents_remember/kernel"
@@ -27,22 +29,14 @@
   "schema": "ar-family/v1",
   "title": "Configured step-up selection and durable transition",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L11",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-17T02:27:09+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L100",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121700-0001-4000-8000-261112000100",
+    "task": "261112-BUG"
   }
 }

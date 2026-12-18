@@ -19,7 +19,7 @@ The working-set budget's tests are split by owner: `test_knowledge_index_access_
 
 `mcp/tests/test_knowledge_read_defaults.py` ([card](test_knowledge_read_defaults.py.md)) exercises BUG-R79@v1 optional `memoryRoot` resolution and leaf-enclosure bare-`repo_id` safety, default `compact=True` on `impact` and `dependent` (with explicit `compact=False` full shapes), and bounded `record(compact=True)` answers across invariant, family, and dependent records within 5,000 tokens; it is declared in `unit-regression` and on its six exact consumer rows in `evidence-lifecycle.toml` (source declarations, not execution). `mcp/tests/test_wave1a_tool_inspections.py` exercises compact inline answer projections (`server_info`, `knowledge_integrity_check`, `worktree_sync`, `knowledge_write`, compact early refusals), omitted generic `outputSchema`/`structuredContent`, merged `ToolAnnotations`, `stdio_probe` text-JSON parsing, the omitted-slug review target guard (exempting atomic-master `record_route_review`), `task_doc.create` slug/repo injection, and MCP-boundary typed refusal conversion; it is declared in `unit-regression` and on its four exact consumer rows in `evidence-lifecycle.toml` (source declarations, not execution). `STALE_BASE_RAISERS` in `workflow_chain_guidance_test_support.py` is now empty (`frozenset()`) because `worktree_closeout_preview` returns a structured source-lineage refusal.
 
-`mcp/tests/test_standalone_master_pr_finalize.py` exercises BUG-R59@v1 PR-landed standalone master finalization and record-landing abandoned-contract refusal, and is declared in `integration` and as an exact consumer of `_user_settings_guard.py`, portable Node-profile `package-lock.json`, and `tool_answer_l111_test_support.py` (source declarations, not execution). Three master-landing, crossing-guard, and debt-carryover suites — `test_landing_debt_and_crossing_unit.py` (`unit-regression`, four `unittest.TestCase` methods using `subTest`), `test_master_landing_retirement_r93_integration.py` (`integration`), and `test_master_landing_r93_repairs_integration.py` (`integration`) — cover Day-0 `R93-crossing-closed` across every commit/sync/KIC route, base-unchanged `inheritedOpenHistory` exclusion/surfacing, non-silent rule-grouped refusal delivery and unbounded durable logging, dual target reachability, crash-safe `post-landing-debt.json` staging, pre-PR head attestation verification, final-vs-standing master `landing-unrecorded` enforcement and `checkpoint=True` partial acknowledgements, and `MasterRetirementProof.postLandingDebt` carryover (while `test_record_landing_stale_debt.py` migrates to typed `LandingGateVerdict` / `StaleEntryDebt` / `DebtCaptureSpec`); they are declared in `test-evidence-lanes.toml` and `evidence-lifecycle.toml` (source declarations, not execution). `mcp/tests/test_provider_limit_suppression.py` exercises BUG-R60@v1 window-scoped provider-limit suppression (sidecar persistence/pruning, single- and multi-window projection, causal live-turn MCP hook, and `agents-remember provider-limits` CLI), and is declared in `unit-regression` and as an exact consumer of `_user_settings_guard.py`, portable Node-profile `package-lock.json`, and `paseo_runtime_test_support.py` (source declarations, not execution). `mcp/tests/test_held_reset_delivery.py` exercises durable held-reset scheduling, startup adoption of aged legacy waits, ordered post-reset delivery, generation fencing, and bounded multi-recipient pool overlap, and is declared in `unit-regression` and on five existing shared support/fixture consumer rows (source declarations, not execution).
+`mcp/tests/test_standalone_master_pr_finalize.py` exercises BUG-R59@v1 PR-landed standalone master finalization and record-landing abandoned-contract refusal, and is declared in `integration` and as an exact consumer of `_user_settings_guard.py`, portable Node-profile `package-lock.json`, and `tool_answer_l111_test_support.py` (source declarations, not execution). `mcp/tests/test_checkpoint_base_cutoff_integration.py` ([card](test_checkpoint_base_cutoff_integration.py.md)) exercises the explicit checkpoint verified-official-base cutoff across `master_full_check`, read-only `worktree_integrate` preview, `verify_master_push`, `integration_gate_check`, and `worktree_record_landing` (while `test_atomic_series_chain_pair_order.py` adds five checkpoint-cutoff `subTest` matrices inside existing unit methods), and is declared in `integration` and on four existing shared support/fixture consumer rows in `evidence-lifecycle.toml` (source declarations, not execution). Three master-landing, crossing-guard, and debt-carryover suites — `test_landing_debt_and_crossing_unit.py` (`unit-regression`, four `unittest.TestCase` methods using `subTest`), `test_master_landing_retirement_r93_integration.py` (`integration`), and `test_master_landing_r93_repairs_integration.py` (`integration`) — cover Day-0 `R93-crossing-closed` across every commit/sync/KIC route, base-unchanged `inheritedOpenHistory` exclusion/surfacing, non-silent rule-grouped refusal delivery and unbounded durable logging, dual target reachability, crash-safe `post-landing-debt.json` staging, pre-PR head attestation verification, final-vs-standing master `landing-unrecorded` enforcement and `checkpoint=True` partial acknowledgements, and `MasterRetirementProof.postLandingDebt` carryover (while `test_record_landing_stale_debt.py` migrates to typed `LandingGateVerdict` / `StaleEntryDebt` / `DebtCaptureSpec`); they are declared in `test-evidence-lanes.toml` and `evidence-lifecycle.toml` (source declarations, not execution). `mcp/tests/test_provider_limit_suppression.py` exercises BUG-R60@v1 window-scoped provider-limit suppression (sidecar persistence/pruning, single- and multi-window projection, causal live-turn MCP hook, and `agents-remember provider-limits` CLI), and is declared in `unit-regression` and as an exact consumer of `_user_settings_guard.py`, portable Node-profile `package-lock.json`, and `paseo_runtime_test_support.py` (source declarations, not execution). `mcp/tests/test_held_reset_delivery.py` exercises durable held-reset scheduling, startup adoption of aged legacy waits, ordered post-reset delivery, generation fencing, and bounded multi-recipient pool overlap, and is declared in `unit-regression` and on five existing shared support/fixture consumer rows (source declarations, not execution).
 
 Four KNO-R05@v3 consolidator unit-regression modules — `test_consolidation_pass.py`, `test_consolidation_state.py`, `test_consolidator_role.py`, and `test_knowledge_consolidation_proposal.py` — are declared in `unit-regression` and as exact consumers on the existing settings-guard, Node-lockfile, and shared knowledge/role test-support artifact rows (source declarations, not execution). `mcp/tests/test_language_set_and_tags_engine.py` exercises KNO-R10@v1 (`LanguageSet`/`LanguageProvider` seam, `.lean` reservation, extractor-version cache isolation, declarative `tags.scm` engine, explicit `model.anchors_in` scoping, and shared `read_anchors`/`extents` holder containment) and `mcp/tests/test_language_catalog_and_lazy_cache.py` exercises KNO-R11@v1 (uniform auto-detecting language catalog, pinned lazy `AR_LANGUAGE_CACHE`, custom registration, and core dependency flip), both declared in `unit-regression` and on their exact support/fixture consumer rows (source declarations, not execution).
 
@@ -29,7 +29,7 @@ The seat tool-server suites cover one tool server per seat: a launch hands the h
 
 The native stdio memory regression uses a generated converted leaf and repeats its fixed 28-call selection three times in one bound process. It checks the completed task, paged knowledge, quality and writer receipts before applying the Linux memory limits.
 
-The canvas suite (MIK-R104, MIK-R105) protects the generated page's host and the presenter. `test_canvas_host` covers the served policy, the proof binding and the protocol boundary; `test_canvas_serving` the saved-first read, session document/asset isolation and revocation; `test_canvas_kit` and `test_canvas_kit_assets` the manifest inventory, byte verification and static self-containment (no browser runs in them; the browser smoke test is separate); the retained `test_canvas_presenter`, `_files`, `_host`, `_settings` and `_store` sources assert stored-attempt identity/activity, cancellation/publication races, symlink and held-parent IO confinement, host receipt/control fixtures, packet-tree source grants and attempt retention; `test_canvas_prospective` and `test_canvas_readiness` the load before publication and the static check; `test_canvas_capsule_text` the installed capability text against its canonical copy. These are source-declared assertions, not a fresh run. The governing route is [MCP package overview](../overview.md).
+The canvas suite (MIK-R104, MIK-R105) protects the generated page's host and the presenter. `test_canvas_host` covers the served policy, the proof binding and the protocol boundary; `test_canvas_serving` the saved-first read, session document/asset isolation and revocation, and the served page asset's HTTP byte-range handling; `test_canvas_kit` and `test_canvas_kit_assets` the manifest inventory, byte verification and static self-containment (no browser runs in them; the browser smoke test is separate); the retained `test_canvas_presenter`, `_files`, `_host`, `_settings` and `_store` sources assert stored-attempt identity/activity, cancellation/publication races, symlink and held-parent IO confinement, host receipt/control fixtures, packet-tree source grants and attempt retention; `test_canvas_prospective` and `test_canvas_readiness` the load before publication and the static check; `test_canvas_capsule_text` the installed capability text against its canonical copy. These are source-declared assertions, not a fresh run. The governing route is [MCP package overview](../overview.md).
 
 A test declaration, fixture, source citation, catalog membership or historical delivery statement is not evidence that a test ran on this candidate. Native-host and protocol cases qualify their exact tested surfaces; they imply neither a paid provider turn nor universal containment or semantic acceptance. Retained internal services and fixtures do not restore deleted public tools. The literal public roster currently registers 44 names in `PUBLIC_TOOLS`, including the architect's `explainer_control`, with `dispatch_agent` among the removed APIs; native `role_start_set`, `retire_child` and `direct_execution_grant` remain declared. This source census establishes neither execution nor restoration of the other removed APIs.
 
@@ -333,6 +333,8 @@ The clean-sync door module tests real Git path/blob/mode comparison and the orig
 
 `test_changeset_cancellation.py` covers (scheduler admission, queued withdrawal, disconnect child reaping, copied-context reclamation and one kill owner) ; `test_changeset_cache.py` covers (id-keyed no-observation, uncached working view, unknown-status non-reuse, bounded request memo) ; `test_intent_summary_cache.py` covers (freshness children filtered, refusal settlement). The cancellation module is declared in the unit-regression lane and on the existing lifecycle consumer rows. These are source assertions and selection declarations, not a fresh whole-suite run.
 
+`test_canvas_serving.py` adds `PageAssetRangeTests`, a `unittest.TestCase` that publishes a page whose assets include a ten-byte clip, a zero-length asset and an SVG, then requests each through the served page URL. An absent or blank `Range` header answers 200 with the whole body, a matching `Content-Length` and no `Content-Range`; bounded, open-ended, suffix and clamped-end ranges answer 206 with `bytes start-end/total` and a length equal to the returned slice; out-of-bounds, inverted, multi-range and bad-unit requests answer 416 with `bytes */total` and an empty body; a zero-length asset answers 200 when the `Range` header is absent or blank and 416 with `bytes */0` when any non-blank `Range` is sent against it. Every answer keeps `Accept-Ranges: bytes`, `nosniff`, `no-referrer`, the immutable private cache header, `access-control-allow-origin: *` and `cross-origin-resource-policy: cross-origin`, and the SVG cases also keep the `Content-Security-Policy: default-src 'none'; sandbox` header that `asset_headers` adds only for `text/html` and `image/svg+xml` assets — the HTML/SVG asset's own neutering CSP, not the explainer document's `document_headers`/`frame_csp` policy, and absent from a `video/mp4` answer. A missing asset still answers 404 and an unknown session 410 before any range is read, with no `Content-Range` on either refusal. The span parsing itself is `agents_remember.serving.media.parse_range` (`mcp/src/agents_remember/serving/canvas.py`); these are source assertions over a temporary-directory fixture, not a browser or media-player run.
+
 The review-evidence and frame contracts are measured by `test_review_evidence_packet.py`, `test_review_evidence_residuals.py` and `test_review_frame_store.py`; the sidebar's step-tooltip contract by the dashboard's `stepTitles.test.tsx`. Registration in the evidence lanes selects the population and certifies no invocation.
 
 The suite has cases for provider subagents, the usage report judgement, the limit file, the held-message check and drain, the layering port, extra harness arguments and the projection types.
@@ -352,6 +354,7 @@ Four unit-regression modules — `test_organizational_completion_repair.py`, `te
 - Lane selection proves explicit source membership and refuses incomplete/stale catalogs.
 - Canonical rewriting preserves retirement decisions and refuses ambiguous rows.
 - Recorded-result retrieval in the swept support world has a delivered-payload fallback; the classifier validates that substituted object.
+- The served page asset answers HTTP byte ranges through `agents_remember.serving.media.parse_range`, and every 200, 206 and 416 answer keeps the session, containment and headers the route already sets; `asset_headers` adds `Content-Security-Policy: default-src 'none'; sandbox` only for `text/html` and `image/svg+xml` assets.
 
 ## Concurrent dispatch and preview regressions
 
@@ -563,7 +566,7 @@ The recorded-base suite tests inheritance across an untrailed memory merge, exac
 
 ### Guided-Pipeline Curator Routing Regression Suite
 
-[test_curator_pipeline_routing.py](test_curator_pipeline_routing.py.md) and its three shared subtest modules ([curator_pipeline_audit_support.py](curator_pipeline_audit_support.py.md), [curator_pipeline_lifecycle_support.py](curator_pipeline_lifecycle_support.py.md), [curator_pipeline_routing_support.py](curator_pipeline_routing_support.py.md)) cover user-layer `curator-pipeline` authority, `curate --check`, unified writer lease, double-fork EOF abort, SIGTERM deferral, checked Reviewer intake, terminal occupancy, Cloud inner-seat owed debt, direct Reviewer delivery, canonical memory PASS verification, and Dashboard options/Paseo-down fallback.
+[test_curator_pipeline_routing.py](test_curator_pipeline_routing.py.md) and its four shared subtest modules ([curator_pipeline_audit_support.py](curator_pipeline_audit_support.py.md), [curator_pipeline_identity_support.py](curator_pipeline_identity_support.py.md), [curator_pipeline_lifecycle_support.py](curator_pipeline_lifecycle_support.py.md), [curator_pipeline_routing_support.py](curator_pipeline_routing_support.py.md)) cover user-layer `curator-pipeline` authority, `curate --check`, unified writer lease, double-fork EOF abort, SIGTERM deferral, detached Curator `AgentBinding` env isolation, observed receipt choices and `profileEffort` drift checks, pre-first-message `role-agents.json` publish and generation-safe unpublish, checked Reviewer intake, terminal occupancy, Cloud inner-seat owed debt, direct Reviewer delivery, canonical memory PASS verification, and Dashboard options/Paseo-down fallback. Companion `integration`-lane suites [test_curator_pipeline_r100_integration.py](test_curator_pipeline_r100_integration.py.md), [test_curator_pipeline_r100_edge_integration.py](test_curator_pipeline_r100_edge_integration.py.md), and [test_curator_pipeline_observer_integration.py](test_curator_pipeline_observer_integration.py.md) (declared in `test-evidence-lanes.toml` and `evidence-lifecycle.toml`; source declarations only, not execution) cover durable terminal failure notifications, pre-PID spawn failures, bounded lifespan recovery-index scaling/rotation/quiescence/reclamation, standalone-Dashboard discrimination, supervisor `authority_mismatch` reconciliation, held-sweep non-clobber, candidate-handoff crash-proof deduplication, `TerminationRequested` commit, 4-seam Curator `step_up` routing, hosted replay under changed settings, decoupled detached-predecessor binding, and foreground `ar-curator-observer` attachment/repair-resume/3-route-archive/live-streaming/bridge-pagination invariants, while [test_curation_pipeline_scoped_repair.py](test_curation_pipeline_scoped_repair.py.md) additionally covers sanitized field-shape-specific scoped knowledge reask formatting and round-trip failure reporting.
 
 ## Evidence
 
@@ -1117,7 +1120,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 - Startup compacts the river and schedules projection and enabled recurring owners before yielding. The shutdown fixture substitutes projector priming and identifies the archive-recovery coroutine. Archive recovery bounds each scan by entry count, depth and time. The installer lists retired Observer stores. Serving adds watcher health to a copy of the projection. Anchor: lifespan, shutdown drain, recovery, removed stores, served state [1835]
 
+
 - The plugin registers one in-memory turn tracker and forwards agent.turn.after with turn identity and outcome. A completed eligible silent end arms a sixty-second wait. A new turn cancels that wait and delivery checks current host facts. A failed held-line send stays queued for ordered retry. Helper and background declarations go through wait tracking and scheduling. [1836]
+
 
 - test_definition_scope.py declares focused checks for scope reuse, fresh operations and source-content identity; this is source-described coverage, not a new test execution. [1837]
 
@@ -1218,7 +1223,19 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - `test_global_state_isolation.py` runs every loaded reset row, the seat's handed-over children (with exact non-blocking child waits) and the serving way included. [1926]
 
 
+
+
+
+
 - mcp/tests/test_family_row_writer_gate_alignment.py exercises BUG-R57@v1 writer-gate family-row alignment (empty-family examined admission and departed-member base-revision fallback) and is registered in unit-regression and the lifecycle catalog's four consumer rows. [1901]
+
+
+
+
+
+
+
+
 
 
 
@@ -1226,7 +1243,26 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
+
+
+
+
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1903]
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1234,7 +1270,27 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
+
+
+
+
+
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1905]
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1242,7 +1298,26 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
+
+
+
+
+
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1907]
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1250,7 +1325,25 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
+
+
+
+
+
+
 - The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. [1910]
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1258,7 +1351,23 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
+
+
+
+
+
 - mcp/tests/test_master_end_document_staleness.py exercises BUG-R56@v1 master-end document staleness across real repositories and is registered in unit-regression and the lifecycle catalog's settings-guard and Node-lockfile consumer rows. [1912]
+
+
+
+
+
+
+
+
 
 
 
@@ -1266,8 +1375,25 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
+
+
+
+
+
 - mcp/tests/test_provider_limit_suppression.py exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in unit-regression and the lifecycle catalog's three consumer rows. [1922]
 
 
 
+
+
+
+
+
+
+
+
 - `test_cli_curate.py` and the fourteen `test_curation_pipeline_*.py` suites (`backends`, `core`, `regressions`, `review_repair`, `scoped_repair`, `settings`, `stage1_cards`, `stage1_guards`, `stage2a_knowledge`, `stage2b_records`, `stage2b_relations`, `stage3_commit`, `stage3_mqc_coherence`, `writer_parity`) are registered in `unit-regression` and declared as exact consumers in `evidence-lifecycle.toml` (with `curation_pipeline_test_support.py` and `curation_pipeline_repair_fixtures.py` declared as permanent shared-support artifacts). [1931]
+

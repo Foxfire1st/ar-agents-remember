@@ -66,6 +66,7 @@ root-selection route, parses settings, and calls `build_coordination_context` to
   checks single values.
 - [storage.py](storage.py.md): which storage a source file gets under the path rules.
 - [contracts.py](contracts.py.md): finds and loads the contract a request selects, through the port.
+- [contract_sidecars.py](contract_sidecars.py.md): canonical `<contract_dir>/.ar-sidecars/<filename>` storage, `os.lstat` ENOENT-only legacy fallback, crash-safe write migration, legacy-first clear, and narrow reserved `(basename, schema)` legacy-sidecar predicate shared by `tasks`, `worktrees`, and `application` without a `tasks -> worktrees` import edge.
 - [cross_repo.py](cross_repo.py.md): resolves each allowed adjacent repository to a state with its reason.
 - [serialize.py](serialize.py.md): the context as a dictionary and as text rows.
 

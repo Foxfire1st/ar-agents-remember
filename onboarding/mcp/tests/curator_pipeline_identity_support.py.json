@@ -1,0 +1,23 @@
+{
+  "path": "mcp/tests/curator_pipeline_identity_support.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Dispatches detached Curator spawn/runner `AgentBinding` isolation, observed choice and `profileEffort` drift checks, and pre-first-message `role-agents.json` publish/unpublish regressions behind one entrypoint.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dcd15980d5f80d2801abf14adc6721ce3ad4ed19",
+            "content": "sha256:32fda5aa5a06b315a5b3140ea803b634c98b498391be972dabdf1453ec1db695",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_pipeline_identity_regressions"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "008b4488eb079f4265a3413a86e85053b51eed40",
-        "content": "sha256:088baf0f93dd5f863fc6889bf9d24ff4d4027e5340855dc0179bbf0457566a77",
+        "blob": "2dfaa61174c294342a761b6f3024e9e38e656d45",
+        "content": "sha256:d2edd12190e2d68b205224dacc5817f47ed9df17ac6b53eb137a9c2de9b5230c",
+        "locator": {
+          "kind": "symbol",
+          "name": "PaseoHost.unoffered_role_providers"
+        }
+      },
+      "id": "RLZ-63ZSAM",
+      "invariant": "INV-CBAE78",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R1",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Excludes ar-curator-observer from offered host role providers alongside native Antigravity.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "2dfaa61174c294342a761b6f3024e9e38e656d45",
+        "content": "sha256:8cf14bd1a7081fe66163a1a367b0b7a134f236dc529a62044dedcd2f3663bcab",
         "locator": {
           "kind": "symbol",
           "name": "PaseoHost"
@@ -22,15 +40,14 @@
   ],
   "references": {
     "1": {
-      "note": "The adapter class answers the port's operations.",
+      "note": "The adapter class answers the port's operations and declares both `antigravity` and `ar-curator-observer` in `unoffered_role_providers()`.\n\nAnchor: `PaseoHost`",
       "targets": [
         {
           "anchor": {
-            "blob": "008b4488eb079f4265a3413a86e85053b51eed40",
-            "content": "sha256:088baf0f93dd5f863fc6889bf9d24ff4d4027e5340855dc0179bbf0457566a77",
+            "blob": "2dfaa61174c294342a761b6f3024e9e38e656d45",
+            "content": "sha256:e9e57f4c76492c19f07202cd13d1fa904d15ef32b613c699f3cb2809e9d84bb7",
             "locator": {
-              "kind": "symbol",
-              "name": "PaseoHost"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -42,7 +59,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "008b4488eb079f4265a3413a86e85053b51eed40",
+            "blob": "2dfaa61174c294342a761b6f3024e9e38e656d45",
             "content": "sha256:a5570c228261b50a8e8b733a481f3ebd18865b15aead6a8d78f615e3136be6ea",
             "locator": {
               "kind": "symbol",
@@ -58,7 +75,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "008b4488eb079f4265a3413a86e85053b51eed40",
+            "blob": "2dfaa61174c294342a761b6f3024e9e38e656d45",
             "content": "sha256:01de5da5c3bee30f8d7f20e7720c33740fa432879dedf53f1281c9b8ee16abfe",
             "locator": {
               "kind": "symbol",
@@ -74,7 +91,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "008b4488eb079f4265a3413a86e85053b51eed40",
+            "blob": "2dfaa61174c294342a761b6f3024e9e38e656d45",
             "content": "sha256:a5cefdb4d5b426ccb16c8ecac3f051312f5ca88a25a468fc860a6b80a9ecf39a",
             "locator": {
               "kind": "symbol",

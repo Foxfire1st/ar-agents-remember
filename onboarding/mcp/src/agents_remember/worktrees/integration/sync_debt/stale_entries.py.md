@@ -6,13 +6,13 @@
 
 ## Purpose
 
-Manages atomic persistence of sync-staled `RLZ-*` and `PRF-*` entries beside a task enclosure (`sync-stale-entries.json`) and propagates unresolved stale paths from leaf and parent-master sidecars into follow-up leaf worklists.
+Manages atomic persistence of sync-staled `RLZ-*` and `PRF-*` entries under `<contract_dir>/.ar-sidecars/sync-stale-entries.json` (with `os.lstat` genuine-absence legacy fallback and crash-safe write migration via `kernel/coordination_context/contract_sidecars.py`) and propagates unresolved stale paths from leaf and parent-master sidecars into follow-up leaf worklists.
 
 ## Code Commentary
 
-- `sync_stale_entries_path(contract)` locates `<enclosure>/sync-stale-entries.json` beside `series-contract.md` (keeping `worktree_contract.py` untouched).
-- `read_sync_stale_entries` and `matching_sync_stale_entries` read the sidecar without following symlinks and match records keyed to the finalized `(codeCommit, memoryCommit)` pair.
-- `evaluate_and_persist_sync_stale_entries(contract, record)` runs during `sync_transaction_recovery.finalize_sync`: carries forward previously persisted stale paths across `already-current` or `skip` syncs, invokes `KnowledgeGatePort.sync_stale_entries`, writes the updated sidecar atomically (temp file fsync + `os.replace` + parent fsync, refusing symlinks), and unlinks the sidecar only when evaluation succeeds with zero stale entries.
+- `sync_stale_entries_path(contract)` returns `<contract_dir>/.ar-sidecars/sync-stale-entries.json` via `canonical_sidecar_path` (keeping `worktree_contract.py` untouched and keeping non-task JSON out of `task_root`).
+- `read_sync_stale_entries` and `matching_sync_stale_entries` delegate to `read_contract_sidecar` (enforcing `os.lstat` ENOENT-only fallback to legacy `<contract_dir>/sync-stale-entries.json` while raising `ContractSidecarError` on symlinks, `ENOTDIR`, non-regular files, malformed JSON, or schema mismatches) and match records keyed to the finalized `(codeCommit, memoryCommit)` pair.
+- `evaluate_and_persist_sync_stale_entries(contract, record)` runs during `sync_transaction_recovery.finalize_sync`: carries forward previously persisted stale paths across `already-current` or `skip` syncs, invokes `KnowledgeGatePort.sync_stale_entries`, and persists the updated `ar-sync-stale-entries/v1` payload via `write_contract_sidecar` (atomic temp write + fsync + `os.replace` + directory fsync into `.ar-sidecars/sync-stale-entries.json`, followed by verified legacy unlink checking `_sync_stale_identity_matches`; preserving the canonical file with retry guidance if legacy cleanup fails).
 - `stale_entry_paths_for_leaf(contract, *, code_base, memory_base, code_head, memory_head)` unions unresolved `staleEntryPaths` from both the leaf's own sidecar and its parent master's sidecar whenever ancestry-bound to the leaf's base/head pair.
 
 ## Invariants And Boundaries
@@ -22,5 +22,6 @@ Manages atomic persistence of sync-staled `RLZ-*` and `PRF-*` entries beside a t
 
 ## Evidence
 
-- `evaluate_and_persist_sync_stale_entries` evaluates sync-time `RLZ-*`/`PRF-*` debt via `KnowledgeGatePort` and persists `<enclosure>/sync-stale-entries.json` atomically without symlinks. [1]
+- `sync_stale_entries_path` and `evaluate_and_persist_sync_stale_entries` evaluate sync-time `RLZ-*`/`PRF-*` debt via `KnowledgeGatePort` and persist `<contract_dir>/.ar-sidecars/sync-stale-entries.json` via `write_contract_sidecar` with `os.lstat` ENOENT-only legacy fallback and crash-safe legacy migration. [1]
+
 - `stale_entry_paths_for_leaf` unions ancestry-bound stale paths from leaf and parent-master sidecars for follow-up leaf worklists. [2]

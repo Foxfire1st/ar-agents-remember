@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "33ca088b7b92190d79c65e1e3c189ba9ecd83257",
+        "blob": "918b3e3eb067cde607d24eefdb4635d3b2d387c5",
         "content": "sha256:d8f223057fb64cbf5004706474cfa32ce32a96719be843193be7daeeb47e6b1a",
         "locator": {
-          "end": 63,
+          "end": 80,
           "kind": "line_range",
-          "start": 60
+          "start": 77
         }
       },
       "id": "RLZ-9GVD09",
@@ -19,6 +19,24 @@
       },
       "rationale": "resume_role_agent republishes the role receipt identity before native resume, supplying the recorded-agent eligibility input used by host activity. Publication is best-effort, not a delivery/acceptance guarantee.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "918b3e3eb067cde607d24eefdb4635d3b2d387c5",
+        "content": "sha256:f3d3fb23e56ba586c385872ce54d95984e6411d7b3774f1d247f35d0a00b920a",
+        "locator": {
+          "kind": "symbol",
+          "name": "unpublish_receipt_role_agent"
+        }
+      },
+      "id": "RLZ-WZ9RJ9",
+      "invariant": "INV-GW6Y2E",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.2",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Best-effort runtime adapter resolving configured_paseo_runtime and calling unpublish_role_agent for one detached seat ID.",
+      "role": "support"
     }
   ],
   "references": {
@@ -27,8 +45,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "33ca088b7b92190d79c65e1e3c189ba9ecd83257",
-            "content": "sha256:d108b56c5e4466c2c4f53f30de96f7f5531f466660f71385bd419ad1d6dc5d88",
+            "blob": "918b3e3eb067cde607d24eefdb4635d3b2d387c5",
+            "content": "sha256:d6decbfae82551518ffaaaa5e24e6faccb5313d0b5ef563dfb7df296826c7cd0",
             "locator": {
               "kind": "file"
             }

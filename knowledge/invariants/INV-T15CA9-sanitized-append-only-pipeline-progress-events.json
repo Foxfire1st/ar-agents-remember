@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans application/curation_pipeline telemetry emitters, CLI state-root journal writer, and Paseo plugin reader, guarded by unit/integration/plugin tests to protect secrets, symlinks, and multi-round audit evidence."
+  },
+  "applicability": "Live progress emission from application/curation_pipeline stages/backends and CLI lifecycle writers into AR state-root JSONL journals read by the Paseo observer plugin.",
+  "conditions": [
+    "Optional PipelineEventSink Protocol and emit_pipeline_event live in application/curation_pipeline/config.py (keeping 24/25 modules) and stream nonterminal run/stage/call/gate/rotation/delivery/terminal events before model completion.",
+    "PipelineJournalWriter stores 0o600 append-only ar-pipeline-chat-event/v1 JSONL files under <AR_STATE_HOME>/pipeline-journals/ with safe single-segment ID validation, symlink/O_NOFOLLOW refusal, allowlist sanitization, torn-tail newline repair, monotonic seq, deterministic eventId, and zero unapproved byte-cap or archival auto-deletion.",
+    "curator_events.ts enforces matching AR state-root containment and symlink refusal, reads bounded JSONL pages with torn-tail and corruption resilience, and guards receipt terminal synthesis by repairRound."
+  ],
+  "exclusions": [
+    "Refused initial opens remove their own unattached journal and binding via remove_refused_observer_artifacts."
+  ],
+  "id": "INV-T15CA9",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_review_repair.py; mcp/tests/test_curator_pipeline_observer_integration.py; disposable Paseo 0.17.4 live proof liveNonterminalStream=PASS, journalMode=0o600"
+      ],
+      "path": "l101-curator-handoff"
+    },
+    "handoffEntry": "BUG-R101@v2 R3",
+    "leaf": "261112-BUG-L101",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Sanitized append-only pipeline progress events stream live before model completion via an optional PipelineEventSink Protocol to private 0o600 AR state-root JSONL journals with safe path-component and symlink/O_NOFOLLOW refusal, torn-tail newline repair, monotonic seq, deterministic eventId, zero unapproved byte-cap or archival auto-deletion, and zero raw prompt or secret persistence.",
+  "supersedes": [],
+  "title": "Sanitized 0o600 AR state-root pipeline journal and live PipelineEventSink",
+  "writer": {
+    "at": "2026-12-17T05:04:56+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L101",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121703-0002-4000-8000-261112000101",
+    "task": "261112-BUG"
+  }
+}

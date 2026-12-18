@@ -172,16 +172,14 @@
       ]
     },
     "21": {
-      "note": "Asset serving opens the live session’s revision and uses that revision’s recorded media type.",
+      "note": "Asset serving opens the live session’s revision, uses that revision’s recorded media type, and answers a `Range` request with a bounded 206 slice or a 416 naming the whole asset.\n\nAnchor: `page_asset`",
       "targets": [
         {
           "anchor": {
-            "blob": "ef1bbd4c6b36c763b8b0a0b5610c848f26f08b88",
-            "content": "sha256:311851321ea5a19aa76562590d79c14985746c1441930bfe7c2578fa2ff149de",
+            "blob": "273307a25c15405c8bf7dfc0046cc68e70741902",
+            "content": "sha256:ca308e75b3fc40ca274a33dc9f53f446857c723b2e7021ea309d84ae037874de",
             "locator": {
-              "end": 540,
-              "kind": "line_range",
-              "start": 506
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/serving/canvas.py"
           },
@@ -284,6 +282,33 @@
             "path": "mcp/src/agents_remember/canvas/explainer_paths.py"
           },
           "kind": "code"
+        }
+      ]
+    },
+    "25": {
+      "note": "A `Range` request on a page asset returns a bounded 206 slice with `Content-Range`, or a 416 naming the whole asset, and the session, containment and policy checks still run first.\n\nAnchor: `page_asset`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "273307a25c15405c8bf7dfc0046cc68e70741902",
+            "content": "sha256:ca308e75b3fc40ca274a33dc9f53f446857c723b2e7021ea309d84ae037874de",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/canvas.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "0c20107050ab30891df405ce5c8ecb634b4a1dc4",
+            "content": "sha256:62b52cac4cde4dcfca14ae8117e46e5db660390003ba41c2e16e9bd25ce339c1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_canvas_serving.py"
+          },
+          "kind": "test"
         }
       ]
     },

@@ -1,0 +1,150 @@
+{
+  "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/curator_events.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "5405de849b03cecde843705c3f5dad4e4dc25d36",
+        "content": "sha256:d9d52de35d8201cc85ea4d352633f505a69bfea89db39c256c94d006c6e46202",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-0BH9T8",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Validates AR state-root containment and symlinks, reads bounded JSONL pages with torn-tail and corruption resilience, renders timeline items with deterministic eventIds, and guards receipt terminal synthesis by repairRound.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Enforces AR state-root containment, UUID validation, and symlink refusal when reading observer bindings and journal paths.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5405de849b03cecde843705c3f5dad4e4dc25d36",
+            "content": "sha256:bad1e94562a3671512629227dfe77720f91e672d64cf0a9d2ad15e765672f057",
+            "locator": {
+              "kind": "symbol",
+              "name": "CURATOR_OBSERVER_PROVIDER_ID"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5405de849b03cecde843705c3f5dad4e4dc25d36",
+            "content": "sha256:19ede095c2bc8e2c261a7fd21ed4b2b16ff6f8938698a5bc344b81857940fd71",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolveSafeJournalPath"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5405de849b03cecde843705c3f5dad4e4dc25d36",
+            "content": "sha256:b46bc93eb038dea97979ad1ffe2c08eca6abb412105d9375024216ac86e03902",
+            "locator": {
+              "kind": "symbol",
+              "name": "readObserverBinding"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Reads bounded JSONL pages with torn-tail resilience and internal corruption reporting, and tracks observer progress and receipt-based terminal synthesis.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5405de849b03cecde843705c3f5dad4e4dc25d36",
+            "content": "sha256:8e4203189de0b4a31af7cf529d79684857ea9695879077c44dce638e8d510337",
+            "locator": {
+              "kind": "symbol",
+              "name": "readJournalPage"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5405de849b03cecde843705c3f5dad4e4dc25d36",
+            "content": "sha256:35361204384749943c146576ae782afdc60c0573f0c73dbf0fd915cff8dc9de2",
+            "locator": {
+              "kind": "symbol",
+              "name": "applyEventToState"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5405de849b03cecde843705c3f5dad4e4dc25d36",
+            "content": "sha256:7aab75f8c79e43663313e7c70cebfa0d1cec08ba9cfde8ab03011445451a5cde",
+            "locator": {
+              "kind": "symbol",
+              "name": "synthesizeReceiptTerminalEvent"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Renders deterministic eventId-keyed timeline items, extracts only provider-owned committed eventIds, and formats read-only status replies and session metrics.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5405de849b03cecde843705c3f5dad4e4dc25d36",
+            "content": "sha256:d1188179491fd464689ef053897463c61ff655e5aaf9afff4cb68e7218bf5de9",
+            "locator": {
+              "kind": "symbol",
+              "name": "renderJournalEvent"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5405de849b03cecde843705c3f5dad4e4dc25d36",
+            "content": "sha256:f4e3f8bd701e76bce235f8947f26987451366d8780d93c7600ce5c6535af69d1",
+            "locator": {
+              "kind": "symbol",
+              "name": "extractCommittedEventIds"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5405de849b03cecde843705c3f5dad4e4dc25d36",
+            "content": "sha256:62a01a7ce1fe7bae0d9e346e105e47d78465440a29558728c2e41004dba6f918",
+            "locator": {
+              "kind": "symbol",
+              "name": "buildSessionMetrics"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5405de849b03cecde843705c3f5dad4e4dc25d36",
+            "content": "sha256:51e84e0c453a855720b69c06ef5e0921f0e7cffa4d4a1d784dae2d9a08d94119",
+            "locator": {
+              "kind": "symbol",
+              "name": "formatReadOnlyStatusReply"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

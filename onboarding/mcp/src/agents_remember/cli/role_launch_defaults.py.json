@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c2d971a768b5292a551f383c37214ca5b5bb31fb",
+        "blob": "19755cfe13d82c91f546d7a67ccc5b5b420b8f01",
         "content": "sha256:f51b595b9b5b85d3230fc78ef46cfc192683fbd56721e99473fceb3cca0b944a",
         "locator": {
           "kind": "symbol",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "c2d971a768b5292a551f383c37214ca5b5bb31fb",
-        "content": "sha256:a5b3adeaf8778bc7c7a0f98ee3af010911d46c0950bb353369b89686d69ee0d0",
+        "blob": "19755cfe13d82c91f546d7a67ccc5b5b420b8f01",
+        "content": "sha256:7ee3af03002ac44404a05c9837e03d574be8f14d8010d95f8ffaf2362eab6b4d",
         "locator": {
           "kind": "file"
         }
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "c2d971a768b5292a551f383c37214ca5b5bb31fb",
-        "content": "sha256:a5b3adeaf8778bc7c7a0f98ee3af010911d46c0950bb353369b89686d69ee0d0",
+        "blob": "19755cfe13d82c91f546d7a67ccc5b5b420b8f01",
+        "content": "sha256:7ee3af03002ac44404a05c9837e03d574be8f14d8010d95f8ffaf2362eab6b4d",
         "locator": {
           "kind": "file"
         }
@@ -57,12 +57,12 @@
   ],
   "references": {
     "1": {
-      "note": "Repository/altitude defaults and alternative projection are one per-use read.\n\nAnchor: `role_defaults`",
+      "note": "Repository/altitude defaults and alternative projection are one per-use read.",
       "targets": [
         {
           "anchor": {
-            "blob": "c2d971a768b5292a551f383c37214ca5b5bb31fb",
-            "content": "sha256:a5b3adeaf8778bc7c7a0f98ee3af010911d46c0950bb353369b89686d69ee0d0",
+            "blob": "19755cfe13d82c91f546d7a67ccc5b5b420b8f01",
+            "content": "sha256:7ee3af03002ac44404a05c9837e03d574be8f14d8010d95f8ffaf2362eab6b4d",
             "locator": {
               "kind": "file"
             }
@@ -76,7 +76,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a94fd176a0dc6b132c2e3d0e27951820141dc694",
+            "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
             "content": "sha256:d6bee5d8e2ab2748115514e0f60af6b4be865d324bd52a5754df3646272561e7",
             "locator": {
               "kind": "symbol",
@@ -93,8 +93,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aa4c93f1c1c736d8c168e22791a5dc9e08a5de83",
-            "content": "sha256:0a1670994e38e873f8f095b863357748f9d4a45277376158f64c4e313af2243b",
+            "blob": "7ea86c442ba35fb68ca44bd72de4b940b9d39ba1",
+            "content": "sha256:4825bbc540bb4d15c88e031a44efeb3dd5822fb4a853d2468379c7d7bb3b7871",
             "locator": {
               "kind": "file"
             },

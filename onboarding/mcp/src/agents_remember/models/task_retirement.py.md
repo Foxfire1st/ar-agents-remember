@@ -14,7 +14,7 @@ is compared with this proof.
 
 ### Logic
 
-`PostLandingDebt` (`extra="forbid"`) captures durable post-merge knowledge debt carried from `<series-enclosure>/post-landing-debt.json` into retirement (`codeCommit`, `memoryContentCommit`, `codeBase`, `memoryBase`, `prePrGate: Literal["passed", "bypassed"]`, `staleEntries`, `staleEntryCount`, `staleDocuments`, `staleDocumentCount`, `refusedSinceBase`, `refusedByOwnLeaf`, and `repairRoute`). `MasterRetirementProof` (version `master-retirement/v1`, `extra="forbid"`) holds the master's reference and the archive
+`PostLandingDebt` (`extra="forbid"`) captures durable post-merge knowledge debt carried from `<contract_dir>/.ar-sidecars/post-landing-debt.json` into retirement (`codeCommit`, `memoryContentCommit`, `codeBase`, `memoryBase`, `prePrGate: Literal["passed", "bypassed"]`, `staleEntries`, `staleEntryCount`, `staleDocuments`, `staleDocumentCount`, `refusedSinceBase`, `refusedByOwnLeaf`, and `repairRoute`). `MasterRetirementProof` (version `master-retirement/v1`, `extra="forbid"`) holds the master's reference and the archive
 reference `0_archive/<folder>/task.json`, the trimmed nonblank reason, the retirement time (`retiredAt`, which must carry
 a timezone), the removed `orchestrates` entries, the number of removed graph nodes, the removed edges
 (`SprintExecutionEdge`), the edges the request affirmed, the SHA-256 of the master's JSON and, when it exists, its

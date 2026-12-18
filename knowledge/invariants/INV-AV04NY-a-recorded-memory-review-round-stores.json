@@ -8,7 +8,8 @@
   "applicability": "Recording a leaf memory review and consuming its result in that leaf's closeout.",
   "conditions": [
     "The first recording resolves the registered handover seat at the recorder's time.",
-    "Only a passed last memory round with a usable verdict reference for the exact memory tree supplies the closeout fact."
+    "Only a passed last memory round with a usable verdict reference for the exact memory tree supplies the closeout fact.",
+    "Non-not-found TaskDocumentRefError failures (including mid-walk disappearance and second-read FileNotFoundError) refuse pre-publication, route through truthful partial-publication recovery after a code commit, or raise DirectLandingError before writes in direct landing rather than silently dropping the review fact."
   ],
   "exclusions": [
     "A record-only correction preserves the original handover stamp.",
@@ -26,27 +27,20 @@
     "leaf": "261112-KNO-L3",
     "task": "261112-KNO"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "A recorded memory review round stores the memory tree the Reviewer names, its verdict, the stamp of the agent recording it, and the stamp of the agent that handed the memory change over: the one Curator or Consolidator registered as active on the leaf when the round is recorded (the one seat whose current launch receipt names the leaf by repository and path, read as a task document reference, neither stopped nor rejected; receipts of one seat count once), at the recording's time; with none or several registered, or a receipt value no stamp can hold, unknown with the reason, and the round is recorded all the same. No message decides it, and a record-only correction of the same round (its verdict or verdict reference) renews the recorder and keeps that stamp; a changed memory needs a new round, stamped anew. Closeout writes the fact of the last recorded memory round only when that round passed (a recorded block never does), names a usable verdict reference (trimmed, printable, within the reference length) and its tree equals the memory checkout's tree at closeout; it is written in the same write that closes the latest attempt's history file, before the derived files are renewed.  A fresh successful closeout that closes open history without an eligible fact emits the no-pass sentence when the history bytes change. Already-closed history emits no fresh sentence. A recovery answer can derive the sentence from the published memory commit when the latest owner history is readable, closed and has no review fact.",
+  "statement": "A recorded memory review round stores the memory tree the Reviewer names, its verdict, the stamp of the agent recording it, and the stamp of the agent that handed the memory change over: the one Curator or Consolidator registered as active on the leaf when the round is recorded (the one seat whose current launch receipt names the leaf by repository and path, read as a task document reference, neither stopped nor rejected; receipts of one seat count once), at the recording's time; with none or several registered, or a receipt value no stamp can hold, unknown with the reason, and the round is recorded all the same. No message decides it, and a record-only correction of the same round (its verdict or verdict reference) renews the recorder and keeps that stamp; a changed memory needs a new round, stamped anew. Closeout writes the fact of the last recorded memory round only when that round passed (a recorded block never does), names a usable verdict reference (trimmed, printable, within the reference length) and its tree equals the memory checkout's tree at closeout; it is written in the same write that closes the latest attempt's history file, before the derived files are renewed. Review-fact lookup returns None solely on completed zero-match task-document-not-found and fails closed on invalid, ambiguous, outside-root, or vanishing task documents (pre-publication via _candidate_review_fact_refusal, post-code-commit via _published_code_commit_detail in external_closeout_commits, and via DirectLandingError before writes in reviewed_closing). A fresh successful closeout that closes open history without an eligible fact emits the no-pass sentence when the history bytes change. Already-closed history emits no fresh sentence. A recovery answer can derive the sentence from the published memory commit when the latest owner history is readable, closed and has no review fact.",
   "supersedes": [],
+  "title": "Memory review round stamping and strict closeout review-fact propagation",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-KNO-L3",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-KNO",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-16T19:53:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L96",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121618-0002-4000-8000-261112000096",
+    "task": "261112-BUG"
   }
 }

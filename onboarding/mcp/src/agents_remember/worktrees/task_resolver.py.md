@@ -95,7 +95,9 @@ Same-repository source and tests define the supported task-folder and series-con
 
 - The explicit import/re-export surface publishes the task-layout vocabulary without defining it. [1]
 
+
 - The existing slug, path-builder and enclosure/archive rules remain single-defined; the iterator now excludes notes as well. [2]
+
 
 - Task-name resolution, which this module still owns: current and legacy folder names plus the candidate list. [3]
 - The error a resolution failure raises, and the current/legacy root builders. [4]

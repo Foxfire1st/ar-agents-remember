@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "a4ce35a0c90effabaac3c869612bf90ba7e09a2e",
+        "blob": "b4417bc5d2c046fb5519e176345976b7a19419bd",
         "content": "sha256:4fd3784ce04e4e5ae8406b0ef60888b032582da1c1896b2cf5a8d97051be5532",
         "locator": {
           "kind": "symbol",
@@ -17,17 +17,34 @@
         "handoffEntry": "L3-W1-05",
         "leaf": "261112-KNO-L3"
       }
+    },
+    {
+      "anchor": {
+        "blob": "b4417bc5d2c046fb5519e176345976b7a19419bd",
+        "content": "sha256:8c3ab687a9671038c9da4b38f073c5f41cb3274ffd4f73391f60663b8780aa13",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_fact_binds_the_real_reviewed_tree_and_its_verdict"
+        }
+      },
+      "facet": "Proves owner_review_fact returns None only on completed zero-match lookup and propagates vanish, second-read FileNotFoundError, invalid/ambiguous errors through pre-publication refusal and post-code-commit recovery without duplicate commits.",
+      "id": "PRF-FGKK3W",
+      "invariant": "INV-DJSJFP",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §5",
+        "leaf": "261112-BUG-L96"
+      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "The fact carries the exact reviewed memory tree and its verdict.\n\nAnchor: `test_the_fact_binds_the_real_reviewed_tree_and_its_verdict`",
+      "note": "The fact carries the exact reviewed memory tree and its verdict.",
       "targets": [
         {
           "anchor": {
-            "blob": "a4ce35a0c90effabaac3c869612bf90ba7e09a2e",
-            "content": "sha256:b4f1493d5f951783344bfbf5b54bdea071f378a1811be33274872a0aee07f7bb",
+            "blob": "b4417bc5d2c046fb5519e176345976b7a19419bd",
+            "content": "sha256:189ea694a6976843e8a3af04515e4b04a68634d30b05bef9da5524e13a600994",
             "locator": {
               "kind": "file"
             }
@@ -37,12 +54,12 @@
       ]
     },
     "2": {
-      "note": "The review fact already exists when derived-file renewal runs.\n\nAnchor: `test_the_closeout_writes_the_fact_before_the_derived_files_are_renewed`",
+      "note": "The review fact already exists when derived-file renewal runs.",
       "targets": [
         {
           "anchor": {
-            "blob": "a4ce35a0c90effabaac3c869612bf90ba7e09a2e",
-            "content": "sha256:b4f1493d5f951783344bfbf5b54bdea071f378a1811be33274872a0aee07f7bb",
+            "blob": "b4417bc5d2c046fb5519e176345976b7a19419bd",
+            "content": "sha256:189ea694a6976843e8a3af04515e4b04a68634d30b05bef9da5524e13a600994",
             "locator": {
               "kind": "file"
             }
@@ -56,7 +73,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a4ce35a0c90effabaac3c869612bf90ba7e09a2e",
+            "blob": "b4417bc5d2c046fb5519e176345976b7a19419bd",
             "content": "sha256:38308e9bdd921a653e74c7f00aec5143e8393fb0f64da94f26a0788c54b44fd9",
             "locator": {
               "kind": "symbol",

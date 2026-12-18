@@ -72,7 +72,9 @@ canonical role.
 - Origin attachment skips removed role rows in flat and per-level tables [12]
 
 
+
 - The repository-authority refusal skips removed role rows [13]
+
 
 
 
@@ -109,7 +111,7 @@ dashboard settings write path are tracked outside as follow-ups.)
 
 load_agentic_settings still resolves the single guarded user file plus optional repository-local layer, validates individual file shapes, deep-merges local over user and returns typed settings per use. It now validates effective alternative distinctness for flat roles and through resolved altitude roles after attaching provenance.
 
-_step_up_row_origins records the alternative envelope and each authored field/feature with exact file/key/provider/model/rank. A changed alternative provider does not inherit the base model binding. _with_role_origins installs the envelope’s exact source/key into RoleStepUp for both flat and altitude rows.
+_step_up_row_origins records the alternative envelope and each authored field/feature with exact file/key/provider/model/rank, receiving `spawn_provider` from `_role_row_origins`: when the base row's provider is `CURATOR_PIPELINE_HARNESS` (`base_is_pipeline`), an omitted `stepUp.harness` resolves to `spawn_provider` (never `curator-pipeline`) and `step_model` never inherits the pipeline profile name. A changed alternative provider does not inherit the base model binding. _with_role_origins installs the envelope’s exact source/key into RoleStepUp for both flat and altitude rows.
 
 _refuse_repository_role_authority rejects any stepUp key in flat or altitude repository role rows, alongside mode/notes, permission-bearing features, any `orchestration.curatorPipeline` block, and `orchestration.qualityGate.masterFullCheck` (all user-layer only, so repositories cannot direct pipeline endpoints, API-key env vars, harness subscriptions, or disarm the master full-check gate). Optional alternatives, curated-pipeline profiles, and `masterFullCheck` are user-owned; a repository cannot silently author their policy.
 
@@ -126,16 +128,22 @@ Re-exports `CURATOR_PIPELINE_HARNESS`, refuses `curator-pipeline` in repository-
 
 
 
+
 - Per-use layering validates role features and effective alternative distinctness. [2]
 
 
 
+
 - Exact envelope source/key survives typed projection. [3]
-- Field origins bind provider/model and authored alternative path. [4]
+
+- Field origins bind provider/model and authored alternative path, falling back to spawn_provider and clearing inherited model when the base row uses curator-pipeline. [4]
+
+
 
 
 
 - Repository alternatives are refused, including altitude rows; rows keyed by a removed role name are skipped. [5]
+
 
 
 

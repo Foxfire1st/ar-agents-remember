@@ -3,8 +3,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "508c9df8fdd357818e7b3b874d2dd15d9c5ab308",
-        "content": "sha256:a295bd1a93e99f14385ab2e6629a4c25d0c5853e0a8239b4c7ac4b9a86c823eb",
+        "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
+        "content": "sha256:2c05bf5e4fc38dbc066e444d82e685f3b47e3e1a7e615ebd744d5c8a9103639d",
+        "locator": {
+          "kind": "symbol",
+          "name": "_spawn_repair_worker"
+        }
+      },
+      "id": "RLZ-6QT2PK",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Invokes apply_observed_pipeline_choices under the receipt lock when publishing repair-wake running identity.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
+        "content": "sha256:b81bee9affe384e12a2de7db90c560706e22f03dff2ea1037c8f43ffb02fd396",
+        "locator": {
+          "kind": "symbol",
+          "name": "handle_pipeline_block_message"
+        }
+      },
+      "id": "RLZ-A9ZXYP",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Re-confirms foreground observer after canonical BLOCK verification and before _admit_repair_under_lock consumes repairTriggersHandled.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
+        "content": "sha256:b81bee9affe384e12a2de7db90c560706e22f03dff2ea1037c8f43ffb02fd396",
         "locator": {
           "kind": "symbol",
           "name": "handle_pipeline_block_message"
@@ -22,12 +58,12 @@
   ],
   "references": {
     "1": {
-      "note": "`handle_pipeline_completed_message`, `verify_memory_block_trigger`, `_check_review_round_budget`, `_write_repair_verdict_artifact`, and `_admit_repair_under_lock` authenticate canonical Reviewer PASS/BLOCK messages and spawn immutable budget-checked scoped repairs.",
+      "note": "`handle_pipeline_completed_message`, `_acknowledge_memory_pass` (emitting `message_received`), `verify_memory_block_trigger`, `handle_pipeline_block_message` (re-confirming the foreground observer outside locks before consuming `repairTriggersHandled`), `_check_review_round_budget`, `_write_repair_verdict_artifact`, and `_admit_repair_under_lock` authenticate canonical Reviewer PASS/BLOCK messages and spawn immutable budget-checked scoped repairs.\n\nAnchor: `handle_pipeline_block_message`; `_admit_repair_under_lock`; `_acknowledge_memory_pass`",
       "targets": [
         {
           "anchor": {
-            "blob": "508c9df8fdd357818e7b3b874d2dd15d9c5ab308",
-            "content": "sha256:22b3e87afac89162356dd717a31f4246b061af949b5b766b487fb233ac094d79",
+            "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
+            "content": "sha256:0978e7f4c16257ee2aab7947edad1f45f51cbe30580c3a58d04fb613c224c710",
             "locator": {
               "kind": "file"
             }

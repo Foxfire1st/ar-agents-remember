@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:6e7f2110c9e31ff64e159cf6c6637d33b23bbfc1e985a3d3ec80eae6b8bc91ab",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
-        "content": "sha256:7d1b9420b17e86827e62c4c09f163df08071df96ec6c49170bcbbb9ca211936a",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+        "content": "sha256:a0b27a89fa8f9c5cb1d0e4869593e9ee18f22bc24a2c10241de00e988bce3368",
         "locator": {
           "kind": "symbol",
           "name": "project_landing_answer"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:e0f726d565cfcc5f3dfc7ca17342df9b1391c9a717213b510316e8ddb133a276",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:2bc1ea96c4e5362c999dbf5c5d61dd558ff01b1353a056ef7e49392390d20d91",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:1468301f1c9e037e8fa1b116fd38d2bfc972f84e0d23b15515a0d576be398ee8",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:651039bd12d0fe1b539398020cade9073a1d48d26f7886f03f424fed220cccef",
         "locator": {
           "kind": "symbol",
@@ -111,12 +111,12 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:be47ef408f97015dec9b358b4c8e8942fe1619938fc08f789bd7e698d135d334",
         "locator": {
-          "end": 675,
+          "end": 682,
           "kind": "line_range",
-          "start": 656
+          "start": 663
         }
       },
       "id": "RLZ-8R428C",
@@ -130,7 +130,25 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+        "content": "sha256:a0b27a89fa8f9c5cb1d0e4869593e9ee18f22bc24a2c10241de00e988bce3368",
+        "locator": {
+          "kind": "symbol",
+          "name": "project_landing_answer"
+        }
+      },
+      "id": "RLZ-9VC08X",
+      "invariant": "INV-DC238B",
+      "origin": {
+        "handoffEntry": "call-0009-L95-R1",
+        "leaf": "261112-BUG-L95"
+      },
+      "rationale": "The refusal projection narrows `whole.get(\"code\")` to `refusal_code` before comparing it to \"raised\" and before the `_KEEP_GATE_DETAIL_CODES` membership test, so a non-string code leg cannot raise TypeError and the answer still carries state, the blocking code, nextTool and nextArgs.",
+      "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:6e7f2110c9e31ff64e159cf6c6637d33b23bbfc1e985a3d3ec80eae6b8bc91ab",
         "locator": {
           "kind": "symbol",
@@ -148,7 +166,7 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:f7b9f1d107f55a02183f078877491d30d040e6b516f719eebc496ed7629da33b",
         "locator": {
           "kind": "symbol",
@@ -166,7 +184,7 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:e0f726d565cfcc5f3dfc7ca17342df9b1391c9a717213b510316e8ddb133a276",
         "locator": {
           "kind": "symbol",
@@ -184,7 +202,7 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:a7c7dce2e7f1889ec03211fca275ead24d98e28898bf7631070920d51b9ea0ca",
         "locator": {
           "kind": "symbol",
@@ -202,7 +220,7 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:b25c16c7bc27c73169c837588029ceb3db014eb77358974ce7fa09959e2b6cf1",
         "locator": {
           "kind": "symbol",
@@ -220,8 +238,8 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
-        "content": "sha256:7d1b9420b17e86827e62c4c09f163df08071df96ec6c49170bcbbb9ca211936a",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+        "content": "sha256:a0b27a89fa8f9c5cb1d0e4869593e9ee18f22bc24a2c10241de00e988bce3368",
         "locator": {
           "kind": "symbol",
           "name": "project_landing_answer"
@@ -238,7 +256,7 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:6e7f2110c9e31ff64e159cf6c6637d33b23bbfc1e985a3d3ec80eae6b8bc91ab",
         "locator": {
           "kind": "symbol",
@@ -256,7 +274,7 @@
     },
     {
       "anchor": {
-        "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:b25c16c7bc27c73169c837588029ceb3db014eb77358974ce7fa09959e2b6cf1",
         "locator": {
           "kind": "symbol",
@@ -275,12 +293,12 @@
   ],
   "references": {
     "1": {
-      "note": "Landing tools select their declared answer fields, bound `worktree_sync` `resolution.files` at 5 entries via `_bound_sync_resolution` and `memoryRepairDebt.staleEntries` at 10 via `_bound_sync_repair_debt`, attach pre-PR preview and `masterFullCheck` keys via `_attach_pre_pr_integrate_keys`, keep `status`/`detail` on `worktree_checkpoint_landing`, and preserve producer refusals without altering the transaction.\n\nAnchor: `project_landing_answer`; `_bound_sync_resolution`",
+      "note": "Landing tools select their declared answer fields, bound `worktree_sync` `resolution.files` at 5 entries via `_bound_sync_resolution` and `memoryRepairDebt.staleEntries` at 10 via `_bound_sync_repair_debt`, attach pre-PR preview and `masterFullCheck` keys via `_attach_pre_pr_integrate_keys`, keep `status`/`detail` on `worktree_checkpoint_landing`, and preserve producer refusals without altering the transaction.\n\nAnchor: `project_landing_answer`; `_bound_sync_resolution`; `_bound_sync_repair_debt`",
       "targets": [
         {
           "anchor": {
-            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
-            "content": "sha256:84e0aafb0377b49f8864f204560ab94de105261c0e1317fd3ea41f8a6e04829f",
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+            "content": "sha256:ce08d6fd5e3e667674f3e58e49e0f2d484aaf1c5687502aa7800e96c27e50181",
             "locator": {
               "kind": "file"
             }
@@ -294,7 +312,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
             "content": "sha256:17a7d71678f73331b855d34651afd5b6d482dcd202ef6c383205ab26fc74adc2",
             "locator": {
               "kind": "symbol",
@@ -310,7 +328,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
             "content": "sha256:b25c16c7bc27c73169c837588029ceb3db014eb77358974ce7fa09959e2b6cf1",
             "locator": {
               "kind": "symbol",
@@ -326,12 +344,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
             "content": "sha256:a7c7dce2e7f1889ec03211fca275ead24d98e28898bf7631070920d51b9ea0ca",
             "locator": {
-              "end": 796,
+              "end": 803,
               "kind": "line_range",
-              "start": 757
+              "start": 764
             }
           },
           "kind": "code"
@@ -343,8 +361,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
-            "content": "sha256:84e0aafb0377b49f8864f204560ab94de105261c0e1317fd3ea41f8a6e04829f",
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+            "content": "sha256:ce08d6fd5e3e667674f3e58e49e0f2d484aaf1c5687502aa7800e96c27e50181",
             "locator": {
               "kind": "file"
             }
@@ -358,12 +376,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
             "content": "sha256:de55286e5d65cd6bb5dfd8ade8ab3dbfc2db4b9c1f7e54e17636227a792706fa",
             "locator": {
-              "end": 796,
+              "end": 803,
               "kind": "line_range",
-              "start": 736
+              "start": 743
             }
           },
           "kind": "code"
@@ -375,7 +393,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
             "content": "sha256:e0f726d565cfcc5f3dfc7ca17342df9b1391c9a717213b510316e8ddb133a276",
             "locator": {
               "kind": "symbol",
@@ -391,12 +409,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
             "content": "sha256:de55286e5d65cd6bb5dfd8ade8ab3dbfc2db4b9c1f7e54e17636227a792706fa",
             "locator": {
-              "end": 796,
+              "end": 803,
               "kind": "line_range",
-              "start": 736
+              "start": 743
             }
           },
           "kind": "code"
@@ -408,12 +426,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
             "content": "sha256:8209dd6299ce7fb27a9c6692f97768acf9382334512647638ced642291f5eba0",
             "locator": {
-              "end": 700,
+              "end": 707,
               "kind": "line_range",
-              "start": 678
+              "start": 685
             }
           },
           "kind": "code"

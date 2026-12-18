@@ -76,7 +76,9 @@ None.
 ## Evidence
 
 - Direct apply captures review eligibility before memory writes, closes the selected owner history and judges the resulting tree. [17]
+
 - Review proof is read before direct landing mutates the checkout and passed to the deferred closing. [18]
+
 
 ### Docs References
 

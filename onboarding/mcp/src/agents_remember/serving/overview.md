@@ -19,7 +19,7 @@ The explainer’s state, stale and revision reads project saved inventory or its
 
 The explainer’s Build route forwards the validated history along with the composed message to the seat builder. The builder sends the requirement-and-planned-effects request for blank planned content.
 
-_app_lifespan compacts the workspace river, primes the projector and starts projection, leaf-archive recovery, held native-role message delivery, optional held-reset delivery (`held_reset_scheduler.run_held_reset_scheduler`, running a 1-thread coordinator and a bounded 16-worker delivery pool accounted under `"held-delivery"` via `background_accounting.offload_on` whenever `held_reset_delivery` is wired), and river-compaction tasks, plus the moved watcher only when its application port is supplied. Optional heap/allocator tasks remain opt-in. It does not prime or poll a terminal catalogue or run a hosted-seat notifier. The archive worker drains cancellation before close; held-message sweep and reset-pass failures are contained. Shutdown invokes the injected review-tree owner, cancels and awaits owned background tasks (including the reset scheduler when started); there is no removed terminal-host shutdown.
+_app_lifespan compacts the workspace river, primes the projector and starts projection, leaf-archive recovery, held native-role message delivery (which also invokes optional composition-root `pipeline_recovery: PipelineRecoveryPort | None` once at loop startup under `OWNER_HELD_DELIVERY` and on each `_held_delivery_tick` for bounded guided-pipeline crash/delivery recovery without serving importing CLI), optional held-reset delivery (`held_reset_scheduler.run_held_reset_scheduler`, running a 1-thread coordinator and a bounded 16-worker delivery pool accounted under `"held-delivery"` via `background_accounting.offload_on` whenever `held_reset_delivery` is wired), and river-compaction tasks, plus the moved watcher only when its application port is supplied. Optional heap/allocator tasks remain opt-in. It does not prime or poll a terminal catalogue or run a hosted-seat notifier. The archive worker drains cancellation before close; held-message sweep and reset-pass failures are contained. Shutdown invokes the injected review-tree owner, cancels and awaits owned background tasks (including the reset scheduler when started); there is no removed terminal-host shutdown.
 
 The projector retains change-driven invalidation, stable/current publication, subscription delivery and task-input retry ownership. Canonical task status maps to planned/started/aborted/completed; only started tasks receive bound host-agent works, waiting, paused or unknown activity with the contributing eventAt. A provider limit annotates a paused task when no seat works or waits. Declared lists, documented-subTask master precedence and unambiguous commanded-master relations determine membership independently of worktree bindings. Only an absent subTask master uses list fallback; its present contrary or unresolvable master remains explicit and unbound. Other listed document kinds retain list placement under identity/cycle guards without own-master validation by that path. The same producer reports distinct list/record disagreements once per master rather than dropping contrary facts. Host reads occur at startup and host invalidation, with boot reconciliation and a proved supervisor-exit subscription; ordinary heartbeat/full healing is not host polling. File readers retain their own absence and last-good-data policies. Review/read shims do not turn an unwired adapter into an empty catalogue, body or comparison.
 
@@ -47,7 +47,7 @@ In the Paseo subtree, a call that only talks to a running host runs on `communic
 
 ## Invariants And Boundaries
 
-Snapshots/deltas, raw observer events and separately requested bodies are different transports. Refusal/unavailable and absent/empty are not interchangeable. Retained internal compilation and old stored data do not restore public compile, gate or structural-session operations.
+Snapshots/deltas, raw observer events and separately requested bodies are different transports. Refusal/unavailable and absent/empty are not interchangeable. Retained internal compilation and old stored data do not restore public compile, gate or structural-session operations. A page asset's session and containment answers precede its `Range` header: an unknown session is 410 and a missing asset is 404, both with no `Content-Range`, and no partial or unsatisfiable answer may drop the asset's media type, isolation policy or origin headers.
 
 ## Historical And Verification Limits
 
@@ -230,6 +230,8 @@ The serving tick reads usage reports at a new stamped end or when a stored repor
 
 The Paseo registry writer serializes ordinary registration and dashboard recovery under one lock. Its archive and exact-absence comparisons protect newer registrations. The host activity publisher reads those role facts and owns the independent activity file.
 
+The canvas page-asset route now serves HTTP byte ranges. `page_asset` reads the stored payload once, advertises `Accept-Ranges: bytes`, and answers 200 with `Content-Length` only when the `Range` header is absent or blank (including for a 0-byte empty asset), 206 with `Content-Range: bytes start-end/total` for a bounded, open-ended, suffix or end-clamped range, and 416 with `Content-Range: bytes */total` and an empty body when the `Range` is malformed, multi-range, out-of-bounds, inverted, wrong-unit, or sent against an empty asset. Range parsing is the shared `parse_range`/`RangeNotSatisfiable` pair in `mcp/src/agents_remember/serving/media.py`. Session and containment refusals are decided before the range is read, so 410 `unknown-session` and 404 `asset-unavailable` carry no `Content-Range`. Every answer keeps the asset's media type, `nosniff`, `no-referrer`, `private, max-age=31536000, immutable`, `access-control-allow-origin: *` and `cross-origin-resource-policy: cross-origin`; `asset_headers` adds `Content-Security-Policy: default-src 'none'; sandbox` only for `text/html` and `image/svg+xml` assets (a `video/mp4` answer carries no CSP), and that is the HTML/SVG asset's own neutering CSP, not the explainer document's `document_headers`/`frame_csp` policy. The added `PageAssetRangeTests` case in `mcp/tests/test_canvas_serving.py` walks these branches; source inspection establishes its assertions, not a fresh execution.
+
 ## Evidence
 
 - The query, the port and the GET handler with its three answer classes. [3]
@@ -388,7 +390,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 
 - Master validation in placement applies only to documented subTasks; other listed kinds retain list placement under existing identity/cycle guards, not a kind-rejection or own-master-validation rule. [137]
 
+
 - The injected canonical memory-root port is carried from collaborators into the shared serving runtime, not resolved from arbitrary client roots. [138]
+
 
 - The existing state stream opts into review-memory invalidations only through supplied review identity; no-selector streams retain their ordinary event path. [139]
 
@@ -417,5 +421,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 
 - It supplies that owner's shutdown to the app. [93]
 - The host acquisition. [107]
-- The injected canonical memory-root port is carried from collaborators into the shared serving runtime, not resolved from arbitrary client roots. [138]
 - Serving composition refuses retired canvas authoring before registration, composes explicit explainer ports and comparison-bound routes, and owns moved-notice stream/watch lifetime. The ordinary roster has 44 names, and a valid explainer binding adds four tools to that roster. [146]
+
+
+- The page-asset route reads the stored payload once, advertises `Accept-Ranges: bytes`, and answers 200 with `Content-Length` only when the `Range` header is absent or blank (including for a 0-byte empty asset), 206 with `Content-Range: bytes start-end/total` for a bounded, open-ended, suffix or end-clamped range, and 416 with `Content-Range: bytes */total` and an empty body when the `Range` is malformed, multi-range, out-of-bounds, inverted, wrong-unit, or sent against an empty asset; session and containment refusals are decided before the `Range` header is read, and every answer keeps the asset's media type, isolation policy and origin headers, with `asset_headers` adding `Content-Security-Policy: default-src 'none'; sandbox` only for `text/html` and `image/svg+xml` assets. [160]
+
+- The added case walks full 200, empty 200/416, partial 206 (bounded, open-ended, suffix, clamped), unsatisfiable 416 and the 404/410 precedence, asserting the security headers on each branch; source inspection establishes its assertions, not a fresh execution. [159]

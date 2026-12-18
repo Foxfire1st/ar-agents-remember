@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
-    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
+    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
+    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
     "role": "curator",
-    "statement": "Verified docs/install/pi.md remains accurate on settled code tree dc280f44f0f7 after L92 changes to its referenced modules.",
-    "task": "261112-BUG-L92",
+    "statement": "Verified docs/install/pi.md remains accurate after excluding internal ar-curator-observer from paseo_catalog.py offerings.",
+    "task": "261112-BUG-L101",
     "uncommitted": true
   },
   "document": "docs/install/pi.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 20,
+  "revision": 23,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/kernel/harnesses.py"
     },
     {
-      "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+      "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
@@ -61,7 +61,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/named_choices.py"
     },
     {
-      "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+      "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
     },
@@ -71,7 +71,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog_reader.py"
     },
     {
-      "blob": "8cd71b604293d6dd0fa9018adaadebee2064e9bf",
+      "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
@@ -87,14 +87,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T06:26:59+01:00",
+    "at": "2026-12-17T05:04:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L92",
+    "leaf": "261112-BUG-L101",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121402-0003-4000-8000-261112000092",
+    "seat": "26121703-0002-4000-8000-261112000101",
     "task": "261112-BUG"
   }
 }

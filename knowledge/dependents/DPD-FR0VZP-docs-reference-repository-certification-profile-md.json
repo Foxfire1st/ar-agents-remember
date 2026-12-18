@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "dc280f44f0f70599b0bc35cf2e78754b8393bd70",
-    "commit": "b72c42fad6174533091c145634efbaa3c20ae35c",
+    "codeTree": "f3cb3494afb72466851d86c45d741775bb0db5a7",
+    "commit": "eb876b8dda30be570f400ffb4a0b9c01322d6754",
     "role": "curator",
-    "statement": "Verified docs/reference/repository-certification-profile.md against L92 user-layer orchestration.qualityGate.masterFullCheck, memoryCapBytes forwarding, and refreshed mcp/certification-profile-v1.json.",
-    "task": "261112-BUG-L92",
+    "statement": "Confirmed docs/reference/repository-certification-profile.md remains accurate against refreshed mcp/certification-profile-v1.json (selectors[0].configurationDigest and canonical profileDigest recomputed after registering test_checkpoint_base_cutoff_integration.py) with all 21 existing stands_on links kept unchanged.",
+    "task": "261112-BUG-L103",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 29,
+  "revision": 32,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -81,7 +81,7 @@
       "path": "mcp/src/agents_remember/worktrees/modules/quality/gate.py"
     },
     {
-      "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
+      "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
       "kind": "file",
       "path": "mcp/src/agents_remember/errors.py"
     },
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "d824d7c166a3c3387d8acda29e4c8809c3874e35",
+      "blob": "134705003737a353949e738ad4e8ea40f8054bca",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
+      "blob": "466025645482c78362e956c7148e84a5bab11595",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-12-14T06:26:59+01:00",
+    "at": "2026-12-17T07:48:53+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L92",
+    "leaf": "261112-BUG-L103",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121402-0003-4000-8000-261112000092",
+    "seat": "26121706-0003-4000-8000-261112000103",
     "task": "261112-BUG"
   }
 }

@@ -1,0 +1,1017 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L95",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-16T14:32:03+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L95",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26121613-0001-4000-8000-261112000095",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-16T14:32:03+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L95",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26121501-0002-4000-8000-261112000095",
+      "task": "261112-BUG"
+    },
+    "round": 2,
+    "tree": "079f5c343c7bce5a7355b3126c2cb678131f3949",
+    "verdictRef": "notes/reports/reviewer/26121501-0002-4000-8000-261112000095/role-launch/261112-BUG-L95-memory-review-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-16P4V9",
+      "items": [
+        "sha256:2fc06a62e5a85c891f9f3bf278870a7fb3a4f5c70bf2f480273855a2a78e1f00"
+      ],
+      "reason": "Refusal projection now narrows non-string `code` before gate-code lookup; stale refs [1] and [5] re-cited.",
+      "sources": [
+        {
+          "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+          "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/landing_answer_shapes.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b87550c25a7b99394bf18f12d6090fbfeaa4873e",
+            "content": "sha256:7b8aa5c1c6b74b03327e2283e36b780444d8c2d684b599fc2ff216698dc01923",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "4e318ba7a3d9a1726cb93ee9855dcbba1d7e6c3a",
+            "content": "sha256:ee43c442b806063fad179e789c116e95f8832d4cd2914f7c04da9631d10e964f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4Z90TW",
+      "items": [
+        "sha256:c0b465a5d7595b24d38567a7353523df665b5989e6712d94cbf633663e97b91c"
+      ],
+      "reason": "Anchor shifted only: the evidence-lifecycle catalog gained one consumer registration line, moving the file-level realization span. No clause of the turn-end wake policy changed, so no record update and no statement overwrite is emitted.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5JN87T",
+      "items": [
+        "sha256:4c578118063f871a2075a97e6c45e8eda2c946166e2c792a2236f06101b3d7a0"
+      ],
+      "reason": "Records the L95 non-string `code` narrowing in both answer projections and the state-only knowledge-gate detail retention.; Card already documents the L95 non-string `code` narrowing in both answer projections; no retirement changes.",
+      "sources": [
+        {
+          "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+          "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+        },
+        {
+          "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
+          "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-5TTHZX",
+      "items": [],
+      "reason": "Confirmed the dependent after `mcp/src/agents_remember/application/landing_answer_shapes.py` changed: the curator statement now records explicitly that the refusal-projection narrowing has no bearing on the Pi install page's claims, and all thirteen existing whole-file links are kept unchanged with no additions, removals or updates.",
+      "revision": 21,
+      "subject": "DPD-2B7PTY"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6QRVW9",
+      "items": [
+        "sha256:13a41009ab6da9a9d93f69437a9d0332daa61621e3e9ad073bea294809940598"
+      ],
+      "reason": "Constant extraction of the existing failure-code set; behavior-preserving local refactor inside one predicate.",
+      "subject": "hunk:sha256:13a41009ab6da9a9d93f69437a9d0332daa61621e3e9ad073bea294809940598"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 2
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 1
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-7JW30C",
+      "items": [
+        "sha256:55e51f70baa02702642d94df2f5de2f8ad1595cf9cfa9163bd74310aeb158786"
+      ],
+      "reason": "Examined every stored member. INV-M36NT5 is `moved` (realization anchor span shift only, statement/conditions/exclusions unchanged); the remaining six members were not reached by this leaf's changed files. The joint guarantee (recovered file knowledge from selected task memory, refreshed derived briefs with advisory briefsProblem, separate start change report) still holds verbatim, so the family record needs no field change and no membership change.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8Z1NFJ",
+      "items": [
+        "sha256:cbf48823eb6abcf9bfb00cb4bc234e21287a6718c99f138cd2ac0df8106beaa9"
+      ],
+      "reason": "Single-function isinstance guard on the answer code; purely local implementation hardening with no new invariant.",
+      "subject": "hunk:sha256:cbf48823eb6abcf9bfb00cb4bc234e21287a6718c99f138cd2ac0df8106beaa9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9N0EWZ",
+      "items": [
+        "sha256:6af0a37e43e99decadc0e32fda50877e670aac166bd4994dbf268af01f208688",
+        "sha256:7d1dfb08f4e217802417929890209dc7e65d0b62a3743a73d87c6c81e79aa1cb",
+        "sha256:aca12b5b428e06662886e5e8beec21c7e7361c6632579c27151f043f43733c46",
+        "sha256:b272d1168f38fc5f1aa8fe472441cae0cadaffb401d375e012781fe33fccd343",
+        "sha256:eb15ef728a8f9bdd335e15c352ada3eb99c6068a1eb758615c7dced642a747f9",
+        "sha256:f35255d6f2d40a168568f567ddcbf15a68914aa01f93d104b0bc8bd95dbaec5d",
+        "sha256:fb3785fbdd540b2ab0ea678ab234be64496f3f0832af5bcc490e403d328353a8"
+      ],
+      "reason": "Added the R95 reconciling two-pass sync answer-projection test and its lifecycle consumer registration.",
+      "sources": [
+        {
+          "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
+          "path": "mcp/tests/test_master_full_check_and_sync_debt_integration.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_master_full_check_and_sync_debt_integration.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+            "content": "sha256:bc5cb042c667a42bec6d3b425233f20622542cadac53a21850864a386a7c0a6b",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestMasterFullCheckAndSyncDebtUnit.test_r2_r3_attestation_verification_intent_separation_and_answer_shapes"
+            },
+            "path": "mcp/tests/test_master_full_check_and_sync_debt_unit.py"
+          },
+          "before": {
+            "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+            "content": "sha256:6b38c7a22d7c98fda1da22595a5ea96edc7155962596b755c82e58eb8eb9192f",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestMasterFullCheckAndSyncDebtUnit.test_r2_r3_attestation_verification_intent_separation_and_answer_shapes"
+            },
+            "path": "mcp/tests/test_master_full_check_and_sync_debt_unit.py"
+          },
+          "id": "PRF-1PWF0M"
+        },
+        {
+          "after": {
+            "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
+            "content": "sha256:3e9124a3092fb3933e24337d7fb505768df9190e2285bc1c3c70957e6d05309a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r3_producer_isolated_clone_memory_cap_retention_and_push_hooks"
+            },
+            "path": "mcp/tests/test_master_full_check_and_sync_debt_integration.py"
+          },
+          "before": {
+            "blob": "9b4970b53a2c0f0c40700044e2509d69d9c0cc65",
+            "content": "sha256:3e9124a3092fb3933e24337d7fb505768df9190e2285bc1c3c70957e6d05309a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r3_producer_isolated_clone_memory_cap_retention_and_push_hooks"
+            },
+            "path": "mcp/tests/test_master_full_check_and_sync_debt_integration.py"
+          },
+          "id": "PRF-5403ZT"
+        },
+        {
+          "after": {
+            "blob": "a3455e6a641a2fb8e1a452ba63ab8f1eada78242",
+            "content": "sha256:fce39f1e99ee034f8a1493b4e75ccfb8c25c79a2b96993017f8ef45fcf158b40",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            },
+            "path": "mcp/src/agents_remember/cli/master_full_check.py"
+          },
+          "before": {
+            "blob": "a3455e6a641a2fb8e1a452ba63ab8f1eada78242",
+            "content": "sha256:fce39f1e99ee034f8a1493b4e75ccfb8c25c79a2b96993017f8ef45fcf158b40",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            },
+            "path": "mcp/src/agents_remember/cli/master_full_check.py"
+          },
+          "id": "RLZ-4FH3B6"
+        },
+        {
+          "after": {
+            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "content": "sha256:69aabd488b8998fd3eae39ebb0700717e60197ffe0cf832f162e9cf40441dc64",
+            "locator": {
+              "kind": "symbol",
+              "name": "produce_master_full_check"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py"
+          },
+          "before": {
+            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "content": "sha256:69aabd488b8998fd3eae39ebb0700717e60197ffe0cf832f162e9cf40441dc64",
+            "locator": {
+              "kind": "symbol",
+              "name": "produce_master_full_check"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py"
+          },
+          "id": "RLZ-67GRJ9"
+        },
+        {
+          "after": {
+            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "content": "sha256:e4d69c6be0a519b378f96670abfcc225e32a917a5567ca8914e21a9e7ce66681",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_master_push_target"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py"
+          },
+          "before": {
+            "blob": "49bf42d501731fcdffb8154d5c00f21e3bfc16d0",
+            "content": "sha256:e4d69c6be0a519b378f96670abfcc225e32a917a5567ca8914e21a9e7ce66681",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_master_push_target"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py"
+          },
+          "id": "RLZ-79XFET"
+        },
+        {
+          "after": {
+            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "content": "sha256:9e53ac96a8ca1eb1cb64b0b79f50ee73f2509d83b736f566559396486bf96cdf",
+            "locator": {
+              "kind": "symbol",
+              "name": "install_runtime_from_config"
+            },
+            "path": "mcp/src/agents_remember/install/runtime.py"
+          },
+          "before": {
+            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "content": "sha256:9e53ac96a8ca1eb1cb64b0b79f50ee73f2509d83b736f566559396486bf96cdf",
+            "locator": {
+              "kind": "symbol",
+              "name": "install_runtime_from_config"
+            },
+            "path": "mcp/src/agents_remember/install/runtime.py"
+          },
+          "id": "RLZ-9VNJ04"
+        },
+        {
+          "after": {
+            "blob": "da7600bac8b929e43d3092581c17132f91930433",
+            "content": "sha256:cbcbf6ab49116fff260e182d0484cca13d9f2a6e89a2d30d5a22e56cef1fd95d",
+            "locator": {
+              "kind": "symbol",
+              "name": "retain_certifying_artifacts"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check_attestation.py"
+          },
+          "before": {
+            "blob": "da7600bac8b929e43d3092581c17132f91930433",
+            "content": "sha256:cbcbf6ab49116fff260e182d0484cca13d9f2a6e89a2d30d5a22e56cef1fd95d",
+            "locator": {
+              "kind": "symbol",
+              "name": "retain_certifying_artifacts"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check_attestation.py"
+          },
+          "id": "RLZ-KSQ9Z3"
+        },
+        {
+          "after": {
+            "blob": "ca825038bc74653c5e8743237c1d28288eefb879",
+            "content": "sha256:0567e1f845371a8e444e6119e5ccfac79737ac0483e3227ed11fca1eee7ed403",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            },
+            "path": "mcp/src/agents_remember/cli/verify_master_push.py"
+          },
+          "before": {
+            "blob": "ca825038bc74653c5e8743237c1d28288eefb879",
+            "content": "sha256:0567e1f845371a8e444e6119e5ccfac79737ac0483e3227ed11fca1eee7ed403",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            },
+            "path": "mcp/src/agents_remember/cli/verify_master_push.py"
+          },
+          "id": "RLZ-NJK3TZ"
+        },
+        {
+          "after": {
+            "blob": "da7600bac8b929e43d3092581c17132f91930433",
+            "content": "sha256:89e9881d263ae72df03dec2d91098fb582cadffcf494f625ed93e49f556b3e83",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_master_attestation"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check_attestation.py"
+          },
+          "before": {
+            "blob": "da7600bac8b929e43d3092581c17132f91930433",
+            "content": "sha256:89e9881d263ae72df03dec2d91098fb582cadffcf494f625ed93e49f556b3e83",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_master_attestation"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check_attestation.py"
+          },
+          "id": "RLZ-QJP9DQ"
+        },
+        {
+          "after": {
+            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+            "content": "sha256:1a0a596b84c0d33281c86b958e770a0fc75fee5008ec7782b47ca82810afb7f1",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_pre_pr_attestation"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "before": {
+            "blob": "df758b5aeea17995fec59ac99bc51cb3509f4bdb",
+            "content": "sha256:1a0a596b84c0d33281c86b958e770a0fc75fee5008ec7782b47ca82810afb7f1",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_pre_pr_attestation"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
+          },
+          "id": "RLZ-S52R24"
+        },
+        {
+          "after": {
+            "blob": "7561a22168aa55196dbf16cc07bef9ddfac74131",
+            "content": "sha256:85490d86a9e29f614e8cd80e123ed3b928d36357c889e981e9d24c16e0965095",
+            "locator": {
+              "kind": "symbol",
+              "name": "provision_memory_pre_push_hook"
+            },
+            "path": "mcp/src/agents_remember/kernel/memory_init.py"
+          },
+          "before": {
+            "blob": "7561a22168aa55196dbf16cc07bef9ddfac74131",
+            "content": "sha256:85490d86a9e29f614e8cd80e123ed3b928d36357c889e981e9d24c16e0965095",
+            "locator": {
+              "kind": "symbol",
+              "name": "provision_memory_pre_push_hook"
+            },
+            "path": "mcp/src/agents_remember/kernel/memory_init.py"
+          },
+          "id": "RLZ-T8NY4D"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9ZMRMG",
+      "items": [
+        "sha256:f91e5255129ba09584d283cf9f05dbcf6f54b48c1d4b27304a6420ba39761e3a"
+      ],
+      "reason": "Only the unit-test proof anchor shifted (added non-string-code projection subtest and an extra gate code); the standalone CLI attestation and pre-push hook guarantee is unchanged, so no record update or statement overwrite is emitted.",
+      "revision": 1,
+      "subject": "INV-DRZP78"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AV0AD9",
+      "items": [
+        "sha256:4ed487a8ae3b5bb58c7142476927a9ded40c22c229707b5fe19086c5c88924d6"
+      ],
+      "reason": "Constant extraction of the existing gate-refusal keep-set plus a comment; behavior-preserving local refactor with no new cross-cutting guarantee.",
+      "subject": "hunk:sha256:4ed487a8ae3b5bb58c7142476927a9ded40c22c229707b5fe19086c5c88924d6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
+            "content": "sha256:1cd8aba0d792fd5440bd9b1fe0e77bbef9a3f517289084ec8293d623eb698fc7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_r95_reconciling_repository_default_sync_two_pass_answer_projection"
+            },
+            "path": "mcp/tests/test_master_full_check_and_sync_debt_integration.py"
+          },
+          "before": "absent",
+          "id": "PRF-898KE0"
+        },
+        {
+          "after": {
+            "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+            "content": "sha256:bc5cb042c667a42bec6d3b425233f20622542cadac53a21850864a386a7c0a6b",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestMasterFullCheckAndSyncDebtUnit.test_r2_r3_attestation_verification_intent_separation_and_answer_shapes"
+            },
+            "path": "mcp/tests/test_master_full_check_and_sync_debt_unit.py"
+          },
+          "before": "absent",
+          "id": "PRF-X2RMSY"
+        },
+        {
+          "after": {
+            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
+            "content": "sha256:2bc27be36cbf47bdbe24c572a370f4f85708ea1372706aeba95040fb5112150b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_worklist_quality_failure"
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
+          },
+          "before": "absent",
+          "id": "RLZ-2NFW0W"
+        },
+        {
+          "after": {
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+            "content": "sha256:a0b27a89fa8f9c5cb1d0e4869593e9ee18f22bc24a2c10241de00e988bce3368",
+            "locator": {
+              "kind": "symbol",
+              "name": "project_landing_answer"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "before": {
+            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+            "content": "sha256:7d1b9420b17e86827e62c4c09f163df08071df96ec6c49170bcbbb9ca211936a",
+            "locator": {
+              "kind": "symbol",
+              "name": "project_landing_answer"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "id": "RLZ-3Q48EF"
+        },
+        {
+          "after": {
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+            "content": "sha256:a0b27a89fa8f9c5cb1d0e4869593e9ee18f22bc24a2c10241de00e988bce3368",
+            "locator": {
+              "kind": "symbol",
+              "name": "project_landing_answer"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "before": "absent",
+          "id": "RLZ-9VC08X"
+        },
+        {
+          "after": {
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+            "content": "sha256:a7c7dce2e7f1889ec03211fca275ead24d98e28898bf7631070920d51b9ea0ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "project_task_doc_answer"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "before": {
+            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+            "content": "sha256:a7c7dce2e7f1889ec03211fca275ead24d98e28898bf7631070920d51b9ea0ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "project_task_doc_answer"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "id": "RLZ-CTF3D5"
+        },
+        {
+          "after": {
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+            "content": "sha256:b25c16c7bc27c73169c837588029ceb3db014eb77358974ce7fa09959e2b6cf1",
+            "locator": {
+              "kind": "symbol",
+              "name": "project_role_message_answer"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "before": {
+            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+            "content": "sha256:b25c16c7bc27c73169c837588029ceb3db014eb77358974ce7fa09959e2b6cf1",
+            "locator": {
+              "kind": "symbol",
+              "name": "project_role_message_answer"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "id": "RLZ-DJE35K"
+        }
+      ],
+      "disposition": "extended",
+      "id": "ROW-CPVMT8",
+      "items": [
+        "sha256:2c865397487880ff41962cd3bc57c88bfb6a25ba4f8590c5e3f89e4af8ee51ae"
+      ],
+      "reason": "Meaning unchanged; the stored statement is kept verbatim. The diff hardens the refusal projection against non-string `code` and adds two verified proofs (unit subtests plus the real two-pass worktree_sync integration test), so a new realization entry L95-R1 is attached to the existing realization anchors.",
+      "revision": 1,
+      "subject": "INV-DC238B"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D6FX36",
+      "items": [
+        "sha256:f3db9b09fbbb1f80f8afd4fbc3d6fc21839b1962807a124a42a8f0454579f3dc"
+      ],
+      "reason": "Worklist-failure code test now narrows non-string `code` before the frozenset membership check.",
+      "sources": [
+        {
+          "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
+          "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/memory_quality/answer.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5a8f8e050111005106a8ff16c0b1e602367a228b",
+            "content": "sha256:810bd269d9b69f5e9ae891d14db5087d8419a6923fa643dc7492a6729b11c0c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_landing_kept_keys_preserves_briefs_problem_on_all_landing_routes"
+            },
+            "path": "mcp/tests/test_kno_r07_briefs_and_pairing.py"
+          },
+          "before": {
+            "blob": "5a8f8e050111005106a8ff16c0b1e602367a228b",
+            "content": "sha256:810bd269d9b69f5e9ae891d14db5087d8419a6923fa643dc7492a6729b11c0c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_landing_kept_keys_preserves_briefs_problem_on_all_landing_routes"
+            },
+            "path": "mcp/tests/test_kno_r07_briefs_and_pairing.py"
+          },
+          "id": "PRF-8ND43J"
+        },
+        {
+          "after": {
+            "blob": "5a8f8e050111005106a8ff16c0b1e602367a228b",
+            "content": "sha256:b729fd2e6bec52e0b8a2b1aeda3fcf3fc0891ea62fccc5b8f3aa8a732c84c5fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_integrated_memory_briefs_skips_ledger_only_and_refreshes_content_changes"
+            },
+            "path": "mcp/tests/test_kno_r07_briefs_and_pairing.py"
+          },
+          "before": {
+            "blob": "5a8f8e050111005106a8ff16c0b1e602367a228b",
+            "content": "sha256:b729fd2e6bec52e0b8a2b1aeda3fcf3fc0891ea62fccc5b8f3aa8a732c84c5fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_integrated_memory_briefs_skips_ledger_only_and_refreshes_content_changes"
+            },
+            "path": "mcp/tests/test_kno_r07_briefs_and_pairing.py"
+          },
+          "id": "PRF-B96K9V"
+        },
+        {
+          "after": {
+            "blob": "5a8f8e050111005106a8ff16c0b1e602367a228b",
+            "content": "sha256:d429b0604e3980de38a3a1ca0c11f0d2860d228e58bcd90a1430ef963e272bc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_integrated_memory_briefs_returns_advisory_problem_on_failure"
+            },
+            "path": "mcp/tests/test_kno_r07_briefs_and_pairing.py"
+          },
+          "before": {
+            "blob": "5a8f8e050111005106a8ff16c0b1e602367a228b",
+            "content": "sha256:d429b0604e3980de38a3a1ca0c11f0d2860d228e58bcd90a1430ef963e272bc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_integrated_memory_briefs_returns_advisory_problem_on_failure"
+            },
+            "path": "mcp/tests/test_kno_r07_briefs_and_pairing.py"
+          },
+          "id": "PRF-XSGASC"
+        },
+        {
+          "after": {
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:72a5d352622a67db33849bebedfe7484518be7becf23d9e463549ab86e8ac299",
+            "locator": {
+              "kind": "symbol",
+              "name": "_publish_integration_edge"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
+          },
+          "before": {
+            "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+            "content": "sha256:72a5d352622a67db33849bebedfe7484518be7becf23d9e463549ab86e8ac299",
+            "locator": {
+              "kind": "symbol",
+              "name": "_publish_integration_edge"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
+          },
+          "id": "RLZ-1PYXHB"
+        },
+        {
+          "after": {
+            "blob": "369c1979af1fe0241cfc92d696c93387162c6b11",
+            "content": "sha256:bef9ee892f0c023fb6cd0792f602970613d797d7a8a9110314f2e1927116988d",
+            "locator": {
+              "kind": "symbol",
+              "name": "refresh_integrated_memory_briefs"
+            },
+            "path": "mcp/src/agents_remember/worktrees/landing_briefs.py"
+          },
+          "before": {
+            "blob": "369c1979af1fe0241cfc92d696c93387162c6b11",
+            "content": "sha256:bef9ee892f0c023fb6cd0792f602970613d797d7a8a9110314f2e1927116988d",
+            "locator": {
+              "kind": "symbol",
+              "name": "refresh_integrated_memory_briefs"
+            },
+            "path": "mcp/src/agents_remember/worktrees/landing_briefs.py"
+          },
+          "id": "RLZ-K626P4"
+        },
+        {
+          "after": {
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+            "content": "sha256:a0b27a89fa8f9c5cb1d0e4869593e9ee18f22bc24a2c10241de00e988bce3368",
+            "locator": {
+              "kind": "symbol",
+              "name": "project_landing_answer"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "before": {
+            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+            "content": "sha256:7d1b9420b17e86827e62c4c09f163df08071df96ec6c49170bcbbb9ca211936a",
+            "locator": {
+              "kind": "symbol",
+              "name": "project_landing_answer"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "id": "RLZ-PPGX66"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-E7D05C",
+      "items": [
+        "sha256:b4caf790e182b89bfc5f1945b101a59d68cf9cec03ebd8148d824fb0a087f7cb"
+      ],
+      "reason": "Anchor RLZ-PPGX66 (`project_landing_answer` in mcp/src/agents_remember/application/landing_answer_shapes.py) shifted from base span 372-431 to candidate span 382-438 after the non-string refusal-code narrowing was added; the briefs-refresh guarantee, its conditions, exclusions and the advisory `briefsProblem` field are unchanged, so no record update or statement rewrite is emitted.",
+      "revision": 1,
+      "subject": "INV-M36NT5"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-DC238B",
+          "revision": 1
+        },
+        {
+          "id": "INV-H8WSA9",
+          "revision": 1
+        },
+        {
+          "id": "INV-VGQTBR",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-RFGWV7",
+      "items": [
+        "sha256:5a748af6c65ce41210eac4926c1732ab95abcd8eb6712e0f5c1b17ed0aa6867b"
+      ],
+      "reason": "Examined every stored member. INV-DC238B is `extended` (meaning unchanged, new realization/proof entry attached to existing anchors), which adds realization coverage without altering the family's joint guarantee; INV-VGQTBR and INV-H8WSA9 were untouched. No invariant was assigned to this family, so the family record keeps its guarantee, routes and members unchanged.",
+      "revision": 1,
+      "subject": "FAM-26BYAY"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-RQ28Q4",
+      "items": [],
+      "reason": "Re-confirmed against the leaf's revision of mcp/tests/evidence-lifecycle.toml: the change is one added derived `consumers` entry, which the document already describes as loader-derived data rather than a semantic rule, so the dependent's standing is clarified as unchanged with all existing links kept and no additions, removals, or updates.",
+      "revision": 54,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+            "content": "sha256:bc5cb042c667a42bec6d3b425233f20622542cadac53a21850864a386a7c0a6b",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestMasterFullCheckAndSyncDebtUnit.test_r2_r3_attestation_verification_intent_separation_and_answer_shapes"
+            },
+            "path": "mcp/tests/test_master_full_check_and_sync_debt_unit.py"
+          },
+          "before": "absent",
+          "id": "PRF-8M56HS"
+        },
+        {
+          "after": {
+            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
+            "content": "sha256:2bc27be36cbf47bdbe24c572a370f4f85708ea1372706aeba95040fb5112150b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_worklist_quality_failure"
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
+          },
+          "before": "absent",
+          "id": "RLZ-JAPQ0H"
+        }
+      ],
+      "disposition": "extended",
+      "id": "ROW-SQVV89",
+      "items": [
+        "sha256:00741aa5ca6c28112c6aa867957d8a3ecdeb8db9c3a9015ad3bbcdc8c9667240"
+      ],
+      "reason": "Meaning of INV-1V9ARB is unchanged; _is_worklist_quality_failure decides whether carry_failed_quality_reason appends the memory-quality-worklist refusal reference to answer[\"guidance\"] (not whether takeover occurs), and narrowing code to str before the frozenset lookup prevents TypeError on unhashable non-string codes so failed quality answers complete and retain their owner code, error, and nextAction, as proven by the verified R2/R3 unit subtests.",
+      "revision": 2,
+      "subject": "INV-1V9ARB"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-TK2N2H",
+      "items": [],
+      "reason": "Re-confirmed the dependent against the L95 diff: the changed file `mcp/src/agents_remember/application/landing_answer_shapes.py` is already in `existing_stands_on`, and the non-string `code` narrowing leaves every documented Hermes behaviour intact, so the record is confirmed with all 21 links kept unchanged and no new, removed or updated link.",
+      "revision": 34,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VK7ZGR",
+      "items": [
+        "sha256:9fa2829f8fdde427bb1068c656854155f3ad4d6d3dcfd535039e9eb6c2ab0bcc",
+        "sha256:aa9d94c89a1514e9ffc5079ff93807c8e00cf4bacfb8e1af9870cb06627bdd38",
+        "sha256:b2ab77f80ceb3b9bb12ff16fe595f4e95713a2307c45c6be8f0ca830039bf989",
+        "sha256:fba04a217155c9b96dde2fcc16e623392dea959974ffe7e1c2356183ce3b9cd4"
+      ],
+      "reason": "Adds the non-string `code` projection helper and re-cites stale ref [2].",
+      "sources": [
+        {
+          "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+          "path": "mcp/tests/test_master_full_check_and_sync_debt_unit.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_master_full_check_and_sync_debt_unit.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b87550c25a7b99394bf18f12d6090fbfeaa4873e",
+            "content": "sha256:7b8aa5c1c6b74b03327e2283e36b780444d8c2d684b599fc2ff216698dc01923",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "4e318ba7a3d9a1726cb93ee9855dcbba1d7e6c3a",
+            "content": "sha256:ee43c442b806063fad179e789c116e95f8832d4cd2914f7c04da9631d10e964f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-VVEXK9",
+      "items": [
+        "sha256:f9e923ad41f3f5f102631f262bf2ea8b951eabab6df8b94e3bfcd46f6039e11c"
+      ],
+      "reason": "File-level realization anchor RLZ-H44S0N on mcp/tests/evidence-lifecycle.toml shifted from span 1-5971 to 1-5972 because a single consumer test path was appended to the `consumers` list; the enclosure-generation scratch-root statement, conditions and exclusions are unchanged, so no record update or statement rewrite is emitted.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WG2RQD",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Catalog gains one exact consumer edge for test_master_full_check_and_sync_debt_integration.py; 24 stale file anchors in the BUG-R03 registration section are re-cited as 3-column tables.; Re-cites the nine stale whole-file anchors (549, 550, 551, 552, 557, 558, 569, 572, 576) in the 'BUG-R03 final evidence registration' section as blank-line-surrounded 3-column citation tables; the new consumer registration for mcp/tests/test_master_full_check_and_sync_debt_integration.py is already cited in that section.",
+      "sources": [
+        {
+          "blob": "b87550c25a7b99394bf18f12d6090fbfeaa4873e",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y1YSQ0",
+      "items": [
+        "sha256:9766bdf0758228e6ecb636086c1099133175bf9993a00121161f50e12de2edbb"
+      ],
+      "reason": "Re-cited the six stale Evidence-section references [1903], [1904], [1905], [1906], [1907] and [1910] as blank-line-surrounded 3-column citation tables with bare repo-relative sources; no unchanged prose rewritten and no other section touched in this chunk.",
+      "sources": [
+        {
+          "blob": "b87550c25a7b99394bf18f12d6090fbfeaa4873e",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "9ccb086684ce320ffad2f0c1ee54e2d627999fcc",
+          "path": "mcp/tests/test_master_full_check_and_sync_debt_integration.py"
+        },
+        {
+          "blob": "2025a2fc86777a86aa17ca8c7f197630f719b5e1",
+          "path": "mcp/tests/test_master_full_check_and_sync_debt_unit.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b87550c25a7b99394bf18f12d6090fbfeaa4873e",
+            "content": "sha256:7b8aa5c1c6b74b03327e2283e36b780444d8c2d684b599fc2ff216698dc01923",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "4e318ba7a3d9a1726cb93ee9855dcbba1d7e6c3a",
+            "content": "sha256:ee43c442b806063fad179e789c116e95f8832d4cd2914f7c04da9631d10e964f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YB0RDN",
+      "items": [
+        "sha256:95f7032c891f570a39d881c0fe7bf0821705e9c4015324c1beeb04c94ddf9399"
+      ],
+      "reason": "The catalog gained one consumer registration line for a surviving test module, shifting the file-level realization span; the catalog-retention rule's meaning is unchanged, so no record update is emitted.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-DRZP78",
+          "revision": 1
+        },
+        {
+          "id": "INV-ERVK94",
+          "revision": 1
+        },
+        {
+          "id": "INV-V0BQ4S",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-YND61A",
+      "items": [
+        "sha256:0104fdf736ea5ddc136287b003c7552230fb24d888bd595905c1477e50b668d7"
+      ],
+      "reason": "Examined every stored member. INV-DRZP78 is `moved` (proof anchor shift only, statement unchanged); INV-V0BQ4S and INV-ERVK94 were not reached by the changed files. The family guarantee (user-layer-only masterFullCheck toggle, previews, isolated-clone attestation with manifest retention, mechanical pre-push verification, MIK-R09 always enforced) still holds verbatim, so no field or membership change is warranted.",
+      "revision": 1,
+      "subject": "FAM-6KN7Z1"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1V9ARB",
+          "revision": 2
+        },
+        {
+          "id": "INV-701KQ9",
+          "revision": 1
+        },
+        {
+          "id": "INV-REPB8B",
+          "revision": 1
+        },
+        {
+          "id": "INV-VH0QZ1",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-ZC6JTZ",
+      "items": [],
+      "reason": "Examined every stored member. INV-1V9ARB is `extended` (same-file candidate, meaning unchanged, new realization/proof attached), which strengthens coverage of bounded status without altering the joint guarantee; the other three members were untouched. No invariant was assigned to this family, so the family record keeps its guarantee, routes and members unchanged.",
+      "revision": 2,
+      "subject": "FAM-ZVFPWJ"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:fff3fd4c8944a6f14ae784e44dbcedc497486aef16a62d2aa462c9579574fba8",
+      "record": "DPD-2B7PTY",
+      "revision": 21,
+      "writer": {
+        "at": "2026-12-15T03:46:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L95",
+        "model": "gemini-4-neon-high",
+        "role": "manager",
+        "seat": "26121406-0002-4000-8000-261112000094",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:71d4963c2a2a7b135c07164847ac272296c0698c0e9ae58c3058bc3ccdc45073",
+      "record": "DPD-GHEXS9",
+      "revision": 34,
+      "writer": {
+        "at": "2026-12-15T03:46:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L95",
+        "model": "gemini-4-neon-high",
+        "role": "manager",
+        "seat": "26121406-0002-4000-8000-261112000094",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:22083a931e833e8dad002255d399de39c9982c0b6d0b0a1b1cf1b07043502cc8",
+      "record": "DPD-ZMQ523",
+      "revision": 54,
+      "writer": {
+        "at": "2026-12-15T03:46:31+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L95",
+        "model": "gemini-4-neon-high",
+        "role": "manager",
+        "seat": "26121406-0002-4000-8000-261112000094",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

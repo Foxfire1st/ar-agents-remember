@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "4877d9baeb83234b891140f184dd2bce06c46e07",
+        "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
         "content": "sha256:12448b4a663879e39dd9feb5713e7b80123abfc357d6e8fdb3d821f2f756770c",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "4877d9baeb83234b891140f184dd2bce06c46e07",
+        "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
         "content": "sha256:1a4a3dec2cfdea0375959ca7ae59fcb2d28c95011eaad5ef6af4f516e271947a",
         "locator": {
           "kind": "symbol",
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "4877d9baeb83234b891140f184dd2bce06c46e07",
-        "content": "sha256:7b65854293dbb4c36d284aad50088b05cd82ba3d5436e08077b1e0c2931a636f",
+        "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
+        "content": "sha256:9a5aa9645b0cacba16c17e6c51aac338a459a6dece5b2a8f38efc11ccc6050e9",
         "locator": {
           "kind": "symbol",
           "name": "test_dashboard_heals_from_receipts_before_snapshot_and_does_not_probe_finished_gaps"
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "4877d9baeb83234b891140f184dd2bce06c46e07",
+        "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
         "content": "sha256:53989e4fd6d1f00291bae79d8257abafaf7c8f49302858c1fd7b8c7ec3c60f65",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "4877d9baeb83234b891140f184dd2bce06c46e07",
+        "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
         "content": "sha256:34f419be7575a96123eabbc6030bc0c5ebbc83e670ae40a8ed7ca2df0a1f4c5d",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,41 @@
     },
     {
       "anchor": {
-        "blob": "4877d9baeb83234b891140f184dd2bce06c46e07",
+        "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
+        "content": "sha256:9a5aa9645b0cacba16c17e6c51aac338a459a6dece5b2a8f38efc11ccc6050e9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dashboard_heals_from_receipts_before_snapshot_and_does_not_probe_finished_gaps"
+        }
+      },
+      "facet": "Proves unpublish_role_agent removes only the exact targeted agentId under lock while preserving sibling entries.",
+      "id": "PRF-X5EFJG",
+      "invariant": "INV-GW6Y2E",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.2",
+        "leaf": "261112-BUG-L98"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
+        "content": "sha256:9a5aa9645b0cacba16c17e6c51aac338a459a6dece5b2a8f38efc11ccc6050e9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dashboard_heals_from_receipts_before_snapshot_and_does_not_probe_finished_gaps"
+        }
+      },
+      "facet": "Proves positive-allowlist preservation, empty-registry restart recovery of live detached seats, exclusion of failed/stranded/dead/stopped/rejected/retired/history receipts, and no-unneeded-scan preservation.",
+      "id": "PRF-XXKH43",
+      "invariant": "INV-J22HKR",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.1",
+        "leaf": "261112-BUG-L98"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
         "content": "sha256:9e1313728c64f0468caa6a18b94af50b49d00e491dd199fb398ca00bdf9106d1",
         "locator": {
           "kind": "symbol",
@@ -111,8 +145,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4877d9baeb83234b891140f184dd2bce06c46e07",
-            "content": "sha256:152684ed8184d268d7285897a09c7c5846130066afa72f9154be6f1551fb3057",
+            "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
+            "content": "sha256:02193c75eba571de8290f4f392b60680f6d0954b69fd7f64a3bb5e6affc9e7eb",
             "locator": {
               "kind": "file"
             }
@@ -126,8 +160,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4877d9baeb83234b891140f184dd2bce06c46e07",
-            "content": "sha256:152684ed8184d268d7285897a09c7c5846130066afa72f9154be6f1551fb3057",
+            "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
+            "content": "sha256:02193c75eba571de8290f4f392b60680f6d0954b69fd7f64a3bb5e6affc9e7eb",
             "locator": {
               "kind": "file"
             }
@@ -141,8 +175,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4877d9baeb83234b891140f184dd2bce06c46e07",
-            "content": "sha256:152684ed8184d268d7285897a09c7c5846130066afa72f9154be6f1551fb3057",
+            "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
+            "content": "sha256:02193c75eba571de8290f4f392b60680f6d0954b69fd7f64a3bb5e6affc9e7eb",
             "locator": {
               "kind": "file"
             }
@@ -156,8 +190,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4877d9baeb83234b891140f184dd2bce06c46e07",
-            "content": "sha256:152684ed8184d268d7285897a09c7c5846130066afa72f9154be6f1551fb3057",
+            "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
+            "content": "sha256:02193c75eba571de8290f4f392b60680f6d0954b69fd7f64a3bb5e6affc9e7eb",
             "locator": {
               "kind": "file"
             }

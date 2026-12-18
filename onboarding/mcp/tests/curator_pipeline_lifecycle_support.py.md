@@ -18,4 +18,5 @@ Imported by [test_curator_pipeline_routing.py](test_curator_pipeline_routing.py.
 
 ## Evidence
 
+
 - Groups real SIGTERM survival, Mode-2 route payloads, cross-mode replacement, retired replay races, and provenance/lease ordering subtests behind one entrypoint. [1]

@@ -1,14 +1,33 @@
 {
   "path": "mcp/src/agents_remember/application/curation_pipeline/config.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "93422734e14358c28d0f6bb6258a6d033fe75e94",
+        "content": "sha256:51a8a3153887ecf776503d5d9ca8831bb2b6b7e2c6b84b29925f06c8901fccbe",
+        "locator": {
+          "kind": "symbol",
+          "name": "PipelineEventSink"
+        }
+      },
+      "id": "RLZ-JAZW31",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Defines the narrow optional PipelineEventSink Protocol and best-effort emit_pipeline_event helper inside the existing 24-module application/curation_pipeline package.",
+      "role": "primary-authority"
+    }
+  ],
   "references": {
     "1": {
-      "note": "`PipelineConfig` requires absolute caller-supplied paths and non-blank `authorization_ref`; `StopReason` and `MODEL_STOP_WORDS` fix the end-word vocabulary.\n\nAnchor: `PipelineConfig`; `StopReason`; `MODEL_STOP_WORDS`",
+      "note": "`PipelineConfig` requires absolute caller-supplied paths, non-blank `authorization_ref`, and optional `event_sink`; `PipelineEventSink`/`emit_pipeline_event` provide best-effort live telemetry; `StopReason` and `MODEL_STOP_WORDS` fix the end-word vocabulary.\n\nAnchor: `PipelineEventSink`; `PipelineConfig`",
       "targets": [
         {
           "anchor": {
-            "blob": "3f2efdd67622132e1343ff09c8d9ca445f8010ad",
-            "content": "sha256:1c0f79a15d491a5fb1d68c66f04d86b0e46d410e5456c338c95a03c8f97aa116",
+            "blob": "93422734e14358c28d0f6bb6258a6d033fe75e94",
+            "content": "sha256:60700445b4f8824cf5dd76f9408b6b2fb07285933f65c81f4fedeb92d567f294",
             "locator": {
               "kind": "file"
             }
@@ -22,8 +41,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f2efdd67622132e1343ff09c8d9ca445f8010ad",
-            "content": "sha256:1c0f79a15d491a5fb1d68c66f04d86b0e46d410e5456c338c95a03c8f97aa116",
+            "blob": "93422734e14358c28d0f6bb6258a6d033fe75e94",
+            "content": "sha256:60700445b4f8824cf5dd76f9408b6b2fb07285933f65c81f4fedeb92d567f294",
             "locator": {
               "kind": "file"
             }

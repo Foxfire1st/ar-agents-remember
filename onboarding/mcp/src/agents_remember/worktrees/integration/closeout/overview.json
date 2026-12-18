@@ -312,12 +312,12 @@
         },
         {
           "anchor": {
-            "blob": "78dbb31c2aee1a8494668e5e622c97ce3c9df50d",
-            "content": "sha256:90e6016760aacae24d2263898a065a53c4e63de8285397f907c0d02fc9d4ed0b",
+            "blob": "8325785a2b8ca2030d93b10c950a10a8a9f564a7",
+            "content": "sha256:8657380e95967af1a4e8e361d40536f063779dec4a673472400a729fa9eaca72",
             "locator": {
-              "end": 397,
+              "end": 419,
               "kind": "line_range",
-              "start": 339
+              "start": 340
             },
             "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
           },

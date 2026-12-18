@@ -91,7 +91,9 @@ binding.
 - The admitted-identity reconciliation against what the enclosure declares. [4]
 - The leaf-only parent read, and why a master's or sprint's parent is not resolved. [5]
 - The exact accepted task-document bytes this module digests, rather than re-reading the file. [6]
+
 - The topology owner that decides whether a reference resolves and which altitude may carry the seat. [7]
+
 
 
 - The enclosure contract and its reader — the owner of branch, base commit and leaf identity.  Anchor: `WorktreeContract` `load_contract` `WorktreeContractReader` [8]

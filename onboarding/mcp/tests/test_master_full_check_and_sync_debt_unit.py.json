@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
-        "content": "sha256:6b38c7a22d7c98fda1da22595a5ea96edc7155962596b755c82e58eb8eb9192f",
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+        "content": "sha256:bc5cb042c667a42bec6d3b425233f20622542cadac53a21850864a386a7c0a6b",
         "locator": {
           "kind": "symbol",
           "name": "TestMasterFullCheckAndSyncDebtUnit.test_r2_r3_attestation_verification_intent_separation_and_answer_shapes"
@@ -20,7 +20,58 @@
     },
     {
       "anchor": {
-        "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+        "content": "sha256:002d4e0a4bbdd47bcbefc1d8cfc2461c17523fa337a5be701a4c40bc7a3e28b4",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestMasterFullCheckAndSyncDebtUnit.test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning"
+        }
+      },
+      "facet": "Proves sync-stale-entries.json routes to <contract_dir>/.ar-sidecars/sync-stale-entries.json via canonical_sidecar_path.",
+      "id": "PRF-6PXVME",
+      "invariant": "INV-H16QAS",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §2",
+        "leaf": "261112-BUG-L96"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+        "content": "sha256:bc5cb042c667a42bec6d3b425233f20622542cadac53a21850864a386a7c0a6b",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestMasterFullCheckAndSyncDebtUnit.test_r2_r3_attestation_verification_intent_separation_and_answer_shapes"
+        }
+      },
+      "facet": "Non-string codes (dict, list, None) still produce a failed quality answer with owner code, `error` and `nextAction`, and `_is_worklist_quality_failure` returns False on bare non-string codes while still firing on incomplete worklist / refused knowledge gate.",
+      "id": "PRF-8M56HS",
+      "invariant": "INV-1V9ARB",
+      "origin": {
+        "handoffEntry": "call-0013-ENT-L95-MQCODE-GUARD",
+        "leaf": "261112-BUG-L95"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+        "content": "sha256:002d4e0a4bbdd47bcbefc1d8cfc2461c17523fa337a5be701a4c40bc7a3e28b4",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestMasterFullCheckAndSyncDebtUnit.test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning"
+        }
+      },
+      "facet": "Proves os.lstat ENOENT-only fallback refuses ENOTDIR parents, symlinks on canonical/legacy parents and files, and malformed canonical files, and preserves canonical writes on legacy cleanup failure.",
+      "id": "PRF-9A9SV0",
+      "invariant": "INV-39NKRX",
+      "origin": {
+        "handoffEntry": "BUG-R96@v3 §3",
+        "leaf": "261112-BUG-L96"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
         "content": "sha256:002d4e0a4bbdd47bcbefc1d8cfc2461c17523fa337a5be701a4c40bc7a3e28b4",
         "locator": {
           "kind": "symbol",
@@ -37,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
         "content": "sha256:e43481bd1f128c7447e2adae276b985a6978be53bed266256e79b936d520eee0",
         "locator": {
           "kind": "symbol",
@@ -54,7 +105,24 @@
     },
     {
       "anchor": {
-        "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+        "content": "sha256:bc5cb042c667a42bec6d3b425233f20622542cadac53a21850864a386a7c0a6b",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestMasterFullCheckAndSyncDebtUnit.test_r2_r3_attestation_verification_intent_separation_and_answer_shapes"
+        }
+      },
+      "facet": "Subtests project dict, list and None codes across atomic-series-source-pair-incomplete, sync-resolution-required and memory-sync-choice-required refusals and assert ok/state/code/nextTool/nextArgs survive with detail dropped and debt truncated to 10 of 12; also asserts gate detail is kept on state-only knowledge-gate-refused and that the quality classifier stays False on a bare non-string code.",
+      "id": "PRF-X2RMSY",
+      "invariant": "INV-DC238B",
+      "origin": {
+        "handoffEntry": "call-0009-L95-R1",
+        "leaf": "261112-BUG-L95"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
         "content": "sha256:dcea4d130a715d174349778113c9104c5b0bb72f5614d49e9cea20bc1c07ddaf",
         "locator": {
           "kind": "symbol",
@@ -77,12 +145,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+            "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
             "content": "sha256:e43481bd1f128c7447e2adae276b985a6978be53bed266256e79b936d520eee0",
             "locator": {
-              "end": 187,
+              "end": 198,
               "kind": "line_range",
-              "start": 107
+              "start": 118
             }
           },
           "kind": "test"
@@ -90,16 +158,14 @@
       ]
     },
     "2": {
-      "note": "`test_r2_r3_attestation_verification_intent_separation_and_answer_shapes` and its five helpers verify attestation lifecycle, pre-PR answer shapes, `verify_pre_pr_attestation` final/manifest integrity, CLI coordination-root precedence and fail-closed profile refusal, and local closed-series gate parity. [2]\n\nAnchor: `TestMasterFullCheckAndSyncDebtUnit.test_r2_r3_attestation_verification_intent_separation_and_answer_shapes`",
+      "note": "`test_r2_r3_attestation_verification_intent_separation_and_answer_shapes` and its six helpers verify attestation lifecycle, pre-PR answer shapes, `verify_pre_pr_attestation` final/manifest integrity, CLI coordination-root precedence and fail-closed profile refusal, and local closed-series gate parity.",
       "targets": [
         {
           "anchor": {
-            "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
-            "content": "sha256:40a542ca38de4fb849e46a37ac9af04eca2e8ab85b8b5a468dcc1bfaf1a89634",
+            "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+            "content": "sha256:2c1b1e18a8b39d51412fa625213691644e1056f13c5adbfa63bdad29918d11d9",
             "locator": {
-              "end": 589,
-              "kind": "line_range",
-              "start": 189
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -107,16 +173,16 @@
       ]
     },
     "3": {
-      "note": "`test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning` verifies atomic no-symlink sidecar persistence, unreadable-evaluation distinction, inline bounding, and `Classifier.is_stale_at_base` pruning. [3]\n\nAnchor: `TestMasterFullCheckAndSyncDebtUnit.test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning`",
+      "note": "`test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning` verifies atomic no-symlink sidecar persistence, unreadable-evaluation distinction, inline bounding, and `Classifier.is_stale_at_base` pruning.",
       "targets": [
         {
           "anchor": {
-            "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
-            "content": "sha256:18452ae12363052025d1b291a3a4274b705ff67a9287f75d5a8e4fe156d6e80a",
+            "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+            "content": "sha256:d3ebaef4c5a2203fa183542ffa795e0d9845374352a4d9f38e4e9f62332cce89",
             "locator": {
-              "end": 776,
+              "end": 991,
               "kind": "line_range",
-              "start": 591
+              "start": 723
             }
           },
           "kind": "test"
@@ -128,15 +194,52 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b44e6781bace68c3da620453ac126ec11a20243e",
+            "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
             "content": "sha256:08f344c70a69072f164cd7aa6189592bdbc0fcb78a797a031589cbc820d552a7",
             "locator": {
-              "end": 861,
+              "end": 1077,
               "kind": "line_range",
-              "start": 778
+              "start": 994
             }
           },
           "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "`_assert_non_string_code_answer_projection` pins that dict, list and `None` `code` values pass through `project_landing_answer` without a `TypeError`, that `detail` is dropped on non-gate refusals while `state == \"knowledge-gate-refused\"` keeps it, and that `_is_worklist_quality_failure` narrows non-string codes before the set lookup.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
+            "content": "sha256:2c1b1e18a8b39d51412fa625213691644e1056f13c5adbfa63bdad29918d11d9",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
+            "content": "sha256:ce08d6fd5e3e667674f3e58e49e0f2d484aaf1c5687502aa7800e96c27e50181",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
+            "content": "sha256:0b6116a43b6e47578aacec043dcb1ab34922a7a376645143f8a0e13a02cd71f5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
+          },
+          "kind": "code"
         }
       ]
     }

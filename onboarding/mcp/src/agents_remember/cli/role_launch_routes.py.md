@@ -32,7 +32,7 @@ Dashboard leaf Revive uses the shared grant-aware scope verifier before native b
 
 ## Step-up, catalog questions, progress, and dispatch admission
 
-`_reserve_message_binding_projection` passes the prepared step-up marker to occupancy reconciliation and binds `step-up.from` to the actual predecessor receipt's applied/session choices before storing predecessor reports. `_launch_prepared_role_session` delegates successor prompt assembly to `role_step_up_runtime`, keeps selected `stepUp`, `requestedStepUp`, and `stepUpArtifact` on the starting receipt, and includes `stepUpArtifact` in `bindingDigest` before the saved host call. Missing-copy warnings are composed with step-up warnings without dropping either.
+`_reserve_message_binding_projection` passes the prepared step-up marker to occupancy reconciliation and binds `step-up.from` to the actual predecessor receipt's applied/session choices before storing `predecessorReports`. For a detached guided-pipeline predecessor (`_replaced_agent_id(current)` is `None` while `is_guided_pipeline_receipt(current)` carries a different `requestId` and non-empty `agentId`), it decouples `predecessor_id` from host `replaces_agent_id`: leaving `replaces_agent_id` as `None` (zero phantom Paseo host archive), still calling `bind_step_up_predecessor(prepared, current)`, and stamping `"agentId": predecessor_id` into `prepared["predecessorReports"]`. `_launch_prepared_role_session` delegates successor prompt assembly to `role_step_up_runtime`, keeps selected `stepUp`, `requestedStepUp`, and `stepUpArtifact` on the starting receipt, and includes `stepUpArtifact` in `bindingDigest` before the saved host call. Missing-copy warnings are composed with step-up warnings without dropping either.
 
 The options and dispatch endpoints share a `launcher_catalog_question` context. `_bind_options_endpoint` runs `alias_response(body, _role_launch_options_endpoint(config, body))` inside `serving.read_disconnect.read_while_connected(http_request, ...)` so a disconnected client stops pending bridge calls and receives HTTP 499 without passing an empty 499 body through `alias_response`. Options checks the dispatch lock before host access; requests without a provider/model pair return catalogue metadata and receipt data, paired requests read features for that pair, and `GET /api/role-launch/saved-catalog` reads the durable snapshot without querying Paseo.
 
@@ -55,7 +55,9 @@ The dispatch endpoint takes `_DISPATCH_LOCK` first, runs `role_launch_admission.
 - Races publication and checks one persisted winner; competing request cannot issue another launch. [8]
 - Changed/missing saved scope refuses with both pairs, no bridge/write/enclosure creation. [11]
 - The existing route delegates preparation/reconciliation to the new owner. [16]
-- Occupancy receives the step-up marker and actual predecessor facts. [17]
+
+- Occupancy receives the step-up marker and actual predecessor facts, including guided-pipeline predecessor provenance and predecessorReports (with agentId when replaces_agent_id is absent). [17]
+
 
 - The launch-warning builder puts missing requirement filenames before the step-up notice. [19]
 
@@ -66,7 +68,9 @@ The dispatch endpoint takes `_DISPATCH_LOCK` first, runs `role_launch_admission.
 
 - `_launch_prepared_role_session` bounds direct `opening_message` via `role_opening_offload`, preflights/writes `.opening-message.md` and both handover files, records `openingMessageArtifact` and `stepUpArtifact` in the starting receipt, and builds the saved host call. [3]
 
+
 - `_revive_execution` verifies grant-aware leaf scope before native bridge revival. [4]
+
 
 - Checks path, bytes, digest, read-only mode, exact reuse and conflicting-content refusal. [9]
 - Checks size limit and refuses links without changing their target. [10]
@@ -79,7 +83,9 @@ The dispatch endpoint takes `_DISPATCH_LOCK` first, runs `role_launch_admission.
 
 - The Manager records an Architect address when available; an Orchestrator starter's parent receipt determines whether the address can be recorded; launch proceeds on lookup/write failure. [22]
 
+
 - The launcher invokes the notice owner after a successful dispatch response. [28]
+
 
 
 
@@ -88,6 +94,9 @@ The dispatch endpoint takes `_DISPATCH_LOCK` first, runs `role_launch_admission.
 - Interrupts between receipt and call and checks retry retains one agent identity. [6]
 - Changes task/capsule/prompt inputs and verifies repeat returns or replays saved receipt without new preparation. [7]
 
+
 - The route registrar mounts the document-chat tree beside the selected read and report routes. The tree handler uses one live-agent census for its receipt-derived answer. [14]
+
+
 
 - The dispatch endpoint that admits, prepares, binds and refuses in one locked order. [20]

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "7cb867a7a76982bd296f36de56335ed65363bf60",
-    "commit": "2339dcc95c330eed5d56af3d295ddc469a1cd806",
+    "codeTree": "65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164",
+    "commit": "798da9a9cc7e123825cb7a63fd92db26bac5980a",
     "role": "curator",
-    "statement": "Confirmed docs/reference/mcp-tools.md accurately documents worktree_record_landing checkpoint=false, dual reachability, post-landing-debt.json and retire_master postLandingDebt carryover, staleDocuments.count, checkpointed cut fields, and ok=false ruleTotals cut rows while pre-existing L49-62 curator_coherence rows omission remains re-deferred.",
-    "task": "261112-BUG-L93",
+    "statement": "Verified docs/reference/mcp-tools.md line 480 accurately documents .ar-sidecars/post-landing-debt.json at final Code R3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164 while pre-existing L49-62 curator_coherence _DECLARED_FIELDS omission remains outside BUG-R96@v3 scope and stays re-deferred.",
+    "task": "261112-BUG-L96",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "docs/reference/mcp-tools.md"
       },
-      "createdAt": "2026-12-14T01:20:25.289451Z",
-      "createdByLeaf": "261112-BUG-L93",
-      "fileBlob": "d87264bd93a54d81d40ae2491ff127b7eae14cc2",
-      "id": "DFR-GF3885",
+      "createdAt": "2026-12-16T18:53:08.533190Z",
+      "createdByLeaf": "261112-BUG-L96",
+      "fileBlob": "806306f7a26eea3d132ee706efcb4659ef6b90d7",
+      "id": "DFR-BE6RPP",
       "owner": "261112-BUG",
       "passage": "docs/reference/mcp-tools.md ## Tool answers _DECLARED_FIELDS table (lines 49-62): omits the new curator_coherence (ok=true and ok=false) declared short-form field rows added in 261112-BUG-L86.",
-      "reason": "261112-BUG-L93 expanded the _DECLARED_FIELDS table (lines 49-62) only for worktree_record_landing/worktree_integrate/worktree_checkpoint_landing rows and left the deferred curator_coherence rows unedited, so DFR-Q7PSPR is re-deferred onto the candidate blob with updated table range 49-62."
+      "reason": "261112-BUG-L96 edited docs/reference/mcp-tools.md only at line 480 (.ar-sidecars/post-landing-debt.json) and left the deferred ## Tool answers _DECLARED_FIELDS curator_coherence rows passage (lines 49-62) untouched, so DFR-GF3885 is re-deferred onto the L96 candidate blob with owner and condition unchanged."
     }
   ],
   "document": "docs/reference/mcp-tools.md",
@@ -31,7 +31,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 54,
+  "revision": 55,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -386,7 +386,7 @@
     },
     {
       "anchor": {
-        "blob": "76c582e10ccee8b3b7631fddc07e3131d75c5bd6",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:17a7d71678f73331b855d34651afd5b6d482dcd202ef6c383205ab26fc74adc2",
         "locator": {
           "kind": "symbol",
@@ -398,7 +398,7 @@
     },
     {
       "anchor": {
-        "blob": "76c582e10ccee8b3b7631fddc07e3131d75c5bd6",
+        "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
         "content": "sha256:b25c16c7bc27c73169c837588029ceb3db014eb77358974ce7fa09959e2b6cf1",
         "locator": {
           "kind": "symbol",
@@ -609,7 +609,7 @@
       "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_prepared.py"
     },
     {
-      "blob": "59ff2c17b4a7e830a66fe0e55a8d8196db136e24",
+      "blob": "efdcabd05e4b921f3e585dec61b5b025a1e951a6",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/sidecar.py"
     },
@@ -620,14 +620,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T02:20:19+01:00",
+    "at": "2026-12-16T20:15:45+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L93",
+    "leaf": "261112-BUG-L96",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121322-0004-4000-8000-261112000093",
+    "seat": "26121618-0002-4000-8000-261112000096",
     "task": "261112-BUG"
   }
 }

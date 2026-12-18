@@ -1,0 +1,1603 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L98",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-16T23:47:39+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L98",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26121622-0002-4000-8000-261112000098",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-16T23:47:39+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L98",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26121622-0001-4000-8000-261112000098",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "4ac5a84fb85d09281748dbf69e41dec51b44edce",
+    "verdictRef": "notes/reports/reviewer/26121622-0001-4000-8000-261112000098/role-launch/261112-BUG-L98-memory-review-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-000H88",
+      "items": [
+        "sha256:0eacff9b06359219d9e79803c975f16682646da5855ea21e27b3f717e9cb279d"
+      ],
+      "reason": "Single-line pre-first-message publish_receipt_role_agent call in open_held_pipeline_seat (governed by BUG-R98@v3 §4C.1).",
+      "subject": "hunk:sha256:0eacff9b06359219d9e79803c975f16682646da5855ea21e27b3f717e9cb279d"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-08WP11",
+      "items": [
+        "sha256:f7f0e7268d7d8d510f8a1dbe3e61315b92b736cabaae0002360cd3266392cf25"
+      ],
+      "reason": "Documented unpublish_receipt_role_agent best-effort runtime adapter delegating to serving/paseo/paseo_plugin_files.unpublish_role_agent.",
+      "sources": [
+        {
+          "blob": "918b3e3eb067cde607d24eefdb4635d3b2d387c5",
+          "path": "mcp/src/agents_remember/cli/role_activity.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_activity.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0EPX0X",
+      "items": [
+        "sha256:e01850cf1e6a8b2f4a86ba4f48e25dc64a5354bd8a5be3f3b57a13215d4ce0d5"
+      ],
+      "reason": "Delete-only removal of now-unused AgentBinding import in role_pipeline_intake.py.",
+      "subject": "hunk:sha256:e01850cf1e6a8b2f4a86ba4f48e25dc64a5354bd8a5be3f3b57a13215d4ce0d5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0QCVNJ",
+      "items": [
+        "sha256:a3d6f4f2a07f8bc1c081d4c70c1a0f3bcbf1311babf9e77854dcda13768ed238"
+      ],
+      "reason": "__all__ export list update in role_pipeline_seat.py exporting apply_observed_pipeline_choices.",
+      "subject": "hunk:sha256:a3d6f4f2a07f8bc1c081d4c70c1a0f3bcbf1311babf9e77854dcda13768ed238"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0ZFFEE",
+      "items": [
+        "sha256:254a6ab41b4bc8768ca1038c0d99600af2e0c298ea98e19b90099b0e610b8401"
+      ],
+      "reason": "Import wiring in role_pipeline_repair.py (publish_receipt_role_agent, unpublish_receipt_role_agent) supporting BUG-R98@v3 §4C.1 and §4C.2.",
+      "subject": "hunk:sha256:254a6ab41b4bc8768ca1038c0d99600af2e0c298ea98e19b90099b0e610b8401"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1ZRYKT",
+      "items": [
+        "sha256:a6d9091dfa1890a8a877a02b805e2855da16e5e76f268be20230a883bc3a346a"
+      ],
+      "reason": "Documented generation-safe unpublish_receipt_role_agent after confirmed guided-pipeline retirement settlement and already-retired replays.",
+      "sources": [
+        {
+          "blob": "d79d6805c28ff48eb14fc304a37ee67829041dbb",
+          "path": "mcp/src/agents_remember/cli/role_retire.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_retire.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2312WH",
+      "items": [
+        "sha256:cb9f4e48fa2e18f34772061474a763d44c45679fbcbde4922af1a7d0eccca65d"
+      ],
+      "reason": "Documented shared pipeline_receipt_environment reuse for delivery, apply_observed_pipeline_choices and publish_receipt_role_agent on held-seat open, and spawn_failed unpublish.",
+      "sources": [
+        {
+          "blob": "217c01b1a89a3d0498400cec956d3c668dece9c5",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_intake.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3D5SJK",
+      "items": [
+        "sha256:74f0b35a96d96e96bb7d4867e6dcdbc63d4f3aac00db4de3a5912d8eaa96e510",
+        "sha256:75837abb67ba98b058a5898d33f4d8ac9bb545acd0a3114e0cc79d73fa054a9c"
+      ],
+      "reason": "Documented detached guided-pipeline choices.*.observedValue subtest verifying curator-pipeline, profileModel, unset host_seat.model, and explicit vs omitted profileEffort.",
+      "sources": [
+        {
+          "blob": "90d65ca3d0bba088e57c42cff6a6e4fe8eb38392",
+          "path": "mcp/tests/test_knowledge_writer_stamp_shape.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_writer_stamp_shape.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4C0RR1",
+      "items": [
+        "sha256:ac607aac29d761c3899ef31ec42b16033f483509d0f8aefb55b103410e7f5441"
+      ],
+      "reason": "Documented generation-safe unpublish_receipt_role_agent after confirmed guided-pipeline retirement settlement in ArchiveAttempt._record_retired_target.",
+      "sources": [
+        {
+          "blob": "e7be15d8c33bfd85628ca87ba0462b86eeeb40b1",
+          "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_archive.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5CMYJX",
+      "items": [
+        "sha256:54d033848d0cd8c6189da7a9160b69adf39018da02df9a45a1c5b4bd2aa317fc"
+      ],
+      "reason": "Dataclass field addition (config: McpRuntimeConfig) on internal _RepairSpawnCtx in role_pipeline_repair.py supporting BUG-R98@v3 §4C.1 and §4C.2.",
+      "subject": "hunk:sha256:54d033848d0cd8c6189da7a9160b69adf39018da02df9a45a1c5b4bd2aa317fc"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+            "content": "sha256:c5ede42a47575c61c6b264c75ec6168cea20886442d29f1223a648ce8c23ac15",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/curate_execution.py"
+          },
+          "before": {
+            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
+            "content": "sha256:c5276bd2016cd3cbfaea8f14b92e7f88e991389105a8702d4e2297ad0b40c614",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/curate_execution.py"
+          },
+          "id": "RLZ-480YSV"
+        },
+        {
+          "after": {
+            "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+            "content": "sha256:42389276c9100fbd3b9ce53e3b8b2c7ad13f70197d15ceca39e9879a163b03f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_pipeline_curator_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "before": {
+            "blob": "075a264400bd5ff59f957201c4ae3fe4ed59d182",
+            "content": "sha256:6838d5c2ff6f0b50c710401926393fcb83cfa12e5983d3cda8a572bf674492b5",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_pipeline_curator_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+          },
+          "id": "RLZ-D915YY"
+        },
+        {
+          "after": {
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+            "content": "sha256:7b2b5e896e260058dd6c07e23c67c46b2b4d3393062cdd31b6b380a01e9d40a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn_pipeline_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+          },
+          "before": {
+            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "content": "sha256:02949f78b96607a79d3909852eccd9cc14a1377ef79e4b62c77d68b4c75b1637",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn_pipeline_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+          },
+          "id": "RLZ-WPNEYK"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-5E1CWA",
+      "items": [
+        "sha256:9a7f264a4cf9bab878bff3b5a84bf2d71f8937ee5a294b5f2f714a2fa036c90a"
+      ],
+      "reason": "Strengthened INV-XQVGGW (r2 -> r3) for BUG-R98@v3: detached Curator AgentBinding env isolation on spawn/delivery, pre-write receipt/child identity validation and save/restore env binding in execute_pipeline_receipt, truthful choices.*.observedValue and profileEffort drift checks, and pre-first-message role-agents.json publish with generation-safe unpublish.",
+      "revision": 3,
+      "subject": "INV-XQVGGW"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 1
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 2
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 3
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 1
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 1
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 2
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 1
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 1
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 3
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-5VRVK6",
+      "items": [
+        "sha256:c9f96b4014339ff59792a73087da75f639ccb454510a44269ea0cb135a81fd6f"
+      ],
+      "reason": "Examined all 8 existing members (INV-0F6N9Y, INV-0GBWN7, INV-4C4TPB, INV-AJHPRF, INV-JFZFKH r2, INV-K478W9, INV-XQVGGW r3, INV-YAWCR1) and admitted the 5 BUG-R98@v3 detached-pipeline identity, observed-choice, and role-agents.json lifecycle invariants with route mcp/src/agents_remember/serving/paseo.",
+      "revision": 5,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6FT5QX",
+      "items": [
+        "sha256:67c91e6644b0fc5949c815f8bacbe58bad86da8670643616e0f3043068425d7a"
+      ],
+      "reason": "Private helper _write_and_sync_pipeline_registry in role_pipeline_dispatch.py preserving _launch_direct_pipeline_seat's 5-arg signature while syncing role-agents.json on running/spawn_failed (governed by BUG-R98@v3 §4C.1 and §4C.2).",
+      "subject": "hunk:sha256:67c91e6644b0fc5949c815f8bacbe58bad86da8670643616e0f3043068425d7a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6Y9BYF",
+      "items": [
+        "sha256:05f8b7844eec8fbef2f52ed7ab16398ba78de1baad58dbe1531c52f2fa70cee2"
+      ],
+      "reason": "Import swap in role_pipeline_intake.py replacing EXPLAINER_BINDING_ENV with publish/unpublish_receipt_role_agent.",
+      "subject": "hunk:sha256:05f8b7844eec8fbef2f52ed7ab16398ba78de1baad58dbe1531c52f2fa70cee2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-757YP8",
+      "items": [
+        "sha256:6a62582559cfc5ef4f55a872467c2c1f8ce0edeae0420f4fda18969a10c512cd",
+        "sha256:b25826394cfa96dfd07a611c5f31a1990f52881ab7d6aa007ba2babac634ac95"
+      ],
+      "reason": "Documented detached guided-pipeline receipt handover-stamp subtest verifying curator-pipeline, profileModel, and unconfigured effort.",
+      "sources": [
+        {
+          "blob": "844dd0858c2cb2f47fb9763e3792273549ed46f7",
+          "path": "mcp/tests/test_handover_registered_stamp.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_handover_registered_stamp.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
+            "content": "sha256:4d20fca76d409323aa2e4923466bb2384bbe30d78f41c7ab279887522c82dbaa",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
+            },
+            "path": "mcp/tests/test_curator_pipeline_routing.py"
+          },
+          "before": {
+            "blob": "f14b8250ffeaa355fd00cf30a495daf17402e225",
+            "content": "sha256:7264f6250d5795f4b0e9a5a5e73dcfaadd74fdcecfbc11a007eb29f44ab0322d",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
+            },
+            "path": "mcp/tests/test_curator_pipeline_routing.py"
+          },
+          "id": "PRF-NAVED2"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-76KMBK",
+      "items": [
+        "sha256:d98f8b367ba32dab94ab3e4b2117e5e4141428b0d7da1ba1896b078766c2693f"
+      ],
+      "reason": "Dashboard Curator launcher options and polling behavior unchanged; test fixture PRF-NAVED2 updated agentId from literal string to minted UUID.",
+      "revision": 1,
+      "subject": "INV-0F6N9Y"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8D00AT",
+      "items": [],
+      "reason": "Confirmed docs/roles.md remains accurate against candidate tree ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4 after L98 changes to role_retire.py, paseo_role_registry.py, role_pipeline_dispatch.py, role_pipeline_intake.py, and role_pipeline_seat.py.",
+      "revision": 35,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8MNWWS",
+      "items": [
+        "sha256:597328c134daac6b480b332c38104b61206be2590b0753fe5ce7f800d24c640f"
+      ],
+      "reason": "Updated card and Relationships for the fourth shared subtest module curator_pipeline_identity_support.py.",
+      "sources": [
+        {
+          "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
+          "path": "mcp/tests/test_curator_pipeline_routing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curator_pipeline_routing.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8N5J5A",
+      "items": [
+        "sha256:4e44f0ca61043e3f3a251ea5460a26d9bd344d2fd4d504431773409064a23be8"
+      ],
+      "reason": "Import wiring in role_activity.py (unpublish_role_agent) supporting BUG-R98@v3 §4C.2.",
+      "subject": "hunk:sha256:4e44f0ca61043e3f3a251ea5460a26d9bd344d2fd4d504431773409064a23be8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9PSJG5",
+      "items": [
+        "sha256:2cc4cf4f751711b18b700f4c120bfa0ca56244d6cd1fadeaff3f5f4a1c391bc9"
+      ],
+      "reason": "Import wiring in role_pipeline_seat.py (AgentBinding) supporting BUG-R98@v3 §4A.1.",
+      "subject": "hunk:sha256:2cc4cf4f751711b18b700f4c120bfa0ca56244d6cd1fadeaff3f5f4a1c391bc9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-9VAVQ6",
+      "items": [
+        "sha256:3d0079505b59577e5ee55f37ffbf11d3514823cf7eafedc7638f88914cd7f7dc"
+      ],
+      "reason": "Protected turn_ended.ts and plugin production code are unchanged; only agent_wait.test.ts added ACP replay coverage, leaving overview.md accurate.",
+      "sources": [
+        {
+          "blob": "e2944e5920451aa7117b6932d356807da95d709f",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
+            "content": "sha256:ab27a9771142a2d8c92a15d9bcc56db33d2d445ac91725987249f41f99e5c355",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+            },
+            "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+          },
+          "before": {
+            "blob": "56843d21bf29cc0aecb7913d78f68e6867ad119f",
+            "content": "sha256:0ee1a6ebf0f623c764e5f892ae7549e8a6facdf934f87b5c53385bd965d759b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+            },
+            "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+          },
+          "id": "PRF-Z1ZJDE"
+        },
+        {
+          "after": {
+            "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+            "content": "sha256:c5ede42a47575c61c6b264c75ec6168cea20886442d29f1223a648ce8c23ac15",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/curate_execution.py"
+          },
+          "before": {
+            "blob": "bb74a3c7c80d4b54f32be9886e92896ccf689695",
+            "content": "sha256:c5276bd2016cd3cbfaea8f14b92e7f88e991389105a8702d4e2297ad0b40c614",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_pipeline_receipt"
+            },
+            "path": "mcp/src/agents_remember/cli/curate_execution.py"
+          },
+          "id": "RLZ-QX6ANG"
+        },
+        {
+          "after": {
+            "blob": "58dbc3686f2a27816e64127edb201a2781514bc3",
+            "content": "sha256:21a60481d58e4999957925946e50a24a06b6a58f737702b55ff7d01826d788cf",
+            "locator": {
+              "kind": "symbol",
+              "name": "handle_pipeline_block_message"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+          },
+          "before": {
+            "blob": "508c9df8fdd357818e7b3b874d2dd15d9c5ab308",
+            "content": "sha256:a295bd1a93e99f14385ab2e6629a4c25d0c5853e0a8239b4c7ac4b9a86c823eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "handle_pipeline_block_message"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+          },
+          "id": "RLZ-V1PA6R"
+        },
+        {
+          "after": {
+            "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+            "content": "sha256:7b2b5e896e260058dd6c07e23c67c46b2b4d3393062cdd31b6b380a01e9d40a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn_pipeline_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+          },
+          "before": {
+            "blob": "36991e01529dced88d005b9123c08f853c7edee6",
+            "content": "sha256:02949f78b96607a79d3909852eccd9cc14a1377ef79e4b62c77d68b4c75b1637",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn_pipeline_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+          },
+          "id": "RLZ-X690JR"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-A30B58",
+      "items": [
+        "sha256:c2ef0b00f6020624da8be95e1ad3062b773fcde17204c035b55b88696a7a446f"
+      ],
+      "reason": "Strengthened INV-JFZFKH (r1 -> r2) for BUG-R98@v3: repair spawns pass isolated Curator AgentBinding env, execute_pipeline_receipt validates repairVerdictPath and receipt identity pre-write under save/restore env binding, and repair wake stamps choices.*.observedValue and syncs role-agents.json (unpublishing on spawn_failed).",
+      "revision": 2,
+      "subject": "INV-JFZFKH"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AVYBRQ",
+      "items": [
+        "sha256:899d008bf92e78f02663c8f5c807a3eb8101b2bf4d0df89f07a43084ab3cb975"
+      ],
+      "reason": "Delete-only removal of now-unused os import in role_pipeline_intake.py after centralizing env builder in role_pipeline_seat.py.",
+      "subject": "hunk:sha256:899d008bf92e78f02663c8f5c807a3eb8101b2bf4d0df89f07a43084ab3cb975"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B4SF0T",
+      "items": [
+        "sha256:4f95a3a05790affc17a165c6a0f3d0f4bb39ce44613aa1dbaf512d5f1e4b83ed"
+      ],
+      "reason": "Updated Native Guided-Pipeline Curator Seat Modules summary for L98 Curator AgentBinding env isolation, observed receipt choices/profileEffort, and role-agents.json publish/unpublish.",
+      "sources": [
+        {
+          "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+          "path": "mcp/src/agents_remember/cli/curate_execution.py"
+        },
+        {
+          "blob": "2958e9fc66111b3d3ba161f0cf1a57afad9023f6",
+          "path": "mcp/src/agents_remember/cli/paseo_role_registry.py"
+        },
+        {
+          "blob": "918b3e3eb067cde607d24eefdb4635d3b2d387c5",
+          "path": "mcp/src/agents_remember/cli/role_activity.py"
+        },
+        {
+          "blob": "e7be15d8c33bfd85628ca87ba0462b86eeeb40b1",
+          "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+        },
+        {
+          "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+        },
+        {
+          "blob": "217c01b1a89a3d0498400cec956d3c668dece9c5",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
+        },
+        {
+          "blob": "58dbc3686f2a27816e64127edb201a2781514bc3",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+        },
+        {
+          "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+        },
+        {
+          "blob": "1800c5918a1c89d40b710039e25b41b325426884",
+          "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
+        },
+        {
+          "blob": "d79d6805c28ff48eb14fc304a37ee67829041dbb",
+          "path": "mcp/src/agents_remember/cli/role_retire.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
+            "content": "sha256:9a5aa9645b0cacba16c17e6c51aac338a459a6dece5b2a8f38efc11ccc6050e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dashboard_heals_from_receipts_before_snapshot_and_does_not_probe_finished_gaps"
+            },
+            "path": "mcp/tests/test_paseo_role_agents.py"
+          },
+          "before": {
+            "blob": "4877d9baeb83234b891140f184dd2bce06c46e07",
+            "content": "sha256:7b65854293dbb4c36d284aad50088b05cd82ba3d5436e08077b1e0c2931a636f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dashboard_heals_from_receipts_before_snapshot_and_does_not_probe_finished_gaps"
+            },
+            "path": "mcp/tests/test_paseo_role_agents.py"
+          },
+          "id": "PRF-HKNYZA"
+        },
+        {
+          "after": {
+            "blob": "2958e9fc66111b3d3ba161f0cf1a57afad9023f6",
+            "content": "sha256:36a24bcaa26c31dec16814195f719098dee18115fd45e228d738c1e2b46625cf",
+            "locator": {
+              "kind": "symbol",
+              "name": "recover_role_registry"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_registry.py"
+          },
+          "before": {
+            "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
+            "content": "sha256:0d5c26d7cfd49ba4cdd374f51fb909e3c64cfc913628da52345d623a24b5ba3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "recover_role_registry"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_registry.py"
+          },
+          "id": "RLZ-YK9MPP"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-BM6824",
+      "items": [
+        "sha256:66fc8f4f7a379e7412c92f79520d366b7185a1b57bdcdf04e157cfd0e19cccac"
+      ],
+      "reason": "Strengthened INV-MT07ZE (r1 -> r2) and added title for BUG-R98@v3: recover_role_registry restores allowlisted live detached guided-pipeline seats on empty baseline without regressing no-unneeded-scan on non-empty baselines, and registration_facts applies the explicit positive live-state allowlist in in_flight.",
+      "revision": 2,
+      "subject": "INV-MT07ZE"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C2B6CM",
+      "items": [
+        "sha256:5ef40fb58c42a0038d32317739398d87e18521b3092ba8112f75ab9b651c931e"
+      ],
+      "reason": "Documented optional profileEffort recording, apply_observed_pipeline_choices, pre-first-message publish_receipt_role_agent, _write_and_sync_pipeline_registry, and replacement/spawn-failure unpublish.",
+      "sources": [
+        {
+          "blob": "2b7532b7abb69a6d9f2331bfcc8ff0cd0e0de168",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CHZ38G",
+      "items": [
+        "sha256:2e2b71edc27cb06e67c79222d408c0f48f9214885c646e0d7c1819f244375e39"
+      ],
+      "reason": "Delete-only removal of duplicate _optional_ref helper in role_pipeline_intake.py superseded by role_pipeline_seat.pipeline_receipt_environment.",
+      "subject": "hunk:sha256:2e2b71edc27cb06e67c79222d408c0f48f9214885c646e0d7c1819f244375e39"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DJZX18",
+      "items": [
+        "sha256:406beea7c635680baa27a6268d7edcc18629fdfafb8dff1270d2c476b823d124"
+      ],
+      "reason": "Type-annotation import (Iterator) in curate_execution.py for _bound_curator_environment.",
+      "subject": "hunk:sha256:406beea7c635680baa27a6268d7edcc18629fdfafb8dff1270d2c476b823d124"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E1PZR4",
+      "items": [
+        "sha256:065ae74fb9e9e6bd4071dccdd605b714782b0ddc954b822a24e485b5dadaa070"
+      ],
+      "reason": "Import wiring in role_pipeline_repair.py (apply_observed_pipeline_choices) supporting BUG-R98@v3 §4B.",
+      "subject": "hunk:sha256:065ae74fb9e9e6bd4071dccdd605b714782b0ddc954b822a24e485b5dadaa070"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-F1BQ7P",
+      "items": [
+        "sha256:a5aa43c7acc5beff9f4fdfb1de072d4d4452c1a39cb800b345fde73eabfc4c12"
+      ],
+      "reason": "Import wiring in role_pipeline_seat.py (TaskDocumentRef) supporting BUG-R98@v3 §4A.1.",
+      "subject": "hunk:sha256:a5aa43c7acc5beff9f4fdfb1de072d4d4452c1a39cb800b345fde73eabfc4c12"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H6VMNS",
+      "items": [
+        "sha256:4cda6032282ab79f12006c809f15dbeb3675267f0df57e97ed5e4989d112efaa"
+      ],
+      "reason": "Single-line pre-spawn publish_receipt_role_agent call in _admit_repair_under_lock (governed by BUG-R98@v3 §4C.1).",
+      "subject": "hunk:sha256:4cda6032282ab79f12006c809f15dbeb3675267f0df57e97ed5e4989d112efaa"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
+            "content": "sha256:3ab76e74edc6cec0a24520533693f48af09cf6079f76def546f2cb8a3df7c916",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "8c78a4d3a8a38970a931eb8b7d9148b3a47769f2",
+            "content": "sha256:05d2aa46569cd2789b5d2652ff18641f4a1df5d9c1af841dbaa8546357958a0f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HKT3G7",
+      "items": [
+        "sha256:162d6aa80d47948782b9c39452c472e3d25a4ed73c04a84e812fd50e3d02b49c"
+      ],
+      "reason": "Private outside scratch-root generation rule unchanged; whole-file anchor RLZ-H44S0N shifted from evidence-lifecycle.toml catalog additions.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
+            "content": "sha256:3ab76e74edc6cec0a24520533693f48af09cf6079f76def546f2cb8a3df7c916",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "8c78a4d3a8a38970a931eb8b7d9148b3a47769f2",
+            "content": "sha256:05d2aa46569cd2789b5d2652ff18641f4a1df5d9c1af841dbaa8546357958a0f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HPMAZ6",
+      "items": [
+        "sha256:fab606eb3eb63f86744f64d296d124407b36ff405ece25403302e9e0ecca2322"
+      ],
+      "reason": "Silent turn-end notification and wake policy unchanged (turn_ended.ts untouched); whole-file anchor RLZ-GEMVNE shifted from evidence-lifecycle.toml catalog additions.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-J89W2A",
+      "items": [
+        "sha256:6289b2187aff65657f7cd4aee32dceba22254d1a14da65ccdffcfc50c0f6bdc0"
+      ],
+      "reason": "Documented _validate_authorized_receipt_identity, _validate_runtime_receipt_binding, _bound_curator_environment save/restore, _has_authority_mismatch, and profileEffort drift check.",
+      "sources": [
+        {
+          "blob": "a70840218e08a7f173f3091c1c470531084f61d5",
+          "path": "mcp/src/agents_remember/cli/curate_execution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/curate_execution.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-J9EWDP",
+      "items": [
+        "sha256:855f301e76d842106e2bcb6e24cfdbc7fb475d0044c1249f71a9ea2528626de8"
+      ],
+      "reason": "Documented repair-wake observed choices.agent/choices.model/omitted-effort assertions in test_canonical_block_auth_cumulative_verdict_and_immutable_spawn.",
+      "sources": [
+        {
+          "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
+          "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_review_repair.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JBMBHV",
+      "items": [
+        "sha256:1a9a8ac94623cbc7b06201c11fd57f7063a0a0c5a812463fec48b2b7fe1179fb",
+        "sha256:50334cfc0c24978051df197654cfeed9748efe696432cb4f2b74666741b7a305",
+        "sha256:53239a0a931f3c8ce059ad7ffe794288d77ab73e45be0dbc5e0b88232c3241dd",
+        "sha256:5f7d0ae7fb9f5e8d288d2555d0b61be97c202a8e4dddfbb8cff03f3deddd61d4",
+        "sha256:9b3211feac76cfee838a3dc53d9706f581d18367683606f2c3cc3a3073e663d9",
+        "sha256:cfd25b05e237a0a1ab5483c2bcbfdb9298b7e5088db27912e245cce62b32cb88",
+        "sha256:d51c2efd105eed6290db5ca7aa20a668354b5139d29ab3cd34bc05126d361710",
+        "sha256:deda8a885d93ba657f2d6dd227fc7f160b934835c39de61520f2ae0c7d25a80b"
+      ],
+      "reason": "Documented DetachedRegistrationFacts subclass and is_live_detached_pipeline_receipt explicit positive allowlist in registration_facts.",
+      "sources": [
+        {
+          "blob": "1800c5918a1c89d40b710039e25b41b325426884",
+          "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_registry_recovery.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JRJEYK",
+      "items": [
+        "sha256:5be4d25b82e320cd5948337fc46f83eb7bde46188d1621b9f78b672f3ba2687a"
+      ],
+      "reason": "Conditional profileEffort dict entry in _build_initial_pipeline_receipt when explicitly configured (governed by BUG-R98@v3 §4B).",
+      "subject": "hunk:sha256:5be4d25b82e320cd5948337fc46f83eb7bde46188d1621b9f78b672f3ba2687a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KDTC9E",
+      "items": [
+        "sha256:f64e2d75ff266c9d716239f9b3ed242ea8f8b8f5afe5a4782bc749089bcb6021"
+      ],
+      "reason": "Import wiring in role_pipeline_dispatch.py (publish_receipt_role_agent, unpublish_receipt_role_agent) supporting BUG-R98@v3 §4C.1 and §4C.2.",
+      "subject": "hunk:sha256:f64e2d75ff266c9d716239f9b3ed242ea8f8b8f5afe5a4782bc749089bcb6021"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KEV866",
+      "items": [
+        "sha256:0c300f240e331c7af44f47b883fffd2fc14ae1d184774da5cf06a8f2e7122633"
+      ],
+      "reason": "Import wiring in role_launch_archive.py (unpublish_receipt_role_agent) supporting BUG-R98@v3 §4C.2.",
+      "subject": "hunk:sha256:0c300f240e331c7af44f47b883fffd2fc14ae1d184774da5cf06a8f2e7122633"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-M35HQ8",
+      "items": [
+        "sha256:7c33f5eab2b5d13f3a58152eb27308f0142fe873ef71faac7e89f61e690d75f3"
+      ],
+      "reason": "Import wiring in role_pipeline_dispatch.py (apply_observed_pipeline_choices) supporting BUG-R98@v3 §4B.",
+      "subject": "hunk:sha256:7c33f5eab2b5d13f3a58152eb27308f0142fe873ef71faac7e89f61e690d75f3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N1R8F7",
+      "items": [
+        "sha256:2a843afff793b00fe73f98320652f04dbf0978f7f74b6a8be2a73587e781da94"
+      ],
+      "reason": "Import wiring in role_pipeline_intake.py (apply_observed_pipeline_choices, pipeline_receipt_environment) supporting BUG-R98@v3 §4A.1 and §4B.",
+      "subject": "hunk:sha256:2a843afff793b00fe73f98320652f04dbf0978f7f74b6a8be2a73587e781da94"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N3SMZ1",
+      "items": [
+        "sha256:c0bef9fbf6374a435b13b4b094e2dec693220d11a5da946824595d56e32bbc3e"
+      ],
+      "reason": "Import wiring in curate_execution.py (check_process_liveness, is_guided_pipeline_receipt) supporting BUG-R98@v3 §4A.2.",
+      "subject": "hunk:sha256:c0bef9fbf6374a435b13b4b094e2dec693220d11a5da946824595d56e32bbc3e"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NA7C9V",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Updated card to record all four guided-pipeline shared-support modules (adding curator_pipeline_identity_support.py) and paseo_runtime_test_support.py exact consumer additions.",
+      "sources": [
+        {
+          "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NG4DD1",
+      "items": [
+        "sha256:12d3b5489a12c99dd58c7e0005db4c9b9058d61920ffc6fe869f3e25f99afb02"
+      ],
+      "reason": "Thin delegation in _curator_sender_environment calling shared pipeline_receipt_environment(receipt) (governed by BUG-R98@v3 §4A.1).",
+      "subject": "hunk:sha256:12d3b5489a12c99dd58c7e0005db4c9b9058d61920ffc6fe869f3e25f99afb02"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-NJ8AW3",
+      "items": [],
+      "reason": "Confirmed docs/design/python-evidence-system.md remains accurate at candidate tree ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4 after L98 updates to evidence-lifecycle.toml.",
+      "revision": 57,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P7HYWP",
+      "items": [
+        "sha256:dccbbce32ac5e751f8cd675b81413acf5006e77d68632c69207c6b7349e8956c"
+      ],
+      "reason": "Import wiring in curate_execution.py (EXPLAINER_BINDING_ENV, is_minted_agent_id) supporting BUG-R98@v3 §4A.2.",
+      "subject": "hunk:sha256:dccbbce32ac5e751f8cd675b81413acf5006e77d68632c69207c6b7349e8956c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QPRQVN",
+      "items": [
+        "sha256:d10377cf8e0239640e32aec0f299d0c86f60618e97afd3cbb17873bcb7ed9fd1",
+        "sha256:f385b90b5d08bc5d50e9b3ef93da779e52c5bc8e170301be9167d06dc62393e1"
+      ],
+      "reason": "Documented ACP plain_text ID-addressed role_message replay verifying registered detached Curator clears both false alerts while unrequested waits and unpublished seats still warn.",
+      "sources": [
+        {
+          "blob": "e2944e5920451aa7117b6932d356807da95d709f",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RMSJJJ",
+      "items": [
+        "sha256:3b4628438a14b8752b884774b04507ee1ff09c181fe196b905d7834d181cb8ca"
+      ],
+      "reason": "Import wiring in role_pipeline_dispatch.py (pipeline_profile_observed_effort) supporting BUG-R98@v3 §4B.",
+      "subject": "hunk:sha256:3b4628438a14b8752b884774b04507ee1ff09c181fe196b905d7834d181cb8ca"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S3Q1Z3",
+      "items": [
+        "sha256:e771d712aa7f6c2c0e6361bc548766f3176d4be734fee418da1098c3cdf50431"
+      ],
+      "reason": "Documented pipeline_receipt_agent_binding, pipeline_receipt_environment, spawn_pipeline_execution isolated child env, pipeline_profile_observed_effort, and apply_observed_pipeline_choices.",
+      "sources": [
+        {
+          "blob": "62715cfe1ea5997b3d66263d1e7a4ef0a5c08f3d",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_seat.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SJ26QX",
+      "items": [
+        "sha256:afe6afdd90941b99fe517ba1d73d999ce7ef7b49829b0b242400f6f63dc7ffae"
+      ],
+      "reason": "Import wiring in role_pipeline_seat.py (EXPLAINER_BINDING_ENV) supporting BUG-R98@v3 §4A.1.",
+      "subject": "hunk:sha256:afe6afdd90941b99fe517ba1d73d999ce7ef7b49829b0b242400f6f63dc7ffae"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SQB4VW",
+      "items": [
+        "sha256:13cc0dcb2719a84a78459d65f032af670369a7ad37856a1639431577ef681a1e"
+      ],
+      "reason": "Documented locked generation-safe unpublish_role_agent(home, agent_id) removing only the exact agent_id key from role-agents.json.",
+      "sources": [
+        {
+          "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
+          "path": "mcp/src/agents_remember/serving/paseo/paseo_plugin_files.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/paseo/paseo_plugin_files.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SVJDY7",
+      "items": [
+        "sha256:6f9ff6c0afbd469477dca0e83581e9702b528c2136c9ac93dbc490bbfb471767"
+      ],
+      "reason": "__all__ export list update in role_pipeline_seat.py exporting pipeline_profile_observed_effort, pipeline_receipt_agent_binding, and pipeline_receipt_environment.",
+      "subject": "hunk:sha256:6f9ff6c0afbd469477dca0e83581e9702b528c2136c9ac93dbc490bbfb471767"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-T8D1EC",
+      "items": [
+        "sha256:06fa8da87a9a51fd5cd7778d9ae05b4e2b8066a80755c69a71522c1d0631abfd",
+        "sha256:5f105cc48569bde6a7129fb33472d5d98876ac4eaee209206eadf3c7e653f9ea",
+        "sha256:81a81a86d162d993bd8fd854c45aa270d1888d0688c9451dbbdc2484139d028e"
+      ],
+      "reason": "Fixture added profileModel and minted UUID to existing repair receipt builder; exported fixture inventory and card prose remain accurate.",
+      "sources": [
+        {
+          "blob": "2f66b3691502408ff50dc04d4a07874e68c65a5b",
+          "path": "mcp/tests/curation_pipeline_repair_fixtures.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/curation_pipeline_repair_fixtures.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-TDNTKJ",
+      "items": [
+        "sha256:2ae937ec83bdce1e2378fb422cf4edc64a8fa49c892deb14b38e7b3953548a81",
+        "sha256:2af91a30418943540268d499bcdcece179055110f44bfd215dee7131f51a1531",
+        "sha256:f9b42591469a8990b75b37a31bf048d84f397bfec9207b703e6c7e3ac105a1e0"
+      ],
+      "reason": "Switched two fixture agentId literals to minted UUIDs without changing exported helpers or subtest coverage; card prose remains accurate.",
+      "sources": [
+        {
+          "blob": "8a1f331cc5b5194756ae77559b1490368c810a29",
+          "path": "mcp/tests/curator_pipeline_lifecycle_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/curator_pipeline_lifecycle_support.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TY7GE1",
+      "items": [
+        "sha256:855eb86101cbc5699f55e1eb4f0d02f5276365ab3fd14adaeb8b95bf8526a63a"
+      ],
+      "reason": "Import wiring in role_activity.py (configured_paseo_runtime) supporting BUG-R98@v3 §4C.2.",
+      "subject": "hunk:sha256:855eb86101cbc5699f55e1eb4f0d02f5276365ab3fd14adaeb8b95bf8526a63a"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-VJ4AV1",
+      "items": [],
+      "reason": "Confirmed docs/reference/runtime-layout.md remains accurate at candidate tree ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4 after L98 updates to paseo_plugin_files.py and role_registry_recovery.py.",
+      "revision": 26,
+      "subject": "DPD-327MNX"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-W34C3N",
+      "items": [
+        "sha256:8d488554c0e6caf5ce774690f46e190ca2aa8efde97f4664ee745f6ffc9602f8"
+      ],
+      "reason": "Serving overview does not enumerate individual paseo_plugin_files.py helper functions; prose remains accurate.",
+      "sources": [
+        {
+          "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
+          "path": "mcp/src/agents_remember/serving/paseo/paseo_plugin_files.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W3CA6Z",
+      "items": [
+        "sha256:09f8520ab08fc904431cb03c81fcab062b2bdffd04ceeaf49b095731aef9166e"
+      ],
+      "reason": "CLI argument pass-through in curate_execution.py::main forwarding daemonized=bool(args.daemonize) to execute_pipeline_receipt (governed by BUG-R98@v3 §4A.2).",
+      "subject": "hunk:sha256:09f8520ab08fc904431cb03c81fcab062b2bdffd04ceeaf49b095731aef9166e"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W9HBP6",
+      "items": [
+        "sha256:3d93e57581b2c94a9dab77e986b0e3feeae99c1f30818d1f40dbd9f0aefb5056"
+      ],
+      "reason": "Documented publish_receipt_role_agent on repair admission/running, apply_observed_pipeline_choices on repair wake, and spawn_failed unpublish.",
+      "sources": [
+        {
+          "blob": "58dbc3686f2a27816e64127edb201a2781514bc3",
+          "path": "mcp/src/agents_remember/cli/role_pipeline_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_pipeline_repair.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d79d6805c28ff48eb14fc304a37ee67829041dbb",
+            "content": "sha256:1e65319f7a08282f455a1bd3abef52304935bf7f29b04d126964b38ba6cbead9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "before": {
+            "blob": "f4fed959a08e8098c90109b487e9251059382239",
+            "content": "sha256:4febc84199b6380505e89f592fddd69fba4b47832a4b5d65e2364f79d54264b4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "id": "RLZ-2NT148"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WEXM9X",
+      "items": [
+        "sha256:d96a58f268ec2c5c808b021e9e67964125233238c20e0e391400e9daf1bd04b1"
+      ],
+      "reason": "Refusal reference URI registry unchanged; whole-file anchor RLZ-2NT148 shifted from detached seat unpublish wiring in role_retire.py.",
+      "revision": 1,
+      "subject": "INV-7CZVBD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WKTXDR",
+      "items": [
+        "sha256:60c2dff47706d15cb891a0de599192613182bee91f9db7a0ddb2d1a0f21efe55",
+        "sha256:76aa2f03a05265ce15c2cf32af345e58363f3d0d1bae908fdbfd1424cbe6e7d0",
+        "sha256:836a4b21a2f5113f4d49a23743374e7f83cd9cbe2c76171a8f04c6490a9574fd",
+        "sha256:9ca64ee50c5fa4ff16e95448c5b206b772a0309b5bc9ec51de5a578b67a8253d",
+        "sha256:fd1cfc9fb77bf847e3a3393f0d837b637cf7ebe7e4f28a8076fc01c286dbc770"
+      ],
+      "reason": "Documented detached guided-pipeline archival unpublish subtests (confirmed settlement, replay, and negative preview/owed/failed/replacement checks).",
+      "sources": [
+        {
+          "blob": "8997d4feb2dc4725a8506627b861355e476eda44",
+          "path": "mcp/tests/test_leaf_agent_archive.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_leaf_agent_archive.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e7be15d8c33bfd85628ca87ba0462b86eeeb40b1",
+            "content": "sha256:d1e98bb58abc9d83eb415f8b03f21c1b071ba7614653337a1ffb54e06e65a080",
+            "locator": {
+              "kind": "symbol",
+              "name": "ArchiveAttempt._record_retired_target"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+          },
+          "before": {
+            "blob": "2e0ddb05a4af2c4a06fd6a8ec7cfd2d64072eb8c",
+            "content": "sha256:171a0f8289c1f1d14ca6792e43be2af05eb3b1ab2b0813b267fe51d3c0c7aa5c",
+            "locator": {
+              "kind": "symbol",
+              "name": "ArchiveAttempt._record_retired_target"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_archive.py"
+          },
+          "id": "RLZ-99E33R"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WTQNAE",
+      "items": [
+        "sha256:d696d558247b229b62cf44f4715cd25be9d2c74c2ee7d1927e78e46c1ee85c16"
+      ],
+      "reason": "Host-refresh retirement settlement rule unchanged; anchor RLZ-99E33R shifted from post-settlement unpublish_receipt_role_agent call for guided-pipeline receipts in role_launch_archive.py.",
+      "revision": 1,
+      "subject": "INV-QDYC5F"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-X01N7P",
+      "items": [
+        "sha256:09ea689f3b3a9b3e45f051313e934f2d61c32010a20d7ac0a2d7180fe90fbd62",
+        "sha256:a18e5793d77f5bbca13004e515c8e0d02f0b3e85caba50eb031dbeaf48a60cb0",
+        "sha256:bc5c1e3d508f56c72c6af22d9ac039d4ef11e24ab5af3e0f815faf93c068a7f8",
+        "sha256:e04b87bdf9d097450bccf4a2e90eae63d690adc03f798c31889d3f4cd22672d7"
+      ],
+      "reason": "Documented _assert_detached_allowlist_and_empty_recovery subtests covering detached positive allowlist, empty-registry recovery, no-unneeded-scan, and unpublish_role_agent.",
+      "sources": [
+        {
+          "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
+          "path": "mcp/tests/test_paseo_role_agents.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_paseo_role_agents.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
+            "content": "sha256:3ab76e74edc6cec0a24520533693f48af09cf6079f76def546f2cb8a3df7c916",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "8c78a4d3a8a38970a931eb8b7d9148b3a47769f2",
+            "content": "sha256:05d2aa46569cd2789b5d2652ff18641f4a1df5d9c1af841dbaa8546357958a0f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XEYVPN",
+      "items": [
+        "sha256:228a5f3366ce76882b7077957c8aa0bc241d01129db68390405b9c68eddf6a3f"
+      ],
+      "reason": "Evidence catalog integrity rule unchanged; whole-file anchor RLZ-8RHQED shifted after registering curator_pipeline_identity_support.py and 3 exact consumer lines in evidence-lifecycle.toml.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Y0QH5W",
+      "items": [],
+      "reason": "Confirmed packaged runtime docs/tool-details.md matches canonical docs/tool-details.md and remains accurate at candidate tree ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4.",
+      "revision": 39,
+      "subject": "DPD-NGC2F6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Y2S9FY",
+      "items": [
+        "sha256:fd2d11b1351e205ea2276a86a011c8da604ab65c37507e7272b82b19112c735f"
+      ],
+      "reason": "Local variable extraction calling pipeline_profile_observed_effort(profile) in _build_initial_pipeline_receipt (governed by BUG-R98@v3 §4B).",
+      "subject": "hunk:sha256:fd2d11b1351e205ea2276a86a011c8da604ab65c37507e7272b82b19112c735f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YAG9KP",
+      "items": [
+        "sha256:d1fc91bbb22a323b4a507dc60783cec0569ebebf87aff6c254a5cd3c470b38fd"
+      ],
+      "reason": "Import wiring in curate_execution.py (read_agent_binding) supporting BUG-R98@v3 §4A.2.",
+      "subject": "hunk:sha256:d1fc91bbb22a323b4a507dc60783cec0569ebebf87aff6c254a5cd3c470b38fd"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d79d6805c28ff48eb14fc304a37ee67829041dbb",
+            "content": "sha256:e163b9e7cd4fe4db080460f7588205368f73a93bb750c009fa7ec22c60e0b287",
+            "locator": {
+              "kind": "symbol",
+              "name": "_retire_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "before": {
+            "blob": "f4fed959a08e8098c90109b487e9251059382239",
+            "content": "sha256:17034141a46513dc7e75f4fe8d9a9f2973b53095d057544791ae0066569e9447",
+            "locator": {
+              "kind": "symbol",
+              "name": "_retire_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "id": "RLZ-950ZHS"
+        },
+        {
+          "after": {
+            "blob": "d79d6805c28ff48eb14fc304a37ee67829041dbb",
+            "content": "sha256:1e65319f7a08282f455a1bd3abef52304935bf7f29b04d126964b38ba6cbead9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "before": {
+            "blob": "f4fed959a08e8098c90109b487e9251059382239",
+            "content": "sha256:4febc84199b6380505e89f592fddd69fba4b47832a4b5d65e2364f79d54264b4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "id": "RLZ-FRTZHC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YARCVE",
+      "items": [
+        "sha256:5c17a3e7775dd0c421b7cff5bc31c5df5628ea7931648ac77a0cab02bf6cf109"
+      ],
+      "reason": "Retirement uniqueness, scope, and interruption checks unchanged; anchors RLZ-950ZHS and RLZ-FRTZHC shifted from post-settlement unpublish_receipt_role_agent wiring in role_retire.py.",
+      "revision": 3,
+      "subject": "INV-ECNV2S"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Z2Y8M9",
+      "items": [
+        "sha256:251ea2b01d554dd5a669fdece38a5650109e3a1c1a1b28aa1160f65900572acd"
+      ],
+      "reason": "Documented empty-registry detached seat recovery (need_facts = bool(missing) or not baseline), find_active gating preserving no-unneeded-scan, and _registry_changes detached recovery.",
+      "sources": [
+        {
+          "blob": "2958e9fc66111b3d3ba161f0cf1a57afad9023f6",
+          "path": "mcp/src/agents_remember/cli/paseo_role_registry.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_role_registry.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ZE7Q7E",
+      "items": [],
+      "reason": "Confirmed docs/tool-details.md remains accurate against candidate tree ec3dc7419ba2b792b8f360ef05c21b5e9d010cc4 after L98 changes to role_retire.py, role_pipeline_seat.py, role_pipeline_intake.py, and role_pipeline_dispatch.py.",
+      "revision": 37,
+      "subject": "DPD-10YCT2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZK19S1",
+      "items": [
+        "sha256:4162051c7d832f66c57f490acc2978ef3cab26d7fb00a5e2c316f98de8e6bb69"
+      ],
+      "reason": "Import wiring in curate_execution.py (pipeline_profile_observed_effort, pipeline_receipt_agent_binding) supporting BUG-R98@v3 §4A.2 and §4B.",
+      "subject": "hunk:sha256:4162051c7d832f66c57f490acc2978ef3cab26d7fb00a5e2c316f98de8e6bb69"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZNY99K",
+      "items": [
+        "sha256:618ac07bdfd52305a5fc4251d055603e79cd3292b2ca53386c68324066164972",
+        "sha256:77f375f5109860dedfc58f28a8d00d508e9682be1a4296fc11553cb941921c7e"
+      ],
+      "reason": "Created new file card and sidecar for permanent shared-support module mcp/tests/curator_pipeline_identity_support.py.",
+      "sources": [
+        {
+          "blob": "dcd15980d5f80d2801abf14adc6721ce3ad4ed19",
+          "path": "mcp/tests/curator_pipeline_identity_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/curator_pipeline_identity_support.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZYS0NC",
+      "items": [
+        "sha256:d1dcfddc72e56a25281fc92edfdc90fa242f166a9de3e3170ecccfe454c2b4bb"
+      ],
+      "reason": "Updated Guided-Pipeline Curator Routing Regression Suite summary for the fourth shared subtest module curator_pipeline_identity_support.py and L98 regressions.",
+      "sources": [
+        {
+          "blob": "2f66b3691502408ff50dc04d4a07874e68c65a5b",
+          "path": "mcp/tests/curation_pipeline_repair_fixtures.py"
+        },
+        {
+          "blob": "dcd15980d5f80d2801abf14adc6721ce3ad4ed19",
+          "path": "mcp/tests/curator_pipeline_identity_support.py"
+        },
+        {
+          "blob": "8a1f331cc5b5194756ae77559b1490368c810a29",
+          "path": "mcp/tests/curator_pipeline_lifecycle_support.py"
+        },
+        {
+          "blob": "c277b768abbb68d6097e42d85c1d645a3e4d71ff",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "dd8e7962f7d97f1d2632d618ce393539a828e4a2",
+          "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+        },
+        {
+          "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
+          "path": "mcp/tests/test_curator_pipeline_routing.py"
+        },
+        {
+          "blob": "844dd0858c2cb2f47fb9763e3792273549ed46f7",
+          "path": "mcp/tests/test_handover_registered_stamp.py"
+        },
+        {
+          "blob": "90d65ca3d0bba088e57c42cff6a6e4fe8eb38392",
+          "path": "mcp/tests/test_knowledge_writer_stamp_shape.py"
+        },
+        {
+          "blob": "8997d4feb2dc4725a8506627b861355e476eda44",
+          "path": "mcp/tests/test_leaf_agent_archive.py"
+        },
+        {
+          "blob": "01ffb931860fb489c82871660a31fcdadc5ea4aa",
+          "path": "mcp/tests/test_paseo_role_agents.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:ab89e93073ac8dbcee512bba0d7b878996f5baf9d91f3c3025476908803a596a",
+      "record": "DPD-10YCT2",
+      "revision": 37,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:19007ca71ae4fbef90f7a2dec7149ffbe9595aeb41a9200b21d0943488225e3b",
+      "record": "DPD-327MNX",
+      "revision": 26,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:61e726cc77a7dee76ac5895201f3b86932083c087476370e5ffbf7c5f870e89e",
+      "record": "DPD-B540GW",
+      "revision": 35,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:9638b14453a3a5cb28fd11df8d03b2a26fac48b1cbf73e21bd6e46cdb9ae7c7e",
+      "record": "DPD-NGC2F6",
+      "revision": 39,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b493e7cab2bab85ace4a740d177bb6bd1c60326cf92221467ecbedf77f0d712d",
+      "record": "DPD-ZMQ523",
+      "revision": 57,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:71cecfaff921ef6f43af0a64204c1a57f82fe66cf5c787afbf0a8272dbb011b5",
+      "record": "FAM-Q20PAQ",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:8ebe5b8ac74fa714ce1580db846b53878e6e7aa7677ae28dcec4f314473bd690",
+      "record": "INV-3F222J",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:334de53c96ab5b8a68a5a1eb85719b6780bbb3ae44ff264541f891c50d097c18",
+      "record": "INV-GW6Y2E",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7ab51621de882c1dac644b521da3c8a645c6ebc019044fd894da01ec692b430d",
+      "record": "INV-J22HKR",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:5888a77befdfa6abfc9883f6b3d4ae4e493539f54fd0794b6648e54adfdcfd01",
+      "record": "INV-JFZFKH",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:339da796ef84c2e75b3de87c73083a3e2a9f92133e3da9c476e8f33589d47328",
+      "record": "INV-K84ZWM",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ae1a4ea51d0640921ef83efda7b920147add0c6f922b3c3e75c1e946174fc40a",
+      "record": "INV-MT07ZE",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:5d2a359c9728e2abc7afc9e468de04b3ed68da0c4a342f4f85b94ec53db24973",
+      "record": "INV-W8ZTCV",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:f4c3bec2d242e698bc677a2983d84d773ccf7105ece51eb162a9bc0e36ae664c",
+      "record": "INV-XQVGGW",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-16T23:33:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L98",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26121622-0002-4000-8000-261112000098",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

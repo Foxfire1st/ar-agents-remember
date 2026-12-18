@@ -33,7 +33,7 @@ The service writes only the launch receipts' archive fields, `LeafAgentArchive` 
   was not confirmed.
 
 
-Adds `_preview_pipeline_target` and `_settle_pipeline_target`: stops any live verified detached worker process (`stop_pipeline_process`), settles owed inner Cloud seats (`settle_pipeline_inner_seats`), and settles host-free archival once process exit and zero remaining owed `innerSeatIds` are confirmed.
+Adds `_preview_pipeline_target` and `_settle_pipeline_target`: previews open outer foreground observer debt via `preview_outer_observer_debt` without mutating, stops any live verified detached worker process (`stop_pipeline_process`), settles owed inner Cloud seats (`settle_pipeline_inner_seats`), then settles outer foreground observer archival separately via `settle_outer_observer_seat` (reporting `"archived"` when `hostAgentExists is True` or `"gone"` when host-free, and keeping the target `"owed"` if any step remains owed). In `_record_retired_target`, once `settle_retirement` confirms `recorded` or `already-retired` on a guided-pipeline receipt whose `agentId` matches the exact target generation, it calls generation-safe `unpublish_receipt_role_agent` (never on preview, owed inner/outer cleanup, failed settlement, or replacement generations).
 
 ## Evidence
 

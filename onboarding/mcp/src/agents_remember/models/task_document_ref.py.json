@@ -45,8 +45,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
-            "content": "sha256:76321fe013755208406f51b2919f00181be275ec94d76eb82bcd62488d3e9a84",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
+            "content": "sha256:e64222aaa8a5cbe4dbe8c948dff2211d4f8de5aedf2d1b84792ef00be15d71ec",
             "locator": {
               "kind": "symbol",
               "name": "TaskDocumentTopology"
@@ -57,10 +57,10 @@
         },
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
-            "content": "sha256:90e3767b10d9f7be202a89acd610abee88eaa3f9da2c33cccd88ddf6ad709412",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
+            "content": "sha256:89f1f9797d88dbc7c257c15043444243672e7bee1840a711585022cb13460a6e",
             "locator": {
-              "end": 252,
+              "end": 274,
               "kind": "line_range",
               "start": 26
             },
@@ -70,8 +70,8 @@
         },
         {
           "anchor": {
-            "blob": "8e7a9eac75417f2c2bf003612d5c62cfc540661a",
-            "content": "sha256:6128cde80120b1453092e64570b36beec886f302204e049e82779bc2277c9489",
+            "blob": "18c277ebce90d4b04e4d40355ad82922c6ba6f30",
+            "content": "sha256:fbd1cb26354fba4f1f9c1b68453c0a935780c52c1105472243ec2392dc604ebc",
             "locator": {
               "kind": "file"
             },

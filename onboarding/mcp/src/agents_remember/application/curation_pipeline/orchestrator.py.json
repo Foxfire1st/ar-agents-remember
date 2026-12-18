@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
-        "content": "sha256:c6585768255dfa39599716caa1e6c5ac20962004b6860606d7344fb186c9dd40",
+        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
+        "content": "sha256:920c3b0ab95adcc6bc392f16c778b457d9df2162b7bd70740e869839f749e664",
         "locator": {
           "kind": "symbol",
           "name": "_execute_stages"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
-        "content": "sha256:ff21a4831bbff0587020d4fa15f1b96f351a445b96c548e2de19e0454ce050cb",
+        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
+        "content": "sha256:995ad07953e22724dff6eebe434e103137bf0d8aee0a3432e8dbb7677f2e6f4b",
         "locator": {
           "kind": "symbol",
           "name": "_finalize_repair_run"
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
+        "content": "sha256:544b78898afce90b8605cd6c6e7b149431614df720eb7b27e61391e79f868015",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_curation_pipeline"
+        }
+      },
+      "id": "RLZ-6R4CB9",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Emits run_started, stage_started, stage_completed, and round_finished progress events through PipelineConfig.event_sink.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
         "content": "sha256:a64076f1826f51b9da1f8c29eb9419b20bb19fa20a1ba0ff7e6b6545d2960a9e",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
+        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
         "content": "sha256:c17b9d712e7bca715d96e6dde3c4e4dd89c73020f7434614bc3049155346333b",
         "locator": {
           "kind": "symbol",
@@ -75,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
-        "content": "sha256:4144b9bd37ff1d53dfb480b4da3e24cd3b505eb323306657c4e4221c40e7ea32",
+        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
+        "content": "sha256:544b78898afce90b8605cd6c6e7b149431614df720eb7b27e61391e79f868015",
         "locator": {
           "kind": "symbol",
           "name": "run_curation_pipeline"
@@ -94,12 +112,12 @@
   ],
   "references": {
     "1": {
-      "note": "`run_curation_pipeline`, `_execute_stages`, `_finalize_run`, and `_build_provenance_document` execute Stages 0–3 and unconditionally close the backend and flush `llm_calls.jsonl` and `run_provenance.json` (with `profileFingerprint`, `contractSha256`, `bridgeStats`, and `hostSeat` telemetry).",
+      "note": "`run_curation_pipeline`, `_execute_stages`, `_timed`, `_finalize_run`, and `_finalize_repair_run` execute Stages 0–3, emit `run_started`/`stage_started`/`stage_completed`/`round_finished` telemetry via `cfg.event_sink`, and unconditionally close the backend and flush `llm_calls.jsonl` and `run_provenance.json`.\n\nAnchor: `run_curation_pipeline`; `_finalize_repair_run`",
       "targets": [
         {
           "anchor": {
-            "blob": "f803445946b2a6acd83ca3290f4625a98d355fd2",
-            "content": "sha256:4fa23b54039fee173794af046c5e11372dc2e103084e205f4c086973b97ee9b6",
+            "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
+            "content": "sha256:84055123e6e13ded32e6661d37008d0a70c7e16563c07d7f93d6ce4c8c3797ee",
             "locator": {
               "kind": "file"
             }

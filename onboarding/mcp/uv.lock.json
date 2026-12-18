@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
-        "content": "sha256:cad3de3fafd07985034fab42a4ec5b4546b056a138d79d3d8fb31aa0d746befd",
+        "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+        "content": "sha256:6969a41558f29f264758661ad3318bcc6280f019a793662a0ad149ac5c9c0c2e",
         "locator": {
           "end": 7,
           "kind": "line_range",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
-        "content": "sha256:0dd463b46c694c426cd714c5e7198e536009dc4d647b84a2df9ee44f8707b21f",
+        "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+        "content": "sha256:253c143e608c428fa8ac5897d9a028669faac9bbc98a5114002c3eef98b167c9",
         "locator": {
           "kind": "file"
         }
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
-        "content": "sha256:0dd463b46c694c426cd714c5e7198e536009dc4d647b84a2df9ee44f8707b21f",
+        "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+        "content": "sha256:253c143e608c428fa8ac5897d9a028669faac9bbc98a5114002c3eef98b167c9",
         "locator": {
           "kind": "file"
         }
@@ -56,8 +56,8 @@
     },
     {
       "anchor": {
-        "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
-        "content": "sha256:0dd463b46c694c426cd714c5e7198e536009dc4d647b84a2df9ee44f8707b21f",
+        "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+        "content": "sha256:253c143e608c428fa8ac5897d9a028669faac9bbc98a5114002c3eef98b167c9",
         "locator": {
           "kind": "file"
         }
@@ -74,12 +74,12 @@
   ],
   "references": {
     "2": {
-      "note": "The lock records the editable Agents Remember distribution, its Python requirement and its resolved dependencies. Anchor: `[[package]]` / `name = \"agents-remember-mcp\"`",
+      "note": "The lock records the editable Agents Remember distribution, its Python requirement and its resolved dependencies.\n\nAnchor: `[[package]]` / `name = \"agents-remember-mcp\"`",
       "targets": [
         {
           "anchor": {
-            "blob": "fe9adcd4f059c85acf13bf7e6496acf34a0a3c62",
-            "content": "sha256:46f271200bbc31225f16751dafbd886fb73c5e9ee1229d79634e6fcfac8b9982",
+            "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+            "content": "sha256:82e91119c59f3cf0e47ad6a50f15a3059aa452c53d15c2f052e2068eb34b4b45",
             "locator": {
               "end": 20,
               "kind": "line_range",

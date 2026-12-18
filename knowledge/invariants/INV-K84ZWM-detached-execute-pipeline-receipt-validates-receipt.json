@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guarded by unit tests to prevent unauthorized, retired, closing, non-UUID, or PID-mismatched receipts from mutating memory and to prevent os.environ leaks across in-process tests or inner HostSeatBackend seats."
+  },
+  "applicability": "Every detached or in-process invocation of cli/curate_execution.py::execute_pipeline_receipt for direct, held-open, and repair guided-pipeline Curator executions.",
+  "conditions": [
+    "_validate_authorized_receipt_identity refuses non-pipeline, wrong-role, non-UUID, closing, retired, non-runnable, invalid-AgentBinding, daemonized PID-mismatched, or repairVerdictPath-mismatched receipts before acquiring any lease or writing files.",
+    "_bound_curator_environment binds Curator AgentBinding variables and removes AR_EXPLAINER_BINDING around baseline capture, pipeline execution, and delivery, restoring exact prior os.environ values on both normal exit and exceptions.",
+    "Inner HostSeatBackend launches remain isolated from outer Curator AR_* variables."
+  ],
+  "exclusions": [
+    "CLI agents-remember curate runs outside detached _curate-execution receipts."
+  ],
+  "id": "INV-K84ZWM",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curator_pipeline_routing.py::CuratorPipelineRoutingTests::test_dashboard_options_api_paseo_down_and_detached_report"
+      ],
+      "path": "261112-BUG-L98-curator-handoff"
+    },
+    "handoffEntry": "BUG-R98@v3 §4A.2",
+    "leaf": "261112-BUG-L98",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Detached execute_pipeline_receipt validates receipt and child Curator identity before any write and binds the Curator environment inside a save-and-restore context manager that restores caller variables on every exit path while keeping inner HostSeatBackend launches isolated from outer Curator AR_* variables.",
+  "supersedes": [],
+  "title": "Detached runner validates receipt identity pre-write and saves/restores env",
+  "writer": {
+    "at": "2026-12-16T23:33:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L98",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121622-0002-4000-8000-261112000098",
+    "task": "261112-BUG"
+  }
+}

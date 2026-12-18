@@ -27,7 +27,9 @@ RoleDispatchRequest declares optional step_up aliased stepUp, constrained to str
 
 
 
-- Step-up reason admission and threshold govern choice of an alternative. An alternative takes mode from its own settings row. It inherits omitted launch fields only when its provider and model both match the role defaults. [7]
+
+- Step-up reason admission and threshold govern choice of an alternative. An alternative takes mode from its own settings row, falls back to spawnHarness (never inheriting curator-pipeline or its profile) when stepping up from a pipeline base, and inherits omitted launch fields only when the base is non-pipeline and both provider and model match the role defaults. [7]
+
 
 
 

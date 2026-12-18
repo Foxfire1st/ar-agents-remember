@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
+        "blob": "87438828c80a2f9ff628a13ed71110178d548623",
         "content": "sha256:76a2dd18db6b2e18529375963841076621863439c469175027c196cc596ed581",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
+        "blob": "87438828c80a2f9ff628a13ed71110178d548623",
         "content": "sha256:7af2dac10d7434f8621789de8fc5a0d8702e8516937d049045121f540150f87b",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
+        "blob": "87438828c80a2f9ff628a13ed71110178d548623",
         "content": "sha256:660b601e40616ee132c611ac64ea046f52fa23aed4d6ca989389a447c3b4d50d",
         "locator": {
           "kind": "symbol",
@@ -62,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
+            "blob": "87438828c80a2f9ff628a13ed71110178d548623",
             "content": "sha256:f886850d232d85690cf363d56a55cd5feac0c1b02ea185fed4318bade95f87f8",
             "locator": {
               "kind": "symbol",
@@ -73,7 +73,7 @@
         },
         {
           "anchor": {
-            "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
+            "blob": "87438828c80a2f9ff628a13ed71110178d548623",
             "content": "sha256:501358120e6e399516bcd301f90a84f7a658c6f0aa9bcd3472f6c49a299b6d02",
             "locator": {
               "kind": "symbol",
@@ -96,7 +96,7 @@
         },
         {
           "anchor": {
-            "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
+            "blob": "87438828c80a2f9ff628a13ed71110178d548623",
             "content": "sha256:a56d6a17d3f53e4ab8cd35b02e630b86c15f5fd41b4afe5eb80489f13cd09b45",
             "locator": {
               "kind": "symbol",
@@ -112,7 +112,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
+            "blob": "87438828c80a2f9ff628a13ed71110178d548623",
             "content": "sha256:07aa32c0e77d63c049371f15d5886529004d1e17196a290f9ee4b2fd00c8539b",
             "locator": {
               "kind": "symbol",
@@ -123,7 +123,7 @@
         },
         {
           "anchor": {
-            "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
+            "blob": "87438828c80a2f9ff628a13ed71110178d548623",
             "content": "sha256:5a6fa392e1f7610062dd278030098648d72aabda7cf4cacb138194006dfed9b2",
             "locator": {
               "kind": "symbol",
@@ -134,7 +134,7 @@
         },
         {
           "anchor": {
-            "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
+            "blob": "87438828c80a2f9ff628a13ed71110178d548623",
             "content": "sha256:468dab315dedf798ee9bcaa4564f178effddecf0072eadc49a84465f03a93d45",
             "locator": {
               "kind": "symbol",
@@ -146,14 +146,26 @@
       ]
     },
     "3": {
-      "note": "The archive/enclosure-position predicates remain, while the iterator excludes notes and archives before descent.\n\nAnchor: `is_archived_path` `is_enclosure_contract` `iter_leaf_enclosure_contracts`",
+      "note": "`canonical_task_document_place` excludes leading-dot segments below `tasks` while archive/enclosure-position predicates and `iter_leaf_enclosure_contracts` keep canonical enclosure positions.",
       "targets": [
         {
           "anchor": {
-            "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
-            "content": "sha256:3efba6b9c78b72fd1ff131c6f8f274da87a1ece4c8b1ea4715235f9ad48f5162",
+            "blob": "87438828c80a2f9ff628a13ed71110178d548623",
+            "content": "sha256:6fcd089cd23b05e8c471a3ee97617318d9122a17cb93b5282d1bddee10120bab",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "canonical_task_document_place"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "87438828c80a2f9ff628a13ed71110178d548623",
+            "content": "sha256:2a048328658ef57f37cf7e056285aa7ae07a945735bf69584367506efb2655f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "iter_leaf_enclosure_contracts"
             }
           },
           "kind": "code"
@@ -266,14 +278,15 @@
       ]
     },
     "8": {
-      "note": "The traversal prunes notes and archive descent but preserves a leaf directory named notes.\n\nAnchor: `_iter_enclosure_contract_candidates`",
+      "note": "`scan_stray_task_files` reports stray `task.json` / `series-contract.md` copies without blanket-pruning dot-directories (keeping `.other/task.json` visible while `.ar-sidecars/<sidecar>.json` stays non-stray), and enclosure traversal preserves a leaf directory named `notes`.",
       "targets": [
         {
           "anchor": {
-            "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
-            "content": "sha256:3efba6b9c78b72fd1ff131c6f8f274da87a1ece4c8b1ea4715235f9ad48f5162",
+            "blob": "87438828c80a2f9ff628a13ed71110178d548623",
+            "content": "sha256:1c7c6084d799dea35785e27041a7eed8381a73a49421eb7f4993241c32383934",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "scan_stray_task_files"
             }
           },
           "kind": "code"
@@ -285,7 +298,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c3404824cd6df7779b6ca88e482e08e63727d831",
+            "blob": "87438828c80a2f9ff628a13ed71110178d548623",
             "content": "sha256:7af2dac10d7434f8621789de8fc5a0d8702e8516937d049045121f540150f87b",
             "locator": {
               "kind": "symbol",

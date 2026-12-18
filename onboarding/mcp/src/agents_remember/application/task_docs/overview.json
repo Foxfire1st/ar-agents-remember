@@ -264,12 +264,12 @@
         },
         {
           "anchor": {
-            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
             "content": "sha256:a7c7dce2e7f1889ec03211fca275ead24d98e28898bf7631070920d51b9ea0ca",
             "locator": {
-              "end": 796,
+              "end": 803,
               "kind": "line_range",
-              "start": 757
+              "start": 764
             },
             "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
           },
@@ -277,12 +277,12 @@
         },
         {
           "anchor": {
-            "blob": "244959102774dfafa2102c1a7c5a5b9bb20e87ff",
+            "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
             "content": "sha256:651039bd12d0fe1b539398020cade9073a1d48d26f7886f03f424fed220cccef",
             "locator": {
-              "end": 754,
+              "end": 761,
               "kind": "line_range",
-              "start": 736
+              "start": 743
             },
             "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
           },

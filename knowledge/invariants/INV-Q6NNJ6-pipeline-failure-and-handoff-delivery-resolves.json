@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans role_pipeline_delivery_state.py, role_pipeline_notifications.py, and product_messages.py, guarded by R100 integration proofs, guaranteeing exact master-selection Manager routing, no blind parentAgentId fallback, and no held/permission-pending resend."
+  },
+  "applicability": "Per-recipient delivery of guided-pipeline terminal failure notices through product_messages and completed candidate handoffs through Curator role_message.",
+  "conditions": [
+    "Live master Manager resolves solely from exact (sprintDocumentRef, masterDocumentRef) selection with zero blind parentAgentId fallback, retaining visible pending debt when missing, retired, or unreadable.",
+    "Leaf Reviewer receives failure notices only when live and waiting (non-standalone reviewer-checked intake or repairRound >= 2), never opening an unrelated reserved/held Reviewer; standalone-dashboard and masterless seats record deliveryState='not-applicable'.",
+    "Deterministic UUIDv5 delivery IDs commit before transport, in-process threads serialize via local intent slots, uncertain crashes verify held-store rows, delivered-vs-withdrawn terminal lines, and host seat_has_message before retrying, transport exceptions preserve uncertain state, and held or permission-pending messages are never resent."
+  ],
+  "exclusions": [
+    "Automatic step-up or automatic review triggers, which failure notices explicitly never invoke."
+  ],
+  "id": "INV-Q6NNJ6",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest -m integration mcp/tests/test_curator_pipeline_r100_edge_integration.py mcp/tests/test_curator_pipeline_r100_integration.py (6 passed, 16 subtests passed) | role-reports/worker/26121622-0001-4000-8000-261112000100/role-launch/261112-BUG-L100-worker-26121622-0001-4000-8000-261112000100.md"
+      ],
+      "path": "261112-BUG-L100-curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R100@v2 §1.3",
+    "leaf": "261112-BUG-L100",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Pipeline failure and handoff delivery resolves the live Manager strictly from exact master selection with no blind parentAgentId fallback, notifies a leaf Reviewer only when live and waiting without opening held Reviewers, marks standalone Dashboard and masterless seats as not-applicable, binds deterministic delivery IDs before transport via product_messages, verifies host, held-store, and delivered-vs-withdrawn terminal-line proofs on uncertain crashes, prevents concurrent in-process double sends, preserves uncertain state on transport exceptions, and never resends held or permission-pending messages.",
+  "supersedes": [],
+  "title": "Pipeline notices resolve live owners with deterministic idempotent IDs",
+  "writer": {
+    "at": "2026-12-17T02:27:09+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L100",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121700-0001-4000-8000-261112000100",
+    "task": "261112-BUG"
+  }
+}

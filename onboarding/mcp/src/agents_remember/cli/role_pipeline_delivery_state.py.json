@@ -1,0 +1,248 @@
+{
+  "path": "mcp/src/agents_remember/cli/role_pipeline_delivery_state.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+        "content": "sha256:9eb85e1213f7e8abd532d8c3d8ee48e87ce7475ad4fd5eb6024100177bd1a004",
+        "locator": {
+          "kind": "symbol",
+          "name": "attach_terminal_failure_intents"
+        }
+      },
+      "id": "RLZ-09MP7S",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Atomically persists per-recipient terminal failure intents (Manager when non-standalone, Reviewer only when waiting on Curator) and supersedes prior-round unsent intents under the receipt lock.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+        "content": "sha256:9fc4d835bf71c52bf056d2c9a16d21078b6c6a9d56e64025ce7725c88f29fd97",
+        "locator": {
+          "kind": "symbol",
+          "name": "attach_candidate_handoff_intent"
+        }
+      },
+      "id": "RLZ-4BMEWG",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Atomically commits a pending candidate-handoff intent on a successful managed round before transport so crashes before send or after acceptance recover cleanly.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+        "content": "sha256:44c411664d3f712bb81523edc31357f9ef58730620b8b93f0c71fa7c893c38a3",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolve_live_reviewer_recipient"
+        }
+      },
+      "id": "RLZ-EF2Q5S",
+      "invariant": "INV-Q6NNJ6",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Resolves the leaf Reviewer seat and returns state='unopened' when allow_held_seat is False so failure notices never open an unrelated reserved Reviewer.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+        "content": "sha256:a06352093e72d20d2ce4ae2ff501f4aeb725868047d2c9b8073472b3e779fe01",
+        "locator": {
+          "kind": "symbol",
+          "name": "same_live_pipeline_execution"
+        }
+      },
+      "id": "RLZ-JDQHCF",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Enforces the strict (requestId, agentId, heldStoreGeneration, repairRound, pipelineProcess) lock-held match, including pre-PID starting-seat validation and retirement/closing rejection.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+        "content": "sha256:6fc810f7e35748007d3fd030afd607604d5eac717032ff9de0c09815f0a065e1",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolve_live_manager_recipient"
+        }
+      },
+      "id": "RLZ-PDNTP4",
+      "invariant": "INV-Q6NNJ6",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Resolves the current live Manager exclusively from the receipt's masterDocumentRef selection and preserves pending debt when the master Manager receipt is missing, retired, or unreadable.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+        "content": "sha256:d8151a181507ac0ebbd82220abe1b5b6e95012f6f89c478ca79da0d59d65f400",
+        "locator": {
+          "kind": "symbol",
+          "name": "deterministic_delivery_id"
+        }
+      },
+      "id": "RLZ-WHMJH7",
+      "invariant": "INV-Q6NNJ6",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Derives one stable UUIDv5 delivery identifier from (agentId, requestId, repairRound, purpose, recipientRole, recipientId) before transport so retries and concurrent drains cannot mint duplicate IDs.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+        "content": "sha256:0620912971ea7c7a7573cf129ca40c2e738412d1637944d321a58f5da8e549e9",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_standalone_pipeline_receipt"
+        }
+      },
+      "id": "RLZ-ZRK9E2",
+      "invariant": "INV-Q6NNJ6",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Distinguishes standalone Dashboard launches (intakeMode='standalone-dashboard', even when carrying masterDocumentRef) and masterless seats from managed leaves so standalone seats record deliveryState='not-applicable'.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Derives deterministic UUIDv5 delivery IDs and validates exact `(requestId, agentId, heldStoreGeneration, repairRound, pipelineProcess)` execution occupancy under lock, including pre-PID starting seats.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+            "content": "sha256:d8151a181507ac0ebbd82220abe1b5b6e95012f6f89c478ca79da0d59d65f400",
+            "locator": {
+              "kind": "symbol",
+              "name": "deterministic_delivery_id"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+            "content": "sha256:a06352093e72d20d2ce4ae2ff501f4aeb725868047d2c9b8073472b3e779fe01",
+            "locator": {
+              "kind": "symbol",
+              "name": "same_live_pipeline_execution"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Discriminates standalone Dashboard and masterless receipts, resolves live master Manager strictly from exact master selection with zero `parentAgentId` fallback, and scopes live Reviewer resolution without opening held Reviewers.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+            "content": "sha256:0620912971ea7c7a7573cf129ca40c2e738412d1637944d321a58f5da8e549e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_standalone_pipeline_receipt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+            "content": "sha256:6fc810f7e35748007d3fd030afd607604d5eac717032ff9de0c09815f0a065e1",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_live_manager_recipient"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+            "content": "sha256:44c411664d3f712bb81523edc31357f9ef58730620b8b93f0c71fa7c893c38a3",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_live_reviewer_recipient"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Atomically attaches terminal failure and candidate-handoff intents, projects receipt delivery summaries, and supersedes unsent intents on replacement while preserving settled evidence.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+            "content": "sha256:e5be7806dd02b831b3958228f552e7b6bb03f007ed9c4303734d73e220d6d9df",
+            "locator": {
+              "kind": "symbol",
+              "name": "suppress_pending_deliveries_for_replacement"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+            "content": "sha256:9eb85e1213f7e8abd532d8c3d8ee48e87ce7475ad4fd5eb6024100177bd1a004",
+            "locator": {
+              "kind": "symbol",
+              "name": "attach_terminal_failure_intents"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+            "content": "sha256:9fc4d835bf71c52bf056d2c9a16d21078b6c6a9d56e64025ce7725c88f29fd97",
+            "locator": {
+              "kind": "symbol",
+              "name": "attach_candidate_handoff_intent"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b1833325c6c20a81bdd7654ff7e42f6ceb96e5c9",
+            "content": "sha256:7afcb2b783d623614ae4bf7824a6fe997d0c7cc3dd235fc541f5780ad7263a6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "sync_receipt_delivery_summary"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
