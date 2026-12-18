@@ -109,6 +109,7 @@ No additional work is asserted by this card. Actual project publication and sema
 
 
 - Curation boundaries keep code, Git and transaction ownership with their owners, require `curator_coherence` when `checklistStatus=coherence-required`, keep partial/refused handovers partial, and send the memory candidate directly to the Reviewer via `role_message`. [10]
+- The packaged curation operation states the Curator's memory-candidate handover to the Reviewer and its no-code/no-Git boundaries without any guided-pipeline seat routing sentence. [11]
 
 
 

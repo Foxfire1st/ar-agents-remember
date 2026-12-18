@@ -2,7 +2,7 @@
 
 ## Leaf stage starts
 
-The Manager starts a leaf's Worker alone at build, its Reviewer when the Worker asks at freeze and its Curator when the Reviewer reports code review passing, each with an individual `role_start` call (or reserves a guided-pipeline Curator seat held under `role_start_set`, which opens on checked Reviewer code-PASS intake, repairs canonical blocking findings within the review-round budget, holds terminal occupancy until retired or replaced with `replaces_agent_id`, and leaves closeout-ready reporting to Reviewer). Manager keeps whole-stage sync/closeout/integration/task/start boundaries and repairs own recording/address/input faults. Extra rounds beyond settings are requested through the Manager's assigned reporting route with the Worker property/construction account and recorded approval. Blocked starts are reported upward and undelivered messages are logged in the status file (child permission-notice relay lives in `operations/coordination.md` and `reference/coordination/shared/closeout-recovery.md`); ordinary leaf peer artifacts are not couriered through Manager. On an `IDENTITY MISMATCH:` notice from a child seat, the Manager archives that seat, checks both its task folder and the folder named by the reported binding for writes, and starts a replacement.
+The Manager starts a leaf's Worker alone at build, its Reviewer when the Worker asks at freeze and its Curator when the Reviewer reports code review passing, each with an individual `role_start` call (or reserves a guided-pipeline Curator seat held under `role_start_set`, which opens on checked Reviewer code-PASS intake, repairs canonical blocking findings within budget, holds terminal occupancy until retired or replaced with `replaces_agent_id`, and leaves closeout-ready reporting to Reviewer). Manager keeps whole-stage sync/closeout/integration/task/start boundaries and repairs own recording/address/input faults. Extra rounds beyond settings are requested through the Manager's assigned reporting route with the Worker property/construction account and recorded approval. Blocked starts are reported upward and undelivered messages are logged in the status file (child permission-notice relay lives in `operations/coordination.md` and `reference/coordination/shared/closeout-recovery.md`); ordinary leaf peer artifacts are not couriered through Manager. On an `IDENTITY MISMATCH:` notice from a child seat, the Manager archives that seat, checks both its task folder and the folder named by the reported binding for writes, and starts a replacement.
 
 The Manager answers skeletons that fill only gaps the plan leaves open. It sends a skeleton directly to the Architect—the direct-skeleton exception to routing Architect matters through an Orchestrator—only when the requirement asks for a pre-edit report, it changes a set placement or signature, or it adds an unlisted file, folder or public interface; the Worker writes bodies after the answer. A reported test file that fails at collection or does not import is a regression of a landed leaf, routed for repair at once rather than left as a mark. Under its explicit three-way authority split, the Manager decides: leaf order, seat starts and replacements, operational problems, ordinary requirement readings within the promise, pre/post-landing checks and delegated integration; steps, evidence form, proof tests/commands, non-source sandbox/scratch instruments, crew launch and helper script fixes, and scratch test setup from installed or locked dependencies; one rerun on the same operands after infrastructure failure and carrying a check's result when the tree diff shows it reads none of the changed files; test-only, fixture and catalog repairs within the requirement (before freeze or after a seal) when product behavior and promise stay unchanged, plus post-approval bookkeeping; precedent-covered matters (a case reservation covers only what it names, and role decisions remain the Manager's); skeletons within the planned structure; and routine paired closeout under standing series authority covering leaves of all masters (including standalone masters) when the exact candidate has passing code and memory reviews, passing listed final checks, a clean preview, an evidence map proving every item without waiver or substitution, and the Curator's report showing zero stale dependent-document rows. It sends to the Architect: first reports and qualifying skeletons, changes to what a requirement asks, beyond-settings rounds, step-up when the role's step-up setting names no model, a second same-kind infrastructure failure (with attempts), effects outside its worktree/scratch/task, closeout with waived/environmental/substituted evidence or an open scope question or explicit Architect hold, and sprint-line pushes, pull requests, main landings and releases. It sends to the developer the five developer-decision categories (new/dropped scope or promise change, developer-only actions/approvals, role-default overrides, small items costing ~1 hour or a second repair round/freeze with hours and proposal, and blockers none of its own decisions can remove).
 
@@ -10,7 +10,7 @@ The Manager answers skeletons that fill only gaps the plan leaves open. It sends
 
 Start, finalize and abandon publish the task stage and mirror the master row themselves. Manager does not follow those operations with a second status write. `task_doc set_status` remains the explicit correction route and the completion act for an organizational master; closeout/integration and acceptance ownership remain unchanged.
 
-The role text routes publication to the repository policy: when the resolved memory layer holds `system/task-publication.md`, the Manager follows it. Claiming a leaf assigns its issue and sets In progress before the start, and after the landing and both pushes the Manager closes the issue. Without that file nothing is published. [14]
+The role text routes publication to the repository policy: when the resolved memory layer holds `system/task-publication.md`, the Manager follows it. Claiming a leaf assigns its issue and sets In progress before the start, and after the landing and both pushes the Manager closes the issue. Without that file nothing is published.
 
 ## Message/file transport and return addressing
 
@@ -147,7 +147,7 @@ The review budget is the settings number `orchestration.loops.defaults.maxRounds
 
 
 
-- The Manager starts Worker alone at build, Reviewer at Worker freeze and Curator after code PASS using individual role_start calls under its canonical master. It keeps the returned IDs, report and handover paths with each assignment and reconciles an uncertain start with its original request ID. [2]
+- The Manager starts Worker alone at build, Reviewer at Worker freeze and Curator after code PASS using individual role_start calls under its canonical master, keeps the returned IDs, report and handover paths with each assignment, and reconciles an uncertain start with its original request ID. [2]
 
 
 
@@ -171,7 +171,7 @@ The review budget is the settings number `orchestration.loops.defaults.maxRounds
 
 
 
-- Each leaf has one primary requirement revision and adjacent revisions remain constraints. The Manager inspects the complete changed-file diff, both verdicts and the Worker's report of any required final checks. It preserves stable requirement and finding identifiers and distinguishes implementation, review, curation and publication. [6]
+- Each leaf has one primary requirement revision and adjacent revisions remain constraints. The Manager inspects the complete changed-file diff, both verdicts and the Worker's report of any required final checks, preserves stable requirement and finding identifiers, and distinguishes implementation, review, curation and publication. [6]
 
 
 
@@ -192,7 +192,7 @@ The review budget is the settings number `orchestration.loops.defaults.maxRounds
 
 
 
-- Start, finalize and abandon publish task stage and mirror it into the master row; explicit status correction and organizational-master completion use task_doc set_status. The Manager also writes the master parts changed by each start and landing in that turn. [10]
+- Start, finalize and abandon publish task stage and mirror it into the master row; explicit status correction and organizational-master completion use `task_doc set_status`, and the Manager also writes the master parts changed by each start and landing in that turn. [10]
 
 
 
@@ -207,4 +207,4 @@ The review budget is the settings number `orchestration.loops.defaults.maxRounds
 
 
 
-- On an `IDENTITY MISMATCH:` notice from a child seat, the Manager archives that seat, checks its task folder and the reported binding's folder for writes, and starts a replacement. \[15] [15]
+- On an `IDENTITY MISMATCH:` notice from a child seat, the Manager archives that seat, checks its task folder and the reported binding's folder for writes, and starts a replacement. [15]

@@ -408,12 +408,12 @@
       ]
     },
     "21": {
-      "note": "Manager guidance distinguishes native stage publication from explicit correction and organizational-master completion.",
+      "note": "Manager guidance distinguishes native stage publication from explicit correction and organizational-master completion.\n\nAnchor: `task_doc set_status`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:fa893e4431b3ccf54666c3faffc086072c2efa58e51d72b13e17f2b691ca984d",
             "locator": {
               "end": 16,
               "kind": "line_range",

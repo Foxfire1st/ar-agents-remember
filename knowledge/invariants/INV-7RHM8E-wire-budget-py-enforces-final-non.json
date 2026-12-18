@@ -8,8 +8,8 @@
   },
   "applicability": "mcp/src/agents_remember/application/role_capsules/wire_budget.py and scripts/instruction_renewal/budgets.py across all 9 default launch pairs and all 37 compiled capsule matrix keys.",
   "conditions": [
-    "WIRE_TOKEN_CEILINGS enforces final non-ratcheting o200k_base ceilings (2,500 / 3,000 / 3,800 tokens) across all 9 default launch pairs including consolidator/consolidation and heldOpeningPrompt prefixes, with Phase 1 appendix allowances removed.",
-    "COMPILED_CAPSULE_TOKEN_CEILINGS enforces final o200k_base ceilings (1,500 / 2,000 / 2,600 / 1,500 tokens) across all 37 compiled capsule matrix keys including consolidator/{orientation,consolidation,recovery}.",
+    "WIRE_TOKEN_CEILINGS enforces final non-ratcheting o200k_base ceilings across all 9 default launch pairs (bootstrap/bootstrap 2,500; worker/implementation 2,600; investigator/orientation 2,600; reviewer/review 3,100; curator/curation 3,200 restored; consolidator/consolidation 3,100; orchestrator/coordination 3,800; manager/coordination 3,900 restored; architect/planning 3,800), including heldOpeningPrompt prefixes, with Phase 1 appendix allowances removed.",
+    "COMPILED_CAPSULE_TOKEN_CEILINGS enforces final o200k_base ceilings (1,500 / 2,000 / 2,600 / 2,700, with architect/coordination and manager/coordination at 2,700 and consolidator/{orientation,consolidation,recovery} at 2,000) across all 37 compiled capsule matrix keys.",
     "Siloed word-ceiling enforcement is retired from instruction renewal and budget tests while frozen D681/D682/D694 snapshots and new_source_budgets remain intact."
   ],
   "exclusions": [
@@ -27,20 +27,23 @@
     "leaf": "261124-CAP-L3",
     "task": "261124-CAP"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "wire_budget.py enforces final non-ratcheting WIRE_TOKEN_CEILINGS (2,500t / 3,000t / 3,800t across all 9 default launch pairs including consolidator/consolidation, including heldOpeningPrompt prefixes, with Phase 1 appendix allowances removed) and 37-key COMPILED_CAPSULE_TOKEN_CEILINGS (1,500 / 2,000 / 2,600 / 1,500, including consolidator/* at 2,000), while siloed word-ceiling enforcement is retired from instruction renewal and budget tests without altering frozen D681/D682/D694 snapshots or new_source_budgets.",
+  "statement": "wire_budget.py enforces final non-ratcheting WIRE_TOKEN_CEILINGS across all 9 default launch pairs (bootstrap/bootstrap 2,500t; worker/implementation 2,600t; investigator/orientation 2,600t; reviewer/review 3,100t; curator/curation 3,200t restored; consolidator/consolidation 3,100t; orchestrator/coordination 3,800t; manager/coordination 3,900t restored; architect/planning 3,800t), including heldOpeningPrompt prefixes, with Phase 1 appendix allowances removed, and 37-key COMPILED_CAPSULE_TOKEN_CEILINGS (1,500 / 2,000 / 2,600 / 2,700, with architect/coordination and manager/coordination at 2,700 and consolidator/* at 2,000), while siloed word-ceiling enforcement is retired from instruction renewal and budget tests without altering frozen D681/D682/D694 snapshots or new_source_budgets.",
   "supersedes": [],
   "title": "Final wire and 37-key compiled capsule token ceilings retire word ceilings",
   "writer": {
-    "at": "2026-11-27T06:21:49+01:00",
+    "at": "2026-12-18T21:49:53+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "curator-pipeline",
+    "leaf": "261112-BUG-L104",
+    "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
     "role": "curator",
-    "seat": "9912e621-bf86-5308-9af5-d32e5077e25a",
-    "task": "261112-KNO"
+    "seat": "26121820-0001-4000-8000-261112000104",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

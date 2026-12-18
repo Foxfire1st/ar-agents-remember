@@ -18,7 +18,7 @@ The Curator seat opens only on a leaf task document. Repository foundation is re
 
 `roles/curator.md` is a concise Tier-1 role manual (32 lines) stating Curator's leaf-only start, contract-scoped MCP and brief-opening rules, `ar:needs producer-list` intake contracts, producer-field preservation, single-writer (`knowledge_write` or serving-build CLI `--commit`/`commit: true`) and product-owned state boundaries, 3-repair stop, and `task_doc(set_step)` completion rule. Detailed procedures sit behind its `## Reference index` table: `reference/knowledge/{use,commands,serving-build}.md`, `templates/curator-handoff-ingestion.md`, `reference/curator/{intent-reconciliation,worklist,knowledge-ingest,publication-report,family-obligations,change-routing,encountered-records,current-prose-and-history,card-sentence-decisions,card-formats-and-citations,governing-sources,coherence-judgments,memory-handover,exceptions-and-recovery,repository-foundation}.md`, `reference/writing/technical-english-profile.md`, `reference/message-handover.md`, `reference/worker/sync-and-repairs.md#synchronize-the-leaf`, `reference/sandbox-actors.md`, and `operations/orientation.md#ask-for-a-developer-decision`.
 
-The Curator opens briefs via `read_ar_files`/`context_packet` (`task_context`) and calls `knowledge_read` (`workspace.memoryRoot`), using `knowledge_read` `curation_bundle`/`search`/`records` before authoring and batching `recordIds` (up to 25) in `records` rather than calling one ID per call. MCP calls are scoped with the leaf contract (else refresh blocks start), check `onboardingRoot`, and preview with `dry_run=true`.
+The Curator opens briefs via `read_ar_files`/`context_packet` (`task_context`) and calls `knowledge_read` (`workspace.memoryRoot`), using `knowledge_read` `curation_bundle`/`search`/`records` before authoring and batching `recordIds` (up to 25) in `records` rather than calling one ID per call. MCP calls are scoped with the leaf contract (else refresh blocks), check `onboardingRoot`, and preview with `dry_run=true`.
 
 Producer fields remain owned by their producer (no re-judge); Curator owns Curator fields (initialized `null`) and requires a passing `handoff-check`. `knowledge_write` / serving-build CLI (`commit: true` / `--commit`) writes `onboarding/` and `knowledge/` files in the leaf memory worktree without a Git commit; derived indexes are never edited by hand. Falsified claims are withdrawn; discoveries use `capture-candidate`, never current intent. Product sets status (`retired` to retire; decisions keep their own status). One Curator writer lane owns placement, admission, meaning, checks, and handover with no helper writers.
 
@@ -45,7 +45,7 @@ At its stage end an unfinished Curator sends what it awaits, and from whom, to i
 
 ### Conventions
 
-Canonical skills own instructions. Generated copies are synchronized artifacts; curate the matching sidecar against its own source path. One output list preserves the producer’s nine fields and fills only curator-owned decisions. Guided-pipeline Curator seats open from checked Reviewer code-PASS intake, deliver directly to Reviewer, repair canonical sealed blocking findings within the review-round budget, leave closeout-ready to Reviewer, and require `replaces_agent_id` for replacement.
+Canonical skills own instructions. Generated copies are synchronized artifacts; curate the matching sidecar against its own source path. One output list preserves the producer’s nine fields and fills only curator-owned decisions. Guided-pipeline Curator seats open on checked Reviewer code-PASS intake (or a standalone Dashboard launch), deliver directly to Reviewer, repair canonical sealed blocking findings within budget, leave closeout-ready to Reviewer, and replace via `replaces_agent_id`; that seat sentence now lives only in the role card, not in `operations/curation.md`.
 
 ### Invariants And Boundaries
 
@@ -89,7 +89,8 @@ The role's authoring routes name the mounted `knowledge_write` beside the servin
 `roles/curator.md` ends with its `## Reference index` table; scratch-root rules are carried by `core/every-role.md` and `reference/sandbox-actors.md` rather than an inline closing paragraph in `roles/curator.md`.
 
 
-- Current Curator intake requires candidate-bound producer data and a passing handoff-check for the freeze, links intent-reconciliation and knowledge-ingest details, keeps one writer, marks only its completed own step, stops after three failed repairs on one item, and relies on operations/curation.md (full checks and OM-2 fact-check), reference/curator/exceptions-and-recovery.md (bounded named encountered-memory repairs and owner routing) and core/every-role.md (scoped covered-write recovery). The family-obligations detail attributes prepared-context unattributed code locations to their family or reports why not, and the change-routing detail retires deleted or renamed source cards while repairing every reference to them. [17]
+- Current Curator intake requires candidate-bound producer data and a passing handoff-check for the freeze, keeps one writer, marks only its completed own step, stops after three failed repairs on one item, and relies on operations/curation.md (full checks and OM-2 fact-check), reference/curator/exceptions-and-recovery.md (bounded named encountered-memory repairs and owner routing) and core/every-role.md (scoped covered-write recovery); the family-obligations detail attributes prepared-context unattributed code locations to their family or reports why not, and the change-routing detail retires deleted or renamed source cards while repairing every reference to them. [17]
+
 - Before ingest, earlier subject rows are read and invariant disposition meanings stay distinct from family/onboarding schemas, alongside the Curator's candidate-bound intake, single-writer, own-step, three-repair stop and linked detail rules. [18]
 
 
@@ -103,12 +104,12 @@ The role's authoring routes name the mounted `knowledge_write` beside the servin
 
 
 
-- Current curation verifies card sentences against source, delegates bounded encountered-memory repairs (beyond quality-check findings, named, without a broad sweep) to reference/curator/exceptions-and-recovery.md, routes code concerns, requirement decisions and cross-leaf work to their owners, and requires full checks and the independent OM-2 fact-check before handover. [27]
+- Current curation verifies card sentences against source, delegates bounded encountered-memory repairs (beyond quality-check findings, named, without a broad sweep) to reference/curator/exceptions-and-recovery.md, routes evidenced code concerns to Worker+Reviewer, requirement decisions and cross-leaf work to their owners, and requires full checks and the independent OM-2 fact-check before handover. [27]
 
 
 
 
-- The Curator reads the required task, change-set, producer handoff and affected memory inputs. [1]
+- The Curator reads the required task, change-set, producer handoff and affected memory inputs, opening briefs from `task_context` and `workspace.memoryRoot` and scoping MCP calls with the leaf contract. [1]
 
 
 
@@ -133,7 +134,7 @@ The role's authoring routes name the mounted `knowledge_write` beside the servin
 
 
 
-- The admitted knowledge writer writes memory files in the leaf memory worktree; --commit (commit: true) authorizes those file writes, never a Git commit or acceptance. [7]
+- The admitted knowledge writer writes memory files in the leaf memory worktree; `--commit` (`commit: true`) authorizes those file writes, never a Git commit or acceptance. [7]
 
 
 
@@ -150,7 +151,7 @@ The role's authoring routes name the mounted `knowledge_write` beside the servin
 
 
 
-- The Curator batches citation checks and repairs, completes the full quality/coherence operation and hands memory directly to the independent Reviewer. Faulty inputs are corrected through the same tool; a covered correct-input write refusal uses the scoped recovery procedure with explicit provenance. Permission, validation, unowned-state, meaning and outside-surface stops remain. Extra memory passes require Architect/developer authority recorded by Manager. [10]
+- The Curator batches citation checks and repairs, completes the full quality/coherence operation and hands memory directly to the independent Reviewer; faulty inputs are corrected through the same tool, a covered correct-input write refusal uses the scoped recovery procedure with explicit provenance, and permission, validation, unowned-state, meaning and outside-surface stops remain. [10]
 
 
 
@@ -183,4 +184,4 @@ The role's authoring routes name the mounted `knowledge_write` beside the servin
 
 
 
-- The role directs opening available saved briefs before its source work. Compact rows can give applicable card status and a brief pointer with saved freshness. Fuller replies can include rule text. `knowledge_read` defaults to `curation_bundle`/`search`/`records` before authoring and batches up to 25 `recordIds` in `records`. [30]
+- The role directs opening available saved briefs before its source work; compact rows can give applicable card status and a brief pointer with saved freshness, fuller replies can include rule text, and `knowledge_read` supplies `curation_bundle`/`search`/`records` and batches up to 25 `recordIds` in `records`. [30]

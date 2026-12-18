@@ -12,4 +12,4 @@ The packaged budget registry records approved word ceilings and the current rene
 
 
 
-- The packaged budget registry records approved word ceilings and the current renewal measurements for instruction capsules. [2]
+- The packaged budget registry records approved word ceilings and the current renewal measurements for instruction capsules; this renewal re-measured the `curator/*` and `manager/*` capsule word counts and the `operations/curation.md`, `roles/curator.md` and `roles/manager.md` source sizes and digests, without changing any authored ceiling. [2]

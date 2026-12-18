@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
         "content": "sha256:58e01ffa873b6e6c1afc35e5ebe4c8442edd8fb109e9b3b53510cdc8ada50e18",
         "locator": {
           "end": 24,
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
         "content": "sha256:40bedadda1b156da4c1444abba33eaa787fce82f42ad436c5f4d53b337c575a7",
         "locator": {
           "end": 41,
@@ -41,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
         "content": "sha256:105a847268e3d720d3ee3df184773d96ff8dd0c2bd541795a4abd180c3833335",
         "locator": {
           "end": 34,
@@ -60,8 +60,8 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-        "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
+        "content": "sha256:fa893e4431b3ccf54666c3faffc086072c2efa58e51d72b13e17f2b691ca984d",
         "locator": {
           "end": 16,
           "kind": "line_range",
@@ -79,8 +79,8 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-        "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
+        "content": "sha256:fa893e4431b3ccf54666c3faffc086072c2efa58e51d72b13e17f2b691ca984d",
         "locator": {
           "end": 16,
           "kind": "line_range",
@@ -98,8 +98,8 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-        "content": "sha256:3d369579f06f3eb781652eadd93dcf96b3f5c74ac91d6fcd3836efef8a301748",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
+        "content": "sha256:6c445cdaccb2ad5a846a523d93b368a458f8bdc8c547dd344e83245c4c0cfc55",
         "locator": {
           "end": 16,
           "kind": "line_range",
@@ -117,7 +117,7 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
         "content": "sha256:4b55775918beb136b2d415b259e28c1070728a6aca8eb6b3e4317ff5c06c2bfe",
         "locator": {
           "end": 32,
@@ -136,7 +136,7 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
         "content": "sha256:9a74bb2d53098d8b1b421544cc20ba13cba1ccdeab155dafd9d73a1ef63ad0be",
         "locator": {
           "end": 26,
@@ -155,7 +155,7 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
         "content": "sha256:40bedadda1b156da4c1444abba33eaa787fce82f42ad436c5f4d53b337c575a7",
         "locator": {
           "end": 41,
@@ -174,7 +174,7 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
         "content": "sha256:2aadf3605ef79f34c7cf9011cd510d36866e10f5dbe2f9d8189f6cbeaa38aebb",
         "locator": {
           "end": 34,
@@ -193,7 +193,7 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
         "content": "sha256:6d61952a0fe2e66fa999c80e3a10e24aeafd8bb35cfd9cf87a483e2ec654e6f5",
         "locator": {
           "end": 30,
@@ -212,7 +212,7 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
         "content": "sha256:6de36376de7275f5d5b70108de423ae5f52ff9fef9c440b887d6377e773a6f25",
         "locator": {
           "end": 32,
@@ -231,7 +231,7 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
         "content": "sha256:be69237d51638aae6440a674cf8b917773d7f382c4fb366b8b898edf08448330",
         "locator": {
           "end": 12,
@@ -250,8 +250,8 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-        "content": "sha256:caa6e71283697d0f00e695e140786b6a766d742b969d0000fe40967407d2e04e",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
+        "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
         "locator": {
           "kind": "file"
         }
@@ -267,8 +267,8 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-        "content": "sha256:caa6e71283697d0f00e695e140786b6a766d742b969d0000fe40967407d2e04e",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
+        "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
         "locator": {
           "kind": "file"
         }
@@ -284,8 +284,8 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-        "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
+        "content": "sha256:fa893e4431b3ccf54666c3faffc086072c2efa58e51d72b13e17f2b691ca984d",
         "locator": {
           "end": 16,
           "kind": "line_range",
@@ -303,7 +303,7 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
         "content": "sha256:6de36376de7275f5d5b70108de423ae5f52ff9fef9c440b887d6377e773a6f25",
         "locator": {
           "end": 32,
@@ -322,7 +322,7 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
         "content": "sha256:311eb19ed8f5af1e3a635fcbad29c42eb9a8cc667a1403593dec4c647ccae064",
         "locator": {
           "end": 41,
@@ -341,8 +341,8 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-        "content": "sha256:caa6e71283697d0f00e695e140786b6a766d742b969d0000fe40967407d2e04e",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
+        "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
         "locator": {
           "kind": "file"
         }
@@ -358,8 +358,8 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-        "content": "sha256:a0c801e198d563902e8d5792d2b4c7c85199fa079217afa4f42af67a96162944",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
+        "content": "sha256:ec7d3f166ed5d5e6dadfb91140a57452be6c83bcc6788024f5c79c8214828610",
         "locator": {
           "end": 40,
           "kind": "line_range",
@@ -378,40 +378,14 @@
   ],
   "references": {
     "1": {
-      "note": "One Manager coordinates one canonical master, reads the complete changed-file diff, both verdicts and the Worker’s report of any listed final checks, and retains closeout, integration, acceptance and landing order while preserving the Curator’s memory ownership and the requirement for AR acceptance evidence.",
+      "note": "One Manager coordinates one canonical master, reads the complete changed-file diff, both verdicts and the Worker’s report of any listed final checks, and retains closeout, integration, acceptance and landing order while preserving the Curator’s memory ownership and the requirement for AR acceptance evidence.\n\nAnchor: `task_doc`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:cb1ba595a43ba578cf122cc5b532baad12380ca57461d67ebcbe178ded6246e8",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 8,
-              "kind": "line_range",
-              "start": 8
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
-            "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:18bf591a5202cbb35697979591a63006dff4613d73649389493c8335e81f5ecf",
-            "locator": {
-              "end": 34,
-              "kind": "line_range",
-              "start": 34
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -419,16 +393,14 @@
       ]
     },
     "10": {
-      "note": "Start, finalize and abandon publish task stage and mirror it into the master row; explicit status correction and organizational-master completion use task_doc set_status. The Manager also writes the master parts changed by each start and landing in that turn.",
+      "note": "Start, finalize and abandon publish task stage and mirror it into the master row; explicit status correction and organizational-master completion use `task_doc set_status`, and the Manager also writes the master parts changed by each start and landing in that turn.\n\nAnchor: `task_doc`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -436,11 +408,9 @@
         {
           "anchor": {
             "blob": "c77c90d29c67042cd2a253406c0733689bea34bc",
-            "content": "sha256:0d7c24a180dc9b2dcd3a4ed271ee4a4fa6f0ce034982e071f1f3d7c2bae4d23f",
+            "content": "sha256:b96c6d2f4e0fc3c4e3484cabff4e9a831274dcae77e7512b924d27fd0f9c5683",
             "locator": {
-              "end": 7,
-              "kind": "line_range",
-              "start": 7
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/reference/coordination/shared/master-state.md"
           },
@@ -449,16 +419,14 @@
       ]
     },
     "11": {
-      "note": "The Manager sets no step for another agent; a Worker repairs its own sealed finding directly, and clean sync (with pair reporting and Curator refresh for a changed pair) versus overlap/failing focused tests follows the separately stated review rule.",
+      "note": "The Manager sets no step for another agent; a Worker repairs its own sealed finding directly, and clean sync (with pair reporting and Curator refresh for a changed pair) versus overlap/failing focused tests follows the separately stated review rule.\n\nAnchor: `task_doc`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -466,11 +434,9 @@
         {
           "anchor": {
             "blob": "345008053e007cf0ca4e57917a2f17501f1f7eee",
-            "content": "sha256:cde7cca544e1474cbca844509395298168c5e8dcc11ec7c39f15cd725ef193e9",
+            "content": "sha256:f6ac9f8d6053ab04cc838b6f3c4074d41151db9fb2c0788791dc91b5c8cd62bb",
             "locator": {
-              "end": 10,
-              "kind": "line_range",
-              "start": 9
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/reference/worker/sync-and-repairs.md"
           },
@@ -479,16 +445,14 @@
       ]
     },
     "12": {
-      "note": "The Manager sets no step for another agent; skeletons within planned gaps stay with Manager while qualifying ones go directly to Architect, and coordination, gate and publication powers stay with their owners.",
+      "note": "The Manager sets no step for another agent; skeletons within planned gaps stay with Manager while qualifying ones go directly to Architect, and coordination, gate and publication powers stay with their owners.\n\nAnchor: `task_doc`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:5f0703b412a6d64ee1c4711aa5948a62d058485d18e810151b6c67044ea3873e",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 22,
-              "kind": "line_range",
-              "start": 16
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -496,16 +460,14 @@
       ]
     },
     "13": {
-      "note": "Manager gives no prior go-ahead for a Worker repairing its own sealed finding; after a clean sync focused tests rerun and the Manager obtains the Curator's refreshed read for a changed pair before routine closeout, while overlaps or failures require the exact repair and one Reviewer look. Before escalating, Manager applies a prior ruling of the same kind and names it in its record; a case reservation covers only what it names.",
+      "note": "Manager gives no prior go-ahead for a Worker repairing its own sealed finding; after a clean sync focused tests rerun and the Manager obtains the Curator's refreshed read for a changed pair before routine closeout, while overlaps or failures require the exact repair and one Reviewer look. Before escalating, Manager applies a prior ruling of the same kind and names it in its record; a case reservation covers only what it names.\n\nAnchor: `task_doc`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:5833f380508701ddcad52c24a6ca4ca3c78f2df44fde290d4b6030c43eb124d7",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 20,
-              "kind": "line_range",
-              "start": 16
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -513,11 +475,9 @@
         {
           "anchor": {
             "blob": "345008053e007cf0ca4e57917a2f17501f1f7eee",
-            "content": "sha256:cde7cca544e1474cbca844509395298168c5e8dcc11ec7c39f15cd725ef193e9",
+            "content": "sha256:f6ac9f8d6053ab04cc838b6f3c4074d41151db9fb2c0788791dc91b5c8cd62bb",
             "locator": {
-              "end": 10,
-              "kind": "line_range",
-              "start": 9
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/reference/worker/sync-and-repairs.md"
           },
@@ -526,16 +486,14 @@
       ]
     },
     "14": {
-      "note": "When the resolved memory layer holds the publication file, the Manager follows it: claiming a leaf assigns its issue and sets In progress before the start, and the issue is closed after the landing and both pushes; without that file nothing is published.",
+      "note": "When the resolved memory layer holds the publication file, the Manager follows it: claiming a leaf assigns its issue and sets In progress before the start, and the issue is closed after the landing and both pushes; without that file nothing is published.\n\nAnchor: `system/task-publication.md`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -543,16 +501,14 @@
       ]
     },
     "15": {
-      "note": "On an `IDENTITY MISMATCH:` notice from a child seat, the Manager archives that seat, checks its task folder and the reported binding's folder for writes, and starts a replacement. \\[15]",
+      "note": "On an `IDENTITY MISMATCH:` notice from a child seat, the Manager archives that seat, checks its task folder and the reported binding's folder for writes, and starts a replacement.\n\nAnchor: `IDENTITY MISMATCH`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -560,72 +516,50 @@
       ]
     },
     "2": {
-      "note": "The Manager starts Worker alone at build, Reviewer at Worker freeze and Curator after code PASS using individual role_start calls under its canonical master. It keeps the returned IDs, report and handover paths with each assignment and reconciles an uncertain start with its original request ID.",
+      "note": "The Manager starts Worker alone at build, Reviewer at Worker freeze and Curator after code PASS using individual role_start calls under its canonical master, keeps the returned IDs, report and handover paths with each assignment, and reconciles an uncertain start with its original request ID.\n\nAnchor: `role_start`",
       "targets": [
         {
           "anchor": {
-            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
-            "content": "sha256:ad76ff2bafbf86746164d68cc0c0acffe34a52bbd14335dacd8f51e8197efa68",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 12,
-              "kind": "line_range",
-              "start": 12
-            },
-            "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
-            "content": "sha256:8db6854824ab155dad5897416c8ab7ce36323a1b93d810c6af0b511e200bceb1",
-            "locator": {
-              "end": 17,
-              "kind": "line_range",
-              "start": 17
-            },
-            "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
-            "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
+              "kind": "file"
             }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
+            "content": "sha256:f5ed794eb187e6e70dcf3823c12fcc41108c76df57b41a1bf2ad7103e27b8429",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
           },
           "kind": "code"
         }
       ]
     },
     "3": {
-      "note": "Normal leaf starts are individual stages: Worker at build, Reviewer at freeze and Curator after code PASS. Peer candidate, producer-list and memory handovers remain direct; Curator receives candidate-bound inputs and the Manager reads both verdicts and owns gate and transaction decisions.",
+      "note": "Normal leaf starts are individual stages: Worker at build, Reviewer at freeze and Curator after code PASS. Peer candidate, producer-list and memory handovers remain direct; Curator receives candidate-bound inputs and the Manager reads both verdicts and owns gate and transaction decisions.\n\nAnchor: `role_start_set`",
       "targets": [
         {
           "anchor": {
-            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
-            "content": "sha256:0402df417e124c794db7152bfa4a8a9f664c8f657720481cb159a8fc7b073ff2",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 24,
-              "kind": "line_range",
-              "start": 17
-            },
-            "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
+              "kind": "file"
+            }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
-            "content": "sha256:2d24f6ea5230d36f17b5c81dbd38a7c109cbb88a65952b8b069d42dd52e95eff",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:f772e069ab6a1763092cc0b7652db92fa96e9e93eff8109eb299d811344ca6f8",
             "locator": {
-              "end": 15,
-              "kind": "line_range",
-              "start": 12
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/roles/curator.md"
           },
@@ -633,13 +567,12 @@
         },
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
+            "content": "sha256:f5ed794eb187e6e70dcf3823c12fcc41108c76df57b41a1bf2ad7103e27b8429",
             "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
-            }
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
           },
           "kind": "code"
         }
@@ -650,7 +583,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
             "content": "sha256:105a847268e3d720d3ee3df184773d96ff8dd0c2bd541795a4abd180c3833335",
             "locator": {
               "end": 34,
@@ -667,7 +600,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
             "content": "sha256:929628775451d4031554159cfafea556369428106b6d562aa60549c19e18c007",
             "locator": {
               "end": 24,
@@ -679,7 +612,7 @@
         },
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
             "content": "sha256:6de36376de7275f5d5b70108de423ae5f52ff9fef9c440b887d6377e773a6f25",
             "locator": {
               "end": 32,
@@ -692,28 +625,14 @@
       ]
     },
     "6": {
-      "note": "Each leaf has one primary requirement revision and adjacent revisions remain constraints. The Manager inspects the complete changed-file diff, both verdicts and the Worker's report of any required final checks. It preserves stable requirement and finding identifiers and distinguishes implementation, review, curation and publication.",
+      "note": "Each leaf has one primary requirement revision and adjacent revisions remain constraints. The Manager inspects the complete changed-file diff, both verdicts and the Worker's report of any required final checks, preserves stable requirement and finding identifiers, and distinguishes implementation, review, curation and publication.\n\nAnchor: `task_doc`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be69237d51638aae6440a674cf8b917773d7f382c4fb366b8b898edf08448330",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 12,
-              "kind": "line_range",
-              "start": 12
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
-            "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -725,7 +644,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
             "content": "sha256:fdfccfb4db755109fba8bf63894f77d8026aae1010092554008730a6ef940b03",
             "locator": {
               "end": 26,
@@ -742,7 +661,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
             "content": "sha256:008d45d6ac8e23251589598c9cb3117229cc3df2c5a35be8684110b95abdbed5",
             "locator": {
               "end": 26,
@@ -754,7 +673,7 @@
         },
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
             "content": "sha256:18bf591a5202cbb35697979591a63006dff4613d73649389493c8335e81f5ecf",
             "locator": {
               "end": 34,
@@ -767,54 +686,26 @@
       ]
     },
     "9": {
-      "note": "Manager starts Worker, Reviewer and Curator individually at build, freeze and code PASS; ordinary peer handovers stay direct. It owns whole-stage transaction boundaries, repairs its own recording/address/input faults and requests beyond-settings rounds through its assigned reporting route with the Worker's property-and-construction account.",
+      "note": "Manager starts Worker, Reviewer and Curator individually at build, freeze and code PASS; ordinary peer handovers stay direct. It owns whole-stage transaction boundaries, repairs its own recording/address/input faults and requests beyond-settings rounds through its assigned reporting route with the Worker's property-and-construction account.\n\nAnchor: `role_start`",
       "targets": [
         {
           "anchor": {
-            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
-            "content": "sha256:9230821524cb58c556a689172aa55b23804c8b20ff5af9951925c4422f66ee5c",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 17
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
+            "content": "sha256:f5ed794eb187e6e70dcf3823c12fcc41108c76df57b41a1bf2ad7103e27b8429",
+            "locator": {
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
-            "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:9a74bb2d53098d8b1b421544cc20ba13cba1ccdeab155dafd9d73a1ef63ad0be",
-            "locator": {
-              "end": 26,
-              "kind": "line_range",
-              "start": 26
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:18bf591a5202cbb35697979591a63006dff4613d73649389493c8335e81f5ecf",
-            "locator": {
-              "end": 34,
-              "kind": "line_range",
-              "start": 34
-            }
           },
           "kind": "code"
         }

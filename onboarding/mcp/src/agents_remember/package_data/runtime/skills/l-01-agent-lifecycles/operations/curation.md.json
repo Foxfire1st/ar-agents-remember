@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-        "content": "sha256:7ec1b64d97ed610195230930050b411c44ea76435b63d80e46c2075a7c3662a1",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+        "content": "sha256:2e145f81eed6da695aaa9d876343d0c8a93c6b8be5b2b047e5d47da34af9efd5",
         "locator": {
           "kind": "file"
         }
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
         "content": "sha256:de1372d7b5482f0ab0340e49130f58713c468baf6f7101a151adf96dc55aa208",
         "locator": {
           "end": 30,
@@ -62,13 +62,28 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-            "content": "sha256:791d7acbe2e2440f5ccc6a34fdcd70e029d1472af709d33674d190c58bee0c00",
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:2e145f81eed6da695aaa9d876343d0c8a93c6b8be5b2b047e5d47da34af9efd5",
             "locator": {
-              "end": 36,
-              "kind": "line_range",
-              "start": 27
-            }
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "The packaged curation operation states the Curator's memory-candidate handover to the Reviewer and its no-code/no-Git boundaries without any guided-pipeline seat routing sentence.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:2e145f81eed6da695aaa9d876343d0c8a93c6b8be5b2b047e5d47da34af9efd5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
           },
           "kind": "code"
         }
@@ -115,7 +130,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
             "content": "sha256:5d6c940c8baeb801aea32abf3fcb5070a4ff0b9e68d006b6d7712d56afba0181",
             "locator": {
               "end": 24,
@@ -163,12 +178,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-            "content": "sha256:791d7acbe2e2440f5ccc6a34fdcd70e029d1472af709d33674d190c58bee0c00",
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:2e145f81eed6da695aaa9d876343d0c8a93c6b8be5b2b047e5d47da34af9efd5",
             "locator": {
-              "end": 36,
-              "kind": "line_range",
-              "start": 27
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/operations/curation.md"
           },
@@ -181,12 +194,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
-            "content": "sha256:a9d945f4ee14eb49027aeb98c7215c518c77266a0aefaa0a4810248d4ea268df",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:f772e069ab6a1763092cc0b7652db92fa96e9e93eff8109eb299d811344ca6f8",
             "locator": {
-              "end": 10,
-              "kind": "line_range",
-              "start": 10
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
           },
@@ -199,24 +210,21 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-            "content": "sha256:5de98aec85b183ad4fcadab6d5b07352ecb91ce9176822db054184ad30b2f87b",
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:2e145f81eed6da695aaa9d876343d0c8a93c6b8be5b2b047e5d47da34af9efd5",
             "locator": {
-              "end": 12,
-              "kind": "line_range",
-              "start": 12
-            }
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
           },
           "kind": "code"
         },
         {
           "anchor": {
             "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
-            "content": "sha256:01a9e34ef16506512dc5c5f7fe6e3d47af16e5c4d88575e4251eb9faafb9f34c",
+            "content": "sha256:7eeb6d6038c807e2dd5a72a5d9512a4ebc78ed2e95b45e21aba044daf8efc5d5",
             "locator": {
-              "end": 51,
-              "kind": "line_range",
-              "start": 49
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/orientation.md"
           },
@@ -229,13 +237,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-            "content": "sha256:111a6278c4d0bf52c15256c8d66ea40664a6ca5e2b31a56b3367f1c3ae8d9722",
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:2e145f81eed6da695aaa9d876343d0c8a93c6b8be5b2b047e5d47da34af9efd5",
             "locator": {
-              "end": 24,
-              "kind": "line_range",
-              "start": 10
-            }
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
           },
           "kind": "code"
         }

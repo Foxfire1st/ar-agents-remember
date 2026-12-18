@@ -771,7 +771,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:52d4838f16d0fb55b773eeb76b36080275f27719c941cbd940b0fa753a171f4b",
             "locator": {
               "end": 30,
@@ -1718,7 +1718,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:52d4838f16d0fb55b773eeb76b36080275f27719c941cbd940b0fa753a171f4b",
             "locator": {
               "end": 30,
@@ -1997,16 +1997,14 @@
       ]
     },
     "314": {
-      "note": "Knowledge authoring is in memory; evidence and working files are outside it, with report/task and scratch custody separated. Runtime install records leftover stores of removed parts under removedPartStores and deletes none of them.",
+      "note": "Knowledge authoring is in memory; evidence and working files are outside it, with report/task and scratch custody separated. Runtime install records leftover stores of removed parts under removedPartStores and deletes none of them.\n\nAnchor: `removedPartStores`",
       "targets": [
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
-            "content": "sha256:d384ad762b6549cf6b203cbfe6c8103d143c49f25575013f0cbd8fa9ece35997",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:f772e069ab6a1763092cc0b7652db92fa96e9e93eff8109eb299d811344ca6f8",
             "locator": {
-              "end": 15,
-              "kind": "line_range",
-              "start": 10
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/roles/curator.md"
           },
@@ -2014,51 +2012,10 @@
         },
         {
           "anchor": {
-            "blob": "a95d72d0e4bf3905eb24a17d2eff08c20291d928",
-            "content": "sha256:222c821a331376ed5610fa9d686bbec929f86897477f7a9a388248157e68af17",
-            "locator": {
-              "end": 13,
-              "kind": "line_range",
-              "start": 13
-            },
-            "path": "skills/l-01-agent-lifecycles/reference/curator/exceptions-and-recovery.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
-            "content": "sha256:3ad5f849255c2d15a5483f1aa6910c23f92aacdb9c5c4c734217599bcc91bd49",
-            "locator": {
-              "end": 9,
-              "kind": "line_range",
-              "start": 9
-            },
-            "path": "skills/l-01-agent-lifecycles/core/every-role.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
             "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
-            "content": "sha256:8539ec83a002a3698b451d43d528a3b408606904ab4070b8963853d6556c312e",
+            "content": "sha256:eccb5607486ef138e5c3011e7149082f6c511d19fc05c3a8994e58706114904a",
             "locator": {
-              "end": 600,
-              "kind": "line_range",
-              "start": 596
-            },
-            "path": "mcp/src/agents_remember/install/runtime.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
-            "content": "sha256:1e2e8a05991deae9bf69e15f1144503d75492cfc5b2234dfe1f411bd582c6bb1",
-            "locator": {
-              "end": 736,
-              "kind": "line_range",
-              "start": 733
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/install/runtime.py"
           },
@@ -2833,16 +2790,14 @@
       ]
     },
     "337": {
-      "note": "Manager instructions assign task-stage publication and master-row mirroring to start, finalize and abandon; a separate status write does not follow those acts. task_doc set_status remains the route for an explicit correction and organizational-master completion.",
+      "note": "Manager instructions assign task-stage publication and master-row mirroring to start, finalize and abandon; a separate status write does not follow those acts. task_doc set_status remains the route for an explicit correction and organizational-master completion.\n\nAnchor: `task_doc set_status`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/roles/manager.md"
           },
@@ -2935,7 +2890,7 @@
         },
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -3049,7 +3004,7 @@
         },
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -3189,7 +3144,7 @@
         },
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -3285,7 +3240,7 @@
         },
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -3381,7 +3336,7 @@
         },
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -3477,7 +3432,7 @@
         },
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -3573,7 +3528,7 @@
         },
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -3626,70 +3581,27 @@
       ]
     },
     "347": {
-      "note": "For ordinary delivery, the Manager coordinates one master and starts leaf stages individually: Worker first, Reviewer at freeze and Curator after code PASS. An approved prerequisite sync may require Curator-owned memory reconciliation before ordinary delivery curation. Review and memory passes keep settings-owned limits and recorded extra-round approval; whole-stage boundaries, working-child local waits and correct-input refusal stops remain explicit. These source declarations prove no execution, review result, curation result or acceptance.",
+      "note": "For ordinary delivery, the Manager coordinates one master and starts leaf stages individually: Worker first, Reviewer at freeze and Curator after code PASS. An approved prerequisite sync may require Curator-owned memory reconciliation before ordinary delivery curation. Review and memory passes keep settings-owned limits and recorded extra-round approval; whole-stage boundaries, working-child local waits and correct-input refusal stops remain explicit. These source declarations prove no execution, review result, curation result or acceptance.\n\nAnchor: `role_start_set`",
       "targets": [
         {
           "anchor": {
-            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
-            "content": "sha256:9230821524cb58c556a689172aa55b23804c8b20ff5af9951925c4422f66ee5c",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 17
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
+            "content": "sha256:f5ed794eb187e6e70dcf3823c12fcc41108c76df57b41a1bf2ad7103e27b8429",
+            "locator": {
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
-            "content": "sha256:e3588177fc1fbf110ba76a3dc4da21a37893632b85ae281adb76da8a93b838b7",
-            "locator": {
-              "end": 34,
-              "kind": "line_range",
-              "start": 34
-            },
-            "path": "skills/l-01-agent-lifecycles/operations/review.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b47080ef700a024673e2fa745ce4495f344b2581",
-            "content": "sha256:1df6b1a9b1968de358139a1a6fce071428a46d59b6577374ec649a28907dda1d",
-            "locator": {
-              "end": 11,
-              "kind": "line_range",
-              "start": 7
-            },
-            "path": "skills/l-01-agent-lifecycles/reference/review/rounds-and-late-findings.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
-            "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
-            },
-            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:18bf591a5202cbb35697979591a63006dff4613d73649389493c8335e81f5ecf",
-            "locator": {
-              "end": 34,
-              "kind": "line_range",
-              "start": 34
-            },
-            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
           },
           "kind": "code"
         }
@@ -3739,7 +3651,7 @@
         },
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -3835,7 +3747,7 @@
         },
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -3947,7 +3859,7 @@
         },
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -4043,7 +3955,7 @@
         },
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -4932,92 +4844,27 @@
       ]
     },
     "374": {
-      "note": "Authored word ceilings remain recorded in `skills/l-01-agent-lifecycles/capsule-budgets-current.json` (Architect 5,500 words; Manager 4,600; Curator 4,537; Reviewer 4,200; Bootstrap 4,000; Orchestrator 3,800; other roles 3,742), while live Turn-1 wire-token and compiled-capsule token ceilings live in `WIRE_TOKEN_CEILINGS` and `COMPILED_CAPSULE_TOKEN_CEILINGS` in `mcp/src/agents_remember/application/role_capsules/wire_budget.py`. `decision.measuredCurrentRenewalBug08` records D821’s removal of per-item budgets in favor of growth under the applicable ceiling and D822’s named role ceilings. Its preceding renewal account is `measuredCurrentRenewalBug07`. The current facts under `derived.current_measurements` cover 37 capsules and 45 declared step details; the separately delivered every-role digest measures 352 words, and `reference/coordination/shared/master-state.md` measures 848 words. The older `measuredCurrentRenewalWaitsAndCodingGuidelines.limitRule` describes the superseded per-item regime, not present growth policy. The live guard checks renewed measurements and `COMPILED_CAPSULE_TOKEN_CEILINGS` (with siloed word-ceiling enforcement retired), authenticates the frozen `capsule-budgets.json` history by hash, checks its retained handover token rows and prints its provisional measurements as historical diagnostics. These are stored declarations and source-defined checks, not a new compilation or test run.",
+      "note": "Authored word ceilings remain recorded in `skills/l-01-agent-lifecycles/capsule-budgets-current.json` (Architect 5,500 words; Manager 4,600; Curator 4,537; Reviewer 4,200; Bootstrap 4,000; Orchestrator 3,800; other roles 3,742), while live Turn-1 wire-token and compiled-capsule token ceilings live in `WIRE_TOKEN_CEILINGS` and `COMPILED_CAPSULE_TOKEN_CEILINGS` in `mcp/src/agents_remember/application/role_capsules/wire_budget.py`. `decision.measuredCurrentRenewalBug08` records D821’s removal of per-item budgets in favor of growth under the applicable ceiling and D822’s named role ceilings. Its preceding renewal account is `measuredCurrentRenewalBug07`. The current facts under `derived.current_measurements` cover 37 capsules and 45 declared step details; the separately delivered every-role digest measures 352 words, and `reference/coordination/shared/master-state.md` measures 848 words. The older `measuredCurrentRenewalWaitsAndCodingGuidelines.limitRule` describes the superseded per-item regime, not present growth policy. The live guard checks renewed measurements and `COMPILED_CAPSULE_TOKEN_CEILINGS` (with siloed word-ceiling enforcement retired), authenticates the frozen `capsule-budgets.json` history by hash, checks its retained handover token rows and prints its provisional measurements as historical diagnostics. These are stored declarations and source-defined checks, not a new compilation or test run.\n\nAnchor: `WIRE_TOKEN_CEILINGS`",
       "targets": [
         {
           "anchor": {
-            "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
-            "content": "sha256:1556b38430b0b91643d0aca13936052e01cf50233bcb7f447833531577dd9011",
-            "locator": {
-              "end": 15,
-              "kind": "line_range",
-              "start": 3
-            },
-            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
-            "content": "sha256:c50f9e867d6d8ecfd6d01aba46170a274d11249ebb6817911173b74efc6ebea7",
-            "locator": {
-              "end": 5111,
-              "kind": "line_range",
-              "start": 5100
-            },
-            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
-            "content": "sha256:64d7c18f32e28d717e83fb4725458739aa602cf372efabe5206861527a152c6e",
-            "locator": {
-              "end": 5398,
-              "kind": "line_range",
-              "start": 5393
-            },
-            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
-            "content": "sha256:b2be9a0963c3d515736b3fa6c6d0f7787c9991de763d98e82c80b1f1cae1bf90",
-            "locator": {
-              "end": 6178,
-              "kind": "line_range",
-              "start": 6153
-            },
-            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
-            "content": "sha256:4825c7556cd868d9b54ebd6f4c4dcc72a70022bd9ea94c489a96957e9b85d774",
-            "locator": {
-              "end": 6275,
-              "kind": "line_range",
-              "start": 6165
-            },
-            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
-            "content": "sha256:66e2f714d5faa756deaaa9251768aa0c3d970c8f9e7c54563215b37527f4154e",
+            "blob": "a4007d9d4c90c385cf0678f7e307a7a161b0fc63",
+            "content": "sha256:c38d2e3b60c1e8444d9300a8d8af72db4317e1494a56f79144f5646da59e686b",
             "locator": {
               "kind": "file"
             },
-            "path": "mcp/tests/test_role_capsule_budgets.py"
+            "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
           },
-          "kind": "test"
+          "kind": "code"
         },
         {
           "anchor": {
-            "blob": "10ca20dcd2823cfe2b42bfb00ae948c88693ef13",
-            "content": "sha256:cd1a948965314694b8b9e4554c553bdc8c16e8e1d45311998e5b318419ace8da",
+            "blob": "cd121404d7425c31f017cda16c297d05e8389f39",
+            "content": "sha256:7b28be7fb88a09b807354ec028eb4e60bfc58b06f23c325b969f2c3e70c5365b",
             "locator": {
               "kind": "file"
             },
-            "path": "mcp/test_support/agents_remember_test_support/testing/capsule_budget_d695.py"
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
           },
           "kind": "code"
         }
@@ -5392,7 +5239,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -5418,7 +5265,7 @@
         },
         {
           "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
             "content": "sha256:5d6c940c8baeb801aea32abf3fcb5070a4ff0b9e68d006b6d7712d56afba0181",
             "locator": {
               "end": 24,

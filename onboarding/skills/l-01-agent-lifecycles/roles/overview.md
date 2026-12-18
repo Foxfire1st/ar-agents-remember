@@ -420,4 +420,4 @@ The Curator authors knowledge and supporting judgments while the product owns wr
 
 
 
-- Architect, Manager, and Orchestrator share the child `IDENTITY MISMATCH:` recovery rule: archive the seat, check both its task folder and the reported binding's folder for writes, and start a replacement. \[70] [70]
+- Architect, Manager, and Orchestrator share the child `IDENTITY MISMATCH:` recovery rule: archive the seat, check both its task folder and the reported binding's folder for writes, and start a replacement. [70]
