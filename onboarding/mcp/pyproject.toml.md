@@ -10,8 +10,10 @@
 metadata, package version, license and project links, runtime dependency boundary, optional development
 dependencies, console scripts, and setuptools package discovery root.
 
-The project declares the MIT license and Homepage, Documentation, Repository and Issues links
-through `[project.urls]`.
+The project declares the PEP 639 licence expression `LicenseRef-MITNC-1.0` with
+`license-files = ["LICENSE"]`. The pattern is relative to `mcp/`, so the wheel and the sdist carry
+`mcp/LICENSE`, the byte-identical package copy of the root `LICENSE`. The project also declares
+Homepage, Documentation, Repository and Issues links through `[project.urls]`.
 
 ## Current source account
 
@@ -61,7 +63,9 @@ interpreter line and the supported platforms without cloning. It lists Python 3.
 (matching `requires-python = ">=3.14,<3.15"`) and the two operating-system classifiers
 `POSIX :: Linux` and `MacOS`. Windows is supported **through WSL**, which presents as Linux to the
 interpreter and therefore deliberately carries no separate classifier — the absence is a decision,
-not an omission, and the inline comment in the file records it.
+not an omission, and the inline comment in the file records it. The list has no licence classifier:
+the `license` expression is the package's licence declaration, and the clean-checkout public-docs
+test fails on a `License :: OSI Approved` classifier.
 
 The language line agrees with `requires-python` here. The repository-root `[tool.ruff]
 target-version` stays `py313` as an explicitly reasoned **non-runtime syntax-rewrite policy**
@@ -92,10 +96,10 @@ The consequences a packager must know:
 - **Nothing in this file needs to change when the frontend changes.** The declaration is a glob
   over a directory, not a manifest of assets.
 
-The package `version` tracks the release line. Its exact current value lives in
-the source rather than being repeated here; it is the same string
-`server_info` reports, and it stays aligned with
-`agents_remember.mcp.SERVER_VERSION` (see invariant below).
+The package `version` tracks the release line, and this declaration is its authority: the
+lock's editable entry and the source-checkout fallback copy it, and the Evidence section below
+records the value they currently share. It is the same string `server_info` reports, and it
+stays aligned with `agents_remember.mcp.SERVER_VERSION` (see invariant below).
 
 ### Parser Runtime Pin And External Grammar Catalog
 
@@ -199,8 +203,10 @@ later reader does not have to reconstruct it from a report.
 - Package data declares the general package-data tree and the canvas Markdown and JavaScript resources. Tests pin the general and Markdown patterns and check the generated capability copy against the source. [18]
 
 
-- The editable locked distribution records version 3.6.0. [19]
-- The package metadata declares version 3.6.0. [20]
-- The runtime reads package metadata and uses version 3.6.0 in an uninstalled checkout. [21]
+- The editable locked distribution records version 3.6.1. [19]
+- The package metadata declares version 3.6.1. [20]
+- The runtime reads package metadata and uses version 3.6.1 in an uninstalled checkout. [21]
+- The package metadata declares `license = "LicenseRef-MITNC-1.0"` and `license-files = ["LICENSE"]`, and its classifiers name no licence. [24]
+- The clean-checkout public-docs case requires the root and package licence copies to be byte-identical and the package licence keys to hold, and refuses an OSI licence classifier. [25]
 
 - `httpx>=0.29,<0.30` is declared as a base runtime dependency in `[project.dependencies]` for the curated pipeline's single local-AI HTTP plugin, complying with the `0.x` minor-line range rule. [23]

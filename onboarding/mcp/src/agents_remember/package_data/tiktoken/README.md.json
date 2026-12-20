@@ -84,12 +84,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
             "content": "sha256:1c098f6a1d799c6b5a3aadcd6a4b190bf887d814111e7bd71223547eec22c802",
             "locator": {
-              "end": 36,
+              "end": 37,
               "kind": "line_range",
-              "start": 36
+              "start": 37
             },
             "path": "mcp/pyproject.toml"
           },
@@ -97,12 +97,12 @@
         },
         {
           "anchor": {
-            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
             "content": "sha256:aefd0fb5d8f022d0d0f617e785bcbe95d9db6895327e7bb08e1f9da5b83e411f",
             "locator": {
-              "end": 82,
+              "end": 83,
               "kind": "line_range",
-              "start": 82
+              "start": 83
             },
             "path": "mcp/pyproject.toml"
           },
@@ -110,12 +110,12 @@
         },
         {
           "anchor": {
-            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
             "content": "sha256:fbcc5eca4d066d160a2c5fde84e04b662c983dfb7c381168a4bc30b742c1d637",
             "locator": {
-              "end": 88,
+              "end": 89,
               "kind": "line_range",
-              "start": 88
+              "start": 89
             },
             "path": "mcp/pyproject.toml"
           },

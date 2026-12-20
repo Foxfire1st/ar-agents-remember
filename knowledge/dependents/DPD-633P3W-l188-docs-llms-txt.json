@@ -7,6 +7,21 @@
     "task": "261112-BUG-L100",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/llms.txt",
+        "note": "Qualify the role-agent, harness, host and seat-server entries for detached native curation and for providers whose catalog takes no tool server, then confirm DPD-633P3W."
+      },
+      "createdAt": "2026-12-20T18:51:36.911336Z",
+      "createdByLeaf": "261130-FEA-L10",
+      "fileBlob": "fc9da75668c261c6689454273e3bab908621bc01",
+      "id": "DFR-EH4H04",
+      "owner": "261112-BUG",
+      "passage": "docs/llms.txt lines 15-26 ('Each role seat is launched with its own bound server, `agents-remember-task`' ... 'The host starts a harness for each role agent.' ... 'Host. The program that runs role agents and shows their chats. It is Paseo.') and line 39 ('Role agent. A chat of a harness that the host runs in one role for one assignment.'): pre-base unqualified host-chat and bound-server claims.",
+      "reason": "Inherited defect not touched by 261130-FEA-L10, which changed no line of docs/llms.txt: native detached curation (cli/curate_execution.py:1-8, cli/role_pipeline_seat.py:426, docs/roles.md:3-6) runs without a host chat, and cli/paseo_catalog.py:656-664 and cli/paseo_launch.py:472-475,566-567 omit the task server when the catalog reports that the provider takes none. Memory-only deferral under Manager rulings 2026-12-20T18:30Z, 18:33Z and 18:36Z (notes/MANAGER-RULINGS.md) and Reviewer M1 (261130-FEA-L10-memory-r1.md); no confirmation is written."
+    }
+  ],
   "document": "docs/llms.txt",
   "id": "DPD-633P3W",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 30,
+  "revision": 31,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -69,14 +84,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T02:27:09+01:00",
+    "at": "2026-12-20T19:51:34+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
-    "model": "gemini-4-neon-high",
+    "effort": "xhigh",
+    "harness": "claude",
+    "leaf": "261130-FEA-L10",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
-    "task": "261112-BUG"
+    "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+    "task": "261130-FEA"
   }
 }

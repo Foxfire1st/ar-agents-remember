@@ -1,0 +1,1332 @@
+{
+  "closed": true,
+  "leaf": "261130-FEA-L10",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-20T20:06:46+01:00",
+      "by": "agent",
+      "effort": "xhigh",
+      "harness": "claude",
+      "leaf": "261130-FEA-L10",
+      "model": "claude-opus-5-5",
+      "role": "curator",
+      "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+      "task": "261130-FEA"
+    },
+    "reviewer": {
+      "at": "2026-12-20T20:06:46+01:00",
+      "by": "agent",
+      "effort": "xhigh",
+      "harness": "codex",
+      "leaf": "261130-FEA-L10",
+      "model": "gpt-6.3-astra",
+      "role": "reviewer",
+      "seat": "c4e7b219-8a5d-4f31-9c68-2d7a4e8b5130",
+      "task": "261130-FEA"
+    },
+    "round": 2,
+    "tree": "7ae78d106d2023024e3418370e11957273c0e2b3",
+    "verdictRef": "notes/reports/reviewer/c4e7b219-8a5d-4f31-9c68-2d7a4e8b5130/261130-FEA-L10-memory-r2.md"
+  },
+  "rows": [
+    {
+      "deferralIds": [
+        "DFR-EH4H04"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-36VJZK",
+      "items": [],
+      "reason": "Withdrew this leaf's unedited round-1 confirmation (the record was restored byte-for-byte to memory base 4f73f4fceed8, keeping the prior confirmation and links) and deferred only the inherited passage to 261112-BUG with docs/llms.txt as the file condition: the Reviewer's whole-document check found it unsupported by the code candidate 7b4ece8783ee. 261130-FEA-L10 changed no line of the document.",
+      "revision": 31,
+      "subject": "DPD-633P3W"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
+            "content": "sha256:11dcda026cbaae3e08c59943d951902e043bc388401c7f9eb04e31f1305b30da",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+          },
+          "before": {
+            "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+            "content": "sha256:481e3be9a70850b8d49a03be2354f39d4ff0238342446bde7b9046f17d491388",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+          },
+          "id": "RLZ-98MEQ1"
+        },
+        {
+          "after": {
+            "blob": "faee4cf43ddb8228ebd30b4323b82cce22a769b6",
+            "content": "sha256:3bc13bd2e51d8019e7c88dcc82ff67644f2eaf7a170b69db734f249cfbd97d85",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+            "content": "sha256:253c143e608c428fa8ac5897d9a028669faac9bbc98a5114002c3eef98b167c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "content": "sha256:0b32a917e9076e2301b9dab06e0c308e9079f2ed055a356c793550acca6e2d88",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:b519ba97050c2ffd798b866f55815bc0d529ee19c098fc7782a9113e556e3cbb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-DQ09BN"
+        },
+        {
+          "after": {
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "content": "sha256:58f55d781d67ab18246081438d2f470ebb5e0a3fe6afe394407cafb28a870efc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "content": "sha256:9502b5ca51b99c8168024488dcde21007925e4b610ae479662a493427424a7d4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-37Y1D1",
+      "items": [
+        "sha256:f6b1ed12faa768a33a18cb2b4c7f3f2b162a2d624961846ba60adcc5239da4a1"
+      ],
+      "reason": "Re-anchored at code candidate tree 7b4ece8783ee. mcp/pyproject.toml gained the PEP 639 licence keys and version 3.6.1, both npm manifests gained a license field and mcp/uv.lock changed only the editable package version; no dependency constraint or lock resolution changed, so every range and lockfile obligation is unchanged.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3a0916022482590b426ed44e46b016e60d840bf4",
+            "content": "sha256:d6d4e9fc8191c03a2ac9304c4e34da7ae5b58cf16e002550d1d9a34cec6e9877",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "before": {
+            "blob": "dd3fca73bb2a9a09bc1104134de58db09ff32cef",
+            "content": "sha256:0ccad555866fbffa64975bbb16dd316d5d6967db1d661b683ac687160a29e163",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "id": "RLZ-5R1WWT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-7KP4F9",
+      "items": [
+        "sha256:3b9f74503c0e3109b6a3cf58ccb01eaa10fc1060569c5ec4f5f1b0dd2b0cd67e"
+      ],
+      "reason": "Re-anchored at code candidate tree 7b4ece8783ee. The README Status sentence states 3.6.1, the version mcp/pyproject.toml declares, and no public page calls the build a release candidate.",
+      "revision": 4,
+      "subject": "INV-MG3HK1"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8G7ME3",
+      "items": [],
+      "reason": "Confirmed mcp/README.md against code candidate tree 7b4ece8783ee with all links kept; the document states no licence, version or digest value that FEA-R10 moved.",
+      "revision": 54,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8Q7VWW",
+      "items": [
+        "sha256:79d7629d304a5ecb199c208fa9255cb213f34c58ef7810cd4de8620767164ee0",
+        "sha256:f906eae164cb6e8337231a64f92a82249799432a9f70a1e032d4f1499c6ddf05"
+      ],
+      "reason": "Described the _assert_project_license_sync helper called by the clean-checkout case and its limits, extended purpose and boundaries, re-authored references [1]-[9] and added a helper reference.",
+      "sources": [
+        {
+          "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+          "path": "mcp/tests/test_public_docs_check.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_public_docs_check.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9DB1WW",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md against code candidate tree 7b4ece8783ee with all links kept; the document states no licence, version or digest value that FEA-R10 moved.",
+      "revision": 71,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9HY48S",
+      "items": [],
+      "reason": "Confirmed docs/README.md against code candidate tree 7b4ece8783ee with all links kept; the document states no licence, version or digest value that FEA-R10 moved.",
+      "revision": 25,
+      "subject": "DPD-06057Y"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "content": "sha256:559cf60a89cb8847cd34fcd7d6bca042d14b0c345a3d86b4d068d6556e4dda96",
+            "locator": {
+              "end": 64,
+              "kind": "line_range",
+              "start": 44
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:68b32729828448014def6c8925e02d9f0aa565f2883b5103a83df81c6407792e",
+            "locator": {
+              "end": 64,
+              "kind": "line_range",
+              "start": 44
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-HDYGR9"
+        },
+        {
+          "after": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:c22b34d0c7f96f0ebbb7d5aeb9253083bc4c1d77cfc4cf73575f7e0b56bf5863",
+            "locator": {
+              "end": 88,
+              "kind": "line_range",
+              "start": 79
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "before": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:b5d31bca8038c11bad0dec3d08787ca98e53b1b02e3c52ee29493e162849509c",
+            "locator": {
+              "end": 76,
+              "kind": "line_range",
+              "start": 75
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "id": "RLZ-XRC3C6"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9KMBAX",
+      "items": [
+        "sha256:08aae5da91b55a8a982fa6484c4c3fe73fe596062a22df31418237a3da57a727"
+      ],
+      "reason": "Re-anchored at code candidate tree 7b4ece8783ee after dashboard/package.json gained its license line. Bounded repair of the retired-alias class: RLZ-HDYGR9's rationale named the typescript-compiler-api alias the manifest no longer declares, and RLZ-XRC3C6 was anchored on a wireFixtureGuard.ts comment with a rationale saying the file imports the TypeScript 6.0.3 alias; it is re-anchored on the imports (79-88), which read only the ./compilerProgram seam. The rule's meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-C9JJFK"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A3TV4J",
+      "items": [
+        "sha256:8b1dcd12dc38089397e5a05fea9dbb56aaf189d628a27758af32d35de7a47e78"
+      ],
+      "reason": "Added the manifest's LicenseRef-MITNC-1.0 license field to the commentary with its own reference.",
+      "sources": [
+        {
+          "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ASFDJT",
+      "items": [
+        "sha256:9dd05ce56c940c3062e8f828fc90dc452bc72208cf7da4f38f782f0f778c44d1"
+      ],
+      "reason": "Reviewed the mcp/tests overview: it does not describe the public-docs test, whose card now carries the licence helper.",
+      "sources": [
+        {
+          "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+          "path": "mcp/tests/test_public_docs_check.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "deferralIds": [
+        "DFR-2ZS5JF"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-CDRSGF",
+      "items": [],
+      "reason": "Withdrew this leaf's unedited round-1 confirmation (the record was restored byte-for-byte to memory base 4f73f4fceed8, keeping the prior confirmation and links) and deferred only the inherited passage to 261112-BUG with SECURITY.md as the file condition: the Reviewer's whole-document check found it unsupported by the code candidate 7b4ece8783ee. 261130-FEA-L10 changed no line of the document.",
+      "revision": 34,
+      "subject": "DPD-8PE0G9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:48523759112d4d04d034d9970174d6fe3db5a127c0059d8104395f01c9c0bbb2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:1127e8c6e382b85c8d6f81b7a7ab6786434e1b5bdd1a17b6be7788e9606e416b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CVX0PZ",
+      "items": [
+        "sha256:0f0908559626deefcd5fdcc2894cd1b900b1909a5c32a6403c28953a3bf022ba"
+      ],
+      "reason": "Re-anchored at code candidate tree 7b4ece8783ee. The profile renewed its 28 lockDigest values and profileDigest against the moved mcp/uv.lock; the rail list and lane catalogs are unchanged and no provider-runtime rail is declared.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "deferralIds": [
+        "DFR-QZ1CS9"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-D994F0",
+      "items": [
+        "sha256:0f582b7911034cd4e8b7de61339d4e3edc6b9cd1ffb3ce91ed614fefcfed8470",
+        "sha256:ff2bbe3ea4cf4626d232260ccd7ee7e30f13b060626e7020f14b802522ee212d"
+      ],
+      "reason": "Confirmed README.md against code candidate tree 7b4ece8783ee (badge, licence sentence and Status 3.6.1) and added the LICENSE file link the licence badge and sentence stand on. In round 1 this leaf re-deferred DFR-T2GGH7 unchanged as DFR-QZ1CS9 under the Manager ruling (2026-12-20T17:58Z) because lines 80-82 are untouched; that deferral stays open.",
+      "revision": 38,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:fe569dbbb3bedb914f6f94506254824f7c58c0e8eafc1bd0eb18b5a8daeb8b2e",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:c96435b1766f31ba8932c079232b2162b708ca4f6b96e3b861d0324048781c91",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:3c05b46aec37e73f11b7e2849989e83139ff047128fd236774545d2956755311",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:07669527c7e9edc9e97007ea1a3de81e827744c85b33c4de9d92e0b3122c87c1",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-E9XHTC",
+      "items": [
+        "sha256:0178b54dae916ab359b428bb1d6521253b4ab396a3f255ec241f02730710402d"
+      ],
+      "reason": "Re-anchored at code candidate tree 7b4ece8783ee. mcp/uv.lock changed, so all 28 rail lockDigest values were regenerated over both runtime lockfiles and profileDigest was recomputed with the product models, as the rule requires.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:48523759112d4d04d034d9970174d6fe3db5a127c0059d8104395f01c9c0bbb2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:1127e8c6e382b85c8d6f81b7a7ab6786434e1b5bdd1a17b6be7788e9606e416b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-EV9KE2",
+      "items": [
+        "sha256:8c91a40ad2a3bb064905a12b9ed35bdcbe500cc943a9a6f7a2e9085782f29d78"
+      ],
+      "reason": "Re-anchored at code candidate tree 7b4ece8783ee. The profile changed only its lockDigest values and profileDigest; its runtime and candidate venv proof requirements and the Python 3.14 and uv minor checks are unchanged.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4ZA9SH",
+          "revision": 1
+        },
+        {
+          "id": "INV-B06F1V",
+          "revision": 1
+        },
+        {
+          "id": "INV-DWNKBC",
+          "revision": 1
+        },
+        {
+          "id": "INV-KYKYPR",
+          "revision": 2
+        },
+        {
+          "id": "INV-SJKVE0",
+          "revision": 1
+        },
+        {
+          "id": "INV-TPVGJK",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-FBQM8F",
+      "items": [
+        "sha256:570a2f9752b2e8351adb6b5d0b513c811d66a9b3e09f81edda2da44884e066c9"
+      ],
+      "reason": "Reached only because the round-2 repair (Reviewer M7) replaced two INV-KYKYPR proofs with ones on the same tests whose facets name the tested population: the nine ROLES, including consolidator. Every member keeps its statement, revision and realizations, and the routes are unchanged. The joint guarantee is still true at code candidate tree 7b4ece8783ee: the table holds one ordered list per role, the server advertises only that list, and the seat grant approves the same list.",
+      "revision": 1,
+      "subject": "FAM-0BVSZB"
+    },
+    {
+      "deferralIds": [
+        "DFR-TQD8V2"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-G45XMN",
+      "items": [],
+      "reason": "Withdrew this leaf's unedited round-1 confirmation (the record was restored byte-for-byte to memory base 4f73f4fceed8, keeping the prior confirmation and links) and deferred only the inherited passage to 261112-BUG with docs/install/README.md as the file condition: the Reviewer's whole-document check found it unsupported by the code candidate 7b4ece8783ee. 261130-FEA-L10 changed no line of the document.",
+      "revision": 26,
+      "subject": "DPD-XV7QBE"
+    },
+    {
+      "deferralIds": [
+        "DFR-X2EDNS"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-H6SZ1Y",
+      "items": [],
+      "reason": "Withdrew this leaf's unedited round-1 confirmation (the record was restored byte-for-byte to memory base 4f73f4fceed8, keeping the prior confirmation and links) and deferred only the inherited passage to 261112-BUG with docs/release-checklist.md as the file condition: the Reviewer's whole-document check found it unsupported by the code candidate 7b4ece8783ee. 261130-FEA-L10 changed no line of the document.",
+      "revision": 22,
+      "subject": "DPD-0K35N0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+            "content": "sha256:063923f9fbccf7ccfa57cbb5f01cef7d8e047a1f37631db8ad11c14ebf7e1ee2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_architect_schema_budget_holds_on_the_bound_and_unbound_server"
+            },
+            "path": "mcp/tests/test_role_tool_scope.py"
+          },
+          "before": "absent",
+          "id": "PRF-MY2JS7"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+            "content": "sha256:063923f9fbccf7ccfa57cbb5f01cef7d8e047a1f37631db8ad11c14ebf7e1ee2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_architect_schema_budget_holds_on_the_bound_and_unbound_server"
+            },
+            "path": "mcp/tests/test_role_tool_scope.py"
+          },
+          "id": "PRF-REAA40"
+        }
+      ],
+      "disposition": "extended",
+      "id": "ROW-K36MXK",
+      "items": [
+        "sha256:6b5ed18cb65fe2f3797b0cce3258b2f77d785190f809a21b8d066a2f11d50fff"
+      ],
+      "reason": "Round-2 repair (Reviewer M7): the facet text of PRF-REAA40 ('all 8 canonical roles') conflated the tested populations. The manifest and allowlist cases cover the nine ROLES including consolidator, while COMPACT_BYTE_BUDGETS covers eight bound roles plus unbound and has no consolidator row (mcp/tests/test_role_tool_scope.py:59-69,173-203,288-340,577-598). The proof is replaced by one on the same test whose facet names the tested population; the statement still holds and is kept. Evidence (curator-m7-06mgx9-description-population-proof): mcp/tests/test_role_tool_scope.py on code candidate tree 7b4ece8783eeebfb3dfed4bceab863bf39b85df3 (lines 59-69, 173-203, 288-340, 577-598)",
+      "revision": 1,
+      "subject": "INV-06MGX9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MXT614",
+      "items": [
+        "sha256:40139650c45609f37814c2479c7814833cbf9ca1eb16591a92b7ab6a3a98237d"
+      ],
+      "reason": "Added the repository licence paragraph to Invariants And Boundaries: LICENSE and mcp/LICENSE byte-identical, the PEP 639 package keys, the two npm license fields and the checkout test that holds the copies together. Round-2 repair (M5): the fast-tier sentence and reference [371] now say dashboard lint runs oxlint, which takes no cache and runs cold, and keep the incremental TypeScript build-info (*.tsbuildinfo, gitignored in dashboard/.gitignore) as the only reused build state; the retired content-addressed ESLint cache and .eslintcache are no longer named.",
+      "sources": [
+        {
+          "blob": "6addfb87db7c5eccd83dfbb235bde354124fa034",
+          "path": "LICENSE"
+        },
+        {
+          "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+          "path": "dashboard/package.json"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-NQVWV2",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Re-examined all four members at code candidate tree 7b4ece8783ee: the relicensing and the 3.6.1 version change leave requires-python, the uv-managed Python 3.14 and uv 0.13 runtime contract and the hook and checker unchanged; only profile digests moved under INV-Y2SXDZ.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+            "content": "sha256:063923f9fbccf7ccfa57cbb5f01cef7d8e047a1f37631db8ad11c14ebf7e1ee2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_architect_schema_budget_holds_on_the_bound_and_unbound_server"
+            },
+            "path": "mcp/tests/test_role_tool_scope.py"
+          },
+          "before": "absent",
+          "id": "PRF-6WFECM"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+            "content": "sha256:063923f9fbccf7ccfa57cbb5f01cef7d8e047a1f37631db8ad11c14ebf7e1ee2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_architect_schema_budget_holds_on_the_bound_and_unbound_server"
+            },
+            "path": "mcp/tests/test_role_tool_scope.py"
+          },
+          "id": "PRF-E2GN9G"
+        }
+      ],
+      "disposition": "extended",
+      "id": "ROW-NSH67X",
+      "items": [
+        "sha256:e5c7444b954e24f4cd2eccf0592669ab0d1c04c99d6c15edd21f150143acb822"
+      ],
+      "reason": "Round-2 repair (Reviewer M7): the facet text of PRF-E2GN9G ('all 8 canonical roles', with measured byte values the test never asserts) conflated the tested populations. The manifest and allowlist cases cover the nine ROLES including consolidator, while COMPACT_BYTE_BUDGETS covers eight bound roles plus unbound and has no consolidator row (mcp/tests/test_role_tool_scope.py:59-69,173-203,288-340,577-598). The proof is replaced by one on the same test whose facet names the tested population; the statement still holds and is kept. Evidence (curator-m7-nz27v7-budget-population-proof): mcp/tests/test_role_tool_scope.py on code candidate tree 7b4ece8783eeebfb3dfed4bceab863bf39b85df3 (lines 59-69, 173-203, 288-340, 577-598)",
+      "revision": 3,
+      "subject": "INV-NZ27V7"
+    },
+    {
+      "covers": [
+        {
+          "after": "absent",
+          "before": {
+            "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+            "content": "sha256:503e1aadceb778bf53ca02ea53a4f45da8d7e96afea7b5181115f2409d0698d3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_composition_manifest_role_tools_match_allowlists_and_runtime_copy"
+            },
+            "path": "mcp/tests/test_role_tool_scope.py"
+          },
+          "id": "PRF-D9FNM8"
+        },
+        {
+          "after": {
+            "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+            "content": "sha256:503e1aadceb778bf53ca02ea53a4f45da8d7e96afea7b5181115f2409d0698d3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_composition_manifest_role_tools_match_allowlists_and_runtime_copy"
+            },
+            "path": "mcp/tests/test_role_tool_scope.py"
+          },
+          "before": "absent",
+          "id": "PRF-S686C9"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+            "content": "sha256:255edf60832b4652ad1bb28e8391c7ad83fa6009ca0d64af25a90f694e43a6cd",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_every_allowlist_is_an_ordered_public_subsequence_and_the_union_is_the_roster"
+            },
+            "path": "mcp/tests/test_role_tool_scope.py"
+          },
+          "id": "PRF-V203VJ"
+        },
+        {
+          "after": {
+            "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+            "content": "sha256:255edf60832b4652ad1bb28e8391c7ad83fa6009ca0d64af25a90f694e43a6cd",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_every_allowlist_is_an_ordered_public_subsequence_and_the_union_is_the_roster"
+            },
+            "path": "mcp/tests/test_role_tool_scope.py"
+          },
+          "before": "absent",
+          "id": "PRF-WKT04D"
+        }
+      ],
+      "disposition": "extended",
+      "id": "ROW-P31835",
+      "items": [
+        "sha256:7540b44ba5545fd6c13e29c773355399b891f8a72476bc76103aabe7c5b7baa3"
+      ],
+      "reason": "Round-2 repair (Reviewer M7): the facet text of PRF-D9FNM8 ('all 8 canonical roles') and of PRF-V203VJ ('the eight entries') conflated the tested populations. The manifest and allowlist cases cover the nine ROLES including consolidator, while COMPACT_BYTE_BUDGETS covers eight bound roles plus unbound and has no consolidator row (mcp/tests/test_role_tool_scope.py:59-69,173-203,288-340,577-598). The proof is replaced by one on the same test whose facet names the tested population; the statement still holds and is kept. Evidence (curator-m7-kykypr-role-population-proofs): mcp/tests/test_role_tool_scope.py on code candidate tree 7b4ece8783eeebfb3dfed4bceab863bf39b85df3 (lines 59-69, 173-203, 288-340, 577-598)",
+      "revision": 2,
+      "subject": "INV-KYKYPR"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-P8Z7T0",
+      "items": [
+        "sha256:e2fd6554c7848563004e6e367823881ffa129bca98bcb1f793cd69c1fbbfd7a1"
+      ],
+      "reason": "Reviewed the kernel primitives overview: its version-identity description is version-agnostic and still matches version.py.",
+      "sources": [
+        {
+          "blob": "53aa11149df206d6791a5c3a05ed8f50de5fc14c",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QCN7ZE",
+      "items": [
+        "sha256:4ee6cafa6c72552cdcb493d5df1f70101500fdeb89c839c34b744ba078cea064"
+      ],
+      "reason": "Reviewed the plugin overview: it describes the plugin's bridge and event owners, not its manifest metadata, so the new license field changes none of its sentences.",
+      "sources": [
+        {
+          "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:fe569dbbb3bedb914f6f94506254824f7c58c0e8eafc1bd0eb18b5a8daeb8b2e",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:c96435b1766f31ba8932c079232b2162b708ca4f6b96e3b861d0324048781c91",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RYYNBN",
+      "items": [
+        "sha256:5484c1b110ee56b0f440c669e88c163d202f477856f3ea012b633e084c704792"
+      ],
+      "reason": "Re-anchored at code candidate tree 7b4ece8783ee. The canonical profileDigest at line 112 was renewed with the lockDigest move; the selector configurationDigest and the declared consumers are unchanged.",
+      "revision": 5,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-SMDR21",
+      "items": [
+        "sha256:3a1f8a368523d9a483494c0bf809c7454757c72e07658736c6e5b76f7c9981b7"
+      ],
+      "reason": "Reviewed onboarding/mcp/overview.md: it states no licence, package version or profile digest, and the new package licence copy mcp/LICENSE is explained in the root overview and the mcp/pyproject.toml card; only one mechanical anchor moved.",
+      "sources": [
+        {
+          "blob": "6addfb87db7c5eccd83dfbb235bde354124fa034",
+          "path": "mcp/LICENSE"
+        },
+        {
+          "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "faee4cf43ddb8228ebd30b4323b82cce22a769b6",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TJDW69",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "Re-authored reference [3] for the refreshed profileDigest, and repaired two encountered claims: the card now names the atomic-leaf-closeout-targeted selection (Gate 1 only) beside the other three, and states that the binding table still maps the retired codex-probe-result output.",
+      "sources": [
+        {
+          "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "deferralIds": [
+        "DFR-M307E3"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-TQ8VYT",
+      "items": [],
+      "reason": "Withdrew this leaf's unedited round-1 confirmation (the record was restored byte-for-byte to memory base 4f73f4fceed8, keeping the prior confirmation and links) and deferred only the inherited passage to 261112-BUG with docs/install/hermes.md as the file condition: the Reviewer's whole-document check found it unsupported by the code candidate 7b4ece8783ee. 261130-FEA-L10 changed no line of the document.",
+      "revision": 37,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "content": "sha256:58f55d781d67ab18246081438d2f470ebb5e0a3fe6afe394407cafb28a870efc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "content": "sha256:9502b5ca51b99c8168024488dcde21007925e4b610ae479662a493427424a7d4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "faee4cf43ddb8228ebd30b4323b82cce22a769b6",
+            "content": "sha256:3bc13bd2e51d8019e7c88dcc82ff67644f2eaf7a170b69db734f249cfbd97d85",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+            "content": "sha256:253c143e608c428fa8ac5897d9a028669faac9bbc98a5114002c3eef98b167c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "faee4cf43ddb8228ebd30b4323b82cce22a769b6",
+            "content": "sha256:3bc13bd2e51d8019e7c88dcc82ff67644f2eaf7a170b69db734f249cfbd97d85",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+            "content": "sha256:253c143e608c428fa8ac5897d9a028669faac9bbc98a5114002c3eef98b167c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-V552F4",
+      "items": [
+        "sha256:f8dce359a19e0975ffed79d4dfa244994a5367b15801adafee08acfc937fdaa2"
+      ],
+      "reason": "Re-anchored at code candidate tree 7b4ece8783ee. mcp/pyproject.toml and mcp/uv.lock changed only the package version and licence keys; the mcp>=2.3.0,<3 constraint and the locked 2.x resolution are unchanged.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "faee4cf43ddb8228ebd30b4323b82cce22a769b6",
+            "content": "sha256:9355b873aa0ae3d63d7574b9c57396abb2820a0283ac514cd52a7ba2eb1e114f",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+            "content": "sha256:6969a41558f29f264758661ad3318bcc6280f019a793662a0ad149ac5c9c0c2e",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-7M3P2R"
+        },
+        {
+          "after": {
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "content": "sha256:51a4ca1d57012b5bb708b093f9cffd533cb95c5849b7ceed9a92c8444038aea5",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "content": "sha256:3f61f37ab28c5333f7289b3819d2fa3c7893cea7073f5b36ff305e5ed4d20311",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-A4TZZ0"
+        },
+        {
+          "after": {
+            "blob": "53aa11149df206d6791a5c3a05ed8f50de5fc14c",
+            "content": "sha256:03564d1b17646f248210b812828b05627a27692db8f86a68cf202c03b98cf404",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "before": {
+            "blob": "94d666a0ce30c47faae8b60cae6375ff06688fa8",
+            "content": "sha256:d0fa69014308ace7b3dbe8764b7d76061bf44adacc4ad6d0dadc44bf976fe1d5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "id": "RLZ-YGKGJR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-VHAQ3Y",
+      "items": [
+        "sha256:fc03a10045a1d602e8a4bdccdccd941b4bbbd577c34668d3ae7292f5e145c88d"
+      ],
+      "reason": "Re-anchored at code candidate tree 7b4ece8783ee. mcp/pyproject.toml, the mcp/uv.lock editable entry and the version.py source-checkout fallback moved together from 3.6.0 to 3.6.1, so the three carriers still report one version.",
+      "revision": 4,
+      "subject": "INV-BQFZCR"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:48523759112d4d04d034d9970174d6fe3db5a127c0059d8104395f01c9c0bbb2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:1127e8c6e382b85c8d6f81b7a7ab6786434e1b5bdd1a17b6be7788e9606e416b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-KGQVY0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-VVZX9V",
+      "items": [
+        "sha256:f421e676f37947d9fbbed0e7b55f2dbd0f5e832e584dad2842e459b7edc30d30"
+      ],
+      "reason": "Re-anchored at code candidate tree 7b4ece8783ee. All 28 lockDigest values and profileDigest were recomputed for the moved mcp/uv.lock bytes; the dashboard lock, the Playwright image tag and the image identities are unchanged.",
+      "revision": 1,
+      "subject": "INV-EKZD14"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:48523759112d4d04d034d9970174d6fe3db5a127c0059d8104395f01c9c0bbb2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:1127e8c6e382b85c8d6f81b7a7ab6786434e1b5bdd1a17b6be7788e9606e416b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DJZTEV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WP9XZD",
+      "items": [
+        "sha256:7af815a2870bba42bc4df771b1e1d6eb8778e4af31674562e813d48469b21cf0"
+      ],
+      "reason": "Re-anchored at code candidate tree 7b4ece8783ee. This leaf moved the 28 lockDigest values because mcp/uv.lock changed (INV-JFXH4G); the rule's unchanged-lockDigest condition belongs to a certification-profile consumer registration, which this leaf does not make, so the meaning is unchanged. The realization rationale no longer narrates the earlier registration as if the lockDigest values were still untouched.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WVCE9X",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "Replaced the false MIT licence sentence with the PEP 639 LicenseRef-MITNC-1.0 expression and license-files bundling of mcp/LICENSE, added the no-licence-classifier sentence, moved evidence [19]-[21] to 3.6.1, re-authored [9] and [10] and added two licence references. Round-2 repair (M6): the version sentence now says this declaration is the release authority that the lock's editable entry and the source-checkout fallback copy, and that the Evidence section records the shared value, instead of claiming the version is not repeated.",
+      "sources": [
+        {
+          "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:48523759112d4d04d034d9970174d6fe3db5a127c0059d8104395f01c9c0bbb2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "content": "sha256:1127e8c6e382b85c8d6f81b7a7ab6786434e1b5bdd1a17b6be7788e9606e416b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XX542W",
+      "items": [
+        "sha256:d79509ae3e5da33c93f00b41a03c301ba75e5966dc378c732f84965c5d173bfd"
+      ],
+      "reason": "Re-anchored at code candidate tree 7b4ece8783ee. mcp/certification-profile-v1.json changed only its 28 lockDigest values and profileDigest; the python-typecheck rail and its Pyrefly command are unchanged.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Z4KA1R",
+      "items": [
+        "sha256:73d7ce5c21b1d37ba8927f79395709824c5f004711728bb5a36ae669eba9ad09"
+      ],
+      "reason": "Confirmed docs/reference/repository-certification-profile.md against code candidate tree 7b4ece8783ee with all links kept: it lists lockDigest as a runtimeInputs field and documents only the profileDigest procedure, stating no licence, version or digest value that FEA-R10 moved; the confirmation no longer claims a lockDigest procedure.",
+      "revision": 33,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Z72794",
+      "items": [
+        "sha256:780545b5bb02aac68a6c511d1b9812c1a58de3839de19322485c30fa464ef198"
+      ],
+      "reason": "Moved the fallback identity to 3.6.1, re-authored the two _resolve_server_version references, and removed the past account naming the leaf that moved the module.",
+      "sources": [
+        {
+          "blob": "53aa11149df206d6791a5c3a05ed8f50de5fc14c",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/version.py"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:64d6628cda07f8177694f3e6f12eaf7fd4fc3680dd79c6a082df927dfe034723",
+      "record": "DPD-06057Y",
+      "revision": 25,
+      "writer": {
+        "at": "2026-12-20T19:14:43+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:08efc5094f791788685b40b86ff0a189061aceac603a3718354ae1507e4a4f60",
+      "record": "DPD-0K35N0",
+      "revision": 22,
+      "writer": {
+        "at": "2026-12-20T19:51:34+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:e255c83eaf4af9904e52cc2f297399c97813086e167bc1904ad7d09967df2ca4",
+      "record": "DPD-633P3W",
+      "revision": 31,
+      "writer": {
+        "at": "2026-12-20T19:51:34+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:5bc80e2853bb8526b6e5736c4ad3b8bb7248abdd0d438bb8a7a8344b6826549e",
+      "record": "DPD-78737N",
+      "revision": 71,
+      "writer": {
+        "at": "2026-12-20T19:14:43+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:6320f4069c1ce2ddeb8a4a4bee4a7be91d90f1f8bea7d7b2ac4ec374b3c9f358",
+      "record": "DPD-8PE0G9",
+      "revision": 34,
+      "writer": {
+        "at": "2026-12-20T19:51:34+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:fbb60987a38550f37c027d3016fdbbcbeb14861a56f0c410043b685fe943c52d",
+      "record": "DPD-CZBR1Q",
+      "revision": 38,
+      "writer": {
+        "at": "2026-12-20T19:14:43+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:ecff9233f05ba9039c8cf144169bb5ed654132b867788660358b1ad9bdb8d6c5",
+      "record": "DPD-FR0VZP",
+      "revision": 33,
+      "writer": {
+        "at": "2026-12-20T19:51:34+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:660264fa31cd0ad0fd9be60541e5b68cef1a9eb939dfcca28615910ad4b49a7d",
+      "record": "DPD-GHEXS9",
+      "revision": 37,
+      "writer": {
+        "at": "2026-12-20T19:51:34+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:6f28d7073316495caa7600e4d390afc8182f6a0c80e2e4d274c2528e57c87f6c",
+      "record": "DPD-Q4APMS",
+      "revision": 54,
+      "writer": {
+        "at": "2026-12-20T19:14:43+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:20c1c7f8c855b5f945cc1ec62945f44448b516821997cf78bab97d4634a70305",
+      "record": "DPD-XV7QBE",
+      "revision": 26,
+      "writer": {
+        "at": "2026-12-20T19:51:34+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:4135fe04048dfd969c202f242f020c05e0687bcac9b55f340a49f46fe1b8c530",
+      "record": "FAM-JG1WRE",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-20T19:14:43+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:46cbecc5288ad39a36a6b1d6fcd1e4b927f49c1a54472ab51e52c90d86c5d9a7",
+      "record": "INV-8PSVZY",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-20T19:14:43+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:633edb5206bfac37a61819ce1a12b0c173a8bff0a437648ce413efbe77ae4d45",
+      "record": "INV-G7N07G",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-20T19:14:43+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:d67ba3f57bac15662ac069445cac7a1dacf7912f5269684e2afe4c23d51fd281",
+      "record": "INV-R9WCRC",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-20T19:51:34+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:d4a4053ca3e90c974f9346427558336554e09c41276a7cb66786588ea33b0dc1",
+      "record": "WKN-FZABX0",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-20T19:14:43+01:00",
+        "by": "agent",
+        "effort": "xhigh",
+        "harness": "claude",
+        "leaf": "261130-FEA-L10",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+        "task": "261130-FEA"
+      }
+    }
+  ]
+}
