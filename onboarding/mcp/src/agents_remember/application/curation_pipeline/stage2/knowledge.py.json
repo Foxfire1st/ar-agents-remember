@@ -1,14 +1,51 @@
 {
   "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+        "content": "sha256:33d6022be9775fbb589fd80ada6454f2846f4fd8159af2d56877caf6116b04dd",
+        "locator": {
+          "kind": "symbol",
+          "name": "_attach_entries_grounded"
+        }
+      },
+      "id": "RLZ-6JFMDF",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Checks every target path of an unexplained attach entry against the cited hunk path and invariant quote corpus.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+        "content": "sha256:cb968d30df8434f2b0b57a481d2a5218c7a05f19779b6c78e62bf356d991c166",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_invariant_reply"
+        }
+      },
+      "id": "RLZ-Z6SYRM",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Validates Stage 2A invariant and same-file replies against AR handoff shapes, title rules, and covers ownership.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
-      "note": "`Stage2Result`, `run_stage2`, `_run_invariants`, `_verified_disposition`, and `_run_same_file` run quote-grounded Stage 2A invariant and same-file triage and hand off to `run_stage2b`.",
+      "note": "`Stage2Result`, `Stage2Inputs`, `prepare_invariant_payload`, `validate_invariant_reply`, `_run_invariants`, `_run_same_file`, and `run_stage2` run typed quote-grounded Stage 2A invariant and same-file triage and hand off to `run_stage2b`.",
       "targets": [
         {
           "anchor": {
-            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
-            "content": "sha256:90d4c5bb5fa4b0f855c8a6e51b1b6c65b28faacb4045f11084fc8846a97a371e",
+            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "content": "sha256:a32681e4a4273d66c49d2dd4e70009eb5269c7526b71087c216b02dc9589331e",
             "locator": {
               "kind": "symbol",
               "name": "Stage2Result"
@@ -18,19 +55,41 @@
         },
         {
           "anchor": {
-            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
-            "content": "sha256:ed4ac593ff9083a48c268558bdc791a555869bed9e8beebb4e18e80061faf66d",
+            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "content": "sha256:df542602605892c3c47801a4399a4b1285605315c6215d2ec1e7076555e1131f",
             "locator": {
               "kind": "symbol",
-              "name": "run_stage2"
+              "name": "Stage2Inputs"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
-            "content": "sha256:31720cf906f080fc7f55d06073402c888624ddf8cf2f8aa3e6a9f7d81bef8f78",
+            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "content": "sha256:a5c63c7628a4d25af7788dbff4ed99400b19a41840ea2a1195dce2dd6b89dfde",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_invariant_payload"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "content": "sha256:cb968d30df8434f2b0b57a481d2a5218c7a05f19779b6c78e62bf356d991c166",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_invariant_reply"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "content": "sha256:7fa01b24d5cfa890b2e5a943d5c4bccb196658cbbeb4eb4cf47622e46e5f02a5",
             "locator": {
               "kind": "symbol",
               "name": "_run_invariants"
@@ -40,22 +99,22 @@
         },
         {
           "anchor": {
-            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
-            "content": "sha256:2b10f0dbb7a4ca8dcffd32e3e82f5752e90a2aa1be53dbdd59649fda0b563c19",
+            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "content": "sha256:43a6b7a0996a561b6aea925cce0ac149a87df722c01c31fe6c0b60daef765b65",
             "locator": {
               "kind": "symbol",
-              "name": "_verified_disposition"
+              "name": "_run_same_file"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
-            "content": "sha256:61632a29cf311a9c3218ede560b6a0da186d1c8e544136953cc71124393e85c2",
+            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "content": "sha256:10d9335d9d00f171d4e39f34b0c2a25146d06d2087752a4c7fc3fdce6b8ec675",
             "locator": {
               "kind": "symbol",
-              "name": "_run_same_file"
+              "name": "run_stage2"
             }
           },
           "kind": "code"
@@ -63,48 +122,48 @@
       ]
     },
     "2": {
-      "note": "`_run_unexplained`, `_attach_quotes_grounded`, `_apply_unexplained_decision`, and `load_same_file_live_invariants` load live same-file invariants, verify attach quote grounding, downgrade ungrounded attaches to `no_invariant`, and handle `file:`/`hunk:` subjects symmetrically.",
+      "note": "`_validate_unexplained`, `load_same_file_live_invariants`, `_attach_entries_grounded`, and `_run_unexplained` validate unexplained replies, verify per-target path and quote grounding on `attach`, downgrade ungrounded attaches across grouped subjects, and handle `file:`/`hunk:` subjects canonically.",
       "targets": [
         {
           "anchor": {
-            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
-            "content": "sha256:d4ba284717b26dfebb24448b441b9b65595e1d6eee0df1e5fea23da3d9a752ea",
+            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "content": "sha256:600fdd4facda54c0c4ed7faf855d3a7c0d9a1976398c4509c14df18dbb807cf5",
             "locator": {
               "kind": "symbol",
-              "name": "_run_unexplained"
+              "name": "_validate_unexplained"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
-            "content": "sha256:b78bfbc109ee63c3a1a6a1baa0109f5d7328b56836e728b44dbce5d4a0f46a4b",
-            "locator": {
-              "kind": "symbol",
-              "name": "_attach_quotes_grounded"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
-            "content": "sha256:289491ca00a05d19830e0d33b2177bf8a4e580ec89036f4f963cd12945d5321e",
-            "locator": {
-              "kind": "symbol",
-              "name": "_apply_unexplained_decision"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
-            "content": "sha256:96f477505af09942d8bc1cc1bed34264c40782bb6ff17d31993e6eda84e68236",
+            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "content": "sha256:0f37052adea20b91a7a168877e449aa03b4a3aff6389b553a154f3bb86873bc3",
             "locator": {
               "kind": "symbol",
               "name": "load_same_file_live_invariants"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "content": "sha256:33d6022be9775fbb589fd80ada6454f2846f4fd8159af2d56877caf6116b04dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attach_entries_grounded"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "content": "sha256:128e5caf72bed646105c2bd2b69de97b1d02ba13f3e2e5d5e1de45dc89d8e584",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_unexplained"
             }
           },
           "kind": "code"

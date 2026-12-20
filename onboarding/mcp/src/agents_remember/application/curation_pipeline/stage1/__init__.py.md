@@ -14,7 +14,7 @@ Contains only the package docstring; no runtime logic or side effects run at imp
 
 ## Relationships
 
-Parent package of `stage1/cards.py` and `stage1/card_repair.py` under `application/curation_pipeline/`.
+Parent package of `stage1/cards.py` and `stage1/renderer.py` under `application/curation_pipeline/`.
 
 ## Evidence
 

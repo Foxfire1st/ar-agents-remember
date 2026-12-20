@@ -3,45 +3,34 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`run_stage3`, `_dry_run_cleanup`, `_try_deterministic_writer_alignment`, `_commit_with_bounded_repair`, and `_run_one_writer_repair_round` orchestrate deterministic dry-run cleanup, bounded guarded handoff commit with flip-ban rollback, MQC closure, and coherence execution.",
+      "note": "`run_stage3`, `_try_align`, `_commit_with_bounded_repair`, and `_run_writer_repair_round` orchestrate deterministic dry-run cleanup, bounded guarded handoff commit with flip-ban rollback, MQC closure, and coherence execution.",
       "targets": [
         {
           "anchor": {
-            "blob": "18908a5bf7948d37a3b440b52c32eb22a940f0c3",
-            "content": "sha256:4e5b0936caf679cbe7502ad1174e21236cdc653fa3b1dd404be5017e3564d0cd",
+            "blob": "a284c22ceda3bc425a5b783f5772ccfd9417d67e",
+            "content": "sha256:fd30e97e7e7d05e7088cc86372a3dfb76f7b7d3ce113f3c0664c847d9228db6f",
             "locator": {
               "kind": "symbol",
-              "name": "run_stage3"
+              "name": "_try_align"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "18908a5bf7948d37a3b440b52c32eb22a940f0c3",
-            "content": "sha256:edcd6e3b9f832a7a5362c058700ce22d53538c77fa17544101ba5ba8aa36b353",
+            "blob": "a284c22ceda3bc425a5b783f5772ccfd9417d67e",
+            "content": "sha256:f81585b48a83cf62883d88c1a07841971b790a8151032a6ae1e08f579bc35e51",
             "locator": {
               "kind": "symbol",
-              "name": "_dry_run_cleanup"
+              "name": "_run_writer_repair_round"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "18908a5bf7948d37a3b440b52c32eb22a940f0c3",
-            "content": "sha256:340ddca7d7e869f0a141267a55ca6dee21005a4e00b71b1a2e8f18a60b0b89be",
-            "locator": {
-              "kind": "symbol",
-              "name": "_try_deterministic_writer_alignment"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "18908a5bf7948d37a3b440b52c32eb22a940f0c3",
-            "content": "sha256:50e180ef8a236188dec1c80643d077e8e313c18307eef5f901ef23d37c2f7b9e",
+            "blob": "a284c22ceda3bc425a5b783f5772ccfd9417d67e",
+            "content": "sha256:4fbf6653c1b431bb174656db91f93241eafb90af0c1131fe39004bcea085cebf",
             "locator": {
               "kind": "symbol",
               "name": "_commit_with_bounded_repair"
@@ -51,11 +40,11 @@
         },
         {
           "anchor": {
-            "blob": "18908a5bf7948d37a3b440b52c32eb22a940f0c3",
-            "content": "sha256:4237fd8d323ef7466e3ac80cf1cb975bf4f10588d1d417fac1020b4bd3b61aac",
+            "blob": "a284c22ceda3bc425a5b783f5772ccfd9417d67e",
+            "content": "sha256:6f9fedc85155b89c9b842b5276fd174c9eb06cdf54f6d701dc5829c3710a257e",
             "locator": {
               "kind": "symbol",
-              "name": "_run_one_writer_repair_round"
+              "name": "run_stage3"
             }
           },
           "kind": "code"

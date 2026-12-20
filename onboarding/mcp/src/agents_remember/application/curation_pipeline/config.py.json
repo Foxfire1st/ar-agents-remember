@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3f9dfc9b9aba763519bce4671a9fc2a2ce654bff",
-        "content": "sha256:51a8a3153887ecf776503d5d9ca8831bb2b6b7e2c6b84b29925f06c8901fccbe",
+        "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+        "content": "sha256:9ad9655454efd63103f1aa7e93d02c870abe7af91bf2e1170e45a93a866e4282",
+        "locator": {
+          "kind": "symbol",
+          "name": "StopReason"
+        }
+      },
+      "id": "RLZ-602795",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Declares UNSTRUCTURED_REVIEW_DIRECTIVES and maps it into MODEL_STOP_WORDS for legacy unstructured verdicts.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+        "content": "sha256:36aeeb517c3102f2089ce162146307e418019147b10fd84d2ec65857a3f1a471",
         "locator": {
           "kind": "symbol",
           "name": "PipelineEventSink"
@@ -26,41 +44,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f9dfc9b9aba763519bce4671a9fc2a2ce654bff",
-            "content": "sha256:f59a66318c14127ecaf45d048afbd23cff2b57c15856146414e028a9842f2dbb",
-            "locator": {
-              "kind": "symbol",
-              "name": "PipelineConfig"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3f9dfc9b9aba763519bce4671a9fc2a2ce654bff",
-            "content": "sha256:51a8a3153887ecf776503d5d9ca8831bb2b6b7e2c6b84b29925f06c8901fccbe",
-            "locator": {
-              "kind": "symbol",
-              "name": "PipelineEventSink"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3f9dfc9b9aba763519bce4671a9fc2a2ce654bff",
-            "content": "sha256:6816351ff7159169eba2f7663799a60fe5a23d0db49fbff94cbd8cda5347eeee",
-            "locator": {
-              "kind": "symbol",
-              "name": "emit_pipeline_event"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3f9dfc9b9aba763519bce4671a9fc2a2ce654bff",
-            "content": "sha256:24293411f142c8d5c343593bf7d99ee34317e0cc17da4dada941e73669bceaad",
+            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "content": "sha256:9ad9655454efd63103f1aa7e93d02c870abe7af91bf2e1170e45a93a866e4282",
             "locator": {
               "kind": "symbol",
               "name": "StopReason"
@@ -70,8 +55,8 @@
         },
         {
           "anchor": {
-            "blob": "3f9dfc9b9aba763519bce4671a9fc2a2ce654bff",
-            "content": "sha256:03157a240b719a810b30a4dc2696a838d61dcc7a454f3c978ed020a13cfc6006",
+            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "content": "sha256:6559931dae58bdd850986a011c669ee1108ea9a51b0d9213e7d3a556bb28d711",
             "locator": {
               "kind": "symbol",
               "name": "MODEL_STOP_WORDS"
@@ -81,8 +66,8 @@
         },
         {
           "anchor": {
-            "blob": "3f9dfc9b9aba763519bce4671a9fc2a2ce654bff",
-            "content": "sha256:d13f8d0664468522ab65feefdef2cae56acd896c884048d314b12e25d449223c",
+            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "content": "sha256:fbd142061f5a07acb39f2c6e873bdc879f5b5aa88d0fac3fff63c9959807434e",
             "locator": {
               "kind": "symbol",
               "name": "HarnessAbort"
@@ -92,8 +77,41 @@
         },
         {
           "anchor": {
-            "blob": "3f9dfc9b9aba763519bce4671a9fc2a2ce654bff",
-            "content": "sha256:e57e6827740796113f8d42bb71cba0962b4bdeda8850cd82a61d85d999bd1e0d",
+            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "content": "sha256:36aeeb517c3102f2089ce162146307e418019147b10fd84d2ec65857a3f1a471",
+            "locator": {
+              "kind": "symbol",
+              "name": "PipelineEventSink"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "content": "sha256:df9a6395024c65b96bf44453e118929261646e482a8a9472f638a3fe0517df6e",
+            "locator": {
+              "kind": "symbol",
+              "name": "emit_pipeline_event"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "content": "sha256:131a96540f86f04cdaf8194c53c9e23103c38d436fbf363b71e31be9df95f900",
+            "locator": {
+              "kind": "symbol",
+              "name": "PipelineConfig"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "content": "sha256:1bbc605bdcd2c64d6661427797faf5e3cd4a89b0e23116b5796e818e5defe9cb",
             "locator": {
               "kind": "symbol",
               "name": "merge_strip_roots"
@@ -108,8 +126,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f9dfc9b9aba763519bce4671a9fc2a2ce654bff",
-            "content": "sha256:ea5ecff9df58ff06ebca2fc2275bcec9a4d87d37a782db6199b6e3950c1da51b",
+            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "content": "sha256:3deb3e5341f5acb5d7b4d5b2c72c6fb27cb461b1882f2e29b7ddaed29988dfe7",
             "locator": {
               "kind": "symbol",
               "name": "SUPPORTED_ITEM_KINDS"

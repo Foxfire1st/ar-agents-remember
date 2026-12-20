@@ -14,7 +14,7 @@ Contains only the package docstring; no runtime logic or side effects run at imp
 
 ## Relationships
 
-Parent package of the 4-stage guided curation modules (`alignments.py`, `ar_bridge.py`, `assembler.py`, `batching.py`, `card_editor.py`, `config.py`, `lease.py`, `orchestrator.py`, `post_mqc_checkpoint.py`, `prompts.py`, `publisher.py`, `scratch_routes.py`, `worktree_tx.py`), the stage subpackages (`stage0/prep.py`, `stage1/{cards,card_repair}.py`, `stage2/{knowledge,knowledge_validation,relations,relations_validation}.py`, `stage3/{coherence,mqc,publish,rejudge,repair_scope,review_repair}.py`), and `application/curation_pipeline/backends/`.
+Parent package of the 4-stage guided curation modules (`apply.py`, `ar_bridge.py`, `batching.py`, `config.py`, `draft.py`, `lease.py`, `orchestrator.py`, `post_mqc_checkpoint.py`, `prompts.py`, `publisher.py`, `scratch_routes.py`, `worktree_tx.py`), the stage and repair subpackages (`stage0/prep.py`, `stage1/{cards,renderer}.py`, `stage2/{candidate_briefs,closure,dtos,knowledge,relations}.py`, `stage3/{coherence,coherence_truth,mqc,publish,rejudge}.py`, `repair/scoped_repair.py`), and `application/curation_pipeline/backends/`.
 
 ## Evidence
 

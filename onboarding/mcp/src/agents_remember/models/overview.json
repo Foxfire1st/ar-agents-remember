@@ -5071,14 +5071,14 @@
       ]
     },
     "352": {
-      "note": "`models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies, profile configs importing kernel defaults (`max_context` required, `reuse_session=True`, `structured_output`, `effective_max_tokens`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult` with Pydantic stage response schemas (`stage_response_schema`), and run telemetry records.",
+      "note": "`models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies (including `\"unstructured_review_directives\"`), profile configs importing kernel defaults (`max_context` required, `reuse_session=True`, `structured_output`, `effective_max_tokens`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult` with Pydantic stage response schemas (`stage_response_schema`), and run telemetry records.",
       "targets": [
         {
           "anchor": {
-            "blob": "a5795c8c87df92ce83d9d974c11e5466d0af766f",
-            "content": "sha256:51c922122a907662df21e64183a71e06990ac8fb10d0a94768c243aac9c10dd8",
+            "blob": "e3e78d96e19272a39bf25130a85827e965262bc9",
+            "content": "sha256:2ac3aab8a5d7f8249a02f19ad14061da413c56556b187f7e2fad9d835183c8d5",
             "locator": {
-              "end": 26,
+              "end": 27,
               "kind": "line_range",
               "start": 12
             },

@@ -3,26 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-        "content": "sha256:10ae2b0612c25baa6b169b9c093e672deaf2d116e924bb722d75b6c4275ac3a3",
+        "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+        "content": "sha256:b6774707fa86c66ea2a63474e647e87ffb32f09bdc291b6f0d96665e143afea0",
         "locator": {
           "kind": "symbol",
-          "name": "_record_evidence_digest"
+          "name": "_offending_candidates"
         }
       },
-      "id": "RLZ-0HH9WP",
-      "invariant": "INV-7SXCCJ",
+      "id": "RLZ-1HF4D2",
+      "invariant": "INV-SXH9ZM",
       "origin": {
-        "handoffEntry": "BUG-R108-isolated-tx",
-        "leaf": "261112-BUG-L108"
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
       },
-      "rationale": "Captures SHA-256 digests of cited code:/memory:/task: evidence bytes during coherence judging.",
+      "rationale": "Isolates matched rejected coherence judgments by exact target and 0-based submitted judgments[idx] index while falling back to all candidates when refusal problems cannot be localized.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-        "content": "sha256:82253f1aa8ffb46975389dabe7a70e3769693093ecd27000cf0ed4b8aba585a5",
+        "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+        "content": "sha256:6ada00094a67187177d31cc853646cf28ca6420cdf9268256274ef1e62e45fd1",
         "locator": {
           "kind": "symbol",
           "name": "_judge_coherence_batches"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-        "content": "sha256:2d550c6eff023998f9c707f79a2232c6e6a62177427f63bccbe6365282392298",
+        "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+        "content": "sha256:d9824301e37e047df2ec65c3035e680e634ca18a5ba61465cc2d020697fc2542",
         "locator": {
           "kind": "symbol",
           "name": "_run_coherence"
@@ -54,16 +54,34 @@
       },
       "rationale": "Emits curator_coherence gate_checked events with candidate and judgment counts.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+        "content": "sha256:8a04671dd0c70b8022b7a9b66cdf0d1c6f05bd10219499736bbed00775a48cc8",
+        "locator": {
+          "kind": "symbol",
+          "name": "_validate_coherence_evidence_ref"
+        }
+      },
+      "id": "RLZ-ZVKN20",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-7SXCCJ",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Validates coherence evidenceRef paths against EvidenceRef and AR's resolver and records judgment-time SHA-256 evidence digests.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`_CoherenceEnv`, `_run_coherence`, `_extract_coherence_candidates`, and `_judge_coherence_batches` prepare coherence candidates, judge them through dual-bound `run_halving_batches`, validate `closeoutReady`, and emit `gate_checked` telemetry.",
+      "note": "`_CoherenceEnv`, `_run_coherence`, and `_judge_coherence_batches` prepare coherence candidates, collect Git-diff ground-truth facts, judge them through dual-bound `run_packed_batches`, validate `closeoutReady`, and emit `gate_checked` telemetry.",
       "targets": [
         {
           "anchor": {
-            "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-            "content": "sha256:617f88523b7ec26437d5487eb8534a741d247d073b7a5e5e51505ed5b702e6fe",
+            "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+            "content": "sha256:365e6c0889f2c6d166e77a0b8bba23626be5d0fc91388ce893efc667eaee0361",
             "locator": {
               "kind": "symbol",
               "name": "_CoherenceEnv"
@@ -73,8 +91,8 @@
         },
         {
           "anchor": {
-            "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-            "content": "sha256:2d550c6eff023998f9c707f79a2232c6e6a62177427f63bccbe6365282392298",
+            "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+            "content": "sha256:d9824301e37e047df2ec65c3035e680e634ca18a5ba61465cc2d020697fc2542",
             "locator": {
               "kind": "symbol",
               "name": "_run_coherence"
@@ -84,19 +102,8 @@
         },
         {
           "anchor": {
-            "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-            "content": "sha256:7cb43bb36bc054fd40558b4c2530d9cac39b17dfd169cb74f16f308159285176",
-            "locator": {
-              "kind": "symbol",
-              "name": "_extract_coherence_candidates"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-            "content": "sha256:82253f1aa8ffb46975389dabe7a70e3769693093ecd27000cf0ed4b8aba585a5",
+            "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+            "content": "sha256:6ada00094a67187177d31cc853646cf28ca6420cdf9268256274ef1e62e45fd1",
             "locator": {
               "kind": "symbol",
               "name": "_judge_coherence_batches"
@@ -107,34 +114,23 @@
       ]
     },
     "2": {
-      "note": "`_record_evidence_digest`, `_verify_judged_evidence_digests`, `_validate_coherence_evidence_ref`, and `_judge_one_coherence_batch` verify `evidenceRef` paths against AR's resolver, bind judgment-time SHA-256 digests, abort `CHECKPOINT_DRIFT` on evidence mutation, and halve missing-candidate retries.",
+      "note": "`_verify_digests`, `_validate_coherence_evidence_ref`, `_judge_one_coherence_batch`, and `_absorb_judgments` verify `evidenceRef` paths via `EvidenceRef.parse` and AR's resolver, reject ground-truth contradictions, bind judgment-time SHA-256 digests, abort `CHECKPOINT_DRIFT` on evidence mutation, and halve missing-candidate retries.",
       "targets": [
         {
           "anchor": {
-            "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-            "content": "sha256:10ae2b0612c25baa6b169b9c093e672deaf2d116e924bb722d75b6c4275ac3a3",
+            "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+            "content": "sha256:c888f0973f43fb06ed0cf44dcd292358e6816a351b2aab702620a3a10c4e9b08",
             "locator": {
               "kind": "symbol",
-              "name": "_record_evidence_digest"
+              "name": "_verify_digests"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-            "content": "sha256:af40ee9024ee05be780b8fc460f4932be00961ec554d4c6dd4d4e4da817329b9",
-            "locator": {
-              "kind": "symbol",
-              "name": "_verify_judged_evidence_digests"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-            "content": "sha256:c88576894b74429d8a6162999e730cf54effd61351024b01fd2a83f940453e33",
+            "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+            "content": "sha256:8a04671dd0c70b8022b7a9b66cdf0d1c6f05bd10219499736bbed00775a48cc8",
             "locator": {
               "kind": "symbol",
               "name": "_validate_coherence_evidence_ref"
@@ -144,11 +140,22 @@
         },
         {
           "anchor": {
-            "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-            "content": "sha256:91ad6000df2833c51c6e94f807503eb86d2bc64cafe523505924ef829d45011f",
+            "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+            "content": "sha256:0c642e3ea3e5b9337f24f8356d8bc54200a886b8f4e7bc16bf21f70408f7dbbc",
             "locator": {
               "kind": "symbol",
               "name": "_judge_one_coherence_batch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+            "content": "sha256:6fc78bc4f95bcecce853d577b55599a8757561c62079bef1a5e2386dceee57bb",
+            "locator": {
+              "kind": "symbol",
+              "name": "_absorb_judgments"
             }
           },
           "kind": "code"
@@ -156,37 +163,37 @@
       ]
     },
     "3": {
-      "note": "`_publish_coherence`, `_repair_publish_refusal`, and `_changed_memory_files` publish with round-scoped `delivery_attempt` and `expected_evidence_digests`, abort `CHECKPOINT_DRIFT` on drift, halve refusal repairs, and inspect changed memory files via `git status --porcelain -z`.",
+      "note": "`_changed_memory_files`, `_offending_candidates`, and `_publish_coherence` list changed memory paths via `git status --porcelain -z`, publish with round-scoped `delivery_attempt` and `expected_evidence_digests`, abort `CHECKPOINT_DRIFT` on drift, and on refusal re-judge matched offending candidates (falling back to all candidates when a refusal cannot be localized).",
       "targets": [
         {
           "anchor": {
-            "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-            "content": "sha256:afd9b80371d91cc6b4d0bb8d99b665e8952a8114b2f3a00689ed051f42d7a175",
-            "locator": {
-              "kind": "symbol",
-              "name": "_publish_coherence"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-            "content": "sha256:d179cacc076565567ecc2c05b62bd5f80256829441f7a164b18c6d78703f1171",
-            "locator": {
-              "kind": "symbol",
-              "name": "_repair_publish_refusal"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "dab730362ad6bab6d5270f355c3d85eb93a1e1d4",
-            "content": "sha256:81eb5876971f9c979f174854a360c83103b339e61125b45894251269230d491f",
+            "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+            "content": "sha256:cbf4b422d219ef4b930d3d9dab91aae5b7d6620d27cc91c2fcb663b9d50e9c91",
             "locator": {
               "kind": "symbol",
               "name": "_changed_memory_files"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+            "content": "sha256:b6774707fa86c66ea2a63474e647e87ffb32f09bdc291b6f0d96665e143afea0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_offending_candidates"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "0271ea56b36705cd1e6141cba0643e81e1264bf0",
+            "content": "sha256:09a3306f427d56069c083a334555a755615f6ec203a05c7b70b1ee689c56f71c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_publish_coherence"
             }
           },
           "kind": "code"

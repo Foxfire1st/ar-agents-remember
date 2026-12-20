@@ -3,8 +3,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8d08ca7bdcbf952c19bcf0fa312492c847b29503",
-        "content": "sha256:e45597788868f229690edd2d632f1cc11ba97c2646872998505a28b7f3398a55",
+        "blob": "b6b2315d7584f31e65f130a65ae9aa0c29e5110b",
+        "content": "sha256:35bc93862686a0f6d1b29c58d97709da5924f0f520593a0f1dc1eaa41189fc24",
+        "locator": {
+          "kind": "symbol",
+          "name": "HistoryDiffCache"
+        }
+      },
+      "id": "RLZ-3AEHP6",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Caches pre/post JSON blobs (docs()) and indexes shared history files by row ID and subject (history_index()) for one verify_directive_deltas call (reclaimed after each call; pre- and post-renewal each create a fresh cache).",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "b6b2315d7584f31e65f130a65ae9aa0c29e5110b",
+        "content": "sha256:dc64bf47df5cd5c06226e95d353fd8ffed98e39ae45c1c3ab0041ebae72cc4a4",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_canonical_review_directives"
+        }
+      },
+      "id": "RLZ-G7CH8F",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Re-verifies cached verdict directives against live canonical task JSON baselineFindings and addedFindings before any planning or mutation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b6b2315d7584f31e65f130a65ae9aa0c29e5110b",
+        "content": "sha256:c5fbbbdebcf4ecb5721b492ead488d4a3eb3afe371bcf657212baad5a972cd8c",
         "locator": {
           "kind": "symbol",
           "name": "verify_checkpoint_live_trees"
@@ -21,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "8d08ca7bdcbf952c19bcf0fa312492c847b29503",
-        "content": "sha256:b55c6db403b2b473972fe4bac3606ada19708e6ec47200bc880c9139fa133053",
+        "blob": "b6b2315d7584f31e65f130a65ae9aa0c29e5110b",
+        "content": "sha256:e4a92f65290c810a0a22ae85cbc9314499800288f962759f558fac6c1dd1bcb1",
         "locator": {
           "kind": "symbol",
           "name": "write_post_mqc_checkpoint"
@@ -40,14 +76,81 @@
   ],
   "references": {
     "1": {
-      "note": "`PostMqcCheckpoint`, `write_post_mqc_checkpoint`, `load_post_mqc_checkpoint`, `verify_checkpoint_live_trees`, and `restore_stage_objects` persist `post_mqc_checkpoint.json` and `checkpoint_refs.json` in two separate file writes with SHA-256 verification of `checkpoint_refs.json` and fail closed on live code or memory tree drift.\n\nAnchor: symbols PostMqcCheckpoint, write_post_mqc_checkpoint, load_post_mqc_checkpoint, verify_checkpoint_live_trees, restore_stage_objects",
+      "note": "`PostMqcCheckpoint`, `write_post_mqc_checkpoint`, `load_post_mqc_checkpoint`, `verify_checkpoint_live_trees`, `verify_canonical_review_directives`, `restore_stage_objects`, and `HistoryDiffCache` persist `post_mqc_checkpoint.json` and `checkpoint_refs.json` in two separate file writes with SHA-256 verification, fail closed on live-tree or canonical-directive drift, and cache JSON blobs and history indexes per verification call.",
       "targets": [
         {
           "anchor": {
-            "blob": "8d08ca7bdcbf952c19bcf0fa312492c847b29503",
-            "content": "sha256:7c197391c4cd1e37770b3b97370337c1a8e726c8cb301bf1736ada3a45808823",
+            "blob": "b6b2315d7584f31e65f130a65ae9aa0c29e5110b",
+            "content": "sha256:cb1a2d227af81d6cff01255bbcd375d5bacc707dab64ecd334cb074a549e1274",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "PostMqcCheckpoint"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b6b2315d7584f31e65f130a65ae9aa0c29e5110b",
+            "content": "sha256:e4a92f65290c810a0a22ae85cbc9314499800288f962759f558fac6c1dd1bcb1",
+            "locator": {
+              "kind": "symbol",
+              "name": "write_post_mqc_checkpoint"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b6b2315d7584f31e65f130a65ae9aa0c29e5110b",
+            "content": "sha256:86e7d4c38d8d705b8651b40bd28d2890cfaf029f904bc970053948534e8b143e",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_post_mqc_checkpoint"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b6b2315d7584f31e65f130a65ae9aa0c29e5110b",
+            "content": "sha256:c5fbbbdebcf4ecb5721b492ead488d4a3eb3afe371bcf657212baad5a972cd8c",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_checkpoint_live_trees"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b6b2315d7584f31e65f130a65ae9aa0c29e5110b",
+            "content": "sha256:dc64bf47df5cd5c06226e95d353fd8ffed98e39ae45c1c3ab0041ebae72cc4a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_canonical_review_directives"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b6b2315d7584f31e65f130a65ae9aa0c29e5110b",
+            "content": "sha256:0612f8fbab03b91956fd2f5578319806db5b402ec8597ef977950305aa81ebcd",
+            "locator": {
+              "kind": "symbol",
+              "name": "restore_stage_objects"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b6b2315d7584f31e65f130a65ae9aa0c29e5110b",
+            "content": "sha256:35bc93862686a0f6d1b29c58d97709da5924f0f520593a0f1dc1eaa41189fc24",
+            "locator": {
+              "kind": "symbol",
+              "name": "HistoryDiffCache"
             }
           },
           "kind": "code"

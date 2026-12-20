@@ -34,7 +34,7 @@
         "handoffEntry": "BUG-R108-isolated-tx",
         "leaf": "261112-BUG-L108"
       },
-      "rationale": "Re-verifies staged coherence trees and judgment-time evidence SHA-256 digests: called with check_memory_evidence=False pre-install in publisher.py:458-464 (skipping memory: refs) and check_memory_evidence=True post-install in ar_bridge.py:488-494 before canonical publication.",
+      "rationale": "Re-verifies staged coherence trees and judgment-time evidence SHA-256 digests: called with check_memory_evidence=False pre-install in publisher.py:458-464 (skipping memory: refs) and check_memory_evidence=True post-install in ar_bridge.py:412-414 (InProcessARBridge.publish_coherence_live) before canonical publication.",
       "role": "enforcement"
     }
   ],

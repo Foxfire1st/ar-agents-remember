@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "ffeee46c03da113aabae623a7d345855439770dd",
+        "blob": "5c3d78a2983d6699c20d681ae86da6365a018f39",
         "content": "sha256:e4f2556548379b7c7d2ec464d8213200395f2c661e6b8dddd22095d4909b3aed",
         "locator": {
           "kind": "symbol",
@@ -20,41 +20,24 @@
     },
     {
       "anchor": {
-        "blob": "ffeee46c03da113aabae623a7d345855439770dd",
-        "content": "sha256:382a74b8c0b9bef533959c9e7131c3f1c6b4ea83f62a7af28f5b163d9d36a103",
+        "blob": "5c3d78a2983d6699c20d681ae86da6365a018f39",
+        "content": "sha256:ea87db2704c72216aa7a320f3cfca0da7a88fb1039cae81b9c8a756723a05d42",
         "locator": {
           "kind": "symbol",
-          "name": "CurationPipelineScopedRepairTests.test_scoped_repair_scoping_confinement_renewal_and_receipts"
+          "name": "TestMemoryTransactionAndPublisher.test_zero_live_writes_on_failures_and_shared_publisher"
         }
       },
-      "facet": "Proves word-boundary finding scoping, patch/merged-work/changed-paths confinement, scratch-isolated failure preservation, in-process KIC delta enforcement, repair_no_progress, and full scoped repair renewal.",
-      "id": "PRF-B5B5CT",
-      "invariant": "INV-AJHPRF",
+      "facet": "Proves zero live writes on scratch-phase MQC/KIC/confinement failures, shared Publisher per-path promotion (_assert_shared_publisher:1392-1429 observing live installed bytes on the passing run_live_mqc call and restoring prior live bytes after post-promote MQC/coherence refusal without sampling intermediate writes), scratch MQC onboarding/entity isolation, judgment-time and live-prepare evidence-drift rejection, leaf admission, Round-1 confinement, and partial-brief manifest persistence.",
+      "id": "PRF-82NMH6",
+      "invariant": "INV-7SXCCJ",
       "origin": {
-        "handoffEntry": "BUG-R108-upd-AJHPRF",
-        "leaf": "261112-BUG-L108"
+        "handoffEntry": "BUG-R109-upd-7SXCCJ",
+        "leaf": "261112-BUG-L109"
       }
     },
     {
       "anchor": {
-        "blob": "ffeee46c03da113aabae623a7d345855439770dd",
-        "content": "sha256:382a74b8c0b9bef533959c9e7131c3f1c6b4ea83f62a7af28f5b163d9d36a103",
-        "locator": {
-          "kind": "symbol",
-          "name": "CurationPipelineScopedRepairTests.test_scoped_repair_scoping_confinement_renewal_and_receipts"
-        }
-      },
-      "facet": "Proves sanitized field-shape-specific scoped record re-ask formatting and attempt-2 failure round-trip without echoing raw rejected values.",
-      "id": "PRF-H6P0C3",
-      "invariant": "INV-SXH9ZM",
-      "origin": {
-        "handoffEntry": "BUG-R108-upd-SXH9ZM",
-        "leaf": "261112-BUG-L108"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "ffeee46c03da113aabae623a7d345855439770dd",
+        "blob": "5c3d78a2983d6699c20d681ae86da6365a018f39",
         "content": "sha256:ea87db2704c72216aa7a320f3cfca0da7a88fb1039cae81b9c8a756723a05d42",
         "locator": {
           "kind": "symbol",
@@ -71,31 +54,31 @@
     },
     {
       "anchor": {
-        "blob": "ffeee46c03da113aabae623a7d345855439770dd",
-        "content": "sha256:ea87db2704c72216aa7a320f3cfca0da7a88fb1039cae81b9c8a756723a05d42",
+        "blob": "5c3d78a2983d6699c20d681ae86da6365a018f39",
+        "content": "sha256:6942e9b8b2316f6cabba9b7666651aa576ad808fc6170955761808b709b0385b",
         "locator": {
           "kind": "symbol",
-          "name": "TestMemoryTransactionAndPublisher.test_zero_live_writes_on_failures_and_shared_publisher"
+          "name": "CurationPipelineScopedRepairTests.test_scoped_repair_prose_invariance_confinement_renewal_and_receipts"
         }
       },
-      "facet": "Proves zero live writes on scratch-phase MQC/KIC/confinement failures, shared Publisher per-path promotion with rollback on post-promote live gate refusal (observing pre-rollback live writes at :1121-1145), scratch MQC onboarding/entity isolation, judgment-time and live-prepare evidence-drift rejection, leaf admission, Round-1 confinement, and partial-brief manifest persistence.",
-      "id": "PRF-XX47GJ",
-      "invariant": "INV-7SXCCJ",
+      "facet": "Proves executable prose-invariance across all 7 RepairAction kinds, fail-closed unstructured_review_directives refusal, per-directive progress/freshness verification, two-ref sidecar note confinement, canonical persisted addedFindings, HistoryDiffCache O(N) scaling, in-process KIC delta, repair_no_progress, and full 3-class renewal.",
+      "id": "PRF-XYGAM8",
+      "invariant": "INV-AJHPRF",
       "origin": {
-        "handoffEntry": "BUG-R108-isolated-tx",
-        "leaf": "261112-BUG-L108"
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
       }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "`CurationPipelineScopedRepairTests` and `TestMemoryTransactionAndPublisher` prove word-boundary finding scoping, target confinement, sanitized field-shape reask formatting/roundtrip, in-process KIC delta enforcement, `MemoryTransaction` scratch isolation/CAS/promotion/route-index/evidence-drift guards, zero live writes on scratch-phase failures, and shared `Publisher` finalization with rollback on post-promote live gate refusal.\n\nAnchor: symbols CurationPipelineScopedRepairTests, TestMemoryTransactionAndPublisher",
+      "note": "`CurationPipelineScopedRepairTests` and `TestMemoryTransactionAndPublisher` prove typed `RepairDirective` prose-invariance across all seven `RepairAction` kinds, fail-closed unstructured-BLOCK refusal, per-directive delta verification, target confinement, in-process KIC delta enforcement, `MemoryTransaction` scratch isolation/CAS/promotion/route-index/evidence-drift guards, zero live writes on scratch-phase failures, and shared `Publisher` finalization with rollback on post-promote live gate refusal.",
       "targets": [
         {
           "anchor": {
-            "blob": "ffeee46c03da113aabae623a7d345855439770dd",
-            "content": "sha256:3b3c95170b3e1648d0b18cd596cf5c43d0f2abf3dadc3f0e63f821e9b2a4fe7e",
+            "blob": "5c3d78a2983d6699c20d681ae86da6365a018f39",
+            "content": "sha256:31afbfbfe31eea2a65f16c620c8e1a158e118f268d9d706f4739daf396b3a943",
             "locator": {
               "kind": "file"
             }

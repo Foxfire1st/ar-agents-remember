@@ -1,0 +1,185 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/apply.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+        "content": "sha256:b17b7de0983bd2d44fdc28c56a326757946936a68dc07107b14fca5399e2b2c9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_check_note_ref_entries"
+        }
+      },
+      "id": "RLZ-D8Q4B9",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Checks sidecar references key-set equality (under note_only), removed pre-existing references, modified unallowed references, and non-note mutations on allowed references after note revision application.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+        "content": "sha256:1dbac41c4430ea6ebe7591864fa39b25e5d6639bfb73323be0d0b6143f668405",
+        "locator": {
+          "kind": "symbol",
+          "name": "apply_card_plan"
+        }
+      },
+      "id": "RLZ-HHEHPS",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-YAWCR1",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Executes Stage 1 CardApplyPlan disk mutations in scratch: unlinks delete pairs sequentially via delete_card_pair before snapshotting, and snapshots create/update across markdown writes, author_structured_references, and revise_reference_note with individual-file rollback via restore_card_pair_bytes on specified errors, scoped NoteConfinement failure, or new unresolved targets.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`apply_card_plan` delegates `delete` sequentially to `delete_card_pair` before snapshotting, and for `create`/`update` snapshots card and sidecar bytes and unresolved targets and restores individual files via `restore_card_pair_bytes` on specified errors, new unresolved targets, or scoped confinement violations.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+            "content": "sha256:1dbac41c4430ea6ebe7591864fa39b25e5d6639bfb73323be0d0b6143f668405",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_card_plan"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+            "content": "sha256:e7c4d1d2dccf6e4bc20365e2e12a66c48caeca5e04961555f74e0237c24d3831",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_card_pair_bytes"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+            "content": "sha256:8dbedc6f78e51bcfbc9ce0c7a44a85c0b31f71125cfba80a4768e7036865b575",
+            "locator": {
+              "kind": "symbol",
+              "name": "restore_card_pair_bytes"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+            "content": "sha256:2d0a13af6e5b21c8bb136282305dda9df42769c4259341a04a18686658c25539",
+            "locator": {
+              "kind": "symbol",
+              "name": "sidecar_unresolved_targets"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_apply_note_revisions` enforces `allowed_note_refs` and sidecar presence, hashes current sidecar bytes, delegates each edit to `card_authoring.revise_reference_note`, and records written paths on `MemoryTransaction`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+            "content": "sha256:50437a346c64eaad9b4a423d5e8a96310feeef849eac14a8aef7a42b6ea64301",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_note_revisions"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`NoteConfinement`, `_check_note_ref_entries`, and `_verify_note_confinement` check card markdown, non-`references` fields, and the complete reference key set in `note_only` mode while protecting pre-existing sibling references and non-`note` fields whenever `allowed_note_refs` is scoped.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+            "content": "sha256:436b12549c4381b71d462c1fbe30ed6c6b91b5e45bc9eb5d1797c0e03f5da60e",
+            "locator": {
+              "kind": "symbol",
+              "name": "NoteConfinement"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+            "content": "sha256:b17b7de0983bd2d44fdc28c56a326757946936a68dc07107b14fca5399e2b2c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_note_ref_entries"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+            "content": "sha256:389a0edf4e71f720d29d8791dada55a3059608476ad62667ad5b5e4574779c66",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_note_confinement"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`shared_card_authoring_scope`, `write_card_markdown`, and `delete_card_pair` share one lazy `authoring_code_scope` inventory and execute confined atomic Markdown writes and sequential pair unlinks in scratch with transaction effect recording.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+            "content": "sha256:6c034d8bf7b1e360c09e1e1a30ae3488210aca19b362c1c2cb24a5020c2b01d8",
+            "locator": {
+              "kind": "symbol",
+              "name": "shared_card_authoring_scope"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+            "content": "sha256:a171fc6a1db07d472917f162010db8a51380c987b0a1c28a698fc55ff6534cfe",
+            "locator": {
+              "kind": "symbol",
+              "name": "write_card_markdown"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+            "content": "sha256:5281a6f3611295f6a74731fbc7e85e4cae04c330b5633239cf8c3d530875ff68",
+            "locator": {
+              "kind": "symbol",
+              "name": "delete_card_pair"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

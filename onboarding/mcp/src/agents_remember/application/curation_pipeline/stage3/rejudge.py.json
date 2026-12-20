@@ -3,8 +3,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-        "content": "sha256:5bdf6442a34199f102430092d0423980b50b97436a19a7305d752fa9361968e9",
+        "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+        "content": "sha256:efd360265c686869f6933acc91b7a1721cb0d00c2872d1f36b6ce62549544b75",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_scoped_rejudgment_diffs"
+        }
+      },
+      "id": "RLZ-45PHP1",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Narrows Stage 3 invariant rejudgment diffs to invariant-linked code paths, falling back to full stage0.file_diffs when no linked path matches.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+        "content": "sha256:286b6c9825e19a2530b0d8096f2c8f19d47c18001ca17ca5798712ca17f788bd",
+        "locator": {
+          "kind": "symbol",
+          "name": "apply_non_destructive_withdrawal"
+        }
+      },
+      "id": "RLZ-9TZVFN",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Preserves sibling covers including untouched handoff handles when scoped rejudgment withdraws a specific claim.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+        "content": "sha256:96f1ecb37cb94424c20da2b126ec599da4b28758b1fa9d25b3dc0b31240b13c6",
         "locator": {
           "kind": "symbol",
           "name": "_execute_rejudgments"
@@ -16,31 +52,31 @@
         "handoffEntry": "E-0GBWN7",
         "leaf": "261210-GCP-L3"
       },
-      "rationale": "Caps fresh single-invariant rejudgments at 8 distinct INV-* subjects per invocation via a fresh seen set (stage3/mqc.py may invoke it multiple times across batches in a round), checks _known_rejudgment_subjects only when non-empty, and requires normalized quotes on changed/extended outcomes.",
+      "rationale": "Deduplicates valid INV-* rejudgment subjects and executes all distinct requests in bounded slices of _MAX_REJUDGMENTS = 8 with quote-grounded validation.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-        "content": "sha256:de68ab00f1b6789d10ecf7ed2377fa27f6490dd190908ac88ded888a5bc29475",
+        "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+        "content": "sha256:7a64a28b5896d1809cf79d6441f4851cc8f1862b7c852e24da46f16b221a09c6",
         "locator": {
           "kind": "symbol",
-          "name": "_Stage3Context.logged_ids"
+          "name": "Stage3Inputs.logged_ids"
         }
       },
-      "id": "RLZ-VSJGK4",
+      "id": "RLZ-JMGTBV",
       "invariant": "INV-0GBWN7",
       "origin": {
-        "handoffEntry": "BUG-R108-upd-0GBWN7",
-        "leaf": "261112-BUG-L108"
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
       },
-      "rationale": "Restricts provenance-eligible call IDs strictly to successful ok calls plus cross-process prior IDs.",
-      "role": "enforcement"
+      "rationale": "Separates successful ok call IDs plus prior-round call IDs from failed attempt CallRecords for handoff provenance.",
+      "role": "support"
     },
     {
       "anchor": {
-        "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-        "content": "sha256:cae3a8651bdad04a827b14909187308bb1489f75c1b787306638baf3dbef6020",
+        "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+        "content": "sha256:6c53ace34a5a04dc8143eb0ba99ead68b43e627b2578868e74d1e0da53a8926e",
         "locator": {
           "kind": "symbol",
           "name": "_extract_reply_problems"
@@ -58,12 +94,12 @@
   ],
   "references": {
     "1": {
-      "note": "`Stage3Result`, `_Stage3Context`, `Stage3Inputs`, and `_refresh_route_index` define Stage 3 shared state, `logged_ids` filtering of successful and prior-round call IDs, and fail-closed route-index refresh.",
+      "note": "`Stage3Result`, `Stage3Inputs`, `run_packed_batches`, `_refresh_route_index`, and `commit_draft_with_align` define Stage 3 shared state, `logged_ids` filtering of successful and prior-round call IDs, packed batch halving, fail-closed route-index refresh, and moved-alignment commits.",
       "targets": [
         {
           "anchor": {
-            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-            "content": "sha256:cd685a11e9c4ead8a63d14b371c793decd6610b85e85154eabfbd640d30c646c",
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:335aeb37c1fd5551887e3eace81a86e6a06db8bb51d2300891de2d9b30487a20",
             "locator": {
               "kind": "symbol",
               "name": "Stage3Result"
@@ -73,19 +109,8 @@
         },
         {
           "anchor": {
-            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-            "content": "sha256:aa95a06f778f2e7bdff1f2787af55e769ceb6ce9ce89b1eceb14b2e416c273ad",
-            "locator": {
-              "kind": "symbol",
-              "name": "_Stage3Context"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-            "content": "sha256:fa5eb6953eac27016d7626b2ebdd300ca4a3f598a0ff4c5e7c8a141cbd053856",
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:1fff5b8a8759809974544533d78f1ae2451afbc7b738a2422d83bb94a6641a04",
             "locator": {
               "kind": "symbol",
               "name": "Stage3Inputs"
@@ -95,11 +120,33 @@
         },
         {
           "anchor": {
-            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-            "content": "sha256:646dd203dbd951a09db49c157286190a210f677e9a300fab3c366b94a8c07cea",
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:f8227c3d9c1438582803ca6a0c63688d92cf1de6c9192a749cacdf0de64cf81a",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_packed_batches"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:242764fb7d6396844a807f850211c871e542d525e983c35385a7ed66395963f0",
             "locator": {
               "kind": "symbol",
               "name": "_refresh_route_index"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:71f3b2e95f0e39ca62150b90c9f0a82e76deaf5a1f1e571a7c0237eef61a2aed",
+            "locator": {
+              "kind": "symbol",
+              "name": "commit_draft_with_align"
             }
           },
           "kind": "code"
@@ -107,26 +154,37 @@
       ]
     },
     "2": {
-      "note": "`_extract_reply_problems` and `_append_unmatched_problems` collect and deduplicate typed `validationProblems` alongside `problems` and `violations`.",
+      "note": "`_parse_legacy_where`, `_prob_dedup_keys`, and `_extract_reply_problems` collect and deduplicate typed `validationProblems` alongside `problems` and `violations`.",
       "targets": [
         {
           "anchor": {
-            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-            "content": "sha256:cae3a8651bdad04a827b14909187308bb1489f75c1b787306638baf3dbef6020",
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:25082e161dd0fceb5901cd77ddd64ea339f1c5ddac1e612813b38972ca7f8e02",
             "locator": {
               "kind": "symbol",
-              "name": "_extract_reply_problems"
+              "name": "_parse_legacy_where"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-            "content": "sha256:b557de5655cfb81f268076916fc257d289fdc7ba0e1daded31d28ac33a82a5d4",
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:22813aac828e193514dce3a90f224fe4f0b112d328429d71d542dbdbbf17c0b1",
             "locator": {
               "kind": "symbol",
-              "name": "_append_unmatched_problems"
+              "name": "_prob_dedup_keys"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:6c53ace34a5a04dc8143eb0ba99ead68b43e627b2578868e74d1e0da53a8926e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_extract_reply_problems"
             }
           },
           "kind": "code"
@@ -134,59 +192,81 @@
       ]
     },
     "3": {
-      "note": "`_MAX_REJUDGMENTS_PER_ROUND`, `_execute_rejudgments`, `_rejudgment_covers`, `_call_validated_rejudgment`, and `_rejudge_one_invariant` bound and ground fresh single-invariant Stage 3 rejudgments and provenance flips.",
+      "note": "`_MAX_REJUDGMENTS`, `build_scoped_rejudgment_diffs`, `apply_non_destructive_withdrawal`, `_call_rejudge_validated`, `_merge_rejudge_covers`, `_rejudge_one_invariant`, and `_execute_rejudgments` chunk and ground fresh single-invariant Stage 3 rejudgments, sibling-preserving withdrawals, and provenance flips.",
       "targets": [
         {
           "anchor": {
-            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-            "content": "sha256:1eae2fc71e5275f1a793455d8dacc16153208466608a8131060732e990fafff5",
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:4bed5b79c480c47ed06d45bd67e1a330b13181f3c12a65926bb1dd92f9b3d7c2",
             "locator": {
               "kind": "symbol",
-              "name": "_MAX_REJUDGMENTS_PER_ROUND"
+              "name": "_MAX_REJUDGMENTS"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-            "content": "sha256:5bdf6442a34199f102430092d0423980b50b97436a19a7305d752fa9361968e9",
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:efd360265c686869f6933acc91b7a1721cb0d00c2872d1f36b6ce62549544b75",
             "locator": {
               "kind": "symbol",
-              "name": "_execute_rejudgments"
+              "name": "build_scoped_rejudgment_diffs"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-            "content": "sha256:9dc5d2d2113453b2e49ed163165a941d13964a7f14320580a5b3844b5a59f863",
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:286b6c9825e19a2530b0d8096f2c8f19d47c18001ca17ca5798712ca17f788bd",
             "locator": {
               "kind": "symbol",
-              "name": "_rejudgment_covers"
+              "name": "apply_non_destructive_withdrawal"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-            "content": "sha256:7f36fe0b3e3712223be0285641a524378e0dd4b44f3446bb4628b65ebe46d32d",
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:175b8b2983366f11d7d9862415c425e05dbb89fff78cc40b3cdaa53c9559de90",
             "locator": {
               "kind": "symbol",
-              "name": "_call_validated_rejudgment"
+              "name": "_call_rejudge_validated"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
-            "content": "sha256:a445dca8e267f3652587619a72c6a28960eb2e6b4f327ae29d01f41a70bb4238",
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:42b312437da96a10abfed223af2ba65e1b2ef5399a39a7aa87567b83df5dcb18",
+            "locator": {
+              "kind": "symbol",
+              "name": "_merge_rejudge_covers"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:65e35c9a001ea84fca05fd57a213bad6497b16e3ed349f603a81843b8261b1fd",
             "locator": {
               "kind": "symbol",
               "name": "_rejudge_one_invariant"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2b8dcbe88fadde80f6e85c56d6aa8c9b89e7b674",
+            "content": "sha256:96f1ecb37cb94424c20da2b126ec599da4b28758b1fa9d25b3dc0b31240b13c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_rejudgments"
             }
           },
           "kind": "code"

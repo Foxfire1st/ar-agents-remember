@@ -49,12 +49,12 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
-        "content": "sha256:d2401d7304e95d33cdf35dd2aa8ff367f546ec0794164c15ec03bce5a4ec9b5a",
+        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
+        "content": "sha256:da90bdf89e6d7435e3a5d1400f97680f79966eff6cff4a1cdd7c45463117be48",
         "locator": {
-          "end": 34,
+          "end": 45,
           "kind": "line_range",
-          "start": 32
+          "start": 41
         },
         "path": "mcp/tests/test_curation_pipeline_rails.py"
       }
@@ -63,8 +63,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
-        "content": "sha256:7e68e040a8d84d5bc4815e45ca4a165bead38d9081fe0490900be895e0e83ad5",
+        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
+        "content": "sha256:77fd83b01cc7a676f2460838e8be8be728ab6a9097b0f48521c065a4725fd18c",
         "locator": {
           "kind": "symbol",
           "name": "check_regex_ceilings"
@@ -84,21 +84,21 @@
     "leaf": "261112-BUG-L108",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [
     "DEC-SXZTVC"
   ],
   "writer": {
-    "at": "2026-12-20T13:31:59+01:00",
+    "at": "2026-12-20T21:02:57+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L108",
+    "leaf": "261112-BUG-L109",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122011-0002-4000-8000-261112000108",
+    "seat": "26122019-0001-4000-8000-261112000109",
     "task": "261112-BUG"
   }
 }

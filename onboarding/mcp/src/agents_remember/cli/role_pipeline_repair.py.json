@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
+        "blob": "f3ba63020326d6030770af15a5e9d3ef0792c3ae",
         "content": "sha256:2c05bf5e4fc38dbc066e444d82e685f3b47e3e1a7e615ebd744d5c8a9103639d",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
+        "blob": "f3ba63020326d6030770af15a5e9d3ef0792c3ae",
         "content": "sha256:b81bee9affe384e12a2de7db90c560706e22f03dff2ea1037c8f43ffb02fd396",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
+        "blob": "f3ba63020326d6030770af15a5e9d3ef0792c3ae",
         "content": "sha256:b81bee9affe384e12a2de7db90c560706e22f03dff2ea1037c8f43ffb02fd396",
         "locator": {
           "kind": "symbol",
@@ -52,20 +52,76 @@
         "handoffEntry": "261210-GCP-L5-C2",
         "leaf": "261210-GCP-L5"
       },
-      "rationale": "Authenticates canonical memoryReviewState BLOCK verdicts, enforces AR review-round budget and replay protection, writes repair_verdict.json, and transitions the receipt through starting -> PID publication -> running -> positive release byte.",
+      "rationale": "Authenticates canonical memoryReviewState BLOCK verdicts, enforces AR review-round budget and replay protection, writes repair_verdict-r<round>-<8 hex>.json (recorded in repairVerdictPath), and transitions the receipt through starting -> PID publication -> running -> positive release byte.",
       "role": "primary-authority"
     }
   ],
   "references": {
     "1": {
-      "note": "`handle_pipeline_completed_message`, `_acknowledge_memory_pass` (emitting `message_received`), `verify_memory_block_trigger`, `handle_pipeline_block_message` (re-confirming the foreground observer outside locks before consuming `repairTriggersHandled`), `_check_review_round_budget`, `_write_repair_verdict_artifact`, and `_admit_repair_under_lock` authenticate canonical Reviewer PASS/BLOCK messages and spawn immutable budget-checked scoped repairs.\n\nAnchor: `handle_pipeline_block_message`; `_admit_repair_under_lock`; `_acknowledge_memory_pass`",
+      "note": "`handle_pipeline_completed_message`, `_acknowledge_memory_pass` (emitting `message_received`), `_extract_sealed_findings` (resolving sealed descriptions and optional typed `directives` from `baselineFindings` alongside `addedFindings` IDs), `verify_memory_block_trigger` (tree-match and verdict/checkpoint presence checks), `handle_pipeline_block_message` (re-confirming the foreground observer outside locks before consuming `repairTriggersHandled`), and `_admit_repair_under_lock` (writing `repair_verdict-r<round>-<8 hex>.json` into `repairVerdictPath`) authenticate canonical Reviewer PASS/BLOCK messages and spawn immutable budget-checked scoped repairs.",
       "targets": [
         {
           "anchor": {
-            "blob": "f3bb4856add96982059b3ed84eb5fb0ab551f1c1",
-            "content": "sha256:0978e7f4c16257ee2aab7947edad1f45f51cbe30580c3a58d04fb613c224c710",
+            "blob": "f3ba63020326d6030770af15a5e9d3ef0792c3ae",
+            "content": "sha256:534f1ccce2c087beccacff49696793b9dad6d1b0217364f2e719b48d9a1b0745",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_extract_sealed_findings"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f3ba63020326d6030770af15a5e9d3ef0792c3ae",
+            "content": "sha256:927828953bee501042c7a362aac82702b5dfc7b4329f84f4c248c363ae357639",
+            "locator": {
+              "kind": "symbol",
+              "name": "_acknowledge_memory_pass"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f3ba63020326d6030770af15a5e9d3ef0792c3ae",
+            "content": "sha256:b8ccddc46b99b812c31885ff7d249783bfcca3703fc65918c622b193b48b5459",
+            "locator": {
+              "kind": "symbol",
+              "name": "handle_pipeline_completed_message"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f3ba63020326d6030770af15a5e9d3ef0792c3ae",
+            "content": "sha256:c08bc0b7a2f538643c8b0c5bf36bf56b409aaffec2a45eced303ab3decdf5328",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_memory_block_trigger"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f3ba63020326d6030770af15a5e9d3ef0792c3ae",
+            "content": "sha256:57763c0808e5dedd2c21d2df97c87737514036a5dcdc4e1c99cbab7c05d6bcd8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_admit_repair_under_lock"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f3ba63020326d6030770af15a5e9d3ef0792c3ae",
+            "content": "sha256:b81bee9affe384e12a2de7db90c560706e22f03dff2ea1037c8f43ffb02fd396",
+            "locator": {
+              "kind": "symbol",
+              "name": "handle_pipeline_block_message"
             }
           },
           "kind": "code"

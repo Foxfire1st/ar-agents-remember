@@ -3,8 +3,25 @@
   "proves": [
     {
       "anchor": {
-        "blob": "6f64630f4df4977cd00cff56913d807d08bb971a",
-        "content": "sha256:4b13221c23625cdd9099c61a284a6a9c7febb9b612d96a240d32fd6516f36c44",
+        "blob": "a0cc7a8f3d0a54d88425f0702d6d1e53407e54ea",
+        "content": "sha256:a71c18ed78de9481c235a4883eae1ace9bcced19f960c5bbdd686f2e97ff5cdc",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_deterministic_alignment_does_not_burn_writer_repair_rounds"
+        }
+      },
+      "facet": "Proves scoped rejudgment withdrawal retains untouched sibling handoff covers in the exact submitted incremental JSON and restored draft without duplicating entries.",
+      "id": "PRF-BHYNRD",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a0cc7a8f3d0a54d88425f0702d6d1e53407e54ea",
+        "content": "sha256:0650f29a7a4afa9c8c7f359afb2532506f0586c0c713a61ba7ca6d7219abd4f8",
         "locator": {
           "kind": "symbol",
           "name": "test_stage3_executes_requested_rejudgments_and_rejects_non_deferred_skip"
@@ -22,12 +39,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 3 commit tests prove dry-run cleanup, mandatory pre-MQC route-index refresh, bounded fresh rejudgment execution, dangling cover stripping, and zero-cost deterministic alignments.",
+      "note": "Stage 3 commit tests prove dry-run/commit and MQC/coherence execution, mandatory pre-MQC route-index refresh, bounded fresh rejudgment execution, dangling cover stripping, sibling-preserving incremental scoped withdrawal, and zero-cost writer-refusal deterministic alignments.",
       "targets": [
         {
           "anchor": {
-            "blob": "6f64630f4df4977cd00cff56913d807d08bb971a",
-            "content": "sha256:3e990e059a00f9580243fe401c43e1f52de18aad3128fd214cd1c0a771462540",
+            "blob": "a0cc7a8f3d0a54d88425f0702d6d1e53407e54ea",
+            "content": "sha256:7421f07162bddcb6d503c783586908fc3b848b57219af863de0464cc213b1b3b",
             "locator": {
               "kind": "file"
             }

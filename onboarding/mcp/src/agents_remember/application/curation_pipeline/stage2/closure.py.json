@@ -1,0 +1,277 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+        "content": "sha256:0c6af53d9d38a8d1ed944277a29713670cc74e96c137882c643721c5386fff51",
+        "locator": {
+          "kind": "symbol",
+          "name": "sanitize_dependent_record"
+        }
+      },
+      "id": "RLZ-6DNCFH",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Sets canonical kind='dependent'/fields.document, conditionally sets confirmed (task=leaf_id, role='curator') only when none of defer/redefer/lift is present, drops pre-existing stands_on when stands_on_patch is present, and merges deduplicated unresolvable links into stands_on_patch.remove.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+        "content": "sha256:809d00582439b98bdc4105d5aba2b7bc8b45fc3b43a49abd8c049a3478688e4c",
+        "locator": {
+          "kind": "symbol",
+          "name": "sync_attached_invariant_covers"
+        }
+      },
+      "id": "RLZ-A112EH",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Prunes foreign handoff covers, retains owned sibling covers across incremental alignment, and gates extended promotion on allow_disposition_flip.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+        "content": "sha256:291ae38a833f6e51616fe584bed6fc295f48975a205a657ca59ab9cbf7692e08",
+        "locator": {
+          "kind": "symbol",
+          "name": "_apply_stored_family_routes"
+        }
+      },
+      "id": "RLZ-A7YSJC",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Synthesizes route patches and provenance for stored non-retired families without conflicting keep/routes fields.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+        "content": "sha256:1a74f881384f21ae918973a0aa0619a7e22bf4cb695a36ad7f4deea4619e27fd",
+        "locator": {
+          "kind": "symbol",
+          "name": "sync_family_member_routes"
+        }
+      },
+      "id": "RLZ-J08PAE",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Normalizes family examined lists and closes uncovered member routes across both draft records and stored FAM-*.json files.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+        "content": "sha256:4c5a27f45526e7a54e96592a0c5cb5f1e2ddcc82d5ec8265879da48668c9a449",
+        "locator": {
+          "kind": "symbol",
+          "name": "align_unreanchored_moved_rows"
+        }
+      },
+      "id": "RLZ-R6GBVX",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Resolves 1-based AR problem positions to reconcile unreanchored moved rows to no_impact while updating baseline_dispositions.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`strip_writer_owned_fields`, `sanitize_keep_row`, `sanitize_record_for_store`, and `sanitize_dependent_record` strip writer-owned fields on top-level `fields` and `stands_on_patch` links/anchors, compute canonical `keep` lists from `KEEPABLE_FIELDS`, conditionally set `confirmed` when no deferral op is present, and merge unresolvable dependent links into `stands_on_patch.remove`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:ca7f756529ae1b8c0001aa7e09a0a3df884476924822f075023319b4e8da9f14",
+            "locator": {
+              "kind": "symbol",
+              "name": "strip_writer_owned_fields"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:3bb8eacc7b6940862f868f5251f7d4e1b70d09bf71476d36544033ad0c98c513",
+            "locator": {
+              "kind": "symbol",
+              "name": "sanitize_keep_row"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:c6a166e03817c260333aeb043f9c68a047e9edc97559f35e33cfd8eb294efbed",
+            "locator": {
+              "kind": "symbol",
+              "name": "sanitize_record_for_store"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:0c6af53d9d38a8d1ed944277a29713670cc74e96c137882c643721c5386fff51",
+            "locator": {
+              "kind": "symbol",
+              "name": "sanitize_dependent_record"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`normalize_record_for_handoff` and `normalize_history_row_for_handoff` restrict keys to `HANDOFF_RECORD_KEYS`/`HANDOFF_ROW_KEYS`, drop non-keepable `keep`, and strip empty `because` on `FAM-*` rows.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:e0807105f504828c74c3ac930ca3f3292ec996f999710976c09e0f33cc81e649",
+            "locator": {
+              "kind": "symbol",
+              "name": "normalize_record_for_handoff"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:8eb3acaa32a16f514e8a2049e491bf381f93e86e05fc2ed97bd06fa20b5b604e",
+            "locator": {
+              "kind": "symbol",
+              "name": "normalize_history_row_for_handoff"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`sync_attached_invariant_covers` filters foreign `handoff` covers via `owned_handoff_handles_for_subject`, retains owned sibling handles across incremental slices, appends attached entry handles, and gates `moved`/`no_impact` -> `extended` promotion on `allow_disposition_flip`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:809d00582439b98bdc4105d5aba2b7bc8b45fc3b43a49abd8c049a3478688e4c",
+            "locator": {
+              "kind": "symbol",
+              "name": "sync_attached_invariant_covers"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`sync_family_member_routes` normalizes `FAM-*` `examined[]`, extends uncovered member paths via `route_covers` on both draft and stored `FAM-*.json` families (synthesizing provenance), and gates `no_impact` -> `rerouted` updates on `allow_disposition_flip`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:46659e0bbc00153a12501791bef4178c2bb45127929b4e3c000b7fc9308f7435",
+            "locator": {
+              "kind": "symbol",
+              "name": "_add_uncovered_routes"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:e2b277ce5f0b58ebbd11c48bed6e8c72a5a3bf02d78e18acf8651354a4151519",
+            "locator": {
+              "kind": "symbol",
+              "name": "_record_synthesized_family_prov"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:291ae38a833f6e51616fe584bed6fc295f48975a205a657ca59ab9cbf7692e08",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_stored_family_routes"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:1a74f881384f21ae918973a0aa0619a7e22bf4cb695a36ad7f4deea4619e27fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "sync_family_member_routes"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`align_unreanchored_moved_rows` and `cleanup_superseded_same_file_hunks` resolve 1-based AR problem indices (`resolve_one_based_index`), reconcile unreanchored `moved` rows to `no_impact` (updating `baseline_dispositions`), and drop superseded `hunk:` rows (filtering by `sf_paths` only when the subject contains `\"@\"`).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:b7a9ddef313bc785187e5ac4e45ca9d15395cd73f0c460b60233a7e202771ce7",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_one_based_index"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:4c5a27f45526e7a54e96592a0c5cb5f1e2ddcc82d5ec8265879da48668c9a449",
+            "locator": {
+              "kind": "symbol",
+              "name": "align_unreanchored_moved_rows"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:5219d2dadfe68259dbef0826a60427916aba880a8ef3ed2b2e63297a4349a594",
+            "locator": {
+              "kind": "symbol",
+              "name": "cleanup_superseded_same_file_hunks"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

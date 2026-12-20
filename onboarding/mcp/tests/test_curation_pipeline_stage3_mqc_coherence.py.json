@@ -3,25 +3,25 @@
   "proves": [
     {
       "anchor": {
-        "blob": "31b812558cea5bacf232be7ce67edae61c367f36",
-        "content": "sha256:366549526de6041b1296ecba5c78c18ea7a582acc6c52a13a39be30a8ff38c82",
+        "blob": "feae20059a527cb91e134fce98e045e75e275c03",
+        "content": "sha256:e7b8df68d6852d0a9faaca4e161ba6378c46afe360365036e0ed916d1a3af0cf",
         "locator": {
           "kind": "symbol",
-          "name": "Stage3CoherenceAndMqcHalvingTests.test_coherence_evidence_halving_mqc_halving_and_typed_problems"
+          "name": "Stage3CoherenceAndMqcHalvingTests.test_coherence_evidence_truth_halving_mqc_and_typed_problems"
         }
       },
-      "facet": "Proves ordered coherence and MQC repair halving without duplicate writes, ok-only logged_ids filtering, and typed validationProblems extraction.",
-      "id": "PRF-F283Q3",
+      "facet": "Proves recursive halving of coherence and MQC batches, exact _select_affected target/1-based selection, Stage3Inputs.logged_ids, and typed ValidationProblem extraction.",
+      "id": "PRF-FN7P4R",
       "invariant": "INV-0GBWN7",
       "origin": {
-        "handoffEntry": "BUG-R108-upd-0GBWN7",
-        "leaf": "261112-BUG-L108"
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
       }
     },
     {
       "anchor": {
-        "blob": "31b812558cea5bacf232be7ce67edae61c367f36",
-        "content": "sha256:d5d3d82d98c9fc171018b15e43985756a9992c344227b181417bd880dec38309",
+        "blob": "feae20059a527cb91e134fce98e045e75e275c03",
+        "content": "sha256:de7f6305ebbadf4d4ca00f21ff1639a45fab8ffc579102588d854dcc99bbd34d",
         "locator": {
           "kind": "symbol",
           "name": "test_transactional_mqc_commit_and_hunk_no_invariant_guard"
@@ -34,28 +34,45 @@
         "handoffEntry": "E-0GBWN7",
         "leaf": "261210-GCP-L3"
       }
+    },
+    {
+      "anchor": {
+        "blob": "feae20059a527cb91e134fce98e045e75e275c03",
+        "content": "sha256:e7b8df68d6852d0a9faaca4e161ba6378c46afe360365036e0ed916d1a3af0cf",
+        "locator": {
+          "kind": "symbol",
+          "name": "Stage3CoherenceAndMqcHalvingTests.test_coherence_evidence_truth_halving_mqc_and_typed_problems"
+        }
+      },
+      "facet": "Proves restored (owner, kind) handle collision refusal, coherence_truth contradiction and deleted-pair fallback detection, exact _offending_candidates sibling retention, and typed ValidationProblem extraction.",
+      "id": "PRF-W4M8J3",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 3 MQC and coherence tests prove incremental repair, transactional MQC draft commits, `because` validation, dual-bound MQC batching, coherence `evidenceRef` validation/re-ask, recursive coherence and MQC repair halving, and typed `validationProblems` extraction.",
+      "note": "Stage 3 MQC and coherence tests prove incremental repair, transactional MQC draft commits, dual-bound MQC batching, coherence `evidenceRef` and `coherence_truth` ground-truth checks, recursive coherence and MQC repair halving, and typed `validationProblems` extraction.",
       "targets": [
         {
           "anchor": {
-            "blob": "31b812558cea5bacf232be7ce67edae61c367f36",
-            "content": "sha256:75d8c78749c48aa06b87a6359f7fefb9ad964227c537ac60baf8aa3793082d9e",
+            "blob": "feae20059a527cb91e134fce98e045e75e275c03",
+            "content": "sha256:ee156d9ad3c45da4247f0ec1d8feb16918cc548fdb728bc3e66b799396a4d7a1",
             "locator": {
               "kind": "symbol",
-              "name": "test_stage3_mqc_incremental_repair_r80_7_and_coherence_publish_repair"
+              "name": "test_stage3_mqc_incremental_repair_and_coherence_publish_repair"
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "31b812558cea5bacf232be7ce67edae61c367f36",
-            "content": "sha256:d5d3d82d98c9fc171018b15e43985756a9992c344227b181417bd880dec38309",
+            "blob": "feae20059a527cb91e134fce98e045e75e275c03",
+            "content": "sha256:de7f6305ebbadf4d4ca00f21ff1639a45fab8ffc579102588d854dcc99bbd34d",
             "locator": {
               "kind": "symbol",
               "name": "test_transactional_mqc_commit_and_hunk_no_invariant_guard"
@@ -65,8 +82,8 @@
         },
         {
           "anchor": {
-            "blob": "31b812558cea5bacf232be7ce67edae61c367f36",
-            "content": "sha256:7f0148c0a2a071692b339ef32beffcafcd8ef1256ee900a877966d151d8134f0",
+            "blob": "feae20059a527cb91e134fce98e045e75e275c03",
+            "content": "sha256:6d5470636c039011c4c84e289cf8a94e65567b6f39b660d855243224d26c2255",
             "locator": {
               "kind": "symbol",
               "name": "test_mqc_dedup_by_gate_ids_and_dual_bound_batching_330_findings"
@@ -76,8 +93,8 @@
         },
         {
           "anchor": {
-            "blob": "31b812558cea5bacf232be7ce67edae61c367f36",
-            "content": "sha256:6049e0697d73047a4c9c321bd08fafeb8d524a32742a0ad79dc0abe02a2be128",
+            "blob": "feae20059a527cb91e134fce98e045e75e275c03",
+            "content": "sha256:a63254e4de83da0d6c03a8eeaac795058735ce7840720fdda9b98b63834ebb43",
             "locator": {
               "kind": "symbol",
               "name": "Stage3CoherenceAndMqcHalvingTests"

@@ -1,0 +1,136 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/coherence_truth.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
+        "content": "sha256:eac2f56202bead65b70dbe182743d2f99e6a056ef55bb2191d766a9bbfb90da1",
+        "locator": {
+          "kind": "symbol",
+          "name": "collect_coherence_truth"
+        }
+      },
+      "id": "RLZ-2T8PRA",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Computes read-only Git-diff ground-truth facts for onboarding pairs and existing-file fallback evidence refs when both source and card are deleted.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
+        "content": "sha256:6b37348290654afb5f4f6d6724848fa91b54a1c9ec7888218ecfffa4b683789c",
+        "locator": {
+          "kind": "symbol",
+          "name": "detect_coherence_truth_contradictions"
+        }
+      },
+      "id": "RLZ-591S88",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Rejects model coherence rationales claiming sidecar-only or unchanged prose when Git diff proves the card Markdown changed.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`CoherenceTruthContext`, `CoherenceCandidateTruth`, and `collect_coherence_truth` compute Git diff and untracked status across code and memory roots and attach `fallback_evidence_ref` when both source and card are deleted.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
+            "content": "sha256:8fa35aa4b8d4508c436aacfe666229618d65ac4d8f502ea196ecbfdc1fd99330",
+            "locator": {
+              "kind": "symbol",
+              "name": "CoherenceTruthContext"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
+            "content": "sha256:b778aad3bc01e862ee0270679693ad3388761574353d206e11b162d0a6204e97",
+            "locator": {
+              "kind": "symbol",
+              "name": "CoherenceCandidateTruth"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
+            "content": "sha256:eac2f56202bead65b70dbe182743d2f99e6a056ef55bb2191d766a9bbfb90da1",
+            "locator": {
+              "kind": "symbol",
+              "name": "collect_coherence_truth"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_git_name_status` fails closed (`SCHEMA_OR_REGISTRY_DRIFT`) on Git diff or `ls-files` errors, and `_candidate_fallback_ref` probes canonical overview, layout-marker, and task refs via `resolve_curator_evidence_ref`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
+            "content": "sha256:98b5651f675a781164fc6219ecf57c17f22b1135f2717506d7f18397cf9cb17b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_git_name_status"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
+            "content": "sha256:0b265b5a2a29eb15d86990ccfc05adf9fe3c1a1f697876554aa9e4c5ea48a73a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_candidate_fallback_ref"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_has_unnegated_claim` and `detect_coherence_truth_contradictions` emit typed `ValidationProblem`s when rationale contradicts prose or card-existence facts or cites a deleted source or card as `evidenceRef`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
+            "content": "sha256:65bf514f620807fa275373a949f107f663de28a2c01cfc3950812f0378421662",
+            "locator": {
+              "kind": "symbol",
+              "name": "_has_unnegated_claim"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
+            "content": "sha256:6b37348290654afb5f4f6d6724848fa91b54a1c9ec7888218ecfffa4b683789c",
+            "locator": {
+              "kind": "symbol",
+              "name": "detect_coherence_truth_contradictions"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

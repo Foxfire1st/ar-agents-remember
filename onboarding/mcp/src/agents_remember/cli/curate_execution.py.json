@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "068f2ff72065eef297a586523ec134345bcef421",
+        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
         "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "068f2ff72065eef297a586523ec134345bcef421",
+        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
         "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "068f2ff72065eef297a586523ec134345bcef421",
+        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
         "content": "sha256:e8f667165aadf0b11e5be334fc08ebfbc3c2bd8f85e6705765e33e9d9a9d2223",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "068f2ff72065eef297a586523ec134345bcef421",
+        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
         "content": "sha256:22e494cf2d4e5ff8dcd009e0413717c851e5d0073761fcbd86f41894f405ea62",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "068f2ff72065eef297a586523ec134345bcef421",
+        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
         "content": "sha256:55c8f6506d9dff84ad027866bdb87bcc3e059795440a5f08ba08a862efa7a6d0",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "068f2ff72065eef297a586523ec134345bcef421",
+        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
         "content": "sha256:2b423456629ecfc1a78ef70d561352fe13aedf193331951e97cd7454af2c850d",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "068f2ff72065eef297a586523ec134345bcef421",
+        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
         "content": "sha256:6f3f00507ba688e6d95661b116f19223191f4964725400c52035e096b103fb6e",
         "locator": {
           "kind": "symbol",
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "068f2ff72065eef297a586523ec134345bcef421",
+        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
         "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
         "locator": {
           "kind": "symbol",
@@ -147,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "068f2ff72065eef297a586523ec134345bcef421",
+        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
         "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
         "locator": {
           "kind": "symbol",
@@ -170,7 +170,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "068f2ff72065eef297a586523ec134345bcef421",
+            "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
             "content": "sha256:593ed23fd7767ed54d2a5020277873f7afa7d28e690e04988652584f9a457128",
             "locator": {
               "kind": "symbol",
@@ -181,7 +181,7 @@
         },
         {
           "anchor": {
-            "blob": "068f2ff72065eef297a586523ec134345bcef421",
+            "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
             "content": "sha256:88be44d6e42c0aef2401591806b8af3bc8fbfa4c83bb65ae92185360a1bf5cdf",
             "locator": {
               "kind": "symbol",
@@ -193,14 +193,48 @@
       ]
     },
     "2": {
-      "note": "Renders canonical cumulative reports, wires `PipelineJournalWriter` into `PipelineConfig.event_sink` and `HostSeatBackend` in `_run_bound_pipeline`, passes `writer_lease_held=True`, preserves finalized `TerminationRequested.run_result`, runs `_run_leased_pipeline` under `sigterm_guard()`, verifies code-lane closure and profile identity in `_run_bound_pipeline`, and emits four-flag `run_terminal` journal rows in `_commit_and_deliver` and `_record_terminal_failure` after committing terminal receipts before report writes and notification draining.\n\nAnchor: symbols _run_bound_pipeline, _commit_and_deliver, _record_terminal_failure, _run_leased_pipeline",
+      "note": "Renders canonical cumulative reports, wires `PipelineJournalWriter` into `PipelineConfig.event_sink` and `HostSeatBackend` in `_run_bound_pipeline`, passes `writer_lease_held=True`, preserves finalized `TerminationRequested.run_result`, runs `_run_leased_pipeline` under `sigterm_guard()`, verifies code-lane closure and profile identity in `_run_bound_pipeline`, and emits four-flag `run_terminal` journal rows in `_commit_and_deliver` and `_record_terminal_failure` after committing terminal receipts before report writes and notification draining.",
       "targets": [
         {
           "anchor": {
-            "blob": "068f2ff72065eef297a586523ec134345bcef421",
-            "content": "sha256:87c3211b7c5c658a412b55ed24f33c31af10287429a09e181247bf4b52e035c7",
+            "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
+            "content": "sha256:2b423456629ecfc1a78ef70d561352fe13aedf193331951e97cd7454af2c850d",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_run_bound_pipeline"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
+            "content": "sha256:17bcce05fb800dd185ebad7cc1076db90012009f3bf572c3f558225532b2ace8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_record_terminal_failure"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
+            "content": "sha256:419c14a0c71e73c77936769fd9f7c394bf8e6bffcfe443a548bbdad241329518",
+            "locator": {
+              "kind": "symbol",
+              "name": "_commit_and_deliver"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
+            "content": "sha256:22e494cf2d4e5ff8dcd009e0413717c851e5d0073761fcbd86f41894f405ea62",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_leased_pipeline"
             }
           },
           "kind": "code"

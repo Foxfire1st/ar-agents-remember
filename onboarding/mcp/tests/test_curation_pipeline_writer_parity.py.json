@@ -1,5 +1,41 @@
 {
   "path": "mcp/tests/test_curation_pipeline_writer_parity.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "88675401e53ff6b6dd783a07e8708f507be31165",
+        "content": "sha256:a91501626fa6d86329dbec6be9818499b85896ad80cb2ea7b8efdcec16a676a8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_real_leaf_write_report_dry_run_all_five_kinds"
+        }
+      },
+      "facet": "Proves preflight stage3_mqc._validate_patch_pre and real leaf_write_report(commit=False) agree on per-subject handoff cover ownership refusal (:379-399).",
+      "id": "PRF-J9EEK4",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "88675401e53ff6b6dd783a07e8708f507be31165",
+        "content": "sha256:a91501626fa6d86329dbec6be9818499b85896ad80cb2ea7b8efdcec16a676a8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_real_leaf_write_report_dry_run_all_five_kinds"
+        }
+      },
+      "facet": "Proves sync_family_member_routes and real leaf_write_report(commit=False) close uncovered stored family routes (:401-449).",
+      "id": "PRF-KC918Z",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -7,8 +43,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "406e9a4d70fe0d19634ade0461c896340791cabb",
-            "content": "sha256:e87a28c0541a1365fa45623b77af7133713bc4b6ad95e9a079f01f85fe1a0486",
+            "blob": "88675401e53ff6b6dd783a07e8708f507be31165",
+            "content": "sha256:2957afcf6c8831c943bbc505ca31b8f1ed543ffa4f30093e2077ccfc976f44c3",
             "locator": {
               "kind": "file"
             }

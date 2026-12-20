@@ -14,7 +14,7 @@ Registered in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and decla
 
 ## Relationships
 
-Tests `application/curation_pipeline/{alignments,prompts}.py`, `stage2/{relations,relations_validation}.py`, and `application/knowledge_writer/stands_on_patch.py` using `curation_pipeline_test_support.py`.
+Tests `application/curation_pipeline/{draft,prompts}.py`, `stage2/{candidate_briefs,closure,dtos,knowledge,relations}.py`, and `application/knowledge_writer/stands_on_patch.py` using `curation_pipeline_test_support.py`.
 
 ## Evidence
 

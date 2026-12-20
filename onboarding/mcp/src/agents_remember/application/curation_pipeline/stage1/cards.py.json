@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
-        "content": "sha256:e978cc8f3f1bb9f7fc96800c1de420cb3543c541662e557d6c01e0fa5e58fc25",
+        "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+        "content": "sha256:d3d2c28999cf51ac56d376d5a01849e88c29bdc488d209209f2607d6f847f846",
+        "locator": {
+          "kind": "symbol",
+          "name": "_apply_and_record"
+        }
+      },
+      "id": "RLZ-3DEFCF",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-YAWCR1",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Delegates Stage 1 CardApplyPlan disk mutations to apply_card_plan and preserves prior mutating card_judgments actions (create/update/delete) across subsequent unchanged passes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+        "content": "sha256:0c8aea1f98de5897b1dafb682a374e1f73643cbd39e74a8664d04806f4f8a181",
         "locator": {
           "kind": "symbol",
           "name": "_process_large_card"
@@ -16,13 +34,31 @@
         "handoffEntry": "E-YAWCR1",
         "leaf": "261210-GCP-L3"
       },
-      "rationale": "Curates large cards whole-in-input by packing contiguous heading-anchor ranges instead of line slicing.",
+      "rationale": "Batches large and high-stale-ref cards into mutually exclusive output-bounded stale-ref or heading-range CardDecision chunks without line slicing.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
-        "content": "sha256:a1c97bee91c968efcdbe8d2990e7df9beec422a6855c11b1dd2aabe1525939ea",
+        "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+        "content": "sha256:1ac3db8b37e8524eea821fad9a5f15d1f7beabcfe3c672bc0cb4c6c2e6aba304",
+        "locator": {
+          "kind": "symbol",
+          "name": "_verify_pass2_citations"
+        }
+      },
+      "id": "RLZ-D20PB0",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-YAWCR1",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Runs linear-bounded Pass-2 citation_fix verification and repair over mutated cards.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+        "content": "sha256:f2fcb081bde78ea7c2118b9034a5feecd923849958a35d202ed591e2bf603e51",
         "locator": {
           "kind": "symbol",
           "name": "_fit_card_diffs"
@@ -39,33 +75,67 @@
     },
     {
       "anchor": {
-        "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
-        "content": "sha256:548dedecbfe4a13d6c4659dbe13907df07e19088b10c85066b9d14c4065404dc",
+        "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+        "content": "sha256:d7f62b0f9c4151cb00086d9b6b8b49fd7af0ac5f1e183f3509d6acbfdfc55382",
         "locator": {
           "kind": "symbol",
-          "name": "_apply_large_card_range"
+          "name": "_needs_chunked"
         }
       },
-      "id": "RLZ-WVNB9F",
+      "id": "RLZ-ZYNQ0H",
       "invariant": "INV-YAWCR1",
       "origin": {
-        "handoffEntry": "E-YAWCR1",
-        "leaf": "261210-GCP-L3"
+        "handoffEntry": "BUG-R109-upd-YAWCR1",
+        "leaf": "261112-BUG-L109"
       },
-      "rationale": "Applies and validates targeted hunks for one large-card heading range cumulatively against the full running card.",
+      "rationale": "Enforces computed stale-reference output caps and large-card thresholds on initial run_stage1 dispatch and Pass-2 citation_fix repair dispatch.",
       "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`run_stage1`, `_resolve_complete_anchors`, `_prepare_card`, and `_fit_card_diffs` collect Stage 1 targets, fetch untruncated judgment anchors, verify stale-ref coverage, and iteratively summarize largest attached diffs in provenance when a card's full Stage 1 prompt exceeds `prompt_budget` (without guaranteeing fit if remaining content still exceeds budget).\n\nAnchor: symbols run_stage1, _resolve_complete_anchors, _prepare_card, _fit_card_diffs",
+      "note": "`run_stage1`, `collect_stage1_targets`, `_resolve_anchors`, and `_fit_card_diffs` collect Stage 1 targets, fetch untruncated judgment anchors, and iteratively summarize the longest attached diff in provenance when a card's full Stage 1 prompt exceeds `prompt_budget` (stopping when the longest summary repeats, without guaranteeing fit).",
       "targets": [
         {
           "anchor": {
-            "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
-            "content": "sha256:b3b276a632770dcea6c6a689f2ca92db182e9e8ac073860defa1f99f9a64acae",
+            "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+            "content": "sha256:1fac3d03e37acf66bb168e7236f0e0696b8146c343c37a9e68d472509d76bc4b",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "collect_stage1_targets"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+            "content": "sha256:4190923633a50abf0786ae4fcc7922dc42ac0b9f91d55bf7907fe9cc2bb91c7d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_anchors"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+            "content": "sha256:f2fcb081bde78ea7c2118b9034a5feecd923849958a35d202ed591e2bf603e51",
+            "locator": {
+              "kind": "symbol",
+              "name": "_fit_card_diffs"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+            "content": "sha256:23b9c4eb9568c423704f354db8d9e1b13de28be7a0fa5ec10bcf576bf67368e2",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_stage1"
             }
           },
           "kind": "code"
@@ -73,23 +143,34 @@
       ]
     },
     "2": {
-      "note": "`_is_large_card`, `_process_small_cards`, `_process_large_card`, and `_apply_large_card_range` route small cards to dual-bound batches and large cards to output-bounded heading-range and stale-ref chunks without line slicing.",
+      "note": "`_needs_chunked`, `_process_small_cards`, `_process_large_card`, `_parse_and_plan`, and `_execute_work` route small cards to dual-bound batches and large or high-stale-ref cards to output-bounded stale-ref or heading-range chunks rendered via `plan_card_decision` and applied via `apply_card_plan`.",
       "targets": [
         {
           "anchor": {
-            "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
-            "content": "sha256:76a1b535e862d08676d790a6928d4a53dbe4f43809b907bffc0b2f6158107670",
+            "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+            "content": "sha256:ab68defbfc11d212c6e79ec25c2c42e997f7549b531f56b88e30efa359c40e36",
             "locator": {
               "kind": "symbol",
-              "name": "_is_large_card"
+              "name": "_parse_and_plan"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
-            "content": "sha256:7fe51bf7539b40174e8d7b2dd9697c87ef35172bf39c1a5ca366bff695dfbdb0",
+            "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+            "content": "sha256:5605676222b9101c435b8045de326dac13f620af1a4e4dcc7577122e8c8c43d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_work"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+            "content": "sha256:1a0e7e5e9ee47e7c3b14366b27039cc3b8de019d69d7be4740c9650d3bd454ed",
             "locator": {
               "kind": "symbol",
               "name": "_process_small_cards"
@@ -99,8 +180,8 @@
         },
         {
           "anchor": {
-            "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
-            "content": "sha256:e978cc8f3f1bb9f7fc96800c1de420cb3543c541662e557d6c01e0fa5e58fc25",
+            "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+            "content": "sha256:0c8aea1f98de5897b1dafb682a374e1f73643cbd39e74a8664d04806f4f8a181",
             "locator": {
               "kind": "symbol",
               "name": "_process_large_card"
@@ -110,11 +191,60 @@
         },
         {
           "anchor": {
-            "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
-            "content": "sha256:548dedecbfe4a13d6c4659dbe13907df07e19088b10c85066b9d14c4065404dc",
+            "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+            "content": "sha256:d7f62b0f9c4151cb00086d9b6b8b49fd7af0ac5f1e183f3509d6acbfdfc55382",
             "locator": {
               "kind": "symbol",
-              "name": "_apply_large_card_range"
+              "name": "_needs_chunked"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`citation_fix_clean`, `_emit_onboarding_traces`, `_verify_pass2_citations`, and `run_scoped_card_directives` enforce bounded Pass-2 `citation_fix` verification, onboarding trace emission with uncounted-edit downgrade, and confined scoped review-repair card directives.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+            "content": "sha256:7e5350511b1f6c58cfabd30cc3cc27891a370880f913513e4591b31357384f3c",
+            "locator": {
+              "kind": "symbol",
+              "name": "citation_fix_clean"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+            "content": "sha256:3206f7187408bbc1db1a414149f1af2a2cfc916b6eae8d76f6334d44b941604e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_emit_onboarding_traces"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+            "content": "sha256:1ac3db8b37e8524eea821fad9a5f15d1f7beabcfe3c672bc0cb4c6c2e6aba304",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_pass2_citations"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "54c47b1760d40a7a1355ef39ec240ccaa957e3fb",
+            "content": "sha256:8ba6820ba89a212d932b9dcae8c3f1edfb44ee3ab5007a3816f64f1be431d948",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_scoped_card_directives"
             }
           },
           "kind": "code"

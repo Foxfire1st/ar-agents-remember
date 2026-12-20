@@ -16,7 +16,7 @@ Implements failure-safe per-path compare-and-swap (CAS) promotion of a frozen `T
 
 ## Relationships
 
-Imported and re-exported by `worktree_tx.py`; calls `scratch_routes.validate_scratch_coherence_binding`, `kernel.route_index.build_route_indexes`, `lease.defer_sigterm_during_commit`, and `memory_quality.curator_checklist`. Invoked by `orchestrator._execute_stages` (Round 1) and `stage3/review_repair._execute_scoped_repair` (Round 2+).
+Imported and re-exported by `worktree_tx.py`; calls `scratch_routes.validate_scratch_coherence_binding`, `kernel.route_index.build_route_indexes`, `lease.defer_sigterm_during_commit`, and `memory_quality.curator_checklist`. Invoked via `orchestrator._promote_tx` by `orchestrator._execute_stages` (Round 1) and `orchestrator.promote_repair_transaction` (Round 2+, called by `repair/scoped_repair._execute_repair_body`).
 
 ## Evidence
 

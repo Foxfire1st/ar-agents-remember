@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7cf8167eefa99ec35214bce3f35aee58186682b9",
-        "content": "sha256:40a13a1b2e9ae804a3d8d3700e270a89dc754224364b84daed25cfcdf31dba84",
+        "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+        "content": "sha256:8b351d1b59de2a3e9af7d8ec98e8cc76f68bf798bcec4796167c14489019c3b7",
         "locator": {
           "kind": "symbol",
           "name": "build_stage3_repair_prompt"
@@ -18,16 +18,34 @@
       },
       "rationale": "Places static instructions and shared context ahead of varying repair payloads for KV-cache reuse.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+        "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
+        "locator": {
+          "kind": "symbol",
+          "name": "sanitize_prompt_value"
+        }
+      },
+      "id": "RLZ-TWFSR8",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Preserves verbatim source evidence keys (including diffs and source_diffs) while normalizing volatile metadata with zero regexes.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`CANONICAL_VOCABULARIES`, `build_system_contract`, `contract_sha256`, and `sanitize_prompt_value` generate AR-literal contracts and deterministic root-scrubbed prompt inputs (preserving `_VERBATIM_PROMPT_KEYS`).",
+      "note": "`CANONICAL_VOCABULARIES`, `build_system_contract`, `contract_sha256`, and `sanitize_prompt_value` generate AR-literal contracts and zero-regex field-aware deterministic prompts (preserving `_PRESERVED_CONTENT_KEYS` and normalizing `_VOLATILE_META_KEYS`).",
       "targets": [
         {
           "anchor": {
-            "blob": "7cf8167eefa99ec35214bce3f35aee58186682b9",
-            "content": "sha256:a4576b0b50f7e47cb054d663494829bd30d7ac8eb1cf6cb8f5c347fe1c35a3c8",
+            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+            "content": "sha256:fe01dbb78175774f7bfb00df20d273dc35171de0d80609187a1bdfdf87916929",
             "locator": {
               "kind": "symbol",
               "name": "CANONICAL_VOCABULARIES"
@@ -37,8 +55,19 @@
         },
         {
           "anchor": {
-            "blob": "7cf8167eefa99ec35214bce3f35aee58186682b9",
-            "content": "sha256:6823c84b1fcc8120287d4b5e57dc1455d542efa5a0b7668b24cf8b7e363623be",
+            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+            "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
+            "locator": {
+              "kind": "symbol",
+              "name": "sanitize_prompt_value"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+            "content": "sha256:81db4ba62fb5d6cfca31e27f1586640e8ab574d107cd332607f7cf36a27fce0a",
             "locator": {
               "kind": "symbol",
               "name": "build_system_contract"
@@ -48,22 +77,11 @@
         },
         {
           "anchor": {
-            "blob": "7cf8167eefa99ec35214bce3f35aee58186682b9",
-            "content": "sha256:68308bc04977e54849261793ea708efa1ce954248a9c9cb9a9f41b4a6c1c79bb",
+            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+            "content": "sha256:7104737432ef1e6f178d1a7f3357c1933a351f816d0017512abdb606fa97877f",
             "locator": {
               "kind": "symbol",
               "name": "contract_sha256"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7cf8167eefa99ec35214bce3f35aee58186682b9",
-            "content": "sha256:6634f795145aa1d1e47803c23e9997a1fa0ff4d0b2ce02e3c9496d85dece14ae",
-            "locator": {
-              "kind": "symbol",
-              "name": "sanitize_prompt_value"
             }
           },
           "kind": "code"
@@ -71,12 +89,12 @@
       ]
     },
     "2": {
-      "note": "Structured prompt builders render Stage 1 cards, Stage 2A knowledge, Stage 2B relations/dependents, Stage 3 repair, and Stage 3 coherence prompts.",
+      "note": "Structured prompt builders render Stage 1 typed cards, Stage 2A knowledge, Stage 2B relations/dependents (with static-first lifted family briefs), Stage 3 repair, and Stage 3 coherence prompts.",
       "targets": [
         {
           "anchor": {
-            "blob": "7cf8167eefa99ec35214bce3f35aee58186682b9",
-            "content": "sha256:48fe856d35341d322c0f2443e696fa1b96872faf1dcfde27f1763a804cf93c9a",
+            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+            "content": "sha256:fdfdff1e28da9e229ea8c1398d99a409c2d32e7fe1819dfb4cfeb453b13bca91",
             "locator": {
               "kind": "symbol",
               "name": "build_stage1_cards_prompt"
@@ -86,8 +104,8 @@
         },
         {
           "anchor": {
-            "blob": "7cf8167eefa99ec35214bce3f35aee58186682b9",
-            "content": "sha256:2f21d179d5fe1ac0a7d41bec7e0a69e63a142e4f70fa1901fc058d658e06b28e",
+            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+            "content": "sha256:41990f75ef7e22c6674f45206a99f705dab0504dd82bdc36ecf0881a3cf29b9d",
             "locator": {
               "kind": "symbol",
               "name": "build_stage2a_knowledge_prompt"
@@ -97,8 +115,8 @@
         },
         {
           "anchor": {
-            "blob": "7cf8167eefa99ec35214bce3f35aee58186682b9",
-            "content": "sha256:a477b36e5764b8c91c596aae47cbf69ad30c1707ed1221306d4ce0ade2a73a98",
+            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+            "content": "sha256:2dfe8932d8fda5416de5cb130e9232b6213c422d7dddc4269adc73cc97a73d09",
             "locator": {
               "kind": "symbol",
               "name": "build_stage2b_prompt"
@@ -108,8 +126,8 @@
         },
         {
           "anchor": {
-            "blob": "7cf8167eefa99ec35214bce3f35aee58186682b9",
-            "content": "sha256:40a13a1b2e9ae804a3d8d3700e270a89dc754224364b84daed25cfcdf31dba84",
+            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+            "content": "sha256:8b351d1b59de2a3e9af7d8ec98e8cc76f68bf798bcec4796167c14489019c3b7",
             "locator": {
               "kind": "symbol",
               "name": "build_stage3_repair_prompt"
@@ -119,8 +137,8 @@
         },
         {
           "anchor": {
-            "blob": "7cf8167eefa99ec35214bce3f35aee58186682b9",
-            "content": "sha256:b10900e4e7067b0412827bc43bcfb2d00ff593ae0c22ebf1787b960ef1dc1f69",
+            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+            "content": "sha256:1a874d8413aeb572182782469ff0e85de07fc7298737a6760dce5b4e388e7e52",
             "locator": {
               "kind": "symbol",
               "name": "build_stage3_coherence_prompt"

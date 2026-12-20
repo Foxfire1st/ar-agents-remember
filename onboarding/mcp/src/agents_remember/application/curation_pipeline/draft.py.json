@@ -1,0 +1,241 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/draft.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+        "content": "sha256:ca201ee3d8823ca53266427f6a535e8d8f5eed6bf89bde7eecd6481923d74e0d",
+        "locator": {
+          "kind": "symbol",
+          "name": "_apply_patch_core"
+        }
+      },
+      "id": "RLZ-N50EGN",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Atomically validates entry/record removal permissions, handle owner conflicts, and baseline disposition flip/removal bans on a staged copy before mutating draft state.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+        "content": "sha256:6a8838786499cff4c9bf21a47b9e51d39d70991b25ab6008c099d8ebd9dabcd5",
+        "locator": {
+          "kind": "symbol",
+          "name": "apply_repair_patch_guarded"
+        }
+      },
+      "id": "RLZ-YDBSDH",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Enforces baseline_dispositions flip-ban (blocking unauthorized history flips and removals unless in authorized_flip_subjects) and forbids all remove_record_keys and remove_entry_ids removals during guarded repair patch application (no PatchScope).",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`HandoffDraft` strips `_FORBIDDEN_META`, maintains O(1) indices with mutation resync, and blocks unauthorized disposition flips in `upsert_history` while supporting strength-ranked `merge_same_pass` merges.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:1711674700d4e0bbe61bdb9fc04149c87bc479b04ed3f0b943e9b34907cd75dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "merge_history_rows"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:045a6a7d53c53f2a6f2f4d74c41c70a7e06258c4d14e8814ca73482e73719c60",
+            "locator": {
+              "kind": "symbol",
+              "name": "HandoffDraft"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`ProvenanceLedger` records O(1)-indexed `ProvenanceItem` origins, snapshots `baseline_dispositions`, logs `DispositionFlipRecord` flips, and verifies handoff provenance coverage (checking `source_call_id` membership when `logged_call_ids` is non-empty).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:512cc40306e8bcaa06137a1146219db7fed1a4dea84d0f7ba542c1b92dfe832e",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProvenanceItem"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:e19d54e63db9f979720c9a7ba0ef08e5324346447e581cd397aba37cbb04aaa8",
+            "locator": {
+              "kind": "symbol",
+              "name": "DispositionFlipRecord"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:5b2d333f7d1b603bd53cf9370adbfb1d4295ec9eb040c142bdf21fd2d6916bb5",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProvenanceLedger"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`apply_scoped_repair_patch` enforces `PatchScope` on the scoped path and `apply_repair_patch_guarded` forbids entry/record removals; both enforce handle owner-conflict checks (`_draft_owner_conflicts`) and baseline-anchored flip/removal bans atomically via `_apply_patch_core`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:f42a9e1f2ae0df4b381cd25353817dedbaf2ece089fe19e887d90eb50e624b83",
+            "locator": {
+              "kind": "symbol",
+              "name": "PatchScope"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:9d8b54c2162f13723007035eeff2b26888c5df2e939cdca71316693ef80ef03f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_patch_scope"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:6dfa335a03d4c16e5f9e8beec32603db950d41bebc518b106d65e5a183ffdbcd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_draft_owner_conflicts"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:ca201ee3d8823ca53266427f6a535e8d8f5eed6bf89bde7eecd6481923d74e0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_patch_core"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:9229bd1d43f1b56da2037c741afff4e40b3d1c60ccfc40dbad5dfe8837a45317",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_scoped_repair_patch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:6a8838786499cff4c9bf21a47b9e51d39d70991b25ab6008c099d8ebd9dabcd5",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_repair_patch_guarded"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:0914b57b823c7e185a5f7c77a182892cfcc02728e31f1cc9badc14ee3dc99c5e",
+            "locator": {
+              "end": 408,
+              "kind": "line_range",
+              "start": 392
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`write_strict_handoff` enforces `ProvenanceLedger.verify_handoff_coverage` before atomically persisting strict three-section handoff JSON, and shared I/O helpers (`read_json_dict`, `git_cat_json`, `load_stored_record`, `catalog_items`) serve all stages.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:df7e76bb1d9e1939220c4fcab3d4f0bcfa9a737bfc8b00c81db97169617aec6e",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_json_dict"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:a28f0142a26a5fd7e2ed96c71a43832c65108765706572bb7c619d52d5cca700",
+            "locator": {
+              "kind": "symbol",
+              "name": "git_cat_json"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:23d5acb3f13e3a5649eb9c64d4792692d262b8388e737d868bf1b0906142c071",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_stored_record"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:6cad754901660992f4354d91f12e9175066ad0de187dfea317cc6b983d969d59",
+            "locator": {
+              "kind": "symbol",
+              "name": "write_strict_handoff"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

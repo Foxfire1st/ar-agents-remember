@@ -9,9 +9,9 @@
   },
   "applicability": "Every Round-1 guided curation run and subsequent scoped Reviewer finding repair round.",
   "conditions": [
-    "write_post_mqc_checkpoint persists post_mqc_checkpoint.json and checkpoint_refs.json as two separate files with SHA-256 verification of checkpoint_refs.json carrying exact stage3/rejudge inputs and live Git candidate trees.",
+    "write_post_mqc_checkpoint persists checkpoint_refs.json (SHA-256 verified via refs.sha256, carrying fileDiffs, storedBaseById, invariantCatalog, and linkedPathsByInv) and post_mqc_checkpoint.json (carrying allocatorState, live Git codeTreeId/memoryTreeId, draft, outcomes, and provenance) as two separate atomic_write_bytes files (post_mqc_checkpoint.py:33-44,176-190).",
     "verify_checkpoint_live_trees fails closed with CHECKPOINT_DRIFT before any repair edit if live code or live memory candidate trees diverge from the checkpoint or expectedMemoryTree.",
-    "_finalize_repair_run preserves cross-process prior_logged_call_ids and attempts provenance flushing and backend cleanup on every exit."
+    "orchestrator.py::_finalize_run (invoked in finally by _run_managed_curation for both Round-1 and repair/scoped_repair.py) preserves cross-process prior_logged_call_ids and attempts provenance flushing and backend cleanup on every exit."
   ],
   "exclusions": [],
   "id": "INV-K478W9",
@@ -26,20 +26,20 @@
     "leaf": "261210-GCP-L5",
     "task": "261210-GCP"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "Every completed guided curation and scoped repair round writes post_mqc_checkpoint.json and checkpoint_refs.json as two separate files with SHA-256 verification of checkpoint_refs.json restoring exact stage3/rejudge inputs, and repair rounds fail closed unless BOTH live code and live memory worktrees match the checkpoint and expectedMemoryTree.",
+  "statement": "Every completed guided curation and scoped repair round writes post_mqc_checkpoint.json (carrying allocatorState, live Git codeTreeId/memoryTreeId, draft, outcomes, and provenance) and SHA-256 verified checkpoint_refs.json (carrying fileDiffs, storedBaseById, invariantCatalog, and linkedPathsByInv) as two separate files restoring exact stage3/rejudge inputs, and repair rounds fail closed unless BOTH live code and live memory worktrees match the checkpoint and expectedMemoryTree.",
   "supersedes": [],
   "title": "Post-MQC checkpoint and live-tree drift guard for repair rounds",
   "writer": {
-    "at": "2026-12-20T14:02:24+01:00",
+    "at": "2026-12-20T21:46:21+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L108",
+    "leaf": "261112-BUG-L109",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122011-0002-4000-8000-261112000108",
+    "seat": "26122019-0001-4000-8000-261112000109",
     "task": "261112-BUG"
   }
 }

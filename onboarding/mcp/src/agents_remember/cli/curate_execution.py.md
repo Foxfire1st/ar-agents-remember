@@ -14,10 +14,9 @@ When `--daemonize` is passed, `_daemonize_and_await_release` performs a double-f
 
 ## Relationships
 
-Dispatched solely by [__main__.py](__main__.py.md) (`COMMAND = "_curate-execution"`) so `host_port` is always bound before `main` runs. Spawned by [role_pipeline_seat.py](role_pipeline_seat.py.md), wires `journal_writer_for_receipt` into `PipelineConfig.event_sink` and `HostSeatBackend.set_event_callback` and emits four-flag `run_terminal` journal rows via [role_pipeline_chat.py](role_pipeline_chat.py.md), delegates terminal intent attachment and delivery draining to [role_pipeline_notifications.py](role_pipeline_notifications.py.md), and hands completed memory candidates to [role_pipeline_intake.py](role_pipeline_intake.py.md).
+Dispatched solely by [__main__.py](__main__.py.md) (`COMMAND = "_curate-execution"`) so `host_port` is always bound before `main` runs. Spawned by [role_pipeline_seat.py](role_pipeline_seat.py.md), imports `run_scoped_review_repair` from `application/curation_pipeline/repair/scoped_repair.py`, wires `journal_writer_for_receipt` into `PipelineConfig.event_sink` and `HostSeatBackend.set_event_callback` and emits four-flag `run_terminal` journal rows via [role_pipeline_chat.py](role_pipeline_chat.py.md), delegates terminal intent attachment and delivery draining to [role_pipeline_notifications.py](role_pipeline_notifications.py.md), and hands completed memory candidates to [role_pipeline_intake.py](role_pipeline_intake.py.md).
 
 ## Evidence
 
 - Double-forks to PID 1, publishes process+build identity on `id_fd`, aborts with zero writes unless `RELEASE_BYTE` arrives on `go_fd`, and redirects stderr to the enclosure scratch crash log. [1]
-
 - Renders canonical cumulative reports, wires `PipelineJournalWriter` into `PipelineConfig.event_sink` and `HostSeatBackend` in `_run_bound_pipeline`, passes `writer_lease_held=True`, preserves finalized `TerminationRequested.run_result`, runs `_run_leased_pipeline` under `sigterm_guard()`, verifies code-lane closure and profile identity in `_run_bound_pipeline`, and emits four-flag `run_terminal` journal rows in `_commit_and_deliver` and `_record_terminal_failure` after committing terminal receipts before report writes and notification draining. [2]

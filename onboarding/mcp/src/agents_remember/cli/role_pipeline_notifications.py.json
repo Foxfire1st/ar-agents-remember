@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+        "blob": "5dd690b62ca20c06d99317299a29ecdd47a68d94",
         "content": "sha256:81daaa547d86a77e9b2297192c0f1311e87e8c346c4748f58ade86076bde4c07",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+        "blob": "5dd690b62ca20c06d99317299a29ecdd47a68d94",
+        "content": "sha256:5e59008f2c1a1453449af16e6696401c3d3c7b8876f7cbe839b02a82fd61d759",
+        "locator": {
+          "kind": "symbol",
+          "name": "_compose_failure_notice"
+        }
+      },
+      "id": "RLZ-4TAS9B",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Emits explicit typed RepairDirectives and hosted step_up recovery guidance to Reviewer and Manager on unstructured_review_directives.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "5dd690b62ca20c06d99317299a29ecdd47a68d94",
         "content": "sha256:268da458062b0e17a37fd4dd6ddc3b581dd824b091d7dd728b06397503bb3e8c",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+        "blob": "5dd690b62ca20c06d99317299a29ecdd47a68d94",
         "content": "sha256:1165ec658e571b7fd4e9f052dd2dbaf36841dde480215e3356c044f4b2fdbb4e",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+        "blob": "5dd690b62ca20c06d99317299a29ecdd47a68d94",
         "content": "sha256:fbe9f220e3cab4854a54f0697da03b9c8b17e9b08267089ab37f872e67ef2b10",
         "locator": {
           "kind": "symbol",
@@ -76,12 +94,12 @@
   ],
   "references": {
     "1": {
-      "note": "Formats failure notices with structured leaf/seat/stage/cleanup/recovery fields and verifies uncertain deliveries across held-store waiting rows, confirmed delivered vs withdrawn terminal lines, and host message existence.",
+      "note": "Formats failure notices with structured leaf/seat/stage/cleanup/recovery fields (including explicit typed `RepairDirectives` and hosted `step_up` guidance on `unstructured_review_directives`) and verifies uncertain deliveries across held-store waiting rows, confirmed delivered vs withdrawn terminal lines, and host message existence.",
       "targets": [
         {
           "anchor": {
-            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
-            "content": "sha256:3e77cb6d090fdb339c4942b4c46c2e1b59a43b47b97d609461c9fee99d08d823",
+            "blob": "5dd690b62ca20c06d99317299a29ecdd47a68d94",
+            "content": "sha256:5e59008f2c1a1453449af16e6696401c3d3c7b8876f7cbe839b02a82fd61d759",
             "locator": {
               "kind": "symbol",
               "name": "_compose_failure_notice"
@@ -91,7 +109,7 @@
         },
         {
           "anchor": {
-            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+            "blob": "5dd690b62ca20c06d99317299a29ecdd47a68d94",
             "content": "sha256:a6890234deb5f374855f955d5cd12c92d136bde11b47c0ad5e41549fbf802b5a",
             "locator": {
               "kind": "symbol",
@@ -103,11 +121,11 @@
       ]
     },
     "2": {
-      "note": "Claims in-process and receipt-locked delivery slots with deterministic IDs, enforces retry backoff and `permission-pending`/`held` no-resend rules, and drains failure and candidate-handoff intents without holding locks during transport.",
+      "note": "Claims in-process and receipt-locked delivery slots with deterministic IDs, enforces retry backoff and `permission-pending`/`held` no-resend rules, emits `delivery_updated` journal rows outside receipt locks in `_record_intent_outcome`, and drains failure and candidate-handoff intents without holding locks during transport.",
       "targets": [
         {
           "anchor": {
-            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+            "blob": "5dd690b62ca20c06d99317299a29ecdd47a68d94",
             "content": "sha256:d88eba972ca11a8fb9ec07ac495999e3c927597c14401df8dd85ba4b6f712358",
             "locator": {
               "kind": "symbol",
@@ -118,7 +136,18 @@
         },
         {
           "anchor": {
-            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+            "blob": "5dd690b62ca20c06d99317299a29ecdd47a68d94",
+            "content": "sha256:fbe9f220e3cab4854a54f0697da03b9c8b17e9b08267089ab37f872e67ef2b10",
+            "locator": {
+              "kind": "symbol",
+              "name": "_record_intent_outcome"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5dd690b62ca20c06d99317299a29ecdd47a68d94",
             "content": "sha256:e92b3b45a5a0c6ed2b7f3bb1c358c046b76b3e0239f6c5c8d6662860674c640e",
             "locator": {
               "kind": "symbol",
@@ -129,7 +158,7 @@
         },
         {
           "anchor": {
-            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+            "blob": "5dd690b62ca20c06d99317299a29ecdd47a68d94",
             "content": "sha256:1165ec658e571b7fd4e9f052dd2dbaf36841dde480215e3356c044f4b2fdbb4e",
             "locator": {
               "kind": "symbol",
@@ -145,7 +174,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+            "blob": "5dd690b62ca20c06d99317299a29ecdd47a68d94",
             "content": "sha256:268da458062b0e17a37fd4dd6ddc3b581dd824b091d7dd728b06397503bb3e8c",
             "locator": {
               "kind": "symbol",
@@ -156,7 +185,7 @@
         },
         {
           "anchor": {
-            "blob": "802d91c4a96cce2fbb9d3dd99e727e57e35ea368",
+            "blob": "5dd690b62ca20c06d99317299a29ecdd47a68d94",
             "content": "sha256:81daaa547d86a77e9b2297192c0f1311e87e8c346c4748f58ade86076bde4c07",
             "locator": {
               "kind": "symbol",

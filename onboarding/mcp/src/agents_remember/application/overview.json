@@ -8092,12 +8092,12 @@
       ]
     },
     "551": {
-      "note": "`InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with structured MQC extraction, attempting backend close and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, and conditional `hostSeat` telemetry) in `_finalize_run` after protected stage execution while recording close/flush errors on failure.\n\nAnchor: file",
+      "note": "`InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with isolated transactions, attempting backend close and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, and conditional `hostSeat` telemetry) in `_finalize_run` after protected stage execution while recording close/flush errors on failure.",
       "targets": [
         {
           "anchor": {
-            "blob": "522fafd725044aae5fc3fd3023f2e29fed3e8337",
-            "content": "sha256:f99298afc1bb345cc92ebb1b3bb7aef7824e536efa81cc09c1763666bd7f0c1e",
+            "blob": "7462a6ab7a16f30dd3b75276ff500a0c078d4fc8",
+            "content": "sha256:55052176790dd21afcaa2070facf34da49aee2aee3168f1c7f80fb7d6531f9c6",
             "locator": {
               "kind": "file"
             },
@@ -8107,8 +8107,8 @@
         },
         {
           "anchor": {
-            "blob": "1745d7ecc82ad06db4cdb79a7f5c41e1f1f4ea74",
-            "content": "sha256:491dab02cc70f2838962ccf99919f38b18dd4b8dfc99d309d9e1e17cad717330",
+            "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+            "content": "sha256:0bb00d330aa782dec9277a11f848b6e3500b6da024b3a79ecfff596f9b403675",
             "locator": {
               "kind": "file"
             },
@@ -8119,45 +8119,78 @@
       ]
     },
     "552": {
-      "note": "`card_editor`, `assembler`, `alignments`, `batching`, and `stage0/`..`stage3/` delegate parsing/validation to AR's canonical rules and enforce whole-card heading-range edits, dual-bound coarse batching with shared recursive halving, quote grounding, multi-round flip blocking, canonical `stands_on_patch` sanitization, and isolated-transaction MQC repair.",
+      "note": "`stage1/renderer.py`, `apply.py`, `draft.py`, `stage2/{dtos,closure}.py`, `repair/scoped_repair.py`, `batching.py`, and `stage3/mqc.py` delegate parsing/validation to AR's canonical rules and enforce typed `CardDecision` rendering, opaque handle allocation, dual-bound coarse batching with shared recursive halving, quote grounding, multi-round flip blocking, canonical `stands_on_patch` sanitization, isolated-transaction MQC repair, and prose-invariant `RepairDirective` scoped repair.",
       "targets": [
         {
           "anchor": {
-            "blob": "eec09b2855f3fbde2b80f02d35c575d00daef85e",
-            "content": "sha256:84cfc117e90b215de9f5644ab54d3a965fd4e4471f8e86b1dad1654dee6b59f6",
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:31f18566aa99e56791c2a143c125c203b4de4354e1d098631677c79304d117f7",
             "locator": {
               "kind": "file"
             },
-            "path": "mcp/src/agents_remember/application/curation_pipeline/card_editor.py"
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage1/renderer.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "d64ed939a0f7c25637c8d1c32998dc3dc662b31f",
-            "content": "sha256:6ab46c4b734e101c44ccf5dd01c28d8ae3f4d40b3eddb46e4a5b7c9e46f38acb",
+            "blob": "b60eb1c0b58fef50244d78d1d27a6954c1abd2b1",
+            "content": "sha256:7a519834897731b4e5864c8fc4eae9ecfb51105941f0553de8824db2703c441a",
             "locator": {
               "kind": "file"
             },
-            "path": "mcp/src/agents_remember/application/curation_pipeline/assembler.py"
+            "path": "mcp/src/agents_remember/application/curation_pipeline/apply.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "140b75d76340487e672f0f9e2a1003c990ed7940",
-            "content": "sha256:b2de9e95f23800007eabff4b6037f772080df7befc0c79a5047033ff4808f2eb",
+            "blob": "ad40905c8a880362af09f29de53ab2fc653d452f",
+            "content": "sha256:f3659527327ed1c75992cb8274c1040b9dc2e59a45c52f545a2ce8fe26267524",
             "locator": {
               "kind": "file"
             },
-            "path": "mcp/src/agents_remember/application/curation_pipeline/alignments.py"
+            "path": "mcp/src/agents_remember/application/curation_pipeline/draft.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "26bd3b14e120f6b161c9acf6fc4e1010d1371f74",
-            "content": "sha256:48b772149ebfdca374cd0d7cc370adac1437c1be15dfb0b3b5c7830bef24fac3",
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:350d340e01856a00e135b2df09ac5738fa886e26b512532e1b06a43f15fd116c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ab1d96d3053cb8c996937dd64d29af176e81d3d1",
+            "content": "sha256:046af02d8c8b3d5eb3a10e4449a34eb8127c385430deb787be04a41fada95dec",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/closure.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "780ab0dc1bff0aadd9fc4bb2a20e90034d4d7274",
+            "content": "sha256:2c66581417f6c22febf526e434efdcf2e72fb49b4b1cb613ae26ccdc767b41de",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
+            "content": "sha256:4c5b6d3c772bef3bbce593d1f86ba4f372ea30c3ac8b1b50ddaf7cb98f2275f6",
             "locator": {
               "kind": "file"
             },
@@ -8167,8 +8200,8 @@
         },
         {
           "anchor": {
-            "blob": "70b06c3b5f3ab8e781450db7d78d75e3d2d342d0",
-            "content": "sha256:18cce2634c6b5dc33455d9b4abad747b527396c3328c3a4f7be724d625a6edd0",
+            "blob": "00a1aa99684107e7955154022452435a9310e72a",
+            "content": "sha256:5ca157043be9da6aee46f94de772c0fe434499b37f17a43a789fe2a42b1a9ebe",
             "locator": {
               "kind": "file"
             },

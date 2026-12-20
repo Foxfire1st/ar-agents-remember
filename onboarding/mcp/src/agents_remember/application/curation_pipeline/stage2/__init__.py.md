@@ -14,7 +14,7 @@ Contains only the package docstring; no runtime logic or side effects run at imp
 
 ## Relationships
 
-Parent package of `stage2/knowledge.py`, `stage2/knowledge_validation.py`, `stage2/relations.py`, and `stage2/relations_validation.py` under `application/curation_pipeline/`.
+Parent package of `stage2/candidate_briefs.py`, `stage2/closure.py`, `stage2/dtos.py`, `stage2/knowledge.py`, and `stage2/relations.py` under `application/curation_pipeline/`.
 
 ## Evidence
 

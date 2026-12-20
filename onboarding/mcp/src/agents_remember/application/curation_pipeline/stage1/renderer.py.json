@@ -1,0 +1,336 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage1/renderer.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+        "content": "sha256:758f7f6e7913bf45bf026973128653b401913b303e66ee5160c48eff6c6dea72",
+        "locator": {
+          "kind": "symbol",
+          "name": "index_heading_sections"
+        }
+      },
+      "id": "RLZ-5T3RVF",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-YAWCR1",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Indexes ## heading sections and citation markers through AR's canonical scan_overview and find_markers parsers for large-card range batching.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+        "content": "sha256:1e5bd2457531bde37cb0b6bb0ac9d8b086d12366ce5f0f35837e93cd19e6fcc3",
+        "locator": {
+          "kind": "symbol",
+          "name": "plan_card_decision"
+        }
+      },
+      "id": "RLZ-BNV7PR",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-YAWCR1",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Validates CardPlanScope bounds, citation source paths in code_root, canonical card identity, and untargeted-section/child-heading/marker preservation without performing disk writes.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+        "content": "sha256:83a77838980c5fcf87e41322aff220866251fba131bc6f4ec4b9735a38d44a5b",
+        "locator": {
+          "kind": "symbol",
+          "name": "relocate_overview_r80_7_citations"
+        }
+      },
+      "id": "RLZ-GT872J",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-YAWCR1",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Relocates out-of-place overview.md citation lines under ## Evidence fail-closed only when marker identity and R80.7 checks both pass.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+        "content": "sha256:69bfee1d1a9bb3f57d0d6e8e55eeb533e27f7f841ed3db4e3ed89e396b3bdd1b",
+        "locator": {
+          "kind": "symbol",
+          "name": "CardDecision"
+        }
+      },
+      "id": "RLZ-YTF0WF",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-YAWCR1",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Defines the strict Pydantic Stage 1 card decision schema rejecting overview.md add_citations (R80.7), raw [N] markers, GFM citation tables on summary/governing_overview/finding, protected Governing Overview edits, enumerated code:/memory:/task:/file: prefixes, and withdraw_refs overlapping revise_notes or add_citations.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`SectionEdit`, `NoteRevisionEdit`, `CardDecision`, and `Stage1BatchResponse` enforce strict Pydantic contracts forbidding raw `[N]` markers, GFM citation tables on `summary`/`governing_overview`/`finding`, protected `Governing Overview` edits, `overview.md` citations (`R80.7`), enumerated `code:`/`memory:`/`task:`/`file:` prefixes, and `withdraw_refs` overlapping `revise_notes` or `add_citations`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:fbae82fcafed258acc50b96b832de9c67630abc9245df169103bc2c50ae0e3b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "SectionEdit"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:e1785af7a9dfa893e4cea2b882a33358ecef700cd8aabd824ab903b41d34d31b",
+            "locator": {
+              "kind": "symbol",
+              "name": "NoteRevisionEdit"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:69bfee1d1a9bb3f57d0d6e8e55eeb533e27f7f841ed3db4e3ed89e396b3bdd1b",
+            "locator": {
+              "kind": "symbol",
+              "name": "CardDecision"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:46a57cce1069192631ed0201b9a382d85dc1abb1fd92a9c303bb008c68cfd838",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage1BatchResponse"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`plan_card_decision`, `_plan_mutate`, `_check_scope_bounds`, and `_validate_updated` render deterministic `CardApplyPlan` objects with zero disk writes while verifying `CardPlanScope` bounds, `required_stale_refs` coverage, citation source existence in `code_root`, H1/marker preservation, and untargeted-section immutability.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:47bc3b9b9cc6765dab18a4ea52b2ffc0fc7449c2599743ffde768e62052ac8e1",
+            "locator": {
+              "kind": "symbol",
+              "name": "CardPlanScope"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:40b0829aeacbabae38bf45b12de5754c8b40d42ce4f3fac0fb497c2188aacbc6",
+            "locator": {
+              "kind": "symbol",
+              "name": "CardApplyPlan"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:c03a0e9b19bad086a430956a40fb92903622dae9d64494c59eff2778e6c859e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_updated"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:fb03dc2623e7416a010b045505e433556fb9eb19b1bfe178984334b00ac77e9e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_scope_bounds"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:85b19e1ce6c130c27627d0ed701926ec78713a6cc0cb71a4c09981ee6413aa60",
+            "locator": {
+              "kind": "symbol",
+              "name": "_plan_mutate"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:1e5bd2457531bde37cb0b6bb0ac9d8b086d12366ce5f0f35837e93cd19e6fcc3",
+            "locator": {
+              "kind": "symbol",
+              "name": "plan_card_decision"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`resolve_confined_card_path`, `canonical_card_paths`, `source_to_card_paths`, `card_to_trace_subject`, and `trace_subject_to_card_rel` normalize onboarding card identities and confine resolved paths strictly inside `memory_root/onboarding/`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:bbf6adbf20b71ddc485a7a421c29d6df9167695ba1577c1b77bf164f337b7d0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "source_to_card_paths"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:e59f900ee8737b83fe11012b8c5816524f965bcc9c3177b9c6eccd8e36a49a3b",
+            "locator": {
+              "kind": "symbol",
+              "name": "canonical_card_paths"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:5ee89c810d668b329bc27ffd06837937318514fc5e5f4e4d24bd9df3418eabab",
+            "locator": {
+              "kind": "symbol",
+              "name": "card_to_trace_subject"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:0bc2a1daca4a1a2bf1d90f27abb657aaddeb55b1cde7ea63b1d82c67ffc7c7bb",
+            "locator": {
+              "kind": "symbol",
+              "name": "trace_subject_to_card_rel"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:58a1f76e47ea637ecc19c3acf1e3d62ed5de047bd36ce277f7da1ccf41aa5c8b",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_confined_card_path"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`index_heading_sections`, `extract_citation_markers`, and `_has_gfm_citation_table` delegate heading, fence, marker, and citation-table scanning to AR's canonical parsers without regexes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:b508fd395c40dfc58c2879c28904ddb450b43de1492a398cfe7d4464018b7d9e",
+            "locator": {
+              "kind": "symbol",
+              "name": "HeadingSection"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:1694a3c216218dfbda7cabcd35734e93622c23b7d4ca9539305378eeb310e854",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_citation_markers"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:758f7f6e7913bf45bf026973128653b401913b303e66ee5160c48eff6c6dea72",
+            "locator": {
+              "kind": "symbol",
+              "name": "index_heading_sections"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:2d2679509c9dc39b864ee21617cf728df1990b7afb6a748f5317115ad25dc4b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_has_gfm_citation_table"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`check_overview_citations_at_end` and `relocate_overview_r80_7_citations` detect and relocate out-of-place `overview.md` citation lines under `## Evidence` fail-closed only when marker identity and `R80.7` checks both pass.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:a84e1a5accd644b0f3b5264a0fbb6d9cf7a2cb040dc96abf8ea1633fb6832299",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_overview_citations_at_end"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fb847a28dfd40d3121b017473e85623b1db6ee96",
+            "content": "sha256:83a77838980c5fcf87e41322aff220866251fba131bc6f4ec4b9735a38d44a5b",
+            "locator": {
+              "kind": "symbol",
+              "name": "relocate_overview_r80_7_citations"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

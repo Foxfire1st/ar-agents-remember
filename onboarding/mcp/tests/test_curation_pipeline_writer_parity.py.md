@@ -10,11 +10,11 @@ Hermetic integration and unit regression suite proving real `leaf_write_report` 
 
 ## Code Commentary
 
-Registered in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and declared as an exact consumer of `_user_settings_guard.py`, `curation_pipeline_test_support.py`, and portable Node `package-lock.json` in `mcp/tests/evidence-lifecycle.toml`. Exercises real `leaf_write_report(commit=False)` across invariant, family, dependent, membership, and reconsideration items, guards prompt-vs-writer parity on `author`/`attach`/`reconsider`, and verifies `align_unreanchored_moved_rows` preserves ID covers and passes AR `InvariantRow` validation.
+Registered in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and declared as an exact consumer of `_user_settings_guard.py`, `curation_pipeline_test_support.py`, and portable Node `package-lock.json` in `mcp/tests/evidence-lifecycle.toml`. Exercises real `leaf_write_report(commit=False)` across invariant, family, dependent, membership, and reconsideration items (including per-subject handoff cover ownership refusal parity and stored family route closure), guards prompt-vs-writer parity on `author`/`attach`/`reconsider`, and verifies `align_unreanchored_moved_rows` preserves ID covers and passes AR `InvariantRow` validation.
 
 ## Relationships
 
-Tests `application/curation_pipeline/{alignments,prompts}.py`, `stage1/cards.py`, `stage2/{knowledge,relations}.py`, and `stage3/rejudge.py` against `application/knowledge_write_route.leaf_write_report` using `curation_pipeline_test_support.py`.
+Tests `application/curation_pipeline/{draft,prompts}.py`, `stage1/cards.py` (`Stage1Result`), `stage2/{closure,knowledge,relations}.py`, and `stage3/{mqc,rejudge}.py` against `application/knowledge_write_route.leaf_write_report` using `curation_pipeline_test_support.py`.
 
 ## Evidence
 

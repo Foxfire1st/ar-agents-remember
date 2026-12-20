@@ -10,11 +10,11 @@ Hermetic unit regression suite proving Stage 2A invariant triage, quote-groundin
 
 ## Code Commentary
 
-Registered in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and declared as an exact consumer of `_user_settings_guard.py`, `curation_pipeline_test_support.py`, and portable Node `package-lock.json` in `mcp/tests/evidence-lifecycle.toml`. Covers quote-grounding downgrades on invariants and unexplained `attach` decisions, canonical `read_handoff_shapes` / `proofs[]` validation, multi-error collection without short-circuiting, exclusion of consolidation dispositions on leaf runs, and real dry-run `attach` parity.
+Registered in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and declared as an exact consumer of `_user_settings_guard.py`, `curation_pipeline_test_support.py`, and portable Node `package-lock.json` in `mcp/tests/evidence-lifecycle.toml`. Covers quote-grounding downgrades on invariants and unexplained `attach` decisions (including per-target path grounding), canonical `read_handoff_shapes` / `proofs[]` validation, multi-error collection without short-circuiting, exclusion of consolidation dispositions on leaf runs, canonical unexplained identities and ownership checks (`_assert_stage2a_identities_ownership_and_overflow`), and real dry-run `attach` parity.
 
 ## Relationships
 
-Tests `application/curation_pipeline/stage2/{knowledge,knowledge_validation,relations}.py` using `curation_pipeline_test_support.py`.
+Tests `application/curation_pipeline/draft.py` and `application/curation_pipeline/stage2/{dtos,knowledge,relations}.py` using `curation_pipeline_test_support.py`.
 
 ## Evidence
 

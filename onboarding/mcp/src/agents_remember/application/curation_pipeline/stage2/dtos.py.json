@@ -1,0 +1,265 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+        "content": "sha256:ac13d5c5aaef5e7325ae643f810f0985e01bb0ae3161b149ef5ad6ec848a6b81",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_entry_problems"
+        }
+      },
+      "id": "RLZ-AA7563",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Validates entry titles via read_title, keep/scope, and AR handoff shapes into structured ValidationProblem diagnostics without editing handoff.py.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+        "content": "sha256:833978762cca991075b7453c2614ce7ffe2e1d6e962c6646d4d519c523358dea",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_patch_pre"
+        }
+      },
+      "id": "RLZ-ASMHX4",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Pre-validates repair patches for handle owner conflicts, titles, per-subject covers ownership, and (after local checks pass, using validation copies with defaulted record keys) full AR handoff shapes before draft mutation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+        "content": "sha256:c2e99198fa53afbd677f564db5bcd4da92d944ce42cd7edd547a260cf8a2e854",
+        "locator": {
+          "kind": "symbol",
+          "name": "owned_handoff_handles_for_subject"
+        }
+      },
+      "id": "RLZ-R8HSZN",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Derives per-subject handoff handle ownership matching knowledge_writer rules, filtering to sidecar-writing (target/proofs) entries when require_sidecar=True.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+        "content": "sha256:65eb670944d6d67fb82875e79b0e9e336d419d6658f2786108280bad71f28b13",
+        "locator": {
+          "kind": "symbol",
+          "name": "LocalHandleAllocator"
+        }
+      },
+      "id": "RLZ-VFEQ98",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Allocates and checkpoints (owner, kind)-bound opaque local handles, rejects within-scope duplicate raw IDs/keys, reallocates fresh handles on cross-owner reuse, and maps entry IDs, record entry/fields.members, and history subject/covers[*].handoff at bind time (without rewriting arbitrary entry invariant_id or supersedes fields).",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`StoredId`, `ProposalRef`, and `EvidenceRef` enforce strict frozen Pydantic (`extra=\"forbid\"`) validation on stored record IDs, local handoff handles, and relative POSIX `code:`/`memory:`/`task:` evidence references.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:826d184b64972788083bb5196389b5dfe3519d6a9d872f75f8d1d17e6e43df11",
+            "locator": {
+              "kind": "symbol",
+              "name": "StoredId"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:8d2450c5c2ca5ded26c10f0f23871d5effa596629798944e447b30bc730f0a6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProposalRef"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:48076f93c0dcd926d9d3906be9c2ca937b3cf94311d7bdee984820e24cbb4d52",
+            "locator": {
+              "kind": "symbol",
+              "name": "EvidenceRef"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`LocalHandleAllocator` and `owned_handoff_handles_for_subject` deterministically allocate and checkpoint (`from_draft`/`to_state`) `(owner, kind)`-bound opaque local handles, reject within-scope duplicate raw IDs, map entry IDs, selected record links (`entry`/`fields.members`), and history subjects/covers, and derive per-subject (optionally sidecar-writing) handoff ownership.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:c2e99198fa53afbd677f564db5bcd4da92d944ce42cd7edd547a260cf8a2e854",
+            "locator": {
+              "kind": "symbol",
+              "name": "owned_handoff_handles_for_subject"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:65eb670944d6d67fb82875e79b0e9e336d419d6658f2786108280bad71f28b13",
+            "locator": {
+              "kind": "symbol",
+              "name": "LocalHandleAllocator"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`ProblemBag`, `validate_covers_ownership`, `validate_entry_problems`, `validate_stands_on_patch_problems`, `validate_handoff_payload_problems`, and `format_validation_problems` delegate directly to AR decoders (`read_handoff_shapes`, `read_entry_keep_and_scope`, `read_title`, `stands_on_patch_problems`) and emit structured `ValidationProblem` diagnostics.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:d88faafc4600473e30f1c3e012be5db1791a78e8c506ce65a97dceef77a2373e",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProblemBag"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:e6ca50f33df566470d589e785e9535044b64e38b31eb84271439260bb5c097f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_covers_ownership"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:ac13d5c5aaef5e7325ae643f810f0985e01bb0ae3161b149ef5ad6ec848a6b81",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_entry_problems"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:6b83a46b5945768a9abcd890f469f39869a231ab51dbc886b77ba2013e055c95",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_stands_on_patch_problems"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:5a116213c33013533a0b7051d7a3f40e041bb1e221df97e4f2c7619257e3782f",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_handoff_payload_problems"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:e9f9435da8ff39790784591e9800f48a0fdfd7724b10c1428512549f09b60675",
+            "locator": {
+              "kind": "symbol",
+              "name": "format_validation_problems"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`collect_owned_entry_ids`, `_check_patch_owner_conflicts`, `_check_patch_history_row`, and `validate_patch_pre` pre-validate Stage 3 and repair patches for handle owner conflicts, per-subject covers ownership, and full AR handoff shapes before draft mutation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:aaba4b07b27fc810d607fe59414c94ce329b283b0ba6ac12ffb0d37077f49831",
+            "locator": {
+              "kind": "symbol",
+              "name": "collect_owned_entry_ids"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:16d4ea7061861452ba62ff895fe94ae425de9f39fbad9ba89f0847ab33fb3d51",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_patch_owner_conflicts"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:116c78d252c7819d6d13b7300c4fa465711fd6f013d18b89baa18047ed5363fb",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_patch_history_row"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "content": "sha256:833978762cca991075b7453c2614ce7ffe2e1d6e962c6646d4d519c523358dea",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_patch_pre"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
