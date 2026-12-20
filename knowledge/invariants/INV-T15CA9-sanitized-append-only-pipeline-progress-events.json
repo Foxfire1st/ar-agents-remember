@@ -9,7 +9,7 @@
   },
   "applicability": "Live progress emission from application/curation_pipeline stages/backends and CLI lifecycle writers into AR state-root JSONL journals read by the Paseo observer plugin.",
   "conditions": [
-    "Optional PipelineEventSink Protocol and emit_pipeline_event live in application/curation_pipeline/config.py (keeping 24/25 modules) and stream nonterminal run/stage/call/gate/rotation/delivery/terminal events before model completion.",
+    "Optional PipelineEventSink Protocol and emit_pipeline_event live in application/curation_pipeline/config.py; batching.py emits call_started/call_completed (:560-588,622-632) and execute_batched_items emits batch_halved (:864-882), while four-flag run_terminal events are emitted after terminal receipt commit by _record_terminal_failure (cli/curate_execution.py:680-698) and _commit_and_deliver (:798-819).",
     "PipelineJournalWriter stores 0o600 append-only ar-pipeline-chat-event/v1 JSONL files under <AR_STATE_HOME>/pipeline-journals/ with safe single-segment ID validation, symlink/O_NOFOLLOW refusal, allowlist sanitization, torn-tail newline repair, monotonic seq, deterministic eventId, and zero unapproved byte-cap or archival auto-deletion.",
     "curator_events.ts enforces matching AR state-root containment and symlink refusal, reads bounded JSONL pages with torn-tail and corruption resilience, and guards receipt terminal synthesis by repairRound."
   ],
@@ -28,20 +28,20 @@
     "leaf": "261112-BUG-L101",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
   "statement": "Sanitized append-only pipeline progress events stream live before model completion via an optional PipelineEventSink Protocol to private 0o600 AR state-root JSONL journals with safe path-component and symlink/O_NOFOLLOW refusal, torn-tail newline repair, monotonic seq, deterministic eventId, zero unapproved byte-cap or archival auto-deletion, and zero raw prompt or secret persistence.",
   "supersedes": [],
   "title": "Sanitized 0o600 AR state-root pipeline journal and live PipelineEventSink",
   "writer": {
-    "at": "2026-12-17T05:04:56+01:00",
+    "at": "2026-12-20T13:31:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L101",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121703-0002-4000-8000-261112000101",
+    "seat": "26122011-0002-4000-8000-261112000108",
     "task": "261112-BUG"
   }
 }

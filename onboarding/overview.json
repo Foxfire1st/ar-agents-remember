@@ -1320,10 +1320,23 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:6a4eaa190101057b251d45eb0a8dc3119d5a5927c658b334c26cd2428b33a0b5",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_execute_memory_quality"
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:2e9bddf74af59bb1665cdfd85fa1eddc4d70422cb364eef4a327231fa9b0d560",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attach_curator_checklist"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -1336,7 +1349,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:d81b89961aa9f6111073416b7d9db6242c5d1caddb566ef889f16800de227eb4",
             "locator": {
               "kind": "symbol",
@@ -1970,14 +1983,15 @@
       ]
     },
     "313": {
-      "note": "Current source literal PUBLIC_TOOLS has 44 names; converted MQC status answers carry cut-card and added-file counts and bounded first rows. Complete lists are log data when retained, not a promise that an overflow kept the whole result. Static source census, no fresh live-advertisement or CODE execution.\n\nAnchor: `PUBLIC_TOOLS`",
+      "note": "Current source literal `PUBLIC_TOOLS` has 44 names; converted MQC status answers carry cut-card and added-file counts and bounded first rows. Complete lists are log data when retained, not a promise that an overflow kept the whole result. Static source census, no fresh live-advertisement or CODE execution.",
       "targets": [
         {
           "anchor": {
             "blob": "d0b0ddd9f150e32116b430ecc74907fcf68fee97",
-            "content": "sha256:fdef15e2ca9d39f66c8570a7147cb894dda16f47c7d3558bb4454e5b4714875f",
+            "content": "sha256:77300d3d8d990814a8c85c25a0c314254dde308fd394c4a03ff87c1fd34e2cb3",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "PUBLIC_TOOLS"
             },
             "path": "mcp/src/agents_remember/models/tools/public_roster.py"
           },
@@ -1985,10 +1999,11 @@
         },
         {
           "anchor": {
-            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
-            "content": "sha256:0b6116a43b6e47578aacec043dcb1ab34922a7a376645143f8a0e13a02cd71f5",
+            "blob": "06fe51e0dc0105fa662293bb10a2b0b776eb3074",
+            "content": "sha256:8231a631e68b412e798b03b24e7915a6b33ebada2442887e77644d07b14f53bd",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "carry_landing_answer"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
           },
@@ -2355,15 +2370,29 @@
       ]
     },
     "324": {
-      "note": "Report retention is write-time, five files/seven days; this writer alone does not establish whole-read-path enforcement.\n\nAnchor: `write_tool_report`, `prune_tool_reports`, `Source`: `mcp/src/agents_remember/kernel/primitives/tool_reports.py:22-69`",
+      "note": "Report retention is write-time, five files/seven days; this writer alone does not establish whole-read-path enforcement.",
       "targets": [
+        {
+          "anchor": {
+            "blob": "105d286bf88246dd55eccd3fa2bda8973de66383",
+            "content": "sha256:83f9ffe688c1999421e87bc9df62aacca7a556027b66b2f4658d12ce12ac7419",
+            "locator": {
+              "end": 23,
+              "kind": "line_range",
+              "start": 22
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/tool_reports.py"
+          },
+          "kind": "code"
+        },
         {
           "anchor": {
             "blob": "105d286bf88246dd55eccd3fa2bda8973de66383",
             "content": "sha256:ebe8184e48e7d44fd8c798b13e8f044e3ad7faa647a4b646d33417a131ae98a9",
             "locator": {
-              "kind": "symbol",
-              "name": "write_tool_report"
+              "end": 50,
+              "kind": "line_range",
+              "start": 30
             },
             "path": "mcp/src/agents_remember/kernel/primitives/tool_reports.py"
           },
@@ -2374,8 +2403,9 @@
             "blob": "105d286bf88246dd55eccd3fa2bda8973de66383",
             "content": "sha256:9b073451d4940e5a3c27c6743adc9ad668bcb8a42210e897b74b13aabbeadc8a",
             "locator": {
-              "kind": "symbol",
-              "name": "prune_tool_reports"
+              "end": 69,
+              "kind": "line_range",
+              "start": 53
             },
             "path": "mcp/src/agents_remember/kernel/primitives/tool_reports.py"
           },
@@ -4179,12 +4209,12 @@
         },
         {
           "anchor": {
-            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
+            "blob": "06fe51e0dc0105fa662293bb10a2b0b776eb3074",
             "content": "sha256:8231a631e68b412e798b03b24e7915a6b33ebada2442887e77644d07b14f53bd",
             "locator": {
-              "end": 270,
+              "end": 274,
               "kind": "line_range",
-              "start": 233
+              "start": 237
             },
             "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
           },
@@ -4796,29 +4826,16 @@
       ]
     },
     "371": {
-      "note": "The fast tier uses one 256 KiB xargs batch, one scope-batch invocation, concurrent rails and the warm caches.",
+      "note": "The fast tier uses one 256 KiB xargs batch, one scope-batch invocation, concurrent rails, cache-free oxlint, and incremental TypeScript build-info.",
       "targets": [
         {
           "anchor": {
             "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
-            "content": "sha256:60b5091e248fda7b888c6cb0d058d473a81ede06e5fd966f6001df08f5e8d3c2",
+            "content": "sha256:01df12448dd1a812a76fde2b08a7a0358f5901f208798f350cbc8a91e127c1de",
             "locator": {
-              "end": 205,
+              "end": 284,
               "kind": "line_range",
-              "start": 176
-            },
-            "path": ".githooks/_gate.sh"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
-            "content": "sha256:7ad2d78b551e9f693cfad68f91b344bf7d7f5b221843c07d1111a1ece32f601e",
-            "locator": {
-              "end": 369,
-              "kind": "line_range",
-              "start": 330
+              "start": 273
             },
             "path": ".githooks/_gate.sh"
           },
@@ -5011,10 +5028,23 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:6a4eaa190101057b251d45eb0a8dc3119d5a5927c658b334c26cd2428b33a0b5",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_execute_memory_quality"
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:2e9bddf74af59bb1665cdfd85fa1eddc4d70422cb364eef4a327231fa9b0d560",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attach_curator_checklist"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -5027,7 +5057,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:d81b89961aa9f6111073416b7d9db6242c5d1caddb566ef889f16800de227eb4",
             "locator": {
               "kind": "symbol",

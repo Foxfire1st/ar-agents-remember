@@ -3,12 +3,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 2A tests prove quote-grounding downgrades, canonical entry/proof validation, non-short-circuiting error collection, leaf-only disposition filtering, and unexplained-hunk attach/keep hygiene.\n\nAnchor: `test_stage2_invariants_quote_downgrade_same_file_and_unexplained`; `test_stage2a_entry_shapes_use_read_handoff_shapes_and_proof_validation`; `test_validators_collect_all_errors_without_short_circuiting`; `test_unexplained_prompt_criteria_and_attach_quote_downgrade`",
+      "note": "Stage 2A tests prove quote-grounding downgrades, canonical entry/proof validation, non-short-circuiting error collection, leaf-only disposition filtering, and unexplained-hunk attach/keep hygiene.",
       "targets": [
         {
           "anchor": {
-            "blob": "a1bdac49ab426f11f57aa3a302b4644ea1947466",
-            "content": "sha256:d228e6bfe2e844943ebfed37c0584a05b6f9ceb6467a2e8e5c01e426b0f4db5f",
+            "blob": "60ff1ba163dd5a9e22c7d92aa7375783e2418cd1",
+            "content": "sha256:08d49b5aa6fee20d7523a98c44c5a68065f50dc9dea5a2b33459119efab1e8e5",
             "locator": {
               "kind": "file"
             }

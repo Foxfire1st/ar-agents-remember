@@ -1,0 +1,116 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`Stage2BInputs`, `run_stage2b`, `_run_families`, `_membership_batch_items`, and `_find_spillover_families` reconcile reached families, spillover families, newly authored entries, and unassigned invariant memberships.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5ab6e8e4ddda054671dc1402a4a560f8225b481a",
+            "content": "sha256:b6db61fb7092c036d2722875140db4521a785c01630bd3fbd6fb52588560a0d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage2BInputs"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5ab6e8e4ddda054671dc1402a4a560f8225b481a",
+            "content": "sha256:9531690da78f8e06366b32ac715e23ebe2894ef31d8755585971e7f9ac316c87",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_stage2b"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5ab6e8e4ddda054671dc1402a4a560f8225b481a",
+            "content": "sha256:24d472af9e81fad54445613e3650e66a6f2245432c7ab61a758af80cf9782faf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_families"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5ab6e8e4ddda054671dc1402a4a560f8225b481a",
+            "content": "sha256:2f49c54e8f62003dbfa6df67ee894cdbb972a12e0ec34eb3abeb82eda9f2ff56",
+            "locator": {
+              "kind": "symbol",
+              "name": "_membership_batch_items"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5ab6e8e4ddda054671dc1402a4a560f8225b481a",
+            "content": "sha256:66da009fa22bb3df2ec829ddbc8f3c5d99dfc55cb93f7bb3bfc840f2c5310ee0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_find_spillover_families"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_run_dependents`, `_apply_dependent_decision`, `_run_generic`, and `_collect_dependent_targets` reconcile changed-document and touched-stale dependents plus generic worklist items into `HandoffDraft` and `ProvenanceLedger`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5ab6e8e4ddda054671dc1402a4a560f8225b481a",
+            "content": "sha256:d49939467db4fb59ecf78077983abc4e6592a607381976b5b231e708a0ab3209",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_dependents"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5ab6e8e4ddda054671dc1402a4a560f8225b481a",
+            "content": "sha256:1a353c124c0a3d44d73a56357fc79319a725d6ece250a5aac19f6c51ae60be10",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_dependent_decision"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5ab6e8e4ddda054671dc1402a4a560f8225b481a",
+            "content": "sha256:3a249264089369594e5262ee8b91f93471f21e70c7ba0eebf5a275fd16a8e4ee",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_generic"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5ab6e8e4ddda054671dc1402a4a560f8225b481a",
+            "content": "sha256:0663f6f020380df19847ec7780ca011967c3f0eb8ba49654a31fcbc71e7ef49a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_collect_dependent_targets"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

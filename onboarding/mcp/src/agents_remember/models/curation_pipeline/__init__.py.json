@@ -3,14 +3,15 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Package facade re-exports all curated-pipeline wire/config/telemetry types and all five shared defaults in `__all__`.",
+      "note": "Package facade re-exports all curated-pipeline wire/config/telemetry/stage-schema types, `default_max_tokens_for_context`, and all seven shared defaults in `__all__`.",
       "targets": [
         {
           "anchor": {
-            "blob": "ae7647e1c6844c38939a2b1f815018d0cb3f7405",
-            "content": "sha256:a915deee02ac3bd71d1352c1a3a3d222deeeb61633ac65bc7d60c6c26caae0db",
+            "blob": "87083e0c2223cb7473df972dd3ed0ff6b405c6b4",
+            "content": "sha256:1c4053804b6422f44d188253757877dd3c1f93c315449de351af455398e2a2d1",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "__all__"
             }
           },
           "kind": "code"
@@ -22,10 +23,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae7647e1c6844c38939a2b1f815018d0cb3f7405",
-            "content": "sha256:a915deee02ac3bd71d1352c1a3a3d222deeeb61633ac65bc7d60c6c26caae0db",
+            "blob": "87083e0c2223cb7473df972dd3ed0ff6b405c6b4",
+            "content": "sha256:fd8d5d637785dfb94b0ecc21495784e46fb4adca4707842197095320c1dc45a5",
             "locator": {
-              "kind": "file"
+              "end": 27,
+              "kind": "line_range",
+              "start": 19
             }
           },
           "kind": "code"

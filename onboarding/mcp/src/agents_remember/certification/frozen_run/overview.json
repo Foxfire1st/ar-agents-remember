@@ -136,10 +136,11 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:6a4eaa190101057b251d45eb0a8dc3119d5a5927c658b334c26cd2428b33a0b5",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:6463ae48eea95244cea5e8b82e5a35b01859fb3bd5d564f7493aa05b81af995b",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_onboarding_refresh_gate"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },

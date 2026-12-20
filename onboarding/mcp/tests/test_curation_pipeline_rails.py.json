@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
-        "content": "sha256:9b81b68f5b30b5fa1f27f0f24838686e1151c31ba8d00c1eecec6b00b0331173",
+        "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
+        "content": "sha256:89b8aeec0e3d9c372d82f1f4cb60d963af3716291ea05a384db6f5bd2c91396c",
         "locator": {
           "kind": "symbol",
           "name": "CurationPipelineRailsTests.test_curation_pipeline_rails_and_synthetic_violations"
@@ -22,7 +22,43 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
+        "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
+        "content": "sha256:71d74c3d50c7cc56e3e8dc62d0b9858ea7aae03420777d5e21399e1d7ae83764",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_new_file_size_ceilings"
+        }
+      },
+      "id": "RLZ-66XKK4",
+      "invariant": "INV-RTVZNK",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-RTVZNK",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Enforces <= 55 LOC on backends/json_extract.py and <= 650 LOC on new curation_pipeline and cli/pipeline modules.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
+        "content": "sha256:e171d51d98bcb39c65da6ccd8aaa04ec3df4a09d7618bc601238e08a0c1e70b1",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_banned_slop_symbols"
+        }
+      },
+      "id": "RLZ-A37NG1",
+      "invariant": "INV-RTVZNK",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-RTVZNK",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Forbids all eight banned slop symbols and case-insensitive <think / </think substrings across mcp/src/agents_remember/.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
         "content": "sha256:3c8225bca3e54afb4b2ec325fc77b5fe9348a7634c3d19585798805423775a64",
         "locator": {
           "kind": "symbol",
@@ -37,16 +73,34 @@
       },
       "rationale": "Combines AST regex-ceiling checks, banned slop symbol scanning, and new-file-only 650 LOC enforcement into one architecture-fitness rail.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
+        "content": "sha256:7e68e040a8d84d5bc4815e45ca4a165bead38d9081fe0490900be895e0e83ad5",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_regex_ceilings"
+        }
+      },
+      "id": "RLZ-WTTHVS",
+      "invariant": "INV-RTVZNK",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-RTVZNK",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Enforces backends == 0, curation_pipeline <= 36 aggregate (composition-independent), and cli/role_pipeline* + cli/pipeline/ <= 9 AST regex ceilings.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "AST regex ceiling checks enforce independent `51` compile and `3` inline limits on `application/curation_pipeline/` and `9` total across `cli/role_pipeline*` plus `cli/pipeline/`.",
+      "note": "AST regex ceiling checks enforce `0` total calls in `application/curation_pipeline/backends/`, `36` aggregate (compile + inline) across `application/curation_pipeline/`, and `9` total across `cli/role_pipeline*` plus `cli/pipeline/`.",
       "targets": [
         {
           "anchor": {
-            "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
-            "content": "sha256:d1f0030d16be71fc0fdff6e68342e082c4cdb487c1b19b7c3f8821b7dd86be0e",
+            "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
+            "content": "sha256:7e68e040a8d84d5bc4815e45ca4a165bead38d9081fe0490900be895e0e83ad5",
             "locator": {
               "kind": "symbol",
               "name": "check_regex_ceilings"
@@ -56,7 +110,7 @@
         },
         {
           "anchor": {
-            "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
+            "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
             "content": "sha256:539c88580be9b258380e2ba97292a6aa9f022260fddf7f64fd795e4e930a44a5",
             "locator": {
               "kind": "symbol",
@@ -68,12 +122,12 @@
       ]
     },
     "2": {
-      "note": "`check_banned_slop_symbols` scans every Python file under `mcp/src/agents_remember/` with no baseline exemptions, while `check_new_file_size_ceilings` enforces the `650`-LOC guard on new pipeline modules in both roots and exempts only the 34 baseline `application/curation_pipeline/` modules (`:216-236`).",
+      "note": "`check_banned_slop_symbols` scans every Python file under `mcp/src/agents_remember/` for the eight `BANNED_SLOP_SYMBOLS` and case-insensitive `BANNED_SLOP_SUBSTRINGS` (`<think`, `</think`) with no exemptions, while `check_new_file_size_ceilings` enforces `<= 55` LOC on `backends/json_extract.py` and `<= 650` LOC on new `application/curation_pipeline/` modules (exempting the 34 baseline entries in `EXISTING_CURATION_PIPELINE_FILES`) and all `cli/pipeline/` modules.",
       "targets": [
         {
           "anchor": {
-            "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
-            "content": "sha256:36d017812e27c3b8781a4054a9e57d467ba64a2766a2ba12471c09932d24eb6a",
+            "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
+            "content": "sha256:e171d51d98bcb39c65da6ccd8aaa04ec3df4a09d7618bc601238e08a0c1e70b1",
             "locator": {
               "kind": "symbol",
               "name": "check_banned_slop_symbols"
@@ -83,8 +137,8 @@
         },
         {
           "anchor": {
-            "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
-            "content": "sha256:df6557b345a69e425a4d6b02b5d156852793263b96edc9cd72f8b962944a97b8",
+            "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
+            "content": "sha256:71d74c3d50c7cc56e3e8dc62d0b9858ea7aae03420777d5e21399e1d7ae83764",
             "locator": {
               "kind": "symbol",
               "name": "check_new_file_size_ceilings"
@@ -94,7 +148,7 @@
         },
         {
           "anchor": {
-            "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
+            "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
             "content": "sha256:3c8225bca3e54afb4b2ec325fc77b5fe9348a7634c3d19585798805423775a64",
             "locator": {
               "kind": "symbol",
@@ -110,8 +164,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
-            "content": "sha256:dd73bb90f3f0014e65c1823a56c7dd93451c1fd3261f1076d52b2c9721af0cb0",
+            "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
+            "content": "sha256:50991a9a81c115c069e8ca8c996b0c0bf7465311118f0aabc6e99716a14ba542",
             "locator": {
               "kind": "symbol",
               "name": "CurationPipelineRailsTests"

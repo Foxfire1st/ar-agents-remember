@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f6ae39faefdb7eba1b5aec4c1838ce653c6640c1",
+        "blob": "8d08ca7bdcbf952c19bcf0fa312492c847b29503",
         "content": "sha256:e45597788868f229690edd2d632f1cc11ba97c2646872998505a28b7f3398a55",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "f6ae39faefdb7eba1b5aec4c1838ce653c6640c1",
+        "blob": "8d08ca7bdcbf952c19bcf0fa312492c847b29503",
         "content": "sha256:b55c6db403b2b473972fe4bac3606ada19708e6ec47200bc880c9139fa133053",
         "locator": {
           "kind": "symbol",
@@ -40,12 +40,12 @@
   ],
   "references": {
     "1": {
-      "note": "`PostMqcCheckpoint`, `write_post_mqc_checkpoint`, `load_post_mqc_checkpoint`, `verify_checkpoint_live_trees`, and `restore_stage_objects` persist SHA-256 verified post-MQC state and fail closed on live code or memory tree drift.",
+      "note": "`PostMqcCheckpoint`, `write_post_mqc_checkpoint`, `load_post_mqc_checkpoint`, `verify_checkpoint_live_trees`, and `restore_stage_objects` persist `post_mqc_checkpoint.json` and `checkpoint_refs.json` in two separate file writes with SHA-256 verification of `checkpoint_refs.json` and fail closed on live code or memory tree drift.\n\nAnchor: symbols PostMqcCheckpoint, write_post_mqc_checkpoint, load_post_mqc_checkpoint, verify_checkpoint_live_trees, restore_stage_objects",
       "targets": [
         {
           "anchor": {
-            "blob": "f6ae39faefdb7eba1b5aec4c1838ce653c6640c1",
-            "content": "sha256:cdbb1b345206b9bef90f6319f56a36e7d5b190b5d054c5d31e701f2e5ef83ca1",
+            "blob": "8d08ca7bdcbf952c19bcf0fa312492c847b29503",
+            "content": "sha256:7c197391c4cd1e37770b3b97370337c1a8e726c8cb301bf1736ada3a45808823",
             "locator": {
               "kind": "file"
             }

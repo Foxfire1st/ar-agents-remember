@@ -107,16 +107,16 @@
       ]
     },
     "24": {
-      "note": "The unit-regression lane selects mcp/tests/test_review_final_output_receipt.py. The lifecycle catalog lists this module as an exact consumer of mcp/tests/_user_settings_guard.py and mcp/tests/fixtures/repository_profiles/node/package-lock.json.",
+      "note": "The `unit-regression` lane selects `mcp/tests/test_review_final_output_receipt.py`. The lifecycle catalog lists this module as an exact consumer of `mcp/tests/_user_settings_guard.py` and `mcp/tests/fixtures/repository_profiles/node/package-lock.json`.",
       "targets": [
         {
           "anchor": {
             "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
-            "content": "sha256:d4201e8ecfba3fb4c4d62b595c6793c59042c201a3f1bbee5bf75128f12dd52a",
+            "content": "sha256:67f58c58dbc55122e84f30cab52617992ecf9b03d80f0738288afe38aac190bf",
             "locator": {
-              "end": 568,
+              "end": 572,
               "kind": "line_range",
-              "start": 568
+              "start": 572
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -124,7 +124,7 @@
         },
         {
           "anchor": {
-            "blob": "8177e9204a88d5374a50472a4f4e572528f207e8",
+            "blob": "239215e97dcfb9890b9ccee874f44ddfac1f5014",
             "content": "sha256:67f58c58dbc55122e84f30cab52617992ecf9b03d80f0738288afe38aac190bf",
             "locator": {
               "end": 756,
@@ -137,12 +137,12 @@
         },
         {
           "anchor": {
-            "blob": "8177e9204a88d5374a50472a4f4e572528f207e8",
+            "blob": "239215e97dcfb9890b9ccee874f44ddfac1f5014",
             "content": "sha256:67f58c58dbc55122e84f30cab52617992ecf9b03d80f0738288afe38aac190bf",
             "locator": {
-              "end": 3544,
+              "end": 3546,
               "kind": "line_range",
-              "start": 3544
+              "start": 3546
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

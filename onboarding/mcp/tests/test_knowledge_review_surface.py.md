@@ -172,8 +172,8 @@ helpers are shared surface, not private to this file.
 
 **The lane declaration is a precondition, not metadata.** `pytestmark = pytest.mark.evidence_unit`
 registers the whole module in the unit population, and the leaf also appended the module to the
-`unit-regression` lane in `mcp/tests/test-evidence-lanes.toml:109` and to two `consumers` lists in
-`mcp/tests/evidence-lifecycle.toml` and `:1447`. An unregistered `test_*.py` module makes the lane
+`unit-regression` lane in `mcp/tests/test-evidence-lanes.toml:329` and to eight `consumers` lists in
+`mcp/tests/evidence-lifecycle.toml:469, 1077, 1694, 3259, 4240, 4288, 4363, 5103`. An unregistered `test_*.py` module makes the lane
 manifest refuse the repository, so the registration is what lets the module be collected at all.
 
 **`published_assessment` builds one assessment through the shipped binding seam rather than by
@@ -234,9 +234,9 @@ shares a dataset with another.
 
 - **The worked review of the design's §8 journey, and the case that closes it: a stale assessment is never reused.**
 
-| The lane row this module occupies. | "mcp/tests/test_knowledge_review_surface.py" | mcp/tests/test-evidence-lanes.toml:111-113 |
+| The lane row this module occupies. | "mcp/tests/test_knowledge_review_surface.py" | mcp/tests/test-evidence-lanes.toml:329 |
 
-| The two consumer registrations this module's fixtures are recorded under. | "mcp/tests/test_knowledge_review_surface.py" | mcp/tests/evidence-lifecycle.toml; mcp/tests/evidence-lifecycle.toml |
+| The eight consumer registrations this module's fixtures are recorded under. | "mcp/tests/test_knowledge_review_surface.py" | mcp/tests/evidence-lifecycle.toml:469, 1077, 1694, 3259, 4240, 4288, 4363, 5103 |
 
 ```
 
@@ -314,4 +314,4 @@ stays here, and that module imports it.
 - Retired at the fifth freeze d59c3493: mcp/tests/evidence-lifecycle.toml:395-395 - the bytes it recorded now occur 6 times in the file, so no single home can be named and it is not given to the likelier one; mcp/tests/evidence-lifecycle.toml:830-830 - the bytes it recorded now occur 7 times in the file, so no single home can be named and it is not given to the likelier one; mcp/tests/evidence-lifecycle.toml:1215-1215 - the bytes it recorded now occur 9 times in the file, so no single home can be named and it is not given to the likelier one; mcp/tests/evidence-lifecycle.toml:2072-2072 - the bytes it recorded now occur 3 times in the file, so no single home can be named and it is not given to the likelier one; mcp/tests/evidence-lifecycle.toml:2753-2753 - the bytes it recorded now occur 93 times in the file, so no single home can be named and it is not given to the likelier one; mcp/tests/evidence-lifecycle.toml:2813-2813 - the bytes it recorded now occur 61 times in the file, so no single home can be named and it is not given to the likelier one; mcp/tests/evidence-lifecycle.toml:3316-3316 - the bytes it recorded now occur 87 times in the file, so no single home can be named and it is not given to the likelier one; mcp/tests/evidence-lifecycle.toml:125-661 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit eb0b0e98596d07e4e206e7936c20f86d8123e401; mcp/tests/evidence-lifecycle.toml:663-747 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit b17c1ce5a93fd41d985352915ce1c30feb0fecb2; mcp/tests/evidence-lifecycle.toml:1552-2083 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 8b0254263c6998b1d4814b2e97c1bd231d39350f; mcp/tests/evidence-lifecycle.toml:2793-2830 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 20624f979e2b89067a3e42019c9611a8e18ff848; mcp/tests/evidence-lifecycle.toml:2393-2477 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit a416985be1ec9cf8ec92f64882f50ca012518ac4; mcp/tests/evidence-lifecycle.toml:2847-2899 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit b52adc8bc0564f6328d3543e48998e9235f1e417; mcp/tests/evidence-lifecycle.toml:2422-2459 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit de5a7adbb21b2f6f22c3ced0eed9dd7189fe93c7. Retired means the anchor no longer stands, not that the cited subject was deleted.
 
 
-- The unit-regression lane selects `mcp/tests/test_knowledge_review_surface.py`. The lifecycle catalog lists `mcp/tests/test_knowledge_review_surface.py` as an exact consumer of `mcp/tests/_user_settings_guard.py`, `mcp/tests/anchor_fixture_models.py`, `mcp/tests/diff_scope_test_support.py`, `mcp/tests/fixtures/repository_profiles/node/package-lock.json`, `mcp/tests/knowledge_review_fact_test_support.py`, `mcp/tests/knowledge_row_codec_test_support.py`, `mcp/tests/knowledge_rows_test_support.py`, `mcp/tests/read_scope_test_support.py`. These source declarations establish no execution or passing result. [21]
+- The `unit-regression` lane selects `mcp/tests/test_knowledge_review_surface.py`. The lifecycle catalog lists `mcp/tests/test_knowledge_review_surface.py` as an exact consumer of `mcp/tests/_user_settings_guard.py`, `mcp/tests/anchor_fixture_models.py`, `mcp/tests/diff_scope_test_support.py`, `mcp/tests/fixtures/repository_profiles/node/package-lock.json`, `mcp/tests/knowledge_review_fact_test_support.py`, `mcp/tests/knowledge_row_codec_test_support.py`, `mcp/tests/knowledge_rows_test_support.py`, `mcp/tests/read_scope_test_support.py`. These source declarations establish no execution or passing result. [21]

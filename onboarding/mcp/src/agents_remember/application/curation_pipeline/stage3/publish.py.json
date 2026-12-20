@@ -1,0 +1,67 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`run_stage3`, `_dry_run_cleanup`, `_try_deterministic_writer_alignment`, `_commit_with_bounded_repair`, and `_run_one_writer_repair_round` orchestrate deterministic dry-run cleanup, bounded guarded handoff commit with flip-ban rollback, MQC closure, and coherence execution.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "18908a5bf7948d37a3b440b52c32eb22a940f0c3",
+            "content": "sha256:4e5b0936caf679cbe7502ad1174e21236cdc653fa3b1dd404be5017e3564d0cd",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_stage3"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "18908a5bf7948d37a3b440b52c32eb22a940f0c3",
+            "content": "sha256:edcd6e3b9f832a7a5362c058700ce22d53538c77fa17544101ba5ba8aa36b353",
+            "locator": {
+              "kind": "symbol",
+              "name": "_dry_run_cleanup"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "18908a5bf7948d37a3b440b52c32eb22a940f0c3",
+            "content": "sha256:340ddca7d7e869f0a141267a55ca6dee21005a4e00b71b1a2e8f18a60b0b89be",
+            "locator": {
+              "kind": "symbol",
+              "name": "_try_deterministic_writer_alignment"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "18908a5bf7948d37a3b440b52c32eb22a940f0c3",
+            "content": "sha256:50e180ef8a236188dec1c80643d077e8e313c18307eef5f901ef23d37c2f7b9e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_commit_with_bounded_repair"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "18908a5bf7948d37a3b440b52c32eb22a940f0c3",
+            "content": "sha256:4237fd8d323ef7466e3ac80cf1cb975bf4f10588d1d417fac1020b4bd3b61aac",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_one_writer_repair_round"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

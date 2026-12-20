@@ -1,0 +1,127 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage0/prep.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`Stage0State`, `run_stage0`, `verify_registry_kinds`, and `validate_bundle_worklist_kinds` perform zero-LLM Stage 0 prep, Pass-1 `citation_fix`, route-index refresh, overview `R80.7` relocation, and fail-closed worklist kind parity checks.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cdb0b1530e634603ea4073edc7d45ee4ff27d8f7",
+            "content": "sha256:18ebaa2e10337346fce366978c30249637aedd4d61d00f035b93889dd1d2ba4a",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage0State"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cdb0b1530e634603ea4073edc7d45ee4ff27d8f7",
+            "content": "sha256:f7cdba218a4b16d84a6ffc1b78801b7040f1905d276903b5c132f001332926d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_stage0"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cdb0b1530e634603ea4073edc7d45ee4ff27d8f7",
+            "content": "sha256:b75a12ce45ac6f9c015d1b50902ada3fce86ca8760f903cf37f49215c8bfd1e6",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_registry_kinds"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cdb0b1530e634603ea4073edc7d45ee4ff27d8f7",
+            "content": "sha256:c6932c00246f71fe4ffbd399418c70e6f0e3b15bec5417da033dcf64689ac9a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_bundle_worklist_kinds"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`STAGE_PROMPT_HEADROOM_TOKENS`, `build_shared_prefix_if_fits`, `capture_file_diffs`, `scan_test_files`, `scan_python_tests`, and `scan_ts_js_tests` enforce non-truncating shared-prefix sizing, fail-closed verbatim diff capture, and active Python/TS/JS test discovery.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cdb0b1530e634603ea4073edc7d45ee4ff27d8f7",
+            "content": "sha256:e27fe33b4885a7defc9416c5807c3caa6ef72642fbcc2ca5ec2ee88d1b4394ef",
+            "locator": {
+              "kind": "symbol",
+              "name": "STAGE_PROMPT_HEADROOM_TOKENS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cdb0b1530e634603ea4073edc7d45ee4ff27d8f7",
+            "content": "sha256:901e3b5c716688f64c6dc481d4567ba689e13f580072276c47d5e7079c84887a",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_shared_prefix_if_fits"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cdb0b1530e634603ea4073edc7d45ee4ff27d8f7",
+            "content": "sha256:17c8c95efdb4cbe51351140bbbc4d05eedf0e2c58bcf86578ccacd0c73f8d7bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "capture_file_diffs"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cdb0b1530e634603ea4073edc7d45ee4ff27d8f7",
+            "content": "sha256:3dd505e53d6d5e417b80fe7e90613384562e91e5396857a722375a80b78f04e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "scan_test_files"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cdb0b1530e634603ea4073edc7d45ee4ff27d8f7",
+            "content": "sha256:d2d021b680443af7da5299bd84731467da00e22168ccd3dc5cc7a15f48e8b5de",
+            "locator": {
+              "kind": "symbol",
+              "name": "scan_python_tests"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cdb0b1530e634603ea4073edc7d45ee4ff27d8f7",
+            "content": "sha256:a170361c997113fcc6f9d8ff483f44c13d25e0b09d5b796400b8d5a8553c09e6",
+            "locator": {
+              "kind": "symbol",
+              "name": "scan_ts_js_tests"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

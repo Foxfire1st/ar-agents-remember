@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Hermetic unit regression suite (6 tests) proving Stage 3 dry-run cleanup, handoff commit, mandatory route-index refresh before MQC, bounded fresh single-invariant rejudgment, dangling handoff-cover stripping, and deterministic alignment round accounting.
+Hermetic unit regression suite proving Stage 3 dry-run cleanup, handoff commit, mandatory route-index refresh before MQC, bounded fresh single-invariant rejudgment, dangling handoff-cover stripping, and deterministic alignment round accounting.
 
 ## Code Commentary
 
@@ -14,7 +14,7 @@ Registered in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and decla
 
 ## Relationships
 
-Tests `application/curation_pipeline/{stage3_publish,stage3_rejudge,alignments}.py` using `curation_pipeline_test_support.py`.
+Tests `application/curation_pipeline/alignments.py` and `stage3/{publish,rejudge}.py` using `curation_pipeline_test_support.py`.
 
 ## Evidence
 

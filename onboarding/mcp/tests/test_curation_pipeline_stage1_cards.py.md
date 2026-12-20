@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Hermetic unit regression suite (7 tests) proving Stage 1 onboarding card review, output-bounded large-card heading-range batching without card slicing, `card_editor` targeted hunks and R80.7 relocation, and Pass-2 `citation_fix` repair scoping.
+Hermetic unit regression suite proving Stage 1 onboarding card review, output-bounded large-card heading-range batching without card slicing, `card_editor` targeted hunks and R80.7 relocation, and Pass-2 `citation_fix` repair scoping.
 
 ## Code Commentary
 
@@ -14,7 +14,7 @@ Registered in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and decla
 
 ## Relationships
 
-Tests `application/curation_pipeline/{card_editor,stage1_cards,stage1_card_repair}.py` using `curation_pipeline_test_support.py`.
+Tests `application/curation_pipeline/card_editor.py` and `application/curation_pipeline/stage1/{cards,card_repair}.py` using `curation_pipeline_test_support.py`.
 
 ## Evidence
 

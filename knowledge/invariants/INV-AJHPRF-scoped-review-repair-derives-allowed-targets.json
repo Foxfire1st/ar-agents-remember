@@ -9,10 +9,10 @@
   },
   "applicability": "Scoped guided-pipeline repair runs repairing sealed Reviewer MF-* memory findings.",
   "conditions": [
-    "derive_repair_target_scope derives allowed onboarding cards, knowledge record IDs, history subjects, and authorized INV-* rejudgment subjects strictly from sealed finding descriptions and exact word-boundary latest-round verdict excerpts.",
-    "check_patch_target_confinement, check_merged_work_confinement, and verify_memory_diff_confinement refuse off-target edits, while restore_memory_bytes_snapshot rolls back the memory worktree (preserving .git) on any failure.",
-    "_format_scoped_record_errors preserves each attempt's validator where path, matching entry ID or history subject, field-accurate accepted JSON shape guidance, concrete target array example, and known observed JSON kind without echoing raw rejected values or touching application/knowledge_writer/handoff.py.",
-    "run_scoped_review_repair routes Reviewer-directed INV-* changes through finding-tagged fresh Stage-2A rejudgment, fails closed on zero net memory tree change (repair_no_progress), and renews full MQC, fresh coherence, and in-process knowledge_integrity_check delta verification before returning to Reviewer."
+    "stage3/repair_scope.py::derive_repair_target_scope derives allowed onboarding cards, knowledge record IDs, history subjects, and authorized INV-* rejudgment subjects strictly from sealed finding descriptions and exact word-boundary latest-round verdict excerpts.",
+    "check_patch_target_confinement, check_merged_work_confinement, and MemoryTransaction.validate_confinement refuse off-target file or shared-JSON row edits; enter_scratch_transaction isolates live memory without live-memory RAM byte snapshots, while Publisher.promote_and_finalize invokes after_finalize (staging handoff.json, post_mqc_checkpoint.json, and checkpoint_refs.json as separate writes) before live gates (so late gate refusals follow live writes) and on pre-completion refusal restores owned live memory, derived caches, and Publisher's separately captured live quality pair (publisher.py:519-538,567,597-601, excluding secondary storage failures), while stage3/review_repair.py:834-836,936-949 independently captures and restores RAM-snapshotted handoff, checkpoint, and refs files.",
+    "stage3/review_repair.py::_format_scoped_record_errors preserves each attempt's validator where path, matching entry ID or history subject, field-accurate accepted shape/semantic/proof guidance, concrete target array example, and known observed JSON kind without echoing raw rejected values or touching application/knowledge_writer/handoff.py.",
+    "stage3/review_repair.py::run_scoped_review_repair routes explicit request_fresh_rejudgment_subjects and allowed blocked disposition flips through finding-tagged fresh Stage-2A rejudgment (applying ordinary same-disposition updates directly via the incremental draft at assembler.py:641-660 and stage3/review_repair.py:364-387), fails closed on zero net memory tree change (repair_no_progress), renews scratch MQC, fresh coherence, and in-process knowledge_integrity_check delta verification, and preserves completed publication brief manifests under deferred post-commit SIGTERM."
   ],
   "exclusions": [],
   "id": "INV-AJHPRF",
@@ -27,20 +27,20 @@
     "leaf": "261210-GCP-L5",
     "task": "261210-GCP"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "Scoped review repair derives allowed targets strictly from sealed finding descriptions and verdict references, enforces patch-level and working-tree diff confinement across cards/overviews, knowledge/history/OM-6 DPD-* deferrals, and route indexes, formats sanitized field-accurate schema reask and post-reask REPAIR_EXHAUSTED diagnostics preserving validator where, matching entry ID, concrete single-target JSON array example, and observed JSON kind only when known without raw rejected values, auto-coercion, or editing application/knowledge_writer/handoff.py, routes Reviewer-directed INV-* changes through finding-tagged fresh Stage-2A rejudgment, fails closed on zero net memory tree change (repair_no_progress), and renews full MQC, fresh coherence, and in-process knowledge_integrity_check before returning to Reviewer.",
+  "statement": "Scoped review repair derives allowed targets strictly from sealed finding descriptions and verdict references, executes inside a Git-backed isolated MemoryTransaction enforcing patch-level, file-level, and shared-JSON row confinement across cards/overviews, knowledge/history/OM-6 DPD-* deferrals, and route indexes, formats sanitized field-accurate shape, semantic, and proof-reference reask and post-reask REPAIR_EXHAUSTED diagnostics preserving validator where, matching entry ID, concrete single-target JSON array example, and observed JSON kind only when known without echoing raw rejected values, auto-coercion, or editing application/knowledge_writer/handoff.py, routes explicit request_fresh_rejudgment_subjects and allowed blocked disposition flips through finding-tagged fresh Stage-2A rejudgment while applying ordinary same-disposition updates directly via the incremental draft (assembler.py:641-660, stage3/review_repair.py:364-387), fails closed on zero net memory tree change (repair_no_progress), renews scratch MQC, fresh coherence, and in-process knowledge_integrity_check delta verification, writes handoff/checkpoint/refs as separate files before live gates via Publisher.promote_and_finalize (with no RAM byte snapshots of the live memory tree); on pre-completion refusal Publisher restores owned live memory, derived caches, and its separately captured live quality pair (publisher.py:519-538,567,597-601, excluding secondary storage failures) while stage3/review_repair.py:834-836,936-949 independently captures and restores its RAM-snapshotted handoff, checkpoint, and refs files, and completed brief refresh manifests are preserved under deferred post-commit SIGTERM.",
   "supersedes": [],
   "title": "Target-confined scoped MF-* repair, rollback, and KIC/MQC renewal",
   "writer": {
-    "at": "2026-12-17T02:27:09+01:00",
+    "at": "2026-12-20T14:02:24+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
+    "seat": "26122011-0002-4000-8000-261112000108",
     "task": "261112-BUG"
   }
 }

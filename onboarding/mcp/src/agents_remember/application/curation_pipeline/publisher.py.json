@@ -1,0 +1,175 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/publisher.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+        "content": "sha256:34fc2c4362fb89ca264bf3fed8d31f7c91a3a4cda2ba80021d4adf86ba2e0ff7",
+        "locator": {
+          "kind": "symbol",
+          "name": "apply_delta_checked"
+        }
+      },
+      "id": "RLZ-5Z028W",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Applies frozen TreeDelta into live memory per path using pre_tree CAS and fail-closed renameat2(RENAME_EXCHANGE/RENAME_NOREPLACE) plus os.link destination protection.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+        "content": "sha256:a31aba6268b6609344eed50147a37a73555fc534e1589ed074188db1726ceebb",
+        "locator": {
+          "kind": "symbol",
+          "name": "Publisher.promote_and_finalize"
+        }
+      },
+      "id": "RLZ-HVTTET",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Coordinates full-commit SIGTERM deferral, per-path CAS promotion, route-index and brief refreshes, optional caller after_finalize callback, live gates, owned-path memory rollback preserving concurrent outside edits plus derived-cache and live quality-pair capture/restoration (publisher.py:519-538,567,597-601) on pre-completion refusal, and retention of completed publications on deferred post-commit SIGTERM.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+        "content": "sha256:a295d82d3810d4570367c6db31d5dd4c86f7370339c95bb4b8fab8d6acd70303",
+        "locator": {
+          "kind": "symbol",
+          "name": "_refresh_live_route_indexes"
+        }
+      },
+      "id": "RLZ-VGMFCG",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Refreshes stale live route indexes before live MQC even when a dirty onboarding card predates the promoted delta.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`PublicationResult` and `_PromotionState` capture CAS promotion outcomes, briefs/route-index refresh status, live gate results, and rollback-tracked path manifests without holding file bytes in RAM.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "content": "sha256:420518c6913f828bbbd367bedbe4ea79a4c0722d60a8e11bc80802c923ebd580",
+            "locator": {
+              "kind": "symbol",
+              "name": "PublicationResult"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "content": "sha256:28bae91dfc733f7f2d5e3e7294446552f09b35e3c09b7579974b983f28c7d1ce",
+            "locator": {
+              "kind": "symbol",
+              "name": "_PromotionState"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_renameat2`, `_install_new_checked`, `_exchange_existing_checked`, `_delete_existing_checked`, `write_atomic_bytes`, and `apply_delta_checked` enforce per-path `pre_tree` CAS, atomic `fsync` + `renameat2` swaps, and post-copy `candidate_tree` verification.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "content": "sha256:0ca5d1ccc10ba9db7c4b2ae88fb1b2782bb3522b0c3ba17eb628985d38da6707",
+            "locator": {
+              "kind": "symbol",
+              "name": "_renameat2"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "content": "sha256:11b6d6088e7d59b88c3fce37ae9c7e5f23b7d4c3c3564aaef1f41c9de0a86fff",
+            "locator": {
+              "kind": "symbol",
+              "name": "_install_new_checked"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "content": "sha256:49d2a1573063e17659e69d4183b2e6d163ace232478f7561ec6f2fc804278c6e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_exchange_existing_checked"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "content": "sha256:d40f5dd1b1ddb90ea5ef1e16419948464e337b804e69de9b4a4703e381941260",
+            "locator": {
+              "kind": "symbol",
+              "name": "_delete_existing_checked"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "content": "sha256:10f387c131bc6c36a468362ffe03e025882c66ea74ea4cd1cf38084a16a4939f",
+            "locator": {
+              "kind": "symbol",
+              "name": "write_atomic_bytes"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "content": "sha256:34fc2c4362fb89ca264bf3fed8d31f7c91a3a4cda2ba80021d4adf86ba2e0ff7",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_delta_checked"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`rollback_live_promotion`, `_run_live_gates`, `Publisher`, and `_mqc_passed` run zero-LLM post-promote route-index/brief refresh and live MQC/coherence gates under SIGTERM deferral, retaining completed publications on post-commit deferred SIGTERM and rolling back owned `pre_tree` paths, derived caches, and the quality pair on pre-completion failure (preserving outside edits, excluding secondary storage failures).\n\nAnchor: symbols rollback_live_promotion, _run_live_gates, Publisher, _mqc_passed",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "content": "sha256:bd8a46dcca06370e522e19cff719639b85270a2cdbdd77adbc2c019ee2375d08",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

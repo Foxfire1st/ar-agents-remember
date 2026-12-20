@@ -31,7 +31,7 @@ The landing report has a separate leaf-base port. `leaf_base_request` selects th
   scope's quality code root, the fallback is the contract's code base commit B when the scope has a contract, and
   the cache is the coordination root's shared converted-base cache.
 - `context_check_base(code_root, context)` is the port of a run that holds a coordination context (the closeout's
-  quality phases and the prepared certification). B is the code base of the contract the context names, when it
+  quality phases; the former prepared-certification adapter is retired). B is the code base of the contract the context names, when it
   names one. A context without a coordination root (a bare diagnostic) gets no port, and the check then uses a
   converted `HEAD`.
 
@@ -78,4 +78,4 @@ No meaningful cross-repo references found: the module binds two same-repository 
 
 No cross-repo boundary is crossed by this file.
 
-- The memory-quality run passes the port into the drift context.  Anchor: `_execute_memory_quality` [4]
+- The memory-quality run passes the port into the drift context. [4]

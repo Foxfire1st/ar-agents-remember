@@ -14,7 +14,7 @@ Counts prompt tokens via vendored `tiktoken` (offline-safe), computes fail-close
 
 ## Relationships
 
-Uses `models.tokens.vendored_vocabulary_cache`, `models.curation_pipeline.LLMCallRequest`, and `errors.CurationBackendError`; called by `HostSeatBackend`, `OpenAICompatBackend`, `batching.py`, `stage0_prep.py`, `stage1_cards.py`, `stage3_coherence.py`, and `stage3_mqc.py`.
+Uses `models.tokens.vendored_vocabulary_cache`, `models.curation_pipeline.LLMCallRequest`, and `errors.CurationBackendError`; called by `backends/{host_seat,openai_compat,preflight}.py`, `batching.py`, `stage0/prep.py`, `stage1/cards.py`, `stage3/coherence.py`, and `stage3/mqc.py`.
 
 ## Evidence
 

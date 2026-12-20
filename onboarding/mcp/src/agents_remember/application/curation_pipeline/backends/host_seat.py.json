@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+        "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
         "content": "sha256:0659701cb631ebb0bede7b4a77c2252f01920b1d9464c70cc4c257a9964f1f76",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+        "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
         "content": "sha256:01c3f9de33d1660672aa96c5765f12fa24597837e5064c708c7e32b01396ff3d",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+        "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
         "content": "sha256:b5b223c4a4b9a98b8ff3c098217d95dddd1e4bbb2071536c35bf87318a10d37a",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+        "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
         "content": "sha256:3d5dced10fbee595b607335dce770a27bc1a11571087b29a9bf9d441967dd272",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+        "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
         "content": "sha256:2a50c9c12639d3735d5c5262d1fff8b306f44464add2445f2884635c90487ce6",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+        "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
         "content": "sha256:a2dd50fc686ddc733a7950f6c5df2774634e9b11c819584d30abdf985a5d15b6",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+        "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
         "content": "sha256:3af6a1bfee3180f5a89bbe504f5dd34fcce9fbe5d0749873181a5a4d9bdc2876",
         "locator": {
           "kind": "symbol",
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+        "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
         "content": "sha256:86ba5643af84c34d03a5ebca9112c50392407bb956c7b880345fcfdf22f286f3",
         "locator": {
           "kind": "symbol",
@@ -142,12 +142,12 @@
         "handoffEntry": "261210-GCP-L1 / L1-R1-F04+F05",
         "leaf": "261210-GCP-L1"
       },
-      "rationale": "Rotates _seat_token, unlinks only that seat's tracked _written_prompt_files via remove_prompt_files while preserving the shared folder, and archives the live seat on every exit.",
+      "rationale": "Rotates _seat_token, unlinks only that seat's tracked _written_prompt_files via remove_prompt_files while preserving the shared folder (startup sweeps only >24h regular prompt files so recent orphans may remain), and attempts seat archival on exit (recording unresolved archival failures as owed_seat_ids debt).",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+        "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
         "content": "sha256:8f1da12c8bd8d990eb6f292af9f05e29ebcb1a866c87d8ce0a27b7727b9ca939",
         "locator": {
           "kind": "symbol",
@@ -165,8 +165,8 @@
     },
     {
       "anchor": {
-        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
-        "content": "sha256:408b36ce7252388f5173b6fe1579bba28483e28d2dbe3c8b25e4faa75277028c",
+        "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
+        "content": "sha256:39c8f63359c5330d8724e58e914e12976759cfacf4ad19187c03180b219af0e3",
         "locator": {
           "kind": "symbol",
           "name": "HostSeatBackend._would_hit_rotation_threshold"
@@ -183,8 +183,8 @@
     },
     {
       "anchor": {
-        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
-        "content": "sha256:26684a734a760b88ae84cc50283587b85897ed16fbee6fbbc3d3c8d0d293a6c6",
+        "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
+        "content": "sha256:f40efb26bcc1fc9fdc2d9e26cb2a9f3dd098289939f8ac061ce03322eff8a262",
         "locator": {
           "kind": "symbol",
           "name": "HostSeatBackend.prompt_budget"
@@ -201,7 +201,7 @@
     },
     {
       "anchor": {
-        "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+        "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
         "content": "sha256:7153d962ad9bb4c76b147bcfcba78c4a8e5a9371496e5033eacac363661fac68",
         "locator": {
           "kind": "symbol",
@@ -220,12 +220,12 @@
   ],
   "references": {
     "1": {
-      "note": "`HostSeatBackend` enforces `HostPort`-only access, idle `prompt=None` launch in the single reusable `0o700` scratch folder, verified `serverExclusion`, fail-closed `prompt_budget()`, `reuse_session=True` Turn-1 prefix dedup with dual retained/billed accounting, proactive pre-turn rotation with `_emit_seat_rotation` telemetry, single mid-leaf recovery retry, and per-seat prompt-file cleanup plus seat archival on every exit.\n\nAnchor: `HostSeatBackend`",
+      "note": "`HostSeatBackend` enforces `HostPort`-only access, idle `prompt=None` launch in the single reusable `0o700` scratch folder, verified `serverExclusion`, fail-closed `prompt_budget()`, `reuse_session=True` Turn-1 prefix dedup with dual retained/billed accounting, proactive pre-turn rotation with `_emit_seat_rotation` telemetry, single mid-leaf recovery retry, and per-seat prompt-file cleanup plus best-effort seat archival attempts on every exit (retaining unresolved/failed seats in `owed_seat_ids` and notifying optional `on_seat_change` when supplied).\n\nAnchor: file",
       "targets": [
         {
           "anchor": {
-            "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
-            "content": "sha256:981c5fcd95614f1da27f6cde3c6142c7e636bea78f07221682f7c702a1715edf",
+            "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
+            "content": "sha256:5185ef7005da34f43b7ef8cc2d20d0337b94b336c9928c4ddae639512f7f99bf",
             "locator": {
               "kind": "file"
             }
@@ -239,7 +239,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
+            "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
             "content": "sha256:3e1bdfb5d3a4341f9c2e3e211397b5aef96dacaf3d1bd267a3d664f284c9a382",
             "locator": {
               "kind": "symbol",

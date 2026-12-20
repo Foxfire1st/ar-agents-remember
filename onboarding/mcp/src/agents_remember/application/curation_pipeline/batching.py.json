@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2c7e7083492a3f832a58877e24103f922e9f40ac",
-        "content": "sha256:fb5b2471de0ba217c4f223afff1829fbbe51aee12a6883d3fd25aa8615bca828",
+        "blob": "26bd3b14e120f6b161c9acf6fc4e1010d1371f74",
+        "content": "sha256:add03d093ecb8eb4a0daf0e92c8c9d313952221c79588cddfa44c3b64aa95666",
         "locator": {
           "kind": "symbol",
           "name": "execute_batched_items"
@@ -21,8 +21,26 @@
     },
     {
       "anchor": {
-        "blob": "2c7e7083492a3f832a58877e24103f922e9f40ac",
-        "content": "sha256:319232750920d43fc3809e4d0b4fcb38b0237695f8306ec7c589255c2040caff",
+        "blob": "26bd3b14e120f6b161c9acf6fc4e1010d1371f74",
+        "content": "sha256:4ee89332a5cf2564163c04707120657c541093dee4a3a5b0828b1de122376a5f",
+        "locator": {
+          "kind": "symbol",
+          "name": "_build_call_record"
+        }
+      },
+      "id": "RLZ-0SA4VE",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-0GBWN7",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Selects authored rationale for durable item origins while keeping provider reasoning strictly in telemetry.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "26bd3b14e120f6b161c9acf6fc4e1010d1371f74",
+        "content": "sha256:40df29c5562d6ea9d768d77b1ea2229243b5dc15869af1d02d92e9582f982b08",
         "locator": {
           "kind": "symbol",
           "name": "BatchModelClient.call_json"
@@ -39,8 +57,44 @@
     },
     {
       "anchor": {
-        "blob": "2c7e7083492a3f832a58877e24103f922e9f40ac",
-        "content": "sha256:60f6735b0b23a953938bf585ee2e6453d7d0c25d52a353c07a7ae33da0842a22",
+        "blob": "26bd3b14e120f6b161c9acf6fc4e1010d1371f74",
+        "content": "sha256:9142e8d841f980d28b18c16d326b7f29b35ee99602c47eeb0ccb64339915ec55",
+        "locator": {
+          "kind": "symbol",
+          "name": "BatchModelClient._abort_failed_result"
+        }
+      },
+      "id": "RLZ-5KVKDF",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-0GBWN7",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Routes typed backend failure codes into HarnessAbort (PERMISSION_REFUSED for permission_refused/tool_calls_detected vs SLICE_OVERFLOW for reasoning_exhausted_tokens and budget/length overflows) without inferring overflow from display text.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "26bd3b14e120f6b161c9acf6fc4e1010d1371f74",
+        "content": "sha256:8158eacd5bda03ac698443293ea9363aa84ca05fe6da851e1e264da0ef242988",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_halving_batches"
+        }
+      },
+      "id": "RLZ-EV03PJ",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-0GBWN7",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Coordinates recursive batch splitting on typed SLICE_OVERFLOW and preserves completed slices without duplication.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "26bd3b14e120f6b161c9acf6fc4e1010d1371f74",
+        "content": "sha256:56a5f77f9174c20c2ae2064993156de86e2422cebb10d7edf1935f50d0bf880e",
         "locator": {
           "kind": "symbol",
           "name": "pack_batches"
@@ -52,12 +106,30 @@
         "handoffEntry": "E-0GBWN7",
         "leaf": "261210-GCP-L3"
       },
-      "rationale": "Enforces dual input/output and maxItemsPerBatch bounds with fail-closed SLICE_OVERFLOW.",
+      "rationale": "Enforces dual input/output and maxItemsPerBatch bounds with the 45% output-derived cap floored at max(1, ...) (admitting a single oversized-output item when input fits) and fail-closed SLICE_OVERFLOW.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "2c7e7083492a3f832a58877e24103f922e9f40ac",
+        "blob": "26bd3b14e120f6b161c9acf6fc4e1010d1371f74",
+        "content": "sha256:f6b8d43319301a663197b2085ca25543f5dcfc84d6d02ab5de19d681ca5dde73",
+        "locator": {
+          "kind": "symbol",
+          "name": "BatchModelClient._record_and_unwrap"
+        }
+      },
+      "id": "RLZ-FEGZ4W",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-0GBWN7",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Appends a distinct in-memory CallRecord (serialized JSONL omits raw_text and reasoning_text) for every returned LLMCallResult before returning or raising (exceptions before return precede recording; disk flush occurs later in _flush_outputs).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "26bd3b14e120f6b161c9acf6fc4e1010d1371f74",
         "content": "sha256:beb42a9e52ef914a08cab544c317ae9b2f58ecdea9ea47ae22aed1c91b75f0a4",
         "locator": {
           "kind": "symbol",
@@ -70,18 +142,36 @@
         "handoffEntry": "E-0GBWN7",
         "leaf": "261210-GCP-L3"
       },
-      "rationale": "Verifies verbatim substring grounding of diff_quote and record_quote before accepting non-moved verdicts.",
+      "rationale": "Verifies quote grounding for changed/extended and attach decisions using per-file hunk-bounded contiguous normalized diff lines and token-bounded whitespace-normalized single-line record phrases or consecutive lines (distinct from no_invariant payload refusal).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "26bd3b14e120f6b161c9acf6fc4e1010d1371f74",
+        "content": "sha256:72908f0a0c6e9549237048d688ac5e48675f8c8fa658ccc4ae98e3a3effe7e8c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_reask_single_item"
+        }
+      },
+      "id": "RLZ-RCC489",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-0GBWN7",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Enforces slice-contained single-item retry budgets without restarting parent batches on nested overflow.",
       "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`pack_batches`, `pack_heading_ranges`, `validate_quote_grounding`, `BatchModelClient` (including `call_started`/`call_completed` event emission), and `execute_batched_items` enforce dual-bound coarse batching, substring-exact quote grounding, fail-closed `SLICE_OVERFLOW`, and sanitized single-item re-asks.\n\nAnchor: `BatchModelClient`; `pack_batches`",
+      "note": "`pack_batches`, `pack_heading_ranges`, `validate_quote_grounding`, `BatchModelClient` (including `stage_response_schema` attachment, typed overflow classification, in-memory `CallRecord` logging of returned replies, and `call_started`/`call_completed` events), `run_halving_batches`, and `execute_batched_items` enforce dual-bound coarse batching (minimum-1 output cap), recursive overflow halving (with `batch_halved` emitted by `execute_batched_items`), hunk-bounded normalized quote grounding, fail-closed `SLICE_OVERFLOW`, and sanitized single-item re-asks.\n\nAnchor: symbols pack_batches, pack_heading_ranges, validate_quote_grounding, BatchModelClient, run_halving_batches, execute_batched_items",
       "targets": [
         {
           "anchor": {
-            "blob": "2c7e7083492a3f832a58877e24103f922e9f40ac",
-            "content": "sha256:c1d92fb9aa5b96e232f2d38aea91929fb4d2b68979e2ef24455fed2accdfa6dc",
+            "blob": "26bd3b14e120f6b161c9acf6fc4e1010d1371f74",
+            "content": "sha256:48b772149ebfdca374cd0d7cc370adac1437c1be15dfb0b3b5c7830bef24fac3",
             "locator": {
               "kind": "file"
             }

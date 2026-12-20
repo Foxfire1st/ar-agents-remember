@@ -9,8 +9,8 @@
   "applicability": "Retained Curator-coherence generation evidence integrity and pre-canonical validation of newly published Curator generations; not historical assessment-channel consumption by the Reviewer.",
   "conditions": [
     "Assessment evidence-bytes edges name the assessment's own recorded destination directory, resolve within the task root, and are checked against the actual recorded digests.",
-    "The publisher re-verifies the live prepared binding digest (:430) before admitting judgments (:433) and retaining judgment evidence (:448, digest-checked at curator_coherence_judgments.py:71-95), builds the candidate record (:455), rechecks predecessor, source observation, and recorded judgment currentness (:468-470), installs immutable generation files (:471), re-observes live source (:481), and runs validate_candidate_curator_coherence (:483: generation integrity first at curator_coherence.py:363->253, then _require_record_current at :364 checking recorded judgments at :318, quality binding at :319, candidate match at :320-353, and _require_knowledge_gate at :354) before optional snapshot creation (:486).",
-    "The canonical authority pointer is replaced (:492) only after candidate validation and final predecessor verification (:484) succeed; refusal before pointer replacement leaves the prior canonical authority untouched."
+    "publish_curator_coherence (:401) threads optional expected_evidence_digests through _publish_with_manifest (:459) and _prepare_publish_inputs (:428) without altering the MCP wire schema, re-verifying the live prepared binding digest (:445) before admitting judgments (:448 -> exact_curator_judgments comparing freshly captured evidence SHA-256 digests against expected_evidence_digests and refusing curator-coherence-evidence-drifted on drift) and retaining judgment evidence (:481, digest-checked at curator_coherence_judgments.py:78-114), builds the candidate record (:488), rechecks predecessor, source observation, and recorded judgment currentness (:501-503), installs immutable generation files (:504), re-observes live source (:514), and runs validate_candidate_curator_coherence (:516: generation integrity first at curator_coherence.py:363->253, then _require_record_current at :364 checking recorded judgments at :318, quality binding at :319, candidate match at :320-353, and _require_knowledge_gate at :354) before optional snapshot creation (:519).",
+    "The canonical authority pointer is replaced (:525) only after candidate validation and final predecessor verification (:517) succeed; refusal before pointer replacement leaves the prior canonical authority untouched."
   ],
   "exclusions": [
     "Restoring the deleted comparison-bound historical assessment reader or availability/currentness channels to the current Reviewer.",
@@ -23,20 +23,20 @@
     "legacyId": "92a7243f-2b12-4696-991c-dfbd88e0ad88",
     "task": "260921-ICR"
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-invariant/v1",
-  "statement": "Curator generation assessment evidence is validated at the publisher-recorded, task-confined destination, including admitted aliases, against the recorded digest instead of reconstructing a destination from citation spelling. Coherence publication re-verifies the live prepared binding digest before admitting judgments or retaining judgment evidence (verifying evidence digests), builds the candidate record, rechecks predecessor, source observation, and recorded judgment currentness before installing immutable generation files, then re-observes live source and runs candidate validation (generation integrity first, then recorded currentness including recorded judgments, quality binding, candidate match, and the knowledge gate) before optional snapshot creation and live canonical pointer replacement, preserving prior authority on refusal.",
+  "statement": "Curator generation assessment evidence is validated at the publisher-recorded, task-confined destination, including admitted aliases, against the recorded digest instead of reconstructing a destination from citation spelling. Coherence publication re-verifies the live prepared binding digest before admitting judgments (comparing freshly captured evidence SHA-256 digests against optional caller-supplied expected_evidence_digests and refusing curator-coherence-evidence-drifted on mismatch) or retaining judgment evidence (verifying evidence digests), builds the candidate record, rechecks predecessor, source observation, and recorded judgment currentness before installing immutable generation files, then re-observes live source and runs candidate validation (generation integrity first, then recorded currentness including recorded judgments, quality binding, candidate match, and the knowledge gate) before optional snapshot creation and live canonical pointer replacement, preserving prior authority on refusal.",
   "supersedes": [],
   "title": "Coherence validates judgments, source, and candidate integrity before swap",
   "writer": {
-    "at": "2026-12-20T06:34:11+01:00",
+    "at": "2026-12-20T12:37:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
+    "seat": "26122011-0002-4000-8000-261112000108",
     "task": "261112-BUG"
   }
 }

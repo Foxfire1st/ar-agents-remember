@@ -1,0 +1,146 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations_validation.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "c5c79b45bcf0e0c0a4927ef842f1a62aa4bcf47e",
+        "content": "sha256:5bc1f928162a8ed758344af1aa00186ce37dfc73418fe5cd8cb5d708d9256bbe",
+        "locator": {
+          "kind": "symbol",
+          "name": "_validate_dependent_reply"
+        }
+      },
+      "id": "RLZ-14QPES",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Validates Stage 2B dependent confirmation/deferral payloads and stands_on_patch shapes.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_validate_assigned_membership`, `_stored_family_member_ids`, `_validate_family_history_row`, `_family_record_changes_guarantee`, and `_validate_family_reply` validate family dispositions, member `examined[]` coverage, membership assignments, and guarantee-rewrite rules.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c5c79b45bcf0e0c0a4927ef842f1a62aa4bcf47e",
+            "content": "sha256:435f93eadf80b62e2abf834af90bd7c5f647067950de3f2a199c33f06f9f70bb",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_assigned_membership"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c5c79b45bcf0e0c0a4927ef842f1a62aa4bcf47e",
+            "content": "sha256:b92c4e4ba9289c50823a86e54adb9f3aa038e8d33e92610ecddadecdc4ee84e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stored_family_member_ids"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c5c79b45bcf0e0c0a4927ef842f1a62aa4bcf47e",
+            "content": "sha256:3d063c554c65a78db1589ff03b7f3acb68201d49435349783923be8ea9d62ce8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_family_history_row"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c5c79b45bcf0e0c0a4927ef842f1a62aa4bcf47e",
+            "content": "sha256:79912c312add84925d14006ff266e39ca59011b4157cf8574a70a473864476ba",
+            "locator": {
+              "kind": "symbol",
+              "name": "_family_record_changes_guarantee"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c5c79b45bcf0e0c0a4927ef842f1a62aa4bcf47e",
+            "content": "sha256:280b861027479298c4e812fc43e68eea6e7fb7f8be37862e3cdc23ec1b0ea48e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_family_reply"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_validate_record_row_effect`, `_validate_stands_on_patch`, `_validate_dependent_reply`, `_validate_generic_record_row`, and `_validate_generic_reply` enforce dependent action/effect/patch schemas and canonical generic worklist row shapes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c5c79b45bcf0e0c0a4927ef842f1a62aa4bcf47e",
+            "content": "sha256:7d89abff778b0edfe10b10ff3188a29437b7cf441f1b00bc538608181ad7c2ee",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_record_row_effect"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c5c79b45bcf0e0c0a4927ef842f1a62aa4bcf47e",
+            "content": "sha256:d53d54ca3ba72ecfdc1febad8ed01e7b7de94b9cb8456da0d3476b2638fb8df1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_stands_on_patch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c5c79b45bcf0e0c0a4927ef842f1a62aa4bcf47e",
+            "content": "sha256:5bc1f928162a8ed758344af1aa00186ce37dfc73418fe5cd8cb5d708d9256bbe",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_dependent_reply"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c5c79b45bcf0e0c0a4927ef842f1a62aa4bcf47e",
+            "content": "sha256:a86bf133677f4b9deeb0360097fb70828865d28875e29358b68ccea87e6eae45",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_generic_record_row"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c5c79b45bcf0e0c0a4927ef842f1a62aa4bcf47e",
+            "content": "sha256:89fd4c1b528e79efe74759ef7ea7d99e2fee5452128a250bdfe78af67afbcc36",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_generic_reply"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

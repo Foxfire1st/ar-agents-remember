@@ -1,0 +1,126 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage1/cards.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
+        "content": "sha256:e978cc8f3f1bb9f7fc96800c1de420cb3543c541662e557d6c01e0fa5e58fc25",
+        "locator": {
+          "kind": "symbol",
+          "name": "_process_large_card"
+        }
+      },
+      "id": "RLZ-9Q667X",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Curates large cards whole-in-input by packing contiguous heading-anchor ranges instead of line slicing.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
+        "content": "sha256:a1c97bee91c968efcdbe8d2990e7df9beec422a6855c11b1dd2aabe1525939ea",
+        "locator": {
+          "kind": "symbol",
+          "name": "_fit_card_diffs"
+        }
+      },
+      "id": "RLZ-PYEYJY",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Sizes the full card prompt against prompt_budget and summarizes diffs largest-first (logging provenance) without guaranteeing fit if summarized diffs still exceed budget.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
+        "content": "sha256:548dedecbfe4a13d6c4659dbe13907df07e19088b10c85066b9d14c4065404dc",
+        "locator": {
+          "kind": "symbol",
+          "name": "_apply_large_card_range"
+        }
+      },
+      "id": "RLZ-WVNB9F",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Applies and validates targeted hunks for one large-card heading range cumulatively against the full running card.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`run_stage1`, `_resolve_complete_anchors`, `_prepare_card`, and `_fit_card_diffs` collect Stage 1 targets, fetch untruncated judgment anchors, verify stale-ref coverage, and iteratively summarize largest attached diffs in provenance when a card's full Stage 1 prompt exceeds `prompt_budget` (without guaranteeing fit if remaining content still exceeds budget).\n\nAnchor: symbols run_stage1, _resolve_complete_anchors, _prepare_card, _fit_card_diffs",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
+            "content": "sha256:b3b276a632770dcea6c6a689f2ca92db182e9e8ac073860defa1f99f9a64acae",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_is_large_card`, `_process_small_cards`, `_process_large_card`, and `_apply_large_card_range` route small cards to dual-bound batches and large cards to output-bounded heading-range and stale-ref chunks without line slicing.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
+            "content": "sha256:76a1b535e862d08676d790a6928d4a53dbe4f43809b907bffc0b2f6158107670",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_large_card"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
+            "content": "sha256:7fe51bf7539b40174e8d7b2dd9697c87ef35172bf39c1a5ca366bff695dfbdb0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_process_small_cards"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
+            "content": "sha256:e978cc8f3f1bb9f7fc96800c1de420cb3543c541662e557d6c01e0fa5e58fc25",
+            "locator": {
+              "kind": "symbol",
+              "name": "_process_large_card"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7fee00e9df0fbab1d5b0c660a51f6bf3e4e1c107",
+            "content": "sha256:548dedecbfe4a13d6c4659dbe13907df07e19088b10c85066b9d14c4065404dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_large_card_range"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

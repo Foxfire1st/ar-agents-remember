@@ -1,0 +1,50 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans worktree_tx.py, publisher.py, scratch_routes.py, ar_bridge.py, stage3/{coherence,review_repair}.py, memory_tools.py, controller.py, memory_census_scope.py, and curate_execution.py, is guarded by TestMemoryTransactionAndPublisher and late-gate drift rollback tests, and bounds live exposure on failure."
+  },
+  "applicability": "Every Round-1 guided curation run and Round-2+ scoped review-repair run executing against a Git-backed leaf memory worktree through MemoryTransaction, scratch_routes, and Publisher.",
+  "conditions": [
+    "worktree_tx.enter_scratch_transaction requires a Git-backed memory root and configured leaf writer admission (application/memory_tools.py::require_leaf_memory_writer_scope), removes dead-PID scratch directories then acquires a common-dir lock around git worktree prune (worktree_tx.py:144-166), captures pre_tree via capture_memory_tree -> worktree_candidate_tree using a temporary GIT_INDEX_FILE (memory_census_scope._memory_tree is a separate caller using a system TemporaryDirectory index), binds scratch_contract while ar_bridge.py:140,330-354 enforces refresh_briefs=False and allow_developer_raise=False during scratch writes, and cleans up the detached scratch worktree in close().",
+    "scratch_routes.run_scratch_mqc evaluates candidate memory inside an isolated scratch context sharing application/memory_quality/controller.py::evaluate_leaf_onboarding_gate without writing live reports/ or briefs/.",
+    "stage3/coherence.py::_record_evidence_digest captures judgment-time evidence SHA-256 digests; publisher.py:458-464 calls scratch_routes.validate_scratch_coherence_binding(..., check_memory_evidence=False) pre-install (skipping memory: refs at scratch_routes.py:466-468), and ar_bridge.py:488-494 calls validate_scratch_coherence_binding(..., check_memory_evidence=True) post-install before forwarding expected_evidence_digests into canonical exact_curator_judgments.",
+    "MemoryTransaction.validate_authorized_effects (Round 1) and MemoryTransaction.validate_confinement (Round 2+) enforce file-level and shared-JSON row confinement before freezing the validated TreeDelta, ensuring zero live writes on scratch-phase failures.",
+    "Publisher.promote_and_finalize runs under defer_sigterm_during_commit (with sigterm_guard installed by both cli/curate.py::run and cli/curate_execution.py::_run_leased_pipeline), verifies pre_tree CAS and installs individual paths via fail-closed renameat2(RENAME_EXCHANGE/RENAME_NOREPLACE) and os.link in apply_delta_checked, refreshes stale live route indexes (including pre-existing dirty onboarding caches) and live BriefFolder manifests, invokes optional caller after_finalize staging before live MQC/coherence gates (so late gate refusals follow live writes), and on pre-completion refusal restores owned live memory bytes (preserving concurrent outside edits), derived caches, and Publisher's own separately captured live quality report/attestation pair (publisher.py:519-538,567,597-601), while the scoped caller stage3/review_repair.py:834-836,936-949 independently captures and restores RAM-snapshotted handoff.json, post_mqc_checkpoint.json, and checkpoint_refs.json; completed publications are retained on deferred post-commit SIGTERM (lease.py:123-128, stage3/review_repair.py:944-950)."
+  ],
+  "exclusions": [
+    "Unit-test stub bridges that run without a live InProcessARBridge transaction.",
+    "Recovery through a secondary filesystem failure during rollback restoration."
+  ],
+  "id": "INV-7SXCCJ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Verified by TestMemoryTransactionAndPublisher, CurationPipelineReviewRepairTests late-gate drift rollback tests, and Reviewer R5 replay on tree 76bf34201dc38ba596d6779003ec60755111f712 (BUG-R108@v1 §2.2, F01-F07)."
+      ],
+      "path": "261112-BUG-L108-main-handoff"
+    },
+    "handoffEntry": "BUG-R108-isolated-tx",
+    "leaf": "261112-BUG-L108",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Guided curation runs enforce configured leaf writer admission before opening a Git-backed isolated MemoryTransaction (capturing dirty and untracked live memory via temporary GIT_INDEX_FILE without mutating live HEAD or index), evaluate isolated scratch MQC sharing evaluate_leaf_onboarding_gate, bind judgment-time coherence evidence SHA-256 digests across code:/memory:/task:, validate Round-1 authorized effects and repair file/shared-JSON confinement, and promote frozen deltas per path via Publisher.promote_and_finalize under full-commit SIGTERM deferral with pre_tree CAS and fail-closed renameat2(RENAME_EXCHANGE/RENAME_NOREPLACE) plus os.link destination protection, live derived route-index refresh including pre-existing dirty onboarding caches, durable BriefFolder manifests, and separate pre-gate repair artifact staging; on pre-completion refusal, Publisher restores owned live memory bytes (preserving concurrent outside edits), derived caches, and the separately captured live quality report/attestation pair (publisher.py:519-538,567,597-601), while the scoped caller stage3/review_repair.py:834-836,936-949 separately captures and restores its RAM-snapshotted handoff, checkpoint, and refs files (completed publications are retained on deferred post-commit SIGTERM).",
+  "supersedes": [],
+  "title": "Git-backed isolated MemoryTransaction, scratch gates, and CAS Publisher",
+  "writer": {
+    "at": "2026-12-20T14:02:24+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L108",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122011-0002-4000-8000-261112000108",
+    "task": "261112-BUG"
+  }
+}

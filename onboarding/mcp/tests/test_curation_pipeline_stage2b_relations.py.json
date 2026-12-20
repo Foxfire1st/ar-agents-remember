@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "6b4283a35a04a4dc4995f08e6c674751ab7adced",
+        "blob": "49ba44feb09baa97834089b0a65ff4bf01036cc8",
         "content": "sha256:fd0cc8ca647801a7b15a393244f8576d8aab86cdda05085ff18fe1e7fc2e3f79",
         "locator": {
           "kind": "symbol",
@@ -22,12 +22,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 2B relation tests prove spillover family handling, canonical `read_locator` validation, real-writer `stands_on_patch` flat-anchor removal, and uncoerced dependent confirmation effects.\n\nAnchor: `test_stage2b_families_spillover_dependents_and_generic`; `test_canonical_read_locator_validation_and_prompt_parity`; `test_real_writer_removes_flat_anchor`; `test_dependent_confirm_requires_changed_and_admitted_effect_never_coerced`",
+      "note": "Stage 2B relation tests prove spillover family handling, canonical `read_locator` validation, real-writer `stands_on_patch` flat-anchor removal, and uncoerced dependent confirmation effects.",
       "targets": [
         {
           "anchor": {
-            "blob": "6b4283a35a04a4dc4995f08e6c674751ab7adced",
-            "content": "sha256:cc54d7261ca2978d661c1cd06999d22d9f5f635fe165d39eb3129ae2425517f3",
+            "blob": "49ba44feb09baa97834089b0a65ff4bf01036cc8",
+            "content": "sha256:9fbf02a2b8d6027cc1658c8ae4cc594891e8ccbfdfac0b72c4a511d7593401d9",
             "locator": {
               "kind": "file"
             }

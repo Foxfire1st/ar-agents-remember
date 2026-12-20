@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
-        "content": "sha256:88e03c03e6e48ce7ec343a1c8f4648657467ec7aeda657c9fba205e945ef8a3e",
+        "blob": "522fafd725044aae5fc3fd3023f2e29fed3e8337",
+        "content": "sha256:0c6c86dd5ec576c947b3ab9cd09fdaadc06a9899de5b393e4dc46573240847aa",
         "locator": {
           "kind": "symbol",
           "name": "InProcessARBridge"
@@ -21,8 +21,26 @@
     },
     {
       "anchor": {
-        "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
-        "content": "sha256:c5c5dbe5de5371529e6a641a8093db7152c618bf6d06f1a95e34da3cb6ccfea5",
+        "blob": "522fafd725044aae5fc3fd3023f2e29fed3e8337",
+        "content": "sha256:2c52e89f4b2856775fc995d69e49652e545d9afd8466056873098233664bc684",
+        "locator": {
+          "kind": "symbol",
+          "name": "_select_open_worklist_items"
+        }
+      },
+      "id": "RLZ-J4C12V",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-4C4TPB",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Selects and enriches open worklist facts by structured identity across mixed worklists without collapsing distinct item IDs.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "522fafd725044aae5fc3fd3023f2e29fed3e8337",
+        "content": "sha256:977663530acfb39dffdb018e7e3067399a1d092baff85155fc7384df5a8de5d5",
         "locator": {
           "kind": "symbol",
           "name": "extract_structured_mqc_findings"
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
-        "content": "sha256:8789857ffbef5bb6aa30ab827e27de1d3718a74b0acab43bffcd10d95d076047",
+        "blob": "522fafd725044aae5fc3fd3023f2e29fed3e8337",
+        "content": "sha256:8fcbaca98146d1537dc68a442f7f51f9554404d040051eb32fb5f1e480e832cc",
         "locator": {
           "kind": "symbol",
           "name": "InProcessARBridge.knowledge_integrity_check"
@@ -54,18 +72,70 @@
       },
       "rationale": "Runs validate_tree in-process against base memory commit and code worktree, failing on any refusal while reporting non-blocking report-only migration debt.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "522fafd725044aae5fc3fd3023f2e29fed3e8337",
+        "content": "sha256:c19c04c448f999ed0077a2cc75d5499d33ab451d2d834faf36b8c3129fce032c",
+        "locator": {
+          "kind": "symbol",
+          "name": "InProcessARBridge.publish_coherence_live"
+        }
+      },
+      "id": "RLZ-T72DMX",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Validates staged coherence bindings with check_memory_evidence=True and live candidate parity post-install and forwards expected_evidence_digests into canonical coherence publication.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
     "1": {
-      "note": "`InProcessARBridge` delegates curation bundle, citation fix, route refresh, leaf write, memory quality, and coherence (with lowercase `'curator'` caller) directly in-process while tracking `BridgeStats` and extracting structured MQC findings without Markdown scraping.",
+      "note": "`InProcessARBridge` delegates curation bundle, citation fix, route refresh, leaf write, memory quality, integrity check, and coherence (with scratch-transaction isolation, live zero-LLM `publish_coherence_live`, and lowercase `'curator'` caller) directly in-process while tracking/merging `BridgeStats` and extracting structured MQC findings without Markdown scraping.",
       "targets": [
         {
           "anchor": {
-            "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
-            "content": "sha256:1d0e459380bedf1deb1ebea0650cc8a874a6687a8df00dc9a839da928d99039b",
+            "blob": "522fafd725044aae5fc3fd3023f2e29fed3e8337",
+            "content": "sha256:0c6c86dd5ec576c947b3ab9cd09fdaadc06a9899de5b393e4dc46573240847aa",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "InProcessARBridge"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "522fafd725044aae5fc3fd3023f2e29fed3e8337",
+            "content": "sha256:f7109bb46687b64d69f34ec08149f98b60974175d32a81c45bc90a35be507c68",
+            "locator": {
+              "kind": "symbol",
+              "name": "BridgeStats"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "522fafd725044aae5fc3fd3023f2e29fed3e8337",
+            "content": "sha256:977663530acfb39dffdb018e7e3067399a1d092baff85155fc7384df5a8de5d5",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_structured_mqc_findings"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "522fafd725044aae5fc3fd3023f2e29fed3e8337",
+            "content": "sha256:12f63aa3276ed3453c316518b929d169b257434c3429e0dd5b26f051c1e042d7",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_open_worklist_items"
             }
           },
           "kind": "code"
@@ -73,12 +143,12 @@
       ]
     },
     "2": {
-      "note": "`registered_item_kinds` exposes AR's canonical `ITEM_KINDS` registry and `leaf_document_ref` resolves the coordination-relative leaf task JSON path.",
+      "note": "`registered_item_kinds` exposes AR's canonical `ITEM_KINDS` registry and `leaf_document_ref` resolves the leaf task JSON path relative to `coordination_root/tasks/<repo_name>`.\n\nAnchor: symbols registered_item_kinds, leaf_document_ref",
       "targets": [
         {
           "anchor": {
-            "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
-            "content": "sha256:1d0e459380bedf1deb1ebea0650cc8a874a6687a8df00dc9a839da928d99039b",
+            "blob": "522fafd725044aae5fc3fd3023f2e29fed3e8337",
+            "content": "sha256:f99298afc1bb345cc92ebb1b3bb7aef7824e536efa81cc09c1763666bd7f0c1e",
             "locator": {
               "kind": "file"
             }

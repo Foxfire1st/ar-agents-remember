@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Package marker docstring for Stage 2 knowledge and relations subpackage.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "107d2f671f63ad106f53a85c54619b97a3f1b47e",
+            "content": "sha256:19ea36b5d413a9464b645f413b71421c66cf069760c69d128c366dfed91e93a3",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

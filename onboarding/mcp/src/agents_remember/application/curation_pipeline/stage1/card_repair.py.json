@@ -1,0 +1,146 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage1/card_repair.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "991198c5eec2413e5132c1b07a2bd8a1212c9889",
+        "content": "sha256:2e7b3f619a4932366364c4e0f3c2dfc0be2542827fa39f17b326dc90e6cf4a53",
+        "locator": {
+          "kind": "symbol",
+          "name": "_pass2_fix_and_repair"
+        }
+      },
+      "id": "RLZ-SK4K2J",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Runs two-phase dry-run preflight and live Pass-2 citation_fix under linear repair bounds enforcing unresolved-target monotonicity.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "991198c5eec2413e5132c1b07a2bd8a1212c9889",
+        "content": "sha256:2456788d8c8915183403a14e50d10aa49fcb5792718edcf69001a1ba6aea6efe",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_card_decision"
+        }
+      },
+      "id": "RLZ-VJ4495",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "E-YAWCR1",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Checks full card structure and verifies supplied required_stale_refs (empty by default) are either re-cited in a >=3-cell citation table row or explicitly withdrawn.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`collect_stage1_targets`, `_stale_judgment_ref_nums`, and `validate_card_decision` merge Stage 1 card targets and, when `required_stale_refs` are supplied, enforce explicit withdrawal or re-citation in a pipe-delimited non-separator row with at least 3 cells.\n\nAnchor: symbols collect_stage1_targets, _stale_judgment_ref_nums, validate_card_decision",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "991198c5eec2413e5132c1b07a2bd8a1212c9889",
+            "content": "sha256:d799e8e4ac70c3f1a3d37d46bc63b0d82499490e2813a53e38c477df2b33542b",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`citation_fix_clean`, `_dry_run_authoring_clean`, `_augment_new_unresolved`, `_pass2_preflight_authoring`, and `_pass2_fix_and_repair` enforce linear-bounded two-phase Pass-2 `citation_fix` with unresolved-target monotonicity.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "991198c5eec2413e5132c1b07a2bd8a1212c9889",
+            "content": "sha256:a57ca8e7fa1edbbc81fba01b3b0782c0f3fb2e906f9953da722e01696b8b1ead",
+            "locator": {
+              "kind": "symbol",
+              "name": "citation_fix_clean"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "991198c5eec2413e5132c1b07a2bd8a1212c9889",
+            "content": "sha256:0be505992b91e0662873fa7de372db5b8f943e824e1dad18749934651e4dcdb3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_dry_run_authoring_clean"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "991198c5eec2413e5132c1b07a2bd8a1212c9889",
+            "content": "sha256:1205ef6d3f168efe85fef90c004b42af791fb743c5e060572f840b69430867e3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_augment_new_unresolved"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "991198c5eec2413e5132c1b07a2bd8a1212c9889",
+            "content": "sha256:515e94518a839a7dd5d061da5d03378bbe59a3c412526a2f07f26f94250996ac",
+            "locator": {
+              "kind": "symbol",
+              "name": "_pass2_preflight_authoring"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "991198c5eec2413e5132c1b07a2bd8a1212c9889",
+            "content": "sha256:2e7b3f619a4932366364c4e0f3c2dfc0be2542827fa39f17b326dc90e6cf4a53",
+            "locator": {
+              "kind": "symbol",
+              "name": "_pass2_fix_and_repair"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_fallback_card_counted_change` and `_emit_onboarding_traces` emit `updated` or `no_impact` `onboarding:<path>` history rows aligned with actual counted card changes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "991198c5eec2413e5132c1b07a2bd8a1212c9889",
+            "content": "sha256:061ac91bd6adbbf0ff3292e8ba06afedc58e8a563ce06cb457a41be7c5a336c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_fallback_card_counted_change"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "991198c5eec2413e5132c1b07a2bd8a1212c9889",
+            "content": "sha256:550c194bde5e824c25b006ba0029a89059e4f26905cd9273d61371270694453c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_emit_onboarding_traces"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Hermetic unit regression suite (7 tests) proving Stage 2A invariant triage, quote-grounding downgrades, same-file screening, canonical entry/proof shape validation, non-short-circuiting validators, and unexplained-hunk hygiene.
+Hermetic unit regression suite proving Stage 2A invariant triage, quote-grounding downgrades, same-file screening, canonical entry/proof shape validation, non-short-circuiting validators, and unexplained-hunk hygiene.
 
 ## Code Commentary
 
@@ -14,7 +14,7 @@ Registered in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and decla
 
 ## Relationships
 
-Tests `application/curation_pipeline/{stage2_knowledge,stage2_knowledge_validation}.py` using `curation_pipeline_test_support.py`.
+Tests `application/curation_pipeline/stage2/{knowledge,knowledge_validation,relations}.py` using `curation_pipeline_test_support.py`.
 
 ## Evidence
 

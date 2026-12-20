@@ -3,26 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f5be71ac1c11cd03b5cf03ddced988398c50f6a5",
-        "content": "sha256:cc7dd32e5d76eaa7a4f13e71456454fdbca7e4a0018adbd380b6a67c3375c4c6",
+        "blob": "0d71509624bd5798555c972ae1b4e3ec1489633b",
+        "content": "sha256:f4afe201085d21cece80a686fb1b4062317e2a0bbbc0fcf7d7c97d3782880f7c",
         "locator": {
           "kind": "symbol",
-          "name": "_scan_values"
+          "name": "format_diagnostic"
         }
       },
-      "id": "RLZ-5101JN",
+      "id": "RLZ-AWJHBF",
       "invariant": "INV-BP59VR",
       "origin": {
-        "handoffEntry": "E-BP59VR",
-        "leaf": "261210-GCP-L3"
+        "handoffEntry": "BUG-R108-upd-BP59VR",
+        "leaf": "261112-BUG-L108"
       },
-      "rationale": "Scans top-level depth-0 JSON values during surrounding-prose extraction so broken outer containers never extract inner objects.",
+      "rationale": "Formats exact line, column, and +/-80-character caret diagnostics on malformed JSON for bounded re-ask.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "f5be71ac1c11cd03b5cf03ddced988398c50f6a5",
-        "content": "sha256:be3f3a380831117c8f72d01987b43f2099f4cbec79c2f9e57b1211afcf538903",
+        "blob": "0d71509624bd5798555c972ae1b4e3ec1489633b",
+        "content": "sha256:4d7fbdc9f4102e510a7d1b6c464ab92814d98217f20bcf26b86087be8d3e1379",
         "locator": {
           "kind": "symbol",
           "name": "extract_json"
@@ -34,20 +34,61 @@
         "handoffEntry": "261210-GCP-L1 / L1-R1-F06+F07+F09",
         "leaf": "261210-GCP-L1"
       },
-      "rationale": "Runs strict json.loads on unmodified text before benign repairs (including logged strip_think_block) so valid JSON containing <think> tags is never mutated.",
+      "rationale": "Runs strict json.loads on outer-whitespace-stripped text first, falls back only to stripping a single outer Markdown fence via _unfenced (preparse_reason='strip_markdown_fence'), and fails closed via format_diagnostic with no think-tag stripping or prose scraping.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "0d71509624bd5798555c972ae1b4e3ec1489633b",
+        "content": "sha256:e1b3b14cb0ef7e40c480177622e45fe2e117f7b8d0d7c9a0fb64f7e30b958432",
+        "locator": {
+          "kind": "symbol",
+          "name": "_unfenced"
+        }
+      },
+      "id": "RLZ-TY5NKW",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-BP59VR",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Strips at most a single outer Markdown fence via splitlines without regexes or prose scanning.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`extract_json` attempts strict unmodified `json.loads` before logged depth-0 benign pre-parses (`_scan_values`) and emits exact ±100-character `JSONDecodeError` + bracket-stack diagnostics (`format_diagnostic`).\n\nAnchor: `extract_json`; `_scan_values`; `format_diagnostic`",
+      "note": "`extract_json` attempts strict unmodified `json.loads`, falls back only to single outer markdown fence stripping via `_unfenced`, and fails closed with exact ±80-character `JSONDecodeError` diagnostics from `format_diagnostic`.",
       "targets": [
         {
           "anchor": {
-            "blob": "f5be71ac1c11cd03b5cf03ddced988398c50f6a5",
-            "content": "sha256:cf0a9e67e8dfbe6ba45bafcb33c5239f6922b58a90b9898918e48ec332fb2f36",
+            "blob": "0d71509624bd5798555c972ae1b4e3ec1489633b",
+            "content": "sha256:4d7fbdc9f4102e510a7d1b6c464ab92814d98217f20bcf26b86087be8d3e1379",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "extract_json"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "0d71509624bd5798555c972ae1b4e3ec1489633b",
+            "content": "sha256:e1b3b14cb0ef7e40c480177622e45fe2e117f7b8d0d7c9a0fb64f7e30b958432",
+            "locator": {
+              "kind": "symbol",
+              "name": "_unfenced"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "0d71509624bd5798555c972ae1b4e3ec1489633b",
+            "content": "sha256:f4afe201085d21cece80a686fb1b4062317e2a0bbbc0fcf7d7c97d3782880f7c",
+            "locator": {
+              "kind": "symbol",
+              "name": "format_diagnostic"
             }
           },
           "kind": "code"

@@ -30,8 +30,8 @@ with the reason named** rather than passing on a fixture that no longer resemble
 
 ### Logic
 
-The file defines **37 `def test_` methods** in five classes, with no module-level test definition
-and no parametrization. The current source has 1140 lines. These are static source counts,
+The file defines **38 `def test_` methods** in five classes, with no module-level test definition
+and no parametrization. The current source has 1,188 lines. These are static source counts,
 not a new collection or execution result.
 - `LeafDocumentAgainstContractTests` (257-352), **5 cases** — the historical master's seven
   disagreements are reported with both populations stated; this master's two contracts and two
@@ -54,7 +54,7 @@ not a new collection or execution result.
   the case; a register whose arrows all resolve is clean; an arrow to an undeclared leaf is reported
   with **both** sets; only the State cell is graded, pinned as the reason the Owner cell is not; and
   a master with no leaf set **refuses** rather than reporting a zero.
-- `DeclaredFigureCurrencyTests` (668-1007), **12 cases** — the two shapes are measured from the source
+- `DeclaredFigureCurrencyTests` (668-1011), **12 cases** — the two shapes are measured from the source
   rather than declared by the test; the historical route documents are read **by Git object** at
   `e116e5ee`; a correct pair of figures is not a disagreement; a stale prose figure is reported
   against the current source; a correction sentence is graded at the value it corrected *to*; a
@@ -63,7 +63,7 @@ not a new collection or execution result.
   line count belonging to another file is not this source's figure (the case that pins the first
   run's fault, where a pattern of `\d+ lines` alone matched twelve counts, eleven of them other
   files' sizes); and a claim scoped to one document does not grade another.
-- `RecordIntegrityReportTests` (1015-1140), **8 cases** — the two default comparisons report their detail and subject counts, and the
+- `RecordIntegrityReportTests` (1019-1188), **9 cases** — `test_owned_worktree_fixture_matches_both_leaf_id_forms` exercises both leaf identifier forms with an outer worktrees ancestor and nested decoys; the two default comparisons report their detail and subject counts, and the
   rendered output includes the comparison, populations and disagreement labels; the CLI names its input
   when none is supplied and refuses a root carrying no `tasks/` tree; both CLI cases run from a task root and assert unchanged recursive
   path inventories, including the prose-figure case; the selected clean comparison exits zero; and
@@ -126,7 +126,7 @@ The following complete passages are retained from the earlier card at memory sna
 > count are the same 37. The file was 599 lines / 27 cases when the worker delivered it, 911 lines /
 > 35 cases after the first repair round, and 1000 lines / 37 cases when L2 curated it; **L3's repair
 > round rewrote the four live-state sites and left the case population alone, so this card is written
-> against the current 1140 lines / 37 cases.**
+> against that epoch's 1140 lines / 37 cases.**
 >
 > - `LeafDocumentAgainstContractTests` (257-352), **5 cases** — the historical master's seven
 >   disagreements are reported with both populations stated; this master's two contracts and two
@@ -150,7 +150,7 @@ The following complete passages are retained from the earlier card at memory sna
 >   the case; a register whose arrows all resolve is clean; an arrow to an undeclared leaf is reported
 >   with **both** sets; only the State cell is graded, pinned as the reason the Owner cell is not; and
 >   a master with no leaf set **refuses** rather than reporting a zero.
-> - `DeclaredFigureCurrencyTests` (668-1007), **12 cases** — the two shapes are measured from the source
+> - `DeclaredFigureCurrencyTests` (668-1011), **12 cases** — the two shapes are measured from the source
 >   rather than declared by the test; the historical route documents are read **by Git object** at
 >   `e116e5ee`; a correct pair of figures is not a disagreement; a stale prose figure is reported
 >   against the current source; a correction sentence is graded at the value it corrected *to*; a
@@ -200,7 +200,7 @@ The following complete passages are retained from the earlier card at memory sna
 >   read `_frozen_leaf_snapshot`'s declared world. A fixture that asserts a live population is green
 >   exactly while the world happens to match it.
 
-> None. This card was written by reading the current 1140-line source and by measuring the case
+> None. This card was written by reading that epoch's 1140-line source and by measuring the case
 > population on this candidate; no case in this file is known to be vacuous, and no case was added or
 > removed by the curator. **One consequence of `T51` stays open for the leaf that next touches this
 > file:** a case that reads the live master must take its population from `_frozen_leaf_snapshot`, and
@@ -208,7 +208,7 @@ The following complete passages are retained from the earlier card at memory sna
 > lands a contract must expect to update it. That is a deliberate, visible cost of freezing the world
 > rather than a defect.
 
-Current scope of the fixture-update advice: `DECLARED_LEAVES` is the fixture-selected frozen population. Its duplicate declaration changes when that selected fixture population is intentionally changed; an unrelated new leaf contract does not itself require widening it. The quoted advice and earlier collection/count evolution are retained as the prior account, alongside the current static 37-definition reading.
+Current scope of the fixture-update advice: `DECLARED_LEAVES` is the fixture-selected frozen population. Its duplicate declaration changes when that selected fixture population is intentionally changed; an unrelated new leaf contract does not itself require widening it. The quoted advice and earlier collection/count evolution are retained as the prior account, alongside the current static 38-definition, 1,188-line reading.
 
 ## Retained Full-Card Audit Context
 
@@ -241,7 +241,7 @@ External domain documentation is not configured in this memory root.
 The retained source anchors below support the fixture roles and assertion boundaries described above.
 The historical evidence lives under task roots in the coordination tree and in the memory
 repository's revision `e116e5ee`, and is cited by the source that reads it rather than linked as
-durable memory. Every range was derived against the current 1140-line source.
+durable memory. Every range was derived against the current 1,188-line source.
 
 
 - The historical-master cases expect seven contract/document disagreements and five early-completed rows out of seven compared rows. [1]

@@ -61,9 +61,9 @@ whether a FILE set the key (vs. the default) — the boot-snapshot consumer bran
 
 Current flat and altitude role rows carry harness/model/effort/tier/mode/features/notes/origins and optional user-owned stepUp. Legacy launchArgs/promptKeywords/sessionCommands are accepted-unused and not validated as executable string lists. The normal field/feature/origin merge and exact user-only mode/notes/stepUp authority still apply. `_attach_role_origins` binds each authored value to its file, key, provider and model without changing the merge, and skips rows keyed by a removed role name.
 
-The current closed role vocabulary for flat `orchestration.roles` and per-level
-`orchestration.rolesPerLevel` is `architect`, `orchestrator`, `manager`,
-`worker`, `curator`, `reviewer`, `investigator` and `bootstrap`. The removed role names `designer`
+The current closed role vocabulary (`KNOWN_ROLES`) for flat `orchestration.roles` and per-level
+`orchestration.rolesPerLevel` is the nine lifecycle roles: `architect`, `orchestrator`, `manager`,
+`worker`, `curator`, `reviewer`, `consolidator`, `investigator` and `bootstrap`. The removed role names `designer`
 and `strategist` (`UNUSED_ROLES`) are admitted as inert keys: parsing, origin attachment and the
 repository-authority refusal skip them, and `unused_keys` reports them. Other unknown roles remain fail-loud.
 `system-specialist` is the accepted compatibility spelling normalized to `investigator`, not an additional

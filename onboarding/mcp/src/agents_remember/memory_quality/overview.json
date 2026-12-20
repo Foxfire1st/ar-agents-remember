@@ -4,14 +4,27 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The MCP application entry point builds drift context, including temporary leaf-base provenance, and calls the package runner.  Anchor: `run_memory_quality_request` `_execute_memory_quality`",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): The MCP application entry point builds drift context, including temporary leaf-base provenance, and calls the package runner.",
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:6a4eaa190101057b251d45eb0a8dc3119d5a5927c658b334c26cd2428b33a0b5",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:b9c3b6fbb6f4b5ae523ee6888de143b18da1674d8d42ec868401b25daea26060",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "run_memory_quality_request"
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_memory_quality"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -150,7 +163,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:ad3d2782cc1d00c21f6b700a18fd7115774748e235752fed03dd2454cf993758",
             "locator": {
               "end": 614,
@@ -163,12 +176,12 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:edd4e53b3a92f67842ae50ef0a4484cd315a1cc3f4460053f86c5e4feb06281b",
             "locator": {
-              "end": 1015,
+              "end": 1029,
               "kind": "line_range",
-              "start": 979
+              "start": 993
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -483,15 +496,16 @@
       ]
     },
     "41": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): Stale references are report-only.",
+      "note": "`R198.1-reference-anchor` (`check_reference_anchors` and its rule registration) blocks stale code/test reference anchors at publication and in full converted quality checks, while reporting them on writer (`writer_reports=True`) and sync-merge (`merge_reports=True`) routes.",
       "targets": [
         {
           "anchor": {
             "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
-            "content": "sha256:f4c507a5b9f85e756d4ca756906e3697c37c06cef48b881479e7e76055cfde6a",
+            "content": "sha256:5d86c09ff15ece9f554ee4d8d093ee72d595776cfdb3872faaf8c3ed1e965ceb",
             "locator": {
-              "kind": "symbol",
-              "name": "check_reference_anchors"
+              "end": 77,
+              "kind": "line_range",
+              "start": 47
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_reference_anchors.py"
           },
@@ -1158,7 +1172,7 @@
       ]
     },
     "70": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The section's lead: the gate counts each open item.\n\nAnchor: \"The section itself counts nothing\"",
+      "note": "The rendered worklist section itself counts nothing; the mandatory knowledge gate converts each open non-advisory item into a refusing repair finding while diverting open advisory items (such as weaknesses) to report-only output (`GateResult.reports`).",
       "targets": [
         {
           "anchor": {
@@ -1170,6 +1184,32 @@
               "start": 1
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_worklist_section.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "content": "sha256:35839da1d3c7d0b2b70526ac0870093ba3c564ef0a32bd865dc2a42a2136ee3b",
+            "locator": {
+              "end": 505,
+              "kind": "line_range",
+              "start": 499
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "content": "sha256:165d1ec924a9c8f9dc00665a8f570fcc9bc3d9f36bf28ab1b463baca5faa0ba4",
+            "locator": {
+              "end": 722,
+              "kind": "line_range",
+              "start": 691
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
           },
           "kind": "code"
         }
@@ -1696,7 +1736,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:d81b89961aa9f6111073416b7d9db6242c5d1caddb566ef889f16800de227eb4",
             "locator": {
               "kind": "symbol",

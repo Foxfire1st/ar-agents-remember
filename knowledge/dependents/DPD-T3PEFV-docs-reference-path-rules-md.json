@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
-    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
+    "codeTree": "76bf34201dc38ba596d6779003ec60755111f712",
+    "commit": "cd220cb1553c614d91b7d57989a294c440eaf74f",
     "role": "curator",
-    "statement": "Verified docs/reference/path-rules.md remains accurate because memory_quality/controller.py only attached WriteManifest/ValidationProblem without altering path-rule eligibility.",
-    "task": "261112-BUG-L107",
+    "statement": "Verified docs/reference/path-rules.md (lines 1-145) remains accurate after mcp/src/agents_remember/application/memory_quality/controller.py refactored _attach_curator_checklist by extracting evaluate_leaf_onboarding_gate (lines 721-729, 772-790) with identical behavior.",
+    "task": "261112-BUG-L108",
     "uncommitted": true
   },
   "document": "docs/reference/path-rules.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 6,
+  "revision": 7,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -61,20 +61,20 @@
       "path": "mcp/src/agents_remember/kernel/route_index_census.py"
     },
     {
-      "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+      "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
     }
   ],
   "writer": {
-    "at": "2026-12-20T04:44:38+01:00",
+    "at": "2026-12-20T12:37:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
+    "seat": "26122011-0002-4000-8000-261112000108",
     "task": "261112-BUG"
   }
 }

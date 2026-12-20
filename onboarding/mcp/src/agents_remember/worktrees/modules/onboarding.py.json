@@ -17,7 +17,7 @@
         "handoffEntry": "R177-C3",
         "leaf": "260928-MIK-L175"
       },
-      "rationale": "The one strict reader: non-mapping map, non-string or empty key, non-list entry, non-string or empty member, empty member list, and a group that omits its own representative are each refused by name; nothing is dropped or coerced.",
+      "rationale": "Strict reader for run identicalChanges: refuses non-mapping maps, non-string or empty keys/members, non-(list, tuple) collections (normalizing tuples to list at :713,731), empty member lists, and groups omitting their own representative by name.",
       "role": "primary-authority"
     },
     {
@@ -422,12 +422,12 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:004eaec241ee021d0254611ce7b670d4cc67d949a2eaee3e1d0a9d3539ba1722",
             "locator": {
-              "end": 958,
+              "end": 972,
               "kind": "line_range",
-              "start": 947
+              "start": 961
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },

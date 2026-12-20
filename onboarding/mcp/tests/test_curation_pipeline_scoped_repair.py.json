@@ -3,99 +3,99 @@
   "proves": [
     {
       "anchor": {
-        "blob": "1d9711ebf8757b662d6c9a80e197a9cde70552f2",
-        "content": "sha256:50bead8856eecbb3ef017e2a8b5376df6e23a962cdc17441f7d727561797de0a",
+        "blob": "ffeee46c03da113aabae623a7d345855439770dd",
+        "content": "sha256:e4f2556548379b7c7d2ec464d8213200395f2c661e6b8dddd22095d4909b3aed",
         "locator": {
           "kind": "symbol",
-          "name": "CurationPipelineScopedRepairTests.test_exact_word_boundary_verdict_scoping_and_confinement_guards"
+          "name": "TestMemoryTransactionAndPublisher.test_transaction_parity_id_preservation_cas_pruning_and_guards"
         }
       },
-      "facet": "Proves _format_scoped_record_errors preserves where, entry/subject ID, field-accurate shapes (target/evidence/ref/etc.), concrete target array example, and observed JSON kind without raw rejected values or pipe unions.",
-      "id": "PRF-BZFMAS",
+      "facet": "Proves dirty/untracked worktree parity, randomized ID preservation, CAS external-edit preservation, dead-PID pruning, renameat2 race & ENOSYS fail-closed protection, SIGTERM deferral, and dirty onboarding live route-index refresh/rollback.",
+      "id": "PRF-7CTN8K",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ffeee46c03da113aabae623a7d345855439770dd",
+        "content": "sha256:382a74b8c0b9bef533959c9e7131c3f1c6b4ea83f62a7af28f5b163d9d36a103",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineScopedRepairTests.test_scoped_repair_scoping_confinement_renewal_and_receipts"
+        }
+      },
+      "facet": "Proves word-boundary finding scoping, patch/merged-work/changed-paths confinement, scratch-isolated failure preservation, in-process KIC delta enforcement, repair_no_progress, and full scoped repair renewal.",
+      "id": "PRF-B5B5CT",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-AJHPRF",
+        "leaf": "261112-BUG-L108"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ffeee46c03da113aabae623a7d345855439770dd",
+        "content": "sha256:382a74b8c0b9bef533959c9e7131c3f1c6b4ea83f62a7af28f5b163d9d36a103",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineScopedRepairTests.test_scoped_repair_scoping_confinement_renewal_and_receipts"
+        }
+      },
+      "facet": "Proves sanitized field-shape-specific scoped record re-ask formatting and attempt-2 failure round-trip without echoing raw rejected values.",
+      "id": "PRF-H6P0C3",
       "invariant": "INV-SXH9ZM",
       "origin": {
-        "handoffEntry": "BUG-R100@v2 §3",
-        "leaf": "261112-BUG-L100"
+        "handoffEntry": "BUG-R108-upd-SXH9ZM",
+        "leaf": "261112-BUG-L108"
       }
     },
     {
       "anchor": {
-        "blob": "1d9711ebf8757b662d6c9a80e197a9cde70552f2",
-        "content": "sha256:3f8bd3de32c506d1433ca43c27b3492a09f414237e51da9b2a66eea60147b9fc",
+        "blob": "ffeee46c03da113aabae623a7d345855439770dd",
+        "content": "sha256:ea87db2704c72216aa7a320f3cfca0da7a88fb1039cae81b9c8a756723a05d42",
         "locator": {
           "kind": "symbol",
-          "name": "CurationPipelineScopedRepairTests.test_scoped_repair_rollback_kic_delta_merged_confinement_and_renewal"
+          "name": "TestMemoryTransactionAndPublisher.test_zero_live_writes_on_failures_and_shared_publisher"
         }
       },
-      "facet": "Proves three-class scoped repair, .git-preserving memory rollback, real and refused in-process KIC delta enforcement, and MQC/coherence renewal.",
-      "id": "PRF-ETB9A6",
-      "invariant": "INV-AJHPRF",
+      "facet": "Proves canonical exact_curator_judgments and publish_curator_coherence refuse evidence byte drift after prepare when expected_evidence_digests are supplied.",
+      "id": "PRF-PDTPC6",
+      "invariant": "INV-VXA7SZ0Z",
       "origin": {
-        "handoffEntry": "261210-GCP-L5-C3",
-        "leaf": "261210-GCP-L5"
+        "handoffEntry": "BUG-R108-upd-VXA7SZ0Z",
+        "leaf": "261112-BUG-L108"
       }
     },
     {
       "anchor": {
-        "blob": "1d9711ebf8757b662d6c9a80e197a9cde70552f2",
-        "content": "sha256:388befcd31b4220a0d751deb54063491de3b919a250aaa6727e8dbde60ccf229",
+        "blob": "ffeee46c03da113aabae623a7d345855439770dd",
+        "content": "sha256:ea87db2704c72216aa7a320f3cfca0da7a88fb1039cae81b9c8a756723a05d42",
         "locator": {
           "kind": "symbol",
-          "name": "CurationPipelineScopedRepairTests.test_execute_receipt_repair_and_failed_r2_preserves_prior_rounds"
+          "name": "TestMemoryTransactionAndPublisher.test_zero_live_writes_on_failures_and_shared_publisher"
         }
       },
-      "facet": "Proves execute_pipeline_receipt --repair-verdict dispatch and roundHistory preservation when Round 2 fails.",
-      "id": "PRF-KJGG23",
-      "invariant": "INV-AJHPRF",
+      "facet": "Proves zero live writes on scratch-phase MQC/KIC/confinement failures, shared Publisher per-path promotion with rollback on post-promote live gate refusal (observing pre-rollback live writes at :1121-1145), scratch MQC onboarding/entity isolation, judgment-time and live-prepare evidence-drift rejection, leaf admission, Round-1 confinement, and partial-brief manifest persistence.",
+      "id": "PRF-XX47GJ",
+      "invariant": "INV-7SXCCJ",
       "origin": {
-        "handoffEntry": "261210-GCP-L5-C3",
-        "leaf": "261210-GCP-L5"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "1d9711ebf8757b662d6c9a80e197a9cde70552f2",
-        "content": "sha256:50bead8856eecbb3ef017e2a8b5376df6e23a962cdc17441f7d727561797de0a",
-        "locator": {
-          "kind": "symbol",
-          "name": "CurationPipelineScopedRepairTests.test_exact_word_boundary_verdict_scoping_and_confinement_guards"
-        }
-      },
-      "facet": "Proves exact word-boundary finding scoping and patch/merged-work target confinement refusal.",
-      "id": "PRF-KMGKMY",
-      "invariant": "INV-AJHPRF",
-      "origin": {
-        "handoffEntry": "261210-GCP-L5-C3",
-        "leaf": "261210-GCP-L5"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "1d9711ebf8757b662d6c9a80e197a9cde70552f2",
-        "content": "sha256:3f8bd3de32c506d1433ca43c27b3492a09f414237e51da9b2a66eea60147b9fc",
-        "locator": {
-          "kind": "symbol",
-          "name": "CurationPipelineScopedRepairTests.test_scoped_repair_rollback_kic_delta_merged_confinement_and_renewal"
-        }
-      },
-      "facet": "Proves Attempt 1 formatted guidance reaches the reask prompt, Attempt 2 formatted guidance surfaces on terminal REPAIR_EXHAUSTED with rollback, confinement holds across reasks, and valid Attempt 2 patches pass with itemReasks==1.",
-      "id": "PRF-WGZNTQ",
-      "invariant": "INV-SXH9ZM",
-      "origin": {
-        "handoffEntry": "BUG-R100@v2 §3",
-        "leaf": "261112-BUG-L100"
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
       }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "CurationPipelineScopedRepairTests proves word-boundary finding scoping, target confinement, .git-preserving rollback, in-process KIC delta enforcement, sanitized field-shape reask error formatting and attempt-2 reask roundtrip, and roundHistory preservation across repair rounds.",
+      "note": "`CurationPipelineScopedRepairTests` and `TestMemoryTransactionAndPublisher` prove word-boundary finding scoping, target confinement, sanitized field-shape reask formatting/roundtrip, in-process KIC delta enforcement, `MemoryTransaction` scratch isolation/CAS/promotion/route-index/evidence-drift guards, zero live writes on scratch-phase failures, and shared `Publisher` finalization with rollback on post-promote live gate refusal.\n\nAnchor: symbols CurationPipelineScopedRepairTests, TestMemoryTransactionAndPublisher",
       "targets": [
         {
           "anchor": {
-            "blob": "1d9711ebf8757b662d6c9a80e197a9cde70552f2",
-            "content": "sha256:3cc303fa8d35453c089a7bc427249942f76ce8c01b357cf4c423ac45c013ccd1",
+            "blob": "ffeee46c03da113aabae623a7d345855439770dd",
+            "content": "sha256:3b3c95170b3e1648d0b18cd596cf5c43d0f2abf3dadc3f0e63f821e9b2a4fe7e",
             "locator": {
               "kind": "file"
             }

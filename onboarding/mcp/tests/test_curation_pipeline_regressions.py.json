@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "0526d5f03018faca1a83fc15531c7b0231f4e325",
+        "blob": "8544b06c690aa874a67ed7a5200e62c5abfa2fe0",
         "content": "sha256:e26e583b4eef046ace18356873f354f5adf0444e8451b4b0a298bcccd7be27e5",
         "locator": {
           "kind": "symbol",
@@ -22,12 +22,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Cross-stage regression tests prove flip-ban baseline precedence, `unassigned_invariant` partitioning, unexplained `no_invariant`/nested-patch/re-ask sanitization guards, and isolated provenance/host-seat telemetry flushing.\n\nAnchor: `test_flip_ban_baseline_precedence_post_alignment_and_atomic_added_covers`; `test_stage2b_unassigned_invariant_partition_no_family_and_assigned`; `test_stage2_unexplained_no_invariant_file_subject_same_file_keep_nested_patch_and_reask_sanitize`; `test_provenance_host_seat_telemetry_finally_isolation_and_resource_bounds`",
+      "note": "Cross-stage regression tests prove flip-ban baseline precedence, `unassigned_invariant` partitioning, unexplained `no_invariant`/nested-patch/re-ask sanitization guards, and isolated provenance/host-seat telemetry flushing.",
       "targets": [
         {
           "anchor": {
-            "blob": "0526d5f03018faca1a83fc15531c7b0231f4e325",
-            "content": "sha256:815929f216bad7fc822c62ddfd3844d7cfe5a5367a9e3c28947ecb0f47edbdb0",
+            "blob": "8544b06c690aa874a67ed7a5200e62c5abfa2fe0",
+            "content": "sha256:4cba30f4148c09de93b0e31f29e3734d744a849bab21d755f96a7ee1ca0f6ef1",
             "locator": {
               "kind": "file"
             }

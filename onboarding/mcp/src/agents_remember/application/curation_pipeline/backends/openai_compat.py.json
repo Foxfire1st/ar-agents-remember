@@ -3,8 +3,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
-        "content": "sha256:30c220881915bce2c4ed478d75f098ffa3d852f1ac7b85dee54247bc75350ef4",
+        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
+        "content": "sha256:9bddd7625a02cfa704520aa58864979406d2604516d7c2de7b46665becbc43ac",
+        "locator": {
+          "kind": "symbol",
+          "name": "OpenAICompatBackend._exchange"
+        }
+      },
+      "id": "RLZ-3JWA9R",
+      "invariant": "INV-K78K4Z",
+      "origin": {
+        "handoffEntry": "BUG-R108-structured-io",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Uses zero-regex HTTP error classifiers (HTTP-400 context overflow vs schema rejection plus gateway finish_reason=length inspection), retries json_schema as json_object, and marks used_schema_fallback=True on HTTP-200 error-free replies so complete_json caches the fallback after dict validation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
+        "content": "sha256:da0e8dbc862134fc58cb7a35d5c018b4ed78735fc87d57256c96ca3ea42b1991",
+        "locator": {
+          "kind": "symbol",
+          "name": "_parse_body"
+        }
+      },
+      "id": "RLZ-G0VVFK",
+      "invariant": "INV-K78K4Z",
+      "origin": {
+        "handoffEntry": "BUG-R108-structured-io",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Module-level parser keeping provider reasoning_content/reasoning strictly in telemetry and classifying non-empty reasoning with empty content and finish_reason=='length' as reasoning_exhausted_tokens.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
+        "content": "sha256:7691c91c94b61bb2b41501b8bfeadab52ff97a69b212f0c60cd24406f7f586b9",
         "locator": {
           "kind": "symbol",
           "name": "OpenAICompatBackend._payload"
@@ -16,12 +52,12 @@
         "handoffEntry": "E-BP59VR",
         "leaf": "261210-GCP-L3"
       },
-      "rationale": "Merges extra_body under core keys and honours profile.max_tokens when request.max_tokens is None.",
+      "rationale": "Merges extra_body under generated core keys and uses profile.effective_max_tokens when request.max_tokens is None (honouring explicit request.max_tokens overrides and leaving extraBody.response_format intact when generated response_format is omitted).",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
+        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
         "content": "sha256:8d0e55f5d2b0d1429a7c3d7200ef3ac7e7a36605670fa8550e0cd9bab88ac2aa",
         "locator": {
           "kind": "symbol",
@@ -39,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
-        "content": "sha256:16f1c49ac27e417b0ecc5ec30156eb9b7b740a7f4baea1b65d680275fb8df744",
+        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
+        "content": "sha256:9809d9f1f203337ab9f8d84fb8f58cb872c753c3d8425f22f2015717cf2c92ee",
         "locator": {
           "kind": "symbol",
           "name": "OpenAICompatBackend.complete_json"
@@ -57,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
-        "content": "sha256:b138fda0c4eb69df8c77d0c1321a7ab869e43044df4b0d5b074aabc332cb93cb",
+        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
+        "content": "sha256:7f45900fc47547e8d5c673b972e3e0efc1e3e058fa069e6f6c87e418fbcbaf47",
         "locator": {
           "kind": "symbol",
           "name": "OpenAICompatBackend.prompt_budget"
@@ -72,16 +108,34 @@
       },
       "rationale": "Delegates to compute_prompt_budget with overhead_tokens=0 and required max_context.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
+        "content": "sha256:bc07ff5677f549af415073c15fb6b374f04320dc80d1abfc5354b736368fdc2b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_response_format"
+        }
+      },
+      "id": "RLZ-X34YQ7",
+      "invariant": "INV-K78K4Z",
+      "origin": {
+        "handoffEntry": "BUG-R108-structured-io",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Constructs response_format payloads for json_schema and json_object modes, returning None when expect_json is False or mode is 'none' (leaving any caller extraBody.response_format intact in _payload).",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`OpenAICompatBackend` enforces fail-closed `prompt_budget()` and `check_request_budget`, honours `profile.max_tokens`, sends 2-tier chat-completions payloads, redacts API keys before response truncation, converts `InvalidURL` and non-2xx responses into structured failures, and reads two-tier cache telemetry.\n\nAnchor: `OpenAICompatBackend`",
+      "note": "`OpenAICompatBackend` enforces fail-closed `prompt_budget()`, pre-call `check_request_budget` (`slice_overflow`), and repair-turn budget re-checks (`prompt_budget_exceeded`), emits generated `response_format` for JSON calls outside `none` (leaving `extraBody.response_format` intact when omitted) with zero-regex HTTP-400 classification (`_exchange` marks `json_schema`->`json_object` fallback; `complete_json` caches it after a valid dict reply), keeps reasoning channels strictly for telemetry (module-level `_parse_body` requires non-empty reasoning with empty content and `finish_reason == \"length\"` for `reasoning_exhausted_tokens`), extracts successful replies as received while redacting API keys across full status-error bodies before 400-char clipping, and reads two-tier cache telemetry.\n\nAnchor: file",
       "targets": [
         {
           "anchor": {
-            "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
-            "content": "sha256:0c31ddaa68f765d5de30a4a4b77c51b20b08430536bbb570ed4b9a7bea2ea578",
+            "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
+            "content": "sha256:d93fdd7d86c09ed8307c76826428b4b6a061e20d88f9d26532ba8753705b615b",
             "locator": {
               "kind": "file"
             }

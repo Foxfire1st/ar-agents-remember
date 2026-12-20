@@ -12,9 +12,9 @@ Captures the exact route-owned code and memory Git scope used by the structural 
 
 ### Logic
 
-`MemoryCensusCodeInput` validates the route mode and pair-owned code identities. `MemoryCensusScope` serializes the exact scope facts and exposes working, committed, and memory path projections. `capture_memory_census_scope` rechecks pair and memory-tree stability around the capture; `_diff` derives bounded Git path changes from exact trees.
+`MemoryCensusCodeInput` validates the route mode and pair-owned code identities. `MemoryCensusScope` serializes the exact scope facts and exposes working, committed, and memory path projections. `capture_memory_census_scope` rechecks pair and memory-tree stability around the capture; `_memory_tree` and `_code_tree` capture candidate trees via `worktree_candidate_tree` using a system `TemporaryDirectory` index (writing nothing into the enclosure reports directory); `_diff` derives bounded Git path changes from exact trees.
 
-**The comparison base (L37 fix round P1b).** `capture_memory_census_scope(contract, *, code_input=None,
+**The comparison base.** `capture_memory_census_scope(contract, *, code_input=None,
 comparison=_baseline_itself)` takes a `MemoryComparison`: `(memory repository, baseline commit, candidate tree)
 -> comparison tree-ish`. The memory diff is taken against what it returns, and the scope records it as
 `memory_comparison_tree`. By default that is the baseline commit itself. The application binds the converted
@@ -52,3 +52,5 @@ No configured Domain Documentation source applies.
 ### Cross-Repo References
 
 None; the scope owner uses the local contract and pair authorities.
+
+- `_memory_tree` and `_code_tree` capture candidate memory and code trees through a system `TemporaryDirectory` index. [7]

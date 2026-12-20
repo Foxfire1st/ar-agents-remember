@@ -156,7 +156,7 @@
       ]
     },
     "14": {
-      "note": "Remaining opt-in memory-cap planning, provider-degradation settings parsing, report retention/redaction and package/source version resolution keep their primitive owners; removed inbox backoff supplies no current scheduler.",
+      "note": "Remaining opt-in memory-cap planning, report retention/redaction and package/source version resolution keep their primitive owners; removed inbox backoff and deleted `provider_degradation_settings.py` supply no current scheduler or parser.\n\nAnchor: file",
       "targets": [
         {
           "anchor": {
@@ -166,6 +166,28 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/memory_cap.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "105d286bf88246dd55eccd3fa2bda8973de66383",
+            "content": "sha256:a41ffbd0362333de2ffaac7be32b4054e60b6d3ad03a49bb0c3679761b27b61a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/tool_reports.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "94d666a0ce30c47faae8b60cae6375ff06688fa8",
+            "content": "sha256:72277e41ee0b558d274d7894576157335c7ea2ad1a8b413e5015bb78ba05d372",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
           },
           "kind": "code"
         }
@@ -617,14 +639,28 @@
       ]
     },
     "6": {
-      "note": "Agentic settings keep model, effort and service tier as separate role knobs and resolve the role-settings precedence (level override over role default).",
+      "note": "Agentic settings keep model, effort and service tier as separate role knobs and resolve the role-settings precedence (level override over role default).\n\nAnchor: `AgenticSettings.resolved_role_knobs`",
       "targets": [
         {
           "anchor": {
-            "blob": "4b4f77a811022df3aff9df3682d2fd8abed66210",
-            "content": "sha256:9e233a18b71a6bb1f1251eb3caf27d2cd02e55c19246eb295667b66a7b6b5173",
+            "blob": "63ddd7b89e446cedfe8d3967873d38e4d38413e1",
+            "content": "sha256:faacc93d2dce5e8514839c77a1c19dc5d51f83b4df2d4a309ead39d024767825",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "RoleKnobs"
+            },
+            "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "63ddd7b89e446cedfe8d3967873d38e4d38413e1",
+            "content": "sha256:66d796d0a10eead00eab7ce198c4ff1df67f088658efe339bf836d0c95f9879d",
+            "locator": {
+              "end": 618,
+              "kind": "line_range",
+              "start": 592
             },
             "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
           },

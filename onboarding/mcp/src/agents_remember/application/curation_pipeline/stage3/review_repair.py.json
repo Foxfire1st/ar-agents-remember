@@ -1,0 +1,287 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/review_repair.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+        "content": "sha256:ed5e42e9f8c01c8361c7aae32cd3ca7907fee4979be7bda3e08b4af3da40158d",
+        "locator": {
+          "kind": "symbol",
+          "name": "_execute_scoped_repair"
+        }
+      },
+      "id": "RLZ-3NGG6Z",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Runs scoped repair inside scratch transaction, independently captures and restores RAM-snapshotted handoff/checkpoint/refs (:834-836,936-949) staged as separate writes before live gates, and preserves completed brief manifests under deferred post-commit SIGTERM.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+        "content": "sha256:2ee3cdee6941df0b126eb817c2a4df9cc2613a74bb0925f0f6d3f612f32673e4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_format_one_scoped_record_error"
+        }
+      },
+      "id": "RLZ-KV93KM",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Renders each canonical validator problem with its where path, resolved entry ID, field-accurate accepted shape guidance, concrete target array example, and sanitized observed JSON kind when known.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+        "content": "sha256:ed5e42e9f8c01c8361c7aae32cd3ca7907fee4979be7bda3e08b4af3da40158d",
+        "locator": {
+          "kind": "symbol",
+          "name": "_execute_scoped_repair"
+        }
+      },
+      "id": "RLZ-MNJSC4",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Emits repair round_started, stage_started/stage_completed, and knowledge_integrity_check gate_checked events.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+        "content": "sha256:48e24fbc258e7c73470dcbbca87d44d48c8b288db55dcb899705331e67c877ba",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_scoped_review_repair"
+        }
+      },
+      "id": "RLZ-NKKJE0",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C3",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Executes target-confined card/knowledge/route-index repair, finding-tagged fresh Stage-2A rejudgment, repair_no_progress detection, full MQC + fresh coherence + knowledge_integrity_check renewal, and next-round checkpoint writing.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+        "content": "sha256:9b8b6eb55b8578979dd5ed50fe2748c091e85b586aea2b963add88e338d5a008",
+        "locator": {
+          "kind": "symbol",
+          "name": "_apply_repair_publication_summary"
+        }
+      },
+      "id": "RLZ-PGE82P",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-AJHPRF",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Preserves committed brief refresh manifests and partial refresh status on repair results even under deferred post-commit SIGTERM.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+        "content": "sha256:593056b5f300b92c968a0331c5ba187af4257308ee4f81a2ca9b994fcf2837e5",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_scoped_knowledge_patch"
+        }
+      },
+      "id": "RLZ-SN3AJW",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Feeds Attempt 1 formatted diagnostics into the single scoped reask prompt and preserves Attempt 2 formatted diagnostics on terminal HarnessAbort while keeping confinement and rollback unchanged.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+        "content": "sha256:18d5f781c64b8db490397980a2f42e087a4fb285e0e35d5e68b8d8159dc6d872",
+        "locator": {
+          "kind": "symbol",
+          "name": "_format_scoped_record_errors"
+        }
+      },
+      "id": "RLZ-Y03WS0",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Aggregates all formatted scoped record diagnostics for one attempt without collapsing where paths or mixing attempt error lists.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+        "content": "sha256:468d68fe49a76b91d7cd0079ebf170d712e91899e5d040a4fccf8f11309d85c8",
+        "locator": {
+          "kind": "symbol",
+          "name": "_sanitize_fallback_error_message"
+        }
+      },
+      "id": "RLZ-YKM3R5",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-SXH9ZM",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Preserves accepted reference forms while redacting rejected proof paths and submitted raw values on re-ask and terminal diagnostics.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_run_scoped_card_repairs`, `_tag_finding_rejudgments`, `_apply_and_commit_scoped_patch`, `_call_confined_scoped_patch`, and `_run_scoped_knowledge_patch` execute target-confined card and knowledge/history repairs with Reviewer-directed rejudgments and schema re-ask.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+            "content": "sha256:daa0f234973f272cc4221334c997724b230338dbc0ecca77ee9de7f5a12689d9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_scoped_card_repairs"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+            "content": "sha256:08e360e4c37d15cc3cc45ab64985cf473232160150c07f87a5f09c7255871adc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_tag_finding_rejudgments"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+            "content": "sha256:8367cf8aaa8f43e60b02e3f17cf47b4c88ea36a42dadd98255d5fa9db478fbc6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_and_commit_scoped_patch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+            "content": "sha256:c0689b39b3f9d3696381cbba1368b200346cbad3b6ef269d9d893d6e9024119c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_call_confined_scoped_patch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+            "content": "sha256:593056b5f300b92c968a0331c5ba187af4257308ee4f81a2ca9b994fcf2837e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_scoped_knowledge_patch"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_SEMANTIC_PROBLEM_GUIDANCE`, `_FIELD_SHAPE_GUIDANCE`, `_sanitize_fallback_error_message`, `_format_one_scoped_record_error`, and `_format_scoped_record_errors` format no-echo semantic, field-shape, and proof-reference refusal diagnostics without echoing raw rejected values.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+            "content": "sha256:c25d218e2acf3a9ec37df1fdaabc476f321ccdc774372db19761df817a5e7b26",
+            "locator": {
+              "kind": "symbol",
+              "name": "_SEMANTIC_PROBLEM_GUIDANCE"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+            "content": "sha256:20615272630667f898cabb0be6df3d19016fc32d1f0d8b27d6d7782f6021c3e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_FIELD_SHAPE_GUIDANCE"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+            "content": "sha256:468d68fe49a76b91d7cd0079ebf170d712e91899e5d040a4fccf8f11309d85c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_sanitize_fallback_error_message"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+            "content": "sha256:2ee3cdee6941df0b126eb817c2a4df9cc2613a74bb0925f0f6d3f612f32673e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_format_one_scoped_record_error"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+            "content": "sha256:18d5f781c64b8db490397980a2f42e087a4fb285e0e35d5e68b8d8159dc6d872",
+            "locator": {
+              "kind": "symbol",
+              "name": "_format_scoped_record_errors"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_assert_post_repair_integrity`, `_assert_repair_delta_confined_and_nonempty`, `_write_repair_artifacts_atomic`, `_execute_scoped_repair`, `_prepare_repair_env`, `_run_repair_in_transaction`, and `run_scoped_review_repair` run scoped repair inside `enter_scratch_transaction`, renew MQC/coherence/KIC, promote via `Publisher` (writing handoff/checkpoint/refs separately before live gates), roll back owned live memory and RAM-snapshotted artifacts on pre-completion failure (excluding secondary storage failures), and retain completed publication on post-commit deferred SIGTERM.\n\nAnchor: symbols _assert_post_repair_integrity, _assert_repair_delta_confined_and_nonempty, _write_repair_artifacts_atomic, _execute_scoped_repair, _prepare_repair_env, _run_repair_in_transaction, run_scoped_review_repair",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a0d32e087a09641cc3cda2b6669d5dcc24c37147",
+            "content": "sha256:7e481a51e94cbf21342c7db300f24126b0c3300b19b7f9811c96522bc47883cf",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

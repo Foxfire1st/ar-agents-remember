@@ -14,7 +14,7 @@ Delegates directly to AR's canonical rules (`KEEPABLE_FIELDS`, `WRITER_OWNED_FIE
 
 ## Relationships
 
-Uses `assembler.py`, `models.knowledge_files.{history,history_writer_checks}`, `application.knowledge_writer.{handoff,record_keep,stands_on_patch}`, and `memory_quality.knowledge_validator.family_routes`. Consumed by `stage2_relations.py`, `stage3_publish.py`, and `stage3_mqc.py`.
+Uses `assembler.py`, `models.knowledge_files.{history,history_writer_checks}`, `application.knowledge_writer.{handoff,record_keep,stands_on_patch}`, and `memory_quality.knowledge_validator.family_routes`. Consumed by `stage2/{knowledge,knowledge_validation,relations,relations_validation}.py` and `stage3/{publish,mqc,rejudge}.py`.
 
 ## Evidence
 

@@ -258,14 +258,15 @@
       ]
     },
     "9": {
-      "note": "The checklist consumer.  Anchor: `_without_proof`",
+      "note": "The checklist consumer invokes `_without_proof` and hands the observation to `_attach_curator_checklist`.",
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:6a4eaa190101057b251d45eb0a8dc3119d5a5927c658b334c26cd2428b33a0b5",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_execute_memory_quality"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },

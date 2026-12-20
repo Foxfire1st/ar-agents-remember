@@ -10,7 +10,7 @@ Owns side resolution, read-only dirty-worktree capture, leaf worklist completion
 
 ## Code Commentary
 
-`build_for_request` resolves either a leaf contract (`_contract_sides`) or four explicit sides (`_explicit_sides`), runs `compute_worklist_run` once, completes leaf contracts through `_leaf_completed`, compares against any existing persisted `knowledge-worklist.json` read-only (`_persisted_worklist` -> `"matches" | "absent" | "stale"`), and builds the bundle while always closing the scratch capture in `finally`. Missing or non-leaf contracts raise `BundleRefusal("invalid-input", ...)`; unreadable comparison sides are converted inside `build_for_request` into an explicit `incomplete` bundle (`BundleIncomplete` never escapes).
+`build_for_request` resolves either a leaf contract (`_contract_sides`, honoring an explicit `request.memory_worktree` override by re-binding `effective_contract` to the resolved path) or four explicit sides (`_explicit_sides`), runs `compute_worklist_run` once, completes leaf contracts through `_leaf_completed`, compares against any existing persisted `knowledge-worklist.json` read-only (`_persisted_worklist` -> `"matches" | "absent" | "stale"`), and builds the bundle while always closing the scratch capture in `finally`. Missing or non-leaf contracts raise `BundleRefusal("invalid-input", ...)`; unreadable comparison sides are converted inside `build_for_request` into an explicit `incomplete` bundle (`BundleIncomplete` never escapes).
 
 Read-only guarantees hold across all three mutation surfaces: dirty code worktrees are captured with `capture_worktree` into scratch storage passed via `CodeTrees.open(..., object_inputs=capture.object_directory)` (never `worktree_candidate_tree`); dirty memory worktrees use `directory_snapshot`; unconverted bases and leaf onboarding trace pass `cache_directory=None` (zero `<coord>/runtime/` writes); and `knowledge-worklist.json` is only read, never written.
 
@@ -31,4 +31,5 @@ Dispatched by `mcp/tools/knowledge.py::_bundle_read` / `_curation_bundle_view` (
 - `_leaf_completed` composes `worklist_onboarding` (`cache_directory=None`, scratch-store blobs) and `settled_unexplained` for 1:1 `leaf_worklist` digest parity. [2]
 
 - `run_curation_bundle_view` publishes via `write_report_pair` under the resolved reports directory and returns the bounded inline answer; `write_bundle_pair` writes the CLI `--bundle-dir` pair. [3]
-- `_contract_sides` validates leaf contracts and loads leaf effects, maintenance scope, consolidation list, and scratch capture; `_persisted_worklist` compares digests read-only. [4]
+
+- `_contract_sides` validates leaf contracts, applies any explicit `request.memory_worktree` override, and loads leaf effects, maintenance scope, consolidation list, and scratch capture; `_persisted_worklist` compares digests read-only. [4]

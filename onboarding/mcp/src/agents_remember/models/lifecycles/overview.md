@@ -93,14 +93,6 @@ manifest-versus-physical-artifact validation ownership.
 - Accepted input, source and target authority, mutation history and irreversible evidence belong to durable operation state. Historical closeout and integration rows remain readable. Current generation-bound controls belong to direct landing.
 - Assessment currentness must report what was measured. Missing measurement is not favorable evidence, a failed measurement is not an empty successful measurement, and a summary cannot contradict its entries.
 
-## Authority uncertainties
-
-No lifecycle authority or task-status record was assigned to this review. Historical leaf names and dates are not current status or acceptance evidence. No test, differential probe, installation or product validation was executed. The earlier 80-shape probe and registered-tool regression claim are historical assertions whose evidence was not examined.
-
-> **Historical source account:**
->
-> The original claim that normal closeout/integration workers do not select, populate or require retained certification fields is not established by model optionality or the examined generation constructor alone. Confirmation belongs to the executing workers. Likewise, deletion provenance for `door_response.py`, `successor.py` and the retired ledger intent, schema-1 removability, queue-invalidation survival, and the complete integration/refusal behavior remain outside the deciding source excerpts examined here. These uncertainties do not assign a new lifecycle status or change standing intent.
-
 ## File-Level Onboarding Map
 
 - [comparison_records.py](comparison_records.py.md) — retained manifest availability, not a live pane.

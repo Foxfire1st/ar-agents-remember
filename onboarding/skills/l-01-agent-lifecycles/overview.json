@@ -68,6 +68,125 @@
         }
       ]
     },
+    "101": {
+      "note": "Consolidation leaves (`consolidationList` present) start Consolidator together with a held Reviewer via `role_start_set`, and Consolidator's memory freeze handover releases the held Reviewer.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:fa893e4431b3ccf54666c3faffc086072c2efa58e51d72b13e17f2b691ca984d",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7c38b5f64e1c1b245f02b06a29084ae6f8b875d2",
+            "content": "sha256:8fcac47c5776b2ebffcb5ae92372c2816628a437038ba56423037d832f350e66",
+            "locator": {
+              "end": 14,
+              "kind": "line_range",
+              "start": 14
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/consolidation.md"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "content": "sha256:22a3084cd95a0443ced7ca5bceac42d1585e7b056f99cc730f1cc65e97b774f4",
+            "locator": {
+              "end": 137,
+              "kind": "line_range",
+              "start": 137
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "102": {
+      "note": "Pre-publication validation refusals write no memory file or question (`writer.py:246-249`), whereas external task questions appended during a `raise` batch before a later memory-file refusal remain durable in `questionsPublished` (`report.py:189`) and `writeManifest.external_written`.\n\nAnchor: lines 246-263, 518-536, 148-154, 182-189",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "381de8c2c4087febb7c8e1ef7f8cb8e7c8df9407",
+            "content": "sha256:5a4ac8b3fffed7ab46c441a0ba3bad1b0610a6add83e4e575afae827759fcfee",
+            "locator": {
+              "end": 263,
+              "kind": "line_range",
+              "start": 246
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "381de8c2c4087febb7c8e1ef7f8cb8e7c8df9407",
+            "content": "sha256:12ba8c7a5fc2864f0ce5eac749437473c3b40510d9da55f61192caa002feb576",
+            "locator": {
+              "end": 536,
+              "kind": "line_range",
+              "start": 518
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+            "content": "sha256:016ded82fbc4b874b3e6943da5dcbe930d548e6af4d3201c61d3c5487e817a02",
+            "locator": {
+              "end": 154,
+              "kind": "line_range",
+              "start": 148
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_writer/report.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+            "content": "sha256:27c649b2ff0ecdda283dd649af7510f87f2260ff56019b1ba74c2d06ae05f941",
+            "locator": {
+              "end": 189,
+              "kind": "line_range",
+              "start": 182
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_writer/report.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "103": {
+      "note": "Ordinary onboarding requires a current source-bound `updated` or `no_impact` row, with `updated` requiring a counted card change and sourceless rows valid only in closed history files.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
+            "content": "sha256:ab4dd982a0d57b9cf7f60b93025662f3f92917c46e488c1fdb36d517d1e88ed7",
+            "locator": {
+              "end": 469,
+              "kind": "line_range",
+              "start": 451
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "11": {
       "note": "Both evidence forms, and the facet authored beside the statement draft.",
       "targets": [
@@ -1358,12 +1477,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:0c161eccbe0bd6e26018eb3d037bf32dc5e85f85f1361db82da57796944e207e",
             "locator": {
-              "end": 1183,
+              "end": 1197,
               "kind": "line_range",
-              "start": 1149
+              "start": 1163
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },

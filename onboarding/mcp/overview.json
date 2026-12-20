@@ -131,10 +131,23 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:6a4eaa190101057b251d45eb0a8dc3119d5a5927c658b334c26cd2428b33a0b5",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_execute_memory_quality"
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:2e9bddf74af59bb1665cdfd85fa1eddc4d70422cb364eef4a327231fa9b0d560",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attach_curator_checklist"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -414,16 +427,14 @@
       ]
     },
     "195": {
-      "note": "**The two-shape status idiom the routes inherit, `503` included; the signature now accepts all three typed results.**\n\nAnchor: \"def _status_for(\"",
+      "note": "**The two-shape status idiom the routes inherit, `503` included; the signature now accepts all three typed results.**\n\nAnchor: symbol _status_for",
       "targets": [
         {
           "anchor": {
             "blob": "ed8054d89b75d1c84c3a9cc3535e0c82a039dd40",
-            "content": "sha256:e769df1bb35f950f52c8ae707badbe970073631ad07a6265ed66656b667b56de",
+            "content": "sha256:fa864e669dbfedd01379c34331bb1c84befe5f7c38ec113245eabddeae24485f",
             "locator": {
-              "end": 624,
-              "kind": "line_range",
-              "start": 539
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/serving/review.py"
           },
@@ -432,16 +443,14 @@
       ]
     },
     "197": {
-      "note": "**The two-shape status idiom both routes inherit, `503` included; the signature now accepts both typed results.**\n\nAnchor: \"def _status_for(\"",
+      "note": "**The two-shape status idiom the review routes inherit, `503` included; the signature now accepts all three typed results.**\n\nAnchor: symbol _status_for",
       "targets": [
         {
           "anchor": {
             "blob": "ed8054d89b75d1c84c3a9cc3535e0c82a039dd40",
-            "content": "sha256:e769df1bb35f950f52c8ae707badbe970073631ad07a6265ed66656b667b56de",
+            "content": "sha256:fa864e669dbfedd01379c34331bb1c84befe5f7c38ec113245eabddeae24485f",
             "locator": {
-              "end": 624,
-              "kind": "line_range",
-              "start": 539
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/serving/review.py"
           },
@@ -895,16 +904,29 @@
       ]
     },
     "229": {
-      "note": "The repeatable saved launch call contains the agent identity, workspace, first-message state, parent identity and configured task tool-server binding.\n\nAnchor: \"agentId\"",
+      "note": "The repeatable saved launch call contains the agent identity, workspace, first-message state, parent identity and configured task tool-server binding.\n\nAnchor: lines 557-572, 604-610",
       "targets": [
         {
           "anchor": {
             "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
-            "content": "sha256:fee6656df9e4e98d498871d7686652fb88b3fdfdcb3293c02ccadfd3bb122dab",
+            "content": "sha256:67bc35675ae7f3bf489f1772775d3c39e9e5f1241da06a379350f808586a81b6",
             "locator": {
-              "end": 548,
+              "end": 572,
               "kind": "line_range",
-              "start": 484
+              "start": 557
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:719224a463123e47d483c5851130db95be3b5a99dd807f42ec640df8d5643f50",
+            "locator": {
+              "end": 610,
+              "kind": "line_range",
+              "start": 604
             },
             "path": "mcp/src/agents_remember/cli/paseo_launch.py"
           },
@@ -1559,12 +1581,12 @@
         },
         {
           "anchor": {
-            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
+            "blob": "06fe51e0dc0105fa662293bb10a2b0b776eb3074",
             "content": "sha256:8231a631e68b412e798b03b24e7915a6b33ebada2442887e77644d07b14f53bd",
             "locator": {
-              "end": 270,
+              "end": 274,
               "kind": "line_range",
-              "start": 233
+              "start": 237
             },
             "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
           },
@@ -2361,11 +2383,11 @@
         {
           "anchor": {
             "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
-            "content": "sha256:e1727558bc399ae17878c0fed039f0cd70ce35670de1bfb80b9a09af461dceb2",
+            "content": "sha256:e20d1a7e0880fca165024f349600903d9a0fb6a8124182b9f653d0d2257ed2a0",
             "locator": {
-              "end": 343,
+              "end": 346,
               "kind": "line_range",
-              "start": 327
+              "start": 331
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },
@@ -2374,11 +2396,11 @@
         {
           "anchor": {
             "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
-            "content": "sha256:9bbb915b34641b1b996d8cd679b5bbff623d351540c344306961f66c4ae770d5",
+            "content": "sha256:67ced4aac5b3a47050140d8badbb1e7604a0c65e71f731227a6af227dc0b542e",
             "locator": {
-              "end": 347,
+              "end": 444,
               "kind": "line_range",
-              "start": 331
+              "start": 444
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },
@@ -2418,7 +2440,7 @@
       ]
     },
     "346": {
-      "note": "Numbered summaries observe the comparison directory and resolve the named comparison.\n\nAnchor: \"def _initial(\"; \"def review_intent_summary_port(\"",
+      "note": "Numbered summaries observe the comparison directory and resolve the named comparison.",
       "targets": [
         {
           "anchor": {
@@ -2436,11 +2458,11 @@
         {
           "anchor": {
             "blob": "39676f2c358e17e06a079cf21aaa2e322cee4cdd",
-            "content": "sha256:ad7541398153f246918b9b28d0fd7e0a46aa1ad18714a051dda22ea6fd1ac421",
+            "content": "sha256:515acfeee18a2245e21553ce7318eae6d67a34b228655958fe910d1e5b0d291a",
             "locator": {
-              "end": 72,
+              "end": 116,
               "kind": "line_range",
-              "start": 42
+              "start": 92
             },
             "path": "mcp/src/agents_remember/cli/dashboard_review_summary.py"
           },
@@ -2555,7 +2577,7 @@
       ]
     },
     "350": {
-      "note": "The server validates picks, provenance, references and decoded byte bounds before filing.\n\nAnchor: \"MAX_PICKS = 20\"; \"def _prepare(\"",
+      "note": "The server validates picks, provenance, references and decoded byte bounds before filing.",
       "targets": [
         {
           "anchor": {
@@ -2573,11 +2595,11 @@
         {
           "anchor": {
             "blob": "6fc0da6636a5d10becf907ed3c29fdec5778ef9a",
-            "content": "sha256:985663727c66030bec9258b9b108aa6366cac9f17bc6b56f2472a06349782c08",
+            "content": "sha256:84c1aa9130c7c42f907a68403f7aef98f5c1e4ffb159c0af69a6199cf42c7de7",
             "locator": {
-              "end": 137,
+              "end": 413,
               "kind": "line_range",
-              "start": 110
+              "start": 316
             },
             "path": "mcp/src/agents_remember/cli/developer_messages.py"
           },
@@ -4947,7 +4969,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
+            "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
             "content": "sha256:37a542051054cc772afbd2e7670eacd9522841373cd23e283e775356f0e73cdf",
             "locator": {
               "kind": "symbol",
@@ -4959,7 +4981,7 @@
         },
         {
           "anchor": {
-            "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
+            "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
             "content": "sha256:74b2e219b5799f79ec7794fbfd6baac123b06f85ed6efe4929664b0533471790",
             "locator": {
               "kind": "symbol",
@@ -4972,12 +4994,12 @@
       ]
     },
     "453": {
-      "note": "`cli/curate.py` (`add_arguments`, `run`) is registered via `cli/__main__.py._register_curation_commands` to run one leaf's 4-stage guided curation in-process without starting an MCP server.",
+      "note": "`cli/curate.py` (`add_arguments`, `_run_check`, `run`) is registered via `cli/__main__.py._register_curation_commands` to run read-only preflight or one leaf's 4-stage guided curation in-process without starting an MCP server.",
       "targets": [
         {
           "anchor": {
-            "blob": "db505edbcd58e3f1fbb4958b326c86296bf92082",
-            "content": "sha256:9dc511b8c966a856a19837ea520618125131046e29fed73fad91f0546da472ac",
+            "blob": "92c79b2b5dfe4bbc5f3296eac79fb0e623ba2d61",
+            "content": "sha256:ec696533561a35b5a771f0180ac428b9faf860d3b6908c1d9b5ffca48ed5c48e",
             "locator": {
               "kind": "file"
             },
@@ -5063,10 +5085,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:6a4eaa190101057b251d45eb0a8dc3119d5a5927c658b334c26cd2428b33a0b5",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:6463ae48eea95244cea5e8b82e5a35b01859fb3bd5d564f7493aa05b81af995b",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_onboarding_refresh_gate"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },

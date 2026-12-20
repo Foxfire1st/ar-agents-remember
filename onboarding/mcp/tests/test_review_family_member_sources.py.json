@@ -378,30 +378,77 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8177e9204a88d5374a50472a4f4e572528f207e8",
-            "content": "sha256:2ce63aa8a66aeb5b7bafb88763c4755e77ee3136f99ed5fed179a35273205fd2",
+            "blob": "239215e97dcfb9890b9ccee874f44ddfac1f5014",
+            "content": "sha256:e111d9824c5c3b8661b7747afcdcbdcaaad1743618904d235184c6584fe3b78a",
             "locator": {
-              "end": 65,
+              "end": 755,
               "kind": "line_range",
-              "start": 65
+              "start": 755
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
           "kind": "test"
-        }
-      ]
-    },
-    "38": {
-      "note": "The lifecycle catalog lists the module as an exact consumer of `mcp/tests/_user_settings_guard.py`, `mcp/tests/anchor_fixture_models.py`, `mcp/tests/fixtures/repository_profiles/node/package-lock.json`, `mcp/tests/knowledge_review_fact_test_support.py`, `mcp/tests/knowledge_rows_test_support.py`, `mcp/tests/read_scope_test_support.py`.",
-      "targets": [
+        },
         {
           "anchor": {
-            "blob": "8177e9204a88d5374a50472a4f4e572528f207e8",
-            "content": "sha256:2ce63aa8a66aeb5b7bafb88763c4755e77ee3136f99ed5fed179a35273205fd2",
+            "blob": "239215e97dcfb9890b9ccee874f44ddfac1f5014",
+            "content": "sha256:e111d9824c5c3b8661b7747afcdcbdcaaad1743618904d235184c6584fe3b78a",
             "locator": {
-              "end": 65,
+              "end": 1098,
               "kind": "line_range",
-              "start": 65
+              "start": 1098
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "239215e97dcfb9890b9ccee874f44ddfac1f5014",
+            "content": "sha256:e111d9824c5c3b8661b7747afcdcbdcaaad1743618904d235184c6584fe3b78a",
+            "locator": {
+              "end": 3545,
+              "kind": "line_range",
+              "start": 3545
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "239215e97dcfb9890b9ccee874f44ddfac1f5014",
+            "content": "sha256:e111d9824c5c3b8661b7747afcdcbdcaaad1743618904d235184c6584fe3b78a",
+            "locator": {
+              "end": 4250,
+              "kind": "line_range",
+              "start": 4250
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "239215e97dcfb9890b9ccee874f44ddfac1f5014",
+            "content": "sha256:e111d9824c5c3b8661b7747afcdcbdcaaad1743618904d235184c6584fe3b78a",
+            "locator": {
+              "end": 4384,
+              "kind": "line_range",
+              "start": 4384
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "239215e97dcfb9890b9ccee874f44ddfac1f5014",
+            "content": "sha256:e111d9824c5c3b8661b7747afcdcbdcaaad1743618904d235184c6584fe3b78a",
+            "locator": {
+              "end": 5111,
+              "kind": "line_range",
+              "start": 5111
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

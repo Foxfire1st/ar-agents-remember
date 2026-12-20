@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
-    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
+    "codeTree": "76bf34201dc38ba596d6779003ec60755111f712",
+    "commit": "cd220cb1553c614d91b7d57989a294c440eaf74f",
     "role": "curator",
-    "statement": "Verified docs/reference/knowledge-system.md remains accurate because knowledge_writer preserved handoff/refusal formats while adding structured ValidationProblem and WriteManifest projections.",
-    "task": "261112-BUG-L107",
+    "statement": "Verified docs/reference/knowledge-system.md (lines 1-620, especially curation_bundle at lines 452-470 and --bundle-dir at lines 581-590) remains accurate after mcp/src/agents_remember/application/knowledge_curation_bundle/view.py added internal BundleRequest.memory_worktree override in _contract_sides (lines 473-511) without changing public MCP/CLI contracts.",
+    "task": "261112-BUG-L108",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 35,
+  "revision": 36,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -431,7 +431,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "72604c756200474cfd8736b0ca9bc9fd0c848971",
+      "blob": "502f9067a9252150c9160e03c6cf52789a109423",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
     },
@@ -492,14 +492,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T04:44:38+01:00",
+    "at": "2026-12-20T12:37:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
+    "seat": "26122011-0002-4000-8000-261112000108",
     "task": "261112-BUG"
   }
 }

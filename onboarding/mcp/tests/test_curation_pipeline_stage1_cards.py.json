@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "f476d00070393ebdd1a908225ba7818d1918b0ca",
+        "blob": "237ee364bf08305869834cafbadeeb22348b872f",
         "content": "sha256:7feb29f579e09153b07893768071cd91e9b33e839905a2f082336289816a3501",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "f476d00070393ebdd1a908225ba7818d1918b0ca",
+        "blob": "237ee364bf08305869834cafbadeeb22348b872f",
         "content": "sha256:0ab4bfd3caebfd19d5ef2211a88e0ba4a4bf56a06a4b790bdcdbe6ea8971917b",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "f476d00070393ebdd1a908225ba7818d1918b0ca",
+        "blob": "237ee364bf08305869834cafbadeeb22348b872f",
         "content": "sha256:c10b8fcd2172880ec6ef207f660b1762cf43f6640764b3e7ac7a14ddf906afe1",
         "locator": {
           "kind": "symbol",
@@ -56,12 +56,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 1 card tests prove large-card heading-range batching without slicing, targeted hunks and R80.7 relocation, small-batch Pass-2 repair, untruncated judgment anchors, and duplicate-ref rejection.\n\nAnchor: `test_large_card_heading_range_batching_without_card_slicing`; `test_card_editor_targeted_hunks_wrapper_and_r80_7_relocation`; `test_stage1_cards_small_batch_pass2_repair_and_onboarding_traces`; `test_pass2_failure_scoping_and_duplicate_ref_rejection`",
+      "note": "Stage 1 card tests prove large-card heading-range batching without slicing, targeted hunks and R80.7 relocation, small-batch Pass-2 repair, untruncated judgment anchors, and duplicate-ref rejection.",
       "targets": [
         {
           "anchor": {
-            "blob": "f476d00070393ebdd1a908225ba7818d1918b0ca",
-            "content": "sha256:7eb034535ee55db0eab139f0e82c806350fe967f37e07f71be60cba56178d4b8",
+            "blob": "237ee364bf08305869834cafbadeeb22348b872f",
+            "content": "sha256:e77dc787428ee45b193ca5787bf1d407f9a6e5bfbc0b5799437641a2a78a2aca",
             "locator": {
               "kind": "file"
             }

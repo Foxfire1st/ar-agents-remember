@@ -480,7 +480,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:b9c3b6fbb6f4b5ae523ee6888de143b18da1674d8d42ec868401b25daea26060",
             "locator": {
               "kind": "symbol",
@@ -492,7 +492,7 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:d66282011e6104457e201a03a8626244577dc026812a91ef41972743328fa8d1",
             "locator": {
               "kind": "symbol",
@@ -504,7 +504,7 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:daf3217ecae8b4eaad292db942e50c17acee95b05ae749a557801f04457bc3a2",
             "locator": {
               "kind": "symbol",
@@ -516,8 +516,8 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:c9aae2340b6c1a15df7974e1f80971e0e060b21fbbede78ea53f92b0dd0d4863",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:2e9bddf74af59bb1665cdfd85fa1eddc4d70422cb364eef4a327231fa9b0d560",
             "locator": {
               "kind": "symbol",
               "name": "_attach_curator_checklist"
@@ -533,7 +533,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "342bc57daf3b2906b6a7a3211be4a827b120d919",
+            "blob": "5bbe9f892d2ef79cbcf35ca52ca4576a2cc9c0b4",
             "content": "sha256:fc91945ba6d5fa3daa5f195dc1c7aaa5e0d561f07f05b29c4826b77743a71efc",
             "locator": {
               "kind": "symbol",
@@ -574,23 +574,6 @@
               "name": "worktree_status_packet"
             },
             "path": "mcp/src/agents_remember/application/worktree_status.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "12": {
-      "note": "**Historical source-bound reference account, not an operative override:** The content read hands the inventory to the admission owner before reading any byte.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:c7976cd59e6abb2816788aafa1d8f0eef9eb3d52ffc6ee6650b0e7ace408036e",
-            "locator": {
-              "kind": "symbol",
-              "name": "_content"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
           },
           "kind": "code"
         }
@@ -744,59 +727,6 @@
               "start": 96
             },
             "path": "mcp/src/agents_remember/application/lifecycle/configured_contract_admission.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "126": {
-      "note": "**Historical source-bound reference account, not an operative override:** Configured degraded location projection.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "bd9a97a282d11cd2d4057401a89ff0acb81a8bfb",
-            "content": "sha256:1cc137cd41f94224bcc125ed75da065f56c5e940fa643644f7658df82df8d1c2",
-            "locator": {
-              "kind": "symbol",
-              "name": "LifecycleOperationPublicAddress"
-            },
-            "path": "mcp/src/agents_remember/application/lifecycle/lifecycle_operation_location.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bd9a97a282d11cd2d4057401a89ff0acb81a8bfb",
-            "content": "sha256:bdbdbd1e605ec26f42b5d7f81ec339af658ab3ad67175b541f7cf95f1c0a9a73",
-            "locator": {
-              "kind": "symbol",
-              "name": "configured_lifecycle_operation_location"
-            },
-            "path": "mcp/src/agents_remember/application/lifecycle/lifecycle_operation_location.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bd9a97a282d11cd2d4057401a89ff0acb81a8bfb",
-            "content": "sha256:e81502e1221125c131449ae84aee06e4a770bef2bfac2292d4723b34ad424416",
-            "locator": {
-              "kind": "symbol",
-              "name": "observe_contract_read_failure"
-            },
-            "path": "mcp/src/agents_remember/application/lifecycle/lifecycle_operation_location.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bd9a97a282d11cd2d4057401a89ff0acb81a8bfb",
-            "content": "sha256:75465d54235a998a82879085b9cdc9e9d8b05c4d45c555ac44162dcc3232222b",
-            "locator": {
-              "kind": "symbol",
-              "name": "primary_operation_projection"
-            },
-            "path": "mcp/src/agents_remember/application/lifecycle/lifecycle_operation_location.py"
           },
           "kind": "code"
         }
@@ -1822,24 +1752,6 @@
         }
       ]
     },
-    "208": {
-      "note": "**Historical source-bound reference account, not an operative override:** The comparison operation: resolve, then compose, with a refused resolution returned before any comparison runs.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:775cd78f3fea41ef5fb579676e86def3e113861be6db16cf4fc664e6bca4db95",
-            "locator": {
-              "end": 161,
-              "kind": "line_range",
-              "start": 152
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "209": {
       "note": "The shipped comparison it composes and adds nothing to, and the adapter call that invokes it — now one step of a composition that measures the inventory first and branches on the selector.",
       "targets": [
@@ -2077,70 +1989,6 @@
         }
       ]
     },
-    "230": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The resolution's new home: the module's own statement of what it binds, why the working tree is never an endpoint, and that every failure is a named state.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "ec3ef48fd3713415c625715ac3926e166f9793b1",
-            "content": "sha256:42e0df7ca27f44850654f14960c48998c456f1322a8ffd1bb6389e912e2ecfe8",
-            "locator": {
-              "end": 28,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "231": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The bound endpoints: the recorded base commit on one side, the captured add-all candidate tree on the other, with the root travelling beside each tree id.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "ec3ef48fd3713415c625715ac3926e166f9793b1",
-            "content": "sha256:282a3b8c40fff1d06988de1c78247ec4d9b7f44889909b26da6109d66bff94c4",
-            "locator": {
-              "kind": "symbol",
-              "name": "resolve_review_candidate"
-            },
-            "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ec3ef48fd3713415c625715ac3926e166f9793b1",
-            "content": "sha256:c2d0d2845aede68ef62da4920815be1fac37cd60aa5078d8f5ff99eab7c42348",
-            "locator": {
-              "kind": "symbol",
-              "name": "ReviewCandidateResolution"
-            },
-            "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "232": {
-      "note": "**Historical source-bound reference account, not an operative override:** The recorded base as a precondition, refused by name rather than half-resolved.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "ec3ef48fd3713415c625715ac3926e166f9793b1",
-            "content": "sha256:282a3b8c40fff1d06988de1c78247ec4d9b7f44889909b26da6109d66bff94c4",
-            "locator": {
-              "kind": "symbol",
-              "name": "resolve_review_candidate"
-            },
-            "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "234": {
       "note": "**Historical source-bound reference account, not an operative override:** **The pre-publication recheck (for a tree comparison, the memory candidate is recaptured first, MIK-R25) and the refusal that carries both identities, with the one recapture action.**",
       "targets": [
@@ -2170,23 +2018,6 @@
         }
       ]
     },
-    "235": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The adapter's new call site: the recheck runs after the reads and before the payload, and a moved input refuses the whole render.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:8031c5ed17f3ab243106bb4c84c6a162e538a7d27c5ed0dc06d2caef33cba0ca",
-            "locator": {
-              "kind": "symbol",
-              "name": "compose_review"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "237": {
       "note": "The historical ICR-L34 receipt/generation namespace account is superseded. Current review_namespace reads the derived KnowledgeIndex repository identity or keeps the requested repository; it does not consult receipt or baseline-generation files. Pair preflight remains its separate shared owner.",
       "targets": [
@@ -2200,35 +2031,6 @@
             "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
           },
           "kind": "code"
-        }
-      ]
-    },
-    "238": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The case module that measures this route's half of the change through the real resolution, the real capture, the real comparison and the served payload.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "bd7143ff18e59fb58b8115e362455a4e5dc66284",
-            "content": "sha256:bd833bff981ce44b5d48d4023459bf29448eca3d87d21cab1d828c8044005eb6",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_the_rendered_review_publishes_the_endpoints_and_reaches_the_whole_candidate"
-            },
-            "path": "mcp/tests/test_knowledge_review_source_endpoints.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "bd7143ff18e59fb58b8115e362455a4e5dc66284",
-            "content": "sha256:4759e6a91b2e31afcf7c5ad12f32fb0185d417cfd27796360d0ae29f23d92ca5",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_a_capture_input_that_moves_before_publication_is_refused_by_name"
-            },
-            "path": "mcp/tests/test_knowledge_review_source_endpoints.py"
-          },
-          "kind": "test"
         }
       ]
     },
@@ -2303,7 +2105,7 @@
       ]
     },
     "240": {
-      "note": "Historical canonical-publication authority/absence account; references and targets retained for custody. Current boundary: published_intent_block still resolves converted-memory tree/index selection and returns named unavailable states. The old _absence_state and _authority_mismatch helpers are absent; an unconverted root is refused as legacy-format rather than selecting a canonical publication database. Historical account: **The named states the route answers with, and the guard that makes \"never silently select another repository\" a verified fact.**",
+      "note": "Current boundary: published_intent_block resolves converted-memory tree/index selection and returns named unavailable states; _absence_state and _authority_mismatch are absent, and an unconverted root is refused as legacy-format rather than selecting a canonical publication database.",
       "targets": [
         {
           "anchor": {
@@ -2434,7 +2236,7 @@
       ]
     },
     "244": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The route's new owner of the source half: the inventory's own statement of why it is measured from the pair, why the Git interface is delimiter-safe, and why a failed measurement is a state rather than an empty list.**",
+      "note": "**The route's new owner of the source half: the inventory's own statement of why it is measured from the pair, why the Git interface is delimiter-safe, and why a failed measurement is a state rather than an empty list.**",
       "targets": [
         {
           "anchor": {
@@ -2468,7 +2270,7 @@
       ]
     },
     "246": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The inventory value and the two honesty rules: the count is the list's own length, and a name that is not valid text is carried by its byte form in a measured, partial inventory.**",
+      "note": "**The inventory value and the two honesty rules: the count is the list's own length, and a name that is not valid text is carried by its byte form in a measured, partial inventory.**",
       "targets": [
         {
           "anchor": {
@@ -2521,7 +2323,7 @@
       ]
     },
     "247": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The source pane: the inventory first and unconditionally, then the comparison's own attribution facts carried verbatim or stated as not measured.**",
+      "note": "**The source pane: the inventory first and unconditionally, then the comparison's own attribution facts carried verbatim or stated as not measured.**",
       "targets": [
         {
           "anchor": {
@@ -2636,35 +2438,6 @@
         }
       ]
     },
-    "251": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The declaration of the inventory's own limit at the top level of the response.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:fab69dcec914d9426595b300b85a732e6c0b0b89fcd40b3871722673fb900ff6",
-            "locator": {
-              "kind": "symbol",
-              "name": "_limitations"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bf2f0a0f021bfc6b0516e2d32b6b9108de007f93",
-            "content": "sha256:da18442f8d770c5e82df635ee0f8f979610102b297bb04e265bde3b14979e62e",
-            "locator": {
-              "kind": "symbol",
-              "name": "inventory_limitations"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_inventory.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "252": {
       "note": "**The comparison's expansion seam is now a delegation, so this route has one implementation of \"what did these two trees change\".**\n\nAnchor: `git_tree_difference_probe`; `tree_difference_observation`; `_RAW_ARGS`",
       "targets": [
@@ -2689,50 +2462,6 @@
             "path": "mcp/src/agents_remember/application/review_source_inventory.py"
           },
           "kind": "code"
-        }
-      ]
-    },
-    "253": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The cases that measure the route's new entry and the source half through the real composition and the real route.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "bd7143ff18e59fb58b8115e362455a4e5dc66284",
-            "content": "sha256:2a88445cf4b2a4107565296539834a4f3423c5f76f36e5f267aade5c5b0ab1c2",
-            "locator": {
-              "end": 742,
-              "kind": "line_range",
-              "start": 703
-            },
-            "path": "mcp/tests/test_knowledge_review_source_endpoints.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "bd7143ff18e59fb58b8115e362455a4e5dc66284",
-            "content": "sha256:9d28c71bdbf0fce29f7812bc3f7b52d8741c45a5417d8fbb5282671e4dd8733f",
-            "locator": {
-              "end": 778,
-              "kind": "line_range",
-              "start": 751
-            },
-            "path": "mcp/tests/test_knowledge_review_source_endpoints.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "bd7143ff18e59fb58b8115e362455a4e5dc66284",
-            "content": "sha256:70908d33b59472dab68a0ad49673e31ecba0f54f176d4dea5fc0e4c8de759771",
-            "locator": {
-              "end": 836,
-              "kind": "line_range",
-              "start": 812
-            },
-            "path": "mcp/tests/test_knowledge_review_source_endpoints.py"
-          },
-          "kind": "test"
         }
       ]
     },
@@ -2830,23 +2559,6 @@
               "name": "pair_preflight_refusal"
             },
             "path": "mcp/src/agents_remember/application/review_pair_preflight.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "259": {
-      "note": "**Historical source-bound reference account, not an operative override:** The catalogue caller delegating to it.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:35d06c81299a985db5d355d16662e0b34d9103af2e574e071fd294b03824e4fc",
-            "locator": {
-              "kind": "symbol",
-              "name": "list_knowledge_review_entries"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
           },
           "kind": "code"
         }
@@ -3183,12 +2895,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "342bc57daf3b2906b6a7a3211be4a827b120d919",
+            "blob": "5bbe9f892d2ef79cbcf35ca52ca4576a2cc9c0b4",
             "content": "sha256:6a04802ea6586dd0e323bb3072fa8615e8bea72dc3298eeef2972754f9982cbb",
             "locator": {
-              "end": 344,
+              "end": 360,
               "kind": "line_range",
-              "start": 306
+              "start": 322
             },
             "path": "mcp/src/agents_remember/application/memory_tools.py"
           },
@@ -3196,12 +2908,12 @@
         },
         {
           "anchor": {
-            "blob": "342bc57daf3b2906b6a7a3211be4a827b120d919",
+            "blob": "5bbe9f892d2ef79cbcf35ca52ca4576a2cc9c0b4",
             "content": "sha256:4e5e9d5e49079c500bbe0d048576af3bccdfb499ab39c211c622a23e12a7191d",
             "locator": {
-              "end": 606,
+              "end": 622,
               "kind": "line_range",
-              "start": 526
+              "start": 542
             },
             "path": "mcp/src/agents_remember/application/memory_tools.py"
           },
@@ -3214,10 +2926,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:6a4eaa190101057b251d45eb0a8dc3119d5a5927c658b334c26cd2428b33a0b5",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_execute_memory_quality"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -3323,10 +3036,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:6a4eaa190101057b251d45eb0a8dc3119d5a5927c658b334c26cd2428b33a0b5",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:2e9bddf74af59bb1665cdfd85fa1eddc4d70422cb364eef4a327231fa9b0d560",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_attach_curator_checklist"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -3352,37 +3066,6 @@
         }
       ]
     },
-    "278": {
-      "note": "**Historical source-bound reference account, not an operative override:** The one recompute entry point L08's triggers call (since MIK-R09 a Git failure is named `git`; the gate recomputes over its exact candidate) and the port adapter.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "a703a96aa325835064c0cedb52298bcaa2fcf01d",
-            "content": "sha256:c1ca3a57de7a478e62fec96df06947f652b2729e7a6bb5c44aca148e8c55abab",
-            "locator": {
-              "end": 226,
-              "kind": "line_range",
-              "start": 176
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf_completion.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "52b43cb11d1713341abf16e0e26d42da5224e43b",
-            "content": "sha256:de5f1accf54aee06c2ed765ab5a05273dddebce8973c798c3f8d32b3ec9f5db5",
-            "locator": {
-              "end": 475,
-              "kind": "line_range",
-              "start": 464
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "279": {
       "note": "The writer's carry.",
       "targets": [
@@ -3400,54 +3083,12 @@
         }
       ]
     },
-    "28": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The ten catalogue cases and the re-contracted mechanism case.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "023adafd667da9294939e4581328d712be6b7a36",
-            "content": "sha256:721204869dfe8e932e7ed24149b7e6f9ceec74fcd15d94d42efcb6b28d2b7fad",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_the_catalogue_unions_both_snapshots_with_labels_and_presence"
-            },
-            "path": "mcp/tests/test_review_subject_catalogue.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "023adafd667da9294939e4581328d712be6b7a36",
-            "content": "sha256:94eedcf69cd83e5ad3444c1af91a4f65d306c3250901b7f1efb9df293f44dbb3",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_catalogue_loading_runs_no_comparison"
-            },
-            "path": "mcp/tests/test_review_subject_catalogue.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "5326dde5297deef1bfee2f628ae5f7843ca2e89d",
-            "content": "sha256:f883d905a36add6fc72d730f269365a61b8b58ddbd34441911afc334c0a50ff2",
-            "locator": {
-              "end": 327,
-              "kind": "line_range",
-              "start": 257
-            },
-            "path": "mcp/tests/test_knowledge_review_resolution_and_route.py"
-          },
-          "kind": "test"
-        }
-      ]
-    },
     "280": {
       "note": "The controller's recompute.",
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:121580f2c2ff5e13ae6e5ac2a6c6735a48e9a9c7effc23a0d653b8fa42d3978f",
             "locator": {
               "kind": "symbol",
@@ -3591,15 +3232,14 @@
       ]
     },
     "288": {
-      "note": "The curator run's converted history-file trace gate (`onboarding_trace_gate_for_context` at `controller.py:947-958`), returning an `INCOMPLETE_CODE` repair finding (`:959-966`) when converted memory sides are absent.",
+      "note": "The curator run's converted history-file trace gate (`onboarding_trace_gate_for_context` at `controller.py:961-972`), returning an `INCOMPLETE_CODE` repair finding (`:973-980`) when converted memory sides are absent.\n\nAnchor: symbol _onboarding_refresh_gate",
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:6463ae48eea95244cea5e8b82e5a35b01859fb3bd5d564f7493aa05b81af995b",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:ff47bd580b1509ec98b439965e8d8d7700608fd1eab5853435307838165c517c",
             "locator": {
-              "kind": "symbol",
-              "name": "_onboarding_refresh_gate"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -3813,61 +3453,6 @@
         }
       ]
     },
-    "30": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The adapter's one call: the selection computed once in `compose_review` and rendered by the pane.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:f6090577325430e6989102201e2a0f58a4d27ab97a11b4560e13cabaebb5a1b5",
-            "locator": {
-              "kind": "symbol",
-              "name": "_knowledge_pane"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:808b7a0a78541284cc0fb2b0cf89bc03f0fbbba582af7929d2d992c24e95434b",
-            "locator": {
-              "kind": "symbol",
-              "name": "_selected_statements"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:4d1b7b70a80121d98b6db5c9eb1c04c54a91c50bf88679ebebc5c255dbabaf5e",
-            "locator": {
-              "end": 406,
-              "kind": "line_range",
-              "start": 406
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:f06579e4caeac74bc134a04fae7b8439c3c8f8f2a084e1bd6b9be75a53487c40",
-            "locator": {
-              "end": 400,
-              "kind": "line_range",
-              "start": 400
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "300": {
       "note": "Step 5 of the run.",
       "targets": [
@@ -3894,23 +3479,6 @@
               "start": 310
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "301": {
-      "note": "**Historical source-bound reference account, not an operative override:** The declaration read fail-closed.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "52b43cb11d1713341abf16e0e26d42da5224e43b",
-            "content": "sha256:99b15b43198323ca8643ac652f1978df4a7ca581ba73ef74534e8d413af007d1",
-            "locator": {
-              "kind": "symbol",
-              "name": "leaf_expected_effects"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf.py"
           },
           "kind": "code"
         }
@@ -4251,15 +3819,16 @@
       ]
     },
     "318": {
-      "note": "The writer's coordination root and the report's endpoints.\n\nAnchor: `requirement_endpoints`",
+      "note": "The writer's coordination root and the report's endpoints.",
       "targets": [
         {
           "anchor": {
             "blob": "381de8c2c4087febb7c8e1ef7f8cb8e7c8df9407",
-            "content": "sha256:a6e265e444834737cdd8a5cf31ae14d6c5a125d733c689102c0782e16cefde9d",
+            "content": "sha256:a45cef4d4bbda4b6e4ac5c585eba18abc69312172a1929afe2e5357086136f97",
             "locator": {
-              "kind": "symbol",
-              "name": "coordination_root"
+              "end": 116,
+              "kind": "line_range",
+              "start": 112
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
           },
@@ -4268,11 +3837,11 @@
         {
           "anchor": {
             "blob": "381de8c2c4087febb7c8e1ef7f8cb8e7c8df9407",
-            "content": "sha256:2f7d2ad4a4cd3cc20be5b06e706ebe882b6764f5976c76859f09995674bd3c7a",
+            "content": "sha256:c04e8b68676b9d811fc8d5c886071774f1e8bd793763477041bef7fe9ac5d3a9",
             "locator": {
-              "end": 181,
+              "end": 209,
               "kind": "line_range",
-              "start": 181
+              "start": 207
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
           },
@@ -4356,52 +3925,6 @@
         }
       ]
     },
-    "321": {
-      "note": "**Historical source-bound reference account, not an operative override:** The review-ref namespace is the task directory name.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
-            "content": "sha256:7913348d998fe98645a4557b35b36af6ba4e4d22d6a6207e93a1c70c971f8829",
-            "locator": {
-              "kind": "symbol",
-              "name": "review_task_id"
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "322": {
-      "note": "**Historical source-bound reference account, not an operative override:** Reopen from tree ids, naming every tree Git can no longer produce.\n\nAnchor: `reopened_trees` `_code_sides`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
-            "content": "sha256:15d5d14213fe600b99a7d1ce8864a711e28aef07e1fcff540ea439a44da8cb61",
-            "locator": {
-              "kind": "symbol",
-              "name": "reopened_trees"
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
-            "content": "sha256:a91f76394218b2571e524c7fd3b7a1766a4be8816de72018cea12565513d626b",
-            "locator": {
-              "kind": "symbol",
-              "name": "_code_sides"
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "324": {
       "note": "The archive hook, confined to the task.",
       "targets": [
@@ -4426,23 +3949,6 @@
               "name": "_Confinement"
             },
             "path": "mcp/src/agents_remember/application/review_artifact_cleanup.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "325": {
-      "note": "**Historical source-bound reference account, not an operative override:** The live pair dispatches a converted leaf to trees.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "ec3ef48fd3713415c625715ac3926e166f9793b1",
-            "content": "sha256:1048677485b9d7a25cc429abe9365cd2d264b278c7097db437b9bacaac0b70ea",
-            "locator": {
-              "kind": "symbol",
-              "name": "_live_resolution"
-            },
-            "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
           },
           "kind": "code"
         }
@@ -4511,35 +4017,6 @@
         }
       ]
     },
-    "33": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The module's own statement of the three properties it exists for, and of what it does not own — no diff, no re-measurement of the change set, no selection.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:1cba8ea6712f6b0657c98175ad42aae67021f1f0bece726c06d866e58dcc88ca",
-            "locator": {
-              "kind": "symbol",
-              "name": "SOURCE_CONTENT_REFERENCE"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:beb8c2c44a804daa1ca95428dd98d744663d53504c17ba100124dacf8f01846d",
-            "locator": {
-              "kind": "symbol",
-              "name": "EXPANSION_TEXT_BYTES"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "330": {
       "note": "**Historical source-bound reference account, not an operative override:** The leaf route settles uncovered items and keeps needed rows.",
       "targets": [
@@ -4563,7 +4040,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:e3eed057ca2ce1987b93c26ff3a0d4086762ea0473199bc965a64601abdf36a8",
             "locator": {
               "kind": "symbol",
@@ -4749,23 +4226,6 @@
         }
       ]
     },
-    "34": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The one entry point: resolve, screen the four admission facts, then read — with the currentness measurement taken after the bytes so it can only qualify them.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:a7b54f8e8b6b6237ddfc474f9f9c9bacf7c17583e978f70442cb67ef3eafc3a7",
-            "locator": {
-              "kind": "symbol",
-              "name": "read_review_source_content"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "340": {
       "note": "Where an entry lands, and its bounded excerpt.",
       "targets": [
@@ -4794,22 +4254,6 @@
               "end": 231,
               "kind": "line_range",
               "start": 230
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "342": {
-      "note": "**Historical source-bound reference account, not an operative override:** History rows by the item's subject and its `facts.row`. Anchor: `_row_subjects`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b9d685899110493177ae5483ae4b24095dc6256a",
-            "content": "sha256:6f24f3d71116bbcd22cd1ac981d076691ada91062212e9b170978ff1596a4ada",
-            "locator": {
-              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
           },
@@ -4995,34 +4439,17 @@
         }
       ]
     },
-    "35": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The four admissions, each a distinct named refusal: a complete object identity per side, this leaf's recorded baseline, a *tree* as the after generation, and a path Git can be handed.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:de237539bab3bf29e8c326dc4f9af52f779ef61b4e571237a29d800b044a2e76",
-            "locator": {
-              "kind": "symbol",
-              "name": "_inadmissible"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "350": {
-      "note": "Step 8 in the run, with the run's own classifier.\n\nAnchor: \"reconsideration = reconsideration_candidates(\"; \"classifier = Classifier(inputs.code, inputs.base, renamed)\"",
+      "note": "Step 8 in the run, with the run's own classifier.",
       "targets": [
         {
           "anchor": {
             "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
-            "content": "sha256:a12f2f4bc93c468769da2b1e491607bff591b2bc41d8393114142721eefa1e65",
+            "content": "sha256:6a0cb1ee01635e6ae5f037f542cda3cab2cbd796c59deb871991988db5db2bee",
             "locator": {
-              "end": 296,
+              "end": 297,
               "kind": "line_range",
-              "start": 295
+              "start": 297
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
@@ -5031,11 +4458,11 @@
         {
           "anchor": {
             "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
-            "content": "sha256:b1b5e98a567fa263e759a3ee2db771eed5e96ba3bf800b4dcc83494ea7d4b9bc",
+            "content": "sha256:c4414c9b9181a2a719cd07c545e6d927a9698cba24a8eb9e52a99c87b3af547e",
             "locator": {
-              "end": 334,
+              "end": 331,
               "kind": "line_range",
-              "start": 318
+              "start": 322
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
@@ -5247,23 +4674,6 @@
         }
       ]
     },
-    "36": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The after generation must be a tree: a commit, blob or tag this repository holds is refused by name, while a missing object stays a per-side measurement.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:ac2e8f6676debd1ee2da4dffc1267922985b0ca3235fc2a6e37f808518958a06",
-            "locator": {
-              "kind": "symbol",
-              "name": "_non_tree_generation"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "360": {
       "note": "The worklist and reviewer share `change_hunks` for text hunks and file-level changes. The worklist uses `non_text_linked` for file-level linkage.",
       "targets": [
@@ -5299,55 +4709,6 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "361": {
-      "note": "**Historical source-bound reference account, not an operative override:** The lane and file reads dispatched; a focused answer.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b9d685899110493177ae5483ae4b24095dc6256a",
-            "content": "sha256:5feea737d48ccfea2bf0238496f57cd9071058153bc2157e424011205e65ac3c",
-            "locator": {
-              "end": 231,
-              "kind": "line_range",
-              "start": 226
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b9d685899110493177ae5483ae4b24095dc6256a",
-            "content": "sha256:1e32b4f7d6e0505c6703c7eb9bc2594a9d5347aa06c788346abc914e65a43d05",
-            "locator": {
-              "end": 618,
-              "kind": "line_range",
-              "start": 604
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "362": {
-      "note": "**Historical source-bound reference account, not an operative override:** The entry's count on the summary.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b7675b1ab0f4daa9a594640fa1a2d23de8c6da85",
-            "content": "sha256:bc19c6773adf9c4f4b9462453748dce2837787d5622824c0cffe7be9773ee831",
-            "locator": {
-              "end": 141,
-              "kind": "line_range",
-              "start": 138
-            },
-            "path": "mcp/src/agents_remember/application/review_intent_summary.py"
           },
           "kind": "code"
         }
@@ -5438,7 +4799,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:c1243b5f983dee79ba64887a4f5c08192ed224dd81a1b7d78cf9fb011e8c3203",
             "locator": {
               "kind": "symbol",
@@ -5450,7 +4811,7 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:f46bff14ccf15ad96dfaf4add6284831b1be86fc914733e91c17558c139f1fdb",
             "locator": {
               "kind": "symbol",
@@ -5611,35 +4972,31 @@
       ]
     },
     "372": {
-      "note": "The one carry rule, shared with the worklist.\n\nAnchor: `reanchored`",
+      "note": "The one carry rule, shared with the worklist.",
       "targets": [
         {
           "anchor": {
             "blob": "390337809892d952298876732b5dba9e29d9b37b",
             "content": "sha256:852afda0bb7d68f782a5b912eee61463df5b0d4bfe5eef55dd7af4e8ee64e2b3",
             "locator": {
-              "kind": "symbol",
-              "name": "carried_mechanically"
+              "end": 412,
+              "kind": "line_range",
+              "start": 406
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/classify.py"
           },
           "kind": "code"
-        }
-      ]
-    },
-    "373": {
-      "note": "**Historical source-bound reference account, not an operative override:** The composition's one call.",
-      "targets": [
+        },
         {
           "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:df335d4a125139d744fd24d04fcc90476e7739486a731c2c73afa5927cfabd48",
+            "blob": "390337809892d952298876732b5dba9e29d9b37b",
+            "content": "sha256:1b68dfc53132d378d530038b25c7917fc1c5d8519177c02d33e37c323405cbfb",
             "locator": {
-              "end": 508,
+              "end": 425,
               "kind": "line_range",
-              "start": 508
+              "start": 415
             },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
+            "path": "mcp/src/agents_remember/application/knowledge_worklist/classify.py"
           },
           "kind": "code"
         }
@@ -5734,7 +5091,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:1e4695090e86243d29edfa20d74d1f551cd102d5e79638d560e9fe6a6c6fbf17",
             "locator": {
               "kind": "symbol",
@@ -5857,22 +5214,6 @@
         }
       ]
     },
-    "384": {
-      "note": "**Historical source-bound reference account, not an operative override:** Each owner's row about a subject from its latest attempt file. Anchor: `_governing`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b9d685899110493177ae5483ae4b24095dc6256a",
-            "content": "sha256:6f24f3d71116bbcd22cd1ac981d076691ada91062212e9b170978ff1596a4ada",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "385": {
       "note": "A replacement preserves the previous receipt under its own attempt number; an unchanged recorded repeat with no scheduled deletion writes none.\n\nAnchor: `ReceiptLedger._set_aside`",
       "targets": [
@@ -5963,23 +5304,6 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/task_scoped_mcp.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "39": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The three generation statements — current, superseded, unmeasured — each of which ends by saying the content beside it is the requested generation's, byte for byte.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:e7f82746491e11a15a321f83abc0a40f2a79458cebea620dff21a3a6ee48c073",
-            "locator": {
-              "kind": "symbol",
-              "name": "_currentness"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
           },
           "kind": "code"
         }
@@ -6082,141 +5406,6 @@
         }
       ]
     },
-    "396": {
-      "note": "**Historical source-bound reference account, not an operative override:** Recording a new comparison takes turns inside one process.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
-            "content": "sha256:24d427bc556d48caa53b735b34e1779bd4772ceebfe654666156d4b1f03378af",
-            "locator": {
-              "end": 647,
-              "kind": "line_range",
-              "start": 631
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "397": {
-      "note": "**Historical source-bound reference account, not an operative override:** One pin: the same tree is success, another tree is refused, a held lock is retried.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
-            "content": "sha256:b6b57b6a99c9b06eaba58d555a7cfa1f8feb45ed6b601989a1b7bbdd9ec8708a",
-            "locator": {
-              "end": 852,
-              "kind": "line_range",
-              "start": 826
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "398": {
-      "note": "**Historical source-bound reference account, not an operative override:** The options every parsed diff passes.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "bec2898dde768b6f3a3162dc5c7e54c107b1b5fd",
-            "content": "sha256:027365c573f2f3cba7df33db92946c3dbb8192948b786e09b2eb659de02648ac",
-            "locator": {
-              "end": 109,
-              "kind": "line_range",
-              "start": 108
-            },
-            "path": "mcp/src/agents_remember/kernel/git_command.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "399": {
-      "note": "**Historical source-bound reference account, not an operative override:** Three Git questions for the knowledge diff.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b9d685899110493177ae5483ae4b24095dc6256a",
-            "content": "sha256:4d5f3d4404e73b9a2d98a1d32fdf620ec0e979658e3cb027771e1b082675ec4f",
-            "locator": {
-              "kind": "symbol",
-              "name": "_measured_tree_diff"
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "40": {
-      "note": "**Historical source-bound reference account, not an operative override:** **One endpoint's content with the three outcomes kept apart, and the entry's kind deciding before its bytes: a tree is not source, a gitlink is a recorded pointer with no bytes, a symlink mode is a link target.**\n\nAnchor: `_side_content`, `_entry_content`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:fcc771eba4cfd76fa92f19a1fddff5f614526a295b1c10d453ee17754c56db11",
-            "locator": {
-              "kind": "symbol",
-              "name": "_side_content"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:9e65c60e9dbfc00de050cb5fe08c6f76c818cf3bb29621036ca26816ddf42984",
-            "locator": {
-              "kind": "symbol",
-              "name": "_entry_content"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "400": {
-      "note": "**Historical source-bound reference account, not an operative override:** The child's answer equals the in-process worklist, with its source reads, at two result sizes.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "4500261a93b7d10284bd541bf35c015953cff7e3",
-            "content": "sha256:1dd92c7757a0fbaf4afdf856231ebaae9e613a26975c90bd1248ab8b2eb11c4f",
-            "locator": {
-              "end": 191,
-              "kind": "line_range",
-              "start": 101
-            },
-            "path": "mcp/tests/test_reviewer_worklist_process.py"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "401": {
-      "note": "**Historical source-bound reference account, not an operative override:** Transport failures are explicit, not kept, and the next read recovers.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "4500261a93b7d10284bd541bf35c015953cff7e3",
-            "content": "sha256:3538b780e7fc2603231d6fe2e08b54e103f3363dc08a12c232e5172874b6a1d1",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_real_child_transport_failures_are_explicit_uncached_and_recoverable"
-            },
-            "path": "mcp/tests/test_reviewer_worklist_process.py"
-          },
-          "kind": "test"
-        }
-      ]
-    },
     "402": {
       "note": "Identical requests share one child and others wait for one of two slots.",
       "targets": [
@@ -6268,149 +5457,6 @@
             "path": "mcp/tests/test_reviewer_worklist_process.py"
           },
           "kind": "test"
-        }
-      ]
-    },
-    "405": {
-      "note": "**Historical source-bound reference account, not an operative override:** Four concurrent first reads answer alike from one child.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "4500261a93b7d10284bd541bf35c015953cff7e3",
-            "content": "sha256:5472aa0a064361a785ae5edf01d9dd0a744080908c06928cbc5e4d7c4311f599",
-            "locator": {
-              "end": 619,
-              "kind": "line_range",
-              "start": 593
-            },
-            "path": "mcp/tests/test_reviewer_worklist_process.py"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "406": {
-      "note": "**Historical source-bound reference account, not an operative override:** The reviewer's diff reads do not depend on the user's Git configuration.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "4500261a93b7d10284bd541bf35c015953cff7e3",
-            "content": "sha256:08db73be2e9e8e5bef50cfd8de5ef65754d258fb290cb2af54edfd6fc215cc48",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_the_reviewers_diff_reads_do_not_depend_on_the_users_git_configuration"
-            },
-            "path": "mcp/tests/test_reviewer_worklist_process.py"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "407": {
-      "note": "**Historical source-bound reference account, not an operative override:** A kept view ignores every task document it did not read.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "75a04d4049c18ff472b2caefabad7faa53cdb34b",
-            "content": "sha256:c3f475897dcd14f7a97836eec5863e97be6516602151f2871c7ddd4accbe3ae1",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_a_kept_view_ignores_every_task_document_it_did_not_read"
-            },
-            "path": "mcp/tests/test_reviewer_worklist_reads.py"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "408": {
-      "note": "**Historical source-bound reference account, not an operative override:** A task document that changes while the view is computed makes it compute again.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "75a04d4049c18ff472b2caefabad7faa53cdb34b",
-            "content": "sha256:a1506fdb6ee90f30c644f5705bd70bd304b89780abcf5a65ee899dad472f0f83",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_a_task_document_changing_while_the_view_is_computed_is_computed_again"
-            },
-            "path": "mcp/tests/test_reviewer_worklist_reads.py"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "409": {
-      "note": "**Historical source-bound reference account, not an operative override:** The leaf-wide parts: memo, one recorded computation, one more when an input moved, then the inputs_changing refusal; a process failure is refused and not kept.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b9d685899110493177ae5483ae4b24095dc6256a",
-            "content": "sha256:6f24f3d71116bbcd22cd1ac981d076691ada91062212e9b170978ff1596a4ada",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "41": {
-      "note": "**Historical source-bound reference account, not an operative override:** The two reasons no text form exists, and the bounded decode that carries a prefix rather than the whole object.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:e8939bd768d1cac4d901b6569777b6e1f5fe6bfa002cc508d31726466d6e2702",
-            "locator": {
-              "kind": "symbol",
-              "name": "_decoded"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:a132e1065d88a34f684cc4664a7746825d5e575bf9ad3232fcd1db8e5593db86",
-            "locator": {
-              "kind": "symbol",
-              "name": "_binary_detail"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:3b78b5be6238743fb3b3af30fc0ba6400c2cfaed8e943b4b0f8a9fb4d59c1074",
-            "locator": {
-              "kind": "symbol",
-              "name": "_text_detail"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "410": {
-      "note": "**Historical source-bound reference account, not an operative override:** A live comparison's worklist comes from the isolated computation over the captured trees.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b9d685899110493177ae5483ae4b24095dc6256a",
-            "content": "sha256:a7db6ac6cfbff0fd2c3285cca5f92872aa5519ee0d57dc5ab1da7fae316f5fea",
-            "locator": {
-              "kind": "symbol",
-              "name": "_worklist_view"
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
-          },
-          "kind": "code"
         }
       ]
     },
@@ -6558,35 +5604,6 @@
         }
       ]
     },
-    "42": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The tree read: a literal pathspec, because a measured pathname is an address and not a pattern, and the answer checked against the path that was asked about.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:d3803f61520d8afce2a5340df2179b9ae6efbde0d8171f4990e805ab57677287",
-            "locator": {
-              "kind": "symbol",
-              "name": "_tree_entry"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:636497054c33f6d732f84fbe2bb07f98cfba3dfc29b0bb8728dca386c4613a7c",
-            "locator": {
-              "kind": "symbol",
-              "name": "_parsed_record"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "420": {
       "note": "**The pane that reads the partition instead of recomputing it, with every count scoped or reasoned.**",
       "targets": [
@@ -6707,35 +5724,6 @@
               "name": "compile_launch_capsule"
             },
             "path": "mcp/src/agents_remember/application/role_capsules/launch.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "43": {
-      "note": "**Historical source-bound reference account, not an operative override:** The exact reproduction line a reader acts on, and the second path check that refuses the spellings Git could not have reported.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:3af9c5e42c294a2d61caaaeab053f82b9ceb37d3d2493efa6ed46061ddbf9ab5",
-            "locator": {
-              "kind": "symbol",
-              "name": "_reproduction"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:eebf7779c7f45fcc0a1a360b1dc4735d96075ea97f3b3e35c0ff4dd8f57c491b",
-            "locator": {
-              "kind": "symbol",
-              "name": "_addressable"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
           },
           "kind": "code"
         }
@@ -6885,22 +5873,6 @@
               "name": "resolve_review_candidate"
             },
             "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "440": {
-      "note": "**Historical source-bound reference account, not an operative override:** The leaf-wide parts: memo, one recorded computation, one more when an input moved, then the inputs_changing refusal; a process failure is refused and not kept.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b9d685899110493177ae5483ae4b24095dc6256a",
-            "content": "sha256:6f24f3d71116bbcd22cd1ac981d076691ada91062212e9b170978ff1596a4ada",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
           },
           "kind": "code"
         }
@@ -7076,42 +6048,6 @@
         }
       ]
     },
-    "450": {
-      "note": "**Historical source-bound reference account, not an operative override:** The adapter's re-export of the sibling surface, which is what keeps the dashboard CLI's import resolving.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:fea46b50c89616d0396fba022b3f3413ed7c630f12bf556bc031d403f4e6eefb",
-            "locator": {
-              "end": 218,
-              "kind": "line_range",
-              "start": 206
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "451": {
-      "note": "**Historical source-bound reference account, not an operative override:** The adapter's re-export of the sibling surface, which is what keeps the dashboard CLI's import resolving.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:fea46b50c89616d0396fba022b3f3413ed7c630f12bf556bc031d403f4e6eefb",
-            "locator": {
-              "end": 218,
-              "kind": "line_range",
-              "start": 206
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "452": {
       "note": "Both-side supersession suppresses base items and reports the successor IDs. Anchor: `_Evaluation.run`\n\nAnchor: `_Evaluation.run`",
       "targets": [
@@ -7164,15 +6100,16 @@
       ]
     },
     "455": {
-      "note": "Canonical task/contract admission derives scoped reader roots; the admitted leaf base is resolved independently for landing observations and is passed by controller and drift adapter; the answer carries bounded cut/add rows without changing validator classification.  Anchor: `task_scoped_mcp_config_for_reader`, `leaf_base_request`, `leaf_base_port`, `_bounded_quality_response`",
+      "note": "Canonical task/contract admission derives scoped reader roots; the admitted leaf base is resolved independently for landing observations and is passed by controller and drift adapter; the answer projection carries bounded cut/add rows without changing validator classification.",
       "targets": [
         {
           "anchor": {
             "blob": "9dfc1293d27d539ce40fd6f6e61b4e4093dc2d01",
             "content": "sha256:a5dc08bd317587a0ce6088e2234366da59c57de5ef248675425c721652fefc86",
             "locator": {
-              "kind": "symbol",
-              "name": "task_scoped_mcp_config_for_reader"
+              "end": 56,
+              "kind": "line_range",
+              "start": 40
             },
             "path": "mcp/src/agents_remember/application/task_scoped_mcp.py"
           },
@@ -7183,8 +6120,9 @@
             "blob": "4c9113205c91605b2f9068cfd8b2379f8cc21969",
             "content": "sha256:929d06cd2b572431d92a31360ef8f56bbbe7bf86d209a8e653fc51dcf96f387b",
             "locator": {
-              "kind": "symbol",
-              "name": "leaf_base_request"
+              "end": 149,
+              "kind": "line_range",
+              "start": 120
             },
             "path": "mcp/src/agents_remember/application/memory_quality/converted_base.py"
           },
@@ -7195,8 +6133,9 @@
             "blob": "4c9113205c91605b2f9068cfd8b2379f8cc21969",
             "content": "sha256:7c70a3a8ca954a2318c9081cdc45e724afae94492bc3f1de31034dc202c93251",
             "locator": {
-              "kind": "symbol",
-              "name": "leaf_base_port"
+              "end": 254,
+              "kind": "line_range",
+              "start": 216
             },
             "path": "mcp/src/agents_remember/application/memory_quality/converted_base.py"
           },
@@ -7204,13 +6143,27 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:ad94b61145628f97b362b95667d27fadf055c3a23b9246e7949920b6ea06065e",
+            "blob": "06fe51e0dc0105fa662293bb10a2b0b776eb3074",
+            "content": "sha256:8231a631e68b412e798b03b24e7915a6b33ebada2442887e77644d07b14f53bd",
             "locator": {
-              "kind": "symbol",
-              "name": "_bounded_quality_response"
+              "end": 274,
+              "kind": "line_range",
+              "start": 237
             },
-            "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
+            "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "06fe51e0dc0105fa662293bb10a2b0b776eb3074",
+            "content": "sha256:8f1a1dffd9570183af418ba6b01a28b3992186d0e629b7a1acc0d496322694ce",
+            "locator": {
+              "end": 361,
+              "kind": "line_range",
+              "start": 361
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
           },
           "kind": "code"
         }
@@ -7691,12 +6644,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
+            "blob": "06fe51e0dc0105fa662293bb10a2b0b776eb3074",
             "content": "sha256:e8df6fefff046eb0a151b93b772c1cf4915783cce287a4ae829913e1be2a441b",
             "locator": {
-              "end": 365,
+              "end": 369,
               "kind": "line_range",
-              "start": 320
+              "start": 324
             },
             "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
           },
@@ -7704,7 +6657,7 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:ad94b61145628f97b362b95667d27fadf055c3a23b9246e7949920b6ea06065e",
             "locator": {
               "end": 621,
@@ -7887,12 +6840,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:1a7faacc05dc85860b5dd8d2b4ac7ef91f3bf89f608671eb094f76faaf4db2b8",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:df83a4975e4f926d3ae61796d410d3b2ef7f6a1ce838b58670775dadc1844d53",
             "locator": {
-              "end": 905,
+              "end": 942,
               "kind": "line_range",
-              "start": 858
+              "start": 925
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -8339,10 +7292,24 @@
         {
           "anchor": {
             "blob": "8d2088f751c314d70bb5e6695af663a578d0e7df",
+            "content": "sha256:8126287706674975791c2e635f267bcb7850976d932e9ec91de7ab5c2042eabe",
+            "locator": {
+              "end": 274,
+              "kind": "line_range",
+              "start": 271
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_entries.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8d2088f751c314d70bb5e6695af663a578d0e7df",
             "content": "sha256:95f542909c88f32a55a0df6f4c846272d0670efa2fb5c428d516ada325b63ed3",
             "locator": {
-              "kind": "symbol",
-              "name": "_memory_values"
+              "end": 315,
+              "kind": "line_range",
+              "start": 283
             },
             "path": "mcp/src/agents_remember/application/review_tree_entries.py"
           },
@@ -8353,8 +7320,9 @@
             "blob": "8d2088f751c314d70bb5e6695af663a578d0e7df",
             "content": "sha256:f84c2e7b3c2e890204d0da426f1263aa184ecc21ce906b8d56651948ac01a392",
             "locator": {
-              "kind": "symbol",
-              "name": "_unavailable"
+              "end": 320,
+              "kind": "line_range",
+              "start": 318
             },
             "path": "mcp/src/agents_remember/application/review_tree_entries.py"
           },
@@ -9075,12 +8043,12 @@
       ]
     },
     "550": {
-      "note": "`OpenAICompatBackend`, `extract_json`, `compute_prompt_budget`, `check_request_budget`, and `build_backend` implement the local-AI HTTP plugin, strict-first depth-0 JSON extraction, fail-closed prompt budgeting, and profile-to-backend factory.",
+      "note": "`OpenAICompatBackend`, `extract_json`, `compute_prompt_budget`, `check_request_budget`, and `build_backend` implement the local-AI structured-I/O HTTP plugin, zero-regex strict/single-fence JSON extraction, fail-closed prompt budgeting, and profile-to-backend factory.",
       "targets": [
         {
           "anchor": {
-            "blob": "a7eda9e37a28c8247992294daad18795ec8b9d60",
-            "content": "sha256:0c31ddaa68f765d5de30a4a4b77c51b20b08430536bbb570ed4b9a7bea2ea578",
+            "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
+            "content": "sha256:d93fdd7d86c09ed8307c76826428b4b6a061e20d88f9d26532ba8753705b615b",
             "locator": {
               "kind": "file"
             },
@@ -9090,8 +8058,8 @@
         },
         {
           "anchor": {
-            "blob": "f5be71ac1c11cd03b5cf03ddced988398c50f6a5",
-            "content": "sha256:cf0a9e67e8dfbe6ba45bafcb33c5239f6922b58a90b9898918e48ec332fb2f36",
+            "blob": "0d71509624bd5798555c972ae1b4e3ec1489633b",
+            "content": "sha256:5f1904ee3a81b23b0a13ba36c2ce8a0d7bcfd33f29157b6ad07858db0f398c14",
             "locator": {
               "kind": "file"
             },
@@ -9112,8 +8080,8 @@
         },
         {
           "anchor": {
-            "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
-            "content": "sha256:e695a9af6dfd7bbdbf1427e253947470391f6da5e61469248160ea205ba9b07f",
+            "blob": "b0b0ce7437474ecae33487229d0fd01a6aa44dff",
+            "content": "sha256:72a682a4e5883fe8c2a33547127ffab1c50da53f612b7bea1471752c9b01755a",
             "locator": {
               "kind": "file"
             },
@@ -9124,12 +8092,12 @@
       ]
     },
     "551": {
-      "note": "`InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with structured MQC extraction, unconditionally closing backends and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, `hostSeat`) in `_finalize_run`.",
+      "note": "`InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with structured MQC extraction, attempting backend close and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, and conditional `hostSeat` telemetry) in `_finalize_run` after protected stage execution while recording close/flush errors on failure.\n\nAnchor: file",
       "targets": [
         {
           "anchor": {
-            "blob": "da9fc69ff3a4a2ce6bd31e1df35853c312f0f29d",
-            "content": "sha256:1d0e459380bedf1deb1ebea0650cc8a874a6687a8df00dc9a839da928d99039b",
+            "blob": "522fafd725044aae5fc3fd3023f2e29fed3e8337",
+            "content": "sha256:f99298afc1bb345cc92ebb1b3bb7aef7824e536efa81cc09c1763666bd7f0c1e",
             "locator": {
               "kind": "file"
             },
@@ -9139,8 +8107,8 @@
         },
         {
           "anchor": {
-            "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
-            "content": "sha256:84055123e6e13ded32e6661d37008d0a70c7e16563c07d7f93d6ce4c8c3797ee",
+            "blob": "1745d7ecc82ad06db4cdb79a7f5c41e1f1f4ea74",
+            "content": "sha256:491dab02cc70f2838962ccf99919f38b18dd4b8dfc99d309d9e1e17cad717330",
             "locator": {
               "kind": "file"
             },
@@ -9151,7 +8119,7 @@
       ]
     },
     "552": {
-      "note": "`card_editor`, `assembler`, `alignments`, `batching`, and `stage1_cards`..`stage3_publish` delegate parsing/validation to AR's canonical rules and enforce whole-card heading-range edits, dual-bound coarse batching, quote grounding, multi-round flip blocking, canonical `stands_on_patch` sanitization, and transactional MQC repair.",
+      "note": "`card_editor`, `assembler`, `alignments`, `batching`, and `stage0/`..`stage3/` delegate parsing/validation to AR's canonical rules and enforce whole-card heading-range edits, dual-bound coarse batching with shared recursive halving, quote grounding, multi-round flip blocking, canonical `stands_on_patch` sanitization, and isolated-transaction MQC repair.",
       "targets": [
         {
           "anchor": {
@@ -9188,8 +8156,8 @@
         },
         {
           "anchor": {
-            "blob": "2c7e7083492a3f832a58877e24103f922e9f40ac",
-            "content": "sha256:c1d92fb9aa5b96e232f2d38aea91929fb4d2b68979e2ef24455fed2accdfa6dc",
+            "blob": "26bd3b14e120f6b161c9acf6fc4e1010d1371f74",
+            "content": "sha256:48b772149ebfdca374cd0d7cc370adac1437c1be15dfb0b3b5c7830bef24fac3",
             "locator": {
               "kind": "file"
             },
@@ -9199,24 +8167,24 @@
         },
         {
           "anchor": {
-            "blob": "67ed7ae7057fcf009a80fa1b09594aefdffd3658",
-            "content": "sha256:35c50c86510d8ad5f2dc895a3f0b18725385d190e570cdabbb9267a2ed863af4",
+            "blob": "70b06c3b5f3ab8e781450db7d78d75e3d2d342d0",
+            "content": "sha256:18cce2634c6b5dc33455d9b4abad747b527396c3328c3a4f7be724d625a6edd0",
             "locator": {
               "kind": "file"
             },
-            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3_mqc.py"
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/mqc.py"
           },
           "kind": "code"
         }
       ]
     },
     "553": {
-      "note": "`HostSeatBackend` enforces `HostPort`-only access, verified `serverExclusion`, idle `prompt=None` launch in one fixed owner-checked `0o700` reusable folder (`ensure_scratch_root`), bounded `read_turn` slices via `await_turn` (`later_turn` classification), `reuse_session=True` prefix dedup and proactive pre-turn rotation, exclusive `0o600` per-seat prompt files with `>24h` sweep, and per-seat prompt-file cleanup plus seat archival on every exit.",
+      "note": "`HostSeatBackend` enforces `HostPort`-only access, verified `serverExclusion`, idle `prompt=None` launch in one fixed owner-checked `0o700` reusable folder (`ensure_scratch_root`), bounded `read_turn` slices via `await_turn` (`later_turn` classification), `reuse_session=True` prefix dedup and proactive pre-turn rotation, exclusive `0o600` per-seat prompt files with `>24h` stale sweep (leaving recent orphans), and best-effort per-seat prompt unlink (warning on `OSError`) plus seat archival (recording owed debt on failure) on exit.\n\nAnchor: file",
       "targets": [
         {
           "anchor": {
-            "blob": "bd37f46f3c93181f70c54fd0dd7ac2f8a3177f94",
-            "content": "sha256:981c5fcd95614f1da27f6cde3c6142c7e636bea78f07221682f7c702a1715edf",
+            "blob": "e6a0ad062c17a70d71717f8c69792d58e6cfd83b",
+            "content": "sha256:5185ef7005da34f43b7ef8cc2d20d0337b94b336c9928c4ddae639512f7f99bf",
             "locator": {
               "kind": "file"
             },
@@ -9249,15 +8217,16 @@
       ]
     },
     "554": {
-      "note": "Application write and quality entry points attach uniform `WriteManifest` and `ValidationProblem` contracts and expose `refresh_briefs: bool = True`.",
+      "note": "Quality (`attach_quality_contracts`) and write entry points attach uniform `WriteManifest` and `ValidationProblem` contracts; `citation_fix_tool` and `leaf_write_report` (not quality checks) expose `refresh_briefs: bool = True`.",
       "targets": [
         {
           "anchor": {
             "blob": "9e931980d81cbb7523339b10a9ae9be54dfb84ae",
             "content": "sha256:22af2927c566e93181803278ebcac6d3fa9e33fec148b11b4dacc3d09264ff1e",
             "locator": {
-              "kind": "symbol",
-              "name": "attach_quality_contracts"
+              "end": 62,
+              "kind": "line_range",
+              "start": 58
             },
             "path": "mcp/src/agents_remember/application/memory_quality/manifest.py"
           },
@@ -9268,8 +8237,9 @@
             "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
             "content": "sha256:935233d3ce52961e737a74bc373943a7c97188d8c497efa56e5708aa9f05efb0",
             "locator": {
-              "kind": "symbol",
-              "name": "leaf_write_report"
+              "end": 430,
+              "kind": "line_range",
+              "start": 369
             },
             "path": "mcp/src/agents_remember/application/knowledge_write_route.py"
           },
@@ -9277,42 +8247,14 @@
         },
         {
           "anchor": {
-            "blob": "342bc57daf3b2906b6a7a3211be4a827b120d919",
+            "blob": "5bbe9f892d2ef79cbcf35ca52ca4576a2cc9c0b4",
             "content": "sha256:4e5e9d5e49079c500bbe0d048576af3bccdfb499ab39c211c622a23e12a7191d",
             "locator": {
-              "kind": "symbol",
-              "name": "citation_fix_tool"
+              "end": 622,
+              "kind": "line_range",
+              "start": 542
             },
             "path": "mcp/src/agents_remember/application/memory_tools.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "56": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The one refusal owner the three routes read.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "ec3ef48fd3713415c625715ac3926e166f9793b1",
-            "content": "sha256:8626962ebf26eb0057ef5a7ad1d64e2b8b48246a485b6e370d2a8083301be2c8",
-            "locator": {
-              "kind": "symbol",
-              "name": "unreadable_candidate_refusal"
-            },
-            "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ec3ef48fd3713415c625715ac3926e166f9793b1",
-            "content": "sha256:56d8449441ba28672f50dff3a1acde386e7571a9713592c15c268f340e8da2eb",
-            "locator": {
-              "kind": "symbol",
-              "name": "candidate_receipt_refusal"
-            },
-            "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
           },
           "kind": "code"
         }
@@ -9736,50 +8678,6 @@
         }
       ]
     },
-    "72": {
-      "note": "**Historical source-bound reference account, not an operative override:** **The adapter's delegation: the import block and the four calls inside `_knowledge_pane`, with the composition unchanged.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:3f29c847a91fcc2db8f1b96c52414fdab48437689e0c6981bb9bc3dfe7bc73f2",
-            "locator": {
-              "end": 81,
-              "kind": "line_range",
-              "start": 75
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:f6090577325430e6989102201e2a0f58a4d27ab97a11b4560e13cabaebb5a1b5",
-            "locator": {
-              "end": 856,
-              "kind": "line_range",
-              "start": 826
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
-            "content": "sha256:b89852bc347da4192928083ff335e2fd89d63f78f7f4c82dece29643115c5d0d",
-            "locator": {
-              "end": 314,
-              "kind": "line_range",
-              "start": 303
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_review.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "73": {
       "note": "The structured-value helper assertion checks equal canonical text for equal mappings with different key order. Its fixture-driven both-sides composition/round-trip is retired.",
       "targets": [
@@ -10007,24 +8905,6 @@
             "path": "mcp/src/agents_remember/memory/knowledge/refusals.py"
           },
           "kind": "code"
-        }
-      ]
-    },
-    "98": {
-      "note": "**Historical source-bound reference account, not an operative override:** The cases that measure the operation at the CLI, and one that measures the review surface's before half.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "5326dde5297deef1bfee2f628ae5f7843ca2e89d",
-            "content": "sha256:c772e97ba2afad7e7eb09cbdb2c583708e0b0aefeb749587fd3c3371a0bd4665",
-            "locator": {
-              "end": 141,
-              "kind": "line_range",
-              "start": 141
-            },
-            "path": "mcp/tests/test_knowledge_review_resolution_and_route.py"
-          },
-          "kind": "test"
         }
       ]
     },

@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Hermetic unit regression suite (4 tests) proving Stage 2B generic record validation, `keep`-list sanitation, family `examined` full coverage, committed MQC record handling, and `because` truthiness stripping.
+Hermetic unit regression suite proving Stage 2B generic record validation, `keep`-list sanitation, family `examined` full coverage, committed MQC record handling, and `because` truthiness stripping.
 
 ## Code Commentary
 
@@ -14,7 +14,7 @@ Registered in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and decla
 
 ## Relationships
 
-Tests `application/curation_pipeline/{stage2_relations,stage2_relations_validation,alignments}.py` using `curation_pipeline_test_support.py`.
+Tests `application/curation_pipeline/alignments.py`, `stage2/{relations,relations_validation}.py`, and `stage3/{mqc,publish}.py` using `curation_pipeline_test_support.py`.
 
 ## Evidence
 

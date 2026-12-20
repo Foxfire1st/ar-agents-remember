@@ -3,8 +3,25 @@
   "proves": [
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:9337b58132e55dd041342cab9a9d01ba011e761a037388dfaab0e68e33ab0a19",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:b0e1f8dd32828da8beb82c96cb85922e136402eb87cf2b6756f1d200584866e4",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestOpenAICompat.test_a_local_server_needs_no_key_and_reports_both_cache_tiers"
+        }
+      },
+      "facet": "Proves OpenAICompatBackend._payload uses profile.effective_max_tokens (16,384 when raw max_tokens is None on 32,768 context) over extra_body and allows explicit per-request max_tokens overrides (123).",
+      "id": "PRF-0JC1A5",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-BP59VR",
+        "leaf": "261112-BUG-L108"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:27f2dafe74c390087393f5cb8f096cc5a78dfb3fafc15d6a99c9ada8f98fa36f",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_a_permission_a_failed_turn_and_a_dead_seat_fail_closed"
@@ -20,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:3d9506a32bd49dc3ba9b5eb5e1d5788d6ad0cea6cfdfef37a64df495cb22373b",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:8cd16da0b5f22c9ac357a602d50a3b34754da2649bbfa095441144745aa71357",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_mid_leaf_unavailable_on_reused_seat_rotates_and_resends_prefix"
@@ -37,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:c22567dc0e0524cf5cb460f39f32870f3e59cf41e8c676d1f583f17edd048c58",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:0375521d6492e04f6df6ad4ee537fbbf3354506a175ae6d44c93bf542a455476",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_interleaved_backends_isolate_prompt_files_without_cross_deletion"
@@ -54,8 +71,59 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:e171cb24851fe1bdda9494c48a3e670079dc58b4c212c4e10118cff0d0cecfa0",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:2944485d94a1c5f13d45580a7980bc96577920ce2a853257555d16fdfbf4581b",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestJsonExtract.test_strict_json_single_fence_and_fail_closed_diagnostics"
+        }
+      },
+      "facet": "Proves strict JSON parsing, single outer fence stripping, and fail-closed line/column diagnostics rejecting think tags, surrounding prose, and trailing commas.",
+      "id": "PRF-3CSBF9",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-BP59VR",
+        "leaf": "261112-BUG-L108"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:6ce08e79afb36f5a873164b817dd8b1f980a6a3a95856bac69c54973740e0fa5",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestJsonExtract.test_unclosed_nested_object_json_triggers_openai_json_retry"
+        }
+      },
+      "facet": "Proves unclosed nested JSON fails closed and triggers bounded OpenAI JSON retry.",
+      "id": "PRF-3RFERH",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-BP59VR",
+        "leaf": "261112-BUG-L108"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:b63a05b3eac954e1d7f5cb28d4286cdfc9a61839415b7345e716be1f9a02e65b",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestOpenAICompatStructuredIO.test_execute_batched_items_recursive_halving_and_single_item_bounds"
+        }
+      },
+      "facet": "Proves recursive batch halving, unique monotonic call IDs, in-memory CallRecord logging of returned failed/succeeded replies, unified singleton retry budgets, and nested reask overflow containment.",
+      "id": "PRF-6F9P56",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-0GBWN7",
+        "leaf": "261112-BUG-L108"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:4571b49f1c4ef74d7c8628ce4510a89712c0d512326c2956c81274850c7d783e",
         "locator": {
           "kind": "symbol",
           "name": "TestTokenGate.test_prompt_budget_follows_window_without_arbitrary_ceiling_and_refuses_too_small"
@@ -71,25 +139,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:c3b97dcda184fc61d110539aef0db47e64a5fa5cdb046c192883343f4b8b260d",
-        "locator": {
-          "kind": "symbol",
-          "name": "TestJsonExtract.test_strict_json_is_never_rewritten_and_think_inside_a_string_survives"
-        }
-      },
-      "facet": "Proves valid JSON containing <think>...</think> inside a string parses strictly with preparse_used=False and unmodified content.",
-      "id": "PRF-7QE1QF",
-      "invariant": "INV-BP59VR",
-      "origin": {
-        "handoffEntry": "261210-GCP-L1 / L1-R1-F06+F07+F09",
-        "leaf": "261210-GCP-L1"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:3f77dcc1ce8fe2a2ce3dff45f8bebc6c08e72a7cbeac43eefa9e96841a1679ff",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:9c97b15e0d0d724f34b6e8801fcdec083315ad277ff552d90109f69ec7b3f9cd",
         "locator": {
           "kind": "symbol",
           "name": "TestOpenAICompat.test_over_budget_request_fails_closed_without_sending_or_truncating"
@@ -105,8 +156,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:1f0b16e2f22291da4accf15a9a6220aaec11fb7d97c4335dd58ad927122c8735",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:08d2b0d0c12df722fa01410351ba380a14ed904acbef921b1c3ce2614e7e34f9",
         "locator": {
           "kind": "symbol",
           "name": "TestOpenAICompat.test_the_key_is_never_printed_and_a_missing_one_fails_loud"
@@ -122,8 +173,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:0a650129c38f598bb37e1e06bc23de8350424d088644366607e44ae74c59e691",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:e46bb8e35a6a65765985603388d0dfcc539bfb2f39a154248b3c5ee7a9ffb5e2",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_single_scratch_folder_reused_across_rotations_and_backends"
@@ -139,8 +190,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:f3a17df08fc8ab857577cb8cecca34797bd8713f8cf9014a3359a1d4d561681c",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:b873c075647276e771a7d35e6d9217f11fa92710d3ff3db1a87e40bdbaf754ab",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_reuse_session_deduplicates_prefix_tracks_dual_tokens_and_rotates"
@@ -156,25 +207,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:1d9f8e3b2f90b0637a6d7d18c1f82492593e88654f845ac0379d58a2bf6c5d8f",
-        "locator": {
-          "kind": "symbol",
-          "name": "TestJsonExtract.test_depth_zero_scan_never_extracts_nested_object_from_broken_outer_json"
-        }
-      },
-      "facet": "Proves _scan_values scans depth-0 values only and never extracts an inner object from broken outer JSON.",
-      "id": "PRF-GHARWG",
-      "invariant": "INV-BP59VR",
-      "origin": {
-        "handoffEntry": "E-BP59VR",
-        "leaf": "261210-GCP-L3"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:54e4f6f4a1e709eaf9d93dcc9c62a5a1067cefc21c7a900d9064a1836fdcef35",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:b3ea53d0773226d1abfd92fbfbec7599738969d853c10da1c24342359dff9453",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_mid_leaf_later_turn_on_reused_seat_rotates_and_resends_prefix"
@@ -190,8 +224,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:eba3166cb3f5b4fe0b10eed0aa8eaf643b5359a780eba3c7a75630db350fa0a6",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:f45e6432a77288f9f0a8d5f309971b4e67004b1bd3361769fa60f1bcd8baa127",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_scratch_startup_sweep_removes_stale_prompt_files_only"
@@ -207,8 +241,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:da1dfa02e987e34deed5259a48221d0113f692810b69d08f2ed0ab799bd56e14",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:71ab279d76ff6854c268f100edef862ebb68821b629773dc79a4e177433f350c",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_a_reply_is_parsed_and_the_seat_is_archived_on_close"
@@ -224,8 +258,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:b0cab7f933993d84a0a52ce9eb31b1263534fcca0a05493c93bfa20fc88bb39a",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:e44c7e5fbb9794582a944b3f7ad511cb2ed2c09dfe7b37bb22d8930eee04ed3f",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_the_launch_carries_the_real_exclusion_record_and_a_codex_seat_is_refused"
@@ -241,8 +275,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:5b0e227c1a704420306cf420f5c3dbc82e83522b5b6dbd9c513da1b417de2117",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:86f7eedbd2eb421386f6c07a3a553c58a5a1c7015fbedd68ac37dbd7c1257c3d",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_a_distinct_slice_gets_a_fresh_seat_when_reuse_is_disabled"
@@ -258,8 +292,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:80b25d8365aaddb54847c50d7ca68c615d9cc23245470507e475cb2e2a5ded46",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:258be77756cd7b5890d3f2fb7f9b673d5f962a2fa9f125db808335dbd53980f8",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_the_first_prompt_is_a_sent_turn_and_every_turn_reads_its_own_id"
@@ -275,24 +309,7 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:69accde14e2ece167eb843035096e3610f0d0991d35b8696eb728846e1690782",
-        "locator": {
-          "kind": "symbol",
-          "name": "TestOpenAICompat.test_a_local_server_needs_no_key_and_reports_both_cache_tiers"
-        }
-      },
-      "facet": "Proves OpenAICompatBackend._payload honours profile.max_tokens over extra_body and allows per-request overrides.",
-      "id": "PRF-SSM0YW",
-      "invariant": "INV-BP59VR",
-      "origin": {
-        "handoffEntry": "E-BP59VR",
-        "leaf": "261210-GCP-L3"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
         "content": "sha256:c4d1adcec81cdf899f76dfaad8381e7054c4f121bc85cf77b1e5f5e9dfa7188a",
         "locator": {
           "kind": "symbol",
@@ -309,8 +326,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:5e4ccdb3ab3c6d3b504735e4463f0c40e196f0b454aa8a29fd99a499634d9b57",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:2802a126f5140627025bf4361a35bd1a92539ffd410e3379c43eb5234c4183c3",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_a_host_failure_and_an_uncertain_launch_archive_the_minted_id"
@@ -326,8 +343,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:c06d5ff636980cce75d7e3d0042ca210f3b80d7f6f72e949ee65297ad9bd34fc",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:7fb7af194241bd40deb64dd347ececa05c2902a9fa190b2311e4e81ba25a7f7e",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_scratch_root_refuses_symlink_non_dir_wrong_uid_loose_mode_and_forbidden_root"
@@ -343,8 +360,8 @@
     },
     {
       "anchor": {
-        "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-        "content": "sha256:3d1dbffd4317c8a6524f3c2ee542cfc621c9359c2d98c5e83bba4d02f3f0c007",
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:7b8dd626964293d78b27bce641be7fae00e79987156e93ec3544d41251da3bea",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_prompt_files_unlinked_on_rotation_failure_exhausted_repair_and_interrupt"
@@ -357,17 +374,34 @@
         "handoffEntry": "E-ZKDE8P-SINGLE-SPACE",
         "leaf": "261210-GCP-L3"
       }
+    },
+    {
+      "anchor": {
+        "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+        "content": "sha256:409974a85423ed7c65a15bebfd9e40727acb7745b7f67da61b4cdaa577d98658",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestOpenAICompatStructuredIO.test_structured_output_fallback_reasoning_and_preflight"
+        }
+      },
+      "facet": "Proves response_format modes, HTTP-400 json_schema->json_object fallback caching in complete_json only after a verified JSON dict reply, context-overflow preservation, gateway HTTP-502 structured_output_failed length classification, telemetry-only reasoning isolation, reasoning_exhausted_tokens classification, and preflight HTTP-200 chat JSON validation (Boolean ok is True) with pre-extract/pre-clip key redaction.",
+      "id": "PRF-YR377S",
+      "invariant": "INV-K78K4Z",
+      "origin": {
+        "handoffEntry": "BUG-R108-structured-io",
+        "leaf": "261112-BUG-L108"
+      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Hermetic backend tests (29 cases) cover JSON extraction (depth-zero outer scan and unclosed-object retry), fail-closed prompt budgeting and over-budget refusal, OpenAI-compatible HTTP plugin, real `PaseoHost.build_launch` exclusion, session reuse with prefix deduplication/proactive rotation, single reusable `0o700` scratch folder hardening/concurrency/sweep/per-seat prompt-file cleanup, and factory construction.",
+      "note": "Hermetic backend tests cover strict JSON extraction and single-fence stripping with fail-closed diagnostics, prompt budgeting and over-budget refusal, OpenAI-compatible structured output fallback/reasoning/preflight/batch-halving (`TestOpenAICompatStructuredIO`), real `PaseoHost.build_launch` exclusion, session reuse and scratch-folder hardening (`TestHostSeat`), and factory construction.",
       "targets": [
         {
           "anchor": {
-            "blob": "f0da4c6eb8bc2e7bc41f95c467157998494c8fbf",
-            "content": "sha256:c5088384d79dcb9bda1e7cdf11b0d5995723d7e0a4220c38c0d7c00a40e6492d",
+            "blob": "0261df9936fd3cc64e7c76516b572a195079c783",
+            "content": "sha256:b976d5fd941ae546ea56467cf011b1d4b6efc7e69bf0f337f51f6fedf69fcbfb",
             "locator": {
               "kind": "file"
             }

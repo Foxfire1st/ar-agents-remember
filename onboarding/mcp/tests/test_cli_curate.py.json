@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "94d4b14b32d85c3d9ba0393545b47ad98cec240e",
-        "content": "sha256:86bbbfb9f5c2aaa470c62173e01fae976ab7333894e473bc9f0421bacda856f9",
+        "blob": "f1389e6769f75d7793880a8f1f84f6f216477cf0",
+        "content": "sha256:718e3434a5e6c275c0aeb2c87200667edc18c9d51e61f99bd1e227e61098fb2c",
         "locator": {
           "kind": "symbol",
           "name": "test_a_config_refusal_closes_the_built_backend"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "94d4b14b32d85c3d9ba0393545b47ad98cec240e",
-        "content": "sha256:49d457c8bb73669da60d2e46a1c8bfd95c8ee4cb3e236e62e919df090a666769",
+        "blob": "f1389e6769f75d7793880a8f1f84f6f216477cf0",
+        "content": "sha256:537a232ef515df11825b9c794da52ca3f67081bb093fc7460235c6ea537e32a1",
         "locator": {
           "kind": "symbol",
           "name": "test_run_passes_the_contract_worktrees_and_prints_the_receipt"
@@ -39,12 +39,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Hermetic CLI tests verify finite-command registration, active-settings `--config` help, contract worktree wiring, exit codes `0`/`1`/`2`, backend cleanup on config refusal, and remedy-only error messages.",
+      "note": "Hermetic CLI tests verify finite-command registration, active-settings `--config` help, contract worktree wiring, `worktree_services` binding, SIGTERM/lease release, pre-backend refusals for stale-repo and official-memory cases, `EXIT_REFUSED` handling for missing contracts/memory worktrees/profiles and `build_backend` errors, backend cleanup on config refusal, and absence of `\"docs/\"` and `\"settings-json.md\"` strings in `cli/curate.py` source.\n\nAnchor: file",
       "targets": [
         {
           "anchor": {
-            "blob": "94d4b14b32d85c3d9ba0393545b47ad98cec240e",
-            "content": "sha256:c9f69ffb5b59960f76246a43ae9347a36f7640b19ba1fe00788517f151ae5f64",
+            "blob": "f1389e6769f75d7793880a8f1f84f6f216477cf0",
+            "content": "sha256:fb3a9f82eddaddbf1a7aee3a5eb30c55c8251c87e789946191dfb271f144f888",
             "locator": {
               "kind": "file"
             }

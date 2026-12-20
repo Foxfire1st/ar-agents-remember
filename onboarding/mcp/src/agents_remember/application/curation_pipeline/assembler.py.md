@@ -14,7 +14,7 @@ Owns in-memory handoff drafting (`HandoffDraft`), provenance and baseline-dispos
 
 ## Relationships
 
-Consumed by `orchestrator.py`, `alignments.py`, `stage1_card_repair.py`, `stage2_knowledge.py`, `stage2_relations.py`, `stage3_publish.py`, `stage3_mqc.py`, and `stage3_rejudge.py`.
+Consumed by `orchestrator.py`, `alignments.py`, `post_mqc_checkpoint.py`, `stage1/card_repair.py`, `stage2/{knowledge,knowledge_validation,relations}.py`, and `stage3/{publish,mqc,rejudge,review_repair}.py`.
 
 ## Evidence
 

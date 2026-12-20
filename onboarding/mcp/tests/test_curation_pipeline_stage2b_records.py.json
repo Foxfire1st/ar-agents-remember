@@ -3,12 +3,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 2B record tests prove generic subject normalization, keep-list dry-run sanitation, full family `examined` coverage, and `because` truthiness stripping.\n\nAnchor: `test_generic_subject_normalization_record_validation_and_weakness_dry_run`; `test_entry_statement_keep_and_family_generic_keep_dry_run`; `test_family_examined_full_coverage_and_committed_mqc_records`; `test_family_because_truthiness_strip_and_got_helper`",
+      "note": "Stage 2B record tests prove generic subject normalization, keep-list dry-run sanitation, full family `examined` coverage, and `because` truthiness stripping.",
       "targets": [
         {
           "anchor": {
-            "blob": "2591734fa9a60c7ded0827952415cb0b6b638913",
-            "content": "sha256:c9ef225707aed55b57420c4402a220eea7815e29ca3e3f65ef2ecff608698430",
+            "blob": "f5ee50886972d5471d1c9c2e009d07b228d10ac9",
+            "content": "sha256:e394b48f347ed072c1c3d4f39210e5a080665bca4c6520ad5c31c6218bc027db",
             "locator": {
               "kind": "file"
             }

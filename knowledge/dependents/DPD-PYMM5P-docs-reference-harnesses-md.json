@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
-    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
+    "codeTree": "76bf34201dc38ba596d6779003ec60755111f712",
+    "commit": "cd220cb1553c614d91b7d57989a294c440eaf74f",
     "role": "curator",
-    "statement": "Verified docs/reference/harnesses.md lines 73-86 documenting ar-curator-observer (@getpaseo/plugin/server/provider v1 on pinned Paseo 0.17.4), zero paseo/config.json entry, picker exclusion and direct-start refusal, pure read-only composer, and Paseo-down Local openai_compatible headless fallback.",
-    "task": "261112-BUG-L101",
+    "statement": "Verified docs/reference/harnesses.md (lines 1-280, including curator-pipeline harness admission and ar-curator-observer at lines 15-16, 74-86, 117, 162-163) remains accurate after mcp/src/agents_remember/kernel/_agentic_settings_core.py updated only curatorPipeline profile constants and fields (lines 41-63, 115, 518-534).",
+    "task": "261112-BUG-L108",
     "uncommitted": true
   },
   "document": "docs/reference/harnesses.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 19,
+  "revision": 20,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
     {
-      "blob": "4b4f77a811022df3aff9df3682d2fd8abed66210",
+      "blob": "63ddd7b89e446cedfe8d3967873d38e4d38413e1",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
@@ -152,14 +152,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T05:04:56+01:00",
+    "at": "2026-12-20T12:37:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L101",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121703-0002-4000-8000-261112000101",
+    "seat": "26122011-0002-4000-8000-261112000108",
     "task": "261112-BUG"
   }
 }

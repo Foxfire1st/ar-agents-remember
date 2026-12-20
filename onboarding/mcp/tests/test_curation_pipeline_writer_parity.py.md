@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Hermetic integration and unit regression suite (5 tests) proving real `leaf_write_report` dry-run parity across all five handoff kinds, prompt-vs-writer schema parity, and `align_unreanchored_moved_rows` canonical invariant-row compliance.
+Hermetic integration and unit regression suite proving real `leaf_write_report` dry-run parity across all five handoff kinds, prompt-vs-writer schema parity, and `align_unreanchored_moved_rows` canonical invariant-row compliance.
 
 ## Code Commentary
 
@@ -14,7 +14,7 @@ Registered in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and decla
 
 ## Relationships
 
-Tests `application/curation_pipeline/{alignments,prompts,stage2_*,stage3_rejudge}.py` against `application/knowledge_write_route.leaf_write_report` using `curation_pipeline_test_support.py`.
+Tests `application/curation_pipeline/{alignments,prompts}.py`, `stage1/cards.py`, `stage2/{knowledge,relations}.py`, and `stage3/rejudge.py` against `application/knowledge_write_route.leaf_write_report` using `curation_pipeline_test_support.py`.
 
 ## Evidence
 

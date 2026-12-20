@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "b11419ef3666d493bdd8777bbd996af82cef719e",
+        "blob": "6f64630f4df4977cd00cff56913d807d08bb971a",
         "content": "sha256:4b13221c23625cdd9099c61a284a6a9c7febb9b612d96a240d32fd6516f36c44",
         "locator": {
           "kind": "symbol",
@@ -22,12 +22,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 3 commit tests prove dry-run cleanup, mandatory pre-MQC route-index refresh, bounded fresh rejudgment execution, dangling cover stripping, and zero-cost deterministic alignments.\n\nAnchor: `test_stage3_dry_run_commit_mqc_guards_and_coherence_publish`; `test_stage3_refreshes_route_index_before_mqc_and_raises_on_failure`; `test_stage3_executes_requested_rejudgments_and_rejects_non_deferred_skip`; `test_deterministic_alignment_does_not_burn_writer_repair_rounds`",
+      "note": "Stage 3 commit tests prove dry-run cleanup, mandatory pre-MQC route-index refresh, bounded fresh rejudgment execution, dangling cover stripping, and zero-cost deterministic alignments.",
       "targets": [
         {
           "anchor": {
-            "blob": "b11419ef3666d493bdd8777bbd996af82cef719e",
-            "content": "sha256:ede50694c0019fad445a2a8655895ae4595b67cb66e0c20ab081fb27fa296e48",
+            "blob": "6f64630f4df4977cd00cff56913d807d08bb971a",
+            "content": "sha256:3e990e059a00f9580243fe401c43e1f52de18aad3128fd214cd1c0a771462540",
             "locator": {
               "kind": "file"
             }

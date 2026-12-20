@@ -188,7 +188,7 @@
       ]
     },
     "4": {
-      "note": "The module is selected in unit-regression and listed on its four source-derived artifact consumer lists.",
+      "note": "The module is selected in unit-regression and listed on its four source-derived artifact consumer lists.\n\nAnchor: `214-214`; `345-345`; `3135-3135`; `4476-4476`; `5787-5787`",
       "targets": [
         {
           "anchor": {
@@ -205,7 +205,7 @@
         },
         {
           "anchor": {
-            "blob": "8177e9204a88d5374a50472a4f4e572528f207e8",
+            "blob": "239215e97dcfb9890b9ccee874f44ddfac1f5014",
             "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
               "end": 345,
@@ -218,12 +218,12 @@
         },
         {
           "anchor": {
-            "blob": "8177e9204a88d5374a50472a4f4e572528f207e8",
+            "blob": "239215e97dcfb9890b9ccee874f44ddfac1f5014",
             "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
-              "end": 3133,
+              "end": 3135,
               "kind": "line_range",
-              "start": 3133
+              "start": 3135
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -231,12 +231,12 @@
         },
         {
           "anchor": {
-            "blob": "8177e9204a88d5374a50472a4f4e572528f207e8",
+            "blob": "239215e97dcfb9890b9ccee874f44ddfac1f5014",
             "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
-              "end": 4474,
+              "end": 4476,
               "kind": "line_range",
-              "start": 4474
+              "start": 4476
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -244,12 +244,12 @@
         },
         {
           "anchor": {
-            "blob": "8177e9204a88d5374a50472a4f4e572528f207e8",
+            "blob": "239215e97dcfb9890b9ccee874f44ddfac1f5014",
             "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
-              "end": 5785,
+              "end": 5787,
               "kind": "line_range",
-              "start": 5785
+              "start": 5787
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

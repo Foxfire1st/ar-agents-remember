@@ -104,5 +104,5 @@ the production path to drive.
 - The record's assessments collection that the publish action accepts holds each assessment identity once, a rule kept separate from judgment-to-candidate coverage. [6]
 
 - The lifecycle catalog lists this module as an exact consumer of `mcp/tests/_user_settings_guard.py` (`evidence-lifecycle.toml:65, 275`).
-- The lifecycle catalog lists `mcp/tests/test_curator_review_assessment_publication.py` among the exact consumers of `mcp/tests/curator_coherence_test_support.py` (`:1437`) and `mcp/tests/fixtures/repository_profiles/node/package-lock.json` (`:3063`). [8]
 
+- The lifecycle catalog lists `mcp/tests/test_curator_review_assessment_publication.py` among the exact consumers of `mcp/tests/curator_coherence_test_support.py` (`:1439`) and `mcp/tests/fixtures/repository_profiles/node/package-lock.json` (`:3065`). [8]

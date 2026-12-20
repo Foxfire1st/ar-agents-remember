@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "24b8f9004e075ca77f2db930807fe7572a941fb4",
+        "blob": "96b0de0b7a4223b195a835631353bba9e50585df",
         "content": "sha256:0c1abeba75e22de75e554b2ef8be8bdd74dca94dc89af615b657419618b701b9",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "24b8f9004e075ca77f2db930807fe7572a941fb4",
+        "blob": "96b0de0b7a4223b195a835631353bba9e50585df",
         "content": "sha256:58e2af289398a81be03f3ec39feddf74e152005d239a573a5c67315463bf58e4",
         "locator": {
           "kind": "symbol",
@@ -39,12 +39,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 1 guard tests prove citation-cell source validation, Pass-2 unresolved-target monotonicity, withdrawn-ref normalization, counted onboarding traces, and oversized-diff summary fallback.\n\nAnchor: `test_citation_source_guard_and_pass2_unresolved_monotonicity`; `test_withdrawn_refs_normalization_and_neutral_dropped_marker_hint`; `test_onboarding_trace_uses_counted_change`; `test_uncovered_unexplained_hunks_1_item_per_file_and_oversized_diff_fallback`",
+      "note": "Stage 1 guard tests prove citation-cell source validation, Pass-2 unresolved-target monotonicity, withdrawn-ref normalization, counted onboarding traces, and oversized-diff summary fallback.",
       "targets": [
         {
           "anchor": {
-            "blob": "24b8f9004e075ca77f2db930807fe7572a941fb4",
-            "content": "sha256:500ef93cecd0786e96bea2608f2edbfc614f775612f74ecbe1612104c5c8a815",
+            "blob": "96b0de0b7a4223b195a835631353bba9e50585df",
+            "content": "sha256:8f8dc0905b9379dda5215b5332713cc25825baef64cff0c636eee009884ac4be",
             "locator": {
               "kind": "file"
             }

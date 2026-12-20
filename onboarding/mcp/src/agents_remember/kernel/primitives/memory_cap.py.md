@@ -23,14 +23,14 @@ command, the mechanism, the cap bytes, and the policy key.
 `plan_capped_command` picks the mechanism after a positive cap was explicitly
 configured:
 
-- **systemd scope** (primary when `systemd_scope_available()`, lines 52-71,
+- **systemd scope** (primary when `systemd_scope_available()`, lines 50-67,
   says yes): `systemd-run --scope -p MemoryMax=<bytes>`, with `--user` added
   for non-root users. It deliberately does not set `MemorySwapMax=0`, so the
   host's normal swap policy remains available. An over-cap run is OOM-killed
   inside its own scope (subprocess returncode -9, shell 137).
 - **rlimit fallback**: the command runs the wrapper with
   `--memory-cap-bytes <bytes>` inserted after `-m <module>` by
-  `with_self_cap` (lines 79-93); the wrapper applies `RLIMIT_AS` and an
+  `with_self_cap` (lines 77-89); the wrapper applies `RLIMIT_AS` and an
   over-cap run dies with `MemoryError`.
 
 There is no default cap. `AR_QUALITY_MEMORY_CAP` is the env var the wrapper sets
@@ -70,16 +70,10 @@ No relevant external documentation is configured for the memory-cap module.
 ### Repo-Internal References
 
 - Preview reports the selected resource mode and planned command. [1]
-- Execution follows the selected capped or uncapped command plan. [2]
-
-
+- Execution forwards the configured cap through the profile adapter and wrapper self-cap helper. [2]
 - The settings model for `orchestration.qualityGate`, including the host-managed `None` default. [3]
-
-
-
-
-
 - The fail-loud parser for `orchestration.qualityGate`: unknown keys are refused, and an absent or empty block leaves the memory cap unset (executor runtime-managed). [4]
+- Explicit cap planning selects systemd scope availability (`50-67`) or rlimit self-cap insertion (`77-89`) via `plan_capped_command`. [5]
 
 
 

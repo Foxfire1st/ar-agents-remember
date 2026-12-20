@@ -102,7 +102,7 @@ None known for the MX-FIX-4 application entry point boundary.
 
 ### Role Runtime and Scope
 
-When a task-scoped config has replaced repo.memory_root with a leaf root, `_refuse_official_memory` obtains the original configured repository only after `require_configured_contract_repositories` proves repository lineage and candidate worktree identity. That guard remains the ordinary leaf route. Without a contract, the existing fixer and route-index apply admit only a declared repository whose resolved memory root is the declared converted root, has no attributed baseline, and has no linked memory worktree. An unreadable worktree list refuses. The result names `admission: pre-baseline`; a failed condition writes nothing.
+When a task-scoped config has replaced repo.memory_root with a leaf root, `_refuse_official_memory` obtains the original configured repository only after `require_configured_contract_repositories` proves repository lineage and candidate worktree identity. That guard remains the ordinary leaf route, exposed publicly via `require_leaf_memory_writer_scope` for callers (including guided curation CLI/transactions) to enforce configured leaf-memory writer authority before opening a write transaction. Without a contract, the existing fixer and route-index apply admit only a declared repository whose resolved memory root is the declared converted root, has no attributed baseline, and has no linked memory worktree. An unreadable worktree list refuses. The result names `admission: pre-baseline`; a failed condition writes nothing.
 Unconverted format names the shared conversion procedure; other admission failures
 retain their missing-condition and leaf-route guidance. Once a baseline exists the contractless write is refused. This is a card/index admission, not permission to author knowledge or to commit.
 
@@ -182,11 +182,11 @@ The ordinary leaf writer guard and measured pre-baseline admission remain. The o
 
 ## 260918-TSIP-L6 Branch Authority Unavailable, Answered In The Envelope
 
-`memory_baseline_adopt_tool` (`:756-793`) now catches `BranchAuthorityUnavailable` — the typed
+`memory_baseline_adopt_tool` now catches `BranchAuthorityUnavailable` — the typed
 condition raised when a repository's default-branch authority was never **recorded** — and answers
-through `_baseline_adopt_refusal` (`:796-820`) instead of letting a traceback take `ok`, `status`
+through `_baseline_adopt_refusal` instead of letting a traceback take `ok`, `status`
 and `nextAction` with it (`T34`). That is the shape its sibling `memory_baseline_status_tool`
-(`:739-753`) already uses for the same repository: a memory repository that has never recorded its
+already uses for the same repository: a memory repository that has never recorded its
 default-branch authority is an ordinary precondition, not a crash.
 
 The catch is deliberately narrow. `BranchAuthorityUnavailable` means *the authority this operation
@@ -254,7 +254,6 @@ is the case that holds that boundary, and the docstring states it.
 
 
 
-- Citation fixing and route-index apply use the ordinary leaf write guard or the measured converted pre-baseline admission. [27]
 
 
 - Frozen implementation of _refuse_official_memory supporting the stated file behavior. [28]
@@ -290,7 +289,6 @@ is the case that holds that boundary, and the docstring states it.
 
 
 
-- The controller attaches the curator checklist and enclosure-local worklist for the full scoped publication. [17]
 
 
 - Carryover options forward approval intent and explicit review selection without a commit subject. [37]
@@ -302,3 +300,6 @@ is the case that holds that boundary, and the docstring states it.
 
 - `citation_fix_tool` accepts `refresh_briefs: bool = True` and attaches exact `writeManifest` across pre-baseline and leaf routes. [45]
 - `route_index_refresh_tool` emits `writtenIndexes` and `writeManifest` exclusively on the refresh response while keeping shared closeout serializers unchanged. [46]
+
+- The controller attaches the curator checklist and enclosure-local worklist for the full scoped publication. [17]
+- Citation fixing and route-index apply use the ordinary leaf write guard (also exported as `require_leaf_memory_writer_scope`) or the measured converted pre-baseline admission. [27]

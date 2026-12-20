@@ -1,14 +1,33 @@
 {
   "path": "mcp/src/agents_remember/models/curation_pipeline/calls.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "16fdc0590332040ec2e97e356746a7cfdb74df2a",
+        "content": "sha256:2c7f790343ef3cb42c7df3f0f92999392c3858c45981b2e490a7312a0ced2981",
+        "locator": {
+          "kind": "symbol",
+          "name": "stage_response_schema"
+        }
+      },
+      "id": "RLZ-HB6P8T",
+      "invariant": "INV-K78K4Z",
+      "origin": {
+        "handoffEntry": "BUG-R108-structured-io",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Generates phase-specific JSON Schema dictionaries directly from Pydantic stage response DTOs for LLMCallRequest.response_schema.",
+      "role": "primary-authority"
+    }
+  ],
   "references": {
     "1": {
-      "note": "`LLMCallRequest` and `LLMCallResult` define the immutable request/response and telemetry shapes of a curated-pipeline model call.",
+      "note": "`LLMCallRequest` (including optional `response_schema`) and `LLMCallResult` (including `reasoning_content` and `reasoning_chars`) define the immutable request/response and telemetry shapes of a curated-pipeline model call.",
       "targets": [
         {
           "anchor": {
-            "blob": "59f93941295b6353406dd72121851898503dca56",
-            "content": "sha256:0da184e44b3d626508d3389ee31541c7af4434ad0ef6edc9f88f1fe5036d5c87",
+            "blob": "16fdc0590332040ec2e97e356746a7cfdb74df2a",
+            "content": "sha256:f324728e5b764a98c609e78f6cd546371920263d68a602ec1c0c156d6d09ee45",
             "locator": {
               "kind": "symbol",
               "name": "LLMCallRequest"
@@ -18,11 +37,71 @@
         },
         {
           "anchor": {
-            "blob": "59f93941295b6353406dd72121851898503dca56",
-            "content": "sha256:3f95c8e01186d351478dcaa9296ebb850e28f2f505b899e466875942f9cf00bd",
+            "blob": "16fdc0590332040ec2e97e356746a7cfdb74df2a",
+            "content": "sha256:e69bd8bb370068e65f3ef19cadf19ab95f5ed0fb64327e7e68b39967363816fb",
             "locator": {
               "kind": "symbol",
               "name": "LLMCallResult"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Pydantic stage response models (`StageItemsResponseModel`, `Stage3RepairPatchResponseModel`, `Stage3CoherenceResponseModel`) and schema helpers (`response_schema_for_model`, `stage_response_schema`) generate phase-specific JSON Schemas for structured backend requests.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "16fdc0590332040ec2e97e356746a7cfdb74df2a",
+            "content": "sha256:4f21e1b0f87543e3d8bd201b3a6654bab0d4b0a4c31b7fcce3c97a7869aaa4b4",
+            "locator": {
+              "kind": "symbol",
+              "name": "StageItemsResponseModel"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16fdc0590332040ec2e97e356746a7cfdb74df2a",
+            "content": "sha256:e0bf2cd7469a285e82874a082523d7287ca9d1ac0db16834a074b5266906f709",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage3RepairPatchResponseModel"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16fdc0590332040ec2e97e356746a7cfdb74df2a",
+            "content": "sha256:2ccdad262a863519dbe841587d660aaeb6da34f8e6fe3fa04a1ec2ef24f15854",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage3CoherenceResponseModel"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16fdc0590332040ec2e97e356746a7cfdb74df2a",
+            "content": "sha256:a6ce71f8a1aa86dbfd60811e34b801a48e25b8e38ad8d20c4fe35ed7ba94c166",
+            "locator": {
+              "kind": "symbol",
+              "name": "response_schema_for_model"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16fdc0590332040ec2e97e356746a7cfdb74df2a",
+            "content": "sha256:2c7f790343ef3cb42c7df3f0f92999392c3858c45981b2e490a7312a0ced2981",
+            "locator": {
+              "kind": "symbol",
+              "name": "stage_response_schema"
             }
           },
           "kind": "code"

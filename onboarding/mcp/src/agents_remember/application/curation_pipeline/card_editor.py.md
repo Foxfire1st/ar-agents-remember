@@ -14,7 +14,7 @@ Delegates table parsing to `memory_quality.style.document_shape` (`inline_scan`,
 
 ## Relationships
 
-Uses `memory_quality.knowledge_validator.markers.find_markers`, `memory_quality.knowledge_validator.rules_overviews.{PURPOSE_HEADINGS,scan_overview}`, `memory_quality.style.document_shape.{inline_scan,tables}`, and `memory_quality.style.citations.{cells,model}`. Called by `stage0_prep.py`, `stage1_cards.py`, `stage1_card_repair.py`, and `stage3_mqc.py`.
+Uses `memory_quality.knowledge_validator.markers.find_markers`, `memory_quality.knowledge_validator.rules_overviews.{PURPOSE_HEADINGS,scan_overview}`, `memory_quality.style.document_shape.{inline_scan,tables}`, and `memory_quality.style.citations.{cells,model}`. Called by `batching.py`, `prompts.py`, `stage0/prep.py`, `stage1/{cards,card_repair}.py`, and `stage3/{mqc,repair_scope,review_repair}.py`.
 
 ## Evidence
 

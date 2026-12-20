@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Package marker docstring for Stage 3 publish, MQC, coherence, and scoped repair subpackage.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8a2ef85e8d8f4ef71e7b80ce03836d0b0eefd1ea",
+            "content": "sha256:327bbdd11f28f7c2d5873a3d7d81ca03ab2bbe9bc56a8a7a54f2924586692de8",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

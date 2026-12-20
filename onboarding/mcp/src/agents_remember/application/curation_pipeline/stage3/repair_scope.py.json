@@ -1,0 +1,146 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/repair_scope.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "5e2c30c0e2c00e03077537cd1b33d514470c0b85",
+        "content": "sha256:12b4e4860a472d2f76646373db40addb57d8cecb411839d0106ee522ab82733c",
+        "locator": {
+          "kind": "symbol",
+          "name": "derive_repair_target_scope"
+        }
+      },
+      "id": "RLZ-T9JZVH",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C3",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Derives closed sets of allowed onboarding cards, knowledge record IDs, and INV-* rejudgment subjects strictly from sealed findings and verdict excerpts.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`SealedFindingSpec`, `RepairVerdictSpec`, `RepairTargetScope`, `load_repair_verdict_spec`, `_read_verified_verdict_text`, `_extract_verdict_excerpts`, and `derive_repair_target_scope` validate sealed verdict inputs, slice latest-round finding excerpts, and derive strict repair target scopes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5e2c30c0e2c00e03077537cd1b33d514470c0b85",
+            "content": "sha256:3de44a9fb1f71fb746ce45c97dc2eba34431270728a7fff8df55345d52be9a11",
+            "locator": {
+              "kind": "symbol",
+              "name": "SealedFindingSpec"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5e2c30c0e2c00e03077537cd1b33d514470c0b85",
+            "content": "sha256:8fac7bc0f835af3ea5c8e3346c37659c51c643e8a167e1954f05cf0a2d11fba1",
+            "locator": {
+              "kind": "symbol",
+              "name": "RepairVerdictSpec"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5e2c30c0e2c00e03077537cd1b33d514470c0b85",
+            "content": "sha256:ea630d6fd8d80efac839bedbda06c724750321a140d15c2e20d6c8961e932bd5",
+            "locator": {
+              "kind": "symbol",
+              "name": "RepairTargetScope"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5e2c30c0e2c00e03077537cd1b33d514470c0b85",
+            "content": "sha256:b6f5d70e2f4c6c0b5bfec6c13b893a4f5a4524919f1fe780282171908de2168c",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_repair_verdict_spec"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5e2c30c0e2c00e03077537cd1b33d514470c0b85",
+            "content": "sha256:8654baa7bac02544c077e63b38e517df10934ed8db079f51ca0e966698d0c808",
+            "locator": {
+              "kind": "symbol",
+              "name": "_read_verified_verdict_text"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5e2c30c0e2c00e03077537cd1b33d514470c0b85",
+            "content": "sha256:491bda33eb259db61fbca8378e544c24aa5ee95c0fff0eb772f504dd295e46b4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_extract_verdict_excerpts"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5e2c30c0e2c00e03077537cd1b33d514470c0b85",
+            "content": "sha256:12b4e4860a472d2f76646373db40addb57d8cecb411839d0106ee522ab82733c",
+            "locator": {
+              "kind": "symbol",
+              "name": "derive_repair_target_scope"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`check_patch_target_confinement`, `check_merged_work_confinement`, and `check_changed_paths_confinement` enforce strict finding-scoped confinement across repair patches, merged incremental work, and Git-diffed memory paths.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5e2c30c0e2c00e03077537cd1b33d514470c0b85",
+            "content": "sha256:d5c5763c50ab964c53c229c205946d16d57794247460324ae069b470ea19474b",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_patch_target_confinement"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5e2c30c0e2c00e03077537cd1b33d514470c0b85",
+            "content": "sha256:a3c6f773276dae3e8d143a083a7401b969b35b4de7a296f08e0284a2a19f8c67",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_merged_work_confinement"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5e2c30c0e2c00e03077537cd1b33d514470c0b85",
+            "content": "sha256:a43724d238a012c0a4936e4369bc1a2d31fc5a1b80886a2dff824fb91f9361af",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_changed_paths_confinement"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

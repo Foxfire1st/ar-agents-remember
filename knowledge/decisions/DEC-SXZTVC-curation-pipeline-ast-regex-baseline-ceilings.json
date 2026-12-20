@@ -47,8 +47,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
-        "content": "sha256:d1f0030d16be71fc0fdff6e68342e082c4cdb487c1b19b7c3f8821b7dd86be0e",
+        "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
+        "content": "sha256:7e68e040a8d84d5bc4815e45ca4a165bead38d9081fe0490900be895e0e83ad5",
         "locator": {
           "kind": "symbol",
           "name": "check_regex_ceilings"
@@ -65,19 +65,19 @@
     "leaf": "261112-BUG-L107",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-12-20T04:44:38+01:00",
+    "at": "2026-12-20T12:37:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
+    "seat": "26122011-0002-4000-8000-261112000108",
     "task": "261112-BUG"
   }
 }

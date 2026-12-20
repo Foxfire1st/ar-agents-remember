@@ -1,0 +1,180 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/scratch_routes.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9718f4a32b93385bcd0e1317974d7c5b2744bd72",
+        "content": "sha256:8fe3079b934f2dd3f85d4eddfe3d8b510f1dfb3a358f2316318a7284ffa11b06",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_scratch_mqc"
+        }
+      },
+      "id": "RLZ-J5M968",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Evaluates full isolated scratch MQC parity with zero live writes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9718f4a32b93385bcd0e1317974d7c5b2744bd72",
+        "content": "sha256:0fe8781f58d5c9f69b7f3ef5c3fa1620ab391a77d415b7ba446d99dd75eb62ba",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_scratch_coherence_binding"
+        }
+      },
+      "id": "RLZ-VEH8NZ",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Re-verifies staged coherence trees and judgment-time evidence SHA-256 digests: called with check_memory_evidence=False pre-install in publisher.py:458-464 (skipping memory: refs) and check_memory_evidence=True post-install in ar_bridge.py:488-494 before canonical publication.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`build_scratch_census`, `ScratchMqcContext`, `_run_scratch_style_checks`, `_collect_scratch_findings`, and `run_scratch_mqc` evaluate isolated scratch MQC with full leaf-gate, style, census, entity-evidence, and missing-onboarding parity and zero live writes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9718f4a32b93385bcd0e1317974d7c5b2744bd72",
+            "content": "sha256:cd1f076e0b73c45f81d90f1dc7edc48081e9ce4c1d979b47bd9f945e420d8703",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_scratch_census"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9718f4a32b93385bcd0e1317974d7c5b2744bd72",
+            "content": "sha256:86384c6aaebf697c7dfb4019f2dfd063ae0bde7c645f429d7055982e19c4c1e2",
+            "locator": {
+              "kind": "symbol",
+              "name": "ScratchMqcContext"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9718f4a32b93385bcd0e1317974d7c5b2744bd72",
+            "content": "sha256:f8f7824d9881784323ece318ca5d683c31e985cc472fa79c088594912367aba3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_scratch_style_checks"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9718f4a32b93385bcd0e1317974d7c5b2744bd72",
+            "content": "sha256:017648096db290143771fb685a9295f4f6d8d17b5036a13d70b6d11040073c86",
+            "locator": {
+              "kind": "symbol",
+              "name": "_collect_scratch_findings"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9718f4a32b93385bcd0e1317974d7c5b2744bd72",
+            "content": "sha256:8fe3079b934f2dd3f85d4eddfe3d8b510f1dfb3a358f2316318a7284ffa11b06",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_scratch_mqc"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`canonical_candidates_digest`, `prepare_scratch_coherence`, `check_expected_evidence_digests`, and `stage_scratch_coherence_publish` prepare scratch coherence bindings and validate judgment schemas, candidate coverage, tree identity, and evidence SHA-256 digests before staging.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9718f4a32b93385bcd0e1317974d7c5b2744bd72",
+            "content": "sha256:24f76e3730baa711d637d69cdd0e299cb692d7d4511dfceda9741fb297d87a76",
+            "locator": {
+              "kind": "symbol",
+              "name": "canonical_candidates_digest"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9718f4a32b93385bcd0e1317974d7c5b2744bd72",
+            "content": "sha256:89eb8e36258581100a4076c8e6f555dbd14b857557b2b0b500b27fb1c698cd05",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_scratch_coherence"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9718f4a32b93385bcd0e1317974d7c5b2744bd72",
+            "content": "sha256:9b6f521ee2a09e08e8697175f5e1b6af6048b185f5357c08faa95382a91fe5e6",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_expected_evidence_digests"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9718f4a32b93385bcd0e1317974d7c5b2744bd72",
+            "content": "sha256:bf3ba8c84518d23079172382001d9cf7e36b108ab2b6b2cf2f5d2c819f4f4ffb",
+            "locator": {
+              "kind": "symbol",
+              "name": "stage_scratch_coherence_publish"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`validate_scratch_coherence_binding` and `verify_live_coherence_candidates` re-verify judged trees, cited evidence bytes, and live coherence candidate-list digest parity across promotion.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9718f4a32b93385bcd0e1317974d7c5b2744bd72",
+            "content": "sha256:0fe8781f58d5c9f69b7f3ef5c3fa1620ab391a77d415b7ba446d99dd75eb62ba",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_scratch_coherence_binding"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9718f4a32b93385bcd0e1317974d7c5b2744bd72",
+            "content": "sha256:52d22726d75e25934629032f301860393f7352f98150ab34413c3e53e6204a3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_live_coherence_candidates"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -148,4 +148,4 @@ No meaningful cross-repo references found.
 
 - **The `prepare` case: all nine names in order, the judgments phrase, and `.get` returning `None` for both caller-supplied delivery identities.** [12]
 
-- The `unit-regression` lane selects `mcp/tests/test_curator_coherence_publication_discoverability.py` (`mcp/tests/test-evidence-lanes.toml:142`). [16]
+- The `unit-regression` lane selects `mcp/tests/test_curator_coherence_publication_discoverability.py` (`mcp/tests/test-evidence-lanes.toml:157`). [16]

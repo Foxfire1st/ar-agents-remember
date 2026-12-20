@@ -5071,7 +5071,7 @@
       ]
     },
     "352": {
-      "note": "`models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies, profile configs importing all five single-owned kernel defaults (`max_context` required, `reuse_session=True`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult`, and run telemetry records.\n\nAnchor: `HostSeatProfileConfig`; `OpenAICompatProfileConfig`; `LLMCallRequest`; `LLMCallResult`; `PipelineRunSummary`",
+      "note": "`models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies, profile configs importing kernel defaults (`max_context` required, `reuse_session=True`, `structured_output`, `effective_max_tokens`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult` with Pydantic stage response schemas (`stage_response_schema`), and run telemetry records.",
       "targets": [
         {
           "anchor": {
@@ -5088,8 +5088,8 @@
         },
         {
           "anchor": {
-            "blob": "25e5c7c692193939182c55a19a0bb8f4be4dae61",
-            "content": "sha256:d9393bee515120b3c100f12662dd9e224f20c2ec5c1a382a7fc1c2f4cb7a02a7",
+            "blob": "8fd17fa79256a7b64a28bb8da545a6670fda63a8",
+            "content": "sha256:f9fdb788a1ed30e35bcfa7f223ee2f06aefbd4fc84751f924c9cb83605bb65ef",
             "locator": {
               "kind": "file"
             },
@@ -5099,8 +5099,8 @@
         },
         {
           "anchor": {
-            "blob": "59f93941295b6353406dd72121851898503dca56",
-            "content": "sha256:1a139d855cc2f7fd3a198ec3432dc18becff01530f211f5359154a7da6e77fe9",
+            "blob": "16fdc0590332040ec2e97e356746a7cfdb74df2a",
+            "content": "sha256:693750d2899564fd0cd13562423aae61221cea6dd84cc35d6308215a3815d523",
             "locator": {
               "kind": "file"
             },
@@ -5122,7 +5122,7 @@
       ]
     },
     "353": {
-      "note": "Rank-2 shared foundation contracts (`RepairDirective`, `WriteManifest`, `ValidationProblem`) live in `models/curation_pipeline/contracts.py` and are re-exported by `models/curation_pipeline/__init__.py`.\n\nAnchor: `RepairDirective`; `WriteManifest`; `ValidationProblem`",
+      "note": "Rank-2 shared foundation contracts (`RepairDirective`, `WriteManifest`, `ValidationProblem`) live in `models/curation_pipeline/contracts.py` and are re-exported by `models/curation_pipeline/__init__.py`.",
       "targets": [
         {
           "anchor": {
@@ -5137,8 +5137,8 @@
         },
         {
           "anchor": {
-            "blob": "ae7647e1c6844c38939a2b1f815018d0cb3f7405",
-            "content": "sha256:a915deee02ac3bd71d1352c1a3a3d222deeeb61633ac65bc7d60c6c26caae0db",
+            "blob": "87083e0c2223cb7473df972dd3ed0ff6b405c6b4",
+            "content": "sha256:dddc060290699f5ae5aeabbced6dfddf6915bd053686748d3e2e6c8bf18a72fd",
             "locator": {
               "kind": "file"
             },

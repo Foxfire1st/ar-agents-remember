@@ -1,0 +1,198 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/rejudge.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+        "content": "sha256:5bdf6442a34199f102430092d0423980b50b97436a19a7305d752fa9361968e9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_execute_rejudgments"
+        }
+      },
+      "id": "RLZ-E67JZX",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "E-0GBWN7",
+        "leaf": "261210-GCP-L3"
+      },
+      "rationale": "Caps fresh single-invariant rejudgments at 8 distinct INV-* subjects per invocation via a fresh seen set (stage3/mqc.py may invoke it multiple times across batches in a round), checks _known_rejudgment_subjects only when non-empty, and requires normalized quotes on changed/extended outcomes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+        "content": "sha256:de68ab00f1b6789d10ecf7ed2377fa27f6490dd190908ac88ded888a5bc29475",
+        "locator": {
+          "kind": "symbol",
+          "name": "_Stage3Context.logged_ids"
+        }
+      },
+      "id": "RLZ-VSJGK4",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-0GBWN7",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Restricts provenance-eligible call IDs strictly to successful ok calls plus cross-process prior IDs.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+        "content": "sha256:cae3a8651bdad04a827b14909187308bb1489f75c1b787306638baf3dbef6020",
+        "locator": {
+          "kind": "symbol",
+          "name": "_extract_reply_problems"
+        }
+      },
+      "id": "RLZ-YHRP7P",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-0GBWN7",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Carries typed ValidationProblem records alongside unmatched problems and violations into repair requests.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`Stage3Result`, `_Stage3Context`, `Stage3Inputs`, and `_refresh_route_index` define Stage 3 shared state, `logged_ids` filtering of successful and prior-round call IDs, and fail-closed route-index refresh.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+            "content": "sha256:cd685a11e9c4ead8a63d14b371c793decd6610b85e85154eabfbd640d30c646c",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage3Result"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+            "content": "sha256:aa95a06f778f2e7bdff1f2787af55e769ceb6ce9ce89b1eceb14b2e416c273ad",
+            "locator": {
+              "kind": "symbol",
+              "name": "_Stage3Context"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+            "content": "sha256:fa5eb6953eac27016d7626b2ebdd300ca4a3f598a0ff4c5e7c8a141cbd053856",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage3Inputs"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+            "content": "sha256:646dd203dbd951a09db49c157286190a210f677e9a300fab3c366b94a8c07cea",
+            "locator": {
+              "kind": "symbol",
+              "name": "_refresh_route_index"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_extract_reply_problems` and `_append_unmatched_problems` collect and deduplicate typed `validationProblems` alongside `problems` and `violations`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+            "content": "sha256:cae3a8651bdad04a827b14909187308bb1489f75c1b787306638baf3dbef6020",
+            "locator": {
+              "kind": "symbol",
+              "name": "_extract_reply_problems"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+            "content": "sha256:b557de5655cfb81f268076916fc257d289fdc7ba0e1daded31d28ac33a82a5d4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_append_unmatched_problems"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_MAX_REJUDGMENTS_PER_ROUND`, `_execute_rejudgments`, `_rejudgment_covers`, `_call_validated_rejudgment`, and `_rejudge_one_invariant` bound and ground fresh single-invariant Stage 3 rejudgments and provenance flips.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+            "content": "sha256:1eae2fc71e5275f1a793455d8dacc16153208466608a8131060732e990fafff5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_MAX_REJUDGMENTS_PER_ROUND"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+            "content": "sha256:5bdf6442a34199f102430092d0423980b50b97436a19a7305d752fa9361968e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_rejudgments"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+            "content": "sha256:9dc5d2d2113453b2e49ed163165a941d13964a7f14320580a5b3844b5a59f863",
+            "locator": {
+              "kind": "symbol",
+              "name": "_rejudgment_covers"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+            "content": "sha256:7f36fe0b3e3712223be0285641a524378e0dd4b44f3446bb4628b65ebe46d32d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_call_validated_rejudgment"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3e2680f6e9fbce7aa534ca98c6c161f247b8e344",
+            "content": "sha256:a445dca8e267f3652587619a72c6a28960eb2e6b4f327ae29d01f41a70bb4238",
+            "locator": {
+              "kind": "symbol",
+              "name": "_rejudge_one_invariant"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

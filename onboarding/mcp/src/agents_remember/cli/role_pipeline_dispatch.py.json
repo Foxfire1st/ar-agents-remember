@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
+        "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
         "content": "sha256:7cddb65d6e24fa0f928afcf395807bb458de2dd7a3a4916750d248109afe2b59",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
+        "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
         "content": "sha256:629525d83d30ff74b77b0326abb625ea77a99d515857907905afc4a523740284",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
+        "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
         "content": "sha256:3766b1cf3b74a9645c75e2462de6f12413c673b5ad5e02427e932d3e294be09a",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
+        "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
         "content": "sha256:b7f95615768204b351748ffa1307d5153f7a6724a0bd59197769cee71ab0ecd6",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
+        "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
         "content": "sha256:f6f0cdbf62cbf497da3889ae8878491c6f08135676bffbdab20aae88abdbae25",
         "locator": {
           "kind": "symbol",
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
-        "content": "sha256:5a79692d656fa44285c9e121bc4eaab4aef975aa084ed9cabc915a5c63db7112",
+        "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
+        "content": "sha256:3a1698de57df87817672793edd1c8ec6fe10b7109e71d144565a0064657f356d",
         "locator": {
           "kind": "symbol",
           "name": "resolve_pipeline_choice"
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
+        "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
         "content": "sha256:b7f95615768204b351748ffa1307d5153f7a6724a0bd59197769cee71ab0ecd6",
         "locator": {
           "kind": "symbol",
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
+        "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
         "content": "sha256:b7f95615768204b351748ffa1307d5153f7a6724a0bd59197769cee71ab0ecd6",
         "locator": {
           "kind": "symbol",
@@ -147,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
+        "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
         "content": "sha256:7cddb65d6e24fa0f928afcf395807bb458de2dd7a3a4916750d248109afe2b59",
         "locator": {
           "kind": "symbol",
@@ -166,14 +166,26 @@
   ],
   "references": {
     "1": {
-      "note": "Resolves `EffectiveCuratorDecision` (including step-up and override isolation) for `curator-pipeline` selections and enriches Curator launcher options including Paseo-down local fallback without auto-substituting when the effective decision targets an interactive harness.\n\nAnchor: `resolve_pipeline_choice`; `enrich_curator_launcher_options`",
+      "note": "Resolves `EffectiveCuratorDecision` (including step-up and override isolation) for `curator-pipeline` selections using `profile.effective_max_tokens` for prompt-budget validation, and enriches Curator launcher options including Paseo-down local fallback without auto-substituting when the effective decision targets an interactive harness.",
       "targets": [
         {
           "anchor": {
-            "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
-            "content": "sha256:64867dffde188593cddf575a1a25eeec37643e05182e77dc3d711921f638a335",
+            "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
+            "content": "sha256:3a1698de57df87817672793edd1c8ec6fe10b7109e71d144565a0064657f356d",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "resolve_pipeline_choice"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
+            "content": "sha256:170187b27ae25ffd91800fbd3bfa246f7beada1f4c447b0766f4672f11833767",
+            "locator": {
+              "kind": "symbol",
+              "name": "enrich_curator_launcher_options"
             }
           },
           "kind": "code"
@@ -181,14 +193,48 @@
       ]
     },
     "2": {
-      "note": "Records observer workspace/title/labels in `pipelineLaunchSpec`, reserves held pipeline seats host-free, attaches the foreground `ar-curator-observer` before direct launch (`_attach_direct_pipeline_observer`), launches with PID-triple publication, settles outer observer archival before replacement (`_verify_pipeline_replacement_clear`), archives replaced Paseo predecessors, enforces explicit `replacesAgentId` terminal occupancy, and suppresses pending delivery intents while clearing the recovery index on replacement.\n\nAnchor: `_build_initial_pipeline_receipt`; `_attach_direct_pipeline_observer`; `start_pipeline_curator_execution`; `_verify_pipeline_replacement_clear`",
+      "note": "Records observer workspace/title/labels in `pipelineLaunchSpec`, reserves held pipeline seats host-free, attaches the foreground `ar-curator-observer` before direct launch (`_attach_direct_pipeline_observer`), launches with PID-triple publication, settles outer observer archival before replacement (`_verify_pipeline_replacement_clear`), archives replaced Paseo predecessors, enforces explicit `replacesAgentId` terminal occupancy, and suppresses pending delivery intents while clearing the recovery index on replacement.",
       "targets": [
         {
           "anchor": {
-            "blob": "291b934334d3579cfccb8af052d1379868a4f2b4",
-            "content": "sha256:64867dffde188593cddf575a1a25eeec37643e05182e77dc3d711921f638a335",
+            "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
+            "content": "sha256:be3dbdd862611928bb7caa02743ed5048d4b67479a7f1cab2280a5e944a084da",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_build_initial_pipeline_receipt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
+            "content": "sha256:078db10d4f109ce3e1c7c9c3b47621f45449b69a085cf310cb5b7313f10fc04a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attach_direct_pipeline_observer"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
+            "content": "sha256:b7f95615768204b351748ffa1307d5153f7a6724a0bd59197769cee71ab0ecd6",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_pipeline_curator_execution"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a8e6b97c5d7703f0475822bf200352d8e1fe961e",
+            "content": "sha256:898328ec95377f0f3e800f1f2c02f752a32a65b41c5dd845bcb497bdcd89e472",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_pipeline_replacement_clear"
             }
           },
           "kind": "code"

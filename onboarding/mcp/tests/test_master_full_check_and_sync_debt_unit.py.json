@@ -212,9 +212,10 @@
         {
           "anchor": {
             "blob": "8839061f8a24a844cf8e0a36c67d932be76161c5",
-            "content": "sha256:2c1b1e18a8b39d51412fa625213691644e1056f13c5adbfa63bdad29918d11d9",
+            "content": "sha256:abfb1a9c263930a9e0d5359423ea7e6e233fa931f09340fdf959e61fe4bee87c",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_assert_non_string_code_answer_projection"
             }
           },
           "kind": "test"
@@ -222,9 +223,10 @@
         {
           "anchor": {
             "blob": "0247c057d08d56a4db2bbf1d408796c7b6e8394f",
-            "content": "sha256:ce08d6fd5e3e667674f3e58e49e0f2d484aaf1c5687502aa7800e96c27e50181",
+            "content": "sha256:a0b27a89fa8f9c5cb1d0e4869593e9ee18f22bc24a2c10241de00e988bce3368",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "project_landing_answer"
             },
             "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
           },
@@ -232,10 +234,11 @@
         },
         {
           "anchor": {
-            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
-            "content": "sha256:0b6116a43b6e47578aacec043dcb1ab34922a7a376645143f8a0e13a02cd71f5",
+            "blob": "06fe51e0dc0105fa662293bb10a2b0b776eb3074",
+            "content": "sha256:2bc27be36cbf47bdbe24c572a370f4f85708ea1372706aeba95040fb5112150b",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_is_worklist_quality_failure"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
           },

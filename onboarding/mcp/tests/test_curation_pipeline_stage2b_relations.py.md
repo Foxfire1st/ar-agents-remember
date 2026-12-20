@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Hermetic unit and real-writer regression suite (7 tests) proving Stage 2B reached/spillover families, dependent confirmation/effect rules, canonical `read_locator` validation, and `stands_on_patch` flat-anchor descriptor round-trips.
+Hermetic unit and real-writer regression suite proving Stage 2B reached/spillover families, dependent confirmation/effect rules, canonical `read_locator` validation, and `stands_on_patch` flat-anchor descriptor round-trips.
 
 ## Code Commentary
 
@@ -14,7 +14,7 @@ Registered in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and decla
 
 ## Relationships
 
-Tests `application/curation_pipeline/{stage2_relations,stage2_relations_validation,alignments,prompts}.py` and `application/knowledge_writer/stands_on_patch.py` using `curation_pipeline_test_support.py`.
+Tests `application/curation_pipeline/{alignments,prompts}.py`, `stage2/{relations,relations_validation}.py`, and `application/knowledge_writer/stands_on_patch.py` using `curation_pipeline_test_support.py`.
 
 ## Evidence
 

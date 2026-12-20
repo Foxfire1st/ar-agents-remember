@@ -10,6 +10,19 @@
   "deferrals": [
     {
       "condition": {
+        "file": "docs/reference/settings-json.md",
+        "note": "Add structuredOutput (json_schema default, json_object, none) to the openai_compatible table (lines 949-959) and include response_format among the core request fields taking precedence over extraBody at line 957."
+      },
+      "createdAt": "2026-12-20T11:37:09.655900Z",
+      "createdByLeaf": "261112-BUG-L108",
+      "fileBlob": "857e137d65c9658f62a79d8bd285e7315476d00c",
+      "id": "DFR-3NGMFX",
+      "owner": "261112-BUG",
+      "passage": "docs/reference/settings-json.md lines 949-959 (### orchestration.curatorPipeline openai_compatible key table omits structuredOutput, and line 957 states core request fields overriding extraBody are \"(model, messages, temperature, max_tokens)\", omitting response_format when structuredOutput is enabled).",
+      "reason": "261112-BUG-L108 added structuredOutput (\"json_schema\" default, \"json_object\", or \"none\") to KNOWN_CURATOR_PROFILE_FIELDS[\"openai_compatible\"] (_agentic_settings_core.py:45-46,115; _agentic_settings_curator.py:135,201-210; backends/factory.py:147-162) and made OpenAICompatBackend._payload inject core[\"response_format\"] overriding extraBody when expect_json and structuredOutput != \"none\" (backends/openai_compat.py:6-7,309-321); docs/reference/settings-json.md was outside L108's code edits and requires doc reconciliation."
+    },
+    {
+      "condition": {
         "file": "docs/reference/settings-json.md"
       },
       "createdAt": "2026-12-14T05:27:01.928770Z",
@@ -43,7 +56,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 30,
+  "revision": 31,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -290,14 +303,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-14T06:26:59+01:00",
+    "at": "2026-12-20T12:37:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L92",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121402-0003-4000-8000-261112000092",
+    "seat": "26122011-0002-4000-8000-261112000108",
     "task": "261112-BUG"
   }
 }

@@ -87,12 +87,12 @@
       ]
     },
     "14": {
-      "note": "Coherence publication validates before swapping the live pointer and returns typed outcome and `WriteManifest`.",
+      "note": "Coherence publication validates before swapping the live pointer, threads optional `expected_evidence_digests`, and returns typed outcome and `WriteManifest`.",
       "targets": [
         {
           "anchor": {
-            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
-            "content": "sha256:ad6deee84c0cf48d61fec2faaec95f9011bf22f854d3c38750ae5396c25fec16",
+            "blob": "ecc25a38279807279fa1c1ec475d496861bf0ae6",
+            "content": "sha256:9908db409ff8f228919cbb26420a33539c2f6fb7c869c3097d733706cce47f7b",
             "locator": {
               "kind": "symbol",
               "name": "publish_curator_coherence"
@@ -280,16 +280,15 @@
       ]
     },
     "7": {
-      "note": "The curator checklist supplies scope, its worklist-backed `_OnboardingGateInputs` and response to the onboarding refresh gate; that gate dispatches converted history-file traces. It accepts no separate no-impact identities.",
+      "note": "The curator checklist delegates to `evaluate_leaf_onboarding_gate`, which supplies scope, its worklist-backed `_OnboardingGateInputs` and response to `_onboarding_refresh_gate`; that gate dispatches converted history-file traces and accepts no separate no-impact identities.",
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:9b6b7ee6b87713f63d4da3ef60a5236fd59612fa7f09a3942367eeee6b039bf8",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:ef7c7f2eb19eff303710ff1dd6a8fc657a881c5414037183600e4e1d31fe430f",
             "locator": {
-              "end": 734,
-              "kind": "line_range",
-              "start": 726
+              "kind": "symbol",
+              "name": "evaluate_leaf_onboarding_gate"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -297,12 +296,11 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
-            "content": "sha256:84986dea920d27ff5e8cfc296e977cea5b92685c057771a8a7999d7e90ce4053",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:6463ae48eea95244cea5e8b82e5a35b01859fb3bd5d564f7493aa05b81af995b",
             "locator": {
-              "end": 956,
-              "kind": "line_range",
-              "start": 893
+              "kind": "symbol",
+              "name": "_onboarding_refresh_gate"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },

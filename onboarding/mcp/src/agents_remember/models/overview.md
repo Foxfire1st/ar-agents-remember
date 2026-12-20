@@ -137,17 +137,9 @@ Owned stable fields belong in strict contracts. Flexibility is justified by inte
 
 Proofs describe what a test demonstrates, not whether it passed or whether an invariant holds. Currentness uses the named code tree; no-code-tree realized invariants remain unverifiable rather than receiving HEAD. Currentness failure stays visible without refusing the read. Registration absence and selector absence are different questions, neither a no-impact judgment. Partial reads/diffs/indexes and omitted patches must remain explicitly bounded. Authored claims, mechanical observations, judgments, storage acceptance and publication approval are separate responsibilities; no structural success, empty actionability count, matching digest, or valid DTO supplies another owner's semantic verdict.
 
-## Historical And Verification Limits
-
-All original reference identities and excluded metadata remain under parent custody. This body replaces incremental chronology with responsibility and policy; retained old references do not acquire current proof truth. The full supplied card was read in consecutive bounded chunks and its bytes matched the supplied SHA-256. HEAD matched the supplied source commit. This was source inspection only: no tests, product imports, runtime launches, network calls, sync, publication, or edits occurred, and no fresh execution or acceptance verdict is claimed.
-
-The KS canonical-database writer history is retired by MIK-R26, including command batches, label edits, stored-anchor construction, snapshot preparation/publication/disposal, structural dataset merge/reconciliation, portable import/export, route mutation, envelope facets, stored detection, supporting records, authored-effect/change-set composition, registered-scope/family-integrity composition, and generated projection. Its enduring intent remains distinct: resolve and compare exact admitted identity instead of trusting remembered digests; seal context and recheck below bypassable constructors; keep expected-present/expected-absent explicit; never let caller content confer authorship or acceptance; separate logical identity from frozen file identity; distinguish incomplete staging from unconfirmed publication durability; carry explicit discard authorization rather than infer disposability; and report only structural merge facts, never correctness.
-
-Legacy final-output receipts and sync rebindings remain readable under their explicit v1 classes. Their original verdicts are retained, but exact reviewed memory-tree evidence was not recorded and therefore cannot establish v2 tree-pair coverage.
-
 `knowledge/review_evidence.py`, `knowledge/review_evidence_read.py` and `knowledge/review_frame.py` declare the packet, read-receipt and frame shapes the application owners return: comparison binding and collections, finite limits and measurements, supplemental receipts, claims and coverage, frame manifest and atomic pointer, drafts, reclamation receipts, and the opening, staleness and regeneration answers. Model validation establishes the declared shape and the consistency checks it implements; it observes no execution, truth or acceptance.
 
-**L184.** The role-message answer model gains the reset time a limited recipient's hold reports.
+The role-message answer model carries the reset time a limited recipient's hold reports.
 
 ## The one-call setup contracts
 
@@ -159,37 +151,23 @@ Legacy final-output receipts and sync rebindings remain readable under their exp
 
 ## Curated-pipeline wire and telemetry models
 
-`models/curation_pipeline/` (rank 2) defines immutable frozen dataclasses and closed `Literal` vocabularies for the curated pipeline without importing services or backends: `BackendKind` (`"host_seat"`, `"openai_compatible"`) and `StopReason` in `kinds.py`; `HostSeatProfileConfig` (required `max_context`, `reuse_session=True` default, `max_tokens`, `effective_max_items_per_batch`), `OpenAICompatProfileConfig` (required `max_context`, `effective_max_items_per_batch`), `CuratorPipelineProfile`, and `CuratorPipelineSettings` in `profiles.py` (importing all five single-statement defaults `DEFAULT_HARNESS_OVERHEAD_TOKENS`, `DEFAULT_MAX_TOKENS`, `DEFAULT_TIMEOUT_SECONDS`, `DEFAULT_MAX_ITEMS_PER_BATCH_OPENAI`, and `DEFAULT_MAX_ITEMS_PER_BATCH_HOST_SEAT` from `kernel._agentic_settings_core`); `LLMCallRequest` and `LLMCallResult` in `calls.py`; and `DeterministicAlignmentRecord`, `QuoteDowngradeRecord`, `DroppedChunkError`, and `PipelineRunSummary` in `records.py` (all re-exported by `models/curation_pipeline/__init__.py`).
-
-Historical citation receipt retained from reference 58 in the paired sidecar at memory base `81cfe4a89f5ffb222bd09640410d268d3fbef254`, detached from current reference 58: Retired at the fifth freeze d59c3493: mcp/src/agents_remember/models/knowledge/review_trees.py:321-321 - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted. The current reference instead names `ReviewTreesResult.entries`; the old anchor failure does not retire that field.
-
-## Retained Evidence Context
-
-- The packet shapes bind one comparison and refuse an inconsistent collection or coverage count.
-
-- A frame manifest refuses an inconsistent asset digest, an unlisted entrypoint and a non-older parent.
-
-- The tree view's answer.
-
-- One entry on one side, and on both sides.
-
-- A second computation over moved inputs is refused as inputs_changing; a process failure keeps its own code.
-
-- Entry-side symbol and entry memory values retain explicit path and count meanings.
-
-- Retired at the fifth freeze d59c3493: mcp/src/agents_remember/models/knowledge/review_trees.py::ReviewTreesResult - the bytes it recorded now occur 3 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/models/knowledge/review_tree_entries.py::ReviewTreeEntry - the bytes it recorded now occur 7 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/application/review_tree_knowledge.py::_leaf_wide_parts - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/models/knowledge/review_evidence.py::EvidencePacket - the bytes it recorded now occur 4 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/models/knowledge/review_frame.py::FrameManifest - the bytes it recorded now occur 4 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted.
-
-- Capsule skill references and semantic digest exclude diagnostic output.
-- The composed `PUBLIC_TOOLS` literal declares 44 ordinary names, and `SHAPED_TOOL_BOUNDS` carries the task, landing, and role delivery rows (including `direct_execution_grant` at 150 tokens).
-
-The stored record's writer stamp is product metadata. Owner history carries revision writes and the passing review fact, while crossing history can preserve exact side evidence. The selected tree derives revision standing from those facts, separately from each kind's lifecycle word and the authored payload seal.
-
-`models/role_agents.py` now admits `'completed'` and `'failed'` in `RoleStartStatus` for guided-pipeline Curator terminal occupancy and `'acknowledged-pass'` in `RoleMessageResponse.taken` for verified canonical memory PASS acknowledgements.
-
+`models/curation_pipeline/` (rank 2) defines immutable frozen dataclasses, Pydantic stage response models, and closed `Literal` vocabularies for the curated pipeline without importing services or backends: `BackendKind` (`"host_seat"`, `"openai_compatible"`) and `StopReason` in `kinds.py`; `StructuredOutputMode`, `HostSeatProfileConfig` (required `max_context`, `reuse_session=True` default, optional `max_tokens`, `effective_max_tokens`, `effective_max_items_per_batch`), `OpenAICompatProfileConfig` (required `max_context`, optional `max_tokens`, `structured_output`, `effective_max_tokens`, `effective_max_items_per_batch`), `CuratorPipelineProfile`, and `CuratorPipelineSettings` in `profiles.py` (importing kernel defaults `DEFAULT_HARNESS_OVERHEAD_TOKENS`, `DEFAULT_MAX_TOKENS`, `DEFAULT_SMALL_CONTEXT_MAX_TOKENS`, `DEFAULT_STRUCTURED_OUTPUT`, `DEFAULT_TIMEOUT_SECONDS`, `DEFAULT_MAX_ITEMS_PER_BATCH_OPENAI`, `DEFAULT_MAX_ITEMS_PER_BATCH_HOST_SEAT`, and `default_max_tokens_for_context` from `kernel._agentic_settings_core`); `LLMCallRequest`, `LLMCallResult`, Pydantic response models (`StageItemsResponseModel`, `Stage3RepairPatchResponseModel`, `Stage3CoherenceJudgmentModel`, `Stage3CoherenceResponseModel`), `response_schema_for_model`, and `stage_response_schema` in `calls.py`; and `DeterministicAlignmentRecord`, `QuoteDowngradeRecord`, `DroppedChunkError`, and `PipelineRunSummary` in `records.py` (all re-exported by `models/curation_pipeline/__init__.py`).
 
 ### Curation Pipeline Foundation Contracts
 
 [curation_pipeline/contracts.py](curation_pipeline/contracts.py.md) (re-exported by [curation_pipeline/__init__.py](curation_pipeline/__init__.py.md)) defines the rank-2 shared contracts `RepairAction`, `RepairDirective`, `WriteManifest`, `ValidationSection`, `ValidationProblem`, `CoherencePublicationOutcome`, and `StructuredCitation`.
+
+### Current Record, Roster, and Role-Agent Shapes
+
+- The packet shapes bind one comparison and refuse an inconsistent collection or coverage count.
+- A frame manifest refuses an inconsistent asset digest, an unlisted entrypoint and a non-older parent.
+- A second computation over moved inputs is refused as `inputs_changing`; a process failure keeps its own code.
+- Entry-side symbol and entry memory values retain explicit path and count meanings.
+- Capsule skill references and semantic digest exclude diagnostic output.
+- The composed `PUBLIC_TOOLS` literal declares 44 ordinary names, and `SHAPED_TOOL_BOUNDS` carries the task, landing, and role delivery rows (including `direct_execution_grant` at 150 tokens).
+- The stored record's writer stamp is product metadata. Owner history carries revision writes and the passing review fact, while crossing history can preserve exact side evidence. The selected tree derives revision standing from those facts, separately from each kind's lifecycle word and the authored payload seal.
+- `models/role_agents.py` admits `'completed'` and `'failed'` in `RoleStartStatus` for guided-pipeline Curator terminal occupancy and `'acknowledged-pass'` in `RoleMessageResponse.taken` for verified canonical memory PASS acknowledgements.
+- Legacy final-output receipts and sync rebindings remain readable under their explicit v1 classes without establishing v2 tree-pair coverage.
 
 ## Evidence
 
@@ -670,6 +648,6 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 - The registry lists a live record whatever its role. [349]
 
 - Current imported source owns this scoped route boundary. [276]
-- `models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies, profile configs importing all five single-owned kernel defaults (`max_context` required, `reuse_session=True`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult`, and run telemetry records. [352]
 
+- `models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies, profile configs importing kernel defaults (`max_context` required, `reuse_session=True`, `structured_output`, `effective_max_tokens`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult` with Pydantic stage response schemas (`stage_response_schema`), and run telemetry records. [352]
 - Rank-2 shared foundation contracts (`RepairDirective`, `WriteManifest`, `ValidationProblem`) live in `models/curation_pipeline/contracts.py` and are re-exported by `models/curation_pipeline/__init__.py`. [353]

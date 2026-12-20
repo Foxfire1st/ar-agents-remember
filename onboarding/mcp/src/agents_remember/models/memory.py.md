@@ -59,8 +59,9 @@ The optional memory-quality `code` has no model-level length ceiling. Malformed 
   identical.
 - Flexible memory-service responses should still include the public operation
   name and shared token metadata.
-- Checklist status is constrained to `action-required | ready-for-closeout`; all component counts
-  are non-negative and omission remains the unscoped/subset meaning.
+- Combined `checklistStatus` is constrained to `action-required | coherence-required | ready-for-closeout`,
+  while raw `qualityChecklistStatus` is constrained to `action-required | ready-for-closeout`; all
+  component counts are non-negative and omission remains the unscoped/subset meaning.
 - `staleIndexes` is optional because older or non-preview route-index payloads may omit it; when
   present it is the list of index paths whose rendered bytes differ from the onboarding census.
 - Request modes are exact and extra-forbid: no `wait`/`run_id` compatibility grammar or poll-time
@@ -91,10 +92,11 @@ registration, payload adapter, controller, and published schema share one gramma
 
 ## MCAR-L02 Combined Quality Response
 
-`MemoryQualityResponse` now carries raw `qualityChecklistStatus`, combined `checklistStatus`,
-`coherenceStatus`, canonical authority path, coherence record digest, and `closeoutReady`. These
-cells make it impossible to serialize an apparently ready combined response without the shared
-coherence validator accepting the exact candidate.
+`MemoryQualityCheckResponse` declares optional raw `qualityChecklistStatus`, combined `checklistStatus`,
+`coherenceStatus`, `coherenceCanonicalPath`, `coherenceRecordDigest`, and `closeoutReady` fields.
+Because every readiness field is optional on the wire model, the model declares the fields while
+`application/memory_quality/controller.py::_attach_coherence_readiness` determines readiness by
+invoking `require_current_curator_coherence` once raw quality status is `ready-for-closeout`.
 
 ## MCAR-L03 Memory-Quality Wire Shape
 
@@ -107,12 +109,14 @@ it. `scope-refused` is terminal domain evidence and is never rewritten as a succ
 D-33 measured that the MCP tool surface executes a **fixed** serving build while the candidate under
 measurement carries different code, and that nothing in the output let a reader tell the two apart — so
 for the changes that touch the measuring machinery itself, a tool-produced count could not show the fix.
-The three response models that report a measurement now declare the ruler: `servingBuild` is
-`ServingBuildPayload | None` on `MemoryQualityCheckResponse` (`:84`), on `CitationFixResponse` (`:143`)
-and on `CitationMigrateResponse` (`:164`), stamped by `measuring_build_stamp()`
-(`mcp/src/agents_remember/application/runtime/startup.py:36-51`) at the memory-quality controller's
-three public entry points and in both citation tools
-(`mcp/src/agents_remember/application/memory_tools.py:246`, `:283`).
+Only `MemoryQualityCheckResponse` explicitly declares `servingBuild: ServingBuildPayload | None` in
+this module; `CitationFixResponse`, `CitationNoteRevisionResponse`, and `CitationMigrateResponse`
+do not declare `servingBuild` explicitly (relying on `FlexibleToolResponse`'s `extra="allow"` where
+callers attach it). `measuring_build_stamp()` in
+`mcp/src/agents_remember/application/runtime/startup.py` owns stamping, applied at the memory-quality
+controller's three public entry points and on the explicit citation-tool stamp paths in
+`mcp/src/agents_remember/application/memory_tools.py` (`citation_census_tool`, `citation_note_revision_tool`,
+and `citation_fix_tool`'s pre-baseline and unconverted-refusal returns).
 
 It is **declared** rather than left to the flexible envelope, by this package's own rule in
 `models/base.py` — *what this package writes, this package declares*: `FlexibleToolResponse` sets
@@ -129,7 +133,6 @@ and D-33 names the memory-quality and citation surfaces.
 
 
 
-- Other memory MCP application entry points retain drift, citation, route-index, baseline, and carryover ownership; memory_init_tool is re-exported from memory_initialization.py. Anchor: `drift_check_tool` [2]
 
 
 
@@ -173,3 +176,5 @@ and D-33 names the memory-quality and citation surfaces.
 
 - `DriftSummary.status` uses the same shared `DriftStatus` alias. [5]
 - The context-packet wire face includes its matching `error` field. [6]
+
+- Other memory MCP application entry points retain drift, citation, route-index, baseline, and carryover ownership; `memory_init_tool` is re-exported from `memory_initialization.py`. [2]

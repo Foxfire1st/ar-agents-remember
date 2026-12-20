@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
-    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
+    "codeTree": "76bf34201dc38ba596d6779003ec60755111f712",
+    "commit": "cd220cb1553c614d91b7d57989a294c440eaf74f",
     "role": "curator",
-    "statement": "Verified docs/guides/refresh-stale-onboarding.md remains accurate because author_card_references and default citation_fix_tool behavior remain unchanged alongside the new author_structured_references API.",
-    "task": "261112-BUG-L107",
+    "statement": "Verified docs/guides/refresh-stale-onboarding.md (lines 1-107) remains accurate after mcp/src/agents_remember/application/memory_tools.py exported public wrapper require_leaf_memory_writer_scope (lines 232-245) without changing drift detection or card refresh behavior.",
+    "task": "261112-BUG-L108",
     "uncommitted": true
   },
   "document": "docs/guides/refresh-stale-onboarding.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 12,
+  "revision": 13,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -51,7 +51,7 @@
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_reference_anchors.py"
     },
     {
-      "blob": "342bc57daf3b2906b6a7a3211be4a827b120d919",
+      "blob": "5bbe9f892d2ef79cbcf35ca52ca4576a2cc9c0b4",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_tools.py"
     },
@@ -62,14 +62,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T04:44:38+01:00",
+    "at": "2026-12-20T12:37:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
+    "seat": "26122011-0002-4000-8000-261112000108",
     "task": "261112-BUG"
   }
 }

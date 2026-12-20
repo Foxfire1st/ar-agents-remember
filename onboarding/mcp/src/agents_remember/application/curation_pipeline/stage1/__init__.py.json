@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage1/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Package marker docstring for Stage 1 onboarding card curation subpackage.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a4303fe0a0d000bdf2e05cf698b2ea9489cee69f",
+            "content": "sha256:da04456e6ae6438c47be5833af013b6c378b6d7878fc0e223d3e6c7450777009",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

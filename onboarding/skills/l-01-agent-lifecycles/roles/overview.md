@@ -20,7 +20,7 @@ The first message also delivers the shared every-role digest beside the rendered
 
 The Architect hands execution coordination to its Manager or Orchestrator and continues the developer conversation and status reading without waiting for execution completion. When a second master begins, an Orchestrator reuses the existing Manager; the Architect's explicit message changes that Manager's reporting recipient, not its fixed launch parent. Coordinators record operational rulings, proposed requirement-sentence changes and current seat ownership in durable notes. Ordinary interpretations within the intended promise stay with them; new or dropped scope, a changed promise and human-pinned decisions return to the developer. In a case ruling, the Architect names only the outcome that needs it and leaves each decision belonging to the Manager with the Manager; an Orchestrator forwards a Manager's Architect matters unchanged.
 
-For normal leaf delivery, the Manager uses individual `role_start` calls: Worker at build, Reviewer at the Worker freeze, Curator after code PASS; for a consolidation leaf (`consolidationList` present), the Manager starts Consolidator first and Reviewer at the Consolidator's freeze. Worker first tells Manager to start Reviewer and then sends its freeze directly once the seat exists. Reviewer first tells Manager of code PASS, then supplies its passed freeze and producer list to Curator. A separately assigned packet cold read remains possible before a candidate exists. Curator sends its memory candidate to Reviewer in a separate sealed lane. The Manager reads reports, receives the specified authority/recovery notices and readiness notice, inspects the complete diff and both verdicts, and decides acceptance and landing. It does not relay routine freezes, findings, verdicts or memory changes.
+For normal leaf delivery, the Manager uses individual `role_start` calls: Worker at build, Reviewer at the Worker freeze, Curator after code PASS; for a consolidation leaf (`consolidationList` present), the Manager creates Consolidator (opened immediately) and a held Reviewer together via `role_start_set`, and Consolidator's memory freeze handover via `role_message` releases the held Reviewer. Worker first tells Manager to start Reviewer and then sends its freeze directly once the seat exists. Reviewer first tells Manager of code PASS, then supplies its passed freeze and producer list to Curator. A separately assigned packet cold read remains possible before a candidate exists. Curator sends its memory candidate to Reviewer in a separate sealed lane. The Manager reads reports, receives the specified authority/recovery notices and readiness notice, inspects the complete diff and both verdicts, and decides acceptance and landing. It does not relay routine freezes, findings, verdicts or memory changes.
 
 Before writing bodies, the Worker sends a skeleton to its Manager when the plan leaves types, modules or signatures open or it proposes a planned shape change, and follows the requirement's pre-edit report instructions. The Manager answers skeletons that fill only gaps the plan leaves open, and sends a skeleton directly to the Architect (also past an Orchestrator) only when the requirement asks for a pre-edit report, it changes a set placement or signature, or it adds an unlisted file, folder or public interface. The Architect shows the developer a skeleton that changes the planned shape, and the Worker writes bodies after the Manager or Architect answers.
 
@@ -66,7 +66,7 @@ Every invariant has authored applicability, conditions and exclusions before ing
 
 Curator reads admitted baseline/candidate knowledge and its authored result through the scoped authority. Before semantic changes, Curator names the immutable baseline and candidate through scoped `knowledge_read`, opens the named records and reads the full `knowledge_diff` comparison report. Curator preserves the baseline and reads admitted records back under that authority. For memory handover, the Reviewer compares the leaf’s base and candidate in Git, including code trees and knowledge files in both memory trees; Curator records no separate Git comparison.
 
-Normal authoring runs the complete contract-scoped memory-quality operation at intake and after each repair; a named subset never substitutes. Every curator-actionable finding is repaired or escalated as blocked with its exact returned code. The repair loop reads `curatorActionableCount=0` and raw `qualityChecklistStatus=ready-for-closeout`. Combined `checklistStatus` separately expresses coherence readiness: raw quality needing action remains uncleared; ready quality with missing/stale coherence becomes `coherence-required`; current coherence retains combined `ready-for-closeout` and sets `closeoutReady=true`. Publish and validate the structured candidate-bound coherence authority through its owner when required. Validate before closeout; later history/fingerprint writes do not turn that frozen authority into an attestation of the later live tree. Structured authority and its generated projection are the handoff, not a parallel handwritten certification or completion post.
+Leaf intake starts with `knowledge_read(view="curation_bundle")` (skipping an intake `memory_quality_check` unless the bundle fails or is incomplete); after `knowledge_write` and after each repair, normal authoring runs the complete contract-scoped memory-quality operation until `curatorActionableCount=0` and `qualityChecklistStatus=ready-for-closeout`; a named subset never substitutes. Every curator-actionable finding is repaired or escalated as blocked with its exact returned code. The repair loop reads `curatorActionableCount=0` and raw `qualityChecklistStatus=ready-for-closeout`. Combined `checklistStatus` separately expresses coherence readiness: raw quality needing action remains uncleared; ready quality with missing/stale coherence becomes `coherence-required`; current coherence retains combined `ready-for-closeout` and sets `closeoutReady=true`. Publish and validate the structured candidate-bound coherence authority through its owner when required. Validate before closeout; later history/fingerprint writes do not turn that frozen authority into an attestation of the later live tree. Structured authority and its generated projection are the handoff, not a parallel handwritten certification or completion post.
 
 Current curation continues from a report to the next authorized step without a new Manager go. It verifies card sentences against source, repairs wrong or missing memory encountered along its way beyond quality-check findings, names each repair and makes no broad sweep. Code changes, requirement decisions and another leaf’s work return to their owner. A correction qualifies every affected false body claim; full checks and the independent fact-check run before handover.
 
@@ -130,37 +130,7 @@ Before escalating, Manager reads its own rulings and the Architect rulings for t
 
 After a clean sync, the Worker reruns focused tests and reports the code and memory pair to the Manager; for a changed pair the Manager obtains the existing Curator's refreshed dependent-document read before routine closeout while keeping the existing review, and no clean-sync review round is created. Curator still writes memory only after exact passed-source intake. These instruction changes transfer no gate, task-state or publication authority.
 
-## Earlier Memory-Base Context
-
-The following accounts are retained from memory revision `81cfe4a89f5ffb222bd09640410d268d3fbef254`. They describe their earlier source epochs, observations and rationale; they are not new executions or current acceptance results. Current source corrections above remain in force.
-
-### L109 scratch and family-sync account
-
-Summary based on the earlier card account, base lines 11–11:
-
-> The earlier role-route card records restoration of the canonical scratch paragraph removed by L109 from Worker and Bootstrap, with generated copies following the sync script. Its L109 sync3 account left the inherited RLZ-AHYBRR mismatch under mark60/ownerL142 rather than repairing it in this role route. It also recorded retention of newer landed role witnesses without changing their anchors, roles or rationales, and claimed no new launch, test or acceptance grade. These are the earlier change’s provenance, not a statement that the mismatch remains unresolved now.
-
-### Earlier heading-layout correction
-
-Summary based on the earlier card account, base lines 35–35:
-
-> The earlier card rejected the dated L22 account’s universal section order. It preserved the construction rationale of one canonical responsibility source per role with operation/template owners, rather than treating a historical heading scheme or line count as the design target. The current role-specific layout description above retains that construction intent.
-
-### Before-and-after evidence rationale
-
-Summary based on the earlier card account, base lines 63–63:
-
-> The earlier comparison account’s stated rationale was to preserve exact before/after evidence, unchanged knowledge where validated, and actual refusals rather than inventing success.
-
-The current Git handover comparison remains Reviewer-owned, and Curator records no separate Git comparison. Curator’s pre-authoring read of the admitted `knowledge_diff` is a distinct obligation; it does not replace that handover boundary.
-
-### Earlier writing-profile pilot boundary
-
-Summary based on the earlier card account, base lines 115–115:
-
-> The earlier writing-profile account distinguished three-real-revision pilot preparation and optional visual explanations from independent acceptance. That is retained preparation context, not a renewed pilot requirement or result. Current visual-explainer guidance likewise says an author’s comparison is not independent acceptance and an optional walkthrough cannot replace required checks, independent review or requirement acceptance.
-
-## Retained Evidence Context
+The current Git handover comparison remains Reviewer-owned, and Curator records no separate Git comparison; Curator’s pre-authoring read of the admitted `knowledge_diff` is a distinct obligation that does not replace that handover boundary. Current visual-explainer guidance likewise says an author’s comparison is not independent acceptance and an optional walkthrough cannot replace required checks, independent review or requirement acceptance.
 
 The Curator authors knowledge and supporting judgments while the product owns writer attribution and revision standing. The Reviewer checks the memory candidate, and closeout records the eligible pass for the tree it closes.
 

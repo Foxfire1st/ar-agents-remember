@@ -133,7 +133,7 @@ The following route and onboarding tables are retained metadata. Their `covered`
 
 None.
 
-**L184.** The host contract's pin moves to 0.12.0, and the runtime settings read the extra harness arguments a harness entry or a role entry carries.
+The host contract pins `@getpaseo/cli` `0.17.4` (`extraArgsProviders: ["claude"]`), and the runtime settings read the extra harness arguments a harness entry or a role entry carries.
 
 `control_vocabulary.py` defines the shared execution-receipt directory/schema, report-log name, held-message schema, provider-limit reason and bridge timeout/refusal/unknown-outcome spellings. It imports no internal tier: writers and readers use the same constants, while permission, delivery and recovery decisions remain with their operation owners.
 
@@ -167,7 +167,7 @@ None.
 
 - Command capture, snapshot removal, observer paths and provider naming are shared primitive operations.
 
-- Remaining opt-in memory-cap planning, provider-degradation settings parsing, report retention/redaction and package/source version resolution keep their primitive owners; removed inbox backoff supplies no current scheduler.
+- Remaining opt-in memory-cap planning, report retention/redaction and package/source version resolution keep their primitive owners; removed inbox backoff and deleted `provider_degradation_settings.py` supply no current scheduler or parser (`providerDegradation` remains unread in `UNUSED_SETTINGS_SECTIONS`).
 
 - Packaged host pins, Linux x86_64 Node selection and the user-settings location supply shared host primitives.
 
@@ -213,10 +213,6 @@ None.
 [5] mcp/src/agents_remember/kernel/primitives/runtime_config.py — code file
 
 
-[6] mcp/src/agents_remember/kernel/_agentic_settings_core.py — lines 435-464
-
-
-
 - Agentic settings keep model, effort and service tier as separate role knobs and resolve the role-settings precedence (level override over role default). [6]
 
 
@@ -232,7 +228,7 @@ None.
 [8] mcp/src/agents_remember/kernel/primitives/paseo_authority.py — symbol load_authority_paseo_runtime
 
 
-[9] mcp/src/agents_remember/kernel/primitives/host_environment.py — symbol host_environment; mcp/src/agents_remember/kernel/primitives/host_environment.py — lines 13-26
+[9] mcp/src/agents_remember/kernel/primitives/host_environment.py — symbol host_environment; mcp/src/agents_remember/kernel/primitives/host_environment.py — lines 14-27
 
 - The session environment filter delegates to named-variable and prefix predicates. [9]
 
@@ -248,15 +244,13 @@ None.
 
 - Gate policy is human-first and rejects non-human delegation of pinned kinds; gate vocabulary is kernel-owned. [12]
 
-[13] mcp/src/agents_remember/kernel/primitives/command_capture.py — lines 1-49; mcp/src/agents_remember/kernel/primitives/drift_snapshot.py — lines 1-55; mcp/src/agents_remember/kernel/primitives/observer_paths.py — lines 1-50; mcp/src/agents_remember/kernel/primitives/identity.py — lines 1-135
+[13] mcp/src/agents_remember/kernel/primitives/command_capture.py — lines 1-49; mcp/src/agents_remember/kernel/primitives/drift_snapshot.py — lines 1-55; mcp/src/agents_remember/kernel/primitives/observer_paths.py — lines 1-50
 
 
 - Command capture, snapshot removal and observer paths are shared primitive operations. [13]
 
 
-[14] mcp/src/agents_remember/kernel/primitives/memory_cap.py — code file; mcp/src/agents_remember/kernel/primitives/provider_degradation_settings.py — code file; mcp/src/agents_remember/kernel/primitives/tool_reports.py — code file; mcp/src/agents_remember/kernel/primitives/version.py — code file
-
-- Remaining opt-in memory-cap planning, provider-degradation settings parsing, report retention/redaction and package/source version resolution keep their primitive owners; removed inbox backoff supplies no current scheduler. [14]
+- Remaining opt-in memory-cap planning, report retention/redaction and package/source version resolution keep their primitive owners; removed inbox backoff and deleted `provider_degradation_settings.py` supply no current scheduler or parser. [14]
 
 [15] mcp/src/agents_remember/kernel/primitives/paseo_host_contract.py — lines 1-12; mcp/src/agents_remember/kernel/primitives/paseo_node_paths.py — lines 1-71; mcp/src/agents_remember/kernel/primitives/user_settings_location.py — lines 1-46
 
@@ -266,11 +260,11 @@ None.
 - Configured-contract authority checks repository identities, memory mode and canonical task/enclosure paths at its mutation boundary. [16]
 
 
-[18] mcp/src/agents_remember/kernel/primitives/runtime_config.py — lines 417-441; mcp/src/agents_remember/worktrees/modules/quality/certification_records.py — lines 192-235; mcp/src/agents_remember/worktrees/modules/quality/gate.py — lines 248-364
+[18] mcp/src/agents_remember/kernel/primitives/runtime_config.py — lines 310-334; mcp/src/agents_remember/worktrees/modules/quality/certification_records.py — lines 192-235; mcp/src/agents_remember/worktrees/modules/quality/gate.py — lines 248-364
 
 - The kernel validates the optional certification-profile path; requested certification loads that profile, freezes exact admission and executes the selected quality plan through its own owner, independently of ordinary closeout. [18]
 
-[19] mcp/src/agents_remember/kernel/primitives/runtime_config.py — code file; mcp/src/agents_remember/kernel/primitives/provider_degradation_settings.py — code file
+[19] mcp/src/agents_remember/kernel/primitives/runtime_config.py — code file
 
 
 - Legacy gateDelegation migration warnings are deduplicated per authority-file-path/shadowed-state pair in the process, rather than on every re-resolution. The downstream direct-leaf authority, ignored directExecutionEnabled input, configured policy precedence and host/readiness boundaries are unchanged. Retired providers and providerDegradation top-level sections load only as unread UNUSED_SETTINGS_SECTIONS keys. [19]

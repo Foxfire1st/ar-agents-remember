@@ -89,12 +89,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+            "blob": "ecc25a38279807279fa1c1ec475d496861bf0ae6",
             "content": "sha256:aa56d27d9e2bdc258a9ae51c3715803e8d642201fcecd9a24a373b3ce3374819",
             "locator": {
-              "end": 465,
+              "end": 498,
               "kind": "line_range",
-              "start": 459
+              "start": 492
             },
             "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
           },
@@ -102,12 +102,12 @@
         },
         {
           "anchor": {
-            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+            "blob": "ecc25a38279807279fa1c1ec475d496861bf0ae6",
             "content": "sha256:a92319b97b748b86fa2a090cd4f0c48e9ae0a07c514f8b7c8d68781600f22199",
             "locator": {
-              "end": 496,
+              "end": 529,
               "kind": "line_range",
-              "start": 466
+              "start": 499
             },
             "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
           },

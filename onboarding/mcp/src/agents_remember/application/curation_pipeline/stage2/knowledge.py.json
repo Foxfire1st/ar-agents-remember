@@ -1,0 +1,116 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/knowledge.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`Stage2Result`, `run_stage2`, `_run_invariants`, `_verified_disposition`, and `_run_same_file` run quote-grounded Stage 2A invariant and same-file triage and hand off to `run_stage2b`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
+            "content": "sha256:90d4c5bb5fa4b0f855c8a6e51b1b6c65b28faacb4045f11084fc8846a97a371e",
+            "locator": {
+              "kind": "symbol",
+              "name": "Stage2Result"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
+            "content": "sha256:ed4ac593ff9083a48c268558bdc791a555869bed9e8beebb4e18e80061faf66d",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_stage2"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
+            "content": "sha256:31720cf906f080fc7f55d06073402c888624ddf8cf2f8aa3e6a9f7d81bef8f78",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_invariants"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
+            "content": "sha256:2b10f0dbb7a4ca8dcffd32e3e82f5752e90a2aa1be53dbdd59649fda0b563c19",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verified_disposition"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
+            "content": "sha256:61632a29cf311a9c3218ede560b6a0da186d1c8e544136953cc71124393e85c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_same_file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_run_unexplained`, `_attach_quotes_grounded`, `_apply_unexplained_decision`, and `load_same_file_live_invariants` load live same-file invariants, verify attach quote grounding, downgrade ungrounded attaches to `no_invariant`, and handle `file:`/`hunk:` subjects symmetrically.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
+            "content": "sha256:d4ba284717b26dfebb24448b441b9b65595e1d6eee0df1e5fea23da3d9a752ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_unexplained"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
+            "content": "sha256:b78bfbc109ee63c3a1a6a1baa0109f5d7328b56836e728b44dbce5d4a0f46a4b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attach_quotes_grounded"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
+            "content": "sha256:289491ca00a05d19830e0d33b2177bf8a4e580ec89036f4f963cd12945d5321e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_unexplained_decision"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "21958fe2519ae46135ab89f8bb92f2faa946ce51",
+            "content": "sha256:96f477505af09942d8bc1cc1bed34264c40782bb6ff17d31993e6eda84e68236",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_same_file_live_invariants"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

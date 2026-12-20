@@ -1,0 +1,104 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed composition-independent <= 36 aggregate + 0 backends ceilings against sub-quotas and binds L109-L110 ratcheting rails."
+  },
+  "alternatives": [
+    {
+      "option": "Enforce BACKENDS_REGEX_CEILING = 0 on application/curation_pipeline/backends/, composition-independent aggregate CURATION_PIPELINE_TOTAL_CEILING = 36 across application/curation_pipeline/, and inherited CLI_ROLE_PIPELINE_TOTAL_CEILING = 9 across cli/role_pipeline*.py + cli/pipeline/**/*.py, plus JSON_EXTRACT_MAX_LOC = 55 and the eight banned slop symbols and <think / </think substrings.",
+      "reason": "Matches BUG-R108@v1 §2.3 and Reviewer F16 without imposing unapproved compile-vs-inline subquotas inside the 36 ceiling while zeroing backends/ regexes and keeping the inherited CLI_ROLE_PIPELINE_TOTAL_CEILING = 9 unchanged from DEC-SXZTVC.",
+      "status": "chosen"
+    },
+    {
+      "option": "Retain independent compile and inline sub-ceilings inside application/curation_pipeline/ (as in DEC-SXZTVC's 51/3 split) or keep an unratcheted <= 54 ceiling.",
+      "reason": "Sub-ceilings within the approved 36 total add unapproved limits rejected under F16, and keeping 54 would permit deleted backend and batching regexes to regress.",
+      "reconsider_when": "Follow-up leaves L109 and L110 ratchet application/curation_pipeline/ and cli/pipeline/ regex ceilings further down toward their steady-state targets (<= 12 and <= 2).",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "application/curation_pipeline/backends/ must stay at 0 regex calls and json_extract.py at <= 55 LOC.",
+    "application/curation_pipeline/ permits any compile/inline mix totaling <= 36 until L109 ratchets to <= 12.",
+    "CLI_ROLE_PIPELINE_TOTAL_CEILING remains at its inherited L107 baseline of 9 until L110 ratchets to <= 2.",
+    "Deleted snapshot/rollback helpers and think-tag substrings remain blocked repo-wide under mcp/src/agents_remember/."
+  ],
+  "context": "BUG-R108@v1 §2.3 ratchets curation_pipeline regex rails after deleting backend JSON heuristics and diff-header regexes: backends/ drops to 0 regex calls and application/curation_pipeline/ drops to 34 calls (33 re.compile + 1 inline) against an approved ceiling of <= 36, while CLI_ROLE_PIPELINE_TOTAL_CEILING stays unchanged at its inherited L107 baseline of 9. Reviewer F16 checked whether smaller compile/inline sub-ceilings should remain alongside the aggregate 36 ceiling.",
+  "decider": "Developer GO 2026-12-20 on BUG-R108@v1 §2.3 and Reviewer 88bcef29 F16 adjudication on 261112-BUG-L108",
+  "id": "DEC-V0Y33E",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": "INV-RTVZNK"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
+        "content": "sha256:7e68e040a8d84d5bc4815e45ca4a165bead38d9081fe0490900be895e0e83ad5",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_regex_ceilings"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
+        "content": "sha256:d2401d7304e95d33cdf35dd2aa8ff367f546ec0794164c15ec03bce5a4ec9b5a",
+        "locator": {
+          "end": 34,
+          "kind": "line_range",
+          "start": 32
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "6cacf89c3d8eab972929301f95a674d87b871ffd",
+        "content": "sha256:7e68e040a8d84d5bc4815e45ca4a165bead38d9081fe0490900be895e0e83ad5",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_regex_ceilings"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "BUG-R108@v1 §2.3 (Developer GO 2026-12-20) and Reviewer F16 in 261112-BUG-L108-code-R2.md."
+      ],
+      "path": "261112-BUG-L108-main-handoff"
+    },
+    "handoffEntry": "dec-l108-rails",
+    "leaf": "261112-BUG-L108",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [
+    "DEC-SXZTVC"
+  ],
+  "writer": {
+    "at": "2026-12-20T13:31:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L108",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122011-0002-4000-8000-261112000108",
+    "task": "261112-BUG"
+  }
+}

@@ -3,7 +3,7 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Preview reports the selected resource mode and planned command.\n\nAnchor: `code_quality_gate_preview`",
+      "note": "Preview reports the selected resource mode and planned command.",
       "targets": [
         {
           "anchor": {
@@ -17,11 +17,37 @@
             "path": "mcp/src/agents_remember/worktrees/modules/quality/gate.py"
           },
           "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c7788f3c50d98bfc9e5ac6a07770d99be68d5218",
+            "content": "sha256:24e429c0e67b196958654e86c1b42210c12f46befbafea3d74099b82558b9cff",
+            "locator": {
+              "end": 628,
+              "kind": "line_range",
+              "start": 610
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/quality/gate.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c7788f3c50d98bfc9e5ac6a07770d99be68d5218",
+            "content": "sha256:7c91e77ddf7d26a30d87d4bdba4d560c050f006c0d15ea25f4f3c8db4e9ee0ed",
+            "locator": {
+              "end": 127,
+              "kind": "line_range",
+              "start": 108
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/quality/gate.py"
+          },
+          "kind": "code"
         }
       ]
     },
     "2": {
-      "note": "Execution follows the selected capped or uncapped command plan.\n\nAnchor: `run_strict_code_quality_gate`",
+      "note": "Execution forwards the configured cap through the profile adapter and wrapper self-cap helper.",
       "targets": [
         {
           "anchor": {
@@ -35,16 +61,42 @@
             "path": "mcp/src/agents_remember/worktrees/modules/quality/gate.py"
           },
           "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "10f7c90ddbd1e3735d3119c9a7765c34636b762d",
+            "content": "sha256:b5c2eecbb10253fe22b57a0203e00344044a26013b0c433f1e9e7dd899fc9835",
+            "locator": {
+              "end": 93,
+              "kind": "line_range",
+              "start": 89
+            },
+            "path": "mcp/src/agents_remember/certification/repository_profiles/adapters.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "52b9bb1d750ecfcb7a2a655977fcf3da0b3ae1e4",
+            "content": "sha256:418802c2701378dd25fa1218ce0423d95151c89cd3caa704dc0c11cf18349fd5",
+            "locator": {
+              "end": 145,
+              "kind": "line_range",
+              "start": 128
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/check.py"
+          },
+          "kind": "code"
         }
       ]
     },
     "3": {
-      "note": "The settings model for `orchestration.qualityGate`, including the host-managed `None` default.\n\nAnchor: `QualityGateSettings`",
+      "note": "The settings model for `orchestration.qualityGate`, including the host-managed `None` default.\n\nAnchor: symbol QualityGateSettings",
       "targets": [
         {
           "anchor": {
-            "blob": "4b4f77a811022df3aff9df3682d2fd8abed66210",
-            "content": "sha256:9e233a18b71a6bb1f1251eb3caf27d2cd02e55c19246eb295667b66a7b6b5173",
+            "blob": "63ddd7b89e446cedfe8d3967873d38e4d38413e1",
+            "content": "sha256:02320b6bc5cc0774559118ae087134a288625f20a241604d0a9dd12ea0cc6ca3",
             "locator": {
               "kind": "file"
             },
@@ -55,7 +107,7 @@
       ]
     },
     "4": {
-      "note": "The fail-loud parser for `orchestration.qualityGate`: unknown keys are refused, and an absent or empty block leaves the memory cap unset (executor runtime-managed).\n\nAnchor: `_parse_quality_gate`",
+      "note": "The fail-loud parser for `orchestration.qualityGate`: unknown keys are refused, and an absent or empty block leaves the memory cap unset (executor runtime-managed).\n\nAnchor: symbol _parse_quality_gate",
       "targets": [
         {
           "anchor": {
@@ -65,6 +117,47 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/_agentic_settings_sections.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Explicit cap planning selects systemd scope availability (`50-67`) or rlimit self-cap insertion (`77-89`) via `plan_capped_command`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "471b48f301d3bd2da84048566dd7b8840efc9b56",
+            "content": "sha256:e290596d7a7fb51ac8b28575e84d15f29bac7109cb289f3f555b042fc82d2ea0",
+            "locator": {
+              "end": 67,
+              "kind": "line_range",
+              "start": 50
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "471b48f301d3bd2da84048566dd7b8840efc9b56",
+            "content": "sha256:d31a58b13a06caf4cc4c654287ca3681656eb8bd65bbf78408bbfd07013d2011",
+            "locator": {
+              "end": 89,
+              "kind": "line_range",
+              "start": 77
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "471b48f301d3bd2da84048566dd7b8840efc9b56",
+            "content": "sha256:4caa428711fce81c23d82fc18214ca19b080600e87ea93651d6f80d214a765b0",
+            "locator": {
+              "end": 130,
+              "kind": "line_range",
+              "start": 92
+            }
           },
           "kind": "code"
         }

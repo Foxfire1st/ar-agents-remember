@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
-        "content": "sha256:920c3b0ab95adcc6bc392f16c778b457d9df2162b7bd70740e869839f749e664",
+        "blob": "1745d7ecc82ad06db4cdb79a7f5c41e1f1f4ea74",
+        "content": "sha256:c9c47f21573f5c006fa9768528c82b18266c92f20f50aa2810aecdf80190054e",
         "locator": {
           "kind": "symbol",
           "name": "_execute_stages"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
-        "content": "sha256:995ad07953e22724dff6eebe434e103137bf0d8aee0a3432e8dbb7677f2e6f4b",
+        "blob": "1745d7ecc82ad06db4cdb79a7f5c41e1f1f4ea74",
+        "content": "sha256:183cedbc7da5bbb20543d77ee4bb27976a06ccdb2636d56e987f59dd8a84148c",
         "locator": {
           "kind": "symbol",
           "name": "_finalize_repair_run"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
+        "blob": "1745d7ecc82ad06db4cdb79a7f5c41e1f1f4ea74",
         "content": "sha256:544b78898afce90b8605cd6c6e7b149431614df720eb7b27e61391e79f868015",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
-        "content": "sha256:a64076f1826f51b9da1f8c29eb9419b20bb19fa20a1ba0ff7e6b6545d2960a9e",
+        "blob": "1745d7ecc82ad06db4cdb79a7f5c41e1f1f4ea74",
+        "content": "sha256:0cfc2e61dd99f8d89effdaacf972ae9f5120ba5025395aeb3aab710dac1d3f44",
         "locator": {
           "kind": "symbol",
           "name": "_build_provenance_document"
@@ -70,12 +70,12 @@
         "handoffEntry": "E-4C4TPB",
         "leaf": "261210-GCP-L3"
       },
-      "rationale": "Pins hashed profileFingerprint, contractSha256, bridgeStats, and hostSeat session telemetry into run_provenance.json.",
+      "rationale": "Pins hashed profileFingerprint, contractSha256, bridgeStats, briefsManifest, optional briefsProblem, and conditional hostSeat session telemetry (:549-553) into run_provenance.json (handoffDelivered lives on CurationRunResult at :108-109 and is omitted from run_provenance.json at :557-593).",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
+        "blob": "1745d7ecc82ad06db4cdb79a7f5c41e1f1f4ea74",
         "content": "sha256:c17b9d712e7bca715d96e6dde3c4e4dd89c73020f7434614bc3049155346333b",
         "locator": {
           "kind": "symbol",
@@ -88,12 +88,12 @@
         "handoffEntry": "E-4C4TPB",
         "leaf": "261210-GCP-L3"
       },
-      "rationale": "Isolates profile_fingerprint(), client.close(), and receipt flushing in finally so errors in one step never suppress provenance.",
+      "rationale": "Isolates profile_fingerprint(), client.close(), and _flush_outputs inside finally so close and flush errors are recorded separately (evidence_flush_failed / inner_seat_archive_owed; an I/O error writing handoff.json or llm_calls.jsonl can still prevent reaching run_provenance.json).",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
+        "blob": "1745d7ecc82ad06db4cdb79a7f5c41e1f1f4ea74",
         "content": "sha256:544b78898afce90b8605cd6c6e7b149431614df720eb7b27e61391e79f868015",
         "locator": {
           "kind": "symbol",
@@ -108,16 +108,34 @@
       },
       "rationale": "run_curation_pipeline removes stale handoff.json on start, orders Stages 0-3 via _execute_stages over BatchModelClient, and delegates backend profile_fingerprint(), client.close(), and llm_calls.jsonl / run_provenance.json flushing (with bridgeStats and optional hostSeat telemetry) to _finalize_run in a finally block.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1745d7ecc82ad06db4cdb79a7f5c41e1f1f4ea74",
+        "content": "sha256:245162d9d2a1f984a664f632816fe74fd58931ee2a0e4851656e1d5e76099166",
+        "locator": {
+          "kind": "symbol",
+          "name": "_apply_publication_summary"
+        }
+      },
+      "id": "RLZ-NH73P1",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-4C4TPB",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Records initial publication brief manifests and partial refresh outcomes on CurationRunResult.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`run_curation_pipeline`, `_execute_stages`, `_timed`, `_finalize_run`, and `_finalize_repair_run` execute Stages 0–3, emit `run_started`/`stage_started`/`stage_completed`/`round_finished` telemetry via `cfg.event_sink`, and unconditionally close the backend and flush `llm_calls.jsonl` and `run_provenance.json`.\n\nAnchor: `run_curation_pipeline`; `_finalize_repair_run`",
+      "note": "`run_curation_pipeline`, `_execute_stages`, `_timed`, `_finalize_run`, and `_finalize_repair_run` execute Stages 0–3 inside an isolated scratch transaction with authorized-effect verification and `Publisher` promotion, emit `run_started`/`stage_started`/`stage_completed`/`round_finished` telemetry via `cfg.event_sink`, and in `finally` isolate backend close from receipt flushing (recording flush/close failures without masking `computationOk`).\n\nAnchor: symbols run_curation_pipeline, _execute_stages, _timed, _finalize_run, _finalize_repair_run",
       "targets": [
         {
           "anchor": {
-            "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
-            "content": "sha256:84055123e6e13ded32e6661d37008d0a70c7e16563c07d7f93d6ce4c8c3797ee",
+            "blob": "1745d7ecc82ad06db4cdb79a7f5c41e1f1f4ea74",
+            "content": "sha256:491dab02cc70f2838962ccf99919f38b18dd4b8dfc99d309d9e1e17cad717330",
             "locator": {
               "kind": "file"
             }

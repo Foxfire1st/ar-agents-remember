@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "25e5c7c692193939182c55a19a0bb8f4be4dae61",
-        "content": "sha256:b1627a32baa375e86425afa40ae7fde01c56c764dd329b1f59c5473a94ecb06c",
+        "blob": "8fd17fa79256a7b64a28bb8da545a6670fda63a8",
+        "content": "sha256:c06eb6fdd18cb6c985dfd2949ec072be19fb2da4278e1ad0e57206bbd8780a4d",
         "locator": {
           "kind": "symbol",
           "name": "HostSeatProfileConfig"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "25e5c7c692193939182c55a19a0bb8f4be4dae61",
-        "content": "sha256:f6da9b06033d684ebcf7ea07350b6502ea6a8e1c8e0f713773bcf116aa4a95ef",
+        "blob": "8fd17fa79256a7b64a28bb8da545a6670fda63a8",
+        "content": "sha256:03168b0e92a160578ce344d44c7bdcfa8a59c91407a14a4dd61ddc779273fb15",
         "locator": {
           "kind": "symbol",
           "name": "OpenAICompatProfileConfig"
@@ -40,14 +40,37 @@
   ],
   "references": {
     "1": {
-      "note": "`HostSeatProfileConfig` and `OpenAICompatProfileConfig` require `max_context`, default `reuse_session=True` on host seats, expose `effective_max_items_per_batch`, and import all five single-owned defaults from `kernel._agentic_settings_core`.\n\nAnchor: `HostSeatProfileConfig`; `OpenAICompatProfileConfig`",
+      "note": "`HostSeatProfileConfig` and `OpenAICompatProfileConfig` require `max_context`, compute adaptive `effective_max_tokens` via `default_max_tokens_for_context`, expose `effective_max_items_per_batch`, declare `structured_output` (`StructuredOutputMode`) on OpenAI-compatible profiles, default `reuse_session=True` on host seats, and import all seven single-owned defaults from `kernel._agentic_settings_core`.",
       "targets": [
         {
           "anchor": {
-            "blob": "25e5c7c692193939182c55a19a0bb8f4be4dae61",
-            "content": "sha256:d9393bee515120b3c100f12662dd9e224f20c2ec5c1a382a7fc1c2f4cb7a02a7",
+            "blob": "8fd17fa79256a7b64a28bb8da545a6670fda63a8",
+            "content": "sha256:c06eb6fdd18cb6c985dfd2949ec072be19fb2da4278e1ad0e57206bbd8780a4d",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "HostSeatProfileConfig"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8fd17fa79256a7b64a28bb8da545a6670fda63a8",
+            "content": "sha256:03168b0e92a160578ce344d44c7bdcfa8a59c91407a14a4dd61ddc779273fb15",
+            "locator": {
+              "kind": "symbol",
+              "name": "OpenAICompatProfileConfig"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8fd17fa79256a7b64a28bb8da545a6670fda63a8",
+            "content": "sha256:93adefe0de41a77419fe0f420281a3ab81d63ac54d3f999db1549b8389b9af6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorPipelineSettings"
             }
           },
           "kind": "code"

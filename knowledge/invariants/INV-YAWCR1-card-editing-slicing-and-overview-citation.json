@@ -5,7 +5,7 @@
       "guarded_by_test",
       "family_guarantee"
     ],
-    "justification": "Spans card_editor.py, stage1_cards.py, and stage1_card_repair.py, is proven by test_curation_pipeline_stage1_cards.py and test_curation_pipeline_core.py, and prevents card-parser drift."
+    "justification": "Spans card_editor.py, stage1/cards.py, and stage1/card_repair.py, is proven by test_curation_pipeline_stage1_cards.py and test_curation_pipeline_core.py, and prevents card-parser drift."
   },
   "applicability": "Every onboarding card edit, large-card heading-range pass, Pass-2 citation repair, and overview R80.7 citation relocation in application/curation_pipeline/.",
   "conditions": [
@@ -29,20 +29,20 @@
     "leaf": "261210-GCP-L2",
     "task": "261210-GCP"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "Stage 1 onboarding card editing passes whole cards (using output-bounded heading-anchor range batching and targeted {find, replace} hunks for large cards without line slicing, plus a compact provenance-logged summary fallback for oversized single-file diffs), delegates heading, fence, marker, table, and citation-cell scanning to AR's canonical parsers, validates edits against full card structure and Pass-2 citation_fix monotonicity, and relocates overview R80.7 citations fail-closed.",
+  "statement": "Stage 1 onboarding card editing passes whole cards (using output-bounded heading-anchor range batching and targeted {find, replace} hunks for large cards without line slicing, plus a compact provenance-logged largest-first summary fallback when full-prompt sizing exceeds budget without guaranteeing fit), delegates heading, fence, marker, table, and citation-cell scanning to AR's canonical parsers, validates edits against full card structure and Pass-2 citation_fix monotonicity (checking stale-reference coverage over supplied required_stale_refs, empty by default, and >=3-cell table rows), and relocates overview R80.7 citations fail-closed.",
   "supersedes": [],
   "title": "Whole-card editing and heading-range batching delegate to AR parsers",
   "writer": {
-    "at": "2026-12-12T11:11:06+01:00",
+    "at": "2026-12-20T13:31:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L3",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121203-0001-4000-8000-261212000002",
-    "task": "261210-GCP"
+    "seat": "26122011-0002-4000-8000-261112000108",
+    "task": "261112-BUG"
   }
 }

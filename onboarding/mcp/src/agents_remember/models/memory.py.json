@@ -16,7 +16,7 @@
         "handoffEntry": "MIK-R198@v2 §8 reference-note-revision",
         "leaf": "260928-MIK-L191"
       },
-      "rationale": "Carries the request and answer models whose declared fields are the tool's contract.",
+      "rationale": "Defines CitationNoteRevisionResponse (models/memory.py:182-203) for the citation_note_revision answer contract; tool input parameters are declared in mcp/registration/memory.py:74-83.",
       "role": "unclassified"
     }
   ],
@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:b9c3b6fbb6f4b5ae523ee6888de143b18da1674d8d42ec868401b25daea26060",
             "locator": {
               "kind": "symbol",
@@ -38,7 +38,7 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:d66282011e6104457e201a03a8626244577dc026812a91ef41972743328fa8d1",
             "locator": {
               "kind": "symbol",
@@ -50,7 +50,7 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:daf3217ecae8b4eaad292db942e50c17acee95b05ae749a557801f04457bc3a2",
             "locator": {
               "kind": "symbol",
@@ -62,7 +62,7 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:859092a84cc90e617f1aa354f948de9c8b7574016de937fbaedf26de3f050c22",
             "locator": {
               "end": 332,
@@ -75,7 +75,7 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:29dcfa5d07b87f17f15e90303d889e700849a94090bab97105f06c5acab94f70",
             "locator": {
               "end": 341,
@@ -88,7 +88,7 @@
         },
         {
           "anchor": {
-            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:2381491880d675d8dd4d82dae3f0a85c07b093cbcb0c8d7fbcba954c6720e59a",
             "locator": {
               "end": 350,
@@ -118,12 +118,12 @@
       ]
     },
     "2": {
-      "note": "Other memory MCP application entry points retain drift, citation, route-index, baseline, and carryover ownership; memory_init_tool is re-exported from memory_initialization.py. Anchor: `drift_check_tool`",
+      "note": "Other memory MCP application entry points retain drift, citation, route-index, baseline, and carryover ownership; `memory_init_tool` is re-exported from `memory_initialization.py`.",
       "targets": [
         {
           "anchor": {
-            "blob": "342bc57daf3b2906b6a7a3211be4a827b120d919",
-            "content": "sha256:42634ed6e48eee2bba0b6441c1877b6d4abc06d44f93b28a45e540337e4ff767",
+            "blob": "5bbe9f892d2ef79cbcf35ca52ca4576a2cc9c0b4",
+            "content": "sha256:982a5ffe3a5abbd9254b68c13612fe82a0e6ff6dc41135bac8a32b8cc1a7a003",
             "locator": {
               "kind": "file"
             },

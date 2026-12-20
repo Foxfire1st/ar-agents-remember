@@ -5,15 +5,15 @@
       "guarded_by_test",
       "family_guarantee"
     ],
-    "justification": "Spans batching.py, prompts.py, stage2_knowledge.py, stage2_knowledge_validation.py, stage2_relations.py, stage2_relations_validation.py, alignments.py, stage3_publish.py, stage3_mqc.py, and stage3_rejudge.py, is proven by hermetic stage and writer-parity test suites, and enforces AR schema fidelity and flip-ban integrity."
+    "justification": "Spans batching.py, prompts.py, stage2/{knowledge,knowledge_validation,relations,relations_validation}.py, alignments.py, and stage3/{publish,mqc,rejudge}.py, is proven by hermetic stage and writer-parity test suites, and enforces AR schema fidelity and flip-ban integrity."
   },
   "applicability": "Every Stage 2A/2B knowledge, family, membership, dependent, and generic worklist judgment and every Stage 3 alignment, commit, MQC repair, rejudgment, and coherence step in application/curation_pipeline/.",
   "conditions": [
-    "batching.pack_batches and execute_batched_items enforce input budget, 45% output cap, and backend.max_items_per_batch (raising SLICE_OVERFLOW fail-closed on single-item overflow) with uniform max_reasks=1 bounded single-item re-ask across Stage 2 (_reask_single_item) and Stage 3 (stage3_writer_repair_reask, stage3_fresh_rejudgment_reask).",
-    "prompts.CANONICAL_VOCABULARIES and Stage 2-3 validators source key sets directly from AR modules (stands_on_patch, history, effect, record_keep) pinned by prompt-vs-writer parity tests, validate per-item entries and patches through AR's read_handoff_shapes (stage2_knowledge_validation, stage3_mqc), and enforce pipeline-owned subject, examined (stored INV-* IDs only), and keep (deterministic keep=['statement'] on unchanged-statement attach/extended plus sanitize_keep_row).",
-    "stage2_knowledge and stage2_knowledge_validation enforce the attach and same_file evidence grounding rule via validate_quote_grounding (requiring verbatim diff_quote and record_quote substrings grounded in the file diff and stored record corpus, deterministically downgrading ungrounded same_file and unexplained-hunk attach decisions).",
-    "alignments.py enforces canonical AR closure invariants: align_kb_revision_kept_rows (via invariant_revision_violation), sanitize_dependent_record (recursive writer-owned field stripping including nested update/anchor dicts), sync_attached_invariant_covers, sync_family_member_routes, and align_unreanchored_moved_rows.",
-    "apply_repair_patch_guarded, flip-ban-guarded post-patch alignments, and stage3_mqc._stage_and_commit_mqc_patch preserve baseline_dispositions precedence, reject silent direct, padded, or multi-round disposition flips while routing authorized changes through bounded _execute_rejudgments (capped at 8 per round), and promote deep-copied MQC patches only after write_handoff(commit=True) succeeds."
+    "batching.pack_batches, run_halving_batches, and execute_batched_items enforce input budget, 45% output-derived cap floored at max(1, ...) (so a single item with large estimated output still enters if it fits input budget), and backend.max_items_per_batch with typed failure routing (_abort_failed_result separating permission_refused/tool_calls_detected as PERMISSION_REFUSED from reasoning_exhausted_tokens/budget overflow as SLICE_OVERFLOW), recursive halving on splittable batches across Stage 2, Stage 3 coherence (_judge_coherence_batches), and Stage 3 MQC repair (_run_one_mqc_repair_round), unique monotonic in-memory CallRecord logging per returned LLMCallResult (_record_and_unwrap; exceptions before return precede recording; serialized JSONL omits raw_text/reasoning_text; disk flush happens later in _flush_outputs) vs successful-only _Stage3Context.logged_ids, slice-contained max_reasks=1 single-item re-ask budgets (_reask_single_item), authored-only reasoning_text (_build_call_record), and zero-regex diff-header classification.",
+    "prompts.CANONICAL_VOCABULARIES, static-first prompt builders (including build_stage3_repair_prompt), and Stage 2-3 validators source key sets directly from AR modules pinned by prompt-vs-writer parity tests, validate per-item entries and patches through read_handoff_shapes (stage2/knowledge_validation.py, stage3/mqc.py), extract typed validationProblems (_extract_reply_problems), and enforce pipeline-owned subject, examined, and keep normalization.",
+    "stage2/knowledge.py and stage2/knowledge_validation.py enforce quote grounding via validate_quote_grounding on changed/extended and attach decisions (matching contiguous whitespace-normalized diff lines within one file/hunk and token-bounded whitespace-normalized single-line record phrases or consecutive lines); stage2/knowledge_validation.py:309-314 rejects payloads on no_invariant, distinct from stage2/knowledge.py:581-613 clearing ungrounded attachments.",
+    "alignments.py enforces canonical AR closure invariants: align_kb_revision_kept_rows, sanitize_dependent_record, sync_attached_invariant_covers, sync_family_member_routes, and align_unreanchored_moved_rows.",
+    "apply_repair_patch_guarded, flip-ban-guarded post-patch alignments, and stage3/mqc.py::_stage_and_commit_mqc_patch preserve baseline_dispositions precedence, reject silent direct, padded, or multi-round disposition flips while routing authorized changes through bounded _execute_rejudgments (capped at 8 distinct INV-* subjects per invocation via a fresh seen set, checking _known_rejudgment_subjects only when non-empty, requiring normalized quotes for changed/extended outcomes; stage3/mqc.py may invoke it multiple times across batches in a round), and stage MQC patches on deep-copied draft/outcomes with shallow ProvenanceLedger containers, extending ctx.provenance.deterministic_alignments whenever _commit_mqc_incremental returns (including returned commit problems; a post-alignment flip ban at stage3/mqc.py:81-86,381-396 can return before extending the original ledger)."
   ],
   "exclusions": [
     "Authorized disposition changes produced by a fresh Stage 2A single-invariant rejudgment logged via ProvenanceLedger.record_flip.",
@@ -31,20 +31,20 @@
     "leaf": "261210-GCP-L2",
     "task": "261210-GCP"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "Stages 2-3 enforce dual-bound coarse batching (prompt budget, 45% output budget, and profile maxItemsPerBatch with fail-closed SLICE_OVERFLOW and uniform max_reasks=1 bounded single-item re-ask), AR-sourced canonical vocabularies and key sets with prompt-vs-writer parity tests, pipeline-owned subject, examined, and keep normalization, per-item read_handoff_shapes validation, substring-exact quote grounding on same_file and unexplained-hunk attach decisions (downgrading ungrounded claims), deterministic closure alignments, transactional copy-and-promote MQC commits, multi-round baseline-anchored disposition-flip blocking, and bounded fresh rejudgment provenance.",
+  "statement": "Stages 2-3 enforce dual-bound coarse batching (prompt budget, 45% output-derived cap floored at minimum 1 item when input fits, and profile maxItemsPerBatch with typed SLICE_OVERFLOW vs PERMISSION_REFUSED separation, shared recursive halving via run_halving_batches, distinct monotonic in-memory CallRecord logging for returned replies — omitting raw_text/reasoning_text in serialized JSONL — separated from successful-only logged_ids, slice-contained single-item retry budgets without duplicating completed items, authored-only reasoning_text keeping provider reasoning telemetry-only, static-first KV-cache prompt ordering including Stage 3 repair, and zero-regex diff-header parsing), AR-sourced canonical vocabularies and key sets with prompt-vs-writer parity tests, pipeline-owned subject, examined, and keep normalization, per-item read_handoff_shapes validation and typed ValidationProblem extraction, normalized quote grounding on changed/extended and attach decisions (per-file hunk-bounded contiguous normalized diff lines and token-bounded whitespace-normalized single-line record phrases or consecutive lines, clearing ungrounded attachments distinctly from rejecting payloads on no_invariant), deterministic closure alignments, copy-and-promote MQC commits (deep-copying draft/outcomes with shallow ProvenanceLedger containers and propagating appended alignment diagnostics whenever _commit_mqc_incremental returns), multi-round baseline-anchored disposition-flip blocking, and bounded fresh rejudgment provenance (8 distinct INV-* subjects per _execute_rejudgments invocation).",
   "supersedes": [],
   "title": "Stages 2-3 enforce dual-bound batching, AR schemas, and flip bans",
   "writer": {
-    "at": "2026-12-12T11:11:06+01:00",
+    "at": "2026-12-20T14:02:24+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L3",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121203-0001-4000-8000-261212000002",
-    "task": "261210-GCP"
+    "seat": "26122011-0002-4000-8000-261112000108",
+    "task": "261112-BUG"
   }
 }

@@ -27,10 +27,11 @@ Registered in `mcp/tests/test-evidence-lanes.toml` (`unit`) and `mcp/tests/evide
 - `test_r2_r3_attestation_verification_intent_separation_and_answer_shapes` and its six helpers verify attestation lifecycle, pre-PR answer shapes, `verify_pre_pr_attestation` final/manifest integrity, CLI coordination-root precedence and fail-closed profile refusal, and local closed-series gate parity. [2]
 
 
-- `_assert_non_string_code_answer_projection` pins that dict, list and `None` `code` values pass through `project_landing_answer` without a `TypeError`, that `detail` is dropped on non-gate refusals while `state == "knowledge-gate-refused"` keeps it, and that `_is_worklist_quality_failure` narrows non-string codes before the set lookup. [5]
 
 
 
 - `test_r4_sync_stale_entries_sidecar_completion_debt_and_pruning` verifies atomic no-symlink sidecar persistence, unreadable-evaluation distinction, inline bounding, and `Classifier.is_stale_at_base` pruning. [3]
 
 - `test_r5_unpushed_default_source_refusal_policy` verifies `unpushed_default_source_refusal` across repository-default, contract-line, non-default, memory-skipped, diverged, and no-upstream cases. [4]
+
+- `_assert_non_string_code_answer_projection` pins that dict, list and `None` `code` values pass through `project_landing_answer` without a `TypeError`, that `detail` is dropped on non-gate refusals while `state == "knowledge-gate-refused"` keeps it, and that `_is_worklist_quality_failure` narrows non-string codes before the set lookup. [5]
