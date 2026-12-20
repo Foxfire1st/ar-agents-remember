@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "466025645482c78362e956c7148e84a5bab11595",
-        "content": "sha256:9502b5ca51b99c8168024488dcde21007925e4b610ae479662a493427424a7d4",
+        "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+        "content": "sha256:58f55d781d67ab18246081438d2f470ebb5e0a3fe6afe394407cafb28a870efc",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "466025645482c78362e956c7148e84a5bab11595",
-        "content": "sha256:3f61f37ab28c5333f7289b3819d2fa3c7893cea7073f5b36ff305e5ed4d20311",
+        "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+        "content": "sha256:51a4ca1d57012b5bb708b093f9cffd533cb95c5849b7ceed9a92c8444038aea5",
         "locator": {
           "end": 7,
           "kind": "line_range",
@@ -39,12 +39,12 @@
     },
     {
       "anchor": {
-        "blob": "466025645482c78362e956c7148e84a5bab11595",
+        "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
         "content": "sha256:4055e548864a1eca42d449e14501334c2765fa3c518cbae5d5c577156985290c",
         "locator": {
-          "end": 61,
+          "end": 62,
           "kind": "line_range",
-          "start": 49
+          "start": 50
         }
       },
       "id": "RLZ-K062EX",
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "466025645482c78362e956c7148e84a5bab11595",
-        "content": "sha256:9502b5ca51b99c8168024488dcde21007925e4b610ae479662a493427424a7d4",
+        "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+        "content": "sha256:58f55d781d67ab18246081438d2f470ebb5e0a3fe6afe394407cafb28a870efc",
         "locator": {
           "kind": "file"
         }
@@ -75,12 +75,12 @@
     },
     {
       "anchor": {
-        "blob": "466025645482c78362e956c7148e84a5bab11595",
+        "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
         "content": "sha256:98f6f4d19596b08a18e51648dea3529e4fb6d2593ce78287a757fad3d15d3c25",
         "locator": {
-          "end": 47,
+          "end": 48,
           "kind": "line_range",
-          "start": 42
+          "start": 43
         }
       },
       "id": "RLZ-KPC3PQ",
@@ -94,12 +94,12 @@
     },
     {
       "anchor": {
-        "blob": "466025645482c78362e956c7148e84a5bab11595",
+        "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
         "content": "sha256:b4a57e61211f82e5dd53a6361714bfe993f4ae5323150b88505ee4e67f49a9c4",
         "locator": {
-          "end": 17,
+          "end": 18,
           "kind": "line_range",
-          "start": 11
+          "start": 12
         }
       },
       "id": "RLZ-VNYJ8D",
@@ -113,12 +113,12 @@
     },
     {
       "anchor": {
-        "blob": "466025645482c78362e956c7148e84a5bab11595",
+        "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
         "content": "sha256:b6a5a41ee2069fb9a09ea3411ab44ddd4ef17e08275624610d5c0b91af0187fb",
         "locator": {
-          "end": 34,
+          "end": 35,
           "kind": "line_range",
-          "start": 34
+          "start": 35
         }
       },
       "id": "RLZ-WE8ASS",
@@ -128,6 +128,25 @@
         "leaf": "261125-DEP-L1"
       },
       "rationale": "Declares mcp>=2.3.0,<3 in mcp/pyproject.toml so PyPI installs require MCPServer.remove_tool and the 2.x Extension API while staying below mcp 3.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+        "content": "sha256:f0f86837c5b0e93e1d29357ac762bdf74094855f79e75f1eb3aa9f0a3cd3f3cb",
+        "locator": {
+          "end": 11,
+          "kind": "line_range",
+          "start": 10
+        }
+      },
+      "id": "RLZ-YE6TCH",
+      "invariant": "INV-R9WCRC",
+      "origin": {
+        "handoffEntry": "FEA-R10@v1 §2.2",
+        "leaf": "261130-FEA-L10"
+      },
+      "rationale": "Declares PEP 639 license = 'LicenseRef-MITNC-1.0' and license-files = ['LICENSE'] for agents-remember-mcp wheel and sdist metadata.",
       "role": "primary-authority"
     }
   ],
@@ -154,8 +173,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "466025645482c78362e956c7148e84a5bab11595",
-            "content": "sha256:9502b5ca51b99c8168024488dcde21007925e4b610ae479662a493427424a7d4",
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "content": "sha256:58f55d781d67ab18246081438d2f470ebb5e0a3fe6afe394407cafb28a870efc",
             "locator": {
               "kind": "file"
             }
@@ -381,12 +400,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
             "content": "sha256:095335f60fd1743aab12bdcc60086559bee662894a61e2378b318fdcf6cf5409",
             "locator": {
-              "end": 20,
+              "end": 21,
               "kind": "line_range",
-              "start": 11
+              "start": 12
             }
           },
           "kind": "code"
@@ -398,12 +417,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
             "content": "sha256:56d5658353a8b7c8d238f402dd65aa85f57d171c9bbc54740712e71650b8f7ab",
             "locator": {
-              "end": 96,
+              "end": 97,
               "kind": "line_range",
-              "start": 87
+              "start": 88
             }
           },
           "kind": "code"
@@ -437,12 +456,12 @@
       ]
     },
     "19": {
-      "note": "The editable locked distribution records version 3.6.0.",
+      "note": "The editable locked distribution records version 3.6.1.",
       "targets": [
         {
           "anchor": {
-            "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
-            "content": "sha256:aad3c4f94185b7a5024bc45df599c7943fd99adacb8ca896d120568faf4c9871",
+            "blob": "faee4cf43ddb8228ebd30b4323b82cce22a769b6",
+            "content": "sha256:0560dd10830a1a668e2be14b62ca9f686f6ab7eb3192015ddadf017d3c02d011",
             "locator": {
               "end": 8,
               "kind": "line_range",
@@ -499,12 +518,12 @@
       ]
     },
     "20": {
-      "note": "The package metadata declares version 3.6.0.",
+      "note": "The package metadata declares version 3.6.1.",
       "targets": [
         {
           "anchor": {
-            "blob": "466025645482c78362e956c7148e84a5bab11595",
-            "content": "sha256:3f61f37ab28c5333f7289b3819d2fa3c7893cea7073f5b36ff305e5ed4d20311",
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "content": "sha256:51a4ca1d57012b5bb708b093f9cffd533cb95c5849b7ceed9a92c8444038aea5",
             "locator": {
               "end": 7,
               "kind": "line_range",
@@ -516,12 +535,12 @@
       ]
     },
     "21": {
-      "note": "The runtime reads package metadata and uses version 3.6.0 in an uninstalled checkout.",
+      "note": "The runtime reads package metadata and uses version 3.6.1 in an uninstalled checkout.",
       "targets": [
         {
           "anchor": {
-            "blob": "94d666a0ce30c47faae8b60cae6375ff06688fa8",
-            "content": "sha256:d0fa69014308ace7b3dbe8764b7d76061bf44adacc4ad6d0dadc44bf976fe1d5",
+            "blob": "53aa11149df206d6791a5c3a05ed8f50de5fc14c",
+            "content": "sha256:03564d1b17646f248210b812828b05627a27692db8f86a68cf202c03b98cf404",
             "locator": {
               "end": 20,
               "kind": "line_range",
@@ -538,12 +557,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
             "content": "sha256:b6a5a41ee2069fb9a09ea3411ab44ddd4ef17e08275624610d5c0b91af0187fb",
             "locator": {
-              "end": 34,
+              "end": 35,
               "kind": "line_range",
-              "start": 34
+              "start": 35
             }
           },
           "kind": "code"
@@ -555,15 +574,61 @@
       "targets": [
         {
           "anchor": {
-            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
             "content": "sha256:9c9589a45bad47c5165fded8e14b1a07072add3b2cdf372ee146351d6024b763",
             "locator": {
-              "end": 33,
+              "end": 34,
               "kind": "line_range",
-              "start": 29
+              "start": 30
             }
           },
           "kind": "code"
+        }
+      ]
+    },
+    "24": {
+      "note": "The package metadata declares `license = \"LicenseRef-MITNC-1.0\"` and `license-files = [\"LICENSE\"]`, and its classifiers name no licence.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "content": "sha256:f0f86837c5b0e93e1d29357ac762bdf74094855f79e75f1eb3aa9f0a3cd3f3cb",
+            "locator": {
+              "end": 11,
+              "kind": "line_range",
+              "start": 10
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "content": "sha256:83c3b93adb069c2a572655ced91a3540122ab509675a02b295cf336dc86972b4",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 17
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "25": {
+      "note": "The clean-checkout public-docs case requires the root and package licence copies to be byte-identical and the package licence keys to hold, and refuses an OSI licence classifier.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:ccdb3d5a9854a6dfb06185e49fa405fe9ec693311d731e4c2afa6b75c1099144",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assert_project_license_sync"
+            },
+            "path": "mcp/tests/test_public_docs_check.py"
+          },
+          "kind": "test"
         }
       ]
     },
@@ -572,12 +637,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
             "content": "sha256:9c5ba653b34073b7260267abaceaece0ed46baa9e23deed1dff116c6916189c2",
             "locator": {
-              "end": 36,
+              "end": 37,
               "kind": "line_range",
-              "start": 35
+              "start": 36
             }
           },
           "kind": "code"
@@ -589,12 +654,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "466025645482c78362e956c7148e84a5bab11595",
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
             "content": "sha256:bf6928fc16876af88fa7073ad12d44131eb1e6059be0c670fed419dcd45ee862",
             "locator": {
-              "end": 28,
+              "end": 29,
               "kind": "line_range",
-              "start": 21
+              "start": 22
             }
           },
           "kind": "code"
@@ -606,7 +671,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+            "blob": "faee4cf43ddb8228ebd30b4323b82cce22a769b6",
             "content": "sha256:43f844776cf6e57701b309311532887152646d4bfa3d82bd27b1daee66d01488",
             "locator": {
               "end": 39,
@@ -619,7 +684,7 @@
         },
         {
           "anchor": {
-            "blob": "9dffcf74255fbb17aded742605dbbf3280637160",
+            "blob": "faee4cf43ddb8228ebd30b4323b82cce22a769b6",
             "content": "sha256:b3e2c7380327e0126f7337c1e64e80e9c1fa1ed8d33ba7a18d8abbf9f4b99004",
             "locator": {
               "end": 127,
@@ -672,8 +737,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "94d666a0ce30c47faae8b60cae6375ff06688fa8",
-            "content": "sha256:b7d7356e26a29269df06c468b7bcd4a73a778d70225642d94d04071a8884e41b",
+            "blob": "53aa11149df206d6791a5c3a05ed8f50de5fc14c",
+            "content": "sha256:736fca86c0785567eb6b4aad4aaa05e6cc248c96baf659dd8293edac7609e8b3",
             "locator": {
               "end": 23,
               "kind": "line_range",

@@ -3,7 +3,7 @@
     "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
     "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
     "role": "curator",
-    "statement": "Verified mcp/README.md remains accurate after docs/reference/mcp-tools.md added blocking memory directives and producerChecksConfirmed details for record_review.",
+    "statement": "Verified mcp/README.md remains accurate across both 261112-BUG-L107 (docs/reference/mcp-tools.md record_review additions) and 261130-FEA-L10 (mcp/pyproject.toml MITNC-1.0 license and 3.6.1 patch metadata).",
     "task": "261112-BUG-L107",
     "uncommitted": true
   },
@@ -21,7 +21,7 @@
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "466025645482c78362e956c7148e84a5bab11595",
+      "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -60,16 +60,5 @@
       "kind": "file",
       "path": "docs/reference/mcp-tools.md"
     }
-  ],
-  "writer": {
-    "at": "2026-12-20T04:44:38+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
-    "task": "261112-BUG"
-  }
+  ]
 }

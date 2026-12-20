@@ -3,7 +3,7 @@
     "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
     "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
     "role": "curator",
-    "statement": "Verified docs/reference/repository-certification-profile.md remains accurate because errors.py only added DirectiveValidationError and CardAuthoringError without changing certification profile errors.",
+    "statement": "Verified docs/reference/repository-certification-profile.md remains accurate across both 261112-BUG-L107 (errors.py DirectiveValidationError/CardAuthoringError additions) and 261130-FEA-L10 (refreshed certification-profile-v1.json and mcp/pyproject.toml digests).",
     "task": "261112-BUG-L107",
     "uncommitted": true
   },
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+      "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,9 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "466025645482c78362e956c7148e84a5bab11595",
+      "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
-  ],
-  "writer": {
-    "at": "2026-12-20T04:44:38+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
-    "task": "261112-BUG"
-  }
+  ]
 }

@@ -3,7 +3,7 @@
     "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
     "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
     "role": "curator",
-    "statement": "Verified CONTRIBUTING.md lane list (including architecture-fitness) and 10,500 unit-case budget remain accurate after registering test_curation_pipeline_rails.py at tree baa3a60a19cf4b6f1d5aeef615f635d71f0da023.",
+    "statement": "Verified CONTRIBUTING.md remains accurate across both 261112-BUG-L107 (test-evidence-lanes.toml architecture-fitness lane and 10,500 unit-case budget) and 261130-FEA-L10 (MITNC-1.0 relicense and 3.6.1 certification-profile/dashboard package.json updates).",
     "task": "261112-BUG-L107",
     "uncommitted": true
   },
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+      "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -116,7 +116,7 @@
       "path": "scripts/test-under-load.sh"
     },
     {
-      "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+      "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
       "kind": "file",
       "path": "dashboard/package.json"
     },
@@ -210,16 +210,5 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/execution/sandbox.py"
     }
-  ],
-  "writer": {
-    "at": "2026-12-20T04:44:38+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
-    "task": "261112-BUG"
-  }
+  ]
 }

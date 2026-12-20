@@ -23,6 +23,9 @@
     "file:.github/workflows/quality-checks.yml": [
       "knowledge/dependents/DPD-0K35N0-docs-release-checklist-md.json"
     ],
+    "file:LICENSE": [
+      "knowledge/dependents/DPD-CZBR1Q-readme-md.json"
+    ],
     "file:benchmarks/cases/tensorflow-check-numerics-xla/case.json": [
       "knowledge/dependents/DPD-F7QBDJ-docs-benchmarks-methodology-md.json",
       "knowledge/dependents/DPD-VXKNMA-benchmarks-docs-benchmarks-methodology-md.json"

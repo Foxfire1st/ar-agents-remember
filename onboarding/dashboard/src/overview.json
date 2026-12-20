@@ -112,7 +112,7 @@
       ]
     },
     "103": {
-      "note": "Dashboard typechecking runs on TypeScript 7 (`tsc -b`, explicit `\"types\": [\"node\"]`), linting runs on `oxlint` (`dashboard/.oxlintrc.json`), three compiler-API test files use the allowlisted `typescript-compiler-api` (`npm:typescript@^6.0.3`) alias, and `setup.ts` implements CSSOM `CSS.escape` covered by `cssEscape.test.ts`.",
+      "note": "Dashboard typechecking runs on TypeScript 7 (`tsc -b`, explicit `\"types\": [\"node\"]`), linting runs on `oxlint` (`dashboard/.oxlintrc.json`), the compiler-API test files read TypeScript 7 through the single `src/test/compilerProgram.ts` seam, with the retired alias absent from manifest, lock and sources, and `setup.ts` implements CSSOM `CSS.escape` covered by `cssEscape.test.ts`.",
       "targets": [
         {
           "anchor": {
@@ -123,6 +123,18 @@
               "name": "escapeCssIdent"
             },
             "path": "dashboard/src/test/setup.ts"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:7fdf1e470afd29652e241aa401872973b05e8f16b9e498907f1c9a8b811dfda9",
+            "locator": {
+              "kind": "symbol",
+              "name": "openCompilerProgram"
+            },
+            "path": "dashboard/src/test/compilerProgram.ts"
           },
           "kind": "test"
         },
@@ -141,12 +153,12 @@
         },
         {
           "anchor": {
-            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
             "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
             "locator": {
-              "end": 14,
+              "end": 15,
               "kind": "line_range",
-              "start": 10
+              "start": 11
             },
             "path": "dashboard/package.json"
           },
@@ -154,12 +166,12 @@
         },
         {
           "anchor": {
-            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
             "content": "sha256:03fc371df2e29f6dfb325f9ecbd62ae4eb8e227b9f6ece3c8da14c6dcbb76906",
             "locator": {
-              "end": 61,
+              "end": 62,
               "kind": "line_range",
-              "start": 58
+              "start": 59
             },
             "path": "dashboard/package.json"
           },
@@ -219,41 +231,16 @@
         },
         {
           "anchor": {
-            "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
-            "content": "sha256:bcf6aade7d2b28041758d82405023f05b9915219c8c83d65f612ed69be993b79",
-            "locator": {
-              "end": 165,
-              "kind": "line_range",
-              "start": 123
-            },
-            "path": "dashboard/src/test/setup.ts"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
             "content": "sha256:c0c84d318bb6857a60843ead3d2dca64f4bf60b22c7ef9203b714fdab52f6426",
             "locator": {
-              "end": 62,
+              "end": 63,
               "kind": "line_range",
-              "start": 58
+              "start": 59
             },
             "path": "dashboard/package.json"
           },
           "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
-            "content": "sha256:7fdf1e470afd29652e241aa401872973b05e8f16b9e498907f1c9a8b811dfda9",
-            "locator": {
-              "kind": "symbol",
-              "name": "openCompilerProgram"
-            },
-            "path": "dashboard/src/test/compilerProgram.ts"
-          },
-          "kind": "test"
         }
       ]
     },

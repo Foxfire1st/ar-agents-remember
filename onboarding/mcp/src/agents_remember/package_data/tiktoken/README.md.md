@@ -34,13 +34,13 @@ content hash `sha256(file) = 446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a
 which is the value tiktoken itself names in `tiktoken_ext/openai_public.py::o200k_base` — so the
 shipped file is intended to be byte-identical to the download it replaces and preserve token counts.
 
-**Runtime integrity.** `_verify_vendored_vocabulary` refuses a missing or corrupt bundled vocabulary before the cache is primed; its computed SHA-256 must equal `VENDORED_VOCABULARY_SHA256` (cit:(["def _verify_vendored_vocabulary"], mcp/src/agents_remember/models/tokens.py:70-106)). The former installed-library hash and corruption tests are historical, not current coverage.
+**Runtime integrity.** `_verify_vendored_vocabulary` refuses a missing or corrupt bundled vocabulary before the cache is primed; its computed SHA-256 must equal `VENDORED_VOCABULARY_SHA256` (cit:(["def _verify_vendored_vocabulary"], mcp/src/agents_remember/models/tokens.py:70-106)). The README's account of `mcp/tests/test_cold_start.py` (README.md:35-40, 44-47) describes cases that module does not contain: it has no case that re-derives the URL's SHA-1 or the expected SHA-256 from the installed tiktoken, and no CRLF-mangled or truncated-copy case. Its one current corruption case, `CorruptVendoredVocabularyTests.test_a_counter_will_not_build_on_a_corrupt_copy` (cit:(["def test_a_counter_will_not_build_on_a_corrupt_copy"], mcp/tests/test_cold_start.py:252-281)), flips one byte of a temporary copy and requires `TiktokenTokenCounter()` to raise `TokenizerVocabularyError` before tiktoken's `read_file` runs.
 
 **How to refresh it** (cit:([`## Refreshing it`], mcp/src/agents_remember/package_data/tiktoken/README.md:42-67)). A short `python -` snippet fetches the URL tiktoken names, writes
 it under `sha1(url)`, and prints the SHA-256 to compare. The README then states the two obligations
 that are easy to miss: the new digest also replaces **`VENDORED_VOCABULARY_SHA256` in
 `models/tokens.py`** (cit:([`VENDORED_VOCABULARY_SHA256`], mcp/src/agents_remember/models/tokens.py:47-47)), and the `-text` entry in the repository's `.gitattributes` must be
-renamed by hand to match the new file name. No test checks that the entry names the shipped file, so a forgotten rename shows only on a checkout whose `core.autocrlf` rewrote the bytes. The exact shipped path has Git text conversion disabled (cit:(["mcp/src/agents_remember/package_data/tiktoken/fb374d419588a4632f3f557e76b4b70aebbca790 -text"], .gitattributes:13-13)). This protects the content-addressed bytes from checkout line-ending conversion.
+renamed by hand to match the new file name. No test checks that the entry names the shipped file, so a forgotten rename shows only on a checkout whose `core.autocrlf` rewrote the bytes. The exact shipped path has Git text conversion disabled (cit:(["mcp/src/agents_remember/package_data/tiktoken/fb374d419588a4632f3f557e76b4b70aebbca790 -text"], .gitattributes:18-18)). This protects the content-addressed bytes from checkout line-ending conversion.
 
 **Why this one is committed** (cit:(["/mcp/src/agents_remember/package_data/dashboard/"], .gitignore:26-26), cit:(["this file is committed"], mcp/src/agents_remember/package_data/tiktoken/README.md:64-67)). Unlike the cockpit bundle in `package_data/dashboard/`,
 which is git-ignored and rebuilt on every release, this is third-party data addressed by its own
@@ -77,16 +77,22 @@ entry, so a refresh renames that entry by hand.
 
 ### Todos
 
-None known. The README already names its own trigger for change: a refresh is needed only when
-`mcp/tests/test_cold_start.py` reports a new URL.
+The README's refresh trigger ("Only needed if that test reports a new URL.", README.md:44) and its
+statement that the test re-derives the digest "so the two cannot drift apart silently" (README.md:46-47)
+describe no current test: `mcp/tests/test_cold_start.py` holds only the cold-start probe and the single
+flipped-byte case, so no test reports a changed upstream URL or digest. A refresh is a manual maintainer
+step, taken when tiktoken changes what it asks for (README.md:64-66). Todo: correct README.md:35-40 and
+44-47, and the matching `models/tokens.py:45-46` comment, in source.
 
 ## Evidence
 
 ### Repo-Internal References
 
-Every claim in this README is enforced somewhere else in the repository: by the loader that reads
-the blob, by the attribute that protects its bytes, by the packaging glob that ships it, and by the
-test that refuses a corrupt copy.
+The README's runtime and packaging claims are backed elsewhere in the repository: by the loader that
+derives the hash-named path and verifies the blob's SHA-256, by the `-text` attribute that protects its
+bytes (whose name no test checks), by the packaging glob that ships it, and by one current test that
+refuses a single-flipped-byte copy. Its account of that test module re-deriving the URL's SHA-1 and
+expected SHA-256 and corrupting CRLF-mangled and truncated copies has no current test behind it.
 
 - The token module defines the vendored URL, directory, and digest constants. [1]
 - The loader derives the hash-named path and verifies the file before loading. [2]

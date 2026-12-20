@@ -4826,20 +4826,85 @@
       ]
     },
     "371": {
-      "note": "The fast tier uses one 256 KiB xargs batch, one scope-batch invocation, concurrent rails, cache-free oxlint, and incremental TypeScript build-info.",
+      "note": "The fast tier uses one 256 KiB xargs batch, one scope-batch invocation, concurrent rails and the incremental TypeScript build-info; its dashboard lint runs `oxlint` with no cache flag.",
       "targets": [
         {
           "anchor": {
             "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
-            "content": "sha256:01df12448dd1a812a76fde2b08a7a0358f5901f208798f350cbc8a91e127c1de",
+            "content": "sha256:60b5091e248fda7b888c6cb0d058d473a81ede06e5fd966f6001df08f5e8d3c2",
             "locator": {
-              "end": 284,
+              "end": 205,
+              "kind": "line_range",
+              "start": 176
+            },
+            "path": ".githooks/_gate.sh"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
+            "content": "sha256:7ad2d78b551e9f693cfad68f91b344bf7d7f5b221843c07d1111a1ece32f601e",
+            "locator": {
+              "end": 369,
+              "kind": "line_range",
+              "start": 330
+            },
+            "path": ".githooks/_gate.sh"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
+            "content": "sha256:344c3db4c768b867dea1e54064d8927761b247e630982a385e9241b39d621fcd",
+            "locator": {
+              "end": 277,
               "kind": "line_range",
               "start": 273
             },
             "path": ".githooks/_gate.sh"
           },
           "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "072a9c0e68a8e623018deb432383afea63fc90d2",
+            "content": "sha256:92cc4d65ffee63d22b6668c1e2a0d212a174477734c8f016deeffecadf7236d9",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "dashboard/tsconfig.app.json"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "43efc604596aeac2aa788d1336e754f407f587a1",
+            "content": "sha256:6bbf2da4400d1f28435bdc17d04ad7c78e5ff4ac338db81c68b8e3df0ad5aa76",
+            "locator": {
+              "end": 6,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "dashboard/.gitignore"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a8bcdd2a6aa146c927bd9f6329ca8bf74f21ab74",
+            "content": "sha256:9118b4a9fd2b64c41d4dafcddf8841bee2e7480a249f300a641d1c5794bafd27",
+            "locator": {
+              "end": 443,
+              "kind": "line_range",
+              "start": 432
+            },
+            "path": "mcp/tests/test_githooks_l29_repairs.py"
+          },
+          "kind": "test"
         }
       ]
     },
@@ -4937,6 +5002,62 @@
               "start": 1
             },
             "path": "scripts/pnt_sandbox/commands.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "376": {
+      "note": "The package metadata declares the MITNC-1.0 licence expression and its licence file, both npm manifests name the licence, and the clean-checkout public-docs case holds the two licence copies and the package licence keys together.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:ccdb3d5a9854a6dfb06185e49fa405fe9ec693311d731e4c2afa6b75c1099144",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assert_project_license_sync"
+            },
+            "path": "mcp/tests/test_public_docs_check.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "content": "sha256:f0f86837c5b0e93e1d29357ac762bdf74094855f79e75f1eb3aa9f0a3cd3f3cb",
+            "locator": {
+              "end": 11,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "content": "sha256:a6eabcf74b19b06a70a22383554ee08c844ce5472d4a4f67b23b26286005f18a",
+            "locator": {
+              "end": 5,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "dashboard/package.json"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
+            "content": "sha256:f644773f87d0041350437fd491f346ee3aafdd6b9c820433354c5395f371fd83",
+            "locator": {
+              "end": 5,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
           },
           "kind": "code"
         }

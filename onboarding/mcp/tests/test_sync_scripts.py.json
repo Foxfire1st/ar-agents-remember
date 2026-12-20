@@ -162,7 +162,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "134705003737a353949e738ad4e8ea40f8054bca",
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
             "content": "sha256:17a81bccd3430a978370b90c55371ea8454ff195ab33a67e332de78e81cb11c7",
             "locator": {
               "end": 109,
@@ -318,7 +318,7 @@
       ]
     },
     "7": {
-      "note": "The writing-profile marker participates in the positive canonical/copy loop; the seeded missing-copy case selects the Worker acceptance clause, not the profile. The three completion-truth markers and retired omissions remain.",
+      "note": "The writing-profile marker participates in the positive canonical/copy loop; the seeded missing-copy case selects the `roles/worker.md` restrictions row, not the profile. The two `core/acceptance.md` markers, the `core/every-role.md` completion marker, the Worker restrictions row and the retired omissions remain.",
       "targets": [
         {
           "anchor": {
@@ -327,6 +327,30 @@
             "locator": {
               "kind": "symbol",
               "name": "PROJECTED_BOUNDARY_CLAUSES"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9bf7a465070be4be03efba0de84cf8578a0380ad",
+            "content": "sha256:3855579ed58f760ba8ec846d6d2803feaf8f14e1bb1b7cc661449bace67a6f9a",
+            "locator": {
+              "end": 644,
+              "kind": "line_range",
+              "start": 626
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9bf7a465070be4be03efba0de84cf8578a0380ad",
+            "content": "sha256:875fcf4be4ec36c73771b353e1cda604414bfc547fcbbd286670731d055377a5",
+            "locator": {
+              "end": 120,
+              "kind": "line_range",
+              "start": 116
             }
           },
           "kind": "test"

@@ -7,6 +7,21 @@
     "task": "261112-BUG-L108",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/install/README.md",
+        "note": "Qualify 'every interactive role seat' for providers whose catalog reports no tool-server support, then confirm DPD-XV7QBE."
+      },
+      "createdAt": "2026-12-20T18:51:36.878570Z",
+      "createdByLeaf": "261130-FEA-L10",
+      "fileBlob": "a08ea80ed093f37d2b261acb5ef066b4181fc508",
+      "id": "DFR-TQD8V2",
+      "owner": "261112-BUG",
+      "passage": "docs/install/README.md lines 7-9 ('Every interactive role seat, the Bootstrap included, starts with its own bound `agents-remember-task` server'): pre-base unconditional bound-server claim.",
+      "reason": "Inherited defect not touched by 261130-FEA-L10, which changed no line of docs/install/README.md: cli/paseo_catalog.py:656-664 and cli/paseo_launch.py:472-475,566-567 omit the task server when the catalog reports that the provider takes none; mcp/tests/test_paseo_launch_outcomes.py:50-54,245-283 covers both catalog answers. Memory-only deferral under Manager rulings 2026-12-20T18:30Z, 18:33Z and 18:36Z (notes/MANAGER-RULINGS.md) and Reviewer M1 (261130-FEA-L10-memory-r1.md); no confirmation is written."
+    }
+  ],
   "document": "docs/install/README.md",
   "id": "DPD-XV7QBE",
   "origin": {
@@ -87,14 +102,15 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T12:37:06+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L108",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "26122011-0002-4000-8000-261112000108",
-    "task": "261112-BUG"
+    "at": "2026-12-20T20:58:08+01:00",
+    "by": "product",
+    "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-10",
+    "effort": "none",
+    "harness": "product",
+    "model": "none",
+    "operation": "crossing-merge",
+    "role": "product",
+    "seat": "product",
+    "task": "261112_BUG-FIXES-AND-ISSUE-TRACKING"
   }
 }

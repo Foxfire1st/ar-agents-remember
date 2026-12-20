@@ -1,0 +1,24 @@
+{
+  "path": "LICENSE",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6addfb87db7c5eccd83dfbb235bde354124fa034",
+        "content": "sha256:f544dd1b2159b8004b1542a252002916456f2b327575de21d00b1ecb6a989123",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-35XCA5",
+      "invariant": "INV-8PSVZY",
+      "origin": {
+        "handoffEntry": "FEA-R10@v1 §2.1",
+        "leaf": "261130-FEA-L10"
+      },
+      "rationale": "Holds the repository's canonical verbatim MITNC-1.0 license text with Copyright (c) 2026 Readone Mohamed.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

@@ -215,12 +215,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
             "content": "sha256:3bb09a31d42165f61e95dddb126f5f4015f9a16f5d5b79d9c73058e87e352c54",
             "locator": {
-              "end": 22,
+              "end": 23,
               "kind": "line_range",
-              "start": 6
+              "start": 7
             },
             "path": "dashboard/package.json"
           },
