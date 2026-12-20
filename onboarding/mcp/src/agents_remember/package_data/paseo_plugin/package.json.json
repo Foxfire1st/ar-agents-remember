@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+        "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
         "content": "sha256:b1b3b965c8d2db76051645ed198551e0f50535fb16d52f800d8971506d58f5bb",
         "locator": {
-          "end": 18,
+          "end": 19,
           "kind": "line_range",
-          "start": 18
+          "start": 19
         }
       },
       "id": "RLZ-2KGG45",
@@ -22,12 +22,12 @@
     },
     {
       "anchor": {
-        "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+        "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
         "content": "sha256:3b33f45b194e28484dc6150eead6241cffbb11c6db8aa31bf10ab4137d7e617b",
         "locator": {
-          "end": 19,
+          "end": 20,
           "kind": "line_range",
-          "start": 17
+          "start": 18
         }
       },
       "id": "RLZ-3M3903",
@@ -41,8 +41,8 @@
     },
     {
       "anchor": {
-        "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
-        "content": "sha256:481e3be9a70850b8d49a03be2354f39d4ff0238342446bde7b9046f17d491388",
+        "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
+        "content": "sha256:11dcda026cbaae3e08c59943d951902e043bc388401c7f9eb04e31f1305b30da",
         "locator": {
           "kind": "file"
         }
@@ -55,6 +55,25 @@
       },
       "rationale": "Declares the plugin's caret ranges for `react` and `react-native` while the host SDK stays a documented exact pin.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
+        "content": "sha256:f644773f87d0041350437fd491f346ee3aafdd6b9c820433354c5395f371fd83",
+        "locator": {
+          "end": 5,
+          "kind": "line_range",
+          "start": 5
+        }
+      },
+      "id": "RLZ-X4D2AV",
+      "invariant": "INV-R9WCRC",
+      "origin": {
+        "handoffEntry": "FEA-R10@v1 §2.2",
+        "leaf": "261130-FEA-L10"
+      },
+      "rationale": "Declares explicit private package license metadata ('LicenseRef-MITNC-1.0') for the bundled Paseo plugin package.",
+      "role": "primary-authority"
     }
   ],
   "references": {
@@ -63,12 +82,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+            "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
             "content": "sha256:3b33f45b194e28484dc6150eead6241cffbb11c6db8aa31bf10ab4137d7e617b",
             "locator": {
-              "end": 19,
+              "end": 20,
               "kind": "line_range",
-              "start": 17
+              "start": 18
             }
           },
           "kind": "code"
@@ -80,10 +99,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+            "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
             "content": "sha256:3e76fb0ec26c7120083452690d5918eddfc05f3fdcbce465e30f5aa6ff31e8bf",
             "locator": {
-              "end": 16,
+              "end": 17,
+              "kind": "line_range",
+              "start": 6
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The private manifest names its licence as `LicenseRef-MITNC-1.0`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
+            "content": "sha256:f644773f87d0041350437fd491f346ee3aafdd6b9c820433354c5395f371fd83",
+            "locator": {
+              "end": 5,
               "kind": "line_range",
               "start": 5
             }

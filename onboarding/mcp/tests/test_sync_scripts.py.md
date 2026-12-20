@@ -13,7 +13,7 @@ the declared copies, and this module defines their convergence checks.
 
 ## Current source account
 
-The projection guard carries three completion-truth clauses: two from core/acceptance.md ("A canonical terminal or finalizer outcome of `completed` means only that the provider turn ended normally." and "On wake, the current gate owner opens and validates the required artifact, candidate identity, evidence and acceptance envelope before advancing lifecycle state.") and one from roles/worker.md ("A finished turn is not AR acceptance."). The manager deliverable-inspection and worker parent-report-notice clauses stay out under the retired-wording register (test_sync_scripts.py:116-119). A fourth projected clause comes from `reference/writing/technical-english-profile.md`: “Clearer wording is not proof that meaning was preserved.” It is a reach check for guidance, not another completion-truth owner or a semantic validator. Canonical and all declared generated targets must retain each marker; removing one from a packaged copy is detected. Copy/swap recovery and exact inventory guards remain.
+The projection guard's `PROJECTED_BOUNDARY_CLAUSES` table (test_sync_scripts.py:123-141) carries five reach markers: two from core/acceptance.md ("A canonical terminal or finalizer outcome of `completed` means only that the provider turn ended normally." and "On wake, the current gate owner opens and validates the required artifact, candidate identity, evidence and acceptance envelope before advancing lifecycle state."), the core/every-role.md completion marker ("Completion != acceptance:"), the roles/worker.md restrictions ("No role starts, Reviewer/Curator acts, memory/status edits, closeout, commit/merge/push/publish or requirement/packet rewrites.") and one from `reference/writing/technical-english-profile.md`: “Clearer wording is not proof that meaning was preserved.” The manager deliverable-inspection and worker parent-report-notice clauses stay out under the retired-wording register (test_sync_scripts.py:116-120). The writing-profile marker is a reach check for guidance, not another completion-truth owner or a semantic validator. Canonical and all declared generated targets must retain each marker; the seeded negative control shows a packaged copy that lost the `roles/worker.md` row is named (test_sync_scripts.py:626-644). Copy/swap recovery and exact inventory guards remain.
 
 ## Code Commentary
 
@@ -21,22 +21,24 @@ Declaration/profile cases project a synthetic skill target into the generated-sk
 
 ### Logic
 
-Four readings, each defended by a different case class:
+Four readings and the cases that defend them:
 
 - **Every declared copy equals `skills/` byte for byte**, in this checkout, with no pytest-only
   invocation required — `CanonicalProjectionConvergenceTests` reads every declared packaged target and names the
   repair command that fixes each drifted path.
-- **The drift reader itself can still fail** — `ReplaceTreeSequenceTests` hand-edits, deletes and adds
-  files in a throwaway tree and requires all three failure kinds to be reported. The copy-then-swap
-  sequence is characterized at the two places it can fail, including the rename interruption
-  (`RenameInterruption`, 257).
+- **The drift reader itself can still fail** — `CanonicalProjectionConvergenceTests.test_the_drift_reader_still_reports_every_disagreement`
+  (566) hand-edits, deletes and adds files in a throwaway tree and requires all three failure kinds to be
+  reported. `ReplaceTreeSequenceTests` (438) characterizes the copy-then-swap sequence at the two places
+  it can fail, including the rename interruption (`RenameInterruption`, 261).
 - **The declared inventory is the certified one** — `DeclaredProjectionInventoryTests` requires the
   script's declaration-backed `skill_targets()` to equal the paths `mcp/certification-profile-v1.json` declares as the
   `generated-skills` generated input, so a target silently dropped from the script fails.
-- **The corrected boundary clauses reach every copy** — `BoundaryPropagationTests` (594) re-asserts the
-  shipped completion-truth clauses against canonical **plus** every declared packaged target through
+- **The corrected boundary clauses reach every copy** — `BoundaryPropagationTests` (598) re-asserts every
+  `PROJECTED_BOUNDARY_CLAUSES` row against canonical **plus** every declared packaged target through
   `boundary_locations()` / `boundary_surface_texts()` / `missing_clause_locations()`, and
-  `test_a_clause_missing_from_one_...` deletes the Worker acceptance clause from one copy to prove that reach case bites.
+  `test_a_clause_missing_from_one_...` (626) selects the `roles/worker.md` restrictions row, gives every
+  location an in-memory text carrying it, replaces one packaged location's text with a clause-free one and
+  requires exactly that `<copy>/roles/worker.md` to be named, proving the reach case bites without touching a real copy.
 
 `BoundaryClause` (103) is deliberately a **reach** table, not a second vocabulary: *which* clauses each
 surface owes is the doctrine guard's subject (`mcp/tests/test_lifecycle_turn_truth_doctrine.py`), and
@@ -65,7 +67,7 @@ drift into two spellings of one boundary.
 
 ## Current scoped contract
 
-The writing-profile marker is included in `PROJECTED_BOUNDARY_CLAUSES`, so the positive canonical/generated-copy reach loop checks that document too. The seeded missing-copy case explicitly selects the Worker acceptance clause; it is not a separately seeded writing-profile negative control. The three completion-truth markers and retirement exclusions remain. Executed reach checks would establish declared propagation, never equivalence of any rewritten invariant.
+The writing-profile marker is included in `PROJECTED_BOUNDARY_CLAUSES`, so the positive canonical/generated-copy reach loop checks that document too. The seeded missing-copy case explicitly selects the `roles/worker.md` restrictions row; it is not a separately seeded writing-profile negative control. The two `core/acceptance.md` markers, the `core/every-role.md` completion marker, the Worker restrictions row and the retirement exclusions remain. Executed reach checks would establish declared propagation, never equivalence of any rewritten invariant.
 
 ## Evidence
 
@@ -90,7 +92,7 @@ No meaningful cross-repo references found.
 
 ### Repo-Internal References (continued)
 
-- The writing-profile marker participates in the positive canonical/copy loop; the seeded missing-copy case selects the Worker acceptance clause, not the profile. The three completion-truth markers and retired omissions remain. [7]
+- The writing-profile marker participates in the positive canonical/copy loop; the seeded missing-copy case selects the `roles/worker.md` restrictions row, not the profile. The two `core/acceptance.md` markers, the `core/every-role.md` completion marker, the Worker restrictions row and the retired omissions remain. [7]
 
 
 - The projection mechanism whose behavior this module pins. [1]

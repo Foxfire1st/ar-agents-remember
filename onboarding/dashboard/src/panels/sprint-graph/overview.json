@@ -4,8 +4,44 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The wave grid declares three columns and a single column at widths of 720px or less. Box titles and leaf lines use ellipsis. The dependency style recipe declares ready, waiting and cycle states. The dashboard manifest declares no @xyflow/react dependency.",
+      "note": "Wave grouping and segment/lump construction retain producer order; each box uses the qualified task entry for its task word and accessible name, independently of the dependency badge.",
       "targets": [
+        {
+          "anchor": {
+            "blob": "5a995ff889391494f6d68d05f4de87e3777f7460",
+            "content": "sha256:4b97c0b23c1b36662a1d4659733b442bde44f328ce590a10b2386840b86b08b9",
+            "locator": {
+              "kind": "symbol",
+              "name": "GraphBox"
+            },
+            "path": "dashboard/src/panels/sprint-graph/SprintGraphView.tsx"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5a995ff889391494f6d68d05f4de87e3777f7460",
+            "content": "sha256:2aea0e002f184cbb474913641c7579dec80ee3661337bb3bac5e8b95b874f23a",
+            "locator": {
+              "kind": "symbol",
+              "name": "SprintGraphViewImpl"
+            },
+            "path": "dashboard/src/panels/sprint-graph/SprintGraphView.tsx"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5a995ff889391494f6d68d05f4de87e3777f7460",
+            "content": "sha256:8a4a5f2dcba515362fe6b6a071e6e590dd15c409a05344b8ebbd531c82e4c8d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "SprintGraphView"
+            },
+            "path": "dashboard/src/panels/sprint-graph/SprintGraphView.tsx"
+          },
+          "kind": "code"
+        },
         {
           "anchor": {
             "blob": "4e9801e315eb3e0cb3f9d8873ee957b31c30c2b6",
@@ -47,48 +83,12 @@
         },
         {
           "anchor": {
-            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
-            "content": "sha256:b519ba97050c2ffd798b866f55815bc0d529ee19c098fc7782a9113e556e3cbb",
+            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "content": "sha256:0b32a917e9076e2301b9dab06e0c308e9079f2ed055a356c793550acca6e2d88",
             "locator": {
               "kind": "file"
             },
             "path": "dashboard/package.json"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5a995ff889391494f6d68d05f4de87e3777f7460",
-            "content": "sha256:8a4a5f2dcba515362fe6b6a071e6e590dd15c409a05344b8ebbd531c82e4c8d2",
-            "locator": {
-              "kind": "symbol",
-              "name": "SprintGraphView"
-            },
-            "path": "dashboard/src/panels/sprint-graph/SprintGraphView.tsx"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5a995ff889391494f6d68d05f4de87e3777f7460",
-            "content": "sha256:2aea0e002f184cbb474913641c7579dec80ee3661337bb3bac5e8b95b874f23a",
-            "locator": {
-              "kind": "symbol",
-              "name": "SprintGraphViewImpl"
-            },
-            "path": "dashboard/src/panels/sprint-graph/SprintGraphView.tsx"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5a995ff889391494f6d68d05f4de87e3777f7460",
-            "content": "sha256:4b97c0b23c1b36662a1d4659733b442bde44f328ce590a10b2386840b86b08b9",
-            "locator": {
-              "kind": "symbol",
-              "name": "GraphBox"
-            },
-            "path": "dashboard/src/panels/sprint-graph/SprintGraphView.tsx"
           },
           "kind": "code"
         }
@@ -137,8 +137,8 @@
         },
         {
           "anchor": {
-            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
-            "content": "sha256:b519ba97050c2ffd798b866f55815bc0d529ee19c098fc7782a9113e556e3cbb",
+            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "content": "sha256:0b32a917e9076e2301b9dab06e0c308e9079f2ed055a356c793550acca6e2d88",
             "locator": {
               "kind": "file"
             },

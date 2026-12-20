@@ -55,6 +55,23 @@
     {
       "anchor": {
         "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+        "content": "sha256:063923f9fbccf7ccfa57cbb5f01cef7d8e047a1f37631db8ad11c14ebf7e1ee2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_architect_schema_budget_holds_on_the_bound_and_unbound_server"
+        }
+      },
+      "facet": "Proves the unbound 44-tool surface and the eight bound roles listed in COMPACT_BYTE_BUDGETS (all ROLES except consolidator, which has no row) stay at or below their compact ceilings (Manager <= 45,000 B, Unbound <= 55,000 B) and strictly below their pre-compaction baselines, each budgeted role stays below unbound, and compacted unbound bytes stay below uncompacted bytes.",
+      "id": "PRF-6WFECM",
+      "invariant": "INV-NZ27V7",
+      "origin": {
+        "handoffEntry": "curator-m7-nz27v7-budget-population-proof",
+        "leaf": "261130-FEA-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
         "content": "sha256:c0db0ab405ff37624bce2d629e4288a51eb1f8047fa9a5ae94dc4cb9c744ef7e",
         "locator": {
           "kind": "symbol",
@@ -89,23 +106,6 @@
     {
       "anchor": {
         "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
-        "content": "sha256:503e1aadceb778bf53ca02ea53a4f45da8d7e96afea7b5181115f2409d0698d3",
-        "locator": {
-          "kind": "symbol",
-          "name": "test_composition_manifest_role_tools_match_allowlists_and_runtime_copy"
-        }
-      },
-      "facet": "Verifies composition-manifest.json roles.<role>.tools matches list(ROLE_TOOL_ALLOWLISTS[role]) in PUBLIC_TOOLS order for all 8 canonical roles and equals its packaged runtime copy.",
-      "id": "PRF-D9FNM8",
-      "invariant": "INV-KYKYPR",
-      "origin": {
-        "handoffEntry": "cap-l2-inv-kykypr-ac8",
-        "leaf": "261124-CAP-L2"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
         "content": "sha256:f65e641dc21b6cf0fd895a8a56e8cdeafc297b3eb7dc2104d47a3222301a30c1",
         "locator": {
           "kind": "symbol",
@@ -118,23 +118,6 @@
       "origin": {
         "handoffEntry": "CAP-R01@v1 §2 bound pruning",
         "leaf": "261124-CAP-L1"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
-        "content": "sha256:063923f9fbccf7ccfa57cbb5f01cef7d8e047a1f37631db8ad11c14ebf7e1ee2",
-        "locator": {
-          "kind": "symbol",
-          "name": "test_the_architect_schema_budget_holds_on_the_bound_and_unbound_server"
-        }
-      },
-      "facet": "Proves compacted schemas and optimized descriptions keep all 8 canonical roles and the unbound 44-tool surface within COMPACT_BYTE_BUDGETS (Manager 41,467 B <= 45,000 B; Unbound 50,641 B <= 55,000 B).",
-      "id": "PRF-E2GN9G",
-      "invariant": "INV-NZ27V7",
-      "origin": {
-        "handoffEntry": "CAP-R04@v1 §2 server wiring",
-        "leaf": "261124-CAP-L4"
       }
     },
     {
@@ -191,6 +174,23 @@
     {
       "anchor": {
         "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+        "content": "sha256:063923f9fbccf7ccfa57cbb5f01cef7d8e047a1f37631db8ad11c14ebf7e1ee2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_architect_schema_budget_holds_on_the_bound_and_unbound_server"
+        }
+      },
+      "facet": "Proves every raw description the unbound server advertises (the PUBLIC_TOOLS roster) is <= 500 characters, and keeps the unbound surface and the eight bound roles listed in COMPACT_BYTE_BUDGETS (all ROLES except consolidator) within their compact ceilings.",
+      "id": "PRF-MY2JS7",
+      "invariant": "INV-06MGX9",
+      "origin": {
+        "handoffEntry": "curator-m7-06mgx9-description-population-proof",
+        "leaf": "261130-FEA-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
         "content": "sha256:ecb7681a5dfd900a55e69c81b510c1ee8586afab67c2c8cc419e19d91d4eaafa",
         "locator": {
           "kind": "symbol",
@@ -203,23 +203,6 @@
       "origin": {
         "handoffEntry": "CAP-R01@v1 §2 precedence",
         "leaf": "261124-CAP-L1"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
-        "content": "sha256:063923f9fbccf7ccfa57cbb5f01cef7d8e047a1f37631db8ad11c14ebf7e1ee2",
-        "locator": {
-          "kind": "symbol",
-          "name": "test_the_architect_schema_budget_holds_on_the_bound_and_unbound_server"
-        }
-      },
-      "facet": "Proves every individual PUBLIC_TOOLS raw description is <= 500 characters and keeps all 8 canonical roles and the unbound surface within COMPACT_BYTE_BUDGETS.",
-      "id": "PRF-REAA40",
-      "invariant": "INV-06MGX9",
-      "origin": {
-        "handoffEntry": "CAP-R04@v1 §3 description optimization",
-        "leaf": "261124-CAP-L4"
       }
     },
     {
@@ -242,18 +225,18 @@
     {
       "anchor": {
         "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
-        "content": "sha256:255edf60832b4652ad1bb28e8391c7ad83fa6009ca0d64af25a90f694e43a6cd",
+        "content": "sha256:503e1aadceb778bf53ca02ea53a4f45da8d7e96afea7b5181115f2409d0698d3",
         "locator": {
           "kind": "symbol",
-          "name": "test_every_allowlist_is_an_ordered_public_subsequence_and_the_union_is_the_roster"
+          "name": "test_composition_manifest_role_tools_match_allowlists_and_runtime_copy"
         }
       },
-      "facet": "Every allowlist is a non-empty duplicate-free subsequence in PUBLIC_TOOLS order, the eight entries cover the roster, the alias resolves to the Investigator entry and an unknown role raises ValueError.",
-      "id": "PRF-V203VJ",
+      "facet": "Verifies composition-manifest.json declares exactly the nine roles in ROLES (including consolidator), that each roles.<role>.tools matches list(ROLE_TOOL_ALLOWLISTS[role]) in PUBLIC_TOOLS order, and that the source manifest is byte-identical to its packaged runtime copy.",
+      "id": "PRF-S686C9",
       "invariant": "INV-KYKYPR",
       "origin": {
-        "handoffEntry": "CAP-R01@v1 §1",
-        "leaf": "261124-CAP-L1"
+        "handoffEntry": "curator-m7-kykypr-role-population-proofs",
+        "leaf": "261130-FEA-L10"
       }
     },
     {
@@ -271,6 +254,23 @@
       "origin": {
         "handoffEntry": "CAP-R01@v1 §2 precedence",
         "leaf": "261124-CAP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+        "content": "sha256:255edf60832b4652ad1bb28e8391c7ad83fa6009ca0d64af25a90f694e43a6cd",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_every_allowlist_is_an_ordered_public_subsequence_and_the_union_is_the_roster"
+        }
+      },
+      "facet": "Every allowlist is a non-empty duplicate-free subsequence in PUBLIC_TOOLS order, the nine entries (keyed exactly by ROLES, including consolidator) cover the roster, the alias resolves to the Investigator entry and an unknown role raises ValueError.",
+      "id": "PRF-WKT04D",
+      "invariant": "INV-KYKYPR",
+      "origin": {
+        "handoffEntry": "curator-m7-kykypr-role-population-proofs",
+        "leaf": "261130-FEA-L10"
       }
     },
     {
@@ -345,7 +345,7 @@
       ]
     },
     "3": {
-      "note": "The budget case enforces raw tool descriptions `<= 500` characters, all nine per-role and unbound baselines and compact ceilings in `COMPACT_BYTE_BUDGETS`, `bound < unbound`, and `compacted < uncompacted`.",
+      "note": "The budget case enforces raw tool descriptions `<= 500` characters, the baselines and compact ceilings of the nine `COMPACT_BYTE_BUDGETS` rows (eight bound roles plus unbound; `consolidator` has no row), `bound < unbound` for those eight roles, and `compacted < uncompacted`.",
       "targets": [
         {
           "anchor": {
@@ -420,8 +420,8 @@
         },
         {
           "anchor": {
-            "blob": "466025645482c78362e956c7148e84a5bab11595",
-            "content": "sha256:9502b5ca51b99c8168024488dcde21007925e4b610ae479662a493427424a7d4",
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "content": "sha256:58f55d781d67ab18246081438d2f470ebb5e0a3fe6afe394407cafb28a870efc",
             "locator": {
               "kind": "file"
             },

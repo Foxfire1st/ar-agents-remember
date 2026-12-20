@@ -618,4 +618,5 @@ Anchor: `useReviewCatalogue` `DocChangeSetBar`
 - The shared catalogue hook takes repository/task context and calls the existing subject catalogue client. [24]
 - The review client mirrors the source inventory and omits the subject selector when absent. [28]
 
+
 - Dashboard typechecking runs on TypeScript 7 (`tsc -b`, explicit `"types": ["node"]`), linting runs on `oxlint` (`dashboard/.oxlintrc.json`), the compiler-API test files read TypeScript 7 through the single `src/test/compilerProgram.ts` seam, with the retired alias absent from manifest, lock and sources, and `setup.ts` implements CSSOM `CSS.escape` covered by `cssEscape.test.ts`. [103]

@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "The front page is the licence carrier most readers see, and a badge or sentence naming another licence than LICENSE would misstate the terms under which the code may be used."
+  },
+  "applicability": "The licence badge and the licence sentence of the repository front page README.md.",
+  "conditions": [
+    "The badge is a static badge that names MITNC-1.0 and links LICENSE.",
+    "The contributing paragraph states the licence as MITNC-1.0 with a link to LICENSE."
+  ],
+  "exclusions": [
+    "No test reads the badge text or the licence sentence; scripts/check-public-docs.py checks that their links resolve, not which licence they name.",
+    "Public pages that do not name the licence."
+  ],
+  "id": "INV-G7N07G",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "scripts/check-public-docs.py -> 54 documents, 0 findings; mcp/tests/test_public_docs_check.py -> 25 passed"
+      ],
+      "path": "261130-FEA-L10-curator-handoff"
+    },
+    "handoffEntry": "FEA-R10@v1 §2.3",
+    "leaf": "261130-FEA-L10",
+    "task": "261130-FEA"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "README.md replaces the dynamic GitHub license badge with the static MITNC-1.0 badge linking to LICENSE and updates the contributing license sentence to 'The license is [MITNC-1.0](LICENSE).' with zero public-docs check findings.",
+  "supersedes": [],
+  "title": "The front page badge and licence sentence name MITNC-1.0",
+  "writer": {
+    "at": "2026-12-20T19:14:43+01:00",
+    "by": "agent",
+    "effort": "xhigh",
+    "harness": "claude",
+    "leaf": "261130-FEA-L10",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+    "task": "261130-FEA"
+  }
+}

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "dd3fca73bb2a9a09bc1104134de58db09ff32cef",
-        "content": "sha256:0ccad555866fbffa64975bbb16dd316d5d6967db1d661b683ac687160a29e163",
+        "blob": "3a0916022482590b426ed44e46b016e60d840bf4",
+        "content": "sha256:d6d4e9fc8191c03a2ac9304c4e34da7ae5b58cf16e002550d1d9a34cec6e9877",
         "locator": {
           "end": 187,
           "kind": "line_range",
@@ -19,6 +19,44 @@
       },
       "rationale": "This is the only public sentence that names the repository's current package version; a reader takes the installable version from it.",
       "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "3a0916022482590b426ed44e46b016e60d840bf4",
+        "content": "sha256:b7079cf3a482e9fe4efe5e4e0cff785b508786fdf9132e59fb9894e55087b0dc",
+        "locator": {
+          "end": 8,
+          "kind": "line_range",
+          "start": 8
+        }
+      },
+      "id": "RLZ-BRW8DP",
+      "invariant": "INV-G7N07G",
+      "origin": {
+        "handoffEntry": "FEA-R10@v1 §2.3",
+        "leaf": "261130-FEA-L10"
+      },
+      "rationale": "Replaces the dynamic GitHub license badge with the static MITNC-1.0 shields.io badge linking to LICENSE.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "3a0916022482590b426ed44e46b016e60d840bf4",
+        "content": "sha256:ecb82bea161fcd628ea4a738b770d0fff72617d20b577b49db8f8cecf339b885",
+        "locator": {
+          "end": 214,
+          "kind": "line_range",
+          "start": 214
+        }
+      },
+      "id": "RLZ-PZTB3K",
+      "invariant": "INV-G7N07G",
+      "origin": {
+        "handoffEntry": "FEA-R10@v1 §2.3",
+        "leaf": "261130-FEA-L10"
+      },
+      "rationale": "States the repository license in public front-page prose as 'The license is [MITNC-1.0](LICENSE).'.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -27,8 +65,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dd3fca73bb2a9a09bc1104134de58db09ff32cef",
-            "content": "sha256:b12b7a0d62b351726c4377249d0b5bf0b95cd984581059e373f6e52de355d867",
+            "blob": "3a0916022482590b426ed44e46b016e60d840bf4",
+            "content": "sha256:5c241efcc2c9f463b8bc4292196126c915f4878f89b211e37f93c21a16180b43",
             "locator": {
               "end": 36,
               "kind": "line_range",
@@ -44,7 +82,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dd3fca73bb2a9a09bc1104134de58db09ff32cef",
+            "blob": "3a0916022482590b426ed44e46b016e60d840bf4",
             "content": "sha256:a7dd2f1db2a5663f0d50ab1d69dc32bbd97bf4ba40e533fe36bf190216a02752",
             "locator": {
               "end": 112,
@@ -61,8 +99,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dd3fca73bb2a9a09bc1104134de58db09ff32cef",
-            "content": "sha256:875038ba765354704b62078300d83da072d1bdea7624ed7e7f886c896aaa9954",
+            "blob": "3a0916022482590b426ed44e46b016e60d840bf4",
+            "content": "sha256:7cd47074074b6c347602a0d8c14ae0a0f8548827457029ddee8ae3d715b7d0c6",
             "locator": {
               "kind": "file"
             }
@@ -72,12 +110,12 @@
       ]
     },
     "4": {
-      "note": "The Status section gives package version 3.6.0 and Python 3.14, then directs readers to the release notes before installation.",
+      "note": "The Status section gives package version 3.6.1 and Python 3.14, then directs readers to the release notes before installation.",
       "targets": [
         {
           "anchor": {
-            "blob": "dd3fca73bb2a9a09bc1104134de58db09ff32cef",
-            "content": "sha256:a49aa7446c8380adf6926672c7652152655110fa0e20eefb63e0de6fd50f5327",
+            "blob": "3a0916022482590b426ed44e46b016e60d840bf4",
+            "content": "sha256:8be287d9c7cddda5c6e61939d2970427644f70d130c90560af827e5552296335",
             "locator": {
               "end": 193,
               "kind": "line_range",
@@ -116,6 +154,35 @@
               "kind": "file"
             },
             "path": "scripts/check-public-docs.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The licence badge is a static `MITNC-1.0` badge that links `LICENSE`, and the contributing paragraph names `MITNC-1.0` with a link to `LICENSE`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a0916022482590b426ed44e46b016e60d840bf4",
+            "content": "sha256:b7079cf3a482e9fe4efe5e4e0cff785b508786fdf9132e59fb9894e55087b0dc",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 8
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a0916022482590b426ed44e46b016e60d840bf4",
+            "content": "sha256:ecb82bea161fcd628ea4a738b770d0fff72617d20b577b49db8f8cecf339b885",
+            "locator": {
+              "end": 214,
+              "kind": "line_range",
+              "start": 214
+            }
           },
           "kind": "code"
         }

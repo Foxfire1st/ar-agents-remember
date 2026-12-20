@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
-    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
+    "codeTree": "7b4ece8783eeebfb3dfed4bceab863bf39b85df3",
+    "commit": "439c8e8e6443fc87f94e563f1d02b42683a8ec4a",
     "role": "curator",
-    "statement": "Verified mcp/README.md remains accurate at candidate tree d9a0dc5a5714: wiring pipeline_recovery in dashboard.serving_collaborators alters no CLI command, port, install step, or registered MCP tool group (PUBLIC_TOOLS == 44).",
-    "task": "261112-BUG-L100",
+    "statement": "mcp/README.md still holds: it names no licence or package version, and its Python 3.14 install command matches mcp/pyproject.toml.",
+    "task": "261130-FEA-L10",
     "uncommitted": true
   },
   "document": "mcp/README.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 53,
+  "revision": 54,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "a3116fc218c5e7c4be9a378d6d44940e74481dfb",
+      "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -62,14 +62,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T02:27:09+01:00",
+    "at": "2026-12-20T19:14:43+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
-    "model": "gemini-4-neon-high",
+    "effort": "xhigh",
+    "harness": "claude",
+    "leaf": "261130-FEA-L10",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
-    "task": "261112-BUG"
+    "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+    "task": "261130-FEA"
   }
 }

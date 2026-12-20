@@ -5,11 +5,11 @@
     {
       "anchor": {
         "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
-        "content": "sha256:b5d31bca8038c11bad0dec3d08787ca98e53b1b02e3c52ee29493e162849509c",
+        "content": "sha256:c22b34d0c7f96f0ebbb7d5aeb9253083bc4c1d77cfc4cf73575f7e0b56bf5863",
         "locator": {
-          "end": 76,
+          "end": 88,
           "kind": "line_range",
-          "start": 75
+          "start": 79
         }
       },
       "id": "RLZ-XRC3C6",
@@ -18,7 +18,7 @@
         "handoffEntry": "DEP-R06@v1 §3 (TypeScript 7.0.2 + Option B compiler-API alias)",
         "leaf": "261125-DEP-L6"
       },
-      "rationale": "Imports the TypeScript 6.0.3 JS compiler API through the allowlisted typescript-compiler-api alias until TypeScript 7's programmatic API leaves unstable/.",
+      "rationale": "Imports declarationNode and the CompilerProgram and TypeScript AST/type types only from the single ./compilerProgram seam, which alone reaches TypeScript 7's typescript/unstable/* surface; the file imports no compiler package and no typescript-compiler-api alias.",
       "role": "support"
     }
   ],

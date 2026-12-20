@@ -6,9 +6,8 @@
 
 ## Purpose
 
-`kernel/primitives/version.py` is the installed package identity (moved from the `mcp` package
-root by 260731-EFA-L9). Every layer above kernel may name the server/version without importing
-the `mcp` package.
+`kernel/primitives/version.py` is the installed package identity. Every layer above kernel may
+name the server/version without importing the `mcp` package.
 
 ## Code Commentary
 
@@ -16,7 +15,7 @@ the `mcp` package.
 
 Defines `SERVER_NAME = "agents-remember"` (cit:([`SERVER_NAME`], mcp/src/agents_remember/kernel/primitives/version.py:11-11)).
 `_resolve_server_version` reads the installed `agents-remember-mcp` distribution metadata and
-returns the committed `3.6.0` identity only when that metadata is unavailable in a source
+returns the committed `3.6.1` identity only when that metadata is unavailable in a source
 checkout. `SERVER_VERSION` is computed through that function seam, which keeps reload-based
 fallback tests deterministic and gives every upper layer one kernel-owned value.
 

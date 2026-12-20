@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "76b3acf9716f785383347dba3484e373a22e8ff1",
+        "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+        "content": "sha256:10d8adcd08bda2d93f0385994ecfd8a6b63334305c97806a9294b259616daee1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_checkout_has_no_finding"
+        }
+      },
+      "facet": "The clean-checkout case fails unless mcp/pyproject.toml declares license LicenseRef-MITNC-1.0 and license-files ['LICENSE'] with no OSI licence classifier; it does not read the npm manifests.",
+      "id": "PRF-08KQHF",
+      "invariant": "INV-R9WCRC",
+      "origin": {
+        "handoffEntry": "FEA-R10@v1 §2.2",
+        "leaf": "261130-FEA-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
         "content": "sha256:1ee5313523f09c495824df2efb2b0cf64a67b538daf322f4d98745e40ee75247",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "76b3acf9716f785383347dba3484e373a22e8ff1",
+        "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
         "content": "sha256:c1dfb66168f5529b56a26cac7a50b6c84eb10021d445bf11fd0f0a3a98630508",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "76b3acf9716f785383347dba3484e373a22e8ff1",
+        "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
         "content": "sha256:409261df2ca31d4d460eed79d159f63c1b570a3a3620de95aac8ecb24518ce84",
         "locator": {
           "kind": "symbol",
@@ -51,17 +68,53 @@
         "handoffEntry": "BUG-R06@v4 rule 11",
         "leaf": "261112-BUG-L6"
       }
+    },
+    {
+      "anchor": {
+        "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+        "content": "sha256:10d8adcd08bda2d93f0385994ecfd8a6b63334305c97806a9294b259616daee1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_checkout_has_no_finding"
+        }
+      },
+      "facet": "The clean-checkout case fails when LICENSE and mcp/LICENSE differ, when the SPDX identifier or the copyright line is missing from the text, or when the package licence keys drift.",
+      "id": "PRF-RA5AXJ",
+      "invariant": "INV-8PSVZY",
+      "origin": {
+        "handoffEntry": "FEA-R10@v1 §2.1",
+        "leaf": "261130-FEA-L10"
+      }
     }
   ],
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+        "content": "sha256:ccdb3d5a9854a6dfb06185e49fa405fe9ec693311d731e4c2afa6b75c1099144",
+        "locator": {
+          "kind": "symbol",
+          "name": "_assert_project_license_sync"
+        }
+      },
+      "id": "RLZ-W28P81",
+      "invariant": "INV-8PSVZY",
+      "origin": {
+        "handoffEntry": "FEA-R10@v1 §2.1",
+        "leaf": "261130-FEA-L10"
+      },
+      "rationale": "Enforces byte-equality between LICENSE and mcp/LICENSE, presence of SPDX-License-Identifier: LicenseRef-MITNC-1.0 and Copyright (c) 2026 Readone Mohamed, and matching PEP 639 metadata in mcp/pyproject.toml with +0 net Python unit test cases.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
       "note": "The docstring states the clean-checkout case, the mutation method and the Git-backed command-line cases.",
       "targets": [
         {
           "anchor": {
-            "blob": "76b3acf9716f785383347dba3484e373a22e8ff1",
-            "content": "sha256:db669b56337d3e2a3f86259e2a711f9d864e6147a1ed7db1bb98b00ae63e678e",
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:63a276b35827ccb46ed4b62a94c18e301a35eafa64f4c9718be7b75de58eb487",
             "locator": {
               "kind": "file"
             }
@@ -75,11 +128,38 @@
       "targets": [
         {
           "anchor": {
-            "blob": "76b3acf9716f785383347dba3484e373a22e8ff1",
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
             "content": "sha256:c1dfb66168f5529b56a26cac7a50b6c84eb10021d445bf11fd0f0a3a98630508",
             "locator": {
               "kind": "symbol",
               "name": "test_a_picture_that_the_front_page_shows_is_reached"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "11": {
+      "note": "The clean-checkout case calls the licence helper, which holds `LICENSE` and `mcp/LICENSE` byte-identical with the SPDX identifier and copyright line, and holds the package licence keys without an OSI licence classifier.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:ccdb3d5a9854a6dfb06185e49fa405fe9ec693311d731e4c2afa6b75c1099144",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assert_project_license_sync"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:10d8adcd08bda2d93f0385994ecfd8a6b63334305c97806a9294b259616daee1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_checkout_has_no_finding"
             }
           },
           "kind": "test"
@@ -91,8 +171,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "76b3acf9716f785383347dba3484e373a22e8ff1",
-            "content": "sha256:db669b56337d3e2a3f86259e2a711f9d864e6147a1ed7db1bb98b00ae63e678e",
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:63a276b35827ccb46ed4b62a94c18e301a35eafa64f4c9718be7b75de58eb487",
             "locator": {
               "kind": "file"
             }
@@ -106,8 +186,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "76b3acf9716f785383347dba3484e373a22e8ff1",
-            "content": "sha256:db669b56337d3e2a3f86259e2a711f9d864e6147a1ed7db1bb98b00ae63e678e",
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:63a276b35827ccb46ed4b62a94c18e301a35eafa64f4c9718be7b75de58eb487",
             "locator": {
               "kind": "file"
             }
@@ -121,8 +201,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "76b3acf9716f785383347dba3484e373a22e8ff1",
-            "content": "sha256:db669b56337d3e2a3f86259e2a711f9d864e6147a1ed7db1bb98b00ae63e678e",
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:63a276b35827ccb46ed4b62a94c18e301a35eafa64f4c9718be7b75de58eb487",
             "locator": {
               "kind": "file"
             }
@@ -136,8 +216,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "76b3acf9716f785383347dba3484e373a22e8ff1",
-            "content": "sha256:db669b56337d3e2a3f86259e2a711f9d864e6147a1ed7db1bb98b00ae63e678e",
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:63a276b35827ccb46ed4b62a94c18e301a35eafa64f4c9718be7b75de58eb487",
             "locator": {
               "kind": "file"
             }
@@ -151,8 +231,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "76b3acf9716f785383347dba3484e373a22e8ff1",
-            "content": "sha256:db669b56337d3e2a3f86259e2a711f9d864e6147a1ed7db1bb98b00ae63e678e",
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:63a276b35827ccb46ed4b62a94c18e301a35eafa64f4c9718be7b75de58eb487",
             "locator": {
               "kind": "file"
             }
@@ -166,8 +246,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "76b3acf9716f785383347dba3484e373a22e8ff1",
-            "content": "sha256:db669b56337d3e2a3f86259e2a711f9d864e6147a1ed7db1bb98b00ae63e678e",
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:63a276b35827ccb46ed4b62a94c18e301a35eafa64f4c9718be7b75de58eb487",
             "locator": {
               "kind": "file"
             }
@@ -181,8 +261,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "76b3acf9716f785383347dba3484e373a22e8ff1",
-            "content": "sha256:db669b56337d3e2a3f86259e2a711f9d864e6147a1ed7db1bb98b00ae63e678e",
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:63a276b35827ccb46ed4b62a94c18e301a35eafa64f4c9718be7b75de58eb487",
             "locator": {
               "kind": "file"
             }
@@ -196,8 +276,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "76b3acf9716f785383347dba3484e373a22e8ff1",
-            "content": "sha256:db669b56337d3e2a3f86259e2a711f9d864e6147a1ed7db1bb98b00ae63e678e",
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:63a276b35827ccb46ed4b62a94c18e301a35eafa64f4c9718be7b75de58eb487",
             "locator": {
               "kind": "file"
             }

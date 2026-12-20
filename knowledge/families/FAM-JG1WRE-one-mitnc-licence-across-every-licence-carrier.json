@@ -1,0 +1,40 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "Each member holds one group of licence carriers, and only together do they promise that the text, the packaged copy, the package metadata and the front page all name the same terms."
+  },
+  "guarantee": "Every place that states the project's licence names the same licence, MITNC-1.0 (SPDX LicenseRef-MITNC-1.0): the licence text and its byte-identical package copy, the Python package metadata that bundles that copy, the two private npm manifests, and the front page badge and licence sentence, so a reader, an installer and a package index see one set of terms.",
+  "id": "FAM-JG1WRE",
+  "members": [
+    "INV-8PSVZY",
+    "INV-R9WCRC",
+    "INV-G7N07G"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261130-FEA-L10-curator-handoff"
+    },
+    "handoffEntry": "fam-licence",
+    "leaf": "261130-FEA-L10",
+    "task": "261130-FEA"
+  },
+  "revision": 1,
+  "routes": [
+    "."
+  ],
+  "schema": "ar-family/v1",
+  "title": "One MITNC-1.0 licence across every licence carrier",
+  "writer": {
+    "at": "2026-12-20T19:14:43+01:00",
+    "by": "agent",
+    "effort": "xhigh",
+    "harness": "claude",
+    "leaf": "261130-FEA-L10",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
+    "task": "261130-FEA"
+  }
+}
