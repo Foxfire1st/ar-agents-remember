@@ -40,7 +40,7 @@ test_sync_reapply_merge.py is declared once in unit-regression; lane membership 
 
 ## Seat tool-server module registration
 
-`test_explainer_seat_tool_server.py` (line 198), `test_launch_seat_server_records.py` (line 374), `test_seat_folder_bounds.py`, `test_seat_forwarder_parts.py` and `test_seat_identity_reader.py` (lines 643-645) are each declared once in `unit-regression`. `test_seat_forwarder_fallback.py`, `test_seat_forwarder_processes.py` and `test_seat_server_sessions.py` (lines 874-876) are each declared once in `integration`, beside `test_paseo_tool_server_start.py` (line 854). The integration members start real forwarder and seat server processes, or run the seat server on a real socket. Membership selects evidence and claims no execution result.
+`test_explainer_seat_tool_server.py` (line 198), `test_launch_seat_server_records.py` (line 374), `test_seat_folder_bounds.py`, `test_seat_forwarder_parts.py` and `test_seat_identity_reader.py` (lines 643-645) are each declared once in `unit-regression`. `test_seat_forwarder_fallback.py`, `test_seat_forwarder_processes.py` and `test_seat_server_sessions.py` (lines 875-877) are each declared once in `integration`, beside `test_paseo_tool_server_start.py` (line 855). The integration members start real forwarder and seat server processes, or run the seat server on a real socket. Membership selects evidence and claims no execution result.
 
 ## Code Commentary
 
@@ -283,11 +283,11 @@ Membership selects evidence without proving invocation.
 
 - `mcp/tests/test_kno_r07_briefs_and_pairing.py` and `mcp/tests/test_kno_r07_knowledge_queries.py` are declared once each in `unit-regression` in canonical order; membership selects evidence and certifies no invocation. [934]
 
-- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 509 (761 unit-regression, 927 total). [936]
+- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 509 (761 `unit-regression`, 3 `public-contract`, 137 `integration`, 26 `architecture-fitness`, 1 `provider-conformance`, 1 `stress-durability`, 0 `migration` = 929 total). [936]
 
 - Lane lists retain one path per module, with the worktree-environment guard `test_worktree_own_environment.py` registered in unit-regression. [941]
 - Five seat tool-server modules are declared once in `unit-regression`. [942]
-- Three seat tool-server modules are declared once in `integration`, beside the tool-server start module. [943]
+- Three seat tool-server modules (`:875-877`) are declared once in `integration`, beside `test_paseo_tool_server_start.py` (`:855`). [943]
 
 
 
@@ -332,7 +332,7 @@ Membership selects evidence without proving invocation.
 
 
 
-- The parsed catalog declares each module path once across the seven lanes (including `test_cli_curate.py` and the fourteen `test_curation_pipeline_*.py` modules in `unit-regression`, adding `test_curation_pipeline_review_repair.py` and `test_curation_pipeline_scoped_repair.py`). [938]
+- The parsed catalog declares each module path once across the seven lanes (including `test_cli_curate.py` and the fifteen `test_curation_pipeline_*.py` modules (`unit-regression` plus `test_curation_pipeline_rails.py` in `architecture-fitness`), adding `test_curation_pipeline_review_repair.py` and `test_curation_pipeline_scoped_repair.py`). [938]
 
 
 

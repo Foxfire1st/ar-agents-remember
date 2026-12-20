@@ -1,0 +1,81 @@
+{
+  "path": "mcp/src/agents_remember/application/memory_quality/manifest.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9e931980d81cbb7523339b10a9ae9be54dfb84ae",
+        "content": "sha256:22af2927c566e93181803278ebcac6d3fa9e33fec148b11b4dacc3d09264ff1e",
+        "locator": {
+          "kind": "symbol",
+          "name": "attach_quality_contracts"
+        }
+      },
+      "id": "RLZ-G3NZ5T",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.2",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Attaches writeManifest and complete blocking-population validationProblems (repair findings, missing onboarding rows, stale route indexes) to whole memory_quality_check responses without altering compact wire rows.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`quality_write_manifest` projects built route-index caches into `written` and durable report/attestation/worklist/census paths into `external_written`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9e931980d81cbb7523339b10a9ae9be54dfb84ae",
+            "content": "sha256:8ce73c9ad7001908396c4d5c53addc452248725734460d88bf3cc9b38acb02da",
+            "locator": {
+              "kind": "symbol",
+              "name": "quality_write_manifest"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9e931980d81cbb7523339b10a9ae9be54dfb84ae",
+            "content": "sha256:c904788d57931b9cb6d63f5c2e55effd20e0475ad6d0d1a67571a33da6a7fec9",
+            "locator": {
+              "end": 44,
+              "kind": "line_range",
+              "start": 34
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`quality_validation_problems` and `attach_quality_contracts` project the complete `_blocking_population` (repair findings, missing onboarding, stale route indexes) into structured `ValidationProblem` entries on the response.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9e931980d81cbb7523339b10a9ae9be54dfb84ae",
+            "content": "sha256:7940888001b7fd45ddfe56dfc0228502e8aef702f57020daeb89ca3bd7329817",
+            "locator": {
+              "kind": "symbol",
+              "name": "quality_validation_problems"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9e931980d81cbb7523339b10a9ae9be54dfb84ae",
+            "content": "sha256:22af2927c566e93181803278ebcac6d3fa9e33fec148b11b4dacc3d09264ff1e",
+            "locator": {
+              "kind": "symbol",
+              "name": "attach_quality_contracts"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

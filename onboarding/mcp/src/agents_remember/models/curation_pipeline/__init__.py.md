@@ -16,6 +16,13 @@ Re-exports `BackendKind`, `StopReason`, `HostSeatProfileConfig`, `OpenAICompatPr
 
 Re-exports from `calls.py`, `kinds.py`, `profiles.py`, and `records.py`; consumed by `application/curation_pipeline/backends/`.
 
+
+### Foundation Contract Re-Exports
+
+Re-exports `RepairAction`, `RepairDirective`, `WriteManifest`, `ValidationSection`, `ValidationProblem`, `CoherencePublicationOutcome`, and `StructuredCitation` from sibling `contracts.py` alongside pipeline stage models.
+
 ## Evidence
 
 - Package facade re-exports all curated-pipeline wire/config/telemetry types and all five shared defaults in `__all__`. [1]
+
+- Package `__init__` re-exports the seven rank-2 foundation contract types from `contracts.py`. [2]

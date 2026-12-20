@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Keep an ordinary leaf writer's new history judgments consistent with the persisted worklist before anything is published. The module supplies shape checks and same-run refusals; it does not compute a replacement worklist, decide an invariant's meaning, publish questions, or write memory.
+Keep an ordinary leaf writer's new history judgments consistent with the supplied leaf worklist before anything is published. The leaf route (`knowledge_write_route.py:396`, `leaf_worklist_resolver.py:77-102, 192`) may reuse a current persisted worklist or recompute it in memory with `persist=False`; `worklist_checks` supplies shape checks (`writer.py:158`) and same-run refusals over that supplied worklist without computing a replacement worklist, deciding an invariant's meaning, publishing questions, or writing memory.
 
 ## Code Commentary
 
@@ -36,7 +36,7 @@ The public writer gathers these problems after virtual authoring/carry/render ch
 
 ### Boundaries
 
-- Persisted worklist facts are inputs, not permission to run another producer or fabricate item IDs.
+- Supplied worklist facts are inputs (whether loaded from a current persisted worklist or recomputed in memory by `resolve_leaf_worklist`), not permission to run another producer or fabricate item IDs.
 - A valid effect/reason must still be authored by the Curator; this module judges neither semantic truth nor family membership.
 - Question publication, storage rollback, anchor resolution and requirement endpoints have separate owners.
 - The source fixtures below express regression assertions. This card records source inspection, not a new execution result or independent CODE/MEMORY acceptance.

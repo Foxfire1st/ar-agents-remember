@@ -404,7 +404,7 @@
         },
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
             "content": "sha256:9d2c5ff396c5da2871681d8892da67c88dbbf87ab266cba100d4fc5be5523374",
             "locator": {
               "end": 14,
@@ -450,8 +450,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
-            "content": "sha256:d15032126f5f41052b5a561748a2a69eb6bd5cb73afad785d5ae382def63bcdb",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
+            "content": "sha256:5f275dcea291254d4666c25b595b61c88c8d2589555c86b5c4fedc069aa960b6",
             "locator": {
               "kind": "file"
             },
@@ -494,8 +494,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
-            "content": "sha256:7234272d61eeaefadb2258c86d3c76b6354732e5ce87ca6f2b513c1e1730cbe3",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
+            "content": "sha256:b1e824cc26ca234b0fdeb561613d522e08726f5a481d44bfcefbfdb8c7a634d5",
             "locator": {
               "end": 34,
               "kind": "line_range",
@@ -512,7 +512,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b47080ef700a024673e2fa745ce4495f344b2581",
+            "blob": "43658c4f7c79801334166815eefa34371837ba8a",
             "content": "sha256:9a3679ff1f4256818b52bbfdffe4b2f75b450cc34b0de2a1178d0d26e7c2fd2b",
             "locator": {
               "end": 49,
@@ -554,12 +554,12 @@
         },
         {
           "anchor": {
-            "blob": "b47080ef700a024673e2fa745ce4495f344b2581",
+            "blob": "43658c4f7c79801334166815eefa34371837ba8a",
             "content": "sha256:310f054711f122d54f300133c6c26c6f446ce0bed5c641d5f3d5b5640ca954eb",
             "locator": {
-              "end": 61,
+              "end": 109,
               "kind": "line_range",
-              "start": 61
+              "start": 109
             },
             "path": "skills/l-01-agent-lifecycles/reference/review/rounds-and-late-findings.md"
           },
@@ -567,7 +567,7 @@
         },
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
             "content": "sha256:9d2c5ff396c5da2871681d8892da67c88dbbf87ab266cba100d4fc5be5523374",
             "locator": {
               "end": 14,
@@ -615,7 +615,7 @@
         },
         {
           "anchor": {
-            "blob": "b47080ef700a024673e2fa745ce4495f344b2581",
+            "blob": "43658c4f7c79801334166815eefa34371837ba8a",
             "content": "sha256:34c8280b28a6ac4528110c65a902e8b7165c0868cad71985df97dd77b0c8dd7c",
             "locator": {
               "end": 17,
@@ -643,8 +643,8 @@
         },
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
-            "content": "sha256:d15032126f5f41052b5a561748a2a69eb6bd5cb73afad785d5ae382def63bcdb",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
+            "content": "sha256:5f275dcea291254d4666c25b595b61c88c8d2589555c86b5c4fedc069aa960b6",
             "locator": {
               "kind": "file"
             },
@@ -701,8 +701,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
-            "content": "sha256:e3588177fc1fbf110ba76a3dc4da21a37893632b85ae281adb76da8a93b838b7",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
+            "content": "sha256:4e67420202a5bd41e91c0a9da37093aba64bfd49b13da381830125bb20d20a94",
             "locator": {
               "end": 34,
               "kind": "line_range",
@@ -714,7 +714,7 @@
         },
         {
           "anchor": {
-            "blob": "b47080ef700a024673e2fa745ce4495f344b2581",
+            "blob": "43658c4f7c79801334166815eefa34371837ba8a",
             "content": "sha256:23e6dc0abe23a8ae4a02c70ec7aa0bce08e7f1ecb1135ad7227182bc4ed4fab2",
             "locator": {
               "end": 9,
@@ -742,8 +742,8 @@
         },
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
-            "content": "sha256:d15032126f5f41052b5a561748a2a69eb6bd5cb73afad785d5ae382def63bcdb",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
+            "content": "sha256:5f275dcea291254d4666c25b595b61c88c8d2589555c86b5c4fedc069aa960b6",
             "locator": {
               "kind": "file"
             },
@@ -753,8 +753,8 @@
         },
         {
           "anchor": {
-            "blob": "b47080ef700a024673e2fa745ce4495f344b2581",
-            "content": "sha256:0e8f110659e7c79f656f0efc4dc2df26b49dc311ce17ee40f6a003bcc46a8c6e",
+            "blob": "43658c4f7c79801334166815eefa34371837ba8a",
+            "content": "sha256:84e2975f21010b144a8cfbcf4ca15486a05b1bf1ddaefcc0cf04ec0588628bce",
             "locator": {
               "kind": "file"
             },
@@ -782,8 +782,8 @@
         },
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
-            "content": "sha256:a49dc3eba8d4d921b6416e6adf268f6324a4c04dd96d9e4fe489068af9935a88",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
+            "content": "sha256:04d3d6689ae16ab571b17176f8f8228e7ba1fd4fcaf64221052a510b0f45c772",
             "locator": {
               "end": 27,
               "kind": "line_range",
@@ -795,7 +795,7 @@
         },
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
             "content": "sha256:fc1f172ea10a162b2853f55fc4ccc133de619b8eba373e2d9ba4bb55d2921715",
             "locator": {
               "end": 38,

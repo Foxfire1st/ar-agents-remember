@@ -3,7 +3,7 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The file realizes its current contract at the corrected candidate: six admitted views, four mounted names, and read, diff and integrity executing through the registered handlers.",
+      "note": "The file realizes its current contract at the corrected candidate: twelve public `knowledge_read` views (`mcp/tools/knowledge.py:526-539`), distinct from the three internal tree views (`test_knowledge_views.py:345-353`), four mounted names, and read, diff and integrity executing through the registered handlers.\n\nAnchor: `345-353`; `526-539`",
       "targets": [
         {
           "anchor": {
@@ -12,6 +12,41 @@
             "locator": {
               "kind": "symbol",
               "name": "test_the_registered_handlers_read_a_memory_tree_and_take_no_database_path"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "4a25e6950b0fdad9cee7a6c1b09f8d8328199d76",
+            "content": "sha256:8a0bdecbf7babd8b26f96db0028553e8a24fa4aa9a09fa15ae68a8d40f4aeebb",
+            "locator": {
+              "end": 353,
+              "kind": "line_range",
+              "start": 345
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "4dfee5759c941babada0802c43e18614e706f32a",
+            "content": "sha256:86e0b841fb3f451f3a9fda27c31c7b85c2e4c94f28fd00bd5cc0cf8436328ba8",
+            "locator": {
+              "end": 539,
+              "kind": "line_range",
+              "start": 526
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4a25e6950b0fdad9cee7a6c1b09f8d8328199d76",
+            "content": "sha256:8156cfc57f04e68750ce2c06ff1a824cdce3fdb443cbd12405c186d3e2e7998a",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "test"

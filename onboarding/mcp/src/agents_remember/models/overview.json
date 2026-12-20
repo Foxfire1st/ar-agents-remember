@@ -538,7 +538,7 @@
       ]
     },
     "124": {
-      "note": "The module-level context_digest seals every context field except itself and is called by KnowledgeContext's validator. The earlier card also attributed operation-side re-derivation to this digest; that is retained as a historical source account, not a current-operation claim. Anchor: `context_digest`",
+      "note": "The module-level `context_digest` seals every context field except itself and is called by `KnowledgeContext`'s validator. Anchor: `context_digest`",
       "targets": [
         {
           "anchor": {
@@ -607,7 +607,7 @@
       ]
     },
     "132": {
-      "note": "The module-level context_digest seals every context field except itself and is called by KnowledgeContext's validator. The earlier card also attributed operation-side re-derivation to this digest; that is retained as a historical source account, not a current-operation claim. Anchor: `context_digest`",
+      "note": "The module-level `context_digest` seals every context field except itself and is called by `KnowledgeContext`'s validator. Anchor: `context_digest`",
       "targets": [
         {
           "anchor": {
@@ -731,7 +731,7 @@
       ]
     },
     "153": {
-      "note": "**Historical contribution account:** That leaf extended the operation and refusal Literal vocabulary; the declarations do not establish a live write API.",
+      "note": "Operation and refusal Literal vocabulary declarations (model declarations only, not a live write API).",
       "targets": [
         {
           "anchor": {
@@ -807,7 +807,7 @@
       ]
     },
     "164": {
-      "note": "**Historical contribution account:** That leaf extended the operation and refusal Literal vocabulary; the declarations do not establish a live write API.",
+      "note": "Operation and refusal `Literal` vocabulary declarations (model declarations only, not a live write API).",
       "targets": [
         {
           "anchor": {
@@ -918,7 +918,7 @@
       ]
     },
     "171": {
-      "note": "Historical contribution account: that leaf added one refusal code and two operation members to the retained vocabulary; those Literal declarations do not establish live operations.",
+      "note": "Refusal-code and operation Literal declarations in the retained vocabulary (model declarations only, not live operations).",
       "targets": [
         {
           "anchor": {
@@ -2308,7 +2308,7 @@
       ]
     },
     "239": {
-      "note": "`source_content_unresolved` is a member of the shared review refusal vocabulary. The earlier card called it the seventh code added by its leaf for a listing whose bound code objects no longer resolve; the ordinal and contribution are historical accounts. Anchor: `ReviewRefusalCode`",
+      "note": "`source_content_unresolved` is a member of the shared review refusal vocabulary (`ReviewRefusalCode`).",
       "targets": [
         {
           "anchor": {
@@ -3656,7 +3656,7 @@
       ]
     },
     "294": {
-      "note": "**Retained historical source account — superseded by the current route account:** Present public roster is a single literal with 41 names and no provider diagnostics or knowledge mutations.\n\nAnchor: `PUBLIC_TOOLS`",
+      "note": "Single literal `PUBLIC_TOOLS` declares 44 ordinary public names (including `knowledge_write`, `user_settings_init`, `citation_note_revision`, and `explainer_control`) and excludes `dispatch_agent`.\n\nAnchor: `PUBLIC_TOOLS`",
       "targets": [
         {
           "anchor": {
@@ -3769,7 +3769,7 @@
       ]
     },
     "300": {
-      "note": "**Retained historical source account — superseded by the current route account:** Offline exact default verifies bytes before scoped cache mutation; approximate counter is separate.",
+      "note": "Offline exact default verifies bytes before scoped cache mutation; approximate counter is separate.",
       "targets": [
         {
           "anchor": {
@@ -3787,7 +3787,7 @@
       ]
     },
     "301": {
-      "note": "**Retained historical source account — superseded by the current route account:** Refusal declarations live in a focused module and are re-exported.",
+      "note": "Refusal declarations live in a focused module and are re-exported.",
       "targets": [
         {
           "anchor": {
@@ -3829,7 +3829,7 @@
       ]
     },
     "302": {
-      "note": "**Retained historical source account — superseded by the current route account:** Activation record state includes vacant; selection and observed vocabularies differ.",
+      "note": "Activation record state includes vacant; selection and observed vocabularies differ.",
       "targets": [
         {
           "anchor": {
@@ -3847,7 +3847,7 @@
       ]
     },
     "303": {
-      "note": "**Retained historical source account — superseded by the current route account:** Text schema dispatch is distinct from legacy writer exports.",
+      "note": "Text schema dispatch is distinct from legacy writer exports.",
       "targets": [
         {
           "anchor": {
@@ -3922,7 +3922,7 @@
       ]
     },
     "305": {
-      "note": "**Retained historical source account — superseded by the current route account:** Measurement coverage and measured disagreement determine assessment binding status.",
+      "note": "Measurement coverage and measured disagreement determine assessment binding status.",
       "targets": [
         {
           "anchor": {
@@ -3939,7 +3939,7 @@
       ]
     },
     "306": {
-      "note": "**Retained historical source account — superseded by the current route account:** Tree comparison equality includes repository identity; local side fields do not implement exclusive commit/ref validation.",
+      "note": "Tree comparison equality includes repository identity; local side fields do not implement exclusive commit/ref validation.",
       "targets": [
         {
           "anchor": {
@@ -3970,7 +3970,7 @@
       ]
     },
     "307": {
-      "note": "**Retained historical source account — superseded by the current route account:** V2 receipt admits only measured bound/moved states; helper also represents unmeasured.",
+      "note": "V2 receipt admits only measured bound/moved states; helper also represents unmeasured.",
       "targets": [
         {
           "anchor": {
@@ -4014,7 +4014,7 @@
       ]
     },
     "308": {
-      "note": "**Retained historical source account — superseded by the current route account:** Sync currency requires both exact matches and preserves missing memory as unmeasured.",
+      "note": "Sync currency requires both exact matches and preserves missing memory as unmeasured.",
       "targets": [
         {
           "anchor": {
@@ -4032,7 +4032,7 @@
       ]
     },
     "309": {
-      "note": "**Retained historical source account — superseded by the current route account:** Capsule skill references and semantic digest exclude diagnostic output.",
+      "note": "Capsule skill references and semantic digest exclude diagnostic output.",
       "targets": [
         {
           "anchor": {
@@ -5121,6 +5121,33 @@
         }
       ]
     },
+    "353": {
+      "note": "Rank-2 shared foundation contracts (`RepairDirective`, `WriteManifest`, `ValidationProblem`) live in `models/curation_pipeline/contracts.py` and are re-exported by `models/curation_pipeline/__init__.py`.\n\nAnchor: `RepairDirective`; `WriteManifest`; `ValidationProblem`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "06041d61e0b0f9e75066dd5835fd1931149f9763",
+            "content": "sha256:62626e0ed8557fba508cc95cef7f4bfe7d354bc863d277b4af2fe8c24ed0f3a9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/curation_pipeline/contracts.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ae7647e1c6844c38939a2b1f815018d0cb3f7405",
+            "content": "sha256:a915deee02ac3bd71d1352c1a3a3d222deeeb61633ac65bc7d60c6c26caae0db",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/curation_pipeline/__init__.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "36": {
       "note": "The sync response's worklist summary.  Anchor: \"class WorktreeSyncResponse(WorktreeCommandResponse):\"; \"MIK-R08 rule 8: a completed sync recomputes the leaf's worklist\"",
       "targets": [
@@ -5196,15 +5223,14 @@
       ]
     },
     "38": {
-      "note": "The row kind's docstring with MIK-R30's meaning.\n\nAnchor: \"for the root route). MIK-R30 owns the kind\"",
+      "note": "`OnboardingTraceRow`'s docstring defines MIK-R30/MIK-R53 onboarding trace subjects, `sources` blob binding, and `markers` lines.\n\nAnchor: `OnboardingTraceRow`",
       "targets": [
         {
           "anchor": {
             "blob": "a9c8feabf9afdfa2d5f409a812aee3236f1cf8b4",
-            "content": "sha256:2cdaaff40df28ea7df233c7899d365a83ee992657faa433e54fad9209c86fde8",
+            "content": "sha256:71cf27dda0e72851d4c2f8d834bab39a3d8a79d509edaa8dfcef6ee451097432",
             "locator": {
-              "kind": "symbol",
-              "name": "OnboardingTraceRow"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
           },
@@ -5887,7 +5913,7 @@
       ]
     },
     "64": {
-      "note": "**Retained historical source account — superseded by the current route account:** The subject pattern, the triggers and the refreshed triggers.\n\nAnchor: `RECONSIDER_SUBJECT_PATTERN`, `TRIGGERS`, `REFRESHED_TRIGGERS`",
+      "note": "The subject pattern, the triggers and the refreshed triggers.\n\nAnchor: `RECONSIDER_SUBJECT_PATTERN`, `TRIGGERS`, `REFRESHED_TRIGGERS`",
       "targets": [
         {
           "anchor": {
@@ -5928,7 +5954,7 @@
       ]
     },
     "65": {
-      "note": "**Retained historical source account — superseded by the current route account:** The one spelling of a link target, and the gate's predicate.\n\nAnchor: `link_target_key`, `reconsideration_item_open`",
+      "note": "The one spelling of a link target, and the gate's predicate.\n\nAnchor: `link_target_key`, `reconsideration_item_open`",
       "targets": [
         {
           "anchor": {
@@ -6162,107 +6188,16 @@
       ]
     },
     "74": {
-      "note": "The checkpoint registry row sits between the integrate and record-landing rows; the record-landing row follows it.\n\nAnchor: \"\\\"worktree_checkpoint_landing\\\": WorktreeCheckpointLandingResponse,\"; \"\\\"worktree_record_landing\\\": WorktreeRecordLandingResponse,\"",
+      "note": "`worktree_checkpoint_landing` (`:103`) sits between `worktree_integrate` (`:102`) and `worktree_record_landing` (`:104`) in `TOOL_RESPONSE_MODELS`.\n\nAnchor: `102-104`",
       "targets": [
         {
           "anchor": {
             "blob": "558fb72e57e35c5d7f28ec980e8e6887ece21755",
-            "content": "sha256:f2c810dba127b09c8bc2d87e915ae66ef665f488cd18dfce21f51486fa9c173d",
+            "content": "sha256:6213109180642b7ebf30338aa041564d599e7e41eea24f04494f1c6c07f7b2df",
             "locator": {
-              "end": 94,
-              "kind": "line_range",
-              "start": 94
-            },
-            "path": "mcp/src/agents_remember/models/tools/tool_registry.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "558fb72e57e35c5d7f28ec980e8e6887ece21755",
-            "content": "sha256:01af6e42a47b12232d6faf1b520edee21250408fde1b9786fd06f6956ab54ad1",
-            "locator": {
-              "end": 95,
-              "kind": "line_range",
-              "start": 95
-            },
-            "path": "mcp/src/agents_remember/models/tools/tool_registry.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "558fb72e57e35c5d7f28ec980e8e6887ece21755",
-            "content": "sha256:5c7b7e0ddc023f486f0aec9a3bea7bffb0c01fd4183176511735b104c7b06c73",
-            "locator": {
-              "end": 101,
-              "kind": "line_range",
-              "start": 101
-            },
-            "path": "mcp/src/agents_remember/models/tools/tool_registry.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "558fb72e57e35c5d7f28ec980e8e6887ece21755",
-            "content": "sha256:68b4d35c93f9dd39275c0f04513efb6cab5208fbda6493cf9ef7216549a6353b",
-            "locator": {
-              "end": 102,
+              "end": 104,
               "kind": "line_range",
               "start": 102
-            },
-            "path": "mcp/src/agents_remember/models/tools/tool_registry.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "558fb72e57e35c5d7f28ec980e8e6887ece21755",
-            "content": "sha256:6c3988db7ad9f6da8a9998c47ddd4a091f5fd0cd383bc5c98556c37a6936453c",
-            "locator": {
-              "end": 93,
-              "kind": "line_range",
-              "start": 93
-            },
-            "path": "mcp/src/agents_remember/models/tools/tool_registry.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "558fb72e57e35c5d7f28ec980e8e6887ece21755",
-            "content": "sha256:0f79bb847ed5060158f2c4df54ee729a2eca0589470352309fea91584f1c0b6f",
-            "locator": {
-              "end": 100,
-              "kind": "line_range",
-              "start": 100
-            },
-            "path": "mcp/src/agents_remember/models/tools/tool_registry.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "558fb72e57e35c5d7f28ec980e8e6887ece21755",
-            "content": "sha256:1fa0e137fb7a625fecb48d92744a661fc5fb3a05fbad6c7dc46e0efdda5298ba",
-            "locator": {
-              "end": 92,
-              "kind": "line_range",
-              "start": 92
-            },
-            "path": "mcp/src/agents_remember/models/tools/tool_registry.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "558fb72e57e35c5d7f28ec980e8e6887ece21755",
-            "content": "sha256:fcd08cb2085b842e309edbce6d4f9965dd019c2dba710c44a95280a9f6b33199",
-            "locator": {
-              "end": 99,
-              "kind": "line_range",
-              "start": 99
             },
             "path": "mcp/src/agents_remember/models/tools/tool_registry.py"
           },
@@ -6271,7 +6206,7 @@
       ]
     },
     "75": {
-      "note": "Retained historical source account — superseded by the current route account: Curator coherence keeps semantic revision, attempt, immutable record, stable authority, snapshot, and action request identities separate and exact.",
+      "note": "Curator coherence keeps semantic revision, attempt, immutable record, stable authority, snapshot, and action request identities separate and exact.",
       "targets": [
         {
           "anchor": {

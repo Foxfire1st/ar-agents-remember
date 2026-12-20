@@ -32,7 +32,7 @@ The leaf route establishes the contract's recorded memory base before passing it
 - `crossing_write_report` locates the open sync for the named crossing and appends rows to its open history file. It can resolve or reconfirm existing records. The writer refuses new records, handoff entries and rulings on this route. The settled code commit supplies both the snapshot and the writer's code base. A missing sync, a different crossing, an unfinished code side or a moved code branch refuses the write.
 - `wave_write_report(target, submission)` runs the taskless wave write.
 - Leaf, crossing and wave writes pass the resolved owner and one caller stamp to the writer. The stamp uses the runtime binding and launch receipt. Unresolved identity or a missing coordination root yields an unknown stamp with the reason.
-- On `commit=True` only (skipped on dry runs), the leaf route captures the prior occurrence index (`index_before_write`) and passes the written and removed memory paths to brief regeneration after the report reaches `written`. The report notes the regeneration outcome. A brief-writing problem leaves the primary writer state intact.
+- On `commit=True` and `refresh_briefs=True` (the default; `refresh_briefs=False` skips both), the leaf route captures the prior occurrence index (`index_before_write`) and passes the written and removed memory paths to brief regeneration after the report reaches `written`. The report notes the regeneration outcome. A brief-writing problem leaves the primary writer state intact.
 - The writer itself is `application.knowledge_writer.write_knowledge`; this module holds no argument parser and
   prints nothing. A caller receives the `WriteReport`, or a string naming why the invocation is refused.
 
@@ -56,6 +56,11 @@ The leaf route establishes the contract's recorded memory base before passing it
 ### Todos
 
 No additional work is asserted by this card.
+
+
+### `refresh_briefs` Opt-Out and Brief Manifest Merging
+
+`leaf_write_report` accepts `refresh_briefs: bool = True` (default `True` preserves `INV-T50898`). `_with_briefs` merges actual written and removed brief paths — including partial paths after a mid-batch `OSError` — into `WriteReport`.
 
 ## Evidence
 
@@ -91,4 +96,6 @@ None: one memory worktree, named by the contract the caller supplies.
 - The raise question's port is built from the mounted settings or from the command's own route, and only the command half's refusal names another route. [1]
 - A command route whose loader answers a clause is refused with the mounted `knowledge_write` call, and a loaded settings root that differs keeps its own refusal. [2]
 
-- After a written leaf report, the route refreshes briefs from changed and removed memory paths and records its outcome in notes. [13]
+- When `commit=True` and `refresh_briefs=True` (default), after a written leaf report the route refreshes briefs from changed and removed memory paths and records its outcome in notes (`refresh_briefs=False` skips refresh). [13]
+
+- `leaf_write_report` accepts `refresh_briefs: bool = True` and `_with_briefs` merges exact and partial brief paths into `WriteReport`. [14]

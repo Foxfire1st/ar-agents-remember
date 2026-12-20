@@ -37,6 +37,37 @@
         }
       ]
     },
+    "100": {
+      "note": "Reviewer manuals specify blocking memory `directives` in `operations/review.md` and `#memory-directives` in `rounds-and-late-findings.md`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
+            "content": "sha256:31cbc6e832b21bb94801badbe66288d0db5c73c85322f2070408fa936ac54293",
+            "locator": {
+              "end": 35,
+              "kind": "line_range",
+              "start": 32
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/review.md"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "43658c4f7c79801334166815eefa34371837ba8a",
+            "content": "sha256:3bd42ece82096a59166ff26efda199ba987c9baf03c40e9bbc881ea3d3681c37",
+            "locator": {
+              "end": 106,
+              "kind": "line_range",
+              "start": 53
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/review/rounds-and-late-findings.md"
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "11": {
       "note": "Both evidence forms, and the facet authored beside the statement draft.",
       "targets": [
@@ -1242,12 +1273,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f71d6acba5c9dc99a377d0a7f598ec1d2d3182b8",
-            "content": "sha256:5a5c4f47f8364e929f773c384fae0cc2ce8bc3c390fd6fabf3568e5b71a52a22",
+            "blob": "8eb6142b03704aca459c6f643a12276ec3e98386",
+            "content": "sha256:5de0c82ede22912e641fd734f65b4e233a9e069a31c0c8a2c42804066325559d",
             "locator": {
-              "end": 457,
+              "end": 512,
               "kind": "line_range",
-              "start": 424
+              "start": 487
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/handoff.py"
           },
@@ -1255,7 +1286,7 @@
         },
         {
           "anchor": {
-            "blob": "75d9d88f6d887f6eb321c31cadd4aba2fa68a554",
+            "blob": "381de8c2c4087febb7c8e1ef7f8cb8e7c8df9407",
             "content": "sha256:9b6d1a212554071ee118e57d287c7882ca8befc04490eaa4ff1595d943c8cf46",
             "locator": {
               "end": 145,
@@ -1327,12 +1358,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
             "content": "sha256:0c161eccbe0bd6e26018eb3d037bf32dc5e85f85f1361db82da57796944e207e",
             "locator": {
-              "end": 1182,
+              "end": 1183,
               "kind": "line_range",
-              "start": 1148
+              "start": 1149
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -1363,7 +1394,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b47080ef700a024673e2fa745ce4495f344b2581",
+            "blob": "43658c4f7c79801334166815eefa34371837ba8a",
             "content": "sha256:dfbbe1e528ace4b0da870684b997e43796c09f4882aecb62a3a344745e482e8f",
             "locator": {
               "end": 9,
@@ -1376,8 +1407,8 @@
         },
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
-            "content": "sha256:e3588177fc1fbf110ba76a3dc4da21a37893632b85ae281adb76da8a93b838b7",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
+            "content": "sha256:4e67420202a5bd41e91c0a9da37093aba64bfd49b13da381830125bb20d20a94",
             "locator": {
               "end": 34,
               "kind": "line_range",
@@ -1732,8 +1763,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
-            "content": "sha256:e3588177fc1fbf110ba76a3dc4da21a37893632b85ae281adb76da8a93b838b7",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
+            "content": "sha256:4e67420202a5bd41e91c0a9da37093aba64bfd49b13da381830125bb20d20a94",
             "locator": {
               "end": 34,
               "kind": "line_range",
@@ -1844,7 +1875,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
             "content": "sha256:e951a5b34e5e615635af3096d540f830c9c8818ef55ba5ff655fa6a8d785eee6",
             "locator": {
               "end": 29,

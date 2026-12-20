@@ -78,6 +78,11 @@ The governing workflow opens an independent memory review after CODE PASS on the
 
 This account is bound to the candidate source, not a claim of a running serving build or a fresh execution/acceptance verdict. Existing historical accounts remain historical.
 
+
+### Unified Review Operation Dispatch and Memory-Root Directive Wiring
+
+`apply_review_operation` owns `begin_review`, `record_review`, and `record_route_review` dispatch, resolving the leaf `memory_root` for memory-lane `record_task_review` calls so blocking memory directives validate fail-closed against `candidateTree`.
+
 ## Evidence
 
 - Generic review recording forwards captured stamps to the bound review state transition and validates any supplied memory `verdictRef` through `require_bound_memory_verdict_ref` on ordinary and record-only paths. [18]
@@ -141,4 +146,7 @@ semantics. Part of the landed L25 candidate `99dc249b`.
 - Branch review is canonical-leaf opt-in under the live grant, not a runtime setting. [9]
 
 - `TaskDocError` carries an optional `code` attribute alongside `TaskDocCall` knobs and the branch-addressed policy gate. [1]
+
 - The `task_doc` facade dispatches ordinary and routed review recording through its candidate-preparation function. [8]
+
+- `apply_review_operation` dispatches review operations and forwards the bound `memory_root` into `record_task_review` for fail-closed directive validation. [19]

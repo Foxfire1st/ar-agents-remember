@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "f3cb3494afb72466851d86c45d741775bb0db5a7",
-    "commit": "eb876b8dda30be570f400ffb4a0b9c01322d6754",
+    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
+    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
     "role": "curator",
-    "statement": "Confirmed CONTRIBUTING.md remains accurate against refreshed mcp/certification-profile-v1.json (selectors[0].configurationDigest and canonical profileDigest updated after registering test_checkpoint_base_cutoff_integration.py) with all 38 existing stands_on links kept unchanged.",
-    "task": "261112-BUG-L103",
+    "statement": "Verified CONTRIBUTING.md lane list (including architecture-fitness) and 10,500 unit-case budget remain accurate after registering test_curation_pipeline_rails.py at tree baa3a60a19cf4b6f1d5aeef615f635d71f0da023.",
+    "task": "261112-BUG-L107",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 70,
+  "revision": 71,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+      "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T07:48:53+01:00",
+    "at": "2026-12-20T04:44:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L103",
+    "leaf": "261112-BUG-L107",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121706-0003-4000-8000-261112000103",
+    "seat": "26122003-0002-4000-8000-261112000107",
     "task": "261112-BUG"
   }
 }

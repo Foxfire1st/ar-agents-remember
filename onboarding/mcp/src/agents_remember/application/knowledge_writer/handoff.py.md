@@ -23,7 +23,7 @@ checks the document's own shape and collects every problem, so one refusal names
   becomes: `scope`, `admission` and `title` author a new invariant from the verbatim `statement`.
   The title is a one-line name of up to 80 characters. The invariant's `status` may be supplied to retire it. `invariant_id` updates a stored invariant and the title is optional on that update;
   `supersedes` takes `INV-…` IDs or entry IDs;
-  `keep` lists allowlisted base fields on existing `invariant_id` updates (parsed alongside full or partial `scope` and `statement` by `record_keep.read_entry_keep_and_scope` into `EntryRequest.keep` and `EntryRequest.scope_updates`);
+  `keep` lists allowlisted base fields on existing `invariant_id` updates (parsed alongside full or partial `scope` and `statement` by `record_keep.read_entry_keep_and_scope_detailed` at `handoff.py:634` into `EntryRequest.keep` and `EntryRequest.scope_updates`);
   `proofs: [{test, facet}]` records curator-confirmed proofs; every `target` becomes a realization entry.
   `replace_evidence` is an optional boolean curator input, defaulting to false; malformed types
   add a named problem, and only the literal boolean true enables the request flag. Reading the flag
@@ -160,6 +160,7 @@ text") and a rationale on a cover that removes its entry ("a cover either remove
 rationale") are named problems. A cover is an entry ID, `{id, path?, locator?, rationale?, remove?}` or `{handoff}`.
 
 - The cover request and its rationale. [23]
+
 - A cover's rationale: non-empty, and never beside remove. [24]
 
 ## The Effect Input Gate (MIK-R48)
@@ -187,6 +188,11 @@ read_handoff_shapes uses the same entry, record and history decoders as full wri
 
 - Shared producer shape decoding is separated from full Curator intake, without weakening full-writer scope/admission checks.
 
+
+### Structured `Problem` Diagnostics Without String Reparsing
+
+`Problem` (`:102-121`) carries exact `where_section`, `where_index`, `where_field`, `target_id`, `expected_kind`, and `observed_kind` directly from `_Site` and delegated validators (`row_items`, `row_tests`, `record_keep`, `stands_on_patch`, `rule_titles`) and projects to `ValidationProblem` via `to_validation_problem()` without reparsing display locations. `read_handoff` (`:340-343`), `_read_document` (`:356-389`), and `read_producer_entry` (`:592-625`) share these decoders.
+
 ## Evidence
 
 - Entry status refuses typed revision state through the shared input guard. [35]
@@ -211,91 +217,17 @@ No configured live documentation source was available for this pass.
 The document's sections and their readers.
 
 - The template's `incidental` is written as `support`. [8]
+
 - One refusal reason: where, and what. [9]
 
-Retained authoring-row wording:
-
-Finding: An entry and its curator keys; a ruling authors no invariant; the tests its evidence cites come from `tests_named_in`.
-
-Anchor:
-
-Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py
-
-
-Retained authoring-row wording:
-
-Finding: The two test forms and the bare test module, read in order and once each.
-
-Anchor:
-
-Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py
-
-Retained authoring-row wording:
-
-Finding: Read the three sections, collecting every problem.
-
-Anchor:
-
-Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py:268-281; mcp/src/agents_remember/application/knowledge_writer/handoff.py:284-321
 - A ruling no record names is refused, and so are proofs on it. [13]
 - Locators in the file form: symbol, line range, whole file. [14]
 - Targets through the shipped realization rules. [15]
 - Proofs carry the curator's facet. [16]
-
-Retained authoring-row wording:
-
-Finding: An entry: new invariant needs scope, admission and a statement.
-
-Anchor:
-
-Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py
-
-
-Retained authoring-row wording:
-
-Finding: A record: kind, fields, and the writer-owned fields refused.
-
-Anchor:
-
-Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py
-
-
-
-Retained authoring-row wording:
-
-Finding: History input refuses caller-owned id/revision/sources and malformed considered examinations; the empty list remains intentional.
-
-Anchor:
-
-Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py
-
-
-
-Retained authoring-row wording:
-
-Finding: The row keys and the request field a planned row's `ref` travels in.
-
-Anchor:
-
-Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py
-
 - Four problems refused in one operation, each named. [21]
 - An entry that names no record is refused. [22]
-
-
 - Case evidence decodes JSON-quoted JavaScript/TypeScript test titles, merges them with Python references in appearance order and deduplicates them. [26]
-
-Retained authoring-row wording:
-
-Finding: The entry reader validates replace_evidence as a boolean before constructing the request, and only literal true sets its flag.
-
-Anchor:
-
-Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py:590-624
-
-
-
-- History item parsing uses read_row_items and attaches its refusals to the specific row and subject. [28]
+- History item parsing uses `read_row_items` and attaches its refusals to the specific row and subject. [28]
 
 
 
@@ -322,7 +254,9 @@ Anchor:
 Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py
 
 - The four refusals and the relocation, end to end. [7]
+
 - Read the three sections, collecting every problem. [12]
+
 - The entry reader validates replace_evidence as a boolean before constructing the request, and only literal true sets its flag.
 
 - An entry and its curator keys; a ruling authors no invariant; the tests its evidence cites come from tests_named_in. [10]
@@ -350,3 +284,5 @@ Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py
 
 - The entry reader validates replace_evidence as a boolean before constructing the request, and only literal true sets its flag. [27]
 - The shared producer entry decoder serves producer shape checks. Full writer entry intake applies scope, admission, title and ruling-attachment checks. [31]
+
+- `Problem` and `_Site` capture structured section, index, field, target ID, and declared input kinds directly at validation sites. [38]

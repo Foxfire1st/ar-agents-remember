@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
-    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
+    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
+    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
     "role": "curator",
-    "statement": "Confirmed docs/guides/adopt-existing-memory.md at candidate tree c27ebe074b79: converted citation_fix delegation in memory_tools.py preserves all baseline-adoption states and guidance.",
-    "task": "261204-CUR-L1",
+    "statement": "Verified docs/guides/adopt-existing-memory.md remains accurate because memory_tools.py kept pre-baseline admission and adoption behavior unchanged while adding WriteManifest and refresh_briefs opt-out.",
+    "task": "261112-BUG-L107",
     "uncommitted": true
   },
   "document": "docs/guides/adopt-existing-memory.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 6,
+  "revision": 7,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/memory/baseline.py"
     },
     {
-      "blob": "6df0389c7b3410f6306ee387c202f329fe14574c",
+      "blob": "342bc57daf3b2906b6a7a3211be4a827b120d919",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_tools.py"
     },
@@ -47,14 +47,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-20T04:44:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261112-BUG-L107",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
-    "task": "261204-CUR"
+    "seat": "26122003-0002-4000-8000-261112000107",
+    "task": "261112-BUG"
   }
 }

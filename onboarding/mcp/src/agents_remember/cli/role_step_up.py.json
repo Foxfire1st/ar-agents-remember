@@ -93,7 +93,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
             "content": "sha256:91572380e9cbe0806c07acaa6be442e409f7807c0f79164c8e3bddef64083e79",
             "locator": {
               "kind": "symbol",
@@ -110,7 +110,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
             "content": "sha256:03522a9c625b2e1d1e6f28069549cbc7d9ee256cb4e86f56cb1e96808a7266c1",
             "locator": {
               "kind": "symbol",
@@ -127,8 +127,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "60ebcf4382a97ab14887db042bc8c49f1387cca3",
-            "content": "sha256:edbe022986603c36ac4e49e867b6705b0c766bccecdf39c22898c96a98cd26bc",
+            "blob": "3a714d55e44bd85c838d29396654ee03c90b174c",
+            "content": "sha256:809eab64bfd75ff144685bf1986aec605cda817eff3c04643b28993562e029d3",
             "locator": {
               "kind": "symbol",
               "name": "test_failed_tries_are_review_kind_rounds_not_record_checks"

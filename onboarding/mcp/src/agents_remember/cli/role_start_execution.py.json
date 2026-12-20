@@ -89,12 +89,12 @@
       ]
     },
     "4": {
-      "note": "Canonical malformed review source test preserves task bytes and strict ordinary reads.\n\nAnchor: `test_unreadable_review_launches_base_with_warning`",
+      "note": "Canonical malformed review source test preserves task bytes and strict ordinary reads.",
       "targets": [
         {
           "anchor": {
-            "blob": "60ebcf4382a97ab14887db042bc8c49f1387cca3",
-            "content": "sha256:7a250a4a3b4a440c57da7cdc7f4019d792ae6e3d0468f9267a289ff3b366582d",
+            "blob": "3a714d55e44bd85c838d29396654ee03c90b174c",
+            "content": "sha256:f7b4e17c7a1b753e5a27428cbed399a9c3430672a54af28bc0f209281fb81fb6",
             "locator": {
               "kind": "file"
             },

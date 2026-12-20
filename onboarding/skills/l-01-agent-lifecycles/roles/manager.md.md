@@ -30,8 +30,7 @@ recipient; the developer when it has no parent).
 
 ## Logic
 
-For each dependency-ready ordinary leaf, the manager starts Worker alone at build, Reviewer at the Worker's freeze and Curator after code review passes; for a consolidation leaf (`consolidationList` present), the manager starts Consolidator alone and Reviewer at Consolidator's freeze,
-with individual `role_start` calls on the `agents-remember-task` tool server,
+For each dependency-ready ordinary leaf, the manager starts Worker alone at build, Reviewer at the Worker's freeze and Curator after code review passes with individual `role_start` calls on the `agents-remember-task` tool server; for a consolidation leaf (`consolidationList` present), the manager starts Consolidator together with a held Reviewer via `role_start_set`, and Consolidator's freeze handover releases the held Reviewer (`roles/manager.md:16`, `operations/consolidation.md:14`),
 naming the role and the exact canonical leaf references with a request ID it chooses. The call
 resolves or creates the AR paired enclosure and writes the complete handover; it returns the agent
 ID, report path, handover path and status, which the manager keeps and reuses. The same request ID

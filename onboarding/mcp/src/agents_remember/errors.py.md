@@ -18,15 +18,15 @@ Defines the common typed failure vocabulary used by certification, memory, lifec
 
 `CertificationContractError` recursively freezes findings, including nested mappings and sequences. Profile admission, unavailable executor prerequisites, contradictory readiness, and invalid shared Dagger authority remain separate subclasses with stable statuses. `DaggerRuntimeAuthorityError` covers invalid declarations, connection-only inspection failures, authority conflicts and live-owner transition barriers before executor launch.
 
-Task-intent failures carry an explicit next action. Seat occupancy, dispatch evidence, dispatch locking and structural routing retain separate error types. Configured-contract authority errors expose the failing authority cell; reread errors retain a closed reason and bounded expected/observed facts rather than leaking backend exception input.
+`TaskIntentError` carries an explicit next action. `AuthorityError`, `ContractPlaceError`, `ConfiguredContractAuthorityError` (exposing the failing authority cell), and `ConfiguredContractRereadError` (`:167-185`, retaining a closed reason and bounded expected/observed facts rather than leaking backend exception input) govern authority and contract checks; host/seat refusals use `NodeRuntimeFailure`, `HostRuntimeFailure`, `HostCallFailure`, `SeatRefusal`, `HostAuthorityRefusal`, `HostPortUnbound`, and `PaseoRuntimeFailure`.
 
 `CuratorCoherenceError`, `MemoryCandidatePairError`, `CuratorCoherencePairError` and `FinalCertificationError` have distinct public response fields. Pair errors preserve the exact failing field and recovery arguments; the coherence adapter forwards the shared pair diagnosis. Final certification uses `certificationStatus`, while pair validation uses `pairStatus` and `pairField`.
 
-The retained earlier harness taxonomy distinguished zero-byte requests, uncertain sends, busy adapters, request conflicts, bridge epochs and pending interactions; those removed harness error classes are not current members of this module. `TokenizerVocabularyError` and `GrammarUnavailableError` remain explicit integrity failures in the current source, with `GrammarUnavailableError` naming the download, hash, ABI, or local-path cause and cache/retry path when a catalog or custom grammar cannot be loaded from `AR_LANGUAGE_CACHE` or its local library path.
+`TokenizerVocabularyError` and `GrammarUnavailableError` remain explicit integrity failures in the current source, with `GrammarUnavailableError` naming the download, hash, ABI, or local-path cause and cache/retry path when a catalog or custom grammar cannot be loaded from `AR_LANGUAGE_CACHE` or its local library path.
 
 The role-capsule compiler defines its own refusal family. `CapsuleCompilationError` is the typed refusal a capsule compilation raises, and its shape is what makes a refusal *explainable* rather than merely fatal: `status` is a stable, branchable code (the thirteen in `agents_remember.models.role_capsules.statuses`, plus the application tier's source-admission codes), `detail` names the exact defect for an operator who does not know the internals, `next_action` names **the owner that has to change something**, and `conflicts` carries the structured contradiction rows when the refusal is a stopped conflict. `conflicts` is frozen through `MappingProxyType` per row, so a caller cannot mutate a refusal's evidence after the fact. Two projections are provided: `render` is the one-line operator-facing text (`"<status>: <detail> (remedy: <next_action>)"`, with the remedy omitted when empty), and `response_fields` is the bounded fact set that adds `nextAction` and `conflicts` only when present, so a lower-layer diagnostic never leaks into a response.
 
-Two subclasses narrow the family by defect source and are declarative today: `CapsuleManifestError` for an invalid canonical manifest or declared source path, and `CapsuleSourceError` for an absent, unreadable, unconfined, or non-UTF-8 instruction source. Neither overrides the base behavior; they exist so a caller can distinguish *which side of the boundary* refused without parsing the status string. **A third subclass, `CapsuleBindingError`, was removed on the A3 candidate** — the binding-defect class no longer has a distinct type, so do not cite one.
+Two subclasses narrow the family by defect source and are declarative today: `CapsuleManifestError` for an invalid canonical manifest or declared source path, and `CapsuleSourceError` for an absent, unreadable, unconfined, or non-UTF-8 instruction source. Neither overrides the base behavior; they exist so a caller can distinguish *which side of the boundary* refused without parsing the status string.
 
 Task-context projection has its own refusal type. `TaskProjectionSourceError` is raised when an admitted task/worktree binding cannot be projected into task context, and it deliberately subclasses `AgentsRememberError` **directly**, not `CapsuleCompilationError`: a projection that could not read its task has failed *before* any capsule compilation, and filing that under the capsule family would tell a caller the compiler refused when it was never reached. It keeps the same explainable-refusal shape — `status` a stable branchable code, `detail` the exact defect for an operator who does not know the internals, `next_action` the **owner that has to change something** — and adds one field of its own: `owner_status` carries the status the existing AR owner raised when this refusal wraps one, **so a caller can still branch on the owner's own vocabulary instead of matching prose**.
 
@@ -40,7 +40,7 @@ In the current source, `AtomicReplaceError` follows `TaskProjectionSourceError` 
 
 The retained comparison-artifact owners use two status-carrying members of AgentsRememberError. CodeObjectRetentionError reports a failed release of a historical pin: a moved ref is code-object-ref-moved and a failed expected-value deletion is code-object-ref-unwritable. Current retention code creates no pin. [20]
 
-ComparisonReclamationError reports unreadable or mismatched retained snapshot bytes before recording a deletion or removing any file. Both exceptions preserve the domain status without creating a response or granting authority. [19] [21]
+`ComparisonReclamationError` reports unreadable or mismatched bytes for the refused retained snapshot before recording a deletion or unlinking **that snapshot** (`application/review_comparison_reclamation.py:190-210, 226-241` processes retained bindings one by one, so an earlier valid binding may already be deleted and recorded before a later binding fails). Both exceptions preserve the domain status without creating a response or granting authority. [19] [21]
 
 ### Conventions
 
@@ -50,7 +50,6 @@ Raise the narrow typed family rather than a generic exception when a domain cont
 
 - Lock capability failure must stay explicit through each caller's domain error; a shared primitive does not grant caller authority.
 - Preserve certification refusal codes and ownership details; do not flatten them into successful or generic lifecycle output.
-- A busy-adapter error means zero operation bytes were sent. Generic disconnects cannot establish that retry safety.
 - Pair, coherence and final certification errors report missing authority; constructing an error does not validate or repair that authority.
 - Grammar and tokenizer failures never silently replace the configured parser or vendored vocabulary.
 - A capsule refusal is a **value with a remedy**, not a bare abort: `status` is a stable branching contract, `detail` is operator-facing prose, and `next_action` names the owner that has to change something.
@@ -64,9 +63,9 @@ Raise the narrow typed family rather than a generic exception when a domain cont
 - The sixteen `projection-*` codes are not members of `CAPSULE_STATUSES`. Do not assert membership there or register them in `models/role_capsules/statuses.py`.
 - `AtomicReplaceError` subclasses **both** `AgentsRememberError` and `OSError`. That multiple inheritance is the contract, not an accident: existing `except OSError` call sites around a publish must keep observing a failed publish, so the class may not be re-based on the domain family alone.
 - `AtomicReplaceError.leg` and `.destination_state` describe the **destination's measured state**, not the operation's intent: `"replace"`/`"previous-bytes"` means nothing was published, `"directory-fsync"`/`"source-absent"` means the rename already published the new bytes and only their durability is missing. A caller must not read either label as the other, and a retry decision must branch on them. The `"new-bytes"` label the class docstring mentions is not produced by any raise site — do not treat it as a reachable state.
-- CodeObjectRetentionError is the historical-pin release owner's typed failure; ComparisonReclamationError is the retained-snapshot deletion owner's. Neither permits deletion around a refusal; reclamation checks recorded bytes before recording or removing anything.
+- `CodeObjectRetentionError` is the historical-pin release owner's typed failure; `ComparisonReclamationError` is the retained-snapshot deletion owner's. Neither permits deletion of the refused target; `_measure_and_remove` checks recorded bytes before recording or removing that refused snapshot.
 - A historical pin is deleted only while its ref still names the recorded commit; a moved ref is refused.
-- `ComparisonReclamationError` is raised **before** anything is recorded or unlinked: `snapshot-bytes-mismatch` means no deletion record was written and no bytes were removed, and a caller must not read a raised reclamation failure as a partial deletion.
+- `ComparisonReclamationError` is raised **before** the refused snapshot is recorded or unlinked (`snapshot-bytes-mismatch` means no deletion record was written and no bytes were removed for **that** refused snapshot; because `discard_comparison_snapshots` iterates per binding, an earlier valid binding in the same generation can already have been unlinked and recorded).
 - Neither class widens the error vocabulary a caller branches on beyond its own `status`: they are ordinary `AgentsRememberError` members with no response projection of their own.
 
 ### Todos
@@ -78,6 +77,11 @@ No additional source change is performed by this documentation pass.
 `CurationBackendError` (subclass of `AgentsRememberError`) reports a curated-pipeline backend configuration or construction refusal (such as a missing or unsupported profile, an empty named `apiKeyEnv` variable, or a forbidden scratch root inside a workspace/worktree). It names the wrong configuration fact and never prints a secret value; failed model calls are reported via `LLMCallResult` rather than raising this error.
 
 `ContractSidecarError` subclasses **both** `AgentsRememberError` (`ValueError`) and `OSError` for contract-owned JSON sidecar `lstat`, symlink, `ENOTDIR`, file-type, schema, write-migration, or clear failures, so sync, landing, and retirement boundaries catch it uniformly without conflating safety/I/O failures with genuine `ENOENT` absence.
+
+
+### Directive Validation and Card Authoring Domain Errors
+
+Adds `DirectiveValidationError` (for fail-closed memory review directive refusals) and `CardAuthoringError` (for structured card authoring refusals) under `AgentsRememberError`.
 
 ## Evidence
 
@@ -105,7 +109,7 @@ The error families preserve distinct authority, recovery and transport meanings.
 
 - Host registry translation preserves typed pre-launch authority refusal. [7]
 - Role-capsule compilation refusal with its stable status, remedy and frozen conflict rows. [8]
-- The two capsule subclasses that mark which boundary refused. `CapsuleBindingError` was removed on the A3 candidate and must not be cited. [9]
+- The two capsule subclasses that mark which boundary refused (`CapsuleManifestError`, `CapsuleSourceError`). [9]
 
 - The consumer that turns this family into a value with an explanation instead of an escaping exception.
 
@@ -122,12 +126,12 @@ The error families preserve distinct authority, recovery and transport meanings.
 
 
 
-- **The deletion owner's typed failure, raised before anything is recorded or removed.** [19]
+- **The deletion owner's typed failure, raised before the refused snapshot is recorded or removed.** [19]
 
 - Current release refuses a moved pin or failed exact deletion. [20]
 
 
-- **The deletion owner that raises the second, and the two raise sites that keep the mismatch from recording a deletion.** [21]
+- **The deletion owner (`discard_comparison_snapshots`, `_measure_and_remove`), processing bindings per snapshot and keeping a mismatched/unreadable snapshot from being unlinked or recorded as deleted.** [21]
 
 - The publisher whose two legs raise it, one label per leg, with the destination's state. [23]
 
@@ -160,8 +164,10 @@ No cross-repository evidence is required for these file-local claims.
 - **The retention owner's typed failure, whose status distinguishes a ref the record never held, a ref that has moved and a ref that could not be deleted.**  Anchor: `CodeObjectRetentionError` [18]
 
 
-- The tokenizer vocabulary and grammar integrity failures raised rather than downloaded or approximated (`TokenizerVocabularyError`, `GrammarUnavailableError`; removed historical harness names are not classes in this source). [5]
+- The tokenizer vocabulary and grammar integrity failures raised rather than downloaded or approximated (`TokenizerVocabularyError`, `GrammarUnavailableError`). [5]
 - The shared named host failure and its code/step/message/detail fields. [24]
 - `ContractSidecarError` subclasses both `AgentsRememberError` and `OSError` for contract-sidecar `lstat`, symlink, `ENOTDIR`, schema, migration, and clear refusals. [27]
 
 - `CurationBackendError` is the typed configuration/construction refusal for curated-pipeline backends, distinct from per-call `LLMCallResult` failures. [26]
+
+- `DirectiveValidationError` and `CardAuthoringError` provide typed domain error subclasses under `AgentsRememberError`. [28]

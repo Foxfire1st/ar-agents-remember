@@ -85,16 +85,16 @@
       ]
     },
     "10": {
-      "note": "Record-only memory identity comes from memory authority, never the sibling code root.\n\nAnchor: L251–L296",
+      "note": "Record-only memory identity comes from memory authority, never the sibling code root.\n\nAnchor: L274–L319",
       "targets": [
         {
           "anchor": {
-            "blob": "3d7f9581170ed766b379e6857c9df543ddf93ca5",
+            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
             "content": "sha256:90f0dd1b3aad214ad2d499dda3753cc514d16cabd606ee0021a9a7c6e84ed456",
             "locator": {
-              "end": 317,
+              "end": 319,
               "kind": "line_range",
-              "start": 272
+              "start": 274
             },
             "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
           },
@@ -220,7 +220,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4e3376aa3731943f2167c379cf90bf7793dc4669",
+            "blob": "f95c5391670804755e2aa6f51f3e3dce7a175cf4",
             "content": "sha256:66fa6da7f95ae38c7d6c2aef3061dfdd31dc4694b46b7ff6b65621edd1f402fd",
             "locator": {
               "kind": "symbol",
@@ -232,12 +232,12 @@
         },
         {
           "anchor": {
-            "blob": "4e3376aa3731943f2167c379cf90bf7793dc4669",
+            "blob": "f95c5391670804755e2aa6f51f3e3dce7a175cf4",
             "content": "sha256:da66207966111f9ba7d9196396a13f7c5325ea40eed2fe489f1170ec78500d91",
             "locator": {
-              "end": 348,
+              "end": 342,
               "kind": "line_range",
-              "start": 335
+              "start": 329
             },
             "path": "mcp/src/agents_remember/application/task_docs/task_doc_tools.py"
           },
@@ -250,7 +250,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4e3376aa3731943f2167c379cf90bf7793dc4669",
+            "blob": "f95c5391670804755e2aa6f51f3e3dce7a175cf4",
             "content": "sha256:4c41eeb73d547a361a9886505f37ee554236b88d5903a84294f59c8d37179fba",
             "locator": {
               "kind": "symbol",
@@ -299,12 +299,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-            "content": "sha256:f89917f6b1d9a9216545fa82da6a31e6b62ef9f23e833040c66c281393905789",
+            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "content": "sha256:c7c79927454963da106d970989aeede9f11e52a3b1c434b8d0026da84729bc6d",
             "locator": {
-              "end": 316,
+              "end": 346,
               "kind": "line_range",
-              "start": 243
+              "start": 270
             },
             "path": "mcp/src/agents_remember/worktrees/review_history.py"
           },

@@ -511,12 +511,12 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
             "content": "sha256:bd89a9e178c1778b73741a5cf6e26333f4eec24343652d03001c7576c40a55f7",
             "locator": {
-              "end": 882,
+              "end": 883,
               "kind": "line_range",
-              "start": 831
+              "start": 832
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },

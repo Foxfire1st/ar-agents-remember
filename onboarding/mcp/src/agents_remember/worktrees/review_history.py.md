@@ -37,14 +37,15 @@ reviewKind defaults to code and explicitly selects memoryReviewState only for me
 
 A try is a recorded code round with findings remaining for Worker, or an independent recorded memory round with findings remaining for Curator. Record-only checks are not tries. Other roles are on-request only. At the configured threshold the starter starts a successor from user-configured step-up choices; no new review round or allowance follows. Mode/permission features belong to the user-selected harness/model and are not borrowed across differing scopes; omitted cross-scope choices use host defaults. Counting and launch execution remain with their actual owners.
 
-The governing workflow opens an independent memory review after CODE PASS on the same task using begin_review/record_review with reviewKind=memory. It has its own immutable baseline and shrinking IDs, under the same settings limit and extra-round approval rule, and never resets code reviewState. The signed rollout applies only to memory reviews begun after L88 lands; already-underway reviews (L168, L56, L57, L59) finish with their sealed-report workflow, with no migration/backfill. This describes the candidate contract, not a claim that the serving build already supports it.
+### Fail-Closed Blocking Memory Directives and Code Producer Confirmation
 
-This account is bound to the candidate source, not a claim of a running serving build or a fresh execution/acceptance verdict. Existing historical accounts remain historical.
+`record_task_review` accepts `memory_root: Path | None = None` and invokes `validate_memory_block_directives` with the explicit `candidateTree` for every newly submitted blocking memory baseline finding and memory amendment (`addedFindings`). `_validate_publication_fields` accepts optional boolean `producerChecksConfirmed` on code review rounds only.
 
 ## Evidence
 
 - The review transition puts the memory tree and memory verdict beside the two product-captured stamps. [16]
 - Record-only corrections update permitted facts on the same row and preserve the original tree and handover. [17]
+
 - The task-document layer derives the recorder and registered handover stamps at the same recording time. [18]
 - The handover stamp uses current leaf receipts and explains unresolved or ambiguous attribution. [19]
 
@@ -55,7 +56,9 @@ This account is bound to the candidate source, not a claim of a running serving 
 - Record-only memory identity comes from memory authority, never the sibling code root. [6]
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [7]
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [9]
+
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [10]
+
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [11]
 
 ### Docs References
@@ -72,13 +75,6 @@ No configured external source applies.
 
 - Successor monotonicity and duplicate/blank-ID refusals. [3]
 
-## Historical L41 Source File Binding
-
-At the historical L41 preparation, the source bytes were SHA-256
-`a9ef793019ed3e2a66c258d977a493d9f431194b91d2f6c4897acd5821a895b6`
-(`9166` bytes, `235` lines). The source is an uncommitted preparation candidate, so
-verification metadata remains blank until a genuine commit-owned refresh.
-
 - Review admission uses a typed error boundary, the settings-owned round cap and an explicit pending round. [1]
 
 - The review owner validates reported fields, parses the governing approval and records the sealed baseline. [2]
@@ -86,3 +82,5 @@ verification metadata remains blank until a genuine commit-owned refresh.
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [4]
 
 - The review owner binds the recorded round to the admitted result. A record-only correction preserves first handover attribution. [8]
+
+- `record_task_review` validates newly submitted blocking memory findings and amendments against `candidateTree` via `validate_memory_block_directives` and validates code-only `producerChecksConfirmed`. [20]

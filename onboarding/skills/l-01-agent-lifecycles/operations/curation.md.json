@@ -271,7 +271,7 @@
   ],
   "references": {
     "1": {
-      "note": "MEMORY review stays separately sealed/counted and never opens or resets CODE review; beyond the settings limit the architect or developer authorizes the pass and Manager records it; Curator owns corrected input/body/coherence work while transaction steps and external effects stay with their owners.\n\nAnchor: `operations/review.md#rounds`",
+      "note": "MEMORY review stays separately sealed/counted and never opens or resets CODE review; beyond the settings limit the architect or developer authorizes the pass and Manager records it; Curator owns corrected input/body/coherence work while transaction steps and external effects stay with their owners.",
       "targets": [
         {
           "anchor": {
@@ -285,8 +285,8 @@
         },
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
-            "content": "sha256:d15032126f5f41052b5a561748a2a69eb6bd5cb73afad785d5ae382def63bcdb",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
+            "content": "sha256:5f275dcea291254d4666c25b595b61c88c8d2589555c86b5c4fedc069aa960b6",
             "locator": {
               "kind": "file"
             },

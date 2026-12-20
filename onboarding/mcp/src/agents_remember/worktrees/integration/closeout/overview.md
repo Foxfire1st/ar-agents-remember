@@ -40,7 +40,7 @@ Assessment publication stamps authorship from the admitted caller and rebuilds e
 
 Both collection and subject assessment projections use the shared binding classifier through one `_measured_state` path. Missing or empty measurements produce `not-measured`, not evidence of movement. Supplied measurements classify each record against its own declared inputs: disagreement is `stale`, missing coverage is `not-measured`, and complete agreeing coverage is `current`. A subject without an assessment is `none-recorded`; lack of measurement grants no clearance.
 
-Coherence authority is validated before closeout. Once closeout completed, retained authority status/validate answer closed-out with recorded pair and digest, without comparing the live post-closeout tree. That historical response is neither fresh readiness nor integration acceptance; a missing authority stays absent.
+Coherence authority is validated before closeout. Before closeout, `status` first checks source readiness (`curator_coherence_publication.py:150-161`, returning `source-not-ready` on observation failure) and answers `absent` only when source is ready and no canonical authority exists (`:162-172`), whereas `validate` delegates to `require_current_curator_coherence` (`:305-310`) and refuses an absent authority. Once closeout completed, retained authority `status`/`validate` answer `closed-out` with recorded pair and digest without comparing the live post-closeout tree (`:313-336`). That historical response is neither fresh readiness nor integration acceptance; without a retained authority, `_closed_out_answer` returns `None`, so `status` falls through to source-readiness / `absent` while `validate` still requires an authority.
 
 ## Invariants And Boundaries
 
@@ -89,6 +89,11 @@ A series door targeting a canonical leaf reads its current grant, replacing glob
 
 The closeout door first allows the recorded candidate tree itself. For a different tree, it calls clean_sync_keeps_route_review: the plane-stamped baseCommit must be an ancestor of the current base; the reviewed and incoming changed-path sets must be disjoint; and the current-base-to-candidate after-image map must equal the recorded-base-to-reviewed map exactly. Map identity includes each raw pathname byte sequence, blob and mode. An absent stamp supplies no exception. The door preserves the existing review record digest as its fingerprint and still checks task intent, evidence bytes and dependencies. This exception belongs to the door; `require_current_route_review` only validates the stored review's intent, evidence and dependencies and returns its recorded tree — the door is what compares that recorded tree with the candidate.
 
+
+### Validate-Before-Swap Coherence Publication
+
+[curator_coherence_publication.py](curator_coherence_publication.py.md) (`publish_curator_coherence`) calls [curator_coherence.py](curator_coherence.py.md) (`validate_candidate_curator_coherence`) before writing snapshots or swapping the live canonical pointer, reuses the validated generation in its response, and emits exact external `WriteManifest` paths across publication, refusal, and replay.
+
 ## Evidence
 
 - The door accepts either its exact recorded tree or the bounded clean-sync relation. [11]
@@ -131,3 +136,5 @@ The closeout door first allows the recorded candidate tree itself. For a differe
 
 - The shared record builder constructs published and proposed coherence records from the observed candidate. [12]
 - Live quality currentness requires the measured attestation and report digests; absent or differing measured binding requests publication. [13]
+
+- Coherence publication validates before swapping the live pointer and returns typed outcome and `WriteManifest`. [14]

@@ -3,8 +3,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
-        "content": "sha256:e78ed39fd74a1c93aa5b31fa3f78aee9646e788bcd4fa0bb37c69bd854d357fa",
+        "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+        "content": "sha256:a85d47b875961cc1c72c7086dd1bce5e5da59ddf7fc4da12e3a358f1983a96e5",
+        "locator": {
+          "kind": "symbol",
+          "name": "WriteReport"
+        }
+      },
+      "id": "RLZ-A0H1VZ",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.2",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Exposes write_manifest (including briefs and external published task questions across success and refusal) and validation_problems covering both handoff problems and validator violations.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+        "content": "sha256:24c206bdbaa47059ba9083d383890691bc10225bd733d33a3bd37a0ed7c99214",
+        "locator": {
+          "kind": "symbol",
+          "name": "_violation_problem"
+        }
+      },
+      "id": "RLZ-MQ0WX6",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Maps integrity violations into structured ValidationProblem payloads preserving exact rule codes and location metadata without reparsing display strings.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+        "content": "sha256:a85d47b875961cc1c72c7086dd1bce5e5da59ddf7fc4da12e3a358f1983a96e5",
         "locator": {
           "kind": "symbol",
           "name": "WriteReport"
@@ -26,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
             "content": "sha256:f3656ac308cfc96030bd276a57fd00776ce7d7fe67d0843d73984e50c37860ec",
             "locator": {
               "kind": "symbol",
@@ -42,12 +78,39 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
             "content": "sha256:39e29abf4802c1f14f8947092d32741edfbefcb359bac2b8271b3fec0405b430",
             "locator": {
-              "end": 260,
+              "end": 287,
               "kind": "line_range",
-              "start": 249
+              "start": 276
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "`WriteReport.write_manifest`, `validation_problems`, and `to_document` surface uniform manifests and structured problems alongside existing refusal fields.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+            "content": "sha256:a85d47b875961cc1c72c7086dd1bce5e5da59ddf7fc4da12e3a358f1983a96e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "WriteReport"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+            "content": "sha256:24c206bdbaa47059ba9083d383890691bc10225bd733d33a3bd37a0ed7c99214",
+            "locator": {
+              "kind": "symbol",
+              "name": "_violation_problem"
             }
           },
           "kind": "code"
@@ -55,12 +118,12 @@
       ]
     },
     "2": {
-      "note": "The report and its refused flag.\n\nAnchor: `WriteReport`",
+      "note": "The report and its refused flag.",
       "targets": [
         {
           "anchor": {
-            "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
-            "content": "sha256:1440a36ff6ee4b86d1b713b3fd554352a4470aec19563ba537bc6b2f52175992",
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+            "content": "sha256:95a139de69e454161a87e085ce4d019fd1bd34087f82771c6f5ffbcd6905fc01",
             "locator": {
               "kind": "file"
             }
@@ -70,12 +133,12 @@
       ]
     },
     "3": {
-      "note": "The JSON form.\n\nAnchor: `to_document`",
+      "note": "The JSON form.",
       "targets": [
         {
           "anchor": {
-            "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
-            "content": "sha256:1440a36ff6ee4b86d1b713b3fd554352a4470aec19563ba537bc6b2f52175992",
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+            "content": "sha256:95a139de69e454161a87e085ce4d019fd1bd34087f82771c6f5ffbcd6905fc01",
             "locator": {
               "kind": "file"
             }
@@ -85,12 +148,12 @@
       ]
     },
     "4": {
-      "note": "The text form.\n\nAnchor: `render`",
+      "note": "The text form.",
       "targets": [
         {
           "anchor": {
-            "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
-            "content": "sha256:1440a36ff6ee4b86d1b713b3fd554352a4470aec19563ba537bc6b2f52175992",
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+            "content": "sha256:95a139de69e454161a87e085ce4d019fd1bd34087f82771c6f5ffbcd6905fc01",
             "locator": {
               "kind": "file"
             }
@@ -104,7 +167,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
             "content": "sha256:2912e1dc0bdfc04a8b29aa01da6eb4182efbbc84ec44fe20630121f089aada58",
             "locator": {
               "kind": "symbol",
@@ -115,12 +178,12 @@
         },
         {
           "anchor": {
-            "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
             "content": "sha256:778402a0af0e706f418e6a298b3fdd066d97089fad835546322cd92070bdbc41",
             "locator": {
-              "end": 185,
+              "end": 212,
               "kind": "line_range",
-              "start": 185
+              "start": 212
             }
           },
           "kind": "code"
@@ -128,12 +191,12 @@
       ]
     },
     "6": {
-      "note": "One requirement endpoint a record links and the owner's answer, `resolved` or `unresolved`: an unchanged unresolved link is reported, while a changed one refuses the write naming the endpoint and its code.\n\nAnchor: `EndpointOutcome`",
+      "note": "One requirement endpoint a record links and the owner's answer, `resolved` or `unresolved`: an unchanged unresolved link is reported, while a changed unresolved link refuses the write naming the endpoint and its code when a coordination root is supplied (`report.py:82`).",
       "targets": [
         {
           "anchor": {
-            "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
-            "content": "sha256:1440a36ff6ee4b86d1b713b3fd554352a4470aec19563ba537bc6b2f52175992",
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+            "content": "sha256:95a139de69e454161a87e085ce4d019fd1bd34087f82771c6f5ffbcd6905fc01",
             "locator": {
               "kind": "file"
             }
@@ -147,7 +210,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
             "content": "sha256:5dab2b1fac1f5af26a97623b71c5165dbf6db654d7f0aef89d92e333815b2fd5",
             "locator": {
               "kind": "symbol",
@@ -158,12 +221,12 @@
         },
         {
           "anchor": {
-            "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
             "content": "sha256:ba0e5fd6edcb1f3211b23c3737e01e12d7bf5d49e97efadadf7154194b1123a5",
             "locator": {
-              "end": 159,
+              "end": 186,
               "kind": "line_range",
-              "start": 159
+              "start": 186
             }
           },
           "kind": "code"
@@ -175,7 +238,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
             "content": "sha256:c98a9b0c73edbfe9c4c507d8a3ff90303dcc2a623261b50d59fe6fa5417a85d5",
             "locator": {
               "kind": "symbol",
@@ -186,12 +249,12 @@
         },
         {
           "anchor": {
-            "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
             "content": "sha256:18b27918cd54a3366d0ef704afdc4778244e2c046609f1712f5cf802f1a12032",
             "locator": {
-              "end": 200,
+              "end": 227,
               "kind": "line_range",
-              "start": 200
+              "start": 227
             }
           },
           "kind": "code"
@@ -199,16 +262,16 @@
       ]
     },
     "9": {
-      "note": "Refused reports clear action/evidence collections and expose the planned count and question identities. [9]",
+      "note": "Refused reports clear action/evidence collections and expose the planned count and question identities.",
       "targets": [
         {
           "anchor": {
-            "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
-            "content": "sha256:792b0b1e57ef747a0423491c339bc103efc9ce9ae1de59d092988c671bb4f16e",
+            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+            "content": "sha256:df0813e7be0a3ba166816bb4eed4ba4a4b1856547d7a2e7fc964249c7d1418b8",
             "locator": {
-              "end": 169,
+              "end": 191,
               "kind": "line_range",
-              "start": 108
+              "start": 122
             }
           },
           "kind": "code"

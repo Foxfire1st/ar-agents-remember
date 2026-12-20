@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+        "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
         "content": "sha256:a55a599b1c92a8e4c1ec967be5a2291299e44c18285855b7c3cc6bf5b984a9b9",
         "locator": {
           "kind": "symbol",
@@ -21,11 +21,11 @@
     },
     {
       "anchor": {
-        "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
-        "content": "sha256:d32fec100975424da670f1bf592b4be9ea0159c6da7031f1eb005f3126d96545",
+        "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+        "content": "sha256:5114f21467a92b0f42be679b22a4495568ef06625d6f742dde995b853e970d27",
         "locator": {
           "kind": "symbol",
-          "name": "_publish"
+          "name": "_publish_with_manifest"
         }
       },
       "id": "RLZ-FGW904R4",
@@ -33,13 +33,13 @@
       "origin": {
         "leaf": "260921-ICR-L46"
       },
-      "rationale": "Writes the new content-addressed generation files first, rechecks the source observation and recorded judgments, and runs load_curator_coherence_generation on the new record digest before atomically replacing the canonical authority pointer. A generation that fails that integrity read raises before the pointer is written, so the prior authority stays in place.",
+      "rationale": "Re-verifies live prepared binding digest (:430) before admitting judgments (:433) and retaining judgment evidence (:448), builds the candidate record (:455), rechecks predecessor, source observation, and recorded judgment currentness (:468-470), installs immutable generation files (:471), re-observes live source (:481), and runs validate_candidate_curator_coherence (:483: generation integrity first at curator_coherence.py:363->253, then _require_record_current at :364 checking recorded judgments at :318, quality binding at :319, and _require_knowledge_gate at :354) before optional snapshot creation (:486) and atomic canonical pointer swap (:492); refusal preserves prior authority.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
-        "content": "sha256:d32fec100975424da670f1bf592b4be9ea0159c6da7031f1eb005f3126d96545",
+        "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+        "content": "sha256:27f09f4dd32a644c4f0ae57c102490e167259cd686866ebc93169d8425d04c57",
         "locator": {
           "kind": "symbol",
           "name": "_publish"
@@ -56,7 +56,7 @@
     },
     {
       "anchor": {
-        "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+        "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
         "content": "sha256:3eed03ce5e5eb284d617dfa926f9d1368828fd0482992ba0f1e498fffc3f0ac8",
         "locator": {
           "kind": "symbol",
@@ -69,12 +69,30 @@
         "handoffEntry": "RSM-R01-A8",
         "leaf": "261112-RSM-L1"
       },
-      "rationale": "A non-Curator caller on a standalone master is expected at the master, not at an absent sprint.",
+      "rationale": "Selects the expected document ref from the declared caller.role (_LEAF_PUBLISHER_ROLES={'curator','consolidator'} selects the leaf ref; any other declared role selects the sprint ref, or master ref when no sprint commands it) and checks the resolved task_document_ref via _resolve_caller_ref without authenticating the role label itself (:672-687).",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+        "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+        "content": "sha256:ad6deee84c0cf48d61fec2faaec95f9011bf22f854d3c38750ae5396c25fec16",
+        "locator": {
+          "kind": "symbol",
+          "name": "publish_curator_coherence"
+        }
+      },
+      "id": "RLZ-PJXHJF",
+      "invariant": "INV-PWBXBV",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.3",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Runs validate_candidate_curator_coherence before snapshot creation or live pointer swap, reuses the validated generation in the post-swap payload without re-reading the pointer, and tracks exact newly written evidence, generation, snapshot, and canonical paths in WriteManifest.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
         "content": "sha256:37486426ade01b9fae8f6f249eab2d0b46b49219bfb6b6ac07deb25f1b48c28d",
         "locator": {
           "kind": "symbol",
@@ -92,7 +110,25 @@
     },
     {
       "anchor": {
-        "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+        "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+        "content": "sha256:5114f21467a92b0f42be679b22a4495568ef06625d6f742dde995b853e970d27",
+        "locator": {
+          "kind": "symbol",
+          "name": "_publish_with_manifest"
+        }
+      },
+      "id": "RLZ-SH0D2D",
+      "invariant": "INV-PWBXBV",
+      "origin": {
+        "handoffEntry": "M04-INV-PWBXBV",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Validates recorded judgments before generating the candidate record and calls validate_candidate_curator_coherence before snapshot creation and live pointer swap, returning exact WriteManifest.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
         "content": "sha256:f0098bc5e8300eeaf595994080415ca7eca239806cff665ea661c10c94e18342",
         "locator": {
           "kind": "symbol",
@@ -110,7 +146,7 @@
     },
     {
       "anchor": {
-        "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+        "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
         "content": "sha256:86f748dfe985ee375700fa529a3f269f8be68035a3ecf4c6c622731fb3fec688",
         "locator": {
           "kind": "symbol",
@@ -133,7 +169,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
             "content": "sha256:a55a599b1c92a8e4c1ec967be5a2291299e44c18285855b7c3cc6bf5b984a9b9",
             "locator": {
               "kind": "symbol",
@@ -145,27 +181,14 @@
       ]
     },
     "10": {
-      "note": "Optional file-sourced judgments retain exact-set, evidence and CAS validation.",
+      "note": "Optional file-sourced judgments retain exact-set, evidence, and CAS validation through `_publish_with_manifest`.\n\nAnchor: `_publish_with_manifest`",
       "targets": [
         {
           "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
-            "content": "sha256:d32fec100975424da670f1bf592b4be9ea0159c6da7031f1eb005f3126d96545",
+            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+            "content": "sha256:873a3c10310cfc562d0fa873a7ef8e2e7cce8a1c0af7d06206b1ed7219d7f8a4",
             "locator": {
-              "kind": "symbol",
-              "name": "_publish"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
-            "content": "sha256:d4314acc55451a007bcfff00320fe53ef308602863657e36cffa8be941545f1f",
-            "locator": {
-              "end": 440,
-              "kind": "line_range",
-              "start": 347
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -177,7 +200,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
             "content": "sha256:907c9a72eead32c5afb8ccebe709138da4fae5e9b771d0f0e3c9387daaf50098",
             "locator": {
               "kind": "symbol",
@@ -206,12 +229,39 @@
         }
       ]
     },
+    "13": {
+      "note": "`publish_curator_coherence` and `_publish_with_manifest` validate before swapping the live pointer, reuse the validated generation in the response, and emit exact external `WriteManifest` paths.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+            "content": "sha256:ad6deee84c0cf48d61fec2faaec95f9011bf22f854d3c38750ae5396c25fec16",
+            "locator": {
+              "kind": "symbol",
+              "name": "publish_curator_coherence"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+            "content": "sha256:5114f21467a92b0f42be679b22a4495568ef06625d6f742dde995b853e970d27",
+            "locator": {
+              "kind": "symbol",
+              "name": "_publish_with_manifest"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "2": {
       "note": "The prepare response composes its summary from the request model's publication declaration and refers callers to `candidatesPath` instead of repeating the absolute path inline.",
       "targets": [
         {
           "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
             "content": "sha256:86f748dfe985ee375700fa529a3f269f8be68035a3ecf4c6c622731fb3fec688",
             "locator": {
               "kind": "symbol",
@@ -240,27 +290,14 @@
       ]
     },
     "4": {
-      "note": "Publication rechecks contract, predecessor, candidates, attestation, topology, and evidence before selecting authority.",
+      "note": "Publication checks contract, predecessor, candidates, and recorded judgment currentness before generation install, then re-observes source and validates the candidate generation before snapshot and canonical pointer replacement.\n\nAnchor: `_publish_with_manifest`",
       "targets": [
         {
           "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
-            "content": "sha256:d32fec100975424da670f1bf592b4be9ea0159c6da7031f1eb005f3126d96545",
+            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+            "content": "sha256:873a3c10310cfc562d0fa873a7ef8e2e7cce8a1c0af7d06206b1ed7219d7f8a4",
             "locator": {
-              "kind": "symbol",
-              "name": "_publish"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
-            "content": "sha256:d4314acc55451a007bcfff00320fe53ef308602863657e36cffa8be941545f1f",
-            "locator": {
-              "end": 440,
-              "kind": "line_range",
-              "start": 347
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -272,8 +309,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
-            "content": "sha256:8cced7d9a25816cd211a9a19fc4dc6cc0d006be0276453187b76fd0c67b761e1",
+            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+            "content": "sha256:b558a5b3b4a1b17ac7a5d81cf178eddd51f7ef731c242fd6ac283aacc4cac3ea",
             "locator": {
               "kind": "symbol",
               "name": "_publish_generation"
@@ -288,8 +325,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
-            "content": "sha256:6414afc5363deb35495a27d83c83936c9edecca9178214807f13ba0e904bc69c",
+            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+            "content": "sha256:85538473a24fb8b1ad009722b43303df05d6a2781802def2b475dec60a0252dc",
             "locator": {
               "kind": "symbol",
               "name": "_publish_snapshot"
@@ -329,27 +366,14 @@
       ]
     },
     "8": {
-      "note": "Full generation integrity is proved before canonical authority replacement.",
+      "note": "Full generation integrity and live currentness are validated via `validate_candidate_curator_coherence` before snapshot creation and canonical authority replacement.\n\nAnchor: `_publish_with_manifest`",
       "targets": [
         {
           "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
-            "content": "sha256:d32fec100975424da670f1bf592b4be9ea0159c6da7031f1eb005f3126d96545",
+            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+            "content": "sha256:873a3c10310cfc562d0fa873a7ef8e2e7cce8a1c0af7d06206b1ed7219d7f8a4",
             "locator": {
-              "kind": "symbol",
-              "name": "_publish"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
-            "content": "sha256:d4314acc55451a007bcfff00320fe53ef308602863657e36cffa8be941545f1f",
-            "locator": {
-              "end": 440,
-              "kind": "line_range",
-              "start": 347
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -361,7 +385,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
             "content": "sha256:37486426ade01b9fae8f6f249eab2d0b46b49219bfb6b6ac07deb25f1b48c28d",
             "locator": {
               "kind": "symbol",

@@ -22,6 +22,11 @@ The `### The answer of a start` section documents eager-harness and legacy `open
 
 Both directions link the `Tool log` entry of `docs/concepts.md`, which says how a cancelled request is logged.
 
+
+### `record_review` Typed Directives and `producerChecksConfirmed`
+
+Documents `directives` on blocking memory findings (baseline and `addedFindings`) and optional `producerChecksConfirmed` on code review rounds in the `task_doc` `record_review` reference.
+
 ## Evidence
 
 
@@ -35,3 +40,5 @@ Both directions link the `Tool log` entry of `docs/concepts.md`, which says how 
 - A closeout caller who stopped waiting finds the outcome in the tool log. [2]
 
 - The answer-of-a-start section documents eager-harness and `open-held` `bindingConfirmation` across direct-harness (`ancestryChecked: true`), external-daemon (`ancestrySkippedReason: "external-mcp-spawner"`), create-mode 1.0-second settled detached seat-server (`ancestrySkippedReason: "external-mcp-spawner-detached-seat"`), capability-protected same-UID ancestor skip disclosure (`skippedAncestors`, omitted when empty) vs fail-closed `unreadable-binding`, and `/proc`-absent (`ancestrySkippedReason: "proc-unavailable"`) paths. [6]
+
+- `docs/reference/mcp-tools.md` documents `directives` on blocking memory findings and `producerChecksConfirmed` on code rounds. [7]

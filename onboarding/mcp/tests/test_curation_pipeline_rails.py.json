@@ -1,0 +1,126 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_rails.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
+        "content": "sha256:9b81b68f5b30b5fa1f27f0f24838686e1151c31ba8d00c1eecec6b00b0331173",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineRailsTests.test_curation_pipeline_rails_and_synthetic_violations"
+        }
+      },
+      "facet": "Proves live repository compliance and synthetic violation detection for AST regex ceilings, banned slop symbols, and new-file-only 650 LOC enforcement.",
+      "id": "PRF-EW91YQ",
+      "invariant": "INV-RTVZNK",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.5",
+        "leaf": "261112-BUG-L107"
+      }
+    }
+  ],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
+        "content": "sha256:3c8225bca3e54afb4b2ec325fc77b5fe9348a7634c3d19585798805423775a64",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_all_rails"
+        }
+      },
+      "id": "RLZ-Q7Y2HW",
+      "invariant": "INV-RTVZNK",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.5",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Combines AST regex-ceiling checks, banned slop symbol scanning, and new-file-only 650 LOC enforcement into one architecture-fitness rail.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "AST regex ceiling checks enforce independent `51` compile and `3` inline limits on `application/curation_pipeline/` and `9` total across `cli/role_pipeline*` plus `cli/pipeline/`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
+            "content": "sha256:d1f0030d16be71fc0fdff6e68342e082c4cdb487c1b19b7c3f8821b7dd86be0e",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_regex_ceilings"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
+            "content": "sha256:539c88580be9b258380e2ba97292a6aa9f022260fddf7f64fd795e4e930a44a5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_count_regex_calls"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "`check_banned_slop_symbols` scans every Python file under `mcp/src/agents_remember/` with no baseline exemptions, while `check_new_file_size_ceilings` enforces the `650`-LOC guard on new pipeline modules in both roots and exempts only the 34 baseline `application/curation_pipeline/` modules (`:216-236`).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
+            "content": "sha256:36d017812e27c3b8781a4054a9e57d467ba64a2766a2ba12471c09932d24eb6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_banned_slop_symbols"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
+            "content": "sha256:df6557b345a69e425a4d6b02b5d156852793263b96edc9cd72f8b962944a97b8",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_new_file_size_ceilings"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
+            "content": "sha256:3c8225bca3e54afb4b2ec325fc77b5fe9348a7634c3d19585798805423775a64",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_all_rails"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "`CurationPipelineRailsTests` proves live repository compliance and synthetic violation detection for every rail inside one collected test method using `subTest`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
+            "content": "sha256:dd73bb90f3f0014e65c1823a56c7dd93451c1fd3261f1076d52b2c9721af0cb0",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationPipelineRailsTests"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

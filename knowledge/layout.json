@@ -2545,6 +2545,9 @@
       "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json",
       "knowledge/dependents/DPD-XAARS1-docs-workflows-md.json"
     ],
+    "record:INV-FDAR22": [
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
+    ],
     "record:INV-QR6DSA": [
       "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
       "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"

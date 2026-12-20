@@ -23,7 +23,7 @@ digest observation inside the publication CAS window and refuses evidence races.
 ### Conventions
 
 This module validates and binds agent-owned decisions; it never chooses a disposition or writes a
-rationale. Evidence-read failures are translated into the coherence error family.
+rationale. `_evidence_digest` (`:156-164`) translates `OSError` into `CuratorCoherenceError("curator-coherence-evidence-unreadable", ...)`, whereas `retain_judgment_evidence` (`:72, 80`) reads source and destination bytes directly via `Path.read_bytes()` without catching `OSError`.
 
 ### Invariants And Boundaries
 
@@ -34,6 +34,11 @@ rationale. Evidence-read failures are translated into the coherence error family
 ### Todos
 
 None recorded.
+
+
+### Newly Written Evidence Path Recording
+
+`retain_judgment_evidence` accepts an optional `written: list[str] | None` accumulator and records only newly written evidence destination paths for `WriteManifest.external_written`.
 
 ## Evidence
 
@@ -51,6 +56,7 @@ This is a repository-owned evidence contract.
 The following declarations carry the changed boundary.
 
 - Publication retains exact admitted bytes without rewriting their authored citation. [3]
+
 - Historical reading uses recorded custody or the explicit legacy task address. [4]
 
 ### Cross-Repo References
@@ -58,3 +64,5 @@ The following declarations carry the changed boundary.
 No meaningful cross-repository reference applies.
 
 - Evidence remains confined to contract-owned roots. [5]
+
+- `retain_judgment_evidence` records newly written custody paths into the optional `written` accumulator. [6]

@@ -55,8 +55,7 @@ The preserved table statuses are onboarding metadata, not operative lifecycle pr
 - Retained strict journal and enclosure evidence governs unreadable-contract observations; a task projection is not replacement authority.
 - Direct landing remains distinct from ordinary closeout and integration. The synchronous ordinary route has no detached worker lease or worker composition root.
 - Closeout preserves approval, source-lineage, candidate, and publication checks. Integration preserves approval, contract authority, source ancestry, and ref safety. Neither synchronous call is itself an invocation of a full test suite or an independent review.
-- Absence of automatic full-suite execution does not mean absence of memory enforcement. Converted leaf closeout checks the mandatory invariant gate before claiming approval or committing code, and validates the exact memory output before its publication. Recovered converted memory output is checked too. Direct landing also retains converted-memory gate and validation checks.
-- `worktrees/modules/onboarding.py::validate_memory_refresh_attestations` composes independent sidecar and governing-route body/history checks. Curator memory preparation calls it on the unconverted-tree branch; converted trees use the onboarding-trace gate. Current closeout refreshes sidecar and route metadata through their refresh owners rather than calling this shared validator directly.
+- Absence of automatic full-suite execution does not mean absence of memory enforcement. Converted leaf closeout checks the mandatory invariant gate before claiming approval or committing code, and validates the exact memory output before its publication. Recovered converted memory output is checked too. Direct landing also retains converted-memory gate and validation checks. Converted onboarding validation runs through the history-file trace gate (`application/memory_quality/controller.py::_onboarding_refresh_gate`).
 
 
 ## Evidence

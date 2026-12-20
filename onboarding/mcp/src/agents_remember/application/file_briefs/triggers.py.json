@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ddad0f969d66593f5e0df695106118dfa33e1856",
-        "content": "sha256:350a39d813051fc8c344d53cacb3424835286a4ac7da33a0fa1170ee47f39e77",
+        "blob": "1cd47c68b69be5395260345ea94a51701f19d454",
+        "content": "sha256:c16323d52e71f0ee51d56b7543fb190aa963861c21d098943422259c0832c512",
         "locator": {
           "kind": "symbol",
           "name": "refresh_written_memory_folder"
@@ -21,8 +21,26 @@
     },
     {
       "anchor": {
-        "blob": "ddad0f969d66593f5e0df695106118dfa33e1856",
-        "content": "sha256:9296bb375a7a290f1642417120ee84e225d3761d078a2a98eb17b1b7cc2e5a70",
+        "blob": "1cd47c68b69be5395260345ea94a51701f19d454",
+        "content": "sha256:6d6c9a54edf7156dcf7dc64a2a2cc54d7150a74e8facea650b7974c912eca88b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_after_write_error"
+        }
+      },
+      "id": "RLZ-28BQMS",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Extracts partial written and removed paths from PartialBriefWriteError into the brief refresh report instead of dropping on-disk mutations.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1cd47c68b69be5395260345ea94a51701f19d454",
+        "content": "sha256:caa6d2d8fd090f3238c019a830b86314cbc9c46381dea84c45afaa6d61f8027f",
         "locator": {
           "kind": "symbol",
           "name": "after_memory_files_written"
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "ddad0f969d66593f5e0df695106118dfa33e1856",
+        "blob": "1cd47c68b69be5395260345ea94a51701f19d454",
         "content": "sha256:4b259321886588a9866ff8fbd5dc5f2649c7a68881d19b64997fecc7416262d6",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "ddad0f969d66593f5e0df695106118dfa33e1856",
+        "blob": "1cd47c68b69be5395260345ea94a51701f19d454",
         "content": "sha256:1ddd5de40abca2a9cdd1550b709c094b1c9639c01b1dcfe62493557051529da4",
         "locator": {
           "kind": "symbol",
@@ -75,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "ddad0f969d66593f5e0df695106118dfa33e1856",
-        "content": "sha256:14d0939cf9309d0b3331c021baa7dc907c2f1dde02717556e659f4c0cc3d11f2",
+        "blob": "1cd47c68b69be5395260345ea94a51701f19d454",
+        "content": "sha256:da4cca4a1c970236b9e7742177cbe6135bd0b57a6440d8502d54f78faaa04bbd",
         "locator": {
           "kind": "symbol",
           "name": "after_citation_fix"
@@ -98,8 +116,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ddad0f969d66593f5e0df695106118dfa33e1856",
-            "content": "sha256:9296bb375a7a290f1642417120ee84e225d3761d078a2a98eb17b1b7cc2e5a70",
+            "blob": "1cd47c68b69be5395260345ea94a51701f19d454",
+            "content": "sha256:caa6d2d8fd090f3238c019a830b86314cbc9c46381dea84c45afaa6d61f8027f",
             "locator": {
               "kind": "symbol",
               "name": "after_memory_files_written"
@@ -114,11 +132,49 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ddad0f969d66593f5e0df695106118dfa33e1856",
+            "blob": "1cd47c68b69be5395260345ea94a51701f19d454",
             "content": "sha256:1ddd5de40abca2a9cdd1550b709c094b1c9639c01b1dcfe62493557051529da4",
             "locator": {
               "kind": "symbol",
               "name": "source_paths_of"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_after_write_error` preserves partial written/removed brief paths alongside the failure note for both knowledge-write and citation-fix callers.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1cd47c68b69be5395260345ea94a51701f19d454",
+            "content": "sha256:6d6c9a54edf7156dcf7dc64a2a2cc54d7150a74e8facea650b7974c912eca88b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_after_write_error"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1cd47c68b69be5395260345ea94a51701f19d454",
+            "content": "sha256:caa6d2d8fd090f3238c019a830b86314cbc9c46381dea84c45afaa6d61f8027f",
+            "locator": {
+              "kind": "symbol",
+              "name": "after_memory_files_written"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1cd47c68b69be5395260345ea94a51701f19d454",
+            "content": "sha256:da4cca4a1c970236b9e7742177cbe6135bd0b57a6440d8502d54f78faaa04bbd",
+            "locator": {
+              "kind": "symbol",
+              "name": "after_citation_fix"
             }
           },
           "kind": "code"

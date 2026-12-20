@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
-        "content": "sha256:35ff3e3d5b94e10c0b04db7893f3f4239235faa3f4cfd304554e94d2f2f28156",
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
+        "content": "sha256:935233d3ce52961e737a74bc373943a7c97188d8c497efa56e5708aa9f05efb0",
         "locator": {
           "kind": "symbol",
           "name": "leaf_write_report"
@@ -16,17 +16,17 @@
         "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
         "leaf": "261204-CUR-L1"
       },
-      "rationale": "Calls resolve_leaf_worklist on leaf knowledge_write/knowledge-ingest runs, skips index_before_write only on dry-run, never persists worklists, and forwards captured code and preparsed_models.",
+      "rationale": "Calls resolve_leaf_worklist on leaf knowledge_write/knowledge-ingest runs, skips index_before_write on dry-run or explicit refresh_briefs=False (default refresh_briefs=True), never persists worklists, and forwards captured code and preparsed_models.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
         "content": "sha256:b4991ae5adb1ab25b1739551b453e6efcd9c1d410e5472b4a18fdf68b3c667d1",
         "locator": {
-          "end": 599,
+          "end": 608,
           "kind": "line_range",
-          "start": 572
+          "start": 581
         }
       },
       "id": "RLZ-696Y32",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
         "content": "sha256:67eba40bb61c49dcb832aa309a240936983044aaabe75961c256134f623ff0f7",
         "locator": {
           "kind": "symbol",
@@ -58,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
         "content": "sha256:4d7d5d6899c727c333834e06537101c53d062c95287760df1f0db2de48725f97",
         "locator": {
           "kind": "symbol",
@@ -76,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
         "content": "sha256:2105ef345d9479c31408dee38a5ba1f1a03b627d81fdd3e6e7e8a00228bd4682",
         "locator": {
           "kind": "symbol",
@@ -94,8 +94,8 @@
     },
     {
       "anchor": {
-        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
-        "content": "sha256:35ff3e3d5b94e10c0b04db7893f3f4239235faa3f4cfd304554e94d2f2f28156",
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
+        "content": "sha256:935233d3ce52961e737a74bc373943a7c97188d8c497efa56e5708aa9f05efb0",
         "locator": {
           "kind": "symbol",
           "name": "leaf_write_report"
@@ -112,7 +112,43 @@
     },
     {
       "anchor": {
-        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
+        "content": "sha256:935233d3ce52961e737a74bc373943a7c97188d8c497efa56e5708aa9f05efb0",
+        "locator": {
+          "kind": "symbol",
+          "name": "leaf_write_report"
+        }
+      },
+      "id": "RLZ-HECZAN",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.2",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Accepts refresh_briefs: bool = True and merges actual brief written/removed paths (including partial writes on mid-batch OSError alongside the failure note) into WriteReport.write_manifest while preserving default INV-T50898 refreshes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
+        "content": "sha256:8071a10534e90a2511b250912233a8515e5963e691b50e226b962d6ee9c00ac9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_with_briefs"
+        }
+      },
+      "id": "RLZ-KMAKVS",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Merges brief refresh written and removed paths (including partial writes on failure) into WriteReport.write_manifest.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
         "content": "sha256:8acaf257337c68f74fb264fa9559d059455226ff859e264478413f15bb186012",
         "locator": {
           "kind": "symbol",
@@ -130,7 +166,7 @@
     },
     {
       "anchor": {
-        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
         "content": "sha256:ee024c46e11dd69a99ae879a6178508692907da75e6bea6bc285903adf52d5b2",
         "locator": {
           "kind": "symbol",
@@ -148,8 +184,8 @@
     },
     {
       "anchor": {
-        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
-        "content": "sha256:35ff3e3d5b94e10c0b04db7893f3f4239235faa3f4cfd304554e94d2f2f28156",
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
+        "content": "sha256:935233d3ce52961e737a74bc373943a7c97188d8c497efa56e5708aa9f05efb0",
         "locator": {
           "kind": "symbol",
           "name": "leaf_write_report"
@@ -166,7 +202,7 @@
     },
     {
       "anchor": {
-        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
         "content": "sha256:f2d33b0a8d65e2b5cb81516998f3280a3eb04dfa627971261b56bd36633d0f8f",
         "locator": {
           "kind": "symbol",
@@ -184,7 +220,7 @@
     },
     {
       "anchor": {
-        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
         "content": "sha256:4d7d5d6899c727c333834e06537101c53d062c95287760df1f0db2de48725f97",
         "locator": {
           "kind": "symbol",
@@ -202,7 +238,7 @@
     },
     {
       "anchor": {
-        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+        "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
         "content": "sha256:4234caf7484658b3225c5d354f90e422ab19ed7444d7a911122c100f5ef5b114",
         "locator": {
           "kind": "symbol",
@@ -225,7 +261,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+            "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
             "content": "sha256:2105ef345d9479c31408dee38a5ba1f1a03b627d81fdd3e6e7e8a00228bd4682",
             "locator": {
               "kind": "symbol",
@@ -241,7 +277,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+            "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
             "content": "sha256:8acaf257337c68f74fb264fa9559d059455226ff859e264478413f15bb186012",
             "locator": {
               "kind": "symbol",
@@ -257,7 +293,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+            "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
             "content": "sha256:4d7d5d6899c727c333834e06537101c53d062c95287760df1f0db2de48725f97",
             "locator": {
               "kind": "symbol",
@@ -273,7 +309,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+            "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
             "content": "sha256:b4991ae5adb1ab25b1739551b453e6efcd9c1d410e5472b4a18fdf68b3c667d1",
             "locator": {
               "kind": "symbol",
@@ -285,12 +321,39 @@
       ]
     },
     "13": {
-      "note": "After a written leaf report, the route refreshes briefs from changed and removed memory paths and records its outcome in notes.",
+      "note": "When `commit=True` and `refresh_briefs=True` (default), after a written leaf report the route refreshes briefs from changed and removed memory paths and records its outcome in notes (`refresh_briefs=False` skips refresh).",
       "targets": [
         {
           "anchor": {
-            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
-            "content": "sha256:527288166ed1c5020d1ad088f369897f85d2525d2bb51e1d1b7e09d7e703ab81",
+            "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
+            "content": "sha256:8071a10534e90a2511b250912233a8515e5963e691b50e226b962d6ee9c00ac9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_with_briefs"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "14": {
+      "note": "`leaf_write_report` accepts `refresh_briefs: bool = True` and `_with_briefs` merges exact and partial brief paths into `WriteReport`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
+            "content": "sha256:935233d3ce52961e737a74bc373943a7c97188d8c497efa56e5708aa9f05efb0",
+            "locator": {
+              "kind": "symbol",
+              "name": "leaf_write_report"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
+            "content": "sha256:8071a10534e90a2511b250912233a8515e5963e691b50e226b962d6ee9c00ac9",
             "locator": {
               "kind": "symbol",
               "name": "_with_briefs"
@@ -305,7 +368,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+            "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
             "content": "sha256:ae24b893172283fbc98e8fd3f76b9c9387a5d6f7c85b71a7f8cf3aa8e6ba3389",
             "locator": {
               "kind": "symbol",
@@ -321,8 +384,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
-            "content": "sha256:35ff3e3d5b94e10c0b04db7893f3f4239235faa3f4cfd304554e94d2f2f28156",
+            "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
+            "content": "sha256:935233d3ce52961e737a74bc373943a7c97188d8c497efa56e5708aa9f05efb0",
             "locator": {
               "kind": "symbol",
               "name": "leaf_write_report"

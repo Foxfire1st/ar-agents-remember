@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
-    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
+    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
+    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
     "role": "curator",
-    "statement": "Confirmed docs/reference/path-rules.md at candidate tree c27ebe074b79: controller.py CallParsePool and census_blocker_findings refactoring preserves path-rule census behavior.",
-    "task": "261204-CUR-L1",
+    "statement": "Verified docs/reference/path-rules.md remains accurate because memory_quality/controller.py only attached WriteManifest/ValidationProblem without altering path-rule eligibility.",
+    "task": "261112-BUG-L107",
     "uncommitted": true
   },
   "document": "docs/reference/path-rules.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 5,
+  "revision": 6,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -61,20 +61,20 @@
       "path": "mcp/src/agents_remember/kernel/route_index_census.py"
     },
     {
-      "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+      "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
     }
   ],
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-20T04:44:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261112-BUG-L107",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
-    "task": "261204-CUR"
+    "seat": "26122003-0002-4000-8000-261112000107",
+    "task": "261112-BUG"
   }
 }

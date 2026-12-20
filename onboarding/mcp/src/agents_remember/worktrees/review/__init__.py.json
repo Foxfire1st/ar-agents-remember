@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/review/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Package marker docstring for review-domain helpers under `worktrees/`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a2fa09190fb2bf2806b90a01fdea11cead0426b7",
+            "content": "sha256:5e7bf3abd85a5afc167d842381ab4839c7e4e4da93036dd91826eb512649f827",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

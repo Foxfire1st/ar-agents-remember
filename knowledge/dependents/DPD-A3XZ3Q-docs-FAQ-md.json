@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "22c1eee3f4abb43c540e718fbbb088d47a46e02a",
-    "commit": "6ac80c9f59ef296e6385a8fe49dcd5addace9c87",
+    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
+    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
     "role": "curator",
-    "statement": "Updated docs/FAQ.md at candidate tree 22c1eee3 to list all 12 knowledge_read views including curation_bundle while keeping memory-discovery and speed answers accurate.",
-    "task": "261130-FEA-L4",
+    "statement": "Verified docs/FAQ.md remains accurate because task_doc_tools.py only delegated review operations to task_doc_route_review.py without changing FAQ user behavior.",
+    "task": "261112-BUG-L107",
     "uncommitted": true
   },
   "document": "docs/FAQ.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 19,
+  "revision": 20,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,7 +66,7 @@
       "path": "mcp/src/agents_remember/serving/projections/snapshots_impl/_analytics.py"
     },
     {
-      "blob": "4e3376aa3731943f2167c379cf90bf7793dc4669",
+      "blob": "f95c5391670804755e2aa6f51f3e3dce7a175cf4",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/task_docs/task_doc_tools.py"
     },
@@ -119,14 +119,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-02T17:46:23+01:00",
+    "at": "2026-12-20T04:44:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L4",
+    "leaf": "261112-BUG-L107",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
-    "task": "261130-FEA"
+    "seat": "26122003-0002-4000-8000-261112000107",
+    "task": "261112-BUG"
   }
 }

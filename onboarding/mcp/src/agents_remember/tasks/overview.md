@@ -79,27 +79,7 @@ Route reviews retain candidate-tree identity, task intent, route evidence, and o
 
 Retirement rows are abandoned and carry no live `masterRef`; a legacy seat `file` may remain to preserve historical reachability. `sprint_rows.sprint_census` reads exactly the direct `<task root>/<folder>/task.json` documents and distinguishes commanding, retirement-recording, unreadable-naming, and other unreadable populations, including inaccessible task folders; a `task.json` deeper inside a task folder is not a task document and is never read, counted or listed. Finalization refuses unreadable documents naming its master; retirement refuses the entire unreadable direct-document population because archival cannot safely assume no unseen membership. The running-model preflight checks topology field availability and retirement-field availability before the corresponding authoring paths; it no longer discovers distributions, rejects editable installs, or enforces a wheel version floor.
 
-## Historical And Verification Limits
-
-This is a source-only proposal for the supplied checkout, not a test result, delivery receipt, aggregate memory acceptance, or authorization to publish. Original route/status/coverage metadata and reference identities remain parent-owned; indexes and the single aggregate sync remain separate work.
-
-L11 and 260731-EFA-L6 explain why enclosure reopening moved from `tasks` to `worktrees`: rewriting both document and enclosure must not make the task layer depend upward. In the present checkout, shared reopen contract reset and frozen landing removal live in `worktrees/reopen_reset.py`, used by leaf and series reopen. Typed `ContractCells`/`amend_contract` reset review/closeout/integration/cleanup vocabulary, including `cleanup: reopened`; free-text/boolean resets use `replace`. The frozen landing record is removed so a reopened arc can acquire fresh landing facts, and reset failures remain visible. The historical L4 account of a missing reader vocabulary member causing a context-packet `ValidationError`, unchecked `replace` keywords, and byte-identical then-current output is retained as historical explanation, not re-proven here. Its old line numbers, claimed sole producer, and ledger-field reset list are not current owner assertions.
-
-260718-CHATS-L5I's stale completed-landing concern and L23's task-first recovery of cleaned completed leaves remain intent: stable task identity must yield an actionable reopen plan before deliberately removed descendant branches are treated as lineage failure. This review does not certify every current lineage/recovery path.
-
-260913-LCA-L5 records an earlier `tasks -> worktrees` import inversion, 17 violations/2 cycles versus 16/1 with those imports deleted, and subsequent relocation of path rules into `task_paths.py`. The named historical residual was the `memory_quality <-> worktrees` cycle and `worktrees -> memory_quality` edges. Those figures, the then-red layering rail, absence of a baseline/exception, and the corrected comparison are inherited historical witnesses; no checker was run here and their current repository-wide disposition is unverified.
-
-The L15/L2 preflight history retains the 3.0.0rc7 incompatible persistent-write failure, restore/reapply concern, former noneditable wheel floor `3.0.0rc8`, and former typed distribution-discovery/metadata/read/stat/version failure boundary. Those describe a previous implementation. Current source checks the running model's fields and explicitly says task-plane edits do not consult installed distribution versions. Historical expected-error translation must not be presented as a present code path or fresh acceptance.
-
-MIK-R38/D32 records divergent unnamed-master resolution leaving 15 rows stale, repaired by resync, and R1's risk of a misplaced light/master document overwriting canonical `task.json`. The inherited R2 read-only sweep of 557 sub-tasks and 39 masters with no refusals is historical coverage, not a sweep of this checkout. The exclusion of format migration and document migration remains the scope of that historical change. The current shared resolver and placement guard are source-confirmed; historical repair and delivery outcomes are not re-executed.
-
-LOCR-L33's silently discarded top-level step note remains the reason for declaring, classifying, and visibly rendering `Step.note`. Current rendering also considers dispositions, so note-only and disposition-only steps have checkbox lines. CCR-L01, DAGQC L1, EFA-L9, and the retirement additions explain semantic projection, identity separation, shared vocabulary, and retained audit ownership without supplying new verification receipts.
-
-The inherited L4 policy forbids topology edits from promoting live leaf branches into protected super/atomic refs, detaching live owners, or contradicting existing atomic-series edges under repository Git authority. The examined task-domain graph/authoring functions establish structural and judgment checks, not the complete Git-authority enforcement path. Likewise the inherited short-lock/task-plus-invalidation atomicity policy remains unverified at whole-call-path scope. Local absence of a guard or lock is not evidence of its absence from all callers.
-
 ## Retained Route And Coverage Metadata
-
-These inherited tables are retained verbatim for navigation and custody. Their status/coverage cells are not a new lifecycle, test, or acceptance verdict.
 
 | Field                  | Value                                            |
 | ---------------------- | ------------------------------------------------ |
@@ -110,6 +90,11 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 RouteReviewRecord.baseCommit is optional persisted review evidence and is classified in the EVIDENCE plane. Leaf construction stamps the base before its record digest; the field alone does not establish ancestry or currentness. Legacy None-valued fields remain omitted from digest verification. Task-intent, review-state and mutation-class owners remain separate.
 
 A subTask may hold the canonical `intentReview` answer: `pending`, `review-first` or `go`. An agreed page is the strict `agreedRevision` triple of revision id, SHA-256 and packet versions, admitted only with `go`; it does not replace requirement packets. Rendering exposes the answer and agreement, and master order keeps an open review visible while excluding it from the existing ready set. The field taxonomy and task-intent allowlists classify this nested data as normative. That classification alone does not prove every identity constructor consumes it. A legacy leaf with no answer retains its admitted start behavior.
+
+
+### Typed Finding Directives and Producer Checks
+
+[route_review.py](route_review.py.md) adds optional `directives` to `ReviewFinding`/`AddedFinding` and optional `producerChecksConfirmed` to `ReviewRound`; submitted `AddedFinding` converts to `ReviewFinding` at `worktrees/review_history.py:574-584`, and [document_field_effects.py](document_field_effects.py.md) (`:234-249, 273-283`) classifies `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, and `ReviewRound.producerChecksConfirmed` as `EVIDENCE`.
 
 ## Evidence
 
@@ -143,7 +128,7 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 - Retained reference account (no fresh execution or acceptance inferred): Its header line. [17]
 
 
-- Retained reference account (no fresh execution or acceptance inferred): The declaration refusals: a master document, an empty list, a requirementRef naming no listed packet when the requirements list packets, and a repeated subject and effect. [18]
+- The `expectedKnowledgeEffects` declaration refusals (master document, empty list, a named `requirementRef` unknown against approved packet references — free-text-only requirements do not trigger this refusal — and repeated subject/effect) enforced via `TaskDocument._check_kind_fields` (`document.py:1130-1135`) and `check_expected_knowledge_effects` (`expected_effects_check.py:35-63`). [18]
 
 
 - Retained reference account (no fresh execution or acceptance inferred): The field on the task document. [19]
@@ -213,3 +198,5 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 - The exhaustive field taxonomy classifies the stamp as evidence. [57]
 
 - Code `reviewState` and the candidate’s pre-closeout `memoryReviewState` are independent persisted evidence lanes. Recorded rounds retain their kind and findings-remain facts for step-up counts; record-only checks add no try, and a memory result cannot reset passed code. Ordinary reads remain strict. The private launch-only fallback preserves malformed raw review evidence without making it a counted or accepted round; in-flight pre-rollout memory checks are not migrated. [55]
+
+- Task review models add optional `directives` on `ReviewFinding`/`AddedFinding` and `producerChecksConfirmed` on `ReviewRound`, with persisted `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, and `ReviewRound.producerChecksConfirmed` classified as `EVIDENCE` in `document_field_effects.py`. [63]

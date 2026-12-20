@@ -31,7 +31,7 @@ The work is split across sibling modules so each part can be understood and test
 *this* module owns is the seal: the semantic digest and the diagnostic manifest.
 
 **The digest covers admitted facts, composed bytes and the declared every-role source revision.**
-cit:([`semantic_digest`], mcp/src/agents_remember/models/role_capsules/compiler.py:224-269) builds a canonical `\t`-separated document from
+cit:([`semantic_digest`], mcp/src/agents_remember/models/role_capsules/compiler.py:292-338) builds a canonical `\t`-separated document from
 the seat kind, seat key, role, operation, repository, work branch, task reference and its
 document digest, the requirement identities, the specializations **actually composed**, one
 `block` line per composed block with its source revision and the digest of its selected content, one `tool` line per requested tool id, one

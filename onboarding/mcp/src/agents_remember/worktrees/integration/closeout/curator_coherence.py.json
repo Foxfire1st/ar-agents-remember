@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
-        "content": "sha256:4230a400360986700e0927c0f61bb806c847021c71dc9bb02d72743114f713ca",
+        "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
+        "content": "sha256:04d66e267131388c2213822d983feef8d5e19f8ec83f360c29e41610af65bbf7",
         "locator": {
           "kind": "symbol",
           "name": "require_current_curator_coherence"
@@ -15,12 +15,12 @@
       "origin": {
         "leaf": "260921-ICR-L46"
       },
-      "rationale": "Keeps strict live readiness strict: it recomputes the live candidate observation (pair identity, code and memory trees, topology fingerprint, task intent, attestation digest, source candidates), requires recorded judgments to be current, and refuses curator-coherence-stale or task-mismatch when anything differs from the record.",
+      "rationale": "Keeps live readiness strict: recomputes live candidate observation (pair identity, code and memory trees, topology fingerprint, task intent, attestation digest, source candidates), allows measured quality rebinding when the measured verdict matches the exact candidate pair, requires recorded judgments to be current, and refuses curator-coherence-stale or task-mismatch on any drift.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+        "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
         "content": "sha256:cceda02fc7f0d7f46985b3b6fe44d79167b6ff7e38e66bb5e30462d749b6ad94",
         "locator": {
           "kind": "symbol",
@@ -38,7 +38,7 @@
     },
     {
       "anchor": {
-        "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+        "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
         "content": "sha256:0c6065bf187b32be76f3860179342e379edcd9b607ff558d73654ecfef532826",
         "locator": {
           "kind": "symbol",
@@ -56,7 +56,25 @@
     },
     {
       "anchor": {
-        "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+        "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
+        "content": "sha256:9a942279a04710ae0a33f77a0ed60316191d0ea813303f045151c6949fae105b",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_candidate_curator_coherence"
+        }
+      },
+      "id": "RLZ-Q9MG68",
+      "invariant": "INV-PWBXBV",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.3",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Validates a candidate CuratorCoherenceAuthority and its immutable generation against current candidate state and the knowledge gate before swapping the live canonical pointer.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
         "content": "sha256:3eba8b4985edf95ba33303032de19019afd2241ecc4694472ccb6b1f8391b648",
         "locator": {
           "kind": "symbol",
@@ -74,7 +92,7 @@
     },
     {
       "anchor": {
-        "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+        "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
         "content": "sha256:18f8048cfb504f95def9c63d13f62b7cf4b6019b7da935e71e419d5f9fce5815",
         "locator": {
           "kind": "symbol",
@@ -97,7 +115,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
             "content": "sha256:11766a27fc8fc9d2058751fa071256453d4bec1fb8f955f87f95b30a720fa205",
             "locator": {
               "kind": "symbol",
@@ -130,8 +148,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
-            "content": "sha256:4230a400360986700e0927c0f61bb806c847021c71dc9bb02d72743114f713ca",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
+            "content": "sha256:04d66e267131388c2213822d983feef8d5e19f8ec83f360c29e41610af65bbf7",
             "locator": {
               "kind": "symbol",
               "name": "require_current_curator_coherence"
@@ -187,13 +205,40 @@
         }
       ]
     },
+    "14": {
+      "note": "`validate_candidate_curator_coherence` validates candidate generation integrity and currentness prior to canonical pointer replacement.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
+            "content": "sha256:9a942279a04710ae0a33f77a0ed60316191d0ea813303f045151c6949fae105b",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_candidate_curator_coherence"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
+            "content": "sha256:04d66e267131388c2213822d983feef8d5e19f8ec83f360c29e41610af65bbf7",
+            "locator": {
+              "kind": "symbol",
+              "name": "require_current_curator_coherence"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "2": {
       "note": "Loading validates the sole manifest, generation bytes, generated projection, and evidence.",
       "targets": [
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
-            "content": "sha256:d62e4aa67b2079df27e343f54cb4dc0de4e3f180bdf756b4d68dbe4aa060fdce",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
+            "content": "sha256:e7719b1164759fd60d054a1fc6b74aa081fb8ba94258974d5d906a5ff344b1b2",
             "locator": {
               "kind": "symbol",
               "name": "load_curator_coherence_authority"
@@ -208,8 +253,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
-            "content": "sha256:4230a400360986700e0927c0f61bb806c847021c71dc9bb02d72743114f713ca",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
+            "content": "sha256:04d66e267131388c2213822d983feef8d5e19f8ec83f360c29e41610af65bbf7",
             "locator": {
               "kind": "symbol",
               "name": "require_current_curator_coherence"
@@ -219,7 +264,7 @@
         },
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
             "content": "sha256:07570f44cdca5c621a00386f4add3a1f40941941e40d47002b103931e5d17420",
             "locator": {
               "kind": "symbol",
@@ -235,7 +280,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
             "content": "sha256:0c8e9cac1d71edcb624a14500cd5bd8b4b8e36174aa0d2560915741b5a336c04",
             "locator": {
               "kind": "symbol",
@@ -246,7 +291,7 @@
         },
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
             "content": "sha256:56882c8619d93235a2b4d95ad872c9eac2ad7f145095ff9088dc134c02d2f4d7",
             "locator": {
               "kind": "symbol",
@@ -262,7 +307,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
             "content": "sha256:3eba8b4985edf95ba33303032de19019afd2241ecc4694472ccb6b1f8391b648",
             "locator": {
               "kind": "symbol",
@@ -295,7 +340,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
             "content": "sha256:18f8048cfb504f95def9c63d13f62b7cf4b6019b7da935e71e419d5f9fce5815",
             "locator": {
               "kind": "symbol",
@@ -318,7 +363,7 @@
         },
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
             "content": "sha256:cceda02fc7f0d7f46985b3b6fe44d79167b6ff7e38e66bb5e30462d749b6ad94",
             "locator": {
               "kind": "symbol",
@@ -341,7 +386,7 @@
         },
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
             "content": "sha256:d83b5238fcf60b0c823da47f46131ac2c2f5dd68bab031d119d9cb98def20457",
             "locator": {
               "kind": "symbol",
@@ -357,7 +402,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
             "content": "sha256:85636f49b9229c363f534ca9e31af20622e8240ac8d3e9b27262e7dfcfa8ccf4",
             "locator": {
               "kind": "symbol",
@@ -373,7 +418,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
             "content": "sha256:0c6065bf187b32be76f3860179342e379edcd9b607ff558d73654ecfef532826",
             "locator": {
               "kind": "symbol",

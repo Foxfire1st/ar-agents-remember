@@ -16,8 +16,16 @@ Orchestrates converted-layout `citation_fix` card authoring and anchor refresh i
 
 Invoked by `application/memory_tools.py::citation_fix_tool` (which CLI `cli/memory_citations.py` also calls). Preserves module-attribute call seams on `card_authoring` and `reference_state`, and is verified by `mcp/tests/test_citation_fix_documents.py` and `mcp/tests/test_fast_reference_anchor_validation.py`.
 
+
+### Single-Pass `WriteManifest` Accumulation
+
+`converted_citation_fix` accumulates `written`, `removed`, and `external_written` paths across batched `documents` and materializes `writeManifest` once at the end of the batch.
+
 ## Evidence
 
 - `converted_citation_fix` shares one per-call grammar, definition, authoring, and working-files scope across single-document and deduplicated batched `documents=[...]` runs with per-card `ValueError` refusal isolation. [1]
+
 - `_converted_single_citation_fix` runs `card_authoring.author_card_references` followed by `reference_state.fix_references` while excluding refused card sidecars. [2]
 - `citation_fix_document_count` and `citation_fix_status` compute covered onboarding document counts and summary counters (`rewrittenCount`, `staleCount`, `unreadableCount`, `refusedCount`). [3]
+
+- `converted_citation_fix` accumulates manifest paths across all selected documents and materializes `writeManifest` once. [4]

@@ -3,12 +3,27 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Package facade re-exports all curated-pipeline wire/config/telemetry types and all five shared defaults in `__all__`.\n\nAnchor: `__all__`",
+      "note": "Package facade re-exports all curated-pipeline wire/config/telemetry types and all five shared defaults in `__all__`.",
       "targets": [
         {
           "anchor": {
-            "blob": "5ca1f2d7c050d78693f8fd2bfa5e2da15010a8ce",
-            "content": "sha256:4ec0a52b1e96164b0ebd1497b7f9b2add0c937612a0c948a7b67cab205cb87fc",
+            "blob": "ae7647e1c6844c38939a2b1f815018d0cb3f7405",
+            "content": "sha256:a915deee02ac3bd71d1352c1a3a3d222deeeb61633ac65bc7d60c6c26caae0db",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Package `__init__` re-exports the seven rank-2 foundation contract types from `contracts.py`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ae7647e1c6844c38939a2b1f815018d0cb3f7405",
+            "content": "sha256:a915deee02ac3bd71d1352c1a3a3d222deeeb61633ac65bc7d60c6c26caae0db",
             "locator": {
               "kind": "file"
             }

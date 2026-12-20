@@ -19,8 +19,8 @@
         },
         {
           "anchor": {
-            "blob": "4e3376aa3731943f2167c379cf90bf7793dc4669",
-            "content": "sha256:73715c7f4fcc5123af6e769e8cdcd2dc66c52dec1b020294997fa2ba2d132ddb",
+            "blob": "f95c5391670804755e2aa6f51f3e3dce7a175cf4",
+            "content": "sha256:a3bbdebba45e265edfc90d5de98bada86e850e08ccfc67714a8a380cc6ec816d",
             "locator": {
               "kind": "file"
             },
@@ -74,8 +74,8 @@
         },
         {
           "anchor": {
-            "blob": "4e3376aa3731943f2167c379cf90bf7793dc4669",
-            "content": "sha256:73715c7f4fcc5123af6e769e8cdcd2dc66c52dec1b020294997fa2ba2d132ddb",
+            "blob": "f95c5391670804755e2aa6f51f3e3dce7a175cf4",
+            "content": "sha256:a3bbdebba45e265edfc90d5de98bada86e850e08ccfc67714a8a380cc6ec816d",
             "locator": {
               "kind": "file"
             },
@@ -222,8 +222,8 @@
         },
         {
           "anchor": {
-            "blob": "4e3376aa3731943f2167c379cf90bf7793dc4669",
-            "content": "sha256:73715c7f4fcc5123af6e769e8cdcd2dc66c52dec1b020294997fa2ba2d132ddb",
+            "blob": "f95c5391670804755e2aa6f51f3e3dce7a175cf4",
+            "content": "sha256:a3bbdebba45e265edfc90d5de98bada86e850e08ccfc67714a8a380cc6ec816d",
             "locator": {
               "kind": "file"
             },
@@ -251,12 +251,12 @@
         },
         {
           "anchor": {
-            "blob": "4e3376aa3731943f2167c379cf90bf7793dc4669",
+            "blob": "f95c5391670804755e2aa6f51f3e3dce7a175cf4",
             "content": "sha256:190f75581818fdfe52e3d44c0c4174725dc23c441333a60cd230274e0abcc3b9",
             "locator": {
-              "end": 432,
+              "end": 426,
               "kind": "line_range",
-              "start": 351
+              "start": 345
             },
             "path": "mcp/src/agents_remember/application/task_docs/task_doc_tools.py"
           },
@@ -328,11 +328,28 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3d7f9581170ed766b379e6857c9df543ddf93ca5",
-            "content": "sha256:f8e7b01197b6ee829a8d2090a772707f0d9af50b705fd2c64549be549a291483",
+            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "content": "sha256:a517f91232a436536f5f9baa4afcc018b650dd550a2be61e8d780fa7c2876cfc",
             "locator": {
               "kind": "symbol",
               "name": "_record_task_review_bound"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "27": {
+      "note": "`apply_review_operation` centralizes review dispatch and memory-root binding outside `task_doc_tools.py`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "content": "sha256:18f5e1561c13379b8ae6e36f7c49af4580c71c4521dd919e967744cc1d3955af",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_review_operation"
             },
             "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
           },

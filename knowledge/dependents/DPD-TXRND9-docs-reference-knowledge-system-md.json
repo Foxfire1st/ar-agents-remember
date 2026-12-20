@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e",
-    "commit": "d4b5f3ec6c2e7a17f10ae5e457e95ff72d48185f",
+    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
+    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
     "role": "curator",
-    "statement": "Verified docs/reference/knowledge-system.md remains accurate on Freeze 2 tree ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e: threading explicit checkpoint=checkpoint in record_landing.py preserves all documented knowledge-gate, final recorded-landing debt, and stale-document rules.",
-    "task": "261112-BUG-L97",
+    "statement": "Verified docs/reference/knowledge-system.md remains accurate because knowledge_writer preserved handoff/refusal formats while adding structured ValidationProblem and WriteManifest projections.",
+    "task": "261112-BUG-L107",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 34,
+  "revision": 35,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -140,8 +140,8 @@
     },
     {
       "anchor": {
-        "blob": "c84b18b7dc47f00185b7c530a94c6ee5e5b37fb7",
-        "content": "sha256:e78ed39fd74a1c93aa5b31fa3f78aee9646e788bcd4fa0bb37c69bd854d357fa",
+        "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+        "content": "sha256:a85d47b875961cc1c72c7086dd1bce5e5da59ddf7fc4da12e3a358f1983a96e5",
         "locator": {
           "kind": "symbol",
           "name": "WriteReport"
@@ -187,7 +187,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "f71d6acba5c9dc99a377d0a7f598ec1d2d3182b8",
+      "blob": "8eb6142b03704aca459c6f643a12276ec3e98386",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/handoff.py"
     },
@@ -227,7 +227,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_write_command.py"
     },
     {
-      "blob": "75d9d88f6d887f6eb321c31cadd4aba2fa68a554",
+      "blob": "381de8c2c4087febb7c8e1ef7f8cb8e7c8df9407",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
     },
@@ -451,12 +451,12 @@
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
     },
     {
-      "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
+      "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/stands_on_patch.py"
     },
     {
-      "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+      "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/record_keep.py"
     },
@@ -492,14 +492,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-16T21:57:53+01:00",
+    "at": "2026-12-20T04:44:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L97",
+    "leaf": "261112-BUG-L107",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121620-0002-4000-8000-261112000097",
+    "seat": "26122003-0002-4000-8000-261112000107",
     "task": "261112-BUG"
   }
 }

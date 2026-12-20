@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "42226a3c88e687bc861b886ac7680b5a82729e51",
+        "blob": "8275174960f56fde3bbfe3baf6290bcf80cb19bf",
         "content": "sha256:bef09a50f5d689619bfcb1433fbb0490a63819d5430784ba6958fb47c62b3b1e",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "42226a3c88e687bc861b886ac7680b5a82729e51",
+        "blob": "8275174960f56fde3bbfe3baf6290bcf80cb19bf",
         "content": "sha256:1b3a12f9929c2f14e349bb8b78dc13bf55f0a3568f619f3bd7fd089695b45067",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "42226a3c88e687bc861b886ac7680b5a82729e51",
+        "blob": "8275174960f56fde3bbfe3baf6290bcf80cb19bf",
         "content": "sha256:bb8647138184081f0e1c66fc85176064e7780295e754f1666cf951c21e27cf4d",
         "locator": {
           "kind": "symbol",
@@ -58,7 +58,25 @@
     },
     {
       "anchor": {
-        "blob": "42226a3c88e687bc861b886ac7680b5a82729e51",
+        "blob": "8275174960f56fde3bbfe3baf6290bcf80cb19bf",
+        "content": "sha256:e2870f316a37f8ef48f4d4aeaed6a7ad790d38bd3aefd7cf563b4089c51c949b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_build_indexes"
+        }
+      },
+      "id": "RLZ-WFSY6H",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Tracks every route index file written during route-index refresh so route_index_refresh_tool emits exact writtenIndexes and writeManifest.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "8275174960f56fde3bbfe3baf6290bcf80cb19bf",
         "content": "sha256:030090c344f9018b39ab11e3e99d7abb8ab35fc0231320762bbca56fd35fa6e2",
         "locator": {
           "kind": "symbol",
@@ -76,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "42226a3c88e687bc861b886ac7680b5a82729e51",
+        "blob": "8275174960f56fde3bbfe3baf6290bcf80cb19bf",
         "content": "sha256:0f90a8132e8247a5361f8632b64f02af55a40b4de06a8c9bbdfe330a76309a60",
         "locator": {
           "kind": "symbol",
@@ -94,7 +112,7 @@
     },
     {
       "anchor": {
-        "blob": "42226a3c88e687bc861b886ac7680b5a82729e51",
+        "blob": "8275174960f56fde3bbfe3baf6290bcf80cb19bf",
         "content": "sha256:1b3a12f9929c2f14e349bb8b78dc13bf55f0a3568f619f3bd7fd089695b45067",
         "locator": {
           "kind": "symbol",
@@ -111,6 +129,23 @@
       "role": "enforcement"
     }
   ],
-  "references": {},
+  "references": {
+    "1": {
+      "note": "`RouteIndexBuildResult` exposes `written_indexes` without adding it to `to_dict()`, preserving closeout parity.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8275174960f56fde3bbfe3baf6290bcf80cb19bf",
+            "content": "sha256:43b4fa40a039105a1fd3b42804010ce38474e14db81a910e4d33095cd07a75f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "RouteIndexBuildResult"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
   "schema": "ar-onboarding-file/v1"
 }

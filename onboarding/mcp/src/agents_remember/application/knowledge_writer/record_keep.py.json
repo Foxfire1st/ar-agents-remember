@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
-        "content": "sha256:c9ce48e1dae8996616324bbfb09a0b276231a7b54607a44931bd5a80397dc6db",
+        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+        "content": "sha256:715523fb045df8d3dacaa9c64414d1e659093283a6f16bdc54eca7da05971803",
         "locator": {
           "kind": "symbol",
           "name": "read_record_keep_and_scope"
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+        "content": "sha256:6c8f8c83cf25b65a3ee80c8ff550687b7633ecd2287d5450ec2f6317c9449315",
+        "locator": {
+          "kind": "symbol",
+          "name": "_read_full_entry_scope"
+        }
+      },
+      "id": "RLZ-59YC7N",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Supplies expected_kind='object' and observed_kind only on non-null, non-Mapping input (:258-260); on a malformed Mapping dictionary, expected_kind and observed_kind remain None.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
         "content": "sha256:ad0d2dfeb38d7111e1ec63c0ed9ef286f70a6232eacfb21dd38d9b1074685b85",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
         "content": "sha256:665b4bf01cabfd5dc4031664e8ba33d4bab92bd2b70ba00bd42858b833966921",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,61 @@
     },
     {
       "anchor": {
-        "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+        "content": "sha256:9bb06cafe7068ab762da1014d81d50c433fed9ecb9cf88df1858282bcca4912f",
+        "locator": {
+          "kind": "symbol",
+          "name": "read_entry_keep_and_scope_detailed"
+        }
+      },
+      "id": "RLZ-J3NQQ8",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Returns structured keep-and-scope validation tuples (where, message, field, expected_kind, observed_kind) directly to handoff.py without reparsing rendered strings.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+        "content": "sha256:922d87fa061679c49e70cb3bbf631577548aa18e3fe1b22c488f44e6879ee918",
+        "locator": {
+          "kind": "symbol",
+          "name": "read_entry_scope"
+        }
+      },
+      "id": "RLZ-S3Q798",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Propagates explicit declared expected_kind and observed_kind metadata on entry scope validation failures.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+        "content": "sha256:9990963e2fbeee7e2e34671301760e1b8dc55b437b94caee9f78906e66226833",
+        "locator": {
+          "kind": "symbol",
+          "name": "_parse_keep_list"
+        }
+      },
+      "id": "RLZ-VXG8YW",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Emits explicit declared expected_kind and observed_kind metadata when validating keep-list shape and entries.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
         "content": "sha256:a779396ed87254bc5b28f7018d0cb4629193697a3bddfc7f678d0a663005bb0a",
         "locator": {
           "kind": "symbol",
@@ -80,8 +152,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
-            "content": "sha256:c9ce48e1dae8996616324bbfb09a0b276231a7b54607a44931bd5a80397dc6db",
+            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+            "content": "sha256:715523fb045df8d3dacaa9c64414d1e659093283a6f16bdc54eca7da05971803",
             "locator": {
               "kind": "symbol",
               "name": "read_record_keep_and_scope"
@@ -91,8 +163,8 @@
         },
         {
           "anchor": {
-            "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
-            "content": "sha256:b8895893a107b2e40adea1b0a4db50a298fe9775e3be9c07f8b97e32e56180a4",
+            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+            "content": "sha256:83b96c80634ebf64787ea7fabf72881dac60d94e43293dc63b765502e9a0e951",
             "locator": {
               "kind": "symbol",
               "name": "read_entry_keep_and_scope"
@@ -107,7 +179,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
             "content": "sha256:ad0d2dfeb38d7111e1ec63c0ed9ef286f70a6232eacfb21dd38d9b1074685b85",
             "locator": {
               "kind": "symbol",
@@ -118,7 +190,7 @@
         },
         {
           "anchor": {
-            "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
             "content": "sha256:a779396ed87254bc5b28f7018d0cb4629193697a3bddfc7f678d0a663005bb0a",
             "locator": {
               "kind": "symbol",
@@ -134,11 +206,26 @@
       "targets": [
         {
           "anchor": {
-            "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
             "content": "sha256:665b4bf01cabfd5dc4031664e8ba33d4bab92bd2b70ba00bd42858b833966921",
             "locator": {
               "kind": "symbol",
               "name": "apply_entry_fields"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`record_keep` propagates structured field and kind diagnostics alongside existing refusal messages.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+            "content": "sha256:9719b2d382c3ba219595c9b11c3ef3d95f13b1414d0399c507c545b9d0cd2aa7",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"

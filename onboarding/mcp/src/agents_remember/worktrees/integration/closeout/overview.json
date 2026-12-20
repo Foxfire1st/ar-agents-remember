@@ -6,8 +6,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
-            "content": "sha256:9991a0f4de6b46c14ec6dd81a83a76a3b5a4aabc4ebe746ddd48ee2e4758486a",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
+            "content": "sha256:5be18e47f8e3ffcc8875b845a6eb06eb133e2fb3323fb2eb8a9fdd952ae01be7",
             "locator": {
               "kind": "file"
             },
@@ -86,6 +86,35 @@
         }
       ]
     },
+    "14": {
+      "note": "Coherence publication validates before swapping the live pointer and returns typed outcome and `WriteManifest`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6f8c12d6d8c93108a69ec653ee82809b6d147bd3",
+            "content": "sha256:ad6deee84c0cf48d61fec2faaec95f9011bf22f854d3c38750ae5396c25fec16",
+            "locator": {
+              "kind": "symbol",
+              "name": "publish_curator_coherence"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
+            "content": "sha256:9a942279a04710ae0a33f77a0ed60316191d0ea813303f045151c6949fae105b",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_candidate_curator_coherence"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "2": {
       "note": "Door source facts use current Git and task authority.",
       "targets": [
@@ -108,8 +137,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
-            "content": "sha256:9991a0f4de6b46c14ec6dd81a83a76a3b5a4aabc4ebe746ddd48ee2e4758486a",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
+            "content": "sha256:5be18e47f8e3ffcc8875b845a6eb06eb133e2fb3323fb2eb8a9fdd952ae01be7",
             "locator": {
               "kind": "file"
             },
@@ -141,12 +170,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26d81a2aa363bcb074785fd947100dd377220676",
-            "content": "sha256:14bda1f40647061fe043fe5487e586cb90ea324e419f110ea449ef47513b27d0",
+            "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
+            "content": "sha256:ee55e1da19c8bc6b54da3e338f75b29d436350687a2b483b893cd134b008c4d9",
             "locator": {
-              "end": 219,
+              "end": 232,
               "kind": "line_range",
-              "start": 128
+              "start": 129
             },
             "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_assessment_evidence.py"
           },
@@ -255,12 +284,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
             "content": "sha256:9b6b7ee6b87713f63d4da3ef60a5236fd59612fa7f09a3942367eeee6b039bf8",
             "locator": {
-              "end": 733,
+              "end": 734,
               "kind": "line_range",
-              "start": 725
+              "start": 726
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -268,12 +297,12 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
             "content": "sha256:84986dea920d27ff5e8cfc296e977cea5b92685c057771a8a7999d7e90ce4053",
             "locator": {
-              "end": 955,
+              "end": 956,
               "kind": "line_range",
-              "start": 892
+              "start": 893
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },

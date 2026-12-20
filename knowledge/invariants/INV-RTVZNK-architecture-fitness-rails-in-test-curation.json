@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guarded by architecture-fitness tests to prevent regex prose-scraping regressions, banned slop symbols, and oversized new pipeline modules across L108-L110."
+  },
+  "applicability": "Architecture-fitness rails in mcp/tests/test_curation_pipeline_rails.py checking Python modules under mcp/src/agents_remember/.",
+  "conditions": [
+    "AST regex ceilings inspect re.compile and inline re.<fn> call names (match, search, fullmatch, sub, subn, findall, finditer, split) and enforce independent limits of <= 51 re.compile and <= 3 inline re.<fn> calls in application/curation_pipeline/ and <= 9 total regex calls across cli/role_pipeline*.py and cli/pipeline/**/*.py.",
+    "Banned prose-scraping slop symbol names (_PROSE_ARROW_LINE_RE, _UNQUOTED_KEY_LINE_RE, _INLINE_THINK_OPEN, _INLINE_THINK_CLOSED) are forbidden in AST assignments and definitions across Python modules under mcp/src/agents_remember/.",
+    "New modules under application/curation_pipeline/ (paths outside the 34 baseline modules) and all modules under cli/pipeline/ are capped at <= 650 LOC."
+  ],
+  "exclusions": [
+    "The 34 pre-existing baseline modules under application/curation_pipeline/ are exempt only from the new-file 650 LOC size cap, not from the AST regex-ceiling or slop-symbol scans.",
+    "The slop-symbol and regex rails scan parsed Python ASTs under mcp/src/agents_remember/ (not non-Python files, tests, or dynamic attribute names outside the walked AST call/symbol forms)."
+  ],
+  "id": "INV-RTVZNK",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest -q mcp/tests/test_curation_pipeline_rails.py mcp/tests/test_suite_budget.py on clean freeze tree baa3a60a19cf4b6f1d5aeef615f635d71f0da023 (unit budget 10500/10500)"
+      ],
+      "path": "261112-BUG-L107-curator-handoff-a1"
+    },
+    "handoffEntry": "BUG-R107@v1 §2.5",
+    "leaf": "261112-BUG-L107",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Architecture-fitness rails in test_curation_pipeline_rails.py enforce M1681 AST regex-call ceilings (51 re.compile, 3 inline re.<fn> in curation_pipeline; 9 total across cli/role_pipeline* + cli/pipeline) over inspected AST call names, forbid banned prose-scraping slop symbols across Python modules under mcp/src/agents_remember/, and cap only new curation_pipeline (outside the 34 baseline modules) and cli/pipeline modules at 650 LOC.",
+  "supersedes": [],
+  "title": "Curation pipeline rails enforce AST regex, slop symbol, and new-file limits",
+  "writer": {
+    "at": "2026-12-20T06:10:55+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L107",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122003-0002-4000-8000-261112000107",
+    "task": "261112-BUG"
+  }
+}

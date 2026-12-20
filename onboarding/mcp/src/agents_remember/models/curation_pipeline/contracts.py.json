@@ -1,0 +1,132 @@
+{
+  "path": "mcp/src/agents_remember/models/curation_pipeline/contracts.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "06041d61e0b0f9e75066dd5835fd1931149f9763",
+        "content": "sha256:11e1eef00f3cdf7d9548795bbdc19f2acf7b5912a0a90a4102be5954acf9fb1f",
+        "locator": {
+          "kind": "symbol",
+          "name": "RepairDirective"
+        }
+      },
+      "id": "RLZ-85MWQV",
+      "invariant": "INV-FDAR22",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.1",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Defines the immutable rank-2 RepairDirective wire model and closed RepairAction vocabulary with strict StrictInt refNumbers, exact non-trimmed target validation, and verbatim display-only reason.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "06041d61e0b0f9e75066dd5835fd1931149f9763",
+        "content": "sha256:029ae60f4c33efd009339db4875f417145050a832284fe830e93bff8bb57c2c8",
+        "locator": {
+          "kind": "symbol",
+          "name": "ValidationProblem"
+        }
+      },
+      "id": "RLZ-KE8XJN",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.2",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Defines the shared structured refusal and validation diagnostic schema across writer, quality, and coherence services.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "06041d61e0b0f9e75066dd5835fd1931149f9763",
+        "content": "sha256:25b0e3fbbd7ced2a9375abe6b3a9f2355cec895eb5b0e09c58d4992d182e8a23",
+        "locator": {
+          "kind": "symbol",
+          "name": "WriteManifest"
+        }
+      },
+      "id": "RLZ-MKB2PR",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.2",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Defines the shared immutable WriteManifest schema for written, removed, and external_written paths.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`RepairDirective` enforces closed `RepairAction`, non-whitespace-trimmed exact `target`, `StrictInt` unique positive `refNumbers` exclusive to `revise_note`, and verbatim optional `reason`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "06041d61e0b0f9e75066dd5835fd1931149f9763",
+            "content": "sha256:11e1eef00f3cdf7d9548795bbdc19f2acf7b5912a0a90a4102be5954acf9fb1f",
+            "locator": {
+              "kind": "symbol",
+              "name": "RepairDirective"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`WriteManifest` models immutable `written`, `removed`, and `external_written` tuples with `is_empty`, deduplicating `merge`, and `to_dict`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "06041d61e0b0f9e75066dd5835fd1931149f9763",
+            "content": "sha256:25b0e3fbbd7ced2a9375abe6b3a9f2355cec895eb5b0e09c58d4992d182e8a23",
+            "locator": {
+              "kind": "symbol",
+              "name": "WriteManifest"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`ValidationProblem`, `CoherencePublicationOutcome`, and `StructuredCitation` define the uniform diagnostic, publication outcome, and structured citation contracts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "06041d61e0b0f9e75066dd5835fd1931149f9763",
+            "content": "sha256:029ae60f4c33efd009339db4875f417145050a832284fe830e93bff8bb57c2c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "ValidationProblem"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "06041d61e0b0f9e75066dd5835fd1931149f9763",
+            "content": "sha256:0e86d322d8592ff86e38c76d9257c3e254738853fbd494712686a98bd32a4d02",
+            "locator": {
+              "kind": "symbol",
+              "name": "CoherencePublicationOutcome"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "06041d61e0b0f9e75066dd5835fd1931149f9763",
+            "content": "sha256:11f18d68ddb0336984bffe625730163f18091ae78ce9bd013d7bda4e5f61cd49",
+            "locator": {
+              "kind": "symbol",
+              "name": "StructuredCitation"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

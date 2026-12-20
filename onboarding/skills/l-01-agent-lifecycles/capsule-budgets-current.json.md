@@ -10,7 +10,7 @@ The current size record keeps authored capsule, detail and digest ceilings separ
 
 ## Code Commentary
 
-The generated curation entries record 480 words for the Curator and 749 for the Manager, the Curator capsules measure 685 (`orientation`) and 405 (`recovery`), the Reviewer capsules measure 647 (`orientation`), 511 (`review`), and 395 (`recovery`) words, and the Consolidator capsules measure 682 (`orientation`), 458 (`consolidation`), and 430 (`recovery`) words.
+The generated curation entries record 480 words for the Curator and 749 for the Manager, the Curator capsules measure 685 (`orientation`) and 405 (`recovery`), the Reviewer capsules measure 647 (`orientation`), 507 (`review`, `:6213`), and 395 (`recovery`) words, and the Consolidator capsules measure 682 (`orientation`), 458 (`consolidation`), and 430 (`recovery`) words.
 
 The generated approved source sizes for the changed instruction files record `operations/curation.md` at 286 words, `roles/curator.md` at 300 words and `roles/manager.md` at 650 words, each with its current source digest. The coherence-judgments detail measures 674 words and `reference/consolidation-pass.md` measures 740 words. These measurements sit below the authored ceilings.
 
@@ -28,7 +28,7 @@ not the active renewal or a new source measurement.
 
 ## Evidence
 
-- Generated approved source sizes record the Manager brief at 1,560 words and its exact source SHA-256; current generated measurements include ordinary linked templates. [3]
+- Generated approved source sizes record `roles/manager.md` at 650 words (`:6657-6659`) and its exact source SHA-256; current generated measurements include ordinary linked templates. [3]
 
 - Authored role, detail and digest ceilings are separate from generated measurements. [4]
 

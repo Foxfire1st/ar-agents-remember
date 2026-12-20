@@ -23,8 +23,7 @@ selects one generation under the leaf's task-local history. `load_curator_cohere
 proves manifest identity, content-addressed paths, record/report digests, deterministic projection,
 and judgment-evidence bytes. `require_current_curator_coherence` then compares that record with a
 fresh observation. `curator_coherence_no_impact` projects only the validated record's explicit
-`no-content-impact` and `no-route-impact` identities for the onboarding body gates; it does not
-derive semantic decisions. `current_curator_coherence_predecessor` digests even malformed stable bytes so a
+`no-content-impact` and `no-route-impact` identities into `CloseoutMemoryPairEvidence.no_impact` via `memory_candidate_pairing.py:38`; it does not derive semantic decisions, and the onboarding refresh gate in `application/memory_quality/controller.py:893-958` evaluates the converted history trace rather than taking `no_impact` inputs. `current_curator_coherence_predecessor` digests even malformed stable bytes so a
 prepared CAS repair cannot deadlock on a damaged pointer.
 
 Candidate topology observation now supplies the already resolved authored graph to `graph_context`
@@ -38,12 +37,12 @@ The observation and currentness seam binds declared dependencies. The attestatio
 reader takes `_QualityAttestationSource` (attestation/report paths, pair identity, and the exact
 code/memory candidate trees) and re-requires the attestation's dependency declaration against those
 trees (`memory-quality-attestation-dependencies-stale` refuses)
-cit:([`_QualityAttestationSource`, `_quality_attestation`], mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py:113-118; mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py:442-509).
+cit:([`_QualityAttestationSource`, `_quality_attestation`], mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py:114-119; mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py:471-538).
 `require_current_curator_coherence` runs `_require_current_dependencies`, which rebuilds the
 `curator-coherence/v1` declaration from the record's code/memory candidate trees, topology
 fingerprint, digest-bearing task intent, complete retained attestation/report digests, measured quality identities, every judgment evidence digest, stored assessment content address and predecessor — refusing `curator-coherence-task-intent-missing`,
 `evidence-dependencies-missing`, or `curator-coherence-dependencies-stale`
-cit:([`require_current_curator_coherence`, `_require_current_dependencies`], mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py:289-348; mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py:400-435).
+cit:([`require_current_curator_coherence`, `_require_current_dependencies`], mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py:370-374; mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py:429-464).
 
 **The mandatory invariant gate (MIK-R09 rule 3, leaf 260928-MIK-L09).** After every other check passes,
 `require_current_curator_coherence` calls `_require_knowledge_gate(contract, observation)`, which asks
@@ -53,7 +52,7 @@ with next action `memory_quality_check`, naming every refusing finding. Open adv
 (`GATE_UNBOUND`). An unconverted leaf is refused here with the central `legacy-format` message; a failed marker probe keeps its named error rather than being classified as legacy. The curator-coherence record,
 its identity checks and pair identity are unchanged (MIK-R09 Preservation): the gate is one more refusal after them.
 Because the curator publication computed the same memo key, this read is normally served from the gate's memo.
-cit:([`_require_knowledge_gate`, "_require_knowledge_gate(contract, observation)"], mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py:351-397).
+cit:([`_require_knowledge_gate`, "_require_knowledge_gate(contract, observation)"], mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py:377-426).
 
 ### Conventions
 
@@ -68,8 +67,7 @@ recomputed from the same canonical inputs the validator reads — never from cal
 - The machine never parses curator Markdown; it regenerates and byte-compares the projection.
 - Ready quality requires the exact attestation/report pair with all repair counts at zero.
 - Live readiness consumers use `require_current_curator_coherence`; recorded comparisons use the exact digest-addressed generation reader and do not select the live pointer.
-- No-impact projection is candidate-bound and disposition-exact; downstream gates decide whether
-  an accepted identity is actually eligible to clear.
+- No-impact projection is candidate-bound and disposition-exact; `memory_candidate_pairing.py:38` exposes it on `CloseoutMemoryPairEvidence.no_impact`, while the converted onboarding refresh gate (`application/memory_quality/controller.py:893-958`) checks history traces instead of taking `no_impact` inputs.
 - Coherence currentness now includes the declared dependency equality: a record whose code/memory
   trees, topology, intent, or evidence digests drift from its declaration refuses publication
   state, and no evidence digest points back into a semantic projection.
@@ -77,6 +75,11 @@ recomputed from the same canonical inputs the validator reads — never from cal
 ### Todos
 
 None recorded.
+
+
+### Pre-Swap Candidate Coherence Validation
+
+Exposes `validate_candidate_curator_coherence`, which validates a candidate `CuratorCoherenceAuthority` against its immutable generation, live observation, and knowledge gate before swapping the live canonical pointer.
 
 ## Evidence
 
@@ -89,6 +92,7 @@ No configured Domain Documentation source applies.
 ### Repo-Internal References
 
 - Observation freezes code, memory, task, and attestation identities. [1]
+
 - Loading validates the sole manifest, generation bytes, generated projection, and evidence. [2]
 
 
@@ -151,7 +155,7 @@ deleted rather than aliased.
 
 ## KS-R23@v1 The Paths Resolve A Durable Attestation Copy
 
-`260915-KS-L23` historically introduced the durable attestation copy. The current `CuratorCoherencePaths` model declares `attestations` and `attestation_copy(digest)` in `models/lifecycles/curator_coherence.py:647-660`; the focused `worktrees/integration/closeout/curator_coherence_paths.py:10-19` resolver places the directory in the same `notes/reports/curator-coherence/<leaf>/` history as the record. [13]
+`260915-KS-L23` historically introduced the durable attestation copy. The current `CuratorCoherencePaths` model declares `attestations` and `attestation_copy(digest)` in `models/lifecycles/curator_coherence.py:697-710`; the focused `worktrees/integration/closeout/curator_coherence_paths.py:10-19` resolver places the directory in the same `notes/reports/curator-coherence/<leaf>/` history as the record. [13]
 
 The copy's name is the attestation's own digest, so one digest names one file and a re-publication over
 unchanged bytes reuses an immutable copy instead of rewriting it. It exists because the record's
@@ -163,6 +167,7 @@ against the observed digest, and the refusals that guard it live in the publicat
 card).
 
 - All admission paths share one currentness validator. [3]
+
 - Exact current judgments project into separate content and route no-impact sets. [4]
 - Candidate task context resolves the selected leaf and master, passes the commanding sprint executionGraph when present, and passes no authored graph for a standalone master. [5]
 - Currentness rederives the declared dependencies, validates the complete attestation and requires its measured quality binding. `_QualityAttestationSource` retains the attestation/report paths, pair identity and both candidate trees. [7]
@@ -170,6 +175,9 @@ card).
 - The closeout validator's gate over the exact candidate, refusing with every finding (MIK-R09). [9]
 
 - The closeout validator refuses until the gate passes and never runs ungated. Anchor: `test_the_closeout_validator_refuses_until_the_gate_passes_and_never_runs_ungated` [10]
+
 - Current readiness still validates live inputs and dependencies. [11]
 
 - The paths model declares the retained attestation directory and digest-derived copy path; the focused resolver places both in the leaf history. [13]
+
+- `validate_candidate_curator_coherence` validates candidate generation integrity and currentness prior to canonical pointer replacement. [14]

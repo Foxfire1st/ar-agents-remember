@@ -1,5 +1,24 @@
 {
   "path": "mcp/tests/test_curator_coherence_judgment_evidence.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "ea590204756d62d439857ef281615d61a51759b0",
+        "content": "sha256:f1f4e71d1d9b9b5158512f3aaa622d0831d24c46c683dbcab9bb6c950efa3227",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_custody_that_names_another_artifact_is_refused"
+        }
+      },
+      "facet": "Proves judgment evidence retention tracks only newly written custody paths without corrupting custody checks.",
+      "id": "PRF-P278HD",
+      "invariant": "INV-PWBXBV",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.3",
+        "leaf": "261112-BUG-L107"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -7,8 +26,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aca42eda5f218bb88734d11e4667a69d620be1e9",
-            "content": "sha256:89fdd6c36b583adb33e0a21d2b772bc28f944cdcb23dad840ac9f4bfd75d9a88",
+            "blob": "ea590204756d62d439857ef281615d61a51759b0",
+            "content": "sha256:02168648ca5b5757941835d2b520c78847c9c481c1c928af11d6bf8d2c2cd0a3",
             "locator": {
               "kind": "file"
             }

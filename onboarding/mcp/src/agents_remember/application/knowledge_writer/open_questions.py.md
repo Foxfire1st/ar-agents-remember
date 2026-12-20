@@ -54,6 +54,11 @@ The former whole-list `set_field` lost-update limit is removed by the keyed task
 not deferred work. No route reads `--config`: the command resolves its own trusted settings and, when it cannot, refuses the raise with the mounted `knowledge_write` call that can publish it (MIK-R194 rule 9). No installed
 execution is inferred from this source contract or the adapter's tests.
 
+
+### Published Destination Path Exposure
+
+`TaskDocOpenQuestions` exposes its target task-document path so `writer.py` can record exact published external question paths in `WriteManifest.external_written`.
+
 ## Evidence
 
 ### Docs References
@@ -106,3 +111,5 @@ repositories; this module reaches it only through `task_doc`.
 - The edit is addressed by repository, contract path and slug. [9]
 
 - The task owner's tool entry point. Anchor: `task_doc_tool` [7]
+
+- `TaskDocOpenQuestions` exposes destination paths for `WriteManifest.external_written` tracking. [13]

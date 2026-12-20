@@ -4,8 +4,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
-        "content": "sha256:c601ab5299c0f8f6b91de977bd69bb05eabd60a0fd03bdcf2e095cba1f931e4b",
+        "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+        "content": "sha256:2fc3218d2f8e534320d54b1fab6e79af42d19baa0882252f5cd9e316a3823aa6",
+        "locator": {
+          "kind": "symbol",
+          "name": "TaskDocReviewInput"
+        }
+      },
+      "id": "RLZ-4CGNR7",
+      "invariant": "INV-FDAR22",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.1",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Publishes the typed review, finding, added-finding, RepairDirective, StrictBool producerChecksConfirmed, and StrictInt additionalRounds contract on the public task_doc MCP registration schema.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+        "content": "sha256:fc2efe3ce911378bc1ecfe692487aba4a083edca2959bec6fed3e28b3f621c33",
         "locator": {
           "kind": "file"
         }
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
-        "content": "sha256:0f1df0fbd785b340a1f01b21b9e04abb04ec78d759eb48fb188604b985881272",
+        "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+        "content": "sha256:2159a7a078c9f2fed47d5123c45ce23769d3990120d7f34afbd794c0827f404f",
         "locator": {
           "kind": "symbol",
           "name": "_register_task_document_tools"
@@ -68,17 +86,55 @@
         }
       ]
     },
-    "2": {
-      "note": "The finalize description: proves the landed edge and refuses before cleanup unless every declared step is done, then reconciles the exact parent row; leaves require a master and ancestors are not completed.",
+    "10": {
+      "note": "`TaskDocReviewFindingInput`, `TaskDocAddedFindingInput`, and `TaskDocReviewInput` expose typed directives and strict `StrictBool`/`StrictInt` fields on the public `task_doc` registration schema.",
       "targets": [
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
-            "content": "sha256:59024859859a75b210005e367c13660aed8b93ef556d4bc1f49adb908de066f5",
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:251c5dbc3b58cf459a86979fd9d6459ad9b1c98c872082f639bc7abb77992d0b",
             "locator": {
-              "end": 57,
+              "kind": "symbol",
+              "name": "TaskDocReviewFindingInput"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:0edd7153355090b6548c01b0dc08f9d5c08470a756eff05d558116bec20485c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocAddedFindingInput"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:2fc3218d2f8e534320d54b1fab6e79af42d19baa0882252f5cd9e316a3823aa6",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The `lifecycle_finalize_task` docstring (`:76`): proves the landed edge, completes a task once all steps are done, and reconciles its parent row (leaves require a master; ancestors are not completed).\n\nAnchor: `76-76`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:c8f1d9eca69a2b34f6777dd04f44196e81b26c77c6b79027a3de34d39f7c133c",
+            "locator": {
+              "end": 76,
               "kind": "line_range",
-              "start": 52
+              "start": 76
             }
           },
           "kind": "code"
@@ -125,8 +181,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
-            "content": "sha256:977ad5f515623d643246fea2731b4e6f6d50c5dbef0bc74be772fe318bca710a",
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:fcc99ecc7f6da4d28db35e218d37507fbbb3b11b9b2a9b048f57b96bbd415552",
             "locator": {
               "kind": "symbol",
               "name": "_TASK_DOC_TOOL_DESCRIPTION"
@@ -141,8 +197,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
-            "content": "sha256:977ad5f515623d643246fea2731b4e6f6d50c5dbef0bc74be772fe318bca710a",
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:fcc99ecc7f6da4d28db35e218d37507fbbb3b11b9b2a9b048f57b96bbd415552",
             "locator": {
               "kind": "symbol",
               "name": "_TASK_DOC_TOOL_DESCRIPTION"
@@ -152,8 +208,8 @@
         },
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
-            "content": "sha256:0f1df0fbd785b340a1f01b21b9e04abb04ec78d759eb48fb188604b985881272",
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:2159a7a078c9f2fed47d5123c45ce23769d3990120d7f34afbd794c0827f404f",
             "locator": {
               "kind": "symbol",
               "name": "_register_task_document_tools"
@@ -168,7 +224,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
             "content": "sha256:1ae4d562b82ceb955eefcf47b5e24ec80a48df4a6bec851941b9bf1dc43074b2",
             "locator": {
               "kind": "symbol",
@@ -179,8 +235,8 @@
         },
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
-            "content": "sha256:977ad5f515623d643246fea2731b4e6f6d50c5dbef0bc74be772fe318bca710a",
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:fcc99ecc7f6da4d28db35e218d37507fbbb3b11b9b2a9b048f57b96bbd415552",
             "locator": {
               "kind": "symbol",
               "name": "_TASK_DOC_TOOL_DESCRIPTION"
@@ -195,7 +251,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
             "content": "sha256:ce1a7e9d1de20f3e03a8e38b4cfc3e085db082b5646c9b81f638d73e52c12186",
             "locator": {
               "kind": "symbol",
@@ -211,12 +267,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
-            "content": "sha256:977ad5f515623d643246fea2731b4e6f6d50c5dbef0bc74be772fe318bca710a",
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:fcc99ecc7f6da4d28db35e218d37507fbbb3b11b9b2a9b048f57b96bbd415552",
             "locator": {
-              "end": 61,
+              "end": 89,
               "kind": "line_range",
-              "start": 61
+              "start": 89
             }
           },
           "kind": "code"

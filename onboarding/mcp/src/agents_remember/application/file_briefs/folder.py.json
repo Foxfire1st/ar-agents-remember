@@ -3,8 +3,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "aad6dfa09cc5b86a0255048ea903ea89e0e2fbc4",
-        "content": "sha256:92fd589d75d0117572744cdf884842cb034502b9a53448c4c4bb491eccc6a4ca",
+        "blob": "4dc7526b97cbe2949143b7286d53960c0dda3b62",
+        "content": "sha256:ce0060583b75140e98b7cbcb2e975258021179fd7fcbb1392f61224bdc4fe189",
+        "locator": {
+          "kind": "symbol",
+          "name": "PartialBriefWriteError"
+        }
+      },
+      "id": "RLZ-3ZMJN7",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.2",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Carries already-written and already-removed brief paths when a mid-batch OSError aborts write_some or write_all while cleaning up temporary files, so triggers and writeManifest never drop on-disk brief effects.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "4dc7526b97cbe2949143b7286d53960c0dda3b62",
+        "content": "sha256:c725b31f47dcdd849716c3644a713dd2cecdafa619ff48069564b34d535c90a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "BriefFolder.write_some"
+        }
+      },
+      "id": "RLZ-55MGZJ",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Tracks written and removed brief paths across partial updates and raises PartialBriefWriteError carrying already-landed paths on mid-batch OSError.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "4dc7526b97cbe2949143b7286d53960c0dda3b62",
+        "content": "sha256:bb37a9e3f77701147b1092b215d2f6bb17d1f1e8769e76ddef6abf4d52e187e0",
         "locator": {
           "kind": "symbol",
           "name": "BriefFolder.write_all"
@@ -18,16 +54,52 @@
       },
       "rationale": "Replaces the worktree’s derived brief set and its folder indexes.",
       "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "4dc7526b97cbe2949143b7286d53960c0dda3b62",
+        "content": "sha256:4f90a9729ca8921fa85e9b29c1231a522b499091d41a6647f90a3c31d098a0f0",
+        "locator": {
+          "kind": "symbol",
+          "name": "BriefFolder._remove_all_but"
+        }
+      },
+      "id": "RLZ-FRH8FH",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Records each removed brief path as deletions occur so PartialBriefWriteError preserves exact on-disk removal accounting on failure.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "4dc7526b97cbe2949143b7286d53960c0dda3b62",
+        "content": "sha256:334eff52cc5b09b7f0a9269b104a566d75867002f29394641a63f34ffe79f0c6",
+        "locator": {
+          "kind": "symbol",
+          "name": "BriefFolder._write"
+        }
+      },
+      "id": "RLZ-GW488P",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Records each written brief path immediately after atomic replace so mid-batch OSError preserves exact on-disk write accounting.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "The folder writer serializes publication and preserves the task-moment directory during a full refresh.\n\nAnchor: `BriefFolder`",
+      "note": "The folder writer serializes publication and preserves the task-moment directory during a full refresh.",
       "targets": [
         {
           "anchor": {
-            "blob": "aad6dfa09cc5b86a0255048ea903ea89e0e2fbc4",
-            "content": "sha256:22e1a02fb777e438e320466be6ffcfe1de960b390e52e5a0432e2289e3acf5d1",
+            "blob": "4dc7526b97cbe2949143b7286d53960c0dda3b62",
+            "content": "sha256:2d56837e6439e6885631c5d2c1c64f16ad7d81831391cb95f78858e70818ded5",
             "locator": {
               "kind": "file"
             }
@@ -41,11 +113,49 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aad6dfa09cc5b86a0255048ea903ea89e0e2fbc4",
+            "blob": "4dc7526b97cbe2949143b7286d53960c0dda3b62",
             "content": "sha256:c03326cfab8c4c68c11e92af7db3bbf56bd44023190d7a6e977ee5b95380eb5c",
             "locator": {
               "kind": "symbol",
               "name": "tree_named"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`PartialBriefWriteError` and `BriefFolder` retain already-written and already-removed brief paths on mid-batch `OSError`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4dc7526b97cbe2949143b7286d53960c0dda3b62",
+            "content": "sha256:ce0060583b75140e98b7cbcb2e975258021179fd7fcbb1392f61224bdc4fe189",
+            "locator": {
+              "kind": "symbol",
+              "name": "PartialBriefWriteError"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4dc7526b97cbe2949143b7286d53960c0dda3b62",
+            "content": "sha256:d8a70692bc72052491b95acbde1727ed13436a6ded3368015901bac0bceb76a3",
+            "locator": {
+              "kind": "symbol",
+              "name": "WriteReport"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4dc7526b97cbe2949143b7286d53960c0dda3b62",
+            "content": "sha256:8c12fd2d015b2afaa3e72cd1e5ea138873296b0319dbcaea5102c829374da221",
+            "locator": {
+              "kind": "symbol",
+              "name": "BriefFolder"
             }
           },
           "kind": "code"

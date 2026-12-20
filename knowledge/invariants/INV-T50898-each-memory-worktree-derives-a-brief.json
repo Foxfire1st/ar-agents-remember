@@ -9,8 +9,8 @@
   "conditions": [
     "A live rule, open file weakness, decision or standing document makes a source path eligible.",
     "A whole-memory writer refreshes the source briefs and folder indexes from its resulting memory tree and paired code.",
-    "A leaf knowledge write or citation fix refreshes the affected sources. A knowledge write includes former locations when the earlier index is available.",
-    "Publication requires a declared root ignore rule and effective Git exclusion. A deferred derived refresh is reported with the durable write result."
+    "A leaf knowledge write or citation fix refreshes the affected sources by default (refresh_briefs: bool = True), with a knowledge write including former locations when the earlier index is available; callers may pass refresh_briefs=False on intermediate leaf calls to skip brief refresh and pre-write index capture until a later refreshing write or explicit refresh.",
+    "Publication requires a declared root ignore rule and effective Git exclusion. When brief refresh runs, any deferred or partial refresh outcome is reported with the durable write result and writeManifest."
   ],
   "exclusions": [
     "Readers, index selection, preview, replay, no-op and failed writes do not publish source briefs.",
@@ -31,27 +31,20 @@
     "leaf": "261112-KNO-L4",
     "task": "261112-KNO"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The product derives Git-ignored source-file briefs from the memory as a whole after an admitted whole-folder write, and refreshes the affected briefs after a leaf knowledge write.",
+  "statement": "The product derives Git-ignored source-file briefs from the memory as a whole after an admitted whole-folder write, and refreshes the affected briefs by default after a leaf knowledge write or citation fix unless the caller explicitly opts out with refresh_briefs=False.",
   "supersedes": [],
+  "title": "Memory writes derive and refresh Git-ignored source briefs by default",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-KNO-L4",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-KNO",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-20T05:42:56+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L107",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122003-0002-4000-8000-261112000107",
+    "task": "261112-BUG"
   }
 }

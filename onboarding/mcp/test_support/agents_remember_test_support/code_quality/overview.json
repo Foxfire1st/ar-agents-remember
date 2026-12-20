@@ -24,7 +24,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
             "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
             "locator": {
               "kind": "symbol",
@@ -36,8 +36,8 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:5c9b45625663660f99651d8387a558ef0278c93f7c8334755e066b490ff8366d",
+            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "content": "sha256:86bfacd9d1e4572964a1988192fdc5cc750e889b4d3c0995247755953a147c6d",
             "locator": {
               "kind": "symbol",
               "name": "_answered_quality_response"
@@ -48,7 +48,7 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
             "content": "sha256:c9aae2340b6c1a15df7974e1f80971e0e060b21fbbede78ea53f92b0dd0d4863",
             "locator": {
               "kind": "symbol",
@@ -60,8 +60,8 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
+            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
+            "content": "sha256:6a4eaa190101057b251d45eb0a8dc3119d5a5927c658b334c26cd2428b33a0b5",
             "locator": {
               "kind": "file"
             },
@@ -76,7 +76,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "2dad3a75e27aff5d842c91125ffda5c739ab8323",
             "content": "sha256:d81b89961aa9f6111073416b7d9db6242c5d1caddb566ef889f16800de227eb4",
             "locator": {
               "kind": "symbol",

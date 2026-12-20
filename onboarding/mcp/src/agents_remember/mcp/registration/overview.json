@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
             "content": "sha256:de5df3329e36596ea337b524294bf7c688692d7f345903ba3be15e1ecf15e733",
             "locator": {
               "kind": "symbol",
@@ -68,15 +68,14 @@
       ]
     },
     "12": {
-      "note": "[11] pyproject.toml — lines 38-38",
+      "note": "Shared `TaskRef` locator vocabulary used by worktree status/attach registrations.\n\nAnchor: `TaskRef`",
       "targets": [
         {
           "anchor": {
             "blob": "0b7d94fc2a811ecaa875d929ec1242369625dadc",
-            "content": "sha256:099fc8a76c1c3855e16525e55b4246e43e679d8c7af08b945c90347ee2c062d4",
+            "content": "sha256:62615231b6cb1d4b736d3015c9b2a6a6fe854606ebda9de9f87ec7332a163388",
             "locator": {
-              "kind": "symbol",
-              "name": "TaskRef"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/task_docs/task_ref.py"
           },
@@ -85,27 +84,14 @@
       ]
     },
     "13": {
-      "note": "[12] mcp/src/agents_remember/application/task_docs/task_ref.py — symbol TaskRef",
+      "note": "Closeout message input and invalid-field models (`CloseoutMessageInput`, `CloseoutInvalidField`).\n\nAnchor: `CloseoutMessageInput`; `CloseoutInvalidField`",
       "targets": [
         {
           "anchor": {
             "blob": "55d70d4c4f5afc640625e66189bae6733fc902fd",
-            "content": "sha256:8e272d5d3aebe96cc9f9600241586e3ded7ea7ec493af34631d2b12e90cd5971",
+            "content": "sha256:8e7a43288932c874261fa782a5f1e091f46de297584a499b2f623b8d4da4525d",
             "locator": {
-              "kind": "symbol",
-              "name": "CloseoutMessageInput"
-            },
-            "path": "mcp/src/agents_remember/models/closeout/input.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "55d70d4c4f5afc640625e66189bae6733fc902fd",
-            "content": "sha256:dde7ba7bb8b303bbf419202b9a1fb3358d68f2505b2a5b83df405199a842647e",
-            "locator": {
-              "kind": "symbol",
-              "name": "CloseoutInvalidField"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/models/closeout/input.py"
           },
@@ -114,16 +100,34 @@
       ]
     },
     "14": {
-      "note": "[13] mcp/src/agents_remember/models/closeout/input.py — symbol CloseoutMessageInput; mcp/src/agents_remember/models/closeout/input.py — symbol CloseoutInvalidField",
+      "note": "Root `PLR0913` per-file ignore at `pyproject.toml:38` exempting registration modules for flat MCP signatures.\n\nAnchor: `38-38`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "content": "sha256:3cf29d3ca7682b6651c5944ff70aa77ec90c7f2e16d6df26e1244a14174dd8c4",
+            "locator": {
+              "end": 38,
+              "kind": "line_range",
+              "start": 38
+            },
+            "path": "pyproject.toml"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "17": {
+      "note": "Worktree `worktree_sync` and `worktree_pause` tool registrations (`worktrees.py:149-178`).\n\nAnchor: `149-178`",
       "targets": [
         {
           "anchor": {
             "blob": "a2b94ccdd08e85cee093e6bade7f8bb6cb0af283",
-            "content": "sha256:3ac30a67b44bc3fe0652a78e482cf354d46793bb899635f3277591bc17886651",
+            "content": "sha256:549ac168ada48d670578c0df4a7a5ee0065157236ba6d19885bf2eae5a0536c8",
             "locator": {
-              "end": 38,
+              "end": 178,
               "kind": "line_range",
-              "start": 33
+              "start": 149
             },
             "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
           },
@@ -131,34 +135,17 @@
         }
       ]
     },
-    "17": {
-      "note": "[16] mcp/src/agents_remember/mcp/registration/worktrees.py — lines 172-199; mcp/src/agents_remember/mcp/registration/worktrees.py — lines 177-203",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
-            "content": "sha256:f11e58ea821e6720184e3bb473453cd052de565f5578e75c717551dc7820a53a",
-            "locator": {
-              "kind": "symbol",
-              "name": "register_knowledge_tools"
-            },
-            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "2": {
-      "note": "The L111 predecessor declared 41 public names after L109 removed resolve_context (that earlier 42-name epoch was historical); the current composed ordinary source has 44 — the 41 predecessor plus mounted user_settings_init, explainer_control and citation_note_revision. Family registrars keep their existing request/response/application owners while using compact descriptions and docs/reference/mcp-tools.md for the longer account. Task write operations accept forwarded fields_file/section_body_file inputs; removed reads guide canonical file reading. Sync accepts the exact continue/cancel action, not a knowledge_resolution input; memory content resolution remains file-authored and staged under its transaction owner. Reachable task-state refusals and role outcomes are bounded answers, not new authority from a docstring or a finished tool turn.",
+      "note": "Compact `knowledge_read` docstring (`knowledge.py:83`) listing the 12 public views, compact defaults, auto-pairing, CLI write commands, and docs reference; detailed reader behavior lives in application delegates.\n\nAnchor: `83-83`",
       "targets": [
         {
           "anchor": {
             "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
-            "content": "sha256:560387f2a58cd5720aac11b4af3f53b1112325cda9f1ab06f47c592d3a6e2b9f",
+            "content": "sha256:348af2ecfbf2bdb67850929623a3d2f96ccf337b39bd324d10eb05a7c50181dd",
             "locator": {
-              "end": 65,
+              "end": 83,
               "kind": "line_range",
-              "start": 63
+              "start": 83
             },
             "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
           },
@@ -217,24 +204,23 @@
       ]
     },
     "26": {
-      "note": "mcp/src/agents_remember/mcp/registration/core.py — code file",
+      "note": "Core tool registrar (`core.py`: `server_info`, `context_packet`, `read_ar_files`, `runtime_install`).",
       "targets": [
         {
           "anchor": {
-            "blob": "5d064ae6b79e1a8263f1832119fbd192812f871f",
-            "content": "sha256:e1cfb1d0b54ab0387e3c407d5a4ce057611cb133006b605a3496a680bc112567",
+            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "content": "sha256:639984062a91945c72e53ce7f94d0744a60cc778e06614ec50817906d8b94a7c",
             "locator": {
-              "kind": "symbol",
-              "name": "TOOL_REGISTRARS"
+              "kind": "file"
             },
-            "path": "mcp/src/agents_remember/mcp/registration/__init__.py"
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
           },
           "kind": "code"
         }
       ]
     },
     "29": {
-      "note": "Current composed PUBLIC_TOOLS declares 44 ordinary names; the 41-name predecessor membership is historical. This is source declaration only, not runtime advertisement or execution.",
+      "note": "Composed PUBLIC_TOOLS declares 44 ordinary public tool names (source declaration only, not runtime advertisement or execution).",
       "targets": [
         {
           "anchor": {
@@ -340,7 +326,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
             "content": "sha256:adfa105be7c86e4b1b4391b65a61c2c954504c68e3b148d17caa407bba4ab236",
             "locator": {
               "kind": "symbol",
@@ -352,7 +338,7 @@
         },
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
             "content": "sha256:ce1a7e9d1de20f3e03a8e38b4cfc3e085db082b5646c9b81f638d73e52c12186",
             "locator": {
               "kind": "symbol",
@@ -364,8 +350,8 @@
         },
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
-            "content": "sha256:977ad5f515623d643246fea2731b4e6f6d50c5dbef0bc74be772fe318bca710a",
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:fcc99ecc7f6da4d28db35e218d37507fbbb3b11b9b2a9b048f57b96bbd415552",
             "locator": {
               "kind": "symbol",
               "name": "_TASK_DOC_TOOL_DESCRIPTION"
@@ -403,8 +389,8 @@
         },
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
-            "content": "sha256:c601ab5299c0f8f6b91de977bd69bb05eabd60a0fd03bdcf2e095cba1f931e4b",
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:fc2efe3ce911378bc1ecfe692487aba4a083edca2959bec6fed3e28b3f621c33",
             "locator": {
               "kind": "file"
             },
@@ -511,6 +497,23 @@
               "name": "citation_fix"
             },
             "path": "mcp/src/agents_remember/mcp/registration/memory.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "43": {
+      "note": "`mcp/registration/tasks.py` publishes `TaskDocReviewInput` on the public `task_doc` schema.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:2fc3218d2f8e534320d54b1fab6e79af42d19baa0882252f5cd9e316a3823aa6",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
           },
           "kind": "code"
         }

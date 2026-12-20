@@ -1,0 +1,83 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed independent 51/3 ceilings against a combined 54 ceiling and binds the ratcheting baseline that L108-L110 must tighten."
+  },
+  "alternatives": [
+    {
+      "option": "Enforce independent ceilings CURATION_PIPELINE_COMPILE_CEILING = 51 and CURATION_PIPELINE_INLINE_CEILING = 3 over application/curation_pipeline/, and CLI_ROLE_PIPELINE_TOTAL_CEILING = 9 over cli/role_pipeline*.py + cli/pipeline/**/*.py.",
+      "reason": "Matches exact 554c0da3c680 counts with zero regression slack in either category while preserving the §3 zero-edit rail on application/curation_pipeline/ and the literal 51 re.compile ceiling.",
+      "status": "chosen"
+    },
+    {
+      "option": "Enforce a single combined <= 54 regex ceiling across application/curation_pipeline/ or include cli/curate*.py as a standalone blocker.",
+      "reason": "A combined 54 ceiling would allow re.compile counts to grow past 51 if inline calls fell, and cli/curate*.py has 0 regex calls at baseline.",
+      "reconsider_when": "Subsequent curator-pipeline refactor leaves (L108-L110) ratchet both application/curation_pipeline/ and cli/pipeline/ regex ceilings down toward their post-refactor targets (<= 12 / 0 / <= 2).",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "Neither re.compile nor inline re.<fn> calls can increase by even +1 before L108-L110 ratchet the ceilings down.",
+    "Subsequent curator-pipeline refactor leaves (L108-L110) must lower CURATION_PIPELINE_COMPILE_CEILING, CURATION_PIPELINE_INLINE_CEILING, and CLI_ROLE_PIPELINE_TOTAL_CEILING in test_curation_pipeline_rails.py as regexes are removed."
+  ],
+  "context": "BUG-R107@v1 §2.5 requires initializing AST regex ceilings in test_curation_pipeline_rails.py to the exact 554c0da3c680 baseline while §3 forbids editing application/curation_pipeline/, where 554c0da3c680 has 51 re.compile calls plus 3 inline re.<fn> calls and cli/role_pipeline* + cli/pipeline/ has 9 compile + 0 inline calls.",
+  "decider": "Manager M1681 ratified by Architect cb520b1d-8341-4ff5-9a77-0871a0dc9277 on 261112-BUG-L107",
+  "id": "DEC-SXZTVC",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": "INV-RTVZNK"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
+        "content": "sha256:d1f0030d16be71fc0fdff6e68342e082c4cdb487c1b19b7c3f8821b7dd86be0e",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_regex_ceilings"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "6ee36a907b766b7bdaf4c2085e2611bff75c616e",
+        "content": "sha256:d1f0030d16be71fc0fdff6e68342e082c4cdb487c1b19b7c3f8821b7dd86be0e",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_regex_ceilings"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L107-curator-handoff-a1"
+    },
+    "handoffEntry": "dec-m1681",
+    "leaf": "261112-BUG-L107",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-20T04:44:38+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L107",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122003-0002-4000-8000-261112000107",
+    "task": "261112-BUG"
+  }
+}

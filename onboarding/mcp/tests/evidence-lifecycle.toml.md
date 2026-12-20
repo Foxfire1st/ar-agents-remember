@@ -940,7 +940,7 @@ Historical BUG-R03 observation: the BUG-R03 candidate catalog declared `test_spr
 
 - The held consumers of `mcp/tests/read_scope_test_support.py` include `mcp/tests/test_landing_state_refusals.py`, `mcp/tests/test_tool_answer_rows_l111.py`. The existing artifact identity and metadata remain declared; this is not a new addition or execution account. [532]
 
-- The exact consumer populations are eight for test_comparison_changeset.py, twelve for test_knowledge_overview_order.py and thirteen for test_cleanup_repeated_archive_ready.py. conversation_open_test_support.py and eve_adapter_event_test_support.py have no artifact record. reviewer_worklist_process_test_support.py is a declared artifact. These source declarations establish no execution or passing result. [534]
+- The exact consumer populations across `mcp/tests/evidence-lifecycle.toml` are eight for `test_comparison_changeset.py` (lines 224, 1029, 1677, 3012, 4211, 4271, 4313, 5081), twelve for `test_knowledge_overview_order.py` (lines 435, 2137, 2180, 2223, 2266, 2309, 2352, 2395, 2438, 2481, 3223, 4432), and thirteen for `test_cleanup_repeated_archive_ready.py` (lines 201, 1028, 1259, 1414, 2989, 3816, 3984, 4131, 4312, 4576, 5163, 5686, 5770); `reviewer_worklist_process_test_support.py` is a declared artifact (`:5242`), and `conversation_open_test_support.py` and `eve_adapter_event_test_support.py` have no artifact record. [534]
 
 
 - The catalog declares test_tool_answer_rows_l111.py among the exact consumers of mcp/tests/curator_coherence_test_support.py. [554]
@@ -966,7 +966,7 @@ Historical BUG-R03 observation: the BUG-R03 candidate catalog declared `test_spr
 
 - The seat forwarder support is a permanent `seat-tool-server` shared-support artifact with five exact consumers and the twenty-threads node as its replacement contract. [592]
 
-- Under `261125-DEP-L12`, the lifecycle catalog declares `mcp/tests/task_doc_refusal_test_support.py` as a permanent `shared-support` artifact owned by `task-doc-refusal-repins`, with ten exact consumers: the eight repaired refusal modules plus `test_series_finalize_rules.py` and `test_sprint_archive_enclosures.py`. It adds the shared typed refusal envelope and no contract. [596]
+- Under `261125-DEP-L12`, the lifecycle catalog declares `mcp/tests/task_doc_refusal_test_support.py` as a permanent `shared-support` artifact owned by `task-doc-refusal-repins`, with twelve exact consumers (`:5359-5372`: `test_emptied_sprint.py`, `test_master_landing_r93_repairs_integration.py`, `test_master_landing_retirement_r93_integration.py`, `test_master_retirement_refusals.py`, `test_master_retirement_state_machine.py`, `test_series_finalize_rules.py`, `test_sprint_archive.py`, `test_sprint_archive_custody.py`, `test_sprint_archive_enclosures.py`, `test_sprint_archive_phases.py`, `test_standalone_master_retirement.py`, and `test_untyped_sprint_rows.py`). It adds the shared typed refusal envelope and no contract. [596]
 
 
 
