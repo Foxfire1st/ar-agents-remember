@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+        "blob": "e9128160bddb1d9c6bc37c2f2171504db2ebe202",
         "content": "sha256:70de2f8b2ce19fd2673985a3cba983a11f7f2def6c29f651d5d35a79adf6d7be",
         "locator": {
           "kind": "symbol",
@@ -20,8 +20,25 @@
     },
     {
       "anchor": {
-        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
-        "content": "sha256:f90c502ed06a4c520bbf4e3d2fbebcf7efa9decb02c50f7c0bedd0642843ac17",
+        "blob": "e9128160bddb1d9c6bc37c2f2171504db2ebe202",
+        "content": "sha256:f3ecbcdeab173e76f1be1ebd0387a24762d8dd2a5a1f2e13faa6779e841c503e",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100EdgeIntegrationTests.test_f1_f2_f3_f4_standalone_authority_sweep_and_cs6_recovery"
+        }
+      },
+      "facet": "Proves bounded recovery-index registration/rebuild CAS, missing-recipient journal deduplication, and supervisor authority_mismatch reconciliation.",
+      "id": "PRF-5AWJE3",
+      "invariant": "INV-3MWC9J",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-delivery-ledger-cas-recovery-and-global-state",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "e9128160bddb1d9c6bc37c2f2171504db2ebe202",
+        "content": "sha256:f3ecbcdeab173e76f1be1ebd0387a24762d8dd2a5a1f2e13faa6779e841c503e",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineR100EdgeIntegrationTests.test_f1_f2_f3_f4_standalone_authority_sweep_and_cs6_recovery"
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+        "blob": "e9128160bddb1d9c6bc37c2f2171504db2ebe202",
         "content": "sha256:405ed4a696a54cf231f2122051be7949ece03442c5c9d69143b85c9f3a682734",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+        "blob": "e9128160bddb1d9c6bc37c2f2171504db2ebe202",
         "content": "sha256:70de2f8b2ce19fd2673985a3cba983a11f7f2def6c29f651d5d35a79adf6d7be",
         "locator": {
           "kind": "symbol",
@@ -71,8 +88,8 @@
     },
     {
       "anchor": {
-        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
-        "content": "sha256:f90c502ed06a4c520bbf4e3d2fbebcf7efa9decb02c50f7c0bedd0642843ac17",
+        "blob": "e9128160bddb1d9c6bc37c2f2171504db2ebe202",
+        "content": "sha256:f3ecbcdeab173e76f1be1ebd0387a24762d8dd2a5a1f2e13faa6779e841c503e",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineR100EdgeIntegrationTests.test_f1_f2_f3_f4_standalone_authority_sweep_and_cs6_recovery"
@@ -88,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+        "blob": "e9128160bddb1d9c6bc37c2f2171504db2ebe202",
         "content": "sha256:405ed4a696a54cf231f2122051be7949ece03442c5c9d69143b85c9f3a682734",
         "locator": {
           "kind": "symbol",
@@ -105,8 +122,8 @@
     },
     {
       "anchor": {
-        "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
-        "content": "sha256:f90c502ed06a4c520bbf4e3d2fbebcf7efa9decb02c50f7c0bedd0642843ac17",
+        "blob": "e9128160bddb1d9c6bc37c2f2171504db2ebe202",
+        "content": "sha256:f3ecbcdeab173e76f1be1ebd0387a24762d8dd2a5a1f2e13faa6779e841c503e",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineR100EdgeIntegrationTests.test_f1_f2_f3_f4_standalone_authority_sweep_and_cs6_recovery"
@@ -124,37 +141,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Declares `CuratorPipelineR100EdgeIntegrationTests` proving standalone Dashboard discrimination, supervisor `authority_mismatch` reconciliation, held-sweep non-clobber, recovery-index cap/rotation/quiescence/reclamation, terminal-line proofs, concurrent drain fencing, and `TerminationRequested` commit.",
+      "note": "Declares `CuratorPipelineR100EdgeIntegrationTests` proving standalone Dashboard discrimination, supervisor `authority_mismatch` reconciliation, held-sweep non-clobber, recovery-index cap/rotation/quiescence/reclamation, terminal-line proofs, concurrent drain fencing, and `TerminationRequested` commit.\n\nAnchor: `CuratorPipelineR100EdgeIntegrationTests`; `test_f1_f2_f3_f4_standalone_authority_sweep_and_cs6_recovery`; `test_f6_f7_f8_delivery_semantics_concurrency_termination_and_p1_gaps`",
       "targets": [
         {
           "anchor": {
-            "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
-            "content": "sha256:2b105c2f024631c86a957aacd294e8a6163587f2a2f1d1e0fa5755dd4c86a4af",
+            "blob": "e9128160bddb1d9c6bc37c2f2171504db2ebe202",
+            "content": "sha256:d96eecdce0bb0f9d98a2598b755397afc0eac634396ea5abeff7ab1cc3248eaf",
             "locator": {
-              "kind": "symbol",
-              "name": "CuratorPipelineR100EdgeIntegrationTests"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
-            "content": "sha256:f90c502ed06a4c520bbf4e3d2fbebcf7efa9decb02c50f7c0bedd0642843ac17",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_f1_f2_f3_f4_standalone_authority_sweep_and_cs6_recovery"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
-            "content": "sha256:405ed4a696a54cf231f2122051be7949ece03442c5c9d69143b85c9f3a682734",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_f6_f7_f8_delivery_semantics_concurrency_termination_and_p1_gaps"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -166,7 +160,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "177d279142e4cd6fa6b1604a2facfdefc605f36a",
+            "blob": "e9128160bddb1d9c6bc37c2f2171504db2ebe202",
             "content": "sha256:70de2f8b2ce19fd2673985a3cba983a11f7f2def6c29f651d5d35a79adf6d7be",
             "locator": {
               "kind": "symbol",

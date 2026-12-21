@@ -68,15 +68,14 @@
       ]
     },
     "3": {
-      "note": "Atomic writes come from the kernel-owned writer.",
+      "note": "Atomic writes come from the kernel-owned writer.\n\nAnchor: `atomic_write_bytes`",
       "targets": [
         {
           "anchor": {
-            "blob": "087e5433b66822d65261264bbc643b7ac630537e",
-            "content": "sha256:cb9334dc6a933b580230614ceb10e65427c388b06fa5c5c28135861feafba632",
+            "blob": "52f96cf02c228ece8440c97f14ec5185fe45aac8",
+            "content": "sha256:10dc94bfe7e0b3f94d874bd5408f3ed6e0596ac7d92306c252c012f3fb1b6e27",
             "locator": {
-              "kind": "symbol",
-              "name": "atomic_write_bytes"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/atomic_write.py"
           },

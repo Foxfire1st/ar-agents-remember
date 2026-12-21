@@ -22,7 +22,7 @@ selected_path)`) into `build_route_review`, so the stamped review binds the cano
 
 ### Settings and record-only seams
 
-`review_settings_limit` loads `orchestration.loops.defaults.maxRounds` afresh and translates a settings refusal to `review-settings-unreadable`. `_begin_task_review_bound` passes the selected number to the transition. `candidate_root_for_review` selects the contract memory worktree or configured memory root for memory reviews; code/default still prefers an existing leaf code worktree and otherwise uses the configured repository root; unresolved identity cannot admit a same-round result. Generic and route recorders pass both the settings limit and authority-resolved identity. `_state_payload` takes `candidateTree` from the route builder, not from caller route evidence.
+`review_settings_limit` loads `orchestration.loops.defaults.maxRounds` afresh and translates a settings refusal to `review-settings-unreadable`. `_begin_task_review_bound` passes the selected number to the transition. `candidate_root_for_review` selects the contract memory worktree or configured memory root for memory reviews; code/default still prefers an existing leaf code worktree and otherwise uses the configured repository root; unresolved identity cannot admit a same-round result. Generic and route recorders pass both the settings limit and authority-resolved identity. `_state_payload` takes `candidateTree` from the route builder (not from caller route evidence) and forwards code-only `producerChecksConfirmed` into generic `reviewState`, while `_route_payload` excludes `producerChecksConfirmed` from `RouteReviewRecord` validation.
 
 
 ### Logic
@@ -95,7 +95,9 @@ This account is bound to the candidate source, not a claim of a running serving 
 - Record-only memory identity comes from memory authority, never the sibling code root. [12]
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [13]
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [14]
+
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [15]
+
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [16]
 
 ### Docs References

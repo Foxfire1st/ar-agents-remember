@@ -1,10 +1,10 @@
 {
-  "path": "mcp/src/agents_remember/cli/curate_execution.py",
+  "path": "mcp/src/agents_remember/cli/pipeline/curate_execution.py",
   "realizes": [
     {
       "anchor": {
-        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-        "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
+        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
         "locator": {
           "kind": "symbol",
           "name": "execute_pipeline_receipt"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-        "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
+        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
         "locator": {
           "kind": "symbol",
           "name": "execute_pipeline_receipt"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-        "content": "sha256:e8f667165aadf0b11e5be334fc08ebfbc3c2bd8f85e6705765e33e9d9a9d2223",
+        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "content": "sha256:2f9adc60f18500ff77df0e172555f373a9c15e644f8599f583a66f4fff8757af",
         "locator": {
           "kind": "symbol",
           "name": "_verify_profile_identity"
@@ -57,8 +57,26 @@
     },
     {
       "anchor": {
-        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-        "content": "sha256:22e494cf2d4e5ff8dcd009e0413717c851e5d0073761fcbd86f41894f405ea62",
+        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "content": "sha256:6bef2a51519a8d672ac6ac537d726b00e631eff093d87cb77e60c3125b4852a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "_verify_checked_code_lane"
+        }
+      },
+      "id": "RLZ-6Z0SG7",
+      "invariant": "INV-XTE4NE",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Revalidates current canonical code-lane approval via validate_canonical_code_pass_state and live candidateIdentity before Stage 0.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "content": "sha256:60dc167f5a287bc5ea788a4d963171b0543040b0bb1cfde04ba8e99c3bf587f5",
         "locator": {
           "kind": "symbol",
           "name": "_run_leased_pipeline"
@@ -75,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-        "content": "sha256:55c8f6506d9dff84ad027866bdb87bcc3e059795440a5f08ba08a862efa7a6d0",
+        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "content": "sha256:cb288e037d477011b1cd01767cb2c82cb7362c8e05535aff0aaf63ba0bbb3061",
         "locator": {
           "kind": "symbol",
           "name": "_bound_curator_environment"
@@ -93,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-        "content": "sha256:2b423456629ecfc1a78ef70d561352fe13aedf193331951e97cd7454af2c850d",
+        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "content": "sha256:7ed660398bd6f330886e2dd33375e9e1d59735c771d47996927dd9c63be64e6c",
         "locator": {
           "kind": "symbol",
           "name": "_run_bound_pipeline"
@@ -106,13 +124,13 @@
         "handoffEntry": "BUG-R101@v2 R3",
         "leaf": "261112-BUG-L101"
       },
-      "rationale": "Wires PipelineJournalWriter into PipelineConfig.event_sink and HostSeatBackend while _record_terminal_failure (:680-698) and _commit_and_deliver (:798-819) emit four-flag run_terminal rows after terminal receipt commit.",
+      "rationale": "Wires PipelineJournalWriter into PipelineConfig.event_sink and HostSeatBackend while cli/pipeline/curate_outcome.py:327-369 emits four-flag run_terminal rows after terminal receipt commit.",
       "role": "propagation-persistence"
     },
     {
       "anchor": {
-        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-        "content": "sha256:6f3f00507ba688e6d95661b116f19223191f4964725400c52035e096b103fb6e",
+        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "content": "sha256:3ad59734428d0486e6de15792fa69fbc55775b7aa4fc1ff15a1e812d479ed3c9",
         "locator": {
           "kind": "symbol",
           "name": "_validate_authorized_receipt_identity"
@@ -129,8 +147,8 @@
     },
     {
       "anchor": {
-        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-        "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
+        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
         "locator": {
           "kind": "symbol",
           "name": "execute_pipeline_receipt"
@@ -147,8 +165,8 @@
     },
     {
       "anchor": {
-        "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-        "content": "sha256:e6488d38756d75dc21fd964f9b69eedc3cbb0a521f0afb035bd1ec67251136c7",
+        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
         "locator": {
           "kind": "symbol",
           "name": "execute_pipeline_receipt"
@@ -162,30 +180,37 @@
       },
       "rationale": "Guards the full execution lifecycle (setup, lease acquisition, pipeline run, post-run commit, and BaseException/TerminationRequested) so terminal status and intents commit atomically under lock before non-fatal report writes, while marking authority_mismatch for supervisor reconciliation with zero child notices.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "content": "sha256:21d3f7da216d9dfbd3233ce50635b63f976b3a5f03adebcce2f7ca082604bea3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_make_inner_seat_callback"
+        }
+      },
+      "id": "RLZ-XSG53X",
+      "invariant": "INV-PY8BDJ",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-unified-lifecycle-and-inner-seats",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Raises TerminationRequested when record_pipeline_inner_seat_event refuses minted/created on a closing or retired receipt so host_seat aborts before host.run_launch.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "Double-forks to PID 1, publishes process+build identity on `id_fd`, aborts with zero writes unless `RELEASE_BYTE` arrives on `go_fd`, and redirects stderr to the enclosure scratch crash log.",
+      "note": "`execute_pipeline_receipt` and `_run_leased_pipeline` validate authorized identity, acquire the unified writer lease, bind isolated Curator env, and delegate curation to `application/curation_pipeline/`.",
       "targets": [
         {
           "anchor": {
-            "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-            "content": "sha256:593ed23fd7767ed54d2a5020277873f7afa7d28e690e04988652584f9a457128",
+            "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+            "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
             "locator": {
               "kind": "symbol",
-              "name": "_daemonize_and_await_release"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-            "content": "sha256:88be44d6e42c0aef2401591806b8af3bc8fbfa4c83bb65ae92185360a1bf5cdf",
-            "locator": {
-              "kind": "symbol",
-              "name": "_redirect_stdio"
+              "name": "execute_pipeline_receipt"
             }
           },
           "kind": "code"
@@ -193,48 +218,31 @@
       ]
     },
     "2": {
-      "note": "Renders canonical cumulative reports, wires `PipelineJournalWriter` into `PipelineConfig.event_sink` and `HostSeatBackend` in `_run_bound_pipeline`, passes `writer_lease_held=True`, preserves finalized `TerminationRequested.run_result`, runs `_run_leased_pipeline` under `sigterm_guard()`, verifies code-lane closure and profile identity in `_run_bound_pipeline`, and emits four-flag `run_terminal` journal rows in `_commit_and_deliver` and `_record_terminal_failure` after committing terminal receipts before report writes and notification draining.",
+      "note": "`_verify_checked_code_lane` revalidates live canonical code-PASS approval via `validate_canonical_code_pass_state` before Stage 0.",
       "targets": [
         {
           "anchor": {
-            "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-            "content": "sha256:2b423456629ecfc1a78ef70d561352fe13aedf193331951e97cd7454af2c850d",
+            "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+            "content": "sha256:6bef2a51519a8d672ac6ac537d726b00e631eff093d87cb77e60c3125b4852a1",
             "locator": {
               "kind": "symbol",
-              "name": "_run_bound_pipeline"
+              "name": "_verify_checked_code_lane"
             }
           },
           "kind": "code"
-        },
+        }
+      ]
+    },
+    "3": {
+      "note": "`_make_inner_seat_callback` raises `TerminationRequested` when `record_pipeline_inner_seat_event` refuses a post-close inner Cloud seat launch.",
+      "targets": [
         {
           "anchor": {
-            "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-            "content": "sha256:17bcce05fb800dd185ebad7cc1076db90012009f3bf572c3f558225532b2ace8",
+            "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+            "content": "sha256:21d3f7da216d9dfbd3233ce50635b63f976b3a5f03adebcce2f7ca082604bea3",
             "locator": {
               "kind": "symbol",
-              "name": "_record_terminal_failure"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-            "content": "sha256:419c14a0c71e73c77936769fd9f7c394bf8e6bffcfe443a548bbdad241329518",
-            "locator": {
-              "kind": "symbol",
-              "name": "_commit_and_deliver"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "04c24c5d46db2fea6957089a0d373ced48c7148b",
-            "content": "sha256:22e494cf2d4e5ff8dcd009e0413717c851e5d0073761fcbd86f41894f405ea62",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_leased_pipeline"
+              "name": "_make_inner_seat_callback"
             }
           },
           "kind": "code"

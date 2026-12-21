@@ -24,7 +24,7 @@ launcher_options exposes each role’s configured stepUp alternative. The resolv
 Explicit provider refresh, host-profile discovery, per-choice provider/model binding, omitted lower-choice disclosure, and role-launch provider offering filtering remain with this owner; `paseo_catalog_scope` is imported from `paseo_bridge`. The host’s IDs and labels govern spelling normalization; disk persistence belongs to paseo_catalog_store.
 
 
-Exempts `curator-pipeline` from Paseo-offered provider refusals in `launcher_options` and routes `curator-pipeline` selection through `_try_resolve_pipeline_selection` (delegating to `role_pipeline_dispatch.resolve_pipeline_choice`), clearing `effort`, `serviceTier`, `mode`, `featureValues`, and `extraArgs` and never leaking a pipeline profile name into an explicit Paseo harness override.
+Exempts `curator-pipeline` from Paseo-offered provider refusals in `launcher_options` and routes `curator-pipeline` selection through `_try_resolve_pipeline_selection` (delegating to `cli/pipeline/options.py::resolve_pipeline_choice`), clearing `effort`, `serviceTier`, `mode`, `featureValues`, and `extraArgs` and never leaking a pipeline profile name into an explicit Paseo harness override.
 
 ## Evidence
 
@@ -54,12 +54,8 @@ Exempts `curator-pipeline` from Paseo-offered provider refusals in `launcher_opt
 
 
 
+
 - The shared resolver binds each launch choice to its source and the selected harness. [2]
-
-
-
-
-
 
 - Provider, model and effort offers govern selection refusals. [3]
 
@@ -87,6 +83,7 @@ Exempts `curator-pipeline` from Paseo-offered provider refusals in `launcher_opt
 `is_role_launch_provider_offered` excludes both `CURATOR_OBSERVER_PROVIDER` (`ar-curator-observer`) and `host_port().unoffered_role_providers()` from `runnable_harnesses`, saved catalogs, and launcher pickers; `_refuse_unoffered_provider` raises `curator_observer_role_start_refusal()` for `ar-curator-observer` ahead of the native Antigravity refusal.
 
 - The metadata reader shares its answer within an operation, filters unoffered providers including `ar-curator-observer` from `runnable_harnesses` and pickers, and routes observer-specific refusals via `_refuse_unoffered_provider`. [1]
+
 
 - Launcher options expose metadata, resolved sources and any configured step-up alternative. [6]
 

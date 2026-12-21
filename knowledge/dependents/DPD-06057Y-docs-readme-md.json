@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "7b4ece8783eeebfb3dfed4bceab863bf39b85df3",
-    "commit": "439c8e8e6443fc87f94e563f1d02b42683a8ec4a",
+    "codeTree": "318e5bd940b12222077444777a8bf2a4f0274de8",
+    "commit": "d87e39104c26b153c496527e3d9a7d76076b3572",
     "role": "curator",
-    "statement": "docs/README.md still holds: its index names no licence, package version or metadata value that the relicensing and the 3.6.1 version change moved.",
-    "task": "261130-FEA-L10",
+    "statement": "Verified docs/README.md remains accurate after cli/dashboard.py updated only its internal pipeline_recovery_ports import to cli/pipeline/recovery_index.py.",
+    "task": "261112-BUG-L110",
     "uncommitted": true
   },
   "document": "docs/README.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 25,
+  "revision": 26,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+      "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -47,14 +47,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T19:14:43+01:00",
+    "at": "2026-12-21T02:19:48+01:00",
     "by": "agent",
-    "effort": "xhigh",
-    "harness": "claude",
-    "leaf": "261130-FEA-L10",
-    "model": "claude-opus-5-5",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L110",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
-    "task": "261130-FEA"
+    "seat": "26122101-0001-4000-8000-261112000110",
+    "task": "261112-BUG"
   }
 }

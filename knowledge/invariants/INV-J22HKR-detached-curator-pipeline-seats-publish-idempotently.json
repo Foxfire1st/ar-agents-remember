@@ -5,7 +5,7 @@
       "guarded_by_test",
       "prevents_costly_mistake"
     ],
-    "justification": "Spans role_registry_recovery.py, paseo_role_registry.py, and role_pipeline_dispatch.py with Python and TypeScript tests to prevent false turn-end missing-agent alerts on detached Curator waits while keeping dead or historical seats out of role-agents.json."
+    "justification": "Spans cli/role_registry_recovery.py, cli/paseo_role_registry.py, cli/pipeline/dispatch.py, cli/pipeline/intake.py, and cli/pipeline/repair.py with Python and TypeScript tests to prevent false turn-end missing-agent alerts on detached Curator waits while keeping dead or historical seats out of role-agents.json."
   },
   "applicability": "Publishing detached guided-pipeline Curator seats into role-agents.json across dispatch, intake, and repair, and reconciling or recovering them in registration_facts and recover_role_registry.",
   "conditions": [

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e24b569e469d532226434eff7f38a7f8b7d8c7a0",
+        "blob": "2a65f92451a8817ce2ed3313832d064cad33608e",
         "content": "sha256:852a3bb453ea0ab6ffe4546ff08422e621584f25159c96e3ccd305e4cdda3d67",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "e24b569e469d532226434eff7f38a7f8b7d8c7a0",
+        "blob": "2a65f92451a8817ce2ed3313832d064cad33608e",
         "content": "sha256:be8e62f8e9ed8106e10ac1a9ea586d0aeeafec80a54419548a6bbc956261c9a6",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "e24b569e469d532226434eff7f38a7f8b7d8c7a0",
+        "blob": "2a65f92451a8817ce2ed3313832d064cad33608e",
         "content": "sha256:b5b460b8ee69b31d7267063a523767f3c38d0836c49ef781956b40cec2c72902",
         "locator": {
           "kind": "symbol",
@@ -54,30 +54,36 @@
       },
       "rationale": "Commits attribution and held-message endings on the exact receipt and makes the saved intent retryable.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "2a65f92451a8817ce2ed3313832d064cad33608e",
+        "content": "sha256:25b2821a5864340ede6222b7459495ec2432bdbd62142a588fa652b45584a7d7",
+        "locator": {
+          "kind": "symbol",
+          "name": "hold_retirement"
+        }
+      },
+      "id": "RLZ-R4N4SR",
+      "invariant": "INV-PY8BDJ",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-unified-lifecycle-and-inner-seats",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Enforces guided_guard identity (requestId, agentId, heldStoreGeneration, repairRound) and before_hold refusal under exclusive_file_lock prior to persisting retireIntent via PipelineSeatStore.transition.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`hold_retirement` and `clear_retirement` persist and withdraw matching `retireIntent` under the receipt lock via `role_receipt_files._replace_receipt_bytes`.",
+      "note": "`hold_retirement` and `clear_retirement` enforce guided `SeatIdentityGuard`/`before_hold` checks under lock and persist or withdraw matching `retireIntent` via `PipelineSeatStore` (guided) or `_replace_receipt_bytes` (ordinary).\n\nAnchor: `hold_retirement`; `clear_retirement`",
       "targets": [
         {
           "anchor": {
-            "blob": "e24b569e469d532226434eff7f38a7f8b7d8c7a0",
-            "content": "sha256:8b764417635d50aafa31d34ee1ec05d6c1e594f70c4bf44cf07cd3116a4aa1b7",
+            "blob": "2a65f92451a8817ce2ed3313832d064cad33608e",
+            "content": "sha256:e566f7fa837749fb6bfc0be1388ecb325f8d63deba1a59cea3d034d00cc7bcb6",
             "locator": {
-              "kind": "symbol",
-              "name": "hold_retirement"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e24b569e469d532226434eff7f38a7f8b7d8c7a0",
-            "content": "sha256:f3aa7fb8522f63f90840b55a90203c037b0b0affa6e0d9e8bb827cfc704a0094",
-            "locator": {
-              "kind": "symbol",
-              "name": "clear_retirement"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -89,7 +95,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e24b569e469d532226434eff7f38a7f8b7d8c7a0",
+            "blob": "2a65f92451a8817ce2ed3313832d064cad33608e",
             "content": "sha256:b5b460b8ee69b31d7267063a523767f3c38d0836c49ef781956b40cec2c72902",
             "locator": {
               "kind": "symbol",
@@ -105,7 +111,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e24b569e469d532226434eff7f38a7f8b7d8c7a0",
+            "blob": "2a65f92451a8817ce2ed3313832d064cad33608e",
             "content": "sha256:852a3bb453ea0ab6ffe4546ff08422e621584f25159c96e3ccd305e4cdda3d67",
             "locator": {
               "kind": "symbol",
@@ -116,7 +122,7 @@
         },
         {
           "anchor": {
-            "blob": "e24b569e469d532226434eff7f38a7f8b7d8c7a0",
+            "blob": "2a65f92451a8817ce2ed3313832d064cad33608e",
             "content": "sha256:be8e62f8e9ed8106e10ac1a9ea586d0aeeafec80a54419548a6bbc956261c9a6",
             "locator": {
               "kind": "symbol",
@@ -128,15 +134,14 @@
       ]
     },
     "4": {
-      "note": "`preserve_retirement` keeps committed `retiredBy`, `retireReason`, `canRevive`, `heldWaiting`, `terminalObservedAt`, `heldMessageLines`, and pending `retireIntent` across ordinary receipt writes while preserving refused prepared starts.",
+      "note": "`preserve_retirement` keeps committed `retiredBy`, `retireReason`, `canRevive`, `heldWaiting`, `terminalObservedAt`, `heldMessageLines`, and pending `retireIntent` (except during `_RETIRE_INTENT_WRITE_OWNER` mutations) across ordinary receipt writes while preserving refused prepared starts.\n\nAnchor: `preserve_retirement`",
       "targets": [
         {
           "anchor": {
-            "blob": "e24b569e469d532226434eff7f38a7f8b7d8c7a0",
-            "content": "sha256:c74b3152f279ade95f1df2a51df8f01f07768d16094fcd03eed60554538dd4da",
+            "blob": "2a65f92451a8817ce2ed3313832d064cad33608e",
+            "content": "sha256:e566f7fa837749fb6bfc0be1388ecb325f8d63deba1a59cea3d034d00cc7bcb6",
             "locator": {
-              "kind": "symbol",
-              "name": "preserve_retirement"
+              "kind": "file"
             }
           },
           "kind": "code"

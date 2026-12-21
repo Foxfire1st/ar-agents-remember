@@ -87,7 +87,7 @@
         "handoffEntry": "PNT-R06@v1 §5 / G7 / F3 / A1",
         "leaf": "260928-MIK-L90"
       },
-      "rationale": "The facade resolver requires exactly one receipt-bound address form and refuses self-addressing. For an unfinished start it raises recipient-busy with a holdReason that send_role_message converts to workspace holding when the store is known, rather than proving unconditional terminal refusal.",
+      "rationale": "The facade resolver requires exactly one receipt-bound address form and refuses self-addressing; unfinished starts are refused via _unfinished_start (returned and converted to workspace holding at paseo_role_tools.py:236-243 when a held store is known) rather than _resolve_recipient raising recipient-busy.",
       "role": "enforcement"
     },
     {
@@ -125,8 +125,8 @@
         },
         {
           "anchor": {
-            "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
-            "content": "sha256:15d49e4c7690cc979ae2896bb29eff1ff3ab40fee74b7ac400e8628025d24fff",
+            "blob": "2fb7e1b97d34d60877171a9effb5efb760aff29c",
+            "content": "sha256:69d67b89d4ba4e2de6ad4e0208b1ec51139ce256938d2701fccb9bb3546cb8c8",
             "locator": {
               "kind": "file"
             },

@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Prevents regression to Markdown verdict regexes, legacy pipeline shims, or unguarded direct guided receipt mutations outside PipelineSeatStore."
+  },
+  "applicability": "Architecture-fitness AST rails in mcp/tests/test_curation_pipeline_rails.py guarding cli/pipeline/, cli/curate.py, cli/role_receipt_files.py, and all six shared cli/ guided receipt callers.",
+  "conditions": [
+    "check_regex_ceilings enforces CLI_ROLE_PIPELINE_TOTAL_CEILING = 2 and forbids any re import or regex call in cli/pipeline/intake.py, memory_pass.py, and repair.py.",
+    "check_deleted_legacy_and_shims enforces deletion of all 10 obsolete legacy cli files and checks cli/pipeline/__init__.py (currently a 1-line docstring) with allow_future_annotations=True (permitting an unaliased 'from __future__ import annotations' if present, distinct from the five strict DOCSTRING_ONLY_INITS checks); check_new_file_size_ceilings enforces <= 650 LOC per file across cli/pipeline/.",
+    "check_single_writer_receipt_ownership enforces via branch-aware AST inspection that only cli/pipeline/seat_store.py writes pipeline receipts via canonical _write_receipt, role_receipt_files._replace_receipt_bytes calls atomic_write_text, and all six shared cli/ callers perform zero direct writes or locks inside guided branches."
+  ],
+  "exclusions": [
+    "No hard package-total LOC cap is asserted across cli/pipeline/ or application/curation_pipeline/ per Developer ruling M1710 (2026-12-20)."
+  ],
+  "id": "INV-YS0D5Q",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/pytest -n0 mcp/tests/test_curation_pipeline_rails.py -> 1 passed (live repo + synthetic guided-branch direct-write and direct-lock negative controls + rail.py asserted green)"
+      ],
+      "path": "261112-BUG-L110-curator-phase1"
+    },
+    "handoffEntry": "BUG-R110@v1 §2.2-anti-slop-rails",
+    "leaf": "261112-BUG-L110",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "test_curation_pipeline_rails.py enforces <= 2 CLI pipeline AST regexes (1 actual), zero regexes and no re import in intake.py/memory_pass.py/repair.py, <= 650 LOC per file across all 18 cli/pipeline/ files (max 646), docstring-only cli/pipeline/__init__.py, deletion of all 10 obsolete legacy cli files, and branch-aware single-writer receipt ownership across cli/pipeline/, cli/curate.py, role_receipt_files.py, and all 6 shared cli callers including role_held_reconcile.py.",
+  "supersedes": [],
+  "title": "CLI pipeline <= 2 regex, zero-regex intake/repair, and single-writer AST rails",
+  "writer": {
+    "at": "2026-12-21T03:24:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L110",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122101-0001-4000-8000-261112000110",
+    "task": "261112-BUG"
+  }
+}

@@ -5,11 +5,11 @@
       "guarded_by_test",
       "family_guarantee"
     ],
-    "justification": "Spans role_pipeline_dispatch.py, role_start_execution.py, role_launch_admission.py, role_step_up.py, and kernel/agentic_settings.py, guarded by R100 integration proofs across all 4 step_up seams and exact-request replay."
+    "justification": "Spans cli/pipeline/options.py, cli/role_start_execution.py, cli/role_launch_admission.py, cli/role_step_up.py, and kernel/agentic_settings.py, guarded by R100 integration proofs across all 4 step_up seams and exact-request replay."
   },
   "applicability": "Curator dispatch, first-run admission, launcher options enrichment, step-up selection, and exact-request replay when user settings configure curator-pipeline.",
   "conditions": [
-    "resolve_effective_curator_decision computes one host-free effective Curator decision from host_free_role_defaults, selected_defaults, and agent_override precedence (honoring explicit step_up, afterTries, retained leaf step-up, rolesPerLevel, and stepUpWarning) reused across role_start_execution, role_pipeline_dispatch, and role_launch_admission (while role_launch_preparation calls _catalog_and_role_defaults and selected_defaults directly).",
+    "resolve_effective_curator_decision computes one host-free effective Curator decision from host_free_role_defaults, selected_defaults, and agent_override precedence (honoring explicit step_up, afterTries, retained leaf step-up, rolesPerLevel, and stepUpWarning) reused across role_start_execution, cli/pipeline/options.py, and role_launch_admission (while role_launch_preparation calls _catalog_and_role_defaults and selected_defaults directly).",
     "Omitted stepUp.harness under a curator-pipeline base falls back to orchestration.spawn.harness with same_scope=False so neither curator-pipeline nor a pipeline profile name leaks onto a hosted step-up, while INV-BNB5P1's ban on authored stepUp.harness=='curator-pipeline' and INV-N7G6M8's explicit override precedence (including under unreadable review state) remain enforced.",
     "Exact-request replay bypasses current-settings pipeline classification so both existing pipeline receipts and existing hosted stepped-up receipts replay cleanly after settings change."
   ],
@@ -28,20 +28,20 @@
     "leaf": "261112-BUG-L100",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
   "statement": "Curator dispatch, admission, and launcher options compute one host-free effective decision honoring explicit step_up, automatic afterTries, prior persisted leaf step-up, INV-N7G6M8 override precedence (including under unreadable review state), rolesPerLevel precedence, persisted stepUpWarning, and omitted stepUp.harness fallback without inheriting curator-pipeline or pipeline profile names, while keeping INV-BNB5P1's ban on authored stepUp.harness == 'curator-pipeline' and exact-request replay of both pipeline and hosted stepped-up receipts under changed settings intact.",
   "supersedes": [],
   "title": "Single host-free Curator decision routes step_up out of curator-pipeline",
   "writer": {
-    "at": "2026-12-17T02:59:11+01:00",
+    "at": "2026-12-21T03:24:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
+    "leaf": "261112-BUG-L110",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
+    "seat": "26122101-0001-4000-8000-261112000110",
     "task": "261112-BUG"
   }
 }

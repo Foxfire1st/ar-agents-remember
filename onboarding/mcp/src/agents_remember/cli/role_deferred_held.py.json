@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
-        "content": "sha256:d3a927af08dcc5e13e0d343527c3fd1c9100e11ad5b047216138f8223789d41d",
+        "blob": "c45d4863964adaae49932a7cec389c5d0e926c33",
+        "content": "sha256:ee72d87a527eeb518cf3414ef9b9fb52fc8e4d7fa164708908ce187dc7ce4932",
         "locator": {
           "kind": "symbol",
           "name": "apply_leaf_holder"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
+        "blob": "c45d4863964adaae49932a7cec389c5d0e926c33",
         "content": "sha256:af2e1ad5d250e1fbe0155c4f44b99c40f769b8066ee2d1cad66ec354a4c23f87",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
+        "blob": "c45d4863964adaae49932a7cec389c5d0e926c33",
+        "content": "sha256:c2a1e87e30a2e468cac0ecaf8e71d189ed53f3c78bc71acdbbda7f088ec9c00c",
+        "locator": {
+          "kind": "symbol",
+          "name": "is_deferred_held_receipt"
+        }
+      },
+      "id": "RLZ-FZB7Q9",
+      "invariant": "INV-8KCFR6",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-observer-state-and-readiness",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Excludes held receipts carrying create_uncertain observer debt from uncreated-seat shortcuts so they route through exact-ID settlement.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c45d4863964adaae49932a7cec389c5d0e926c33",
         "content": "sha256:682aaa2a0fa16479988e2d552b134b4755e97217a24f3d83558cc447e00e7037",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
+        "blob": "c45d4863964adaae49932a7cec389c5d0e926c33",
         "content": "sha256:46d39540914e2e65824715b22c3b4c54bc8eb79b4fb8133e7ffa497ecf9e78e1",
         "locator": {
           "kind": "symbol",
@@ -76,15 +94,14 @@
   ],
   "references": {
     "1": {
-      "note": "`is_deferred_held_receipt` defines the reserved held-seat predicate (`status == \"held\"`, `hostAgentExists is False`, non-empty `agentId`).",
+      "note": "`is_deferred_held_receipt` defines the reserved held-seat predicate (`status == \"held\"`, `hostAgentExists is False`, non-empty `agentId`) while returning `False` whenever `hostAgentUncertain is True` or `observerState == \"create_uncertain\"`.\n\nAnchor: `is_deferred_held_receipt`",
       "targets": [
         {
           "anchor": {
-            "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
-            "content": "sha256:458d32468d3f73bbc99deba86c6d776bd61fc4f89c08a571b3a36fe08efe8f44",
+            "blob": "c45d4863964adaae49932a7cec389c5d0e926c33",
+            "content": "sha256:d51af35ae83c41987d04b80713a4123be1a23e6a52dca05dc9a7b0cc4062b18d",
             "locator": {
-              "kind": "symbol",
-              "name": "is_deferred_held_receipt"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -96,7 +113,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
+            "blob": "c45d4863964adaae49932a7cec389c5d0e926c33",
             "content": "sha256:46d39540914e2e65824715b22c3b4c54bc8eb79b4fb8133e7ffa497ecf9e78e1",
             "locator": {
               "kind": "symbol",
@@ -112,7 +129,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
+            "blob": "c45d4863964adaae49932a7cec389c5d0e926c33",
             "content": "sha256:682aaa2a0fa16479988e2d552b134b4755e97217a24f3d83558cc447e00e7037",
             "locator": {
               "kind": "symbol",
@@ -124,12 +141,12 @@
       ]
     },
     "4": {
-      "note": "`apply_leaf_holder` and `apply_leaf_closing` project deferred held-seat holder identity and leaf closing-mark refusal fields onto public execution views.\n\nAnchor: `apply_leaf_holder`; `apply_leaf_closing`",
+      "note": "`apply_leaf_holder` and `apply_leaf_closing` project deferred held-seat holder identity (and terminal guided-pipeline holders) and leaf closing-mark refusal fields onto public execution views.\n\nAnchor: `apply_leaf_holder`; `apply_leaf_closing`",
       "targets": [
         {
           "anchor": {
-            "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
-            "content": "sha256:21c3953cc77238a22b780344113ccb2610f446405fa0483781deef1c52cd1e20",
+            "blob": "c45d4863964adaae49932a7cec389c5d0e926c33",
+            "content": "sha256:d51af35ae83c41987d04b80713a4123be1a23e6a52dca05dc9a7b0cc4062b18d",
             "locator": {
               "kind": "file"
             }
@@ -143,7 +160,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
+            "blob": "c45d4863964adaae49932a7cec389c5d0e926c33",
             "content": "sha256:af2e1ad5d250e1fbe0155c4f44b99c40f769b8066ee2d1cad66ec354a4c23f87",
             "locator": {
               "kind": "symbol",

@@ -5,7 +5,7 @@
       "guarded_by_test",
       "prevents_costly_mistake"
     ],
-    "justification": "Spans role_pipeline_seat.py and role_pipeline_intake.py with unit tests to prevent detached Curator processes from inheriting caller Reviewer or Manager AR_* bindings and mis-stamping knowledge revisions and history."
+    "justification": "Spans cli/pipeline/process_control.py and cli/pipeline/delivery_handoff.py with unit tests to prevent detached Curator processes from inheriting caller Reviewer or Manager AR_* bindings and mis-stamping knowledge revisions and history."
   },
   "applicability": "Spawning detached _curate-execution children and delivering completed candidates to Reviewer from guided-pipeline Curator receipts.",
   "conditions": [

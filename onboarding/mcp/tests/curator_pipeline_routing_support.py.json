@@ -3,48 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Provides temp-enclosure fixtures and branch-coverage subtests for pre-flight probes, pipe/daemon spawn, execution failures, and dispatch/intake edge cases.",
+      "note": "Provides temp-enclosure fixtures and branch-coverage subtests for pre-flight probes, pipe/daemon spawn, execution failures, and dispatch/intake edge cases.\n\nAnchor: `run_preflight_probe_branches`; `run_spawn_and_daemon_branches`; `run_execute_failure_branches`; `run_dispatch_and_intake_branches`",
       "targets": [
         {
           "anchor": {
-            "blob": "60e77e7d8f0a7c1e01ac220db86b5d829f8b579a",
-            "content": "sha256:1e2d4bbaae2afea1671c3bcfdacecad49ccc63b5d9a5f86695f8c615e5a7e280",
+            "blob": "fe39ddd9f1c569b2411ff96856d0e2a97783e48a",
+            "content": "sha256:e5fe7d11fd09c9a54834083e44ab001e6f1f1e3318e436e2cff1b7329420a848",
             "locator": {
-              "kind": "symbol",
-              "name": "run_preflight_probe_branches"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "60e77e7d8f0a7c1e01ac220db86b5d829f8b579a",
-            "content": "sha256:37d705d4bb75d36ebc53b3abf61c8cae99e585e74de15ebfe969810d5298caac",
-            "locator": {
-              "kind": "symbol",
-              "name": "run_spawn_and_daemon_branches"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "60e77e7d8f0a7c1e01ac220db86b5d829f8b579a",
-            "content": "sha256:c87f8fd1c47cbdcf0ae53a6a726c939466d559bebda22bdc999c00da3ef372a3",
-            "locator": {
-              "kind": "symbol",
-              "name": "run_execute_failure_branches"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "60e77e7d8f0a7c1e01ac220db86b5d829f8b579a",
-            "content": "sha256:780d234c5388d91e090e3cf2edfecaeb13e5dc77021ff2bf2014501776f6484a",
-            "locator": {
-              "kind": "symbol",
-              "name": "run_dispatch_and_intake_branches"
+              "kind": "file"
             }
           },
           "kind": "test"

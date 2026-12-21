@@ -25,8 +25,8 @@ Owned atomic publication keeps the temporary descriptor open through rename and 
   hidden-file convention the rest of the package uses.
 - `_fsync_directory` — flush `directory`'s own entries so a completed rename survives a host loss.
 - `atomic_write_bytes` — publish `payload` at `path`: write the temp, flush it, rename it, then fsync the
-  directory, so readers see the old file or the new one and never both.
-- `atomic_write_text` — `atomic_write_bytes` for text; the encoding is explicit, never the locale's.
+  directory, so readers see the old file or the new one and never both. Accepts optional keyword-only `mode: int | None = None`; when set, creates the temp via `O_WRONLY | O_CREAT | O_EXCL` (with `O_NOFOLLOW` when available) and applies POSIX `os.fchmod(fd, mode)` so exact permissions (e.g. `0o600`) hold regardless of process umask.
+- `atomic_write_text` — `atomic_write_bytes` for text; the encoding is explicit, never the locale's, and forwards optional keyword-only `mode: int | None = None`.
 - `atomic_replace` — move an already-written `source` onto `destination` atomically and durably, and fsync the
   destination's parent (and the source's, when they differ). Its two legs fail independently and are now reported
   separately: a failed rename raises `AtomicReplaceError(leg="replace", destination_state="previous-bytes")`,
@@ -85,7 +85,7 @@ No cross-repository behavior is implemented in this file.
 
 No meaningful cross-repo references found.
 
-- `atomic_write_bytes` owns the current boundary described above, keying in-flight temps by `tmp.name`. [6]
+- `atomic_write_bytes` owns the current boundary described above, keying in-flight temps by `tmp.name` and enforcing optional keyword-only `mode` via `O_CREAT\|O_EXCL` and POSIX `os.fchmod`. [6]
 
 - `atomic_replace` owns the current boundary described above. [7]
 - `_fsync_directory` owns the current boundary described above. [8]
@@ -95,6 +95,7 @@ No meaningful cross-repo references found.
 - - The private temp this module writes before it replaces `path`. [10]
 
 - The directory flush runs where supported; on Windows this helper returns without flushing a directory handle. [11]
-- Atomic byte publication replaces the destination only after writing its temporary content; readers see the prior or replaced file. [12]
+
+- Atomic byte publication replaces the destination only after writing its temporary content (with optional exact POSIX `mode`); readers see the prior or replaced file. [12]
 
 - - The atomic move of an already-written file onto a destination. [13]

@@ -11,7 +11,7 @@
   "conditions": [
     "Observer attachment opens/adopts one foreground ar-curator-observer agent on the same pre-minted agentId outside receipt locks, verifies workspaceId, reported cwd, canonical labels, post-resume open state, and fresh openIntentId-bound agent-has-event readback over {epoch, seq} cursors before releasing compute.",
     "Opened observer receipts preserve top-level executionKind='guided-curation-pipeline' alongside execution.kind='paseo-agent' across direct start, held PID publication, and degraded Local repair fallback while excluding hostAgentExists=True seats from is_live_detached_pipeline_receipt.",
-    "handle_pipeline_block_message re-confirms or resumes the same observer before _admit_repair_under_lock consumes repairTriggersHandled; retire, replacement, and leaf archive settle outer observer debt separately from Claude innerSeatIds after process exit while preserving the journal."
+    "handle_pipeline_block_message re-confirms or resumes the same observer before _admit_repair_transition consumes repairTriggersHandled; retire, replacement, and leaf archive settle outer observer debt separately from Claude innerSeatIds after process exit while preserving the journal."
   ],
   "exclusions": [
     "Unopened held reservations (hostAgentExists=false, execution={}).",
@@ -29,20 +29,20 @@
     "leaf": "261112-BUG-L101",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
   "statement": "Each opened curator-pipeline seat attaches one foreground ar-curator-observer Paseo agent on the same pre-minted agentId with verified workspaceId/cwd/labels/post-resume open state and fresh openIntentId-bound pre-compute readback across paginated {epoch, seq} timeline cursors, preserves executionKind='guided-curation-pipeline' alongside execution.kind='paseo-agent' across direct start, held PID publication, and degraded repair fallback, re-confirms or resumes the same observer before admitting repair rounds, maintains detached mutual exclusion, and settles outer observer archival separately from Claude innerSeatIds across retire, replacement, and leaf archive.",
   "supersedes": [],
   "title": "Foreground curator observer attach, repair resume, and 3-route archive",
   "writer": {
-    "at": "2026-12-17T05:04:56+01:00",
+    "at": "2026-12-21T03:24:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L101",
+    "leaf": "261112-BUG-L110",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121703-0002-4000-8000-261112000101",
+    "seat": "26122101-0001-4000-8000-261112000110",
     "task": "261112-BUG"
   }
 }

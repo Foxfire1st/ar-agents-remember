@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Shared unit-regression subtest module invoked by `test_curator_pipeline_routing.py` covering `role_agents` models, freeze anchors, real SIGTERM commit/delivery survival, Mode-2 route endpoints, cross-mode predecessor replacement, retired replay races, and provenance/owed-seat retry ordering.
+Shared unit-regression subtest module invoked by `test_curator_pipeline_routing.py` covering `role_agents` models, freeze anchors, direct-handler SIGTERM commit/delivery survival with mocked transport (`:275-288`; real SIGTERM inside a deferral window is exercised separately in `test_curator_pipeline_routing.py:552-561`), Mode-2 route endpoints, cross-mode predecessor replacement, retired replay races, and provenance/owed-seat retry ordering.
 
 ## Code Commentary
 
@@ -14,9 +14,10 @@ Exports `run_pipeline_lifecycle_regressions(case)` dispatching six `subTest` hel
 
 ## Relationships
 
-Imported by [test_curator_pipeline_routing.py](test_curator_pipeline_routing.py.md) and tracked in [evidence-lifecycle.toml](evidence-lifecycle.toml.md). Exercises [role_pipeline_dispatch.py](../src/agents_remember/cli/role_pipeline_dispatch.py.md), [role_launch_routes.py](../src/agents_remember/cli/role_launch_routes.py.md), [role_start_answer.py](../src/agents_remember/cli/role_start_answer.py.md), and [role_retire.py](../src/agents_remember/cli/role_retire.py.md).
+Imported by [test_curator_pipeline_routing.py](test_curator_pipeline_routing.py.md) and tracked in [evidence-lifecycle.toml](evidence-lifecycle.toml.md). Exercises [dispatch.py](../src/agents_remember/cli/pipeline/dispatch.py.md), [role_launch_routes.py](../src/agents_remember/cli/role_launch_routes.py.md), [role_start_answer.py](../src/agents_remember/cli/role_start_answer.py.md), and [role_retire.py](../src/agents_remember/cli/role_retire.py.md).
 
 ## Evidence
 
 
-- Groups real SIGTERM survival, Mode-2 route payloads, cross-mode replacement, retired replay races, and provenance/lease ordering subtests behind one entrypoint. [1]
+
+- Groups direct-handler SIGTERM commit/delivery survival (with mocked transport; real SIGTERM in a deferral window lives in `test_curator_pipeline_routing.py:552-561`), Mode-2 route payloads, cross-mode replacement, retired replay races, and provenance/lease ordering subtests behind one entrypoint. [1]

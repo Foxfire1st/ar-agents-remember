@@ -10,7 +10,7 @@ The component renders the launcher's one failure line, optionally falls back to 
 
 ## Code Commentary
 
-The line combines an action failure, an unreachable host and an unresolved launch; with no failure it renders the execution's advisory warning, and with neither it renders StepUpStatus unless showStepUp is false, and a successful explicit action can clear the failure. RoleReviveControl renders only for canRevive=true and delegates to its owner callback with the current enabled flag. Execution detail, reply text and report availability are no longer printed here (MIK-R75 rules 1 to 3).
+The single `role="alert"` failure line combines an action failure, an unreachable host, an unresolved/unknown launch recovery detail, and failed guided-curation-pipeline details (`stopReason` and `detail`); with no failure it selects the highest-precedence single status notice (`execution.warning`, active guided-pipeline progress `role-pipeline-status`, or `catalogWarning` `role-catalog-warning`) before falling back to `StepUpStatus` unless `showStepUp` is false, and a successful explicit action can clear the failure. `RoleReviveControl` renders only for `canRevive=true` and delegates to its owner callback with the current enabled flag. Free-form reply text and report-path prose are not printed here (distinct from the single failure/notice line).
 
 ## Invariants And Boundaries
 

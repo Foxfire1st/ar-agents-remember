@@ -14,7 +14,7 @@ Owns exact case-sensitive `orchestration.curatorPipeline` profile resolution, pr
 
 ## Relationships
 
-Called by [factory.py](factory.py.md) (`resolve_profile_name`, `verify_host_seat_preflight`), [curate.py](../../../cli/curate.py.md) (`run_profile_preflight`), [role_pipeline_dispatch.py](../../../cli/role_pipeline_dispatch.py.md), and [role_pipeline_seat.py](../../../cli/role_pipeline_seat.py.md). Reads `PASEO_VERSION` from `kernel/primitives/paseo_host_contract.py`, `STRUCTURED_OUTPUT_MODES` from `kernel/_agentic_settings_core.py`, `compute_prompt_budget` from `token_gate.py`, `extract_json` from `json_extract.py`, and HTTP-400 error classifiers from `openai_compat.py`.
+Called by [factory.py](factory.py.md) (`resolve_profile_name`, `verify_host_seat_preflight` at `factory.py:71`), [curate.py](../../../cli/curate.py.md) (`run_profile_preflight`), [options.py](../../../cli/pipeline/options.py.md) (`host_seat_exclusion_error` at `:51` and `resolve_profile_name` at `:82`), and [dispatch.py](../../../cli/pipeline/dispatch.py.md) (`resolve_profile_name` at `:83`, delegating to `options.profile_validation_error` at `:91`). Reads `PASEO_VERSION` from `kernel/primitives/paseo_host_contract.py`, `STRUCTURED_OUTPUT_MODES` from `kernel/_agentic_settings_core.py`, `compute_prompt_budget` from `token_gate.py`, `extract_json` from `json_extract.py`, and HTTP-400 error classifiers from `openai_compat.py`.
 
 ## Evidence
 

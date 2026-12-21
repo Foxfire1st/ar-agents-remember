@@ -1,0 +1,110 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/observer_session.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "78b6401e4a2b27bb68048e5d1811344f5dcbff9c",
+        "content": "sha256:67717d274356e9f5ae0c40d2e354429f91f00e34723bcea5c1e43c002fe057a9",
+        "locator": {
+          "kind": "symbol",
+          "name": "ensure_pipeline_observer"
+        }
+      },
+      "id": "RLZ-HYQFJD",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Opens or adopts the foreground observer on Paseo without holding receipt locks, verifies workspaceId/cwd/labels/post-resume open state and fresh openIntentId-bound agent-has-event readback before releasing compute, and rolls back on refusal or leaf close.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "78b6401e4a2b27bb68048e5d1811344f5dcbff9c",
+        "content": "sha256:67717d274356e9f5ae0c40d2e354429f91f00e34723bcea5c1e43c002fe057a9",
+        "locator": {
+          "kind": "symbol",
+          "name": "ensure_pipeline_observer"
+        }
+      },
+      "id": "RLZ-VTZ2D0",
+      "invariant": "INV-8KCFR6",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-observer-state-and-readiness",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Carries creation responsibility with allow_closing=True rollback through every post-create exception and retry, restricts openai_compatible Local degradation to real Paseo unavailability including DAEMON_UNREACHABLE, and preserves create_uncertain across degraded repair.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "78b6401e4a2b27bb68048e5d1811344f5dcbff9c",
+        "content": "sha256:b2520c8a8fc5ab9779c75fce0a03d49032c62f6b3e3f29b15ee952bd3b187fdc",
+        "locator": {
+          "kind": "symbol",
+          "name": "reconfirm_observer_for_repair_round"
+        }
+      },
+      "id": "RLZ-XQ2567",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Resumes idle-reaped or re-opens foreground observers on the same agentId with identity/resume verification and fresh openIntentId readiness readback before repair triggers are consumed, while preserving attached hostAgentExists/execution/journalPath on Local Paseo-down fallback.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`ensure_pipeline_observer` verifies observer identity and readback before compute, rolls back post-create failures with `allow_closing=True`, and restricts Local degradation to real Paseo unavailability.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "78b6401e4a2b27bb68048e5d1811344f5dcbff9c",
+            "content": "sha256:67717d274356e9f5ae0c40d2e354429f91f00e34723bcea5c1e43c002fe057a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "ensure_pipeline_observer"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`reconfirm_observer_for_repair_round` re-confirms or resumes the observer outside receipt locks before admitting repair rounds while preserving existing observer state on degraded Local fallback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "78b6401e4a2b27bb68048e5d1811344f5dcbff9c",
+            "content": "sha256:b2520c8a8fc5ab9779c75fce0a03d49032c62f6b3e3f29b15ee952bd3b187fdc",
+            "locator": {
+              "kind": "symbol",
+              "name": "reconfirm_observer_for_repair_round"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`apply_observer_outcome_to_receipt` and `commit_observer_attachment_to_receipt` persist `ObserverState` and `execution.kind='paseo-agent'` alongside `executionKind='guided-curation-pipeline'` through `PipelineSeatStore`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "78b6401e4a2b27bb68048e5d1811344f5dcbff9c",
+            "content": "sha256:1dd6d21a430a25841b15ea9d6fb8b9bd0cb3ae531bceb21ea2e992d0d4b9e5cd",
+            "locator": {
+              "kind": "symbol",
+              "name": "commit_observer_attachment_to_receipt"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

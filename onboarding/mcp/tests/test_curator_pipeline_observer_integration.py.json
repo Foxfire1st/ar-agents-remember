@@ -3,7 +3,58 @@
   "proves": [
     {
       "anchor": {
-        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+        "content": "sha256:81050c7fd2c27217d74ddbe81eef2262b5e0a89d6886c137a5e38ee383c4c3fd",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDirectArchiveWriteErrorRecovery.test_direct_archive_settle_error_retains_registry_and_index_until_replay"
+        }
+      },
+      "facet": "Proves unresolved direct-archive debt stays indexed across ticks and drains with zero sends and clears on replay.",
+      "id": "PRF-0VBTQJ",
+      "invariant": "INV-3MWC9J",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-delivery-ledger-cas-recovery-and-global-state",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+        "content": "sha256:199b0f7cf7664525ab33ec9bacf1375d9a3cf9d58e126058ba97229c8e8c5617",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestObserverClosingRollbackUncertainDebt.test_thrown_readback_during_leaf_close_persists_uncertain_debt_and_settles_exact_id"
+        }
+      },
+      "facet": "Proves thrown post-create readback during concurrent leaf close persists create_uncertain debt without reopening closing state and clears only after exact-ID archive proof.",
+      "id": "PRF-0YV8T0",
+      "invariant": "INV-8KCFR6",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-observer-state-and-readiness",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+        "content": "sha256:c7a81a8d8ba5baaaad63b1cfbd5c0f8e182a4b76bd2baa82f131b5243d4078e5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_outer_observer_archive_tracks_debt_separately_and_preserves_journal"
+        }
+      },
+      "facet": "Exercises LeafAgentArchive preview and apply with empty innerSeatIds, asserting no double-lock *.lock.lock files are created and that the journal is preserved with closed observer binding.",
+      "id": "PRF-30E3KV",
+      "invariant": "INV-HB9Z0S",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-observer-journal-locks",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
         "content": "sha256:bdf82c3cb35e2c2fef1f8557958c9c0d9e8a8775c2edbdab5d23702e0ea699cc",
         "locator": {
           "kind": "symbol",
@@ -20,42 +71,59 @@
     },
     {
       "anchor": {
-        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
-        "content": "sha256:ff088728b7ba424c2e756d8a641f0a599620319776b23090f67b4ee7eb43ba04",
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+        "content": "sha256:b4ee3f412e74eab4232c43f8cf1293978bc7bc7e6fd6333c44d90ff0f0ef0021",
         "locator": {
           "kind": "symbol",
           "name": "test_observer_identity_symlink_open_intent_and_no_autodelete"
         }
       },
-      "facet": "Proves 0o600 state-root journal permissions, safe ID and symlink/O_NOFOLLOW refusal, and absence of unapproved archival auto-deletion.",
-      "id": "PRF-4M4WRX",
+      "facet": "Proves AR state-root containment, safe single-segment IDs, pre-open rejection of existing symlinks before os.open(..., O_NOFOLLOW), fresh openIntentId events, and absence of unapproved archival auto-deletion (journal 0o600 mode is asserted separately in test_curation_pipeline_review_repair.py::_assert_observer_unit_invariants).",
+      "id": "PRF-722DNW",
       "invariant": "INV-T15CA9",
       "origin": {
-        "handoffEntry": "BUG-R101@v2 R3",
-        "leaf": "261112-BUG-L101"
+        "handoffEntry": "L110-R2-PRF-T15CA9",
+        "leaf": "261112-BUG-L110"
       }
     },
     {
       "anchor": {
-        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
-        "content": "sha256:c75651ccca719602e74f9b1fb81875ab196b10646f9c76d82130d8630a582133",
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+        "content": "sha256:9c8bbcb11b4e38cb43b3aae5557c4deabcaec3d149936ad855cec12cca2b5186",
         "locator": {
           "kind": "symbol",
           "name": "test_observer_attach_confirm_degraded_local_and_leaf_close_rollback"
         }
       },
-      "facet": "Proves pre-compute observer confirmation, preserved execution.kind='paseo-agent' through PID publication, Local Paseo-down fallback, and leaf-close rollback.",
-      "id": "PRF-6DJCPW",
+      "facet": "Uses a fake host with injected DAEMON_UNREACHABLE at attachment commit to prove pre-compute observer readback confirmation, execution.kind='paseo-agent' on attached receipts, Local Paseo-down fallback, and leaf-close rollback (without spawning a PID, opening a held batch, or checking a writer lease).",
+      "id": "PRF-72SKKC",
       "invariant": "INV-2DTB4P",
       "origin": {
-        "handoffEntry": "BUG-R101@v2 R2",
-        "leaf": "261112-BUG-L101"
+        "handoffEntry": "L110-R2-PRF-2DTB4P",
+        "leaf": "261112-BUG-L110"
       }
     },
     {
       "anchor": {
-        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
-        "content": "sha256:ff088728b7ba424c2e756d8a641f0a599620319776b23090f67b4ee7eb43ba04",
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+        "content": "sha256:81050c7fd2c27217d74ddbe81eef2262b5e0a89d6886c137a5e38ee383c4c3fd",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDirectArchiveWriteErrorRecovery.test_direct_archive_settle_error_retains_registry_and_index_until_replay"
+        }
+      },
+      "facet": "Proves direct leaf-archive settle_retirement write failures retain both role-registry and recovery-index entries across due ticks and drains with zero sends until replay records retiredBy and releases both.",
+      "id": "PRF-C57J6C",
+      "invariant": "INV-PY8BDJ",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-unified-lifecycle-and-inner-seats",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+        "content": "sha256:b4ee3f412e74eab4232c43f8cf1293978bc7bc7e6fd6333c44d90ff0f0ef0021",
         "locator": {
           "kind": "symbol",
           "name": "test_observer_identity_symlink_open_intent_and_no_autodelete"
@@ -71,25 +139,42 @@
     },
     {
       "anchor": {
-        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
-        "content": "sha256:0fa05e09aaa790f1c664427bdc2a9feb300c4a694f43875404b609faa37fef70",
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+        "content": "sha256:9c8bbcb11b4e38cb43b3aae5557c4deabcaec3d149936ad855cec12cca2b5186",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_observer_attach_confirm_degraded_local_and_leaf_close_rollback"
+        }
+      },
+      "facet": "Uses a fake host with injected DAEMON_UNREACHABLE at attachment commit to prove reachable attach failures roll back without degrading while Paseo unavailability degrades Local runs to headless (without PID publication, held-batch opening, or writer-lease checks).",
+      "id": "PRF-CWBMMT",
+      "invariant": "INV-8KCFR6",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-observer-state-and-readiness",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+        "content": "sha256:c7a81a8d8ba5baaaad63b1cfbd5c0f8e182a4b76bd2baa82f131b5243d4078e5",
         "locator": {
           "kind": "symbol",
           "name": "test_outer_observer_archive_tracks_debt_separately_and_preserves_journal"
         }
       },
-      "facet": "Proves 3-route retirement, replacement, and leaf archive settle outer observer separately from Claude innerSeatIds while preserving the journal.",
-      "id": "PRF-QWV83Q",
+      "facet": "Tests LeafAgentArchive preview and apply with empty innerSeatIds, proving outer observer archive settlement preserves the append-only journal and asserts no double-lock *.lock.lock files are created.",
+      "id": "PRF-RV8K2D",
       "invariant": "INV-2DTB4P",
       "origin": {
-        "handoffEntry": "BUG-R101@v2 R2",
-        "leaf": "261112-BUG-L101"
+        "handoffEntry": "L110-R2-PRF-2DTB4P",
+        "leaf": "261112-BUG-L110"
       }
     },
     {
       "anchor": {
-        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
-        "content": "sha256:7b869ee7352ff16132f63ced82a9962981476e26236c591dcb00f1c755f8438d",
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+        "content": "sha256:8982403b9c7c91ab6f5a520c4ed30176a81746edcec96a9bcdcedf3ab2da5aff",
         "locator": {
           "kind": "symbol",
           "name": "test_repair_round_reconfirms_idle_reaped_observer_and_preserves_budget_on_host_down"
@@ -105,8 +190,8 @@
     },
     {
       "anchor": {
-        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
-        "content": "sha256:6cd0c4ca079df6658e33d65c0f68683b204639b4fe74ebf3078e4b5171b0555a",
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+        "content": "sha256:c327ee19e7055e8c7488f980878a4d0414e982bf672b54b41dbefe9c06f88108",
         "locator": {
           "kind": "symbol",
           "name": "test_bridge_agent_has_event_multipage_object_cursor_pagination"
@@ -122,7 +207,24 @@
     },
     {
       "anchor": {
-        "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+        "content": "sha256:b4ee3f412e74eab4232c43f8cf1293978bc7bc7e6fd6333c44d90ff0f0ef0021",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_observer_identity_symlink_open_intent_and_no_autodelete"
+        }
+      },
+      "facet": "Proves AR state-root containment, safe single-segment IDs, pre-open rejection of existing symlinks before os.open(..., O_NOFOLLOW), fresh openIntentId events, and preservation without archival auto-deletion.",
+      "id": "PRF-W7KTDX",
+      "invariant": "INV-HB9Z0S",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-observer-journal-locks",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
         "content": "sha256:bdf82c3cb35e2c2fef1f8557958c9c0d9e8a8775c2edbdab5d23702e0ea699cc",
         "locator": {
           "kind": "symbol",
@@ -141,37 +243,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Proves observer attach/confirm, Local Paseo-down fallback, leaf-close rollback, between-round repair resume, and 3-route outer observer archive preserving the journal.",
+      "note": "Proves observer attach/confirm with fake host, injected `DAEMON_UNREACHABLE` Local fallback, leaf-close rollback, between-round repair resume, leaf-archive preview/apply preserving the journal and asserting no `*.lock.lock` double-lock files, closing-safe uncertain debt persistence, and direct-archive settle write-error recovery retention across ticks/drains until replay.\n\nAnchor: file",
       "targets": [
         {
           "anchor": {
-            "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
-            "content": "sha256:c75651ccca719602e74f9b1fb81875ab196b10646f9c76d82130d8630a582133",
+            "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+            "content": "sha256:db261b9eee166e844525ced96d4df8c95a9659111184f1c6f68647db4b49cc1e",
             "locator": {
-              "kind": "symbol",
-              "name": "test_observer_attach_confirm_degraded_local_and_leaf_close_rollback"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
-            "content": "sha256:7b869ee7352ff16132f63ced82a9962981476e26236c591dcb00f1c755f8438d",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_repair_round_reconfirms_idle_reaped_observer_and_preserves_budget_on_host_down"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
-            "content": "sha256:0fa05e09aaa790f1c664427bdc2a9feb300c4a694f43875404b609faa37fef70",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_outer_observer_archive_tracks_debt_separately_and_preserves_journal"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -179,37 +258,14 @@
       ]
     },
     "2": {
-      "note": "Proves live pre-completion call_started streaming, catalog/refusal isolation, identity/symlink/openIntentId/no-autodelete invariants, and real Node bridge {epoch, seq} cursor pagination.",
+      "note": "Proves live pre-completion call_started streaming, catalog/refusal isolation, identity/symlink/openIntentId/no-autodelete invariants, and real Node bridge {epoch, seq} cursor pagination.\n\nAnchor: `test_batch_client_emits_live_call_started_before_completion_and_catalog_hides_observer`; `test_observer_identity_symlink_open_intent_and_no_autodelete`; `test_bridge_agent_has_event_multipage_object_cursor_pagination`",
       "targets": [
         {
           "anchor": {
-            "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
-            "content": "sha256:bdf82c3cb35e2c2fef1f8557958c9c0d9e8a8775c2edbdab5d23702e0ea699cc",
+            "blob": "7606f24289fc78895bb477ea2ff9ba0e467ce982",
+            "content": "sha256:db261b9eee166e844525ced96d4df8c95a9659111184f1c6f68647db4b49cc1e",
             "locator": {
-              "kind": "symbol",
-              "name": "test_batch_client_emits_live_call_started_before_completion_and_catalog_hides_observer"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
-            "content": "sha256:ff088728b7ba424c2e756d8a641f0a599620319776b23090f67b4ee7eb43ba04",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_observer_identity_symlink_open_intent_and_no_autodelete"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "cf08aa9a23f5c97d703d300c707911a75c6b2f00",
-            "content": "sha256:6cd0c4ca079df6658e33d65c0f68683b204639b4fe74ebf3078e4b5171b0555a",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_bridge_agent_has_event_multipage_object_cursor_pagination"
+              "kind": "file"
             }
           },
           "kind": "test"

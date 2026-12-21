@@ -5,7 +5,7 @@
       "guarded_by_test",
       "family_guarantee"
     ],
-    "justification": "Spans role_pipeline_recovery_index.py, serving/_app_common.py, serving/_app_lifespan.py, and role_pipeline_seat.py with zero new serving-to-cli imports, guarded by R100 integration proofs."
+    "justification": "Spans cli/pipeline/recovery_index.py, serving/_app_common.py, serving/_app_lifespan.py, and cli/pipeline/seat_store.py with zero new serving-to-cli recovery imports, guarded by R100 integration proofs."
   },
   "applicability": "Serving startup and periodic background ticks reconciling active, crashed, stranded, authority-mismatched, or pending-delivery guided-pipeline Curator seats.",
   "conditions": [

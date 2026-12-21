@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
         "content": "sha256:a517f91232a436536f5f9baa4afcc018b650dd550a2be61e8d780fa7c2876cfc",
         "locator": {
           "kind": "symbol",
@@ -22,12 +22,12 @@
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
-        "content": "sha256:af358db9ecedfb71478020b72b40386707ad8829336bd9ce4b9bae14c45cfa73",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
+        "content": "sha256:fe78a4b9a8cf070312d1ed7f63af34789faa8f82c1cd6c5c20aa2bccb3b4eb01",
         "locator": {
-          "end": 468,
+          "end": 473,
           "kind": "line_range",
-          "start": 468
+          "start": 445
         }
       },
       "id": "RLZ-4GBF8D",
@@ -36,17 +36,17 @@
         "handoffEntry": "Curator W7 hunk attribution §4",
         "leaf": "261112-BUG-L12"
       },
-      "rationale": "The route builder keeps amendment fields in the fixed-list state while building the route verdict.",
+      "rationale": "Splits _state_payload and _route_payload (carrying addedFindings, remainingFindingIds, and code-only producerChecksConfirmed in reviewState while excluding code-only producerChecksConfirmed from RouteReviewRecord).",
       "role": "support"
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
         "content": "sha256:402323846ac2def37c00ac34c94243ba1dd34df90dc3f1e4f911ab4f6f312686",
         "locator": {
-          "end": 512,
+          "end": 516,
           "kind": "line_range",
-          "start": 508
+          "start": 512
         }
       },
       "id": "RLZ-4J29G2",
@@ -60,8 +60,8 @@
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
-        "content": "sha256:6ebd3d2977e14e21a18bc025bddd1eb80d10d6adfdcf687eafacd096d3fdcb74",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
+        "content": "sha256:7ec5f607363aa8311d886903cdced821be3662ea649350bb097871c5dad2674d",
         "locator": {
           "kind": "symbol",
           "name": "_state_payload"
@@ -78,7 +78,7 @@
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
         "content": "sha256:48269af74aa5de4014be897b48dc7cc2e0f229ae5864f784d9b5470d8a7ebaa2",
         "locator": {
           "end": 401,
@@ -97,7 +97,7 @@
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
         "content": "sha256:727a920d86623acd77232bba20dded771443ce2defee389e665c52932a30c9ab",
         "locator": {
           "kind": "symbol",
@@ -115,7 +115,7 @@
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
         "content": "sha256:6aba0097d56ada16731dab87617af5e7cf99708fdb95ec181d35e838eec7933d",
         "locator": {
           "kind": "symbol",
@@ -133,7 +133,7 @@
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
         "content": "sha256:3028e7aa4280f636859aaac53c537c9474766f4d80f4c9556a7b9208206b8749",
         "locator": {
           "end": 175,
@@ -152,7 +152,7 @@
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
         "content": "sha256:53681c3952521c95f18c99f897d1775df8622116ee11c1416f11a3ed71c3cd9c",
         "locator": {
           "end": 213,
@@ -171,12 +171,30 @@
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
+        "content": "sha256:7ec5f607363aa8311d886903cdced821be3662ea649350bb097871c5dad2674d",
+        "locator": {
+          "kind": "symbol",
+          "name": "_state_payload"
+        }
+      },
+      "id": "RLZ-N2Q5AK",
+      "invariant": "INV-XTE4NE",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Forwards code-only producerChecksConfirmed into generic reviewState while _route_payload excludes it from RouteReviewRecord validation.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
         "content": "sha256:f3a40986ea257482e8124b20796a2163c0dd316e1f24dec060834fb5bd1db4a0",
         "locator": {
-          "end": 490,
+          "end": 494,
           "kind": "line_range",
-          "start": 472
+          "start": 476
         }
       },
       "id": "RLZ-N7DB82",
@@ -190,7 +208,7 @@
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
         "content": "sha256:a517f91232a436536f5f9baa4afcc018b650dd550a2be61e8d780fa7c2876cfc",
         "locator": {
           "kind": "symbol",
@@ -208,7 +226,7 @@
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
         "content": "sha256:34c77a586206de414eabc02c1978eb35d313d9c86e4b73d2743b601878bcf900",
         "locator": {
           "end": 350,
@@ -227,7 +245,7 @@
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
         "content": "sha256:1b8610144ea70b607558c8009e6a68f9cb43c388bfda10a687377904a3984328",
         "locator": {
           "end": 187,
@@ -246,7 +264,7 @@
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
         "content": "sha256:323e719d110aa071de09e3206eb25dab1112f86273de629521817c9926883b89",
         "locator": {
           "kind": "symbol",
@@ -264,7 +282,7 @@
     },
     {
       "anchor": {
-        "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+        "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
         "content": "sha256:053c06b33c063ad5db944d7b08e92717c8092fa45cc43a7fbcbafdd6b4bf20ea",
         "locator": {
           "kind": "symbol",
@@ -287,7 +305,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:ed10d34362bf6db514e56187441b53f94785815ee900e3a601be9f529197abd7",
             "locator": {
               "kind": "symbol",
@@ -298,7 +316,7 @@
         },
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:5b0b1da1b7bddbef985732db4362271d8eef6d8cd459c67301688f0e548ac47b",
             "locator": {
               "kind": "symbol",
@@ -309,7 +327,7 @@
         },
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:19aad386da9c48607155adfeb5de918b8135089ba67641f65b2f3c37e5a59f4d",
             "locator": {
               "kind": "symbol",
@@ -325,7 +343,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:c7c79927454963da106d970989aeede9f11e52a3b1c434b8d0026da84729bc6d",
             "locator": {
               "end": 346,
@@ -361,7 +379,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:90f0dd1b3aad214ad2d499dda3753cc514d16cabd606ee0021a9a7c6e84ed456",
             "locator": {
               "end": 319,
@@ -378,7 +396,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:aaa681c1652a4cb8c278283614c8031199a9af2663097f8b1a3e2bf9a4743c13",
             "locator": {
               "kind": "symbol",
@@ -394,7 +412,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:90f0dd1b3aad214ad2d499dda3753cc514d16cabd606ee0021a9a7c6e84ed456",
             "locator": {
               "end": 319,
@@ -407,12 +425,12 @@
       ]
     },
     "15": {
-      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L404–L469",
+      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.",
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
-            "content": "sha256:a34f31385bd6041c8953f37f1f823f2da4314abb3609b96573aff1dec13cb366",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
+            "content": "sha256:35feb915ddf154ced6f870bd84948a68b283ba70a897ab36805eb51ec3cd3b34",
             "locator": {
               "end": 469,
               "kind": "line_range",
@@ -424,16 +442,16 @@
       ]
     },
     "16": {
-      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L575–L611",
+      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L579–L615",
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:fd496c2c78f8fbceeb940b6e0f4ea57864326819f6c295a34484e1a6cb5daf6f",
             "locator": {
-              "end": 611,
+              "end": 615,
               "kind": "line_range",
-              "start": 575
+              "start": 579
             }
           },
           "kind": "code"
@@ -445,7 +463,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:a517f91232a436536f5f9baa4afcc018b650dd550a2be61e8d780fa7c2876cfc",
             "locator": {
               "kind": "symbol",
@@ -461,7 +479,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:18f5e1561c13379b8ae6e36f7c49af4580c71c4521dd919e967744cc1d3955af",
             "locator": {
               "kind": "symbol",
@@ -477,7 +495,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:aaa681c1652a4cb8c278283614c8031199a9af2663097f8b1a3e2bf9a4743c13",
             "locator": {
               "kind": "symbol",
@@ -493,7 +511,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:2c13594de1ce9714a2b21408eb4f1d0d3d9d08c1abc8382b0b0234296596edb3",
             "locator": {
               "kind": "symbol",
@@ -509,7 +527,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:fb124fced687eb7abeb40d511d845fc4d1b44e290bf302c1be359e2cfd9eb2a9",
             "locator": {
               "kind": "symbol",
@@ -525,7 +543,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:48dfee1d461e823fbfdf24959e8586573b2ebeda396a91a30cd0b0fa8dc7124e",
             "locator": {
               "kind": "symbol",
@@ -592,7 +610,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:19aad386da9c48607155adfeb5de918b8135089ba67641f65b2f3c37e5a59f4d",
             "locator": {
               "kind": "symbol",

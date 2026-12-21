@@ -407,9 +407,8 @@ Generated instruction carriers follow their canonical role/operation owners. Cle
 - The public source roster includes the settings initializer among 44 names. Anchor: `PUBLIC_TOOLS` [356]
 
 
+
 - The current 44-name roster carries the settings initializer and the mounted knowledge writer, and retains the native grant, retire_child and role_start_set boundaries; source declaration is not fresh live advertisement. [332]
-
-
 
 - The measurement records spawn-to-initialize/tool-list arrival for both threads of a seat and environment/load context, and calls `server_info` only after those times to check the route; no fresh result inferred. [360]
 
@@ -570,12 +569,14 @@ Generated instruction carriers follow their canonical role/operation owners. Cle
 
 - Host preparation reads and conditionally creates the MCP-file authority, distinct from developer user settings. [357]
 
+
 - `build_parser` requires a subcommand, registers `dashboard`, and delegates memory, knowledge, curation, and runtime/settings command registration to four helpers. `main` parses the public command arguments and calls the selected handler; its internal leaf-enclosure entry is handled before that public parser. [139]
 
 - The registrar mounts the knowledge read, diff, integrity and write operations; change and project are removed. [30]
 
 
 - Authored word ceilings remain recorded in `skills/l-01-agent-lifecycles/capsule-budgets-current.json` (Architect 5,500 words; Manager 4,600; Curator 4,537; Reviewer 4,200; Bootstrap 4,000; Orchestrator 3,800; other roles 3,742), while live Turn-1 wire-token and compiled-capsule token ceilings live in `WIRE_TOKEN_CEILINGS` and `COMPILED_CAPSULE_TOKEN_CEILINGS` in `mcp/src/agents_remember/application/role_capsules/wire_budget.py`. `decision.measuredCurrentRenewalBug08` records D821’s removal of per-item budgets in favor of growth under the applicable ceiling and D822’s named role ceilings. Its preceding renewal account is `measuredCurrentRenewalBug07`. The current facts under `derived.current_measurements` cover 37 capsules and 45 declared step details; the separately delivered every-role digest measures 352 words, and `reference/coordination/shared/master-state.md` measures 848 words. The older `measuredCurrentRenewalWaitsAndCodingGuidelines.limitRule` describes the superseded per-item regime, not present growth policy. The live guard checks renewed measurements and `COMPILED_CAPSULE_TOKEN_CEILINGS` (with siloed word-ceiling enforcement retired), authenticates the frozen `capsule-budgets.json` history by hash, checks its retained handover token rows and prints its provisional measurements as historical diagnostics. These are stored declarations and source-defined checks, not a new compilation or test run. [374]
+
 
 
 - AR's role launcher resolves hierarchy, canonical selection, workspace, capsule and report scope, chooses the agent identity and records launch/reconciliation. Paseo owns the actor, workspace identity and agent execution. Execution receipts do not update task, review, curation or Git truth. Manager-owned `role_start_set` prepares sibling leaf seats (Worker/Reviewer/Curator for ordinary leaves, or Consolidator/Reviewer for consolidation leaves): Worker or Consolidator opens immediately, while held seats open on their first addressed work, with optional immediate Reviewer work. The leaf resolver refuses multiple live occupants. AR persists held messages and a serving-lifetime loop attempts later delivery without a sender/model turn; permission-held messages retain the named-chat notice and are not resent by the parent. The capsule router launches architect, investigator, orchestrator, manager, worker, reviewer, curator, consolidator and bootstrap; other manifest entries are not automatically launchable. The instruction stream still contains the selected role and one operation. The admitted `core/every-role.md` digest still contributes its full-source revision to capsule semantic identity without injecting the larger core doctrine into rendered instructions, while `compile_admitted_capsule` filters the separately delivered `shared_block` to the target role's audience for `CapsuleRoleSeat` via `application/role_capsules/shared_block.py::filter_shared_block`. Missing or unsupported selection fields refuse rather than being inferred from nearby documents. [366]

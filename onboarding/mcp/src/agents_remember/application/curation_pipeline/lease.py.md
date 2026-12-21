@@ -14,7 +14,7 @@ Defines the single resolved-`memory_root` writer lease pathname shared by CLI `a
 
 ## Relationships
 
-Used by [curate.py](../../cli/curate.py.md) and [curate_execution.py](../../cli/curate_execution.py.md) for writer exclusion, by [ar_bridge.py](ar_bridge.py.md) for commit-time SIGTERM deferral, by [orchestrator.py](orchestrator.py.md) to classify `TerminationRequested`, and by [role_pipeline_seat.py](../../cli/role_pipeline_seat.py.md) for the 35 s retirement SIGTERM grace.
+Used by [curate.py](../../cli/curate.py.md) and [curate_execution.py](../../cli/pipeline/curate_execution.py.md) for writer exclusion, by [ar_bridge.py](ar_bridge.py.md), [publisher.py](publisher.py.md), [worktree_tx.py](worktree_tx.py.md), and [curate_outcome.py](../../cli/pipeline/curate_outcome.py.md) for commit-time SIGTERM deferral, by [orchestrator.py](orchestrator.py.md) to classify `TerminationRequested`, and by [process_control.py](../../cli/pipeline/process_control.py.md) for the 35 s retirement SIGTERM grace.
 
 ## Evidence
 

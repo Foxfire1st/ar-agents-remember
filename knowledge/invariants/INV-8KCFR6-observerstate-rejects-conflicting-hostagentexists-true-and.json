@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans four modules and prevents leaked Paseo observer agents, contradictory receipt state, or premature clearance of uncertain observer debt before exact-ID archive confirmation."
+  },
+  "applicability": "Guided-pipeline Curator receipt deserialization/serialization in seat_store.py, foreground ar-curator-observer attach/retry in observer_session.py, outer observer settlement in observer_settlement.py, and deferred-held classification in role_deferred_held.py.",
+  "conditions": [
+    "ObserverState rejects conflicting hostAgentExists=True and hostAgentUncertain=True on read and writes mutually exclusive states.",
+    "Post-create observer failures including concurrent leafArchive.closing=True attempt exact-ID rollback or persist create_uncertain debt with allow_closing=True and archive_update=False while refusing retired, successor, or stale-round receipts.",
+    "Local openai_compatible degradation applies only to real Paseo unavailability (including DAEMON_UNREACHABLE), and is_deferred_held_receipt excludes create_uncertain seats from uncreated shortcuts until exact-ID archive confirmation."
+  ],
+  "exclusions": [
+    "Genuinely unopened held reservations with neither hostAgentExists nor create_uncertain debt."
+  ],
+  "id": "INV-8KCFR6",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/pytest -n0 -m integration mcp/tests/test_curator_pipeline_observer_integration.py mcp/tests/test_leaf_agent_archive.py -> 30 passed + asserted overlap.py (F06 error uncertain True attempted archives 1 persisted create_uncertain) & probe.py/probe2.py"
+      ],
+      "path": "261112-BUG-L110-curator-phase1"
+    },
+    "handoffEntry": "BUG-R110@v1 §2.1-observer-state-and-readiness",
+    "leaf": "261112-BUG-L110",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "ObserverState rejects conflicting hostAgentExists=True and hostAgentUncertain=True on read and enforces exclusivity on write; post-create observer failures (including concurrent leafArchive.closing=True during initial readback) always attempt exact-ID rollback or persist create_uncertain debt via allow_closing=True with archive_update=False (preserving closing state and refusing retired/successor/stale-round seats) without degrading reachable failures or dropping debt before exact-ID archive proof.",
+  "supersedes": [],
+  "title": "ObserverState exclusivity and closing-safe exact-ID observer rollback",
+  "writer": {
+    "at": "2026-12-21T02:19:48+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L110",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122101-0001-4000-8000-261112000110",
+    "task": "261112-BUG"
+  }
+}

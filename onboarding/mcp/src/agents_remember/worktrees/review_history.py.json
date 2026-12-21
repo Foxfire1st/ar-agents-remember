@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
-        "content": "sha256:c3abeb8107e14dfb7ad65ab53e2de80ce0fafe6ffa4c41af30c7742315699a26",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
         "locator": {
           "kind": "symbol",
           "name": "record_task_review"
@@ -21,10 +21,10 @@
     },
     {
       "anchor": {
-        "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
-        "content": "sha256:ebb6e6dcb98017e618399aedfea6f214f2b1a5747eab5849bdedf473a168fbd0",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:4ead4c0f9a9ee89df902f1787e0bb34917d7333b56db8763701f00d6ed0e4227",
         "locator": {
-          "end": 293,
+          "end": 314,
           "kind": "line_range",
           "start": 227
         }
@@ -35,12 +35,30 @@
         "handoffEntry": "L3-CURATOR-attach-INV-AV04NY",
         "leaf": "261112-KNO-L3"
       },
-      "rationale": "The recorded round receives the exact tree, verdict and stamps; a record-only correction renews the recorder and keeps the first handover.",
+      "rationale": "Constructs and updates recorded rounds (including same-candidate updates and code-round verdict persistence while keeping memoryTree/recordedBy/handedOverBy None on code rounds); on a record-only correction (:280-294), handedOverBy is preserved while recordedBy is renewed when supplied.",
       "role": "propagation-persistence"
     },
     {
       "anchor": {
-        "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
+        "locator": {
+          "kind": "symbol",
+          "name": "record_task_review"
+        }
+      },
+      "id": "RLZ-5PQ0AQ",
+      "invariant": "INV-XTE4NE",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Persists verdict on both code and memory review rounds while keeping memoryTree, recordedBy, and handedOverBy None on code rounds.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
         "content": "sha256:e4818a9a1e3df6db6852879d0f9c00605c02d08776cd26e58b6b15b9d74d38dc",
         "locator": {
           "kind": "symbol",
@@ -58,8 +76,8 @@
     },
     {
       "anchor": {
-        "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
-        "content": "sha256:c3abeb8107e14dfb7ad65ab53e2de80ce0fafe6ffa4c41af30c7742315699a26",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
         "locator": {
           "kind": "symbol",
           "name": "record_task_review"
@@ -76,8 +94,8 @@
     },
     {
       "anchor": {
-        "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
-        "content": "sha256:c3abeb8107e14dfb7ad65ab53e2de80ce0fafe6ffa4c41af30c7742315699a26",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
         "locator": {
           "kind": "symbol",
           "name": "record_task_review"
@@ -94,8 +112,8 @@
     },
     {
       "anchor": {
-        "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
-        "content": "sha256:c3abeb8107e14dfb7ad65ab53e2de80ce0fafe6ffa4c41af30c7742315699a26",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
         "locator": {
           "kind": "symbol",
           "name": "record_task_review"
@@ -112,7 +130,7 @@
     },
     {
       "anchor": {
-        "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
         "content": "sha256:5dbd3ec3c33871978511e1b23f28e23f4c602e5a514c661459939bbfe72d2981",
         "locator": {
           "end": 405,
@@ -131,7 +149,7 @@
     },
     {
       "anchor": {
-        "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
         "content": "sha256:6e9b6a5dcc22a7dc20e27eef32f45f65b2b0ac0d293aef3fa62d4c5511d517a6",
         "locator": {
           "kind": "symbol",
@@ -149,10 +167,10 @@
     },
     {
       "anchor": {
-        "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
-        "content": "sha256:c23d4700b20cb2e005c3060fba703111248655fe1b203f1466ad8c5e207fe6e0",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:fbf5cdff4f28d0ce022a021c6ac276132f956abcf8bdc5ab1e17d311196640dc",
         "locator": {
-          "end": 560,
+          "end": 595,
           "kind": "line_range",
           "start": 485
         }
@@ -163,12 +181,12 @@
         "handoffEntry": "Curator W7 hunk attribution §4",
         "leaf": "261112-BUG-L12"
       },
-      "rationale": "This implementation appends only new sealed IDs and leaves counted review history untouched.",
+      "rationale": "Validates new-ID uniqueness and appends sanctioned post-seal findings to the sealed list without altering counted review history.",
       "role": "support"
     },
     {
       "anchor": {
-        "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
         "content": "sha256:52ecdf4c314df46148e3cb14ee2ce21e1331c3570c485b2f7ad916e1d18a53e6",
         "locator": {
           "kind": "symbol",
@@ -186,7 +204,7 @@
     },
     {
       "anchor": {
-        "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
         "content": "sha256:e4818a9a1e3df6db6852879d0f9c00605c02d08776cd26e58b6b15b9d74d38dc",
         "locator": {
           "kind": "symbol",
@@ -204,7 +222,7 @@
     },
     {
       "anchor": {
-        "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
         "content": "sha256:178ce3d4a57f5baccf3efe1ca429f857ab5358df4ecb437e9eb3b906db90eee1",
         "locator": {
           "kind": "symbol",
@@ -227,7 +245,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:949ea3ebccaef9e104148cb2737476dfb2a20e23a9a683cd42f7e4143d5534ac",
             "locator": {
               "end": 121,
@@ -244,7 +262,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:c0dce31e3c0497a14fa96430078d4f41dd4766e171e4d35d475baa4ec0c6c4da",
             "locator": {
               "end": 435,
@@ -261,7 +279,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:af0f1a85332e6d5774d78ba7a7ab35661c2ce53f58508d5fa825dfa3285c26cb",
             "locator": {
               "end": 654,
@@ -274,15 +292,14 @@
       ]
     },
     "16": {
-      "note": "The review transition puts the memory tree and memory verdict beside the two product-captured stamps.",
+      "note": "The review transition puts the memory tree and memory verdict beside the two product-captured stamps.\n\nAnchor: `record_task_review`",
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
-            "content": "sha256:c3abeb8107e14dfb7ad65ab53e2de80ce0fafe6ffa4c41af30c7742315699a26",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:57e745eea660f8016378ef7a48432d2f25c728cc2c3922a2e12146e5da80ca17",
             "locator": {
-              "kind": "symbol",
-              "name": "record_task_review"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -294,7 +311,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:ad742feb70ea6c56d01e20df4f7b77e3d6199de50f291702632aca94bae56baa",
             "locator": {
               "kind": "symbol",
@@ -344,7 +361,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:178ce3d4a57f5baccf3efe1ca429f857ab5358df4ecb437e9eb3b906db90eee1",
             "locator": {
               "kind": "symbol",
@@ -355,7 +372,7 @@
         },
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:4251adcf67d1c9bec0275a3d0a1793d05bc91306493e82a272d52c2fe0130aa8",
             "locator": {
               "kind": "symbol",
@@ -366,7 +383,7 @@
         },
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:416714329edf8424a27308852ed61776ca20fb58a7285203fced0c17a61cdd66",
             "locator": {
               "kind": "symbol",
@@ -378,26 +395,14 @@
       ]
     },
     "20": {
-      "note": "`record_task_review` validates newly submitted blocking memory findings and amendments against `candidateTree` via `validate_memory_block_directives` and validates code-only `producerChecksConfirmed`.",
+      "note": "`record_task_review` validates newly submitted blocking memory findings and amendments against `candidateTree` via `validate_memory_block_directives` and validates code-only `producerChecksConfirmed`.\n\nAnchor: `record_task_review`; `_validate_publication_fields`",
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
-            "content": "sha256:c3abeb8107e14dfb7ad65ab53e2de80ce0fafe6ffa4c41af30c7742315699a26",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:57e745eea660f8016378ef7a48432d2f25c728cc2c3922a2e12146e5da80ca17",
             "locator": {
-              "kind": "symbol",
-              "name": "record_task_review"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
-            "content": "sha256:178ce3d4a57f5baccf3efe1ca429f857ab5358df4ecb437e9eb3b906db90eee1",
-            "locator": {
-              "kind": "symbol",
-              "name": "_validate_publication_fields"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -409,7 +414,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:f261a86d1b2f7c9565792a52a5285c3db3f159a4f2c6b97d16d89f4724e79f84",
             "locator": {
               "kind": "symbol",
@@ -420,7 +425,7 @@
         },
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:06a9767bbd8a773b59bc1d4b7283ace91072017fc81c2ecd62925de482eadfe1",
             "locator": {
               "kind": "symbol",
@@ -436,7 +441,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:c7c79927454963da106d970989aeede9f11e52a3b1c434b8d0026da84729bc6d",
             "locator": {
               "end": 346,
@@ -471,7 +476,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "07ebe134a2f56d2c4b4f85e550bd33cb4966347d",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:90f0dd1b3aad214ad2d499dda3753cc514d16cabd606ee0021a9a7c6e84ed456",
             "locator": {
               "end": 319,
@@ -489,7 +494,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:e4818a9a1e3df6db6852879d0f9c00605c02d08776cd26e58b6b15b9d74d38dc",
             "locator": {
               "end": 121,
@@ -506,8 +511,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
-            "content": "sha256:0a8a274e52fa17036abea619c93a796d9c425b50fd95fe88c18103356acb00be",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:e9f5e234b51b9fae2644105f856bfaf6d1337e78cf31cd61824975dfd61ebad6",
             "locator": {
               "end": 193,
               "kind": "line_range",
@@ -518,7 +523,7 @@
         },
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:a929ae8ac98ff7e41060430e2ae0a0822fca9912690f02a7450e9c0fee1bdbca",
             "locator": {
               "end": 315,
@@ -535,7 +540,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:63503809fbe2153a3f7d578c99d3128fbd9ddcdb6de5a4034a919b5a4a5cb603",
             "locator": {
               "end": 370,

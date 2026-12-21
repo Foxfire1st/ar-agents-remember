@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
-    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
+    "codeTree": "318e5bd940b12222077444777a8bf2a4f0274de8",
+    "commit": "d87e39104c26b153c496527e3d9a7d76076b3572",
     "role": "curator",
-    "statement": "Verified docs/install/pi.md remains accurate after excluding internal ar-curator-observer from paseo_catalog.py offerings.",
-    "task": "261112-BUG-L101",
+    "statement": "Verified docs/install/pi.md remains accurate after cli/paseo_catalog.py, cli/role_start_answer.py, and cli/role_launch_routes.py updated internal cli/pipeline/ imports without changing Pi launch or tool-server behavior.",
+    "task": "261112-BUG-L110",
     "uncommitted": true
   },
   "document": "docs/install/pi.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 23,
+  "revision": 24,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/kernel/harnesses.py"
     },
     {
-      "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+      "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
@@ -46,7 +46,7 @@
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
     {
-      "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
+      "blob": "f648f8c8ea6fb13129817055696a357bcc76d348",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
@@ -71,7 +71,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog_reader.py"
     },
     {
-      "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
+      "blob": "801e28bec5254d8bdae9056c413ee48f6b64c735",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
@@ -87,14 +87,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T05:04:56+01:00",
+    "at": "2026-12-21T02:19:48+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L101",
+    "leaf": "261112-BUG-L110",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121703-0002-4000-8000-261112000101",
+    "seat": "26122101-0001-4000-8000-261112000110",
     "task": "261112-BUG"
   }
 }

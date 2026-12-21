@@ -4,6 +4,23 @@
     {
       "anchor": {
         "blob": "df9d59590d50a388d64cf149b60629030a922517",
+        "content": "sha256:0b46c25ccd859c02ac3d1dc55c928540290abb49e6c8063dc7f24bfb2697cfd5",
+        "locator": {
+          "kind": "symbol",
+          "name": "AtomicWriteTests.test_a_reader_never_sees_a_partial_file_because_the_temp_is_private"
+        }
+      },
+      "facet": "Proves atomic_write_bytes publishes private temporary files atomically without exposing partial content.",
+      "id": "PRF-D84JXJ",
+      "invariant": "INV-Y5KK6A",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-seat-store",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "df9d59590d50a388d64cf149b60629030a922517",
         "content": "sha256:ac01eb301d97b2966443b8d9cbbfb312f45a9a85fe6175470731abe80b5805a6",
         "locator": {
           "kind": "symbol",

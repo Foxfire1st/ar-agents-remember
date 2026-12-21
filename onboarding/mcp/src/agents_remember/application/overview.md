@@ -245,7 +245,7 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 
 ### Guided-Pipeline Pre-Flight and Writer Lease
 
-[backends/preflight.py](curation_pipeline/backends/preflight.py.md) owns exact profile resolution, Claude-only `host_seat` `serverExclusion` verification on pinned Paseo, `probe_openai_structured_output` (HTTP-200 chat-shape JSON-object verification requiring `ok` to be Boolean `true` after pre-extraction API-key redaction and single-fence extraction, permitting extra keys, with fail-closed HTTP-400 classification), and the read-only `ar-curate-check/v1` pre-flight check. [lease.py](curation_pipeline/lease.py.md) owns the unified resolved-`memory_root` writer lease pathname (`<coordination_root>/locks/curation-<sha256[:16]>.lease`) shared across CLI `curate` and detached `_curate-execution` plus the 30 s `SIGTERM` commit deferral guard (`sigterm_guard`, `defer_sigterm_during_commit`) used by `cli/curate.py`, `cli/curate_execution.py`, `publisher.py`, `ar_bridge.py`, and `orchestrator.py`.
+[backends/preflight.py](curation_pipeline/backends/preflight.py.md) owns exact profile resolution, Claude-only `host_seat` `serverExclusion` verification on pinned Paseo, `probe_openai_structured_output` (HTTP-200 chat-shape JSON-object verification requiring `ok` to be Boolean `true` after pre-extraction API-key redaction and single-fence extraction, permitting extra keys, with fail-closed HTTP-400 classification), and the read-only `ar-curate-check/v1` pre-flight check. [lease.py](curation_pipeline/lease.py.md) owns the unified resolved-`memory_root` writer lease pathname (`<coordination_root>/locks/curation-<sha256[:16]>.lease`) shared across CLI `curate` and detached `_curate-execution` plus the 30 s `SIGTERM` commit deferral guard (`sigterm_guard`, `defer_sigterm_during_commit`) invoked by `cli/curate.py`, `cli/pipeline/curate_execution.py`, `cli/pipeline/curate_outcome.py`, `publisher.py`, `worktree_tx.py`, and `ar_bridge.py` (while `orchestrator.py` catches and records `TerminationRequested` cleanly without installing a deferral guard itself).
 
 ### Sync-Time Stale Entry Evaluation and Leaf Propagation
 
@@ -676,13 +676,8 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 
 
 
-- Native sibling preparation, held delivery and scope-based retirement stay distinct from task acceptance. [480]
 
-
-
-
-
-
+- Native sibling preparation, held delivery and scope-based retirement stay distinct from task acceptance. Anchor: `_launch_prepared_role_session`, `dispatch_leaf_set` [480]
 
 - The reviewer projection reads the reviewed owner’s history from the resolved after index, ordered by attempt-file numbers, and supplies identical record-specific labels to outline and subject responses. [454]
 - The onboarding kind's five facts including sourceBlobs. [286]

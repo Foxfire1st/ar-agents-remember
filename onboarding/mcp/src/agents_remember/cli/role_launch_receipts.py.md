@@ -204,6 +204,8 @@ A receipt moved by Start between inspection and reading is treated as absent.
 
 - Interrupts between receipt and call and checks retry retains one agent identity. [6]
 - Changes task/capsule/prompt inputs and verifies repeat returns or replays saved receipt without new preparation. [7]
+
 - `_read_receipt` (in `role_receipt_files.py`, re-exported here) distinguishes a missing receipt from an unreadable or malformed one: non-regular paths refuse, decoding/JSON/value-conversion/depth failures return HTTP 409 with reconcile advice, and non-object/wrong-schema records are malformed. The document reader adds shared chat-shape validation; none of these refusals rewrites a receipt or starts/replays a launch. [15]
+
 - Decision, artifacts, predecessor liveness, pending-retry reconciliation, predecessor replacement settlement, deferred held routing, and outcome reconciliation preserve saved identity. [16]
 - Test source checks validator refusal before host replay. [20]

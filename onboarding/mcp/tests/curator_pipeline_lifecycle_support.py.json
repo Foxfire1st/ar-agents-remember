@@ -3,48 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Groups real SIGTERM survival, Mode-2 route payloads, cross-mode replacement, retired replay races, and provenance/lease ordering subtests behind one entrypoint.",
+      "note": "Groups direct-handler SIGTERM commit/delivery survival (with mocked transport; real SIGTERM in a deferral window lives in `test_curator_pipeline_routing.py:552-561`), Mode-2 route payloads, cross-mode replacement, retired replay races, and provenance/lease ordering subtests behind one entrypoint.\n\nAnchor: `_check_real_sigterm_commit_and_delivery_survival`; `_check_cross_mode_replace_and_archive_liveness`; `_check_held_open_retired_replay_and_races`; `run_pipeline_lifecycle_regressions`",
       "targets": [
         {
           "anchor": {
-            "blob": "8a1f331cc5b5194756ae77559b1490368c810a29",
-            "content": "sha256:3c2f15046346dfdb3d4acf1492f6437ea60449d9362de9394b35ca9cc4967d22",
+            "blob": "2a387e545dfd4fb2247839b39c959846e3d35fb5",
+            "content": "sha256:df545ae050997783ba30cbf4cc3c22cf90f31347f0f4cae7608e216a0997c1fb",
             "locator": {
-              "kind": "symbol",
-              "name": "_check_real_sigterm_commit_and_delivery_survival"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8a1f331cc5b5194756ae77559b1490368c810a29",
-            "content": "sha256:6357ad155021f70485cf3c1d4d8577abceca03a70c881c0ff1bddaa34a3c4860",
-            "locator": {
-              "kind": "symbol",
-              "name": "_check_cross_mode_replace_and_archive_liveness"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8a1f331cc5b5194756ae77559b1490368c810a29",
-            "content": "sha256:78969f88e2885775ed14bf63f6f5b47d01e7dcb040661c13c85185c32625014c",
-            "locator": {
-              "kind": "symbol",
-              "name": "_check_held_open_retired_replay_and_races"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8a1f331cc5b5194756ae77559b1490368c810a29",
-            "content": "sha256:5be928e77c0e2847d760a5a1224d1b9d8830c02f708b997873ec56ded38db8ea",
-            "locator": {
-              "kind": "symbol",
-              "name": "run_pipeline_lifecycle_regressions"
+              "kind": "file"
             }
           },
           "kind": "test"

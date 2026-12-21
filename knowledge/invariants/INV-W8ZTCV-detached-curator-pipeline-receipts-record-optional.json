@@ -5,7 +5,7 @@
       "guarded_by_test",
       "prevents_costly_mistake"
     ],
-    "justification": "Spans role_pipeline_seat.py, curate_execution.py, role_pipeline_dispatch.py, role_pipeline_intake.py, and role_pipeline_repair.py with unit tests so writer and handover stamps truthfully report curator-pipeline and model/effort without fabricating unconfigured effort."
+    "justification": "Spans cli/pipeline/seat_store.py, cli/pipeline/curate_execution.py, cli/pipeline/dispatch.py, cli/pipeline/intake.py, and cli/pipeline/repair.py with unit tests so writer and handover stamps truthfully report curator-pipeline and model/effort without fabricating unconfigured effort."
   },
   "applicability": "Guided-pipeline Curator launch receipts across initial creation, profile drift validation on resume, and running receipt publication at dispatch, intake, and repair.",
   "conditions": [

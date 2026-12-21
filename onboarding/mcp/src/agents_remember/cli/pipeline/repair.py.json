@@ -1,0 +1,112 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/repair.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "f24350eede1923a7355678ff10890ce598c426a7",
+        "content": "sha256:f4c8c306efb7a13c45fd91dd6c28ccdf952dad6c55e9466efaefce07a1fd87e4",
+        "locator": {
+          "kind": "symbol",
+          "name": "handle_pipeline_block_message"
+        }
+      },
+      "id": "RLZ-6QT2PK",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Invokes unified spawn_pipeline_worker on repair wake so apply_observed_pipeline_choices publishes truthful observedValue choices.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "f24350eede1923a7355678ff10890ce598c426a7",
+        "content": "sha256:f4c8c306efb7a13c45fd91dd6c28ccdf952dad6c55e9466efaefce07a1fd87e4",
+        "locator": {
+          "kind": "symbol",
+          "name": "handle_pipeline_block_message"
+        }
+      },
+      "id": "RLZ-A9ZXYP",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Re-confirms foreground observer after canonical BLOCK verification and before _admit_repair_transition (repair.py:415,429-453,494-515) consumes repairTriggersHandled.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f24350eede1923a7355678ff10890ce598c426a7",
+        "content": "sha256:68b218969dc616790a304e1c95390bc30f16878e6170e09595efd6cc14fd3c23",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_memory_block_trigger"
+        }
+      },
+      "id": "RLZ-G2MSTD",
+      "invariant": "INV-XTE4NE",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Authenticates memory BLOCK triggers via canonical memoryReviewState and refuses with UNSTRUCTURED_REVIEW_DIRECTIVES before spawning repair if any open blocking finding lacks RepairDirectives.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f24350eede1923a7355678ff10890ce598c426a7",
+        "content": "sha256:f4c8c306efb7a13c45fd91dd6c28ccdf952dad6c55e9466efaefce07a1fd87e4",
+        "locator": {
+          "kind": "symbol",
+          "name": "handle_pipeline_block_message"
+        }
+      },
+      "id": "RLZ-V1PA6R",
+      "invariant": "INV-JFZFKH",
+      "origin": {
+        "handoffEntry": "261210-GCP-L5-C2",
+        "leaf": "261210-GCP-L5"
+      },
+      "rationale": "Authenticates canonical memoryReviewState BLOCK verdicts, enforces AR review-round budget and replay protection, writes repair_verdict-r<round>-<8 hex>.json (recorded in repairVerdictPath), and transitions the receipt through starting -> PID publication -> running -> positive release byte.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`verify_memory_block_trigger` authenticates canonical `memoryReviewState` BLOCK rounds and refuses with `UNSTRUCTURED_REVIEW_DIRECTIVES` before spawn when directives are absent.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f24350eede1923a7355678ff10890ce598c426a7",
+            "content": "sha256:68b218969dc616790a304e1c95390bc30f16878e6170e09595efd6cc14fd3c23",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_memory_block_trigger"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`handle_pipeline_block_message` re-confirms the observer outside the receipt lock, admits the repair trigger under `PipelineSeatStore`, and launches via `spawn_pipeline_worker`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f24350eede1923a7355678ff10890ce598c426a7",
+            "content": "sha256:f4c8c306efb7a13c45fd91dd6c28ccdf952dad6c55e9466efaefce07a1fd87e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "handle_pipeline_block_message"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

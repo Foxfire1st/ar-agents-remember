@@ -37,5 +37,5 @@ The canonical role-agent UUID predicate is also used by registry recovery. Recov
 
 
 
-- An exact role-message recipient uses a canonical UUID from a launch receipt. Registry recovery uses the same predicate to select registered IDs for exact lookup. [1]
 
+- An exact role-message recipient uses a canonical UUID from a launch receipt. Registry recovery uses the same predicate to select registered IDs for exact lookup. [1]

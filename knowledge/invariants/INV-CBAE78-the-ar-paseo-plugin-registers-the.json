@@ -14,7 +14,7 @@
     "unoffered_role_providers() and is_role_launch_provider_offered exclude ar-curator-observer from role pickers and runnable_harnesses, and direct role starts raise curator-observer-role-start-refused ahead of the native Antigravity refusal."
   ],
   "exclusions": [
-    "Internal foreground observer creation initiated by cli/role_pipeline_chat.py for opened curator-pipeline seats.",
+    "Internal foreground observer creation initiated by cli/pipeline/observer_session.py for opened curator-pipeline seats.",
     "User-layer curator-pipeline settings admission (governed by INV-BNB5P1)."
   ],
   "id": "INV-CBAE78",
@@ -29,20 +29,20 @@
     "leaf": "261112-BUG-L101",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
   "statement": "The AR Paseo plugin registers the stateless, command-less ar-curator-observer provider with zero paseo/config.json entries, attaches its shared paseo client via agent.open.before and lifecycle hooks independent of host-activity subscription init, classifies it as non-ACP, excludes it from role pickers and runnable_harnesses, and refuses direct role starts with a dedicated curator-observer-role-start-refused error ahead of the Antigravity refusal.",
   "supersedes": [],
   "title": "ar-curator-observer plugin registration, non-ACP status, and picker refusal",
   "writer": {
-    "at": "2026-12-17T05:04:56+01:00",
+    "at": "2026-12-21T03:24:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L101",
+    "leaf": "261112-BUG-L110",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121703-0002-4000-8000-261112000101",
+    "seat": "26122101-0001-4000-8000-261112000110",
     "task": "261112-BUG"
   }
 }

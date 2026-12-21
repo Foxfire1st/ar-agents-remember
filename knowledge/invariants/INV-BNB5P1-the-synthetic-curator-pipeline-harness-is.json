@@ -10,7 +10,7 @@
   },
   "applicability": "User-layer settings parsing, repository-layer merging, choice resolution, and read-only pre-flight checks for curator-pipeline Curator launches and agents-remember curate --check.",
   "conditions": [
-    "CURATOR_PIPELINE_HARNESS stays outside global HARNESS_IDS and is refused on repository-authored layers, orchestration.harnesses, non-curator roles, and authored stepUp.harness, distinct from explicit curator start-call selection of agentId='curator-pipeline' + user-configured profile ID in cli/role_pipeline_dispatch.py:79-97,111-122,161-167,382-384.",
+    "CURATOR_PIPELINE_HARNESS stays outside global HARNESS_IDS and is refused on repository-authored layers, orchestration.harnesses, non-curator roles, and authored stepUp.harness, distinct from explicit curator start-call selection of agentId='curator-pipeline' + user-configured profile ID in cli/pipeline/options.py:66-142 and cli/pipeline/dispatch.py:354.",
     "Curator dispatch, admission, and options evaluate one host-free effective decision honoring explicit step_up, afterTries, retained leaf step-up, and INV-N7G6M8 override precedence so step-up routes out of curator-pipeline (resolving omitted stepUp.harness to orchestration.spawn.harness without inheriting pipeline profile names).",
     "When user-layer roles.curator or rolesPerLevel.*.curator resolves curator-pipeline, repository-layer curator harness/model/extraArgs overrides are stripped.",
     "Profile resolution matches exact case-sensitive profile IDs without fuzzy fallback, host_seat pre-flight refuses non-Claude harnesses on pinned Paseo, dispatch and pre-flight compute prompt budgets with profile.effective_max_tokens, and run_profile_preflight verifies OpenAI-compatible structuredOutput capability via probe_openai_structured_output."
@@ -30,20 +30,20 @@
     "leaf": "261210-GCP-L4",
     "task": "261210-GCP"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "The synthetic 'curator-pipeline' harness is configured in settings solely on user-layer orchestration.roles.curator.harness and orchestration.rolesPerLevel.*.curator.harness (never in HARNESS_IDS, orchestration.harnesses, non-curator roles, authored stepUp.harness, or repository-authored settings layers), while explicit curator start-call overrides may still select agentId='curator-pipeline' with a user-configured profile ID (cli/role_pipeline_dispatch.py:79-97,111-122,161-167,382-384); it yields to user-authored step_up / automatic afterTries / retained leaf step-up via one host-free effective Curator decision (falling back to orchestration.spawn.harness when a stepUp row omits harness without leaking 'curator-pipeline' or a pipeline profile name while preserving explicit override precedence per INV-N7G6M8), strips repository-layer curator overrides when user settings resolve curator-pipeline, clears effort/serviceTier/mode/featureValues/extraArgs without leaking pipeline profile names into explicit Paseo overrides, resolves profiles by exact case-sensitive ID only, enforces Claude-only host_seat serverExclusion before mutation, budgets prompts with profile.effective_max_tokens, and exposes read-only agents-remember curate --check including live OpenAI-compatible structuredOutput probing.",
+  "statement": "The synthetic 'curator-pipeline' harness is configured in settings solely on user-layer orchestration.roles.curator.harness and orchestration.rolesPerLevel.*.curator.harness (never in HARNESS_IDS, orchestration.harnesses, non-curator roles, authored stepUp.harness, or repository-authored settings layers), while explicit curator start-call overrides may still select agentId='curator-pipeline' with a user-configured profile ID (cli/pipeline/options.py:66-142 and cli/pipeline/dispatch.py:354); it yields to user-authored step_up / automatic afterTries / retained leaf step-up via one host-free effective Curator decision (falling back to orchestration.spawn.harness when a stepUp row omits harness without leaking 'curator-pipeline' or a pipeline profile name while preserving explicit override precedence per INV-N7G6M8), strips repository-layer curator overrides when user settings resolve curator-pipeline, clears effort/serviceTier/mode/featureValues/extraArgs without leaking pipeline profile names into explicit Paseo overrides, resolves profiles by exact case-sensitive ID only, enforces Claude-only host_seat serverExclusion before mutation, budgets prompts with profile.effective_max_tokens, and exposes read-only agents-remember curate --check including live OpenAI-compatible structuredOutput probing.",
   "supersedes": [],
   "title": "User-layer curator-pipeline admission, hijack block, and pre-flight",
   "writer": {
-    "at": "2026-12-20T13:31:59+01:00",
+    "at": "2026-12-21T03:24:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L108",
+    "leaf": "261112-BUG-L110",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122011-0002-4000-8000-261112000108",
+    "seat": "26122101-0001-4000-8000-261112000110",
     "task": "261112-BUG"
   }
 }

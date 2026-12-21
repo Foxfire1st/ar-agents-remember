@@ -103,7 +103,7 @@ protocol.
 
 ### Repo-Internal References
 
-- CLI dispatch (`--daemon`/`--status`/`--stop`) and the `--no-access-log` child flag. [1]
+- CLI flag declarations (`--daemon`/`--status`/`--stop`, `--no-access-log`) and daemon command dispatch. [1]
 
 - The `dashboard` settings key (`DashboardSettings`: autoStart, port) it consumes. [2]
 

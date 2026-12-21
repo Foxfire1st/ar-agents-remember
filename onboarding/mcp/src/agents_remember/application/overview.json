@@ -6036,7 +6036,7 @@
         },
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:64f996fc0ef576998b70475499dfe493ca03ceafeb0f1e7e4a979aa8b21b075c",
             "locator": {
               "kind": "symbol",
@@ -6671,32 +6671,8 @@
       ]
     },
     "480": {
-      "note": "Native sibling preparation, held delivery and scope-based retirement stay distinct from task acceptance. Anchor: `_launch_prepared_role_session`, `dispatch_leaf_set`",
+      "note": "Native sibling preparation, held delivery and scope-based retirement stay distinct from task acceptance. Anchor: `_launch_prepared_role_session`, `dispatch_leaf_set`\n\nAnchor: `_launch_prepared_role_session`; `dispatch_leaf_set`",
       "targets": [
-        {
-          "anchor": {
-            "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
-            "content": "sha256:18ab34d71474cc78cf90e8f289f15c2e7ccb4ca736bf2c8b24c9bb8b8d8fe9fa",
-            "locator": {
-              "kind": "symbol",
-              "name": "_launch_prepared_role_session"
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
-            "content": "sha256:e231c66b302c0c4466c9f205148c0193f4ae30fbe02a06fe78e6e0d506ed72b0",
-            "locator": {
-              "kind": "symbol",
-              "name": "dispatch_leaf_set"
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
-          },
-          "kind": "code"
-        },
         {
           "anchor": {
             "blob": "7aec14233d68aae37844e982b0e29cb3ac03b293",
@@ -6725,7 +6701,7 @@
         },
         {
           "anchor": {
-            "blob": "828cbe8df7835d41ad985938b858d959015eac7c",
+            "blob": "62d63a284783ba4799cae561c4cca9216d37e63b",
             "content": "sha256:180588d05a4adb7c4b6dfb122c1b37e8fc06ae4ae95b13cda5e780c6e51c95b3",
             "locator": {
               "end": 31,
@@ -6738,14 +6714,25 @@
         },
         {
           "anchor": {
-            "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
-            "content": "sha256:c33a2da0222772aae7692fb1c80eaf1ae61aab3c018e5cbc2b0c1c50c2f29ac2",
+            "blob": "1cb78a9adec6ea1a69df8fadb06f6d847a0b53f5",
+            "content": "sha256:2fe9bd21a72f9c73a0b7bb4383d2eade96471f3ba167a841d3e3ad62a8e74e3b",
             "locator": {
               "end": 166,
               "kind": "line_range",
               "start": 89
             },
             "path": "mcp/src/agents_remember/cli/role_retire.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "801e28bec5254d8bdae9056c413ee48f6b64c735",
+            "content": "sha256:e3a58e0ba5d17b6eafe956b66baf0aea0dc0ed1c0b58ffae195d8e95b3e1dd70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
           },
           "kind": "code"
         }

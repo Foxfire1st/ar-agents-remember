@@ -207,8 +207,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2c795230a488e31ddb68e29285dce1df9b92d754",
-            "content": "sha256:69cc040d21ead37f40516ed1125d87423f3ad9fbcbddccda45a7e6282183bc38",
+            "blob": "4e392c4dd38d56248b8e6d1883ed3aedfb078bd5",
+            "content": "sha256:c667c601e7636f7ff0d147caff66bc875bfe43122d221ef8647946a014cc4a3c",
             "locator": {
               "kind": "file"
             },
@@ -223,8 +223,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2c795230a488e31ddb68e29285dce1df9b92d754",
-            "content": "sha256:69cc040d21ead37f40516ed1125d87423f3ad9fbcbddccda45a7e6282183bc38",
+            "blob": "4e392c4dd38d56248b8e6d1883ed3aedfb078bd5",
+            "content": "sha256:c667c601e7636f7ff0d147caff66bc875bfe43122d221ef8647946a014cc4a3c",
             "locator": {
               "kind": "file"
             },

@@ -19,7 +19,7 @@ Settle a start's selection and request binding before any stage writes, and say 
 - Cold preparation runs under the dispatch lock. [5]
 
 
-- The three decisions and their order. [1]
 
+- The three decisions and their order. [1]
 
 - A request with a binding but no receipt is not prepared again, and an existing receipt is reconciled without a second preparation. [4]

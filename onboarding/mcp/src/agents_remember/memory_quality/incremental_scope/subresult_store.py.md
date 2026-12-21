@@ -29,8 +29,7 @@ readable files (`_read_regular_file`, `subresult_store.py:129-143`). Refusals ar
 
 ### Conventions
 
-The store is a pure content-addressed object store for the reviewed R07 executor; it never scans,
-lists newest results, or evicts objects — capacity refusal names the reclamation owner instead.
+The store is a pure content-addressed object store for the reviewed R07 executor: `load` performs direct digest lookup without scanning, whereas `publish` (`:57`) calls `_require_capacity` (`:98-105`), which enumerates stored objects to check count and byte limits; it never lists newest results or evicts objects — capacity refusal names the reclamation owner instead.
 
 ### Invariants And Boundaries
 
@@ -62,8 +61,8 @@ newest-result search.
 - Capacity and object-safety boundaries are enforced with typed refusals. [2]
 
 
-- Atomic writes come from the kernel-owned writer. [3]
 
+- Atomic writes come from the kernel-owned writer. [3]
 
 - The content-addressed store owns exact publish/load addressing and capacity checks; its source contract is the authority. [4]
 

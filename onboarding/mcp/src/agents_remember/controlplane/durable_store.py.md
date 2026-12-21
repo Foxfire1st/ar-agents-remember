@@ -14,37 +14,9 @@ This concentration was introduced after independent store implementations lost w
 
 Dashboard-owned appends announce before mutation and capture the writing descriptor's identity while the existing cooperating-writer lock is held. Empty batches record no effect. A writer ignoring that lock can land in the flush-to-fstat window; accepted behavior recovers this named race through independent full healing, not an immediate identity-perfect guarantee.
 
-### Historical 260731-EFA-L5 Evidence Account
+### Current Durability Test Scope
 
-The original curation recorded base-commit rates as historical source claims, not retained run artifacts. The detailed historical module docstring has since been reduced to the current contract, so the rates below are preserved as earlier observations; they are not claims that the present docstring contains those measurements. The original account and its qualification remain in Update History. The current harness sensitivity and durability assertions remain separately checkable.
-
-| Store                | Historical base-commit loss attribution                      | Compaction owner declared here |
-| --- | --- | --- |
-| attention-dismissals | 31.45 percent — corroborated at four sites (the historical docstring, `agent_notifier_signals.py`, `test_durable_store_contract.py`, `test_observer_projection.py`). The "127 of 2000 writes raising `FileNotFoundError`" beside it is the historical docstring only | dashboard |
-| gate                 | 11.50 percent — corroborated at three sites (the historical docstring, `store.py`, `test_interaction_retention.py`). The "100 percent in the forced-window scenario" beside it is `store.py` only, but see the note below: that one is asserted by a test | mcp |
-| supervisor-signals   | 10.50 percent — the historical docstring only                           | dashboard |
-| expectation-rows     | 10.20 percent — the historical docstring only                           | dashboard |
-| orchestration-nudges | 9.20 percent — the historical docstring only                            | dashboard |
-| operator-inbox       | 0.00 percent — the historical docstring only; it already held a lock    | none, the declared exception |
-
-**The one base-commit fact a reader can check in one step** is not a rate:
-`test_controlplane_store_durability.py::HarnessSensitivityTests::test_the_forced_scenario_detects_loss_in_the_base_commit`
-`git archive`s `e52edaf5` and asserts `lost == 1` for each of the five unlocked stores in
-`forced_lost_update`, and `0` for operator-inbox. That the scenario attempts exactly one record is
-structural (`run_forced_lost_update` forces a single append into the read-to-replace window) and is
-pinned against the current tree by `MultiProcessDurabilityTests`' `attempted == 1`, so the gate
-row's "100 percent in the forced window" is that assertion read as a rate. It is also what proves
-the harness measures the defect rather than something else.
-
-**Against the current tree**, `test_controlplane_store_durability.py::MultiProcessDurabilityTests`
-asserts less than "all six stores", and both narrowings matter. `lost == 0` (with
-`stragglers == []`) holds in all three scenarios — but over six stores in `forced_lost_update` and
-`stress`, and over **five** in `forced_unlink`, which runs over `APPEND_CASES`. Attention-dismissals
-is excluded there by construction: it has no `append` at all, so it cannot be stranded in an
-unlinked inode, and its lost-update exposure is covered by the first scenario instead.
-`torn_lines == 0` is asserted in the **`stress` scenario only**, as are `append_error_count == 0`
-and `reclaim_error_count == 0` — the latter two in their own stress run against their own root, with
-the "the run actually happened" guards repeated so a zero is never reported over zero write calls.
+In the current tree, `test_controlplane_store_durability.py` (`:85-140`, backed by `_store_durability.py:150-157`) exercises forced lost updates against the two surviving stores (`GateStore` and `AttentionDismissalStore`), verifying `lost == 0` under lock. Earlier six-store base-commit loss figures and retired sensitivity/stress suites from the pre-retirement epoch are no longer current tests or operative guidance.
 
 The store that looked safest was the worst, and the reason is worth keeping. Attention-dismissals
 has a single writer, so an earlier draft of this leaf left it unlocked on exactly that ground. But
@@ -151,14 +123,17 @@ The split is deliberate and must not be filed as an inconsistency.
   enforcement fold could drop an `applied` marker, and the fold would conclude the approval was
   never consumed — re-opening the replay window a human approval exists to close.
 - **Tolerant, for projection.** The dashboard tick must degrade, not crash: one unparseable row
-  must not 500 an endpoint or freeze the fleet-wide projection. A tolerant read never writes back
-  what it read, so a skipped line is skipped for the duration of one tick.
+  must not 500 an endpoint or freeze the fleet-wide projection. A standalone tolerant `read()`
+  never writes back what it read, so a skipped line is skipped for that read alone — distinct from
+  `AttentionDismissalStore.dismiss` and `reconcile` (`attention_dismissals.py:152-171,196-236`),
+  which intentionally rewrite under `exclusive_access` and permanently drop malformed, retired, or
+  duplicate rows (even when logical membership is unchanged).
 
 The current declared split is gate (strict authority input) versus attention dismissals
-(tolerant disposable UI acknowledgements). Gate rewrites use strict input; attention rewrites
-may permanently drop malformed rows only while those rows carry no mutation authority. Before
-using a tolerant log to suppress or permit a mutation, move its read/rewrite path to strict
-validation in the same change.
+(tolerant disposable UI acknowledgements). Gate rewrites use strict input; attention `dismiss` and
+`reconcile` rewrites permanently drop malformed, retired, or duplicate rows only while those rows
+carry no mutation authority. Before using a tolerant log to suppress or permit a mutation, move its
+read/rewrite path to strict validation in the same change.
 
 <details>
 <summary>Historical six-store read-policy census — not current caller guidance</summary>
@@ -222,11 +197,13 @@ The kernel's double-open probe checks actual exclusion on each lock path instead
 
 - The rule is one uninterrupted log hold across the read, filter and rewrite, not a
   particular helper shape. Current attention writes are `AttentionDismissalStore.dismiss`
-  (`attention_dismissals.py:120-139`) and `reconcile` (`:164-191`); both read inside
-  `exclusive_access` and call `_replace`, whose `rewrite_lines` requires the hold. `reconcile`
-  reclaims only occurrences proved ended or gone by actual complete observations; unread or
-  failed kinds prove no removal, and an unchanged set performs no physical write. There is no
-  current `prune_lifecycles` or `_prune_locked` method. `GateStore.delete` and `compact` still
+  (`attention_dismissals.py:152-171`) and `reconcile` (`:196-236`); both read inside
+  `exclusive_access` and call `_replace` (whose `rewrite_lines` requires the hold).
+  `reconcile` reclaims only occurrences proved ended or gone by actual complete observations
+  (unread or failed kinds prove no removal); it still rewrites whenever malformed, retired, or
+  duplicate raw rows were dropped (`dropped > 0` or `len(bounded) != len(records)` at `:229-232`),
+  performing no physical write only when both raw rows and logical membership are unchanged. There
+  is no current `prune_lifecycles` or `_prune_locked` method. `GateStore.delete` and `compact` still
   read/filter/replace inside one hold (`store.py:258-299`). What must never happen is locking
   the write half alone: `require_lock_held` catches an unlocked replacement but cannot prove
   that the caller's earlier read and filter occurred under the same uninterrupted hold.
@@ -282,7 +259,7 @@ No configured external domain documentation source.
 
 ### Repo-Internal References
 
-- Current attention writes read and replace under one store hold; reconciliation uses actual observations rather than lifecycle pruning. [12]
+- Current attention writes (`dismiss` and `reconcile`) read and replace under one store hold; reconciliation uses actual observations and rewrites dropped malformed, retired, or duplicate rows. [12]
 
 - The lock-at-replacement check cannot prove the earlier read was inside the same hold; retained gate delete/compact do hold across the full sequence. [13]
 - The current read-policy split is strict gate authority versus tolerant non-authoritative attention acknowledgements. [14]
@@ -318,7 +295,7 @@ longer rely on the earlier undeclared-process bypass.
 - Rewrite refuses without a hold; append and rewrite targets retain containment. [5]
 - Current raw read, single/batched durable append and atomic rewrite. [6]
 Historical reference 7 in the preserved F001 card records the removed explicit migration helper; it is not a current callable or migration instruction.
-- Per-call temporary names and atomic publication have one kernel owner. [8]
 
+- Per-call temporary names and atomic publication have one kernel owner. [8]
 
 - Watcher exclusion derives the shared lock suffix and filters every directory. [10]

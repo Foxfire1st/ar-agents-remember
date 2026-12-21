@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans five modules from kernel/atomic_write.py through PipelineSeatStore and shared cli/ callers and prevents concurrent receipt writers or umask drift from corrupting guided seat state or permissions."
+  },
+  "applicability": "Every guided-pipeline Curator receipt lock, read-modify-write transition, and atomic file write across cli/pipeline/, cli/curate.py, cli/role_receipt_files.py, kernel/atomic_write.py, and all six shared cli/ receipt callers.",
+  "conditions": [
+    "Initial guided receipt creation uses PipelineSeatStore.create_new -> role_receipt_files._create_receipt (os.link no-clobber); held-store generation rollover uses PipelineSeatStore.advance_generation -> _commit under exclusive_file_lock; read-modify-write replacement across cli/pipeline/ and the six shared cli/ callers executes through PipelineSeatStore.transition under exclusive_file_lock with optional SeatIdentityGuard (seat_store.py:480) and opt-in check_repair_round (:298).",
+    "Receipt replacement routes through canonical _write_receipt -> role_receipt_files._replace_receipt_bytes -> kernel.atomic_write.atomic_write_text(..., mode=0o600) enforcing POSIX fchmod 0o600 regardless of process umask.",
+    "role_held_reconcile.py clears staged pendingLines only after tx.committed succeeds."
+  ],
+  "exclusions": [
+    "Ordinary Paseo-hosted role receipts outside guided-curation-pipeline executionKind."
+  ],
+  "id": "INV-Y5KK6A",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/pytest -n0 mcp/tests/test_curation_pipeline_rails.py mcp/tests/test_atomic_write.py mcp/tests/test_deferred_held_seat.py && mcp/.venv/bin/pytest -n0 -m integration mcp/tests/test_curator_pipeline_r100_integration.py -> 27 passed + asserted overlap.py (F01 umask 0o0/0o777 -> 0o600; receipt lines 1 transition 1 canonical write 1) & rail.py (branch-aware negative controls & role_held_reconcile.py in gate)"
+      ],
+      "path": "261112-BUG-L110-curator-phase1"
+    },
+    "handoffEntry": "BUG-R110@v1 §2.1-seat-store",
+    "leaf": "261112-BUG-L110",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "All guided-pipeline receipt locking and persistence under cli/pipeline/ and all 6 shared cli callers (including role_held_reconcile.py:flush_pending_lines, _clear_unresolved_open_fence, and _keep_pending_retry_unknown) routes through PipelineSeatStore in cli/pipeline/seat_store.py using exclusive_file_lock, canonical _write_receipt, and kernel.atomic_write.atomic_write_text(..., mode=0o600) with POSIX fchmod enforcement, clearing staged pendingLines only after tx.committed.",
+  "supersedes": [],
+  "title": "Single-writer PipelineSeatStore with 0o600 POSIX fchmod persistence",
+  "writer": {
+    "at": "2026-12-21T03:24:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L110",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122101-0001-4000-8000-261112000110",
+    "task": "261112-BUG"
+  }
+}

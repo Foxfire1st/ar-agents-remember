@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "31e3462752b677f2279297b45ca1656e68e058a9",
+        "blob": "510fdbbb3e16f514ad5b677a0383813c74496d27",
         "content": "sha256:4fd3784ce04e4e5ae8406b0ef60888b032582da1c1896b2cf5a8d97051be5532",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "31e3462752b677f2279297b45ca1656e68e058a9",
+        "blob": "510fdbbb3e16f514ad5b677a0383813c74496d27",
         "content": "sha256:8c3ab687a9671038c9da4b38f073c5f41cb3274ffd4f73391f60663b8780aa13",
         "locator": {
           "kind": "symbol",
@@ -34,6 +34,40 @@
         "handoffEntry": "BUG-R96@v3 §5",
         "leaf": "261112-BUG-L96"
       }
+    },
+    {
+      "anchor": {
+        "blob": "510fdbbb3e16f514ad5b677a0383813c74496d27",
+        "content": "sha256:5960de2754e4d4570781af9938113c08f1e20bd8766dc5cedc8a9622146d8dc1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_code_result_stores_no_stamp"
+        }
+      },
+      "facet": "Checks that a recorded code result leaves memory_round_stamp as None.",
+      "id": "PRF-VX7P1N",
+      "invariant": "INV-XTE4NE",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "510fdbbb3e16f514ad5b677a0383813c74496d27",
+        "content": "sha256:cf57482cf8662555221108c0a0d1cc653ece3073708839652c51cedef9149a47",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_memory_round_stores_the_passed_tree_and_its_recorder"
+        }
+      },
+      "facet": "Records a code review result and asserts the serialized code-round verdict while keeping memory stamps absent.",
+      "id": "PRF-WT8CVB",
+      "invariant": "INV-XTE4NE",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
+        "leaf": "261112-BUG-L110"
+      }
     }
   ],
   "realizes": [],
@@ -43,8 +77,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31e3462752b677f2279297b45ca1656e68e058a9",
-            "content": "sha256:cdc9adc399d950cf3b34acca2183807306ed501add8b573bc32a94be4207d52c",
+            "blob": "510fdbbb3e16f514ad5b677a0383813c74496d27",
+            "content": "sha256:7cb9fd53c7e208490e50027e75b4ac1813c63d7f56e84893112a3ac0698e593e",
             "locator": {
               "kind": "file"
             }
@@ -58,8 +92,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31e3462752b677f2279297b45ca1656e68e058a9",
-            "content": "sha256:cdc9adc399d950cf3b34acca2183807306ed501add8b573bc32a94be4207d52c",
+            "blob": "510fdbbb3e16f514ad5b677a0383813c74496d27",
+            "content": "sha256:7cb9fd53c7e208490e50027e75b4ac1813c63d7f56e84893112a3ac0698e593e",
             "locator": {
               "kind": "file"
             }
@@ -73,7 +107,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31e3462752b677f2279297b45ca1656e68e058a9",
+            "blob": "510fdbbb3e16f514ad5b677a0383813c74496d27",
             "content": "sha256:38308e9bdd921a653e74c7f00aec5143e8393fb0f64da94f26a0788c54b44fd9",
             "locator": {
               "kind": "symbol",

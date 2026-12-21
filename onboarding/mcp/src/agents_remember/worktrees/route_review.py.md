@@ -32,10 +32,8 @@ Under R03 `build_route_review` now stamps per-evidence-file SHA-256 digests
 (`_stamp_evidence_digests`), builds the `route-review/v1` dependency declaration (code tree,
 task intent, every evidence-bytes edge, validator), and computes `recordDigest` over the record's
 canonical JSON (source owners: `build_route_review`, `_stamp_evidence_digests`; native references below).
-`_require_evidence_files` rechecks the stamped verdict and route evidence through digest-based currentness: `_evidence_file_sha256` names
-`route-review-evidence-outside-task` / `route-review-evidence-missing` / `route-review-evidence-stale`
-when evidence bytes change after publication
-(source owners: `_evidence_file_sha256`; native references below).
+`_require_evidence_files` (`:547-558`) rechecks the stamped verdict and route evidence by comparing live digests from `_evidence_file_sha256` (`:642-662`, which enforces containment/existence and raises `route-review-evidence-outside-task` / `route-review-evidence-missing`) against the stored SHA-256 digests and raising `route-review-evidence-stale` when evidence bytes change after publication
+(source owners: `_require_evidence_files`, `_evidence_file_sha256`; native references below).
 `require_current_route_review_task_intent` and `_require_current_dependencies` refuse
 `route-review-task-intent-missing`, `evidence-dependencies-missing`, or
 `route-review-dependencies-stale` when the declared inputs no longer match the current record

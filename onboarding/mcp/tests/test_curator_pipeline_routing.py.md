@@ -14,10 +14,12 @@ Defines `CuratorPipelineRoutingTests` with seven subtest-packed test methods (`t
 
 ## Relationships
 
-Delegates subtest suites to [curator_pipeline_audit_support.py](curator_pipeline_audit_support.py.md), [curator_pipeline_identity_support.py](curator_pipeline_identity_support.py.md), [curator_pipeline_lifecycle_support.py](curator_pipeline_lifecycle_support.py.md), and [curator_pipeline_routing_support.py](curator_pipeline_routing_support.py.md). Covers [preflight.py](../src/agents_remember/application/curation_pipeline/backends/preflight.py.md), [lease.py](../src/agents_remember/application/curation_pipeline/lease.py.md), [curate_execution.py](../src/agents_remember/cli/curate_execution.py.md), [role_pipeline_seat.py](../src/agents_remember/cli/role_pipeline_seat.py.md), [role_pipeline_dispatch.py](../src/agents_remember/cli/role_pipeline_dispatch.py.md), [role_pipeline_intake.py](../src/agents_remember/cli/role_pipeline_intake.py.md), and [product_start_message.py](../src/agents_remember/cli/product_start_message.py.md).
+Delegates subtest suites to [curator_pipeline_audit_support.py](curator_pipeline_audit_support.py.md), [curator_pipeline_identity_support.py](curator_pipeline_identity_support.py.md), [curator_pipeline_lifecycle_support.py](curator_pipeline_lifecycle_support.py.md), and [curator_pipeline_routing_support.py](curator_pipeline_routing_support.py.md). Covers [preflight.py](../src/agents_remember/application/curation_pipeline/backends/preflight.py.md), [lease.py](../src/agents_remember/application/curation_pipeline/lease.py.md), [curate_execution.py](../src/agents_remember/cli/pipeline/curate_execution.py.md), [seat_store.py](../src/agents_remember/cli/pipeline/seat_store.py.md), [dispatch.py](../src/agents_remember/cli/pipeline/dispatch.py.md), [intake.py](../src/agents_remember/cli/pipeline/intake.py.md), and [product_start_message.py](../src/agents_remember/cli/product_start_message.py.md).
 
 ## Evidence
 
+
 - Proves user-layer-only `curator-pipeline` admission, repo-layer hijack refusal, `curate --check`, unified writer lease exclusion, PID-triple liveness, SIGTERM deferral, and pipe-#2 EOF spawn abort. [1]
+
 
 - Proves checked Reviewer code-PASS intake, `product_start_message` exemption, terminal occupancy, Cloud `innerSeatIds` owed-debt archival, direct Reviewer delivery, canonical memory PASS verification, and Dashboard options/Paseo-down fallback. [2]

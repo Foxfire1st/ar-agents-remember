@@ -52,8 +52,8 @@ rendered as a real markdown link). Both are sprint-only by validator
 Seats and `integrationBranch` use `is_sprint`, which also accepts a master retaining a retirement row;
 seat roles are unique among planned/active seats (a retired → active
 succession of the same role is the only reading consistent with a `state` field). The role
-altitudes are declared here once — `SPRINT_ROLES` (architect/orchestrator/
-investigator), `MASTER_ROLES` (manager), and `LEAF_ROLES` (worker/reviewer/curator) — while
+altitudes are declared here once (`document.py:94`) — `SPRINT_ROLES` (architect/orchestrator/
+investigator), `MASTER_ROLES` (manager), and structural `LEAF_ROLES` (worker/reviewer/curator/consolidator; distinct from ordinary vs consolidation leaf seat selection in `tasks/consolidation_task.py`) — while
 `REVIEWER_ALTITUDES` explicitly makes reviewer the one polymorphic role across sprint, master, and
 leaf review manifestations. `SprintSeat` consequently permits reviewer alongside the ordinary
 sprint roles. `document_refs` re-exports these definitions (importing from it here would cycle).
@@ -121,8 +121,7 @@ The route-review record is self-content-addressing. `RouteReviewUnit` carries
 `evidenceSha256` per evidence file, and `RouteReviewRecord` carries `verdictSha256`,
 `dependencies` (the typed `route-review/v1` declaration), and `recordDigest`. The record validator
 requires all content-addressing fields together, validates the declaration against the route-review
-policy, and forces `recordDigest` to equal the canonical SHA-256 of the record's own JSON bytes
-cit:([`RouteReviewUnit`, `RouteReviewRecord`], mcp/src/agents_remember/tasks/route_review.py:36-50; mcp/src/agents_remember/tasks/route_review.py:140-198).
+policy, and forces `recordDigest` to equal the canonical SHA-256 of the record's own JSON bytes (`RouteReviewUnit` lives in `tasks/route_review.py:42-56` and `RouteReviewRecord` lives in `tasks/route_review.py:334-402`, distinct from the earlier approved-round/review-state definitions in `tasks/route_review.py`).
 
 ### Invariants And Boundaries
 
@@ -206,7 +205,7 @@ the architect's approval) through `task_doc`. Absent means no declaration, and e
   (`REQUIREMENT_REF_PATTERN`, `<stable ID>@v<n>`, ruling Q5). The patterns are imported from
   `models/knowledge_files/planned.py`; the task plane checks shape only and never reads knowledge, so an ID
   the memory does not hold is the worklist's `subject_unknown` fact.
-- **`_check_expected_knowledge_effects`**, called with the document’s requirements, retains the master/nonempty/duplicate-key checks. When requirements contains typed `ApprovedRequirementPacketRef` entries, each declared `requirementRef` must match a listed `stableId@version`; unknown references refuse. With no typed packets this added membership check does not apply. This schema-only check neither reads packet contents nor approves a requirement. Two declarations with the same subject/effect still collide even under different references.
+- **`check_expected_knowledge_effects`** (`tasks/expected_effects_check.py:35`, invoked from `document.py:1130`, while `:206` defines the structural `LEAF_ROLES` registration role set), called with the document’s requirements, retains the master/nonempty/duplicate-key checks. When requirements contains typed `ApprovedRequirementPacketRef` entries, each declared `requirementRef` must match a listed `stableId@version`; unknown references refuse. With no typed packets this added membership check does not apply. This schema-only check neither reads packet contents nor approves a requirement. Two declarations with the same subject/effect still collide even under different references.
 - It is classified `NORMATIVE_INTENT`, unlike `knowledgeMaintenanceScope`: it is in the `task-intent/v1`
   allowlist as an optional slot, so a declaration changes the leaf's intent digest while an absent one leaves
   every existing digest unchanged (`task_intent.py`).
@@ -334,5 +333,6 @@ Current finalization does not append that exact decision; it stamps own `complet
 
 
 - The route-review record validates its typed dependency declaration and self-digest. [13]
+
 
 - Launch scope opts in to review-only tolerance and forwards the same request reason. [25]

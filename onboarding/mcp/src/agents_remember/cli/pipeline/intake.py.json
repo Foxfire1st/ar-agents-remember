@@ -1,0 +1,125 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/intake.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
+        "content": "sha256:39be1e02513a865f55f0fd02e20cb92bcc0d7521ca04f5850f77ae6952bf89fa",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_held_pipeline_seat"
+        }
+      },
+      "id": "RLZ-7E5MJV",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Invokes unified spawn_pipeline_worker when opening a held seat so apply_observed_pipeline_choices publishes truthful observedValue choices.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
+        "content": "sha256:17937ae739bfc6342f2fb6b0d561bef55e8e9ed1fe5d83849ced981bc4c49931",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_code_pass_evidence"
+        }
+      },
+      "id": "RLZ-D1Q24G",
+      "invariant": "INV-XQVGGW",
+      "origin": {
+        "handoffEntry": "E-L4-SEAT",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Validates canonical code reviewState PASS evidence and live candidateIdentity against the recorded code round for checked guided intake (delivery and canonical memory PASS belong to delivery_handoff.py:238 and memory_pass.py:154).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
+        "content": "sha256:39be1e02513a865f55f0fd02e20cb92bcc0d7521ca04f5850f77ae6952bf89fa",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_held_pipeline_seat"
+        }
+      },
+      "id": "RLZ-G1K5TM",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Attaches foreground observer before spawning held-to-open curation and preserves execution.kind='paseo-agent' during PID publication and open return.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
+        "content": "sha256:caa2392e332ebee3f110a82f1ae5090e1e824662d059973d3124f1d7b2868a89",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_canonical_code_pass_state"
+        }
+      },
+      "id": "RLZ-V09PFX",
+      "invariant": "INV-XTE4NE",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Single zero-regex canonical code-PASS predicate used by both verify_code_pass_evidence and curate_execution._verify_checked_code_lane, rejecting absent/withdrawn producerChecksConfirmed and zero-finding block while authorizing legal same-round corrections.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`validate_canonical_code_pass_state` enforces the zero-regex canonical `reviewState` code-PASS predicate (verdict, `producerChecksConfirmed`, closure, and `routeReview` when present).\n\nAnchor: `validate_canonical_code_pass_state`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
+            "content": "sha256:f707c036ead56ddc0af5342379773ff57dab3f1ac5b1b56bee077ca9e7117302",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`verify_code_pass_evidence` and `determine_direct_start_intake` compare live `candidateIdentity` against canonical `reviewState` or admit explicit direct-start standalone-dashboard mode without Markdown scraping.\n\nAnchor: `verify_code_pass_evidence`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
+            "content": "sha256:f707c036ead56ddc0af5342379773ff57dab3f1ac5b1b56bee077ca9e7117302",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`open_held_pipeline_seat` validates checked Reviewer evidence on held wakes, attaches the foreground observer, and spawns the detached worker via `spawn_pipeline_worker`.\n\nAnchor: `open_held_pipeline_seat`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
+            "content": "sha256:f707c036ead56ddc0af5342379773ff57dab3f1ac5b1b56bee077ca9e7117302",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

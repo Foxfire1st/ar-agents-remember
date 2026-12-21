@@ -363,4 +363,5 @@ The explainer reads canonical reports from the selected leaf's execution receipt
 
 - Retained reference account (no fresh execution or acceptance inferred): The child-admission seal is deleted: the parent-series helper is now resolution only and no lifecycle cell refuses a leaf. [11]
 
+
 - `worktrees/review/directives.py` enforces fail-closed `candidateTree` directive validation for `worktrees/review_history.py::record_task_review`. [124]

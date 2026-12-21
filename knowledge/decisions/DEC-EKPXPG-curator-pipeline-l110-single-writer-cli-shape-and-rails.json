@@ -1,0 +1,145 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed the ratified 17-module cli/pipeline/ layout (e7caf251), no package-total LOC cap (M1710), <= 2 CLI regex and single-writer AST rails, and approved three-file upstream seams (58ecf540, 84645463) against the original 6-file <= 4,000L target and constrains all future cli/pipeline/ and rail edits."
+  },
+  "alternatives": [
+    {
+      "option": "Adopt the ratified 17-module cli/pipeline/ single-writer state machine (e7caf251; plus __init__.py checked with allow_future_annotations=True, every file <= 650L, no hard package-total LOC gate per M1710), delete all 10 legacy cli/role_pipeline*.py + cli/curate_execution.py files with zero shims, ratchet CLI_ROLE_PIPELINE_TOTAL_CEILING from 9 to <= 2 (0 regexes and no re import in intake.py/memory_pass.py/repair.py), enforce branch-aware single-writer receipt ownership exclusively in cli/pipeline/seat_store.py across cli/pipeline/, cli/curate.py, role_receipt_files.py, and all 6 shared cli/ callers, and land the two narrow approved upstream concerns across three files (review_history.py per 58ecf540; task_doc_route_review.py and kernel/atomic_write.py per 84645463).",
+      "reason": "Preserves every structural anti-slop rail (<= 650L/file, <= 2 CLI regexes, 0 verdict-MD regexes, sole receipt writer AST gate, 0 shims, 0 layers.toml exceptions, 0 TS plugin edits) while avoiding artificial code-golfing and closing the canonical code-PASS and private atomic-write seams cleanly.",
+      "status": "chosen"
+    },
+    {
+      "option": "Force a hard <= 4,000 LOC total ceiling and 6-file cap on cli/pipeline/ by compressing or dropping wire/recovery safety logic, or retain CLI_ROLE_PIPELINE_TOTAL_CEILING = 9 from DEC-DKRGTT.",
+      "reason": "Rejected by Developer ruling M1710 (removing hard package-total LOC ceilings) and ratified shape/seam decisions e7caf251, 58ecf540, and 84645463 because hard total-LOC compression degrades readability and safety under C901<=10, whereas ratcheting CLI regexes to <= 2 with 0 verdict-Markdown regexes eliminates the real fragility.",
+      "reconsider_when": "A future explicit Developer ruling reinstates a hard package-total LOC ceiling on cli/pipeline/, changes the single-writer receipt architecture, or alters the <= 2 CLI pipeline regex ceiling.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "cli/pipeline/ enforces <= 650 LOC per file, __init__.py restricted to module docstring plus optional unaliased 'from __future__ import annotations', <= 2 AST regexes total, and 0 regexes / no re import in intake.py, memory_pass.py, and repair.py.",
+    "All 10 obsolete legacy cli/curate_execution.py and cli/role_pipeline_*.py files remain permanently deleted with zero compatibility shims.",
+    "cli/pipeline/seat_store.py is the sole guided pipeline receipt writer, enforced by branch-aware AST inspection across cli/pipeline/, cli/curate.py, role_receipt_files.py, and all six shared cli/ callers.",
+    "No hard package-total LOC ceiling is asserted on cli/pipeline/ or application/curation_pipeline/."
+  ],
+  "context": "BUG-R110@v1 originally targeted consolidating 10 legacy CLI pipeline files into 6 modules under cli/pipeline/ (<= 4,000 LOC total, <= 650 LOC/file, <= 2 regexes, 0 verdict-Markdown regexes, single-writer receipt AST gate). Under Developer ruling M1710 (2026-12-20 17:20 CET, removing hard package-total LOC caps in favor of needed, readable code), ratified layout decision e7caf251, and Ruff complexity/width limits (C901<=10, PLR0913<=5, 100-col), 4,002 AST statements of wire, RPC, liveness, observer, and CAS recovery safety logic decomposed cleanly into 17 cohesive <= 650L modules (+ 1-line docstring-only __init__.py) plus two narrow upstream concerns across three files: canonical code-PASS persistence/forwarding (code-round verdict in worktrees/review_history.py per 58ecf540 and producerChecksConfirmed forwarding in application/task_docs/task_doc_route_review.py per 84645463) and private receipt permissions (optional mode=0o600 with POSIX fchmod in kernel/atomic_write.py per 84645463).",
+  "decider": "Developer M1710 (2026-12-20 17:20 CET), Manager/Architect ratifications (261112-BUG-L110 Decision Log 2026-12-20/21), and BUG-R110@v1",
+  "id": "DEC-EKPXPG",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": "INV-RTVZNK"
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-Y5KK6A"
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-YS0D5Q"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:7e2ea2af08af436e8aeb569a9dc1c9a17ea75c9137fc9bb97a6612121d290752",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_single_writer_receipt_ownership"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:cf0e4fdea512f82dba938165df27529a43828125bcdb61e0357cdb661f95a732",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_regex_ceilings"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:c23ed2f4c481fcebdd74279bce5aac2fb4e7aa65d06ddbe514436f544b69aec6",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_new_file_size_ceilings"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:c23ed2f4c481fcebdd74279bce5aac2fb4e7aa65d06ddbe514436f544b69aec6",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_new_file_size_ceilings"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:7e2ea2af08af436e8aeb569a9dc1c9a17ea75c9137fc9bb97a6612121d290752",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_single_writer_receipt_ownership"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:cf0e4fdea512f82dba938165df27529a43828125bcdb61e0357cdb661f95a732",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_regex_ceilings"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261112-BUG-L110-curator-phase1"
+    },
+    "handoffEntry": "dec-l110-rails",
+    "leaf": "261112-BUG-L110",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [
+    "DEC-DKRGTT"
+  ],
+  "writer": {
+    "at": "2026-12-21T03:24:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L110",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122101-0001-4000-8000-261112000110",
+    "task": "261112-BUG"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/options.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+        "content": "sha256:7ede5cbe042af21c84be67d8bcc30a9e71fa10925161156e48970b7a3cff8e51",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolve_effective_curator_decision"
+        }
+      },
+      "id": "RLZ-D53ZRG",
+      "invariant": "INV-XTE4NE",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Computes host-free Curator step-up and RoleAgentOverride | None selection without unused alternative override shapes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+        "content": "sha256:fc37bf5420686d82f2796996cc10807905871348e25770d33c49e1756446f133",
+        "locator": {
+          "kind": "symbol",
+          "name": "request_targets_pipeline"
+        }
+      },
+      "id": "RLZ-D7Z07Q",
+      "invariant": "INV-YEBSZN",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.1-2.2.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Resolves launch context under tolerate_unreadable_review() and preserves INV-N7G6M8 override precedence even in the fallback path.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+        "content": "sha256:7ede5cbe042af21c84be67d8bcc30a9e71fa10925161156e48970b7a3cff8e51",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolve_effective_curator_decision"
+        }
+      },
+      "id": "RLZ-FHW6X7",
+      "invariant": "INV-YEBSZN",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.1-2.2.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Computes the single host-free effective Curator decision from host_free_role_defaults, selected_defaults, and agent_override for dispatch, admission, and options enrichment.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+        "content": "sha256:6ec399d869095dcebcd01f5b672792fbac57f402aff4cdf010dbe93da2168589",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolve_pipeline_choice"
+        }
+      },
+      "id": "RLZ-FPKPCX",
+      "invariant": "INV-BNB5P1",
+      "origin": {
+        "handoffEntry": "E-L4-SETTINGS",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Clears effort, serviceTier, mode, featureValues, and extraArgs for curator-pipeline while isolating explicit Paseo overrides.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`resolve_effective_curator_decision` computes one host-free Curator decision using concrete `RoleAgentOverride | None` across dispatch, admission, and options.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+            "content": "sha256:7ede5cbe042af21c84be67d8bcc30a9e71fa10925161156e48970b7a3cff8e51",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_effective_curator_decision"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`resolve_pipeline_choice` validates user-layer `curator-pipeline` profile selection and override isolation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+            "content": "sha256:6ec399d869095dcebcd01f5b672792fbac57f402aff4cdf010dbe93da2168589",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_pipeline_choice"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`enrich_curator_launcher_options` and `request_targets_pipeline` append the synthetic guided-pipeline catalog option and classify Curator launch targets.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+            "content": "sha256:47ceb416f23bb9bbba1292510cb5d20eff24c729e8be7ad962e5994c95605066",
+            "locator": {
+              "kind": "symbol",
+              "name": "enrich_curator_launcher_options"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

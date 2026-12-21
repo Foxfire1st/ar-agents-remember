@@ -1,0 +1,126 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/recovery_index.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6748119c78d7cbb16758a8feea50a2e82a85f63c",
+        "content": "sha256:492ea61bc4c2842901c9daadf76d86dfc5540d7e004f1f14c97a9725501bc206",
+        "locator": {
+          "kind": "symbol",
+          "name": "rebuild_pipeline_recovery_index"
+        }
+      },
+      "id": "RLZ-1ZWHF3",
+      "invariant": "INV-TKVHEJ",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3.4",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Rebuilds the capped (256-entry) durable recovery index from authoritative on-disk pipeline receipts at startup so crashes across server restarts remain recoverable.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "6748119c78d7cbb16758a8feea50a2e82a85f63c",
+        "content": "sha256:f800549facdb24d04adc8bfbbf00411bc9fabb062fd4eb43c79dd19420658494",
+        "locator": {
+          "kind": "symbol",
+          "name": "has_unresolved_retirement_debt"
+        }
+      },
+      "id": "RLZ-5PQN0J",
+      "invariant": "INV-PY8BDJ",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-unified-lifecycle-and-inner-seats",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Recognizes retireIntent, inner/observer debt, and direct leaf-archive pendingArchiveAgentId or owed leafArchive.outcomes on closing unretired seats so due ticks and drains retain recovery registration without sending until replay records retiredBy.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6748119c78d7cbb16758a8feea50a2e82a85f63c",
+        "content": "sha256:7236b858156e6e2c4db8c6ef22eb94373bf69e56bf16cc2f31a0a487971c5b3c",
+        "locator": {
+          "kind": "symbol",
+          "name": "recover_pipeline_seats_tick"
+        }
+      },
+      "id": "RLZ-60WN20",
+      "invariant": "INV-TKVHEJ",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3.4",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Rotates fairly by oldest lastCheckedAt across capped per-tick slices, skips backed-off entries with zero disk writes, reconciles authority_mismatch, dead-PID, and stranded-start receipts, drains due deliveries, batches index writes, and forgets settled entries.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6748119c78d7cbb16758a8feea50a2e82a85f63c",
+        "content": "sha256:f800549facdb24d04adc8bfbbf00411bc9fabb062fd4eb43c79dd19420658494",
+        "locator": {
+          "kind": "symbol",
+          "name": "has_unresolved_retirement_debt"
+        }
+      },
+      "id": "RLZ-BC5NCH",
+      "invariant": "INV-3MWC9J",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-delivery-ledger-cas-recovery-and-global-state",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Verifies live canonical receipt ownership under the index lock across registration, startup rebuild, tick, and forget while keeping unretired closing/retiring and direct-archive owed debt recoverable under bounded index eviction until retiredBy is recorded.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`has_unresolved_retirement_debt` retains closing/retiring seats with `retireIntent`, inner/observer debt, or direct leaf-archive `pendingArchiveAgentId`/owed outcomes until `retiredBy` is recorded.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6748119c78d7cbb16758a8feea50a2e82a85f63c",
+            "content": "sha256:f800549facdb24d04adc8bfbbf00411bc9fabb062fd4eb43c79dd19420658494",
+            "locator": {
+              "kind": "symbol",
+              "name": "has_unresolved_retirement_debt"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`register_pipeline_recovery_path` and `rebuild_pipeline_recovery_index` verify live-receipt generation under lock, while `forget_pipeline_recovery_path` checks indexed generation when supplied.\n\nAnchor: `register_pipeline_recovery_path`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6748119c78d7cbb16758a8feea50a2e82a85f63c",
+            "content": "sha256:9002b367be50343e06dc4cbf5c0d3238f2e085352422967c772ad12452b49dc5",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`recover_pipeline_seats_tick` and `pipeline_recovery_ports` run fair-rotating background reconciliation through `PipelineRecoveryPort` with lock-protected due-entry selection.\n\nAnchor: `recover_pipeline_seats_tick`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6748119c78d7cbb16758a8feea50a2e82a85f63c",
+            "content": "sha256:9002b367be50343e06dc4cbf5c0d3238f2e085352422967c772ad12452b49dc5",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

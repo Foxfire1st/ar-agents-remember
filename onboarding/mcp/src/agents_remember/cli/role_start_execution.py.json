@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9d9d753cbb6a7a17354ea3cfe28efc4ccfc86581",
-        "content": "sha256:8c774ae086934e4b990be0831b2b52cc8eca4f88a511d9270a509fe335e5e5c0",
+        "blob": "859fdc7a6d50c2dd125842bab4c99e778e1728bc",
+        "content": "sha256:c3b13939be49b91bba44af6373e395b52d576f97feb51bcf08aac377159d6d7f",
         "locator": {
           "kind": "symbol",
           "name": "_maybe_start_curator_pipeline"
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "9d9d753cbb6a7a17354ea3cfe28efc4ccfc86581",
-        "content": "sha256:ba7946d281e3c5499a43a342adaa99507b1664899d09152bcf10a65e9c129cc0",
+        "blob": "859fdc7a6d50c2dd125842bab4c99e778e1728bc",
+        "content": "sha256:8d97544c6c31e9acb5ce00748ae89186c1ae60721b6d58bd28a2e15d9f7331a5",
         "locator": {
           "kind": "symbol",
           "name": "start_execution"
@@ -35,7 +35,7 @@
         "handoffEntry": "BUG-R41.v1.rule-1-launch-routing",
         "leaf": "261112-BUG-L41"
       },
-      "rationale": "Resolves owning_architect_id through route._architect_behind for a parented Manager and passes it into route.prepare_role_handover.",
+      "rationale": "Resolves owning_architect_id through route._architect_behind for a parented Manager and passes it into directly imported role_launch_preparation.prepare_role_handover (role_start_execution.py:13,126).",
       "role": "propagation-persistence"
     }
   ],
@@ -45,8 +45,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9d9d753cbb6a7a17354ea3cfe28efc4ccfc86581",
-            "content": "sha256:fdb753ad95bd97e7f527ac6214cf5af89a177dd902cd6c84934ad565d6e2ef14",
+            "blob": "859fdc7a6d50c2dd125842bab4c99e778e1728bc",
+            "content": "sha256:9faef4ea9b48f00f28fbad03ee72898e1b2bfdc0bc4c569ce513fdf7c479cd9c",
             "locator": {
               "kind": "file"
             }
@@ -73,12 +73,12 @@
       ]
     },
     "3": {
-      "note": "Validated alternatives may infer a base holder without interrupt permission, except an active (starting/running) guided-pipeline holder is never implicitly inferred or interrupted without an explicit matching replaces_agent_id.\n\nAnchor: `step_up_request`",
+      "note": "Validated alternatives may infer a base holder without interrupt permission, except an active (starting/running) guided-pipeline holder is never implicitly inferred or interrupted without an explicit matching replaces_agent_id.",
       "targets": [
         {
           "anchor": {
-            "blob": "80faa804f5208b22be059e6a95d33782c604ab6a",
-            "content": "sha256:6d144b5fcb99d44276198972dec463a259c559a1c4d38803e9400905491590ca",
+            "blob": "fc1aa98c712a6ee733ec0a0597f2abb63e336246",
+            "content": "sha256:0097dc4e1c9997d0039c3da4e76456c03efa6a44480423549d8fccde7f4fe82e",
             "locator": {
               "kind": "file"
             },

@@ -42,6 +42,7 @@ Cases build their own `McpRuntimeConfig` in a temporary root, write the runtime 
 ## Evidence
 
 
+
 - Published facts round-trip. Same-identity republish refreshes registration time, and merging preserves other agents. [1]
 
 

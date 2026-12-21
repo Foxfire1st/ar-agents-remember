@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "76bf34201dc38ba596d6779003ec60755111f712",
-    "commit": "cd220cb1553c614d91b7d57989a294c440eaf74f",
+    "codeTree": "318e5bd940b12222077444777a8bf2a4f0274de8",
+    "commit": "d87e39104c26b153c496527e3d9a7d76076b3572",
     "role": "curator",
-    "statement": "Verified docs/guides/cost-aware-bootstrap.md (lines 1-142, including curator-pipeline references at lines 68-74 and 135-139) remains accurate after mcp/src/agents_remember/kernel/_agentic_settings_core.py updated curatorPipeline profile defaults and added structuredOutput (lines 41-63, 115, 518-534).",
-    "task": "261112-BUG-L108",
+    "statement": "Verified docs/guides/cost-aware-bootstrap.md remains accurate after cli/paseo_catalog.py updated only its internal resolve_pipeline_choice import to cli/pipeline/options.py.",
+    "task": "261112-BUG-L110",
     "uncommitted": true
   },
   "document": "docs/guides/cost-aware-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 19,
+  "revision": 20,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -46,7 +46,7 @@
       "path": "mcp/src/agents_remember/memory/baseline.py"
     },
     {
-      "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+      "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
@@ -82,14 +82,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T12:37:06+01:00",
+    "at": "2026-12-21T02:19:48+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L108",
+    "leaf": "261112-BUG-L110",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122011-0002-4000-8000-261112000108",
+    "seat": "26122101-0001-4000-8000-261112000110",
     "task": "261112-BUG"
   }
 }

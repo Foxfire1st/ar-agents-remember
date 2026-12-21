@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`cli/pipeline/__init__.py` is a docstring-only package marker with no runtime exports or compatibility shims.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "de2f348ad22e7158abf032dfa6484cd4a4e8b7dd",
+            "content": "sha256:b8b8e0dd1fd7a6f984f648f14f2bd9a9a2d609ff770e657c7ee9df0f9750f47c",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

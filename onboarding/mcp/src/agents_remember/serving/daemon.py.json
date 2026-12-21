@@ -77,16 +77,41 @@
   ],
   "references": {
     "1": {
-      "note": "CLI dispatch (`--daemon`/`--status`/`--stop`) and the `--no-access-log` child flag.",
+      "note": "CLI flag declarations (`--daemon`/`--status`/`--stop`, `--no-access-log`) and daemon command dispatch.",
       "targets": [
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "content": "sha256:c54e05c56e9d9b4a77852a141d8b3bac979b0c55878333cf7cd7c742747c9996",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_daemon_command"
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:38409c107f8114307c4aa61909f095a291191bfe0be3a0a79a25bd351a165f19",
             "locator": {
               "end": 821,
               "kind": "line_range",
               "start": 797
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "content": "sha256:14b58662c030fd9f12439369589a00b5ab1c95990f0e07eec0991828b4436ade",
+            "locator": {
+              "end": 841,
+              "kind": "line_range",
+              "start": 840
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },

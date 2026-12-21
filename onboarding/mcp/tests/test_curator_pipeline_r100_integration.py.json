@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
-        "content": "sha256:cc58f97769c9e0e15184122b52cd8332fcf5e617ad263bedc060a1692ead2eb0",
+        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "content": "sha256:716703f2eadad8a14edc1d7559629df6ea4e7f0c667d8da757a95ddc45b8e3b5",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineR100IntegrationTests.test_part1_spawn_failures_dead_pid_lifespan_recovery_and_handoff_idempotency"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
-        "content": "sha256:3a879838470ede82c451514d68627fbc9fa8db02cc6830118d96b64b28145f03",
+        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "content": "sha256:3c9ea363b5adbb60121252f986d25a52444db349f1df830340f348217bffd548",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineR100IntegrationTests.test_part2_row832_step_up_routing_across_all_four_seams_and_predecessor_binding"
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
-        "content": "sha256:3a879838470ede82c451514d68627fbc9fa8db02cc6830118d96b64b28145f03",
+        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "content": "sha256:3c9ea363b5adbb60121252f986d25a52444db349f1df830340f348217bffd548",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineR100IntegrationTests.test_part2_row832_step_up_routing_across_all_four_seams_and_predecessor_binding"
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
-        "content": "sha256:34c55c095036b0a68e350cb838ae127802e026b3049724123211e72ef3b31ffb",
+        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "content": "sha256:bc9f4e4ea6a5fd4e9de629dc8a9661005173be6dadadc30a64d7a0c88122fba4",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineR100IntegrationTests.test_part1_terminal_failure_notifications_and_delivery_semantics"
@@ -71,8 +71,8 @@
     },
     {
       "anchor": {
-        "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
-        "content": "sha256:cc58f97769c9e0e15184122b52cd8332fcf5e617ad263bedc060a1692ead2eb0",
+        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "content": "sha256:716703f2eadad8a14edc1d7559629df6ea4e7f0c667d8da757a95ddc45b8e3b5",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineR100IntegrationTests.test_part1_spawn_failures_dead_pid_lifespan_recovery_and_handoff_idempotency"
@@ -88,8 +88,8 @@
     },
     {
       "anchor": {
-        "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
-        "content": "sha256:cc58f97769c9e0e15184122b52cd8332fcf5e617ad263bedc060a1692ead2eb0",
+        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "content": "sha256:716703f2eadad8a14edc1d7559629df6ea4e7f0c667d8da757a95ddc45b8e3b5",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineR100IntegrationTests.test_part1_spawn_failures_dead_pid_lifespan_recovery_and_handoff_idempotency"
@@ -102,42 +102,36 @@
         "handoffEntry": "BUG-R100@v2 §1.3.4",
         "leaf": "261112-BUG-L100"
       }
+    },
+    {
+      "anchor": {
+        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "content": "sha256:716703f2eadad8a14edc1d7559629df6ea4e7f0c667d8da757a95ddc45b8e3b5",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineR100IntegrationTests.test_part1_spawn_failures_dead_pid_lifespan_recovery_and_handoff_idempotency"
+        }
+      },
+      "facet": "Proves recipientAgentId pinning and preserved uncertain deliveryId across transient lookup failures via its called handoff-idempotency helpers.",
+      "id": "PRF-ZJFDR7",
+      "invariant": "INV-3MWC9J",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-delivery-ledger-cas-recovery-and-global-state",
+        "leaf": "261112-BUG-L110"
+      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Declares `CuratorPipelineR100IntegrationTests` with Part 1 durable terminal failure notification, spawn-failure, dead-PID lifespan recovery, and candidate-handoff crash-proof deduplication integration tests.",
+      "note": "Declares `CuratorPipelineR100IntegrationTests` with Part 1 durable terminal failure notification, spawn-failure, dead-PID lifespan recovery, and candidate-handoff crash-proof deduplication integration tests.\n\nAnchor: `CuratorPipelineR100IntegrationTests`; `test_part1_terminal_failure_notifications_and_delivery_semantics`; `test_part1_spawn_failures_dead_pid_lifespan_recovery_and_handoff_idempotency`",
       "targets": [
         {
           "anchor": {
-            "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
-            "content": "sha256:c33251b55076dddf6003011c82ffa29fd2979c286274b6912333684388ae297f",
+            "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+            "content": "sha256:22d6314fa17798e3a44a81575e1cefb5531a1c8e0f74db5727710d9535a93f59",
             "locator": {
-              "kind": "symbol",
-              "name": "CuratorPipelineR100IntegrationTests"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
-            "content": "sha256:34c55c095036b0a68e350cb838ae127802e026b3049724123211e72ef3b31ffb",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_part1_terminal_failure_notifications_and_delivery_semantics"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
-            "content": "sha256:cc58f97769c9e0e15184122b52cd8332fcf5e617ad263bedc060a1692ead2eb0",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_part1_spawn_failures_dead_pid_lifespan_recovery_and_handoff_idempotency"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -145,15 +139,14 @@
       ]
     },
     "2": {
-      "note": "Declares Part 2 integration tests covering 4-seam Curator `step_up` routing, `INV-BNB5P1`/`INV-N7G6M8` precedence, omitted `stepUp.harness` fallback, writer-lease/inner-seat replacement checks, and decoupled detached-predecessor binding.",
+      "note": "Declares Part 2 integration tests covering 4-seam Curator `step_up` routing, `INV-BNB5P1`/`INV-N7G6M8` precedence, omitted `stepUp.harness` fallback, writer-lease/inner-seat replacement checks, and decoupled detached-predecessor binding.\n\nAnchor: `test_part2_row832_step_up_routing_across_all_four_seams_and_predecessor_binding`",
       "targets": [
         {
           "anchor": {
-            "blob": "f964ca0174a481f93d86a52ed08e631ad7e77787",
-            "content": "sha256:3a879838470ede82c451514d68627fbc9fa8db02cc6830118d96b64b28145f03",
+            "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+            "content": "sha256:22d6314fa17798e3a44a81575e1cefb5531a1c8e0f74db5727710d9535a93f59",
             "locator": {
-              "kind": "symbol",
-              "name": "test_part2_row832_step_up_routing_across_all_four_seams_and_predecessor_binding"
+              "kind": "file"
             }
           },
           "kind": "test"

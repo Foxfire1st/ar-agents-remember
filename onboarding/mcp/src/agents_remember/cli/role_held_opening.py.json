@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
-        "content": "sha256:2737e1daeb331ced4e9b9c3ef0225bf72e986ddf08e814ee6e57742ee1bd90ac",
+        "blob": "e4870c6cc949fd01e08228e41e69954000174586",
+        "content": "sha256:e5b40a360e5d69f9ce908611ce1e902526f57085841fea30d59964f8d73952c4",
         "locator": {
           "kind": "symbol",
           "name": "open_held_seat"
@@ -16,12 +16,12 @@
         "handoffEntry": "L58-INV-RTQCXN",
         "leaf": "261112-BUG-L58"
       },
-      "rationale": "Opens a deferred held seat on first role_message by running its stored replayRequest verbatim in create mode and delivering pre-open waiting messages in one turn.",
+      "rationale": "Opens a hosted deferred held seat on first role_message from its stored replayRequest (stripping archiveAgentId at role_deferred_held.py:194-202,234-238 and composing prompt/allowMissingParent at role_held_opening.py:125-160 rather than verbatim replay) while routing guided Curator receipts to cli/pipeline/intake.py::open_held_pipeline_seat.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+        "blob": "e4870c6cc949fd01e08228e41e69954000174586",
         "content": "sha256:8ad59cf113984aedaa57dfa52e36c04f87ad246d521e8d05df879ae60c30e641",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+        "blob": "e4870c6cc949fd01e08228e41e69954000174586",
         "content": "sha256:bf1cfe4814691acea7056ccd78ec31d8f27671b3812eaaa920301643335c87bd",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
-        "content": "sha256:2737e1daeb331ced4e9b9c3ef0225bf72e986ddf08e814ee6e57742ee1bd90ac",
+        "blob": "e4870c6cc949fd01e08228e41e69954000174586",
+        "content": "sha256:e5b40a360e5d69f9ce908611ce1e902526f57085841fea30d59964f8d73952c4",
         "locator": {
           "kind": "symbol",
           "name": "open_held_seat"
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+        "blob": "e4870c6cc949fd01e08228e41e69954000174586",
         "content": "sha256:1cfd3dbd8c3aaa9fccc209ebcee2efe40a0586a5e4830710f6688a30da46c2db",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+        "blob": "e4870c6cc949fd01e08228e41e69954000174586",
         "content": "sha256:2220d80913795ceedd38b080bfb952a46e19830faf15725af54a9132c722cc00",
         "locator": {
           "kind": "symbol",
@@ -116,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "blob": "e4870c6cc949fd01e08228e41e69954000174586",
             "content": "sha256:8ad59cf113984aedaa57dfa52e36c04f87ad246d521e8d05df879ae60c30e641",
             "locator": {
               "kind": "symbol",
@@ -127,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "blob": "e4870c6cc949fd01e08228e41e69954000174586",
             "content": "sha256:2220d80913795ceedd38b080bfb952a46e19830faf15725af54a9132c722cc00",
             "locator": {
               "kind": "symbol",
@@ -138,7 +138,7 @@
         },
         {
           "anchor": {
-            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
+            "blob": "e4870c6cc949fd01e08228e41e69954000174586",
             "content": "sha256:bef4984f28d141bdf547cd90b528582f3694b66a50caac060b21dc531ef92550",
             "locator": {
               "kind": "symbol",
@@ -150,26 +150,14 @@
       ]
     },
     "2": {
-      "note": "`open_held_seat` and `_prepare_opening_call` restore handover artifacts, persist `pendingRetryAgentId` before attempt 2, commit created openings atomically via `commit_held_seat_opening` plus unlocked `finish_migration_post_work`, and expire claims via `expire_held_open_claim` when reconciliation is required (while dispatching guided-pipeline Curator receipts to `role_pipeline_intake.open_held_pipeline_seat`).",
+      "note": "`open_held_seat` and `_prepare_opening_call` restore handover artifacts, persist `pendingRetryAgentId` before attempt 2, commit created openings atomically via `commit_held_seat_opening` plus unlocked `finish_migration_post_work`, and expire claims via `expire_held_open_claim` when reconciliation is required (while dispatching guided-pipeline Curator receipts to `cli/pipeline/intake.py::open_held_pipeline_seat`).\n\nAnchor: `open_held_seat`; `_prepare_opening_call`",
       "targets": [
         {
           "anchor": {
-            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
-            "content": "sha256:2737e1daeb331ced4e9b9c3ef0225bf72e986ddf08e814ee6e57742ee1bd90ac",
+            "blob": "e4870c6cc949fd01e08228e41e69954000174586",
+            "content": "sha256:e81c610f8b54b93feaabddf9a9b6b3b552b190a5d0aaa12ee7c39bc6714b844a",
             "locator": {
-              "kind": "symbol",
-              "name": "open_held_seat"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "79768cfee52636bc16dd1d161f37725661f0a38a",
-            "content": "sha256:bf1cfe4814691acea7056ccd78ec31d8f27671b3812eaaa920301643335c87bd",
-            "locator": {
-              "kind": "symbol",
-              "name": "_prepare_opening_call"
+              "kind": "file"
             }
           },
           "kind": "code"

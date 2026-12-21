@@ -6,14 +6,14 @@
 
 ## Purpose
 
-**`agents-remember knowledge-index (--memory-root DIR | --repository REPO --revision REV) (--cache-dir DIR | --coordination-root DIR)`: build or reuse the derived knowledge index of one memory tree and report it (MIK-R23).** `--memory-root` indexes a working tree's current captured state; `--repository`/`--revision` indexes a Git tree read through objects. The index lands in `--cache-dir`, or in `<coordination-root>/runtime/knowledge-index`. The printed index path is a dataset the knowledge read tools accept as their `databasePath`.
+**`agents-remember knowledge-index (--memory-root DIR | --repository REPO --revision REV) (--cache-dir DIR | --coordination-root DIR)`: build or reuse the derived knowledge index of one memory tree and report it (MIK-R23).** `--memory-root` indexes a working tree's current captured state; `--repository`/`--revision` indexes a Git tree read through objects. The index lands in `--cache-dir`, or in `<coordination-root>/runtime/knowledge-index`. The printed index path is the derived SQLite cache location reused internally by knowledge readers (`knowledge_read` accepts `memoryRoot`/`repositoryRoot` and resolves its cache internally rather than taking a `databasePath` argument; see `mcp/registration/knowledge.py:56-82`).
 
 ## Code Commentary
 
 ### Logic
 
 - `add_arguments` declares two required mutually exclusive groups: the source (`--memory-root` or `--repository`, with `--revision`) and the cache (`--cache-dir` or `--coordination-root`).
-- `run` refuses `--repository` without `--revision` (exit 2), opens a `KnowledgeIndexCache`, calls `for_directory` or `for_git_tree`, and prints one JSON object: `key`, `path`, `namespace`, `servingDigest`, `reused`, `state`, `converted`, `problems`, the build's `records`/`entries`/`historyRows` counts (`null` on reuse), the build's `parseHits`/`parseMisses`/`parseCacheBytes` counts (`null` on reuse), `seconds` and the cache's `budget` block (total and budget bytes, the guarantee and ceiling, the shortfall, and each master's repository-qualified usage with its state).
+- `run` refuses `--repository` without `--revision` (exit 2), opens a `KnowledgeIndexCache`, calls `for_directory` or `for_git_tree`, refuses an unconverted legacy memory tree (`not index.state.converted` at `:85-110`) with a `LEGACY_FORMAT_CODE` JSON refusal and exit 2, and for converted trees prints one JSON object: `key`, `path`, `namespace`, `servingDigest`, `reused`, `state`, `converted`, `problems`, the build's `records`/`entries`/`historyRows` counts (`null` on reuse), the build's `parseHits`/`parseMisses`/`parseCacheBytes` counts (`null` on reuse), `seconds` and the cache's `budget` block (total and budget bytes, the guarantee and ceiling, the shortfall, and each master's repository-qualified usage with its state).
 - A `MemoryTreeError` or `OSError` — including a cache location inside a Git working tree — prints `{"error": …}` and exits 2.
 
 ### Conventions
@@ -22,7 +22,7 @@
 
 ### Invariants And Boundaries
 
-- Exit status: 0 for a complete index, 1 for a partial one, 2 when the tree cannot be read.
+- Exit status: 0 for a complete converted index, 1 for a partial one, 2 when the tree cannot be read or is an unconverted legacy format (`:85-110`).
 - It only reads the tree; the index lives outside any Git working tree.
 - The installed runtime does not call it before MIK-R37.
 

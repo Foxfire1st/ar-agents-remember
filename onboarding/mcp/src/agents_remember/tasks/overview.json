@@ -975,7 +975,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "01484b63f9ece2ab95ba4668fd1851d5810c351c",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
             "content": "sha256:bb9e4d7f72614b2c40a65b6ea61d5215136f91bcc3e9ecbc9290052804819ce0",
             "locator": {
               "kind": "symbol",
@@ -1201,8 +1201,8 @@
         },
         {
           "anchor": {
-            "blob": "01484b63f9ece2ab95ba4668fd1851d5810c351c",
-            "content": "sha256:714361e308ad9dc6679362667a2f8dd96233fa773de5c896fcc1308e08d0115d",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
+            "content": "sha256:1b60d2233ede89eb92bb95f748caddd6320b5278f76453e2cfe7c0f0d9201ca1",
             "locator": {
               "end": 321,
               "kind": "line_range",
@@ -1214,7 +1214,7 @@
         },
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:93726683a46aeb18878ae5e85703861d9357cf009d9f6c9deed1561c826dc06e",
             "locator": {
               "end": 236,
@@ -1227,7 +1227,7 @@
         },
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:c7c79927454963da106d970989aeede9f11e52a3b1c434b8d0026da84729bc6d",
             "locator": {
               "end": 346,
@@ -1245,7 +1245,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "01484b63f9ece2ab95ba4668fd1851d5810c351c",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
             "content": "sha256:6ed63343af3afbd56bb16cd2f0f222463397202e9ab9d04f2f4d1e428a3fbf4b",
             "locator": {
               "kind": "symbol",
@@ -1413,15 +1413,14 @@
       ]
     },
     "61": {
-      "note": "The persisted round distinguishes code and memory evidence and carries optional reviewed-tree and writer facts.",
+      "note": "The persisted round distinguishes code and memory evidence and carries optional reviewed-tree and writer facts.\n\nAnchor: `ReviewRound`",
       "targets": [
         {
           "anchor": {
-            "blob": "01484b63f9ece2ab95ba4668fd1851d5810c351c",
-            "content": "sha256:9f824a0fbeba3a16bbc6cbe6abe0d7ae92d485275099a68f91307e2defac544a",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
+            "content": "sha256:65460ccf178e3184bc3551d4284c0fd95ef4216c8c110343610b3b90f0198fba",
             "locator": {
-              "kind": "symbol",
-              "name": "ReviewRound"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/tasks/route_review.py"
           },
@@ -1447,7 +1446,7 @@
       ]
     },
     "63": {
-      "note": "Task review models add optional `directives` on `ReviewFinding`/`AddedFinding` and `producerChecksConfirmed` on `ReviewRound`, with persisted `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, and `ReviewRound.producerChecksConfirmed` classified as `EVIDENCE` in `document_field_effects.py`.\n\nAnchor: `ReviewFinding`; `ReviewRound`; `234-249`; `273-283`",
+      "note": "Task review models add optional `directives` on `ReviewFinding`/`AddedFinding` and `producerChecksConfirmed` on `ReviewRound`, with persisted `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, and `ReviewRound.producerChecksConfirmed` classified as `EVIDENCE` in `document_field_effects.py`.",
       "targets": [
         {
           "anchor": {
@@ -1477,8 +1476,8 @@
         },
         {
           "anchor": {
-            "blob": "01484b63f9ece2ab95ba4668fd1851d5810c351c",
-            "content": "sha256:c26f781119619fb2dc727cb9d293dd56ad290893934ea6a17947c87631aa8384",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
+            "content": "sha256:65460ccf178e3184bc3551d4284c0fd95ef4216c8c110343610b3b90f0198fba",
             "locator": {
               "kind": "file"
             },

@@ -189,6 +189,7 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 - A kept view ignores every task document it did not read. [29]
 - A document that begins to claim the leaf is not hidden by a kept view. [30]
 
+
 - The persisted round distinguishes code and memory evidence and carries optional reviewed-tree and writer facts. [61]
 
 - Closeout records a memory review fact only when the memory review lane has no open findings and its last recorded round passes, carries a usable verdict reference, and names the exact pre-write memory tree. A later block leaves an earlier pass ineligible. An open finding withholds the fact even when the earlier passing round remains recorded. [62]
@@ -197,6 +198,8 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 
 - The exhaustive field taxonomy classifies the stamp as evidence. [57]
 
+
 - Code `reviewState` and the candidate’s pre-closeout `memoryReviewState` are independent persisted evidence lanes. Recorded rounds retain their kind and findings-remain facts for step-up counts; record-only checks add no try, and a memory result cannot reset passed code. Ordinary reads remain strict. The private launch-only fallback preserves malformed raw review evidence without making it a counted or accepted round; in-flight pre-rollout memory checks are not migrated. [55]
+
 
 - Task review models add optional `directives` on `ReviewFinding`/`AddedFinding` and `producerChecksConfirmed` on `ReviewRound`, with persisted `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, and `ReviewRound.producerChecksConfirmed` classified as `EVIDENCE` in `document_field_effects.py`. [63]

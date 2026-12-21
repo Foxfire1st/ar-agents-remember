@@ -93,7 +93,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:91572380e9cbe0806c07acaa6be442e409f7807c0f79164c8e3bddef64083e79",
             "locator": {
               "kind": "symbol",
@@ -110,7 +110,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:03522a9c625b2e1d1e6f28069549cbc7d9ee256cb4e86f56cb1e96808a7266c1",
             "locator": {
               "kind": "symbol",
@@ -144,12 +144,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9d9d753cbb6a7a17354ea3cfe28efc4ccfc86581",
+            "blob": "859fdc7a6d50c2dd125842bab4c99e778e1728bc",
             "content": "sha256:c55b6c1a0535f953c8a25f66e8fb8b461b07edb45c0d82d4e3b00c74677c2210",
             "locator": {
-              "end": 139,
+              "end": 141,
               "kind": "line_range",
-              "start": 119
+              "start": 121
             },
             "path": "mcp/src/agents_remember/cli/role_start_execution.py"
           },
@@ -195,7 +195,7 @@
         },
         {
           "anchor": {
-            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
             "content": "sha256:6daac49a83eb0b7c79bbe4dbb277ed6a341c659a431857dd52bba3517cb57c5d",
             "locator": {
               "end": 399,
@@ -208,7 +208,7 @@
         },
         {
           "anchor": {
-            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
             "content": "sha256:cec2848662b116aa16ccfc4e988a9d9375ccdf665f777f63378bbcfa958fd9a5",
             "locator": {
               "end": 469,
@@ -221,7 +221,7 @@
         },
         {
           "anchor": {
-            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
             "content": "sha256:fc3b182dbc53f58a15f50d78898120b350a083ade0d375d33991919d9c063b5e",
             "locator": {
               "end": 589,

@@ -3,27 +3,61 @@
   "proves": [
     {
       "anchor": {
-        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-        "content": "sha256:772f9cb9644a4be20f074c7ab19a13c2bf23f439bb5f2eea24780ddbeb2b62d0",
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:b29d81b624691005ca28780adb4e1edb20ac1bf278acaaa77c99126378473150",
         "locator": {
           "kind": "symbol",
           "name": "CurationPipelineRailsTests.test_curation_pipeline_rails_and_synthetic_violations"
         }
       },
-      "facet": "Proves live repository compliance and synthetic violation detection for all six rails: AST regex ceilings (0/0/0/12/9), prohibited regex uses/24 domain tokens, banned slop symbols/substrings across Python files under mcp/src/agents_remember/, existing-and-new per-file LOC caps (<=55/<=450/<=650 with batching.py and backends/host_seat.py exemptions), 8 deleted legacy modules plus 5 DOCSTRING_ONLY_INITS, and zero direct stage0/-stage3/ writes.",
-      "id": "PRF-HT5HRP",
+      "facet": "Proves live repository compliance and synthetic violation detection for all seven rails: AST regex ceilings (0/0/0/12 and CLI ceiling 2 plus zero-regex intake/memory_pass/repair), prohibited regex uses/24 domain tokens, banned slop symbols/substrings, per-file LOC caps (<=55/<=450/<=650 with batching.py/host_seat.py exemptions), 8 curation + 10 CLI deleted legacy modules plus 5 DOCSTRING_ONLY_INITS and CLI_PIPELINE_INIT (allow_future_annotations=True), zero direct stage writes, and branch-aware single-writer receipt ownership in cli/pipeline/seat_store.py.",
+      "id": "PRF-57Y0N3",
       "invariant": "INV-RTVZNK",
       "origin": {
-        "handoffEntry": "BUG-R109-upd-RTVZNK",
-        "leaf": "261112-BUG-L109"
+        "handoffEntry": "L110-R2-PRF-RTVZNK",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:b29d81b624691005ca28780adb4e1edb20ac1bf278acaaa77c99126378473150",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineRailsTests.test_curation_pipeline_rails_and_synthetic_violations"
+        }
+      },
+      "facet": "Proves branch-aware AST single-writer receipt ownership across cli/pipeline/, role_receipt_files.py, and all six shared cli/ callers including role_held_reconcile.py.",
+      "id": "PRF-661P3R",
+      "invariant": "INV-Y5KK6A",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-seat-store",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:b29d81b624691005ca28780adb4e1edb20ac1bf278acaaa77c99126378473150",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineRailsTests.test_curation_pipeline_rails_and_synthetic_violations"
+        }
+      },
+      "facet": "Proves live repository compliance and branch-aware synthetic negative controls for CLI regex caps, zero-regex intake/repair, legacy deletion, per-file caps, and single-writer receipt ownership.",
+      "id": "PRF-TCEVRV",
+      "invariant": "INV-YS0D5Q",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.2-anti-slop-rails",
+        "leaf": "261112-BUG-L110"
       }
     }
   ],
   "realizes": [
     {
       "anchor": {
-        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-        "content": "sha256:e32def0a13e492825eb837d686e3dcf853db6335d7356f8b87c3ecca022bfe0b",
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:c23ed2f4c481fcebdd74279bce5aac2fb4e7aa65d06ddbe514436f544b69aec6",
         "locator": {
           "kind": "symbol",
           "name": "check_new_file_size_ceilings"
@@ -40,8 +74,8 @@
     },
     {
       "anchor": {
-        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-        "content": "sha256:e171d51d98bcb39c65da6ccd8aaa04ec3df4a09d7618bc601238e08a0c1e70b1",
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:51dfad6d1d01d667443067629dd82e275e96f1b9f493ec4891518ac57e3b8f73",
         "locator": {
           "kind": "symbol",
           "name": "check_banned_slop_symbols"
@@ -58,8 +92,8 @@
     },
     {
       "anchor": {
-        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-        "content": "sha256:3d16e58dcfbbeb3c5449acd28e6e5a943b2f8bd4c48c0c294e544bfc69d141bc",
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:ca85746f829685a374494b152e50e0422b6a59e7fc2a1d66e7277fb4e200b159",
         "locator": {
           "kind": "symbol",
           "name": "check_deleted_legacy_and_shims"
@@ -71,13 +105,13 @@
         "handoffEntry": "BUG-R109-upd-RTVZNK",
         "leaf": "261112-BUG-L109"
       },
-      "rationale": "Enforces permanent deletion of the eight legacy modules and docstring-only content on the five DOCSTRING_ONLY_INITS (stage0/__init__.py-stage3/__init__.py and repair/__init__.py, checked when present; backends/__init__.py exports public backend symbols).",
+      "rationale": "Enforces permanent deletion of the eight curation legacy modules and ten CLI legacy modules plus docstring-only checks on the five DOCSTRING_ONLY_INITS, while checking cli/pipeline/__init__.py (currently a 1-line docstring) with allow_future_annotations=True so an unaliased 'from __future__ import annotations' is permitted if present.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-        "content": "sha256:ace857e4d185f42c652e5ec9328e88dfb9906b26540649edc3c0fcfe48d3472b",
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:a4763157029c1b00672e5a3a93a982f7f50b10c052dc1e3444c2991768bad554",
         "locator": {
           "kind": "symbol",
           "name": "check_prohibited_regex_uses"
@@ -94,8 +128,44 @@
     },
     {
       "anchor": {
-        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-        "content": "sha256:0df03c9079e05ff4d42cc7245e280b6780414fd3aedd21c8e47c85f873e7649c",
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:cf0e4fdea512f82dba938165df27529a43828125bcdb61e0357cdb661f95a732",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_regex_ceilings"
+        }
+      },
+      "id": "RLZ-JMQBBY",
+      "invariant": "INV-YS0D5Q",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.2-anti-slop-rails",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Enforces the ratcheted <= 2 CLI pipeline regex ceiling and zero-regex/no-re-import gate on intake.py, memory_pass.py, and repair.py.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:7e2ea2af08af436e8aeb569a9dc1c9a17ea75c9137fc9bb97a6612121d290752",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_single_writer_receipt_ownership"
+        }
+      },
+      "id": "RLZ-NPJVQ0",
+      "invariant": "INV-YS0D5Q",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.2-anti-slop-rails",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Enforces via branch-aware AST inspection that cli/pipeline/seat_store.py is the sole pipeline receipt writer (using canonical _write_receipt), role_receipt_files._replace_receipt_bytes calls atomic_write_text, and all 6 shared cli callers (including role_held_reconcile.py) perform zero direct receipt writes or locks inside guided branches even when PipelineSeatStore is also called.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:c48ab2e4cc65aaab4733e47523f830988aca73efae2ad3e97afabb41b34aa784",
         "locator": {
           "kind": "symbol",
           "name": "check_all_rails"
@@ -107,13 +177,13 @@
         "handoffEntry": "BUG-R107@v1 §2.5",
         "leaf": "261112-BUG-L107"
       },
-      "rationale": "Combines all six architecture-fitness rails (check_regex_ceilings, check_prohibited_regex_uses, check_banned_slop_symbols, check_new_file_size_ceilings, check_deleted_legacy_and_shims, check_no_direct_stage_writes) into one check.",
+      "rationale": "Combines all seven architecture-fitness rails including branch-aware single-writer receipt ownership (check_single_writer_receipt_ownership) into one check.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-        "content": "sha256:b7bdd979bdaababab01bfed9d8d459e4bad951dfba5b2c16c4a1a8bcd013d832",
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:c2fc5f8173b384097ccb3327a53989fc0d9d94effd766f60a15c7a328e7b0ee7",
         "locator": {
           "kind": "symbol",
           "name": "check_no_direct_stage_writes"
@@ -130,8 +200,8 @@
     },
     {
       "anchor": {
-        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-        "content": "sha256:77fd83b01cc7a676f2460838e8be8be728ab6a9097b0f48521c065a4725fd18c",
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:cf0e4fdea512f82dba938165df27529a43828125bcdb61e0357cdb661f95a732",
         "locator": {
           "kind": "symbol",
           "name": "check_regex_ceilings"
@@ -143,43 +213,20 @@
         "handoffEntry": "BUG-R108-upd-RTVZNK",
         "leaf": "261112-BUG-L108"
       },
-      "rationale": "Enforces backends == 0, repair == 0, stage1 == 0, curation_pipeline <= 12 aggregate (composition-independent), and cli/role_pipeline* + cli/pipeline/ <= 9 AST regex ceilings.",
+      "rationale": "Enforces backends == 0, repair == 0, stage1 == 0, curation_pipeline <= 12 aggregate, cli/role_pipeline* + cli/pipeline/ <= 2, and 0 regexes / no re import in intake.py, memory_pass.py, and repair.py.",
       "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "AST regex ceiling and prohibited-use checks enforce `0` calls in `backends/`, `repair/`, and `stage1/`, `12` aggregate across `application/curation_pipeline/`, `9` across `cli/role_pipeline*` + `cli/pipeline/`, and forbid regexes in prohibited modules or over the 24 forbidden domain tokens below the ceiling.",
+      "note": "AST regex ceiling and prohibited-use checks enforce `0` calls in `backends/`, `repair/`, and `stage1/`, `12` aggregate across `application/curation_pipeline/`, `2` across `cli/role_pipeline*` + `cli/pipeline/`, zero regex calls / no `re` import in `intake.py`/`memory_pass.py`/`repair.py`, and forbid regexes in prohibited modules, verdict-regex symbols, or over the 24 forbidden domain tokens below the ceiling.\n\nAnchor: `_count_regex_calls`; `check_regex_ceilings`; `check_prohibited_regex_uses`",
       "targets": [
         {
           "anchor": {
-            "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-            "content": "sha256:539c88580be9b258380e2ba97292a6aa9f022260fddf7f64fd795e4e930a44a5",
+            "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+            "content": "sha256:836e4ca543f6f77fb18625eeb5ec9c0d422a7031bd7c691fcff17d95defddeb5",
             "locator": {
-              "kind": "symbol",
-              "name": "_count_regex_calls"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-            "content": "sha256:77fd83b01cc7a676f2460838e8be8be728ab6a9097b0f48521c065a4725fd18c",
-            "locator": {
-              "kind": "symbol",
-              "name": "check_regex_ceilings"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-            "content": "sha256:ace857e4d185f42c652e5ec9328e88dfb9906b26540649edc3c0fcfe48d3472b",
-            "locator": {
-              "kind": "symbol",
-              "name": "check_prohibited_regex_uses"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -187,59 +234,14 @@
       ]
     },
     "2": {
-      "note": "`check_banned_slop_symbols`, `check_new_file_size_ceilings`, `check_deleted_legacy_and_shims`, `check_no_direct_stage_writes`, and `check_all_rails` enforce banned symbols/substrings across Python files under `mcp/src/agents_remember/`, `<= 55`/`<= 450`/`<= 650` LOC caps across existing and new modules in `application/curation_pipeline/` and `cli/pipeline/` (exempting only `EXEMPT_OVER_650_CURATION_FILES`), permanent deletion of the eight legacy modules plus the five `DOCSTRING_ONLY_INITS` (`stage0`–`stage3`, `repair`, when present; `backends/__init__.py` exports public names), and zero direct stage filesystem writes.",
+      "note": "`check_banned_slop_symbols`, `check_new_file_size_ceilings`, `check_deleted_legacy_and_shims`, `check_no_direct_stage_writes`, `check_single_writer_receipt_ownership`, and `check_all_rails` enforce banned symbols/substrings, `<= 55`/`<= 450`/`<= 650` LOC caps (exempting only `EXEMPT_OVER_650_CURATION_FILES`), permanent deletion of 8 curation and 10 CLI legacy modules plus docstring-only inits (`CLI_PIPELINE_INIT` additionally permitting unaliased `from __future__ import annotations`), zero direct stage writes, and branch-aware single-writer receipt ownership exclusively in `cli/pipeline/seat_store.py`.\n\nAnchor: file",
       "targets": [
         {
           "anchor": {
-            "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-            "content": "sha256:e171d51d98bcb39c65da6ccd8aaa04ec3df4a09d7618bc601238e08a0c1e70b1",
+            "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+            "content": "sha256:836e4ca543f6f77fb18625eeb5ec9c0d422a7031bd7c691fcff17d95defddeb5",
             "locator": {
-              "kind": "symbol",
-              "name": "check_banned_slop_symbols"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-            "content": "sha256:e32def0a13e492825eb837d686e3dcf853db6335d7356f8b87c3ecca022bfe0b",
-            "locator": {
-              "kind": "symbol",
-              "name": "check_new_file_size_ceilings"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-            "content": "sha256:3d16e58dcfbbeb3c5449acd28e6e5a943b2f8bd4c48c0c294e544bfc69d141bc",
-            "locator": {
-              "kind": "symbol",
-              "name": "check_deleted_legacy_and_shims"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-            "content": "sha256:b7bdd979bdaababab01bfed9d8d459e4bad951dfba5b2c16c4a1a8bcd013d832",
-            "locator": {
-              "kind": "symbol",
-              "name": "check_no_direct_stage_writes"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-            "content": "sha256:0df03c9079e05ff4d42cc7245e280b6780414fd3aedd21c8e47c85f873e7649c",
-            "locator": {
-              "kind": "symbol",
-              "name": "check_all_rails"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -247,15 +249,14 @@
       ]
     },
     "3": {
-      "note": "`CurationPipelineRailsTests` proves live repository compliance and synthetic violation detection for every rail inside one collected test method using `subTest`.",
+      "note": "`CurationPipelineRailsTests` proves live repository compliance and synthetic violation detection (including guided-branch negative controls) for every rail inside one collected test method using `subTest`.\n\nAnchor: `CurationPipelineRailsTests`",
       "targets": [
         {
           "anchor": {
-            "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-            "content": "sha256:bb4b5a24b51c348047de2819105690f7ec110fe9b270eb34979d18b45050b0ea",
+            "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+            "content": "sha256:836e4ca543f6f77fb18625eeb5ec9c0d422a7031bd7c691fcff17d95defddeb5",
             "locator": {
-              "kind": "symbol",
-              "name": "CurationPipelineRailsTests"
+              "kind": "file"
             }
           },
           "kind": "test"

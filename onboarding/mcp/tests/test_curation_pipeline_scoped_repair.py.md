@@ -16,8 +16,9 @@ Registered in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and decla
 
 ## Relationships
 
-Tests `application/curation_pipeline/{apply,draft,worktree_tx,publisher,orchestrator,ar_bridge,lease}.py`, `repair/scoped_repair.py`, `stage3/{coherence,mqc,publish}.py`, `cli/curate_execution.py`, and `worktrees/integration/closeout/curator_coherence_judgments.py` using `curation_pipeline_repair_fixtures.py` and `curator_coherence_test_support.py`.
+Tests `application/curation_pipeline/{apply,draft,worktree_tx,publisher,orchestrator,ar_bridge,lease}.py`, `repair/scoped_repair.py`, `stage3/{coherence,mqc,publish}.py`, `cli/pipeline/curate_execution.py`, and `worktrees/integration/closeout/curator_coherence_judgments.py` using `curation_pipeline_repair_fixtures.py` and `curator_coherence_test_support.py`.
 
 ## Evidence
+
 
 - `CurationPipelineScopedRepairTests` and `TestMemoryTransactionAndPublisher` prove typed `RepairDirective` prose-invariance across all seven `RepairAction` kinds, fail-closed unstructured-BLOCK refusal, per-directive delta verification, target confinement, in-process KIC delta enforcement, `MemoryTransaction` scratch isolation/CAS/promotion/route-index/evidence-drift guards, zero live writes on scratch-phase failures, and shared `Publisher` finalization with rollback on post-promote live gate refusal. [1]

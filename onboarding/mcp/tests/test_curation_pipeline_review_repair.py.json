@@ -3,8 +3,25 @@
   "proves": [
     {
       "anchor": {
-        "blob": "c709df4a26b10a102908bb8902a16b50fe62b7e4",
-        "content": "sha256:44b39a93b77f334bab2376942d8f370cc3e41f7ab1e2b0d53581781007ecb39b",
+        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+        }
+      },
+      "facet": "Invokes _assert_observer_unit_invariants to assert 0o600 AR state-root pipeline journal file permissions alongside journal sanitization and torn-tail repair.",
+      "id": "PRF-3ANWVR",
+      "invariant": "INV-HB9Z0S",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-observer-journal-locks",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
           "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
@@ -20,24 +37,75 @@
     },
     {
       "anchor": {
-        "blob": "c709df4a26b10a102908bb8902a16b50fe62b7e4",
+        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+        }
+      },
+      "facet": "Proves canonical memoryReviewState BLOCK authentication, configured review-round budget + additionalRounds gating, canonical state handling including same-round corrections via its called helpers (without Markdown-verdict authority parsing), and immutable repair-verdict spawn.",
+      "id": "PRF-BJT4S5",
+      "invariant": "INV-JFZFKH",
+      "origin": {
+        "handoffEntry": "L110-R2-PRF-JFZFKH",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
         "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
         "locator": {
           "kind": "symbol",
           "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
         }
       },
-      "facet": "Proves real late-gate coherence evidence-drift rollback restores owned live memory and quality pair (Publisher) plus sequential RAM-snapshotted handoff/checkpoint/refs (orchestrator.py:198-226) while leaving the canonical coherence pointer unchanged (digest mismatch aborts pre-write) together with immediate prepare readiness and clean retry, and preserves committed brief manifests under deferred post-commit SIGTERM.",
-      "id": "PRF-FP6CJG",
+      "facet": "Proves real late-gate coherence evidence-drift rollback restores owned live memory, quality pair, and RAM-snapshotted handoff/checkpoint/refs while leaving the canonical coherence pointer unchanged with clean retry, and preserves committed brief manifests under deferred post-commit SIGTERM.",
+      "id": "PRF-CT08BK",
       "invariant": "INV-7SXCCJ",
       "origin": {
-        "handoffEntry": "BUG-R109-upd-7SXCCJ",
-        "leaf": "261112-BUG-L109"
+        "handoffEntry": "L110-R2-PRF-7SXCCJ",
+        "leaf": "261112-BUG-L110"
       }
     },
     {
       "anchor": {
-        "blob": "c709df4a26b10a102908bb8902a16b50fe62b7e4",
+        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+        }
+      },
+      "facet": "Proves canonical memory BLOCK authentication, fail-closed UNSTRUCTURED_REVIEW_DIRECTIVES refusal, routed producerChecksConfirmed propagation, and (via its called review-repair helpers) missing/withdrawn confirmation rejection and plain PASS/same-round correction handling.",
+      "id": "PRF-E0HTE6",
+      "invariant": "INV-XTE4NE",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
+        }
+      },
+      "facet": "Proves real-authority late-gate drift rollback restores owned live memory, quality pair, and RAM-snapshotted handoff/checkpoint/refs while leaving the canonical coherence pointer unchanged with clean retry, and preserves repair publication manifests under deferred post-commit SIGTERM.",
+      "id": "PRF-G0J1YS",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "L110-R2-PRF-AJHPRF",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
         "content": "sha256:b7d3d4d5fac334e600d34de0df515db8e5b8e47a9d462b0b3dae259ef7b6cdf5",
         "locator": {
           "kind": "symbol",
@@ -54,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "c709df4a26b10a102908bb8902a16b50fe62b7e4",
+        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
         "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
         "locator": {
           "kind": "symbol",
@@ -71,25 +139,8 @@
     },
     {
       "anchor": {
-        "blob": "c709df4a26b10a102908bb8902a16b50fe62b7e4",
-        "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
-        "locator": {
-          "kind": "symbol",
-          "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
-        }
-      },
-      "facet": "Proves real-authority late-gate drift rollback restores owned live memory and quality pair (Publisher) plus sequential RAM-snapshotted handoff/checkpoint/refs (orchestrator.py:198-226) while leaving the canonical coherence pointer unchanged with clean retry, and deferred post-commit SIGTERM preservation of repair publication manifests.",
-      "id": "PRF-QAVZYB",
-      "invariant": "INV-AJHPRF",
-      "origin": {
-        "handoffEntry": "BUG-R109-upd-AJHPRF",
-        "leaf": "261112-BUG-L109"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "c709df4a26b10a102908bb8902a16b50fe62b7e4",
-        "content": "sha256:44b39a93b77f334bab2376942d8f370cc3e41f7ab1e2b0d53581781007ecb39b",
+        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
           "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
@@ -102,34 +153,17 @@
         "handoffEntry": "BUG-R101@v2 R3",
         "leaf": "261112-BUG-L101"
       }
-    },
-    {
-      "anchor": {
-        "blob": "c709df4a26b10a102908bb8902a16b50fe62b7e4",
-        "content": "sha256:44b39a93b77f334bab2376942d8f370cc3e41f7ab1e2b0d53581781007ecb39b",
-        "locator": {
-          "kind": "symbol",
-          "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
-        }
-      },
-      "facet": "Proves canonical memoryReviewState BLOCK authentication, configured review-round budget + additionalRounds gating, cumulative BLOCK-to-PASS latest-round parsing, and immutable repair-verdict spawn.",
-      "id": "PRF-Z1ZJDE",
-      "invariant": "INV-JFZFKH",
-      "origin": {
-        "handoffEntry": "261210-GCP-L5-C2",
-        "leaf": "261210-GCP-L5"
-      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "`CurationPipelineReviewRepairTests` proves post-MQC checkpoint drift guards, canonical BLOCK authentication and round-budget enforcement, cumulative verdict parsing, observer provider/journal/detached-exclusion unit invariants, real-authority scoped-repair rollback (including late-gate evidence drift) and deferred-SIGTERM publication preservation, and isolated Paseo 0.17.4 impact reads.",
+      "note": "`CurationPipelineReviewRepairTests` proves post-MQC checkpoint drift guards, canonical BLOCK authentication and round-budget enforcement, canonical `reviewState`/`memoryReviewState` handling including same-round corrections (without Markdown-verdict authority parsing), observer provider/journal/detached-exclusion unit invariants, real-authority scoped-repair rollback (including late-gate evidence drift) and deferred-SIGTERM publication preservation, and isolated Paseo 0.17.4 impact reads.\n\nAnchor: file",
       "targets": [
         {
           "anchor": {
-            "blob": "c709df4a26b10a102908bb8902a16b50fe62b7e4",
-            "content": "sha256:f1ad65d3a89fa5cb2f593662306e3756f49c484c1a75a71b865142eff96eb9e1",
+            "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+            "content": "sha256:72e307c944ad1f82da3acaf91f70f429817abf08bb00e7269db105bab749d946",
             "locator": {
               "kind": "file"
             }

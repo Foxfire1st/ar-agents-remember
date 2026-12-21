@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "76bf34201dc38ba596d6779003ec60755111f712",
-    "commit": "cd220cb1553c614d91b7d57989a294c440eaf74f",
+    "codeTree": "318e5bd940b12222077444777a8bf2a4f0274de8",
+    "commit": "d87e39104c26b153c496527e3d9a7d76076b3572",
     "role": "curator",
-    "statement": "Verified docs/reference/harnesses.md (lines 1-280, including curator-pipeline harness admission and ar-curator-observer at lines 15-16, 74-86, 117, 162-163) remains accurate after mcp/src/agents_remember/kernel/_agentic_settings_core.py updated only curatorPipeline profile constants and fields (lines 41-63, 115, 518-534).",
-    "task": "261112-BUG-L108",
+    "statement": "Verified docs/reference/harnesses.md remains accurate after L110 consolidated cli/role_pipeline_chat.py into cli/pipeline/observer_session.py and updated cli/pipeline/ imports in paseo_catalog.py, role_start_answer.py, and role_launch_routes.py without changing user-facing harness admission, ar-curator-observer, or step-up semantics.",
+    "task": "261112-BUG-L110",
     "uncommitted": true
   },
   "document": "docs/reference/harnesses.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 20,
+  "revision": 21,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -51,7 +51,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_defaults.py"
     },
     {
-      "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+      "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
@@ -66,7 +66,7 @@
       "path": "mcp/src/agents_remember/cli/role_agent_override.py"
     },
     {
-      "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
+      "blob": "f648f8c8ea6fb13129817055696a357bcc76d348",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
@@ -106,7 +106,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog_reader.py"
     },
     {
-      "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
+      "blob": "801e28bec5254d8bdae9056c413ee48f6b64c735",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
@@ -127,12 +127,6 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/curator_provider.ts"
     },
     {
-      "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
-      "heading": "The harness ids of the role settings",
-      "kind": "file",
-      "path": "mcp/src/agents_remember/cli/role_pipeline_chat.py"
-    },
-    {
       "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
       "heading": "The harness ids of the role settings",
       "kind": "file",
@@ -149,17 +143,23 @@
       "heading": "The harness ids of the role settings",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_host.py"
+    },
+    {
+      "blob": "78b6401e4a2b27bb68048e5d1811344f5dcbff9c",
+      "heading": "The harness ids of the role settings",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/pipeline/observer_session.py"
     }
   ],
   "writer": {
-    "at": "2026-12-20T12:37:06+01:00",
+    "at": "2026-12-21T02:19:48+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L108",
+    "leaf": "261112-BUG-L110",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122011-0002-4000-8000-261112000108",
+    "seat": "26122101-0001-4000-8000-261112000110",
     "task": "261112-BUG"
   }
 }

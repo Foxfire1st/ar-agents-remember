@@ -106,6 +106,23 @@
     {
       "anchor": {
         "blob": "f40a3a8a81aedab18a40612b4b76c14ee44e0a88",
+        "content": "sha256:6e02ec73f045ffee4a37f453b73d798e0f46159bb89986e6ea37f6da4002e018",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_product_process_state_has_an_exact_register"
+        }
+      },
+      "facet": "Proves cli.pipeline.delivery_intents._IN_FLIGHT_INTENTS is registered accurately in global_state.py.",
+      "id": "PRF-R7R3VR",
+      "invariant": "INV-3MWC9J",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-delivery-ledger-cas-recovery-and-global-state",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f40a3a8a81aedab18a40612b4b76c14ee44e0a88",
         "content": "sha256:7cfc7bea20d2b41d9ab59dae315882fef5542e243198eec3b5d024a778eee3b8",
         "locator": {
           "kind": "symbol",

@@ -1,0 +1,77 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/dispatch.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "47633d945f13ed6fc75713d2407e2d57fed33f79",
+        "content": "sha256:9e897c76025b269d2ad0c67ddbfc0ce0f3951a065644d9d9b9c7919d28f0186e",
+        "locator": {
+          "kind": "symbol",
+          "name": "start_pipeline_curator_execution"
+        }
+      },
+      "id": "RLZ-D915YY",
+      "invariant": "INV-XQVGGW",
+      "origin": {
+        "handoffEntry": "E-L4-SEAT",
+        "leaf": "261210-GCP-L4"
+      },
+      "rationale": "Reserves held seats with zero host/subprocess calls, launches direct seats after checked intake, and enforces explicit replacesAgentId terminal occupancy.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "47633d945f13ed6fc75713d2407e2d57fed33f79",
+        "content": "sha256:9e897c76025b269d2ad0c67ddbfc0ce0f3951a065644d9d9b9c7919d28f0186e",
+        "locator": {
+          "kind": "symbol",
+          "name": "start_pipeline_curator_execution"
+        }
+      },
+      "id": "RLZ-VESE52",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Persists observerWorkspace/title/labels in launch spec, attaches foreground observer before direct spawn, and settles outer observer before replacement.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "47633d945f13ed6fc75713d2407e2d57fed33f79",
+        "content": "sha256:9e897c76025b269d2ad0c67ddbfc0ce0f3951a065644d9d9b9c7919d28f0186e",
+        "locator": {
+          "kind": "symbol",
+          "name": "start_pipeline_curator_execution"
+        }
+      },
+      "id": "RLZ-W2P51Z",
+      "invariant": "INV-J22HKR",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.1",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Publishes detached Curator agentId into role-agents.json on held start, direct start, and running publication so Worker and Reviewer ID-addressed waits resolve immediately.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`start_pipeline_curator_execution` validates profile/choice, reconciles existing leaf occupancy/predecessors, determines direct vs held intake, publishes to the role registry before first message, attaches the foreground observer, and spawns the detached worker.\n\nAnchor: `start_pipeline_curator_execution`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "47633d945f13ed6fc75713d2407e2d57fed33f79",
+            "content": "sha256:0abe65a882d61035a792a6f6f4133513acdffca6bc61afb3a19e89cbd4c35a16",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

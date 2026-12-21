@@ -67,8 +67,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-        "content": "sha256:e32def0a13e492825eb837d686e3dcf853db6335d7356f8b87c3ecca022bfe0b",
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:c23ed2f4c481fcebdd74279bce5aac2fb4e7aa65d06ddbe514436f544b69aec6",
         "locator": {
           "kind": "symbol",
           "name": "check_new_file_size_ceilings"
@@ -80,8 +80,8 @@
       "alternative": 2,
       "relation": "reconsider_on",
       "target": {
-        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
-        "content": "sha256:77fd83b01cc7a676f2460838e8be8be728ab6a9097b0f48521c065a4725fd18c",
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:cf0e4fdea512f82dba938165df27529a43828125bcdb61e0357cdb661f95a732",
         "locator": {
           "kind": "symbol",
           "name": "check_regex_ceilings"
@@ -101,21 +101,21 @@
     "leaf": "261112-BUG-L109",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [
     "DEC-V0Y33E"
   ],
   "writer": {
-    "at": "2026-12-20T21:46:21+01:00",
+    "at": "2026-12-21T02:19:48+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L109",
+    "leaf": "261112-BUG-L110",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122019-0001-4000-8000-261112000109",
+    "seat": "26122101-0001-4000-8000-261112000110",
     "task": "261112-BUG"
   }
 }

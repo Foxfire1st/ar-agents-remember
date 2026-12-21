@@ -33,9 +33,9 @@ None.
 
 ## Current Contract
 
-reviewKind defaults to code and explicitly selects memoryReviewState only for memory; other values refuse. Begin and record operate on the selected lane and preserve sibling code state. Ordinary successors retain the sealed baseline and can shrink the outstanding finding IDs. The current settings limit, cumulative approved extras and unchanged-candidate guards continue to apply. Successful pending results append one typed `ReviewRound` with the then-remaining Boolean. A memory round also records the named `memoryTree`, verdict, and the recorder and handover stamps supplied by the task-document layer. The first recording takes the recorder's stamp from its launch binding and dates the sole eligible registered Curator or Consolidator's handover stamp with that recording time. An unresolved handover receives an unknown stamp with the reason. A same-candidate record-only correction keeps the typed row's `kind`, `findingsRemain`, `memoryTree` and original handover stamp, and can renew `verdictRef`, the memory verdict and the recorder's stamp. A sanctioned code finding reopens a recorded verdict, preserves its outstanding IDs, and stores the reopened round and the new finding routes. The amendment spends no review round or Worker try. The next admitted round counts the review of the repair. Worker tries count failed code rows; Curator tries count failed memory rows. Missing state is zero; incomplete/nonsequential typed history or launch-recovered unreadable evidence is unavailable, not guessed from legacy rounds. Other roles count zero. require_pending_review remains code-only compatibility. No transition here steps a model up, authenticates a reviewer or creates a grant.
+reviewKind defaults to code and explicitly selects memoryReviewState only for memory; other values refuse. Begin and record operate on the selected lane and preserve sibling code state. Ordinary successors retain the sealed baseline and can shrink the outstanding finding IDs. The current settings limit, cumulative approved extras and unchanged-candidate guards continue to apply. Successful pending results append one typed `ReviewRound` (`:182-189`) with the then-remaining Boolean, persisted `verdict` on both code and memory rounds, and code-only `producerChecksConfirmed` (keeping `memoryTree`, `recordedBy`, and `handedOverBy` `None` on code rounds so `INV-AV04NY` remains intact). A memory round also records the named `memoryTree`, verdict, and the recorder and handover stamps supplied by the task-document layer. The first recording takes the recorder's stamp from its launch binding and dates the sole eligible registered Curator or Consolidator's handover stamp with that recording time. An unresolved handover receives an unknown stamp with the reason. A same-candidate record-only correction (`:282-294,302-314`) keeps the typed row's `kind`, `findingsRemain`, `memoryTree` and original handover stamp, and can renew `verdictRef`, `verdict` (code or memory), code-round `producerChecksConfirmed`, and the memory recorder's stamp. A sanctioned code finding reopens a recorded verdict, preserves its outstanding IDs, and stores the reopened round and the new finding routes. The amendment spends no review round or Worker try. The next admitted round counts the review of the repair. Worker tries count failed code rows; both Curator and Consolidator tries count failed memory rows (`:234,338-345`). Missing state is zero; incomplete/nonsequential typed history or launch-recovered unreadable evidence is unavailable, not guessed from legacy rounds. Other roles count zero. require_pending_review remains code-only compatibility. No transition here steps a model up, authenticates a reviewer or creates a grant.
 
-A try is a recorded code round with findings remaining for Worker, or an independent recorded memory round with findings remaining for Curator. Record-only checks are not tries. Other roles are on-request only. At the configured threshold the starter starts a successor from user-configured step-up choices; no new review round or allowance follows. Mode/permission features belong to the user-selected harness/model and are not borrowed across differing scopes; omitted cross-scope choices use host defaults. Counting and launch execution remain with their actual owners.
+A try is a recorded code round with findings remaining for Worker, or an independent recorded memory round with findings remaining for Curator or Consolidator (`:234,338-345`). Record-only checks are not tries. Other roles are on-request only. At the configured threshold the starter starts a successor from user-configured step-up choices; no new review round or allowance follows. Mode/permission features belong to the user-selected harness/model and are not borrowed across differing scopes; omitted cross-scope choices use host defaults. Counting and launch execution remain with their actual owners.
 
 ### Fail-Closed Blocking Memory Directives and Code Producer Confirmation
 
@@ -43,7 +43,9 @@ A try is a recorded code round with findings remaining for Worker, or an indepen
 
 ## Evidence
 
+
 - The review transition puts the memory tree and memory verdict beside the two product-captured stamps. [16]
+
 - Record-only corrections update permitted facts on the same row and preserve the original tree and handover. [17]
 
 - The task-document layer derives the recorder and registered handover stamps at the same recording time. [18]
@@ -81,6 +83,8 @@ No configured external source applies.
 
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [4]
 
+
 - The review owner binds the recorded round to the admitted result. A record-only correction preserves first handover attribution. [8]
+
 
 - `record_task_review` validates newly submitted blocking memory findings and amendments against `candidateTree` via `validate_memory_block_directives` and validates code-only `producerChecksConfirmed`. [20]

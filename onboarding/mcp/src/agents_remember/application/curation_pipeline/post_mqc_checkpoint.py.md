@@ -14,7 +14,7 @@ Persists and verifies the durable cross-process post-MQC checkpoint (`post_mqc_c
 
 ## Relationships
 
-Imports stage state types from `stage0/prep.py`, `stage1/cards.py`, and `stage2/knowledge.py`. Written by `orchestrator.py` (for both Round 1 and repair rounds via `write_env_checkpoint`); located/existence-checked by `cli/role_pipeline_repair.py` and loaded, verified, and restored by `repair/scoped_repair.py`.
+Imports stage state types from `stage0/prep.py`, `stage1/cards.py`, and `stage2/knowledge.py`. Written by `orchestrator.py` (for both Round 1 and repair rounds via `write_env_checkpoint`); located/existence-checked by `cli/pipeline/repair.py` and loaded, verified, and restored by `repair/scoped_repair.py`.
 
 ## Evidence
 

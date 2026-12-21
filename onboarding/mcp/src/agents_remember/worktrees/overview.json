@@ -542,15 +542,14 @@
       ]
     },
     "124": {
-      "note": "`worktrees/review/directives.py` enforces fail-closed `candidateTree` directive validation for `worktrees/review_history.py::record_task_review`.",
+      "note": "`worktrees/review/directives.py` enforces fail-closed `candidateTree` directive validation for `worktrees/review_history.py::record_task_review`.\n\nAnchor: `validate_memory_block_directives`; `record_task_review`",
       "targets": [
         {
           "anchor": {
             "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
-            "content": "sha256:9ac52aa0df879b14a31c40de5b8201ba283d1d2f9f0fe8b88628d27c05745bd7",
+            "content": "sha256:97b8216075d9854fe37dea590acd41a965db7aef94e8c28b4a69609a4137ef5b",
             "locator": {
-              "kind": "symbol",
-              "name": "validate_memory_block_directives"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/review/directives.py"
           },
@@ -558,11 +557,10 @@
         },
         {
           "anchor": {
-            "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
-            "content": "sha256:c3abeb8107e14dfb7ad65ab53e2de80ce0fafe6ffa4c41af30c7742315699a26",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:57e745eea660f8016378ef7a48432d2f25c728cc2c3922a2e12146e5da80ca17",
             "locator": {
-              "kind": "symbol",
-              "name": "record_task_review"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/review_history.py"
           },

@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans four modules and prevents rotated recipients from misbinding delivery proofs, stale recovery snapshots from overwriting newer generations, repeated missing-recipient retries from growing journals unboundedly, or unregistered process globals breaking load independence."
+  },
+  "applicability": "Typed DeliveryLedger intent transitions, delivery_intents transport draining, pipeline-recovery-index.json registration/rebuild/tick/forget CAS, and product process-state registration in global_state.py.",
+  "conditions": [
+    "DeliveryLedger (persisting pipelineDeliveries) and drain_pipeline_delivery_intents pin recipientAgentId to each deterministic UUIDv5 deliveryId, preserve uncertain proof identity across lookup failures, revalidate claims before retry, suppress unchanged missing-recipient journal duplicates (delivery_intents.py:131,295) while preserving backoff, and send zero messages to closing seats.",
+    "recovery_index.py verifies live-receipt generation under lock in register_pipeline_recovery_path and rebuild_pipeline_recovery_index (:146-156,266-281), checks the indexed generation when supplied in forget_pipeline_recovery_path (:168-191), reads receipts separately and compares indexed metadata under lock in tick (:345-410, selecting due entries under lock at :422), and retains unresolved retirement and direct-archive debt until retiredBy is recorded.",
+    "mcp/test_support/agents_remember_test_support/testing/global_state.py registers cli.pipeline.delivery_intents._IN_FLIGHT_INTENTS."
+  ],
+  "exclusions": [
+    "Automatic re-execution of failed curation pipelines; recovery drains notices and settles dead/owed seats only."
+  ],
+  "id": "INV-3MWC9J",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/pytest -n0 mcp/tests/test_suite_load_independence.py && mcp/.venv/bin/pytest -n0 -m integration mcp/tests/test_curator_pipeline_r100_integration.py mcp/tests/test_curator_pipeline_r100_edge_integration.py mcp/tests/test_leaf_agent_archive.py mcp/tests/test_curator_pipeline_observer_integration.py -> 56 passed + asserted settle.py, drain.py, owed.py, and overlap.py (tick and direct drain retain both role-registry and recovery-index entries with zero sends until replay records retiredBy and releases both)"
+      ],
+      "path": "261112-BUG-L110-curator-phase1"
+    },
+    "handoffEntry": "BUG-R110@v1 §2.1-delivery-ledger-cas-recovery-and-global-state",
+    "leaf": "261112-BUG-L110",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "DeliveryLedger drives all durable delivery intent claims and outcomes with pinned recipientAgentId and preserved uncertain deliveryId across transient lookup failures, suppresses unchanged missing-recipient journal writes while preserving backoff, retains closing seats with unresolved retirement, inner-seat, observer, or direct leaf-archive pendingArchiveAgentId/owed outcome debt in the bounded recovery index with zero deliveries sent until retiredBy is recorded and replay releases the entry, guards recovery registration, rebuild, tick, and forget with live-receipt generation CAS, and registers _IN_FLIGHT_INTENTS cleanly in global_state.py.",
+  "supersedes": [],
+  "title": "DeliveryLedger pinned recipients, CAS recovery retention, and global_state",
+  "writer": {
+    "at": "2026-12-21T03:24:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L110",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122101-0001-4000-8000-261112000110",
+    "task": "261112-BUG"
+  }
+}

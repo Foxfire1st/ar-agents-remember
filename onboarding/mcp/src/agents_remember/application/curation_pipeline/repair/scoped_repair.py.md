@@ -16,7 +16,7 @@ Executes typed, zero-regex scoped review repair for sealed Reviewer `MF-*` findi
 
 ## Relationships
 
-Invoked by `cli/curate_execution.py::_run_bound_pipeline`. Delegates canonical directive/checkpoint verification and per-verification `HistoryDiffCache` to `post_mqc_checkpoint.py`, transaction confinement and sidecar note checks to `worktree_tx.py`, card edits to `stage1/cards.py`, knowledge/rejudgment patches and MQC renewal to `stage3/mqc.py` and `stage3/rejudge.py`, coherence renewal to `stage3/coherence.py`, and live-memory promotion plus sequential RAM-snapshotted artifact rollback (`when not tx.promoted`) to `orchestrator.py`.
+Invoked by `cli/pipeline/curate_execution.py::_run_bound_pipeline`. Delegates canonical directive/checkpoint verification and per-verification `HistoryDiffCache` to `post_mqc_checkpoint.py`, transaction confinement and sidecar note checks to `worktree_tx.py`, card edits to `stage1/cards.py`, knowledge/rejudgment patches and MQC renewal to `stage3/mqc.py` and `stage3/rejudge.py`, coherence renewal to `stage3/coherence.py`, and live-memory promotion plus sequential RAM-snapshotted artifact rollback (`when not tx.promoted`) to `orchestrator.py`.
 
 ## Evidence
 

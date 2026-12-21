@@ -26,8 +26,8 @@ Cleanup attempts process/group termination and waits up to the configured reap i
 
 
 
-- Only non-taskless roles with an effective task inspect singleton receipt/prior decision; review-count warnings and explicit/prior choices remain qualified. [1]
 
+- Only non-taskless roles with an effective task inspect singleton receipt/prior decision; review-count warnings and explicit/prior choices remain qualified. [1]
 
 - Per-root inventory constants explicitly bound capture time, bytes, NUL records, diagnostics and bounded reap wait. [8]
 - Cleanup attempts process/group termination and bounded waiting, closes pipes and can return unconfirmed termination; an earlier read reason takes precedence. [11]
@@ -40,6 +40,7 @@ Cleanup attempts process/group termination and waits up to the configured reap i
 
 
 - Unconfirmed task metadata cannot assert an applied predecessor. [2]
+
 
 - Actual receipt choices supply the from record, using pipelineProfile/profileName, observed model/effort, and profileKind under the curator-pipeline harness when stepping up from a guided-pipeline receipt. [3]
 
