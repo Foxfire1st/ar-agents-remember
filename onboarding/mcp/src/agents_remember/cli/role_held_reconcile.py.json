@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
-        "content": "sha256:f62c21a7d8e6c41ec8be3ed75e3c895bd192f5e65766936dca5e0cc0fd769c4c",
+        "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
+        "content": "sha256:24157bc04985695bbd839dc391c62b07c536f4f95a2e685e1e17590fd711f426",
         "locator": {
           "kind": "symbol",
           "name": "reconcile_unresolved_held_open"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
         "content": "sha256:9e06005aca2cf019ea63833e8c42a244352c8be5037f36dc9f182b2de7606a67",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
         "content": "sha256:6f30a57b1a06ae244f722fc1e2aaa9b96683be069777ffd1be68080856d0d23c",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
         "content": "sha256:232e5021bfa147d430ed7791ae8110fb16ae06525731985e209105b02e97ac53",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
         "content": "sha256:380eaf4df9e4375bd85b257952252e8b636e83542f98d6f4969fb33f229a5f12",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
         "content": "sha256:d8ef8425c70e8771afd8807a4f67b52f0e201ce5d1a88024a1596b9d49e99802",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
         "content": "sha256:b45602873872e8c3e21fd209e8a39e16f73b466422d8503b1ece7ce734a49657",
         "locator": {
           "kind": "symbol",
@@ -129,8 +129,8 @@
     },
     {
       "anchor": {
-        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
-        "content": "sha256:f62c21a7d8e6c41ec8be3ed75e3c895bd192f5e65766936dca5e0cc0fd769c4c",
+        "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
+        "content": "sha256:24157bc04985695bbd839dc391c62b07c536f4f95a2e685e1e17590fd711f426",
         "locator": {
           "kind": "symbol",
           "name": "reconcile_unresolved_held_open"
@@ -147,8 +147,26 @@
     },
     {
       "anchor": {
-        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
-        "content": "sha256:e52c7b5addb107ec4b2c595e069cbab84affb312f2bcd04a9b75e01736696f0c",
+        "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
+        "content": "sha256:baccfdd99b2dee9190c7e74f4ab5d21376252e76fa6296da2bbb64104194c3c3",
+        "locator": {
+          "kind": "symbol",
+          "name": "flush_pending_lines"
+        }
+      },
+      "id": "RLZ-GAZT74",
+      "invariant": "INV-Y5KK6A",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-seat-store",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Routes guided staged pendingLines publication (and open-fence/unknown-retry updates) through PipelineSeatStore.transition and clears store pendingLines only after tx.committed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
+        "content": "sha256:aa6dc7c90b5d0390585cbc616b898e0598d255c42247ae373c596b1e20a62d34",
         "locator": {
           "kind": "symbol",
           "name": "_pending_ordinary_retry_target"
@@ -165,7 +183,7 @@
     },
     {
       "anchor": {
-        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
         "content": "sha256:4d24a7132ce5f98f151ac1d7416e81d18f8281093b664c126c2c7708109b018d",
         "locator": {
           "kind": "symbol",
@@ -183,7 +201,7 @@
     },
     {
       "anchor": {
-        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
         "content": "sha256:d73fbd0db14589ea14ad969db98ac002648bd2fbfe5effc165a8b2dc157a3441",
         "locator": {
           "kind": "symbol",
@@ -201,7 +219,7 @@
     },
     {
       "anchor": {
-        "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+        "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
         "content": "sha256:e064cf3e755b6c88408046123711da3dbb5d2f2cf3a898a0f111bd3814e8167b",
         "locator": {
           "kind": "symbol",
@@ -220,37 +238,14 @@
   ],
   "references": {
     "1": {
-      "note": "`claim_batch`, `flush_pending_lines`, and `closed_drain` own batch claiming, stale-claim reuse, staged pending-line publication, and closed-drain outcome mapping.",
+      "note": "`claim_batch`, `flush_pending_lines`, and `closed_drain` own batch claiming, stale-claim reuse, staged pending-line publication (routing guided receipts through `PipelineSeatStore.transition` and clearing store `pendingLines` only after `tx.committed`), and closed-drain outcome mapping.\n\nAnchor: `claim_batch`; `flush_pending_lines`; `closed_drain`",
       "targets": [
         {
           "anchor": {
-            "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
-            "content": "sha256:b45602873872e8c3e21fd209e8a39e16f73b466422d8503b1ece7ce734a49657",
+            "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
+            "content": "sha256:b27051ff1370a7746cb61055884d58d2a6297224af4ca5da6f0178c58d2426a8",
             "locator": {
-              "kind": "symbol",
-              "name": "claim_batch"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
-            "content": "sha256:7faa19b89767dae4026896932ac370f187529053629184e6037d22cd96eaa464",
-            "locator": {
-              "kind": "symbol",
-              "name": "flush_pending_lines"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
-            "content": "sha256:6d3619db8af6ca5f1cdd98fd338d70f488a0ae8e623b03e7239cdcc01ca65ff3",
-            "locator": {
-              "kind": "symbol",
-              "name": "closed_drain"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -262,7 +257,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+            "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
             "content": "sha256:d8ef8425c70e8771afd8807a4f67b52f0e201ce5d1a88024a1596b9d49e99802",
             "locator": {
               "kind": "symbol",
@@ -273,7 +268,7 @@
         },
         {
           "anchor": {
-            "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+            "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
             "content": "sha256:380eaf4df9e4375bd85b257952252e8b636e83542f98d6f4969fb33f229a5f12",
             "locator": {
               "kind": "symbol",
@@ -285,48 +280,14 @@
       ]
     },
     "3": {
-      "note": "`reconcile_unresolved_held_open`, `expire_held_open_claim`, `_host_proves_opening_delivered`, and `_is_cleanly_unopened` adopt host-proven seats, guard unproven live seats against auto-archival, preserve absent-retry ownership, and settle archived seats as `seat-lost`.",
+      "note": "`reconcile_unresolved_held_open`, `expire_held_open_claim`, `_host_proves_opening_delivered`, and `_is_cleanly_unopened` adopt host-proven seats, guard unproven live seats against auto-archival, preserve absent-retry ownership, settle archived seats as `seat-lost`, and route guided fence clears through `PipelineSeatStore.transition`.\n\nAnchor: `reconcile_unresolved_held_open`; `expire_held_open_claim`; `_host_proves_opening_delivered`; `_is_cleanly_unopened`",
       "targets": [
         {
           "anchor": {
-            "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
-            "content": "sha256:f62c21a7d8e6c41ec8be3ed75e3c895bd192f5e65766936dca5e0cc0fd769c4c",
+            "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
+            "content": "sha256:b27051ff1370a7746cb61055884d58d2a6297224af4ca5da6f0178c58d2426a8",
             "locator": {
-              "kind": "symbol",
-              "name": "reconcile_unresolved_held_open"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
-            "content": "sha256:ac3aee57010dd24ccf53179ecf51602b9f8f32f5af0443f83bc8b62a1e074b77",
-            "locator": {
-              "kind": "symbol",
-              "name": "expire_held_open_claim"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
-            "content": "sha256:461050725c36eb6c9b30c6b09d522ae7c4f6448065a4cb6bc1ab1a19a163dc10",
-            "locator": {
-              "kind": "symbol",
-              "name": "_host_proves_opening_delivered"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
-            "content": "sha256:d73fbd0db14589ea14ad969db98ac002648bd2fbfe5effc165a8b2dc157a3441",
-            "locator": {
-              "kind": "symbol",
-              "name": "_is_cleanly_unopened"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -338,7 +299,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "15af45a0251b1764a2444cbccf9ab18e1fba64e9",
+            "blob": "c179bb28cbce372e78d0629d74649d3ab0cceb02",
             "content": "sha256:e064cf3e755b6c88408046123711da3dbb5d2f2cf3a898a0f111bd3814e8167b",
             "locator": {
               "kind": "symbol",

@@ -5,7 +5,7 @@
       "guarded_by_test",
       "family_guarantee"
     ],
-    "justification": "Spans role_launch_routes.py, role_step_up_runtime.py, and role_pipeline_dispatch.py, guarded by R100 integration proofs preventing implicit interruption, pre-mutation drift, writer-lease races, and phantom host archive calls."
+    "justification": "Spans cli/role_launch_routes.py, cli/role_step_up_runtime.py, and cli/pipeline/worker_lifecycle.py, guarded by R100 integration proofs preventing implicit interruption, pre-mutation drift, writer-lease races, and phantom host archive calls."
   },
   "applicability": "Stepping up from or replacing an existing detached guided-pipeline Curator seat with a hosted Curator seat.",
   "conditions": [

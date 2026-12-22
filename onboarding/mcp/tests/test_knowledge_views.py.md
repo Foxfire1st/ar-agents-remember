@@ -10,10 +10,10 @@
 
 ## Code Commentary
 
-The tests drive the source_context, invariant and family views over a converted tree and check refusal
-of views outside the eleven admitted `knowledge_read` views (`source_context`, `invariant`, `family`,
-`record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal`)
-before touching a tree. The view vocabulary, the closed rule registry and the ordering pass are pure
+The tests drive the `source_context`, `invariant`, and `family` views over a converted tree and check refusal
+of views outside the twelve public `knowledge_read` views (`source_context`, `invariant`, `family`,
+`record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal`,
+`curation_bundle`) before touching a tree, while keeping the three internal tree views (`test_knowledge_views.py:345-353`) distinct. The view vocabulary, the closed rule registry and the ordering pass are pure
 functions of their inputs. The mounted family is four operations over a memory tree (read, diff,
 integrity check, write): no registered tool takes a database path, and `knowledge_change` and
 `knowledge_project` left the registered set with the canonical database. `_RegistrationConfig`
@@ -29,4 +29,4 @@ response model — not as an executed handler.
 
 ## Evidence
 
-- The file realizes its current contract at the corrected candidate: six admitted views, four mounted names, and read, diff and integrity executing through the registered handlers. [1]
+- The file realizes its current contract at the corrected candidate: twelve public `knowledge_read` views (`mcp/tools/knowledge.py:526-539`), distinct from the three internal tree views (`test_knowledge_views.py:345-353`), four mounted names, and read, diff and integrity executing through the registered handlers. [1]

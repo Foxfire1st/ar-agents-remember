@@ -40,7 +40,7 @@ request-time reprobes or an MCP-to-serving domain import.
 
 ### Role Runtime and Scope
 
-server_info describes optional toolServer and agentBinding of a launched server. Registered context_packet/read_ar_files accept optional TaskScopedReaderContext with exact task and contract together; `read_ar_files` names the validated `TaskScopedReaderContext` input fields `(task_document_ref, contract_path)` (441 raw chars <= 500) rather than response fields, and absent context keeps Projects scope. Core registration forwards typed requests without permitting caller-defined roots.
+server_info describes optional toolServer and agentBinding of a launched server. Registered context_packet/read_ar_files accept optional TaskScopedReaderContext with exact task and contract together; `read_ar_files` names the validated `TaskScopedReaderContext` input fields `(task_document_ref, contract_path)` (301 raw chars <= 500) rather than response fields, and absent context keeps Projects scope. Core registration forwards typed requests without permitting caller-defined roots.
 
 ## Evidence
 
@@ -66,7 +66,6 @@ server_info describes optional toolServer and agentBinding of a launched server.
 
 
 - The packet description states what `include_drift` measures and that omitting it measures nothing. [8]
-
 - `_register_orientation_tools` declares `context_packet` and `read_ar_files` (naming `TaskScopedReaderContext` input fields `(task_document_ref, contract_path)`) and omits the obsolete `refresh` argument from the advertised schema via `SkipJsonSchema[Any]`. [6]
 
 ## The install description and the skill corpus

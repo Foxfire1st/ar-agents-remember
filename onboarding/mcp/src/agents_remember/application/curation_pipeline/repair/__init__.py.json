@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/repair/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Package docstring marks the typed, zero-regex directive-driven scoped review repair subpackage with no import-time side effects.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7e2aa3c1bb72711a6c1b3ba51435c31ed2925ff7",
+            "content": "sha256:cb682fea4ef6c48b5866996e8b32966b2687a06c8dabacbd82a1adaaed4b654d",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0e1c84f88f3d212ffcd4d47b3b346de09d7e1da6",
-        "content": "sha256:5f01e8b18827b93c61647bd55c30e5d0201149005248b63addc9315dc0a8d673",
+        "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
+        "content": "sha256:53f7ec5534a14ceb1a5d5267d53abd6c3317b693c08c0b97ecd7bf89c9e14485",
         "locator": {
           "kind": "symbol",
           "name": "TaskDocOpenQuestions"
@@ -27,7 +27,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e1c84f88f3d212ffcd4d47b3b346de09d7e1da6",
+            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
             "content": "sha256:27d5e31e24a89e45033d38e6d98e8db5a282555323493634665fabdc95ab0f38",
             "locator": {
               "end": 10,
@@ -60,12 +60,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e1c84f88f3d212ffcd4d47b3b346de09d7e1da6",
+            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
             "content": "sha256:2f12ba99b01942744acdc8db9e0dd7cd77e389e00c42acbf3db4a303920a5853",
             "locator": {
-              "end": 56,
+              "end": 61,
               "kind": "line_range",
-              "start": 53
+              "start": 58
             }
           },
           "kind": "code"
@@ -89,13 +89,29 @@
         }
       ]
     },
-    "2": {
-      "note": "The port over `task_doc`: `check` is the dry run, `append` the publication.\n\nAnchor: `TaskDocOpenQuestions`",
+    "13": {
+      "note": "`TaskDocOpenQuestions` exposes destination paths for `WriteManifest.external_written` tracking.",
       "targets": [
         {
           "anchor": {
-            "blob": "0e1c84f88f3d212ffcd4d47b3b346de09d7e1da6",
-            "content": "sha256:df908eb452352c1f9c4762a47ef4f428098237a49131cf67ee1db60542354a3a",
+            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
+            "content": "sha256:53f7ec5534a14ceb1a5d5267d53abd6c3317b693c08c0b97ecd7bf89c9e14485",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocOpenQuestions"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The port over `task_doc`: `check` is the dry run, `append` the publication.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
+            "content": "sha256:ac6aed86d0dc3de0f7f917cfc04fd12f3e59c889f8551f4b094844d6cd73ef01",
             "locator": {
               "kind": "file"
             }
@@ -109,7 +125,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e1c84f88f3d212ffcd4d47b3b346de09d7e1da6",
+            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
             "content": "sha256:164b13c2a9874a99273a73eadb08c95dac73ea6a73f6f3b87cd38b80425f6446",
             "locator": {
               "kind": "symbol",
@@ -125,12 +141,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e1c84f88f3d212ffcd4d47b3b346de09d7e1da6",
+            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
             "content": "sha256:1780f1410c86cde4c1c7292e7a4d84ea194f4dfe89aa4f93a69fc45e21bbb44a",
             "locator": {
-              "end": 84,
+              "end": 89,
               "kind": "line_range",
-              "start": 69
+              "start": 74
             }
           },
           "kind": "code"
@@ -138,12 +154,12 @@
       ]
     },
     "5": {
-      "note": "No task owner: every question refused with the reason.\n\nAnchor: `UnavailableOpenQuestions`",
+      "note": "No task owner: every question refused with the reason.",
       "targets": [
         {
           "anchor": {
-            "blob": "0e1c84f88f3d212ffcd4d47b3b346de09d7e1da6",
-            "content": "sha256:df908eb452352c1f9c4762a47ef4f428098237a49131cf67ee1db60542354a3a",
+            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
+            "content": "sha256:ac6aed86d0dc3de0f7f917cfc04fd12f3e59c889f8551f4b094844d6cd73ef01",
             "locator": {
               "kind": "file"
             }
@@ -173,7 +189,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4e3376aa3731943f2167c379cf90bf7793dc4669",
+            "blob": "f95c5391670804755e2aa6f51f3e3dce7a175cf4",
             "content": "sha256:da66207966111f9ba7d9196396a13f7c5325ea40eed2fe489f1170ec78500d91",
             "locator": {
               "kind": "symbol",
@@ -206,12 +222,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e1c84f88f3d212ffcd4d47b3b346de09d7e1da6",
+            "blob": "c0dc3f76704459f0e6aa98f6ebd065adfcca6cc5",
             "content": "sha256:47229adb9bfcf9e862f9a331e7402c7433f19e125b4a06a8af05166c08950a3f",
             "locator": {
-              "end": 84,
+              "end": 89,
               "kind": "line_range",
-              "start": 78
+              "start": 83
             }
           },
           "kind": "code"

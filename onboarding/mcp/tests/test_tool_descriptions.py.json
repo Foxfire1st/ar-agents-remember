@@ -85,6 +85,23 @@
         "handoffEntry": "CAP-R04@v1 §3 description optimization",
         "leaf": "261124-CAP-L4"
       }
+    },
+    {
+      "anchor": {
+        "blob": "9eb703a26e7cba45ce4e01ce588799da1b073070",
+        "content": "sha256:23cc901f8222c4af78f669e494215fcbf5ef30096667c1a90fd0fb364ebdb42b",
+        "locator": {
+          "kind": "symbol",
+          "name": "ToolDescriptionBoundsTests.test_tool_descriptions_hold_bounds_and_name_where_the_rest_is"
+        }
+      },
+      "facet": "Proves tightened tool descriptions stay within description length bounds and keep docs pointers.",
+      "id": "PRF-VR47BX",
+      "invariant": "INV-SXGZQN",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-schema-budgets",
+        "leaf": "261112-BUG-L112"
+      }
     }
   ],
   "realizes": [

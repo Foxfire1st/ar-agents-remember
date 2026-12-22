@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans curator_coherence and curator_coherence_publication so failed validation never mutates or creates the live canonical pointer and exact newly written external paths are reported."
+  },
+  "applicability": "Leaf curator coherence publication and pre-swap candidate validation in closeout.",
+  "conditions": [
+    "publish_curator_coherence validates the candidate generation and knowledge gate via validate_candidate_curator_coherence before creating attempt snapshots or swapping the live canonical pointer.",
+    "A validation failure leaves an existing live pointer byte-identical and an absent pointer absent.",
+    "After swap, _validated_payload reuses the already-validated generation without re-reading the canonical pointer, and WriteManifest records only newly written external paths across publication, refusal, and zero-write replay."
+  ],
+  "exclusions": [
+    "Read-only status, prepare, and validate coherence actions do not mutate canonical pointers."
+  ],
+  "id": "INV-PWBXBV",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest -q -m integration mcp/tests/test_curator_coherence_measured_quality.py mcp/tests/test_curator_coherence_judgment_evidence.py mcp/tests/test_curator_review_assessment_publication.py on clean freeze tree baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
+        "M2 Curator reconciliation of BUG-R107@v1 on passed A4 freeze tree baa3a60a19cf4b6f1d5aeef615f635d71f0da023"
+      ],
+      "path": "261112-BUG-L107-curator-handoff-a1"
+    },
+    "handoffEntry": "BUG-R107@v1 §2.3",
+    "leaf": "261112-BUG-L107",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Curator coherence publication validates the full candidate generation and knowledge gate before writing any attempt snapshot or swapping the live canonical pointer, reuses the validated generation after swap so post-swap reads cannot produce VALIDATION_FAILED (verified by patching the publication module's bound import site and proving an injected post-swap read fails the test), leaves an existing live pointer byte-identical and an absent pointer absent on validation failure, and reports exact newly written external paths across publication, refusal, and zero-write replay.",
+  "supersedes": [],
+  "title": "Coherence publication validates before live pointer swap with WriteManifest",
+  "writer": {
+    "at": "2026-12-20T05:44:24+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L107",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122003-0002-4000-8000-261112000107",
+    "task": "261112-BUG"
+  }
+}

@@ -4,12 +4,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-        "content": "sha256:263166a43d1af4b6d2862fdfc80fb77f53be0f3cde21b556ab375782bc0fa690",
+        "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+        "content": "sha256:cb0d6843a989e89e0af3a691cb25534b4739d745a5bbc81a2151ef8cff994c96",
         "locator": {
-          "end": 740,
+          "end": 735,
           "kind": "line_range",
-          "start": 735
+          "start": 731
         }
       },
       "id": "RLZ-3QNCGQ",
@@ -23,7 +23,7 @@
     },
     {
       "anchor": {
-        "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+        "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
         "content": "sha256:0789ad0c076cac4317aaa113bc2a9a1c21905a091a1b70ad508a46ee19a570e3",
         "locator": {
           "kind": "symbol",
@@ -41,8 +41,26 @@
     },
     {
       "anchor": {
-        "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-        "content": "sha256:5c9b45625663660f99651d8387a558ef0278c93f7c8334755e066b490ff8366d",
+        "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+        "content": "sha256:ef7c7f2eb19eff303710ff1dd6a8fc657a881c5414037183600e4e1d31fe430f",
+        "locator": {
+          "kind": "symbol",
+          "name": "evaluate_leaf_onboarding_gate"
+        }
+      },
+      "id": "RLZ-9NYR7J",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Provides shared onboarding trace gate evaluation used by both live MQC and isolated scratch MQC.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+        "content": "sha256:86bfacd9d1e4572964a1988192fdc5cc750e889b4d3c0995247755953a147c6d",
         "locator": {
           "kind": "symbol",
           "name": "_answered_quality_response"
@@ -59,8 +77,8 @@
     },
     {
       "anchor": {
-        "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-        "content": "sha256:c9aae2340b6c1a15df7974e1f80971e0e060b21fbbede78ea53f92b0dd0d4863",
+        "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+        "content": "sha256:2e9bddf74af59bb1665cdfd85fa1eddc4d70422cb364eef4a327231fa9b0d560",
         "locator": {
           "kind": "symbol",
           "name": "_attach_curator_checklist"
@@ -77,7 +95,7 @@
     },
     {
       "anchor": {
-        "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+        "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
         "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
         "locator": {
           "kind": "symbol",
@@ -95,7 +113,7 @@
     },
     {
       "anchor": {
-        "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+        "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
         "content": "sha256:6463ae48eea95244cea5e8b82e5a35b01859fb3bd5d564f7493aa05b81af995b",
         "locator": {
           "kind": "symbol",
@@ -113,7 +131,7 @@
     },
     {
       "anchor": {
-        "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+        "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
         "content": "sha256:a9ce0154bceaa1f9de90686202afce80831ad1f1264b3a7a1e092b63474d9793",
         "locator": {
           "kind": "symbol",
@@ -131,7 +149,7 @@
     },
     {
       "anchor": {
-        "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+        "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
         "content": "sha256:1e4695090e86243d29edfa20d74d1f551cd102d5e79638d560e9fe6a6c6fbf17",
         "locator": {
           "kind": "symbol",
@@ -149,7 +167,7 @@
     },
     {
       "anchor": {
-        "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+        "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
         "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
         "locator": {
           "kind": "symbol",
@@ -167,7 +185,7 @@
     },
     {
       "anchor": {
-        "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+        "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
         "content": "sha256:724c9130d49be5d81a0b8ba94b329c425db95d75be86fda7c870c37e238ab129",
         "locator": {
           "kind": "symbol",
@@ -185,7 +203,7 @@
     },
     {
       "anchor": {
-        "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+        "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
         "content": "sha256:0c161eccbe0bd6e26018eb3d037bf32dc5e85f85f1361db82da57796944e207e",
         "locator": {
           "kind": "symbol",
@@ -203,7 +221,7 @@
     },
     {
       "anchor": {
-        "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+        "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
         "content": "sha256:6cbf3603f2dbf42832db738f03ef8b11d1f0ae98198b3a761afc4c3c02811ed9",
         "locator": {
           "kind": "symbol",
@@ -222,11 +240,11 @@
   ],
   "references": {
     "1": {
-      "note": "The refusal runs before any scan and returns a refused result naming the crossing sync.  Anchor: `_execute_memory_quality` `unconverted_line_refusal`",
+      "note": "The refusal runs before any scan and returns a refused result naming the crossing sync.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
             "locator": {
               "kind": "symbol",
@@ -242,27 +260,6 @@
             "locator": {
               "kind": "symbol",
               "name": "unconverted_line_refusal"
-            },
-            "path": "mcp/src/agents_remember/worktrees/knowledge_crossing.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
-            "locator": {
-              "kind": "file"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1bd9e82bcc3a9339d513291bf8724241880ad221",
-            "content": "sha256:951d610f5929ba7ec37554507c5c693c8e77970153d096c4b8a7b27e9dec8d3a",
-            "locator": {
-              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_crossing.py"
           },
@@ -288,36 +285,36 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:cca5967f40c0d2ac3f34511a76c86ff070e005debc5415717daaf0099d06f7cd",
             "locator": {
-              "end": 918,
+              "end": 933,
               "kind": "line_range",
-              "start": 911
+              "start": 926
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:e1dc35d5b8f809250b104ac863675084c2721171bd79997a0b988b60c1843c5f",
             "locator": {
-              "end": 926,
+              "end": 941,
               "kind": "line_range",
-              "start": 921
+              "start": 936
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:652b79f34f40e4dcd7581bedb2c32eb2da05ad94a202fc3c2a31d737f1b70dab",
             "locator": {
-              "end": 900,
+              "end": 915,
               "kind": "line_range",
-              "start": 895
+              "start": 910
             }
           },
           "kind": "code"
@@ -337,24 +334,24 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:7dddf181da49d540fb442e397bb7a7c8227e1d9d383ddf174e7d126ebfdb3f53",
             "locator": {
-              "end": 911,
+              "end": 926,
               "kind": "line_range",
-              "start": 904
+              "start": 919
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:f78e8c21e0465aea7b04a147b2bdacc7298636a8fb8d70c37e1319b1ac7b3d42",
             "locator": {
-              "end": 919,
+              "end": 934,
               "kind": "line_range",
-              "start": 914
+              "start": 929
             }
           },
           "kind": "code"
@@ -362,28 +359,26 @@
       ]
     },
     "11": {
-      "note": "The report-only findings pass through the filter.",
+      "note": "The report-only findings pass through `_needed_rows_dropped` inside `evaluate_leaf_onboarding_gate`.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:efe76312e77682e68e992671355a3d71847f9fe3476e46414da36a4c0c18a76b",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:ef7c7f2eb19eff303710ff1dd6a8fc657a881c5414037183600e4e1d31fe430f",
             "locator": {
-              "end": 735,
-              "kind": "line_range",
-              "start": 735
+              "kind": "symbol",
+              "name": "evaluate_leaf_onboarding_gate"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:e6d8900949c661a6afba962e7adfbdbc9918f3c38c6ada8d8cf42943e90bb628",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:e3eed057ca2ce1987b93c26ff3a0d4086762ea0473199bc965a64601abdf36a8",
             "locator": {
-              "end": 734,
-              "kind": "line_range",
-              "start": 734
+              "kind": "symbol",
+              "name": "_needed_rows_dropped"
             }
           },
           "kind": "code"
@@ -395,7 +390,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:e3eed057ca2ce1987b93c26ff3a0d4086762ea0473199bc965a64601abdf36a8",
             "locator": {
               "kind": "symbol",
@@ -429,10 +424,34 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:b92825a2b25602fd28d6200adc6313d1e18e3360dde8fe67a330298a68200c8b",
             "locator": {
-              "end": 494,
+              "end": 495,
+              "kind": "line_range",
+              "start": 443
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:13443460f3ad91b4157b1fd9c1852797656053dba94a16ffb331d9e3093cb0ee",
+            "locator": {
+              "end": 495,
+              "kind": "line_range",
+              "start": 495
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:1a2d43ff8f69a85a95f81bb179bcd892c03cf5722eaa2e4de71ff803e2e278a5",
+            "locator": {
+              "end": 442,
               "kind": "line_range",
               "start": 442
             }
@@ -441,36 +460,12 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:13443460f3ad91b4157b1fd9c1852797656053dba94a16ffb331d9e3093cb0ee",
-            "locator": {
-              "end": 494,
-              "kind": "line_range",
-              "start": 494
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:1a2d43ff8f69a85a95f81bb179bcd892c03cf5722eaa2e4de71ff803e2e278a5",
-            "locator": {
-              "end": 441,
-              "kind": "line_range",
-              "start": 441
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:b970401aa71b405b1b4e24d13fc8af5fd7d9b114d0074db739e4a90960787c93",
             "locator": {
-              "end": 494,
+              "end": 495,
               "kind": "line_range",
-              "start": 490
+              "start": 491
             }
           },
           "kind": "code"
@@ -478,25 +473,15 @@
       ]
     },
     "15": {
-      "note": "The gate carried to the checklist.  Anchor: `_PreparedInputs`",
+      "note": "The gate carried to the checklist.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:0789ad0c076cac4317aaa113bc2a9a1c21905a091a1b70ad508a46ee19a570e3",
             "locator": {
               "kind": "symbol",
               "name": "_PreparedInputs"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
-            "locator": {
-              "kind": "file"
             }
           },
           "kind": "code"
@@ -508,7 +493,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:c1243b5f983dee79ba64887a4f5c08192ed224dd81a1b7d78cf9fb011e8c3203",
             "locator": {
               "kind": "symbol",
@@ -520,11 +505,11 @@
       ]
     },
     "17": {
-      "note": "Each refusing gate finding is one repair finding; each open non-advisory item is counted once. Open advisory items are report-only.  Anchor: `_with_gate`, `_onboarding_findings_beside`",
+      "note": "Each refusing gate finding is one repair finding; each open non-advisory item is counted once. Open advisory items are report-only.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:f46bff14ccf15ad96dfaf4add6284831b1be86fc914733e91c17558c139f1fdb",
             "locator": {
               "kind": "symbol",
@@ -535,7 +520,7 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:3fa222544a3a64f21cce38b1d127538ae58ed3bd7944912bd587f6c6549f0602",
             "locator": {
               "kind": "symbol",
@@ -546,24 +531,11 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:e6d8900949c661a6afba962e7adfbdbc9918f3c38c6ada8d8cf42943e90bb628",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:ef7c7f2eb19eff303710ff1dd6a8fc657a881c5414037183600e4e1d31fe430f",
             "locator": {
-              "end": 734,
-              "kind": "line_range",
-              "start": 734
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:f6ceb09857c149e019613502b2b4cc8cda4a92e9f5f64de8bf0ee195163bb686",
-            "locator": {
-              "end": 735,
-              "kind": "line_range",
-              "start": 725
+              "kind": "symbol",
+              "name": "evaluate_leaf_onboarding_gate"
             }
           },
           "kind": "code"
@@ -588,11 +560,11 @@
       ]
     },
     "19": {
-      "note": "The execution identity contains normalized checks, detail limit, publication semantics, and frozen scope.  Anchor: `MemoryQualityExecution`",
+      "note": "The execution identity contains normalized checks, detail limit, publication semantics, and frozen scope.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:6cbf3603f2dbf42832db738f03ef8b11d1f0ae98198b3a761afc4c3c02811ed9",
             "locator": {
               "kind": "symbol",
@@ -600,39 +572,19 @@
             }
           },
           "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
-            "locator": {
-              "kind": "file"
-            }
-          },
-          "kind": "code"
         }
       ]
     },
     "2": {
-      "note": "The checklist receives the list (since MIK-R09 beside the mandatory gate's findings, which do count); `None` for an unconverted tree.  Anchor: `_attach_curator_checklist`",
+      "note": "The checklist receives the list (beside the mandatory gate's findings, which do count); `None` for an unconverted tree.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:c9aae2340b6c1a15df7974e1f80971e0e060b21fbbede78ea53f92b0dd0d4863",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:2e9bddf74af59bb1665cdfd85fa1eddc4d70422cb364eef4a327231fa9b0d560",
             "locator": {
               "kind": "symbol",
               "name": "_attach_curator_checklist"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
-            "locator": {
-              "kind": "file"
             }
           },
           "kind": "code"
@@ -644,7 +596,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:b9c3b6fbb6f4b5ae523ee6888de143b18da1674d8d42ec868401b25daea26060",
             "locator": {
               "kind": "symbol",
@@ -655,7 +607,7 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:d66282011e6104457e201a03a8626244577dc026812a91ef41972743328fa8d1",
             "locator": {
               "kind": "symbol",
@@ -666,7 +618,7 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:daf3217ecae8b4eaad292db942e50c17acee95b05ae749a557801f04457bc3a2",
             "locator": {
               "kind": "symbol",
@@ -682,8 +634,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:c9aae2340b6c1a15df7974e1f80971e0e060b21fbbede78ea53f92b0dd0d4863",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:2e9bddf74af59bb1665cdfd85fa1eddc4d70422cb364eef4a327231fa9b0d560",
             "locator": {
               "kind": "symbol",
               "name": "_attach_curator_checklist"
@@ -693,58 +645,11 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:fa11606fa82c7bb78f5a4d83332e6c2950facf38dc6df4205db8dd4b305b8f98",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
             "locator": {
-              "end": 504,
-              "kind": "line_range",
-              "start": 504
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:2cac897afdc9131e3bcace94eb09e67f20fc497380f995630e188fd25c5d9523",
-            "locator": {
-              "end": 508,
-              "kind": "line_range",
-              "start": 508
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:2abebba779b75f622cc40dbdf21157c1dcaf522604e63d46e35c378ceffa6ee4",
-            "locator": {
-              "end": 503,
-              "kind": "line_range",
-              "start": 503
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:183c909f120bd65ef6aea66310dc190d4aa3f058e0300e837fec7cf1ade610c2",
-            "locator": {
-              "end": 521,
-              "kind": "line_range",
-              "start": 504
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
-            "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_execute_memory_quality"
             }
           },
           "kind": "code"
@@ -756,7 +661,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:0bc34dd86368215adac6559c168363adf1c1169c366e0f8790436cdc0f66302f",
             "locator": {
               "kind": "symbol",
@@ -767,7 +672,7 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:e00fdf6cb79ab8f97990ce8e38e0391ee664b89e845d50142e407dcc7d2fe966",
             "locator": {
               "kind": "symbol",
@@ -783,48 +688,48 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:1e4695090e86243d29edfa20d74d1f551cd102d5e79638d560e9fe6a6c6fbf17",
             "locator": {
-              "end": 410,
+              "end": 411,
               "kind": "line_range",
-              "start": 386
+              "start": 387
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:cca5967f40c0d2ac3f34511a76c86ff070e005debc5415717daaf0099d06f7cd",
             "locator": {
-              "end": 918,
+              "end": 933,
               "kind": "line_range",
-              "start": 911
+              "start": 926
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:e1dc35d5b8f809250b104ac863675084c2721171bd79997a0b988b60c1843c5f",
             "locator": {
-              "end": 926,
+              "end": 941,
               "kind": "line_range",
-              "start": 921
+              "start": 936
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:652b79f34f40e4dcd7581bedb2c32eb2da05ad94a202fc3c2a31d737f1b70dab",
             "locator": {
-              "end": 900,
+              "end": 915,
               "kind": "line_range",
-              "start": 895
+              "start": 910
             }
           },
           "kind": "code"
@@ -844,36 +749,36 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:36fddbfedbca9b3e3b5dec8d1128569b60d38607a38fd39d07eca7e5ff04d833",
             "locator": {
-              "end": 409,
+              "end": 410,
               "kind": "line_range",
-              "start": 385
+              "start": 386
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:7dddf181da49d540fb442e397bb7a7c8227e1d9d383ddf174e7d126ebfdb3f53",
             "locator": {
-              "end": 911,
+              "end": 926,
               "kind": "line_range",
-              "start": 904
+              "start": 919
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:f78e8c21e0465aea7b04a147b2bdacc7298636a8fb8d70c37e1319b1ac7b3d42",
             "locator": {
-              "end": 919,
+              "end": 934,
               "kind": "line_range",
-              "start": 914
+              "start": 929
             }
           },
           "kind": "code"
@@ -881,25 +786,15 @@
       ]
     },
     "24": {
-      "note": "Quality computation retains whole material beside its computed status.  Anchor: `_answered_quality_response`",
+      "note": "Quality computation retains whole material beside its computed status.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:5c9b45625663660f99651d8387a558ef0278c93f7c8334755e066b490ff8366d",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:86bfacd9d1e4572964a1988192fdc5cc750e889b4d3c0995247755953a147c6d",
             "locator": {
               "kind": "symbol",
               "name": "_answered_quality_response"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
-            "locator": {
-              "kind": "file"
             }
           },
           "kind": "code"
@@ -907,25 +802,15 @@
       ]
     },
     "25": {
-      "note": "Full execution supplies the contract-bound landing base separately from the validator base.  Anchor: `_execute_memory_quality`",
+      "note": "Full execution supplies the contract-bound landing base separately from the validator base.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
             "locator": {
               "kind": "symbol",
               "name": "_execute_memory_quality"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
-            "locator": {
-              "kind": "file"
             }
           },
           "kind": "code"
@@ -933,25 +818,15 @@
       ]
     },
     "26": {
-      "note": "Unconverted quality refusal copies the projection's own keys into the whole result before scanning; converted repair, index and coherence readiness remains separately evaluated.  Anchor: `_execute_memory_quality`",
+      "note": "Unconverted quality refusal copies the projection's own keys into the whole result before scanning; converted repair, index and coherence readiness remains separately evaluated.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
             "locator": {
               "kind": "symbol",
               "name": "_execute_memory_quality"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
-            "locator": {
-              "kind": "file"
             }
           },
           "kind": "code"
@@ -980,36 +855,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:cca5967f40c0d2ac3f34511a76c86ff070e005debc5415717daaf0099d06f7cd",
             "locator": {
-              "end": 918,
+              "end": 933,
               "kind": "line_range",
-              "start": 911
+              "start": 926
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:e1dc35d5b8f809250b104ac863675084c2721171bd79997a0b988b60c1843c5f",
             "locator": {
-              "end": 926,
+              "end": 941,
               "kind": "line_range",
-              "start": 921
+              "start": 936
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:652b79f34f40e4dcd7581bedb2c32eb2da05ad94a202fc3c2a31d737f1b70dab",
             "locator": {
-              "end": 900,
+              "end": 915,
               "kind": "line_range",
-              "start": 895
+              "start": 910
             }
           },
           "kind": "code"
@@ -1029,24 +904,24 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:7dddf181da49d540fb442e397bb7a7c8227e1d9d383ddf174e7d126ebfdb3f53",
             "locator": {
-              "end": 911,
+              "end": 926,
               "kind": "line_range",
-              "start": 904
+              "start": 919
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:f78e8c21e0465aea7b04a147b2bdacc7298636a8fb8d70c37e1319b1ac7b3d42",
             "locator": {
-              "end": 919,
+              "end": 934,
               "kind": "line_range",
-              "start": 914
+              "start": 929
             }
           },
           "kind": "code"
@@ -1058,24 +933,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:6cbf3603f2dbf42832db738f03ef8b11d1f0ae98198b3a761afc4c3c02811ed9",
             "locator": {
-              "end": 156,
+              "end": 157,
               "kind": "line_range",
-              "start": 137
+              "start": 138
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:d38b880160e94124c163afa259ff2b02bf6cc878f1cf2ad3ea0bc18c569eb799",
             "locator": {
-              "end": 155,
+              "end": 156,
               "kind": "line_range",
-              "start": 136
+              "start": 137
             }
           },
           "kind": "code"
@@ -1087,12 +962,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:ee5397ee4229815512cab1f4c0fc4e64bb85aade2f9e1bfeedc822e7dadf3df0",
             "locator": {
-              "end": 591,
+              "end": 592,
               "kind": "line_range",
-              "start": 552
+              "start": 553
             }
           },
           "kind": "code"
@@ -1143,12 +1018,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:016e4a075ba38d83c06af21b885a56f42a8e037a3f1478deefb26eb0f050103f",
             "locator": {
-              "end": 520,
+              "end": 521,
               "kind": "line_range",
-              "start": 446
+              "start": 447
             }
           },
           "kind": "code"
@@ -1160,24 +1035,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:5c9b45625663660f99651d8387a558ef0278c93f7c8334755e066b490ff8366d",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:86bfacd9d1e4572964a1988192fdc5cc750e889b4d3c0995247755953a147c6d",
             "locator": {
-              "end": 537,
+              "end": 538,
               "kind": "line_range",
-              "start": 524
+              "start": 525
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:dc1f68d7ff1a7ac2792e2ebfee112345d8c7dca2006374ae3d11a6110e38a73a",
             "locator": {
-              "end": 536,
+              "end": 537,
               "kind": "line_range",
-              "start": 523
+              "start": 524
             }
           },
           "kind": "code"
@@ -1189,7 +1064,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:a9ce0154bceaa1f9de90686202afce80831ad1f1264b3a7a1e092b63474d9793",
             "locator": {
               "kind": "symbol",
@@ -1200,7 +1075,7 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:6ef706a92da7f3dfcb9d5688363715b701fcf7d54aec35c7f32c5358e3dd2afa",
             "locator": {
               "kind": "symbol",
@@ -1216,7 +1091,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:724c9130d49be5d81a0b8ba94b329c425db95d75be86fda7c870c37e238ab129",
             "locator": {
               "kind": "symbol",
@@ -1280,12 +1155,28 @@
         }
       ]
     },
-    "4": {
-      "note": "The prepared inputs handed to the checklist.  Anchor: `_PreparedInputs`",
+    "35": {
+      "note": "`_answered_quality_response` attaches `writeManifest` and `validationProblems` via `attach_quality_contracts`.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:86bfacd9d1e4572964a1988192fdc5cc750e889b4d3c0995247755953a147c6d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_answered_quality_response"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The prepared inputs handed to the checklist.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:0789ad0c076cac4317aaa113bc2a9a1c21905a091a1b70ad508a46ee19a570e3",
             "locator": {
               "kind": "symbol",
@@ -1293,39 +1184,19 @@
             }
           },
           "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
-            "locator": {
-              "kind": "file"
-            }
-          },
-          "kind": "code"
         }
       ]
     },
     "5": {
-      "note": "Only a contract-scoped run gets a worklist, through the one recompute entry point.  Anchor: `_knowledge_worklist`",
+      "note": "Only a contract-scoped run gets a worklist, through the one recompute entry point.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:121580f2c2ff5e13ae6e5ac2a6c6735a48e9a9c7effc23a0d653b8fa42d3978f",
             "locator": {
               "kind": "symbol",
               "name": "_knowledge_worklist"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
-            "locator": {
-              "kind": "file"
             }
           },
           "kind": "code"
@@ -1337,12 +1208,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:ee5397ee4229815512cab1f4c0fc4e64bb85aade2f9e1bfeedc822e7dadf3df0",
             "locator": {
-              "end": 591,
+              "end": 592,
               "kind": "line_range",
-              "start": 552
+              "start": 553
             }
           },
           "kind": "code"
@@ -1406,28 +1277,26 @@
       ]
     },
     "8": {
-      "note": "The checklist calls `_onboarding_refresh_gate(scope, _OnboardingGateInputs(traced_paths, working_paths, worklist), response)`; the traced paths come from `_gate_changed_paths(prepared.worklist, changed_paths)`. Accepted coherence identities are not an operand.",
+      "note": "The checklist delegates to `evaluate_leaf_onboarding_gate`, which calls `_onboarding_refresh_gate(scope, _OnboardingGateInputs(traced_paths, working_paths, worklist), response)` with traced paths from `_gate_changed_paths(worklist, changed)`. Accepted coherence identities are not an operand.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:9b6b7ee6b87713f63d4da3ef60a5236fd59612fa7f09a3942367eeee6b039bf8",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:ef7c7f2eb19eff303710ff1dd6a8fc657a881c5414037183600e4e1d31fe430f",
             "locator": {
-              "end": 733,
-              "kind": "line_range",
-              "start": 725
+              "kind": "symbol",
+              "name": "evaluate_leaf_onboarding_gate"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:f087f29292a49bef1ed97512adc3b12365e6fbc9123ed580a16656b098d8619b",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:2e9bddf74af59bb1665cdfd85fa1eddc4d70422cb364eef4a327231fa9b0d560",
             "locator": {
-              "end": 732,
-              "kind": "line_range",
-              "start": 724
+              "kind": "symbol",
+              "name": "_attach_curator_checklist"
             }
           },
           "kind": "code"
@@ -1435,89 +1304,14 @@
       ]
     },
     "9": {
-      "note": "Converted dispatch captures traced-path candidate blobs and forwards `code_blobs`; capture/read failure is a named `INCOMPLETE_CODE` repair, not an empty success. The retained fallback does not bypass MIK-R46's pre-scan legacy refusal.",
+      "note": "Converted dispatch captures traced-path candidate blobs and forwards `code_blobs` to `onboarding_trace_gate_for_context`; capture/read failure, unreadable worklist groups (with empty path when the worklist is absent), and missing converted sides each return a named `INCOMPLETE_CODE` repair finding rather than an empty success or legacy fallback.\n\nAnchor: symbol _onboarding_refresh_gate",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:6ace519f85bfb2ecd182ef0fbe33754fe20dc08d93f8bdb5e91f251fc7da1d8f",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:ff47bd580b1509ec98b439965e8d8d7700608fd1eab5853435307838165c517c",
             "locator": {
-              "end": 930,
-              "kind": "line_range",
-              "start": 857
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:cca5967f40c0d2ac3f34511a76c86ff070e005debc5415717daaf0099d06f7cd",
-            "locator": {
-              "end": 918,
-              "kind": "line_range",
-              "start": 911
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:e1dc35d5b8f809250b104ac863675084c2721171bd79997a0b988b60c1843c5f",
-            "locator": {
-              "end": 926,
-              "kind": "line_range",
-              "start": 921
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:652b79f34f40e4dcd7581bedb2c32eb2da05ad94a202fc3c2a31d737f1b70dab",
-            "locator": {
-              "end": 900,
-              "kind": "line_range",
-              "start": 895
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3bd023143e8a8eaa549af0bc726fdb101140b570",
-            "content": "sha256:80e61a585e5afce292da15ebbc8cf44afd38e9ceb5798ab84e30411922109af8",
-            "locator": {
-              "end": 6,
-              "kind": "line_range",
-              "start": 3
-            },
-            "path": "mcp/src/agents_remember/worktrees/cutover_lock.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:7dddf181da49d540fb442e397bb7a7c8227e1d9d383ddf174e7d126ebfdb3f53",
-            "locator": {
-              "end": 911,
-              "kind": "line_range",
-              "start": 904
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:f78e8c21e0465aea7b04a147b2bdacc7298636a8fb8d70c37e1319b1ac7b3d42",
-            "locator": {
-              "end": 919,
-              "kind": "line_range",
-              "start": 914
+              "kind": "file"
             }
           },
           "kind": "code"

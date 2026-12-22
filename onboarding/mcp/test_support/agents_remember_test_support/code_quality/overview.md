@@ -43,7 +43,7 @@ For master rows, `derived_master_status` requires a `Completed` document and a n
 
 `instrument_discipline.py` makes measurement admissibility explicit. A count requires positive and negative witnesses and must use the positive pattern the probe proved. A captured window reports the boundary that closed it, including the line cap. Artifact checks refuse crash-adjacent pass claims, absent run evidence, nonzero exits without result evidence, and clean claims with no stated way to fail. Producer identity requires an existing script, command and revision. Reproduction compares bytes, uses a temporary scratch directory, and returns `matches=False` for a nonzero producer exit or a missing output artifact.
 
-The record-integrity and instrument-discipline tests import these helpers and are listed in the `architecture-fitness` lane. Record-integrity source is 1,110 lines; its test source is 1,140 lines and contains 37 test-function definitions. These are source measurements, not executed or collected-case evidence. Historical record controls look for `AR_COORDINATION_ROOT`, otherwise try a repository-relative coordination root, and skip when required records are unavailable. Their historical prose inputs are pinned to Git revision `e116e5ee`.
+The record-integrity and instrument-discipline tests import these helpers and are listed in the `architecture-fitness` lane. Record-integrity source is 1,111 lines; its test source is 1,188 lines and contains 38 test-function definitions. These are source measurements, not executed or collected-case evidence. Historical record controls look for `AR_COORDINATION_ROOT`, otherwise try a repository-relative coordination root, and skip when required records are unavailable. Their historical prose inputs are pinned to Git revision `e116e5ee`.
 
 ## Invariants And Boundaries
 
@@ -171,7 +171,6 @@ No lifecycle/status metadata in this overview grants execution or acceptance aut
 
 - Ordinary schema interfaces are rendered without a lifecycle-count extension or injected metrics factory/legacy subtask union. [31]
 
-- Exact contract scope, the full check and curator worklist publication, including the informational without-proof list.  Anchor: `_execute_memory_quality` `_answered_quality_response` `_attach_curator_checklist` [10]
 
 
 - Interactive catalog names missing authority without eligibility. [11]
@@ -184,3 +183,5 @@ No lifecycle/status metadata in this overview grants execution or acceptance aut
 
 - The one-invocation hook batch renders its scope lines from one derived scope in fixed order. [32]
 - The reporting module exposes the hook-batch subcommand and the lazy count walk. [33]
+
+- Exact contract scope, the full check and curator worklist publication, including the informational without-proof list. [10]

@@ -1,0 +1,25 @@
+# mcp/src/agents_remember/cli/pipeline/curate_outcome.py
+
+## Governing Overview
+
+[MCP package overview](../../../../overview.md)
+
+## Purpose
+
+Owns detached curation terminal outcome construction, canonical cumulative Markdown report rendering, atomic receipt/delivery-intent commitment via `PipelineSeatStore`, `run_terminal` journal emission, and post-commit intent draining (`_finalize_and_deliver`, `_record_terminal_failure`, `_commit_and_deliver`).
+
+## Code Commentary
+
+- **Atomic terminal commit before report write (`_commit_terminal_receipt`, `_attach_terminal_outcome_intents`, `_finalize_and_deliver`):** Validates exact `(requestId, agentId, heldStoreGeneration, repairRound, pipelineProcess)` occupancy through `PipelineSeatStore.transition`, attaches durable per-recipient terminal failure or candidate-handoff intents via `DeliveryLedger` (except `stopReason == "authority_mismatch"` at `:193-204`, which sets `supervisorReconcilePending = True` and attaches no child delivery intents so the trusted supervisor reconciles instead), emits the four-flag `run_terminal` progress event via `emit_journal_event_for_receipt` (`:327-364`), writes the cumulative report best-effort via `_try_write_report`, and drains delivery intents outside the receipt lock via `drain_pipeline_delivery_intents` (skipping drain for `authority_mismatch` failures at `:368-369`).
+- **Non-fatal report rendering (`_render_cumulative_report`, `_try_write_report`):** Renders outcome status, stop diagnostics (`stopReason`/`detail`), checked Reviewer intake or standalone disclosure, pending delivery details, prior round history (`roundHistory`), and optional checkpoint link (`:70-181`) into the canonical `notes/reports/role-launch` summary file without letting report I/O errors preempt terminal receipt commitment.
+
+## Relationships
+
+- **Direct callers:** `cli/pipeline/curate_execution.py`.
+- **Direct dependencies:** `cli/pipeline/seat_store.py`, `cli/pipeline/delivery_handoff.py`, `cli/pipeline/delivery_ledger.py`, `cli/pipeline/delivery_intents.py`, `cli/pipeline/observer_journal.py`.
+- **Tests:** `mcp/tests/test_curator_pipeline_r100_integration.py`, `mcp/tests/test_curator_pipeline_routing.py`.
+
+## Evidence
+
+
+- `_finalize_and_deliver`, `_record_terminal_failure`, and `_commit_and_deliver` commit terminal state and delivery intents atomically through `PipelineSeatStore` (deferring `authority_mismatch` to supervisor reconciliation without child notices or drain), emit `run_terminal`, write reports non-fatally, and drain other intents outside locks. [1]

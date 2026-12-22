@@ -1,14 +1,50 @@
 {
   "path": "mcp/tests/test_curation_pipeline_writer_parity.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "9a2bd451b6adca9c4b29e109cab4a70f30ee774f",
+        "content": "sha256:a91501626fa6d86329dbec6be9818499b85896ad80cb2ea7b8efdcec16a676a8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_real_leaf_write_report_dry_run_all_five_kinds"
+        }
+      },
+      "facet": "Proves preflight stage3_mqc._validate_patch_pre and real leaf_write_report(commit=False) agree on per-subject handoff cover ownership refusal (:379-399).",
+      "id": "PRF-J9EEK4",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9a2bd451b6adca9c4b29e109cab4a70f30ee774f",
+        "content": "sha256:a91501626fa6d86329dbec6be9818499b85896ad80cb2ea7b8efdcec16a676a8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_real_leaf_write_report_dry_run_all_five_kinds"
+        }
+      },
+      "facet": "Proves sync_family_member_routes and real leaf_write_report(commit=False) close uncovered stored family routes (:401-449).",
+      "id": "PRF-KC918Z",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Writer-parity tests prove real `leaf_write_report` dry-run acceptance across all five kinds, prompt-vs-writer schema parity, and AR-valid `align_unreanchored_moved_rows` behavior.\n\nAnchor: `test_real_leaf_write_report_dry_run_all_five_kinds`; `test_prompt_vs_writer_parity_and_author_attach_reconsider_guards`; `test_align_unreanchored_moved_canonical_and_outcome_sync`; `test_align_unreanchored_moved_preserves_id_covers_and_passes_ar_invariant_row`",
+      "note": "Writer-parity tests prove real `leaf_write_report` dry-run acceptance across all five kinds, prompt-vs-writer schema parity, and AR-valid `align_unreanchored_moved_rows` behavior.",
       "targets": [
         {
           "anchor": {
-            "blob": "970395292756565be94b63d49d4740ea6c3bb6fc",
-            "content": "sha256:7852b2bf8521651a0983f7803aafe00a7b5ab520da72993f4f5150a13bddc6ea",
+            "blob": "9a2bd451b6adca9c4b29e109cab4a70f30ee774f",
+            "content": "sha256:a509b9cd13b2e7411e60fbd64d489068d064442b7dc062f30afd2fc9eb0ab4fc",
             "locator": {
               "kind": "file"
             }

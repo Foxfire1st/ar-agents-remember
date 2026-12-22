@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
         "content": "sha256:5d6c940c8baeb801aea32abf3fcb5070a4ff0b9e68d006b6d7712d56afba0181",
         "locator": {
           "end": 24,
@@ -23,7 +23,7 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
         "content": "sha256:bd7cf55dbb60b360f4b4cbb48348cb9bc94456f84ad85fec60cf6bff8497a64d",
         "locator": {
           "end": 27,
@@ -42,8 +42,8 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-        "content": "sha256:5de98aec85b183ad4fcadab6d5b07352ecb91ce9176822db054184ad30b2f87b",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+        "content": "sha256:9c86b0a7a5e4b0022441936737dcb6d6eacc16d740ccbbbe6626c01e0e5ac5c1",
         "locator": {
           "end": 12,
           "kind": "line_range",
@@ -61,7 +61,7 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
         "content": "sha256:de1372d7b5482f0ab0340e49130f58713c468baf6f7101a151adf96dc55aa208",
         "locator": {
           "end": 30,
@@ -80,7 +80,7 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
         "content": "sha256:fd3ef1733c15f9e3d754bdc1d48e659680b1f226166f4ecfe7248d4196a6d6e6",
         "locator": {
           "end": 36,
@@ -99,8 +99,8 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-        "content": "sha256:a19cbe6e3e39ede98feca0b1361d96ccf4bb78f354a9d9b9e940ffdfb5582170",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+        "content": "sha256:1c6da86f0d9459b45a3988d785735feb15c0d38559ca254499a83b7fff6cbecf",
         "locator": {
           "end": 33,
           "kind": "line_range",
@@ -118,7 +118,7 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
         "content": "sha256:94c215efd27c4eb454dde4bb8a80c1f8f8b1c20d88d17ae46b5ef872fdf483cb",
         "locator": {
           "end": 30,
@@ -137,8 +137,8 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-        "content": "sha256:c937de39481f82d8abb2345092e2bf3c1e0bd73dde23c27fe09f6595d19f9215",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+        "content": "sha256:5c775112c5ae06c36008f00192ef1c2736fc53afeaac36275e80bb0508a82fd4",
         "locator": {
           "end": 36,
           "kind": "line_range",
@@ -156,8 +156,8 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-        "content": "sha256:17612e6b8a719151f91dfb2bb890207b34b278441d977c0803ff517b77db16e8",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+        "content": "sha256:8319fbe0df13088ed578420e2470da01a84d2d4ad567e26498810c2cf2f1fc65",
         "locator": {
           "end": 33,
           "kind": "line_range",
@@ -175,8 +175,8 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-        "content": "sha256:17612e6b8a719151f91dfb2bb890207b34b278441d977c0803ff517b77db16e8",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+        "content": "sha256:8319fbe0df13088ed578420e2470da01a84d2d4ad567e26498810c2cf2f1fc65",
         "locator": {
           "end": 33,
           "kind": "line_range",
@@ -194,8 +194,8 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-        "content": "sha256:c979ca9105fea01ce5e22274b0717f1de8744555efd1075e9b0d1a95dd0cae59",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+        "content": "sha256:c4a4a49ec03b84585928d95d0cb53d14642c3cf4181e809a439fcc621a62c6bc",
         "locator": {
           "end": 19,
           "kind": "line_range",
@@ -213,7 +213,7 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
         "content": "sha256:5d6c940c8baeb801aea32abf3fcb5070a4ff0b9e68d006b6d7712d56afba0181",
         "locator": {
           "end": 24,
@@ -232,8 +232,8 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-        "content": "sha256:5de98aec85b183ad4fcadab6d5b07352ecb91ce9176822db054184ad30b2f87b",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+        "content": "sha256:9c86b0a7a5e4b0022441936737dcb6d6eacc16d740ccbbbe6626c01e0e5ac5c1",
         "locator": {
           "end": 12,
           "kind": "line_range",
@@ -251,7 +251,7 @@
     },
     {
       "anchor": {
-        "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+        "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
         "content": "sha256:038646a85a21b60a7623aab352fe707543d2325fcd2aa9dc369962a91d1de70e",
         "locator": {
           "end": 16,
@@ -271,28 +271,24 @@
   ],
   "references": {
     "1": {
-      "note": "MEMORY review stays separately sealed/counted and never opens or resets CODE review. Beyond the settings limit the architect or developer authorizes the pass and Manager records it. Curator owns corrected input/body/coherence work; transaction steps and external effects stay with their owners. The installed-build quality/coherence outcome and direct Reviewer handover remain separate from independent acceptance.",
+      "note": "MEMORY review stays separately sealed/counted and never opens or resets CODE review; beyond the settings limit the architect or developer authorizes the pass and Manager records it; Curator owns corrected input/body/coherence work while transaction steps and external effects stay with their owners.",
       "targets": [
         {
           "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-            "content": "sha256:713375ddd0bf55935f3be211f618e1d668dbe03463212ca4bf914050a162b969",
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:2e145f81eed6da695aaa9d876343d0c8a93c6b8be5b2b047e5d47da34af9efd5",
             "locator": {
-              "end": 36,
-              "kind": "line_range",
-              "start": 24
+              "kind": "file"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
-            "content": "sha256:e3588177fc1fbf110ba76a3dc4da21a37893632b85ae281adb76da8a93b838b7",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
+            "content": "sha256:5f275dcea291254d4666c25b595b61c88c8d2589555c86b5c4fedc069aa960b6",
             "locator": {
-              "end": 34,
-              "kind": "line_range",
-              "start": 34
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/operations/review.md"
           },
@@ -319,40 +315,14 @@
       ]
     },
     "14": {
-      "note": "Current curation verifies card sentences against source, delegates bounded encountered-memory repairs (beyond quality-check findings, named, without a broad sweep) to reference/curator/exceptions-and-recovery.md, routes code concerns, requirement decisions and cross-leaf work to their owners, and requires full checks and the independent OM-2 fact-check before handover.",
+      "note": "Current curation verifies card sentences against source, delegates bounded encountered-memory repairs (beyond quality-check findings, named, without a broad sweep) to `reference/curator/exceptions-and-recovery.md`, routes code concerns, requirement decisions and cross-leaf work to their owners, and requires full checks and the independent OM-2 fact-check before handover.\n\nAnchor: `knowledge_diff`",
       "targets": [
         {
           "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-            "content": "sha256:038646a85a21b60a7623aab352fe707543d2325fcd2aa9dc369962a91d1de70e",
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:2e145f81eed6da695aaa9d876343d0c8a93c6b8be5b2b047e5d47da34af9efd5",
             "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-            "content": "sha256:5d6c940c8baeb801aea32abf3fcb5070a4ff0b9e68d006b6d7712d56afba0181",
-            "locator": {
-              "end": 24,
-              "kind": "line_range",
-              "start": 24
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-            "content": "sha256:c937de39481f82d8abb2345092e2bf3c1e0bd73dde23c27fe09f6595d19f9215",
-            "locator": {
-              "end": 36,
-              "kind": "line_range",
-              "start": 33
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -360,11 +330,9 @@
         {
           "anchor": {
             "blob": "a95d72d0e4bf3905eb24a17d2eff08c20291d928",
-            "content": "sha256:a64ddf8f03e1653293d0a62f83ade239149d98096f2ad49e05b6a7e8399a7e40",
+            "content": "sha256:10508631e9146f9e4fd1ff2bbd4e6ca4ddf11008e919422cfbbf6a29fcc39bf6",
             "locator": {
-              "end": 29,
-              "kind": "line_range",
-              "start": 25
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/reference/curator/exceptions-and-recovery.md"
           },
@@ -377,7 +345,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
             "content": "sha256:de1372d7b5482f0ab0340e49130f58713c468baf6f7101a151adf96dc55aa208",
             "locator": {
               "end": 30,
@@ -394,7 +362,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
             "content": "sha256:d2b3299744c7c39b74b7cb2a5edbef4cdb95a2930f60e893aed6c9a8e7aafb7b",
             "locator": {
               "end": 24,
@@ -436,16 +404,14 @@
       ]
     },
     "4": {
-      "note": "Current curation keeps Manager transaction ownership separate, requires full memory_quality_check, the Manager-leaf-closeout stale dependent-document read (detailed in reference/curator/exceptions-and-recovery.md) and the independent OM-2 fact-check, and pairs with separate MEMORY review (operations/review.md). Bounded repairs and genuine stops live in reference/curator/exceptions-and-recovery.md and scoped correct-write recovery in core/every-role.md; none of this grants Git, closeout or acceptance authority.",
+      "note": "Current curation keeps Manager transaction ownership separate, requires full `memory_quality_check`, the Manager-leaf-closeout stale dependent-document read and the independent OM-2 fact-check, and pairs with separate MEMORY review; bounded repairs and genuine stops live in `reference/curator/exceptions-and-recovery.md` and scoped correct-write recovery in `core/every-role.md`; none of this grants Git, closeout or acceptance authority.\n\nAnchor: `memory_quality_check`",
       "targets": [
         {
           "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
-            "content": "sha256:5ed406d9a53fe3fea2f598c60b48e46f165aa654688a9fc4c0b66825d4c92139",
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:2e145f81eed6da695aaa9d876343d0c8a93c6b8be5b2b047e5d47da34af9efd5",
             "locator": {
-              "end": 36,
-              "kind": "line_range",
-              "start": 10
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -453,50 +419,20 @@
         {
           "anchor": {
             "blob": "a95d72d0e4bf3905eb24a17d2eff08c20291d928",
-            "content": "sha256:7238e190a72c9f1bbf9cf293135fbc6ffc8d64614e20597b8d91614f5a51c2f5",
+            "content": "sha256:10508631e9146f9e4fd1ff2bbd4e6ca4ddf11008e919422cfbbf6a29fcc39bf6",
             "locator": {
-              "end": 19,
-              "kind": "line_range",
-              "start": 19
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/reference/curator/exceptions-and-recovery.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "a95d72d0e4bf3905eb24a17d2eff08c20291d928",
-            "content": "sha256:1bf2d226ef69d28a534591a1d84d90b0211cf24b3c367a4058146f10ec9c5c36",
-            "locator": {
-              "end": 26,
-              "kind": "line_range",
-              "start": 25
-            },
-            "path": "skills/l-01-agent-lifecycles/reference/curator/exceptions-and-recovery.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
-            "content": "sha256:e3588177fc1fbf110ba76a3dc4da21a37893632b85ae281adb76da8a93b838b7",
-            "locator": {
-              "end": 34,
-              "kind": "line_range",
-              "start": 34
-            },
-            "path": "skills/l-01-agent-lifecycles/operations/review.md"
           },
           "kind": "code"
         },
         {
           "anchor": {
             "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
-            "content": "sha256:5613c1b38b81f6009d10643368305f35a5c91d0eafa4f62a7ce8d33c916ee6ba",
+            "content": "sha256:3d50abf896d33c9b23a855fdc5e41d7db598bb06fc848cbd8698ae2568bb2ac6",
             "locator": {
-              "end": 27,
-              "kind": "line_range",
-              "start": 27
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/core/every-role.md"
           },

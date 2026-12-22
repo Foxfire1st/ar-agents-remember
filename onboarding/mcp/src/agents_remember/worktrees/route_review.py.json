@@ -256,12 +256,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
             "content": "sha256:6ed63343af3afbd56bb16cd2f0f222463397202e9ab9d04f2f4d1e428a3fbf4b",
             "locator": {
-              "end": 381,
+              "end": 402,
               "kind": "line_range",
-              "start": 313
+              "start": 334
             },
             "path": "mcp/src/agents_remember/tasks/route_review.py"
           },

@@ -4,7 +4,7 @@
       "real_alternatives",
       "constrains_future_work"
     ],
-    "justification": "Weighed preserving Paseo-down Local headless fallback against a host-down refusal gate and constrains observer attachment and repair fallback across role_pipeline_chat.py."
+    "justification": "Weighed preserving Paseo-down Local headless fallback against a host-down refusal gate and constrains observer attachment and repair fallback across cli/pipeline/observer_session.py."
   },
   "alternatives": [
     {
@@ -38,26 +38,26 @@
     {
       "relation": "constrains",
       "target": {
-        "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
-        "content": "sha256:5d99abf02011ba455ca9efefca05e6c9c1332e246c1858e1af8fa28c8ef3ca1f",
+        "blob": "78b6401e4a2b27bb68048e5d1811344f5dcbff9c",
+        "content": "sha256:67717d274356e9f5ae0c40d2e354429f91f00e34723bcea5c1e43c002fe057a9",
         "locator": {
           "kind": "symbol",
           "name": "ensure_pipeline_observer"
         },
-        "path": "mcp/src/agents_remember/cli/role_pipeline_chat.py"
+        "path": "mcp/src/agents_remember/cli/pipeline/observer_session.py"
       }
     },
     {
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "42a48ad7ac3c78d6fbb8d98241dd9d88889cd4e7",
-        "content": "sha256:5d99abf02011ba455ca9efefca05e6c9c1332e246c1858e1af8fa28c8ef3ca1f",
+        "blob": "78b6401e4a2b27bb68048e5d1811344f5dcbff9c",
+        "content": "sha256:67717d274356e9f5ae0c40d2e354429f91f00e34723bcea5c1e43c002fe057a9",
         "locator": {
           "kind": "symbol",
           "name": "ensure_pipeline_observer"
         },
-        "path": "mcp/src/agents_remember/cli/role_pipeline_chat.py"
+        "path": "mcp/src/agents_remember/cli/pipeline/observer_session.py"
       }
     }
   ],
@@ -69,19 +69,19 @@
     "leaf": "261112-BUG-L101",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-12-17T05:04:56+01:00",
+    "at": "2026-12-21T03:24:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L101",
+    "leaf": "261112-BUG-L110",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121703-0002-4000-8000-261112000101",
+    "seat": "26122101-0001-4000-8000-261112000110",
     "task": "261112-BUG"
   }
 }

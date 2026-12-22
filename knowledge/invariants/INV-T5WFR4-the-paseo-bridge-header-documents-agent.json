@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans three production modules across cli/ and mcp/tools/ and is guarded by test_paseo_bridge.py, test_paseo_single_path.py, and test_tool_response_conformance.py."
+  },
+  "applicability": "Paseo bridge header documentation in cli/paseo_bridge.mjs, single-path comment hygiene in cli/paseo_launch.py, and _tool_payload choke-point call-site parity in mcp/tools/knowledge.py.",
+  "conditions": [
+    "cli/paseo_bridge.mjs documents agent-has-event in its header comment table matching COMMANDS.",
+    "cli/paseo_launch.py preserves INV-0TCWT9 version attribution without naming forbidden Paseo package or bridge-script literals outside paseo_bridge.py.",
+    "knowledge_read_payload delegates branch assembly to _knowledge_read_body so mcp/tools/knowledge.py has exactly one _tool_payload call site per public handler."
+  ],
+  "exclusions": [
+    "Modules explicitly admitted in test_paseo_single_path.py to name Paseo packages or the bridge script."
+  ],
+  "id": "INV-T5WFR4",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_paseo_bridge.py mcp/tests/test_paseo_single_path.py mcp/tests/test_tool_response_conformance.py (all pass; included in 10477 passed, 0 failed on tree c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a)"
+      ],
+      "path": "L112-curator-handoff"
+    },
+    "handoffEntry": "BUG-R112@v1 §2.1-baseline-conformance",
+    "leaf": "261112-BUG-L112",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The Paseo bridge header documents agent-has-event, cli/paseo_launch.py keeps single-path comment cleanliness without naming package or bridge literals, and mcp/tools/knowledge.py routes knowledge_read_payload through a single _tool_payload choke-point call site.",
+  "supersedes": [],
+  "title": "Bridge header, single-path comments, and _tool_payload parity",
+  "writer": {
+    "at": "2026-12-22T13:34:41+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L112",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122212-0001-4000-8000-261112000112",
+    "task": "261112-BUG"
+  }
+}

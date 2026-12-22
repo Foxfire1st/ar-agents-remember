@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e",
-    "commit": "d4b5f3ec6c2e7a17f10ae5e457e95ff72d48185f",
+    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
+    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
     "role": "curator",
-    "statement": "Verified docs/reference/worktrees-c09.md lines 359-373 accurately document the explicit checkpoint verified-official-base cutoff B, tracking-config fallback rules, joint ordered prefix and per-side incoming proof, and unchanged checkpoint=False final and recorded-final chain proof on Freeze 2 tree ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e.",
-    "task": "261112-BUG-L97",
+    "statement": "Verified docs/reference/worktrees-c09.md remains accurate because operations/review.md added blocking memory directives guidance without changing worktree lifecycle contracts.",
+    "task": "261112-BUG-L107",
     "uncommitted": true
   },
   "document": "docs/reference/worktrees-c09.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 28,
+  "revision": 29,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -254,7 +254,7 @@
       "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_controls.py"
     },
     {
-      "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+      "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/operations/review.md"
     },
@@ -363,14 +363,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-16T21:57:53+01:00",
+    "at": "2026-12-20T04:44:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L97",
+    "leaf": "261112-BUG-L107",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121620-0002-4000-8000-261112000097",
+    "seat": "26122003-0002-4000-8000-261112000107",
     "task": "261112-BUG"
   }
 }

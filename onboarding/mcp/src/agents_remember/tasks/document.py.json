@@ -442,7 +442,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
             "content": "sha256:6ed63343af3afbd56bb16cd2f0f222463397202e9ab9d04f2f4d1e428a3fbf4b",
             "locator": {
               "kind": "symbol",
@@ -679,12 +679,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-            "content": "sha256:f89917f6b1d9a9216545fa82da6a31e6b62ef9f23e833040c66c281393905789",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:c7c79927454963da106d970989aeede9f11e52a3b1c434b8d0026da84729bc6d",
             "locator": {
-              "end": 316,
+              "end": 346,
               "kind": "line_range",
-              "start": 243
+              "start": 270
             },
             "path": "mcp/src/agents_remember/worktrees/review_history.py"
           },
@@ -715,8 +715,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9d9d753cbb6a7a17354ea3cfe28efc4ccfc86581",
-            "content": "sha256:24e212986fae5734c8dcbe8a8979829e9fc4c73547a3008847d791e0f2529cc7",
+            "blob": "859fdc7a6d50c2dd125842bab4c99e778e1728bc",
+            "content": "sha256:6926f068587ed2c30b811ea2152b94b5c0a8917b6be6fa1f2f289c79c0a400b6",
             "locator": {
               "end": 125,
               "kind": "line_range",
@@ -746,16 +746,16 @@
       ]
     },
     "27": {
-      "note": "Record-only memory identity comes from memory authority, never the sibling code root.\n\nAnchor: L251–L296",
+      "note": "Record-only memory identity comes from memory authority, never the sibling code root.\n\nAnchor: L274–L319",
       "targets": [
         {
           "anchor": {
-            "blob": "3d7f9581170ed766b379e6857c9df543ddf93ca5",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:90f0dd1b3aad214ad2d499dda3753cc514d16cabd606ee0021a9a7c6e84ed456",
             "locator": {
-              "end": 317,
+              "end": 319,
               "kind": "line_range",
-              "start": 272
+              "start": 274
             },
             "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
           },
@@ -764,7 +764,7 @@
       ]
     },
     "28": {
-      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L26–L40",
+      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L28–L42",
       "targets": [
         {
           "anchor": {
@@ -781,7 +781,7 @@
       ]
     },
     "29": {
-      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L735–L796",
+      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L1065–L1126",
       "targets": [
         {
           "anchor": {

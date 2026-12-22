@@ -21,8 +21,16 @@ Implements parse-time validation and canonical authoring expansion for explicit 
 
 Invoked at parse time by `application/knowledge_writer/handoff.py` (`_entry`, `_check_record_fields`) and at authoring time by `application/knowledge_writer/authoring.py` (`_invariant_document`, `_write_record`). Verified by `mcp/tests/test_l2_it2_writer_shorthand.py` and `mcp/tests/test_l2_it3_authoring_fixes.py`.
 
+
+### Structured Field/Kind Problem Propagation
+
+Delegated `keep` validation emits structured field, expected-kind, and observed-kind details for `handoff.py`'s `ValidationProblem` projection while keeping 2-tuple entry helper compatibility.
+
 ## Evidence
 
 - Closed `KEEPABLE_FIELDS`/`UNKEEPABLE_FIELDS` allowlists and parse-time `keep` plus scope completeness validators for `records[]` and `entries[]`. [1]
+
 - `assemble_record_document` and `_account_for_base_fields` expand kept fields canonically, refuse retired base records without explicit `status`, and refuse silent drops of stored keepable base fields. [2]
 - `apply_entry_fields` applies explicit entry fields and `keep` onto invariant updates without silent inheritance. [3]
+
+- `record_keep` propagates structured field and kind diagnostics alongside existing refusal messages. [4]

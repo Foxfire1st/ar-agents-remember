@@ -803,12 +803,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1b089cb133413ff9481b0699fd5d65534c37256c",
+            "blob": "ab3c303def2cc682eec808ea87c3b6339e3e679b",
             "content": "sha256:e4dc0a7a740d7eab71bab501f77d22161cdd163a7466d55527101a7c544b10ef",
             "locator": {
-              "end": 275,
+              "end": 284,
               "kind": "line_range",
-              "start": 263
+              "start": 272
             },
             "path": "mcp/tests/test_paseo_catalog.py"
           },
@@ -821,12 +821,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1b089cb133413ff9481b0699fd5d65534c37256c",
+            "blob": "ab3c303def2cc682eec808ea87c3b6339e3e679b",
             "content": "sha256:b9895886bde75c0eda26d00974e48f0f41f404818c1da3fde921471c5125d980",
             "locator": {
-              "end": 418,
+              "end": 427,
               "kind": "line_range",
-              "start": 347
+              "start": 356
             },
             "path": "mcp/tests/test_paseo_catalog.py"
           },

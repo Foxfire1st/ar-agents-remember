@@ -12,6 +12,11 @@ non-directory at that path raises `NotADirectoryError` rather than reporting an 
 
 This source-bound correction covers the described L54 seams only. Unrelated inherited prose and references below are preserved, not recertified; no installed behavior, test execution, permission, landing or MEMORY acceptance is inferred.
 
+
+### `written_indexes` Exposure Preserving Closeout Parity
+
+`RouteIndexBuildResult` exposes `written_indexes` for the `route_index_refresh_tool` surface while keeping `RouteIndexBuildResult.to_dict()` unchanged so closeout preview/apply parity responses remain byte-compatible.
+
 ## Current evidence
 
 - Actual cache-build summary distinguishes built, stale and error populations.
@@ -109,3 +114,5 @@ This source-bound correction covers the described L54 seams only. Unrelated inhe
 > inside this package.
 >
 > No meaningful cross-repo references found.
+
+- `RouteIndexBuildResult` exposes `written_indexes` without adding it to `to_dict()`, preserving closeout parity. [1]

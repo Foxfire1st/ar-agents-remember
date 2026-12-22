@@ -1,5 +1,24 @@
 {
   "path": "mcp/tests/test_route_index_memory_scope.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "00dd1a99d6a82b5536c44617d3186b022ce76c8d",
+        "content": "sha256:4a08a1da78bd093a26260b61f40315acafd2f8f991db6f600eb2dd3b20a12b01",
+        "locator": {
+          "kind": "symbol",
+          "name": "RouteIndexMemoryScopeTests.test_leaf_profile_uses_configured_official_root_and_official_scope_still_refuses"
+        }
+      },
+      "facet": "Proves route_index_refresh_tool returns writtenIndexes and writeManifest on the refresh boundary.",
+      "id": "PRF-FQ5KYJ",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.2",
+        "leaf": "261112-BUG-L107"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -7,8 +26,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "03d7c534913959176f734ab918b5ba62e728f951",
-            "content": "sha256:44dfd00be523c2a41d3ca6703a205b8039fd2c13955d87373d3e1839ca417f1e",
+            "blob": "00dd1a99d6a82b5536c44617d3186b022ce76c8d",
+            "content": "sha256:4a08a1da78bd093a26260b61f40315acafd2f8f991db6f600eb2dd3b20a12b01",
             "locator": {
               "kind": "symbol",
               "name": "test_leaf_profile_uses_configured_official_root_and_official_scope_still_refuses"
@@ -23,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "03d7c534913959176f734ab918b5ba62e728f951",
+            "blob": "00dd1a99d6a82b5536c44617d3186b022ce76c8d",
             "content": "sha256:b9277f9bdd50e9a1ef2d4879223714b9bc1d8ca8e7eab393eab98d1deae56be3",
             "locator": {
               "end": 127,
@@ -40,7 +59,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "03d7c534913959176f734ab918b5ba62e728f951",
+            "blob": "00dd1a99d6a82b5536c44617d3186b022ce76c8d",
             "content": "sha256:29b367103b33e6a0ef49f6fc3f20ebc3a5374cf5a7fd63095e46bf72b29f7517",
             "locator": {
               "end": 153,
@@ -57,7 +76,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "03d7c534913959176f734ab918b5ba62e728f951",
+            "blob": "00dd1a99d6a82b5536c44617d3186b022ce76c8d",
             "content": "sha256:cf0a07b4bd2dd70981acc1ab45eea27690166000acf1aa00df6d8d7a570ac7af",
             "locator": {
               "kind": "symbol",

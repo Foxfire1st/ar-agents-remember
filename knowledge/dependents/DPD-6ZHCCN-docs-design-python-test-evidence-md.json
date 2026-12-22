@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "fec7d543368e851f88ac988bbc18de48032aa82d",
-    "commit": "b853e12db84bca08e474dadb3629a75b05c49624",
+    "codeTree": "b8c5617882702a96b1418cfbe849ef166eabdbb5",
+    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
     "role": "curator",
-    "statement": "Re-read docs/design/python-test-evidence.md after the commit check's stash recovery moved to its own module: nothing the document states about the landing commit check changed.",
-    "task": "261112-BUG-L78",
+    "statement": "docs/design/python-test-evidence.md accurately describes CertifyingTestEvidence minting in clean_executor.py and the closeout/lifecycle evidence consumer boundary, including both product callers of run_strict_code_quality_gate (uncalled gate_staged_code and master_full_check._run_isolated_dagger_full_check via cli/master_full_check.py, verified read-only by cli/verify_master_push.py, and integrate.py local_series_master_full_check_gate on non-dry-run closed series integrations) while routine leaf closeouts and leaf landings consume no test evidence.",
+    "task": "261112-BUG-L112",
     "uncommitted": true
   },
   "document": "docs/design/python-test-evidence.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 6,
+  "revision": 7,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/models/test_evidence.py"
     },
     {
-      "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+      "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/clean_executor.py"
     },
@@ -74,17 +74,37 @@
       "blob": "c6fef9d849dd7bfcf4a5aad05df70515debc0414",
       "kind": "file",
       "path": "mcp/test_support/agents_remember_test_support/testing/consumer_inventory.py"
+    },
+    {
+      "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py"
+    },
+    {
+      "blob": "a3455e6a641a2fb8e1a452ba63ab8f1eada78242",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/master_full_check.py"
+    },
+    {
+      "blob": "ca825038bc74653c5e8743237c1d28288eefb879",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/verify_master_push.py"
+    },
+    {
+      "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
     }
   ],
   "writer": {
-    "at": "2026-11-30T23:39:00+01:00",
+    "at": "2026-12-22T14:24:57+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L78",
-    "model": "claude-opus-5-5",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L112",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+    "seat": "26122212-0001-4000-8000-261112000112",
     "task": "261112-BUG"
   }
 }

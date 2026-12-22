@@ -1,16 +1,87 @@
 {
   "path": "mcp/src/agents_remember/application/curation_pipeline/prompts.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+        "content": "sha256:732a0ab2e82db38098a545e89bd761b2e21d6ec0aeeb77a24ee05141c1f220c4",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_stage3_repair_prompt"
+        }
+      },
+      "id": "RLZ-MDDMHV",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-0GBWN7",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Places static instructions and shared context ahead of varying repair payloads for KV-cache reuse.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+        "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
+        "locator": {
+          "kind": "symbol",
+          "name": "sanitize_prompt_value"
+        }
+      },
+      "id": "RLZ-TWFSR8",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Preserves verbatim source evidence keys (including diffs and source_diffs) while normalizing volatile metadata with zero regexes.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
-      "note": "`CANONICAL_VOCABULARIES`, `build_system_contract`, `contract_sha256`, and `sanitize_prompt_value` generate AR-literal contracts and deterministic root-scrubbed prompt inputs.\n\nAnchor: `CANONICAL_VOCABULARIES`; `build_system_contract`; `contract_sha256`; `sanitize_prompt_value`",
+      "note": "`CANONICAL_VOCABULARIES`, `build_system_contract`, `contract_sha256`, and `sanitize_prompt_value` generate AR-literal contracts aligned with typed validators and zero-regex field-aware deterministic prompts (preserving `_PRESERVED_CONTENT_KEYS` and normalizing `_VOLATILE_META_KEYS`).",
       "targets": [
         {
           "anchor": {
-            "blob": "7783236e752f328c6bfd877dfc015093ff48c30a",
-            "content": "sha256:d8f8899f5ad89b8cf4d7c4072631d4fe286b0a34473467b59e06fdc22375e8e6",
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:fe01dbb78175774f7bfb00df20d273dc35171de0d80609187a1bdfdf87916929",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "CANONICAL_VOCABULARIES"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
+            "locator": {
+              "kind": "symbol",
+              "name": "sanitize_prompt_value"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:7705f6989d374a04299d011324bdb352864b394fab5ebf3f9fa029cb88538de7",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_system_contract"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:7104737432ef1e6f178d1a7f3357c1933a351f816d0017512abdb606fa97877f",
+            "locator": {
+              "kind": "symbol",
+              "name": "contract_sha256"
             }
           },
           "kind": "code"
@@ -18,14 +89,59 @@
       ]
     },
     "2": {
-      "note": "Structured prompt builders render Stage 1 cards, Stage 2A knowledge, Stage 2B relations/dependents, Stage 3 repair, and Stage 3 coherence prompts.\n\nAnchor: `build_stage1_cards_prompt`; `build_stage2a_knowledge_prompt`; `build_stage2b_prompt`; `build_stage3_repair_prompt`; `build_stage3_coherence_prompt`",
+      "note": "Structured prompt builders render Stage 1 typed cards, Stage 2A knowledge, Stage 2B relations/dependents (with static-first lifted family briefs), Stage 3 repair, and Stage 3 coherence prompts grounded in structured truth fields.",
       "targets": [
         {
           "anchor": {
-            "blob": "7783236e752f328c6bfd877dfc015093ff48c30a",
-            "content": "sha256:d8f8899f5ad89b8cf4d7c4072631d4fe286b0a34473467b59e06fdc22375e8e6",
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:489d5a186c1a1758bcdb5207cc4864feac0c9b4419e15ed31184a9946c4ac75c",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "build_stage1_cards_prompt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:9d8c715a306569f117c3fee7a51e4721d2b5c8ed81d13486757034947c68261b",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_stage2a_knowledge_prompt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:b06f03a8f62bd125cbaa6d018724abcd798c8f9539e71e44b98ebefe5403b34e",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_stage2b_prompt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:732a0ab2e82db38098a545e89bd761b2e21d6ec0aeeb77a24ee05141c1f220c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_stage3_repair_prompt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:f556e6cfc7faba42b732b47b8566767e8073833c55c310e477e05633bd658438",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_stage3_coherence_prompt"
             }
           },
           "kind": "code"

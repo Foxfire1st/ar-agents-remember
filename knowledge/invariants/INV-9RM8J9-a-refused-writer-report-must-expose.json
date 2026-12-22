@@ -7,8 +7,8 @@
   },
   "applicability": "Rendering a knowledge Writer operation whose final state is refused, independent of JSON or text presentation.",
   "conditions": [
-    "On a refused report, planned outcome count is retained separately while completed records, entries, history rows, carried outcomes, evidence and rulings are cleared before rendering.",
-    "A refused result describes no completed file write from that operation; plan-time identifiers or counters never establish a publication."
+    "On a refused report, planned outcome count is retained separately while completed records, entries, history rows, carried outcomes, carried_history_subjects (carriedHistorySubjects), questions_staged (questionsStaged), evidence and rulings are cleared before rendering.",
+    "A refused result describes no completed memory-tree file publication from that operation (plan-time identifiers or counters never establish a memory publication), while surfacing any external task-document question already persisted before failure via questionsPublished and writeManifest.external_written (distinct from scratch-only questionsStaged); CLI and no-authority refusals before question publication write nothing."
   ],
   "exclusions": [
     "A planned report still describes provisional outcomes and warns that its IDs are not committed identities.",
@@ -27,27 +27,20 @@
     "leaf": "260928-MIK-L54",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "A refused Writer report must expose no completed record, entry, history-row or carried outcome and must distinguish its planned count from work written.",
+  "statement": "A refused Writer report must expose no completed record, entry, history-row, carried outcome, carried history subject, or staged-question count and must distinguish its planned count and durable external writes from memory work written.",
   "supersedes": [],
+  "title": "Refused Writer report clears memory outcomes and separates external writes",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L54",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-22T02:02:15+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L111",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122200-0001-4000-8000-261112000111",
+    "task": "261112-BUG"
   }
 }

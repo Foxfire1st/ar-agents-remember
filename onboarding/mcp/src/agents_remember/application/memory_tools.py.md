@@ -6,13 +6,13 @@
 
 ## Purpose
 
-`citation_census_tool` measures captured leaf-pair inputs, returns at most 200 target rows and writes the complete population to a named artifact with digest, measured identities and retention. `citation_note_revision_tool` requires a converted leaf card, reference key, replacement note and exact base digest. It records the repairing leaf, preserves targets and numbering, and returns named no-write refusals for admission or revision errors. Preview is distinct from write, and a successful unchanged note reports `changed=false`.
+`citation_census_tool` measures captured leaf-pair inputs, returns at most 200 target rows and writes the complete population to a named artifact with digest, measured identities and retention. `citation_note_revision_tool` requires a real `McpRuntimeConfig`, a converted leaf card, reference key, replacement note, and exact base digest. It records the repairing leaf, preserves targets and numbering, returns named no-write refusals for admission or revision errors, and on `not dry_run and changed` refreshes source briefs via `after_memory_files_written` (merging `writing.write_manifest` into `writeManifest` via `WriteManifest.merge` and surfacing any refresh issue in `briefsProblem`). Preview is distinct from write, and a successful unchanged note reports `changed=false`.
 
 `memory_tools.py` is the typed application entry point surface for onboarding drift, citation work,
 route-index refresh, memory initialization, baseline adoption, and memory carryover. Memory-quality
 scope, execution, and async control now belong to the dedicated typed controller.
 
-Provides the memory-facing application entry points and the ordinary leaf writer guard. After applied citation fixing in converted leaf memory, the route uses the changed card and sidecar paths to refresh their source file briefs. An empty change list skips refresh. A refresh failure is reported in `briefsProblem`. Citation fixing and route-index apply also share one measured pre-baseline admission on the configured converted memory root.
+Provides the memory-facing application entry points and the ordinary leaf writer guard. After applied citation fixing in converted leaf memory, when `refresh_briefs=True` (default; `refresh_briefs=False` opts out), the route uses the changed card and sidecar paths to refresh their source file briefs. An empty change list skips refresh. A refresh failure is reported in `briefsProblem`. Citation fixing and route-index apply also share one measured pre-baseline admission on the configured converted memory root.
 
 `memory_init_tool` scaffolds the memory root and reports the measured knowledge state; it does not author
 knowledge. For a complete resolved tree reported as `not-recorded` or `recorded`, the next action names
@@ -102,7 +102,7 @@ None known for the MX-FIX-4 application entry point boundary.
 
 ### Role Runtime and Scope
 
-When a task-scoped config has replaced repo.memory_root with a leaf root, `_refuse_official_memory` obtains the original configured repository only after `require_configured_contract_repositories` proves repository lineage and candidate worktree identity. That guard remains the ordinary leaf route. Without a contract, the existing fixer and route-index apply admit only a declared repository whose resolved memory root is the declared converted root, has no attributed baseline, and has no linked memory worktree. An unreadable worktree list refuses. The result names `admission: pre-baseline`; a failed condition writes nothing.
+When a task-scoped config has replaced repo.memory_root with a leaf root, `_refuse_official_memory` obtains the original configured repository only after `require_configured_contract_repositories` proves repository lineage and candidate worktree identity. That guard remains the ordinary leaf route, exposed publicly via `require_leaf_memory_writer_scope` for callers (including guided curation CLI/transactions) to enforce configured leaf-memory writer authority before opening a write transaction. Without a contract, the existing fixer and route-index apply admit only a declared repository whose resolved memory root is the declared converted root, has no attributed baseline, and has no linked memory worktree. An unreadable worktree list refuses. The result names `admission: pre-baseline`; a failed condition writes nothing.
 Unconverted format names the shared conversion procedure; other admission failures
 retain their missing-condition and leaf-route guidance. Once a baseline exists the contractless write is refused. This is a card/index admission, not permission to author knowledge or to commit.
 
@@ -117,9 +117,14 @@ The shared `_carryover_legacy_refusal` accepts an operation name (default `memor
 The unconverted `citation_fix_tool` whole result now explicitly carries `nextAction=citation_fix`, matching its delivered projection. It still refuses before citation authoring/refresh; the converted card-writer and pre-baseline admissions retain their boundaries.
 
 
+
+### Uniform `writeManifest`, `writtenIndexes`, and `refresh_briefs` Opt-Out
+
+`citation_fix_tool` accepts `refresh_briefs: bool = True` (default `True` preserves `INV-T50898`; `False` skips brief refresh for caller-managed transactions) and attaches exact `writeManifest` (including partial brief writes on mid-batch `OSError`) via `_citation_fix_write_manifest`. `route_index_refresh_tool` emits `writtenIndexes` and `writeManifest` directly on the refresh response without modifying `RouteIndexBuildResult.to_dict()`.
+
 ## Evidence
 
-The references below bind the current carryover apply and citation selector implementations. The initializer entry point delegates to memory_initialization.py. An applied citation fix in a converted leaf asks for an affected-source brief refresh after the citation work.
+The references below bind the current carryover apply and citation selector implementations. The initializer entry point delegates to memory_initialization.py. An applied citation fix in a converted leaf refreshes affected-source briefs when `refresh_briefs=True` (default), skipping refresh when `refresh_briefs=False`.
 
 
 - The carryover adapter forwards converted worktree import, derives ok from refused state and translates only the recognized legacy RuntimeError. [38]
@@ -177,11 +182,11 @@ The ordinary leaf writer guard and measured pre-baseline admission remain. The o
 
 ## 260918-TSIP-L6 Branch Authority Unavailable, Answered In The Envelope
 
-`memory_baseline_adopt_tool` (`:393-432`) now catches `BranchAuthorityUnavailable` — the typed
+`memory_baseline_adopt_tool` now catches `BranchAuthorityUnavailable` — the typed
 condition raised when a repository's default-branch authority was never **recorded** — and answers
-through `_baseline_adopt_refusal` (`:433-459`) instead of letting a traceback take `ok`, `status`
+through `_baseline_adopt_refusal` instead of letting a traceback take `ok`, `status`
 and `nextAction` with it (`T34`). That is the shape its sibling `memory_baseline_status_tool`
-(`:383-392`) already uses for the same repository: a memory repository that has never recorded its
+already uses for the same repository: a memory repository that has never recorded its
 default-branch authority is an ordinary precondition, not a crash.
 
 The catch is deliberately narrow. `BranchAuthorityUnavailable` means *the authority this operation
@@ -192,14 +197,6 @@ must understand and change, and they keep raising: widening the catch to `Runtim
 a misuse behind an envelope.
 `mcp/tests/test_memory_branch_authority.py::test_baseline_adoption_refuses_a_branch_the_memory_repository_does_not_record`
 is the case that holds that boundary, and the docstring states it.
-
-## 260928-MIK-L37 The Card Writers Stay Unlocked On An Unconverted Line
-
-This L37 exception is historical and superseded by MIK-R46@v2. `citation_fix_tool`
-refuses unconverted memory in every mode; `route_index_refresh_tool` refuses apply
-while preserving its read-only preview. The MCP `citation_migrate` tool and CLI
-`memory-citations --migrate` option are unregistered; the internal migration function is now removed, not a supported workaround. The prior
-DEC-VMMJDN exception does not authorize any of these writes on unconverted memory.
 
 ### Current Source-Inspection References
 
@@ -257,7 +254,6 @@ DEC-VMMJDN exception does not authorize any of these writes on unconverted memor
 
 
 
-- Citation fixing and route-index apply use the ordinary leaf write guard or the measured converted pre-baseline admission. [27]
 
 
 - Frozen implementation of _refuse_official_memory supporting the stated file behavior. [28]
@@ -273,6 +269,7 @@ DEC-VMMJDN exception does not authorize any of these writes on unconverted memor
 
 
 - Route-index apply uses the same pre-baseline admission; scoped operations still use the resolver-owned roots and storage. [33]
+
 - Finite fix selection is validated before reads with the shared bound. [34]
 
 - The operation-specific shared legacy refusal preserves short-message/full-detail conversion guidance; only recognized caller RuntimeErrors are translated. [35]
@@ -292,7 +289,6 @@ DEC-VMMJDN exception does not authorize any of these writes on unconverted memor
 
 
 
-- The controller attaches the curator checklist and enclosure-local worklist for the full scoped publication. [17]
 
 
 - Carryover options forward approval intent and explicit review selection without a commit subject. [37]
@@ -300,4 +296,12 @@ DEC-VMMJDN exception does not authorize any of these writes on unconverted memor
 
 
 
-- An applied converted leaf citation fix refreshes briefs of changed cards and reports a brief failure. [44]
+- When `refresh_briefs=True` (default), an applied converted leaf citation fix refreshes briefs of changed cards and reports a brief failure (`refresh_briefs=False` skips refresh). [44]
+
+- `citation_fix_tool` accepts `refresh_briefs: bool = True` and attaches exact `writeManifest` across pre-baseline and leaf routes. [45]
+- `route_index_refresh_tool` emits `writtenIndexes` and `writeManifest` exclusively on the refresh response while keeping shared closeout serializers unchanged. [46]
+
+- The controller attaches the curator checklist and enclosure-local worklist for the full scoped publication. [17]
+- Citation fixing and route-index apply use the ordinary leaf write guard (also exported as `require_leaf_memory_writer_scope`) or the measured converted pre-baseline admission. [27]
+
+- `citation_note_revision_tool` refreshes affected source briefs via `after_memory_files_written` on non-dry-run changes, merging `BriefWriteReport.write_manifest` via `WriteManifest.merge` and surfacing `briefsProblem` on refresh failure. [47]

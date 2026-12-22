@@ -133,16 +133,16 @@
       ]
     },
     "12": {
-      "note": "Current attention writes read and replace under one store hold; reconciliation uses actual observations rather than lifecycle pruning.",
+      "note": "Current attention writes (`dismiss` and `reconcile`) read and replace under one store hold; reconciliation uses actual observations and rewrites dropped malformed, retired, or duplicate rows.\n\nAnchor: `AttentionDismissalStore.dismiss`; `AttentionDismissalStore.reconcile`",
       "targets": [
         {
           "anchor": {
             "blob": "b8fc8a5487a7d0bfd52efcf027cbcd3607d671f9",
-            "content": "sha256:bad9940cecf6194524cd6cb1c2a28a735c9afbe9f4a9169fbe2290912f64cda4",
+            "content": "sha256:1dcc68f7fdbb8adf76fff8050d44630c2189d288412b92924a06e90d728f74a5",
             "locator": {
-              "end": 149,
+              "end": 171,
               "kind": "line_range",
-              "start": 130
+              "start": 152
             },
             "path": "mcp/src/agents_remember/controlplane/attention_dismissals.py"
           },
@@ -151,37 +151,11 @@
         {
           "anchor": {
             "blob": "b8fc8a5487a7d0bfd52efcf027cbcd3607d671f9",
-            "content": "sha256:6925d73bfb0a1a10bc32227e5b55ff8bcfa701ffdd436ee4e8c01325ec1090dc",
+            "content": "sha256:3b08dcaeba81c516d6d4b82e8ed1b16408e50c635d09faedd0f4c450d88176a4",
             "locator": {
-              "end": 217,
+              "end": 236,
               "kind": "line_range",
-              "start": 174
-            },
-            "path": "mcp/src/agents_remember/controlplane/attention_dismissals.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b8fc8a5487a7d0bfd52efcf027cbcd3607d671f9",
-            "content": "sha256:165382a3c2de18d7cad598309e82a013e94aef5daeaeaf501360328eaf1863fe",
-            "locator": {
-              "end": 139,
-              "kind": "line_range",
-              "start": 120
-            },
-            "path": "mcp/src/agents_remember/controlplane/attention_dismissals.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b8fc8a5487a7d0bfd52efcf027cbcd3607d671f9",
-            "content": "sha256:0612b695d7b7ca67ec0f3dc31967c5eee533e11cc811cb2d3e12118c355ba654",
-            "locator": {
-              "end": 207,
-              "kind": "line_range",
-              "start": 164
+              "start": 196
             },
             "path": "mcp/src/agents_remember/controlplane/attention_dismissals.py"
           },
@@ -457,51 +431,14 @@
       ]
     },
     "8": {
-      "note": "Per-call temporary names and atomic publication have one kernel owner.",
+      "note": "Per-call temporary names and atomic publication have one kernel owner.\n\nAnchor: `_temp_path_for`; `atomic_write_bytes`; `atomic_write_text`; `_fsync_directory`",
       "targets": [
         {
           "anchor": {
-            "blob": "087e5433b66822d65261264bbc643b7ac630537e",
-            "content": "sha256:0c52da8b0e53e84a3bb0cc20695eaf4cb4ab919c3ba6fe29f4073a4e91604221",
+            "blob": "52f96cf02c228ece8440c97f14ec5185fe45aac8",
+            "content": "sha256:10dc94bfe7e0b3f94d874bd5408f3ed6e0596ac7d92306c252c012f3fb1b6e27",
             "locator": {
-              "kind": "symbol",
-              "name": "_temp_path_for"
-            },
-            "path": "mcp/src/agents_remember/kernel/atomic_write.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "087e5433b66822d65261264bbc643b7ac630537e",
-            "content": "sha256:cb9334dc6a933b580230614ceb10e65427c388b06fa5c5c28135861feafba632",
-            "locator": {
-              "kind": "symbol",
-              "name": "atomic_write_bytes"
-            },
-            "path": "mcp/src/agents_remember/kernel/atomic_write.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "087e5433b66822d65261264bbc643b7ac630537e",
-            "content": "sha256:70361671f77b2ae15387869c875aa472b78c7df4dd95b424e7c20f8c4c12ba1c",
-            "locator": {
-              "kind": "symbol",
-              "name": "atomic_write_text"
-            },
-            "path": "mcp/src/agents_remember/kernel/atomic_write.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "087e5433b66822d65261264bbc643b7ac630537e",
-            "content": "sha256:4cf5930ec964d7b4ef1fa82c802f354fed1c49f4af2b4eea25ac461abe1c8a9e",
-            "locator": {
-              "kind": "symbol",
-              "name": "_fsync_directory"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/atomic_write.py"
           },

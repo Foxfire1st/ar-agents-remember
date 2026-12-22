@@ -131,7 +131,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f1c7b82e4146f0ca94137b49d845adef38178ff5",
+            "blob": "89a34d9642e567af22ba1cf1fd38bc05316bf7db",
             "content": "sha256:2dbd718d12347fabace79eb8eee6ff5caa1f2bf84e36994502f844f7372488bb",
             "locator": {
               "kind": "symbol",
@@ -143,12 +143,12 @@
         },
         {
           "anchor": {
-            "blob": "f1c7b82e4146f0ca94137b49d845adef38178ff5",
-            "content": "sha256:2fbabfec67706e61304225aafc65d2223b77fa79810db4037824e924376948b9",
+            "blob": "89a34d9642e567af22ba1cf1fd38bc05316bf7db",
+            "content": "sha256:40bc904ca41cb63778a5ede57c298cd9c3230df7ec2ab330037c5c33d3447e8a",
             "locator": {
-              "end": 108,
+              "end": 105,
               "kind": "line_range",
-              "start": 88
+              "start": 82
             },
             "path": "mcp/src/agents_remember/memory_quality/integrity/check_missing_onboarding.py"
           },

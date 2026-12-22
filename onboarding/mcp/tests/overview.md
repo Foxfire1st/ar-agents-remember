@@ -299,13 +299,13 @@ In `mcp/tests/evidence-lifecycle.toml`, the Node fixture lockfile artifact is de
 
 - The lane manifest declares `mcp/tests/test_knowledge_review_revision_selection.py` in `unit-regression`; selection is not execution or acceptance.
 
-- The three fresh-user harness artifacts declare test_fresh_user_harness.py as an exact-source consumer; source cases assert over-cap/branch fixture shape and blocked-step/report-argument contracts without proving fresh-user acceptance.
+- The four fresh-user harness artifacts (`scripts/e2e_harness/fresh_user_fixture.py`, `fresh_user_scenario.py`, `reporting.py`, and `run_fresh_user.py` at `evidence-lifecycle.toml:5866, 5886, 5905, 5925`) declare `test_fresh_user_harness.py` as an exact-source consumer; source cases assert over-cap/branch fixture shape and blocked-step/report-argument contracts without proving fresh-user acceptance.
 
 - The lane manifest declares `mcp/tests/test_fresh_user_harness.py` in `unit-regression`; the retired citation-index-resilience test is absent. Membership is selection only.
 
-Current declaration checked at `mcp/tests/test-evidence-lanes.toml:4-5` and `mcp/tests/test-evidence-lanes.toml:209` (`test_fresh_user_harness.py`); the retired test is absent from the parsed lane.
+Current declaration checked at `mcp/tests/test-evidence-lanes.toml:4-5` and `mcp/tests/test-evidence-lanes.toml:222` (`test_fresh_user_harness.py`); the retired test is absent from the parsed lane.
 
-- The lifecycle catalog declares `scripts/e2e_harness/fresh_user_fixture.py`, `scripts/e2e_harness/fresh_user_scenario.py` and `scripts/e2e_harness/run_fresh_user.py` as permanent `shared-support` artifacts with exact-source consumer lists and their respective `node:` replacement contracts; registration alone is not acceptance.
+- The lifecycle catalog declares `scripts/e2e_harness/fresh_user_fixture.py`, `scripts/e2e_harness/fresh_user_scenario.py`, `scripts/e2e_harness/reporting.py`, and `scripts/e2e_harness/run_fresh_user.py` as permanent `shared-support` artifacts with exact-source consumer lists and their respective `node:` replacement contracts; registration alone is not acceptance.
 
 - The lane manifest declares `mcp/tests/test_memory_backfill.py` in `unit-regression`; selection is not execution or acceptance.
 
@@ -396,7 +396,7 @@ The lane manifest declares `test_review_side_build.py` in `unit-regression` and 
 
 The instruction-renewal subprocess in AnswerAndTextTests uses sys.executable.
 
-`test_cli_curate.py` and the fourteen `test_curation_pipeline_*.py` modules (`backends`, `core`, `regressions`, `review_repair`, `scoped_repair`, `settings`, `stage1_cards`, `stage1_guards`, `stage2a_knowledge`, `stage2b_records`, `stage2b_relations`, `stage3_commit`, `stage3_mqc_coherence`, `writer_parity`) are registered in ascending order in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and declared as exact consumers on `_user_settings_guard.py` and portable Node `package-lock.json` in `mcp/tests/evidence-lifecycle.toml`, with `curation_pipeline_test_support.py` and `curation_pipeline_repair_fixtures.py` declared as permanent `shared-support` artifacts. Together they provide hermetic unit and temporary-worktree integration coverage of user-layer-only `orchestration.curatorPipeline` parsing/refusal, `HostSeatBackend` (required `maxContext`, `reuse_session=True` prefix dedup, dual retained/billed counters, proactive pre-turn rotation, mid-leaf recovery retry, real `PaseoHost().build_launch` exclusion, Turn-1 `send_message` + `read_turn` tracking, single reusable `0o700` scratch folder with per-seat `O_EXCL`/`0o600` prompt-file cleanup and `>24h` stale sweep), `OpenAICompatBackend`, `extract_json`, `compute_prompt_budget`/`check_request_budget`, `factory.build_backend`, `cli/curate.py`, the 4-stage context-aware coarse-batched guided curation core (`InProcessARBridge`, `card_editor`, `assembler`, `alignments`, `batching`, `prompts`, `stage0_prep..stage3_rejudge`, `orchestrator.run_curation_pipeline`), and post-MQC checkpointing, canonical BLOCK authentication, target-confined scoped review-repair, rollback, KIC delta enforcement, and isolated Paseo 0.17.4 impact reads.
+`test_cli_curate.py` and fourteen `test_curation_pipeline_*.py` modules (`backends`, `core`, `regressions`, `review_repair`, `scoped_repair`, `settings`, `stage1_cards`, `stage1_guards`, `stage2a_knowledge`, `stage2b_records`, `stage2b_relations`, `stage3_commit`, `stage3_mqc_coherence`, `writer_parity`) are registered in ascending order in `unit-regression` (`mcp/tests/test-evidence-lanes.toml:110, 140-153`), while `test_curation_pipeline_rails.py` is registered in `architecture-fitness` (`mcp/tests/test-evidence-lanes.toml:915-917`); all sixteen are declared as exact consumers on `_user_settings_guard.py` and portable Node `package-lock.json` in `mcp/tests/evidence-lifecycle.toml` (`:202, 245-259, 2992, 3035-3049`), with `curation_pipeline_test_support.py` and `curation_pipeline_repair_fixtures.py` declared as permanent `shared-support` artifacts. Together they provide hermetic unit and temporary-worktree integration coverage of user-layer-only `orchestration.curatorPipeline` parsing/refusal, `HostSeatBackend` (required `maxContext`, `reuse_session=True` prefix dedup, dual retained/billed counters, proactive pre-turn rotation, mid-leaf recovery retry, real `PaseoHost().build_launch` exclusion, Turn-1 `send_message` + `read_turn` tracking, single reusable `0o700` scratch folder with per-seat `O_EXCL`/`0o600` prompt-file cleanup and `>24h` stale sweep), `OpenAICompatBackend` structured output/fallback/reasoning/preflight, `extract_json`, `compute_prompt_budget`/`check_request_budget`, `factory.build_backend`, `cli/curate.py`, the 4-stage context-aware coarse-batched guided curation core (`InProcessARBridge`, `apply.py`, `draft.py`, `batching.py`, `prompts.py`, `stage0/..stage3/` including `stage1/renderer.py`, `stage2/{dtos,closure,candidate_briefs}.py`, `stage3/coherence_truth.py`, `repair/scoped_repair.py`, `worktree_tx.py`, `publisher.py`, `scratch_routes.py`, `orchestrator.run_curation_pipeline`), and post-MQC checkpointing, canonical BLOCK authentication, isolated-transaction typed `RepairDirective` scoped review-repair, rollback, KIC delta enforcement, and isolated Paseo 0.17.4 impact reads.
 
 ## Retained Evidence Context
 
@@ -560,13 +560,13 @@ Current source: The replacement after-discovery test source asserts one joint sw
 
 The explainer tests check bound reading inputs, moved Update with preserved stage files, and exact essay-first defaults. The capability cases pin the shipped stage wording and 1,500-word budget. Separate video cases check the runner's media map, the static attributes and the store's publication and readback.
 
-The task-entry fixture supplies stale helper work and an obsolete declared wait to a closed seat. It observes paused with no waiting seats, then work on the next turn (test_task_entries.py:537–560). Separate fixtures cover archive timestamp ordering and receipt-backed registry restoration before the dashboard snapshot.
+The task-entry fixture supplies stale helper work and an obsolete declared wait to a closed seat. It observes paused with no waiting seats, then work on the next turn (`test_task_entries.py:568–591`). Separate fixtures cover archive timestamp ordering and receipt-backed registry restoration before the dashboard snapshot.
 
 The recorded-base suite tests inheritance across an untrailed memory merge, exact commit ancestry and converted onboarding cards. The carry-over tests judge inherited memory and carried payloads against one receiving-leaf base. The live review and precompute cases distinguish a changed memory-base commit even when the captured trees match.
 
 ### Guided-Pipeline Curator Routing Regression Suite
 
-[test_curator_pipeline_routing.py](test_curator_pipeline_routing.py.md) and its four shared subtest modules ([curator_pipeline_audit_support.py](curator_pipeline_audit_support.py.md), [curator_pipeline_identity_support.py](curator_pipeline_identity_support.py.md), [curator_pipeline_lifecycle_support.py](curator_pipeline_lifecycle_support.py.md), [curator_pipeline_routing_support.py](curator_pipeline_routing_support.py.md)) cover user-layer `curator-pipeline` authority, `curate --check`, unified writer lease, double-fork EOF abort, SIGTERM deferral, detached Curator `AgentBinding` env isolation, observed receipt choices and `profileEffort` drift checks, pre-first-message `role-agents.json` publish and generation-safe unpublish, checked Reviewer intake, terminal occupancy, Cloud inner-seat owed debt, direct Reviewer delivery, canonical memory PASS verification, and Dashboard options/Paseo-down fallback. Companion `integration`-lane suites [test_curator_pipeline_r100_integration.py](test_curator_pipeline_r100_integration.py.md), [test_curator_pipeline_r100_edge_integration.py](test_curator_pipeline_r100_edge_integration.py.md), and [test_curator_pipeline_observer_integration.py](test_curator_pipeline_observer_integration.py.md) (declared in `test-evidence-lanes.toml` and `evidence-lifecycle.toml`; source declarations only, not execution) cover durable terminal failure notifications, pre-PID spawn failures, bounded lifespan recovery-index scaling/rotation/quiescence/reclamation, standalone-Dashboard discrimination, supervisor `authority_mismatch` reconciliation, held-sweep non-clobber, candidate-handoff crash-proof deduplication, `TerminationRequested` commit, 4-seam Curator `step_up` routing, hosted replay under changed settings, decoupled detached-predecessor binding, and foreground `ar-curator-observer` attachment/repair-resume/3-route-archive/live-streaming/bridge-pagination invariants, while [test_curation_pipeline_scoped_repair.py](test_curation_pipeline_scoped_repair.py.md) additionally covers sanitized field-shape-specific scoped knowledge reask formatting and round-trip failure reporting.
+[test_curator_pipeline_routing.py](test_curator_pipeline_routing.py.md) and its four shared subtest modules ([curator_pipeline_audit_support.py](curator_pipeline_audit_support.py.md), [curator_pipeline_identity_support.py](curator_pipeline_identity_support.py.md), [curator_pipeline_lifecycle_support.py](curator_pipeline_lifecycle_support.py.md), [curator_pipeline_routing_support.py](curator_pipeline_routing_support.py.md)) cover user-layer `curator-pipeline` authority, `curate --check`, unified writer lease, double-fork EOF abort, SIGTERM deferral, detached Curator `AgentBinding` env isolation, observed receipt choices and `profileEffort` drift checks, pre-first-message `role-agents.json` publish and generation-safe unpublish, checked Reviewer intake, terminal occupancy, Cloud inner-seat owed debt, direct Reviewer delivery, canonical memory PASS verification, and Dashboard options/Paseo-down fallback. Companion `integration`-lane suites [test_curator_pipeline_r100_integration.py](test_curator_pipeline_r100_integration.py.md), [test_curator_pipeline_r100_edge_integration.py](test_curator_pipeline_r100_edge_integration.py.md), and [test_curator_pipeline_observer_integration.py](test_curator_pipeline_observer_integration.py.md) (declared in `test-evidence-lanes.toml` and `evidence-lifecycle.toml`; source declarations only, not execution) cover durable terminal failure notifications, pre-PID spawn failures, bounded lifespan recovery-index scaling/rotation/quiescence/reclamation, standalone-Dashboard discrimination, supervisor `authority_mismatch` reconciliation, held-sweep non-clobber, candidate-handoff crash-proof deduplication, `TerminationRequested` commit, 4-seam Curator `step_up` routing, hosted replay under changed settings, decoupled detached-predecessor binding, and foreground `ar-curator-observer` attachment/repair-resume/3-route-archive/live-streaming/bridge-pagination invariants, while [test_curation_pipeline_scoped_repair.py](test_curation_pipeline_scoped_repair.py.md) additionally covers typed `RepairDirective` executable prose-invariance across all seven `RepairAction` kinds, fail-closed unstructured-BLOCK refusal, and directive delta verification.
 
 ## Evidence
 
@@ -1058,7 +1058,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 - Review outline and change classification share the RecordChanges definition for known facts. [1713]
 
-- Reconsideration cases assert successor suppression, a still-open changed target without a successor and an unchanged base item despite an unrelated candidate decision. Pytest declares limits of 10,500 unit and 2,000 integration cases, enforced after collection. [1714]
+- Reconsideration cases assert successor suppression, a still-open changed target without a successor, and an unchanged base item despite an unrelated candidate decision. Pytest declares limits of 10,500 unit and 2,000 integration cases (`pyproject.toml:377-378`), enforced after collection. [1714]
 
 - Recorded-meaning regression uses compose_review over converted trees, exact owner/attempt selection, outline and continuation equality, portable L37 historical fixtures and retired/before-only UUID witnesses. [1715]
 
@@ -1211,7 +1211,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - Launch, status and document-chat tests share the stateful launch fixture through their own test classes. [1732]
 - The native pidfd fixture asserts one exit invalidation with controlled process identity; this source is not a fresh native-host run. [1777]
 
-- The lifecycle catalog declares test_landing_report.py among the consumers of _user_settings_guard.py, curator_coherence_test_support.py and the Node package-lock fixture; this named subset is not its whole declared artifact population. These are declarations and source assertions, not a fresh run. The `curator_coherence_test_support.py` artifact row declares `test_landing_report.py` as an exact consumer. The `fixtures/repository_profiles/node/package-lock.json` artifact row declares `test_landing_report.py` as an exact consumer. ENVELOPE_LOSING_RAISERS is empty. The sweep compares its observed error-arm population with that pin. No executable STATE_DEPENDENT_RAISERS or ambient lifecycle-state matrix remains in the sweep support. None remains in the entry-point world. None remains in the sweep module. lifecycle_finalize_task has an ordinary contract-addressed dry-run request in the main benign table. [1908]
+- The lifecycle catalog declares `test_landing_report.py` among the consumers of `_user_settings_guard.py`, `curator_coherence_test_support.py` and the Node package-lock fixture; this named subset is not its whole declared artifact population. These are declarations and source assertions, not a fresh run. `ENVELOPE_LOSING_RAISERS` is empty; the sweep compares its observed error-arm population with that pin, no executable `STATE_DEPENDENT_RAISERS` or ambient lifecycle-state matrix remains in the sweep support, entry-point world or sweep module, and `lifecycle_finalize_task` has an ordinary contract-addressed dry-run request in the main benign table. [1908]
 
 - The live-host world: pinned host and packaged plugin through the product's provision and stop, allowlisted environment and a guarded stop. [1923]
 - The host-free checks of the world's confinement and opt-in. [1925]
@@ -1222,178 +1222,28 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - Under harness roots, `open-held`, empty roots, and without `/proc`, a launch confirms on the forwarder's attached record and detached records under roots or of other seats neither confirm nor refuse; in create mode with non-empty roots and no attached record, `TestDetachedExternalSpawnerConfirmation` proves exact-1 outside-roots detached confirmation after a 1.0 s settle window (`external-mcp-spawner-detached-seat`). [1929]
 - `test_global_state_isolation.py` runs every loaded reset row, the seat's handed-over children (with exact non-blocking child waits) and the serving way included. [1926]
 
-
-
-
-
-
 - mcp/tests/test_family_row_writer_gate_alignment.py exercises BUG-R57@v1 writer-gate family-row alignment (empty-family examined admission and departed-member base-revision fallback) and is registered in unit-regression and the lifecycle catalog's four consumer rows. [1901]
-
-
-
-
-
-
-
-
-
-
 
 - The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1902]
 
-
-
-
-
-
-
-
-
-
-
-
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1903]
-
-
-
-
-
-
-
-
-
-
-
-
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1904]
 
-
-
-
-
-
-
-
-
-
-
-
-
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1905]
-
-
-
-
-
-
-
-
-
-
-
-
 
 - The evidence registry has twelve exact-consumer rows that name mcp/tests/test_terminal_blocker_reasons.py. [1906]
 
-
-
-
-
-
-
-
-
-
-
-
-
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1907]
-
-
-
-
-
-
-
-
-
-
-
 
 - The current lifecycle catalog declares test_landing_report.py as an exact consumer of _user_settings_guard.py, curator_coherence_test_support.py, fixtures/repository_profiles/node/package-lock.json, and landing_report_test_support.py. [1909]
 
-
-
-
-
-
-
-
-
-
-
-
 - The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. [1910]
 
-
-
-
-
-
-
-
-
-
-
-
-- mcp/tests/test_githooks_l29_repairs.py and mcp/tests/test_sync_commit_check.py are selected in unit-regression and declared as exact consumers in the evidence lifecycle catalog. [1911]
-
-
-
-
-
-
-
-
-
-
+- `mcp/tests/test_githooks_l29_repairs.py` and `mcp/tests/test_sync_commit_check.py` are selected in `unit-regression` and declared as exact consumers in the evidence lifecycle catalog. [1911]
 
 - mcp/tests/test_master_end_document_staleness.py exercises BUG-R56@v1 master-end document staleness across real repositories and is registered in unit-regression and the lifecycle catalog's settings-guard and Node-lockfile consumer rows. [1912]
-
-
-
-
-
-
-
-
-
-
-
 - The current unit-regression lane selects test_knowledge_leaf_read.py and the lifecycle catalog declares it as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1921]
 
-
-
-
-
-
-
-
-
-
-
-- mcp/tests/test_provider_limit_suppression.py exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in unit-regression and the lifecycle catalog's three consumer rows. [1922]
-
-
-
-
-
-
-
-
-
-
-
-- `test_cli_curate.py` and the fourteen `test_curation_pipeline_*.py` suites (`backends`, `core`, `regressions`, `review_repair`, `scoped_repair`, `settings`, `stage1_cards`, `stage1_guards`, `stage2a_knowledge`, `stage2b_records`, `stage2b_relations`, `stage3_commit`, `stage3_mqc_coherence`, `writer_parity`) are registered in `unit-regression` and declared as exact consumers in `evidence-lifecycle.toml` (with `curation_pipeline_test_support.py` and `curation_pipeline_repair_fixtures.py` declared as permanent shared-support artifacts). [1931]
-
+- `mcp/tests/test_provider_limit_suppression.py` exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in `unit-regression` and the lifecycle catalog's three consumer rows. [1922]
+- `test_cli_curate.py` and fourteen `test_curation_pipeline_*.py` suites (`backends`, `core`, `regressions`, `review_repair`, `scoped_repair`, `settings`, `stage1_cards`, `stage1_guards`, `stage2a_knowledge`, `stage2b_records`, `stage2b_relations`, `stage3_commit`, `stage3_mqc_coherence`, `writer_parity`) are registered in `unit-regression` (`:110, 140-153`), `test_curation_pipeline_rails.py` is registered in `architecture-fitness` (`:915-917`), and all sixteen are declared as exact consumers in `evidence-lifecycle.toml` (`:202, 245-259, 2992, 3035-3049`, with `curation_pipeline_test_support.py` and `curation_pipeline_repair_fixtures.py` declared as permanent shared-support artifacts). [1931]

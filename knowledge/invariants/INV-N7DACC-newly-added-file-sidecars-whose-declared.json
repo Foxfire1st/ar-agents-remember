@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guarded by carryover, link-target, and quality-production tests; prevents breaking carryover on non-source entity/notes cards or weakening R22.6 orphan-sidecar refusal."
+  },
+  "applicability": "Newly added ar-onboarding-file/v1 sidecars validated by R22.6-anchor-path (_new_orphan_file_sidecars) in converted memory trees.",
+  "conditions": [
+    "A newly added file sidecar whose declared source path is absent in code is admitted only when its paired Markdown exists, realizes and proves are empty, and it cites at least one explicit AnchorTarget whose every anchor resolves to an existing regular repository file.",
+    "Missing-source, symlink, cardless, and missing-anchor file sidecars remain refused under R22.6-anchor-path."
+  ],
+  "exclusions": [
+    "Base-carried file sidecars and standalone conversion runs skipped by _new_orphan_file_sidecars."
+  ],
+  "id": "INV-N7DACC",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_converted_carryover.py mcp/tests/test_validator_link_targets.py mcp/tests/test_tool_answer_rows_quality.py (all pass; 179 curator-actionable findings preserved; included in 10477 passed, 0 failed on tree c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a)"
+      ],
+      "path": "L112-curator-handoff"
+    },
+    "handoffEntry": "BUG-R112@v1 §2.1-memory-only-sidecar",
+    "leaf": "261112-BUG-L112",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Newly added file sidecars whose declared source path is absent or non-regular remain refused under R22.6-anchor-path except for paired, entry-less non-source onboarding documents (entity catalog or memory-only notes) whose references carry at least one code anchor and whose every anchor explicitly names an existing regular repository file.",
+  "supersedes": [],
+  "title": "Anchored memory-only onboarding sidecars admitted under R22.6",
+  "writer": {
+    "at": "2026-12-22T13:34:41+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L112",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122212-0001-4000-8000-261112000112",
+    "task": "261112-BUG"
+  }
+}

@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "26d81a2aa363bcb074785fd947100dd377220676",
+        "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
+        "content": "sha256:9331b590547c066c99f2342360f00d39c72304669675cf103b3b59b67228b328",
+        "locator": {
+          "kind": "symbol",
+          "name": "publish_assessment_evidence_bytes"
+        }
+      },
+      "id": "RLZ-5KS93A",
+      "invariant": "INV-PWBXBV",
+      "origin": {
+        "handoffEntry": "M04-INV-PWBXBV",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Distinguishes newly written assessment evidence files from idempotent replays of matching existing bytes so WriteManifest records only actual writes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
         "content": "sha256:ca899ecdbfe7dc8b30ca3752c60e8a636c73a7063c9be1aa3188822d5f65dbbc",
         "locator": {
           "kind": "symbol",
@@ -20,7 +38,7 @@
     },
     {
       "anchor": {
-        "blob": "26d81a2aa363bcb074785fd947100dd377220676",
+        "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
         "content": "sha256:ca899ecdbfe7dc8b30ca3752c60e8a636c73a7063c9be1aa3188822d5f65dbbc",
         "locator": {
           "kind": "symbol",
@@ -38,38 +56,14 @@
   ],
   "references": {
     "1": {
-      "note": "The named destination, derived from the contract and the assessment identity.",
+      "note": "The named destination constant (`EVIDENCE_DIRECTORY` at `:63`) and directory derivation (`evidence_directory_for` at `:129`).\n\nAnchor: `EVIDENCE_DIRECTORY`; `evidence_directory_for`",
       "targets": [
         {
           "anchor": {
-            "blob": "26d81a2aa363bcb074785fd947100dd377220676",
-            "content": "sha256:9f81bcdadae66eb187c8ab71a077f2cd25aa45207278ced336424ae5cd096d84",
+            "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
+            "content": "sha256:7c379c89efc691e83f033d10f100527b15a032ca66cfde4e905d75552590f30c",
             "locator": {
-              "kind": "symbol",
-              "name": "EVIDENCE_DIRECTORY"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "26d81a2aa363bcb074785fd947100dd377220676",
-            "content": "sha256:db614600b5f637029ee020438c4d6ba8471757c9d28e455d857b6030c50c80d6",
-            "locator": {
-              "kind": "symbol",
-              "name": "evidence_directory_for"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "26d81a2aa363bcb074785fd947100dd377220676",
-            "content": "sha256:a0024620e2b58b18552bd6124ce65c58c5a0b5132ca4ffe80ac3fb3025398178",
-            "locator": {
-              "end": 62,
-              "kind": "line_range",
-              "start": 61
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -81,8 +75,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26d81a2aa363bcb074785fd947100dd377220676",
-            "content": "sha256:8198e7fefad0a2c63f36bc1582c3259af93bd845300ca7f53b21f67fc5b9f30a",
+            "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
+            "content": "sha256:9331b590547c066c99f2342360f00d39c72304669675cf103b3b59b67228b328",
             "locator": {
               "kind": "symbol",
               "name": "publish_assessment_evidence_bytes"
@@ -92,7 +86,7 @@
         },
         {
           "anchor": {
-            "blob": "26d81a2aa363bcb074785fd947100dd377220676",
+            "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
             "content": "sha256:76d957457b27e52873d79c429b55f88f83830c02f9ee16d312e1c86188300060",
             "locator": {
               "kind": "symbol",
@@ -108,7 +102,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26d81a2aa363bcb074785fd947100dd377220676",
+            "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
             "content": "sha256:3d88c60cccf3d0995e146f9e24fee7ff018f32175836b17074e6843cabbfbb29",
             "locator": {
               "kind": "symbol",
@@ -120,17 +114,26 @@
       ]
     },
     "4": {
-      "note": "The shipped resolver that confines every recorded destination to a namespace root.",
+      "note": "Source citations are confined to admitted namespace roots by `resolve_curator_evidence_ref` at publication (`:176`), while recorded task-root destinations are confined under `contract.task_root` by `_resolve_recorded` at read-back (`:303-313`).\n\nAnchor: `resolve_curator_evidence_ref`; `_resolve_recorded`",
       "targets": [
         {
           "anchor": {
             "blob": "05e26638bc1b5d283cc5d9dcdaa5d744605c1d82",
-            "content": "sha256:36cc2664bff7a0ca09701f352c768822cc4dec03782971c1e9e8b6d016de2f10",
+            "content": "sha256:cf8b51da30ced5978adb748e3720d40c8dffae77b7c3c5dcca4f9d3f12c69e9d",
             "locator": {
-              "kind": "symbol",
-              "name": "resolve_curator_evidence_ref"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_paths.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
+            "content": "sha256:7c379c89efc691e83f033d10f100527b15a032ca66cfde4e905d75552590f30c",
+            "locator": {
+              "kind": "file"
+            }
           },
           "kind": "code"
         }
@@ -158,7 +161,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26d81a2aa363bcb074785fd947100dd377220676",
+            "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
             "content": "sha256:ca899ecdbfe7dc8b30ca3752c60e8a636c73a7063c9be1aa3188822d5f65dbbc",
             "locator": {
               "kind": "symbol",
@@ -174,11 +177,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26d81a2aa363bcb074785fd947100dd377220676",
+            "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
             "content": "sha256:4ee265144220947b71feabac99bd188b15e3c8205ab81027abf0c7438dcfde61",
             "locator": {
               "kind": "symbol",
               "name": "read_retained_evidence_byte"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "`publish_assessment_evidence_bytes` tracks newly published assessment evidence destinations for manifest accounting.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
+            "content": "sha256:9331b590547c066c99f2342360f00d39c72304669675cf103b3b59b67228b328",
+            "locator": {
+              "kind": "symbol",
+              "name": "publish_assessment_evidence_bytes"
             }
           },
           "kind": "code"

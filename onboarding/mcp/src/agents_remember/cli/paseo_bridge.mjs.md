@@ -72,14 +72,10 @@ The header documents `presenter-transcript` as a read of up to 200 timeline entr
 
 
 - The bridge dispatches role-registry to its dedicated history and exact-read helper. [10]
-
-
 - `agentCreation` validates the optional boolean `skipToolServerWait`, and `sendFirstMessage` waits `TOOL_SERVER_START_MS` (5000 ms) through `toolServerStart()` before the first message of an agent with tool servers unless `skipToolServerWait` is true; the constant's comment derives the value from the latest measured tool-list answer, 4.4 s, rounded up to the next second. [11]
 - Role launch confirmation skips confirmation for an `existingOnly` call, a call without the `agents-remember-task` server and a provider that does not start its tool server at creation (`claude`, `antigravity`); otherwise it sends the first message with `skipToolServerWait` set after a confirmed binding, on a created seat and on an opened held seat. [12]
 - `agent-send` waits `TOOL_SERVER_START_MS` before it reads the recipient when the payload sets `afterResume`; role messages and developer deliveries set it on the send after they resumed a closed session whose receipt records an applied tool server. [13]
 
-- `agentCreation` validates optional boolean `skipToolServerWait` and `sendFirstMessage` skips the 6 s `toolServerStart()` wait when `skipToolServerWait` is true. \[11] [11]
+`agentCreation` uses the selected settings role and supplies its applied options (plus `allowMissingParent` handling in `createAgent`). The bridge header table documents `agent-has-event`, and `agentHasEvent` (exported alongside `agentCreation` and `agentState`) performs read-only paginated timeline inspection across Paseo `{epoch, seq}` object cursors (`timelineCursorKey` with `seenCursors` loop protection) to verify `assistant_message.messageId` or `tool_call.metadata.arEventId` without resuming closed sessions.
 
-`agentCreation` uses the selected settings role and supplies its applied options (plus `allowMissingParent` handling in `createAgent`). `agent-has-event` (`agentHasEvent`, exported alongside `agentCreation` and `agentState`) performs read-only paginated timeline inspection across Paseo `{epoch, seq}` object cursors (`timelineCursorKey` with `seenCursors` loop protection) to verify `assistant_message.messageId` or `tool_call.metadata.arEventId` without resuming closed sessions.
-
-- `agentCreation` wires selected settings/tool server options, and `agent-has-event` (`agentHasEvent`) traverses paginated `{epoch, seq}` object cursors read-only to confirm committed observer event IDs. [5]
+- `agentCreation` wires selected settings/tool server options, and `agent-has-event` (documented in the header table and implemented by `agentHasEvent`) traverses paginated `{epoch, seq}` object cursors read-only to confirm committed observer event IDs. [5]

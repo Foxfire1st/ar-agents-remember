@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans models, application write/citation/quality/brief services, and writer diagnostics to provide exact WriteManifest, declared-kind ValidationProblem, and refresh_briefs opt-out."
+  },
+  "applicability": "AR write, quality, route-index, and validation services (citation_fix_tool, route_index_refresh_tool, leaf_write_report, knowledge_writer, memory_quality/manifest, and file_briefs).",
+  "conditions": [
+    "Write services emit uniform WriteManifest (written, removed, external_written) reflecting actual on-disk mutations, including partial brief writes/removals carried by PartialBriefWriteError on mid-batch OSError, WriteManifest.merge in citation_note_revision_tool, WriteReport.carried_history_subjects and questions_staged (cleared on refusal), and durable external task questions across both success and refusal (reconciled with INV-9RM8J9 r3).",
+    "ValidationProblem captures structured where_section, where_index, where_field, target_id, and explicit declared expected_kind/observed_kind directly at each validation site without reparsing display strings or leaking raw Pydantic diagnostic codes, omitting optional kinds when unavailable.",
+    "citation_fix_tool, citation_note_revision_tool, and leaf_write_report accept refresh_briefs: bool = True (and leaf_write_report accepts optional questions: OpenQuestions | None = None for scratch StagingOpenQuestions), preserving default INV-T50898 r2 source-brief refresh while permitting explicit refresh_briefs=False opt-out for intermediate batch calls.",
+    "attach_quality_contracts attaches writeManifest and complete blocking-population validationProblems to whole memory_quality_check responses without altering compact wire rows."
+  ],
+  "exclusions": [
+    "RouteIndexBuildResult.to_dict() remains unchanged for closeout parity; compact wire answer rows keep their bounded presentation.",
+    "Explicit refresh_briefs=False defers intermediate brief refresh to a subsequent refreshing write or CLI/landing refresh and does not waive INV-T50898 r2 default behavior."
+  ],
+  "id": "INV-RDQ7E7",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest -q mcp/tests/test_citation_fix_documents.py mcp/tests/test_file_briefs.py mcp/tests/test_knowledge_writer.py mcp/tests/test_l2_it3_authoring_fixes.py mcp/tests/test_writer_question_publication.py mcp/tests/test_route_index_memory_scope.py mcp/tests/test_no_grant_closeout_parity.py mcp/tests/test_tool_answer_rows_quality.py on clean freeze tree baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
+        "M2 Curator reconciliation of BUG-R107@v1 on passed A4 freeze tree baa3a60a19cf4b6f1d5aeef615f635d71f0da023"
+      ],
+      "path": "261112-BUG-L107-curator-handoff-a1"
+    },
+    "handoffEntry": "BUG-R107@v1 §2.2",
+    "leaf": "261112-BUG-L107",
+    "task": "261112-BUG"
+  },
+  "revision": 2,
+  "schema": "ar-invariant/v1",
+  "statement": "AR write and validation services expose uniform WriteManifest and structured ValidationProblem contracts accurately reflecting on-disk writes/removals (including partial brief writes/removals on mid-batch OSError, WriteManifest.merge in citation_note_revision_tool, carried_history_subjects/questions_staged on WriteReport, and external task questions across success and refusal) and complete blocking populations without breaking existing consumers, propagate explicit declared input kinds (never raw Pydantic diagnostic codes, omitting optional kinds when unavailable) across row_items/row_tests/record_keep/stands_on_patch/rule_titles without parsing rendered locations, and accept refresh_briefs: bool = True (plus optional questions: OpenQuestions | None = None on leaf_write_report) preserving default INV-T50898 refresh.",
+  "supersedes": [],
+  "title": "AR write and quality services emit WriteManifest, ValidationProblem, opt-out",
+  "writer": {
+    "at": "2026-12-22T02:02:15+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L111",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122200-0001-4000-8000-261112000111",
+    "task": "261112-BUG"
+  }
+}

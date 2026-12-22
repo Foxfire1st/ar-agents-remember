@@ -1,0 +1,127 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/worker_lifecycle.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "91b2c4baea7ef47850dbdecedf31234b9e31034d",
+        "content": "sha256:57370e7016eac9f5de8d789859031a71cf90ba8a4ce93bde07c2eca2c6f5d880",
+        "locator": {
+          "kind": "symbol",
+          "name": "reconcile_pipeline_leaf_occupancy"
+        }
+      },
+      "id": "RLZ-7637SN",
+      "invariant": "INV-Q2BQJR",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §2.2.4",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Verifies inner-seat archival clearance and leaf memory writer lease availability before retiring and suppressing pending deliveries for a replaced pipeline Curator.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "91b2c4baea7ef47850dbdecedf31234b9e31034d",
+        "content": "sha256:90f81c04929366bc36a58ec17dc46d074c9a258eade9a1f0ceb693b82407d056",
+        "locator": {
+          "kind": "symbol",
+          "name": "teardown_pipeline_seat"
+        }
+      },
+      "id": "RLZ-A2A7C7",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Unified teardown settles outer observer and inner seats after process exit across retire, replace, and leaf archive.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "91b2c4baea7ef47850dbdecedf31234b9e31034d",
+        "content": "sha256:57370e7016eac9f5de8d789859031a71cf90ba8a4ce93bde07c2eca2c6f5d880",
+        "locator": {
+          "kind": "symbol",
+          "name": "reconcile_pipeline_leaf_occupancy"
+        }
+      },
+      "id": "RLZ-WQYNHR",
+      "invariant": "INV-GW6Y2E",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4C.2",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Unpublishes the superseded predecessor detached Curator agentId after replacement retirement settles or on already-retired archival.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "91b2c4baea7ef47850dbdecedf31234b9e31034d",
+        "content": "sha256:90f81c04929366bc36a58ec17dc46d074c9a258eade9a1f0ceb693b82407d056",
+        "locator": {
+          "kind": "symbol",
+          "name": "teardown_pipeline_seat"
+        }
+      },
+      "id": "RLZ-XGZJR7",
+      "invariant": "INV-PY8BDJ",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-unified-lifecycle-and-inner-seats",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Carries one immutable SeatIdentityGuard into locked hold_retirement with before_hold liveness refusal so stale-round advances and held-to-running opens never observe a transient retireIntent, settles inner seats via InnerSeatLedger.with_settled, checks writer lease before observer close on replace, and halts on receipt-changed without touching successors.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`teardown_pipeline_seat` implements the ordered teardown across retire, replace, and leaf archive (holding retirement on retire/replace only, stopping the worker, settling inner seats and outer observer, and returning `leaf_archive` settlement to `role_launch_archive.py`).\n\nAnchor: `teardown_pipeline_seat`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "91b2c4baea7ef47850dbdecedf31234b9e31034d",
+            "content": "sha256:fa7b8a640edacb5a24541e2a3a4afbf99f26142f9552c285e83da547942890cd",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`settle_pipeline_inner_seats` settles active and uncertain inner Cloud seats and records owed debt through `PipelineSeatStore`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "91b2c4baea7ef47850dbdecedf31234b9e31034d",
+            "content": "sha256:b207f1983edb00b779a7fd23d114d8c2d836e1e67b433524f2eff31c531825ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "settle_pipeline_inner_seats"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`reconcile_pipeline_leaf_occupancy` validates replacement safety against owed inner seats and writer leases before suppressing obsolete deliveries and unpublishing the predecessor.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "91b2c4baea7ef47850dbdecedf31234b9e31034d",
+            "content": "sha256:57370e7016eac9f5de8d789859031a71cf90ba8a4ce93bde07c2eca2c6f5d880",
+            "locator": {
+              "kind": "symbol",
+              "name": "reconcile_pipeline_leaf_occupancy"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

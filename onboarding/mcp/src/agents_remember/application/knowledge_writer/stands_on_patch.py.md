@@ -21,8 +21,16 @@ Validates and expands incremental `fields.stands_on_patch` updates on existing `
 
 Invoked at parse time by `application/knowledge_writer/handoff.py` (`_check_record_fields`) and at authoring time by `application/knowledge_writer/authoring.py` (`_author_record_kind`). Verified by `mcp/tests/test_l2_it2_writer_shorthand.py` and `mcp/tests/test_l2_it3_authoring_fixes.py`.
 
+
+### Structured Field/Kind Problem Propagation
+
+`stands_on_patch` validation emits structured field and declared kind details for `handoff.py`'s `ValidationProblem` projection while preserving refusal wording.
+
 ## Evidence
 
 - `parse_patch_target` and `stands_on_patch_problems` strip carried recorded values and enforce parse-time `stands_on_patch` shape rules. [1]
+
 - `_read_patch_list`, `_PatchBatch._parse_update_item`, and `_run_batch` guard malformed patch shapes across all writer routes and detect ambiguous or duplicate targets. [2]
 - `expand_stands_on_patch`, `_expand_idempotent_fallback`, and `_order_updates_sink_first` implement the two-step base-validated sink-first rerun contract before live tip re-capture. [3]
+
+- `stands_on_patch` propagates structured field and kind diagnostics alongside existing refusal messages. [4]

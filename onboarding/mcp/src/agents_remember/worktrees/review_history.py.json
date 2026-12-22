@@ -3,10 +3,28 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-        "content": "sha256:ab29e81a744eb39d8b74ed5c56ed3fbb679c5670f33b784fdb86d86318bceaea",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
         "locator": {
-          "end": 293,
+          "kind": "symbol",
+          "name": "record_task_review"
+        }
+      },
+      "id": "RLZ-2JZHTF",
+      "invariant": "INV-FDAR22",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.1",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Invokes validate_memory_block_directives with explicit candidateTree on newly submitted blocking memory findings and amendments, and validates code-only boolean producerChecksConfirmed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:4ead4c0f9a9ee89df902f1787e0bb34917d7333b56db8763701f00d6ed0e4227",
+        "locator": {
+          "end": 314,
           "kind": "line_range",
           "start": 227
         }
@@ -17,12 +35,30 @@
         "handoffEntry": "L3-CURATOR-attach-INV-AV04NY",
         "leaf": "261112-KNO-L3"
       },
-      "rationale": "The recorded round receives the exact tree, verdict and stamps; a record-only correction renews the recorder and keeps the first handover.",
+      "rationale": "Constructs and updates recorded rounds (including same-candidate updates and code-round verdict persistence while keeping memoryTree/recordedBy/handedOverBy None on code rounds); on a record-only correction (:280-294), handedOverBy is preserved while recordedBy is renewed when supplied.",
       "role": "propagation-persistence"
     },
     {
       "anchor": {
-        "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
+        "locator": {
+          "kind": "symbol",
+          "name": "record_task_review"
+        }
+      },
+      "id": "RLZ-5PQ0AQ",
+      "invariant": "INV-XTE4NE",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Persists verdict on both code and memory review rounds while keeping memoryTree, recordedBy, and handedOverBy None on code rounds.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
         "content": "sha256:e4818a9a1e3df6db6852879d0f9c00605c02d08776cd26e58b6b15b9d74d38dc",
         "locator": {
           "kind": "symbol",
@@ -40,8 +76,8 @@
     },
     {
       "anchor": {
-        "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-        "content": "sha256:1927b9b408dacd2c08b344d1a07211ea915748a1f69209ac92e7e0225313d724",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
         "locator": {
           "kind": "symbol",
           "name": "record_task_review"
@@ -58,8 +94,8 @@
     },
     {
       "anchor": {
-        "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-        "content": "sha256:1927b9b408dacd2c08b344d1a07211ea915748a1f69209ac92e7e0225313d724",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
         "locator": {
           "kind": "symbol",
           "name": "record_task_review"
@@ -76,8 +112,8 @@
     },
     {
       "anchor": {
-        "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-        "content": "sha256:1927b9b408dacd2c08b344d1a07211ea915748a1f69209ac92e7e0225313d724",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
         "locator": {
           "kind": "symbol",
           "name": "record_task_review"
@@ -94,12 +130,12 @@
     },
     {
       "anchor": {
-        "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
         "content": "sha256:5dbd3ec3c33871978511e1b23f28e23f4c602e5a514c661459939bbfe72d2981",
         "locator": {
-          "end": 384,
+          "end": 405,
           "kind": "line_range",
-          "start": 384
+          "start": 405
         }
       },
       "id": "RLZ-S0V40C",
@@ -113,8 +149,8 @@
     },
     {
       "anchor": {
-        "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-        "content": "sha256:9f631b7cb6bb39de10d27c16653a36d839ad517f138dbfcb7a7a4dd4cfbef943",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:6e9b6a5dcc22a7dc20e27eef32f45f65b2b0ac0d293aef3fa62d4c5511d517a6",
         "locator": {
           "kind": "symbol",
           "name": "_record_added_findings"
@@ -131,10 +167,10 @@
     },
     {
       "anchor": {
-        "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-        "content": "sha256:9f631b7cb6bb39de10d27c16653a36d839ad517f138dbfcb7a7a4dd4cfbef943",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:fbf5cdff4f28d0ce022a021c6ac276132f956abcf8bdc5ab1e17d311196640dc",
         "locator": {
-          "end": 560,
+          "end": 595,
           "kind": "line_range",
           "start": 485
         }
@@ -145,12 +181,12 @@
         "handoffEntry": "Curator W7 hunk attribution §4",
         "leaf": "261112-BUG-L12"
       },
-      "rationale": "This implementation appends only new sealed IDs and leaves counted review history untouched.",
+      "rationale": "Validates new-ID uniqueness and appends sanctioned post-seal findings to the sealed list without altering counted review history.",
       "role": "support"
     },
     {
       "anchor": {
-        "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
         "content": "sha256:52ecdf4c314df46148e3cb14ee2ce21e1331c3570c485b2f7ad916e1d18a53e6",
         "locator": {
           "kind": "symbol",
@@ -168,7 +204,7 @@
     },
     {
       "anchor": {
-        "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
         "content": "sha256:e4818a9a1e3df6db6852879d0f9c00605c02d08776cd26e58b6b15b9d74d38dc",
         "locator": {
           "kind": "symbol",
@@ -183,6 +219,24 @@
       },
       "rationale": "begin_task_review recomputes/persists the effective stored limit for a newly admitted round; a valid replay while pending returns the unchanged document before that recomputation.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+        "content": "sha256:178ce3d4a57f5baccf3efe1ca429f857ab5358df4ecb437e9eb3b906db90eee1",
+        "locator": {
+          "kind": "symbol",
+          "name": "_validate_publication_fields"
+        }
+      },
+      "id": "RLZ-YT7SM5",
+      "invariant": "INV-FDAR22",
+      "origin": {
+        "handoffEntry": "M04-INV-FDAR22",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Enforces code-only boolean admission on producerChecksConfirmed by rejecting it on memory reviews during task_doc(record_review) publication.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -191,12 +245,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:949ea3ebccaef9e104148cb2737476dfb2a20e23a9a683cd42f7e4143d5534ac",
             "locator": {
-              "end": 116,
+              "end": 121,
               "kind": "line_range",
-              "start": 27
+              "start": 32
             }
           },
           "kind": "code"
@@ -204,16 +258,16 @@
       ]
     },
     "10": {
-      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L306–L329",
+      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.",
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-            "content": "sha256:3cc72bca7a5d9974fcebe87f8783135c8bcabd7c741e06bb02507deab27a46ba",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:c0dce31e3c0497a14fa96430078d4f41dd4766e171e4d35d475baa4ec0c6c4da",
             "locator": {
-              "end": 402,
+              "end": 435,
               "kind": "line_range",
-              "start": 379
+              "start": 386
             }
           },
           "kind": "code"
@@ -221,16 +275,16 @@
       ]
     },
     "11": {
-      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L400–L456",
+      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L598–L654",
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:af0f1a85332e6d5774d78ba7a7ab35661c2ce53f58508d5fa825dfa3285c26cb",
             "locator": {
-              "end": 619,
+              "end": 654,
               "kind": "line_range",
-              "start": 563
+              "start": 598
             }
           },
           "kind": "code"
@@ -238,15 +292,14 @@
       ]
     },
     "16": {
-      "note": "The review transition puts the memory tree and memory verdict beside the two product-captured stamps.",
+      "note": "The review transition puts the memory tree and memory verdict beside the two product-captured stamps.\n\nAnchor: `record_task_review`",
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-            "content": "sha256:1927b9b408dacd2c08b344d1a07211ea915748a1f69209ac92e7e0225313d724",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:57e745eea660f8016378ef7a48432d2f25c728cc2c3922a2e12146e5da80ca17",
             "locator": {
-              "kind": "symbol",
-              "name": "record_task_review"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -258,8 +311,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-            "content": "sha256:68face2e5ab1db5e683292b664c62a74b7571ec508f03a31c8ec5eb7b8beb424",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:ad742feb70ea6c56d01e20df4f7b77e3d6199de50f291702632aca94bae56baa",
             "locator": {
               "kind": "symbol",
               "name": "_with_recorded_round"
@@ -308,8 +361,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-            "content": "sha256:3cc72bca7a5d9974fcebe87f8783135c8bcabd7c741e06bb02507deab27a46ba",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:178ce3d4a57f5baccf3efe1ca429f857ab5358df4ecb437e9eb3b906db90eee1",
             "locator": {
               "kind": "symbol",
               "name": "_validate_publication_fields"
@@ -319,7 +372,7 @@
         },
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:4251adcf67d1c9bec0275a3d0a1793d05bc91306493e82a272d52c2fe0130aa8",
             "locator": {
               "kind": "symbol",
@@ -330,11 +383,26 @@
         },
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:416714329edf8424a27308852ed61776ca20fb58a7285203fced0c17a61cdd66",
             "locator": {
               "kind": "symbol",
               "name": "_record_baseline"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "20": {
+      "note": "`record_task_review` validates newly submitted blocking memory findings and amendments against `candidateTree` via `validate_memory_block_directives` and validates code-only `producerChecksConfirmed`.\n\nAnchor: `record_task_review`; `_validate_publication_fields`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:57e745eea660f8016378ef7a48432d2f25c728cc2c3922a2e12146e5da80ca17",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -346,7 +414,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:f261a86d1b2f7c9565792a52a5285c3db3f159a4f2c6b97d16d89f4724e79f84",
             "locator": {
               "kind": "symbol",
@@ -357,7 +425,7 @@
         },
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:06a9767bbd8a773b59bc1d4b7283ace91072017fc81c2ecd62925de482eadfe1",
             "locator": {
               "kind": "symbol",
@@ -373,12 +441,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-            "content": "sha256:f89917f6b1d9a9216545fa82da6a31e6b62ef9f23e833040c66c281393905789",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:c7c79927454963da106d970989aeede9f11e52a3b1c434b8d0026da84729bc6d",
             "locator": {
-              "end": 316,
+              "end": 346,
               "kind": "line_range",
-              "start": 243
+              "start": 270
             }
           },
           "kind": "code"
@@ -404,16 +472,16 @@
       ]
     },
     "6": {
-      "note": "Record-only memory identity comes from memory authority, never the sibling code root.\n\nAnchor: L251–L296",
+      "note": "Record-only memory identity comes from memory authority, never the sibling code root.\n\nAnchor: L274–L319",
       "targets": [
         {
           "anchor": {
-            "blob": "3d7f9581170ed766b379e6857c9df543ddf93ca5",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:90f0dd1b3aad214ad2d499dda3753cc514d16cabd606ee0021a9a7c6e84ed456",
             "locator": {
-              "end": 317,
+              "end": 319,
               "kind": "line_range",
-              "start": 272
+              "start": 274
             },
             "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
           },
@@ -422,16 +490,16 @@
       ]
     },
     "7": {
-      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L25–L100",
+      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L46–L121",
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:e4818a9a1e3df6db6852879d0f9c00605c02d08776cd26e58b6b15b9d74d38dc",
             "locator": {
-              "end": 116,
+              "end": 121,
               "kind": "line_range",
-              "start": 41
+              "start": 46
             }
           },
           "kind": "code"
@@ -443,24 +511,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-            "content": "sha256:1927b9b408dacd2c08b344d1a07211ea915748a1f69209ac92e7e0225313d724",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:e9f5e234b51b9fae2644105f856bfaf6d1337e78cf31cd61824975dfd61ebad6",
             "locator": {
-              "end": 192,
+              "end": 193,
               "kind": "line_range",
-              "start": 119
+              "start": 124
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-            "content": "sha256:275d457ab508a1f1a4565efd16a318c700bd09fbd8df78c9e12706e4773e3799",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:a929ae8ac98ff7e41060430e2ae0a0822fca9912690f02a7450e9c0fee1bdbca",
             "locator": {
-              "end": 281,
+              "end": 315,
               "kind": "line_range",
-              "start": 251
+              "start": 270
             }
           },
           "kind": "code"
@@ -468,16 +536,16 @@
       ]
     },
     "9": {
-      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L243–L265",
+      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L348–L370",
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:63503809fbe2153a3f7d578c99d3128fbd9ddcdb6de5a4034a919b5a4a5cb603",
             "locator": {
-              "end": 349,
+              "end": 370,
               "kind": "line_range",
-              "start": 327
+              "start": 348
             }
           },
           "kind": "code"

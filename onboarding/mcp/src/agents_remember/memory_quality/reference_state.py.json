@@ -222,12 +222,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac83299d9d3037c91b21a3dc5cb939646aa6a01f",
+            "blob": "930ef972a8c091d003262ddcc77fa0885a28c5cd",
             "content": "sha256:356cf50217f0e0f3cce18035321c3cfdf3322319e73fb25f1fb3befe4a5ba95f",
             "locator": {
-              "end": 929,
+              "end": 954,
               "kind": "line_range",
-              "start": 874
+              "start": 899
             },
             "path": "mcp/tests/test_knowledge_conversion_toolchain.py"
           },
@@ -376,12 +376,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac83299d9d3037c91b21a3dc5cb939646aa6a01f",
+            "blob": "930ef972a8c091d003262ddcc77fa0885a28c5cd",
             "content": "sha256:3c3d3f65432ccf0f88693246b8c608b500d4b766bebd92874850afe8d4d840d7",
             "locator": {
-              "end": 171,
+              "end": 173,
               "kind": "line_range",
-              "start": 141
+              "start": 143
             },
             "path": "mcp/tests/test_knowledge_conversion_toolchain.py"
           },

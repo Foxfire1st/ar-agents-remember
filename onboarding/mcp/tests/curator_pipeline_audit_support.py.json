@@ -3,48 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Groups durability, verdict/intake, drift, SIGTERM, lease/build-identity, starting/closeout fence, Cloud debt, and delivery regressions under one `subTest` entrypoint.",
+      "note": "Groups durability, canonical code-lane verdict/intake, drift, SIGTERM, lease/build-identity, starting/closeout fence, close-boundary inner-seat, Cloud debt, and delivery regressions under one `subTest` entrypoint.\n\nAnchor: `_check_group1_verdicts_and_intake`; `_check_group5_lease_and_build_id`; `_check_group6_cloud_debt`; `_check_group7_settings_and_options`; `_check_close_boundary_inner_seats`; `run_pipeline_durability_regressions`",
       "targets": [
         {
           "anchor": {
-            "blob": "8afb0ab1bdbc56ba0e001bc6c7521acb4ce6dda9",
-            "content": "sha256:c7aaf00a2bc12bceebcd1f0f6d8fe258e419a4567f021acd356f49ced0af5c79",
+            "blob": "273e68ca8ec43aaaeb04400949683b65cf6970d2",
+            "content": "sha256:e27b3c0f24cc3aa855fcac1ca760577286ee53cc253671f61630314a40ba4f04",
             "locator": {
-              "kind": "symbol",
-              "name": "_check_group1_verdicts_and_intake"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8afb0ab1bdbc56ba0e001bc6c7521acb4ce6dda9",
-            "content": "sha256:86ac737593902d5fa8da5e403d6f2a707f34e02326d9612a3514c7c32710b073",
-            "locator": {
-              "kind": "symbol",
-              "name": "_check_group5_lease_and_build_id"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8afb0ab1bdbc56ba0e001bc6c7521acb4ce6dda9",
-            "content": "sha256:59a47bdb718b2e4a8234da57ba4e3e19b2f3378d07add504a43571fca874a5e5",
-            "locator": {
-              "kind": "symbol",
-              "name": "_check_group6_7_cloud_debt_and_settings"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8afb0ab1bdbc56ba0e001bc6c7521acb4ce6dda9",
-            "content": "sha256:e46eee578455c998dbe8a4d2f752c524b14e120300ba9c87279e0a0b26e9f97d",
-            "locator": {
-              "kind": "symbol",
-              "name": "run_pipeline_durability_regressions"
+              "kind": "file"
             }
           },
           "kind": "test"

@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Prevents double-suffixed lock files and unlocked read-modify-write races between observer binding creation and closure."
+  },
+  "applicability": "AR state-root JSONL pipeline journal appends and observer binding writes/closes in cli/pipeline/observer_journal.py.",
+  "conditions": [
+    "PipelineJournalWriter passes the canonical .jsonl path to exclusive_file_lock so only one .jsonl.lock file is created (never .jsonl.lock.lock).",
+    "write_observer_binding and mark_observer_binding_closed share the same exclusive_file_lock with state-root containment, symlink rejection, and atomic_write_text(..., mode=0o600)."
+  ],
+  "exclusions": [
+    "TypeScript ar-curator-observer read-side consumers, which read the unchanged JSONL and binding wire contract."
+  ],
+  "id": "INV-HB9Z0S",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/pytest -n0 -m integration mcp/tests/test_curator_pipeline_observer_integration.py mcp/tests/test_leaf_agent_archive.py -> 30 passed (cross-thread blocking lock proof negative-controlled to fail if close lock removed)"
+      ],
+      "path": "261112-BUG-L110-curator-phase1"
+    },
+    "handoffEntry": "BUG-R110@v1 §2.1-observer-journal-locks",
+    "leaf": "261112-BUG-L110",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Pipeline observer journals lock the canonical .jsonl path (producing one .jsonl.lock file, never .lock.lock) and observer binding writes and closes share exclusive_file_lock with state-root containment, symlink rejection, and 0o600 atomic_write_text replacement.",
+  "supersedes": [],
+  "title": "Single-.lock observer journal locking and locked 0o600 binding close",
+  "writer": {
+    "at": "2026-12-21T02:19:48+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L110",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122101-0001-4000-8000-261112000110",
+    "task": "261112-BUG"
+  }
+}

@@ -4,14 +4,27 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The MCP application entry point builds drift context, including temporary leaf-base provenance, and calls the package runner.  Anchor: `run_memory_quality_request` `_execute_memory_quality`",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): The MCP application entry point builds drift context, including temporary leaf-base provenance, and calls the package runner.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:b9c3b6fbb6f4b5ae523ee6888de143b18da1674d8d42ec868401b25daea26060",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "run_memory_quality_request"
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_memory_quality"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -58,8 +71,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
-            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
+            "blob": "09e43b7371f6f853df718d3d78db5f01e9122993",
+            "content": "sha256:b05e8ecf606e18cb662317956bb9807c313282661bd171f3d699a1dd11160ef2",
             "locator": {
               "kind": "file"
             },
@@ -150,12 +163,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:ad3d2782cc1d00c21f6b700a18fd7115774748e235752fed03dd2454cf993758",
             "locator": {
-              "end": 613,
+              "end": 614,
               "kind": "line_range",
-              "start": 613
+              "start": 614
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -163,12 +176,12 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:edd4e53b3a92f67842ae50ef0a4484cd315a1cc3f4460053f86c5e4feb06281b",
             "locator": {
-              "end": 1014,
+              "end": 1029,
               "kind": "line_range",
-              "start": 978
+              "start": 993
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -238,8 +251,8 @@
         },
         {
           "anchor": {
-            "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
-            "content": "sha256:9dfb66045dc59eafd4b5fee9b4a92fc47f1b798ca8af8b195a036b6fca40ea19",
+            "blob": "212bd8ea8aa094885f5057bd3f643a2ee40242b7",
+            "content": "sha256:b96213a334826d9ac98ae2618475b4f4ee2ba8ffe6dbe09adc579c2a263be08d",
             "locator": {
               "kind": "file"
             },
@@ -453,7 +466,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f1c7b82e4146f0ca94137b49d845adef38178ff5",
+            "blob": "89a34d9642e567af22ba1cf1fd38bc05316bf7db",
             "content": "sha256:a913d9dc81d27cff5f47e651ed413e4af66e6f47f2043133b9864bf62282a5da",
             "locator": {
               "kind": "symbol",
@@ -483,15 +496,16 @@
       ]
     },
     "41": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): Stale references are report-only.",
+      "note": "`R198.1-reference-anchor` (`check_reference_anchors` and its rule registration) blocks stale code/test reference anchors at publication and in full converted quality checks, while reporting them on writer (`writer_reports=True`) and sync-merge (`merge_reports=True`) routes.",
       "targets": [
         {
           "anchor": {
             "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
-            "content": "sha256:f4c507a5b9f85e756d4ca756906e3697c37c06cef48b881479e7e76055cfde6a",
+            "content": "sha256:5d86c09ff15ece9f554ee4d8d093ee72d595776cfdb3872faaf8c3ed1e965ceb",
             "locator": {
-              "kind": "symbol",
-              "name": "check_reference_anchors"
+              "end": 77,
+              "kind": "line_range",
+              "start": 47
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_reference_anchors.py"
           },
@@ -1158,7 +1172,7 @@
       ]
     },
     "70": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The section's lead: the gate counts each open item.\n\nAnchor: \"The section itself counts nothing\"",
+      "note": "The rendered worklist section itself counts nothing; the mandatory knowledge gate converts each open non-advisory item into a refusing repair finding while diverting open advisory items (such as weaknesses) to report-only output (`GateResult.reports`).",
       "targets": [
         {
           "anchor": {
@@ -1170,6 +1184,32 @@
               "start": 1
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_worklist_section.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "content": "sha256:35839da1d3c7d0b2b70526ac0870093ba3c564ef0a32bd865dc2a42a2136ee3b",
+            "locator": {
+              "end": 505,
+              "kind": "line_range",
+              "start": 499
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "content": "sha256:165d1ec924a9c8f9dc00665a8f570fcc9bc3d9f36bf28ab1b463baca5faa0ba4",
+            "locator": {
+              "end": 722,
+              "kind": "line_range",
+              "start": 691
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
           },
           "kind": "code"
         }
@@ -1197,7 +1237,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
+            "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
             "content": "sha256:d8b3c6087ef5ebdbacc1a150737592f1fb26fbfd1cc3887ccb8253e5320de376",
             "locator": {
               "kind": "symbol",
@@ -1696,7 +1736,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:d81b89961aa9f6111073416b7d9db6242c5d1caddb566ef889f16800de227eb4",
             "locator": {
               "kind": "symbol",
@@ -1902,8 +1942,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae1b5a6ed0cae313b1f5ce14e2f26dc25dcaf5f4",
-            "content": "sha256:41323e4abe140a22bd55baf7103000883c590d109759a71b5fc9dca64854cec8",
+            "blob": "cbb86a1fb0651c7a23bdc18d9f116b46835accaa",
+            "content": "sha256:67d24ad8a369abb7ea021b1b1238755b7357b0b58f8bb2b31442da2987598ff6",
             "locator": {
               "kind": "symbol",
               "name": "QualitySourceFiles"

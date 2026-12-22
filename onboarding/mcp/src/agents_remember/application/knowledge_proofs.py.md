@@ -8,9 +8,12 @@
 
 **Test proofs read back as first-class knowledge (MIK-R28 rules 4 to 6).** A test that proves an invariant is
 a `proves` entry in the test file's sidecar (MIK-R21), written by the curator writer from the hand-off
-(MIK-R12). This module reads those entries back from the derived index (MIK-R23) of one converted memory
-tree for two consumers: `knowledge_read`'s `invariant` and `family` views, and the curator checklist's
-informational "Invariants without proof" section.
+(MIK-R12). This module reads those entries back for two consumers: `knowledge_read`'s `invariant` and
+`family` views (via `tree_view_proofs` / `view_proofs` against the derived SQLite index, MIK-R23), and
+the curator checklist's informational "Invariants without proof" section — either in memory from an
+already-parsed working candidate (`invariants_without_proof_from_parsed`, preferred by
+`application/memory_quality/knowledge_inputs.py::without_proof` when `CallParsePool` holds the
+candidate) or via the derived index fallback (`invariants_without_proof`).
 
 ## Code Commentary
 
@@ -33,6 +36,10 @@ informational "Invariants without proof" section.
 - `_unproven` reads the index from the coordination index cache when a coordination root is given (keyed by
   the tree, reused when present); without one it builds a throwaway index in a temporary directory outside
   every working tree. The memory tree is only read.
+- `invariants_without_proof_from_parsed(tree, parsed)` projects the same `ProofCoverage` directly in memory
+  from an already-parsed converted `KnowledgeTree` without opening or building a SQLite index, preferring
+  that held working candidate when `application/memory_quality/knowledge_inputs.py::without_proof` receives
+  a populated `CallParsePool`.
 
 ### Conventions
 
@@ -104,8 +111,9 @@ caller, and the coordination index cache.
 
 No cross-repo boundary is crossed by this file.
 
-- The checklist consumer.  Anchor: `_without_proof` [9]
 
 
 
 - The index lookups it reads. [10]
+
+- The checklist consumer invokes `_without_proof` and hands the observation to `_attach_curator_checklist`. [9]

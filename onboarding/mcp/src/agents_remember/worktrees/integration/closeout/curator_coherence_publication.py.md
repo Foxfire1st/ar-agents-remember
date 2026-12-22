@@ -18,7 +18,7 @@ beside the record.
 
 ### Logic
 
-After exact judgment admission and predecessor checks, `_publish` retains the original judgment bytes through the existing custody owner. Once the immutable record/projection and attestation copy exist, their shared generation integrity read must succeed before the stable canonical pointer is replaced. Alias, foreign-path or corrupt-evidence rejection leaves the prior canonical authority intact. Live source and original-input checks remain part of the CAS window.
+After exact judgment admission and predecessor checks, `_publish_with_manifest` retains the original judgment bytes through the existing custody owner, copies the bound attestation, builds the record/report, rechecks the contract, predecessor, live source observation, and recorded judgment currentness (`require_recorded_judgments_current`) before writing the immutable generation (`_publish_generation`). It then re-observes the live source (`observe_curator_coherence_source`) and runs `validate_candidate_curator_coherence` (generation integrity plus live currentness including recorded judgments and knowledge gate) and a final predecessor check **before** optional snapshot creation and canonical pointer replacement. Alias, foreign-path, or corrupt-evidence rejection leaves the prior canonical authority intact. Live source and original-input checks remain part of the CAS window.
 
 `prepare` delegates envelope and canonical digest helpers to `curator_coherence_prepared.py`, writes the complete candidate set (carrying both `candidateSetDigest` and `preparedBindingDigest`) and its reading projection beside the enclosure reports,
 and answers with kind counts, `candidateSetDigest`, `preparedBindingDigest`, and locations; it does not enumerate candidate material on
@@ -36,9 +36,8 @@ collection inline as well as the file, including an empty list, refuses duplicat
 The file owner reads once under regular-file/byte bounds and validates the same models and collection
 limits; the exact file digest accompanies the result. Status projections leave full publication
 and validation material in detail, without changing generation integrity or CAS checks.
-`publish` resolves optional `expected_prepared_binding_digest` via `curator_coherence_prepared.resolve_prepared_publish_request` (loading the prepared envelope, expanding the six `expected_*` headers, and enforcing agreement with any explicit headers), parses inline or file-sourced judgments via `_resolve_judgments_input`, validates caller-supplied expectations and exact judgments, re-verifies the live binding digest via `require_live_prepared_binding_digest`, and rereads the contract to recheck predecessor, source identities and evidence bytes. It atomically installs a deterministic content-addressed record/report directory, optionally freezes the attempt pointer, rechecks currentness and generation integrity, and writes the stable authority last. This route takes no task publication lock or CAS mutex.
-Before closeout, `validate` and `status` delegate to the shared currentness validator, and `_validated_payload` attaches `closeoutReady: True` strictly when live `state in ("valid", "current")` (with zero `memory_quality_check` caching). After completed closeout, status and validate with a retained authority instead return `closed-out` (omitting `closeoutReady`), its recorded code/memory commits and record digest, and compare nothing with the live tree: coherence is validated before closeout. Without an authority the ordinary `absent` path remains. This historical response is not current readiness or integration acceptance. Publication fingerprints contain all
-semantic input, so exact retries converge even after a crash left a generation but not the pointer.
+`publish` delegates input preparation to `_prepare_publish_inputs` (resolving optional `expected_prepared_binding_digest` via `curator_coherence_prepared.resolve_prepared_publish_request` to load the prepared envelope, expand the six `expected_*` headers, and enforce agreement with any explicit headers; parsing inline or file-sourced judgments via `_resolve_judgments_input`; validating caller-supplied expectations via `_require_expected_observation`; re-verifying the live binding digest via `require_live_prepared_binding_digest` **before** `_require_payload_bounds`, `exact_curator_judgments` with optional `expected_evidence_digests`, `_authorized_publisher`, and `_exact_review_assessments`), then executes idempotent replay/predecessor checks and `retain_judgment_evidence` (where `curator_coherence_judgments.py::retain_judgment_evidence` verifies each evidence digest). It then copies the attestation (`_publish_attestation_copy`), builds the candidate record (`build_curator_coherence_record`), rereads the contract to recheck predecessor, source identities, and recorded judgment currentness (`require_recorded_judgments_current`), and installs the deterministic content-addressed record/report directory (`_publish_generation`). It next re-observes the live source (`observe_curator_coherence_source`), runs `validate_candidate_curator_coherence` (verifying generation integrity first via `curator_coherence._validate_authority_against_generation`, then `_require_record_current` checking recorded judgments, quality binding, exact candidate match, and `_require_knowledge_gate`) and a final `_require_predecessor` check, and only afterward optionally freezes the attempt snapshot (`_publish_snapshot`) and atomically writes the stable canonical pointer (`atomic_write_text`), reusing the validated generation in `_validated_payload(..., state="published")`. This route takes no task publication lock or CAS mutex.
+Before closeout, `_status` first observes the live source and returns `state="source-not-ready"` if source readiness fails, returning `state="absent"` when the source is ready and no canonical authority file exists, whereas `_validate` delegates directly to `require_current_curator_coherence` and refuses an absent authority; when live authority validates, `_validated_payload` attaches `closeoutReady: True` strictly when `state in ("valid", "current")` (with zero `memory_quality_check` caching). After completed closeout, `_closed_out_answer` answers `closed-out` (omitting `closeoutReady`) with the recorded code/memory commits and record digest without comparing the live tree when a retained authority loads cleanly; without a retained authority `_closed_out_answer` returns `None`, so `_status` falls through to source-readiness / `absent` while `_validate` still requires an authority. This historical response is not current readiness or integration acceptance. Publication fingerprints contain all semantic input, so exact retries converge even after a crash left a generation but not the pointer.
 
 `curator_coherence_record_builder.build_curator_coherence_record` builds the immutable record's `curator-coherence/v1` dependency
 declaration from the observed code/memory candidate trees, task-topology fingerprint,
@@ -48,8 +47,7 @@ of exactly its inputs cit:([`build_curator_coherence_record`], mcp/src/agents_re
 
 ### Conventions
 
-Only the exact leaf curator or consolidator (`_LEAF_PUBLISHER_ROLES = {"curator", "consolidator"}`), the owning sprint architect, or — for a task of a master that no sprint commands — a caller at that master may publish. Content-addressed generations
-are immutable; a byte collision is a developer-decision failure rather than overwrite permission.
+Intended publisher policy is the exact leaf curator or consolidator, the owning sprint architect, or — for a task of a master that no sprint commands — a caller at that master. In code, `_authorized_publisher` selects the expected document ref from the declared `caller.role` (`_LEAF_PUBLISHER_ROLES = {"curator", "consolidator"}` selects the leaf; any other declared role selects sprint or master) and checks the resolved `task_document_ref` via `_resolve_caller_ref` without authenticating the role label itself. Content-addressed generations are immutable; a byte collision is a developer-decision failure rather than overwrite permission.
 Dependency declarations are built with the shared evidence-dependency encoding, exactly as the
 currentness validator re-derives them.
 
@@ -71,6 +69,11 @@ currentness validator re-derives them.
 ### Todos
 
 None recorded.
+
+
+### Validate-Before-Swap `publish_curator_coherence` and Exact `WriteManifest`
+
+`publish_curator_coherence` accepts optional `expected_evidence_digests` (without altering `CuratorCoherenceRequest`) and returns `CoherencePublicationResult` (`CoherencePublicationOutcome`, `WriteManifest`, payload, problems, error). `_publish_with_manifest` calls `_prepare_publish_inputs` (forwarding `expected_evidence_digests` into `exact_curator_judgments`), runs `validate_candidate_curator_coherence` before snapshot creation or live canonical pointer swap, reuses the validated generation in `_validated_payload` so no post-swap read can convert a live swap into `VALIDATION_FAILED`, and records only newly written external evidence, attestation, generation, snapshot, and canonical paths across publication, refusal, and zero-write replay.
 
 ## Evidence
 
@@ -116,9 +119,7 @@ Publication takes no task publication lock or CAS mutex.
 
 ## MCAR-L03 Pair-Bound Publication
 
-The immutable record, observation identity, publication fingerprint, race check, prepared/published
-payloads, and validation checklist all include the exact pair. A pair change therefore invalidates
-publication and idempotent replay even when candidate files are otherwise valid.
+The immutable record, observation identity, publication fingerprint, CAS race check, prepared candidate JSON, and validation checklist all bind the exact code/memory pair. A pair change therefore invalidates publication and idempotent replay even when candidate files are otherwise valid. By contrast, wire summary responses from `_prepare` and `_validated_payload` report state, counts, digests, and record/report locations rather than repeating the full pair object inline.
 
 ## 260831-CCR-R03 Dependency-Declared Publication
 
@@ -152,9 +153,7 @@ Two properties of the text matter and both are asserted by cases in
 The publication path now accepts the assessment collection and publishes its cited bytes, and the two
 additions are wired so that neither can succeed half-way.
 
-`_exact_review_assessments` stamps authorship from the **authenticated caller** — the author and role
-the publication path already holds — onto each submitted revision, so the stored record's author is
-whatever the publication path supplied and never caller text. `_published_evidence_bytes` publishes
+`_exact_review_assessments` stamps authorship from the **resolved caller** — the declared role and canonical document ref that `_authorized_publisher` resolved for this publication — onto each submitted revision, so the stored record's author is whatever the publication path supplied and never separate assessment-level caller text. `_published_evidence_bytes` publishes
 each assessment's cited bytes to the task-root destination
 `<task_root>/notes/reports/evidence/<assessment_id>/<filename>` through
 `curator_assessment_evidence.publish_assessment_evidence_bytes`, which **opens every byte again before
@@ -176,28 +175,21 @@ the schema exists to prevent.
 
 Three things changed, and the third is what makes the first two safe.
 
-- `_CALLER_PATH_SHAPE` (`:463-470`) declares the demanded shape once, beside the function that refuses on
-  it. `_caller_refusal_detail` (`:530-546`) composes the refusal from it: the shipped sentence —
-  `publish requires the exact leaf curator or owning sprint architect` — is kept and followed by the
+- `_CALLER_PATH_SHAPE` declares the demanded shape once, beside the function that refuses on
+  it. `_caller_refusal_detail` composes the refusal from it: the shipped sentence —
+  `publish requires the exact leaf curator or consolidator, or the owning sprint architect` — is kept and followed by the
   shape **and this contract's exact expected value** (the canonical `path` in its `repository`, and the
   bare file name that is equally acceptable), plus the value actually received, so the correction is
   readable without a second refused call.
-- `_authorize_publisher` became `_authorized_publisher` (`:473-511`). It no longer authorizes and
-  discards: it returns the **resolved** `DeclaredCaller`, and the refusal it raises carries
-  `expected`/`observed` (role plus both refs), which `application/curator_coherence._domain_refusal`
-  projects onto the wire.
-- `_resolve_caller_ref` (`:513-528`) resolves a **bare** file name (no `/`) against the addressed
+- `_authorized_publisher` separates declared-role target selection (`_LEAF_PUBLISHER_ROLES = {"curator", "consolidator"}` expects the leaf ref; any other declared role expects sprint or master ref, without authenticating the role label itself) from bare-name ref resolution (`_resolve_caller_ref`), returning the **resolved** `DeclaredCaller`, and any refusal carries `expected`/`observed` (role plus both refs), which `application/curator_coherence._domain_refusal` projects onto the wire.
+- `_resolve_caller_ref` resolves a **bare** file name (no `/`) against the addressed
   document, and only when the repository matches and the name is exactly that document's own file name.
   The contract already identifies the leaf unambiguously, so that name cannot mean another document; a
   bare name for any other document is refused rather than resolved.
 
-The resolved caller is what the record and the assessments carry: `_publish` passes it to
-`_exact_review_assessments` and to `build_curator_coherence_record`, whose `publishedBy` is
-`f"{caller.role}@{caller.task_document_ref.key}"` built from the **resolved** ref (`mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_record_builder.py:65`) rather than
+The resolved caller is what the record and the assessments carry: `_prepare_publish_inputs` resolves `caller` via `_authorized_publisher` and passes it to `_exact_review_assessments`, and `_publish_with_manifest` passes that resolved `caller` to `build_curator_coherence_record`, whose `publishedBy` is `f"{caller.role}@{caller.task_document_ref.key}"` built from the **resolved** ref in `curator_coherence_record_builder.py` rather than
 the caller's spelling. A successful bare-name publication therefore carries the canonical identity in
-the record and in an assessment's author alike, and `publish` still admits exactly the leaf curator or
-the owning sprint architect, or for a standalone master a caller at that master; the shipped refusal
-sentence keeps its sprint wording.
+the record and in an assessment's author alike, and `publish` admits the exact leaf curator or consolidator, the owning sprint architect, or — for a standalone master — a caller at that master; the shipped refusal sentence keeps its sprint wording.
 
 ## KS-R23@v1 The Bound Attestation Survives The Enclosure It Is Bound In
 
@@ -207,11 +199,11 @@ collection of the enclosure root — destroys the evidence a publication binds t
 `attestationSha256` therefore committed to bytes recoverable nowhere.
 
 Publication now copies those exact bytes into the surviving task tree and records the path on the
-record. `_publish_attestation_copy` (`:548-615`) reads the bound file, **re-verifies the bytes against
+record. `_publish_attestation_copy` reads the bound file, **re-verifies the bytes against
 `observation.attestation_sha256`**, and writes the content-addressed copy
 (`CuratorCoherencePaths.attestation_copy` — `<leaf>/attestations/<sha256>.json`, the location the
 resolver card names) through `_write_fsynced` + `atomic_replace`, reclaiming the temporary on any
-failure. It runs before the record is built (`mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py:408-422`), its task-relative path rides
+failure. It runs inside `_publish_with_manifest` before `build_curator_coherence_record`, its task-relative path rides
 `RecordPublication.attestation_copy_path`, and it is recorded as
 `CuratorCoherenceRecord.attestationCopyPath`. Three typed refusals guard it, none of which existed
 before: `curator-coherence-attestation-unreadable` (the bound file, or an existing copy, cannot be
@@ -223,9 +215,10 @@ The record is therefore not asked to stand in for the attestation's content: the
 have read are still readable, and a second publication over unchanged bytes reuses the same immutable
 copy instead of rewriting it.
 
-- Publication rechecks contract, predecessor, candidates, attestation, topology, and evidence before selecting authority. [4]
 
 - Record construction binds the declared dependency set through the shared record and dependency builders. [7]
 
-- Full generation integrity is proved before canonical authority replacement. [8]
-- Optional file-sourced judgments retain exact-set, evidence and CAS validation. [10]
+- Publication prepares inputs (including optional `expected_evidence_digests` verification), checks contract, predecessor, candidates, and recorded judgment currentness before generation install, then re-observes source and validates the candidate generation before snapshot and canonical pointer replacement. [4]
+- Full generation integrity and live currentness are validated via `validate_candidate_curator_coherence` before snapshot creation and canonical authority replacement. [8]
+- Optional file-sourced judgments retain exact-set, evidence, and CAS validation through `_prepare_publish_inputs` and `_publish_with_manifest`. [10]
+- `publish_curator_coherence` and `_publish_with_manifest` forward optional `expected_evidence_digests`, validate before swapping the live pointer, reuse the validated generation in the response, and emit exact external `WriteManifest` paths. [13]

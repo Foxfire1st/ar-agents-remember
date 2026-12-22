@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
-    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
+    "codeTree": "a7d59e05c4ba822bbac0687232c632307f4bd494",
+    "commit": "e68a9918213dc6f19c479967f8b694f74101a08c",
     "role": "curator",
-    "statement": "Confirmed docs/reference/path-rules.md at candidate tree c27ebe074b79: controller.py CallParsePool and census_blocker_findings refactoring preserves path-rule census behavior.",
-    "task": "261204-CUR-L1",
+    "statement": "Verified docs/reference/path-rules.md remains accurate at L111 candidate tree a7d59e05c4ba after check_missing_onboarding.py and memory_census.py enforced regular-file symlink exclusion via trees.has_regular_file and Git regular-file modes (100644/100755) without altering repository path rules.",
+    "task": "261112-BUG-L111",
     "uncommitted": true
   },
   "document": "docs/reference/path-rules.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 5,
+  "revision": 8,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,12 +41,12 @@
       "path": "mcp/src/agents_remember/kernel/coordination_context/paths.py"
     },
     {
-      "blob": "f1c7b82e4146f0ca94137b49d845adef38178ff5",
+      "blob": "89a34d9642e567af22ba1cf1fd38bc05316bf7db",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/integrity/check_missing_onboarding.py"
     },
     {
-      "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
+      "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/memory_census.py"
     },
@@ -61,20 +61,20 @@
       "path": "mcp/src/agents_remember/kernel/route_index_census.py"
     },
     {
-      "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+      "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
     }
   ],
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-22T02:02:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261112-BUG-L111",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
-    "task": "261204-CUR"
+    "seat": "26122200-0001-4000-8000-261112000111",
+    "task": "261112-BUG"
   }
 }

@@ -3,65 +3,82 @@
   "proves": [
     {
       "anchor": {
-        "blob": "f476d00070393ebdd1a908225ba7818d1918b0ca",
-        "content": "sha256:7feb29f579e09153b07893768071cd91e9b33e839905a2f082336289816a3501",
+        "blob": "61d166efd8b2259a93374b87efe9f243f9a648d8",
+        "content": "sha256:06e92f33baf342eed461a842b08c7eef24483113236d685af718ea1d6c9e141a",
         "locator": {
           "kind": "symbol",
-          "name": "test_card_editor_targeted_hunks_wrapper_and_r80_7_relocation"
+          "name": "test_stage1_cards_small_batch_and_onboarding_traces"
         }
       },
-      "facet": "Proves targeted hunks, headerless 3-column citation table wrapping, and fail-closed R80.7 overview relocation.",
-      "id": "PRF-7XN8BH",
+      "facet": "Proves small-batch CardDecision execution, Pass-2 citation_fix failure scoping, non-downgrading onboarding_trace updated history disposition on Pass 2 (:356-357), computed stale-ref chunking with aggregated card_judgments update action (:506-537, without asserting a chunked history disposition), and untargeted child-heading preservation plus parent-delete refusal (:570-592).",
+      "id": "PRF-9YMBFG",
       "invariant": "INV-YAWCR1",
       "origin": {
-        "handoffEntry": "E-YAWCR1",
-        "leaf": "261210-GCP-L3"
+        "handoffEntry": "BUG-R109-upd-YAWCR1",
+        "leaf": "261112-BUG-L109"
       }
     },
     {
       "anchor": {
-        "blob": "f476d00070393ebdd1a908225ba7818d1918b0ca",
-        "content": "sha256:0ab4bfd3caebfd19d5ef2211a88e0ba4a4bf56a06a4b790bdcdbe6ea8971917b",
+        "blob": "61d166efd8b2259a93374b87efe9f243f9a648d8",
+        "content": "sha256:38fee22ae1e1024888ecad2d6497ea2223ce884731f99e3204caece5381bbd96",
         "locator": {
           "kind": "symbol",
-          "name": "test_stage1_cards_small_batch_pass2_repair_and_onboarding_traces"
+          "name": "test_card_renderer_decisions_r80_7_and_double_md_identity"
         }
       },
-      "facet": "Proves small-card dual-bound batching, Pass-2 citation_fix repair, and counted onboarding trace emission.",
-      "id": "PRF-P5ZJVQ",
+      "facet": "Proves typed CardDecision/SectionEdit rendering, double-.md path identity, GFM table/marker/protected-heading guards, confinement/existence/ID-mismatch checks, relative governing-overview links, and overview.md R80.7 rejection and relocation.",
+      "id": "PRF-HMGSX4",
       "invariant": "INV-YAWCR1",
       "origin": {
-        "handoffEntry": "E-YAWCR1",
-        "leaf": "261210-GCP-L3"
+        "handoffEntry": "BUG-R109-upd-YAWCR1",
+        "leaf": "261112-BUG-L109"
       }
     },
     {
       "anchor": {
-        "blob": "f476d00070393ebdd1a908225ba7818d1918b0ca",
-        "content": "sha256:c10b8fcd2172880ec6ef207f660b1762cf43f6640764b3e7ac7a14ddf906afe1",
+        "blob": "61d166efd8b2259a93374b87efe9f243f9a648d8",
+        "content": "sha256:c3cd2a8a10183fa48a7bc50a147cf3519628173b4d083eb4a78755d50288a03d",
         "locator": {
           "kind": "symbol",
           "name": "test_large_card_heading_range_batching_without_card_slicing"
         }
       },
-      "facet": "Proves large cards batch by contiguous heading-anchor ranges with whole-card context and zero card slicing.",
-      "id": "PRF-SYA4SN",
+      "facet": "Proves large-card heading-anchor range packing and dispatch (request counts and range SectionEdit application across packed ranges without inspecting prompt contents).",
+      "id": "PRF-WYMVA1",
       "invariant": "INV-YAWCR1",
       "origin": {
-        "handoffEntry": "E-YAWCR1",
-        "leaf": "261210-GCP-L3"
+        "handoffEntry": "BUG-R109-upd-YAWCR1",
+        "leaf": "261112-BUG-L109"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "61d166efd8b2259a93374b87efe9f243f9a648d8",
+        "content": "sha256:5ebc7b041b52538c50a40e54b4909852643b6ea8abc11d8983a3e8cbb3314f07",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stale_judgment_anchors_author_structured_and_note_revision_byte_identical"
+        }
+      },
+      "facet": "Proves single-ref (ref 3) stale-ref refusal on unchanged/edit-only decisions, structured add_citations authoring via apply_card_plan, and byte-identical .md preservation under note-only revise_reference_note (changed_md=False, changed_sidecar=True).",
+      "id": "PRF-ZSEARY",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-YAWCR1",
+        "leaf": "261112-BUG-L109"
       }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 1 card tests prove large-card heading-range batching without slicing, targeted hunks and R80.7 relocation, small-batch Pass-2 repair, untruncated judgment anchors, and duplicate-ref rejection.\n\nAnchor: `test_large_card_heading_range_batching_without_card_slicing`; `test_card_editor_targeted_hunks_wrapper_and_r80_7_relocation`; `test_stage1_cards_small_batch_pass2_repair_and_onboarding_traces`; `test_pass2_failure_scoping_and_duplicate_ref_rejection`",
+      "note": "Stage 1 card tests prove large-card heading-range batching (request counts and range edits), typed `CardDecision`/`SectionEdit` rendering, double-`.md` identity and R80.7 relocation, untargeted child-heading preservation, structured citation and byte-identical note-revision application, chunked stale-ref handling, untruncated judgment anchors, and duplicate-ref rejection.",
       "targets": [
         {
           "anchor": {
-            "blob": "f476d00070393ebdd1a908225ba7818d1918b0ca",
-            "content": "sha256:7eb034535ee55db0eab139f0e82c806350fe967f37e07f71be60cba56178d4b8",
+            "blob": "61d166efd8b2259a93374b87efe9f243f9a648d8",
+            "content": "sha256:5f19a20d80f03e9594d644111c8ed6809d8a829bf3dcdf1d5e671444a5ea02de",
             "locator": {
               "kind": "file"
             }

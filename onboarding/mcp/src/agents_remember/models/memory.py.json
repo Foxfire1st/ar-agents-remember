@@ -16,7 +16,7 @@
         "handoffEntry": "MIK-R198@v2 §8 reference-note-revision",
         "leaf": "260928-MIK-L191"
       },
-      "rationale": "Carries the request and answer models whose declared fields are the tool's contract.",
+      "rationale": "Defines CitationNoteRevisionResponse (models/memory.py:182-203) for the citation_note_revision answer contract; tool input parameters are declared in mcp/registration/memory.py:74-83.",
       "role": "unclassified"
     }
   ],
@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:b9c3b6fbb6f4b5ae523ee6888de143b18da1674d8d42ec868401b25daea26060",
             "locator": {
               "kind": "symbol",
@@ -38,7 +38,7 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:d66282011e6104457e201a03a8626244577dc026812a91ef41972743328fa8d1",
             "locator": {
               "kind": "symbol",
@@ -50,7 +50,7 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:daf3217ecae8b4eaad292db942e50c17acee95b05ae749a557801f04457bc3a2",
             "locator": {
               "kind": "symbol",
@@ -62,12 +62,12 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:859092a84cc90e617f1aa354f948de9c8b7574016de937fbaedf26de3f050c22",
             "locator": {
-              "end": 331,
+              "end": 332,
               "kind": "line_range",
-              "start": 323
+              "start": 324
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -75,12 +75,12 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:29dcfa5d07b87f17f15e90303d889e700849a94090bab97105f06c5acab94f70",
             "locator": {
-              "end": 340,
+              "end": 341,
               "kind": "line_range",
-              "start": 332
+              "start": 333
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -88,12 +88,12 @@
         },
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:2381491880d675d8dd4d82dae3f0a85c07b093cbcb0c8d7fbcba954c6720e59a",
             "locator": {
-              "end": 349,
+              "end": 350,
               "kind": "line_range",
-              "start": 341
+              "start": 342
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -118,12 +118,12 @@
       ]
     },
     "2": {
-      "note": "Other memory MCP application entry points retain drift, citation, route-index, baseline, and carryover ownership; memory_init_tool is re-exported from memory_initialization.py. Anchor: `drift_check_tool`",
+      "note": "Other memory MCP application entry points retain drift, citation, route-index, baseline, and carryover ownership; `memory_init_tool` is re-exported from `memory_initialization.py`.",
       "targets": [
         {
           "anchor": {
-            "blob": "6df0389c7b3410f6306ee387c202f329fe14574c",
-            "content": "sha256:a17ad784b8d911406f4dcc292a9cc53551c86f1daec6c87b75475716e4c926f6",
+            "blob": "0c50e3e082e27cd8fc5f0e200157741fc0f6c15f",
+            "content": "sha256:000fc1342d49f876bbe661b83b29349b1505692ad5553807015c13a78a4ccaa2",
             "locator": {
               "kind": "file"
             },

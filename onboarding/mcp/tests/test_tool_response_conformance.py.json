@@ -1,6 +1,24 @@
 {
   "path": "mcp/tests/test_tool_response_conformance.py",
-  "proves": [],
+  "proves": [
+    {
+      "anchor": {
+        "blob": "d5c5bcc2b42a937331bff5916696b3954a234cf1",
+        "content": "sha256:360db21bdbf1c242bc44a8eba5ec778921a7a72cb1d2d8d6d9e8d7fcb8ee74a9",
+        "locator": {
+          "kind": "symbol",
+          "name": "ToolResponseSurfaceTests.test_every_tool_adapter_module_routes_through_the_choke_point"
+        }
+      },
+      "facet": "Proves mcp/tools/knowledge.py routes all four public handlers through exactly four _tool_payload call sites.",
+      "id": "PRF-88DW0Q",
+      "invariant": "INV-T5WFR4",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-baseline-conformance",
+        "leaf": "261112-BUG-L112"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -133,12 +151,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+            "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
             "content": "sha256:9bedbc4065fdfc05429289b99eac1e9736fd504528bdcf8432e49d781e4c3f98",
             "locator": {
-              "end": 937,
+              "end": 938,
               "kind": "line_range",
-              "start": 937
+              "start": 938
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },

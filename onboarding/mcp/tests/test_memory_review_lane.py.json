@@ -1,5 +1,24 @@
 {
   "path": "mcp/tests/test_memory_review_lane.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "ab107540cb0eececcda86e30769c60e28b6ff725",
+        "content": "sha256:815c8adfbcce0413b891a552d3535f32e79cc19a8f42d37babca9bd23d7d8109",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_memory_candidate_authority_uses_contract_or_configured_fallback_only"
+        }
+      },
+      "facet": "Proves blocking memory directives reject missing directives, non-tree OIDs, invalid targets, and absent sidecar refs while accepting valid tree-bound directives and code producerChecksConfirmed.",
+      "id": "PRF-26BKCJ",
+      "invariant": "INV-FDAR22",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.1",
+        "leaf": "261112-BUG-L107"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -7,12 +26,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
+            "blob": "ab107540cb0eececcda86e30769c60e28b6ff725",
             "content": "sha256:4ec9b1dcfd57f74a7ff355ad88278d93741ea4c12cd715054db7e1618477fc87",
             "locator": {
-              "end": 123,
+              "end": 125,
               "kind": "line_range",
-              "start": 50
+              "start": 52
             }
           },
           "kind": "test"
@@ -24,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
+            "blob": "ab107540cb0eececcda86e30769c60e28b6ff725",
             "content": "sha256:f5ebe74b66284674f1052ac89d13f150b89c65f533b8948624b63c1de2c30b5b",
             "locator": {
               "kind": "symbol",
@@ -40,12 +59,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
+            "blob": "ab107540cb0eececcda86e30769c60e28b6ff725",
             "content": "sha256:6334d59e3efa99817d11a81b29ffe14dbf81890b17024c576baf6b4ff8c38fc6",
             "locator": {
-              "end": 409,
+              "end": 474,
               "kind": "line_range",
-              "start": 295
+              "start": 360
             }
           },
           "kind": "test"
@@ -57,12 +76,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
-            "content": "sha256:9c37bcd622f730052acd146594affa77bff4f77b59293968ee755e4fa86d5714",
+            "blob": "ab107540cb0eececcda86e30769c60e28b6ff725",
+            "content": "sha256:2549a90d63d6d47f08ac54753a9a853a907b96cc074633433d3a3701f1a486fd",
             "locator": {
-              "end": 181,
+              "end": 238,
               "kind": "line_range",
-              "start": 126
+              "start": 137
             }
           },
           "kind": "test"
@@ -74,12 +93,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
-            "content": "sha256:5e57f384925b6b38db526df40a184f86fb98c6f957b47d8321b9c666e92efe26",
+            "blob": "ab107540cb0eececcda86e30769c60e28b6ff725",
+            "content": "sha256:2549a90d63d6d47f08ac54753a9a853a907b96cc074633433d3a3701f1a486fd",
             "locator": {
-              "end": 185,
+              "end": 238,
               "kind": "line_range",
-              "start": 126
+              "start": 137
             }
           },
           "kind": "test"
@@ -87,12 +106,12 @@
       ]
     },
     "3": {
-      "note": "Source assertion: test_memory_record_only_binds_memory_bytes_not_code_bytes. The declaration is not an execution receipt.",
+      "note": "A memory record binds memory bytes, not code bytes.",
       "targets": [
         {
           "anchor": {
-            "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
-            "content": "sha256:ba6e089f47996f71866f4672cfe56c9a9aa29031e8a1e8f6b18d7178e68ddb8a",
+            "blob": "ab107540cb0eececcda86e30769c60e28b6ff725",
+            "content": "sha256:f11a00abe749c5ae9274af7a9cbeda6769e60ad40c1cd1c0ac70bebc0998aff6",
             "locator": {
               "kind": "symbol",
               "name": "test_memory_record_only_binds_memory_bytes_not_code_bytes"
@@ -107,7 +126,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
+            "blob": "ab107540cb0eececcda86e30769c60e28b6ff725",
             "content": "sha256:3bc51e9be9962f5f0e501c30443f4f934f3aa4276b4eff8dfc1b0a3df22ec200",
             "locator": {
               "kind": "symbol",
@@ -123,7 +142,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
+            "blob": "ab107540cb0eececcda86e30769c60e28b6ff725",
             "content": "sha256:7e7eba2185cd42fd69b1ba8df5f576a42921be35551db44329a7f54eca7ee4de",
             "locator": {
               "kind": "symbol",
@@ -135,12 +154,12 @@
       ]
     },
     "6": {
-      "note": "Source assertion: test_memory_candidate_authority_uses_contract_or_configured_fallback_only. The declaration is not an execution receipt.",
+      "note": "Memory candidate authority comes from the contract or the configured fallback only.",
       "targets": [
         {
           "anchor": {
-            "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
-            "content": "sha256:90b7e6e47a040d99562ac08e2a1067d38178ad8a58766187d7b2b720d2fd8797",
+            "blob": "ab107540cb0eececcda86e30769c60e28b6ff725",
+            "content": "sha256:815c8adfbcce0413b891a552d3535f32e79cc19a8f42d37babca9bd23d7d8109",
             "locator": {
               "kind": "symbol",
               "name": "test_memory_candidate_authority_uses_contract_or_configured_fallback_only"
@@ -155,7 +174,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
+            "blob": "ab107540cb0eececcda86e30769c60e28b6ff725",
             "content": "sha256:efb64a8ded064c4c33f85dcfca8ea6e6eebcec666951993c37073cb6699ba20a",
             "locator": {
               "kind": "symbol",
@@ -167,12 +186,12 @@
       ]
     },
     "8": {
-      "note": "Source assertion: test_product_memory_threshold_own_limits_approval_and_shrinking_list. The declaration is not an execution receipt.",
+      "note": "The product memory threshold has its own limits, approval and shrinking list.",
       "targets": [
         {
           "anchor": {
-            "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
-            "content": "sha256:677fcc3474efeb644e25ec094364c3a8054b1efafb528533eaf0329cd46cd64d",
+            "blob": "ab107540cb0eececcda86e30769c60e28b6ff725",
+            "content": "sha256:44543d9cbe16a309d3f8c7ca436a323f6bdc0446b709a750ee5af1a5f801212e",
             "locator": {
               "kind": "symbol",
               "name": "test_product_memory_threshold_own_limits_approval_and_shrinking_list"
@@ -187,7 +206,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
+            "blob": "ab107540cb0eececcda86e30769c60e28b6ff725",
             "content": "sha256:10ac835b644d6c1fcbcd070bd07e91e353a55d7b02ce15498a373d35cb5a9bc7",
             "locator": {
               "kind": "symbol",

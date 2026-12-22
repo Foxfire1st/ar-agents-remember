@@ -8,9 +8,9 @@
   },
   "applicability": "Every HostSeatBackend seat lifecycle, single reusable per-user scratch folder ensure/sweep, and per-seat prompt handoff file via factory.build_backend or HostSeatBackend.",
   "conditions": [
-    "ensure_scratch_root targets the single fixed folder <state>/agents-remember/ar-curation-pipeline (or scratch_parent/ar-curation-pipeline), checks resolved parent and target confinement against every resolved forbidden root before mkdir, runs pre/post-mkdir lstat via _verify_owned_private_dir before resolve() to refuse symlinks, non-directories, foreign UIDs, and loose modes ((mode & 0o077) != 0 without calling chmod), creates missing folders with mode 0o700, and sweeps only regular prompt-*.txt files older than 24h via _sweep_stale_prompt_files.",
+    "ensure_scratch_root targets the single fixed folder <state>/agents-remember/ar-curation-pipeline (or scratch_parent/ar-curation-pipeline), checks resolved parent and target confinement against every resolved forbidden root before mkdir, runs pre/post-mkdir lstat via _verify_owned_private_dir before resolve() to refuse symlinks, non-directories, foreign UIDs, and loose modes ((mode & 0o077) != 0 without calling chmod), creates missing folders with mode 0o700, and sweeps only regular prompt-*.txt files older than 24h via _sweep_stale_prompt_files (host_seat_scratch.py:168-191, leaving recently orphaned prompt files intact).",
     "write_prompt_file creates uniquely named per-seat prompt-<seat_token>-<call_id>.txt files with O_WRONLY|O_CREAT|O_EXCL|O_NOFOLLOW mode 0o600; remove_scratch and SCRATCH_PREFIX do not exist so no caller can rmtree the shared folder or cross-delete concurrent seats' files.",
-    "HostSeatBackend._retire_seat rotates _seat_token, unlinks only that seat's tracked _written_prompt_files via remove_prompt_files while preserving the shared folder, and archives any minted or lost agent ID on close, rotation, failure, uncertain launch, BaseException, or exhausted JSON repair."
+    "HostSeatBackend._retire_seat rotates _seat_token, unlinks only that seat's tracked _written_prompt_files via remove_prompt_files while preserving the shared folder, and attempts to archive any minted or lost agent ID on close, rotation, failure, uncertain launch, BaseException, or exhausted JSON repair (retaining unresolved archival failures as owed_seat_ids debt at host_seat.py:652-665)."
   ],
   "exclusions": [
     "Tests that explicitly supply custom scratch_parent and forbidden_roots via HostSeatOptions.",
@@ -28,20 +28,20 @@
     "leaf": "261210-GCP-L1",
     "task": "261210-GCP"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "HostSeatBackend archives seats on every exit (close, rotation, failure, uncertain launch, BaseException, and exhausted JSON repair) and isolates all curated seats inside one fixed, owner-checked 0o700 per-user folder (<state>/agents-remember/ar-curation-pipeline) verified outside every forbidden workspace/coordination/repository root with pre/post-mkdir lstat checks (refusing symlinks, non-directories, foreign UIDs, and loose permissions without chmod), concurrent-safe O_CREAT|O_EXCL|O_NOFOLLOW 0o600 per-seat prompt files unlinked only by their creating seat on _retire_seat (with remove_scratch and SCRATCH_PREFIX removed), and a >24h regular prompt-*.txt startup sweep.",
+  "statement": "HostSeatBackend attempts to archive seats on every exit (close, rotation, failure, uncertain launch, BaseException, and exhausted JSON repair; failed archival attempts remain tracked as owed_seat_ids debt at host_seat.py:652-665) and isolates all curated seats inside one fixed, owner-checked 0o700 per-user folder (<state>/agents-remember/ar-curation-pipeline) verified outside every forbidden workspace/coordination/repository root with pre/post-mkdir lstat checks (refusing symlinks, non-directories, foreign UIDs, and loose permissions without chmod), concurrent-safe O_CREAT|O_EXCL|O_NOFOLLOW 0o600 per-seat prompt files unlinked only by their creating seat on _retire_seat (with remove_scratch and SCRATCH_PREFIX removed), and a >24h regular prompt-*.txt startup sweep (so recently orphaned prompt files may remain).",
   "supersedes": [],
   "title": "Curated host seats archive on exit and reuse one owner-checked folder",
   "writer": {
-    "at": "2026-12-12T16:52:20+01:00",
+    "at": "2026-12-20T14:02:24+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L3",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121203-0001-4000-8000-261212000002",
-    "task": "261210-GCP"
+    "seat": "26122011-0002-4000-8000-261112000108",
+    "task": "261112-BUG"
   }
 }

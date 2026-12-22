@@ -376,8 +376,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
-            "content": "sha256:403297a52b3b3c13bcd8f2d0bbbd62272aaf1425ee21b297f10681044973d131",
+            "blob": "05d1dfe3bf8e38cb12eeb5f636f96af6e7cd9eeb",
+            "content": "sha256:7bcdc5d30cfafcb31b71787c592056866ecb830d7a1914464254233288c84669",
             "locator": {
               "kind": "symbol",
               "name": "author_card_references"
@@ -465,7 +465,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
+            "blob": "05d1dfe3bf8e38cb12eeb5f636f96af6e7cd9eeb",
             "content": "sha256:82dfd3e55eeae211238e5f46695e37de83130fee22142419132fb53db93f623e",
             "locator": {
               "kind": "symbol",
@@ -1326,18 +1326,31 @@
       ]
     },
     "162": {
-      "note": "Packet owner confinement and recorded locator observations support gate memo invalidation before byte rechecks.\n\nAnchor: `_approved_packet_ref` `changed_observations`\n\nRetired at the fifth freeze d59c3493: mcp/src/agents_remember/application/knowledge_gate/memo.py:83-92 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit c052b2593b85d9baf425cc1d5c46f384b13fc9ea. Retired means the anchor no longer stands, not that the cited subject was deleted.",
+      "note": "Packet owner confinement (`_approved_packet_ref`), gate observation recording (`gate.py:303-322`), and selection-before-bytes rechecking (`recorded_reads.py:230-241`) support gate memo invalidation before byte rechecks.\n\nAnchor: `_approved_packet_ref`; `303-322`; `230-241`",
       "targets": [
         {
           "anchor": {
             "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:75ceed5fdbc73b3c33dd126ed61ff898767712276d67e603b8b4ec88aec4c5fe",
+            "content": "sha256:390c0300fcdf53fd8dd2e14b526228419d19d67c9a5cf9d8f97fe12e20f4d0fe",
             "locator": {
-              "end": 299,
+              "end": 322,
               "kind": "line_range",
-              "start": 289
+              "start": 303
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8a23691198bebbe2d0f859101a6f6dab3b9b29d0",
+            "content": "sha256:1697c75ae1a2ec88bc76366b37850667f500f5a877bf156208c336a99cb16505",
+            "locator": {
+              "end": 241,
+              "kind": "line_range",
+              "start": 230
+            },
+            "path": "mcp/src/agents_remember/kernel/recorded_reads.py"
           },
           "kind": "code"
         },
@@ -1351,39 +1364,16 @@
             "path": "mcp/src/agents_remember/tasks/task_intent.py"
           },
           "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8a23691198bebbe2d0f859101a6f6dab3b9b29d0",
-            "content": "sha256:8ffb4484face95cb08e182c862449827b752195befae946dae537bed77adfd2e",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/kernel/recorded_reads.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
-            "content": "sha256:df438c1059a150464aff29c529918b232f745101d7b828b9186a70c42c5ca9e1",
-            "locator": {
-              "kind": "symbol",
-              "name": "_approved_packet_ref"
-            },
-            "path": "mcp/src/agents_remember/tasks/task_intent.py"
-          },
-          "kind": "code"
         }
       ]
     },
     "163": {
-      "note": "Converted card authoring prepares all cards, reports refusals, then writes passing Markdown and sidecar files consecutively.",
+      "note": "Interactive `author_card_references` prepares all cards, reports refusals, writes passing Markdown and sidecar files consecutively, and emits `writeManifest` (distinct from structured authoring's atomic pair rollback).",
       "targets": [
         {
           "anchor": {
-            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
-            "content": "sha256:403297a52b3b3c13bcd8f2d0bbbd62272aaf1425ee21b297f10681044973d131",
+            "blob": "05d1dfe3bf8e38cb12eeb5f636f96af6e7cd9eeb",
+            "content": "sha256:7bcdc5d30cfafcb31b71787c592056866ecb830d7a1914464254233288c84669",
             "locator": {
               "kind": "symbol",
               "name": "author_card_references"
@@ -1781,6 +1771,23 @@
               "name": "state_conversion_only"
             },
             "path": "mcp/src/agents_remember/memory/conversion/state_conversion.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "194": {
+      "note": "`card_authoring.author_structured_references` authors typed citations directly into converted cards and sidecars with atomic rollback and `WriteManifest`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "05d1dfe3bf8e38cb12eeb5f636f96af6e7cd9eeb",
+            "content": "sha256:8d9bc1b3aa799a6198600817f137804806af340c98fdbaf0e62970c35384e6e1",
+            "locator": {
+              "kind": "symbol",
+              "name": "author_structured_references"
+            },
+            "path": "mcp/src/agents_remember/memory/conversion/card_authoring.py"
           },
           "kind": "code"
         }

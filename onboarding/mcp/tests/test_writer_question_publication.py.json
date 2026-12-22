@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+        "blob": "396b9c1ff76be33b4609aad390825d1ae9d9fd8c",
+        "content": "sha256:b393fc42f9bdb86b00efcfe08bc1f70fba59597b5f281cf819565e6e6f6c25e1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_failed_memory_write_reports_published_question_and_retry_is_keyed"
+        }
+      },
+      "facet": "Proves external published task questions appear in WriteManifest.external_written even when a subsequent memory write refuses.",
+      "id": "PRF-2Q18QG",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.2",
+        "leaf": "261112-BUG-L107"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "396b9c1ff76be33b4609aad390825d1ae9d9fd8c",
         "content": "sha256:6b3bf10f5bc9776e8f17e1e9fd307aebcd91874548cc9cbafb2a604587973489",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+        "blob": "396b9c1ff76be33b4609aad390825d1ae9d9fd8c",
         "content": "sha256:fd9bb10066447e6451931f890d7c78d1e338e7b22009c7037c9978af708d8678",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+        "blob": "396b9c1ff76be33b4609aad390825d1ae9d9fd8c",
         "content": "sha256:9b6d5b7b337967617ca2ffa54d5cdcdc4183676b01a3d7de4f039d1925a29c96",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+        "blob": "396b9c1ff76be33b4609aad390825d1ae9d9fd8c",
         "content": "sha256:f271f7b3ab32895749a62c562717c8fe88f74c86d8b11583e7b22db1a9dbae40",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+        "blob": "396b9c1ff76be33b4609aad390825d1ae9d9fd8c",
         "content": "sha256:c021147776d8b50d43c43156f342b747f1f420241fb8dadcf840f481a84c17c9",
         "locator": {
           "kind": "symbol",
@@ -88,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+        "blob": "396b9c1ff76be33b4609aad390825d1ae9d9fd8c",
         "content": "sha256:0d82e9b03df3fb09289214a4f971a9ae766f9127ceab200787d1cc830eb31011",
         "locator": {
           "kind": "symbol",
@@ -111,7 +128,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+            "blob": "396b9c1ff76be33b4609aad390825d1ae9d9fd8c",
             "content": "sha256:f43842e42353be2c11c0b87901c224902054e2c0c9fdb885a20a07ca86ed58e9",
             "locator": {
               "kind": "symbol",
@@ -127,7 +144,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+            "blob": "396b9c1ff76be33b4609aad390825d1ae9d9fd8c",
             "content": "sha256:0d82e9b03df3fb09289214a4f971a9ae766f9127ceab200787d1cc830eb31011",
             "locator": {
               "kind": "symbol",
@@ -143,7 +160,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+            "blob": "396b9c1ff76be33b4609aad390825d1ae9d9fd8c",
             "content": "sha256:fd9bb10066447e6451931f890d7c78d1e338e7b22009c7037c9978af708d8678",
             "locator": {
               "kind": "symbol",
@@ -159,7 +176,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+            "blob": "396b9c1ff76be33b4609aad390825d1ae9d9fd8c",
             "content": "sha256:c247a4d96810feeafc1c93e89eb62e040742ec0e38f5b71152e1673c0ad2c7f5",
             "locator": {
               "kind": "symbol",

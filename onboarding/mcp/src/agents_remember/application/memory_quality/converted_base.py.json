@@ -53,26 +53,15 @@
       ]
     },
     "4": {
-      "note": "The memory-quality run passes the port into the drift context.  Anchor: `_execute_memory_quality`",
+      "note": "The memory-quality run passes the port into the drift context.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
             "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
             "locator": {
               "kind": "symbol",
               "name": "_execute_memory_quality"
-            },
-            "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
-            "locator": {
-              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },

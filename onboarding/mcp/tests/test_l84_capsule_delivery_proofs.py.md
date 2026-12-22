@@ -14,7 +14,7 @@ Proves, on the shipped lifecycle corpus with no corpus or compiler patch, that t
 
 - **Digest.** A native first message for a task-bound Worker and a taskless Architect or Bootstrap carries the role-filtered, link-compacted shipped `core/every-role.md` digest exactly once under the shared heading, immediately before the role's own text.
 - **Audiences.** Over every declared role/operation pair, the knowledge-use detail (`reference/knowledge/use.md`) is delivered with its action pointers to the Architect, Investigator, Worker, Reviewer and Curator and to no other role; the advice rule reaches only the Architect and the evidence-reporting rule only the Investigator; the measurement handover pointer reaches every Worker operation and no other role, and every Worker operation also receives the sandbox-actors detail with its two pinned clauses (the case checks no other role for that detail; every role file points to it).
-- **Knowledge read.** The action-pointer cases match the current whole-record retrieval clauses for the Investigator, Worker, Reviewer and Curator. The views and request keywords the knowledge-use detail prescribes are the registered `knowledge_read` tool's own (schema properties and advertised views), and a misspelled keyword fails.
+- **Knowledge read.** The action-pointer cases match the current whole-record retrieval clauses for the Investigator, Worker, Reviewer and Curator. The views and request keywords the knowledge-use detail prescribes are the registered `knowledge_read` tool's own (schema properties and advertised views): `_assert_curation_bundle_refusals` checks `("refused", "invalid-input")` for missing or absent `contractPath` on `curation_bundle` while other views return `("refused", "selected_input_unavailable")` with zero coordination writes, `_knowledge_read_instruction_arguments` excludes only documented contextual non-argument occurrences in `reference/knowledge/use.md`, and unknown or misspelled request keywords (including bare `report`) fail.
 - **Digest homes.** The manifest declares the digest and the digest map with all roles as audience; the map is neither injected nor a step detail and declares no step.
 - **Prerequisite curation.** The Manager's coordination and curation compiles carry the rule that a prerequisite sync reaching Curator-owned memory reconciliation starts the Curator while ordinary curation still follows code `PASS`; `PrerequisiteSyncCuratorTests` then starts that Curator through `start_role` on a conflicted fixture enclosure and leaves the conflicted lines unchanged. The host and the handover compiler are fixture doubles.
 
@@ -27,7 +27,7 @@ Proves, on the shipped lifecycle corpus with no corpus or compiler patch, that t
 
 
 
-- The knowledge detail's views and keywords match the registered tool. [5]
+- The knowledge detail's views and keywords match the registered tool, asserting contract-scoped invalid-input refusals for `curation_bundle` and excluding only documented contextual non-argument occurrences. [5]
 
 
 

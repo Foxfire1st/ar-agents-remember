@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans six modules across cli/pipeline/, worktrees/, and application/task_docs/ and prevents withdrawn code approvals, zero-finding BLOCKs, or unstructured memory findings from admitting curation or repair compute."
+  },
+  "applicability": "Guided-pipeline code-PASS intake (initial, held, and detached pre-Stage-0), routed code review publication, code-round verdict persistence, Curator step-up decision resolution, and memory BLOCK repair verification.",
+  "conditions": [
+    "validate_canonical_code_pass_state (intake.py:228-250) enforces zero-regex canonical reviewState checks (verdict in PASSING_VERDICTS, producerChecksConfirmed is True, no pending or remaining findings, legal same-round corrections, and passing routeReview when present), while verify_code_pass_evidence (:304-316) and detached curate_execution.py (:196-221) compare live candidateIdentity against the recorded round.",
+    "worktrees/review_history.py persists verdict on code rounds (keeping memoryTree/recordedBy/handedOverBy None) and task_doc_route_review.py::_state_payload forwards code-only producerChecksConfirmed into reviewState while excluding it from RouteReviewRecord.",
+    "resolve_effective_curator_decision uses concrete RoleAgentOverride | None, and verify_memory_block_trigger refuses with UNSTRUCTURED_REVIEW_DIRECTIVES before spawn when any open blocking memory finding lacks RepairDirectives."
+  ],
+  "exclusions": [
+    "Standalone Dashboard launches on Reviewer-less vacant leaves governed by explicit standalone disclosure."
+  ],
+  "id": "INV-XTE4NE",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/pytest -n0 mcp/tests/test_curation_pipeline_review_repair.py mcp/tests/test_curator_pipeline_routing.py mcp/tests/test_closeout_review_fact.py mcp/tests/test_route_review_clean_sync_door.py mcp/tests/test_task_doc_review_public.py mcp/tests/test_memory_review_lane.py -> 107 passed"
+      ],
+      "path": "261112-BUG-L110-curator-phase1"
+    },
+    "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
+    "leaf": "261112-BUG-L110",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Initial, held, and detached pipeline executions share one zero-regex canonical code-PASS validator (requiring verdict in PASSING_VERDICTS, producerChecksConfirmed is True, no pending or remaining findings, live candidateIdentity, and passing routeReview while honoring legal same-round corrections), routed code PASS publication forwards producerChecksConfirmed into reviewState without altering routeReview, concrete RoleAgentOverride drives resolve_effective_curator_decision, and memory BLOCK repair fails closed with UNSTRUCTURED_REVIEW_DIRECTIVES before spawn when directives are absent.",
+  "supersedes": [],
+  "title": "Zero-regex canonical code-PASS intake, routed confirmation, and repair gate",
+  "writer": {
+    "at": "2026-12-21T03:24:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L110",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122101-0001-4000-8000-261112000110",
+    "task": "261112-BUG"
+  }
+}

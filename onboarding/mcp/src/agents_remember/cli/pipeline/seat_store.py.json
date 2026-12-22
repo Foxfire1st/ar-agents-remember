@@ -1,0 +1,180 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/seat_store.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "74fde702e6b5fc3689f7753c2e369c2ee2f1653d",
+        "content": "sha256:1b1954fff866ab2b7f520b0f630063030808842b569b1e71cfd12b88b8818ec3",
+        "locator": {
+          "kind": "symbol",
+          "name": "apply_observed_pipeline_choices"
+        }
+      },
+      "id": "RLZ-3EP62F",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Single helper writing choices.agent.observedValue='curator-pipeline', choices.model.observedValue from non-blank profileModel, and choices.effort.observedValue only when profileEffort is explicitly set.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "74fde702e6b5fc3689f7753c2e369c2ee2f1653d",
+        "content": "sha256:39c431e4e8cd3cdd8ad3d5f833530215cc25683f579e490e475772303b6a193f",
+        "locator": {
+          "kind": "symbol",
+          "name": "PipelineSeatStore"
+        }
+      },
+      "id": "RLZ-6AFPAP",
+      "invariant": "INV-Y5KK6A",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-seat-store",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Owns the sole guarded pipeline receipt transaction surface (canonical _read_receipt and _write_receipt, SeatPhase and ObserverState enforcement, read_matching identity guard) with zero schema-less fallback.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "74fde702e6b5fc3689f7753c2e369c2ee2f1653d",
+        "content": "sha256:3583ae146daa86b38b2aaa7ee99b0cfc5f7d173109fe9ddea5963d8feaf5bfcc",
+        "locator": {
+          "kind": "symbol",
+          "name": "record_pipeline_inner_seat_event"
+        }
+      },
+      "id": "RLZ-BD45M4",
+      "invariant": "INV-PY8BDJ",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-unified-lifecycle-and-inner-seats",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Refuses new minted/created inner seats once closing/retired/retiring while allowing same-generation archived/uncertain/lost cleanup accounting through shutdown without reopening the seat.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "74fde702e6b5fc3689f7753c2e369c2ee2f1653d",
+        "content": "sha256:cc31804831696918e1d07d321fc2e5522e9ce645943d470509161195f8a4fc91",
+        "locator": {
+          "kind": "symbol",
+          "name": "same_live_pipeline_execution"
+        }
+      },
+      "id": "RLZ-JDQHCF",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Enforces the strict (requestId, agentId, heldStoreGeneration, repairRound, pipelineProcess) lock-held match, including pre-PID starting-seat validation and retirement/closing rejection.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "74fde702e6b5fc3689f7753c2e369c2ee2f1653d",
+        "content": "sha256:9b6bf5415a39cd9dd663c2918f2bf9688001207a6b013825b2ed2e26450bdaa5",
+        "locator": {
+          "kind": "symbol",
+          "name": "ObserverState"
+        }
+      },
+      "id": "RLZ-TVB4KK",
+      "invariant": "INV-8KCFR6",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-observer-state-and-readiness",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Encodes mutually exclusive observer attachment/uncertainty/archive status and validates every PipelineSeatStore commit.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "74fde702e6b5fc3689f7753c2e369c2ee2f1653d",
+        "content": "sha256:d2cfb15b68fa53cfdf57399d8e721e0f5f335fdda06498e79ed8932d2f8d5473",
+        "locator": {
+          "kind": "symbol",
+          "name": "pipeline_profile_observed_effort"
+        }
+      },
+      "id": "RLZ-WKZW0V",
+      "invariant": "INV-W8ZTCV",
+      "origin": {
+        "handoffEntry": "BUG-R98@v3 §4B",
+        "leaf": "261112-BUG-L98"
+      },
+      "rationale": "Extracts an explicit non-blank effort from host_seat.effort or openai_compatible.extra_body['reasoning_effort'] and returns None when unset so INV-BNB5P1 never fabricates effort.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`PipelineSeatStore` owns the sole guarded guided-pipeline receipt read/reduce/persist transaction path via canonical `_read_receipt` and `_write_receipt`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "74fde702e6b5fc3689f7753c2e369c2ee2f1653d",
+            "content": "sha256:39c431e4e8cd3cdd8ad3d5f833530215cc25683f579e490e475772303b6a193f",
+            "locator": {
+              "kind": "symbol",
+              "name": "PipelineSeatStore"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`ObserverState` enforces mutually exclusive attachment, uncertainty, and archive states and rejects conflicting `hostAgentExists=True` and `hostAgentUncertain=True` receipts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "74fde702e6b5fc3689f7753c2e369c2ee2f1653d",
+            "content": "sha256:9b6bf5415a39cd9dd663c2918f2bf9688001207a6b013825b2ed2e26450bdaa5",
+            "locator": {
+              "kind": "symbol",
+              "name": "ObserverState"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`SeatIdentityGuard` validates exact `(requestId, agentId, heldStoreGeneration, repairRound)` and closing/retired/retireIntent preconditions under the receipt lock.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "74fde702e6b5fc3689f7753c2e369c2ee2f1653d",
+            "content": "sha256:c0ab625ee0a3d289fc2699be24fd7db5437f019adeb6907d1ef0263f3c5a114d",
+            "locator": {
+              "kind": "symbol",
+              "name": "SeatIdentityGuard"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`record_pipeline_inner_seat_event` refuses new minted/created inner seats once closing or retired while accounting same-generation cleanup through shutdown.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "74fde702e6b5fc3689f7753c2e369c2ee2f1653d",
+            "content": "sha256:3583ae146daa86b38b2aaa7ee99b0cfc5f7d173109fe9ddea5963d8feaf5bfcc",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_pipeline_inner_seat_event"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

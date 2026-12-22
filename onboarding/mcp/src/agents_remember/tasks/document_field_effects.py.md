@@ -16,7 +16,7 @@ until the new field is classified.
 
 intentReview and its state/decisionRef/agreedRevision, plus revisionId/sha256/packetVersions, are NORMATIVE fields.
 
-`consolidationList` (`ConsolidationList.families` and `ConsolidationList.rules`) is classified under `TASK_DOCUMENT_FIELD_EFFECTS` so consolidation-list edits invalidate projections on the same schema-derived planes without widening unrelated fields.
+`consolidationList` (`ConsolidationList.families` and `ConsolidationList.rules`) is classified as `LIFECYCLE` (`operational-audit`) in `TASK_DOCUMENT_FIELD_EFFECTS` (`:104-114, 182, 334, 450`), so consolidation-list edits alone do not invalidate closeout projections.
 
 ### Logic
 
@@ -27,11 +27,7 @@ discovers the live Pydantic schema and refuses missing models, missing or stale 
 effect memberships. `TaskDocumentFieldEffectProjector` validates the runtime model before projecting
 only fields carrying one requested effect; nested models and containers are projected recursively.
 
-Since 260831-LOCR-L33 `Step` carries a `note` field (`tasks/document.py`), classified here as
-`AUDIT`: free prose about one unit is an operational-audit fact, so an audit-only edit can never
-invalidate a closeout projection. Nothing else about the taxonomy changed — the point of recording
-the classification is that the taxonomy is **exhaustive and fails closed**, so adding a persisted
-field without a classification refuses before write rather than silently widening an effect plane.
+`Step.note` (`tasks/document.py`) is classified here as `AUDIT`: free prose about one unit is an operational-audit fact, so an audit-only edit can never invalidate a closeout projection. The classification taxonomy is **exhaustive and fails closed**, so adding a persisted field without a classification refuses before write rather than silently widening an effect plane.
 
 The mutation half maps each effect plane to exactly one `TaskDocumentMutationClass`:
 `STRUCTURAL_TOPOLOGY` to `topology`, `NORMATIVE_INTENT` to `intent`,
@@ -91,15 +87,16 @@ None.
 
 ## Current Contract
 
-The review evidence plane includes `memoryReviewState`, `ReviewState.recordedRounds` and every `ReviewRound` field: `round`, `kind`, `findingsRemain`, `verdictRef`, `memoryTree`, `recordedBy`, `handedOverBy` and `verdict`. It also includes `ReviewState.addedFindings`, `ReviewState.addedFindingRounds`, their nested fields and `RouteReviewRecord.addedFindingIds`. Recursive classification treats these deltas as acceptance evidence and requires complete coverage of persisted fields. The caller authenticates verdicts and owns launch escalation.
-
-The governing workflow opens an independent memory review after CODE PASS on the same task using begin_review/record_review with reviewKind=memory. It has its own immutable baseline and shrinking IDs, under the same settings limit and extra-round approval rule, and never resets code reviewState. The signed rollout applies only to memory reviews begun after L88 lands; already-underway reviews (L168, L56, L57, L59) finish with their sealed-report workflow, with no migration/backfill. This describes the candidate contract, not a claim that the serving build already supports it.
-
-This account is bound to the candidate source, not a claim of a running serving build or a fresh execution/acceptance verdict. Existing historical accounts remain historical.
+The review evidence plane includes `memoryReviewState`, `ReviewState.recordedRounds`, `RepairDirective` (`action`, `target`, `refNumbers`, `reason`), `ReviewFinding` (`findingId`, `description`, `directives`), `AddedFindingRef` (`findingId`, `route`), `AddedFindingRound`, and every `ReviewRound` field (`round`, `kind`, `findingsRemain`, `verdictRef`, `memoryTree`, `recordedBy`, `handedOverBy`, `verdict`, and `producerChecksConfirmed`). It also includes `ReviewState.addedFindings`, `ReviewState.addedFindingRounds`, and `RouteReviewRecord.addedFindingIds`. Submitted `AddedFinding` values are converted into persisted `ReviewFinding` records at `worktrees/review_history.py:574-584` and are not a separate persisted taxonomy key. Recursive classification treats these deltas as acceptance evidence and requires complete coverage of persisted fields. The caller authenticates verdicts and owns launch escalation.
 
 ## Review-base evidence classification
 
 RouteReviewRecord.baseCommit is classified EVIDENCE beside candidateTree. The field changes review evidence, not task intent or structural topology. The exhaustive schema check remains fail-closed: registration is necessary for the new field, not evidence of a new lifecycle or projection-invalidation grant.
+
+
+### Directives and Producer-Check Field Classification
+
+The exhaustive task-document field-effect taxonomy (`:234-249, 273-283`) classifies `RepairDirective` members (`action`, `target`, `refNumbers`, `reason`), `ReviewFinding.directives`, `AddedFindingRef` (`findingId`, `route`), and `ReviewRound.producerChecksConfirmed` as `EVIDENCE` (submitted `AddedFinding` converts to `ReviewFinding` at `worktrees/review_history.py:574-584`).
 
 ## Evidence
 
@@ -135,13 +132,11 @@ evidenced by the repository-owned references below.
 
 None; this is the task-schema authority inside agents-remember.
 
-- The retirement proof, its edge selection and the row's `retirement` field are classified as audit. [10]
-
-- Exact mutation effects recurse through nested models; identical inputs have no delta. [11]
+- The retirement proof, its edge selection, and `SubTaskRef.retirement` (`:398`) are classified as `AUDIT`. [10]
+- Exact mutation effects recurse through nested models via `_changed_value_effects` (`:507-570`); identical inputs have no delta. [11]
+- `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, and `ReviewRound.producerChecksConfirmed` are classified as `EVIDENCE` in `TASK_DOCUMENT_FIELD_EFFECTS` (submitted `AddedFinding` converts to `ReviewFinding` at `worktrees/review_history.py:574-584`). [20]
 
 - Runtime schema discovery refuses missing, stale, or empty classifications. [8]
-
-- Retired at the fifth freeze d59c3493: mcp/src/agents_remember/tasks/document_field_effects.py::validate_task_document_field_effects - the bytes it recorded now occur 8 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted.
 
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [12]
 

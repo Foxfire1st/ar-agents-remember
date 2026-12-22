@@ -142,25 +142,15 @@ Dispatches internal hidden command `_curate-execution` (`curate_execution.COMMAN
 
 - The `upgrade-user-settings` subparser performs the explicit whole-file move from the old coordination settings file to the user configuration directory, with `--coordination-root` and `--dry-run`.
 
-The original source already registered upgrade-user-settings and its adapter before this change added handoff-check; the earlier caption’s “this leaf” does not identify L62. Earlier caption retained as prose; its original citation used mcp/src/agents_remember/cli/__main__.py at blob `6e7bd5a18da5ea781594e67999b9b01f305937d4`. Reference 18 now carries the current clause and current source targets; it does not retain those earlier targets.
+<details>
+<summary>Historical authoring-row provenance (retained, non-operative)</summary>
 
-Retained authoring-row wording:
+The original source already registered upgrade-user-settings and its adapter before L62 added handoff-check; the earlier caption's "this leaf" does not identify L62. Original citation used `mcp/src/agents_remember/cli/__main__.py` at blob `6e7bd5a18da5ea781594e67999b9b01f305937d4`; reference 18 carries the current clause and targets.
 
-Finding: The runtime-command registry registers upgrade-user-settings with its existing adapter; handoff-check is registered separately in the knowledge-command registry.
+- Retained authoring-row wording: The runtime-command registry registers `upgrade-user-settings` with its existing adapter; `handoff-check` is registered separately in the knowledge-command registry (`mcp/src/agents_remember/cli/__main__.py`).
+- Retained authoring-row wording: Frozen implementation of `build_parser` supporting the stated file behavior (`mcp/src/agents_remember/cli/__main__.py`).
 
-Anchor:
-
-Source: mcp/src/agents_remember/cli/__main__.py
-
-### Runtime Source References
-
-Retained authoring-row wording:
-
-Finding: Frozen implementation of build_parser supporting the stated file behavior.
-
-Anchor:
-
-Source: mcp/src/agents_remember/cli/__main__.py
+</details>
 
 - The umbrella registers the explainer's browser command beside the knowledge commands. [21]
 
@@ -173,13 +163,16 @@ Source: mcp/src/agents_remember/cli/__main__.py
 - **The `knowledge-routes` subparser: the read-only family route report with the mechanical suggestion.** [13]
 - **The `knowledge-census` subparser: the migration census’s inventory and report.** [14]
 
-- Frozen implementation of `build_parser` supporting the stated file behavior (delegating to four registration helpers: memory, knowledge, curation, and runtime). [16]
 
+- Frozen implementation of `build_parser` supporting the stated file behavior (delegating to four registration helpers: memory, knowledge, curation, and runtime). [16]
 
 - The `dashboard` subcommand adapter this dispatches to. [1]
 
+
 - Frozen implementation of `main` supporting the stated file behavior. [17]
 
+
 - The runtime-command registry registers `provider-limits` and `upgrade-user-settings` with their adapters; `handoff-check` is registered separately in the knowledge-command registry, and `curate` is registered under `_register_curation_commands`. [18]
+
 
 - Registers `memory-briefs` under `_register_memory_commands` to refresh derived `briefs/` in a converted external memory checkout. [26]

@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3610cbbd55df22c0b90038b1d6776c34c3b6a50f",
+        "blob": "0b47aba9f8dbbfad9f732788bdb1a7e8b4693fbb",
+        "content": "sha256:a72e4edce258b414deeb43c1a82083c29d0ff471b5886fbb07eb5cc992c43aaf",
+        "locator": {
+          "kind": "symbol",
+          "name": "exact_curator_judgments"
+        }
+      },
+      "id": "RLZ-BJS48G",
+      "invariant": "INV-VXA7SZ0Z",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-VXA7SZ0Z",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Compares freshly captured canonical evidence SHA-256 digests against supplied expected_evidence_digests and refuses curator-coherence-evidence-drifted before retention.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "0b47aba9f8dbbfad9f732788bdb1a7e8b4693fbb",
         "content": "sha256:bae75dd8e59a4be9c28f8e6cd67c1bced972f2d587f960bb3e129545740840d4",
         "locator": {
           "kind": "symbol",
@@ -20,8 +38,8 @@
     },
     {
       "anchor": {
-        "blob": "3610cbbd55df22c0b90038b1d6776c34c3b6a50f",
-        "content": "sha256:5a56318376206402ebf02444441f0af082b5c985eed3d84191a23134ef921083",
+        "blob": "0b47aba9f8dbbfad9f732788bdb1a7e8b4693fbb",
+        "content": "sha256:b5451f0024c21d7d37626ffc45058ce721454fd9d428c2eafe1b1fd8b96ab231",
         "locator": {
           "kind": "symbol",
           "name": "retain_judgment_evidence"
@@ -38,12 +56,12 @@
   ],
   "references": {
     "1": {
-      "note": "Exact set coverage and lifecycle-computed digests are established together.",
+      "note": "Exact set coverage, lifecycle-computed digests, and optional `expected_evidence_digests` drift verification (`curator-coherence-evidence-drifted`) are established together.",
       "targets": [
         {
           "anchor": {
-            "blob": "3610cbbd55df22c0b90038b1d6776c34c3b6a50f",
-            "content": "sha256:f741a2e747a7aeb8133027927d5a09b6be172d2b4c457009a203ad51c15d90e9",
+            "blob": "0b47aba9f8dbbfad9f732788bdb1a7e8b4693fbb",
+            "content": "sha256:a72e4edce258b414deeb43c1a82083c29d0ff471b5886fbb07eb5cc992c43aaf",
             "locator": {
               "kind": "symbol",
               "name": "exact_curator_judgments"
@@ -58,7 +76,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3610cbbd55df22c0b90038b1d6776c34c3b6a50f",
+            "blob": "0b47aba9f8dbbfad9f732788bdb1a7e8b4693fbb",
             "content": "sha256:b34dcf34068a8d95c3fbd76b44ce1b2ab0e1a7d518e4926f98c22f718bca19c4",
             "locator": {
               "kind": "symbol",
@@ -74,8 +92,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3610cbbd55df22c0b90038b1d6776c34c3b6a50f",
-            "content": "sha256:5a56318376206402ebf02444441f0af082b5c985eed3d84191a23134ef921083",
+            "blob": "0b47aba9f8dbbfad9f732788bdb1a7e8b4693fbb",
+            "content": "sha256:b5451f0024c21d7d37626ffc45058ce721454fd9d428c2eafe1b1fd8b96ab231",
             "locator": {
               "kind": "symbol",
               "name": "retain_judgment_evidence"
@@ -90,7 +108,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3610cbbd55df22c0b90038b1d6776c34c3b6a50f",
+            "blob": "0b47aba9f8dbbfad9f732788bdb1a7e8b4693fbb",
             "content": "sha256:bae75dd8e59a4be9c28f8e6cd67c1bced972f2d587f960bb3e129545740840d4",
             "locator": {
               "kind": "symbol",
@@ -113,6 +131,22 @@
               "name": "resolve_curator_evidence_ref"
             },
             "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_paths.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "`retain_judgment_evidence` records newly written custody paths into the optional `written` accumulator.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0b47aba9f8dbbfad9f732788bdb1a7e8b4693fbb",
+            "content": "sha256:b5451f0024c21d7d37626ffc45058ce721454fd9d428c2eafe1b1fd8b96ab231",
+            "locator": {
+              "kind": "symbol",
+              "name": "retain_judgment_evidence"
+            }
           },
           "kind": "code"
         }

@@ -30,6 +30,11 @@ Audience markers separate the Architect-only advisory-review pointer (`<!-- ar:r
 
 The byte-equal package copy is a distribution carrier, not an independent role, task or permission authority. Whole-file source evidence does not certify inherited statements, execution, grading or the whole card.
 
+
+### Blocking Memory Review Directives Guidance
+
+The `## Rounds` section directs Reviewers blocking a memory review to read `rounds` (`#memory-directives`) and supply `directives` on each newly submitted blocking memory finding while preserving Turn-0 wire-token and compiled capsule ceilings.
+
 - On leaf code PASS, Reviewer first tells Manager to start Curator, then hands the verdict directly to Worker and the passed freeze/verdict to Curator once that seat exists. Memory review and its verdict stay direct and separate. [1]
 
 
@@ -62,3 +67,5 @@ The byte-equal package copy is a distribution carrier, not an independent role, 
 
 
 - A baseline review reruns and repeats the Worker's focused-test search, and fix-verification applies it to the repair's own names. [9]
+
+- `operations/review.md` states the blocking memory `directives` requirement and points to `rounds` (`#memory-directives`). [10]

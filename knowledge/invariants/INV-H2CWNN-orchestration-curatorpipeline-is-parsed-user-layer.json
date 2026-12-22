@@ -4,13 +4,13 @@
       "spans_locations",
       "guarded_by_test"
     ],
-    "justification": "Spans agentic_settings.py, _agentic_settings_curator.py, and _agentic_settings_core.py, keeping repository layers from steering pipeline endpoints/keys and preventing NaN/Infinity timeouts or kernel->models layer violations."
+    "justification": "Spans agentic_settings.py, _agentic_settings_curator.py, and _agentic_settings_core.py, keeping repository layers from steering pipeline endpoints/keys and preventing NaN/Infinity timeouts or kernel->models.curation_pipeline layer violations."
   },
   "applicability": "User-layer parsing, repository-layer refusal, profile adapter construction, and shared default constants for orchestration.curatorPipeline.",
   "conditions": [
     "Repository-authored settings layers carrying curatorPipeline are refused by _refuse_repository_role_authority.",
-    "Both host_seat and openai_compatible require positive integer maxContext, accept optional positive integer maxItemsPerBatch, validate finite positive timeoutSeconds, and reject whitespace-only required strings; host_seat defaults reuseSession to True and accepts optional positive maxTokens.",
-    "DEFAULT_HARNESS_OVERHEAD_TOKENS, DEFAULT_MAX_TOKENS (16,384), DEFAULT_TIMEOUT_SECONDS, DEFAULT_MAX_ITEMS_PER_BATCH_OPENAI (4), and DEFAULT_MAX_ITEMS_PER_BATCH_HOST_SEAT (16) live once in kernel/_agentic_settings_core.py with zero kernel->models edges."
+    "Both host_seat and openai_compatible require positive integer maxContext, accept optional positive integer maxTokens and maxItemsPerBatch, validate finite positive timeoutSeconds, and reject whitespace-only required strings; host_seat defaults reuseSession to True and openai_compatible parses optional structuredOutput in STRUCTURED_OUTPUT_MODES defaulting to 'json_schema'.",
+    "The seven DEFAULT_* constants (DEFAULT_HARNESS_OVERHEAD_TOKENS=32,768, DEFAULT_MAX_TOKENS=65,536, DEFAULT_SMALL_CONTEXT_MAX_TOKENS=16,384, DEFAULT_STRUCTURED_OUTPUT='json_schema', DEFAULT_TIMEOUT_SECONDS, DEFAULT_MAX_ITEMS_PER_BATCH_OPENAI=4, DEFAULT_MAX_ITEMS_PER_BATCH_HOST_SEAT=16), STRUCTURED_OUTPUT_MODES, CURATOR_PIPELINE_HARNESS, and default_max_tokens_for_context live once in kernel/_agentic_settings_core.py with zero kernel->models.curation_pipeline edges (_agentic_settings_core.py:30 imports models.role_identity), imported in distinct subsets by _agentic_settings_curator.py and models/curation_pipeline/profiles.py."
   ],
   "exclusions": [
     "KNOWN_ROLE_KNOB_FIELDS and default_agentic_settings_seed(), which remain unchanged by orchestration.curatorPipeline."
@@ -27,20 +27,20 @@
     "leaf": "261210-GCP-L1",
     "task": "261210-GCP"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "orchestration.curatorPipeline is parsed user-layer-only in kernel requiring positive finite maxContext on both host_seat and openai_compatible profiles, defaulting host_seat reuseSession to true, validating optional positive maxItemsPerBatch and finite positive bounds, single-owning all five default constants in kernel/_agentic_settings_core.py with zero kernel->models edges, and leaving KNOWN_ROLE_KNOB_FIELDS and default_agentic_settings_seed() unmodified.",
+  "statement": "orchestration.curatorPipeline is parsed user-layer-only in kernel requiring positive finite maxContext on both host_seat and openai_compatible profiles, defaulting host_seat reuseSession to true, computing context-aware output caps via default_max_tokens_for_context (65,536 when headroom permits, else 16,384) exposed as effective_max_tokens, validating optional positive maxItemsPerBatch, finite positive timeoutSeconds, and openai_compatible structuredOutput in ('json_schema', 'json_object', 'none') defaulting to 'json_schema', single-owning all curated pipeline default constants in kernel/_agentic_settings_core.py with zero kernel->models.curation_pipeline edges, and leaving KNOWN_ROLE_KNOB_FIELDS and default_agentic_settings_seed() unmodified.",
   "supersedes": [],
   "title": "orchestration.curatorPipeline is user-layer-only with single defaults",
   "writer": {
-    "at": "2026-12-12T10:40:25+01:00",
+    "at": "2026-12-20T13:31:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L3",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121203-0001-4000-8000-261212000002",
-    "task": "261210-GCP"
+    "seat": "26122011-0002-4000-8000-261112000108",
+    "task": "261112-BUG"
   }
 }

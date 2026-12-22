@@ -1,0 +1,234 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/worktree_tx.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+        "content": "sha256:08c4c93b1709bbbc7ca402ca368faa2210238f62dd304739b46243afe3a0bfd6",
+        "locator": {
+          "kind": "symbol",
+          "name": "MemoryTransaction.validate_authorized_effects"
+        }
+      },
+      "id": "RLZ-08GWRX",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Confines Round-1 scratch tree deltas strictly to attributed writer and card effects before promotion.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+        "content": "sha256:b3439da6cf26f0254c1462c51ca129a6d3b2da5cb46f7621b4da975da2f97d3d",
+        "locator": {
+          "kind": "symbol",
+          "name": "MemoryTransaction.validate_confinement"
+        }
+      },
+      "id": "RLZ-61C02T",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Confines Round-2+ repair paths and shared JSON rows strictly to sealed finding targets before promotion.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+        "content": "sha256:9e9cbe36e3585667565aa70aa171d875309d01d726179a6ec3646cc1a76637bd",
+        "locator": {
+          "kind": "symbol",
+          "name": "MemoryTransaction"
+        }
+      },
+      "id": "RLZ-98NFTY",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Owns leaf writer lease acquisition, private-index pre_tree capture via capture_memory_tree/worktree_candidate_tree, detached scratch worktree lifecycle, frozen candidate_tree deltas, and dead-PID cleanup + locked git worktree prune.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+        "content": "sha256:cdcc9f20d5d47ce3252416ab0db6ce7802b68fb7d0e7be2cabd90e0159afea16",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_sidecar_note_confinement"
+        }
+      },
+      "id": "RLZ-BYA8H1",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Enforces per-reference sidecar JSON note confinement (plus non-references/realizes/proves sidecar metadata invariance under allow_broad_edit=False) for note-only and overlapping edit_card+revise_note scopes inside MemoryTransaction (inspects JSON only, not card Markdown).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+        "content": "sha256:0af3f8ace6c899c6fedea1358302ec9a5bd358b5dedbe5fd2523fddcb0096a53",
+        "locator": {
+          "kind": "symbol",
+          "name": "enter_scratch_transaction"
+        }
+      },
+      "id": "RLZ-CDM9JV",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R108-isolated-tx",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Enforces Git root and leaf writer admission and binds isolated scratch bridge and strip roots for initial and repair runs.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`TransactionConfig`, `TreeDelta`, `ScratchCoherenceBinding`, and `AuthorizedEffects` define isolated transaction configuration, Git tree deltas, coherence bindings, and authorized writer effects.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "content": "sha256:e44039bbf755a837029ed8b05470fc04b0d4ae40decb7011b4650da6603515b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "TransactionConfig"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "content": "sha256:e36129400d889fe99afbc4f74b413dfc3bb5b8192309a7a26c142f64f480d4f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "TreeDelta"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "content": "sha256:a2f79bc544e2a91244c90798b48f95d8185cede4f7b263dd2c8dc17ced690357",
+            "locator": {
+              "kind": "symbol",
+              "name": "ScratchCoherenceBinding"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "content": "sha256:3955571b902e26878da9128c238a5d14a3aa30bf0567cdd1f5f8375d5f415691",
+            "locator": {
+              "kind": "symbol",
+              "name": "AuthorizedEffects"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`prune_dead_pid_scratches`, `capture_memory_tree`, `diff_tree_delta`, `check_sidecar_note_confinement`, and `_check_shared_json_rows` prune orphaned scratch trees, capture exact dirty+untracked Git trees without mutating the index, compute file deltas, and enforce sub-file history and per-reference sidecar note confinement.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "content": "sha256:f952f981985bc026d38d549ad8889b50e30047406ad735d3a95c90fd7c8001ff",
+            "locator": {
+              "kind": "symbol",
+              "name": "prune_dead_pid_scratches"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "content": "sha256:e474a65d3d38540e2beb776832da7c0fb21ee80baa18f27dc765d2ac2aa2019b",
+            "locator": {
+              "kind": "symbol",
+              "name": "capture_memory_tree"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "content": "sha256:a42a577e154e22a5733c11ddba98aa78c071c069a14ae35f595120369ca0044b",
+            "locator": {
+              "kind": "symbol",
+              "name": "diff_tree_delta"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "content": "sha256:cdcc9f20d5d47ce3252416ab0db6ce7802b68fb7d0e7be2cabd90e0159afea16",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_sidecar_note_confinement"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "content": "sha256:71533b379d784f7a29d125e586ba459a79983f7d05cfa57a602b15796ab2fdda",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_shared_json_rows"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`MemoryTransaction` and `enter_scratch_transaction` manage detached scratch worktree lifecycle, lease ownership, staged `openQuestions` port binding, authorized-effect and target-scope confinement validation, frozen delta promotion, and scratch bridge/strip-root binding.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "content": "sha256:9e9cbe36e3585667565aa70aa171d875309d01d726179a6ec3646cc1a76637bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "MemoryTransaction"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "content": "sha256:0af3f8ace6c899c6fedea1358302ec9a5bd358b5dedbe5fd2523fddcb0096a53",
+            "locator": {
+              "kind": "symbol",
+              "name": "enter_scratch_transaction"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

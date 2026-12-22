@@ -1,0 +1,265 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+        "content": "sha256:23857a1a7b68f40a3afa893be94398750e89fb2c05e829c9deadba5a83fd208a",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_entry_problems"
+        }
+      },
+      "id": "RLZ-AA7563",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Validates entry titles via read_title, keep/scope, and AR handoff shapes into structured ValidationProblem diagnostics without editing handoff.py.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+        "content": "sha256:c9b9d2e93d63ce428cb00e0069364b1c3a2acaf2f6df7145447e58119ba5b4fc",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_patch_pre"
+        }
+      },
+      "id": "RLZ-ASMHX4",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Pre-validates repair patches for handle owner conflicts, titles, per-subject covers ownership, and (after local checks pass, using validation copies with defaulted record keys) full AR handoff shapes before draft mutation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+        "content": "sha256:c2e99198fa53afbd677f564db5bcd4da92d944ce42cd7edd547a260cf8a2e854",
+        "locator": {
+          "kind": "symbol",
+          "name": "owned_handoff_handles_for_subject"
+        }
+      },
+      "id": "RLZ-R8HSZN",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Derives per-subject handoff handle ownership matching knowledge_writer rules, filtering to sidecar-writing (target/proofs) entries when require_sidecar=True.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+        "content": "sha256:9dce6d74261f3ddc2f61def50c55c9bf72b8f7c482f64bb302487c268f67831e",
+        "locator": {
+          "kind": "symbol",
+          "name": "LocalHandleAllocator"
+        }
+      },
+      "id": "RLZ-VFEQ98",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Allocates and checkpoints (owner, kind)-bound opaque local handles, rejects within-scope duplicate raw IDs/keys, reallocates fresh handles on cross-owner reuse, and maps entry IDs, record entry/fields.members, and history subject/covers[*].handoff at bind time (without rewriting arbitrary entry invariant_id or supersedes fields).",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`StoredId`, `ProposalRef`, and `EvidenceRef` enforce strict frozen Pydantic (`extra=\"forbid\"`) validation on stored record IDs, local handoff handles, and relative POSIX `code:`/`memory:`/`task:` evidence references.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:826d184b64972788083bb5196389b5dfe3519d6a9d872f75f8d1d17e6e43df11",
+            "locator": {
+              "kind": "symbol",
+              "name": "StoredId"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:8d2450c5c2ca5ded26c10f0f23871d5effa596629798944e447b30bc730f0a6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProposalRef"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:48076f93c0dcd926d9d3906be9c2ca937b3cf94311d7bdee984820e24cbb4d52",
+            "locator": {
+              "kind": "symbol",
+              "name": "EvidenceRef"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`LocalHandleAllocator` and `owned_handoff_handles_for_subject` deterministically allocate and checkpoint (`from_draft`/`to_state`) `(owner, kind)`-bound opaque local handles, reject within-scope duplicate raw IDs, map entry IDs, selected record links (`entry`/`fields.members`), and history subjects/covers, and derive per-subject (optionally sidecar-writing) handoff ownership.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:c2e99198fa53afbd677f564db5bcd4da92d944ce42cd7edd547a260cf8a2e854",
+            "locator": {
+              "kind": "symbol",
+              "name": "owned_handoff_handles_for_subject"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:9dce6d74261f3ddc2f61def50c55c9bf72b8f7c482f64bb302487c268f67831e",
+            "locator": {
+              "kind": "symbol",
+              "name": "LocalHandleAllocator"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`ProblemBag`, `validate_covers_ownership`, `validate_entry_problems`, `validate_stands_on_patch_problems`, `validate_handoff_payload_problems`, and `format_validation_problems` delegate directly to AR decoders (`read_handoff_shapes`, `read_entry_keep_and_scope`, `read_title`, `stands_on_patch_problems`), type-check non-list `admission.criteria`/`covers`, reject `guarded_by_test` without `proofs[]` and history keys inside record `fields`, and emit structured `ValidationProblem` diagnostics.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:b9d5aeca1044557387823122d421766df027ac8e878615b5419392193d1243af",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProblemBag"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:903ee1f77056b1a338def1f9f059817a71c5be299fb1e6b28228c9e84d4f9011",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_covers_ownership"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:23857a1a7b68f40a3afa893be94398750e89fb2c05e829c9deadba5a83fd208a",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_entry_problems"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:ac9d216d7a3854ad70356ba10ccb1d70a299d44a002aafca28438b28173db5f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_stands_on_patch_problems"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:1c1e9d7e3023c7fc2506d31188816f4b9b3c1ca1a70fbc53ded04d92b025d856",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_handoff_payload_problems"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:6d7e52d3feb340430442b5969005744293a7b910ffba91e33517ca4bad5a4984",
+            "locator": {
+              "kind": "symbol",
+              "name": "format_validation_problems"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`collect_owned_entry_ids`, `_check_patch_owner_conflicts`, `_check_patch_history_row`, and `validate_patch_pre` pre-validate Stage 3 and repair patches for handle owner conflicts, per-subject covers ownership, and full AR handoff shapes before draft mutation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:af7ea7883593338991bb587e750274164d9cc64460cb545c0250574a5407e179",
+            "locator": {
+              "kind": "symbol",
+              "name": "collect_owned_entry_ids"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:16d4ea7061861452ba62ff895fe94ae425de9f39fbad9ba89f0847ab33fb3d51",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_patch_owner_conflicts"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:466e2d09c299efa7d2d9a72dc5e466ca778973317b31a5f68a485cf9a743e3da",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_patch_history_row"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:c9b9d2e93d63ce428cb00e0069364b1c3a2acaf2f6df7145447e58119ba5b4fc",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_patch_pre"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

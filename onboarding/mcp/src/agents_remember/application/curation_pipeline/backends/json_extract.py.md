@@ -6,16 +6,16 @@
 
 ## Purpose
 
-Extracts one JSON value from a model reply strictly first, falling back only to four logged benign pre-parses, and produces exact `JSONDecodeError` diagnostics for retry prompts.
+Extracts one JSON value from a model reply strictly first, falling back only to stripping a single outer markdown code fence via `splitlines()`, and produces exact `JSONDecodeError` diagnostics for bounded re-ask prompts.
 
 ## Code Commentary
 
-`extract_json(raw_text)` strips outer whitespace and runs unmodified `json.loads` first (using an `_INVALID` sentinel so valid JSON `null` succeeds) — valid JSON containing `<think>...</think>` inside string literals is never rewritten and reports `preparse_used=False`. Only if strict parsing fails do four benign candidates run in order: `strip_think_block` (logged), `strip_markdown_fence`, `strip_surrounding_prose` (backed by `_scan_values` and `_skip_broken_container` scanning top-level depth-0 JSON values so a broken outer array never extracts an inner nested object), and `strip_trailing_comma` (outside string literals). Unparseable replies return `valid=False` with `format_diagnostic`, naming line, column, message, a ±100-character excerpt (`_DIAGNOSTIC_WINDOW = 100`) marked `<-- HERE`, and a non-mutating bracket-stack balance diagnostic (`_bracket_stack_diagnostic`).
+`extract_json(raw_text)` strips outer whitespace, fails closed on empty replies (`"Empty reply content (expected JSON)."`), and runs strict unmodified `json.loads` first (`preparse_used=False`). If strict parsing raises `json.JSONDecodeError`, `_unfenced(text)` checks via `splitlines()` for a single outer markdown fence (an opening `` ``` `` or case-insensitive `` ```json `` line and a closing `` ``` `` line) and parses the fenced interior with `json.loads` (`preparse_used=True`, `preparse_reason="strip_markdown_fence"`). No other pre-parse or prose scraping is performed. Unparseable replies return `JsonExtraction(valid=False, error_detail=format_diagnostic(...))`, where `format_diagnostic` names the line, column, message, and a ±80-character excerpt (`_WINDOW = 80`) marked `<-- HERE`.
 
 ## Relationships
 
-Used by both `HostSeatBackend` and `OpenAICompatBackend` to parse model replies and construct JSON-repair retry messages.
+Used by `HostSeatBackend`, `OpenAICompatBackend`, and `preflight.py` (`_validate_probe_content`) to parse model replies and construct JSON-repair retry messages.
 
 ## Evidence
 
-- `extract_json` attempts strict unmodified `json.loads` before logged depth-0 benign pre-parses (`_scan_values`) and emits exact ±100-character `JSONDecodeError` + bracket-stack diagnostics (`format_diagnostic`). [1]
+- `extract_json` attempts strict unmodified `json.loads`, falls back only to single outer markdown fence stripping via `_unfenced`, and fails closed with exact ±80-character `JSONDecodeError` diagnostics from `format_diagnostic`. [1]

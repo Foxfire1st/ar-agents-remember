@@ -18,7 +18,7 @@ A genuine master-level review on a directory with sibling leaf files still succe
 
 ## Relationships
 
-`task_doc_tools.py::_resolve_task_doc_target` calls `enforce_review_target` during target resolution before loading or modifying `task.json`. At the MCP boundary (`mcp/tools/task_doc.py::task_doc_payload`), raised `TaskDocError` instances are converted into structured `{ok: False, code: ...}` refusals while direct domain callers continue to observe `TaskDocError`.
+`task_doc_tools.py::_prepare_task_doc_edit` (`:573`) calls `enforce_review_target` before loading the selected task snapshot. At the MCP boundary (`mcp/tools/task_doc.py::task_doc_payload`), raised `TaskDocError` instances are converted into structured `{ok: False, code: ...}` refusals while direct domain callers continue to observe `TaskDocError`.
 
 ## Evidence
 

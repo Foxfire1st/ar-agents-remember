@@ -18,7 +18,7 @@ Defines role defaults and LandingSettings.commit_check_timeout_seconds=900 with 
 
 `KNOWN_QUALITY_GATE_FIELDS` contains `memoryCapBytes` and `masterFullCheck`, and `QualityGateSettings` carries `memory_cap_bytes: int | None = None` and `master_full_check: bool = False` -- executor identity belongs to the repository certification profile, not to agentic settings.
 
-`KNOWN_ORCHESTRATION_FIELDS` also admits `curatorPipeline` (user-layer only). This core module owns its five single-statement default constants (`DEFAULT_HARNESS_OVERHEAD_TOKENS = 32_768`, `DEFAULT_MAX_TOKENS = 16_384`, `DEFAULT_TIMEOUT_SECONDS = 300.0`, `DEFAULT_MAX_ITEMS_PER_BATCH_OPENAI = 4`, `DEFAULT_MAX_ITEMS_PER_BATCH_HOST_SEAT = 16`, imported by rank-2 `models.curation_pipeline.profiles` so the kernel never imports models), closed field vocabularies (`KNOWN_CURATOR_PIPELINE_FIELDS`, `KNOWN_CURATOR_PROFILE_FIELDS` including `maxTokens` and `maxItemsPerBatch`), kernel-local frozen dataclasses (`CuratorProfileSettings` with `reuse_session: bool = True` and `max_items_per_batch: int | None = None`, `KernelCuratorPipelineSettings`), and `AgenticSettings.curator_pipeline`. `KNOWN_ROLE_KNOB_FIELDS` and `default_agentic_settings_seed()` stay untouched. `_require_string` rejects empty or whitespace-only strings (`not raw.strip()`).
+`KNOWN_ORCHESTRATION_FIELDS` also admits `curatorPipeline` (user-layer only). This core module owns its single-statement curated-pipeline default constants (`DEFAULT_HARNESS_OVERHEAD_TOKENS = 32_768`, `DEFAULT_MAX_TOKENS = 65_536`, `DEFAULT_SMALL_CONTEXT_MAX_TOKENS = 16_384`, `STRUCTURED_OUTPUT_MODES = ("json_schema", "json_object", "none")`, `DEFAULT_STRUCTURED_OUTPUT = "json_schema"`, `DEFAULT_TIMEOUT_SECONDS = 300.0`, `DEFAULT_MAX_ITEMS_PER_BATCH_OPENAI = 4`, `DEFAULT_MAX_ITEMS_PER_BATCH_HOST_SEAT = 16`) and adaptive selector `default_max_tokens_for_context(max_context, overhead_tokens=0)` (returning `65_536` when context leaves at least `32_768` room with positive overhead or `12_288` with zero overhead, else `16_384`) — imported by rank-2 `models.curation_pipeline.profiles` so the kernel never imports `models.curation_pipeline` (`_agentic_settings_core` still imports `canonical_role` from `models.role_identity`) — plus closed field vocabularies (`KNOWN_CURATOR_PIPELINE_FIELDS`, `KNOWN_CURATOR_PROFILE_FIELDS` including `maxTokens`, `maxItemsPerBatch`, and `structuredOutput` on `openai_compatible`), kernel-local frozen dataclasses (`CuratorProfileSettings` with `reuse_session: bool = True`, `max_tokens: int | None = None`, `max_items_per_batch: int | None = None`, `structured_output: str = DEFAULT_STRUCTURED_OUTPUT`, and `effective_max_tokens`; `KernelCuratorPipelineSettings`), and `AgenticSettings.curator_pipeline`. `KNOWN_ROLE_KNOB_FIELDS` and `default_agentic_settings_seed()` stay untouched. `_require_string` rejects empty or whitespace-only strings (`not raw.strip()`).
 
 - `AgenticSettingsError`
 - `LoopComplexity`
@@ -40,7 +40,7 @@ Defines role defaults and LandingSettings.commit_check_timeout_seconds=900 with 
 
 ### Role Runtime and Scope
 
-RoleKnobs now carries optional service_tier. resolved_role_knobs merges tier independently of harness/model/effort, so a lower-level model or effort does not erase a role/altitude tier. Legacy role launch/session fields remain accepted-unused; the independent tier/default facts here are not execution-argument authority. RoleKnobs now also carries `mode`, `feature_values` and `notes` with per-choice `origins`: `NON_PERMISSION_FEATURES` (`service_tier`, `fast_mode`) marks speed authority while unknown features carry permission authority until classified, `role_feature_values` retains the configured tier spelling. Fresh catalog resolution, rather than settings parsing, matches IDs then labels without case when the offering is known. `agentic_settings_path` names the repository-local file only; `user_agentic_settings_path` and `require_user_agentic_settings_path` resolve and guard the single user file.
+RoleKnobs carries optional service_tier. resolved_role_knobs merges tier independently of harness/model/effort, so a lower-level model or effort does not erase a role/altitude tier. Legacy role launch/session fields remain accepted-unused; the independent tier/default facts here are not execution-argument authority. RoleKnobs also carries `mode`, `feature_values` and `notes` with per-choice `origins`: `NON_PERMISSION_FEATURES` (`service_tier`, `fast_mode`) marks speed authority while unknown features carry permission authority until classified, `role_feature_values` retains the configured tier spelling. Fresh catalog resolution, rather than settings parsing, matches IDs then labels without case when the offering is known. `agentic_settings_path` names the repository-local file only; `user_agentic_settings_path` and `require_user_agentic_settings_path` resolve and guard the single user file.
 
 
 ## Quality-Gate Settings
@@ -80,14 +80,7 @@ Defines synthetic `CURATOR_PIPELINE_HARNESS = 'curator-pipeline'` (never in `HAR
 
 - No-op validation compares the effective stated feature and tier values without a local fast/priority alias. [5]
 
-
-
-
 - Effective flat/altitude merge rechecks distinctness. [6]
-
-
-
-
 
 - Test source checks no-op alternatives from altitude or equal effective values; host-offered spelling is resolved at launch. [7]
 
@@ -112,16 +105,7 @@ The module's own top-level surface is listed in Code Commentary; no cross-file c
 
 - `RoleKnobs` holds one role's frozen knob overrides; `None` means the role-file default. [1]
 
-
-
-
-
 - `AgenticSettings` is the merged, typed agentic settings value for one read (global <- local). [2]
-
-
-
-
-
 
 ## Quality Executor Ownership
 
@@ -144,5 +128,4 @@ The review budget uses the settings number `orchestration.loops.defaults.maxRoun
 
 - `CAPABILITY_IDS` names the non-seat capabilities that carry a launch block (`review-presenter`): their choices live under `orchestration.roles.<capability>` with the same per-field provenance and refusal rules as a seat, while the capsule, dispatch and level tables stay seat-only. [11]
 
-
-- Single-owned curated-pipeline default constants (5 defaults), closed profile vocabularies, and kernel-local `CuratorProfileSettings` (`reuse_session=True`, `max_items_per_batch`) / `KernelCuratorPipelineSettings` dataclasses hang off `AgenticSettings.curator_pipeline` without importing `models.curation_pipeline`. [15]
+- Single-owned curated-pipeline default constants (including adaptive `DEFAULT_MAX_TOKENS = 65_536` / `DEFAULT_SMALL_CONTEXT_MAX_TOKENS = 16_384` via `default_max_tokens_for_context` and `STRUCTURED_OUTPUT_MODES` / `DEFAULT_STRUCTURED_OUTPUT`), closed profile vocabularies (`structuredOutput`), and kernel-local `CuratorProfileSettings` (`reuse_session=True`, `max_items_per_batch`, `structured_output`, `effective_max_tokens`) / `KernelCuratorPipelineSettings` dataclasses hang off `AgenticSettings.curator_pipeline` without importing `models.curation_pipeline`. [15]

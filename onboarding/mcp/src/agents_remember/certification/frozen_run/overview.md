@@ -53,6 +53,4 @@ The following retained coverage metadata describes the onboarding map, not lifec
 
 - Retained authority models carry generated declarations, an optional admittedMemoryTree, input snapshots and provenance; model validation does not prove a current runtime observer or gate execution. [4]
 
-
-
 - On a converted tree the curator's memory-quality run uses the onboarding trace gate: one repair finding per missing trace, one per unreadable input, and one for changed sources without onboarding. [5]

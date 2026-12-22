@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
-        "content": "sha256:54ede843453e560f29b97108cb0bbd3ed128d5e681aeb3f9c9f514d90ddff3ed",
+        "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
+        "content": "sha256:9691f6f86535f2f39c7799361db396c33f865d939f15a69e2848adfb90484b12",
         "locator": {
           "kind": "symbol",
           "name": "_refuse_pipeline_open_failed"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
+        "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
         "content": "sha256:3857c9b3540b6fc529c8c9e6ddd2edffb57626684c321d6407d43e2d16d2af0b",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
+        "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
         "content": "sha256:6852c2fe68e05e43935a431ba567b574a225e23ce3e3705c239ed0bcd869a983",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
+        "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
         "content": "sha256:5c1334738c543f7d2d56e429a8de89199689f8f8cfe89d13ceb3187bd37aa37e",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
+        "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
         "content": "sha256:5c1334738c543f7d2d56e429a8de89199689f8f8cfe89d13ceb3187bd37aa37e",
         "locator": {
           "kind": "symbol",
@@ -94,12 +94,12 @@
   ],
   "references": {
     "1": {
-      "note": "`_MessageSend`, `name_replacement`, `drain_ended_ids`, `live_drain_agent_id`, and `normalize_migrated_reason` define the send context, replacement warning, and migrated-reason/live-ID helpers shared with developer delivery.\n\nAnchor: `_MessageSend`; `name_replacement`; `drain_ended_ids`; `live_drain_agent_id`; `normalize_migrated_reason`",
+      "note": "`_MessageSend`, `name_replacement`, `drain_ended_ids`, `live_drain_agent_id`, and `normalize_migrated_reason` define the send context, replacement warning, and migrated-reason/live-ID helpers shared with developer delivery.",
       "targets": [
         {
           "anchor": {
-            "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
-            "content": "sha256:92bf5e982e0a30fa5c00eee6319014cefb58395d17531ef0cc2a62737020cf97",
+            "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
+            "content": "sha256:b4ca64f51eaeccfa41f1eca248eab95c1add731979c101d78582441e1c1cf8a0",
             "locator": {
               "kind": "file"
             }
@@ -113,7 +113,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
+            "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
             "content": "sha256:6852c2fe68e05e43935a431ba567b574a225e23ce3e3705c239ed0bcd869a983",
             "locator": {
               "kind": "symbol",
@@ -124,7 +124,7 @@
         },
         {
           "anchor": {
-            "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
+            "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
             "content": "sha256:465e8efeae435ed3bbe3a9b7a18d67d05d3818ed4205af0b0cf6460cd492c313",
             "locator": {
               "kind": "symbol",
@@ -140,7 +140,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
+            "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
             "content": "sha256:5c1334738c543f7d2d56e429a8de89199689f8f8cfe89d13ceb3187bd37aa37e",
             "locator": {
               "kind": "symbol",
@@ -151,7 +151,7 @@
         },
         {
           "anchor": {
-            "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
+            "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
             "content": "sha256:ed837a64b644634bff266804791b7bb7b09897255d2026a53f8e8a7524c28c81",
             "locator": {
               "kind": "symbol",
@@ -162,7 +162,7 @@
         },
         {
           "anchor": {
-            "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
+            "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
             "content": "sha256:1ade6b2c8e3d0906a9256e123b85430673729e74a6ab01336b5aecdca3e341b1",
             "locator": {
               "kind": "symbol",
@@ -173,7 +173,7 @@
         },
         {
           "anchor": {
-            "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
+            "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
             "content": "sha256:0776e84c43c224b8514450fe0c846b9a701a6b67eb16a1529ba619ee2684676a",
             "locator": {
               "kind": "symbol",
@@ -184,7 +184,7 @@
         },
         {
           "anchor": {
-            "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
+            "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
             "content": "sha256:fde165f091b6b91be58ce957bb59f0c95ba5f1c61f5e5423a7dbc2b6bccedd27",
             "locator": {
               "kind": "symbol",
@@ -196,15 +196,14 @@
       ]
     },
     "4": {
-      "note": "`_refuse_pipeline_open_failed` checks `is_guided_pipeline_receipt` on the in-memory or on-disk receipt (treating `HTTPException` reads as `None`) and raises `host-unreachable` only for readable guided-pipeline receipts without substring-matching drain detail text.",
+      "note": "`_refuse_pipeline_open_failed` checks `is_guided_pipeline_receipt` on the in-memory or on-disk receipt (treating `HTTPException` reads as `None`) and raises `host-unreachable` only for readable guided-pipeline receipts without substring-matching drain detail text.\n\nAnchor: `_refuse_pipeline_open_failed`",
       "targets": [
         {
           "anchor": {
-            "blob": "651cd8255f4ec4fe6f19f4d9b0e417ecf082569e",
-            "content": "sha256:54ede843453e560f29b97108cb0bbd3ed128d5e681aeb3f9c9f514d90ddff3ed",
+            "blob": "9f408610027d7475f087a5473931596f0a22ebc1",
+            "content": "sha256:b4ca64f51eaeccfa41f1eca248eab95c1add731979c101d78582441e1c1cf8a0",
             "locator": {
-              "kind": "symbol",
-              "name": "_refuse_pipeline_open_failed"
+              "kind": "file"
             }
           },
           "kind": "code"

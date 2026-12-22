@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "1b089cb133413ff9481b0699fd5d65534c37256c",
+        "blob": "ab3c303def2cc682eec808ea87c3b6339e3e679b",
         "content": "sha256:b9895886bde75c0eda26d00974e48f0f41f404818c1da3fde921471c5125d980",
         "locator": {
           "kind": "symbol",
@@ -26,36 +26,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1b089cb133413ff9481b0699fd5d65534c37256c",
-            "content": "sha256:44dca7c6e45ac79402e6c74249039221fa64dfaff701e72702dc4ffb9706060a",
+            "blob": "ab3c303def2cc682eec808ea87c3b6339e3e679b",
+            "content": "sha256:65871e7b5a319c75449c5913468477f927f4dfe757642243338795a4e9f24c6c",
             "locator": {
-              "end": 344,
+              "end": 354,
               "kind": "line_range",
-              "start": 188
+              "start": 192
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "1b089cb133413ff9481b0699fd5d65534c37256c",
+            "blob": "ab3c303def2cc682eec808ea87c3b6339e3e679b",
             "content": "sha256:b47a33a7ddeaf4d562c9b5efa12c09d081ecb2e4f76dfd1f2bf3db34c9634103",
             "locator": {
-              "end": 418,
+              "end": 427,
               "kind": "line_range",
-              "start": 346
+              "start": 355
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "1b089cb133413ff9481b0699fd5d65534c37256c",
+            "blob": "ab3c303def2cc682eec808ea87c3b6339e3e679b",
             "content": "sha256:04c748e99162ada3e5d6c6ebb6d39518d1256edd295620932f84c9d158446ff0",
             "locator": {
-              "end": 495,
+              "end": 504,
               "kind": "line_range",
-              "start": 421
+              "start": 430
             }
           },
           "kind": "test"

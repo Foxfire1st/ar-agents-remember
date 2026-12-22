@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+        "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
         "content": "sha256:083c47bbcdf32fb13b088c4fa0e6cedeaee1982b7c66ae5b3caf76023e89547f",
         "locator": {
           "kind": "symbol",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
-        "content": "sha256:9ac3b845fea5ca04fe41a003ac2e460cbe104bdfca98f9602462121f3475b174",
+        "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
+        "content": "sha256:448cd60ae8b828e4898aca77272c6d4ef7b1bd1abdff100116aaa16f60a6f086",
         "locator": {
           "kind": "symbol",
           "name": "CodeDirectory"
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+        "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
         "content": "sha256:ab9377999d901c9d9d2df0b52cd0de6286f189a87ab0578471f474d303d3e89b",
         "locator": {
           "kind": "symbol",
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
-        "content": "sha256:bc2984a5bce312feb5ea33efa1dbbfacec12c5a19e140135d506bc73322fc8ee",
+        "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
+        "content": "sha256:aeac39981cd300fffdd6295ff931899e28182044795fc9205731d967f096c828",
         "locator": {
           "kind": "symbol",
           "name": "code_tree_from_working_directory"
@@ -76,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+        "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
         "content": "sha256:b64063360060c01a18b98116b0cbc5c859009fd55e9d2beceda8f4c12e2ac41a",
         "locator": {
           "kind": "symbol",
@@ -94,8 +94,8 @@
     },
     {
       "anchor": {
-        "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
-        "content": "sha256:bc2984a5bce312feb5ea33efa1dbbfacec12c5a19e140135d506bc73322fc8ee",
+        "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
+        "content": "sha256:aeac39981cd300fffdd6295ff931899e28182044795fc9205731d967f096c828",
         "locator": {
           "kind": "symbol",
           "name": "code_tree_from_working_directory"
@@ -112,7 +112,7 @@
     },
     {
       "anchor": {
-        "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+        "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
         "content": "sha256:ab9377999d901c9d9d2df0b52cd0de6286f189a87ab0578471f474d303d3e89b",
         "locator": {
           "kind": "symbol",
@@ -130,7 +130,7 @@
     },
     {
       "anchor": {
-        "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+        "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
         "content": "sha256:9226866b0e6aea01313acf27e9f5c63e7af01d3eab698717af76b7b21c91c92a",
         "locator": {
           "kind": "symbol",
@@ -148,7 +148,7 @@
     },
     {
       "anchor": {
-        "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+        "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
         "content": "sha256:16c71a5be091ef28e6bbc5e00c9c31757940febf3bbafadfc8e5518f3ffd0221",
         "locator": {
           "kind": "symbol",
@@ -166,8 +166,8 @@
     },
     {
       "anchor": {
-        "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
-        "content": "sha256:f168e7c4ca8e967b8e0ead5a497a30f5ebeb9254fbb9354ea136c6519b5a65cd",
+        "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
+        "content": "sha256:db6e2e847d749a2ff9058a5c9ad31e87bffa44a744e94f55c2bb5f0338da7e7d",
         "locator": {
           "kind": "symbol",
           "name": "CodePathSet"
@@ -189,7 +189,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+            "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
             "content": "sha256:16c71a5be091ef28e6bbc5e00c9c31757940febf3bbafadfc8e5518f3ffd0221",
             "locator": {
               "kind": "symbol",
@@ -200,7 +200,7 @@
         },
         {
           "anchor": {
-            "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+            "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
             "content": "sha256:b415f592f50a05e11543c7caf8ad45a8308c83244ef7bc9eb17ca7abd6b018c1",
             "locator": {
               "kind": "symbol",
@@ -216,7 +216,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+            "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
             "content": "sha256:fdbba1495ad2b56c6c908dfb85dfc4275e6ea626edc1c6b71f06528bc1c0b757",
             "locator": {
               "kind": "symbol",
@@ -232,12 +232,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+            "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
             "content": "sha256:1cd7d74b478d57a2640924890747b4be3f1bb90a0ab21907c1077afd37519fe0",
             "locator": {
-              "end": 139,
+              "end": 153,
               "kind": "line_range",
-              "start": 129
+              "start": 143
             }
           },
           "kind": "code"
@@ -245,12 +245,12 @@
       ]
     },
     "12": {
-      "note": "Git supplies tracked and nonignored untracked paths; links are discarded first.",
+      "note": "Git supplies tracked and nonignored untracked paths; `has_regular_file` rejects symlinks in every path component first.",
       "targets": [
         {
           "anchor": {
-            "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
-            "content": "sha256:bc2984a5bce312feb5ea33efa1dbbfacec12c5a19e140135d506bc73322fc8ee",
+            "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
+            "content": "sha256:aeac39981cd300fffdd6295ff931899e28182044795fc9205731d967f096c828",
             "locator": {
               "kind": "symbol",
               "name": "code_tree_from_working_directory"
@@ -265,7 +265,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+            "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
             "content": "sha256:170d5b9ec209d20562c0de9db1652475233555d7751f2db80207153766fb2bc7",
             "locator": {
               "kind": "symbol",
@@ -277,16 +277,37 @@
       ]
     },
     "3": {
-      "note": "The code-tree protocol and its two implementations, each answering file and directory existence.  Anchor: `CodeTree` `CodePathSet` `CodeDirectory`",
+      "note": "The code-tree protocol and its two implementations, each answering symlink-safe regular-file and directory existence via `has_regular_file`.",
       "targets": [
         {
           "anchor": {
-            "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
-            "content": "sha256:934d292692824f50361c109cad7ebfe1eabcd84fbcd4442845e1e1ebf6d56213",
+            "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
+            "content": "sha256:9226866b0e6aea01313acf27e9f5c63e7af01d3eab698717af76b7b21c91c92a",
             "locator": {
-              "end": 203,
-              "kind": "line_range",
-              "start": 80
+              "kind": "symbol",
+              "name": "CodeTree"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
+            "content": "sha256:db6e2e847d749a2ff9058a5c9ad31e87bffa44a744e94f55c2bb5f0338da7e7d",
+            "locator": {
+              "kind": "symbol",
+              "name": "CodePathSet"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
+            "content": "sha256:448cd60ae8b828e4898aca77272c6d4ef7b1bd1abdff100116aaa16f60a6f086",
+            "locator": {
+              "kind": "symbol",
+              "name": "CodeDirectory"
             }
           },
           "kind": "code"
@@ -315,7 +336,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+            "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
             "content": "sha256:ab9377999d901c9d9d2df0b52cd0de6286f189a87ab0578471f474d303d3e89b",
             "locator": {
               "kind": "symbol",
@@ -331,12 +352,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+            "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
             "content": "sha256:d091bc02036994f28d6e0aa9f570ff1f5c7862fefe5e29162fc783cf02f4fae8",
             "locator": {
-              "end": 306,
+              "end": 320,
               "kind": "line_range",
-              "start": 251
+              "start": 265
             }
           },
           "kind": "code"

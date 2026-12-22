@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164",
-    "commit": "798da9a9cc7e123825cb7a63fd92db26bac5980a",
+    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
+    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
     "role": "curator",
-    "statement": "Verified docs/reference/mcp-tools.md line 480 accurately documents .ar-sidecars/post-landing-debt.json at final Code R3 PASS tree 65e49bcdc3d7b086c29c2ae9c4df3a67acc9e164 while pre-existing L49-62 curator_coherence _DECLARED_FIELDS omission remains outside BUG-R96@v3 scope and stays re-deferred.",
-    "task": "261112-BUG-L96",
+    "statement": "Verified docs/reference/mcp-tools.md lines 635-652 accurately document blocking memory directives and code producerChecksConfirmed on record_review at Code R4 PASS tree baa3a60a19cf4b6f1d5aeef615f635d71f0da023 while pre-existing L49-62 curator_coherence _DECLARED_FIELDS omission stays re-deferred outside BUG-R107@v1 scope.",
+    "task": "261112-BUG-L107",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "docs/reference/mcp-tools.md"
       },
-      "createdAt": "2026-12-16T18:53:08.533190Z",
-      "createdByLeaf": "261112-BUG-L96",
-      "fileBlob": "806306f7a26eea3d132ee706efcb4659ef6b90d7",
-      "id": "DFR-BE6RPP",
+      "createdAt": "2026-12-20T03:44:41.522112Z",
+      "createdByLeaf": "261112-BUG-L107",
+      "fileBlob": "fc7aa559150d780372b92e878612a2e6f43e225a",
+      "id": "DFR-B8A782",
       "owner": "261112-BUG",
       "passage": "docs/reference/mcp-tools.md ## Tool answers _DECLARED_FIELDS table (lines 49-62): omits the new curator_coherence (ok=true and ok=false) declared short-form field rows added in 261112-BUG-L86.",
-      "reason": "261112-BUG-L96 edited docs/reference/mcp-tools.md only at line 480 (.ar-sidecars/post-landing-debt.json) and left the deferred ## Tool answers _DECLARED_FIELDS curator_coherence rows passage (lines 49-62) untouched, so DFR-GF3885 is re-deferred onto the L96 candidate blob with owner and condition unchanged."
+      "reason": "261112-BUG-L107 edited docs/reference/mcp-tools.md only at lines 638-650 (record_review directives and producerChecksConfirmed) and left the deferred ## Tool answers _DECLARED_FIELDS curator_coherence rows passage (lines 49-62) untouched, so DFR-BE6RPP is re-deferred onto the L107 candidate blob with owner and condition unchanged."
     }
   ],
   "document": "docs/reference/mcp-tools.md",
@@ -31,7 +31,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 55,
+  "revision": 56,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -122,7 +122,7 @@
       "path": "mcp/src/agents_remember/mcp/registration/skills_extension.py"
     },
     {
-      "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
+      "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
     },
@@ -162,7 +162,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_liveness.py"
     },
     {
-      "blob": "1ad062c84883b544ea75a309ef6028d84eb88583",
+      "blob": "36bd4068726be3d2d2eb5b37d13f57519971251b",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
@@ -177,7 +177,7 @@
       "path": "mcp/src/agents_remember/worktrees/modules/landing_commit_check.py"
     },
     {
-      "blob": "4e3376aa3731943f2167c379cf90bf7793dc4669",
+      "blob": "f95c5391670804755e2aa6f51f3e3dce7a175cf4",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/task_docs/task_doc_tools.py"
     },
@@ -197,7 +197,7 @@
       "path": "mcp/src/agents_remember/application/task_docs/task_doc_field_homes.py"
     },
     {
-      "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+      "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/review_history.py"
     },
@@ -257,7 +257,7 @@
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/family_routes.py"
     },
     {
-      "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+      "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_write_route.py"
     },
@@ -332,7 +332,7 @@
       "path": "mcp/src/agents_remember/worktrees/modules/abandon.py"
     },
     {
-      "blob": "9980a36c1a6bf0659cf33bab063431cff4c4a736",
+      "blob": "0700b0c5285002f4472069b30879ba22811b52a8",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
     },
@@ -473,7 +473,7 @@
     },
     {
       "anchor": {
-        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
         "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
         "locator": {
           "kind": "symbol",
@@ -485,7 +485,7 @@
     },
     {
       "anchor": {
-        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -594,12 +594,12 @@
       "path": "mcp/src/agents_remember/serving/server_bindings.py"
     },
     {
-      "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
+      "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/stands_on_patch.py"
     },
     {
-      "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+      "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/record_keep.py"
     },
@@ -617,17 +617,22 @@
       "blob": "c216edb475c0c19dd65c243e3474c97d377d13b9",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/landing_debt/format.py"
+    },
+    {
+      "id": "INV-FDAR22",
+      "kind": "record",
+      "revision": 1
     }
   ],
   "writer": {
-    "at": "2026-12-16T20:15:45+01:00",
+    "at": "2026-12-20T04:44:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L96",
+    "leaf": "261112-BUG-L107",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121618-0002-4000-8000-261112000096",
+    "seat": "26122003-0002-4000-8000-261112000107",
     "task": "261112-BUG"
   }
 }

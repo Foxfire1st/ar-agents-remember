@@ -57,7 +57,7 @@ family key is refused by `_refuse_null_families` before this parser runs.
 
 _parse_roles delegates ordinary choice parsing to _role_choices and attaches optional _parse_step_up through dataclasses.replace. Existing flat/per-altitude parsing and per-file role-alias conflict checks remain unchanged.
 
-_parse_step_up admits only ordinary KNOWN_ROLE_LAUNCH_FIELDS plus afterTries. afterTries must be a positive whole integer and is allowed only for Worker/Curator, defaulting to three there and None elsewhere. Unknown keys, nested stepUp, null/wrong shapes and conflicting normalized tier aliases refuse with exact owner/source.
+_parse_step_up admits only ordinary KNOWN_ROLE_LAUNCH_FIELDS plus afterTries. afterTries must be a positive whole integer and is allowed only for STEP_UP_COUNTED_ROLES (worker, curator, consolidator), defaulting to three there and None elsewhere. Unknown keys, nested stepUp, null/wrong shapes and conflicting normalized tier aliases refuse with exact owner/source.
 
 Choice shape remains nonempty harness/model/effort strings, optional mode/notes text and boolean/nonempty-option feature values. Host capability validation and effective no-op checks remain later boundaries; repository stepUp authority is refused by the loader, not silently honored by this parser.
 

@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans seven lifecycle modules and prevents older teardowns from retiring successors, dropping direct-archive settlement debt before replay, or launching inner Cloud seats after leaf closure."
+  },
+  "applicability": "Guided-pipeline worker spawning (initial, opened_held, repair), teardown across retire/replace/leaf_archive, retirement receipt holding, recovery-index debt retention, and inner Cloud seat launch/cleanup callbacks.",
+  "conditions": [
+    "spawn_pipeline_worker (process_control.py:423-436,467-510) guards PID publication, while teardown_pipeline_seat takes locked hold_retirement with admitted (requestId, agentId, heldStoreGeneration, repairRound) identity and noninterrupting before_hold liveness refusal on retire and replace only (worker_lifecycle.py:281-296,455-459); leaf_archive returns the settled receipt (:416-419) to role_launch_archive.py:795-819 for settlement and unpublication.",
+    "has_unresolved_retirement_debt retains unretired closing/retiring seats carrying retireIntent, inner/observer debt (owed inner seats archived at worker_lifecycle.py:155ff), or direct leaf-archive pendingArchiveAgentId/owed outcome debt in the bounded recovery index with zero deliveries until replay records retiredBy and releases both role registry and index.",
+    "record_pipeline_inner_seat_event separates the pre-launch minted fence (host_seat.py:415,424 invoking minted before run_launch so _make_inner_seat_callback raises TerminationRequested before launch on closing/retired receipts) from post-launch created tracking (:458, accounting active seats for teardown cleanup) while accounting same-generation cleanup through shutdown."
+  ],
+  "exclusions": [
+    "Bare closing receipts with no retireIntent, inner/observer debt, matching pendingArchiveAgentId, or owed leafArchive outcome."
+  ],
+  "id": "INV-PY8BDJ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/pytest -n0 mcp/tests/test_curator_pipeline_routing.py mcp/tests/test_native_retire.py && mcp/.venv/bin/pytest -n0 -m integration mcp/tests/test_leaf_agent_archive.py mcp/tests/test_curator_pipeline_observer_integration.py -> 66 passed + asserted settle.py, drain.py, owed.py, overlap.py, and probe.py/probe2.py (distinct role-registry and recovery-index retention through tick and drain on both ordinary owed retire and direct archive settle_retirement OSError, released on replay)"
+      ],
+      "path": "261112-BUG-L110-curator-phase1"
+    },
+    "handoffEntry": "BUG-R110@v1 §2.1-unified-lifecycle-and-inner-seats",
+    "leaf": "261112-BUG-L110",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Unified spawn_pipeline_worker and teardown_pipeline_seat bind one admitted (requestId, agentId, heldStoreGeneration, repairRound) identity inside the locked hold_retirement mutation alongside noninterrupting liveness refusal before any retireIntent write, keep closing/retiring seats with unresolved retirement, inner-seat, observer, or direct leaf-archive pendingArchiveAgentId/owed outcome debt indexed across due ticks and direct drains with zero deliveries sent until retiredBy is recorded and replay releases both role-registry and recovery-index entries, reconcile or surface retirement conflicts in leaf_archive before unpublishing or forgetting recovery, and block post-close inner Cloud seat launches while accounting same-generation cleanup through shutdown.",
+  "supersedes": [],
+  "title": "Unified spawn/teardown identity binding, debt retention, and inner-seat fence",
+  "writer": {
+    "at": "2026-12-21T03:24:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L110",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122101-0001-4000-8000-261112000110",
+    "task": "261112-BUG"
+  }
+}

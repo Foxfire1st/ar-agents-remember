@@ -1,0 +1,39 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/memory_pass.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`verify_memory_pass_round` authenticates canonical `memoryReviewState` PASS rounds against exact candidate and live memory trees with zero regexes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ea9ace70606d2ee12789ba23ef074ec9266d52fa",
+            "content": "sha256:2dbbea8bd8cf965b927e0fb75928178da72bbc9546dc1bbd530b9ed1a20e7600",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_memory_pass_round"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`acknowledge_memory_pass` consumes verified memory PASS once through `PipelineSeatStore` and appends to the report without claiming closeout-ready.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ea9ace70606d2ee12789ba23ef074ec9266d52fa",
+            "content": "sha256:e0ef6291c6b5436d398e53d76806638f2c72f4d24d42b9a2308119a195c52389",
+            "locator": {
+              "kind": "symbol",
+              "name": "acknowledge_memory_pass"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

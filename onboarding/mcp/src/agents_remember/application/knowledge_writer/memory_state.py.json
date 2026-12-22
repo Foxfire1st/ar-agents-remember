@@ -153,15 +153,14 @@
       ]
     },
     "12": {
-      "note": "A reopened leaf writes its next attempt, and its history is every file. Anchor: `test_a_reopened_leaf_writes_its_next_attempt_and_its_history_is_every_file`",
+      "note": "A reopened leaf writes its next attempt, and its history is every file.\n\nAnchor: `test_a_reopened_leaf_writes_its_next_attempt_and_its_history_is_every_file`",
       "targets": [
         {
           "anchor": {
-            "blob": "f59fbbe4476cea3c4b5ba7a3bfdb2589a1f567ef",
-            "content": "sha256:8f6110c95b537fefb7947932717f78acfa26df04f6e18b493990747f38d99548",
+            "blob": "551518493876a801a60616e38b6ad679a15d3c08",
+            "content": "sha256:7c1fbd81f2b663e74f4fbcbcada1c4092bf53ceb3209ec85dd85add6870d8ac4",
             "locator": {
-              "kind": "symbol",
-              "name": "test_a_reopened_leaf_writes_its_next_attempt_and_its_history_is_every_file"
+              "kind": "file"
             },
             "path": "mcp/tests/test_knowledge_reopen.py"
           },

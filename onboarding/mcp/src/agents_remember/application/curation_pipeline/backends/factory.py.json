@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
-        "content": "sha256:347fb04fc6eda375d7b2efa4ad5edabc22e7bdcb26ad1afa1f7efa473ee58066",
+        "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
+        "content": "sha256:aa6f61a5450ba4f50ec17fb2a9fbb2a909d694ee376c4061ee3c2cf824d8b8bf",
         "locator": {
           "kind": "symbol",
           "name": "_openai_profile"
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
+        "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
+        "content": "sha256:a5526bc3b3c331f4d1dd7bc9a7ed6ff1c110eed7204cd01a16bb2b7219d1c24c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_backend_for"
+        }
+      },
+      "id": "RLZ-G8KXK2",
+      "invariant": "INV-TYCH7W",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-harness-exclusion",
+        "leaf": "261112-BUG-L112"
+      },
+      "rationale": "Routes unsupported host_seat harness refusal through preflight.unsupported_host_seat_reason.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
         "content": "sha256:1fa0b828d6b89f9a7a1437dc4bcfdd7e298b71b05e7499175e49f7a37f8927d8",
         "locator": {
           "kind": "symbol",
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
-        "content": "sha256:c23c94aa3b39edbb03979d0a53f69b0965c17d125bd3835ced7ba1752030473b",
+        "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
+        "content": "sha256:d6c8063b660df47898733407b988e067ee50121af582d1240a864a66cfad2869",
         "locator": {
           "kind": "symbol",
           "name": "_host_seat_profile"
@@ -58,12 +76,12 @@
   ],
   "references": {
     "1": {
-      "note": "`build_backend` resolves named or default profiles and refuses missing or malformed configurations with `CurationBackendError`.\n\nAnchor: `build_backend`; `_backend_for`",
+      "note": "`build_backend` resolves named or default profiles, refuses missing/malformed configurations or unsupported `host_seat` harnesses via `unsupported_host_seat_reason` with `CurationBackendError`, forwards `effective_max_tokens` and `max_items_per_batch`, and validates/forwards `structured_output` on `openai_compatible` profiles.\n\nAnchor: `build_backend`; `_backend_for`; `_host_seat_profile`; `_openai_profile`",
       "targets": [
         {
           "anchor": {
-            "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
-            "content": "sha256:e695a9af6dfd7bbdbf1427e253947470391f6da5e61469248160ea205ba9b07f",
+            "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
+            "content": "sha256:4b456da3b5dfa17b759af7feffd0eeeda985394ac1479569d609b23aab5da6f5",
             "locator": {
               "kind": "file"
             }
@@ -77,7 +95,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2318fe35b24b1d1d01ac71723fdca3dee4e03944",
+            "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
             "content": "sha256:1fa0b828d6b89f9a7a1437dc4bcfdd7e298b71b05e7499175e49f7a37f8927d8",
             "locator": {
               "kind": "symbol",

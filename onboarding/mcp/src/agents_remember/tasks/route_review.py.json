@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
         "content": "sha256:affe9419807da5b077d2a1fbea03ecfea3bf201f39e810277b25dc765703592d",
         "locator": {
           "kind": "symbol",
@@ -21,12 +21,12 @@
     },
     {
       "anchor": {
-        "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
         "content": "sha256:080e69ff1381cceee99670e9fc370d2be85efd8813d5931dac7b9ff0135f09b4",
         "locator": {
-          "end": 331,
+          "end": 352,
           "kind": "line_range",
-          "start": 330
+          "start": 351
         }
       },
       "id": "RLZ-6ARYXC",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
         "content": "sha256:635b08677857bac7c8d060d8326816e8fc676af53d916b897bad17d7d95f1b2a",
         "locator": {
           "kind": "symbol",
@@ -58,8 +58,26 @@
     },
     {
       "anchor": {
-        "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
-        "content": "sha256:5b0ad757cd2064edc7ea8e61a66ee813433f90fafb68cbebae7b27e292e1f45d",
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
+        "content": "sha256:9e28858d36737621d382f603da24c3f71cc8d45b5bd06afa7ba48100dda33fde",
+        "locator": {
+          "kind": "symbol",
+          "name": "ReviewRound"
+        }
+      },
+      "id": "RLZ-AQ80BK",
+      "invariant": "INV-FDAR22",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.1",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Persists optional producerChecksConfirmed on recorded code review rounds without altering legacy round serialization when absent.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
+        "content": "sha256:49c1940d723355089888ff3c62997a77dd391896484b81f3ac60fc97cb4ae884",
         "locator": {
           "end": 120,
           "kind": "line_range",
@@ -77,12 +95,12 @@
     },
     {
       "anchor": {
-        "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
         "content": "sha256:e7319fc6acd6c76a319bc5b23cf0466a4e847d3eac7c826cbd98711db68c74e6",
         "locator": {
-          "end": 220,
+          "end": 241,
           "kind": "line_range",
-          "start": 207
+          "start": 228
         }
       },
       "id": "RLZ-H1PJNJ",
@@ -96,12 +114,12 @@
     },
     {
       "anchor": {
-        "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
         "content": "sha256:3de7f0c25e24788eee0c7b10822a2aeeb661a71b71ed5faa96f13d1da00bc253",
         "locator": {
-          "end": 234,
+          "end": 255,
           "kind": "line_range",
-          "start": 228
+          "start": 249
         }
       },
       "id": "RLZ-HKAG09",
@@ -115,12 +133,12 @@
     },
     {
       "anchor": {
-        "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
         "content": "sha256:2b63dc4bd23b7c214c53dd58bcdbe6a86ec7684474d276169ceb513a2f5a163b",
         "locator": {
-          "end": 320,
+          "end": 341,
           "kind": "line_range",
-          "start": 316
+          "start": 337
         }
       },
       "id": "RLZ-NS6VWT",
@@ -134,12 +152,12 @@
     },
     {
       "anchor": {
-        "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
         "content": "sha256:23326c30eb32aea2eb970f1bc69a47bca2e048b6f8da5f16f8e38b095bde7e3a",
         "locator": {
-          "end": 347,
+          "end": 368,
           "kind": "line_range",
-          "start": 347
+          "start": 368
         }
       },
       "id": "RLZ-PFP38F",
@@ -153,12 +171,30 @@
     },
     {
       "anchor": {
-        "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
+        "content": "sha256:6301c65d6f2840531036d842f6bd2e7ac1b09629792148e539479eddd0e831e6",
+        "locator": {
+          "kind": "symbol",
+          "name": "ReviewFinding"
+        }
+      },
+      "id": "RLZ-S9JP8H",
+      "invariant": "INV-FDAR22",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.1",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Carries optional directives on sealed review findings while omitting absent directives on serialization for historical task-document read compatibility.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
         "content": "sha256:06b91dc95cbad6a3db70f68509e5219f953fa9114a17a10b66c272f35b09ed69",
         "locator": {
-          "end": 378,
+          "end": 399,
           "kind": "line_range",
-          "start": 375
+          "start": 396
         }
       },
       "id": "RLZ-TGBY82",
@@ -172,7 +208,7 @@
     },
     {
       "anchor": {
-        "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
         "content": "sha256:d57260991281326d1ba6518e6716a624ed952926f0fd13b717fdb658c15d02ef",
         "locator": {
           "kind": "symbol",
@@ -190,7 +226,7 @@
     },
     {
       "anchor": {
-        "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
         "content": "sha256:9992ba28714fd6ce1cec3f5893c128507a59843d3ef92712d2fac0b14e7ce5f3",
         "locator": {
           "kind": "symbol",
@@ -208,7 +244,7 @@
     },
     {
       "anchor": {
-        "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+        "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
         "content": "sha256:b963a9650ea973956f73bae4d1fd5f8d06d994fd6abf2772092395c89aaf232b",
         "locator": {
           "kind": "symbol",
@@ -231,7 +267,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
             "content": "sha256:50e93ee6d6a95ce3372308f2f3ce9df40517b33a420ab5f076da862e136d3697",
             "locator": {
               "kind": "symbol",
@@ -242,7 +278,7 @@
         },
         {
           "anchor": {
-            "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
             "content": "sha256:7f9fc5da30d8d786e759086820d40acf7ca95b7ec2e193c95bf7a104763fec9a",
             "locator": {
               "kind": "symbol",
@@ -253,7 +289,7 @@
         },
         {
           "anchor": {
-            "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
             "content": "sha256:1645a2a76bcb3106fb9b53e5eabd8bf7ca382da58edf1228a78d8d991730e892",
             "locator": {
               "kind": "symbol",
@@ -265,15 +301,14 @@
       ]
     },
     "12": {
-      "note": "The persisted model validates stamps and omits absent fields in older rounds.",
+      "note": "The persisted model validates stamps and omits absent fields in older rounds.\n\nAnchor: `ReviewRound`",
       "targets": [
         {
           "anchor": {
-            "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
-            "content": "sha256:f9627f286b9dfa9a36436255389dc0c904f24312ce62f9d13a28b75939b1672d",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
+            "content": "sha256:65460ccf178e3184bc3551d4284c0fd95ef4216c8c110343610b3b90f0198fba",
             "locator": {
-              "kind": "symbol",
-              "name": "ReviewRound"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -285,7 +320,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
             "content": "sha256:affe9419807da5b077d2a1fbea03ecfea3bf201f39e810277b25dc765703592d",
             "locator": {
               "kind": "symbol",
@@ -301,11 +336,26 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
             "content": "sha256:d57260991281326d1ba6518e6716a624ed952926f0fd13b717fdb658c15d02ef",
             "locator": {
               "kind": "symbol",
               "name": "usable_verdict_ref"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "15": {
+      "note": "`ReviewFinding` and `AddedFinding` carry optional `directives` and `ReviewRound` carries optional `producerChecksConfirmed` while keeping omitted historical fields readable.\n\nAnchor: `ReviewFinding`; `AddedFinding`; `ReviewRound`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
+            "content": "sha256:65460ccf178e3184bc3551d4284c0fd95ef4216c8c110343610b3b90f0198fba",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -317,8 +367,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
-            "content": "sha256:1cb866c8bd2c5c40613ba0761617d9d9b4b9ed4c3c0c585694228655b83c6f17",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
+            "content": "sha256:65460ccf178e3184bc3551d4284c0fd95ef4216c8c110343610b3b90f0198fba",
             "locator": {
               "kind": "file"
             }
@@ -332,7 +382,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
             "content": "sha256:6ed63343af3afbd56bb16cd2f0f222463397202e9ab9d04f2f4d1e428a3fbf4b",
             "locator": {
               "kind": "symbol",
@@ -348,12 +398,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
-            "content": "sha256:f89917f6b1d9a9216545fa82da6a31e6b62ef9f23e833040c66c281393905789",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:c7c79927454963da106d970989aeede9f11e52a3b1c434b8d0026da84729bc6d",
             "locator": {
-              "end": 316,
+              "end": 346,
               "kind": "line_range",
-              "start": 243
+              "start": 270
             },
             "path": "mcp/src/agents_remember/worktrees/review_history.py"
           },
@@ -380,16 +430,16 @@
       ]
     },
     "6": {
-      "note": "Record-only memory identity comes from memory authority, never the sibling code root.\n\nAnchor: L251–L296",
+      "note": "Record-only memory identity comes from memory authority, never the sibling code root.\n\nAnchor: L274–L319",
       "targets": [
         {
           "anchor": {
-            "blob": "3d7f9581170ed766b379e6857c9df543ddf93ca5",
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
             "content": "sha256:90f0dd1b3aad214ad2d499dda3753cc514d16cabd606ee0021a9a7c6e84ed456",
             "locator": {
-              "end": 317,
+              "end": 319,
               "kind": "line_range",
-              "start": 272
+              "start": 274
             },
             "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
           },
@@ -402,12 +452,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b7e751298ebcd50dae4f6724680aa5e48ed7568",
-            "content": "sha256:3d604efaab6a75d6970dccefc8c8cf10d144b80675fb8a945a35168ed1add23e",
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
+            "content": "sha256:1b60d2233ede89eb92bb95f748caddd6320b5278f76453e2cfe7c0f0d9201ca1",
             "locator": {
-              "end": 312,
+              "end": 321,
               "kind": "line_range",
-              "start": 142
+              "start": 155
             }
           },
           "kind": "code"

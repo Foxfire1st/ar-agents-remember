@@ -23,5 +23,8 @@ The dashboard's activity input invokes the reader on startup and on a new plug-i
 - The writer rechecks the observed rows under its own registry lock. [3]
 
 
+
 - Inventory admits receipt-backed recovery, enforces mutual exclusion between host-free detached pipeline seats and `hostAgentExists=True` observer seats in `is_live_detached_pipeline_receipt` and `registration_facts`, and requires usable exact evidence for reclamation. [1]
+
+
 - A failed inventory qualification returns before a snapshot can publish the attempt's next input. [2]

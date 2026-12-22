@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "db505edbcd58e3f1fbb4958b326c86296bf92082",
+        "blob": "92c79b2b5dfe4bbc5f3296eac79fb0e623ba2d61",
         "content": "sha256:5c40bea8c13a0823cb58a183b1dc4c7e50c5dd71af89b3982816dc5640421e99",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "db505edbcd58e3f1fbb4958b326c86296bf92082",
-        "content": "sha256:033c0a94b0f14aee8635e93dbf59090ea21133c29e23e8c500161f9fc63ed1c6",
+        "blob": "92c79b2b5dfe4bbc5f3296eac79fb0e623ba2d61",
+        "content": "sha256:7ca4c72b95135b597c3f4143506b852366284799f617360ea3756af5451b5b60",
         "locator": {
           "kind": "symbol",
           "name": "run"
@@ -40,12 +40,12 @@
   ],
   "references": {
     "1": {
-      "note": "`add_arguments`, `run`, and `EXIT_REFUSED` wire `agents-remember curate` to contract-derived worktrees, user-layer `curatorPipeline` profiles, and in-process `run_curation_pipeline` execution with exit codes `0`/`1`/`2`.",
+      "note": "`add_arguments`, `_run_check`, `run`, and `EXIT_REFUSED` wire `agents-remember curate` to read-only preflight, contract-derived worktrees, `require_leaf_memory_writer_scope`, shared writer lease, `sigterm_guard()`, and in-process `run_curation_pipeline` execution with exit codes `0`/`1`/`2`.",
       "targets": [
         {
           "anchor": {
-            "blob": "db505edbcd58e3f1fbb4958b326c86296bf92082",
-            "content": "sha256:9dc511b8c966a856a19837ea520618125131046e29fed73fad91f0546da472ac",
+            "blob": "92c79b2b5dfe4bbc5f3296eac79fb0e623ba2d61",
+            "content": "sha256:ec696533561a35b5a771f0180ac428b9faf860d3b6908c1d9b5ffca48ed5c48e",
             "locator": {
               "kind": "file"
             }

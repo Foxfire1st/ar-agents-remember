@@ -5,7 +5,7 @@
       "guarded_by_test",
       "family_guarantee"
     ],
-    "justification": "Spans role_pipeline_delivery_state.py, role_pipeline_notifications.py, and product_messages.py, guarded by R100 integration proofs, guaranteeing exact master-selection Manager routing, no blind parentAgentId fallback, and no held/permission-pending resend."
+    "justification": "Spans cli/pipeline/delivery_ledger.py, cli/pipeline/delivery_handoff.py, cli/pipeline/delivery_intents.py, and cli/product_messages.py, guarded by R100 integration proofs, guaranteeing exact master-selection Manager routing, no blind parentAgentId fallback, and no held/permission-pending resend."
   },
   "applicability": "Per-recipient delivery of guided-pipeline terminal failure notices through product_messages and completed candidate handoffs through Curator role_message.",
   "conditions": [

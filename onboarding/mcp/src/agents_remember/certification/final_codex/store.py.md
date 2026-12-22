@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Durable, content-addressed owner of one two-repetition Gate-4 run (leaf 260831-CCR-L14, code commit 54ff803a). CCR-R14@v3 requires one stable certifying run per exact candidate holding exactly two fresh no-retry certifying repetitions in fixed slot order. The store keeps every attempt and repetition result inside one candidate manifest file; each mutation is an atomic read-modify-write with a compare after the write, so a concurrent publisher either converges on the newest state or fails closed with a typed CAS refusal.
+Durable, content-addressed owner of one two-repetition Gate-4 run (leaf 260831-CCR-L14, code commit 54ff803a). CCR-R14@v3 requires one stable certifying run per exact candidate holding exactly two fresh no-retry certifying repetitions in fixed slot order. The store keeps the current attempt and repetition results inside one candidate manifest file; `_update` (`:214-232`) replaces canonical bytes atomically and compares readback (retrying up to the policy limit without an external lock, so concurrent writers can each read the old value and write/confirm sequentially rather than guaranteeing serialized read-modify-write or inevitable refusal).
 
 ## Code Commentary
 
@@ -24,14 +24,14 @@ Durable, content-addressed owner of one two-repetition Gate-4 run (leaf 260831-C
 
 ### Conventions
 
-Every refusal is a typed `CertificationContractError` under the `final-codex-` code family via `_raise_store` (lines 430-435).
+Every refusal is a typed `CertificationContractError` under the `final-codex-` code family via `_raise_store` (lines 430-436).
 
 ### Invariants And Boundaries
 
-- Retry is disabled: a live attempt refuses any second admission and a terminal same-plan attempt refuses a successor; a code/config/runtime repair changes the plan identity.
-- Repetition results are immutable and occupy the exact ordered slots one and two; no slot can be rewritten, reordered, or promoted.
+- Retry is disabled: a live attempt refuses any second admission and a terminal same-plan attempt refuses a successor; a code/config/runtime repair changes the plan identity, and `reserve` (`:100-135,402-415`) admits a changed-plan replacement attempt starting with an empty result sequence.
+- Repetition results are immutable and occupy the exact ordered slots one and two within an attempt; no slot can be rewritten, reordered, or promoted.
 - The attempt becomes terminal only when both fresh repetitions publish; a partial run can never be converted into a pass.
-- Earlier results are never deleted, reset, or mutated into a different disposition.
+- Within a same-plan attempt, published repetition results are never rewritten or mutated; a changed-plan replacement (`:100-135,402-415`) replaces the manifest's active attempt with an empty result sequence for the new plan.
 
 ### Todos
 
@@ -49,8 +49,8 @@ The approved CCR-R14@v3 requirement packet and the leaf doc 14_final-real-codex-
 
 
 
-- Atomic manifest writes reuse the kernel atomic-write helper. [2]
 
+- Atomic manifest writes reuse the kernel atomic-write helper. [2]
 
 - The manifest and record contracts are defined in the final-codex models. [3]
 - The namespace isolation guard keeps final-codex manifests disjoint from certifying and diagnostic roots. [4]

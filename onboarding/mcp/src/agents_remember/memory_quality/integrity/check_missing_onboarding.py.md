@@ -13,7 +13,7 @@ for eligible source files that do not yet have their required onboarding pair.
 
 ### Logic
 
-The script derives one isolated add-all candidate tree and diffs it against `HEAD`, then resolves each added, copied or renamed target through the kernel storage/path-rule helpers. A staged addition later deleted is not an obligation; untracked additions remain candidates. CLI repository identity comes from Git common directory, not a task-named linked-worktree basename. Historical whole-repository files are not scanned.
+The script derives one isolated add-all candidate tree and diffs it against `HEAD` using `git diff-tree --raw --find-renames --diff-filter=ACR -r -z`, then parses raw modes via `parse_raw_diff_tree` to keep only regular-file targets (`_REGULAR_FILE_MODES = {"100644", "100755"}`, excluding tracked symlinks `120000` and submodules `160000`) before resolving each target through the kernel storage/path-rule helpers. A staged addition later deleted is not an obligation; untracked regular-file additions remain candidates. CLI repository identity comes from Git common directory, not a task-named linked-worktree basename. Historical whole-repository files are not scanned.
 
 `missing_onboarding_for_source` is now a three-way router (260731-EFA-L2): `disabled` returns
 `None`, sidecar storage delegates to `_missing_sidecar_onboarding(onboarding_root, source_file,
@@ -98,6 +98,8 @@ The module measures current eligible worktree additions before code commit. Crea
 - The checker owns source/onboarding absence classification; deleted case inventories are not current coverage evidence. [3]
 
 - The kernel filesystem helper handles long-path sidecar and source probes. [4]
+
+- `worktree_added_sources` and `parse_raw_diff_tree` inspect `git diff-tree --raw` modes and keep only regular-file (`100644`/`100755`) additions, copies, and renames, excluding tracked symlinks and submodules. [6]
 
 
 - `run_git` — the single runner `require_git` wraps — owns the selector scrubbing, the DEVNULL stdin and the timeout classes. [5]

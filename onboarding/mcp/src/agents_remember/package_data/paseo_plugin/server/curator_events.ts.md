@@ -18,7 +18,7 @@ Defines `CURATOR_OBSERVER_PROVIDER_ID` (`"ar-curator-observer"`), `PIPELINE_JOUR
 
 ## Relationships
 
-Consumed by [curator_provider.ts](curator_provider.ts.md), [acp_providers.ts](acp_providers.ts.md), and [turn_events.ts](turn_events.ts.md); reads files written by [role_pipeline_journal.py](../../cli/role_pipeline_journal.py.md). Verified by [curator_provider.test.ts](curator_provider.test.ts.md).
+Consumed by [curator_provider.ts](curator_provider.ts.md), [acp_providers.ts](acp_providers.ts.md), and [turn_events.ts](turn_events.ts.md); reads files written by [observer_journal.py](../../../cli/pipeline/observer_journal.py.md). Verified by [curator_provider.test.ts](curator_provider.test.ts.md).
 
 ## Evidence
 

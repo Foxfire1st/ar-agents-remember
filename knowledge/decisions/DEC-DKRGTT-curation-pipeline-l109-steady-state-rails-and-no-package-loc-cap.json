@@ -1,0 +1,121 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed removing the hard package-total LOC ceiling against <= 8k/12k caps while ratcheting steady-state AST regex/domain/write rails and binding L110 CLI consolidation."
+  },
+  "alternatives": [
+    {
+      "option": "Enforce steady-state AST rails in test_curation_pipeline_rails.py with CURATION_PIPELINE_TOTAL_CEILING = 12, 0 regexes in backends/, repair/, and stage1/, check_prohibited_regex_uses across forbidden modules and 24 domain tokens below the ceiling, BANNED_SLOP_SYMBOLS/substrings across Python files under mcp/src/agents_remember/, per-file caps across existing and new modules (<= 55L json_extract.py, <= 450L repair/scoped_repair.py, <= 650L all non-exempt curation_pipeline/ and cli/pipeline/ modules exempting only batching.py and backends/host_seat.py), permanent deletion of the 8 legacy modules plus docstring-only content on the five DOCSTRING_ONLY_INITS (stage0/-stage3/, repair/, when present; backends/__init__.py exports real public names), check_no_direct_stage_writes (including open/Path.open write modes), and inherited CLI_ROLE_PIPELINE_TOTAL_CEILING = 9, with NO hard package-total LOC ceiling.",
+      "reason": "Satisfies Developer ruling 2026-12-20T17:21:00+01:00 and BUG-R109@v1 §2.5 anti-slop goals without forcing artificial code-golfing or tearing down verified L108 transaction/CAS safety, while ratcheting regexes to <= 12 and adding AST domain, shim, and direct-write rails.",
+      "status": "chosen"
+    },
+    {
+      "option": "Enforce a hard package-total LOC ceiling (<= 8,000 LOC or <= 12,000 LOC) across application/curation_pipeline/ as a blocking gate.",
+      "reason": "Rejected by Developer ruling 2026-12-20T17:21:00+01:00 because a package-wide line counter forces artificial compression or review churn over readable, needed contract-first code.",
+      "reconsider_when": "A future explicit Developer ruling reinstates a package-wide total LOC ceiling across application/curation_pipeline/.",
+      "status": "rejected"
+    },
+    {
+      "option": "Retain DEC-V0Y33E's L108 <= 36 aggregate regex ceiling or ratchet CLI_ROLE_PIPELINE_TOTAL_CEILING below 9 inside L109.",
+      "reason": "Keeping <= 36 would permit deleted Stage 1-3 and repair regexes to regress, while consolidating cli/role_pipeline*.py and ratcheting CLI_ROLE_PIPELINE_TOTAL_CEILING from 9 to <= 2 is explicitly scoped to follow-up leaf L110.",
+      "reconsider_when": "Follow-up leaf L110 consolidates cli/role_pipeline*.py into cli/pipeline/ and ratchets CLI_ROLE_PIPELINE_TOTAL_CEILING from 9 down to <= 2.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "application/curation_pipeline/ must stay at <= 12 AST regexes (0 in backends/, repair/, stage1/) with zero regexes in prohibited modules or over the 24 forbidden domain tokens.",
+    "Per-file caps remain <= 55L (json_extract.py), <= 450L (repair/scoped_repair.py), and <= 650L (all existing and new non-exempt curation_pipeline/ and cli/pipeline/ modules), with no package-total LOC gate.",
+    "The eight deleted legacy modules cannot be recreated, the five DOCSTRING_ONLY_INITS stay docstring-only when present, and stage0/-stage3/ modules cannot perform direct filesystem writes.",
+    "CLI_ROLE_PIPELINE_TOTAL_CEILING remains at 9 until L110 consolidates cli/role_pipeline*.py."
+  ],
+  "context": "BUG-R109@v1 §2.5 originally paired steady-state AST regex/domain/slop/shim/no-direct-stage-write rails with a hard <= 8,000 LOC total ceiling on application/curation_pipeline/ (initially calibrated by Architect decision 0 on 2026-12-20T14:55:00+01:00 to <= 12,000 LOC to preserve L108's 7,671L of 0-regex infrastructure). On 2026-12-20T17:21:00+01:00 the Developer ruled that there is no hard requirement to keep the package below 12,000 lines and what matters is whether code is needed, removing any hard package-total LOC ceiling while retaining all genuine anti-slop AST rails at full strength.",
+  "decider": "Developer ruling 2026-12-20T17:21:00+01:00, Architect cb520b1d pre-launch calibration 2026-12-20T14:55:00+01:00, and BUG-R109@v1 §2.5",
+  "id": "DEC-DKRGTT",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": "INV-RTVZNK"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
+        "content": "sha256:77fd83b01cc7a676f2460838e8be8be728ab6a9097b0f48521c065a4725fd18c",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_regex_ceilings"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "c4705d48e4ababd29dfc0b5023a932beb57a296c",
+        "content": "sha256:e32def0a13e492825eb837d686e3dcf853db6335d7356f8b87c3ecca022bfe0b",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_new_file_size_ceilings"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:c23ed2f4c481fcebdd74279bce5aac2fb4e7aa65d06ddbe514436f544b69aec6",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_new_file_size_ceilings"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    },
+    {
+      "alternative": 2,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "52266494d12e0c20375efa17afeb8c2e83c5ecfe",
+        "content": "sha256:cf0e4fdea512f82dba938165df27529a43828125bcdb61e0357cdb661f95a732",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_regex_ceilings"
+        },
+        "path": "mcp/tests/test_curation_pipeline_rails.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "109_curator-pipeline-typed-stages-card-renderer-and-scoped-repair.json decisions[0] (2026-12-20T14:55:00+01:00) and decisions[1] (2026-12-20T17:21:00+01:00); role-reports/worker/26122013-0001-4000-8000-261112000109/role-launch/261112-BUG-L109-worker-attempt-4-report.md"
+      ],
+      "path": "261112-BUG-L109-curator-handoff"
+    },
+    "handoffEntry": "BUG-R109-dec-rails-ruling",
+    "leaf": "261112-BUG-L109",
+    "task": "261112-BUG"
+  },
+  "revision": 2,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [
+    "DEC-V0Y33E"
+  ],
+  "writer": {
+    "at": "2026-12-21T02:19:48+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L110",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122101-0001-4000-8000-261112000110",
+    "task": "261112-BUG"
+  }
+}

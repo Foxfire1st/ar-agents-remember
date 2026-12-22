@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
-    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
+    "codeTree": "c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a",
+    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
     "role": "curator",
-    "statement": "Verified docs/install/pi.md remains accurate after excluding internal ar-curator-observer from paseo_catalog.py offerings.",
-    "task": "261112-BUG-L101",
+    "statement": "docs/install/pi.md remains accurate after L112 centralized host_seat exclusion helpers in application/agent_binding.py without altering Pi role-agent launching.",
+    "task": "261112-BUG-L112",
     "uncommitted": true
   },
   "document": "docs/install/pi.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 23,
+  "revision": 25,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/kernel/harnesses.py"
     },
     {
-      "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+      "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
@@ -41,12 +41,12 @@
       "path": "mcp/src/agents_remember/application/caller_harness.py"
     },
     {
-      "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+      "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
     {
-      "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
+      "blob": "f648f8c8ea6fb13129817055696a357bcc76d348",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
@@ -71,7 +71,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog_reader.py"
     },
     {
-      "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
+      "blob": "801e28bec5254d8bdae9056c413ee48f6b64c735",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
@@ -87,14 +87,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T05:04:56+01:00",
+    "at": "2026-12-22T13:34:41+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L101",
+    "leaf": "261112-BUG-L112",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121703-0002-4000-8000-261112000101",
+    "seat": "26122212-0001-4000-8000-261112000112",
     "task": "261112-BUG"
   }
 }

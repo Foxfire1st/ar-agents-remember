@@ -5,12 +5,12 @@
       "guarded_by_test",
       "prevents_costly_mistake"
     ],
-    "justification": "Spans paseo_plugin_files.py, role_activity.py, role_retire.py, role_pipeline_dispatch.py, and role_launch_archive.py with unit and integration tests to prevent stale retired detached entries or accidental unpublish of replacement generations."
+    "justification": "Spans paseo_plugin_files.py, role_activity.py, role_retire.py, cli/pipeline/worker_lifecycle.py, cli/pipeline/delivery_intents.py, and role_launch_archive.py with unit and integration tests to prevent stale retired detached entries or accidental unpublish of replacement generations."
   },
   "applicability": "Removing settled detached guided-pipeline Curator entries from role-agents.json across retire_child, replacement occupancy reconciliation, spawn failure, and leaf archival.",
   "conditions": [
     "unpublish_role_agent removes only the exact agent_id key under exclusive_file_lock without disturbing sibling or replacement generations.",
-    "retire_child (_retire_pipeline_seat and already-retired replay), replacement reconciliation (reconcile_pipeline_leaf_occupancy), spawn failure, and leaf archival (ArchiveAttempt._record_retired_target on recorded/already-retired matching agentId) all call unpublish_receipt_role_agent only after confirmed settlement.",
+    "retire_child (_retire_pipeline_seat and already-retired replay), replacement reconciliation (reconcile_pipeline_leaf_occupancy), spawn failure, and leaf archival (ArchiveAttempt._settle_pipeline_retirement or already-retired replay on matching agentId) all call unpublish_receipt_role_agent only after confirmed settlement.",
     "Preview, owed inner-seat cleanup, failed settlement, and replacement generations never unpublish an active seat."
   ],
   "exclusions": [
@@ -28,20 +28,20 @@
     "leaf": "261112-BUG-L98",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
   "statement": "Generation-safe unpublish_role_agent removes only the exact settled detached Curator agentId under exclusive_file_lock across retire_child, replacement reconciliation, spawn failure, and leaf archive (including replay), never unpublishing on preview, owed inner cleanup, failed settlement, or replacement generations.",
   "supersedes": [],
   "title": "Generation-safe unpublish removes settled detached seats across all routes",
   "writer": {
-    "at": "2026-12-16T23:33:18+01:00",
+    "at": "2026-12-21T03:24:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L98",
+    "leaf": "261112-BUG-L110",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121622-0002-4000-8000-261112000098",
+    "seat": "26122101-0001-4000-8000-261112000110",
     "task": "261112-BUG"
   }
 }

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
-        "content": "sha256:a722483d3a55478354ca0689ac1a3c62cd65247b67db440aefca9dfd122eb4a9",
+        "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
+        "content": "sha256:a3e3a5faaff0c323496cc22ec1762f6d9d659f0295b978c7892c75ec4403a1d0",
         "locator": {
           "kind": "symbol",
           "name": "_settle"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
         "content": "sha256:cff092aa000362fb3fdcd3becf62c5f48a756c509d8007f4bc18f15d24e2c010",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
         "content": "sha256:053f8bc231535bc49f915e05529f3b86fc7eb8e4a30a8433900f333e27d546b1",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
         "content": "sha256:10a25f07a6af0fc02439aae57b43bae4bb698e5f569870dba67852c54eedf783",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
         "content": "sha256:8c7353e82783a46ea7592ba015bdbeda6655f7a1091ee6377ddd87bce135d445",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
         "content": "sha256:52941dc44ef3fb6c910e409d6238e20a33d557615a4d3c679b3f0312effb2fc8",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
         "content": "sha256:7f183187a6a1f38767a00f8d263f18e4924b2fa37d56302de7c856d481a256c3",
         "locator": {
           "kind": "symbol",
@@ -129,8 +129,8 @@
     },
     {
       "anchor": {
-        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
-        "content": "sha256:f06530f51cf4ad530342ebe0096ca3205d7f2f3ccdc419b768bf68e24a696ee5",
+        "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
+        "content": "sha256:7e0ec6dbad76096c7244241e31fe61a568582408f93a65fcbca9851c43baf1ef",
         "locator": {
           "kind": "symbol",
           "name": "begin_held_generation"
@@ -147,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
         "content": "sha256:52941dc44ef3fb6c910e409d6238e20a33d557615a4d3c679b3f0312effb2fc8",
         "locator": {
           "kind": "symbol",
@@ -160,12 +160,12 @@
         "handoffEntry": "BUG-R38@v1 rule 3 · post-sync product-message fence",
         "leaf": "261112-BUG-L38"
       },
-      "rationale": "The store transaction re-reads the exact receipt under the receipt lock and refuses closure, a moved receipt, an absent workspace or a pending creation, so a stale snapshot cannot create a store.",
+      "rationale": "The store transaction re-reads the exact receipt under the receipt lock and refuses current-generation heldStoreClosures (:123-141), moved receipts, or absent workspaces so a stale snapshot cannot open a store (creation-pending checks belong to gone-host reconciliation at :376-377, not open_held_store at :196-211).",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
         "content": "sha256:f9c41a5f38ac99f161b82b3d287f37fcea8ee7ba1e1511f0e2370b545497ea80",
         "locator": {
           "kind": "symbol",
@@ -183,7 +183,7 @@
     },
     {
       "anchor": {
-        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
         "content": "sha256:7f6605cb0e83cc8027d72a1ef893382d3915c3c0fde658535f1b5b0a2c03a9b2",
         "locator": {
           "kind": "symbol",
@@ -201,7 +201,7 @@
     },
     {
       "anchor": {
-        "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+        "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
         "content": "sha256:52941dc44ef3fb6c910e409d6238e20a33d557615a4d3c679b3f0312effb2fc8",
         "locator": {
           "kind": "symbol",
@@ -224,7 +224,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+            "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
             "content": "sha256:52941dc44ef3fb6c910e409d6238e20a33d557615a4d3c679b3f0312effb2fc8",
             "locator": {
               "kind": "symbol",
@@ -240,7 +240,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
+            "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
             "content": "sha256:cff092aa000362fb3fdcd3becf62c5f48a756c509d8007f4bc18f15d24e2c010",
             "locator": {
               "kind": "symbol",
@@ -252,15 +252,14 @@
       ]
     },
     "3": {
-      "note": "`_settle` delegates open migrations to `settle_pending_migration_locked`, validates store paths, merges `pendingLines`, writes `heldStoreClosures` and `heldWaiting: 0` while stripping `MIGRATION`, and unlinks the store file only after durable receipt publication.",
+      "note": "`_settle` delegates open migrations to `settle_pending_migration_locked`, validates store paths, merges `pendingLines`, writes `heldStoreClosures` and `heldWaiting: 0` (via `PipelineSeatStore.transition` for guided receipts) while stripping `MIGRATION`, and unlinks the store file only after durable receipt publication.\n\nAnchor: `_settle`",
       "targets": [
         {
           "anchor": {
-            "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
-            "content": "sha256:a722483d3a55478354ca0689ac1a3c62cd65247b67db440aefca9dfd122eb4a9",
+            "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
+            "content": "sha256:b5145375595fc2a7d0fc615a9b67874d718dd569ef1d312facccf3d97ab0991c",
             "locator": {
-              "kind": "symbol",
-              "name": "_settle"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -268,15 +267,14 @@
       ]
     },
     "4": {
-      "note": "`begin_held_generation` restricts restarts to non-explicitly-retired, non-closing `stopped`/`rejected` seats, settles the prior generation, increments `heldStoreGeneration`, clears host-archive `retiredBy`/`retireReason` and `pendingRetry*` fields, and writes with `prior_generation` checking.",
+      "note": "`begin_held_generation` restricts restarts to non-explicitly-retired, non-closing `stopped`/`rejected` seats, settles the prior generation, increments `heldStoreGeneration`, clears host-archive `retiredBy`/`retireReason` and `pendingRetry*` fields, and writes with `prior_generation` checking.\n\nAnchor: `begin_held_generation`",
       "targets": [
         {
           "anchor": {
-            "blob": "7c77f8a302253ee967c4010bfe70e9da800fb669",
-            "content": "sha256:f06530f51cf4ad530342ebe0096ca3205d7f2f3ccdc419b768bf68e24a696ee5",
+            "blob": "c7ad96ed231c0f125a5f4ed08319d214f7d598b9",
+            "content": "sha256:b5145375595fc2a7d0fc615a9b67874d718dd569ef1d312facccf3d97ab0991c",
             "locator": {
-              "kind": "symbol",
-              "name": "begin_held_generation"
+              "kind": "file"
             }
           },
           "kind": "code"

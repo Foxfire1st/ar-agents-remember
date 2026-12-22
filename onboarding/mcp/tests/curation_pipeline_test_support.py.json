@@ -3,12 +3,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`_ScriptedBackend`, `_StubBridge`, `_make_cfg`, `_make_stage0`, and `_real_bundle_fixture` supply deterministic doubles and real temporary Git worktree fixtures for the guided curation test suites.\n\nAnchor: `_ScriptedBackend`; `_StubBridge`; `_make_cfg`; `_make_stage0`; `_real_bundle_fixture`",
+      "note": "`_ScriptedBackend`, `_StubBridge`, `_make_cfg`, `_make_stage0`, and `_real_bundle_fixture` supply deterministic doubles and real temporary Git worktree fixtures for the guided curation test suites.",
       "targets": [
         {
           "anchor": {
-            "blob": "e34bcbd905a68c305aeb3c80075ad9dde78c41ae",
-            "content": "sha256:e94e5ab81290086d487055f8fd106f28fe12c2bd2444634d3e52dd5af53a7cfc",
+            "blob": "92e52a2d383dcea6831bd0566022f0f8d6fd341e",
+            "content": "sha256:c7e0b06eca5c7d76a7bc84ebb7411eb20960c7a1651dd17ba7271b0c1eb76801",
             "locator": {
               "kind": "file"
             }

@@ -1,6 +1,24 @@
 {
   "path": "mcp/tests/test_paseo_no_harness_name.py",
-  "proves": [],
+  "proves": [
+    {
+      "anchor": {
+        "blob": "9c560d00f39c9a582d979fd1bb974afbe6533f13",
+        "content": "sha256:1f14fa8c63e2033caffd5504e4a84798eb43e77765f4b13f312e5be8c9835190",
+        "locator": {
+          "kind": "symbol",
+          "name": "NoHarnessNameTests.test_the_launch_code_names_no_harness"
+        }
+      },
+      "facet": "Proves launch-seam modules and their one-hop callers/callees carry no raw harness tokens outside admitted RULE6_MODULES, RULE21_MODULES, and PRESENTER_MODULES owners.",
+      "id": "PRF-ARECBZ",
+      "invariant": "INV-TYCH7W",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-harness-exclusion",
+        "leaf": "261112-BUG-L112"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -116,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
             "content": "sha256:7da98722eaf9fe41fb8bae0c0f679e4866945e360da91083bd3a806f9ad05c1e",
             "locator": {
               "end": 733,
@@ -129,7 +147,7 @@
         },
         {
           "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
             "content": "sha256:de784e5d3fb71ae32154fee207ffdb165e7b6ade06c310b3621167a96bdf0b7b",
             "locator": {
               "end": 754,

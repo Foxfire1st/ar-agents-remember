@@ -54,11 +54,11 @@ Recovery runtime fixtures carry a real BackgroundLedger. The lifespan case parks
 - Admitted cleanup and abandon archive before destructive outputs. [14]
 
 
+
 - A rejected terminal archive never calls the host or removes worktrees. [15]
 
-
-
 - Recovery runtime fixtures carry a real BackgroundLedger. The lifespan case parks warmup-watch explicitly and asserts it beside the four other started owners (`archive-recovery`, `held-delivery`, `projection`, `river-compaction`), retaining the recovery interval and settlement/failure/cancellation assertions. These are fixture obligations, not a new archival policy or real-host witness.
+
 
 
 - Same-request replay of a marked receipt refuses without creation and keeps debt. [2]

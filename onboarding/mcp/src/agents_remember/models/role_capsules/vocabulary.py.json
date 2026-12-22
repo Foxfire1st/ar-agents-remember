@@ -181,12 +181,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4b4f77a811022df3aff9df3682d2fd8abed66210",
-            "content": "sha256:6ecd46478fd013e9c5cb52a3019a294c558eb70f77fb230218318f6e68120cbb",
+            "blob": "63ddd7b89e446cedfe8d3967873d38e4d38413e1",
+            "content": "sha256:01606ac92e1b760775957b8381d9da18bfb98561f7f0f5450d4253803d6e8d1f",
             "locator": {
-              "end": 151,
+              "end": 170,
               "kind": "line_range",
-              "start": 136
+              "start": 158
             },
             "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
           },
@@ -195,11 +195,11 @@
         {
           "anchor": {
             "blob": "89229a581d2e3e79af8e714c0a36cc07a558b8ba",
-            "content": "sha256:1928921101d2e5e5d6cb143fe8cdc816061da7ccae4be712de000814b6d3dc04",
+            "content": "sha256:fbf404b74f40cb8713a3521f2ced6bdb34fe450c533e21a92c51de30f7b85f60",
             "locator": {
-              "end": 84,
+              "end": 87,
               "kind": "line_range",
-              "start": 75
+              "start": 77
             }
           },
           "kind": "code"

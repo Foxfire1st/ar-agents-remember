@@ -42,7 +42,9 @@ No relevant external documentation is needed.
 - JSON settings parsing produces the storage settings and path-rule models. [1]
 
 - The storage resolver consumes `StorageSettings` path rules to select storage for a source. [2]
+
 - Missing-onboarding checks call the storage resolver through the public facade. [3]
+
 
 
 ### Cross-Repo References

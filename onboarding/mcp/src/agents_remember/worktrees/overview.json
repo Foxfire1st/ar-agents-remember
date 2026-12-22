@@ -541,6 +541,33 @@
         }
       ]
     },
+    "124": {
+      "note": "`worktrees/review/directives.py` enforces fail-closed `candidateTree` directive validation for `worktrees/review_history.py::record_task_review`.\n\nAnchor: `validate_memory_block_directives`; `record_task_review`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "content": "sha256:97b8216075d9854fe37dea590acd41a965db7aef94e8c28b4a69609a4137ef5b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review/directives.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:57e745eea660f8016378ef7a48432d2f25c728cc2c3922a2e12146e5da80ca17",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "13": {
       "note": "Retained reference account (no fresh execution or acceptance inferred): Selection observation treats absence as vacant and refuses a record that is not this exact contract rather than inferring from task or queue state; the record address is the contract's own digest.\n\nAnchor: \"def contract_fingerprint(\"; \"def activation_path(\"",
       "targets": [
@@ -2035,7 +2062,7 @@
       ]
     },
     "79": {
-      "note": "**Retained historical source account — superseded by the current route account:** Attribution alone supplies source rows; invalid code objects are separately excluded\n\nAnchor: `completed_direct_owner`, `parked_wip_failures`",
+      "note": "Attribution alone supplies source rows; invalid code objects are separately excluded.\n\nAnchor: `completed_direct_owner`, `parked_wip_failures`",
       "targets": [
         {
           "anchor": {
@@ -2168,7 +2195,7 @@
       ]
     },
     "82": {
-      "note": "**Retained historical source account — superseded by the current route account:** Sync lock skips absent, already-current and skip sides; moving candidates alone park",
+      "note": "Sync lock skips absent, already-current and skip sides; moving candidates alone park.",
       "targets": [
         {
           "anchor": {
@@ -2186,7 +2213,7 @@
       ]
     },
     "83": {
-      "note": "**Retained historical source account — superseded by the current route account:** Report selection does not include aligned-card count alone",
+      "note": "Report selection does not include aligned-card count alone.",
       "targets": [
         {
           "anchor": {
@@ -2203,7 +2230,7 @@
       ]
     },
     "84": {
-      "note": "**Retained historical source account — superseded by the current route account:** Memory merge validates exact staged tree before commit and proves pinned parents",
+      "note": "Memory merge validates exact staged tree before commit and proves pinned parents.",
       "targets": [
         {
           "anchor": {
@@ -2221,7 +2248,7 @@
       ]
     },
     "85": {
-      "note": "**Retained historical source account — superseded by the current route account:** Completion publishes journal before cleanup; worklist failures omit summary",
+      "note": "Completion publishes journal before cleanup; worklist failures omit summary.",
       "targets": [
         {
           "anchor": {
@@ -2239,7 +2266,7 @@
       ]
     },
     "86": {
-      "note": "**Retained historical source account — superseded by the current route account:** Malformed explicitly selected copy contracts raise; indeterminate failures depend on own refresh",
+      "note": "Malformed explicitly selected copy contracts raise; indeterminate failures depend on own refresh.",
       "targets": [
         {
           "anchor": {
@@ -2257,7 +2284,7 @@
       ]
     },
     "87": {
-      "note": "**Retained historical source account — superseded by the current route account:** Checkpoint captures its own refs and rechecks them at publication",
+      "note": "Checkpoint captures its own refs and rechecks them at publication.",
       "targets": [
         {
           "anchor": {
@@ -2288,7 +2315,7 @@
       ]
     },
     "88": {
-      "note": "**Retained historical source account — superseded by the current route account:** Abandoned rows omit required enclosures but existing contracts still parse and completed landings refuse",
+      "note": "Abandoned rows omit required enclosures, while existing contracts still parse and completed landings refuse.",
       "targets": [
         {
           "anchor": {
@@ -2306,7 +2333,7 @@
       ]
     },
     "89": {
-      "note": "**Retained historical source account — superseded by the current route account:** Chain enumerates additions and bounds ancestry admission to positions inside the step",
+      "note": "Chain enumerates additions and bounds ancestry admission to positions inside the step.",
       "targets": [
         {
           "anchor": {
@@ -2393,7 +2420,7 @@
       ]
     },
     "92": {
-      "note": "**Retained historical source account — superseded by the current route account:** Pause checks removed memory mode, exact series identity and observed vacancy",
+      "note": "Pause checks removed memory mode, exact series identity and observed vacancy.",
       "targets": [
         {
           "anchor": {
@@ -2411,7 +2438,7 @@
       ]
     },
     "93": {
-      "note": "**Retained historical source account — superseded by the current route account:** Series reopen preserves landing on reconstruction and tolerates missing/unreadable task document as a report fact",
+      "note": "Series reopen preserves landing on reconstruction and tolerates missing/unreadable task document as a report fact.",
       "targets": [
         {
           "anchor": {
@@ -2442,7 +2469,7 @@
       ]
     },
     "94": {
-      "note": "**Retained historical source account — superseded by the current route account:** Retirement refuses unfinished/unreadable current authority and selects remedies by locator availability",
+      "note": "Retirement refuses unfinished/unreadable current authority and selects remedies by locator availability.",
       "targets": [
         {
           "anchor": {
@@ -2460,7 +2487,7 @@
       ]
     },
     "95": {
-      "note": "**Retained historical source account — superseded by the current route account:** Terminal archival is explicit, skipped on preview/non-leaf and best effort after admission Anchor: archive_terminal_agents",
+      "note": "Terminal archival (`archive_terminal_agents`, `terminal_agents.py:12-49`) forwards `dry_run` and derives blockers (`terminal_agent_blockers`, `:38-49`) that can block worktree-group removal in `prepare_terminal_group`, while `cli/role_launch_archive.py` owns preview (`dry_run`) and leaf vs non-leaf seat ownership rules.\n\nAnchor: `archive_terminal_agents` `terminal_agent_blockers`",
       "targets": [
         {
           "anchor": {

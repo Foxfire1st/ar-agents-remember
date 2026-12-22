@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
-        "content": "sha256:e6936578dd45b15a8043f01e3fd9217ff8ff15347b070c8e15a0b31474f6dfb3",
+        "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
+        "content": "sha256:c7cad71a972903c01501493c6910f76d7021d7e4096a02be802f14026781c601",
         "locator": {
           "kind": "symbol",
           "name": "_parse_host_seat"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
-        "content": "sha256:5373730898884671e34d279ad588f04bd9d220f4296e6cc2b60ed982b66d3a83",
+        "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
+        "content": "sha256:0f35a7cee8eb5d5912b980837f1866938ccf4c78c3597f6f791274c1d53ec015",
         "locator": {
           "kind": "symbol",
           "name": "_parse_openai_compatible"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
+        "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
         "content": "sha256:74b2e219b5799f79ec7794fbfd6baac123b06f85ed6efe4929664b0533471790",
         "locator": {
           "kind": "symbol",
@@ -62,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
+            "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
             "content": "sha256:37a542051054cc772afbd2e7670eacd9522841373cd23e283e775356f0e73cdf",
             "locator": {
               "kind": "symbol",
@@ -73,7 +73,7 @@
         },
         {
           "anchor": {
-            "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
+            "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
             "content": "sha256:74b2e219b5799f79ec7794fbfd6baac123b06f85ed6efe4929664b0533471790",
             "locator": {
               "kind": "symbol",
@@ -84,11 +84,49 @@
         },
         {
           "anchor": {
-            "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
+            "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
             "content": "sha256:9de47ccca7814945435012f33ef2ae7dbc0a32e7b28b3fa1ff2a7e6ce40f3644",
             "locator": {
               "kind": "symbol",
               "name": "_optional_api_key_env"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_parse_host_seat` and `_parse_openai_compatible` resolve omitted `maxTokens` adaptively via `default_max_tokens_for_context`, and `_optional_structured_output` validates `structuredOutput` against `STRUCTURED_OUTPUT_MODES` with default `DEFAULT_STRUCTURED_OUTPUT`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
+            "content": "sha256:c7cad71a972903c01501493c6910f76d7021d7e4096a02be802f14026781c601",
+            "locator": {
+              "kind": "symbol",
+              "name": "_parse_host_seat"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
+            "content": "sha256:0f35a7cee8eb5d5912b980837f1866938ccf4c78c3597f6f791274c1d53ec015",
+            "locator": {
+              "kind": "symbol",
+              "name": "_parse_openai_compatible"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
+            "content": "sha256:2558551761edc287371d7460f6590c2d6edf4c16cd2c5c480f6b0ab7699ebea0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_optional_structured_output"
             }
           },
           "kind": "code"

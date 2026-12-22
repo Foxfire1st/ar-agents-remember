@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f27376a2aa60d2291ad426e73473620179bc5f1e",
+        "blob": "b0084f1056d3d43046f785f92036204973762292",
         "content": "sha256:0ce24144299ebe44c5b5eed06570af7e04a1f223382397f1ca8e2e52e1b70c4e",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "f27376a2aa60d2291ad426e73473620179bc5f1e",
+        "blob": "b0084f1056d3d43046f785f92036204973762292",
         "content": "sha256:ad352379a5cfacc45d34086303246b153cafa8f1134268bbb6008805dc830945",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "f27376a2aa60d2291ad426e73473620179bc5f1e",
+        "blob": "b0084f1056d3d43046f785f92036204973762292",
         "content": "sha256:f5143bb401fdb95197206780c4bd5526f3316847aa641cfaacf371ee9e3a6e81",
         "locator": {
           "kind": "symbol",
@@ -58,14 +58,27 @@
   ],
   "references": {
     "1": {
-      "note": "The matrix builds the real first message for every allowed role and harness through the launch route.",
+      "note": "The matrix builds the real first message for every allowed role and harness through the launch route with hermetic `paseo_bridge` isolation.\n\nAnchor: `FirstMessageMatrixBase.setUp`",
       "targets": [
         {
           "anchor": {
-            "blob": "f27376a2aa60d2291ad426e73473620179bc5f1e",
-            "content": "sha256:e587970456575d16a7405665d3ba43e559f6f51195fa210ac746578afa6eec52",
+            "blob": "b0084f1056d3d43046f785f92036204973762292",
+            "content": "sha256:901775b56e5c12ffdfe2e9b65d4ff520a899c3d74d6e83b2c1ced15de848fd89",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_CatalogRuntime"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b0084f1056d3d43046f785f92036204973762292",
+            "content": "sha256:c6699c5c6fbe8f259fadb479f4e3d71ce81a43015c773c65c6683a4c3034449b",
+            "locator": {
+              "end": 435,
+              "kind": "line_range",
+              "start": 390
             }
           },
           "kind": "test"
@@ -73,14 +86,28 @@
       ]
     },
     "2": {
-      "note": "Path and reachability checks read delimited spans whole and run at the send boundary.",
+      "note": "Path and reachability checks read delimited spans whole and run at the send boundary.\n\nAnchor: `FirstMessageMatrixBase._check_paths_at_send`; `FirstMessageMatrixBase.check_paths`",
       "targets": [
         {
           "anchor": {
-            "blob": "f27376a2aa60d2291ad426e73473620179bc5f1e",
-            "content": "sha256:e587970456575d16a7405665d3ba43e559f6f51195fa210ac746578afa6eec52",
+            "blob": "b0084f1056d3d43046f785f92036204973762292",
+            "content": "sha256:a9bcc1db82e99bf14b51d27069f46e8d24525bfe276c35ec698913905139e473",
             "locator": {
-              "kind": "file"
+              "end": 465,
+              "kind": "line_range",
+              "start": 436
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "b0084f1056d3d43046f785f92036204973762292",
+            "content": "sha256:ad352379a5cfacc45d34086303246b153cafa8f1134268bbb6008805dc830945",
+            "locator": {
+              "end": 1148,
+              "kind": "line_range",
+              "start": 1108
             }
           },
           "kind": "test"
@@ -92,10 +119,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f27376a2aa60d2291ad426e73473620179bc5f1e",
-            "content": "sha256:e587970456575d16a7405665d3ba43e559f6f51195fa210ac746578afa6eec52",
+            "blob": "b0084f1056d3d43046f785f92036204973762292",
+            "content": "sha256:6e10a613975fdea82ba956015aef688000fbc2d2a718ca42b8441f9d55ddfb31",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_may_repeat"
             }
           },
           "kind": "test"

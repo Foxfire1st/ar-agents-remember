@@ -1,0 +1,92 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/observer_settlement.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "1d6f908e768342120bd6f38cf96eab74e707114e",
+        "content": "sha256:04b6b59d0b1c3e8d5f103f1c9c4d2e1e512a78b1873f7909083ba9319281f0cc",
+        "locator": {
+          "kind": "symbol",
+          "name": "settle_outer_observer_seat"
+        }
+      },
+      "id": "RLZ-K01GVH",
+      "invariant": "INV-8KCFR6",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-observer-state-and-readiness",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Persists create_uncertain under closure without reopening (archive_update=False, checking tx.committed, allow_retired=False, check_repair_round=True) and requires exact-ID archive confirmation (reply.agent_id == agent_id and reply.archived is True) before clearing debt.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1d6f908e768342120bd6f38cf96eab74e707114e",
+        "content": "sha256:04b6b59d0b1c3e8d5f103f1c9c4d2e1e512a78b1873f7909083ba9319281f0cc",
+        "locator": {
+          "kind": "symbol",
+          "name": "settle_outer_observer_seat"
+        }
+      },
+      "id": "RLZ-Z8995M",
+      "invariant": "INV-2DTB4P",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R2",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Archives the outer observer seat separately from Claude innerSeatIds and closes the binding file while preserving the append-only journal.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`settle_outer_observer_seat` enforces exact-ID archive proof before clearing `create_uncertain` observer debt and closes the observer binding while preserving the journal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1d6f908e768342120bd6f38cf96eab74e707114e",
+            "content": "sha256:04b6b59d0b1c3e8d5f103f1c9c4d2e1e512a78b1873f7909083ba9319281f0cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "settle_outer_observer_seat"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`persist_observer_create_uncertain` and `rollback_or_mark_uncertain` record `create_uncertain` debt under `leafArchive.closing=True` without reopening closing state or mutating retired/successor receipts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1d6f908e768342120bd6f38cf96eab74e707114e",
+            "content": "sha256:7fce08cad6ebcb1cccc61015aacd3e9a7bf0133682486806f43d614b87a5e1bf",
+            "locator": {
+              "kind": "symbol",
+              "name": "persist_observer_create_uncertain"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`preview_outer_observer_debt` inspects `ObserverState` to report outer observer archive debt for archive preview and recovery.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1d6f908e768342120bd6f38cf96eab74e707114e",
+            "content": "sha256:7fa59817d611e96f2d7753f830eb61ae25f47dda53573f9fb915f96e591e03c5",
+            "locator": {
+              "kind": "symbol",
+              "name": "preview_outer_observer_debt"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

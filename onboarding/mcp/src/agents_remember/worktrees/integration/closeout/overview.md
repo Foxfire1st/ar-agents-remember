@@ -18,7 +18,7 @@ Door dependency identity binds the task, code and memory candidates and their re
 
 ## Construction And Ownership
 
-`curator_coherence.py` observes the exact code/memory/task/attestation candidate and validates current authority. `curator_coherence_prepared.py` owns prepared candidate-set envelope I/O, canonical `candidateSetDigest` and `preparedBindingDigest` (binding all six `expected_*` headers plus candidates), fail-closed `resolve_prepared_publish_request` header expansion and conflict checks, and live `require_live_prepared_binding_digest` re-verification. `curator_coherence_publication.py` publishes content-addressed record/report generations, replaces the canonical authority pointer, and sets `closeoutReady: True` in `_validated_payload` strictly on live `valid`/`current` responses (zero `memory_quality_check` caching). Prepare separately files the candidate set and its reading projection under the enclosure reports directory, returning counts, `candidateSetDigest`, `preparedBindingDigest`, and their locations. Validated status/publication answers return counts and record/report locations rather than enumerating the recorded collections. `curator_coherence_judgments.py` requires exactly one agent-owned judgment per source candidate and binds its evidence bytes. `curator_coherence_render.py` generates the human projection; structured records remain the authority.
+`curator_coherence.py` observes the exact code/memory/task/attestation candidate and validates current authority. `curator_coherence_prepared.py` owns prepared candidate-set envelope I/O, canonical `candidateSetDigest` and `preparedBindingDigest` (binding all six `expected_*` headers plus candidates), fail-closed `resolve_prepared_publish_request` header expansion and conflict checks, and live `require_live_prepared_binding_digest` re-verification. `curator_coherence_publication.py` publishes content-addressed record/report generations, replaces the canonical authority pointer, and sets `closeoutReady: True` in `_validated_payload` strictly on live `valid`/`current` responses (zero `memory_quality_check` caching). Prepare separately files the candidate set and its reading projection under the enclosure reports directory, returning counts, `candidateSetDigest`, `preparedBindingDigest`, and their locations. Validated status/publication answers return counts and record/report locations rather than enumerating the recorded collections. `curator_coherence_judgments.py` requires exactly one agent-owned judgment per source candidate, binds its evidence bytes, and verifies freshly captured evidence SHA-256 digests against optional caller-supplied `expected_evidence_digests` (`curator-coherence-evidence-drifted` on drift, threaded through `publish_curator_coherence` without altering the MCP wire request schema). `curator_coherence_render.py` generates the human projection; structured records remain the authority.
 
 `curator_coherence_paths.py` owns the task-root namespace, and `curator_coherence_records.py` reads exact immutable generations and verifies their record, report, attestation and retained evidence. Historical generation integrity is distinct from live readiness: the live validator additionally checks current candidate identity, dependencies and original judgment evidence. Publication reads the newly written generation before replacing the canonical pointer.
 
@@ -40,7 +40,7 @@ Assessment publication stamps authorship from the admitted caller and rebuilds e
 
 Both collection and subject assessment projections use the shared binding classifier through one `_measured_state` path. Missing or empty measurements produce `not-measured`, not evidence of movement. Supplied measurements classify each record against its own declared inputs: disagreement is `stale`, missing coverage is `not-measured`, and complete agreeing coverage is `current`. A subject without an assessment is `none-recorded`; lack of measurement grants no clearance.
 
-Coherence authority is validated before closeout. Once closeout completed, retained authority status/validate answer closed-out with recorded pair and digest, without comparing the live post-closeout tree. That historical response is neither fresh readiness nor integration acceptance; a missing authority stays absent.
+Coherence authority is validated before closeout. Before closeout, `curator_coherence_publication.py::_status` first checks source readiness (returning `source-not-ready` on observation failure) and answers `absent` only when source is ready and no canonical authority exists, whereas `_validate` delegates to `require_current_curator_coherence` and refuses an absent authority. Once closeout completed, retained authority `_status`/`_validate` (via `_closed_out_answer`) answer `closed-out` with recorded pair and digest without comparing the live post-closeout tree. That historical response is neither fresh readiness nor integration acceptance; without a retained authority, `_closed_out_answer` returns `None`, so `_status` falls through to source-readiness / `absent` while `_validate` still requires an authority.
 
 ## Invariants And Boundaries
 
@@ -89,6 +89,11 @@ A series door targeting a canonical leaf reads its current grant, replacing glob
 
 The closeout door first allows the recorded candidate tree itself. For a different tree, it calls clean_sync_keeps_route_review: the plane-stamped baseCommit must be an ancestor of the current base; the reviewed and incoming changed-path sets must be disjoint; and the current-base-to-candidate after-image map must equal the recorded-base-to-reviewed map exactly. Map identity includes each raw pathname byte sequence, blob and mode. An absent stamp supplies no exception. The door preserves the existing review record digest as its fingerprint and still checks task intent, evidence bytes and dependencies. This exception belongs to the door; `require_current_route_review` only validates the stored review's intent, evidence and dependencies and returns its recorded tree — the door is what compares that recorded tree with the candidate.
 
+
+### Validate-Before-Swap Coherence Publication
+
+[curator_coherence_publication.py](curator_coherence_publication.py.md) (`publish_curator_coherence`) calls [curator_coherence.py](curator_coherence.py.md) (`validate_candidate_curator_coherence`) before writing snapshots or swapping the live canonical pointer, reuses the validated generation in its response, and emits exact external `WriteManifest` paths across publication, refusal, and replay.
+
 ## Evidence
 
 - The door accepts either its exact recorded tree or the bounded clean-sync relation. [11]
@@ -121,7 +126,6 @@ The closeout door first allows the recorded candidate tree itself. For a differe
 - Exact accepted and recovered pair identities and source-branch reintegration predicates have shared owners. [9]
 - Both coherence assessment projections delegate supplied per-record measurements to the binding owner. [10]
 
-- The curator checklist supplies scope, its worklist-backed `_OnboardingGateInputs` and response to the onboarding refresh gate; that gate dispatches converted history-file traces. It accepts no separate no-impact identities. [7]
 
 - The closeout validator's gate over the authority's exact candidate. [1]
 
@@ -131,3 +135,6 @@ The closeout door first allows the recorded candidate tree itself. For a differe
 
 - The shared record builder constructs published and proposed coherence records from the observed candidate. [12]
 - Live quality currentness requires the measured attestation and report digests; absent or differing measured binding requests publication. [13]
+
+- The curator checklist delegates to `evaluate_leaf_onboarding_gate`, which supplies scope, its worklist-backed `_OnboardingGateInputs` and response to `_onboarding_refresh_gate`; that gate dispatches converted history-file traces and accepts no separate no-impact identities. [7]
+- Coherence publication validates before swapping the live pointer, threads optional `expected_evidence_digests`, and returns typed outcome and `WriteManifest`. [14]

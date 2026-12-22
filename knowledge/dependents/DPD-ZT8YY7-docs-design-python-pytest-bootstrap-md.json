@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
-    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
+    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
+    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
     "role": "curator",
-    "statement": "Verified docs/design/python-pytest-bootstrap.md remains accurate after adding test_curator_pipeline_observer_integration.py to test-evidence-lanes.toml.",
-    "task": "261112-BUG-L101",
+    "statement": "Confirmed docs/design/python-pytest-bootstrap.md against A4 tree baa3a60a19cf: re-anchored its stress-durability selection link to test-evidence-lanes.toml:948-950 (test_mcp_memory_bounded_stdio.py) while the document's bootstrap and budget claims continue to hold unchanged.",
+    "task": "261112-BUG",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 73,
+  "revision": 74,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+      "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,12 +103,12 @@
     },
     {
       "anchor": {
-        "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
-        "content": "sha256:9be722d0b75b636403a3b7196e81361dec82a3510aa4ebdb3ff6b14913bed64c",
+        "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
+        "content": "sha256:cd1aadd0727e9055f7406e87eef73a6c7dd5a3457bbfc784c93a7ed4fc7eccc7",
         "locator": {
-          "end": 929,
+          "end": 950,
           "kind": "line_range",
-          "start": 927
+          "start": 948
         },
         "path": "mcp/tests/test-evidence-lanes.toml"
       },
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T05:04:56+01:00",
+    "at": "2026-12-20T05:42:56+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L101",
+    "leaf": "261112-BUG-L107",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121703-0002-4000-8000-261112000101",
+    "seat": "26122003-0002-4000-8000-261112000107",
     "task": "261112-BUG"
   }
 }

@@ -58,8 +58,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-        "content": "sha256:5833f380508701ddcad52c24a6ca4ca3c78f2df44fde290d4b6030c43eb124d7",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
+        "content": "sha256:d38ae866990887a21ffc6da4209a17c3b78dfb7e3a69f2277c784a4f39f7e64b",
         "locator": {
           "end": 20,
           "kind": "line_range",
@@ -77,19 +77,22 @@
     "leaf": "260928-MIK-L72",
     "task": "260928-MIK"
   },
-  "revision": 16,
+  "revision": 17,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-12-13T18:03:25+01:00",
+    "at": "2026-12-18T21:37:08+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "curator-pipeline",
+    "leaf": "261112-BUG-L104",
+    "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
     "role": "curator",
-    "seat": "26121315-0002-4000-8000-261210000001",
-    "task": "261210-GCP"
+    "seat": "26121820-0001-4000-8000-261112000104",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

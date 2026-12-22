@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+        "blob": "2fb7e1b97d34d60877171a9effb5efb760aff29c",
         "content": "sha256:40899c31caa415379913e7649be50dca61c20ff59c69eec37acb1b42483bc6c9",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+        "blob": "2fb7e1b97d34d60877171a9effb5efb760aff29c",
         "content": "sha256:5abe583d508dc9e8daed324fe1c97aed89ecbd8e64bdc1d15b050b21d30d5224",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+        "blob": "2fb7e1b97d34d60877171a9effb5efb760aff29c",
         "content": "sha256:40899c31caa415379913e7649be50dca61c20ff59c69eec37acb1b42483bc6c9",
         "locator": {
           "kind": "symbol",
@@ -58,12 +58,12 @@
   ],
   "references": {
     "1": {
-      "note": "Inventory admits receipt-backed recovery, enforces mutual exclusion between host-free detached pipeline seats and `hostAgentExists=True` observer seats in `is_live_detached_pipeline_receipt` and `registration_facts`, and requires usable exact evidence for reclamation.\n\nAnchor: `is_live_detached_pipeline_receipt`; `registration_facts`",
+      "note": "Inventory admits receipt-backed recovery, enforces mutual exclusion between host-free detached pipeline seats and `hostAgentExists=True` observer seats in `is_live_detached_pipeline_receipt` and `registration_facts`, and requires usable exact evidence for reclamation.",
       "targets": [
         {
           "anchor": {
-            "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
-            "content": "sha256:15d49e4c7690cc979ae2896bb29eff1ff3ab40fee74b7ac400e8628025d24fff",
+            "blob": "2fb7e1b97d34d60877171a9effb5efb760aff29c",
+            "content": "sha256:69d67b89d4ba4e2de6ad4e0208b1ec51139ce256938d2701fccb9bb3546cb8c8",
             "locator": {
               "kind": "file"
             }
@@ -73,12 +73,12 @@
       ]
     },
     "2": {
-      "note": "A failed inventory qualification returns before a snapshot can publish the attempt's next input.\n\nAnchor: `registration_facts`",
+      "note": "A failed inventory qualification returns before a snapshot can publish the attempt's next input.",
       "targets": [
         {
           "anchor": {
-            "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
-            "content": "sha256:15d49e4c7690cc979ae2896bb29eff1ff3ab40fee74b7ac400e8628025d24fff",
+            "blob": "2fb7e1b97d34d60877171a9effb5efb760aff29c",
+            "content": "sha256:69d67b89d4ba4e2de6ad4e0208b1ec51139ce256938d2701fccb9bb3546cb8c8",
             "locator": {
               "kind": "file"
             }

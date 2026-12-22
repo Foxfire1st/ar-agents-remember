@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "7b4ece8783eeebfb3dfed4bceab863bf39b85df3",
-    "commit": "439c8e8e6443fc87f94e563f1d02b42683a8ec4a",
+    "codeTree": "c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a",
+    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
     "role": "curator",
-    "statement": "The certification-profile reference still holds: it lists lockDigest among a rail's runtimeInputs identities (line 176) and gives the computation procedure only for profileDigest (lines 356-380), stating no digest value, so the refreshed digests leave it true; it gives no lockDigest procedure (that calculation lives in mcp/tests/test_dependency_refresh_automation.py:157-171).",
-    "task": "261130-FEA-L10",
+    "statement": "docs/reference/repository-certification-profile.md matches the current profile schema and digest procedure after L112 bumped mcp/pyproject.toml to 3.7.0 and refreshed mcp/certification-profile-v1.json digests.",
+    "task": "261112-BUG-L112",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 33,
+  "revision": 34,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -81,7 +81,7 @@
       "path": "mcp/src/agents_remember/worktrees/modules/quality/gate.py"
     },
     {
-      "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
+      "blob": "bd6d54a709a0aab94960d9edce9aeef0622e3944",
       "kind": "file",
       "path": "mcp/src/agents_remember/errors.py"
     },
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+      "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+      "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-12-20T19:51:34+01:00",
+    "at": "2026-12-22T13:34:41+01:00",
     "by": "agent",
-    "effort": "xhigh",
-    "harness": "claude",
-    "leaf": "261130-FEA-L10",
-    "model": "claude-opus-5-5",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L112",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
-    "task": "261130-FEA"
+    "seat": "26122212-0001-4000-8000-261112000112",
+    "task": "261112-BUG"
   }
 }

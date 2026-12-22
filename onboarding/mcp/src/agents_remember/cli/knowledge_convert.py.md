@@ -18,10 +18,11 @@ report's currentness counts.
 ### Logic
 
 - `add_arguments` declares the memory root, `--code` (required), `--code-commit`, `--version` (default and
-  only supported value `1`), `--report` (the JSON report) and `--check` (convert and report, write
-  nothing).
+  only supported value `1`), `--report` (the JSON report) and `--check` (convert in memory and skip
+  mutating the memory tree; when `--report` is also passed, the JSON report file is still written).
 - `run` reads the tree (`inputs.memory_from_directory`), builds `CodeObjects` and calls `convert_memory`.
-  It writes the report if asked. An already converted tree prints a no-op message. Unless `--check`, it
+  If `--report` is set (`:82-83`), it writes the JSON report before checking `--check` or already-converted
+  state. An already converted tree prints a no-op message and returns 0. Unless `--check` (`:87-88`), it
   then writes the changed files (`inputs.write_changed`) and prints the counts: files, references,
   unresolved targets, invariants, families, realizations.
 - Exit status: 0 converted (or already converted); 1 refused (an unsupported version, validation, the

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
-        "content": "sha256:920c3b0ab95adcc6bc392f16c778b457d9df2162b7bd70740e869839f749e664",
+        "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+        "content": "sha256:fbf27d9fc97efc932b069b27333ca0561f54d4b5738429d7a5b014028b470b08",
         "locator": {
           "kind": "symbol",
           "name": "_execute_stages"
@@ -21,26 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
-        "content": "sha256:995ad07953e22724dff6eebe434e103137bf0d8aee0a3432e8dbb7677f2e6f4b",
-        "locator": {
-          "kind": "symbol",
-          "name": "_finalize_repair_run"
-        }
-      },
-      "id": "RLZ-5T9ZWW",
-      "invariant": "INV-K478W9",
-      "origin": {
-        "handoffEntry": "261210-GCP-L5-C1",
-        "leaf": "261210-GCP-L5"
-      },
-      "rationale": "Reuses shared provenance/handoff/backend finalization across cross-process repair runs with prior_logged_call_ids.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
-        "content": "sha256:544b78898afce90b8605cd6c6e7b149431614df720eb7b27e61391e79f868015",
+        "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+        "content": "sha256:a13bf0510c49e29adb72c87c8c11bfc55096668e81fe84a3e1e4d830907574ab",
         "locator": {
           "kind": "symbol",
           "name": "run_curation_pipeline"
@@ -57,26 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
-        "content": "sha256:a64076f1826f51b9da1f8c29eb9419b20bb19fa20a1ba0ff7e6b6545d2960a9e",
-        "locator": {
-          "kind": "symbol",
-          "name": "_build_provenance_document"
-        }
-      },
-      "id": "RLZ-CNP7YA",
-      "invariant": "INV-4C4TPB",
-      "origin": {
-        "handoffEntry": "E-4C4TPB",
-        "leaf": "261210-GCP-L3"
-      },
-      "rationale": "Pins hashed profileFingerprint, contractSha256, bridgeStats, and hostSeat session telemetry into run_provenance.json.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
-        "content": "sha256:c17b9d712e7bca715d96e6dde3c4e4dd89c73020f7434614bc3049155346333b",
+        "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+        "content": "sha256:c115313db40ec2f6f0a8fdc2d4fce7cb1adc402a97b968465da7aad58f8e5cd8",
         "locator": {
           "kind": "symbol",
           "name": "_finalize_run"
@@ -88,13 +52,49 @@
         "handoffEntry": "E-4C4TPB",
         "leaf": "261210-GCP-L3"
       },
-      "rationale": "Isolates profile_fingerprint(), client.close(), and receipt flushing in finally so errors in one step never suppress provenance.",
+      "rationale": "Isolates profile_fingerprint(), client.close(), and write_strict_handoff errors (HarnessAbort, ValueError, OSError) inline inside _finalize_run so handoff.json I/O errors record evidence_flush_failed without preventing llm_calls.jsonl and run_provenance.json writes (only an error writing llm_calls.jsonl or serializing provenance prevents reaching run_provenance.json).",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
-        "content": "sha256:544b78898afce90b8605cd6c6e7b149431614df720eb7b27e61391e79f868015",
+        "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+        "content": "sha256:c115313db40ec2f6f0a8fdc2d4fce7cb1adc402a97b968465da7aad58f8e5cd8",
+        "locator": {
+          "kind": "symbol",
+          "name": "_finalize_run"
+        }
+      },
+      "id": "RLZ-EDES0A",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-K478W9",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Preserves cross-process prior_logged_call_ids and isolates backend cleanup and receipt flushing for both Round-1 and scoped repair runs.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+        "content": "sha256:67c9885d421bb8449db04ba4de465f0618be3bd6171da3c9ea1ad415d601a089",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_managed_curation"
+        }
+      },
+      "id": "RLZ-GRMQTE",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-4C4TPB",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Owns shared pre-run setup, TerminationRequested handling, and guaranteed _finalize_run cleanup for Round-1 and scoped repair.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+        "content": "sha256:a13bf0510c49e29adb72c87c8c11bfc55096668e81fe84a3e1e4d830907574ab",
         "locator": {
           "kind": "symbol",
           "name": "run_curation_pipeline"
@@ -108,18 +108,157 @@
       },
       "rationale": "run_curation_pipeline removes stale handoff.json on start, orders Stages 0-3 via _execute_stages over BatchModelClient, and delegates backend profile_fingerprint(), client.close(), and llm_calls.jsonl / run_provenance.json flushing (with bridgeStats and optional hostSeat telemetry) to _finalize_run in a finally block.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+        "content": "sha256:1642030677a23167f32b3f78293a7d1d80b8466518e784f2f5df5cb034caaa94",
+        "locator": {
+          "kind": "symbol",
+          "name": "_apply_publication_summary"
+        }
+      },
+      "id": "RLZ-NH73P1",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-4C4TPB",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Records initial publication brief manifests and partial refresh outcomes on CurationRunResult.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+        "content": "sha256:3ab0f2585fa013faeb4a7987218017e5a633098e5c4589ea52613e5339cc11e5",
+        "locator": {
+          "kind": "symbol",
+          "name": "promote_repair_transaction"
+        }
+      },
+      "id": "RLZ-NK1TDG",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Promotes scoped repair via Publisher.promote_and_finalize while RAM-snapshotting and sequentially restoring (write_bytes/unlink) handoff.json, post_mqc_checkpoint.json, and checkpoint_refs.json when not tx.promoted.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+        "content": "sha256:3ab0f2585fa013faeb4a7987218017e5a633098e5c4589ea52613e5339cc11e5",
+        "locator": {
+          "kind": "symbol",
+          "name": "promote_repair_transaction"
+        }
+      },
+      "id": "RLZ-QAMQXF",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-7SXCCJ",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Promotes scoped repair transactions via Publisher while independently snapshotting and sequentially restoring (write_bytes/unlink) handoff, checkpoint, and refs files when not tx.promoted.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+        "content": "sha256:26c378f0c21e9e0d62540233f66f4e5dc0f1ae832a138ba5046e13602e692fc5",
+        "locator": {
+          "kind": "symbol",
+          "name": "_build_provenance_doc"
+        }
+      },
+      "id": "RLZ-V8K2E1",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-4C4TPB",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Builds run_provenance.json pinning profileFingerprint, contractSha256, bridgeStats, briefsManifest, and conditional hostSeat telemetry while omitting handoffDelivered.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
     "1": {
-      "note": "`run_curation_pipeline`, `_execute_stages`, `_timed`, `_finalize_run`, and `_finalize_repair_run` execute Stages 0–3, emit `run_started`/`stage_started`/`stage_completed`/`round_finished` telemetry via `cfg.event_sink`, and unconditionally close the backend and flush `llm_calls.jsonl` and `run_provenance.json`.\n\nAnchor: `run_curation_pipeline`; `_finalize_repair_run`",
+      "note": "`run_curation_pipeline`, `_run_managed_curation`, `_execute_stages`, `_timed_env`, `promote_repair_transaction`, `_build_provenance_doc`, and `_finalize_run` execute Stages 0–3 and scoped repair inside isolated scratch transactions with `Publisher` promotion and rollback, emit lifecycle telemetry via `cfg.event_sink`, and in `finally` isolate backend close and `handoff.json` write errors from provenance flushing.",
       "targets": [
         {
           "anchor": {
-            "blob": "03ace6db49cccbc216be7db35b23b490a0ca6d8b",
-            "content": "sha256:84055123e6e13ded32e6661d37008d0a70c7e16563c07d7f93d6ce4c8c3797ee",
+            "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+            "content": "sha256:3d13b3b3829ab71201991084e4f9f27ab8be96365fe9195218cfeb49fde927fe",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_timed_env"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+            "content": "sha256:3ab0f2585fa013faeb4a7987218017e5a633098e5c4589ea52613e5339cc11e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "promote_repair_transaction"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+            "content": "sha256:fbf27d9fc97efc932b069b27333ca0561f54d4b5738429d7a5b014028b470b08",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_stages"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+            "content": "sha256:67c9885d421bb8449db04ba4de465f0618be3bd6171da3c9ea1ad415d601a089",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_managed_curation"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+            "content": "sha256:a13bf0510c49e29adb72c87c8c11bfc55096668e81fe84a3e1e4d830907574ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_curation_pipeline"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+            "content": "sha256:26c378f0c21e9e0d62540233f66f4e5dc0f1ae832a138ba5046e13602e692fc5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_build_provenance_doc"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bd5879d3dcbf84ecd2f2ce3d171f74450d34d828",
+            "content": "sha256:c115313db40ec2f6f0a8fdc2d4fce7cb1adc402a97b968465da7aad58f8e5cd8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_run"
             }
           },
           "kind": "code"

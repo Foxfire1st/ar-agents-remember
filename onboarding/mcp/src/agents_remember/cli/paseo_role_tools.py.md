@@ -14,10 +14,9 @@ Caller binding decides may-start pairs and sprint/master containment. Starts cal
 
 Closed-recipient resume calls `role_activity.resume_role_agent` with the saved receipt, publishing its identity before native resume. `_started` only builds the start answer and publishes no role facts. The launch-receipt owner publishes before launch/replay. Best-effort publication does not imply host consumption, delivery or task acceptance.
 
-`send_role_message` carries the resolved recipient's role for the
-river (`_carry_resolved_target_role`): the payload builder only sees the call, whose role
-is absent for id-addressed recipients, so the durable receipt's recorded role is set on
-the context variable the completed event reads. Nothing is guessed — with no role on
+On ordinary resolved-recipient deliveries, `send_role_message` carries the resolved recipient's role for the
+river (`_carry_resolved_target_role`): the MCP tool wrapper (`mcp/tools/role_agents.py:43-60`) may start exact-ID context without a role, so the durable receipt's recorded role is set on
+the context variable the completed event reads — except when a guided-pipeline or unresolved-start branch returns earlier (`:233-245`) before attribution and report collection. Nothing is guessed — with no role on
 receipt or call the event stays literal.
 
 
@@ -51,7 +50,7 @@ A delivery that carried held messages answers `ok` with `status` `accepted`, car
 
 ## Feature passthrough, choice metadata and message-time collection
 
-`_agent_override` passes speed `featureValues` through even without an agent/model/effort override, and refuses a model or effort without its agent except for a Bootstrap model/effort-only choice, whose provider comes from the caller’s harness; an explicit agent is preserved. The start answer carries launch-choice metadata, task-document files and any warning beside preparation. `send_role_message` collects the sender's own execution reports before delivery when its receipt matches the bound agent; a collection failure is recorded and returned alongside the delivered message rather than blocking it.
+`_agent_override` passes speed `featureValues` through even without an agent/model/effort override, and refuses a model or effort without its agent except for a Bootstrap model/effort-only choice, whose provider comes from the caller’s harness; an explicit agent is preserved. The start answer carries launch-choice metadata, task-document files and any warning beside preparation. On ordinary resolved-recipient deliveries (after the early guided-pipeline and unresolved-start branches at `:233-245`), `send_role_message` collects the sender's own execution reports before delivery when its receipt matches the bound agent; a collection failure is recorded and returned alongside the delivered message rather than blocking it.
 
 ## Grant-backed leaf preparation and revival
 
@@ -66,7 +65,7 @@ _started delegates receipt-based answer projection to role_start_answer.started_
 The role-message facade, native held ordering, recipient identity, parent containment, scope-sensitive revival and report collection are unchanged by this extraction. This module is not an independent review or task-acceptance owner.
 
 
-`send_role_message` accepts an optional caller-supplied `message_id: str | None = None` (propagated through `_MessageParties`, `_MessageSend.stable_message_id`, `_hold_for_unresolved`, and `_hold_for_seat`'s `attempted_message_id or send.stable_message_id` so deterministic delivery IDs survive filing and held-store admission) and invokes `_maybe_handle_pipeline_message` before unfinished-start holds, pre-flighting held guided-pipeline Curator wakes with `preflight_held_pipeline_intake` and routing non-held pipeline messages to `handle_pipeline_role_message`. `_deliver_or_hold` skips Paseo provider-limit holds for guided-pipeline seats, and `_answer_finished_hold` turns `outcome == 'open-failed'` into a `host-unreachable` refusal.
+`send_role_message` accepts an optional caller-supplied `message_id: str | None = None` (propagated through `_MessageParties`, `_MessageSend.stable_message_id`, `_hold_for_unresolved`, and `_hold_for_seat`'s `attempted_message_id or send.stable_message_id` so deterministic delivery IDs survive filing and held-store admission) and invokes `_maybe_handle_pipeline_message` before unfinished-start holds, pre-flighting held guided-pipeline Curator wakes with `cli/pipeline/intake.py::preflight_held_pipeline_intake` and routing non-held pipeline messages to `handle_pipeline_role_message`. Guided-pipeline receipt updates in `_collect_own_reports` (merging only report-collection fields via `_persist_guided_report_collection`), `_record_held_lines`, and `_note_waiting` route through `PipelineSeatStore.transition`. `_deliver_or_hold` skips Paseo provider-limit holds for guided-pipeline seats, and `_answer_finished_hold` turns `outcome == 'open-failed'` into a `host-unreachable` refusal.
 
 ## Evidence
 
@@ -135,12 +134,8 @@ Architect, Orchestrator and Manager may start Investigator only within their adm
 
 
 
+
 - Upstream held-message ordering (`_deliver_or_hold`, `_hold_for_seat`, `_refusal_answer`) holds behind pending store migrations, bypasses pre-open provider-limit holds for deferred held seats, delegates post-drain responses to `role_held_answers.answer_post_drain_hold`, and attaches readback on `seat-lost`. [14]
-
-
-
-
-
 
 - The public message call uses the imported recipient-resolution owner, report collection, prologue filing and held/native dispatch. Leaf revival compares current grant-sensitive canonical task/contract scope before bridge use.
 
@@ -156,18 +151,11 @@ Architect, Orchestrator and Manager may start Investigator only within their adm
 
 
 
+
 - Readback, provenance and retry advice are extracted without changing receipt identity. [17]
 
 
-
 - Prepared launch and receipt-aware resume publish role facts before their host call. The answer builder projects the saved receipt. Best-effort publication establishes no plug-in consumption. [18]
-
-
-
-
-
-
-
 
 ## The caller's own harness and the override rule
 

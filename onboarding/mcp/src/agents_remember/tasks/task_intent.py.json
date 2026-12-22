@@ -187,12 +187,12 @@
         },
         {
           "anchor": {
-            "blob": "c0c52c086e437a9aad9082aef35501295d0d7092",
+            "blob": "b010ee8be01ebc357101e6b9ccc26a5449598ea9",
             "content": "sha256:2e6fd8672f4ec38c7b0ef2ebd882d4ce4be6f82dac60ca3a52e55dd73b0af217",
             "locator": {
-              "end": 194,
+              "end": 195,
               "kind": "line_range",
-              "start": 152
+              "start": 153
             },
             "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
           },

@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans models, tasks, worktrees, and MCP registration to enforce fail-closed typed RepairDirective admission and strict public review schemas."
+  },
+  "applicability": "Task review models, fail-closed memory-lane record_review validation, and the public task_doc MCP schema.",
+  "conditions": [
+    "Every newly submitted blocking memory ReviewFinding or AddedFinding carries non-empty RepairDirective items validated against an explicit git tree object candidateTree.",
+    "TaskDocReviewInput publishes directives and enforces StrictBool producerChecksConfirmed and StrictInt additionalRounds at the public MCP boundary.",
+    "Code review rounds accept optional boolean producerChecksConfirmed; historical task documents with directives omitted remain readable."
+  ],
+  "exclusions": [
+    "Code-lane blocking findings do not require RepairDirective items.",
+    "Historical persisted task JSON files authored before directives existed remain readable with directives omitted."
+  ],
+  "id": "INV-FDAR22",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest -q mcp/tests/test_memory_review_lane.py mcp/tests/test_task_doc_review_public.py mcp/tests/test_closeout_review_fact.py mcp/tests/test_role_step_up.py mcp/tests/test_role_wire_token_budgets.py mcp/tests/test_role_capsule_audiences.py mcp/tests/test_role_instruction_corpus_policies.py on clean freeze tree baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
+        "M2 Curator reconciliation of BUG-R107@v1 on passed A4 freeze tree baa3a60a19cf4b6f1d5aeef615f635d71f0da023"
+      ],
+      "path": "261112-BUG-L107-curator-handoff-a1"
+    },
+    "handoffEntry": "BUG-R107@v1 §2.1",
+    "leaf": "261112-BUG-L107",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Every newly submitted blocking memory review finding (baseline or amendment) in task_doc(record_review) must carry non-empty typed RepairDirective items validated fail-closed against an explicit readable git tree candidateTree (rejecting commit/blob/tag OIDs), the public task_doc MCP schema must expose the review contract with strict StrictBool/StrictInt admission on producerChecksConfirmed and additionalRounds, historical persisted task documents with directives omitted remain readable, and code review rounds accept optional producerChecksConfirmed.",
+  "supersedes": [],
+  "title": "Blocking memory findings require candidateTree-validated RepairDirectives",
+  "writer": {
+    "at": "2026-12-20T05:44:24+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L107",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122003-0002-4000-8000-261112000107",
+    "task": "261112-BUG"
+  }
+}

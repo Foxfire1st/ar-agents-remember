@@ -116,6 +116,7 @@ when this run would have created the marker (nothing was written), and the case'
 
 
 
+
 - The branch resolution this file performs: explicit argument, code-repository branch, or a refusal. [5]
 - The bounded unborn-repository repair path and its refusal. [6]
 - The recorded authority's consumers: first-baseline adoption and branch mutation. [7]

@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "93422734e14358c28d0f6bb6258a6d033fe75e94",
-        "content": "sha256:51a8a3153887ecf776503d5d9ca8831bb2b6b7e2c6b84b29925f06c8901fccbe",
+        "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
+        "content": "sha256:9ad9655454efd63103f1aa7e93d02c870abe7af91bf2e1170e45a93a866e4282",
+        "locator": {
+          "kind": "symbol",
+          "name": "StopReason"
+        }
+      },
+      "id": "RLZ-602795",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Declares UNSTRUCTURED_REVIEW_DIRECTIVES and maps it into MODEL_STOP_WORDS for legacy unstructured verdicts.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
+        "content": "sha256:36aeeb517c3102f2089ce162146307e418019147b10fd84d2ec65857a3f1a471",
         "locator": {
           "kind": "symbol",
           "name": "PipelineEventSink"
@@ -16,20 +34,87 @@
         "handoffEntry": "BUG-R101@v2 R3",
         "leaf": "261112-BUG-L101"
       },
-      "rationale": "Defines the narrow optional PipelineEventSink Protocol and best-effort emit_pipeline_event helper inside the existing 24-module application/curation_pipeline package.",
+      "rationale": "Defines the narrow optional PipelineEventSink Protocol and best-effort emit_pipeline_event helper inside application/curation_pipeline/config.py.",
       "role": "primary-authority"
     }
   ],
   "references": {
     "1": {
-      "note": "`PipelineConfig` requires absolute caller-supplied paths, non-blank `authorization_ref`, and optional `event_sink`; `PipelineEventSink`/`emit_pipeline_event` provide best-effort live telemetry; `StopReason` and `MODEL_STOP_WORDS` fix the end-word vocabulary.\n\nAnchor: `PipelineEventSink`; `PipelineConfig`",
+      "note": "`PipelineConfig` requires absolute caller-supplied paths, non-blank `authorization_ref`, and optional `event_sink`/`writer_lease_held` (with `allow_developer_raise` retired); `PipelineEventSink`/`emit_pipeline_event` provide best-effort live telemetry; `StopReason`, `MODEL_STOP_WORDS`, and `HarnessAbort` (with `overflow_kind`) fix the end-word vocabulary; `merge_strip_roots` deduplicates strip roots.",
       "targets": [
         {
           "anchor": {
-            "blob": "93422734e14358c28d0f6bb6258a6d033fe75e94",
-            "content": "sha256:60700445b4f8824cf5dd76f9408b6b2fb07285933f65c81f4fedeb92d567f294",
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
+            "content": "sha256:9ad9655454efd63103f1aa7e93d02c870abe7af91bf2e1170e45a93a866e4282",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "StopReason"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
+            "content": "sha256:6559931dae58bdd850986a011c669ee1108ea9a51b0d9213e7d3a556bb28d711",
+            "locator": {
+              "kind": "symbol",
+              "name": "MODEL_STOP_WORDS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
+            "content": "sha256:fbd142061f5a07acb39f2c6e873bdc879f5b5aa88d0fac3fff63c9959807434e",
+            "locator": {
+              "kind": "symbol",
+              "name": "HarnessAbort"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
+            "content": "sha256:36aeeb517c3102f2089ce162146307e418019147b10fd84d2ec65857a3f1a471",
+            "locator": {
+              "kind": "symbol",
+              "name": "PipelineEventSink"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
+            "content": "sha256:df9a6395024c65b96bf44453e118929261646e482a8a9472f638a3fe0517df6e",
+            "locator": {
+              "kind": "symbol",
+              "name": "emit_pipeline_event"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
+            "content": "sha256:71289ed403a7161346601b19692efa58ebc05958b2b5564b0d36f272a0f90ca3",
+            "locator": {
+              "kind": "symbol",
+              "name": "PipelineConfig"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
+            "content": "sha256:1bbc605bdcd2c64d6661427797faf5e3cd4a89b0e23116b5796e818e5defe9cb",
+            "locator": {
+              "kind": "symbol",
+              "name": "merge_strip_roots"
             }
           },
           "kind": "code"
@@ -37,14 +122,15 @@
       ]
     },
     "2": {
-      "note": "`SUPPORTED_ITEM_KINDS` maps all 15 AR worklist item kinds to their owning 4-stage pipeline handler.\n\nAnchor: `SUPPORTED_ITEM_KINDS`",
+      "note": "`SUPPORTED_ITEM_KINDS` maps all 15 AR worklist item kinds to their owning 4-stage pipeline handler.",
       "targets": [
         {
           "anchor": {
-            "blob": "93422734e14358c28d0f6bb6258a6d033fe75e94",
-            "content": "sha256:60700445b4f8824cf5dd76f9408b6b2fb07285933f65c81f4fedeb92d567f294",
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
+            "content": "sha256:3deb3e5341f5acb5d7b4d5b2c72c6fb27cb461b1882f2e29b7ddaed29988dfe7",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "SUPPORTED_ITEM_KINDS"
             }
           },
           "kind": "code"

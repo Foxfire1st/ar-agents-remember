@@ -1,0 +1,205 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/coherence.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+        "content": "sha256:b6774707fa86c66ea2a63474e647e87ffb32f09bdc291b6f0d96665e143afea0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_offending_candidates"
+        }
+      },
+      "id": "RLZ-1HF4D2",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Isolates matched rejected coherence judgments by exact target and 0-based submitted judgments[idx] index while falling back to all candidates when refusal problems cannot be localized.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+        "content": "sha256:737ed2642196b596327d2f0719aa9d2a21113c6d3d025ed5ff6434e08a168e76",
+        "locator": {
+          "kind": "symbol",
+          "name": "_judge_coherence_batches"
+        }
+      },
+      "id": "RLZ-7XX87W",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-0GBWN7",
+        "leaf": "261112-BUG-L108"
+      },
+      "rationale": "Routes multi-candidate coherence judgment batches through ordered recursive halving.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+        "content": "sha256:087aad0d64660d00becfb261acf34ed8006166111f0f82ff256f519032978842",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_coherence"
+        }
+      },
+      "id": "RLZ-P03TM2",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Emits curator_coherence gate_checked events with candidate and judgment counts.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+        "content": "sha256:6384a532d7db41b4cb0eb236bb264e829dea481eacc052a72b09bb2e1e407807",
+        "locator": {
+          "kind": "symbol",
+          "name": "_validate_coherence_evidence_ref"
+        }
+      },
+      "id": "RLZ-ZVKN20",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-7SXCCJ",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Validates coherence evidenceRef paths against EvidenceRef and AR's resolver and records judgment-time SHA-256 evidence digests.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_CoherenceEnv`, `_run_coherence`, and `_judge_coherence_batches` prepare coherence candidates, collect Git-diff ground-truth facts (threading Stage 0 `file_diffs`), judge them through dual-bound `run_packed_batches`, validate `closeoutReady`, and emit `gate_checked` telemetry.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+            "content": "sha256:6e350da1094a11c6ef6945fb2909647b19d94765515a105fc03d4179c7a97541",
+            "locator": {
+              "kind": "symbol",
+              "name": "_CoherenceEnv"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+            "content": "sha256:087aad0d64660d00becfb261acf34ed8006166111f0f82ff256f519032978842",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_coherence"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+            "content": "sha256:737ed2642196b596327d2f0719aa9d2a21113c6d3d025ed5ff6434e08a168e76",
+            "locator": {
+              "kind": "symbol",
+              "name": "_judge_coherence_batches"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_verify_digests`, `_validate_coherence_evidence_ref`, `_judge_one_coherence_batch`, and `_absorb_judgments` verify `evidenceRef` paths via `EvidenceRef.parse` and AR's resolver, reject ground-truth contradictions, bind judgment-time SHA-256 digests, abort `CHECKPOINT_DRIFT` on evidence mutation, and halve missing-candidate retries with truth-derived `evidenceRef` hints.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+            "content": "sha256:c888f0973f43fb06ed0cf44dcd292358e6816a351b2aab702620a3a10c4e9b08",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_digests"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+            "content": "sha256:6384a532d7db41b4cb0eb236bb264e829dea481eacc052a72b09bb2e1e407807",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_coherence_evidence_ref"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+            "content": "sha256:d8e5edff3f155ce5e3556146613907c3c9458581dedf99e3bbfb7dbc551f5c43",
+            "locator": {
+              "kind": "symbol",
+              "name": "_judge_one_coherence_batch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+            "content": "sha256:545347fa55fe7b17cff3d6ce670c8c3bab0adceb4af45d8a8522cdeee514a73c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_absorb_judgments"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_changed_memory_files`, `_offending_candidates`, and `_publish_coherence` list changed memory paths via `git status --porcelain -z`, publish with round-scoped `delivery_attempt` and `expected_evidence_digests`, abort `CHECKPOINT_DRIFT` on drift, and on refusal re-judge matched offending candidates (falling back to all candidates when a refusal cannot be localized).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+            "content": "sha256:cbf4b422d219ef4b930d3d9dab91aae5b7d6620d27cc91c2fcb663b9d50e9c91",
+            "locator": {
+              "kind": "symbol",
+              "name": "_changed_memory_files"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+            "content": "sha256:b6774707fa86c66ea2a63474e647e87ffb32f09bdc291b6f0d96665e143afea0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_offending_candidates"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "18262ede173edbc7d0c1055428492a9d502f50cf",
+            "content": "sha256:09a3306f427d56069c083a334555a755615f6ec203a05c7b70b1ee689c56f71c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_publish_coherence"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

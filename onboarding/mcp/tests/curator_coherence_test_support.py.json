@@ -3,7 +3,7 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The fixture writes a complete leaf/master/sprint lineage and returns the architect's exact sprint reference.",
+      "note": "The fixture writes a complete leaf/master/sprint lineage (using `\"atomic\"` mode only when `contract.parent_contract_path` matches an existing `canonical_series` file at `:45-56, 72`, else `\"organizational\"`) and returns the architect's exact sprint reference.",
       "targets": [
         {
           "anchor": {
@@ -72,7 +72,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08f02e59890d338defe20d77281f954eb41a8ef8",
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
             "content": "sha256:3eba8b4985edf95ba33303032de19019afd2241ecc4694472ccb6b1f8391b648",
             "locator": {
               "kind": "symbol",
@@ -89,12 +89,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
-            "content": "sha256:9d08012c7c3cc98ff260023e23a52cd97a4d71a4482b0c2d4c54c2f94d6498f9",
+            "blob": "ecc25a38279807279fa1c1ec475d496861bf0ae6",
+            "content": "sha256:aa56d27d9e2bdc258a9ae51c3715803e8d642201fcecd9a24a373b3ce3374819",
             "locator": {
-              "end": 429,
+              "end": 498,
               "kind": "line_range",
-              "start": 423
+              "start": 492
             },
             "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
           },
@@ -102,12 +102,12 @@
         },
         {
           "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
-            "content": "sha256:8917dec0b7455370e75e57f01362ba867f000b790a1b87bd49fe97a6f9aa54e6",
+            "blob": "ecc25a38279807279fa1c1ec475d496861bf0ae6",
+            "content": "sha256:a92319b97b748b86fa2a090cd4f0c48e9ae0a07c514f8b7c8d68781600f22199",
             "locator": {
-              "end": 465,
+              "end": 529,
               "kind": "line_range",
-              "start": 439
+              "start": 499
             },
             "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
           },

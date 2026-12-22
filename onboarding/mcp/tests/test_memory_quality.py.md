@@ -39,9 +39,13 @@ No configured domain evidence applies to the file-local claims above.
 The retained source anchors below support the fixture roles and assertion boundaries described above. They identify current behavior, not a request to restore historical test counts or percentage targets.
 
 - Current repaired metadata and historical removal behavior are covered by the census regression helper. [1]
+
 - A repaired current mapping is accepted even when the historical card named an old source. [2]
+
 - A removed historical card remains an absent row without a removal blocker. [3]
+
 - A moved card retains old and new census rows with absent and present final states. [4]
+
 - Entity catalog alignment rejects orphaned fingerprint before code rails. [5]
 - Entity catalog alignment accepts one fingerprint per inventory entry. [6]
 

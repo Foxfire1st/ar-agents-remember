@@ -221,12 +221,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4e3376aa3731943f2167c379cf90bf7793dc4669",
+            "blob": "f95c5391670804755e2aa6f51f3e3dce7a175cf4",
             "content": "sha256:a5b2d69de905a95d34d8c7d4aa06e4005b38c23fc3a8fa935e579395f0314748",
             "locator": {
-              "end": 432,
+              "end": 426,
               "kind": "line_range",
-              "start": 327
+              "start": 321
             },
             "path": "mcp/src/agents_remember/application/task_docs/task_doc_tools.py"
           },
@@ -408,12 +408,12 @@
       ]
     },
     "21": {
-      "note": "Manager guidance distinguishes native stage publication from explicit correction and organizational-master completion.",
+      "note": "Manager guidance distinguishes native stage publication from explicit correction and organizational-master completion.\n\nAnchor: `task_doc set_status`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:fa893e4431b3ccf54666c3faffc086072c2efa58e51d72b13e17f2b691ca984d",
             "locator": {
               "end": 16,
               "kind": "line_range",

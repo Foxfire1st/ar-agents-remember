@@ -276,7 +276,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "60ebcf4382a97ab14887db042bc8c49f1387cca3",
+            "blob": "3a714d55e44bd85c838d29396654ee03c90b174c",
             "content": "sha256:a8332bd7e59b81034de5ccb4ece4be68e2b54b10cbb8306e29069da599618107",
             "locator": {
               "kind": "symbol",
@@ -293,7 +293,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4b4f77a811022df3aff9df3682d2fd8abed66210",
+            "blob": "63ddd7b89e446cedfe8d3967873d38e4d38413e1",
             "content": "sha256:78d7ff988ea8a2487021fd23b3ef8cb706b2be89621f6fb62ff36662ff84526a",
             "locator": {
               "kind": "symbol",
@@ -310,7 +310,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4b4f77a811022df3aff9df3682d2fd8abed66210",
+            "blob": "63ddd7b89e446cedfe8d3967873d38e4d38413e1",
             "content": "sha256:83dc3d5d9258c885b9054f7ede52253c2c01c2ef1894983e70bfcdbf5e12fda4",
             "locator": {
               "kind": "symbol",
@@ -327,10 +327,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4b4f77a811022df3aff9df3682d2fd8abed66210",
-            "content": "sha256:9e233a18b71a6bb1f1251eb3caf27d2cd02e55c19246eb295667b66a7b6b5173",
+            "blob": "63ddd7b89e446cedfe8d3967873d38e4d38413e1",
+            "content": "sha256:fa9ed198ff61876ad6e3878327a6a8574f9a65cfc8dbffbb08933a6328813b3b",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "AgenticSettings"
             },
             "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
           },

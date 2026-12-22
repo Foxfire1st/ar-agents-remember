@@ -28,19 +28,7 @@ A tool result is first validated through `tools/tool_registry.py::TOOL_RESPONSE_
 
 tools/public_roster.py owns the advertised 44-name ordinary tuple and tools/tool_registry.py maps current names to their response models. tools/role_tool_scope.py owns `ROLE_TOOL_ALLOWLISTS`, the canonical per-role allowlist: each of its nine entries (including `consolidator` with 13 tools) is an ordered subsequence of that tuple, together they cover it, and both the role-bound task server and the seat's preapproval policy (currently for Codex seats) read it. tools/tool_schema_compaction.py exports `compact_tool_schema`, a pure, stdlib-only, non-mutating JSON-Schema-aware helper that strips only schema-level `title`, redundant `default: null`, and immediate top-level `$defs` model-level `description` strings while preserving literal `title`/`default`/`description` property names, `required`, constraints, combinators, `$ref`, and non-null defaults; `mcp/server.py::_compact_server_tool_schemas` invokes it before role narrowing without altering runtime Pydantic validation. These are model-layer wire vocabulary and pure schema transforms, not live execution or advertisement. Native role start/set/message, receipt-tracked retirement and knowledge read/diff/integrity remain; removed terminal, inbox, gate, readiness, manager-nudge and internal spawn response registrations do not survive here.
 
-The current ordinary public source roster has 44 names, including mounted knowledge_write, user_settings_init, citation_note_revision and explainer_control; the earlier41-name and pre-sync R11142-name compositions remain historical source epochs. SHAPED_TOOL_BOUNDS carries final task/landing/role delivery rows, including `worktree_sync` at 550 tokens and direct_execution_grant at150 tokens with no raw interim-map entry. Some other shaped tools retain raw L111 interim-map spellings, so final assembled rows, bound lookup and interim_leaf_for are not interchangeable observations. TaskDocResponse is the rich whole model: structured boundary refusals (`ok=False` with a nonblank `code`) may lack parsed identity, successful writes still require it, checklist-read models/steps are gone, and optional phrase, by-file, synchronization-error and fact-report fields support surviving operations. `KnowledgeWriteResponse` also declares optional `violationCount`, `writtenCount`, `writtenTruncated`, `removedCount`, and `removedTruncated` alongside bounded list fields. WorktreeSummary adds an optional taskDocumentCopies notice, not exhaustive copy equality or mutation permission. Model declarations and illustration labels are not universal observed maxima or acceptance.
-
-> **Retained historical source account — superseded by the current route account:**
-> A tool result is first validated through `tools/tool_registry.py::TOOL_RESPONSE_MODELS`. `tools/tool_response.py::finalize_tool_response` optionally enriches the validated envelope, serializes it with absent optional fields omitted, and finalizes token accounting. The application boundary then constructs the answer delivered to an agent: `application/tool_response.py::complete_tool_response` selects a supplied compact answer or, by default, strips `tokens`, `tokenizer`, `tokenCountExact`, and `operation` and truncates long lists from the finalized whole result. It translates the selected answer's `nextStep` into `next`, records the whole result where possible, and applies the delivered-answer bound. A supplied projection does not automatically inherit whole-result enrichment. Dashboard and command-line consumers retain the whole-result path. Consequently, token fields belong to the modeled whole result and log accounting; they are not promised on the delivered agent answer.
-
-> Retained L109 incoming interim-policy account; finalized L111 shaped bounds below supersede its L1114000 claim:
-> The answer policy is presently mixed rather than uniformly final: L100's `retire_child` and `role_start_set`, and L111 tools, retain named interim rows at 4,000 tokens; `role_message` and `server_info` have explicit 4,000-token exceptions. L110 memory/coherence tools now have `SHAPED_TOOL_BOUNDS` between 400 and 1,500 tokens, including 850 for curator coherence. Retained drift/migration bound entries do not advertise removed tools. L112 final rows assign `runtime_install` 600 tokens and `dispatch_agent` 1,500. Lookup checks exceptions, shaped bounds, interim ownership, then finalized task rows (including L109 and L112), and otherwise returns the 4,000-token net. General lists have a 20-entry cap; status projections use a 10-entry cap where selected, and overflow has a separate 400-token short form. These are source declarations, not a fresh measurement that every delivered answer meets them. Logging failure is reported without failing the underlying call.
-
-> **Retained historical source account — superseded by the current route account:**
-> Historical pre-L113 registry account, not current membership or response-registry evidence: `tools/public_roster.py` declared the advertised tuple once, independently of live registration and response-model registration. Its then-current literal contained 41 names, including the added `retire_child` and `role_start_set`; their response models are registered without restoring the other retired operations. `PUBLIC_TOOL_RESPONSE_MODELS` filters the full registry by the explicitly declared internal compatibility names. Those internal rows include trusted session, inbox, gate, readiness, and manager-nudge builders; their presence does not advertise public tools. The public knowledge family is `knowledge_read`, `knowledge_diff`, and `knowledge_integrity_check`. Provider operations, the former knowledge mutations/projection, and status-change wait are not entries in the present public tuple.
-
-> **Retained historical source account — superseded by the current route account:**
-> The answer policy is presently mixed rather than uniformly final: L100's `retire_child` and `role_start_set`, and L109/L111 tools, retain named interim rows at 4,000 tokens; `role_message` and `server_info` have explicit 4,000-token exceptions. L110 memory/coherence tools now have `SHAPED_TOOL_BOUNDS` between 400 and 1,500 tokens, including 850 for curator coherence. Retained drift/migration bound entries do not advertise removed tools. L112 final rows assign `runtime_install` 600 tokens and `dispatch_agent` 1,500. Lookup checks exceptions, shaped bounds, interim ownership, then L112 final rows, and otherwise returns the 4,000-token net. General lists have a 20-entry cap; status projections use a 10-entry cap where selected, and overflow has a separate 400-token short form. These are source declarations, not a fresh measurement that every delivered answer meets them. Logging failure is reported without failing the underlying call.
+The current ordinary public source roster has 44 names, including mounted `knowledge_write`, `user_settings_init`, `citation_note_revision`, and `explainer_control`. `SHAPED_TOOL_BOUNDS` carries final task/landing/role delivery rows, including `worktree_sync` at 550 tokens and `direct_execution_grant` at 150 tokens with no raw interim-map entry. Some other shaped tools retain raw L111 interim-map spellings, so final assembled rows, bound lookup, and `interim_leaf_for` are not interchangeable observations. `TaskDocResponse` is the rich whole model: structured boundary refusals (`ok=False` with a nonblank `code`) may lack parsed identity, successful writes still require it, checklist-read models/steps are gone, and optional phrase, by-file, synchronization-error, and fact-report fields support surviving operations. `KnowledgeWriteResponse` also declares optional `violationCount`, `writtenCount`, `writtenTruncated`, `removedCount`, and `removedTruncated` alongside bounded list fields. `WorktreeSummary` adds an optional `taskDocumentCopies` notice, not exhaustive copy equality or mutation permission. Model declarations and illustration labels are not universal observed maxima or acceptance.
 
 Over-bound answers keep the exact available result locator and the final cut hint. The shared short-form fitter keeps declared whole values or fitting names and sizes for omissions. Fitting outcome and next-action fields precede the locator in the delivered answer. The guard fits error text before warning text and warning text before optional scalars. A cut warning keeps its prefix and `warningCut`, or the marker alone when no text fits. The role_start bound is 600 tokens, and the role_message exception applies a 4,000-token bound. The [declared-field helper](tools/tool_answer_short_fields.py.md) owns the tool/outcome declarations and their type checks.
 
@@ -60,9 +48,6 @@ DirectExecutionGrant is external task-local authority; observer directGrant is d
 
 The recorded-meaning review models separate eligible steps, readable none and unavailable history. Each step keeps authored effect and own judged revision; old family omissions remain explicit and half-recorded rows are invalid. Subject payloads require the field, task context supplies it empty, and outline labels carry the same state/order independently of change-kind facts.
 
-> **Retained historical source account — superseded by the current route account:**
-> Memory-quality response codes reach the shared shaping guard without a model length ceiling; malformed/over-long codes are converted there with whole-result custody, not raised first. The current tool-answer interim map explicitly assigns `direct_execution_grant` to L111. No response-model, tool-roster or semantic-acceptance owner moves.
-
 **Envelope and vocabulary ownership.** `base.py` distinguishes `extra="forbid"` package-owned contracts from `extra="allow"` intentional detail surfaces. Both envelope families declare `ok`, token metadata, optional producer/contract `nextStep`, answer-carried `next`, optional log location/error and the optional `buildCurrentness` reading, without notifier banners. `StaleBuildRefusalResponse` is the strict `code`/`error` envelope that validates the shared `server-build-stale` dispatch refusal in place of a writer's own response model. Flexible envelopes also recursively reject the reserved snake-case decision keys, preserving the camelCase decision vocabulary without rejecting unrelated detail. `ResponseEnvelope` names their union. Nullable fields omitted by `exclude_none=True` need optional defaults. Inherited policy requires explicit nested owned models, or a narrow `model_validate` adapter, rather than silently treating arbitrary dictionaries as owned contracts.
 
 The enduring vocabulary rule is one declaration consumed by producers and readers. Ownership can be at a producer or at this lower wire layer when importing the producer would create a cycle. Worktree lifecycle and guidance aliases now live in `models/worktree.py`; Git state/freshness and readable memory mode are imported from their kernel owners. The leaf-reference refusal vocabulary (`LeafRefStatus`) and its type-derived `VALID_LEAF_REF_STATUSES` membership set are owned by `worktrees/leaf_refs.py`; no model in this package consumes them. The historical drift-repair examples explain why a copied status set can reject a producer's real payload after its operation already occurred; they do not establish present exhaustive coverage.
@@ -71,8 +56,7 @@ The enduring vocabulary rule is one declaration consumed by producers and reader
 
 **Offline token accounting.** `tokens.py` constructs the default exact `o200k_base` counter at module scope. Before loading the encoding it verifies the shipped vocabulary's presence, supported encoding name, and SHA-256. Only then does it temporarily point `TIKTOKEN_CACHE_DIR` to the verified file's parent, under a reentrant lock, restoring the previous environment value afterward. The filename is derived from the source URL's SHA-1 cache key. Verification must precede the library load: the inherited intent is to refuse missing or byte-wrong package data rather than permit a startup download or rewrite. The lock coordinates participating callers only; unrelated threads can still observe or modify the process-global environment. `ApproximateTokenCounter` exists as a separately selectable implementation, but the default exact counter does not automatically fall back to it on vocabulary failure. Whole-result accounting includes its metadata through a stable-count loop.
 
-> **Retained historical source account — superseded by the current route account:**
-> **Task, structural, and native role identities.** `TaskDocumentRef` is a frozen repository-qualified JSON task-document identity, hashed by repository and normalized confined path. Repository identity prevents cross-repository collisions; task altitude remains topology-owned. `TaskScopedReaderContext` adds the canonical absolute enclosure contract address rather than a provider actor/workspace identity. `task_document.py` owns `MasterExecutionNature` (`organizational|atomic`). Structural agent/gate contracts separate public task/role outcomes from internal runtime correlation and occupant identity.
+**Task, structural, and native role identities.** `TaskDocumentRef` is a frozen repository-qualified JSON task-document identity, hashed by repository and normalized confined path. Repository identity prevents cross-repository collisions; task altitude remains topology-owned. `TaskScopedReaderContext` adds the canonical absolute enclosure contract address rather than a provider actor/workspace identity. `task_document.py` owns `MasterExecutionNature` (`organizational|atomic`). Structural agent/gate contracts separate public task/role outcomes from internal runtime correlation and occupant identity.
 
 `role_agents.py` and `role_launcher.py` own single/set role starts, messaging and launcher request/response shapes. Start and message statuses admit held delivery, and `RoleMessageRefusal` declares `"seat-lost"` for lost held-seat openings. A direct start may carry the product notice report with delivery state, file paths, hold ID or problem; set responses carry per-seat results, and message responses carry held-message identity, waiting counts, live `recipientAgentId`, and `bindingConfirmation` when opening a held seat. Calls declare replacement and held-message withdrawal operands. The dashboard launcher can submit `agentOverride.modeId`. A launcher options request can select one model by giving both `agentId` and `modelId`. The same request can set `refreshCatalog` for a catalog read. Role-start tool inputs omit a mode. The host decides whether to apply a mode, while the shared launch selector refuses permission-bearing feature overrides. `structural/agent.py` separately restores `RetireChildRequest` and `RetireChildResponse` for native receipt-tracked retirement; original-starter authorization belongs to `cli/role_retire.py`. The inherited native-launch intent separates canonical task/workspace identity, explicit requested model/effort/mode/feature choices, per-choice provenance, and actual host observations. Requested immutable `sessionOptions` are not proof that the host observed mode or service tier. Dynamic validation and launch/replay behavior belong to the native launcher owners, not these schemas. This proposal does not independently certify that full launch path.
 
@@ -131,8 +115,6 @@ The subject catalogue carries invariant/family identity, label and `before_only|
 
 Current tree review requires the judgment pane rather than projecting supporting-record channel bags, curator-assessment displays or applicability summaries. The pane carries this leaf’s selected-subject history rows in attempt order and proof entries with authored facets and after-code currentness; these are not executed proof results or inferred semantic conclusions. Measured no judgment and unreadable history remain distinct. Task context has no selected knowledge subject and reports unavailable judgment rather than an empty successful collection. The judgment model requires nonempty rows exactly in its rows state and keeps proof currentness separate from execution.
 
-Historical pre-L57 record-availability/applicability DTO account, not a current tree-review payload: Record availability retains six classes and five states: recorded, none-recorded, unavailable, not-measured, not-selected. Counts exist only for counted answers; positive/zero requirements follow the state, and unanswered channels name what would produce an answer. An unreadable individual remains named beside available siblings. Applicability labels require their recorded references, keep direct/historical subject identity explicit, and partition every supplied record across six treatments. Related family context carries true subject, recorded relationship, author/role and references without importing judgment content. An absent optional treatment means unstated treatment, not unrelatedness.
-
 Lifecycle assessment currentness remains a separate contract, not a tree-review assessment-display channel: failed measurement is unavailable, a measured disagreement is stale even if other axes remain unmeasured, complete matching coverage is current, and missing coverage is not-measured. The low-level equality comparison remains separate from this measurement-aware projection. Subject counts partition entries and derive status in stale → unavailable → unresolved → not-measured → current precedence; no recorded assessment is the separate none-recorded state. The former tree-review assessment display is removed; this does not retire authored lifecycle assessment records. Submission is display-only, with stale-disable coupling; its dispositions confer no approval. Previous binding names only the replaced display, and absence supplies no invented previous generation. Recorded-history selection addresses the leaf's published record; live selection is the absent-history case.
 
 Collection pages distinguish selection totals from walk totals and require a continuation for a remainder. Refused pages carry a separate refusal rather than zero counts. Family context distinguishes recorded/not-recorded/not-resolved/unreadable, preserves authored guarantees and exact membership occurrences, and reports a true no-family-recorded zero separately. Roster `complete` describes the walk: only a complete first page can be checked as the whole roster; a complete continued final page carries only its own share. Member-source locator states share a producer/validator rule. Anchor observations may carry resolved ranges only on exact recorded blobs; unsupported, missing, different and unrequested observations remain distinct.
@@ -155,31 +137,9 @@ Owned stable fields belong in strict contracts. Flexibility is justified by inte
 
 Proofs describe what a test demonstrates, not whether it passed or whether an invariant holds. Currentness uses the named code tree; no-code-tree realized invariants remain unverifiable rather than receiving HEAD. Currentness failure stays visible without refusing the read. Registration absence and selector absence are different questions, neither a no-impact judgment. Partial reads/diffs/indexes and omitted patches must remain explicitly bounded. Authored claims, mechanical observations, judgments, storage acceptance and publication approval are separate responsibilities; no structural success, empty actionability count, matching digest, or valid DTO supplies another owner's semantic verdict.
 
-## Historical And Verification Limits
-
-All original reference identities and excluded metadata remain under parent custody. This body replaces incremental chronology with responsibility and policy; retained old references do not acquire current proof truth. The full supplied card was read in consecutive bounded chunks and its bytes matched the supplied SHA-256. HEAD matched the supplied source commit. This was source inspection only: no tests, product imports, runtime launches, network calls, sync, publication, or edits occurred, and no fresh execution or acceptance verdict is claimed.
-
-The KS canonical-database writer history is retired by MIK-R26, including command batches, label edits, stored-anchor construction, snapshot preparation/publication/disposal, structural dataset merge/reconciliation, portable import/export, route mutation, envelope facets, stored detection, supporting records, authored-effect/change-set composition, registered-scope/family-integrity composition, and generated projection. Its enduring intent remains distinct: resolve and compare exact admitted identity instead of trusting remembered digests; seal context and recheck below bypassable constructors; keep expected-present/expected-absent explicit; never let caller content confer authorship or acceptance; separate logical identity from frozen file identity; distinguish incomplete staging from unconfirmed publication durability; carry explicit discard authorization rather than infer disposability; and report only structural merge facts, never correctness.
-
-Historical merge intent distinguished supplied versus unique resolved bases, complete changed-table/operation coverage, exact engine-attributed rows versus row-less referential conflicts, and non-inferred conflict counts. Retraction depended on arriving insertion rather than the code alone; row-less decisions could not overwrite, and ordered one-row reconciliation sequences retained earlier authored decisions without becoming a side-preference policy. Portable intent required exact source/destination expectation, complete empty-inclusive table coverage, verified identity separate from publication, canonical artifact validation, and no acceptance inferred from transferred accepted state. Removed routes are not resurrected by these reasons.
-
-Historical facet, evidence, effect, detection and pipeline intent separated content from admission provenance, interpretation from verdict, stored designation from latest inference, evidence coverage claims from execution observations, preservation from effect, and grouping/actionability from closeout readiness. It retained exact opaque references, unresolved references as values, closed effect labels with split/merge cardinality, no generated semantic summary, declared scope/policy and per-side relationship provenance, explicit no-record states, and zero-actionable as necessary but insufficient. Detection distinguished both-declared/union-with-probe/trigger-only input sets, required recorded order and limitations, kept unresolved retention separate from empty manifests, and prohibited rewriting original signals on currentness reads. These are inherited semantic intentions of retired surfaces, not claims that their old constructors or producers exist now.
-
-Named limits remain: reference numbered 199's former `candidate.py` extent is explicitly unresolved historical evidence and supplies no current command-union guarantee. External KS-R02, KS-R07, KS-R08 and Doc12/Doc13/Doc14 rulings and requirement packets were not independently inspected here. The old ICR-R24 account that the TypeScript mirror lacked movement fields is historical; present dashboard adoption was not adjudicated. The capsule ten-role digest observations, sixteen pre-existing layer violations, 165-of-213 context failures, 62/73/84-model or tool censuses, nine-to-two strict-model sweep and its dismissals in `notes/reports/260918-TSIP-L4-worker-report.md`, and twelve-versus-two merge recovery attempts are historical candidate-specific observations, not fresh acceptance. Their old reports/receipts were not inspected. The historical wire-vocabulary test module is not fresh exhaustive protection; this proposal did not collect or execute tests. Pre-cutover statements that runtime consumers were absent are historical and must not override current text-format ownership. Old native readiness, hosted-protocol, delivery, landing, quality, memory and whole-build claims likewise supply no new certification.
-
-Legacy final-output receipts and sync rebindings remain readable under their explicit v1 classes. Their original verdicts are retained, but exact reviewed memory-tree evidence was not recorded and therefore cannot establish v2 tree-pair coverage. `worktree_status_wait` and its response are historical; a retained lifecycle wait literal is not a mounted replacement operation. Historical union sizes, source line counts, rail repairs, delivery dates, and fixture hashes describe their old witnesses only.
-
-## Historical Reference Provenance
-
-These retired source accounts preserve earlier intent only. Their former citation numbers are inert, not current source guarantees.
-
-- Historical pre-L57 reference account only; the named supporting-record acquisition/availability/applicability owner is removed, not a current wire guarantee: **The availability vocabulary, its five states and the validator that refuses a favourable default.** (historical reference 4; retired in L57)
-
-- Historical pre-L57 reference account only; the named supporting-record acquisition/availability/applicability owner is removed, not a current wire guarantee: **The owner that resolves every channel, so the vocabulary has a producer and not only a shape.** (historical reference 6; retired in L57)
-
 `knowledge/review_evidence.py`, `knowledge/review_evidence_read.py` and `knowledge/review_frame.py` declare the packet, read-receipt and frame shapes the application owners return: comparison binding and collections, finite limits and measurements, supplemental receipts, claims and coverage, frame manifest and atomic pointer, drafts, reclamation receipts, and the opening, staleness and regeneration answers. Model validation establishes the declared shape and the consistency checks it implements; it observes no execution, truth or acceptance.
 
-**L184.** The role-message answer model gains the reset time a limited recipient's hold reports.
+The role-message answer model carries the reset time a limited recipient's hold reports.
 
 ## The one-call setup contracts
 
@@ -191,41 +151,29 @@ These retired source accounts preserve earlier intent only. Their former citatio
 
 ## Curated-pipeline wire and telemetry models
 
-`models/curation_pipeline/` (rank 2) defines immutable frozen dataclasses and closed `Literal` vocabularies for the curated pipeline without importing services or backends: `BackendKind` (`"host_seat"`, `"openai_compatible"`) and `StopReason` in `kinds.py`; `HostSeatProfileConfig` (required `max_context`, `reuse_session=True` default, `max_tokens`, `effective_max_items_per_batch`), `OpenAICompatProfileConfig` (required `max_context`, `effective_max_items_per_batch`), `CuratorPipelineProfile`, and `CuratorPipelineSettings` in `profiles.py` (importing all five single-statement defaults `DEFAULT_HARNESS_OVERHEAD_TOKENS`, `DEFAULT_MAX_TOKENS`, `DEFAULT_TIMEOUT_SECONDS`, `DEFAULT_MAX_ITEMS_PER_BATCH_OPENAI`, and `DEFAULT_MAX_ITEMS_PER_BATCH_HOST_SEAT` from `kernel._agentic_settings_core`); `LLMCallRequest` and `LLMCallResult` in `calls.py`; and `DeterministicAlignmentRecord`, `QuoteDowngradeRecord`, `DroppedChunkError`, and `PipelineRunSummary` in `records.py` (all re-exported by `models/curation_pipeline/__init__.py`).
+`models/curation_pipeline/` (rank 2) defines immutable frozen dataclasses, Pydantic stage response models, and closed `Literal` vocabularies for the curated pipeline without importing services or backends: `BackendKind` (`"host_seat"`, `"openai_compatible"`) and `StopReason` (including `"unstructured_review_directives"`) in `kinds.py`; `StructuredOutputMode`, `HostSeatProfileConfig` (required `max_context`, `reuse_session=True` default, optional `max_tokens`, `effective_max_tokens`, `effective_max_items_per_batch`), `OpenAICompatProfileConfig` (required `max_context`, optional `max_tokens`, `structured_output`, `effective_max_tokens`, `effective_max_items_per_batch`), `CuratorPipelineProfile`, and `CuratorPipelineSettings` in `profiles.py` (importing kernel defaults `DEFAULT_HARNESS_OVERHEAD_TOKENS`, `DEFAULT_MAX_TOKENS`, `DEFAULT_SMALL_CONTEXT_MAX_TOKENS`, `DEFAULT_STRUCTURED_OUTPUT`, `DEFAULT_TIMEOUT_SECONDS`, `DEFAULT_MAX_ITEMS_PER_BATCH_OPENAI`, `DEFAULT_MAX_ITEMS_PER_BATCH_HOST_SEAT`, and `default_max_tokens_for_context` from `kernel._agentic_settings_core`); `LLMCallRequest`, `LLMCallResult`, Pydantic response models (`StageItemsResponseModel`, `Stage3RepairPatchResponseModel`, `Stage3CoherenceJudgmentModel`, `Stage3CoherenceResponseModel`), `response_schema_for_model`, and `stage_response_schema` in `calls.py`; and `DeterministicAlignmentRecord`, `QuoteDowngradeRecord`, `DroppedChunkError`, and `PipelineRunSummary` in `records.py` (all re-exported by `models/curation_pipeline/__init__.py`).
 
-Historical citation receipt retained from reference 58 in the paired sidecar at memory base `81cfe4a89f5ffb222bd09640410d268d3fbef254`, detached from current reference 58: Retired at the fifth freeze d59c3493: mcp/src/agents_remember/models/knowledge/review_trees.py:321-321 - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted. The current reference instead names `ReviewTreesResult.entries`; the old anchor failure does not retire that field.
+### Curation Pipeline Foundation Contracts
 
-## Retained Evidence Context
+[curation_pipeline/contracts.py](curation_pipeline/contracts.py.md) (re-exported by [curation_pipeline/__init__.py](curation_pipeline/__init__.py.md)) defines the rank-2 shared contracts `RepairAction`, `RepairDirective`, `WriteManifest`, `ValidationSection`, `ValidationProblem`, `CoherencePublicationOutcome`, and `StructuredCitation`.
+
+### Current Record, Roster, and Role-Agent Shapes
 
 - The packet shapes bind one comparison and refuse an inconsistent collection or coverage count.
-
 - A frame manifest refuses an inconsistent asset digest, an unlisted entrypoint and a non-older parent.
-
-- The tree view's answer.
-
-- One entry on one side, and on both sides.
-
-- A second computation over moved inputs is refused as inputs_changing; a process failure keeps its own code.
-
+- A second computation over moved inputs is refused as `inputs_changing`; a process failure keeps its own code.
 - Entry-side symbol and entry memory values retain explicit path and count meanings.
-
-- Retired at the fifth freeze d59c3493: mcp/src/agents_remember/models/knowledge/review_trees.py::ReviewTreesResult - the bytes it recorded now occur 3 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/models/knowledge/review_tree_entries.py::ReviewTreeEntry - the bytes it recorded now occur 7 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/application/review_tree_knowledge.py::_leaf_wide_parts - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/models/knowledge/review_evidence.py::EvidencePacket - the bytes it recorded now occur 4 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/models/knowledge/review_frame.py::FrameManifest - the bytes it recorded now occur 4 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted.
-
 - Capsule skill references and semantic digest exclude diagnostic output.
-
-- **Retained historical source account — superseded by the current route account:** Capsule skill references and semantic digest exclude diagnostic output.
-
-- **Retained historical source account — superseded by the current route account:** Historical L111 predecessor account, not the current roster: the composed PUBLIC_TOOLS now declares 44 names and SHAPED_TOOL_BOUNDS carries the final task/landing/role delivery rows including direct_execution_grant at 150 tokens; the earlier 41- and 42-name captions here are historical, not current source counts.
-
-The stored record's writer stamp is product metadata. Owner history carries revision writes and the passing review fact, while crossing history can preserve exact side evidence. The selected tree derives revision standing from those facts, separately from each kind's lifecycle word and the authored payload seal.
-
-`models/role_agents.py` now admits `'completed'` and `'failed'` in `RoleStartStatus` for guided-pipeline Curator terminal occupancy and `'acknowledged-pass'` in `RoleMessageResponse.taken` for verified canonical memory PASS acknowledgements.
+- The composed `PUBLIC_TOOLS` literal declares 44 ordinary names, and `SHAPED_TOOL_BOUNDS` carries the task, landing, and role delivery rows (including `direct_execution_grant` at 150 tokens).
+- The stored record's writer stamp is product metadata. Owner history carries revision writes and the passing review fact, while crossing history can preserve exact side evidence. The selected tree derives revision standing from those facts, separately from each kind's lifecycle word and the authored payload seal.
+- `models/role_agents.py` admits `'completed'` and `'failed'` in `RoleStartStatus` for guided-pipeline Curator terminal occupancy and `'acknowledged-pass'` in `RoleMessageResponse.taken` for verified canonical memory PASS acknowledgements.
+- Legacy final-output receipts and sync rebindings remain readable under their explicit v1 classes without establishing v2 tree-pair coverage.
 
 ## Evidence
 
 ### Repo-Internal References
 
-- **Retained historical source account — superseded by the current route account:** Capsule skill references and semantic digest exclude diagnostic output. [309]
+- Capsule skill references and semantic digest exclude diagnostic output. [309]
 
 - The host port model carries the seat host's address and port and their selection rules. [350]
 
@@ -275,7 +223,7 @@ The stored record's writer stamp is product metadata. Owner history carries revi
 
 - The optional field and its docstring paragraph. [37]
 
-- The row kind's docstring with MIK-R30's meaning. [38]
+- `OnboardingTraceRow`'s docstring defines MIK-R30/MIK-R53 onboarding trace subjects, `sources` blob binding, and `markers` lines. [38]
 
 - The planned forms, the key and the gate predicate. [39]
 
@@ -325,7 +273,7 @@ The stored record's writer stamp is product metadata. Owner history carries revi
 
 - The checkpoint-landing envelope is declared on this route.  Anchor: "class WorktreeCheckpointLandingResponse(WorktreeCommandResponse):" [73]
 
-- The checkpoint registry row sits between the integrate and record-landing rows; the record-landing row follows it. [74]
+- `worktree_checkpoint_landing` (`:103`) sits between `worktree_integrate` (`:102`) and `worktree_record_landing` (`:104`) in `TOOL_RESPONSE_MODELS`. [74]
 
 - Lifecycle finalizer response model covers the terminal task finalization payload. [79]
 
@@ -531,23 +479,6 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - Sync currency requires both exact matches and preserves missing memory as unmeasured. [308]
 
-- **Retained historical source account — superseded by the current route account:** The subject pattern, the triggers and the refreshed triggers. [64]
-
-- **Retained historical source account — superseded by the current route account:** The one spelling of a link target, and the gate's predicate. [65]
-
-- **Retained historical source account — superseded by the current route account:** Present public roster is a single literal with 41 names and no provider diagnostics or knowledge mutations. [294]
-
-- **Retained historical source account — superseded by the current route account:** Offline exact default verifies bytes before scoped cache mutation; approximate counter is separate. [300]
-
-- **Retained historical source account — superseded by the current route account:** Refusal declarations live in a focused module and are re-exported. [301]
-
-- **Retained historical source account — superseded by the current route account:** Activation record state includes vacant; selection and observed vocabularies differ. [302]
-
-- **Retained historical source account — superseded by the current route account:** Measurement coverage and measured disagreement determine assessment binding status. [305]
-
-- **Retained historical source account — superseded by the current route account:** Tree comparison equality includes repository identity; local side fields do not implement exclusive commit/ref validation. [306]
-
-- **Retained historical source account — superseded by the current route account:** Sync currency requires both exact matches and preserves missing memory as unmeasured. [308]
 
 - The shared predicate has a superseded-set exception without a new row kind or a change to default two-argument behavior. [311]
 
@@ -609,11 +540,11 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - The retained operation Literal includes the historical candidate-boundary contribution; it does not establish current candidate write operations. [139]
 
-- **Historical contribution account:** That leaf extended the operation and refusal Literal vocabulary; the declarations do not establish a live write API. [153]
+- Operation and refusal `Literal` vocabulary declarations (model declarations only, not a live write API). [153]
 
-- **Historical contribution account:** That leaf extended the operation and refusal Literal vocabulary; the declarations do not establish a live write API. [164]
+- Operation and refusal `Literal` vocabulary declarations (model declarations only, not a live write API). [164]
 
-- Historical contribution account: that leaf added one refusal code and two operation members to the retained vocabulary; those Literal declarations do not establish live operations. [171]
+- Refusal-code and operation `Literal` declarations in the retained vocabulary (model declarations only, not live operations). [171]
 
 - Historical recorded-scope-read contribution: that leaf added one operation and six refusal codes to the shared Literal vocabulary. [177]
 
@@ -645,7 +576,7 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - The recorded-meaning review models separate eligible steps, readable none and unavailable history. [293]
 
-- **Retained historical source account — superseded by the current route account:** V2 receipt admits only measured bound/moved states; helper also represents unmeasured. [307]
+- V2 receipt admits only measured bound/moved states; helper also represents unmeasured. [307]
 
 - The review models carry the delivered notice value beside the resolved comparison, without becoming a review of that pair. [332]
 
@@ -658,8 +589,8 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 - **The refusal record the new code travels in, and the result that carries it as one of exactly two outcomes.** Anchor: `ReviewRefusal` `KnowledgeReviewResult` [2]
 - ReviewTreesResult.entries is the current tuple of review-tree entries. [58]
 - The worktree model declares the contract-cell vocabulary aliases (moved from worktrees by 260731-EFA-L9), with `ReadableMemoryMode` imported from `kernel.memory_mode`. Anchor: `ReadableMemoryMode`, `WorkflowKind`, `HumanReviewStatus`, `LifecycleStatus`, `CleanupStatus` [83]
-- The module-level context_digest seals every context field except itself and is called by KnowledgeContext's validator. The earlier card also attributed operation-side re-derivation to this digest; that is retained as a historical source account, not a current-operation claim. Anchor: `context_digest` [124]
-- The module-level context_digest seals every context field except itself and is called by KnowledgeContext's validator. The earlier card also attributed operation-side re-derivation to this digest; that is retained as a historical source account, not a current-operation claim. Anchor: `context_digest` [132]
+- The module-level `context_digest` seals every context field except itself and is called by `KnowledgeContext`'s validator. Anchor: `context_digest` [124]
+- The module-level `context_digest` seals every context field except itself and is called by `KnowledgeContext`'s validator. Anchor: `context_digest` [132]
 - Historical route-writer contribution: author_route and set_governing_route remain operation Literal members; this declaration does not establish a live route-write API. Anchor: `KnowledgeOperation` [193]
 - Historical reuse of invalid_payload is retained in KnowledgeRefusalCode. The Literal declaration does not by itself establish which current writer emits it. Anchor: `KnowledgeRefusalCode` [194]
 - Historical route-writer contribution: author_route and set_governing_route remain operation Literal members; this declaration does not establish a live route-write API. Anchor: `KnowledgeOperation` [195]
@@ -667,13 +598,12 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 - Historical requirement-record contribution: record_requirement_revision and read_requirement_revisions were added without a new refusal code; these names remain retained Literal members. Anchor: `KnowledgeOperation`; `KnowledgeRefusalCode` [222]
 - The present-side-requires-text rule. Anchor: "def _require_text_exactly_when_present" [230]
 - `subject_unresolved` is a member of the shared review refusal vocabulary. The earlier card called it the sixth refusal code for a subject the resolution could not name; that ordinal is historical. Anchor: `ReviewRefusalCode` [238]
-- `source_content_unresolved` is a member of the shared review refusal vocabulary. The earlier card called it the seventh code added by its leaf for a listing whose bound code objects no longer resolve; the ordinal and contribution are historical accounts. Anchor: `ReviewRefusalCode` [239]
+- `source_content_unresolved` is a member of the shared review refusal vocabulary (`ReviewRefusalCode`). [239]
 - The current registry maps `read_ar_files` to `ReadArFilesResponse`; registration does not carry a published-intent text body. Anchor: `TOOL_RESPONSE_MODELS` [245]
 - Capsule operation selection now carries an explicit all/sections audience contract. Sections-mode validation examines the complete source before projecting common and addressed text. Declared step-detail references carry source, revision, bytes and named step separately from inline blocks; the selected-content seal does not change their original source revisions or tool grants. Anchor: Current source; preserved L88 property 316 [319]
 
 - RecordRow requires revision; effect and because keep their separate disposition-dependent and optional rules. [340]
 
-- Retained historical source account — superseded by the current route account: Curator coherence keeps semantic revision, attempt, immutable record, stable authority, snapshot, and action request identities separate and exact. [75]
 
 - The dashboard launcher carries modeId and role-start tool inputs omit mode. Permission-bearing start-call features still refuse. [341]
 
@@ -701,7 +631,7 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 - The invariant identity and revision aggregate, including the display-label-versus-identity separation. [96]
 - The family identity, the immutable revision aggregate and its self-consistency rules. [108]
 - The history schema in the dispatch table. [268]
-- **Retained historical source account — superseded by the current route account:** Text schema dispatch is distinct from legacy writer exports. [303]
+- Text schema dispatch is distinct from legacy writer exports. [303]
 
 - The history file: one owner, one row per subject, a strict `closed` flag. [265]
 
@@ -718,4 +648,6 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 - The registry lists a live record whatever its role. [349]
 
 - Current imported source owns this scoped route boundary. [276]
-- `models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies, profile configs importing all five single-owned kernel defaults (`max_context` required, `reuse_session=True`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult`, and run telemetry records. [352]
+
+- `models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies (including `"unstructured_review_directives"`), profile configs importing kernel defaults (`max_context` required, `reuse_session=True`, `structured_output`, `effective_max_tokens`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult` with Pydantic stage response schemas (`stage_response_schema`), and run telemetry records. [352]
+- Rank-2 shared foundation contracts (`RepairDirective`, `WriteManifest`, `ValidationProblem`) live in `models/curation_pipeline/contracts.py` and are re-exported by `models/curation_pipeline/__init__.py`. [353]

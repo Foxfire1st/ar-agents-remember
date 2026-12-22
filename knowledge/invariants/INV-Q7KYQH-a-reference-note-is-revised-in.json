@@ -10,7 +10,8 @@
   "conditions": [
     "The reference's identity is the sidecar path and its references key.",
     "The guarantee is checked by re-reading the written file rather than by trusting the write.",
-    "The repairing leaf is recorded as the revision's author."
+    "The repairing leaf is recorded as the revision's author.",
+    "citation_note_revision_tool requires a real McpRuntimeConfig, calls after_memory_files_written on non-dry-run changes when refresh_briefs is enabled, merges BriefWriteReport.write_manifest via WriteManifest.merge, and projects briefsProblem through _NOTE_REVISION_ANSWER_KEYS."
   ],
   "exclusions": [
     "Re-authoring a citation table, which re-resolves targets, is not this route.",
@@ -29,27 +30,19 @@
     "leaf": "260928-MIK-L191",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "A reference note is revised in place: one reference's note is replaced while every target, anchor and other reference of the card stays byte-identical and no reference is minted, and the write is refused for a missing key, a stale input, an empty note or an operand outside the admitted memory tree.",
+  "statement": "A reference note is revised in place: one reference's note is replaced while every target, anchor and other reference of the card stays byte-identical and no reference is minted, non-dry-run revisions through citation_note_revision_tool refresh source briefs via after_memory_files_written (merging WriteManifest and surfacing briefsProblem), and the write is refused for a missing key, a stale input, an empty note or an operand outside the admitted memory tree.",
   "supersedes": [],
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L191",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-22T02:02:15+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L111",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122200-0001-4000-8000-261112000111",
+    "task": "261112-BUG"
   }
 }

@@ -7,10 +7,10 @@
   },
   "applicability": "Paired-code record-link checks, active family route checks, new history-token authoring/publication, and Git-visible working-tree path sets.",
   "conditions": [
-    "Anchored file and route links must name a paired-code file/directory; carried identical targets retain only their explicit merge-report policy, not a waiver for new targets.",
+    "Anchored file and route links must name a paired-code regular file/directory; carried identical targets retain only their explicit merge-report policy, not a waiver for new targets, and rules_references._new_orphan_file_sidecars refuses new orphan file sidecars whose source path is missing or a symlink.",
     "A non-retired family's routes must not nest beneath one another, including beneath the repository root; the registered Writer reporting policy remains separate from commit refusal.",
     "Newly authored history item tokens are checked literally; stored labels remain readable and closed-base history is not rewritten.",
-    "Working-directory existence uses regular nonsymlink files Git tracks or would add, excluding ignored paths; a listing failure is not an empty accepted tree."
+    "Working-directory existence uses shared trees.has_regular_file across CodePathSet, CodeDirectory, code_tree_from_working_directory, QualitySourceFiles, knowledge_writer/writer.py (excluding symlinks from CodePathSet.paths), check_missing_onboarding.py (parse_raw_diff_tree admitting regular-file modes 100644/100755 and excluding 120000 symlinks), and memory_census.py (orphan-onboarding-card/uncovered-source) so only Git-visible regular nonsymlink files count; a listing failure is not an empty accepted tree."
   ],
   "exclusions": [
     "These checks do not resolve requirement-owner task-plane states or infer semantic equality of arbitrary links.",
@@ -31,27 +31,19 @@
     "leaf": "260928-MIK-L54",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
   "statement": "Record-link path targets, non-nested family routes, strict newly authored history item IDs and Git-visible working-tree existence must be checked at their publication boundaries.",
   "supersedes": [],
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L54",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-22T02:02:15+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L111",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122200-0001-4000-8000-261112000111",
+    "task": "261112-BUG"
   }
 }

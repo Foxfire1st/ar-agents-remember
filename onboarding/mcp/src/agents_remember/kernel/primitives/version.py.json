@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "53aa11149df206d6791a5c3a05ed8f50de5fc14c",
-        "content": "sha256:03564d1b17646f248210b812828b05627a27692db8f86a68cf202c03b98cf404",
+        "blob": "2b0f5551b5bbf6a1411d4d836c6d03ca017515d8",
+        "content": "sha256:fb4d4d376431fac3d4bfc0bf03d2f8c10d37ac1cf6243b3df9407236ec57a47d",
         "locator": {
           "kind": "symbol",
           "name": "_resolve_server_version"
@@ -22,15 +22,14 @@
   ],
   "references": {
     "1": {
-      "note": "Package metadata and source-checkout fallback are selected through the explicit resolver.",
+      "note": "Package metadata and source-checkout fallback are selected through the explicit resolver.\n\nAnchor: `_resolve_server_version`",
       "targets": [
         {
           "anchor": {
-            "blob": "53aa11149df206d6791a5c3a05ed8f50de5fc14c",
-            "content": "sha256:03564d1b17646f248210b812828b05627a27692db8f86a68cf202c03b98cf404",
+            "blob": "2b0f5551b5bbf6a1411d4d836c6d03ca017515d8",
+            "content": "sha256:a1bee1f00505c6284d3cfd3604767d58fbe2e2980ff477f7d5da4b3d3ac4b736",
             "locator": {
-              "kind": "symbol",
-              "name": "_resolve_server_version"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -38,15 +37,14 @@
       ]
     },
     "2": {
-      "note": "Installed metadata is authoritative; only missing package metadata selects the explicit source-checkout release identity.",
+      "note": "Installed metadata is authoritative; only missing package metadata selects the explicit source-checkout release identity.\n\nAnchor: `_resolve_server_version`",
       "targets": [
         {
           "anchor": {
-            "blob": "53aa11149df206d6791a5c3a05ed8f50de5fc14c",
-            "content": "sha256:03564d1b17646f248210b812828b05627a27692db8f86a68cf202c03b98cf404",
+            "blob": "2b0f5551b5bbf6a1411d4d836c6d03ca017515d8",
+            "content": "sha256:a1bee1f00505c6284d3cfd3604767d58fbe2e2980ff477f7d5da4b3d3ac4b736",
             "locator": {
-              "kind": "symbol",
-              "name": "_resolve_server_version"
+              "kind": "file"
             }
           },
           "kind": "code"

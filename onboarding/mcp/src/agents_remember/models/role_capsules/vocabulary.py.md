@@ -15,11 +15,11 @@ authority that makes a manifest edit fail instead of minting a new role.
 ### Logic
 
 `CapsuleRole` is the nine-name
-lifecycle-role literal (including `consolidator`) and `CapsuleOperation` the ten-name operation literal (including `consolidation`); `CAPSULE_ROLES` (mcp/src/agents_remember/models/role_capsules/vocabulary.py:75-84) and
-`CAPSULE_OPERATIONS` (mcp/src/agents_remember/models/role_capsules/vocabulary.py:89-99) are explicit runtime tuples; the literal/tuple agreement test keeps their names and order in step.
-`get_args` (mcp/src/agents_remember/models/role_capsules/vocabulary.py:27-27; mcp/src/agents_remember/models/role_capsules/vocabulary.py:69-69) derives `CAPSULE_SEAT_KINDS`, not those two tuples.
-`CAPSULE_SEAT_KINDS` (mcp/src/agents_remember/models/role_capsules/vocabulary.py:58-58; mcp/src/agents_remember/models/role_capsules/vocabulary.py:69-69) is the seat-kind
-vocabulary (`role` / `launcher`). The retained `CAPSULE_COMPOSITION_ORDER` (mcp/src/agents_remember/models/role_capsules/vocabulary.py:104-109) lists
+lifecycle-role literal (including `consolidator`) and `CapsuleOperation` the ten-name operation literal (including `consolidation`); `CAPSULE_ROLES` (mcp/src/agents_remember/models/role_capsules/vocabulary.py:77-87) and
+`CAPSULE_OPERATIONS` are explicit runtime tuples; the literal/tuple agreement test keeps their names and order in step.
+`get_args` derives `CAPSULE_SEAT_KINDS`, not those two tuples.
+`CAPSULE_SEAT_KINDS` is the seat-kind
+vocabulary (`role` / `launcher`). The retained `CAPSULE_COMPOSITION_ORDER` lists
 **core → role → operation → specialization**; actual seat composition uses
 `CAPSULE_ROLE_COMPOSITION_ORDER` (**role → operation**) or
 `CAPSULE_LAUNCHER_COMPOSITION_ORDER` (**core → operation**), selected by
@@ -32,7 +32,7 @@ that renamed or added a role or operation **fails compilation** rather than quie
 one. A caller-controlled string must never acquire another role.
 
 ``launcher`` is **deliberately absent** from `CAPSULE_ROLES`. The ambient launcher is a
-routing condition, not a tenth role; it is reached through `CAPSULE_LAUNCHER_MODE` (mcp/src/agents_remember/models/role_capsules/vocabulary.py:66-66) and
+routing condition, not a tenth role; it is reached through `CAPSULE_LAUNCHER_MODE` and
 composes its own core block.
 
 ``bootstrap`` is **present and last** in the registry order: it is the new user's first-hour seat and
@@ -44,8 +44,8 @@ the absent altitude must **not** be "fixed" by adding one — a task altitude is
 this seat.
 
 The four narrowing helpers are the only sanctioned way to cross from an untrusted string into
-the vocabulary: `is_capsule_role` (mcp/src/agents_remember/models/role_capsules/vocabulary.py:136-136) and `is_capsule_operation` (mcp/src/agents_remember/models/role_capsules/vocabulary.py:156-156) answer membership, and
-`capsule_role_or_none` (mcp/src/agents_remember/models/role_capsules/vocabulary.py:162-162) and `capsule_operation_or_none` (mcp/src/agents_remember/models/role_capsules/vocabulary.py:176-176) return the narrowed literal or `None` rather
+the vocabulary: `is_capsule_role` and `is_capsule_operation` answer membership, and
+`capsule_role_or_none` and `capsule_operation_or_none` return the narrowed literal or `None` rather
 than a coerced value.
 
 ### Conventions

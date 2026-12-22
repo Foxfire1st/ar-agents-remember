@@ -10,7 +10,7 @@ Build, submit, adopt and recover a role start or exact-request Revive.
 
 ## Code Commentary
 
-Dispatch retains the selected retry UUID and full task scope, carries sticky refusals, and validates accepted execution identity before polling. A foreign acceptance stops polling. An offline task-bound recovery read is not pinned to the unavailable host; a usable accepted host notifies the current callback, not the callback captured when the request began.
+Dispatch retains the selected retry UUID and full task scope, carries sticky refusals, and validates accepted execution identity before polling. On per-request selections (`:223-230,387-392`; `roleChatDispatch.repair.test.ts:138-150`), a foreign request-ID acceptance stops polling. An offline task-bound recovery read is not pinned to the unavailable host; a usable accepted host notifies the current callback, not the callback captured when the request began.
 
 ## Boundaries
 

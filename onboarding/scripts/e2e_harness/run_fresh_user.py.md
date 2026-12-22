@@ -51,24 +51,13 @@ This module remains a **governed evidence artifact** with an `[[artifact]]` row 
 - `--reports` is mandatory; the run root defaults to a temporary directory this run removes.
 - The entry point does not certify anything by itself: it writes the transcript the acceptance is
   read from.
+- Note on current docstring vs implementation: the module docstring states “Nothing outside the run root is read or written” and “no machine-local state is consulted” (`run_fresh_user.py:6–7,11`), which conflicts with `main` writing to the independently supplied `--reports` destination and recording `environment_facts()` (`:60–63`); the docstring wording therefore supplies no containment or isolation guarantee.
 
 ### Todos
 
 None.
 
 ## Evidence
-
-### Earlier card account and current limits
-
-The card preserved at memory revision `81cfe4a89f5ffb222bd09640410d268d3fbef254` retained the source's reproducibility rationale: a fresh temporary run root and a recognizable transcript shape let a successor rerun the acceptance from the repository. The current source still states that rationale. Its host-versus-Dagger explanation is a **clean-environment directive**, not an independently established absence of machine-local reads.
-
-The source states the host choice as a packet requirement for a clean environment rather than a Dagger graph. Its explanation that creating fixtures from nothing under the run root supplies “what the certification would have bought here” is retained as the module’s stated rationale, subject to the limits above.
-
-The current module docstring still states “Nothing outside the run root is read or written” and “no machine-local state is consulted” (`run_fresh_user.py:6–7,11`). The earlier card also repeated those claims. They conflict with the current implementation: `main` writes to the independently supplied `--reports` destination and records `environment_facts()` (`:60–63`). The source wording therefore supplies no containment or isolation guarantee.
-
-The earlier card referred to a pre-existing ambient `run.py` and named both `fresh_user_scenario.py` and `mcp/tests/test_fresh_user_harness.py` as consumers. Those are historical card claims, not the present entry-point or catalog account. The current route has no `run.py`, and the runner's catalog row names only `mcp/tests/test_fresh_user_harness.py` as its consumer.
-
-The same earlier card said that the pre-existing ambient `run.py` “keeps its own Dagger admission for the ambient role-chat scenario” and “is not modified by this module.” Those are retained statements from that card, not a claim that this frozen tree contains that entry point or proves its historical Dagger admission.
 
 ### Repo-Internal References
 

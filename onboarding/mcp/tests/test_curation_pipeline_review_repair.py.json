@@ -3,8 +3,25 @@
   "proves": [
     {
       "anchor": {
-        "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
-        "content": "sha256:44b39a93b77f334bab2376942d8f370cc3e41f7ab1e2b0d53581781007ecb39b",
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+        }
+      },
+      "facet": "Invokes _assert_observer_unit_invariants to assert 0o600 AR state-root pipeline journal file permissions alongside journal sanitization and torn-tail repair.",
+      "id": "PRF-3ANWVR",
+      "invariant": "INV-HB9Z0S",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-observer-journal-locks",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
           "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
@@ -20,8 +37,93 @@
     },
     {
       "anchor": {
-        "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
-        "content": "sha256:24132f6909b3510d660236e1d7b19116664ccd0707ac809f26b13a26f1edde74",
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+        }
+      },
+      "facet": "Proves canonical memoryReviewState BLOCK authentication, configured review-round budget + additionalRounds gating, canonical state handling including same-round corrections via its called helpers (without Markdown-verdict authority parsing), and immutable repair-verdict spawn.",
+      "id": "PRF-BJT4S5",
+      "invariant": "INV-JFZFKH",
+      "origin": {
+        "handoffEntry": "L110-R2-PRF-JFZFKH",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
+        }
+      },
+      "facet": "Proves real late-gate coherence evidence-drift rollback restores owned live memory, quality pair, and RAM-snapshotted handoff/checkpoint/refs while leaving the canonical coherence pointer unchanged with clean retry, and preserves committed brief manifests under deferred post-commit SIGTERM.",
+      "id": "PRF-CT08BK",
+      "invariant": "INV-7SXCCJ",
+      "origin": {
+        "handoffEntry": "L110-R2-PRF-7SXCCJ",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
+        }
+      },
+      "facet": "Proves canonical memory BLOCK authentication, fail-closed UNSTRUCTURED_REVIEW_DIRECTIVES refusal, routed producerChecksConfirmed propagation, and (via its called review-repair helpers) missing/withdrawn confirmation rejection and plain PASS/same-round correction handling.",
+      "id": "PRF-E0HTE6",
+      "invariant": "INV-XTE4NE",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
+        }
+      },
+      "facet": "Proves real-authority late-gate drift rollback restores owned live memory, quality pair, and RAM-snapshotted handoff/checkpoint/refs while leaving the canonical coherence pointer unchanged with clean retry, and preserves repair publication manifests under deferred post-commit SIGTERM.",
+      "id": "PRF-G0J1YS",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "L110-R2-PRF-AJHPRF",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "content": "sha256:b7d3d4d5fac334e600d34de0df515db8e5b8e47a9d462b0b3dae259ef7b6cdf5",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_post_mqc_checkpoint_roundtrip_and_live_tree_drift_guards"
+        }
+      },
+      "facet": "Proves two-file post_mqc_checkpoint.json + SHA-256 verified checkpoint_refs.json roundtrip (tampering checkpoint_refs.json alone), stage object restoration, and fail-closed live code/memory tree drift refusal.",
+      "id": "PRF-H6GKKD",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "BUG-R108-upd-K478W9",
+        "leaf": "261112-BUG-L108"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
         "locator": {
           "kind": "symbol",
           "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
@@ -37,25 +139,25 @@
     },
     {
       "anchor": {
-        "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
-        "content": "sha256:b7d3d4d5fac334e600d34de0df515db8e5b8e47a9d462b0b3dae259ef7b6cdf5",
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
         "locator": {
           "kind": "symbol",
-          "name": "CurationPipelineReviewRepairTests.test_post_mqc_checkpoint_roundtrip_and_live_tree_drift_guards"
+          "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
         }
       },
-      "facet": "Proves SHA-256 verified post-MQC checkpoint roundtrip, stage object restoration, and fail-closed live code/memory tree drift refusal.",
-      "id": "PRF-VA8V4E",
-      "invariant": "INV-K478W9",
+      "facet": "Proves non-Claude host_seat refusal wording delegates through preflight.unsupported_host_seat_reason while remaining fail-closed on pinned Paseo 0.17.4.",
+      "id": "PRF-RXNV6W",
+      "invariant": "INV-TYCH7W",
       "origin": {
-        "handoffEntry": "261210-GCP-L5-C1",
-        "leaf": "261210-GCP-L5"
+        "handoffEntry": "BUG-R112@v1 §2.1-harness-exclusion",
+        "leaf": "261112-BUG-L112"
       }
     },
     {
       "anchor": {
-        "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
-        "content": "sha256:44b39a93b77f334bab2376942d8f370cc3e41f7ab1e2b0d53581781007ecb39b",
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
           "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
@@ -68,34 +170,17 @@
         "handoffEntry": "BUG-R101@v2 R3",
         "leaf": "261112-BUG-L101"
       }
-    },
-    {
-      "anchor": {
-        "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
-        "content": "sha256:44b39a93b77f334bab2376942d8f370cc3e41f7ab1e2b0d53581781007ecb39b",
-        "locator": {
-          "kind": "symbol",
-          "name": "CurationPipelineReviewRepairTests.test_canonical_block_auth_cumulative_verdict_and_immutable_spawn"
-        }
-      },
-      "facet": "Proves canonical memoryReviewState BLOCK authentication, configured review-round budget + additionalRounds gating, cumulative BLOCK-to-PASS latest-round parsing, and immutable repair-verdict spawn.",
-      "id": "PRF-Z1ZJDE",
-      "invariant": "INV-JFZFKH",
-      "origin": {
-        "handoffEntry": "261210-GCP-L5-C2",
-        "leaf": "261210-GCP-L5"
-      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "`CurationPipelineReviewRepairTests` proves post-MQC checkpoint drift guards, canonical BLOCK authentication and round-budget enforcement, cumulative verdict parsing, observer provider/journal/detached-exclusion unit invariants (`_assert_observer_unit_invariants`), and isolated Paseo 0.17.4 impact reads.\n\nAnchor: `CurationPipelineReviewRepairTests`",
+      "note": "`CurationPipelineReviewRepairTests` proves post-MQC checkpoint drift guards, canonical BLOCK authentication and round-budget enforcement, canonical `reviewState`/`memoryReviewState` handling including same-round corrections (without Markdown-verdict authority parsing), observer provider/journal/detached-exclusion unit invariants, real-authority scoped-repair rollback (including late-gate evidence drift) and deferred-SIGTERM publication preservation, and isolated Paseo 0.17.4 impact reads.",
       "targets": [
         {
           "anchor": {
-            "blob": "dca6b65ae00e4434fa2c986fa5b46e2bf3c3c509",
-            "content": "sha256:713abc22e3f976cde5efd188ad610d5a42c23fd9eedac7eaa5aaa84b5d6a209d",
+            "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+            "content": "sha256:3139506de70b96b167cfe9a4cfd8011ee48d4ab496fcdc2a3ba0abaa0c2cee6e",
             "locator": {
               "kind": "file"
             }

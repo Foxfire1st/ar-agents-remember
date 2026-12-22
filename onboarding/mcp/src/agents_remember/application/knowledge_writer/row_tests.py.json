@@ -3,7 +3,43 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "25bfc7ac108ec23983bf4534d0efff57ee6bf36f",
+        "blob": "7f1694fec5969d192b4be065823a7e0350c63ebc",
+        "content": "sha256:64b00ae1221060a81ef4aaf01209f37d8e720f2cbad731b13c41900496beff8e",
+        "locator": {
+          "kind": "symbol",
+          "name": "read_row_tests"
+        }
+      },
+      "id": "RLZ-841CPN",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.2",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Validates ConsolidationEvidence test fields and maps type, literal, and missing validation errors strictly to declared input kinds (leaving non-kind constraint errors absent from expected_kind).",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "7f1694fec5969d192b4be065823a7e0350c63ebc",
+        "content": "sha256:dd910650ffe71bbb2cf6eec1b7d58c1044a760cedb42019dd5d0ecc63d3bfd08",
+        "locator": {
+          "kind": "symbol",
+          "name": "_test_expected_kind"
+        }
+      },
+      "id": "RLZ-HQSRA5",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Supplies explicit declared expected_kind strings for history-row test field refusals instead of raw diagnostic codes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7f1694fec5969d192b4be065823a7e0350c63ebc",
         "content": "sha256:b9b590ddf644ca79ac1d81ec8b69e1a1dd7bdf7b6f39f8230856a96c733073db",
         "locator": {
           "kind": "symbol",
@@ -26,8 +62,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25bfc7ac108ec23983bf4534d0efff57ee6bf36f",
-            "content": "sha256:24ee974e0261e73752e5f68293bc5541c10a87eb7329fc572a378aeff4437cad",
+            "blob": "7f1694fec5969d192b4be065823a7e0350c63ebc",
+            "content": "sha256:64b00ae1221060a81ef4aaf01209f37d8e720f2cbad731b13c41900496beff8e",
             "locator": {
               "kind": "symbol",
               "name": "read_row_tests"
@@ -42,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25bfc7ac108ec23983bf4534d0efff57ee6bf36f",
+            "blob": "7f1694fec5969d192b4be065823a7e0350c63ebc",
             "content": "sha256:fc2292e164fed9bc8f7e75df944df476a879aa44652b00345cc95a43fbddac3c",
             "locator": {
               "kind": "symbol",
@@ -58,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25bfc7ac108ec23983bf4534d0efff57ee6bf36f",
+            "blob": "7f1694fec5969d192b4be065823a7e0350c63ebc",
             "content": "sha256:b9b590ddf644ca79ac1d81ec8b69e1a1dd7bdf7b6f39f8230856a96c733073db",
             "locator": {
               "kind": "symbol",
@@ -74,11 +110,38 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25bfc7ac108ec23983bf4534d0efff57ee6bf36f",
+            "blob": "7f1694fec5969d192b4be065823a7e0350c63ebc",
             "content": "sha256:615cabcedb5a896f3b13ce66848acde9a49c3ddbdba9551a8cb1b2b86941d335",
             "locator": {
               "kind": "symbol",
               "name": "consolidation_subjects_of"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`read_row_tests` and `_test_expected_kind` emit declared input kinds for type/literal/missing failures and omit `expected_kind` on non-kind constraint errors.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7f1694fec5969d192b4be065823a7e0350c63ebc",
+            "content": "sha256:64b00ae1221060a81ef4aaf01209f37d8e720f2cbad731b13c41900496beff8e",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_row_tests"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7f1694fec5969d192b4be065823a7e0350c63ebc",
+            "content": "sha256:dd910650ffe71bbb2cf6eec1b7d58c1044a760cedb42019dd5d0ecc63d3bfd08",
+            "locator": {
+              "kind": "symbol",
+              "name": "_test_expected_kind"
             }
           },
           "kind": "code"

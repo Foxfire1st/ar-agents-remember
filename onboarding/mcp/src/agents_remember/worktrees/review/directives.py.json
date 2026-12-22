@@ -1,0 +1,113 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/review/directives.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+        "content": "sha256:9ac52aa0df879b14a31c40de5b8201ba283d1d2f9f0fe8b88628d27c05745bd7",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_memory_block_directives"
+        }
+      },
+      "id": "RLZ-4QBDS3",
+      "invariant": "INV-FDAR22",
+      "origin": {
+        "handoffEntry": "BUG-R107@v1 §2.1",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Enforces fail-closed candidateTree availability, git cat-file -t tree-object verification, syntactic grammar, and per-card cached sidecar/history existence checks for all seven RepairAction targets.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`validate_memory_block_directives` requires non-empty directives per finding, checks all seven action grammars, loads an exact Git tree object, and verifies referenced targets fail-closed.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "content": "sha256:9ac52aa0df879b14a31c40de5b8201ba283d1d2f9f0fe8b88628d27c05745bd7",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_memory_block_directives"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "content": "sha256:72ed6b9be71b864a24b646658be2484ecbb51834402e33171ca10699ad077784",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_grammar"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "content": "sha256:95c707512bddc519563a5d38ea6d962f64bf77a608bbac25608916941447194c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_load_tree"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_check_tree` batches Git blob reads, caches parsed sidecar references per card, and validates `delete_card`, `revise_note` reference keys, and candidate `ROW-*` history rows.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "content": "sha256:748b3729a2aa03db1f482e043a8af51b4941f4c3f2438ef378ea950d1280864b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_needed"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "content": "sha256:501aca7ddd41cc1d66fcda52bab10454da038a218cb58040ecd6395f3167f288",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_tree"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "content": "sha256:e857af9cad17f67a2f8ebef4ad240c69b86a444701efd0867d4aae60ef97aac8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_sidecar_refs"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "content": "sha256:979555fcc6b3b46e6440b542ce37e0342af19d1a0243926cd278d64d906d4f3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_hist_rows"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,239 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/repair/scoped_repair.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+        "content": "sha256:82035aa3e33adfceb9d9d53df20dfdaeac280a0edb58203552b21af62970051e",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_changed_paths_confinement"
+        }
+      },
+      "id": "RLZ-0ERSDF",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Validates Git file-level deltas against ScopedWorkPlan allowlists including cards, note-only sidecars, history files, and route indexes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+        "content": "sha256:60f55d787d16ae8decea3cf42db3a113d1a3d6040fd463611126ab4529ce40a6",
+        "locator": {
+          "kind": "symbol",
+          "name": "plan_scoped_repair"
+        }
+      },
+      "id": "RLZ-F65SCX",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Compiles a deterministic prose-invariant ScopedWorkPlan solely from sealed RepairDirectives and fails closed with UNSTRUCTURED_REVIEW_DIRECTIVES when directives are absent.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+        "content": "sha256:c728f8a0e5977d974d4897b3743d16cdb7e029d1f95f7cdf1db7f22d370ff821",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_scoped_review_repair"
+        }
+      },
+      "id": "RLZ-FXQ5JV",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Re-enters Stage 1-3 inside enter_scratch_transaction, verifies canonical directives, renews MQC/coherence/KIC delta, and promotes via orchestrator.promote_repair_transaction.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+        "content": "sha256:5a7e6707d8538b0975f178b57a890d8dfb3acd674b21f90cb64fa30a0a5eac90",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_directive_deltas"
+        }
+      },
+      "id": "RLZ-N5GC53",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Checks per-action progress/freshness evidence pre- and post-renewal using a fresh HistoryDiffCache per verification call (file write/removal/change for edit_card/delete_card/update_record, JSON/row diffs for revise_note/update_history/rejudge_invariant, qualifying refresh coverage for refresh_route_index, and sidecar note confinement), with _verify_tx_state rejecting empty deltas.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+        "content": "sha256:64dae2d3e63673a26eb4837403449285093d33297648794dd0ed41f4073323b9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_execute_repair_body"
+        }
+      },
+      "id": "RLZ-VH3MQJ",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-T15CA9",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Emits live round_started progress telemetry (runId, round) via PipelineEventSink during scoped review repair (storing KIC in phases).",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`load_repair_verdict_spec` and `plan_scoped_repair` parse canonical `RepairDirective`s into a prose-invariant `ScopedWorkPlan` (carrying resolved `row_id_to_subject` bindings for persisted `ROW-*` targets) and fail closed with `StopReason.UNSTRUCTURED_REVIEW_DIRECTIVES` when any remaining finding lacks typed directives.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+            "content": "sha256:86abac59c65721d272341b0c144d763ff571a767771c3ea67ab08d8bfe4d46e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "ScopedWorkPlan"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+            "content": "sha256:02ded3c6c4d37da8cc6cba35945cb8a3637d2776a950c2a54c5bf0dd2da9d1f1",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_repair_verdict_spec"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+            "content": "sha256:60f55d787d16ae8decea3cf42db3a113d1a3d6040fd463611126ab4529ce40a6",
+            "locator": {
+              "kind": "symbol",
+              "name": "plan_scoped_repair"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`check_changed_paths_confinement`, `_check_note_delta`, and `verify_directive_deltas` enforce file-level confinement, note-only sidecar confinement (`check_sidecar_note_confinement`), and per-action progress/freshness checks across cards, records, history rows, and route indexes using a fresh `HistoryDiffCache` per verification pass.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+            "content": "sha256:82035aa3e33adfceb9d9d53df20dfdaeac280a0edb58203552b21af62970051e",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_changed_paths_confinement"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+            "content": "sha256:5c99d674958346a3500fb2a81f81dd4c87293b739dd8c5853a430999ddb7577c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_note_delta"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+            "content": "sha256:5a7e6707d8538b0975f178b57a890d8dfb3acd674b21f90cb64fa30a0a5eac90",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_directive_deltas"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_hydrate_canonical_directives` re-verifies cached verdict directives against live canonical task `memoryReviewState` before planning.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+            "content": "sha256:1a54f86fabcf3465c4ad89db9ae270495afb51c28f66e26a0c029b8a86403666",
+            "locator": {
+              "kind": "symbol",
+              "name": "_hydrate_canonical_directives"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`_apply_directives_in_tx`, `_verify_tx_state`, `_execute_repair_body`, and `run_scoped_review_repair` execute directive patches (forwarding `row_id_to_subject` bindings) inside `enter_scratch_transaction`, emit `round_started`, renew scoped MQC/coherence/KIC delta, re-verify confinement and progress, and promote via `orchestrator.promote_repair_transaction`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+            "content": "sha256:605a38c8cd1494692cb7c1626e1354d159b3093453934a3aa70f3e6fb9b36e91",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_directives_in_tx"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+            "content": "sha256:f8506242a5220ca6483458ea3730b6b81d0c985d4e7766082746acbfef42d1c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_tx_state"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+            "content": "sha256:64dae2d3e63673a26eb4837403449285093d33297648794dd0ed41f4073323b9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_repair_body"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5eebb0aceb0d1d9733ed48028bb0e056cd8ca87",
+            "content": "sha256:c728f8a0e5977d974d4897b3743d16cdb7e029d1f95f7cdf1db7f22d370ff821",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_scoped_review_repair"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

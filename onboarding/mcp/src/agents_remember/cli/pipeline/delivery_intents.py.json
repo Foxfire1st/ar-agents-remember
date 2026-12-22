@@ -1,0 +1,145 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/delivery_intents.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "7e217b1e081c2ae7d21245b2fc1154cb65e4fc59",
+        "content": "sha256:765f6fd4c0779c86e09c985c507adebd216a62518dd8e5297cc1532f96d6cde6",
+        "locator": {
+          "kind": "symbol",
+          "name": "commit_and_notify_spawn_failure"
+        }
+      },
+      "id": "RLZ-1VS4Q2",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Atomically settles pre-PID spawn_failed transitions across direct, held-open, and repair launch paths while unpublishing the failed seat and draining failure intents.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7e217b1e081c2ae7d21245b2fc1154cb65e4fc59",
+        "content": "sha256:6d0bf2075fd01fd27a17e52058f17c5a6a6ad0b9227dc638207eba37a1ca50ed",
+        "locator": {
+          "kind": "symbol",
+          "name": "drain_pipeline_delivery_intents"
+        }
+      },
+      "id": "RLZ-8WHW2N",
+      "invariant": "INV-3MWC9J",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-delivery-ledger-cas-recovery-and-global-state",
+        "leaf": "261112-BUG-L110"
+      },
+      "rationale": "Pins resolved recipientAgentId to each UUIDv5 deliveryId, preserves uncertain proof identity across lookup failures, revalidates claims before retry, suppresses unchanged missing-recipient journal duplicates, sends nothing to closing seats while keeping unresolved retirement and direct-archive debt registered, and restricts authority_mismatch reconciliation to non-retiring matching generations.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7e217b1e081c2ae7d21245b2fc1154cb65e4fc59",
+        "content": "sha256:683501876e25c073f27d832437e9bddec3b62d2a2b0cd172086178d40cf48471",
+        "locator": {
+          "kind": "symbol",
+          "name": "reconcile_authority_mismatch_receipt"
+        }
+      },
+      "id": "RLZ-KMA4KV",
+      "invariant": "INV-B7AVHC",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.1-1.2",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Performs trusted supervisor-side reconciliation for authority_mismatch receipts by committing terminal failure intents and clearing supervisorReconcilePending through PipelineSeatStore before unpublishing outside the lock (delivery_intents.py:539-580; recovery_index.py:319-324,377-382 owns the follow-up drain).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7e217b1e081c2ae7d21245b2fc1154cb65e4fc59",
+        "content": "sha256:6d0bf2075fd01fd27a17e52058f17c5a6a6ad0b9227dc638207eba37a1ca50ed",
+        "locator": {
+          "kind": "symbol",
+          "name": "drain_pipeline_delivery_intents"
+        }
+      },
+      "id": "RLZ-QYDX7K",
+      "invariant": "INV-Q6NNJ6",
+      "origin": {
+        "handoffEntry": "BUG-R100@v2 §1.3",
+        "leaf": "261112-BUG-L100"
+      },
+      "rationale": "Serializes in-process threads, claims intents under lock, checks host/held-store/delivered-terminal-line proofs before resending uncertain deliveries, preserves held and permission-pending (including wait=False heldReason='permission-pending') without resending, preserves uncertain state on transport exceptions, and enforces retry backoff.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7e217b1e081c2ae7d21245b2fc1154cb65e4fc59",
+        "content": "sha256:a74d261bfe822d33dde6ae2dd8e3c3da599cf5abf1affbae898568d01cc6f087",
+        "locator": {
+          "kind": "symbol",
+          "name": "_record_intent_outcome"
+        }
+      },
+      "id": "RLZ-YPA021",
+      "invariant": "INV-T15CA9",
+      "origin": {
+        "handoffEntry": "BUG-R101@v2 R3",
+        "leaf": "261112-BUG-L101"
+      },
+      "rationale": "Emits delivery_updated journal rows outside the receipt lock whenever Manager or Reviewer delivery state changes.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`drain_pipeline_delivery_intents` drains durable intents with pinned recipients, 3-source uncertain proofs, journal dedup, and zero sends on closing seats while preserving unresolved retirement debt.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7e217b1e081c2ae7d21245b2fc1154cb65e4fc59",
+            "content": "sha256:6d0bf2075fd01fd27a17e52058f17c5a6a6ad0b9227dc638207eba37a1ca50ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "drain_pipeline_delivery_intents"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`reconcile_authority_mismatch_receipt` commits `authority_mismatch` failure intents through `PipelineSeatStore` and unpublishes outside the lock (leaving follow-up drain to `recovery_index.py`), while `commit_and_notify_spawn_failure` commits pre-PID `spawn_failed` intents and drains outside locks.\n\nAnchor: `reconcile_authority_mismatch_receipt`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7e217b1e081c2ae7d21245b2fc1154cb65e4fc59",
+            "content": "sha256:db6318b650bba49f034004e56e4a9273648bed11eeb635e1d4413ae552ae6c7c",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_record_intent_outcome` updates `DeliveryLedger` outcomes and emits sanitized progress journal events.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7e217b1e081c2ae7d21245b2fc1154cb65e4fc59",
+            "content": "sha256:a74d261bfe822d33dde6ae2dd8e3c3da599cf5abf1affbae898568d01cc6f087",
+            "locator": {
+              "kind": "symbol",
+              "name": "_record_intent_outcome"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,50 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guarded by architecture-fitness tests to prevent regex prose-scraping regressions, banned slop symbols, legacy shim resurrection, direct stage writes, and oversized pipeline modules across L109-L110."
+  },
+  "applicability": "Architecture-fitness rails in mcp/tests/test_curation_pipeline_rails.py checking Python modules under mcp/src/agents_remember/.",
+  "conditions": [
+    "check_regex_ceilings inspects re.compile and inline re.<fn> calls via AST and enforces BACKENDS_REGEX_CEILING = 0, REPAIR_REGEX_CEILING = 0, STAGE1_REGEX_CEILING = 0, CURATION_PIPELINE_TOTAL_CEILING = 12 (composition-independent aggregate), CLI_ROLE_PIPELINE_TOTAL_CEILING = 2, and zero regex calls / no re import in CLI_ZERO_REGEX_MODULES (intake.py, memory_pass.py, repair.py).",
+    "check_prohibited_regex_uses forbids any regex call inside PROHIBITED_REGEX_SUBPACKAGES, PROHIBITED_REGEX_MODULES, or PROHIBITED_CLI_REGEX_MODULES, forbids PROHIBITED_CLI_VERDICT_REGEX_SYMBOLS, and inspects AST arguments/attributes/subscripts to reject regex calls over any of the 24 FORBIDDEN_REGEX_DOMAIN_TOKENS even below the numeric ceiling.",
+    "check_banned_slop_symbols forbids all eight BANNED_SLOP_SYMBOLS in AST definitions, imports, and references and forbids case-insensitive BANNED_SLOP_SUBSTRINGS (<think, </think) across Python files under mcp/src/agents_remember/.",
+    "check_new_file_size_ceilings enforces JSON_EXTRACT_MAX_LOC = 55 on backends/json_extract.py, SCOPED_REPAIR_MAX_LOC = 450 on repair/scoped_repair.py, and NEW_FILE_MAX_LOC = 650 on all existing and new non-exempt modules under application/curation_pipeline/ (exempting only EXEMPT_OVER_650_CURATION_FILES: batching.py and backends/host_seat.py) and all modules under cli/pipeline/, with no hard package-total LOC ceiling.",
+    "check_deleted_legacy_and_shims ensures the eight DELETED_LEGACY_MODULES and ten DELETED_CLI_LEGACY_MODULES remain absent and checks the five DOCSTRING_ONLY_INITS for module docstrings only while checking cli/pipeline/__init__.py (currently a 1-line docstring) with allow_future_annotations=True (permitting an unaliased 'from __future__ import annotations' if present); check_no_direct_stage_writes forbids direct write_text/write_bytes/unlink, FORBIDDEN_STAGE_WRITE_CALLS, and built-in open or Path.open write modes across stage0/-stage3/.",
+    "check_single_writer_receipt_ownership enforces via branch-aware AST inspection that cli/pipeline/seat_store.py is the sole pipeline receipt writer (using canonical _write_receipt), role_receipt_files._replace_receipt_bytes calls atomic_write_text, and all six CLI_SHARED_RECEIPT_CALLERS perform zero direct receipt writes or locks inside guided branches."
+  ],
+  "exclusions": [
+    "EXEMPT_OVER_650_CURATION_FILES (batching.py and backends/host_seat.py) are exempt only from the 650 LOC per-file cap; all modules remain subject to regex, prohibited-use, and slop rails.",
+    "backends/__init__.py intentionally re-exports public backend symbols and is excluded from DOCSTRING_ONLY_INITS; the slop-symbol and regex rails scan parsed Python ASTs and source text under mcp/src/agents_remember/ (not non-Python files, tests, or dynamic attribute names outside walked AST forms)."
+  ],
+  "id": "INV-RTVZNK",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest -q mcp/tests/test_curation_pipeline_rails.py mcp/tests/test_suite_budget.py on clean freeze tree baa3a60a19cf4b6f1d5aeef615f635d71f0da023 (unit budget 10500/10500)"
+      ],
+      "path": "261112-BUG-L107-curator-handoff-a1"
+    },
+    "handoffEntry": "BUG-R107@v1 §2.5",
+    "leaf": "261112-BUG-L107",
+    "task": "261112-BUG"
+  },
+  "revision": 4,
+  "schema": "ar-invariant/v1",
+  "statement": "Architecture-fitness rails in test_curation_pipeline_rails.py enforce steady-state AST regex-call ceilings (0 in backends/, repair/, and stage1/, <= 12 aggregate across application/curation_pipeline/ independent of compile/inline composition, <= 2 across cli/role_pipeline* + cli/pipeline/, and 0 regexes plus no re import in cli/pipeline/intake.py, memory_pass.py, and repair.py), prohibit regexes in forbidden modules or over 24 forbidden domain tokens and verdict-regex symbols even below the numeric ceiling, forbid banned slop symbols and case-insensitive <think / </think substrings across Python files under mcp/src/agents_remember/, enforce per-file LOC caps across existing and new modules (<= 55 on backends/json_extract.py, <= 450 on repair/scoped_repair.py, and <= 650 on every non-exempt curation_pipeline/ and cli/pipeline/ module, exempting only batching.py and backends/host_seat.py, with no hard package-total LOC ceiling per Developer 2026-12-20 ruling), enforce permanent deletion of the eight curation legacy modules and ten CLI legacy modules plus docstring-only __init__.py checks for the five DOCSTRING_ONLY_INITS (stage0/-stage3/, repair/, checked when present; backends/__init__.py exports real public names) and cli/pipeline/__init__.py (currently a 1-line docstring, checked with allow_future_annotations=True so an unaliased 'from __future__ import annotations' is permitted if present), forbid direct filesystem writes (including built-in open and Path.open write modes) from stage0/-stage3/ modules, and enforce branch-aware single-writer receipt ownership exclusively in cli/pipeline/seat_store.py across cli/pipeline/, cli/curate.py, cli/role_receipt_files.py, and all six shared cli/ callers.",
+  "supersedes": [],
+  "title": "Curation and CLI pipeline rails enforce regex, slop, size, and seat-store caps",
+  "writer": {
+    "at": "2026-12-21T03:24:05+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L110",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122101-0001-4000-8000-261112000110",
+    "task": "261112-BUG"
+  }
+}

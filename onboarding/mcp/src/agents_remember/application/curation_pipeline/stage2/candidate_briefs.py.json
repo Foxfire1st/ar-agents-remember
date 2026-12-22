@@ -1,0 +1,145 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/candidate_briefs.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+        "content": "sha256:664c84bc755c9c5b29100da90c6b43fcc2a45170f40699b21b961d7ff69ef932",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_invariant_candidate_briefs"
+        }
+      },
+      "id": "RLZ-VE992K",
+      "invariant": "INV-SXH9ZM",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-SXH9ZM",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Builds deterministic Tier-1/Tier-2 invariant candidate briefs bounded to at most 24,000 UTF-8 JSON bytes via stdlib json.dumps.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_build_tiered` filters retired and duplicate records, sorts deterministically by `(tier, sort_key)`, enforces the `MAX_CANDIDATE_BRIEF_CHARS` (24,000-byte) budget, and appends a `_truncated`/`omitted_count` sentinel on overflow.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "content": "sha256:9daf85e9059383277a8fa3021fa47076dd5627fec4f93f07ce13ccd00eb37233",
+            "locator": {
+              "kind": "symbol",
+              "name": "MAX_CANDIDATE_BRIEF_CHARS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "content": "sha256:ad64ebcd23dacc4252ae69852cef3283ab1c4d553d7a0486b96ebde2bc930b71",
+            "locator": {
+              "kind": "symbol",
+              "name": "_build_tiered"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`build_invariant_candidate_briefs` promotes flagged, touched-file, and route-overlapping invariants to Tier 1 with full statements and trims Tier-2 statements to 220 characters.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "content": "sha256:3b6110c6268bcad0f20f8632b1fe493d4a839bda47c55dfb6b107a9c73716f27",
+            "locator": {
+              "kind": "symbol",
+              "name": "_route_prefixes"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "content": "sha256:cb4b4a8261cc8932f37e128984d6de49262375c16ff26016a37f4b63d155c481",
+            "locator": {
+              "kind": "symbol",
+              "name": "_trim"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "content": "sha256:664c84bc755c9c5b29100da90c6b43fcc2a45170f40699b21b961d7ff69ef932",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_invariant_candidate_briefs"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`build_family_candidate_briefs` promotes families with active invariant members or touched routes to Tier 1 with full guarantees and trims Tier-2 guarantees.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "content": "sha256:bbf4e3895adbbe7ab54cf2af32998bc2de0c9cc5d45e64a11724455706cf2103",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_family_candidate_briefs"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`measure_candidate_briefs_chars`, `record_brief_telemetry`, and `brief_chars_for_prompt` measure rendered candidate brief sizes and record telemetry on `Stage2Result` and `PipelineEventSink`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "content": "sha256:530084ab2d5be70f9dd267186dd6b01542af47032a3d748870d2e4ddea915259",
+            "locator": {
+              "kind": "symbol",
+              "name": "measure_candidate_briefs_chars"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "content": "sha256:c9ac317a29f07fcee4a30fb415462381017ec1160a6ea23ed1c4e57a4e393431",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_brief_telemetry"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1e6e231fae67660be9c0b79f00d51a996512caec",
+            "content": "sha256:df5afe926e841aef55687a2c82da0c16ec01630c24c5ee1c050d16c43b4f0670",
+            "locator": {
+              "kind": "symbol",
+              "name": "brief_chars_for_prompt"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

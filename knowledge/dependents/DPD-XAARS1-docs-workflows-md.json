@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e",
-    "commit": "d4b5f3ec6c2e7a17f10ae5e457e95ff72d48185f",
+    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
+    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
     "role": "curator",
-    "statement": "Verified docs/workflows.md lines 291-296 accurately document explicit checkpoint routes verifying paired base B against the upstream official line without git fetch while final and recorded-final routes keep the full historical chain proof unchanged on Freeze 2 tree ac0a91e4799c66e26edc2a55e2c90ec7e5bd550e.",
-    "task": "261112-BUG-L97",
+    "statement": "Verified docs/workflows.md remains accurate because task_doc_tools.py preserved workflow operations while delegating review binding to task_doc_route_review.py.",
+    "task": "261112-BUG-L107",
     "uncommitted": true
   },
   "document": "docs/workflows.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 26,
+  "revision": 27,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "4e3376aa3731943f2167c379cf90bf7793dc4669",
+      "blob": "f95c5391670804755e2aa6f51f3e3dce7a175cf4",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/task_docs/task_doc_tools.py"
     },
@@ -194,14 +194,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-16T21:57:53+01:00",
+    "at": "2026-12-20T04:44:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L97",
+    "leaf": "261112-BUG-L107",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121620-0002-4000-8000-261112000097",
+    "seat": "26122003-0002-4000-8000-261112000107",
     "task": "261112-BUG"
   }
 }

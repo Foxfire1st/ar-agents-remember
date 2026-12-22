@@ -36,31 +36,21 @@ The packaged task templates (`leaf-task.md`, `master-task.md`, `requirement-pack
 
 MIK-R109 changes agent reads from document carriers to names. `read_ar_files` accepts up to twenty repository-relative path strings. A fuller reply can include the governing card, available state counts and action headings, and governing overviews once per call, nearest first. Eligible rows can add current rule text and related knowledge as space permits. Compact rows keep each path, its existence or refusal, card status where applicable, and any brief pointer with reported saved freshness. A pointer can name a missing or older brief, or one whose age is unknown. The next write covering the file or its folder renews a missing or older saved brief when the writer can refresh it. If refresh cannot proceed, the writer reports `briefsProblem` and leaves the saved brief as it was. Use native file tools for the source, card, overview and current saved brief. Use `knowledge_read` to locate whole records and proof evidence. The reader keeps no session delivery state. `knowledge_read` pages record IDs/kinds/states/locations, and `knowledge_diff` names trees/counts/decision records beside a whole comparison report. Agents open files natively. Mounted `context_packet` is the slim version-3 roots/task/actions/build/pair answer; the internal resolver and full context builder remain separate. Every registered tool receives `readOnlyHint` at registration time in `AgentsRememberMCP.add_tool` from `mcp/read_only.py` (merging site-declared `ToolAnnotations` hints while forcing the central `read_only_hint` partition); context freshness and diff capture/report capability are marked false. `AgentsRememberMCP.add_tool` also disables `structured_output` for generic `dict[str, Any]`/`dict[str, object]` tools so the 44 ordinary public tools emit compact single-line UTF-8 JSON text with no `<name>DictOutput` `outputSchema` or duplicate `structuredContent` (while typed `BaseModel` tools keep them), and `build_early_refusal_result` emits compact single-line UTF-8 JSON with `structuredContent=None`. `create_server` enables listing-time schema compaction (`_compact_server_tool_schemas`, applied on copied `MCPTool` instances in `list_tools()` via `models/tools/tool_schema_compaction.py::compact_tool_schema` without mutating stored tools) before optional role-allowlist scoping, and every ordinary registered description stays within the 500-character raw ceiling pinned by `test_role_tool_scope.py`.
 
-Historical L109 composition declared 41 names after removal of `resolve_context`; pre-sync R111 and other 42-name accounts are historical. The current ordinary successor declares 44 names, including mounted `knowledge_write`, `user_settings_init`, architect `explainer_control` and leaf-scoped `citation_note_revision`. Task authoring and public landing/role delivery now have their own final shaped rows, separate from whole-result logging and the location-free content measurements. task_doc.get/read_steps are removed: canonical JSON/rendered files are the observation route, writes deliver phrases, and linkage_report files its facts with counts/location. Reachable packet-owned landing refusals preserve the same sentence, code, check order and no-write boundary; conversion recovery uses the single central probe's case and either actual tool arguments or separately carried CLI values with a quoted display. Launch copies comprise the own leaf plus declared requirements and report missing sources without inventing authority. A successful role start puts missing requirement filenames before step-up advice so the names have priority in a short warning. These source facts supply no new code grade, installed acceptance, transaction permission or independent memory verdict.
+The current ordinary public roster declares 44 names, including mounted `knowledge_write`, `user_settings_init`, architect `explainer_control` and leaf-scoped `citation_note_revision`. Task authoring and public landing/role delivery now have their own final shaped rows, separate from whole-result logging and the location-free content measurements. task_doc.get/read_steps are removed: canonical JSON/rendered files are the observation route, writes deliver phrases, and linkage_report files its facts with counts/location. Reachable packet-owned landing refusals preserve the same sentence, code, check order and no-write boundary; conversion recovery uses the single central probe's case and either actual tool arguments or separately carried CLI values with a quoted display. Launch copies comprise the own leaf plus declared requirements and report missing sources without inventing authority. A successful role start puts missing requirement filenames before step-up advice so the names have priority in a short warning. These source facts supply no new code grade, installed acceptance, transaction permission or independent memory verdict.
 
 Landing cut/add observations are report-only; use the measurement owner and canonical Curator/Reviewer duties for independent memory judgment.
 
 Native MCP dispatch gives each call a lazy request memo. Joined blocking work keeps that memo until the worker exits, including cancelled role starts. Scope exit clears the shared owners before the server asks glibc to trim free pages. Detached quality computation opens its own scope. Shared reviewer and dashboard stores retain separate ownership and limits.
 
-> **Retained historical source account — superseded by the current route account:**
-> For transport, start with `mcp/server.py`, `mcp/registration/`, the literal roster in `models/tools/public_roster.py`, response registration, and `mcp/public_surface.py`. The pre-L113 server closed the former `dispatch_agent` schema and rejected undeclared inputs before its handler; that tool is absent from the current literal roster. The surface validator compares independently declared inventory, response contracts, registration, and dispatch schema; inspecting its source does not establish that a live server passed it. Response completion validates the full result and may deliver the tool's own bounded status projection; the detail log retains the whole result, while the guard and observer use the delivered answer count. Quality projection belongs to `application/memory_quality/answer.py`; execution and readiness remain controller-owned. Application response ownership and measuring-build identity distinguish the serving build from a candidate checkout.
-
-For memory retrieval, select the repository and task scope before selecting files. Onboarding route indexes narrow routes and identify deterministic file cards; missing index coverage can skip a card probe but never forbids reading source. Published intent selects the resolved memory tree and reads its derived index. Taskless scope uses canonical external memory; leaf scope uses the contract's memory worktree, and only onboarding retrieval falls back to the canonical onboarding root when that leaf worktree holds no onboarding directory. Legacy onboarding is not readable through that naming route: an unconverted memory tree answers `unconverted` and names no card, while published intent and memory operations report the separate `legacy-format` refusal; mounted knowledge reads refuse legacy/database inputs with conversion guidance. A missing registration or selector is named rather than filled from another repository or scratch dataset.
+For memory retrieval, select the repository and task scope before selecting files. Onboarding route indexes narrow routes and identify deterministic file cards; a source in onboarding scope that is absent from its route index is still probed and remains readable if an eligible converted Markdown or JSON card is found, setting `routeIndexStale` and naming the refresh it needs (paths outside onboarding scope, missing sources, missing both card halves, or nonconverted memory return earlier without setting `routeIndexStale`). Published intent selects the resolved memory tree and reads its derived index. Taskless scope uses canonical external memory; leaf scope uses the contract's memory worktree and its onboarding directory directly without falling back to the canonical onboarding root. Legacy onboarding is not readable through that naming route: an unconverted memory tree answers `unconverted` and names no card, while published intent and memory operations report the separate `legacy-format` refusal; mounted knowledge reads refuse legacy/database inputs with conversion guidance. A missing registration or selector is named rather than filled from another repository or scratch dataset.
 
 Converted knowledge is authored text: onboarding cards and sidecars plus records, histories, and census files. SQLite here is a disposable derived index, keyed by a captured memory tree and stored outside Git working trees, not a canonical write destination. Partial index input cannot become a complete-looking result. The family-complete leaf read returns the seed's invariants and entries, containing families and their remaining members, reference rows for already returned members, and an advertised one-hop frontier. Mechanical governing route-chain families follow that content, including for an entry-less governed path. This is retained internal family-complete content. Mounted `read_ar_files` is stateless naming and carries no chain body or session-served state; mounted `knowledge_read` projects its selected content to names.
 
-The retained published_intent block declares the 8,000 `tiktoken:o200k_base` threshold. Mounted `knowledge_read` legacy tree-view pages (`source_context`, `invariant`, `family`) instead cut their delivered naming projection against `TOOL_ANSWER_EXCEPTION_MAX_TOKENS` (4,000 tokens via `tree_read._delivered_bound()`) and `TOOL_ANSWER_LIST_MAX - 1`, reserving the header entry for leaf pages, while `bound_for("knowledge_read")` stays at 5,000 tokens for verbatim batch `records`; the internal threshold is not the public answer bound. Counts distinguish total, returned, and remaining selection. Continuations bind memory tree, seed, policy/order, and the code tree measured on the first page; mismatches require restarting the seed. Deferred seeds remain visible; an excessive queued tail is refused as `seed_queue_exceeded`. Internally, a single indivisible oversized row is returned whole with its explicit flag; the mounted `knowledge_read` answer adds no such exception, and its public answer guard replaces any over-bound answer with its short form. Currentness is measured against the selected code tree, never silently against HEAD: current, stale, unverifiable, and unrealized remain visible, and reads do not re-anchor or judge.
+The retained internal block pager declares the 8,000 `tiktoken:o200k_base` threshold and owns deferred seed tails and the `seed_queue_exceeded` refusal (`application/knowledge_paging/block_pages.py`). Separately, mounted `knowledge_read` legacy tree-view pages (`source_context`, `invariant`, `family`) cut their delivered naming projection against `TOOL_ANSWER_EXCEPTION_MAX_TOKENS` (4,000 tokens via `tree_read._delivered_bound()`) and list caps of `TOOL_ANSWER_LIST_MAX` (20) for `invariant`/`family` views or `TOOL_ANSWER_LIST_MAX - 1` (19) for leaf views (reserving the continued-family header), while `bound_for("knowledge_read")` stays at 5,000 tokens for verbatim batch `records`; the internal 8,000-token threshold and seed-queue refusal are not the mounted tree-view page bounds. Counts distinguish total, returned, and remaining selection. Continuations bind memory tree, seed, policy/order, and the code tree measured on the first page; mismatches require restarting the seed. Internally, a single indivisible oversized row is returned whole with its explicit flag; the mounted `knowledge_read` answer adds no such exception, and its public answer guard replaces any over-bound answer with its short form. Currentness is measured against the selected code tree, never silently against HEAD: current, stale, unverifiable, and unrealized remain visible, and reads do not re-anchor or judge.
 
 For authoring, repository foundation is regular work in the real Architect task, through its contract-scoped `knowledge-ingest` or mounted `knowledge_write`; ordinary leaf and crossing admissions retain their own contract rules. Ordinary ingest requires a nonblank authorization reference. Planning reads, resolves, validates and reports without writing; `--commit` writes files, not Git history. On the leaf route, `application/knowledge_writer/leaf_worklist_resolver.py` resolves the leaf worklist on demand (reusing a persisted `knowledge-worklist.json` only when current, with fail-closed `K_B`-only fallback, and otherwise recomputing in memory without writing `knowledge-worklist.json`), while `application/knowledge_curation_bundle/` pairs lossless JSON + zero-SQLite `obligations` with adaptive 45,000 B formatted-byte Markdown, `memory_quality/knowledge_validator/{shared_parses,context_builder}.py` provide strictly per-call `CallParsePool` and upfront `ValidationArtifacts` sharing across MQC Route A (with module-global `rules_census._FINDINGS` removed), and `application/{tool_inline_summaries,citation_fix_converted,citation_fix_answer}.py` own grouped inline projections and shared per-call citation scopes. The writer validates the resulting tree and owner history before publication, while registry-declared writer deferrals name their later refusing commit/landing route. For counted-card comparison, the leaf route supplies the contract’s recorded memory base (`K_B`). If the writer cannot read that base in the candidate’s format, it uses the persisted worklist’s counted-change flag for the subject, including `false`. It compares against the operation base when both the recorded base and the subject flag are unavailable. New onboarding, membership/no-family and decision/facet record judgments are distinct row domains with writer-owned source/revision fields; they do not license an unsupported producer. Authored realization rationale is required rather than manufactured. Mechanical carry supplies no semantic disposition. Crossing resolves existing conflicting records at one revision above the higher side rather than authoring new records.
 
 For leaf maintenance, the worklist compares exact B/K_B/C/K_C, task declarations and maintenance scope. It classifies entries and record changes, reaches families once, reconciles planned effects, checks routes, classifies unexplained changes and surfaces one-hop reconsideration. New or newly unlisted live invariants raise membership work; changed surviving base decisions/facets compare both JSON and retained unparsed Markdown. Only the leaf's own open raise with an otherwise status-only reconsideration mark is exempt. The final sorted/digested list includes the membership and touched-record kinds and subject-based planning marks on the kinds passed through planning. Unreadable input is named incomplete scope. Persisted worklists are projections. The mandatory gate uses a compatible observed verdict or recomputes it from the exact inputs.
-
-> **Retained historical source account — superseded by the current route account:**
-> For publication, ordinary closeout captures and revalidates an exact candidate, checks approval, and calls the converted-memory knowledge gate before publishing either side. At the memory leg it validates and gates the exact output before its commit. Recovered memory outputs are judged too. Integration/checkpoint preview and apply call the landing knowledge boundary; series landing validates against the parent memory tip and checks currentness over the net changed code paths. Leaf landing applies its cutover boundary rather than inventing a second leaf worklist verdict. These present calls qualify the inherited statement that normal transaction routes have no quality prerequisites: the mandatory converted-knowledge gate is distinct from automatically running the complete code-quality/certification sequence.
-> **Retained historical source account — superseded by the current route account:**
-> For native role work, `application/role_launch_context.py` resolves canonical task topology; CLI role preparation compiles the assignment and binding; Paseo launch stores an exact replay call and receipt. AR chooses identity and assignment, while Paseo owns the native session. A repeated stored call converges on the same agent and distinguishes created, refused, and no-answer outcomes. Immediate starts carry their first message; held starts omit the host prompt and retain the opening handover. The owning Manager's `role_start_set` prepares Worker, Reviewer and Curator siblings with deterministic per-seat request IDs: Worker opens immediately, Reviewer opens with supplied first work or stays held, and Curator stays held. Partial sets preserve successful seats for reconciliation. Leaf holders persist across completed turns; explicit replacement is starter/launcher-authorized, and native `retire_child` requires the original starter and explicit active-turn interruption authority. Leaf handovers expose exact sibling role/task arguments, not sibling runtime ids. Worker checks use the candidate worktree's own environment according to repository tool notes, disclose a missing setup command, and record the interpreter actually used; this does not replace a serving runtime or certify a focused run.
-> **Retained historical source account — superseded by the current route account:**
-> Ordinary memory operations on legacy-format input refuse before writes, including never-converted repositories (MIK-R46). Recovery is first conversion or exact crossing sync with merge-memory from converted source; card reads return no knowledge, and existing continue/cancel recovery stays with its transaction owner. Unreadable Git/object probes retain named errors rather than becoming legacy absence. Converted/converting validation is unchanged; retired citation_migrate and memory-citations --migrate are not current routes.
 
 ## Construction And Ownership
 
@@ -120,13 +110,11 @@ The Knowledge reader is a separate taskless, read-only path/truth/code/census in
 
 Current tree review requires the judgment pane rather than projecting supporting-record channel bags, curator-assessment displays or applicability summaries. The pane carries this leaf’s selected-subject history rows in attempt order and proof entries with authored facets and after-code currentness; these are not executed proof results or inferred semantic conclusions. Measured no judgment and unreadable history remain distinct. Task context has no selected knowledge subject and reports unavailable judgment rather than an empty successful collection.
 
-Historical pre-L57 contract, not a current response or producer: `review_evidence_records.py` preserves curator assessments and evidence and measures exact comparison input currentness. Detection signals, verification observations, evidence claims, and matrix-authored effects remain explicitly unavailable with no measured counts after retirement of their canonical owners. Proof entries and worklist history retain their own meanings. Collection availability distinguishes recorded, none-recorded, unavailable, not-measured, and not-selected rather than collapsing all into an empty tuple.
-
 Recorded-read scopes collect file identities and selection observations from shared readers. Conflicting/unreadable observations cannot occupy memo slots; selection changes are checked before target bytes, including JSON-file selection. Worklist process ownership is transient, not a durable job store: identical requests share a flight; at most two children run and eight computations run/wait; sharers do not consume extra computation slots. Parent deadline is 60 s and child deadline 65 s. Whole process groups are reclaimed, abandoned flights stop only when no requester remains, and a child build mismatch names dashboard restart. The protocol deliberately adds no arbitrary total result-byte cap to supported worklist/read-set collections.
 
 Paseo host installation/provision/status/stop, pinned host/Node packaging, native bridge/catalog/frame integration, launch receipts whose execution fields are rewritten while their message-binding projections stay write-once, identity-bound task tools, closed-leaf agent archival, and bounded archive reconciliation have separate owners. Explicit/native-default model choices retain native permission/tool behavior. Investigator selection is resolved from canonical sprint/master topology, where a master that no sprint commands is a selection of its own; leaf selection is refused. Task-owned receipt discovery, complete-set capacity, and exact execution lookup do not introduce another lifecycle or retention store. A Manager start separately records the hosted Architect behind its starter, following an Orchestrator's recorded parent only after checking that it is an Architect; launcher starts and unrelated starters write no such address. The Architect's `explainer_control claim` is the other writer of that master-to-Architect record, not a role-launch receipt or acceptance result. The dashboard startup or later qualifying activity input reconciles role-registry records before qualifying the plug-in boot. Receipts supply missing role facts. Registry reconciliation can remove an unchanged row on a qualifying archive or confirmed exact absence. Positive archive uses the same timestamp comparison, including its legacy-row case. Exact absence preserves a row with a starting or replayable receipt.
 
-The conversation subsystem now retains only `mcp/native_helpers/conversation_library`: its `protocol.ts` declares handshake/list/read/resolve-resume-target helpers and pages with decimal offset/ordinal cursors, not signed purpose/scope/epoch/generation ones. The former hosted-control runtime, independently owned active/library/control children, private exact-identity IPC and hydration machinery are historical; the current serving composition contains no such runtime. Native history/evidence domains stay distinct; hydration uses native authority rather than a flattened transcript cache. Control acknowledgements do not equal settlement, ambiguous post-write loss does not justify blind resend, raw vendor evidence is not public control data, and fixture/version observations cannot independently promote capabilities.
+The former `mcp/native_helpers/conversation_library` helper (including `protocol.ts`) has been removed alongside the retired hosted-control runtime, independently owned active/library/control children, private exact-identity IPC and hydration machinery; the current serving composition contains no such runtime. Native history/evidence domains stay distinct; hydration uses native authority rather than a flattened transcript cache. Control acknowledgements do not equal settlement, ambiguous post-write loss does not justify blind resend, raw vendor evidence is not public control data, and fixture/version observations cannot independently promote capabilities.
 
 Generated package runtime skills/assets come from canonical repository sources and sync generators; package copies are distribution evidence, not authoring homes. The compiler uses packaged instruction bytes, while installed coordinator copies serve human/runtime browsing. Packaged tree-sitter citation queries (`mcp/src/agents_remember/package_data/citations/queries/<lang>/tags.scm` across 74 distinct language query directories plus `typescript/tests.scm` and `javascript/tests.scm`) and `package_data/citations/language_catalog.lock.json` (76 admitted languages: 19 `pypi_wheel` including 15 core pilots, 56 `language_pack`, and `builtin_lean`) are authored package assets loaded by `memory_quality/style/citations/language_catalog.py` and `tags_engine.py` for the declarative `LanguageSet` seam (with `.lean` permanently reserved for the built-in Lean declaration scanner). Dashboard assets are git-ignored release output, not one-to-one onboarding subjects; a source build without them can serve a named 503 and absent `dashboardBuild`. The tracked tokenizer vocabulary is a different population: exact bytes are verified before the scoped tiktoken cache override, preventing corruption from becoming a network download or installed-tree rewrite. Its reentrant lock permits nested loading.
 
@@ -145,9 +133,9 @@ Role-message transport runs from `mcp/registration/role_agents.py` through `mcp/
 Fresh converted leaf closeout validates its exact output in `worktrees/modules/closeout_external.py`. Its `require_gated_recovery`, leaf integration in `worktrees/modules/integration_gate.py`, and leaf recording in `worktrees/modules/record_landing.py` call `leaf_pair_refusal` again. Recovery uses the parent memory tip; integration uses the current source memory tip; recording requires the contract's recorded memory base and retains the closed-history check. Recording judges the recorded closeout code when the landed code contains it, otherwise the landed code itself. Master/checkpoint integration and master recording use the landing-gate port, with net staleness and newly closed history ownership in `application/knowledge_gate/landing.py`, plus the chain proof in `worktrees/series_closeout.py`. Final integration requires all non-abandoned canonical leaves landed; checkpoint and recorded landing prove the leaves already landed, up to the pair they publish or record.
 
 - Retrieval doctrine uses onboarding/route indexes and harness-native search, not CGC/GrepAI; the retired provider package and watcher-stop module have been removed.
-- Public native `role_start`, `role_start_set` and `role_message` enter through the role-agent registration/payload adapters and `cli/paseo_role_tools.py`. Only the owning Manager starts a leaf set through `role_start_set`: an ordinary leaf prepares three seats (Worker opens immediately, Reviewer opens with its optional first message or is held, and Curator is held), while a consolidation leaf (`consolidationList` present) prepares two seats (Consolidator opens immediately, Reviewer opens with its optional first message or is held, with no Worker or Curator). `cli/role_launch_routes.dispatch_leaf_set` derives per-seat request identities and reconciles partial retries. `cli/role_launch_liveness.py` owns occupied-seat replacement, including the explicit launcher path; public `retire_child` instead reaches `cli/role_retire.retire_native_seat` and checks the original starter. Workspace-local held delivery lives in `cli/role_held_messages.py` and the serving lifespan actor, not the retired public hosted-seat messaging path. L113 removes the separate public `dispatch_agent` structural/ambient route; this account does not restore it. Permission decisions remain developer-owned: pending prompts are held rather than answered by message delivery. Execution receipts remain separate from task acceptance.
+- Public native `role_start`, `role_start_set` and `role_message` enter through the role-agent registration/payload adapters and `cli/paseo_role_tools.py`. Only the owning Manager starts a leaf set through `role_start_set`: an ordinary leaf prepares three seats (Worker opens immediately, Reviewer opens with its optional first message or is held, and Curator is held), while a consolidation leaf (`consolidationList` present) prepares two seats (Consolidator opens immediately, Reviewer opens with its optional first message or is held, with no Worker or Curator). `cli/role_launch_routes.dispatch_leaf_set` derives per-seat request identities and reconciles partial retries. `cli/role_launch_liveness.py` owns occupied-seat replacement, including the explicit launcher path; public `retire_child` instead reaches `cli/role_retire.retire_native_seat` and checks caller role, task-document scope, and self-retirement refusal via `application/seat_retirement_scope.py`. Workspace-local held delivery lives in `cli/role_held_messages.py` and the serving lifespan actor, not the retired public hosted-seat messaging path. L113 removes the separate public `dispatch_agent` structural/ambient route; this account does not restore it. Permission decisions remain developer-owned: pending prompts are held rather than answered by message delivery. Execution receipts remain separate from task acceptance.
 
-The packaged Worker role text delegates candidate setup to repository tool notes (`system/tools.md`): build the code worktree's own environment, run candidate checks in it, disclose a missing build command and record the interpreter actually used. This does not replace the landed tool server or memory CLI with the candidate, alter the shared runtime pin, or make a focused test a certification result. `scripts/bootstrap-mcp-venv.sh` resolves uv from PATH and accepts the minimum in `scripts/python-runtime-contract.env` or newer without installing uv. The certified container's `.dagger/src/agents_remember_quality/main.py` installs exactly that contract uv version.
+The packaged Worker role text delegates candidate setup to repository tool notes (`system/tools.md`): build the code worktree's own environment, run candidate checks in it, disclose a missing build command and record the interpreter actually used. This does not replace the landed tool server or memory CLI with the candidate, alter the shared runtime pin, or make a focused test a certification result. `scripts/bootstrap-mcp-venv.sh` resolves uv from PATH and accepts the minimum in `scripts/python-runtime-contract.env` or newer without installing uv. The certified container's `.dagger/src/agents_remember_quality/main.py` resolves Astral's minor-line uv image for `AR_UV_VERSION` and records its resolved image reference and SHA-256 digest in provenance.
 
 Source inspection supplies no new test, native-host, whole-build, landing or memory acceptance. Retained internal services and historical fixtures do not re-advertise deleted MCP tools. Numbered references retain historical custody and may include disclosed inherited stale targets; currentness or proof truth is not inferred from them. The held public roster is `models/tools/public_roster.py`, wired by `mcp/registration/__init__.py`; no provider MCP tools or provider diagnostics remain in the package, and native document-chat discovery is a serving route, not a new tool in that roster.
 
@@ -199,24 +187,6 @@ The former observer ambient lifecycle, heartbeat and served-ledger status accoun
 
 Source descriptions, surviving reference identities and declared interfaces do not supply a fresh execution, installed-runtime, native-host, landing or acceptance verdict. Historical limits below retain their original evidence scope; they do not endorse a changed requirement.
 
-The incremental MIK/ICR/KS chronology records important intent but its old claims of inertness before MIK-R37, production population, installed-build adoption, and test totals are dated context. Converted gating is present source; whether a particular live memory line is converted or an installed runtime adopted it was not measured. Canonical database ingest/publication, copied candidate/baseline placement, empty-first-generation manufacture, dataset comparison recording, canonical detection/verification/evidence records, and the review matrix were retired. Their old replay/namespace/allocation/publication accounts must not be reintroduced as current routes. Historical allocated identity separates creation retry keys from stored truth continuity; present continuity must name stored identities rather than treat a local label or enclosure as the truth's permanent namespace.
-
-Named unresolved or accepted historical limits remain visible without their old task-local witnesses being available in this bounded source pass:
-
-- CAPS-L10 adoption FAILED on startup reduction: delivered worker orientation 11,828 tokens versus 5,928 baseline (+5,900), implementation 11,645 (+5,717). Manager/architect were `binding-unresolved` and unmeasured; 36/36 obligation preservation did not make reduction pass. REVISE was a recommendation, not a landing decision. The 4k/32k target was neither achieved nor a truncation rule. Native eve evidence used a deterministic local provider; real-model was UNRUN and matched Codex baseline completion UNRUN-AS-MATCHED. Peak occupancy was unobservable on both harnesses; eve cumulative usage was unobservable; cumulative usage and occupancy were never summed. The unscoped routing-chain baseline excluded on-demand skill reads, so total-session savings and compiler causation were not established.
-- CAPS-L9 withholding/no-global-switch measurements were coordination-root scoped. The harness skill corpus remained readable; C6 duplicate-corpus and C7 instruction-replacement union limits were not resolved by installation evidence. Installed corpus is not compiler input. Historical role-eve effort gate D22/L17 and dashboard missing `session_backend` were named separate limitations; this pass does not promote or remeasure them. Library native reopen was deliberately excluded from fresh capsule installation because it resumes vendor identity.
-- CAPS-L2's historical layer result had 16 existing violations; compiler structure was not proof the whole layering contract passed. Historical source restructuring/determinism/delivery success did not establish context reduction.
-- MIK-L14 Q4 alternative-move-with-reword could evade the text-based reorder guard; Q7 task-question read/modify/write used a two-call window. Historical idempotence and later review closure do not erase those named limitations without a deciding current witness.
-- MIK-L29 paired code selection used a memory commit's `Code-Commit` but published/leaf selection used checkout HEAD, with the pairing gap carried to L03. Unsigned continuation tokens were an accepted L02/L29 design limit. MIK-L32 reported 47/178 converted entries at older blobs; exact-blob attribution can therefore become unknown. Neither number is a present census.
-- MIK-L25 archival acknowledged a TOCTOU window despite task-id confirmation and physical confinement. Dataset-review/unconverted preservation measurements were historical and do not prove present compatibility or installed cleanup.
-- ICR-L34's retired comparison producer was live-leaf-only and ordinary retries could append successors because lineage participated in its seal. These are retired-route limits, not promises or defects attributed to current tree capture. Historical retention creation was retired while custody/release remained; lost trees stay unavailable rather than substituted.
-- HFX2-L5 liveness evidence covered six incident classes end-to-end and two hybrid classes because pane capture was noninjectable. HFX2-L13 retained unbound-worker chain-credit S1/S7 and did not certify the HFX3 post-integration retro gate. PHA-L6 carried R10 resource performance; earlier adapter leaves explicitly excluded production cutover. Older immortal-pending inbox semantics were superseded by 48-hour expiry/500-current-id retention. Durable artifacts, not notification rows or copied observer projections, carry truth.
-- Conversation history/control retains honesty limits: historical Codex tool loss, Claude never-probed capability refusal, acknowledgement-versus-settlement, unsupported native operations, withdrawal lease expiry, and epoch/cursor boundaries. Capability contract evidence, not version-string comparison alone, governs promotion. Multiplexed approvals use exact RPC/thread identity; unknown vendor methods degrade/preserve evidence, parent known-shape failures remain loud, and delta shedding is counted rather than silently losing truth. These inherited contracts were not requalified against native hosts here.
-- LCA-L3 backfill was deferred after a confined rewrite broke shared ancestry and ordered sync could not merge unrelated histories. Its recorded fixed matching reached 418/428 code revisions and attributed 455/455 memory commits under single-trailer constraints; selection declines/holes/lost claims were explicit, and hash-order variants were refused. The confined application was reverted with backup audit custody retained; the later fixed tool was described as fixture/read-only-plan proven, not applied to a real repository. Present shared-line trailer counts and any integration-time application are unknown. LCA-L4's historical five-producer census had a third-way-construction blind spot and no prepared-leg behavioral case; it is not present coverage.
-- KS-L1's macOS APSW session/changeset acceptance remained unexecuted. KS-L23's 400/400 integration and 2,278/2,300 unit limits were historical, superseded by current declared budgets. ICR-L19's six stale installed harness copies/seventh updated root were dated observations; package source cannot certify installed user copies.
-- MCAR's historical R05 typed finalization, R16 telemetry, and R07/R08 final-memory protocols were reported without production callers. Existing journals, interactive readiness, retained foundation models, and the prepared adapter did not prove those new protocols integrated. This source pass does not adjudicate their full present caller graph.
-
-Old full-suite totals, mutation kills, scratch measurements, captured bodies, browser sizes, sync passes, pin digests, closures, and native scenarios remain historical evidence claims rather than fresh acceptance. Historical tests removed during inventory reductions, or moved/split support, are not restored obligations. A local function's lack of a check cannot establish absence across its callers; conversely, a module docstring naming a retired database path cannot re-enable the route when the current CLI explicitly refuses it.
 
 ## Retained Route And Coverage Metadata
 
@@ -228,7 +198,7 @@ These inherited tables are retained verbatim for navigation and custody. Their s
 
 ### Native-source claim qualifications
 
-- Candidate setup remains repository-owned; host bootstrap accepts PATH uv at the shared contract minimum or newer, while the certified container keeps the exact contract pin.
+- Candidate setup remains repository-owned; host bootstrap accepts PATH uv at the shared contract minimum minor line or newer, CI workflows use `setup-uv` on the contract minor line, and the certified Dagger container resolves the minor-line uv image and records its resolved digest.
 
 Source account retained from the parked claim (anchor currency not renewed here): `mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/worker.md:25`; `scripts/bootstrap-mcp-venv.sh:28-84`; `scripts/python-runtime-contract.env:12-15`; `.dagger/src/agents_remember_quality/main.py:123-129`.
 
@@ -236,7 +206,6 @@ Source account retained from the parked claim (anchor currency not renewed here)
 
 Source account retained from the parked claim (anchor currency not renewed here): `mcp/src/agents_remember/application/memory_quality/answer.py:202-239`; `mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md:107-110`; `mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md:147-148`; `mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md:105-111`; `mcp/src/agents_remember/memory_quality/converted_check.py:127-189`; `mcp/src/agents_remember/memory_quality/landing_report.py:353-401`; `mcp/src/agents_remember/memory_quality/landing_report.py:717-810`; `mcp/src/agents_remember/application/memory_quality/controller.py:618-632`; `mcp/src/agents_remember/application/memory_quality/controller.py:757-781`; `mcp/src/agents_remember/mcp/tools/memory.py:116-141`; `skills/l-01-agent-lifecycles/roles/curator.md:107-110`; `skills/l-01-agent-lifecycles/roles/curator.md:147-148`; `skills/l-01-agent-lifecycles/roles/reviewer.md:105-111`.
 
-Historical prior wording (superseded by the current namespace/matrix account): **Historical source-bound reference account, not an operative override:** **The record-beside-the-bytes namespace, corrected in place: the receipt when there is one, otherwise the before half's own generation record, and the requested repository only when neither exists.** (prior reference 105)
 
 ## Role Launch Alternatives And Frozen Instruction Details
 
@@ -254,15 +223,6 @@ Turn-1 compact launches (`compact_links=True`) freeze admitted details into syml
 
 Takeover material retains previous model/provenance, verdict, remaining findings, earlier report paths and advisory bounded dirty inventories in the unchanged worktree. A failed creation after settled retirement can leave an empty step-up seat; repeat the same request/selection/reason/overrides against its saved call. This changes no Reviewer or review budget and is not a review verdict.
 
-## Historical Reference Provenance
-
-These retired source accounts preserve earlier intent only. Their former citation numbers are inert, not current source guarantees.
-
-- Historical pre-L57 reference account only; the named supporting-record acquisition/availability/applicability owner is removed, not a current wire guarantee: **Retained historical source account — superseded by the current route account:** Current curator records and explicit retired-channel unavailability (historical reference 109; retired in L57)
-- Historical pre-L57 reference account only; the named supporting-record acquisition/availability/applicability owner is removed, not a current wire guarantee: **Retained historical source account — superseded by the current route account:** **The availability vocabulary and the field that carries it on the served payload.** (historical reference 257; retired in L57)
-- Historical pre-L57 reference account only; the named supporting-record acquisition/availability/applicability owner is removed, not a current wire guarantee: **Retained historical source account — superseded by the current route account:** Retired canonical/matrix collections remain unavailable without measured counts (historical reference 300; retired in L57)
-- Historical pre-L57 reference account only; the named supporting-record acquisition/availability/applicability owner is removed, not a current wire guarantee: **The availability vocabulary and the field that carries it on the served payload.** (historical reference 257; retired in L57)
-
 ## Byte-exact clean-sync evidence
 
 Route-review construction now stamps the leaf code base. The closeout door can preserve that review after a clean sync only with ancestry, disjoint exact pathname bytes and an unchanged reviewed blob/mode delta. The raw Git adapter keeps pathname bytes separate from the general text runner. Packaged instruction copies remain derived carriers, not a second authority. This does not grant atomic-child route-review recording or replace independent CODE/MEMORY lanes.
@@ -275,15 +235,7 @@ change-set reads now run on the route family's own bounded admission: `changeset
 
 **L184.** The product reads the host's usage report at a stamped turn end or when a live report is due for its five-minute recheck, keeps one limit file, and holds a limited recipient's message; the bridge carries the snapshot's second step and the usage read, and the CLI reaches the limit reader through an injected port. The read itself is extracted to `cli/paseo_usage_reports.mjs`, which keeps the report-id-only refresh and each periodic verdict the tick passes in.
 
-- **Retained historical source account — superseded by the current route account:** The skill states the three master rules. \
 - The skill states the three master rules. \
-
-## Retained historical wording
-
-These superseded descriptions retain their historical wording; the current account and the re-authored evidence below govern.
-
-> - **Retained historical source account — superseded by the current route account:** Present public vocabulary has 41 names, adds native retire_child and role_start_set, excludes historical provider/capsule/catalog tools and retains three knowledge operations
-> - **Retained historical source account — superseded by the current route account:** bounded landing answer and human-review role contract
 
 ## Concurrent transport calls
 
@@ -294,12 +246,6 @@ A long call reports the named phase it is in, and a ten-second keep-alive meanwh
 - Historical D226 collected-case declaration: 5000 unit/1000 integration, superseded first by the composed 6000/1000 declaration and then by D460's unit-only raise to 10,000/1,000. The retained reference records that earlier policy epoch, not the current ceiling.
 - The enforced collected-case pair is 10500 unit/2000 integration (unit raised from 10000 on 2026-12-01; integration 2000 from D579), leaving the collection guard unchanged.
 
-> Retained historical citation wording: - **Retained historical source account — superseded by the current route account:** The lane row.
-> Retained earlier citation wording: - **Retained historical source account — superseded by the current route account:** The lane row.
-> Retained historical citation wording: - **Retained historical source account — superseded by the current route account:** The lane row.
-> Retained historical citation wording: - **Retained historical source account — superseded by the current route account:** The two lane rows.
-
-> Retained earlier citation wording: - **Retained historical source account — superseded by the current route account:** The two lane rows.
 
 > Retained earlier citation wording: - The lane row.
 > Retained earlier citation wording: - The lane row.
@@ -312,135 +258,30 @@ Full memory-quality source reading is per check and bounded, with Git owning the
 
 ## Curated-pipeline settings parser
 
-`kernel/_agentic_settings_curator.py` parses user-layer-only `orchestration.curatorPipeline` into kernel-local `KernelCuratorPipelineSettings` and `CuratorProfileSettings` shapes (`host_seat` and `openai_compatible` closed field sets, required positive `maxContext` on both kinds, `reuseSession` defaulting to `true`, optional `maxTokens` and `maxItemsPerBatch`, finite positive `timeoutSeconds`, shell-identifier-only `apiKeyEnv`, and verified `defaultProfile` membership) without importing `models.curation_pipeline`. Repository-authored layers carrying `curatorPipeline` are refused in `kernel/agentic_settings.py` (`_refuse_repository_role_authority`).
+`kernel/_agentic_settings_curator.py` parses user-layer-only `orchestration.curatorPipeline` into kernel-local `KernelCuratorPipelineSettings` and `CuratorProfileSettings` shapes (`host_seat` and `openai_compatible` closed field sets, required positive `maxContext` on both kinds, `reuseSession` defaulting to `true`, optional `maxTokens`, `maxItemsPerBatch`, and `structuredOutput`, finite positive `timeoutSeconds`, shell-identifier-only `apiKeyEnv`, and verified `defaultProfile` membership) without importing `models.curation_pipeline`. Repository-authored layers carrying `curatorPipeline` are refused in `kernel/agentic_settings.py` (`_refuse_repository_role_authority`).
 
 ## Guided curation CLI adapter
 
-`cli/curate.py` (`add_arguments`, `run`, `EXIT_REFUSED = 2`) is registered by `cli/__main__.py._register_curation_commands` under `_run_finite_command` to run one leaf's 4-stage guided curation in-process against a configured `orchestration.curatorPipeline` profile without starting an MCP server, writing receipts under `--out` and updating the leaf memory worktree (exit `0` closed, `1` stopped/failed, `2` invocation refused).
+`cli/curate.py` (`add_arguments`, `_run_check`, `run`, `EXIT_REFUSED = 2`) is registered by `cli/__main__.py._register_curation_commands` under `_run_finite_command` to run read-only `--check` preflight or one leaf's 4-stage guided curation in-process against a configured `orchestration.curatorPipeline` profile without starting an MCP server, enforcing `require_leaf_memory_writer_scope`, the shared writer lease, and `sigterm_guard()` commit deferral while writing receipts under `--out` and publishing to the leaf memory worktree (exit `0` closed, `1` stopped/failed/terminated, `2` invocation refused).
 
 ## Standalone pre-PR master full-check CLIs
 
 [cli/master_full_check.py](src/agents_remember/cli/master_full_check.py.md) (`python -m agents_remember.cli.master_full_check`) and [cli/verify_master_push.py](src/agents_remember/cli/verify_master_push.py.md) (`python -m agents_remember.cli.verify_master_push`) expose the isolated Dagger master full-check attestation producer and pure read-only pre-push verifier as standalone runnable modules without adding `build_parser()` subcommands (`INV-SJ6T7P`). `orchestration.qualityGate.masterFullCheck: bool = False` is user-layer only (refused in repository settings before merge) and `memoryCapBytes` forwards into `QualityGatePlan(mode="full")`.
 
-Superseded card wording retained for custody (not the current source locator or capture account):
-
-> Ordinary development supports isolated host pytest, including focused/serial investigation, without certifying authority. The root declaration is 10,000 unit and 2,000 integration cases (`pyproject.toml:333-334`). The earlier D226 4,000-to-5,000 epoch and L54's D299 5,000-to-6,000 raise are historical; D460 raised only the unit ceiling and left integration unchanged at that time; D579 subsequently raises integration from 1000 to 2000, retaining guard behavior. A configured ceiling is not a collected or executed population. Distinct user-operation/failure/regression protection justifies cases; unused support and duplicate matrices are not restored for coverage. Coverage is diagnostic, production CRAP 20 is a review trigger, and Radon reports do not enforce acceptance. Lint, formatting, typing, structural rules, and test failures remain enforcing; diagnostic execution errors remain visible. Certifying claims require genuine pinned Dagger admission and the existing lifecycle publication owners, exact candidate/process identity, disposable state, and credential isolation. A copied report, host pass, sync result, or use of Dagger alone is insufficient.
-
 ### Native Guided-Pipeline Curator Seat Modules
 
-Ten cohesive CLI modules integrate guided curation into native role lifecycle routing while staying under the 1,200-line file rail: [role_pipeline_seat.py](src/agents_remember/cli/role_pipeline_seat.py.md) (process-triple liveness/pidfd signaling, isolated Curator `AgentBinding` child/sender env clearing `CLEARED_SEAT_VARIABLES` and `AR_EXPLAINER_BINDING`, observed receipt choice/effort helpers, double-fork spawn handshake including `--repair-verdict` and pre-release recovery-index registration, Cloud `innerSeatIds` debt settlement, synthetic catalog options, and dead/stranded receipt reconciliation with terminal `pipelineOutcome` + failure intents), [role_pipeline_chat.py](src/agents_remember/cli/role_pipeline_chat.py.md) (same-UUID foreground `ar-curator-observer` Paseo chat attachment outside receipt locks with `workspaceId`/cwd/label/post-resume open-state verification and fresh `openIntentId`-bound `agent-has-event` readback before compute release, Paseo-down Local `openai_compatible` degraded headless fallback preserving existing observer attachment on degraded repair, between-round idle-reaped observer resume before consuming repair triggers, and separate 3-route outer observer archival preserving the append-only journal), [role_pipeline_journal.py](src/agents_remember/cli/role_pipeline_journal.py.md) (private `0o600` AR state-root `<AR_STATE_HOME>/pipeline-journals/` allowlist-sanitized append-only `ar-pipeline-chat-event/v1` JSONL writer and observer-binding persistence with safe single-segment IDs, symlink/`O_NOFOLLOW` refusal, torn-tail newline repair, monotonic `seq`, deterministic `eventId`, and zero unapproved byte-cap or archival auto-deletion), [role_pipeline_dispatch.py](src/agents_remember/cli/role_pipeline_dispatch.py.md) (unified host-free `EffectiveCuratorDecision` step-up routing across Curator dispatch/admission/options seams, user-layer override isolation, optional explicit `profileEffort`, Paseo-down local options fallback, observer workspace/title/labels persistence, held reservation vs direct launch with `stepUpWarning` persistence, pre-first-message `role-agents.json` publish and generation-safe unpublish on replacement/spawn-failure, terminal occupancy replacement with writer-lease and outer observer verification, delivery suppression, and recovery-index reclamation), [role_pipeline_intake.py](src/agents_remember/cli/role_pipeline_intake.py.md) (checked Reviewer code-PASS intake with latest-round cumulative verdict parsing, foreground observer attachment before held-to-open spawn retaining `execution.kind='paseo-agent'` across PID publication, `standalone-dashboard` mode, shared Curator sender env and stable `message_id` for direct Reviewer candidate delivery with `permission-pending`/`uncertain`/`not-applicable` semantics, delegation to completed-seat message handling), [role_pipeline_repair.py](src/agents_remember/cli/role_pipeline_repair.py.md) (canonical Reviewer PASS acknowledgement and sealed BLOCK authentication, between-round foreground observer re-confirmation before consuming one-shot repair triggers, configured review-round budget enforcement, immutable `repair_verdict.json` handoff and detached scoped repair spawn with observed choices, recovery registration, and pre-PID `spawn_failed` notification), [curate_execution.py](src/agents_remember/cli/curate_execution.py.md) (detached `_curate-execution` worker validating authorized Curator receipt/child identity before writes, wiring `PipelineJournalWriter` into `PipelineConfig.event_sink` and `HostSeatBackend` plus four-flag `run_terminal` journal rows, binding Curator env with save/restore and `profileEffort` drift verification, acquiring the shared writer lease, catching `BaseException`/`TerminationRequested` across setup/lease/run/commit, committing terminal failure or candidate-handoff intents atomically before non-fatal report writes, flagging `authority_mismatch` for supervisor reconciliation with zero child notices, dispatching `--repair-verdict` scoped repairs, and recording cumulative `roundHistory`), [role_pipeline_delivery_state.py](src/agents_remember/cli/role_pipeline_delivery_state.py.md) (strict `(requestId, agentId, heldStoreGeneration, repairRound, pipelineProcess)` lock validation, standalone-Dashboard and masterless discrimination, exact master-selection live Manager and waiting-Reviewer resolution without blind `parentAgentId` fallback, deterministic UUIDv5 delivery IDs, atomic failure/handoff intent attachment, replacement suppression, and delivery-summary sync), [role_pipeline_notifications.py](src/agents_remember/cli/role_pipeline_notifications.py.md) (CLI facade for durable Manager/Reviewer failure notices, `delivery_updated` journal emission outside locks, lock-free-during-transport idempotent draining with in-process thread exclusion, three-source uncertain-delivery proofs, retry backoff, supervisor `authority_mismatch` reconciliation, and atomic pre-PID `spawn_failed` settlement), and [role_pipeline_recovery_index.py](src/agents_remember/cli/role_pipeline_recovery_index.py.md) (bounded `<coordination_root>/temp/pipeline-recovery-index.json` startup rebuild, fair oldest-checked per-tick recovery with backoff quiescence and settled-entry reclamation, and `PipelineRecoveryAdapter` implementing `serving._app_common.PipelineRecoveryPort` without `serving -> cli` imports).
+The consolidated 18-file `cli/pipeline/` package (17 cohesive `<= 650`-line modules plus docstring-only [__init__.py](src/agents_remember/cli/pipeline/__init__.py.md), replacing the ten deleted legacy CLI pipeline modules with zero shims) integrates guided curation into native role lifecycle routing as a single-writer state machine: [seat_store.py](src/agents_remember/cli/pipeline/seat_store.py.md) (sole guided-pipeline receipt persistence owner: no-clobber initial creation via `create_new` -> `role_receipt_files._create_receipt` (`os.link`), locked generation advancement via `advance_generation` -> `_commit`, and locked read-modify-write via `transition` -> canonical `_write_receipt` -> `atomic_write_text(..., mode=0o600)` with optional `SeatIdentityGuard` and opt-in `check_repair_round`, plus `SeatPhase`, mutually exclusive `ObserverState`, `InnerSeatLedger`, close-boundary inner-seat fence, and `apply_observed_pipeline_choices`), [worker_lifecycle.py](src/agents_remember/cli/pipeline/worker_lifecycle.py.md) (unified `teardown_pipeline_seat` across retire/replace/leaf-archive — taking `hold_retirement` with noninterrupting `before_hold` liveness refusal on retire/replace only, returning settled `leaf_archive` receipts to `role_launch_archive.py` for settlement/unpublication — plus `settle_pipeline_inner_seats` and `reconcile_pipeline_leaf_occupancy`), [process_control.py](src/agents_remember/cli/pipeline/process_control.py.md) (unified `spawn_pipeline_worker` across initial/opened-held/repair launches guarding PID publication, isolated Curator `AgentBinding` env, verified `(pid, startTicks, bootId)` liveness/signaling with 35 s SIGTERM grace, separate spawn `buildIdentity` check, and `RELEASE_BYTE` handshake), [observer_journal.py](src/agents_remember/cli/pipeline/observer_journal.py.md) (private `0o600` AR state-root JSONL journal with single-`.lock` locking, sole `_SAFE_ID_RE` regex, symlink/`O_NOFOLLOW` refusal, and locked `0o600` binding open/close under `pipeline-journals/bindings`), [observer_session.py](src/agents_remember/cli/pipeline/observer_session.py.md) (foreground `ar-curator-observer` attach/readback confirmation, `allow_closing=True` post-create rollback, real-unavailability Local degraded fallback, and repair-round re-confirmation), [observer_settlement.py](src/agents_remember/cli/pipeline/observer_settlement.py.md) (outer observer debt preview, closing-safe `create_uncertain` persistence requiring exact-ID archive proof, and attached-debt settlement accepting confirmed absence or archived without an ID), [options.py](src/agents_remember/cli/pipeline/options.py.md) (user-layer profile resolution, concrete `RoleAgentOverride | None` host-free `EffectiveCuratorDecision` step-up routing, and synthetic launcher options), [dispatch.py](src/agents_remember/cli/pipeline/dispatch.py.md) (direct and held start orchestration with profile validation, predecessor reconciliation, and pre-message role-registry publish), [intake.py](src/agents_remember/cli/pipeline/intake.py.md) (zero-regex canonical `reviewState` code-PASS validation shared across initial/held/detached execution, `standalone-dashboard` direct-start mode, and held-seat opening), [memory_pass.py](src/agents_remember/cli/pipeline/memory_pass.py.md) (zero-regex canonical `memoryReviewState` PASS verification and one-shot acknowledgement), [repair.py](src/agents_remember/cli/pipeline/repair.py.md) (zero-regex canonical memory `BLOCK` authentication, review-round budget, pre-spawn `UNSTRUCTURED_REVIEW_DIRECTIVES` gate, observer re-confirmation, and repair spawn), [delivery_ledger.py](src/agents_remember/cli/pipeline/delivery_ledger.py.md) (typed `DeliveryLedger` state machine over `pipelineDeliveries`, deterministic UUIDv5 `deliveryId`, pinned recipients, replacement suppression, and delivery-summary sync), [delivery_handoff.py](src/agents_remember/cli/pipeline/delivery_handoff.py.md) (exact master/leaf live recipient lookup, `compose_failure_notice`, and isolated Curator handoff/failure transport), [delivery_intents.py](src/agents_remember/cli/pipeline/delivery_intents.py.md) (idempotent intent draining with registered `_IN_FLIGHT_INTENTS`, 3-source uncertain proofs, missing-recipient journal dedup, zero sends on closing seats, and supervisor `authority_mismatch`/`spawn_failed` reconciliation), [recovery_index.py](src/agents_remember/cli/pipeline/recovery_index.py.md) (bounded `pipeline-recovery-index.json` with generation CAS, `has_unresolved_retirement_debt` retaining closing/retiring and direct-archive debt until `retiredBy`, fair-rotating tick recovery, and `PipelineRecoveryPort`), [curate_execution.py](src/agents_remember/cli/pipeline/curate_execution.py.md) (detached `_curate-execution` entrypoint with pre-Stage-0 code-lane recheck, writer lease, and pre-launch `minted` vs post-launch `created` inner-seat callbacks), and [curate_outcome.py](src/agents_remember/cli/pipeline/curate_outcome.py.md) (atomic terminal commit before non-fatal cumulative report rendering, `run_terminal` journal emission, and post-commit intent draining excluding `authority_mismatch`).
 
 ## Evidence
 
-- **Retained historical source account — superseded by the current route account:** The on-demand cards read at the route.
+- The shared collaborators bind the knowledge-review and entry-list ports and the listed source-content port. [361]
 
-- **Retained historical source account — superseded by the current route account:** The cache that refuses any location inside a Git working tree.
+- The composition root binds distinct knowledge-review and entry-list ports through their application adapters. [362]
 
-- **Retained historical source account — superseded by the current route account:** Current four-tree capture
+- The composition root creates the reviewer worklist process owner. [371]
 
-- **Retained historical source account — superseded by the current route account:** Exact tree endpoint composition, not candidate directories
+- The catalogue receives the exact optional comparison number and composes developer routes with the review leaf-memory resolver. [344]
 
-- The shared collaborators bind the knowledge-review and entry-list adapters, beside the source-content, tree, intent-summary and knowledge-reader ports.
-
-- **Retained historical source account — superseded by the current route account:** The one command line of a child, in its own session.
-
-- It supplies the owner's shutdown to the app.
-
-- **Retained historical source account — superseded by the current route account:** This source owns the route’s Investigator selection or execution boundary.
-
-- **Retained historical source account — superseded by the current route account:** Read revalidation checks selections first and excludes failed observations from memo reuse
-
-- **Retained historical source account — superseded by the current route account:** Worklist limits count shared computations and deliberately omit an arbitrary result-byte cap
-
-- Exact tree endpoint composition, not candidate directories
-
-- The shared collaborators bind the knowledge-review and entry-list ports and the listed source-content port.
-
-- The composition root binds distinct knowledge-review and entry-list ports through their application adapters.
-
-- The one command line of a child, in its own session.
-
-- The composition root creates the reviewer worklist process owner.
-
-- This source owns the route’s Investigator selection or execution boundary.
-
-- The catalogue receives the exact optional comparison number and composes developer routes with the review leaf-memory resolver.
-
-- Developer delivery retains ordered holds and attempted IDs, resumes eligible closed recipients and attributes immediate drain results to this message.
-
-- Settings-selected launch requests same-build bound task server, preapproved surface and capsule system prompt without initial prompt; this is source wiring, not fresh native suppression acceptance.
-
-- The shared collaborators bind the knowledge-review and entry-list ports and the listed source-content port.
-
-- The Paseo launch adapter builds the repeatable role-launch call with the chosen agent identity, workspace, first-message data, parent identity and this build's task tool-server binding.
-
-- Registers AR’s general tool families for every launch and adds four tools for a valid explainer binding; calls to those four check the launched-seat identity.
-
-- Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:240-242 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit de5a7adbb21b2f6f22c3ced0eed9dd7189fe93c7; mcp/src/agents_remember/cli/dashboard.py:144-153 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 3104b78bb309a8e1a912503557adb08599b52ef0; mcp/src/agents_remember/cli/investigator_receipts.py:1-218 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit a1b7c898ab896c00cffe68d31efb643b65538e06; mcp/src/agents_remember/kernel/reviewer_worklist_process.py:1-26 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit c702e1c2e111ec6e07c6b68a78a5d05add8aceab; mcp/src/agents_remember/kernel/reviewer_worklist_process.py:53-75 - the region it cited is not in the file at the candidate and no re-point was possible; mcp/src/agents_remember/cli/developer_delivery.py:98-279 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 10e466b17feee2530c06b2670fef496c6c9e755f; mcp/src/agents_remember/serving/review_trees.py::ReviewTreesSelection - the bytes it recorded now occur 4 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/memory/knowledge_index/cache.py::KnowledgeIndexCache - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/application/review_tree_comparison.py::live_review_trees - the bytes it recorded now occur 3 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/kernel/reviewer_worklist_process.py::_launch - the bytes it recorded now occur 5 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/kernel/recorded_reads.py::changed_observations - the bytes it recorded now occur 3 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/mcp/server.py::create_server - the bytes it recorded now occur 3 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/cli/dashboard_review_reads.py:205-223 - moved-destination-unverified at the fifth freeze d59c3493: the module became mcp/src/agents_remember/application/review_answer_preparation.py, but this region is not present there verbatim, so the destination is named and the carry is not claimed; mcp/src/agents_remember/cli/dashboard_review_reads.py:266-287 - moved-not-carried at the fifth freeze d59c3493: the module became mcp/src/agents_remember/application/review_answer_preparation.py, where this region is present verbatim, and the anchor was not carried with it. Retired means the anchor no longer stands, not that the cited subject was deleted.
-
-## Retirements
-
-- Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/paseo_launch.py:396-430 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 26057e5040a55f0a6f900433839b5113ee89b48f. Retired means the anchor no longer stands, not that the cited subject was deleted.
-
-- Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:252-252 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit c702e1c2e111ec6e07c6b68a78a5d05add8aceab. Retired means the anchor no longer stands, not that the cited subject was deleted.
-
-- Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:240-242 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit de5a7adbb21b2f6f22c3ced0eed9dd7189fe93c7. Retired means the anchor no longer stands, not that the cited subject was deleted.
-
-- Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:226-248 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit ce4594231eac0b18950d22d6aee0d3b9f3eba3db. Retired means the anchor no longer stands, not that the cited subject was deleted.
-
-- Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:240-242 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit de5a7adbb21b2f6f22c3ced0eed9dd7189fe93c7; mcp/src/agents_remember/cli/dashboard.py:155-195 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 3104b78bb309a8e1a912503557adb08599b52ef0. Retired means the anchor no longer stands, not that the cited subject was deleted.
-
-- Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:150-150 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 3104b78bb309a8e1a912503557adb08599b52ef0. Retired means the anchor no longer stands, not that the cited subject was deleted.
-
-- Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/paseo_explainer_host.py:345-447 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 5f8398b32760677c370e3145add73cfa8388357b. Retired means the anchor no longer stands, not that the cited subject was deleted.
-
-Past-epoch account (retained wording): - **Retained historical source account — superseded by the current route account:** The task reopening tool on the registration surface.
-
-Custody: the preceding sentence is detached from live reference 285; its original target blob(s) were `593a85bdc8b09268d79cfe0abc62be5957330709`. The current clause below is separately bound.
-
-- The current task registration surface mounts task_reopen through _register_task_reopen_tools and delegates the call to its payload owner.
-
-Past-epoch account (retained wording): - **Retained historical source account — superseded by the current route account:** The previously named comparison-record CLI producer is retired; the current umbrella parser registers converted file authoring and no review-record-comparison command.
-
-Custody: the preceding sentence is detached from live reference 103; its original target blob(s) were `6e7bd5a18da5ea781594e67999b9b01f305937d4`. The current clause below is separately bound.
-
-- The current umbrella parser registers converted knowledge authoring and the read-only handoff-check command, and it registers no review-record-comparison command. Anchor: build_parser and _register_knowledge_commands.
-
-- **Historical dispatch account:** In the retired `dispatch_agent` route, `AgentsRememberMCP.list_tools` closed the advertised schema at lines 64–65, and `AgentsRememberMCP.call_tool` rejected undeclared inputs before delegation at lines 79–85. The source is `mcp/src/agents_remember/mcp/server.py` at pre-removal commit `cd2eefebed80d19e29b785fdc36f8d1bf79f6a64`, blob `0e5fca4f5809ae7204baa1edf8daee0d1048fdee` (historical marker 411).
-
-> Retained earlier citation wording: - **Retained historical source account — superseded by the current route account:** The owner resolves each requirement endpoint; unresolved is reported. [40] [270]
-
-> - **Retained historical source account — superseded by the current route account:** The compiler the port is bound to, including the eve path that reads the admitted workspace back out of the carrier. [161] [274]
-
-> Retained earlier citation wording: - **Retained historical source account — superseded by the current route account:** The shared collaborators bind the knowledge-review and entry-list ports and the listed source-content port. [268]
-
-> - **Retained historical source account — superseded by the current route account:** Current imported source owns this scoped route boundary. [228] [229] [230] [231]
-Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:252-252 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit c702e1c2e111ec6e07c6b68a78a5d05add8aceab. Retired means the anchor no longer stands, not that the cited subject was deleted [241]
-
-> Retained earlier citation wording: - **Retained historical source account — superseded by the current route account:** The contract loader reads through the recorder. [249]
-
-> Retained earlier citation wording: - **Retained historical source account — superseded by the current route account:** Knowledge ingest is the contract-scoped converted file writer; unconverted memory is refused with conversion guidance, not a callable prior-task database publication route. [198] [203]
-
-> Retained earlier citation wording: - **Retained historical source account — superseded by the current route account:** Finalization delegates task-document resolution/publication and checks blockers before cleanup/publication [308]
-
-Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:240-242 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit de5a7adbb21b2f6f22c3ced0eed9dd7189fe93c7. Retired means the anchor no longer stands, not that the cited subject was deleted [361]
-Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:240-242 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit de5a7adbb21b2f6f22c3ced0eed9dd7189fe93c7; mcp/src/agents_remember/cli/dashboard.py:155-195 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 3104b78bb309a8e1a912503557adb08599b52ef0. Retired means the anchor no longer stands, not that the cited subject was deleted [362]
-
-Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:150-150 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 3104b78bb309a8e1a912503557adb08599b52ef0. Retired means the anchor no longer stands, not that the cited subject was deleted [371]
-
-Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:226-248 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit ce4594231eac0b18950d22d6aee0d3b9f3eba3db. Retired means the anchor no longer stands, not that the cited subject was deleted [344]
-
-- Retained historical source account — superseded by the current route account:** The umbrella registers the conversion command. [69]
-
-- Retained historical source account — superseded by the current route account:** The subcommand registration. [80]
-
-- Retained historical source account — superseded by the current route account:** The subcommand registration. [83]
-
-- Retained historical source account — superseded by the current route account:** The subcommand registration. [86]
-
-- Retained historical source account — superseded by the current route account:** The subcommand registration. [90]
-
-- Retained historical source account — superseded by the current route account:** The subcommand registration. [95]
 
 - The current umbrella parser registers converted knowledge authoring, `curate`, and the read-only handoff-check command, and it registers no review-record-comparison command. [103]
 
@@ -448,14 +289,15 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - The composition root's adapters for the review, the entry list, the source-content read, the tree view and the knowledge reader, each bound to this configuration. [193]
 
 - The repeatable saved launch call contains the agent identity, workspace, first-message state, parent identity and configured task tool-server binding. [229]
+
 - It supplies the owner's shutdown to the app. [241]
 - The host step of the install. [251]
-- Retained historical source account — superseded by the current route account:** Replay retains agent identity and typed created/refused/no-answer outcomes. Held launch calls omit the first host prompt. [303]
 - The bridge's internal daemon client and its first-message delivery, and the two chat routes over them: the tree's preloaded live-agent answer and the single-document read that corrects it. [310]
 - The request-head bound is 64 KiB in both foreground and reload serving. [347]
 - The seat list uses current bounded launch records and the host census, retaining incomplete-read facts. [348]
 
 - The composition root supplies the application adapters to the serving collaborators. Anchor: `ServingCollaborators` [360]
+
 
 
 - The previously named comparison-record CLI producer is retired; the current umbrella parser registers converted file authoring and no review-record-comparison command. [379]
@@ -465,9 +307,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - General families plus four explainer additions, narrowed to the allowlist of a bound role; the seat check covers only those four while the process still serves them [405]
 - Fresh create checks the reported provider and requested model, effort and features. Create and adoption record the normalized host mode alongside the request. [407]
 
+
 - Window-scoped provider-limit suppression persists `recordedAt` and suppressions in `provider-limit-suppressions.json` via `serving/paseo/provider_limit_suppressions.py` and `provider_limits.py`, hooks bound live tool calls off-loop in `mcp/server.py`, and exposes `agents-remember provider-limits` (`status`, `suppress`, `unsuppress`) via `cli/__main__.py` and `cli/provider_limit_hold.py`. [431]
-- `cli/curate.py` (`add_arguments`, `run`) is registered via `cli/__main__.py._register_curation_commands` to run one leaf's 4-stage guided curation in-process without starting an MCP server. [453]
-- **Retained historical source account — superseded by the current route account:** Baseline adoption commits memory content and returns a cache observation. Source caption: `adopt_initial_baseline` `memory_content_commit` [158]
+
 - The current task registration surface mounts task_reopen through _register_task_reopen_tools and delegates the call to its payload owner. [285]
 - Synchronous dispatch preserves the framework validation path and waits for the worker before releasing its write lock. [389]
 - Citation preview adds modes to the existing declaration. [390]
@@ -475,176 +317,34 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - A changed candidate tree needs the bounded clean-sync proof at the door. [341]
 - Master validation in placement applies only to documented subTasks; other listed kinds retain list placement under existing identity/cycle guards, not a kind-rejection or own-master-validation rule. [336]
 - Explicit task preparation follows deterministic bounded archive successors and returns only a validated live workspace; folder opening stays separate. [323]
-- **Retained historical source account — superseded by the current route account:** The facts and where they come from. [1]
-- **Retained historical source account — superseded by the current route account:** Their vocabulary. [2]
 
-- **Retained historical source account — superseded by the current route account:** The gate over a leaf's exact candidate. Anchor: `evaluate_leaf_gate` `judge` [3]
-
-- **Retained historical source account — superseded by the current route account:** Each kind's own predicate, registered beside the kind. [4]
-- **Retained historical source account — superseded by the current route account:** The one rule, named for its three writers. [8]
-- **Retained historical source account — superseded by the current route account:** The finalizer dispatches a leaf with a named master to _named_parent and a leaf without that name to _folder_parent. [9]
-- **Retained historical source account — superseded by the current route account:** The placement guard. [10]
-- **Retained historical source account — superseded by the current route account:** The one classification and where it differs from the gate. [11]
-- **Retained historical source account — superseded by the current route account:** The three reads. [12]
-- **Retained historical source account — superseded by the current route account:** The lane's shapes and validators. [13]
-- **Retained historical source account — superseded by the current route account:** The worklist registrant: what is read, the triggers, route and superseded rulings, the items. [14]
-- **Retained historical source account — superseded by the current route account:** The writer's rows, the refresh and its link states. [15]
-- **Retained historical source account — superseded by the current route account:** The manifest lookup. [16]
-- **Retained historical source account — superseded by the current route account:** The reorder guard, registered on import. [17]
-- **Retained historical source account — superseded by the current route account:** The reader's entry point: one read-only question per call, the envelope and the typed failures. [19]
-- **Retained historical source account — superseded by the current route account:** The route: 200 for typed answers, 400 for invalid requests, 503 unwired. [20]
-- **Retained historical source account — superseded by the current route account:** The Knowledge area's own statement. [21]
-- **Retained historical source account — superseded by the current route account:** The entries module statement. [22]
-- **Retained historical source account — superseded by the current route account:** The card component's own statement. [24]
-- **Retained historical source account — superseded by the current route account:** The chain module statement. [25]
-- **Retained historical source account — superseded by the current route account:** The compact row with its family seed. [26]
-- **Retained historical source account — superseded by the current route account:** The family seed on the mounted read. [27]
-- **Retained historical source account — superseded by the current route account:** The two kinds and the coverage lookup. [29]
-- **Retained historical source account — superseded by the current route account:** The subjects and the gate predicate. [30]
-- **Retained historical source account — superseded by the current route account:** The four-tree comparison, pinned and recorded. [33]
-- **Retained historical source account — superseded by the current route account:** The four-tree comparison, pinned and recorded. [269]
-- **Retained historical source account — superseded by the current route account:** The archive hook's identity sources and confinement. [34]
-- **Retained historical source account — superseded by the current route account:** The tree view route. [35]
-- **Retained historical source account — superseded by the current route account:** The content rules and derived reads. [38]
-- **Retained historical source account — superseded by the current route account:** The five registered decision rules. [39]
-- **Retained historical source account — superseded by the current route account:** The writer reports each endpoint of the records the run touched. [41]
-- **Retained historical source account — superseded by the current route account:** A decision is never an export. [42]
-- **Retained historical source account — superseded by the current route account:** The leaf package statement. [43]
-- **Retained historical source account — superseded by the current route account:** A path seed of the published-intent block is read as a leaf. [44]
-- **Retained historical source account — superseded by the current route account:** The mounted read's leaf response, of a path or (since MIK-R05) a family seed. [317]
-- **Retained historical source account — superseded by the current route account:** The module statement. [46]
-- **Retained historical source account — superseded by the current route account:** The stored predicate for the gate. [47]
-- **Retained historical source account — superseded by the current route account:** Step 6 of the run. [48]
-- **Retained historical source account — superseded by the current route account:** The admission rule's module statement. [49]
 
 - The four registered admission rules. [50]
 
-- **Retained historical source account — superseded by the current route account:** The export test. [51]
-- **Retained historical source account — superseded by the current route account:** The reconciliation module statement. [52]
-- **Retained historical source account — superseded by the current route account:** The declaration on the task document. [53]
-- **Retained historical source account — superseded by the current route account:** The planned row. [54]
-- **Retained historical source account — superseded by the current route account:** The task owner's strict lookup and decision answer. [55]
-- **Retained historical source account — superseded by the current route account:** The paging package statement. [56]
-- **Retained historical source account — superseded by the current route account:** The mounted read's converted-tree branch. [57]
-- **Retained historical source account — superseded by the current route account:** The whole-block bound of the published-intent block. [58]
-- **Retained historical source account — superseded by the current route account:** The rule's statement for converted trees. [59]
 - The gate chooser both enforcement points share (since MIK-R09 a probe Git cannot answer is an incomplete side). [61]
-- **Retained historical source account — superseded by the current route account:** The package statement. [62]
-- **Retained historical source account — superseded by the current route account:** The `knowledge_read` surface, reached through the per-page extras since MIK-R02. [63]
-- **Retained historical source account — superseded by the current route account:** The published-intent surface. Anchor: `read_published_intent` `_TREE_SCOPE` [64]
+
+- The published-intent surface (`read_published_intent`, `_TREE_SCOPES`). [64]
+
 - The leaf imports the single recomputation owner from leaf_completion: it computes and persists the worklist, names Git failures as git and turns other failures into an incomplete result; leaf_worklist can receive the gate's exact candidate trees. [65]
-- **Retained historical source account — superseded by the current route account:** The two readings of proofs. [67]
 
-- **Retained historical source account — superseded by the current route account:** The package template copy's proof guidance (`proofs`, line-range case proofs, and the rule that cases that do not run prove nothing and refuse). [68]
-
-- **Retained historical source account — superseded by the current route account:** The command converts, validates before writing, and commits nothing. [70]
-- **Retained historical source account — superseded by the current route account:** The pinned conversion-format version. [71]
-- **Retained historical source account — superseded by the current route account:** A raw three-way line merge that writes nothing. [72]
-- **Retained historical source account — superseded by the current route account:** A new memory repository is created with the layout marker. [73]
-- **Retained historical source account — superseded by the current route account:** A converted overview's sidecar feeds the hot-path hints. [74]
-- **Retained historical source account — superseded by the current route account:** The rule 9 refusal for a leaf whose official line is converted and, since L37, the cutover lock for every other unconverted tree. [75]
-- **Retained historical source account — superseded by the current route account:** Inventory pins the baseline and writes through the census writer. [81]
-- **Retained historical source account — superseded by the current route account:** The writer refuses an unconverted memory tree. [82] [256]
-- **Retained historical source account — superseded by the current route account:** The command reads the families and prints them; it writes nothing. [84]
 
 - The seven route rules in the registry. [85]
 
-- **Retained historical source account — superseded by the current route account:** The command's report and exit statuses. [87]
-- **Retained historical source account — superseded by the current route account:** The one dataset resolution every knowledge read applies. Anchor: `select_knowledge_dataset` [88]
-- **Retained historical source account — superseded by the current route account:** The command's inputs, scope answer and exit statuses. [91]
 - Named reporting and refusing routes. [312]
 - The current shared predicate excludes generated route-index caches. [92]
-- **Retained historical source account — superseded by the current route account:** The format package's own map and its shape-only boundary. [94]
-- **Retained historical source account — superseded by the current route account:** The command's exit statuses. [96]
-- **Retained historical source account — superseded by the current route account:** The realization admission owner. [100]
-- **Retained historical source account — superseded by the current route account:** The package-owned template copy stating the target element shape. [102]
 - The current review namespace is the derived KnowledgeIndex.repository_id when that index opens; otherwise the requested repository is retained. The receipt/baseline-generation lookup is historical, not a current namespace mechanism. [105]
-- **Retained historical source account — superseded by the current route account:** **The seal's omission set, which is why naming a predecessor changes the derived id — the fact behind the carried non-idempotence limitation.** [106]
-- **Retained historical source account — superseded by the current route account:** Custody and release remain; creation is retired [118]
-- **Retained historical source account — superseded by the current route account:** Exact retained comparison after cleanup/restart/later landing [121]
-- **Retained historical source account — superseded by the current route account:** **The projection that keeps a present structured value out of the absence slot, and the contract that makes `None` mean absence.** [123]
 - The adapter's delegation, with the composition unchanged. [124]
-- Retained historical caption, superseded: the served-value change was described as measured through real composition. The current structured-value case explicitly retires its fixture-driven round-trip and retains only helper key-order equality. [322]
-- **Retained historical source account — superseded by the current route account:** The added and the removed statement, each keeping its complete available text beside the named absent side. [126]
-- **Retained historical source account — superseded by the current route account:** The renderer that decides the four branches from declared state. [127]
-- **Retained historical source account — superseded by the current route account:** Published intent selects converted memory and its derived index [128]
-- **Retained historical source account — superseded by the current route account:** File-only ingest arguments/dispatch [131]
-- **Retained historical source account — superseded by the current route account:** Read-side index preflight without canonical placement [142]
-- **Retained historical source account — superseded by the current route account:** A ledger view is derived from Git and cache write failure is only an availability result. [156]
-- **Retained historical source account — superseded by the current route account:** Existing preparation retains actual Git binding and allows a distinct memory content view. [157]
 - The launch's instruction value: one of exactly two modes, a capsule compiled for the seat or a named refusal. [159]
-- **Retained historical source account — superseded by the current route account:** The one workspace rule and the selection that follows it. [273]
-- **Retained historical source account — superseded by the current route account:** D13's repair, on the registered operation's own resolution path. [162]
-- **Retained historical source account — superseded by the current route account:** The declared legacy exclusion, and the enumeration case that keeps a fourth launch point from appearing silently. [163]
 
 - The derived knowledge index declares its SQLite binding (`apsw>=3.53.4.0,<4`) as a 3.x range and names the build-time SQLite features its schema requires; knowledge remains text in Git. [356]
 
-- **Retained historical source account — superseded by the current route account:** The storage home and the one-way import direction, declared as charter wording only. [170]
-- **Retained historical source account — superseded by the current route account:** The storage package's own boundary statement. [171]
-- **Retained historical source account — superseded by the current route account:** The one canonical encoder, its policy and its duplicate-key-refusing decoder. [172]
-- **Retained historical source account — superseded by the current route account:** The one route this leaf adds. [188]
-- **Retained historical source account — superseded by the current route account:** The GET-only registration. [189]
-- **Retained historical source account — superseded by the current route account:** The typed request the query string parses into, with no path among its inputs. [190]
 - The port field on the collaborators dataclass, and the rank reason it exists. [191]
-- **Retained historical source account — superseded by the current route account:** The registration that reads that port. [192]
-- **Retained historical source account — superseded by the current route account:** **The two-shape status idiom the routes inherit, `503` included; the signature now accepts all three typed results.** [195]
-- **Retained historical source account — superseded by the current route account:** **The two-shape status idiom both routes inherit, `503` included; the signature now accepts both typed results.** [197]
-- **Retained historical source account — superseded by the current route account:** Current contract-scoped file writing [199]
-- **Retained historical source account — superseded by the current route account:** **The new application module on this package's route, and the shipped read it delegates to rather than duplicating.** Anchor: `published_intent_block` `open_read_context` `read_knowledge_scope` [208]
 - Historical published-intent response carrier. The current strict response uses NamedFile rows with optional brief data and has no published_intent field. [318]
-- **Retained historical source account — superseded by the current route account:** **The case that holds the carrier to the payload's real field spellings instead of a second vocabulary.** [320]
-- **Retained historical source account — superseded by the current route account:** **The third review route constant, GET-only, with the comment recording why it is a third path rather than a payload field.** [212]
-- **Retained historical source account — superseded by the current route account:** **The third collaborator port, with the reason it is a port rather than a field on the review payload.** [213]
-- **Retained historical source account — superseded by the current route account:** **The expansion route's own unwired answer, which refuses an unwired process rather than serving an empty file.** [214]
-- **Retained historical source account — superseded by the current route account:** **The application owner the port carries: the admitted paths (a changed path of a measured change set, or unchanged context a recorded realization of the same comparison links — decided by the admission owner), both bound trees read by object id, and the per-side states.** [215]
-- **Retained historical source account — superseded by the current route account:** The composition root's third review port, and the registration call that passes all three collaborators. Anchor: `read_review_source_content` [216]
-- **Retained historical source account — superseded by the current route account:** **The two new owners this route reaches: the application module's own statement of what it answers and does not own, and the vocabulary's own statement of why it is separate from the review payload.** [217]
-- **Retained historical source account — superseded by the current route account:** The production-composition cases that drive the new route over a real enclosure: an incomplete query refused by the transport, an unwired process refused by name, and an unmeasured generation that still confines the path to a measured change set. [218]
-- **Retained historical source account — superseded by the current route account:** **The one mapping both adapters reach, and the one body builder it uses.** [219]
-- **Retained historical source account — superseded by the current route account:** **The two actions the bodies gained, and the not-found body's offending input.** [220]
-- **Retained historical source account — superseded by the current route account:** **The result-to-status mapping, unchanged, which the new bodies are used beside.** [221]
-- **Retained historical source account — superseded by the current route account:** The crossing owner's route of knowledge-ingest. [222]
-- **Retained historical source account — superseded by the current route account:** A copied Git index keeps the index file's modification time. [226]
-- **Retained historical source account — superseded by the current route account:** The cache's ignore rule alone. Anchor: `ignore_memory_cache` [227]
-- **Retained historical source account — superseded by the current route account:** The ledger loader reads through the recorder. [232]
-- **Retained historical source account — superseded by the current route account:** The limits of the worklist processes. [234]
-- **Retained historical source account — superseded by the current route account:** One request: digest, join or start, wait, leave. [235]
-- **Retained historical source account — superseded by the current route account:** The build-mismatch failure asks for a dashboard restart. [237]
-- **Retained historical source account — superseded by the current route account:** The options every parsed diff passes. [238]
-- **Retained historical source account — superseded by the current route account:** The shared-read block of the batched blob reader. [239]
-- **Retained historical source account — superseded by the current route account:** The composition root creates the process owner. [240]
 - The worklist process test admits twelve requests sharing one computation, fills the eight distinct computation slots, then checks that the next distinct computation is refused. [242]
-- **Retained historical source account — superseded by the current route account:** A build mismatch asks for a dashboard restart. [243]
-- **Retained historical source account — superseded by the current route account:** Every parsed diff names its own prefix, colour and driver options. [244]
-- **Retained historical source account — superseded by the current route account:** Bytes the child consumed are identified across a change and restore, a conflict, an absence and a read error. [245]
-- **Retained historical source account — superseded by the current route account:** A recording block collects the rows of one computation. [246]
-- **Retained historical source account — superseded by the current route account:** A kept set is checked with its path selections first. [247]
-- **Retained historical source account — superseded by the current route account:** A conflict or an unreadable row is a failed observation. [248]
-- **Retained historical source account — superseded by the current route account:** The removed repository memory root is resolved through the recorder. [250]
-- **Retained historical source account — superseded by the current route account:** The packaged host contract. [252]
-- **Retained historical source account — superseded by the current route account:** The layout-marker test both commands use. [255]
-- **Retained historical source account — superseded by the current route account:** **The production port the cases drive, and the two states F09 collapsed.** [258]
-- **Retained historical source account — superseded by the current route account:** **The keystone record: the manifest, its layout under the one durable root, the re-derived id and the directory-name agreement.** [259]
-- **Retained historical source account — superseded by the current route account:** **The two deletion owners and the record that precedes every deletion.** [260]
-- **Retained historical source account — superseded by the current route account:** **The Git-object retention member this route's `worktrees/` gained.** [261]
-- **Retained historical source account — superseded by the current route account:** **The two typed failures, and the two boundaries that decide why they are raised.** [262]
-- **Retained historical source account — superseded by the current route account:** **The one durable-root owner the layout asks instead of restating.** [263]
-- **Retained historical source account — superseded by the current route account:** **The comparison route constant, GET-only.** [264]
-- **Retained historical source account — superseded by the current route account:** **The entry route constant, and the comment recording why it is a second path rather than a second adapter.** [265]
-- **Retained historical source account — superseded by the current route account:** **The entry route's unwired answer: a named refusal with the "not served rather than served empty" reason, never an empty list.** [266]
-- **Retained historical source account — superseded by the current route account:** **The status mapping success reads as `refusal is None`, so one function serves all three typed results; the four candidate codes answer `404` and the expansion's `source_content_unresolved` falls through to `400`.** [267]
-- **Retained historical source account — superseded by the current route account:** The batch blob reader. [272]
-- **Retained historical source account — superseded by the current route account:** Skills registrar installs resources and mandatory methods; no tools or capability grant [289]
-- **Retained historical source account — superseded by the current route account:** Ingest plans by default, writes files only, and refuses unconverted memory [294]
-- **Retained historical source account — superseded by the current route account:** Worklist scope is one-pass and insertion/deletion linkage is side-specific [295]
 
 - Integration and checkpoint preview and apply share the knowledge-gate boundary in `integration_gate_block`, while leaf and series predicates differ. [298]
 
-- **Retained historical source account — superseded by the current route account:** Investigator refuses leaf selection and validates canonical topology [301]
 
-- **Retained historical source account — superseded by the current route account:** Leaf sibling handover supplies canonical role/task arguments. [302]
-- **Retained historical source account — superseded by the current route account:** Git includes a fourth bulk-remote timeout and fixed parsed-diff options [307]
-- **Retained historical source account — superseded by the current route account:** Current declared collected-case budgets supersede historical totals [309]
 - The structured-value case retains a direct helper key-order equality assertion; it does not exercise a changed served field through composition or round-trip both sides. [125]
 - The current capsule test source checks compiler-owned delivery for the same admitted seat and only capsule/refused modes; removed legacy reopen and production-launch enumeration cases are not current witnesses. [163]
 - The memory charter places text knowledge in Git and its derived SQLite cache under memory; lower-ranked consumers receive model values or prepared results and do not import memory/knowledge. [357]
@@ -656,7 +356,7 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - The port field on the collaborators dataclass, and the rank reason it exists. [359]
 - The registration that reads that port. [192]
 - **The two-shape status idiom the routes inherit, `503` included; the signature now accepts all three typed results.** [195]
-- **The two-shape status idiom both routes inherit, `503` included; the signature now accepts both typed results.** [197]
+- **The two-shape status idiom the review routes inherit, `503` included; the signature now accepts all three typed results.** [197]
 - Current contract-scoped file writing [363]
 - The retained internal published-intent block delegates to the shared knowledge-read context and scope owners; it does not restore inline content to mounted naming answers. [364]
 - Historical published_intent response carrier; current strict ReadArFilesResponse names files and overview locations with state/refusal metadata and has no published_intent field. [209]
@@ -733,7 +433,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - The helper rejects non-lists and malformed image/text entries with the named bridge-payload failure; base64 text is not decoded here. [343]
 - The subject catalogue's reuse key includes the comparison number; failed recorded tree/card reads are not kept. [345]
 - Numbered summaries observe the comparison directory and resolve the named comparison. [346]
+
 - Written forms use settings-bound roots, check comparison consistency and read record revisions at the named memory tree. [349]
+
 - The server validates picks, provenance, references and decoded byte bounds before filing. [350]
 - Ordered picks are filed and passed as native attachments; oversized or invalid request bodies have named refusal answers. [351]
 - The bridge validates attachment extras before recipient inspection and applies them to idle and active-turn sends. [352]
@@ -753,22 +455,17 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - The knowledge-write CLI adapter validates the explicit authorization and hand-off input, then submits the leaf write to the shared application route and prints that route's report. [231]
 - The launch compiler routes task-attached requests through _compile_admitted_task, resolves the canonical task document, and compiles the admitted task capsule. [274]
 - Task-scoped MCP reader configuration derives a call-local repository entry only from the admitted canonical task and enclosure contract; a reader without task_context retains the configured Projects roots. [230]
-- **Retained historical source account — superseded by the current route account:** The contract loader reads through the recorder. Anchor: `load_contract` [249]
 - Finalization delegates task-document resolution/publication and checks blockers before cleanup/publication [308]
 - A delete-only hunk is linked only by a K_B range (and, since MIK-R09, an insertion-only hunk only by a K_C range). Anchor: "def _linked("; "hunk.new_count > 0 and any(hits_new(hunk, span) for span in candidate_spans)" The Anchor caption above records the historical `_linked`/`candidate_spans` spelling. Current enforcement is `linkage._classify_hunk`: the before and after comprehensions require changed lines on their own side (`old_count > 0` with `hits_old`, and `new_count > 0` with `hits_new`). [31]
 - The root configuration declares the current selected-case ceilings of 10500 unit and 2000 integration; deliberate raises update the declaration and its independent screens together. [287]
 
-- **Retained historical source account — superseded by the current route account:** Interactive catalog names missing authority without eligibility. [153]
-- **Retained historical source account — superseded by the current route account:** Raw quality status and combined coherence readiness remain distinct; a coherence refusal retains its code and next action [299]
 
 
 - The direct options route requests its exact pair. The pane reuses that answer, and Start validation uses a separate operation-local memo. Saved-only display reads skip discovery. [391]
 
-
 - Durable parts preserve successful answers and distinguish saved from unknown after failures. [392]
 - Host names match IDs before labels, without case. [393]
 - Exact tree endpoint composition, not candidate directories [183]
-- **Retained historical source account — superseded by the current route account:** The on-demand cards read at the route. [23]
 - The tool-server settings file lives beside the user's role settings. [394]
 - CLI discovery selects that one user-config file independently of the caller's directory. [395]
 - Installation copies the old convention settings file only into an absent destination and leaves the source alone. [396]
@@ -778,9 +475,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - The stale-writer refusal runs before calling the registered tool handler, and caught `(ImportError, LazyToolLookupError)` failures pass `no_side_effects` (pre-handler, `LazyToolLookupError`, or `nonwriting_call`) to `stale_build_import_refusal_if_stale` so stale builds answer with `"Nothing was published or changed"` only when safe and otherwise warn to verify and reconcile possible partial side effects. [399]
 
 - Each running server registers a live-process record that installation and status read back. [400]
-- **Retained historical source account — superseded by the current route account:** The lock every memory route asks. [225]
-- **Retained historical source account — superseded by the current route account:** Development commands, budgets, diagnostic metrics and isolation. [150]
-- **Retained historical source account — superseded by the current route account:** Certifying publication and accepting consumers. [151]
 - The runtime synchronizer declares two targets (benchmarks, system) without docs; retained packaged tool details do not add a third generator target. Target: scripts/sync-runtime.py. [401]
 - Supported code media is returned before text-size refusal and the reader renders its media state. [403]
 - Knowledge media URLs use the selected memory commit; byte delivery applies its actual16MiB bound. [404]
@@ -790,13 +484,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 
 - Four mounted knowledge operations are registered here: the read, the diff, the integrity check and the write. [133]
 - Fresh and recovered closeout validate the exact memory output as a leaf publication against the parent memory tip. The worklist gate uses the contract's recorded bases and exact candidate trees. A committed pair supplies the judged memory commit for the ancestry check. [297]
-- **Retained historical source account — superseded by the current route account:** Closeout invokes mandatory candidate gate before publication [296]
-- **Retained historical source account — superseded by the current route account:** The index format bump for the seal fix. [36]
 - The worktree layer checks whether the converted leaf gate applies and refuses an unbound gate. It passes the exact candidate trees and any judged memory commit to the gate. Closeout separately marks the owner's history closed. [5]
 
-- **Retained historical source account — superseded by the current route account:** The history-row rule over every file's subjects and the leaf's own file. [6]
 
-- **Retained historical source account — superseded by the current route account:** The new module's whole surface, and the rule that a side's state is read rather than inferred from an empty string. [122]
 - The bounded live-agent census requests background agents and reports completeness only when the host explicitly ends its listing. [406]
 
 - Fresh create checks the reported provider and requested model, effort and features. Create and adoption record the normalized host mode alongside the request. [407]
@@ -809,22 +499,19 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - `git_command_spec` supplies the sanctioned Git argv without spawning, and the shared commit-check runner owns the hook session and log. [424]
 - The continued sync commit and the landing share one bounded runner. [425]
 
-- **Retained historical source account — superseded by the current route account:** The memory-quality dispatch between the two gates. [60]
 
-- **Retained historical source account — superseded by the current route account:** Exact contract scope, full check and curator worklist publication. [152]
 
 - Source bindings, membership and record models. [313]
 
 - The shared writer uses the contract's recorded memory base for card comparison and passes it with the contract-bound code worktree and the on-demand resolved leaf worklist (`resolve_leaf_worklist`, which reads a current persisted worklist or computes it in memory without persisting). It supplies no card base if the recorded commit cannot be established. [315]
+
 
 - `register_server_binding` writes per-PID binding/ancestry records under `runtime/server-bindings/`, `live_server_bindings` reclaims dead/recycled records, `harness_root_pids` locates root harness PIDs via `/proc`, and `check_record_ancestors_for_foreign_seat` inspects recorded ancestors with PID-reuse, capability-protected same-UID skip (`skipped_ancestors`), and fail-closed guards. [426]
 - Opening brief identity self-check and Paseo plugin `IDENTITY MISMATCH:` turn-end interception forward the verbatim mismatch line directly to the parent without waking the seat. [428]
 - Public closeout payload delegates the current task-bound request. [165]
 
 
-
 - The runtime synchronizer declares two targets (benchmarks, system) without docs; retained packaged tool details do not add a third generator target. Target: mcp/src/agents_remember/package_data/runtime/docs/tool-details.md. [429]
-
 
 
 - A seat server registers once as `mcp-seat` and writes a detached binding record, and removes both when serving returns. [432]
@@ -848,12 +535,20 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 
 - The family-complete internal leaf selection accepts path and family seeds. The mounted reader's public leaf reply projects naming rows from the selection. [45]
 
-- **Retained historical source account — superseded by the current route account:** The CLI subcommand. [66]
+
 
 - Replayed role launch publishes receipt identity before invoking its host launch call. [326]
+
+
 - The saved-call executor rechecks the named step-up predecessor before archiving it. A found, unarchived predecessor must be idle and prompt-free. [332]
+
 - An eligible settled empty step-up retains its ordinary retryable call. If the recorded native Antigravity agent is absent, Retry settles the refusal and drops the call. [335]
 
 - Eager-provider binding confirmation (direct-harness precedence, external-spawner exact-1 + foreign-ancestor guard with `external-mcp-spawner`, create-mode 1.0 s settled outside-roots detached seat-server fallback with `external-mcp-spawner-detached-seat`, `skippedAncestors` receipt disclosure when non-empty, transient `roots == []` sibling deferral), single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` attached-only re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers; deferred held-seat reservation (`role_deferred_held.py`) and create-on-first-message opening (`role_held_opening.py`) defer host creation until first `role_message` and return the live `recipientAgentId` and `bindingConfirmation`. [427]
 
 - `_parse_curator_pipeline` parses user-layer-only `orchestration.curatorPipeline` profiles with closed field sets, finite positive `timeoutSeconds`, env-var-only `apiKeyEnv`, and verified `defaultProfile` membership. [452]
+
+- The memory-quality controller runs the converted history-file onboarding trace gate (`_onboarding_refresh_gate`) and returns an `INCOMPLETE_CODE` repair finding when converted memory sides are absent. [60]
+- Exact contract scope, full check, and curator checklist/worklist publication (`application/memory_quality/controller.py`). [152]
+
+- `cli/curate.py` (`add_arguments`, `_run_check`, `run`) is registered via `cli/__main__.py._register_curation_commands` to run read-only preflight or one leaf's 4-stage guided curation in-process without starting an MCP server. [453]

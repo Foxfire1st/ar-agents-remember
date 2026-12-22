@@ -1,0 +1,67 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage3/publish.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`run_stage3`, `_try_align`, `_commit_with_bounded_repair`, `_run_writer_repair_round`, and `_run_pre_coherence_kic` orchestrate deterministic dry-run cleanup, bounded guarded handoff commit with flip-ban rollback, MQC closure, pre-coherence KIC gating, and coherence execution.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "af0fa9ad5fefb1db30ad7c828d0bc9077a8ba16e",
+            "content": "sha256:fd30e97e7e7d05e7088cc86372a3dfb76f7b7d3ce113f3c0664c847d9228db6f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_try_align"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "af0fa9ad5fefb1db30ad7c828d0bc9077a8ba16e",
+            "content": "sha256:f81585b48a83cf62883d88c1a07841971b790a8151032a6ae1e08f579bc35e51",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_writer_repair_round"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "af0fa9ad5fefb1db30ad7c828d0bc9077a8ba16e",
+            "content": "sha256:4fbf6653c1b431bb174656db91f93241eafb90af0c1131fe39004bcea085cebf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_commit_with_bounded_repair"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "af0fa9ad5fefb1db30ad7c828d0bc9077a8ba16e",
+            "content": "sha256:b2bb115241775f6d38506f1dcc658bdededc9f6955b2313b7a47a4038bd97074",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_pre_coherence_kic"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "af0fa9ad5fefb1db30ad7c828d0bc9077a8ba16e",
+            "content": "sha256:3541b5ead97fdf23a1d89a21822b9dd26035a1e86d384f3a3f6a082bff735061",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_stage3"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

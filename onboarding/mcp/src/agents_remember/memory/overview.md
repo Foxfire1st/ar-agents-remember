@@ -93,7 +93,7 @@ The separate revision-standing conversion operates on an existing text tree. It 
 
 `crossing.py` merges Markdown by lines, sidecar references by number, realizes/proves by entry ID, and records/other JSON by fields. Mechanical anchor fields are blob, content and line numbers. Authored-versus-mechanical decisions preserve the authored side whole; both-mechanical changes choose incoming; deletion defeats a merely mechanical modification. Differing authored edits remain curator conflicts. Reference alignment moves prose markers together with their reference mapping rather than requiring manual curator renumbering. Conflict markers are explicit validator-refused JSON, not silent acceptance of one side; record conflict resolution belongs to the writer and increments beyond the higher revision. Later reads report anchor staleness after crossing. The writer-aware merge excludes writer stamps and legacy state words from structural conflicts. Exact selected content retains its side's eligible writer and review proof. On a stripped tie, stored bytes keep the sole side changed from base (absence at base counts as changed on both sides), else the sole state-form side (no legacy typed status word and a stored writer), else own; crossing selection treats stripped equality as tied so stamp-only ties join both sides' admissible reviews and write no crossingSelections row when both lines share selection history. When the result combines actual meaning changes from both sides, the product stamps that revision and records it in the applicable writable history. Competing contents at one revision number retain their content-specific evidence.
 
-`card_authoring.py` is a distinct converted-card reference authoring route using the code working tree. Citation rows become evidence lines and resolved sidecar references; an existing trailing reference number reauthors that number, placeholders remain prose, and missing sidecars can be constructed. Removing unreferenced entries is limited to the explicitly named card. Invalid sidecars, conflicting reuse of a cited number, and adjacent merged tables involving citations produce named card refusals. Every card is prepared before the write phase, but passing cards are written even when others were refused. Markdown and sidecar are consecutive `write_text` calls; this is not a demonstrated atomic pair or batch transaction. Cards without citation tables are untouched except the named-card pruning case.
+`card_authoring.py` is a distinct converted-card reference authoring route using the code working tree. In interactive `author_card_references`, citation rows become evidence lines and resolved sidecar references; an existing trailing reference number reauthors that number, placeholders remain prose, and missing sidecars are created when citation tables are present (a named card with no citation table and no prior sidecar creates no sidecar). Removing unreferenced entries is limited to the explicitly named card. Invalid sidecars, conflicting reuse of a cited number, and adjacent merged tables involving citations produce named card refusals. Every card is prepared before the write phase, but passing cards in a bulk run are still written even when others were refused; interactive Markdown and sidecar writes are consecutive `write_text` calls (not atomic pair rollback) and report `writeManifest`. Cards without citation tables are untouched except the named-card pruning case with an existing sidecar.
 
 `knowledge_census/inventory.py` mechanically inventories pinned code and memory commits through Git objects. It identifies sources/artifacts and nearest governing overview routes, importing the actual overview-route selector from the lower `memory_quality/knowledge_census/files.py` reader while retaining the public census-package re-export. Artifact enumeration includes dot directories and excludes generated route caches. It inventories paths without reading source content or authoring semantic claims. Unreadable baseline commits/trees refuse without an inventory. `writer.py` checks census candidate files against the existing base before publication, refuses unconverted memory and uses per-file atomic writes. Initial creation writes inventory first and baseline last as its commit point; inventory-only interrupted creation is refused by validation and can be completed by retry. This is not an all-files transaction. Bounded census measurement/reporting belongs to memory-quality owners; the earlier migration-to-canonical-store writer is retired.
 
@@ -111,54 +111,11 @@ Converted adoption requires validation and refuses legacy-format cards independe
 
 Current tree review requires the judgment pane rather than projecting supporting-record channel bags, curator-assessment displays or applicability summaries. The pane carries this leaf’s selected-subject history rows in attempt order and proof entries with authored facets and after-code currentness; these are not executed proof results or inferred semantic conclusions. Measured no judgment and unreadable history remain distinct. Task context has no selected knowledge subject and reports unavailable judgment rather than an empty successful collection. No cross-repository authority contract is established by this overview merely because lifecycle helpers address external memory or readers refer to code objects.
 
-Historical pre-L57 supporting-record contract, not a current wire or collection producer: Current review retains curator-owned assessments/evidence and their authority availability. Detection signals, verification observations, evidence claims and the removed authored-effects matrix remain unavailable without measured counts. Proof entries and worklist history retain their own answers; neither substitutes for a retired canonical supporting-record channel.
+Current review retains curator-owned assessments/evidence and their authority availability. Detection signals, verification observations, evidence claims and authored-effects matrices remain unavailable without measured counts. Proof entries and worklist history retain their own answers; neither substitutes for unavailable channels.
 
-## Historical And Verification Limits
+### Structured Card Citation Authoring
 
-The retired SQLite account remains provenance: insert-only sealed revisions; shared post-insert lineage checks evaluated before writes; family identity and revision graphs; recorded anchors with identity-plus-digest removal; exact membership pairs with both read directions and stale-caller removal; anchored realization transactions; shared endpoint checks; typed operation/table refusal context; schema fingerprinting; and lock-guarded mutation, copied candidates, publication, portable roundtrips and changeset merging. These responsibilities explain earlier intent but do not authorize reinstating their deleted writers.
-
-Named historical limits remain explicit. The former fifteen-trigger account disclosed a `family` identity immutability gap; its old witness and exact former enforcement are not re-established by the current eight-table schema inspection. The former detection input identity included namespace/route/policy/extractor/vocabulary versions, declared inputs, per-side digest/tree/root/task/selector binding and the run ID. Its digest deliberately identified an execution as well as inputs; the run-independent-input-digest question remained open, and the module did not select which run a scope should report. Detection and observation-row codec owners are retired; the old extraction/re-export account through `evidence_records` is historical, not a present public codec door.
-
-The former registered-scope account required exact declared datasets, exact changed-path anchors, side-specific membership and only the declared composition policy, independent of R07 retrieval/paging. It refused named unresolved inputs rather than silently constructing a partial scope, and inferred no membership from proximity. Its current owner is not re-established here; preserve it as inherited semantic intent rather than claim the retired module executes it.
-
-The KS-L23 repair account remains historical: old-side primary-key selection for changeset deletes/updates; post-replay precommit route-cycle refusal; detection identity separation for multiple coverage items; and corrections to envelope registry, generation-wrapper and citation-schema documentation. Its append-only selectable-generation policy belongs to that retired substrate. Its pyright lesson remains a reporting limit: broad and scoped invocations were not interchangeable evidence, and claimed repairs were described as real types rather than suppressions. Historical registry sizes, schema counts and uncommitted-worktree statements describe their old bases, not this checkout.
-
-The anchor-reuse incident remains a named historical warning: a receipt could name `other` while the stored realization referred to `resolve_budget`; the former repair used a shared stored-anchor read and refused mismatched supplied path/blob/locator before planning, while preserving matching reuse, allocation-per-creation, revision-keyed anchor identity and separate claim identity. The current former-owner reader/caller pair is not established by this proposal, so its preservation is historical intent, not a new acceptance claim.
-
-The inherited curator candidate-source/progression account is not resolved to a present owner here. It described exact working-source capture and progression of only draft candidate code after matching predecessor receipt and logical dataset under the existing lock, while preserving strict opening, knowledge/allocation state and the original before half. Keep that named continuity intent and its receipt-to-resolution sharing as unverified historical claims; do not infer a replacement operation or whole-call-path absence from this uncertainty.
-
-Earlier claims that the installed runtime never reached conversion/index/census before MIK-R37 describe pre-cutover timing, not present reachability. The old publication sink's `database_frozen` claim names a retired `knowledge/publication.py`; no present sink is established here from that old name. KS-L15's manifest repointing was a citation-only account, not a route behavior change. Superseded evidence-table formatting and numbered references are provenance managed separately by the parent.
-
-Historical test passes, counts, performance figures (including the anchor memo's approximately 1.3–1.6 seconds to 0.3 seconds), golden-digest claims and delivery statements are inherited observations, not fresh acceptance. This proposal examined all supplied card prose and bounded source witnesses at the named checkout. It ran no product code or tests and makes no execution, publication or certification verdict. Old witnesses not examined or no longer present remain explicitly historical/uncertain.
-
-## Historical Reference Provenance
-
-These retired source accounts preserve earlier intent only. Their former citation numbers are inert, not current source guarantees.
-
-- Historical pre-L57 reference account only; the named supporting-record acquisition/availability/applicability owner is removed, not a current wire guarantee: Retained reference account (no fresh execution or acceptance inferred): Current record owner marks retired classes unavailable. (historical reference 28; retired in L57)
-
-- Historical pre-L57 reference account only; the named supporting-record acquisition/availability/applicability owner is removed, not a current wire guarantee: Retired supporting-record channels remain unavailable without fabricated counts or proof/worklist substitutions. (historical reference 166; retired in L57)
-
-
-
-- Retained reference account (no fresh execution or acceptance inferred): The per-file detail for the module that gained the export.
-
-
-- Retained reference account (no fresh execution or acceptance inferred): The memo module's tables and admission test. 
-
-- Parser completeness is distinct from validator integrity and history files are retained by path. 
-
-- Packet owner confinement and recorded locator observations support gate memo invalidation before byte rechecks. 
-
-- Retained reference account (no fresh execution or acceptance inferred): The cache refuses a Git working tree. 
-
-- The cache refuses a Git-worktree location and evicts by age/size around temporary-file publication. 
-
-- Retained reference account (no fresh execution or acceptance inferred): The retained line is one consumer entry of the shared curator-coherence fixture author `mcp/tests/curator_coherence_test_support.py`; the former knowledge-merge case harness and its `contract:common-base-merge-cases` registration are retired with the canonical database, and no current contract id replaces them.
-
-Anchor: `_approved_packet_ref` `changed_observations`
-
-- Retired at the fifth freeze d59c3493: mcp/tests/evidence-lifecycle.toml:1159-1159 - the bytes it recorded now occur 3 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/memory/knowledge/read_anchor_memo.py::BoundedMemo - the bytes it recorded now occur 8 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/memory/knowledge_index/cache.py::KnowledgeIndexCache - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/memory/knowledge_index/build.py::_parse_knowledge_file - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/kernel/recorded_reads.py::changed_observations - the bytes it recorded now occur 3 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted.
+[conversion/card_authoring.py](conversion/card_authoring.py.md) exposes `author_structured_references` for typed structured citations: empty `citations=[]` short-circuits to an empty `WriteManifest` only when no prior sidecar exists (with an existing sidecar, it still prunes uncited references unless `dry_run=True`), `_scan_markers` uses a monotone forward line cursor without reverse line scans (while `_prose_spans` in `markers.py` still scans inline-code pairs quadratically), `_write_card_pair_atomically` provides per-card pair rollback distinct from interactive `author_card_references`'s consecutive writes, and all three authoring entry points emit `WriteManifest`.
 
 ## Evidence
 
@@ -351,9 +308,9 @@ Numbered findings [116] and [149] describe converted carryover planning, convers
 
 - Requirement approval records exact manifest reads and distinguishes approved, not approved and unknown. [161]
 
-Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/knowledge_gate/memo.py:83-92 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit c052b2593b85d9baf425cc1d5c46f384b13fc9ea. Retired means the anchor no longer stands, not that the cited subject was deleted. [162]
+- Packet owner confinement (`_approved_packet_ref`), gate observation recording (`gate.py:303-322`), and selection-before-bytes rechecking (`recorded_reads.py:230-241`) support gate memo invalidation before byte rechecks. [162]
 
-- Converted card authoring prepares all cards, reports refusals, then writes passing Markdown and sidecar files consecutively. [163]
+- Interactive `author_card_references` prepares all cards, reports refusals, writes passing Markdown and sidecar files consecutively, and emits `writeManifest` (distinct from structured authoring's atomic pair rollback). [163]
 
 - Legacy export preserves recorded anchor identity; crossing keeps authored conflicts explicit and separates mechanical edits. [164]
 
@@ -433,3 +390,5 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/knowle
 - `state_conversion_only` defines the single canonical predicate for recognizing state-conversion-only record JSON diffs. [193]
 
 - Retained reference account (no fresh execution or acceptance inferred): **The probe this route's expansion is reached through, now a one-line delegation to the review's own observation.** [99]
+
+- `card_authoring.author_structured_references` authors typed citations directly into converted cards and sidecars with atomic rollback and `WriteManifest`. [194]

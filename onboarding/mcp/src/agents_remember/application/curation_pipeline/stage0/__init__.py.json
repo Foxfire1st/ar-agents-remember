@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage0/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Package marker docstring for Stage 0 preparation subpackage.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "702fe292b8e66e51db02379a7b98af7995cb55d9",
+            "content": "sha256:a62b946d1d7bb869bec8f2b3e7113f6b27b8b45e9137e4b09282676bb417ff6b",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

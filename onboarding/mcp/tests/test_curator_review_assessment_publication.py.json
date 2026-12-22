@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+            "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
             "content": "sha256:313ed0aea69f94d6889c191e0ef012ae79630aae743f75e7373d0b3122379659",
             "locator": {
               "end": 775,
@@ -21,7 +21,7 @@
         },
         {
           "anchor": {
-            "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+            "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
             "content": "sha256:aabc5c086debafa2c1702a7567f12a34758356ba64e6e6ebcbedbfb78a2604b2",
             "locator": {
               "end": 812,
@@ -39,7 +39,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+            "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
             "content": "sha256:313ed0aea69f94d6889c191e0ef012ae79630aae743f75e7373d0b3122379659",
             "locator": {
               "end": 775,
@@ -52,7 +52,7 @@
         },
         {
           "anchor": {
-            "blob": "141f8661f2a92176a90c8605e5922a2764ff1fc0",
+            "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
             "content": "sha256:aabc5c086debafa2c1702a7567f12a34758356ba64e6e6ebcbedbfb78a2604b2",
             "locator": {
               "end": 812,
@@ -66,11 +66,11 @@
       ]
     },
     "4": {
-      "note": "The publication wiring the cases drive, including the exact-coverage obligation they leave untouched.\n\nAnchor: `CuratorCoherenceRecord._judgments_cover_candidates_exactly`",
+      "note": "The publication wiring the cases drive, including the exact-coverage obligation they leave untouched.",
       "targets": [
         {
           "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+            "blob": "ecc25a38279807279fa1c1ec475d496861bf0ae6",
             "content": "sha256:a55a599b1c92a8e4c1ec967be5a2291299e44c18285855b7c3cc6bf5b984a9b9",
             "locator": {
               "kind": "symbol",
@@ -82,8 +82,8 @@
         },
         {
           "anchor": {
-            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
-            "content": "sha256:421f477ff7368bb7bb4f0fb49df1bc279818f14e55fcc06d36e177f27bdc0bd3",
+            "blob": "ecc25a38279807279fa1c1ec475d496861bf0ae6",
+            "content": "sha256:d3f88128a9a5eadc230d878e48f1cfec7e953fa0bdd22f1496dc855d1079404e",
             "locator": {
               "kind": "symbol",
               "name": "_exact_review_assessments"
@@ -124,8 +124,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26d81a2aa363bcb074785fd947100dd377220676",
-            "content": "sha256:8198e7fefad0a2c63f36bc1582c3259af93bd845300ca7f53b21f67fc5b9f30a",
+            "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
+            "content": "sha256:9331b590547c066c99f2342360f00d39c72304669675cf103b3b59b67228b328",
             "locator": {
               "kind": "symbol",
               "name": "publish_assessment_evidence_bytes"
@@ -136,7 +136,7 @@
         },
         {
           "anchor": {
-            "blob": "26d81a2aa363bcb074785fd947100dd377220676",
+            "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
             "content": "sha256:3d88c60cccf3d0995e146f9e24fee7ff018f32175836b17074e6843cabbfbb29",
             "locator": {
               "kind": "symbol",
@@ -148,7 +148,7 @@
         },
         {
           "anchor": {
-            "blob": "26d81a2aa363bcb074785fd947100dd377220676",
+            "blob": "678dc0a3fc1338fe84018c642c8d0610fffeec7f",
             "content": "sha256:76d957457b27e52873d79c429b55f88f83830c02f9ee16d312e1c86188300060",
             "locator": {
               "kind": "symbol",
@@ -217,16 +217,16 @@
       ]
     },
     "8": {
-      "note": "The lifecycle catalog lists `mcp/tests/test_curator_review_assessment_publication.py` among the exact consumers of `mcp/tests/curator_coherence_test_support.py`, `mcp/tests/fixtures/repository_profiles/node/package-lock.json`. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog lists `mcp/tests/test_curator_review_assessment_publication.py` among the exact consumers of `mcp/tests/curator_coherence_test_support.py` (`:1439`) and `mcp/tests/fixtures/repository_profiles/node/package-lock.json` (`:3065`).\n\nAnchor: `1439-1439`; `3065-3065`",
       "targets": [
         {
           "anchor": {
-            "blob": "026e28ac81dc67b387523688fd99be52e98f1835",
+            "blob": "3198026520227375192f099d3002c511bc23f66b",
             "content": "sha256:aabc5c086debafa2c1702a7567f12a34758356ba64e6e6ebcbedbfb78a2604b2",
             "locator": {
-              "end": 274,
+              "end": 1439,
               "kind": "line_range",
-              "start": 274
+              "start": 1439
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -234,12 +234,12 @@
         },
         {
           "anchor": {
-            "blob": "026e28ac81dc67b387523688fd99be52e98f1835",
-            "content": "sha256:7e027222c96ad14c1c4341d24a8b3af6f32f8c3230040db2e2f1ff07eddd9be8",
+            "blob": "3198026520227375192f099d3002c511bc23f66b",
+            "content": "sha256:aabc5c086debafa2c1702a7567f12a34758356ba64e6e6ebcbedbfb78a2604b2",
             "locator": {
-              "end": 1380,
+              "end": 3065,
               "kind": "line_range",
-              "start": 1380
+              "start": 3065
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

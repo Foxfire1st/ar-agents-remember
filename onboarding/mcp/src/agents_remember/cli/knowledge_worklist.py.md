@@ -36,7 +36,7 @@ the contract using its recorded code and memory bases. The explicit form compare
 
 ### Invariants And Boundaries
 
-- The explicit form writes only `--output`; it never writes a memory tree or an enclosure.
+- The explicit form writes only `--output` or, when `--bundle-dir` is given (`:128-130`, returning before normal `--output` handling at `:142-143`), the shared JSON/Markdown bundle pair into `--bundle-dir`; it never writes a memory tree or an enclosure.
 - The converted-base cache is used only when `--cache-dir` is named, and it refuses a directory inside a
   Git working tree.
 
@@ -72,6 +72,8 @@ No cross-repo boundary is crossed by this file.
 
 - The subcommand registration. [6]
 
-- Contract mode uses both recorded bases and persists beside the leaf contract. Explicit mode compares the four named sides and writes only a named output. Both print JSON; exit statuses distinguish complete, incomplete and nonapplicable comparisons. [1]
+
+- Contract mode uses both recorded bases and persists beside the leaf contract. Explicit mode compares the four named sides and writes only `--output` (or the shared bundle pair under `--bundle-dir` when specified, returning before normal `--output` handling). Both print JSON; exit statuses distinguish complete, incomplete and nonapplicable comparisons. [1]
+
 - The arguments. [2]
 - The run and its exit status. [5]

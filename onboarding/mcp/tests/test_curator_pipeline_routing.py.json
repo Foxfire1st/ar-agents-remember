@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-        "content": "sha256:4d20fca76d409323aa2e4923466bb2384bbe30d78f41c7ab279887522c82dbaa",
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+        "content": "sha256:5a5ed567d811281b0b216dbbb07edf78724a03d226d283578f2ab270096bca67",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
@@ -20,8 +20,25 @@
     },
     {
       "anchor": {
-        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-        "content": "sha256:578be54df3c2c04bcfde7a37f5c50209fc633c977ae3d888bd9ea2ebd12c1943",
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+        "content": "sha256:5c81adc687744272227fcc50cea84025373f6216b39c992fb279b89afa3a4d31",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_intake_code_pass_verification_and_premature_wake_refusal"
+        }
+      },
+      "facet": "Proves canonical code reviewState verification rejects BLOCK rounds, null verdict, explicitly false producerChecksConfirmed, and premature non-Reviewer wakes (standalone selection is exercised separately via test_dashboard_options_api_paseo_down_and_detached_report calling curator_pipeline_routing_support.py).",
+      "id": "PRF-AYFFWG",
+      "invariant": "INV-XQVGGW",
+      "origin": {
+        "handoffEntry": "L110-R2-PRF-XQVGGW",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+        "content": "sha256:4f35ec8362fd7328ef0d821fe8736f7a17bac97c07c9d2faa08c4da14b084dfc",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineRoutingTests.test_terminal_occupancy_replay_and_cloud_debt_archival"
@@ -37,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-        "content": "sha256:ecfdfc4b4b2277269ca4296e267cdabe604a02076539531bf61eac5872ef2a8b",
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+        "content": "sha256:5df4dd724bc8d85ee91e6284fdeca3d6a4d34e79796b5e44d9a03d2d2aadd179",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineRoutingTests.test_process_liveness_sigterm_deferral_and_spawn_abort"
@@ -54,42 +71,25 @@
     },
     {
       "anchor": {
-        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-        "content": "sha256:30c2066e5eb91805cf12959fc3a0b2749fd6c36bbe1e7f616de2d9aec8f7a811",
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+        "content": "sha256:4f35ec8362fd7328ef0d821fe8736f7a17bac97c07c9d2faa08c4da14b084dfc",
         "locator": {
           "kind": "symbol",
-          "name": "CuratorPipelineRoutingTests.test_intake_code_pass_verification_and_premature_wake_refusal"
+          "name": "CuratorPipelineRoutingTests.test_terminal_occupancy_replay_and_cloud_debt_archival"
         }
       },
-      "facet": "Proves actual code reviewState PASS verification, no-ID BLOCK rejection, premature non-Reviewer wake refusal, and standalone-dashboard disclosure.",
-      "id": "PRF-HXP838",
-      "invariant": "INV-XQVGGW",
+      "facet": "Proves unified teardown occupancy checks, replay behavior, and Cloud inner-seat archival debt accounting.",
+      "id": "PRF-MDWY1Z",
+      "invariant": "INV-PY8BDJ",
       "origin": {
-        "handoffEntry": "E-L4-SEAT",
-        "leaf": "261210-GCP-L4"
+        "handoffEntry": "BUG-R110@v1 §2.1-unified-lifecycle-and-inner-seats",
+        "leaf": "261112-BUG-L110"
       }
     },
     {
       "anchor": {
-        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-        "content": "sha256:4d20fca76d409323aa2e4923466bb2384bbe30d78f41c7ab279887522c82dbaa",
-        "locator": {
-          "kind": "symbol",
-          "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
-        }
-      },
-      "facet": "Proves execute_pipeline_receipt rejects unauthorized/closing/retired/non-UUID/PID-mismatched/verdict-mismatched receipts pre-write, restores caller os.environ on exit and exception, and keeps inner HostSeatBackend launches isolated.",
-      "id": "PRF-J0BQVG",
-      "invariant": "INV-K84ZWM",
-      "origin": {
-        "handoffEntry": "BUG-R98@v3 §4A.2",
-        "leaf": "261112-BUG-L98"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-        "content": "sha256:4d20fca76d409323aa2e4923466bb2384bbe30d78f41c7ab279887522c82dbaa",
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+        "content": "sha256:5a5ed567d811281b0b216dbbb07edf78724a03d226d283578f2ab270096bca67",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
         "content": "sha256:4df2afad7305dd43c2b3cef7df69665712d2081b558248fb866a7f4f019e062e",
         "locator": {
           "kind": "symbol",
@@ -122,8 +122,8 @@
     },
     {
       "anchor": {
-        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-        "content": "sha256:4d20fca76d409323aa2e4923466bb2384bbe30d78f41c7ab279887522c82dbaa",
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+        "content": "sha256:5a5ed567d811281b0b216dbbb07edf78724a03d226d283578f2ab270096bca67",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
@@ -139,8 +139,42 @@
     },
     {
       "anchor": {
-        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-        "content": "sha256:a0eb2175f20159615eb7a5a3bfc473ed8667570ec21f7b739a7c4377fd60fca9",
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+        "content": "sha256:5c81adc687744272227fcc50cea84025373f6216b39c992fb279b89afa3a4d31",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_intake_code_pass_verification_and_premature_wake_refusal"
+        }
+      },
+      "facet": "Proves canonical zero-regex code-PASS intake rejects BLOCK rounds, null verdict, explicitly false producerChecksConfirmed, and premature non-Reviewer wakes.",
+      "id": "PRF-QARQ2J",
+      "invariant": "INV-XTE4NE",
+      "origin": {
+        "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+        "content": "sha256:432a7387f5866051afda463c71924afacf78525441088acc03e689303b01c371",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorPipelineRoutingTests.test_reviewer_delivery_and_canonical_memory_pass"
+        }
+      },
+      "facet": "Proves direct Reviewer candidate delivery, pendingDelivery/live-Manager fallback, and canonical memoryReviewState pass-with-notes tree-SHA verification (plain PASS is verified separately in test_curation_pipeline_review_repair.py).",
+      "id": "PRF-S3T32T",
+      "invariant": "INV-XQVGGW",
+      "origin": {
+        "handoffEntry": "L110-R2-PRF-XQVGGW",
+        "leaf": "261112-BUG-L110"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+        "content": "sha256:0e91d146d8daa6020b808ce6b4c50a7025385290c5028bfa85bea0ad6ce356f4",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineRoutingTests.test_settings_authority_and_override_isolation"
@@ -156,8 +190,8 @@
     },
     {
       "anchor": {
-        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-        "content": "sha256:4d20fca76d409323aa2e4923466bb2384bbe30d78f41c7ab279887522c82dbaa",
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+        "content": "sha256:5a5ed567d811281b0b216dbbb07edf78724a03d226d283578f2ab270096bca67",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
@@ -173,8 +207,8 @@
     },
     {
       "anchor": {
-        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-        "content": "sha256:a0eb2175f20159615eb7a5a3bfc473ed8667570ec21f7b739a7c4377fd60fca9",
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+        "content": "sha256:0e91d146d8daa6020b808ce6b4c50a7025385290c5028bfa85bea0ad6ce356f4",
         "locator": {
           "kind": "symbol",
           "name": "CuratorPipelineRoutingTests.test_settings_authority_and_override_isolation"
@@ -190,56 +224,33 @@
     },
     {
       "anchor": {
-        "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-        "content": "sha256:a8131bdc2b5edb263252bb279f5edb35b2e8202ada5ac7d88a613b1a1ed3ceef",
+        "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+        "content": "sha256:5a5ed567d811281b0b216dbbb07edf78724a03d226d283578f2ab270096bca67",
         "locator": {
           "kind": "symbol",
-          "name": "CuratorPipelineRoutingTests.test_reviewer_delivery_and_canonical_memory_pass"
+          "name": "CuratorPipelineRoutingTests.test_dashboard_options_api_paseo_down_and_detached_report"
         }
       },
-      "facet": "Proves direct Reviewer candidate delivery, pendingDelivery/live-Manager fallback, and canonical memoryReviewState pass/pass-with-notes tree-SHA verification.",
-      "id": "PRF-YDYZGW",
-      "invariant": "INV-XQVGGW",
+      "facet": "Dispatches nine regression suites in curator_pipeline_identity_support.py via curator_pipeline_lifecycle_support.py; _assert_runner_save_restore_and_auth proves pre-write refusal of wrong-role, non-UUID, closing, retired, failed-status, and PID-mismatched receipts (keeping execution kind unchanged), exception-path os.environ restoration, and inner HostSeatBackend isolation (without asserting normal-exit restore or verdict-path mismatch).",
+      "id": "PRF-Y0PZHF",
+      "invariant": "INV-K84ZWM",
       "origin": {
-        "handoffEntry": "E-L4-SEAT",
-        "leaf": "261210-GCP-L4"
+        "handoffEntry": "L110-R2-PRF-K84ZWM",
+        "leaf": "261112-BUG-L110"
       }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Proves user-layer-only `curator-pipeline` admission, repo-layer hijack refusal, `curate --check`, unified writer lease exclusion, PID-triple liveness, SIGTERM deferral, and pipe-#2 EOF spawn abort.",
+      "note": "Proves user-layer-only `curator-pipeline` admission, repo-layer hijack refusal, `curate --check`, unified writer lease exclusion, PID-triple liveness, SIGTERM deferral, and pipe-#2 EOF spawn abort.\n\nAnchor: `test_settings_authority_and_override_isolation`; `test_curate_check_and_unified_writer_lease`; `test_process_liveness_sigterm_deferral_and_spawn_abort`",
       "targets": [
         {
           "anchor": {
-            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-            "content": "sha256:a0eb2175f20159615eb7a5a3bfc473ed8667570ec21f7b739a7c4377fd60fca9",
+            "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+            "content": "sha256:4568e6a5213b9a5efb5daf22902063141c268ca85232affa1ffd71490439fb6f",
             "locator": {
-              "kind": "symbol",
-              "name": "test_settings_authority_and_override_isolation"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-            "content": "sha256:4df2afad7305dd43c2b3cef7df69665712d2081b558248fb866a7f4f019e062e",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_curate_check_and_unified_writer_lease"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-            "content": "sha256:ecfdfc4b4b2277269ca4296e267cdabe604a02076539531bf61eac5872ef2a8b",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_process_liveness_sigterm_deferral_and_spawn_abort"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -247,48 +258,14 @@
       ]
     },
     "2": {
-      "note": "Proves checked Reviewer code-PASS intake, `product_start_message` exemption, terminal occupancy, Cloud `innerSeatIds` owed-debt archival, direct Reviewer delivery, canonical memory PASS verification, and Dashboard options/Paseo-down fallback.",
+      "note": "Proves checked Reviewer code-PASS intake, `product_start_message` exemption, terminal occupancy, Cloud `innerSeatIds` owed-debt archival, direct Reviewer delivery, canonical memory PASS verification, and Dashboard options/Paseo-down fallback.\n\nAnchor: `test_intake_code_pass_verification_and_premature_wake_refusal`; `test_terminal_occupancy_replay_and_cloud_debt_archival`; `test_reviewer_delivery_and_canonical_memory_pass`; `test_dashboard_options_api_paseo_down_and_detached_report`",
       "targets": [
         {
           "anchor": {
-            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-            "content": "sha256:30c2066e5eb91805cf12959fc3a0b2749fd6c36bbe1e7f616de2d9aec8f7a811",
+            "blob": "c5fbfb79c5a550c21eaa6a1f1b37969b8f165101",
+            "content": "sha256:4568e6a5213b9a5efb5daf22902063141c268ca85232affa1ffd71490439fb6f",
             "locator": {
-              "kind": "symbol",
-              "name": "test_intake_code_pass_verification_and_premature_wake_refusal"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-            "content": "sha256:578be54df3c2c04bcfde7a37f5c50209fc633c977ae3d888bd9ea2ebd12c1943",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_terminal_occupancy_replay_and_cloud_debt_archival"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-            "content": "sha256:a8131bdc2b5edb263252bb279f5edb35b2e8202ada5ac7d88a613b1a1ed3ceef",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_reviewer_delivery_and_canonical_memory_pass"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "316cb621acb9d55b3861a9be4f96d694cf25d5b6",
-            "content": "sha256:4d20fca76d409323aa2e4923466bb2384bbe30d78f41c7ab279887522c82dbaa",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_dashboard_options_api_paseo_down_and_detached_report"
+              "kind": "file"
             }
           },
           "kind": "test"

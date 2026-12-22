@@ -1,16 +1,34 @@
 {
   "path": "mcp/src/agents_remember/models/curation_pipeline/kinds.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e3e78d96e19272a39bf25130a85827e965262bc9",
+        "content": "sha256:cfcac5970eb7f0ad1ccee1efab9b59ab45526e766dfb1b2d6a48a9e3dc00d677",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-CKB4XF",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-AJHPRF",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Adds unstructured_review_directives to the canonical wire StopReason literal union.",
+      "role": "primary-authority"
+    }
+  ],
   "references": {
     "1": {
-      "note": "`BackendKind` and `StopReason` declare the closed backend and run-termination vocabularies.\n\nAnchor: `BackendKind`; `StopReason`",
+      "note": "`BackendKind` and `StopReason` declare the closed backend and run-termination vocabularies, including `\"unstructured_review_directives\"`.\n\nAnchor: `BackendKind`; `StopReason`",
       "targets": [
         {
           "anchor": {
-            "blob": "a5795c8c87df92ce83d9d974c11e5466d0af766f",
-            "content": "sha256:51c922122a907662df21e64183a71e06990ac8fb10d0a94768c243aac9c10dd8",
+            "blob": "e3e78d96e19272a39bf25130a85827e965262bc9",
+            "content": "sha256:2ac3aab8a5d7f8249a02f19ad14061da413c56556b187f7e2fad9d835183c8d5",
             "locator": {
-              "end": 26,
+              "end": 27,
               "kind": "line_range",
               "start": 12
             }

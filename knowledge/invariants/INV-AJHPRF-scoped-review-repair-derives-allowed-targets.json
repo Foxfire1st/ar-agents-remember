@@ -5,14 +5,14 @@
       "spans_locations",
       "guarded_by_test"
     ],
-    "justification": "Unconfined repair loops could overwrite unrelated curated memory, silently regress knowledge integrity, or return unchanged candidates as repaired."
+    "justification": "Unconfined or prose-scraped repair loops could overwrite unrelated curated memory, silently skip requested directives, or regress knowledge integrity."
   },
   "applicability": "Scoped guided-pipeline repair runs repairing sealed Reviewer MF-* memory findings.",
   "conditions": [
-    "derive_repair_target_scope derives allowed onboarding cards, knowledge record IDs, history subjects, and authorized INV-* rejudgment subjects strictly from sealed finding descriptions and exact word-boundary latest-round verdict excerpts.",
-    "check_patch_target_confinement, check_merged_work_confinement, and verify_memory_diff_confinement refuse off-target edits, while restore_memory_bytes_snapshot rolls back the memory worktree (preserving .git) on any failure.",
-    "_format_scoped_record_errors preserves each attempt's validator where path, matching entry ID or history subject, field-accurate accepted JSON shape guidance, concrete target array example, and known observed JSON kind without echoing raw rejected values or touching application/knowledge_writer/handoff.py.",
-    "run_scoped_review_repair routes Reviewer-directed INV-* changes through finding-tagged fresh Stage-2A rejudgment, fails closed on zero net memory tree change (repair_no_progress), and renews full MQC, fresh coherence, and in-process knowledge_integrity_check delta verification before returning to Reviewer."
+    "post_mqc_checkpoint.py::verify_canonical_review_directives reconciles cached repair verdict findings against live canonical task JSON memoryReviewState (resolving sealed definitions from baselineFindings and addedFinding IDs, aborting CHECKPOINT_DRIFT on drift), and repair/scoped_repair.py::plan_scoped_repair maps canonical RepairDirectives across all seven RepairAction kinds into a prose-invariant ScopedWorkPlan (carrying persisted row_id_to_subject bindings forwarded into stage3/mqc.run_scoped_directive_patch without mutating draft.history) while aborting StopReason.UNSTRUCTURED_REVIEW_DIRECTIVES whenever any remaining blocking finding has no typed directives (with cli/pipeline/delivery_handoff.py::compose_failure_notice emitting typed-directive and hosted step_up recovery guidance to Reviewer and Manager).",
+    "repair/scoped_repair.py::check_changed_paths_confinement, worktree_tx.py::MemoryTransaction.validate_confinement, and apply.py::_verify_note_confinement enforce file-level, shared-JSON row, and note-only card Markdown confinement, while worktree_tx.py::check_sidecar_note_confinement and apply.py::_check_note_ref_entries enforce per-reference sidecar JSON note confinement (protecting pre-existing sibling references and non-note fields, and disallowing sidecar metadata/key-set changes in note-only mode) and draft.py::apply_scoped_repair_patch enforces PatchScope inside the isolated scratch transaction.",
+    "repair/scoped_repair.py::verify_directive_deltas constructs a fresh post_mqc_checkpoint.py::HistoryDiffCache on each pre-renewal and post-renewal verification call (so pre-renewal observations do not authenticate post-renewal bytes) and checks per-action progress evidence rather than judging semantic meaning: file write/removal/change presence for edit_card (.md or .json), delete_card, and update_record; JSON/row diffs for revise_note, update_history (ROW-* or subject), and rejudge_invariant (record path or history subject); and qualifying refresh ok/non-stale coverage for refresh_route_index (reusing the pre-renewal refresh result post-renewal), while _verify_tx_state fails closed with repair_no_progress on errors or empty TreeDelta.",
+    "repair/scoped_repair.py::run_scoped_review_repair re-enters Stage 1-3 inside enter_scratch_transaction, renews scoped MQC, fresh coherence, and in-process knowledge_integrity_check delta verification (with LeafCommit(frozen=closed_out_memory(contract)) parity in ar_bridge.knowledge_integrity_check), and promotes through orchestrator.py::promote_repair_transaction (which delegates live memory, derived cache, and quality-pair rollback to Publisher.promote_and_finalize and sequentially restores RAM-snapshotted handoff.json, post_mqc_checkpoint.json, and checkpoint_refs.json via write_bytes/unlink when not tx.promoted, while retaining completed publications on deferred post-commit SIGTERM)."
   ],
   "exclusions": [],
   "id": "INV-AJHPRF",
@@ -27,20 +27,20 @@
     "leaf": "261210-GCP-L5",
     "task": "261210-GCP"
   },
-  "revision": 2,
+  "revision": 6,
   "schema": "ar-invariant/v1",
-  "statement": "Scoped review repair derives allowed targets strictly from sealed finding descriptions and verdict references, enforces patch-level and working-tree diff confinement across cards/overviews, knowledge/history/OM-6 DPD-* deferrals, and route indexes, formats sanitized field-accurate schema reask and post-reask REPAIR_EXHAUSTED diagnostics preserving validator where, matching entry ID, concrete single-target JSON array example, and observed JSON kind only when known without raw rejected values, auto-coercion, or editing application/knowledge_writer/handoff.py, routes Reviewer-directed INV-* changes through finding-tagged fresh Stage-2A rejudgment, fails closed on zero net memory tree change (repair_no_progress), and renews full MQC, fresh coherence, and in-process knowledge_integrity_check before returning to Reviewer.",
+  "statement": "Scoped review repair in zero-regex repair/scoped_repair.py plans allowed targets exclusively from canonical sealed RepairDirectives verified against live task memoryReviewState (prose-invariant across all seven RepairAction kinds, forwarding persisted ROW-* -> subject bindings via ScopedWorkPlan.row_id_to_subject into stage3/mqc.run_scoped_directive_patch without mutating draft.history), fails closed with UNSTRUCTURED_REVIEW_DIRECTIVES (unstructured_review_directives) and explicit Reviewer/Manager recovery guidance whenever any remaining blocking finding lacks typed directives (zero regex fallback), executes inside a Git-backed isolated MemoryTransaction enforcing file-level, shared-JSON row, PatchScope, note-only Markdown (via check_changed_paths_confinement, MemoryTransaction.validate_confinement, and apply._verify_note_confinement), and per-reference sidecar JSON note confinement (via worktree_tx.check_sidecar_note_confinement and apply._check_note_ref_entries preserving untouched pre-existing sibling references), checks per-action progress/freshness evidence pre- and post-renewal using a fresh per-verification HistoryDiffCache (file write/removal/change presence for edit_card/delete_card/update_record, JSON/row diffs for revise_note/update_history/rejudge_invariant, and qualifying refresh coverage for refresh_route_index, with _verify_tx_state failing closed with repair_no_progress on missing progress or empty delta), renews scoped MQC, fresh coherence, and in-process knowledge_integrity_check delta verification with LeafCommit(frozen=closed_out_memory(contract)) parity, and promotes via orchestrator.promote_repair_transaction sequentially restoring RAM-snapshotted handoff.json, post_mqc_checkpoint.json, and checkpoint_refs.json when not tx.promoted while retaining completed publications under deferred post-commit SIGTERM.",
   "supersedes": [],
-  "title": "Target-confined scoped MF-* repair, rollback, and KIC/MQC renewal",
+  "title": "Zero-regex RepairDirective scoped repair, confinement, progress, rollback",
   "writer": {
-    "at": "2026-12-17T02:27:09+01:00",
+    "at": "2026-12-22T02:02:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L100",
+    "leaf": "261112-BUG-L111",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121700-0001-4000-8000-261112000100",
+    "seat": "26122200-0001-4000-8000-261112000111",
     "task": "261112-BUG"
   }
 }

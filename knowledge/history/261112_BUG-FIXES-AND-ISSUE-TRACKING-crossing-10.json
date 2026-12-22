@@ -1,0 +1,64 @@
+{
+  "closed": true,
+  "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-10",
+  "rows": [],
+  "schema": "ar-history/v1",
+  "sharedRevisions": [
+    {
+      "record": "DPD-78737N",
+      "revision": 71
+    },
+    {
+      "record": "DPD-FR0VZP",
+      "revision": 33
+    },
+    {
+      "record": "DPD-GHEXS9",
+      "revision": 37
+    },
+    {
+      "record": "DPD-Q4APMS",
+      "revision": 54
+    },
+    {
+      "record": "DPD-XV7QBE",
+      "revision": 26
+    }
+  ],
+  "written": [
+    {
+      "contentDigest": "sha256:b31c30ce80fa115a5918654ba31b4a4f20d90b1cb26259f873671d11cda99413",
+      "record": "DPD-GHEXS9",
+      "revision": 37,
+      "writer": {
+        "at": "2026-12-20T20:58:08+01:00",
+        "by": "product",
+        "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-10",
+        "effort": "none",
+        "harness": "product",
+        "model": "none",
+        "operation": "crossing-merge",
+        "role": "product",
+        "seat": "product",
+        "task": "261112_BUG-FIXES-AND-ISSUE-TRACKING"
+      }
+    },
+    {
+      "contentDigest": "sha256:258dbc0100301537940457f8a6e54b85eb99d715e8e658470206961243fe69b4",
+      "record": "DPD-XV7QBE",
+      "revision": 26,
+      "writer": {
+        "at": "2026-12-20T20:58:08+01:00",
+        "by": "product",
+        "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-10",
+        "effort": "none",
+        "harness": "product",
+        "model": "none",
+        "operation": "crossing-merge",
+        "role": "product",
+        "seat": "product",
+        "task": "261112_BUG-FIXES-AND-ISSUE-TRACKING"
+      }
+    }
+  ]
+}

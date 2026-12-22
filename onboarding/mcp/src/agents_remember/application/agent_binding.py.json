@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:016a8aa15c222a06cecf763ab87af72b0dcc23eb0c5129df7c5197bf03d74278",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:29015d79ee8a9916681d50d3c1f121579b0317ef28362118154a41fa685f9a1a",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:968cbc352c9d5a532578b78a6c58b37ab205ec73e717982c07c852476e6b44c5",
         "locator": {
           "kind": "symbol",
@@ -58,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:968cbc352c9d5a532578b78a6c58b37ab205ec73e717982c07c852476e6b44c5",
         "locator": {
           "kind": "symbol",
@@ -76,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:57e34134e1be8ad2eb46c4f4ebdb934b09aae2470ce58a89b1f6fc87313e7c6e",
         "locator": {
           "kind": "symbol",
@@ -94,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:016a8aa15c222a06cecf763ab87af72b0dcc23eb0c5129df7c5197bf03d74278",
         "locator": {
           "kind": "symbol",
@@ -112,7 +112,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:968cbc352c9d5a532578b78a6c58b37ab205ec73e717982c07c852476e6b44c5",
         "locator": {
           "kind": "symbol",
@@ -130,7 +130,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:45d918b8c4e4e6c11e09f3958839d73706654d5a1294807896295b6bcb9908ea",
         "locator": {
           "kind": "symbol",
@@ -148,7 +148,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:9f8fb583c044e495f2698d10bbfba87a40c0b8d7e4ea1531a1d2939e4d913ecc",
         "locator": {
           "kind": "symbol",
@@ -166,7 +166,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:016a8aa15c222a06cecf763ab87af72b0dcc23eb0c5129df7c5197bf03d74278",
         "locator": {
           "kind": "symbol",
@@ -184,7 +184,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:2f68620654f40988d2f2ac08a2e593c6412eb58b0cc8e41ed387dfef9a0b7427",
         "locator": {
           "end": 27,
@@ -203,7 +203,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:2a2912773cfd4b9eb5fbadd8e0836fc52dee1202575ddbbe481e892cd6307c37",
         "locator": {
           "kind": "symbol",
@@ -221,7 +221,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:25d7d72d389656ac3ca84833d8d9b9fe1c6bcf919fe08a5a9d4f802e8bb4fe6a",
         "locator": {
           "kind": "symbol",
@@ -239,7 +239,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:71d7644a12655185608bc55caac9e257c278f5239db81accb0dbd8be5db0f7a9",
         "locator": {
           "kind": "symbol",
@@ -257,7 +257,7 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:ae2629fcdf194228a1d43674dad6fdaf86f01e50173dab00bc7707235ab30347",
         "locator": {
           "kind": "symbol",
@@ -275,7 +275,25 @@
     },
     {
       "anchor": {
-        "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
+        "content": "sha256:3a3990a95b2e1260494d6319fb23507bd24104762c8720b56dceebce409756db",
+        "locator": {
+          "kind": "symbol",
+          "name": "unsupported_host_seat_exclusion_reason"
+        }
+      },
+      "id": "RLZ-M3DJ33",
+      "invariant": "INV-TYCH7W",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-harness-exclusion",
+        "leaf": "261112-BUG-L112"
+      },
+      "rationale": "Centralizes the Claude-only host_seat exclusion constant and actionable refusal wording inside the single RULE6_MODULES launch-exclusion owner.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
         "content": "sha256:016a8aa15c222a06cecf763ab87af72b0dcc23eb0c5129df7c5197bf03d74278",
         "locator": {
           "kind": "symbol",
@@ -298,7 +316,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+            "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
             "content": "sha256:ae2629fcdf194228a1d43674dad6fdaf86f01e50173dab00bc7707235ab30347",
             "locator": {
               "kind": "symbol",
@@ -314,7 +332,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+            "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
             "content": "sha256:016a8aa15c222a06cecf763ab87af72b0dcc23eb0c5129df7c5197bf03d74278",
             "locator": {
               "kind": "symbol",
@@ -380,12 +398,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+            "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
             "content": "sha256:105874ff4fc27e4c9b051821e5e7f78191e9add3c5f6e203e5a06641963510eb",
             "locator": {
-              "end": 262,
+              "end": 281,
               "kind": "line_range",
-              "start": 233
+              "start": 252
             }
           },
           "kind": "code"
@@ -397,7 +415,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+            "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
             "content": "sha256:968cbc352c9d5a532578b78a6c58b37ab205ec73e717982c07c852476e6b44c5",
             "locator": {
               "kind": "symbol",
@@ -408,11 +426,26 @@
         },
         {
           "anchor": {
-            "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+            "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
             "content": "sha256:80822fdd9aa2a581fabc69f1b703a7d146ccdbd6c8c38e8b599d47096fe74ebe",
             "locator": {
               "kind": "symbol",
               "name": "other_product_rule"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "`EXCLUSION_SUPPORTED_HARNESS`, `exclusion_supported_harness`, and `unsupported_host_seat_exclusion_reason` centralize the Claude-only `host_seat` exclusion boundary and refusal wording inside `application/agent_binding.py`.\n\nAnchor: `EXCLUSION_SUPPORTED_HARNESS`; `exclusion_supported_harness`; `unsupported_host_seat_exclusion_reason`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
+            "content": "sha256:b84376408749d3c8526b57b478f1926665f1359e235d2f1e15d903d1a0d9d5f3",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"

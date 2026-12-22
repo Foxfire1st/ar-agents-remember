@@ -14,8 +14,9 @@ Exports `run_preflight_probe_branches`, `run_spawn_and_daemon_branches`, `run_ex
 
 ## Relationships
 
-Imported by [test_curator_pipeline_routing.py](test_curator_pipeline_routing.py.md) and tracked in [evidence-lifecycle.toml](evidence-lifecycle.toml.md). Exercises [preflight.py](../src/agents_remember/application/curation_pipeline/backends/preflight.py.md), [curate_execution.py](../src/agents_remember/cli/curate_execution.py.md), [role_pipeline_dispatch.py](../src/agents_remember/cli/role_pipeline_dispatch.py.md), and [role_pipeline_intake.py](../src/agents_remember/cli/role_pipeline_intake.py.md).
+Imported by [test_curator_pipeline_routing.py](test_curator_pipeline_routing.py.md) and tracked in [evidence-lifecycle.toml](evidence-lifecycle.toml.md). Exercises [preflight.py](../src/agents_remember/application/curation_pipeline/backends/preflight.py.md), [curate_execution.py](../src/agents_remember/cli/pipeline/curate_execution.py.md), [dispatch.py](../src/agents_remember/cli/pipeline/dispatch.py.md), and [intake.py](../src/agents_remember/cli/pipeline/intake.py.md).
 
 ## Evidence
+
 
 - Provides temp-enclosure fixtures and branch-coverage subtests for pre-flight probes, pipe/daemon spawn, execution failures, and dispatch/intake edge cases. [1]

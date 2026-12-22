@@ -189,3 +189,4 @@ Read authoring at Curation workflow 1: Reconcile, and card formats/citations at 
 
 
 - The role directs opening available saved briefs before its source work. Compact rows can give applicable card status and a brief pointer with saved freshness. Fuller replies can include rule text. `knowledge_read` defaults to `curation_bundle`/`search`/`records` before authoring and batches up to 25 `recordIds` in `records`. [17]
+- Guided-pipeline Curator seats open on checked Reviewer code-PASS intake or a standalone Dashboard launch, deliver directly to the Reviewer, repair canonical sealed blocking findings within budget, leave closeout-ready to the Reviewer and replace via `replaces_agent_id`. [18]

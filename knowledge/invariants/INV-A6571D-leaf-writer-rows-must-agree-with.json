@@ -8,7 +8,7 @@
   "applicability": "Ordinary converted-memory leaf Writer runs consuming the resolved leaf worklist before memory-file publication.",
   "conditions": [
     "At the low-level write_knowledge boundary, a missing (None) or unreadable worklist shape refuses with the native knowledge-worklist --contract compute/recompute remedy (while leaf_write_report resolves absent/stale worklists on demand in memory); wave and crossing owners do not acquire a leaf-worklist prerequisite.",
-    "Non-raise still_rejected, planned and hunk rows must name actual worklist subjects; handle resolution and membership aliases use the native subject population.",
+    "Non-raise still_rejected, planned and hunk rows must name actual worklist subjects (or prior own-leaf subjects admitted via hoisted prior_subjects = _prior_own_subjects(operation) across repair passes, covering superseded reconsider:*, still_rejected, planned:, and hunk: rows already written by this leaf); handle resolution and membership aliases use the native subject population.",
     "A record first authored by this leaf needs no unnecessary judgment when no item names it; raise rows remain exempt from these subject checks.",
     "Every matching touched/stale invariant comparison and guarantee-changed family item is tested by the shared governing-row predicates, without allowing an earlier item lacking comparison facts to hide a later violation."
   ],
@@ -30,20 +30,20 @@
     "leaf": "260928-MIK-L54",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
   "statement": "Leaf Writer rows must agree with the resolved current leaf worklist and governing changed-row predicates, while waves and crossing owners have no leaf-worklist prerequisite and raise needs no item.",
   "supersedes": [],
   "title": "Leaf Writer rows must agree with the resolved current leaf worklist",
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-22T02:02:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261112-BUG-L111",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
-    "task": "261204-CUR"
+    "seat": "26122200-0001-4000-8000-261112000111",
+    "task": "261112-BUG"
   }
 }

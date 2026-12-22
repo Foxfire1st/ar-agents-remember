@@ -33,12 +33,10 @@ the exact destination, the expected digest and the observed state — and is nev
 second copy, never re-homed into the terminal archive, and never reported as published.
 
 `read_back_published_bytes` is the same verification as a standalone read, so a later reader can
-re-prove survival without republishing. `AssessmentEvidencePublication.bytes` returns one
-`PublishedEvidenceByte` per citation, each carrying its **own** citation and its **own** measurement,
-so a caller never zips two parallel sequences and hopes the orders match.
+re-prove survival without republishing. `AssessmentEvidencePublication.published` holds one
+`PublishedEvidenceByte` per citation (pairing the citation, recorded byte fact, and verified measurement), while `AssessmentEvidencePublication.bytes` projects `tuple[AssessmentEvidenceByte, ...]` in citation order so callers read recorded per-byte facts without zipping parallel sequences.
 
-The recorded destination is resolved through the **shipped** resolver `resolve_curator_evidence_ref`,
-so the bytes a reader opens are the bytes that resolver already confines to a namespace root.
+Source citations are resolved at publication time through `resolve_curator_evidence_ref` (`:176`), which confines each cited source to an admitted namespace root; recorded task-root-relative destinations are resolved separately at read-back through `_resolve_recorded` (`:275, 303-313`), which confines the destination under `contract.task_root.resolve()`.
 
 ### Conventions
 
@@ -68,6 +66,11 @@ so the bytes a reader opens are the bytes that resolver already confines to a na
 
 None recorded.
 
+
+### Newly Written Evidence Path Recording
+
+`publish_assessment_evidence_bytes` tracks newly written assessment evidence files without double-counting unchanged replays.
+
 ## Evidence
 
 ### Docs References
@@ -78,10 +81,12 @@ No configured domain source could be checked.
 
 ### Repo-Internal References
 
-- The named destination, derived from the contract and the assessment identity. [1]
+- The named destination constant (`EVIDENCE_DIRECTORY` at `:63`) and directory derivation (`evidence_directory_for` at `:129`). [1]
+- Source citations are confined to admitted namespace roots by `resolve_curator_evidence_ref` at publication (`:176`), while recorded task-root destinations are confined under `contract.task_root` by `_resolve_recorded` at read-back (`:303-313`). [4]
+
 - Publication with the mandatory read-back, and the blocked state a failed read-back produces. [2]
+
 - The standalone read-back a later reader uses to re-prove survival. [3]
-- The shipped resolver that confines every recorded destination to a namespace root. [4]
 - The one terminal-archive admission rule the §6.6 destination is chosen against. [5]
 
 ### Cross-Repo References
@@ -107,3 +112,5 @@ The following declarations carry the changed boundary.
 
 - Recorded publisher destinations, including admitted aliases, are validated directly. [6]
 - The existing path, digest and size custody value is read back. [7]
+
+- `publish_assessment_evidence_bytes` tracks newly published assessment evidence destinations for manifest accounting. [8]

@@ -1,0 +1,146 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/relations.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+        "content": "sha256:b47adbf0dc96a74708f209b702cdd2d4a949c85f4b79f59dd66a16fe088d0120",
+        "locator": {
+          "kind": "symbol",
+          "name": "_validate_dependent_reply"
+        }
+      },
+      "id": "RLZ-NNKBDK",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
+      },
+      "rationale": "Validates Stage 2B dependent confirmation and deferral replies against AR stands_on_patch and handoff schemas.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`run_stage2b`, `_run_families`, `_collect_family_items`, `_disk_spillover_families`, and `_validate_family_reply` reconcile reached families, spillover families (including reached retired families whose members were touched), newly authored entries, and unassigned invariant memberships using bounded family briefs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:fb6a4e9c968913d13a7cd60b3520190874138a095006ad1c2396b00fc6284d64",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_family_reply"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:4878caf22b4091d30979247b04bca3fb879694747f221d4b26af1d7d8952660b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_disk_spillover_families"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:365a0eb78d920d455baa30cf5c15d6cd5e7b1915ac8287bb5d8e99eee80c01e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_collect_family_items"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:35df31ded6bfb95d89da605b9a08cb2968fe2665fcf122d29c673a6385689661",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_families"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:7abe68e066b1cf6f2f381221c9f5c60e223ddb8582f4fbdc18e882ecaae6c530",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_stage2b"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_run_dependents`, `_collect_dependent_items`, `_validate_dependent_reply`, `_run_generic`, and `_validate_generic_reply` reconcile changed-document and touched-stale dependents (forbidding `redefer` on edited documents) plus generic worklist items into `HandoffDraft` and `ProvenanceLedger` via `_emit2b`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:b47adbf0dc96a74708f209b702cdd2d4a949c85f4b79f59dd66a16fe088d0120",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_dependent_reply"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:66ee485d3fc4f2a90db5fbf7e18723d375b55befb43adfbac5753bd5e940d5e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_generic_reply"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:b86ca2625f13b459e12d784c064ec65949383a9253174cef3d98795ac1672b73",
+            "locator": {
+              "kind": "symbol",
+              "name": "_collect_dependent_items"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:c271487271a920c0e5fdb6407bf9c49ee38e84bcb823e32e5b5a87673e649084",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_dependents"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:425e9d8ddead992c23e9560a164d96c353fae8d797c1cec504450977cfcc08f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_generic"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

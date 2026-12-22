@@ -1,0 +1,4486 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L104",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-18T22:07:36+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L104",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26121821-0001-4000-8000-261112000104",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-18T22:07:36+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L104",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "26121819-0002-4000-8000-261112000104",
+      "task": "261112-BUG"
+    },
+    "round": 3,
+    "tree": "67cc910909590c7bfb5d871cae92f4d6f8a09ec9",
+    "verdictRef": "notes/reports/reviewer/26121819-0002-4000-8000-261112000104/role-launch/261112-BUG-L104-memory-review-r3-verdict.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:40bedadda1b156da4c1444abba33eaa787fce82f42ad436c5f4d53b337c575a7",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 41
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:40bedadda1b156da4c1444abba33eaa787fce82f42ad436c5f4d53b337c575a7",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 41
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-5KGCEP"
+        },
+        {
+          "after": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:f772e069ab6a1763092cc0b7652db92fa96e9e93eff8109eb299d811344ca6f8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:5770bb8aa601f579483e9ef4ee36fa41dacdddb98d4381d70e18822b21905297",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-ZN9615"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0Z4GMA",
+      "items": [
+        "sha256:9560f2520a8f6b0aa94a2ed808aa9533cd1d112fbbf92319a1ee05a06ca2fa12"
+      ],
+      "reason": "Both realization anchors shifted with the budget-driven text compression; the always-on pointer/tool-naming statement and its admission, applicability, conditions and exclusions stand unchanged.",
+      "revision": 1,
+      "subject": "INV-GWA6VR"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1QT4R0",
+      "items": [
+        "sha256:eaa84475644f8464896e95438ebbb086dc909d79ac5613d76ae4928804efc301"
+      ],
+      "reason": "Regenerated measurements: Curator curation 480, Manager curation 749, new wire ceilings; stale refs 2 and 8 re-cited.",
+      "sources": [
+        {
+          "blob": "cd121404d7425c31f017cda16c297d05e8389f39",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-208SQT",
+          "revision": 2
+        },
+        {
+          "id": "INV-CXEEF4",
+          "revision": 1
+        },
+        {
+          "id": "INV-K5SFG7",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-23TD2S",
+      "items": [
+        "sha256:6202309a59ac838368f9ad46cc588b147ca3d55c3fdb06ed41ea36ba205ca8ad"
+      ],
+      "reason": "The leaf reached this family through its touched member INV-208SQT, whose curator role text was compressed to fit the restored wire budget while the worklist-enumeration and seat-ownership guarantee stayed the same (already recorded as moved at this leaf). All three committed members were examined: INV-CXEEF4 and INV-K5SFG7 are untouched by this leaf, and INV-208SQT's meaning is unchanged, so the family's joint guarantee, its admission and its routes are unaffected. The family record stays at revision 1 and no record update is emitted for it.",
+      "revision": 1,
+      "subject": "FAM-YGXZTQ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:1c6da86f0d9459b45a3988d785735feb15c0d38559ca254499a83b7fff6cbecf",
+            "locator": {
+              "end": 33,
+              "kind": "line_range",
+              "start": 30
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:a19cbe6e3e39ede98feca0b1361d96ccf4bb78f354a9d9b9e940ffdfb5582170",
+            "locator": {
+              "end": 33,
+              "kind": "line_range",
+              "start": 30
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-EEEG4W"
+        },
+        {
+          "after": {
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:8319fbe0df13088ed578420e2470da01a84d2d4ad567e26498810c2cf2f1fc65",
+            "locator": {
+              "end": 33,
+              "kind": "line_range",
+              "start": 33
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:17612e6b8a719151f91dfb2bb890207b34b278441d977c0803ff517b77db16e8",
+            "locator": {
+              "end": 33,
+              "kind": "line_range",
+              "start": 33
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-PDP66S"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4J1BW5",
+      "items": [
+        "sha256:beca81d5a5a4f17acb0eb9d254faaf5d721a825ddfe02188186c951bb2f3676a"
+      ],
+      "reason": "The curation.md hunk shortened the guided-pipeline seat sentence at the anchored lines, shifting both realization anchors, but the invariant's guarantee (terminal/finalizer evidence single-homed in core/acceptance.md while curation.md and curator.md/reviewer.md keep curation-is-evidence and direct-handover boundaries) is unchanged, so no record or statement update is warranted.",
+      "revision": 4,
+      "subject": "INV-5TKYXM"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-4MM23Y",
+      "items": [
+        "sha256:f3bd92e145a4574f9ea3306f4cfc13e2182e9a63230116560e8ec6b3ff8546c7"
+      ],
+      "reason": "Anchor touch at skills/l-01-agent-lifecycles/roles/manager.md@16-20 is a wording compression of the Guided-pipeline Curator seat rules (held via `role_start_set`, opens on checked Reviewer code-PASS, repairs canonical blocking findings within budget, occupied until retired/`replaces_agent_id`, closeout-ready via Reviewer) driven by the restored curator/manager wire token budgets; the delegation default that one Manager owns a single master, with an Orchestrator only for concurrent masters, is unchanged. No evidence that a Manager under one master cannot keep work moving without an Orchestrator above it, so the reconsider_when trigger is not satisfied and MIK-R72@v1's Orchestrator-first default stays rejected.",
+      "subject": "reconsider:DEC-JCDMW3#1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:caa6e71283697d0f00e695e140786b6a766d742b969d0000fe40967407d2e04e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-VT0A1C"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-4SPV2P",
+      "items": [
+        "sha256:38e32dd5b4729c6849e808ea286d4317b3ffde4cd5b179f6ca7d22b3a9becd20"
+      ],
+      "reason": "Manager role card sentence was shortened for token budget only; the role_message hand-over transport and Manager local named-wait carve-out remain as stated, and the anchor span did not shift.",
+      "revision": 4,
+      "subject": "INV-QZW2X2"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-5ESN3C",
+      "items": [
+        "sha256:74cc177a23438106827d4e6fc7f01b0605c886102522939aefc69e2c32969142"
+      ],
+      "reason": "Re-cite the seven stale Evidence refs (27, 36, 46, 54, 78, 82, 87) as 3-column citation tables re-anchored to the edited curator/manager/curation capsule sources.",
+      "sources": [
+        {
+          "blob": "cd121404d7425c31f017cda16c297d05e8389f39",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+          "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 2
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 1
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-5JBJQA",
+      "items": [
+        "sha256:55e51f70baa02702642d94df2f5de2f8ad1595cf9cfa9163bd74310aeb158786"
+      ],
+      "reason": "Reached via INV-47NR7E only: the curator role line carrying the reader cue was compressed to fit the restored wire budget (curator/curation 3_100 -> 3_200) while the reader-brief guarantee and its other anchors are unchanged, so the invariant moves with no meaning change. The remaining members (INV-T50898, INV-9Z6T69, INV-M36NT5, INV-8F4C0F, INV-ZYKN6P, INV-XXG2W0) were not reached by any touched anchor. No member changed, no new invariant joins the family, and the joint guarantee (governing file knowledge recoverable from selected task memory, refreshed derived briefs with advisory briefsProblem, separate change report on eligible converted role start) still holds verbatim, so the family record stands unchanged.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cd121404d7425c31f017cda16c297d05e8389f39",
+            "content": "sha256:7b28be7fb88a09b807354ec028eb4e60bfc58b06f23c325b969f2c3e70c5365b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
+            "content": "sha256:5cd46aed55711e2fd4b9fe1fcb157df49679a78290590e940e391ea73c411405",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9FX5WR"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5MPGG5",
+      "items": [
+        "sha256:331426892d4f8c746da947a60a29db7510732bc2bb357c1600740d04889dd0fa"
+      ],
+      "reason": "capsule-budgets-current.json only refreshed generated measurements and source digests for the trimmed curator/manager capsules (and wire_budget.py raised two token ceilings); the invariant states no numeric values, so the record-freshness and token-ceiling guarantee stands with unchanged anchors.",
+      "revision": 7,
+      "subject": "INV-Y6GVZ7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:caa6e71283697d0f00e695e140786b6a766d742b969d0000fe40967407d2e04e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-MNQ404"
+        },
+        {
+          "after": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:caa6e71283697d0f00e695e140786b6a766d742b969d0000fe40967407d2e04e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-P956HN"
+        },
+        {
+          "after": {
+            "blob": "cd121404d7425c31f017cda16c297d05e8389f39",
+            "content": "sha256:86ffd298030ed1ed89b21939e6217dcec9fce742e95fc56ab8222d99068d4014",
+            "locator": {
+              "end": 5103,
+              "kind": "line_range",
+              "start": 5100
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
+            "content": "sha256:86ffd298030ed1ed89b21939e6217dcec9fce742e95fc56ab8222d99068d4014",
+            "locator": {
+              "end": 5103,
+              "kind": "line_range",
+              "start": 5100
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-QPK1VY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6S6914",
+      "items": [
+        "sha256:56e4fad764ddba320df0da263777ea2920230d48d106c6e7f89aa4b1dbcd96dd"
+      ],
+      "reason": "All three realization anchors shifted with the manager text compression and budget re-measurement; the wait line, its AU10.3 authority and the counted-check cap are unchanged.",
+      "revision": 3,
+      "subject": "INV-K48GZ2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:7f81f3afaf242971a830d931e4f324b9dd66c60a6ede546e0c540e649368bea1",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:a9d945f4ee14eb49027aeb98c7215c518c77266a0aefaa0a4810248d4ea268df",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-PFT43W"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-6SW1K7",
+      "items": [
+        "sha256:05bb24136c33e8708734cd9dcfe67a2d2c02b67c5450805b77faa657f8aeefe6"
+      ],
+      "reason": "Curator role card line 10 was reworded only to trim capsule tokens; the per-call canonical task-scope admission guarantee is preserved verbatim in meaning and the anchor span did not shift.",
+      "revision": 2,
+      "subject": "INV-K6Q2R4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0aa05306f36bee68bd2025dfb4b8a98b2a9f3ffa",
+            "content": "sha256:a047e5d7335531e5a9f59b777f932a71d16cc80393ae559b558ce110164023ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleFolderAndIdentityTests.test_each_role_class_gets_one_agent_in_its_folder_with_title_and_labels"
+            },
+            "path": "mcp/tests/test_paseo_launch_roles.py"
+          },
+          "before": {
+            "blob": "0aa05306f36bee68bd2025dfb4b8a98b2a9f3ffa",
+            "content": "sha256:a047e5d7335531e5a9f59b777f932a71d16cc80393ae559b558ce110164023ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleFolderAndIdentityTests.test_each_role_class_gets_one_agent_in_its_folder_with_title_and_labels"
+            },
+            "path": "mcp/tests/test_paseo_launch_roles.py"
+          },
+          "id": "PRF-17EEJF"
+        },
+        {
+          "after": {
+            "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
+            "content": "sha256:7b0e0cd1fca05f209e23f9e74fb149939abbb4e92a59e01b5570251be3969252",
+            "locator": {
+              "kind": "symbol",
+              "name": "ToolServerDefinitionTests.test_the_definition_starts_this_builds_tool_server_with_its_source_and_settings"
+            },
+            "path": "mcp/tests/test_paseo_agent_tools.py"
+          },
+          "before": {
+            "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
+            "content": "sha256:7b0e0cd1fca05f209e23f9e74fb149939abbb4e92a59e01b5570251be3969252",
+            "locator": {
+              "kind": "symbol",
+              "name": "ToolServerDefinitionTests.test_the_definition_starts_this_builds_tool_server_with_its_source_and_settings"
+            },
+            "path": "mcp/tests/test_paseo_agent_tools.py"
+          },
+          "id": "PRF-QQA7G7"
+        },
+        {
+          "after": {
+            "blob": "aebfd032022fde0e451788ded9d9cbfa60a9a221",
+            "content": "sha256:db4f167ddcc265c0859f8146e15c6e6262a076ce53fc414de8893ea0a9b8da0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "SeatToolServerTests.test_each_provider_that_takes_a_tool_server_gets_the_one_forwarder_the_others_none"
+            },
+            "path": "mcp/tests/test_paseo_launch_outcomes.py"
+          },
+          "before": {
+            "blob": "aebfd032022fde0e451788ded9d9cbfa60a9a221",
+            "content": "sha256:db4f167ddcc265c0859f8146e15c6e6262a076ce53fc414de8893ea0a9b8da0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "SeatToolServerTests.test_each_provider_that_takes_a_tool_server_gets_the_one_forwarder_the_others_none"
+            },
+            "path": "mcp/tests/test_paseo_launch_outcomes.py"
+          },
+          "id": "PRF-RVFSV8"
+        },
+        {
+          "after": {
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:4f3c4e4f0d2bc7782c3c5f6fbc1686c4e032262ad67f76317905a37149cdd2a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "ToolServerStartTests.test_the_definition_starts_this_builds_tool_server_which_reports_source_and_binding"
+            },
+            "path": "mcp/tests/test_paseo_tool_server_start.py"
+          },
+          "before": {
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:4f3c4e4f0d2bc7782c3c5f6fbc1686c4e032262ad67f76317905a37149cdd2a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "ToolServerStartTests.test_the_definition_starts_this_builds_tool_server_which_reports_source_and_binding"
+            },
+            "path": "mcp/tests/test_paseo_tool_server_start.py"
+          },
+          "id": "PRF-ZYFEAK"
+        },
+        {
+          "after": {
+            "blob": "549b8fb8bb147059d17a2589e49896c7cefad317",
+            "content": "sha256:e42a3f9bbaf7a4f7bf929ef19b4a2796ee56610d00a2a3469bb327219e508fe7",
+            "locator": {
+              "end": 27,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/serving-build.md"
+          },
+          "before": {
+            "blob": "549b8fb8bb147059d17a2589e49896c7cefad317",
+            "content": "sha256:e42a3f9bbaf7a4f7bf929ef19b4a2796ee56610d00a2a3469bb327219e508fe7",
+            "locator": {
+              "end": 27,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/serving-build.md"
+          },
+          "id": "RLZ-090539"
+        },
+        {
+          "after": {
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+            "content": "sha256:6d1efbb6ab9e613d610d703b71c29b5d03d85d014848f96e02a316399505f788",
+            "locator": {
+              "end": 20,
+              "kind": "line_range",
+              "start": 20
+            },
+            "path": "skills/l-01-agent-lifecycles/SKILL.md"
+          },
+          "before": {
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+            "content": "sha256:6d1efbb6ab9e613d610d703b71c29b5d03d85d014848f96e02a316399505f788",
+            "locator": {
+              "end": 20,
+              "kind": "line_range",
+              "start": 20
+            },
+            "path": "skills/l-01-agent-lifecycles/SKILL.md"
+          },
+          "id": "RLZ-2J32HP"
+        },
+        {
+          "after": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:341936375ec570d34356178b872880d84b052f58349188f42fc6354aeea3b16e",
+            "locator": {
+              "kind": "symbol",
+              "name": "forwarder_file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:341936375ec570d34356178b872880d84b052f58349188f42fc6354aeea3b16e",
+            "locator": {
+              "kind": "symbol",
+              "name": "forwarder_file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-AHP1QN"
+        },
+        {
+          "after": {
+            "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+            "content": "sha256:5165196d5d25db5247952ecb57b8b669aa86ed35293652968997fcafa6569a31",
+            "locator": {
+              "end": 14,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "before": {
+            "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+            "content": "sha256:5165196d5d25db5247952ecb57b8b669aa86ed35293652968997fcafa6569a31",
+            "locator": {
+              "end": 14,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "id": "RLZ-BPMMTC"
+        },
+        {
+          "after": {
+            "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+            "content": "sha256:2f68620654f40988d2f2ac08a2e593c6412eb58b0cc8e41ed387dfef9a0b7427",
+            "locator": {
+              "end": 27,
+              "kind": "line_range",
+              "start": 27
+            },
+            "path": "mcp/src/agents_remember/application/agent_binding.py"
+          },
+          "before": {
+            "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+            "content": "sha256:2f68620654f40988d2f2ac08a2e593c6412eb58b0cc8e41ed387dfef9a0b7427",
+            "locator": {
+              "end": 27,
+              "kind": "line_range",
+              "start": 27
+            },
+            "path": "mcp/src/agents_remember/application/agent_binding.py"
+          },
+          "id": "RLZ-FP6B7T"
+        },
+        {
+          "after": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "tool_server_definition"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "tool_server_definition"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-K7Q360"
+        },
+        {
+          "after": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-MKRHDV"
+        },
+        {
+          "after": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "tool_server_definition"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "tool_server_definition"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-NKZRP8"
+        },
+        {
+          "after": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:c8f61edf97cb4d010fedaa19042b7ade71a432931f81378ac28b727085e35280",
+            "locator": {
+              "kind": "symbol",
+              "name": "seat_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:c8f61edf97cb4d010fedaa19042b7ade71a432931f81378ac28b727085e35280",
+            "locator": {
+              "kind": "symbol",
+              "name": "seat_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-SJA3AH"
+        },
+        {
+          "after": {
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:9c86b0a7a5e4b0022441936737dcb6d6eacc16d740ccbbbe6626c01e0e5ac5c1",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:5de98aec85b183ad4fcadab6d5b07352ecb91ce9176822db054184ad30b2f87b",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-X79EQQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6YS3JX",
+      "items": [
+        "sha256:cbfadb514fd08314d01d9bd0fb20e9009c10b7d04f74f1c36b3e8f836492a08b"
+      ],
+      "reason": "curation.md workflow line reworded only by removing the \"Use\"/\"Call\" lead-ins; no launch, forwarder, seat-id or settings-file claim changed, so the launch definition guarantee stands. Anchor RLZ-X79EQQ shifted; the four proofs and the paseo_launch/agent_binding realizations are untouched.",
+      "revision": 2,
+      "subject": "INV-C8SVFY"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:72392d847afb515ff45a058a7c9510c1f9e73f526d231e59d38cf7d83be67e37",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:60770bdee74431527b113e8d0e65c975bdbf703303a3ec283ed5f23ba9f53aae",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-W7BYTX"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-7F8YCP",
+      "items": [
+        "sha256:3044ca173d3ea0bd03ad78a3bfa4a54132fdb353f7412c7eba709ebe0e5fcbf5"
+      ],
+      "reason": "Realization text was compressed for the restored wire budget without altering the continuation/handover guarantee; stored statement, conditions and exclusions remain valid.",
+      "revision": 1,
+      "subject": "INV-JAACMT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f434607253888f6864767fd1e65d695cb36c0fb7",
+            "content": "sha256:cedcdbd5cf960e1ec08e535abc2e8d739e43963cb736ad9bbcb1faed388ca748",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/curator/repository-foundation.md"
+          },
+          "before": {
+            "blob": "f434607253888f6864767fd1e65d695cb36c0fb7",
+            "content": "sha256:cedcdbd5cf960e1ec08e535abc2e8d739e43963cb736ad9bbcb1faed388ca748",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/curator/repository-foundation.md"
+          },
+          "id": "RLZ-3W9GWW"
+        },
+        {
+          "after": {
+            "blob": "852b1f690d16672831b26bdd44faa7033302b973",
+            "content": "sha256:65c59261b204f82b39459676d6002fcb47fa8444a21e31676b497f83348e69cf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "852b1f690d16672831b26bdd44faa7033302b973",
+            "content": "sha256:65c59261b204f82b39459676d6002fcb47fa8444a21e31676b497f83348e69cf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-BNWWSD"
+        },
+        {
+          "after": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:7f81f3afaf242971a830d931e4f324b9dd66c60a6ede546e0c540e649368bea1",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:a9d945f4ee14eb49027aeb98c7215c518c77266a0aefaa0a4810248d4ea268df",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-N4VK1C"
+        },
+        {
+          "after": {
+            "blob": "77ad587d2a9a0390eee4192ea92321aafb94da56",
+            "content": "sha256:3f73a468d32a0ca49fb6a95fa9fc71f3c22cce399224496c3016e19ab208eb5c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/lifecycle-frame.md"
+          },
+          "before": {
+            "blob": "77ad587d2a9a0390eee4192ea92321aafb94da56",
+            "content": "sha256:3f73a468d32a0ca49fb6a95fa9fc71f3c22cce399224496c3016e19ab208eb5c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/lifecycle-frame.md"
+          },
+          "id": "RLZ-NB3VVA"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8X8Z3Y",
+      "items": [
+        "sha256:1c2ca9f3e98725adcf59ec7752517833a4daee447e46ce3895e42dc86ea57bdf"
+      ],
+      "reason": "curator.md line 10 shortened (\"else refresh blocks\", semicolon-chained brief list) and line 16 restated the guided-pipeline seat clause; the Curator still opens only on a leaf's task document and no removed part is named, so the invariant stands. Anchor RLZ-N4VK1C shifted; repository-foundation, authority and lifecycle-frame realizations untouched.",
+      "revision": 3,
+      "subject": "INV-CQCPAD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B3R7JF",
+      "items": [
+        "sha256:6337f5917f5b9558cb24f13573ca515ade74919408f2ffbfcd8059c84c419b92"
+      ],
+      "reason": "Updated existing onboarding card (roles/curator.md.md and .md.json) for the compacted Tier-1 Curator role prose and retained guided-pipeline Curator seat routing, re-anchoring affected sidecar citations.",
+      "sources": [
+        {
+          "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+          "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/curator.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cd50c836b3a508d134fe508a83afa7f4f6e5e0a9",
+            "content": "sha256:c729deee2749886330bd24162195aabacf36e9be31f112d343e7ff63888c7370",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_paths_the_tool_cannot_name_are_answered_as_today"
+            },
+            "path": "mcp/tests/test_read_ar_files.py"
+          },
+          "before": {
+            "blob": "cd50c836b3a508d134fe508a83afa7f4f6e5e0a9",
+            "content": "sha256:c729deee2749886330bd24162195aabacf36e9be31f112d343e7ff63888c7370",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_paths_the_tool_cannot_name_are_answered_as_today"
+            },
+            "path": "mcp/tests/test_read_ar_files.py"
+          },
+          "id": "PRF-021R33"
+        },
+        {
+          "after": {
+            "blob": "cd50c836b3a508d134fe508a83afa7f4f6e5e0a9",
+            "content": "sha256:1b5a168eaaa10283615934f3286e9b99fb3a282a7457066e8ca980dbe597023d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_cold_read_carries_rule_text_without_writing_memory"
+            },
+            "path": "mcp/tests/test_read_ar_files.py"
+          },
+          "before": {
+            "blob": "cd50c836b3a508d134fe508a83afa7f4f6e5e0a9",
+            "content": "sha256:1b5a168eaaa10283615934f3286e9b99fb3a282a7457066e8ca980dbe597023d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_cold_read_carries_rule_text_without_writing_memory"
+            },
+            "path": "mcp/tests/test_read_ar_files.py"
+          },
+          "id": "PRF-3432HQ"
+        },
+        {
+          "after": {
+            "blob": "9eb703a26e7cba45ce4e01ce588799da1b073070",
+            "content": "sha256:23cc901f8222c4af78f669e494215fcbf5ef30096667c1a90fd0fb364ebdb42b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_tool_descriptions_hold_bounds_and_name_where_the_rest_is"
+            },
+            "path": "mcp/tests/test_tool_descriptions.py"
+          },
+          "before": {
+            "blob": "9eb703a26e7cba45ce4e01ce588799da1b073070",
+            "content": "sha256:23cc901f8222c4af78f669e494215fcbf5ef30096667c1a90fd0fb364ebdb42b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_tool_descriptions_hold_bounds_and_name_where_the_rest_is"
+            },
+            "path": "mcp/tests/test_tool_descriptions.py"
+          },
+          "id": "PRF-372GQP"
+        },
+        {
+          "after": {
+            "blob": "3a24fb4c43e5d9fdaa439cea418649eb1a51e624",
+            "content": "sha256:f6e29e3921b9b52d2d76294818ad9f569db24e241962984d6810f994ab2c85df",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_brief_and_short_answer_use_the_same_two_records_standing"
+            },
+            "path": "mcp/tests/test_file_briefs.py"
+          },
+          "before": {
+            "blob": "3a24fb4c43e5d9fdaa439cea418649eb1a51e624",
+            "content": "sha256:f6e29e3921b9b52d2d76294818ad9f569db24e241962984d6810f994ab2c85df",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_brief_and_short_answer_use_the_same_two_records_standing"
+            },
+            "path": "mcp/tests/test_file_briefs.py"
+          },
+          "id": "PRF-9B9DZ7"
+        },
+        {
+          "after": {
+            "blob": "cd50c836b3a508d134fe508a83afa7f4f6e5e0a9",
+            "content": "sha256:259504064191e92cdd99be6ac7181afe22bdce0d90fee8133e7144e0a7e0ba37",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_read_reports_the_disk_header_and_keeps_its_bytes"
+            },
+            "path": "mcp/tests/test_read_ar_files.py"
+          },
+          "before": {
+            "blob": "cd50c836b3a508d134fe508a83afa7f4f6e5e0a9",
+            "content": "sha256:259504064191e92cdd99be6ac7181afe22bdce0d90fee8133e7144e0a7e0ba37",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_read_reports_the_disk_header_and_keeps_its_bytes"
+            },
+            "path": "mcp/tests/test_read_ar_files.py"
+          },
+          "id": "PRF-9PAKGJ"
+        },
+        {
+          "after": {
+            "blob": "3a24fb4c43e5d9fdaa439cea418649eb1a51e624",
+            "content": "sha256:7c4a7aa7593b0037cfe230c6eaea2b42fbb4d4e358cea3e4d32f8e067dd2aa32",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_one_file_over_the_bound_keeps_its_moved_rule_in_front"
+            },
+            "path": "mcp/tests/test_file_briefs.py"
+          },
+          "before": {
+            "blob": "3a24fb4c43e5d9fdaa439cea418649eb1a51e624",
+            "content": "sha256:7c4a7aa7593b0037cfe230c6eaea2b42fbb4d4e358cea3e4d32f8e067dd2aa32",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_one_file_over_the_bound_keeps_its_moved_rule_in_front"
+            },
+            "path": "mcp/tests/test_file_briefs.py"
+          },
+          "id": "PRF-GQ83N0"
+        },
+        {
+          "after": {
+            "blob": "85eafcd7bc9ff928efc765a7e162a0e34fe00699",
+            "content": "sha256:55c468ba322e2a0094e88f07fecf0ebe1d879ce73f9ea5dc5e23248eb5a201e0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_read_ar_files_largest_is_operation_produced"
+            },
+            "path": "mcp/tests/test_tool_answer_table.py"
+          },
+          "before": {
+            "blob": "85eafcd7bc9ff928efc765a7e162a0e34fe00699",
+            "content": "sha256:55c468ba322e2a0094e88f07fecf0ebe1d879ce73f9ea5dc5e23248eb5a201e0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_read_ar_files_largest_is_operation_produced"
+            },
+            "path": "mcp/tests/test_tool_answer_table.py"
+          },
+          "id": "PRF-QVCKTJ"
+        },
+        {
+          "after": {
+            "blob": "de898b23ac6ef2cb35c3c33d9dee193ce41b5d4a",
+            "content": "sha256:6675b03c49527d7ef70519f05e7df11010c7681f5384fc21c8cc1350015ccff7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_handover_names_the_tool_server_the_two_tools_and_the_host"
+            },
+            "path": "mcp/tests/test_role_instruction_wording_handover.py"
+          },
+          "before": {
+            "blob": "de898b23ac6ef2cb35c3c33d9dee193ce41b5d4a",
+            "content": "sha256:6675b03c49527d7ef70519f05e7df11010c7681f5384fc21c8cc1350015ccff7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_handover_names_the_tool_server_the_two_tools_and_the_host"
+            },
+            "path": "mcp/tests/test_role_instruction_wording_handover.py"
+          },
+          "id": "PRF-WJQ7NC"
+        },
+        {
+          "after": {
+            "blob": "3a24fb4c43e5d9fdaa439cea418649eb1a51e624",
+            "content": "sha256:6da80e69bc05d98325d8a675e2c4845edf971d8a84262426fd4aab08de758337",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_overbound_card_rows_keep_every_requested_path_in_the_delivered_answer"
+            },
+            "path": "mcp/tests/test_file_briefs.py"
+          },
+          "before": {
+            "blob": "3a24fb4c43e5d9fdaa439cea418649eb1a51e624",
+            "content": "sha256:6da80e69bc05d98325d8a675e2c4845edf971d8a84262426fd4aab08de758337",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_overbound_card_rows_keep_every_requested_path_in_the_delivered_answer"
+            },
+            "path": "mcp/tests/test_file_briefs.py"
+          },
+          "id": "PRF-Y2H735"
+        },
+        {
+          "after": {
+            "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
+            "content": "sha256:e7bbcf50e1749fb9bcd4c8359275d441474aa9cb723bb3f2101c1584430fb062",
+            "locator": {
+              "kind": "symbol",
+              "name": "_AR_TOOL_SERVER_USAGE_TAIL"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
+            "content": "sha256:e7bbcf50e1749fb9bcd4c8359275d441474aa9cb723bb3f2101c1584430fb062",
+            "locator": {
+              "kind": "symbol",
+              "name": "_AR_TOOL_SERVER_USAGE_TAIL"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-03BKZX"
+        },
+        {
+          "after": {
+            "blob": "26384a35d805a28ee555f8156c738ee682611391",
+            "content": "sha256:300474691b7260131f6c019a5988045bc68fee8bc0552531fc64b0dfed20c2a2",
+            "locator": {
+              "end": 469,
+              "kind": "line_range",
+              "start": 466
+            },
+            "path": "docs/concepts.md"
+          },
+          "before": {
+            "blob": "26384a35d805a28ee555f8156c738ee682611391",
+            "content": "sha256:300474691b7260131f6c019a5988045bc68fee8bc0552531fc64b0dfed20c2a2",
+            "locator": {
+              "end": 469,
+              "kind": "line_range",
+              "start": 466
+            },
+            "path": "docs/concepts.md"
+          },
+          "id": "RLZ-103Z8D"
+        },
+        {
+          "after": {
+            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "content": "sha256:c264e30e1f78b57b354d8bebd582f85fe39788a72700620eb407210f227616d1",
+            "locator": {
+              "end": 81,
+              "kind": "line_range",
+              "start": 81
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "before": {
+            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "content": "sha256:c264e30e1f78b57b354d8bebd582f85fe39788a72700620eb407210f227616d1",
+            "locator": {
+              "end": 81,
+              "kind": "line_range",
+              "start": 81
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "id": "RLZ-3Y3JWS"
+        },
+        {
+          "after": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:ed652ebde32603908aaa9eba701dc4d38e59ac01f64043be50fc3f491775e618",
+            "locator": {
+              "kind": "symbol",
+              "name": "BatchBriefs.fit_into"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "before": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:ed652ebde32603908aaa9eba701dc4d38e59ac01f64043be50fc3f491775e618",
+            "locator": {
+              "kind": "symbol",
+              "name": "BatchBriefs.fit_into"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "id": "RLZ-59AMWG"
+        },
+        {
+          "after": {
+            "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+            "content": "sha256:76cff30584bfa738d4420a7990db3973b6b6396afec98358cd09c4ad38ed1510",
+            "locator": {
+              "end": 80,
+              "kind": "line_range",
+              "start": 80
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+          },
+          "before": {
+            "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+            "content": "sha256:76cff30584bfa738d4420a7990db3973b6b6396afec98358cd09c4ad38ed1510",
+            "locator": {
+              "end": 80,
+              "kind": "line_range",
+              "start": 80
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+          },
+          "id": "RLZ-59FG0Y"
+        },
+        {
+          "after": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:0196b012658c1c2e0b67fc42d2554d7826fd27fc6e3ac4129f50dd25a053b8be",
+            "locator": {
+              "kind": "symbol",
+              "name": "BatchBriefs.prepare_reply"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "before": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:0196b012658c1c2e0b67fc42d2554d7826fd27fc6e3ac4129f50dd25a053b8be",
+            "locator": {
+              "kind": "symbol",
+              "name": "BatchBriefs.prepare_reply"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "id": "RLZ-728TGQ"
+        },
+        {
+          "after": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:55c76c03bdc1ff9098f4b66cb4e40a26fb6b3a5fbce0e7c3a4484794dd2b062c",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "before": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:55c76c03bdc1ff9098f4b66cb4e40a26fb6b3a5fbce0e7c3a4484794dd2b062c",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "id": "RLZ-82STF2"
+        },
+        {
+          "after": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:ba404bdc05c4090b9ed0ebba86623e80e0ed63df840444804d99e2914aa3f0b7",
+            "locator": {
+              "kind": "symbol",
+              "name": "BatchBriefs._compact"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "before": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:ba404bdc05c4090b9ed0ebba86623e80e0ed63df840444804d99e2914aa3f0b7",
+            "locator": {
+              "kind": "symbol",
+              "name": "BatchBriefs._compact"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "id": "RLZ-8MNBTB"
+        },
+        {
+          "after": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:21a1e399eda3f652f6b2694911dd6f32d6ddaac49ebd44b616b0a31451a18b50",
+            "locator": {
+              "kind": "symbol",
+              "name": "_brief_age"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "before": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:21a1e399eda3f652f6b2694911dd6f32d6ddaac49ebd44b616b0a31451a18b50",
+            "locator": {
+              "kind": "symbol",
+              "name": "_brief_age"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "id": "RLZ-933DZG"
+        },
+        {
+          "after": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:7f81f3afaf242971a830d931e4f324b9dd66c60a6ede546e0c540e649368bea1",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:a9d945f4ee14eb49027aeb98c7215c518c77266a0aefaa0a4810248d4ea268df",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-97786Q"
+        },
+        {
+          "after": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:c80cf855ef1a729047f10eda66b436687c82f704512166987ac732533dabd18a",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:c80cf855ef1a729047f10eda66b436687c82f704512166987ac732533dabd18a",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-9FYETT"
+        },
+        {
+          "after": {
+            "blob": "d510d9d58081286c07420229dbc887d205b07902",
+            "content": "sha256:025f512946ec6d2e14fbda9f6ca7eccf7df332eeba2a93c7b233aa2c5ea48260",
+            "locator": {
+              "kind": "symbol",
+              "name": "_named_files"
+            },
+            "path": "mcp/src/agents_remember/application/read_files.py"
+          },
+          "before": {
+            "blob": "d510d9d58081286c07420229dbc887d205b07902",
+            "content": "sha256:025f512946ec6d2e14fbda9f6ca7eccf7df332eeba2a93c7b233aa2c5ea48260",
+            "locator": {
+              "kind": "symbol",
+              "name": "_named_files"
+            },
+            "path": "mcp/src/agents_remember/application/read_files.py"
+          },
+          "id": "RLZ-9H26JQ"
+        },
+        {
+          "after": {
+            "blob": "d510d9d58081286c07420229dbc887d205b07902",
+            "content": "sha256:94109dec2ed3237f4828413be163ef7458b0076a5a15b34d23795495c3717bc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_ar_files_reply"
+            },
+            "path": "mcp/src/agents_remember/application/read_files.py"
+          },
+          "before": {
+            "blob": "d510d9d58081286c07420229dbc887d205b07902",
+            "content": "sha256:94109dec2ed3237f4828413be163ef7458b0076a5a15b34d23795495c3717bc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_ar_files_reply"
+            },
+            "path": "mcp/src/agents_remember/application/read_files.py"
+          },
+          "id": "RLZ-AX6VG6"
+        },
+        {
+          "after": {
+            "blob": "d699fc11329d580a1204fb8ce2d2cf90df2d6372",
+            "content": "sha256:88a52f174d98771c2604525159092892322c38ff7c315ef8eb3c1de2cedaf8d5",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/investigator.md"
+          },
+          "before": {
+            "blob": "d699fc11329d580a1204fb8ce2d2cf90df2d6372",
+            "content": "sha256:88a52f174d98771c2604525159092892322c38ff7c315ef8eb3c1de2cedaf8d5",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/investigator.md"
+          },
+          "id": "RLZ-FRP7FT"
+        },
+        {
+          "after": {
+            "blob": "7d88cffcf1a7db9f2bdb175ec644ef6785c7d436",
+            "content": "sha256:a56cd95724a9653f5f3408b27fe5ed5e2b068771d39873d496de3957451fcdfa",
+            "locator": {
+              "kind": "symbol",
+              "name": "select_knowledge_dataset"
+            },
+            "path": "mcp/src/agents_remember/application/published_intent.py"
+          },
+          "before": {
+            "blob": "7d88cffcf1a7db9f2bdb175ec644ef6785c7d436",
+            "content": "sha256:a56cd95724a9653f5f3408b27fe5ed5e2b068771d39873d496de3957451fcdfa",
+            "locator": {
+              "kind": "symbol",
+              "name": "select_knowledge_dataset"
+            },
+            "path": "mcp/src/agents_remember/application/published_intent.py"
+          },
+          "id": "RLZ-PVT20P"
+        },
+        {
+          "after": {
+            "blob": "a97ed8a50a246ded7bb066053e5517b9c9c2730c",
+            "content": "sha256:7a0e33f499eec56e7d548972993c06aa9a1cced2e57ace158d0da51f5d76ab30",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "before": {
+            "blob": "a97ed8a50a246ded7bb066053e5517b9c9c2730c",
+            "content": "sha256:7a0e33f499eec56e7d548972993c06aa9a1cced2e57ace158d0da51f5d76ab30",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "id": "RLZ-PW1SD4"
+        },
+        {
+          "after": {
+            "blob": "68e68090a437d4b26e5f354994d53ee58bf4eeee",
+            "content": "sha256:7432ba316cc012d7d4a181d0d8bff62a803dafce7ce5245d824cb0c13833286a",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 7
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+          },
+          "before": {
+            "blob": "68e68090a437d4b26e5f354994d53ee58bf4eeee",
+            "content": "sha256:7432ba316cc012d7d4a181d0d8bff62a803dafce7ce5245d824cb0c13833286a",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 7
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+          },
+          "id": "RLZ-RHS0GR"
+        },
+        {
+          "after": {
+            "blob": "7d0147c5f1043bb128dab2526401d730fda3eeaa",
+            "content": "sha256:0fde5d8cd47bb2f1a93883513895d6a7ab6904057288c608518251d63519c7c5",
+            "locator": {
+              "end": 216,
+              "kind": "line_range",
+              "start": 212
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "7d0147c5f1043bb128dab2526401d730fda3eeaa",
+            "content": "sha256:0fde5d8cd47bb2f1a93883513895d6a7ab6904057288c608518251d63519c7c5",
+            "locator": {
+              "end": 216,
+              "kind": "line_range",
+              "start": 212
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-SHWMZJ"
+        },
+        {
+          "after": {
+            "blob": "fc9da75668c261c6689454273e3bab908621bc01",
+            "content": "sha256:5c2661f85968c32df81f35597e552b9c14d2c0e56106e97256ac74c8a44949e3",
+            "locator": {
+              "end": 62,
+              "kind": "line_range",
+              "start": 58
+            },
+            "path": "docs/llms.txt"
+          },
+          "before": {
+            "blob": "fc9da75668c261c6689454273e3bab908621bc01",
+            "content": "sha256:5c2661f85968c32df81f35597e552b9c14d2c0e56106e97256ac74c8a44949e3",
+            "locator": {
+              "end": 62,
+              "kind": "line_range",
+              "start": 58
+            },
+            "path": "docs/llms.txt"
+          },
+          "id": "RLZ-TPGPXF"
+        },
+        {
+          "after": {
+            "blob": "199e11defd0b76b05c36376eba08000fef48412e",
+            "content": "sha256:3b47ad62623da9756613b04e68bf45b2d7ed8b3a67dd34e6e4341d2c59438040",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_ar_files_payload"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/read_files.py"
+          },
+          "before": {
+            "blob": "199e11defd0b76b05c36376eba08000fef48412e",
+            "content": "sha256:3b47ad62623da9756613b04e68bf45b2d7ed8b3a67dd34e6e4341d2c59438040",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_ar_files_payload"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/read_files.py"
+          },
+          "id": "RLZ-W4YZJQ"
+        },
+        {
+          "after": {
+            "blob": "ad78f82133ea337cb0c43ee46463b032db687706",
+            "content": "sha256:da9c14ba4d45dc6f94de1659096a2b3af6c32f5fd3fdeb96f8f1e9f5e3a5f5e8",
+            "locator": {
+              "kind": "symbol",
+              "name": "fit"
+            },
+            "path": "mcp/src/agents_remember/application/file_briefs/short_answer.py"
+          },
+          "before": {
+            "blob": "ad78f82133ea337cb0c43ee46463b032db687706",
+            "content": "sha256:da9c14ba4d45dc6f94de1659096a2b3af6c32f5fd3fdeb96f8f1e9f5e3a5f5e8",
+            "locator": {
+              "kind": "symbol",
+              "name": "fit"
+            },
+            "path": "mcp/src/agents_remember/application/file_briefs/short_answer.py"
+          },
+          "id": "RLZ-ZVY6EM"
+        },
+        {
+          "after": {
+            "blob": "b900c6c37a0d723025f1c03904f7205117266190",
+            "content": "sha256:59e8b174b18d57cc153ef83030d81a402067726189bdcb210a664f2f29bd615e",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 38
+            },
+            "path": "docs/FAQ.md"
+          },
+          "before": {
+            "blob": "b900c6c37a0d723025f1c03904f7205117266190",
+            "content": "sha256:59e8b174b18d57cc153ef83030d81a402067726189bdcb210a664f2f29bd615e",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 38
+            },
+            "path": "docs/FAQ.md"
+          },
+          "id": "RLZ-ZXSPSK"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-C7NBQ1",
+      "items": [
+        "sha256:017af16c68a90593782c241cf30ff1cfbb3810f13d4d0a2b6d791e6973da6f6a"
+      ],
+      "reason": "The curator role line carrying the reader cue was reworded by compression; the reader-brief guarantee and all thirty other anchors are unchanged, so the invariant moves with its full cover set.",
+      "revision": 1,
+      "subject": "INV-47NR7E"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CHRZ0H",
+      "items": [
+        "sha256:53f7e959ae937e739f5211f4ed845bf1da02e39c9fc334a2d55a33b7b5756eae"
+      ],
+      "reason": "Raised curator/curation to 3,200 and manager/coordination to 3,900 Turn-1 wire ceilings; re-cited stale [5].",
+      "sources": [
+        {
+          "blob": "a4007d9d4c90c385cf0678f7e307a7a161b0fc63",
+          "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-63Z0MN",
+          "revision": 4
+        },
+        {
+          "id": "INV-NNQR91",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-EJ58M4",
+      "items": [
+        "sha256:b4dfa7ecf96d730f9a2f2aa0cb139e4e33f371034d0dc889e118b27ffb8f54e9"
+      ],
+      "reason": "Canonical skills/l-01-agent-lifecycles/operations/curation.md, roles/curator.md and roles/manager.md were compressed for the restored wire budget and the packaged serving copies under mcp/src/agents_remember/package_data/runtime/skills were regenerated from those same sources, with the matching size_words (322->286, 304->300, 664->650) and sha256 updates recorded in capsule-budgets-current.json. That is the derived-copy behaviour the family already guarantees, so INV-NNQR91 stands with no anchor span shift and no statement change. INV-63Z0MN covers dashboard launcher launch choices, which this diff does not touch. The joint guarantee (every affected shipped surface is updated by the same change; served copy stays derived) is unchanged, so the family is no_impact.",
+      "revision": 8,
+      "subject": "FAM-GDXSJG"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
+            "content": "sha256:2784247703adc1e43cba86b6ac1f4f9a4319aaf49d06b318f6c2465ae04c16ba",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorInstructionWordingDeliveryTests.test_manifest_descriptions_follow_the_coordination_default"
+            },
+            "path": "mcp/tests/test_curator_instruction_wording_delivery.py"
+          },
+          "before": {
+            "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
+            "content": "sha256:2784247703adc1e43cba86b6ac1f4f9a4319aaf49d06b318f6c2465ae04c16ba",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorInstructionWordingDeliveryTests.test_manifest_descriptions_follow_the_coordination_default"
+            },
+            "path": "mcp/tests/test_curator_instruction_wording_delivery.py"
+          },
+          "id": "PRF-0E0V75"
+        },
+        {
+          "after": {
+            "blob": "6436534a0483a010da879515a331a62ae9430d6c",
+            "content": "sha256:616c875f09328ca7155d54bc2b2d7881b208335f8c1e6e1f90c98124571b2fc5",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorInstructionWordingTests.test_current_coordination_and_curator_rules"
+            },
+            "path": "mcp/tests/test_curator_instruction_wording.py"
+          },
+          "before": {
+            "blob": "6436534a0483a010da879515a331a62ae9430d6c",
+            "content": "sha256:616c875f09328ca7155d54bc2b2d7881b208335f8c1e6e1f90c98124571b2fc5",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorInstructionWordingTests.test_current_coordination_and_curator_rules"
+            },
+            "path": "mcp/tests/test_curator_instruction_wording.py"
+          },
+          "id": "PRF-0YJ58R"
+        },
+        {
+          "after": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:f0e5f1ddda35f33ad0d76ff1c2fe6870a84e9a567b5aca9d8c3003a70d1f4843",
+            "locator": {
+              "end": 267,
+              "kind": "line_range",
+              "start": 267
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "before": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:f0e5f1ddda35f33ad0d76ff1c2fe6870a84e9a567b5aca9d8c3003a70d1f4843",
+            "locator": {
+              "end": 267,
+              "kind": "line_range",
+              "start": 267
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "id": "RLZ-031YY4"
+        },
+        {
+          "after": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:2fa7b5ec23e247702fc2471a649873e5be15b3bf2f7940224fab1131e612af55",
+            "locator": {
+              "end": 335,
+              "kind": "line_range",
+              "start": 335
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "before": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:2fa7b5ec23e247702fc2471a649873e5be15b3bf2f7940224fab1131e612af55",
+            "locator": {
+              "end": 335,
+              "kind": "line_range",
+              "start": 335
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "id": "RLZ-5G6AGC"
+        },
+        {
+          "after": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:6c445cdaccb2ad5a846a523d93b368a458f8bdc8c547dd344e83245c4c0cfc55",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:3d369579f06f3eb781652eadd93dcf96b3f5c74ac91d6fcd3836efef8a301748",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-85MKD0"
+        },
+        {
+          "after": {
+            "blob": "08b4c4d998f66086c8f3d9031f1533bedb3565b1",
+            "content": "sha256:67ce79ebf1e44294b61f957fcdcc8190e4612e111226d3c7951b42cde74f24bc",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/orchestrator.md"
+          },
+          "before": {
+            "blob": "08b4c4d998f66086c8f3d9031f1533bedb3565b1",
+            "content": "sha256:67ce79ebf1e44294b61f957fcdcc8190e4612e111226d3c7951b42cde74f24bc",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/orchestrator.md"
+          },
+          "id": "RLZ-ATVKJ4"
+        },
+        {
+          "after": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:049e07153602a51202aa82c5e8a72bf741f8b30e6dac36373c2c308edc359ff2",
+            "locator": {
+              "end": 210,
+              "kind": "line_range",
+              "start": 210
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "before": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:049e07153602a51202aa82c5e8a72bf741f8b30e6dac36373c2c308edc359ff2",
+            "locator": {
+              "end": 210,
+              "kind": "line_range",
+              "start": 210
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "id": "RLZ-HGSMDT"
+        },
+        {
+          "after": {
+            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
+            "content": "sha256:f0017a86dac93a07d89bea109ab55a3ad0b23feceb3d1e53d52954f2cf144d4c",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
+          },
+          "before": {
+            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
+            "content": "sha256:f0017a86dac93a07d89bea109ab55a3ad0b23feceb3d1e53d52954f2cf144d4c",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
+          },
+          "id": "RLZ-MEGZSD"
+        },
+        {
+          "after": {
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+            "content": "sha256:241bf94e72190110e5074bf81927a22771bc9fc3371f360d4d236ee211590b8b",
+            "locator": {
+              "end": 31,
+              "kind": "line_range",
+              "start": 31
+            },
+            "path": "skills/l-01-agent-lifecycles/SKILL.md"
+          },
+          "before": {
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+            "content": "sha256:241bf94e72190110e5074bf81927a22771bc9fc3371f360d4d236ee211590b8b",
+            "locator": {
+              "end": 31,
+              "kind": "line_range",
+              "start": 31
+            },
+            "path": "skills/l-01-agent-lifecycles/SKILL.md"
+          },
+          "id": "RLZ-R0YSNZ"
+        },
+        {
+          "after": {
+            "blob": "505cc68c8b2746b0647bad55ca885922972572fb",
+            "content": "sha256:8745ab2cf062d2a50230ecf3c23389f61cfef5208c8ad69ab7b098e342ec9325",
+            "locator": {
+              "end": 20,
+              "kind": "line_range",
+              "start": 20
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/architect.md"
+          },
+          "before": {
+            "blob": "505cc68c8b2746b0647bad55ca885922972572fb",
+            "content": "sha256:8745ab2cf062d2a50230ecf3c23389f61cfef5208c8ad69ab7b098e342ec9325",
+            "locator": {
+              "end": 20,
+              "kind": "line_range",
+              "start": 20
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/architect.md"
+          },
+          "id": "RLZ-SV2W4A"
+        },
+        {
+          "after": {
+            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
+            "content": "sha256:7c22e366632a7d6b7a7a71bae0e3e357d5d47c8eacb0ac8eecc7473f56005bf6",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
+          },
+          "before": {
+            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
+            "content": "sha256:7c22e366632a7d6b7a7a71bae0e3e357d5d47c8eacb0ac8eecc7473f56005bf6",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
+          },
+          "id": "RLZ-VHD2RF"
+        },
+        {
+          "after": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:28505dbb3f7e2ed85116de1c35f58e92c921b4259d27ba9e27b961993fc25988",
+            "locator": {
+              "end": 56,
+              "kind": "line_range",
+              "start": 56
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "before": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:28505dbb3f7e2ed85116de1c35f58e92c921b4259d27ba9e27b961993fc25988",
+            "locator": {
+              "end": 56,
+              "kind": "line_range",
+              "start": 56
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "id": "RLZ-WTKS9R"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-EQB16X",
+      "items": [
+        "sha256:ae85ed4cb1c4d0988d3bee6f1d4a0ac7d076bd2ccba1f00c7292c4ed7788bbea"
+      ],
+      "reason": "manager.md line 13 reworded the Guided-pipeline Curator seat clause (held via `role_start_set`, opens on checked Reviewer code-PASS, repairs within budget, occupied until retired/`replaces_agent_id`, closeout-ready via Reviewer) without changing which agent receives coordination; the architect hands coordination to exactly one agent and the two named exceptions still stand. Anchor RLZ-85MKD0 shifted; all other anchors untouched.",
+      "revision": 1,
+      "subject": "INV-A6GAKX"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7E3JNX",
+          "revision": 1
+        },
+        {
+          "id": "INV-QN22D9",
+          "revision": 1
+        },
+        {
+          "id": "INV-RKGNF8",
+          "revision": 1
+        },
+        {
+          "id": "INV-V7M37D",
+          "revision": 5
+        },
+        {
+          "id": "INV-W24J6Q",
+          "revision": 2
+        },
+        {
+          "id": "INV-W58B84",
+          "revision": 4
+        },
+        {
+          "id": "INV-ZNJ14G",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-F7QSAJ",
+      "items": [
+        "sha256:312bd7af4c7e3c7f31d1d6bba6f0f93f6445010a75a4c43652af65f3a857eb89"
+      ],
+      "reason": "Reached via INV-RKGNF8 and INV-ZNJ14G, both no_impact: the duplicated guided-pipeline seat sentence was dropped from curation.md and the manager.md seat clause was compressed for the restored wire budget, but the evidenced-code-concern clause, direct seat-to-seat delivery and the Manager's gate/landing authority are preserved with unchanged anchor spans. The remaining members (INV-V7M37D, INV-W58B84, INV-7E3JNX, INV-W24J6Q, INV-QN22D9) were not reached. No member changed, no invariant was assigned or retired, and the joint guarantee (seats run the leaf's work directly, each hand-over carries the exact freeze/verdict/producer list/candidate/concern, per-seat bookkeeping and pending-and-retry discipline, Manager receives only named occasions and relays no hand-over contents, turn-end relay gives it no line for seat-to-seat hand-offs) still holds verbatim, so the family record stands unchanged.",
+      "revision": 5,
+      "subject": "FAM-83BTBD"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7SARPM",
+          "revision": 1
+        },
+        {
+          "id": "INV-7XBR6C",
+          "revision": 2
+        },
+        {
+          "id": "INV-85VB61",
+          "revision": 3
+        },
+        {
+          "id": "INV-8PK7FQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-CQCPAD",
+          "revision": 3
+        },
+        {
+          "id": "INV-MM4B51",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-F9S4H6",
+      "items": [
+        "sha256:95e92a35e1027927da4c226dc893f3fb45d68efc311ffd20c4064afecc17c39a"
+      ],
+      "reason": "Reached via INV-CQCPAD only: curator.md line 10 was shortened ('else refresh blocks', semicolon-chained brief list) and line 16 restated the guided-pipeline seat clause for the restored wire budget, shifting one realization anchor while the repository-foundation, authority and lifecycle-frame realizations are untouched; the Curator still opens only on a leaf's task document and no removed part is named, so the invariant moves with no meaning change. The remaining members (INV-7SARPM, INV-7XBR6C, INV-85VB61, INV-8PK7FQ, INV-MM4B51) were not reached. No member changed, no invariant was assigned or retired, and the joint guarantee (the retired agent/cockpit/lifecycle-gate plane is unreachable through current launch, browser or instructions; parentless starts use host-owned selection checks; retained old settings keys load without execution or rewrite; leftovers are reported, never read or auto-deleted; only the explicit user removal command deletes eligible leftovers) still holds verbatim, so the family record stands unchanged.",
+      "revision": 4,
+      "subject": "FAM-CR0HHJ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FB6XPP",
+      "items": [
+        "sha256:a1907a5981b9f663a9cc185d061f77da74c8b3ba03f7f8b8747aeda78fb29cde"
+      ],
+      "reason": "Restored curator/curation (3,200) and manager/coordination (3,900) Turn-1 wire-token ceilings; card's wire_budget sentence now states the restored values and the trimmed capsule text measured under them.; Card already records the raised curator/curation 3,200 and manager/coordination 3,900 Turn-1 wire ceilings and the trimmed curator/manager/curation-operation capsule text measured under them.",
+      "sources": [
+        {
+          "blob": "a4007d9d4c90c385cf0678f7e307a7a161b0fc63",
+          "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FQV9D5",
+      "items": [
+        "sha256:f8dc2dcd30d3d2e2fc8fdcaa55e1cc25946cdbb6c100e520bab234056d0fac8a"
+      ],
+      "reason": "Re-cited the twelve stale Evidence references (8, 9, 10, 12, 24, 28, 29, 39, 49, 64, 67, 70) as blank-line-surrounded 3-column citation tables against the current curator/manager/curation role sources; no other sections touched.",
+      "sources": [
+        {
+          "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+          "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+        },
+        {
+          "blob": "318bcd074003cc759502334bed00273e3e25be40",
+          "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-8AMSGV",
+          "revision": 7
+        },
+        {
+          "id": "INV-A6GAKX",
+          "revision": 1
+        },
+        {
+          "id": "INV-CAJ09X",
+          "revision": 2
+        },
+        {
+          "id": "INV-NFV5VJ",
+          "revision": 3
+        },
+        {
+          "id": "INV-P2WRNQ",
+          "revision": 2
+        },
+        {
+          "id": "INV-PEVJ6G",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-GG30T6",
+      "items": [
+        "sha256:dc916577af44079d2f445ca8021fa35713bd5996ea87bb740e2797003ab8b193"
+      ],
+      "reason": "The only member reached is INV-A6GAKX: the manager.md line 13 sentence was compressed from 'Guided-pipeline Curator seats reserve held under `role_start_set`, open on checked Reviewer code-PASS intake, repair canonical blocking findings within the review-round budget, hold terminal occupancy until retired or replaced with `replaces_agent_id`, and leave closeout-ready reporting to Reviewer' to 'Guided-pipeline Curator: held via `role_start_set`, opens on checked Reviewer code-PASS, repairs canonical blocking findings within budget, occupied until retired/`replaces_agent_id`, closeout-ready via Reviewer', which preserves which agent receives coordination; the architect still hands coordination to exactly one agent and the two named exceptions still stand. The curator.md and curation.md compressions likewise shorten the seat wording without rerouting delivery, and no CLI or coordination code changed. The remaining members have no touched anchor. The family guarantee is unchanged, so it is no_impact.",
+      "revision": 6,
+      "subject": "FAM-PNH1QS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6436534a0483a010da879515a331a62ae9430d6c",
+            "content": "sha256:616c875f09328ca7155d54bc2b2d7881b208335f8c1e6e1f90c98124571b2fc5",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorInstructionWordingTests.test_current_coordination_and_curator_rules"
+            },
+            "path": "mcp/tests/test_curator_instruction_wording.py"
+          },
+          "before": {
+            "blob": "6436534a0483a010da879515a331a62ae9430d6c",
+            "content": "sha256:616c875f09328ca7155d54bc2b2d7881b208335f8c1e6e1f90c98124571b2fc5",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorInstructionWordingTests.test_current_coordination_and_curator_rules"
+            },
+            "path": "mcp/tests/test_curator_instruction_wording.py"
+          },
+          "id": "PRF-D682YJ"
+        },
+        {
+          "after": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:e5e5d7e3aa046145341a6395c45e907ee8d0898a7b5cdafa86ded260c5b3fc80",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:eaa3aba54728ba946e5004ea3c1e82600d34a96d5124d72864aed7c390617a87",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-DT71R6"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HHQ8CX",
+      "items": [
+        "sha256:c54460dc22260f883124ba3eec00fb99c108da984b1e5c38cf23807002ce183c"
+      ],
+      "reason": "Curator role text was compressed to fit the restored wire budget; the worklist-enumeration and seat-ownership guarantee is unchanged, so the invariant moves with its touched realization anchor and its untouched proof anchor.",
+      "revision": 2,
+      "subject": "INV-208SQT"
+    },
+    {
+      "covers": [],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-HV1XD7",
+      "items": [
+        "sha256:349f05812353e8dbdc2d9915c8098424f816da67b5935a1ddf9f59c0401a6aa6"
+      ],
+      "reason": "Reviewer L104-M2 reports rev 3 lists only 8 pairs while claiming \"across all 9 default launch pairs\" and omits 2,700 from COMPILED_CAPSULE_TOKEN_CEILINGS. statement, conditions[0] and conditions[1] updated to add investigator/orientation 2,600 (wire_budget.py:19-31) and the 1,500 / 2,000 / 2,600 / 2,700 compiled tiers naming architect/coordination and manager/coordination at 2,700 (wire_budget.py:33-73); admission, applicability, exclusions, supersedes and title stand unchanged.",
+      "revision": 3,
+      "subject": "INV-7RHM8E"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a4007d9d4c90c385cf0678f7e307a7a161b0fc63",
+            "content": "sha256:af3c25a4fa0a5eb8f9f296f5d1f275054043955de4b4f4d17ea1e7de0955ed11",
+            "locator": {
+              "kind": "symbol",
+              "name": "WIRE_TOKEN_CEILINGS"
+            },
+            "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+          },
+          "before": {
+            "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
+            "content": "sha256:42f8b37a1f6b2bd0d4ebf5bc29383cf71e7cbd5aa9a42d9f5841bfb993766c49",
+            "locator": {
+              "kind": "symbol",
+              "name": "WIRE_TOKEN_CEILINGS"
+            },
+            "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+          },
+          "id": "RLZ-217N5D"
+        },
+        {
+          "after": {
+            "blob": "a4007d9d4c90c385cf0678f7e307a7a161b0fc63",
+            "content": "sha256:c11c5b791e7484d89a436bb47c29f1fb68031f1b7dda25788df13f1a95e64651",
+            "locator": {
+              "kind": "symbol",
+              "name": "COMPILED_CAPSULE_TOKEN_CEILINGS"
+            },
+            "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+          },
+          "before": {
+            "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
+            "content": "sha256:c11c5b791e7484d89a436bb47c29f1fb68031f1b7dda25788df13f1a95e64651",
+            "locator": {
+              "kind": "symbol",
+              "name": "COMPILED_CAPSULE_TOKEN_CEILINGS"
+            },
+            "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+          },
+          "id": "RLZ-DMG24Q"
+        },
+        {
+          "after": {
+            "blob": "a4007d9d4c90c385cf0678f7e307a7a161b0fc63",
+            "content": "sha256:af3c25a4fa0a5eb8f9f296f5d1f275054043955de4b4f4d17ea1e7de0955ed11",
+            "locator": {
+              "kind": "symbol",
+              "name": "WIRE_TOKEN_CEILINGS"
+            },
+            "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+          },
+          "before": {
+            "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
+            "content": "sha256:42f8b37a1f6b2bd0d4ebf5bc29383cf71e7cbd5aa9a42d9f5841bfb993766c49",
+            "locator": {
+              "kind": "symbol",
+              "name": "WIRE_TOKEN_CEILINGS"
+            },
+            "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+          },
+          "id": "RLZ-PTQAC5"
+        },
+        {
+          "after": {
+            "blob": "a4007d9d4c90c385cf0678f7e307a7a161b0fc63",
+            "content": "sha256:c11c5b791e7484d89a436bb47c29f1fb68031f1b7dda25788df13f1a95e64651",
+            "locator": {
+              "kind": "symbol",
+              "name": "COMPILED_CAPSULE_TOKEN_CEILINGS"
+            },
+            "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+          },
+          "before": {
+            "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
+            "content": "sha256:c11c5b791e7484d89a436bb47c29f1fb68031f1b7dda25788df13f1a95e64651",
+            "locator": {
+              "kind": "symbol",
+              "name": "COMPILED_CAPSULE_TOKEN_CEILINGS"
+            },
+            "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+          },
+          "id": "RLZ-WN2WNC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HWWE9K",
+      "items": [
+        "sha256:2f5d53710aff87386b3aca70327115b54a6c6194a98811c9c711554fb9b2ec59"
+      ],
+      "reason": "The wire_budget.py hunk restored curator/curation to 3_200 and manager/coordination to 3_900 inside WIRE_TOKEN_CEILINGS, shifting the two touched anchors while the carried COMPILED_CAPSULE_TOKEN_CEILINGS anchors are unchanged; the invariant's guarantee (only the developer sets or raises ceilings, located in wire_budget.py, with the decision named in the leaf task document) is unaffected by the numeric values, so no statement or record change is claimed.",
+      "revision": 1,
+      "subject": "INV-8C1DX2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:fa893e4431b3ccf54666c3faffc086072c2efa58e51d72b13e17f2b691ca984d",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-753KBD"
+        },
+        {
+          "after": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:fa893e4431b3ccf54666c3faffc086072c2efa58e51d72b13e17f2b691ca984d",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-KYFQZV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J4B54A",
+      "items": [
+        "sha256:29ef43f89a5dc2a3cb6f1b9213986c8b55c20142cfcbfddd63294884f06e4807"
+      ],
+      "reason": "Manager role line 16 was compressed in both the canonical and package_data copies; the task-publication guarantee sentence is untouched, so the invariant moves with its two touched realization anchors.",
+      "revision": 1,
+      "subject": "INV-25E23P"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JBZJJ3",
+      "items": [
+        "sha256:16b843e98d833a8cb18bb5073b4c5faf0dcc9d485669579ffcda9c5850b23159"
+      ],
+      "reason": "Updated existing onboarding card (roles/manager.md.md and .md.json) for the compacted Tier-1 Manager role prose and guided-pipeline Curator seat clause, re-anchoring affected sidecar citations.",
+      "sources": [
+        {
+          "blob": "318bcd074003cc759502334bed00273e3e25be40",
+          "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/manager.md"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-KMGNGF",
+      "items": [
+        "sha256:fc3fcc40e5c469e7423ca3b1232d453726af9f67d81a0ae5951231bd5073aa06"
+      ],
+      "reason": "DEC-JCDMW3 advanced from revision 16 to 17 at this leaf under the curator pipeline while its status stayed active, so MIK-R53 rule 8 requires a record row at the candidate revision with disposition changed. The decision carries no change of direction here: the chosen option (D66 - one Manager is the Architect's coordinator for a single master, with an Orchestrator only when two or more masters run at a time) and both rejected alternatives with their reconsider conditions are unchanged, so the revision advance is recorded as a clarification of the decision text rather than a replacement or weakening.",
+      "revision": 17,
+      "subject": "DEC-JCDMW3"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:ede79670086a18cfa75a3833d9536e18719e2d7f6197dd0f6fe409ccbc6a9b59",
+            "locator": {
+              "end": 13,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:ede79670086a18cfa75a3833d9536e18719e2d7f6197dd0f6fe409ccbc6a9b59",
+            "locator": {
+              "end": 13,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-1BV7D5"
+        },
+        {
+          "after": {
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+            "content": "sha256:4c9835926a9a6fb1f4cd0e3d280df865de3019e35a8507e71124d1daf26b30b2",
+            "locator": {
+              "end": 249,
+              "kind": "line_range",
+              "start": 170
+            },
+            "path": "mcp/tests/test_lifecycle_turn_truth_handovers.py"
+          },
+          "before": {
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+            "content": "sha256:4c9835926a9a6fb1f4cd0e3d280df865de3019e35a8507e71124d1daf26b30b2",
+            "locator": {
+              "end": 249,
+              "kind": "line_range",
+              "start": 170
+            },
+            "path": "mcp/tests/test_lifecycle_turn_truth_handovers.py"
+          },
+          "id": "RLZ-1PRTFZ"
+        },
+        {
+          "after": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:965198ddf2c803ed02553288d73fbef5a552e7aa1d0e65fae5d6f8cf369f72cb",
+            "locator": {
+              "kind": "symbol",
+              "name": "CURATION_CLAUSES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "before": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:965198ddf2c803ed02553288d73fbef5a552e7aa1d0e65fae5d6f8cf369f72cb",
+            "locator": {
+              "kind": "symbol",
+              "name": "CURATION_CLAUSES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "id": "RLZ-33NPPV"
+        },
+        {
+          "after": {
+            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
+            "content": "sha256:680a90a24371645f97531f39392100e3a6c5ea5bbb83c657c04d9f27cdda6777",
+            "locator": {
+              "end": 24,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
+          },
+          "before": {
+            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
+            "content": "sha256:680a90a24371645f97531f39392100e3a6c5ea5bbb83c657c04d9f27cdda6777",
+            "locator": {
+              "end": 24,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
+          },
+          "id": "RLZ-4Q6AFR"
+        },
+        {
+          "after": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:8f41db444bf12657116b5eecccb8eac38e5976de2b72dee115347290c8be23c5",
+            "locator": {
+              "end": 296,
+              "kind": "line_range",
+              "start": 292
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "before": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:8f41db444bf12657116b5eecccb8eac38e5976de2b72dee115347290c8be23c5",
+            "locator": {
+              "end": 296,
+              "kind": "line_range",
+              "start": 292
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "id": "RLZ-5GMY8X"
+        },
+        {
+          "after": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:fa893e4431b3ccf54666c3faffc086072c2efa58e51d72b13e17f2b691ca984d",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-7ZK6TT"
+        },
+        {
+          "after": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:7cbbd6e548c6f27815e778de2bc32372e9f42b22ad0ec81588138ec373faea02",
+            "locator": {
+              "end": 300,
+              "kind": "line_range",
+              "start": 292
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "before": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:7cbbd6e548c6f27815e778de2bc32372e9f42b22ad0ec81588138ec373faea02",
+            "locator": {
+              "end": 300,
+              "kind": "line_range",
+              "start": 292
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "id": "RLZ-8BC5NS"
+        },
+        {
+          "after": {
+            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+            "content": "sha256:a49dc3eba8d4d921b6416e6adf268f6324a4c04dd96d9e4fe489068af9935a88",
+            "locator": {
+              "end": 27,
+              "kind": "line_range",
+              "start": 24
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/review.md"
+          },
+          "before": {
+            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+            "content": "sha256:a49dc3eba8d4d921b6416e6adf268f6324a4c04dd96d9e4fe489068af9935a88",
+            "locator": {
+              "end": 27,
+              "kind": "line_range",
+              "start": 24
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/review.md"
+          },
+          "id": "RLZ-B884C1"
+        },
+        {
+          "after": {
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:fd3ef1733c15f9e3d754bdc1d48e659680b1f226166f4ecfe7248d4196a6d6e6",
+            "locator": {
+              "end": 36,
+              "kind": "line_range",
+              "start": 36
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:fd3ef1733c15f9e3d754bdc1d48e659680b1f226166f4ecfe7248d4196a6d6e6",
+            "locator": {
+              "end": 36,
+              "kind": "line_range",
+              "start": 36
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-BB979Z"
+        },
+        {
+          "after": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:8b6ab72f97d979079dce4e12a581d709150dda9b7a417ce5d5c5dd00a99660dc",
+            "locator": {
+              "end": 13,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:8b6ab72f97d979079dce4e12a581d709150dda9b7a417ce5d5c5dd00a99660dc",
+            "locator": {
+              "end": 13,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-JH0BAQ"
+        },
+        {
+          "after": {
+            "blob": "a95d72d0e4bf3905eb24a17d2eff08c20291d928",
+            "content": "sha256:929e185311dafbfe616296468d324347cc5c2a64d64144843b9827af47d04c7e",
+            "locator": {
+              "end": 28,
+              "kind": "line_range",
+              "start": 28
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/curator/exceptions-and-recovery.md"
+          },
+          "before": {
+            "blob": "a95d72d0e4bf3905eb24a17d2eff08c20291d928",
+            "content": "sha256:929e185311dafbfe616296468d324347cc5c2a64d64144843b9827af47d04c7e",
+            "locator": {
+              "end": 28,
+              "kind": "line_range",
+              "start": 28
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/curator/exceptions-and-recovery.md"
+          },
+          "id": "RLZ-JKHSZ1"
+        },
+        {
+          "after": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:2a72e5aa7b5914134c50a44db1ff5b9d08b0323d4c13be8f3feda5daa91e2c45",
+            "locator": {
+              "kind": "symbol",
+              "name": "LEAF_CLAUSES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "before": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:2a72e5aa7b5914134c50a44db1ff5b9d08b0323d4c13be8f3feda5daa91e2c45",
+            "locator": {
+              "kind": "symbol",
+              "name": "LEAF_CLAUSES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "id": "RLZ-KB75CD"
+        },
+        {
+          "after": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:eb9d4f3e1eac793f36c81f2bd06d0a761f08b4c5657789603f56a686f06d3f8e",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "before": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:eb9d4f3e1eac793f36c81f2bd06d0a761f08b4c5657789603f56a686f06d3f8e",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "id": "RLZ-MXJ3HX"
+        },
+        {
+          "after": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:1487e37e54e6c08891d8d7ac6aa14a2e954672c77fa164bc4a37b4ca3fbe26a9",
+            "locator": {
+              "end": 327,
+              "kind": "line_range",
+              "start": 321
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "before": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:1487e37e54e6c08891d8d7ac6aa14a2e954672c77fa164bc4a37b4ca3fbe26a9",
+            "locator": {
+              "end": 327,
+              "kind": "line_range",
+              "start": 321
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "id": "RLZ-N0ZABH"
+        },
+        {
+          "after": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:ce7cabf56c6e41b10109786ab8cc61603c5aa21b185e7f10a20660eec3f65e25",
+            "locator": {
+              "kind": "symbol",
+              "name": "IMPLEMENTATION_CLAUSES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "before": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:ce7cabf56c6e41b10109786ab8cc61603c5aa21b185e7f10a20660eec3f65e25",
+            "locator": {
+              "kind": "symbol",
+              "name": "IMPLEMENTATION_CLAUSES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "id": "RLZ-RXPPVR"
+        },
+        {
+          "after": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:22751e8f11fc3f000d25b598a2bc62e01e9e982ae2ffedfa73ae2566cea1a4ce",
+            "locator": {
+              "end": 411,
+              "kind": "line_range",
+              "start": 407
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "before": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:22751e8f11fc3f000d25b598a2bc62e01e9e982ae2ffedfa73ae2566cea1a4ce",
+            "locator": {
+              "end": 411,
+              "kind": "line_range",
+              "start": 407
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "id": "RLZ-SAP4W5"
+        },
+        {
+          "after": {
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+            "content": "sha256:bee39b54aeafc24c82080e05210cc07c3df81c325a51605ff80df96ef16a876c",
+            "locator": {
+              "end": 268,
+              "kind": "line_range",
+              "start": 251
+            },
+            "path": "mcp/tests/test_lifecycle_turn_truth_handovers.py"
+          },
+          "before": {
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+            "content": "sha256:bee39b54aeafc24c82080e05210cc07c3df81c325a51605ff80df96ef16a876c",
+            "locator": {
+              "end": 268,
+              "kind": "line_range",
+              "start": 251
+            },
+            "path": "mcp/tests/test_lifecycle_turn_truth_handovers.py"
+          },
+          "id": "RLZ-TM9N6T"
+        },
+        {
+          "after": {
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:8319fbe0df13088ed578420e2470da01a84d2d4ad567e26498810c2cf2f1fc65",
+            "locator": {
+              "end": 33,
+              "kind": "line_range",
+              "start": 33
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:17612e6b8a719151f91dfb2bb890207b34b278441d977c0803ff517b77db16e8",
+            "locator": {
+              "end": 33,
+              "kind": "line_range",
+              "start": 33
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-VESCVY"
+        },
+        {
+          "after": {
+            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+            "content": "sha256:e951a5b34e5e615635af3096d540f830c9c8818ef55ba5ff655fa6a8d785eee6",
+            "locator": {
+              "end": 29,
+              "kind": "line_range",
+              "start": 29
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/review.md"
+          },
+          "before": {
+            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+            "content": "sha256:e951a5b34e5e615635af3096d540f830c9c8818ef55ba5ff655fa6a8d785eee6",
+            "locator": {
+              "end": 29,
+              "kind": "line_range",
+              "start": 29
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/review.md"
+          },
+          "id": "RLZ-VV75SF"
+        },
+        {
+          "after": {
+            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
+            "content": "sha256:b77bbf32ad9c7cb86b27bc7e45c803fc81744faaf72ad9747c85e93131b5e229",
+            "locator": {
+              "end": 36,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
+          },
+          "before": {
+            "blob": "c00c5dac1e5fd90bd5ff10544a8780fc50a582d5",
+            "content": "sha256:b77bbf32ad9c7cb86b27bc7e45c803fc81744faaf72ad9747c85e93131b5e229",
+            "locator": {
+              "end": 36,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/coordination.md"
+          },
+          "id": "RLZ-XF8A3Q"
+        },
+        {
+          "after": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:2f559dbe48a5d346b7532b88dbe2dba05d5945b195912a38db0669d12729b0e9",
+            "locator": {
+              "end": 306,
+              "kind": "line_range",
+              "start": 304
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "before": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:2f559dbe48a5d346b7532b88dbe2dba05d5945b195912a38db0669d12729b0e9",
+            "locator": {
+              "end": 306,
+              "kind": "line_range",
+              "start": 304
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "id": "RLZ-YF3JX9"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MBS6QV",
+      "items": [
+        "sha256:cbd5f4f677d9a52f309018c3cbf3f807e65b64f1da63baadebd4abfbb6fe4618"
+      ],
+      "reason": "The curation.md and manager.md edits compress the Guided-pipeline Curator seat wording for token budget while preserving direct seat-to-seat delivery and the Manager's gate/landing authority; no anchor span shifted and the invariant statement is unchanged.",
+      "revision": 2,
+      "subject": "INV-ZNJ14G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a95d72d0e4bf3905eb24a17d2eff08c20291d928",
+            "content": "sha256:929e185311dafbfe616296468d324347cc5c2a64d64144843b9827af47d04c7e",
+            "locator": {
+              "end": 28,
+              "kind": "line_range",
+              "start": 28
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/curator/exceptions-and-recovery.md"
+          },
+          "before": {
+            "blob": "a95d72d0e4bf3905eb24a17d2eff08c20291d928",
+            "content": "sha256:929e185311dafbfe616296468d324347cc5c2a64d64144843b9827af47d04c7e",
+            "locator": {
+              "end": 28,
+              "kind": "line_range",
+              "start": 28
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/curator/exceptions-and-recovery.md"
+          },
+          "id": "RLZ-D0XTAP"
+        },
+        {
+          "after": {
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:5c775112c5ae06c36008f00192ef1c2736fc53afeaac36275e80bb0508a82fd4",
+            "locator": {
+              "end": 36,
+              "kind": "line_range",
+              "start": 33
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:c937de39481f82d8abb2345092e2bf3c1e0bd73dde23c27fe09f6595d19f9215",
+            "locator": {
+              "end": 36,
+              "kind": "line_range",
+              "start": 33
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-K60P42"
+        },
+        {
+          "after": {
+            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+            "content": "sha256:53aa0220804a3d1e2f8fcf5ea457f954436d3f6ec8e1c60cd322414d1f456314",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 41
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/review.md"
+          },
+          "before": {
+            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
+            "content": "sha256:53aa0220804a3d1e2f8fcf5ea457f954436d3f6ec8e1c60cd322414d1f456314",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 41
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/review.md"
+          },
+          "id": "RLZ-R5RASM"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MTMCVJ",
+      "items": [
+        "sha256:3e1e18a9ce6b6376a937d88e54d2943aa8e133b0794d5766baa3e0560b92c70c"
+      ],
+      "reason": "The curation operation dropped a duplicated guided-pipeline seat sentence for token budget while keeping the evidenced-code-concern clause intact; the invariant statement and anchor span are unchanged.",
+      "revision": 1,
+      "subject": "INV-RKGNF8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:9c86b0a7a5e4b0022441936737dcb6d6eacc16d740ccbbbe6626c01e0e5ac5c1",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:5de98aec85b183ad4fcadab6d5b07352ecb91ce9176822db054184ad30b2f87b",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-9PXCC1"
+        },
+        {
+          "after": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:40bedadda1b156da4c1444abba33eaa787fce82f42ad436c5f4d53b337c575a7",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 41
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:40bedadda1b156da4c1444abba33eaa787fce82f42ad436c5f4d53b337c575a7",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 41
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-GBQESG"
+        },
+        {
+          "after": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:7f81f3afaf242971a830d931e4f324b9dd66c60a6ede546e0c540e649368bea1",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:a9d945f4ee14eb49027aeb98c7215c518c77266a0aefaa0a4810248d4ea268df",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-ZJ0ARC"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-NMHYC0",
+      "items": [
+        "sha256:1886e36aadb3ad9b5b640dc3ee0167d825b3f685a7262fc9eb2e1630cd2c1920"
+      ],
+      "reason": "Touched anchors did not shift line spans; the compressed curation.md/curator.md text still carries every recorded cue (knowledge_read curation_bundle/search/records, batched recordIds up to 25, skip intake MQC unless the bundle fails, knowledge_write worklist resolution) and the restored wire/capsule ceilings still bound all Tier-1 capsules, so the invariant's meaning is unchanged and no record revision is warranted.",
+      "revision": 4,
+      "subject": "INV-4BJMGY"
+    },
+    {
+      "covers": [],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-R1J2DJ",
+      "items": [],
+      "reason": "Reviewer L104-M3 reports conditions[1] hardcodes \"WIRE_TOKEN_CEILINGS (2,500t/3,000t/3,800t, including heldOpeningPrompt prefixes, with Phase 1 appendix allowances removed)\" which is contradicted by wire_budget.py:19-31 after curator/curation 3,200 and manager/coordination 3,900. conditions[1] now references the final WIRE_TOKEN_CEILINGS in role_capsules/wire_budget.py (INV-7RHM8E) without stale hardcoded numbers; statement, admission, applicability, exclusions, supersedes and title stand unchanged.",
+      "revision": 5,
+      "subject": "INV-ZVD184"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:c7cceae5bd1bd0467ccfd7c0305c851a51215aadb8d5410f5267cce5fde3191a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_worker_stage_requires_named_clean_copy_checks_and_refuses_the_retired_rule"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:c7cceae5bd1bd0467ccfd7c0305c851a51215aadb8d5410f5267cce5fde3191a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_worker_stage_requires_named_clean_copy_checks_and_refuses_the_retired_rule"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "PRF-7YA9S3"
+        },
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:a79bcd7620a4552898646b497b41c9bdca69ec742036fb20188632af66986e0b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_compiled_sections"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:a79bcd7620a4552898646b497b41c9bdca69ec742036fb20188632af66986e0b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_compiled_sections"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "PRF-E4R0CP"
+        },
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:da4be66fad4859a66e09de02a3344c3a147af096446e81d83be37d38bce4f1f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_source_sections"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:da4be66fad4859a66e09de02a3344c3a147af096446e81d83be37d38bce4f1f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_source_sections"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "PRF-FG9G5A"
+        },
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:ec340444e43d62304c3e19ff3ee9773631aa4d14527c4d45aebd525550cd3d1c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_stage_section_binding_fails_on_deletion_and_relocation"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:ec340444e43d62304c3e19ff3ee9773631aa4d14527c4d45aebd525550cd3d1c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_stage_section_binding_fails_on_deletion_and_relocation"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "PRF-S1Q1AX"
+        },
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:807064e599e8c1d00db8002d3485c51832adb1dbd9d818dfeafc9abbc22d9732",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_compiled_section_binding_fails_on_deletion_and_relocation"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:807064e599e8c1d00db8002d3485c51832adb1dbd9d818dfeafc9abbc22d9732",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_compiled_section_binding_fails_on_deletion_and_relocation"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "PRF-S4QKPQ"
+        },
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:8e3562dc86d60bf9d686b21796c7a84a7d80abb628a22cb071fe44a63deb48fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_section_missing"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:8e3562dc86d60bf9d686b21796c7a84a7d80abb628a22cb071fe44a63deb48fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_section_missing"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "PRF-TX6Z53"
+        },
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:fc14c1698326e82f7a71afd5cb5165a39aa379250114ae72a0a6184127e813ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "REVIEWER_ROUNDS_LIMIT_CLAUSE"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:fc14c1698326e82f7a71afd5cb5165a39aa379250114ae72a0a6184127e813ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "REVIEWER_ROUNDS_LIMIT_CLAUSE"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "PRF-ZV74TW"
+        },
+        {
+          "after": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:84d0e88860ed7df4ce699749fee31e2f7f2524b418a500da8a38888b0608f1c9",
+            "locator": {
+              "end": 36,
+              "kind": "line_range",
+              "start": 23
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:84d0e88860ed7df4ce699749fee31e2f7f2524b418a500da8a38888b0608f1c9",
+            "locator": {
+              "end": 36,
+              "kind": "line_range",
+              "start": 23
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-165F81"
+        },
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:42d38daf02b893c35902b9729391307f74c28d5937bc3b2a36af9f1027984064",
+            "locator": {
+              "end": 121,
+              "kind": "line_range",
+              "start": 120
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:42d38daf02b893c35902b9729391307f74c28d5937bc3b2a36af9f1027984064",
+            "locator": {
+              "end": 121,
+              "kind": "line_range",
+              "start": 120
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "RLZ-1X9C1T"
+        },
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:2dbaab4852fc1c95bca0dc735510379693e43c1bf198438e89efe440d4c9f92c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_NUMBER"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:2dbaab4852fc1c95bca0dc735510379693e43c1bf198438e89efe440d4c9f92c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_NUMBER"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "RLZ-E1ZGXM"
+        },
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:54d6074e18734f5270696148485d29b6418264b999b9c0e0a95f0e698a5608a6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_section_of"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:54d6074e18734f5270696148485d29b6418264b999b9c0e0a95f0e698a5608a6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_section_of"
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "RLZ-F81JKR"
+        },
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:bdebe569c19b4148f8e3fd4df02667a7a21eb6c6bd8f8534979d8a438928481c",
+            "locator": {
+              "end": 152,
+              "kind": "line_range",
+              "start": 141
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:bdebe569c19b4148f8e3fd4df02667a7a21eb6c6bd8f8534979d8a438928481c",
+            "locator": {
+              "end": 152,
+              "kind": "line_range",
+              "start": 141
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "RLZ-FPZCPA"
+        },
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:c7cceae5bd1bd0467ccfd7c0305c851a51215aadb8d5410f5267cce5fde3191a",
+            "locator": {
+              "end": 716,
+              "kind": "line_range",
+              "start": 694
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:c7cceae5bd1bd0467ccfd7c0305c851a51215aadb8d5410f5267cce5fde3191a",
+            "locator": {
+              "end": 716,
+              "kind": "line_range",
+              "start": 694
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "RLZ-M9GPDG"
+        },
+        {
+          "after": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:16edb6e6178580136b51a541412b1b95bbefed7fa2d0aa9bb88e618ba0de8c1b",
+            "locator": {
+              "end": 24,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "before": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:16edb6e6178580136b51a541412b1b95bbefed7fa2d0aa9bb88e618ba0de8c1b",
+            "locator": {
+              "end": 24,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "id": "RLZ-QDM8GH"
+        },
+        {
+          "after": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:f5bfb4af4d11290afde78d0039dc0618660556d9b35cf08de9e9a0aa74a022ae",
+            "locator": {
+              "end": 32,
+              "kind": "line_range",
+              "start": 19
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:f5bfb4af4d11290afde78d0039dc0618660556d9b35cf08de9e9a0aa74a022ae",
+            "locator": {
+              "end": 32,
+              "kind": "line_range",
+              "start": 19
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-SHXSR1"
+        },
+        {
+          "after": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ec7d3f166ed5d5e6dadfb91140a57452be6c83bcc6788024f5c79c8214828610",
+            "locator": {
+              "end": 40,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:a0c801e198d563902e8d5792d2b4c7c85199fa079217afa4f42af67a96162944",
+            "locator": {
+              "end": 40,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-WDW9QT"
+        },
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:6a1717cde14a711983cfd7f48ba386857c1ecdde9b76eafbf2cef28678e57871",
+            "locator": {
+              "end": 483,
+              "kind": "line_range",
+              "start": 164
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:6a1717cde14a711983cfd7f48ba386857c1ecdde9b76eafbf2cef28678e57871",
+            "locator": {
+              "end": 483,
+              "kind": "line_range",
+              "start": 164
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "RLZ-X1RT42"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RGK0MT",
+      "items": [
+        "sha256:3f00a477424c47590e482efa77a8669f347e6dad258fc5fc6e2243f4784759c1"
+      ],
+      "reason": "manager.md line 16 paragraph and curator.md lines 19-32 were compressed to restore the wire token budgets; the review-round-number prohibition and the stage-end facet holdings are unaffected, and the wording-suite proofs plus reviewer/worker realizations are untouched.",
+      "revision": 3,
+      "subject": "INV-CV3MW4"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RRTWVZ",
+      "items": [
+        "sha256:3b144be36bcd66f1259da6ced9c39ebd08da3f15fba47cda4a218f0e4132f953"
+      ],
+      "reason": "No card change: the diff raises the curator/curation and manager/coordination wire token ceilings, recomputes the measured capsule budgets and file digests, and compresses curator/manager/curation instruction prose.; No card change: the diff raises curator/curation and manager/coordination wire token ceilings, recomputes capsule budget word counts/hashes, and compresses curator/manager/operations prose in the packaged l-01 skill copies.",
+      "sources": [
+        {
+          "blob": "cd121404d7425c31f017cda16c297d05e8389f39",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/curation.md"
+        },
+        {
+          "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+        },
+        {
+          "blob": "318bcd074003cc759502334bed00273e3e25be40",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S0396P",
+      "items": [
+        "sha256:d30c72c0993f17dc788049592f82e4d9f0b882fb86860b7613b16ceb6cdc420b"
+      ],
+      "reason": "Updated existing onboarding card (operations/curation.md.md and .md.json) after workflow prose compaction and removal of the duplicated guided-pipeline Curator seat sentence, re-anchoring affected sidecar citations.",
+      "sources": [
+        {
+          "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+          "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/operations/curation.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:e5e5d7e3aa046145341a6395c45e907ee8d0898a7b5cdafa86ded260c5b3fc80",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:eaa3aba54728ba946e5004ea3c1e82600d34a96d5124d72864aed7c390617a87",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-JFZ5WP"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SJYRZX",
+      "items": [
+        "sha256:e3fde00803fbc91835eb7bc0c02060a1a15342411a8fb6d14f67b2fbe476dbee"
+      ],
+      "reason": "roles/curator.md line 17 was reworded (seat opening, budget, replacement phrasing compressed), shifting the anchored realization; the invariant statement about per-role harness ownership, no helper seats, and one Curator writer lane still holds, so the meaning is unchanged and no record update is emitted.",
+      "revision": 2,
+      "subject": "INV-7VZRZW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ad44dc6a40dd50beafc434a9ed209b4796f570e4",
+            "content": "sha256:4022d0f2a23dc67947a3b68e5615000c50cc7f826e8b8a853d49e83320a28935",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_canonical_skill_card_closes_without_nine_generated_copy_rows"
+            },
+            "path": "mcp/tests/test_canonical_skill_worklist.py"
+          },
+          "before": {
+            "blob": "ad44dc6a40dd50beafc434a9ed209b4796f570e4",
+            "content": "sha256:4022d0f2a23dc67947a3b68e5615000c50cc7f826e8b8a853d49e83320a28935",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_canonical_skill_card_closes_without_nine_generated_copy_rows"
+            },
+            "path": "mcp/tests/test_canonical_skill_worklist.py"
+          },
+          "id": "PRF-SFQJPN"
+        },
+        {
+          "after": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:1c7ddee0218a8b19e29ec2c199708d9b0e7b3175c86cb27b69cd4c89d18f0d39",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "before": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:1c7ddee0218a8b19e29ec2c199708d9b0e7b3175c86cb27b69cd4c89d18f0d39",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "id": "RLZ-02MMZJ"
+        },
+        {
+          "after": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:9adbb105dd6a47b3bb0efe840d157a61f5c58f9b0a1362ea59cc32a17742f1ac",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:d384ad762b6549cf6b203cbfe6c8103d143c49f25575013f0cbd8fa9ece35997",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-0GEXHP"
+        },
+        {
+          "after": {
+            "blob": "212f988e5638960b9061d674e63be12b27d324ab",
+            "content": "sha256:7154835c9a7497fa7c41c9bb084bcf73ac5cf4ffba6a7bb1703f296bb22adf2d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "scripts/sync-skills.py"
+          },
+          "before": {
+            "blob": "212f988e5638960b9061d674e63be12b27d324ab",
+            "content": "sha256:7154835c9a7497fa7c41c9bb084bcf73ac5cf4ffba6a7bb1703f296bb22adf2d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "scripts/sync-skills.py"
+          },
+          "id": "RLZ-3N2P7D"
+        },
+        {
+          "after": {
+            "blob": "682428dee782b38ba4bf88f8dbb30183662f2079",
+            "content": "sha256:292b937834bdb9186cc4f70c74a2530c61145ba90ec03909a86395ca3c3a762c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/bootstrap.md"
+          },
+          "before": {
+            "blob": "682428dee782b38ba4bf88f8dbb30183662f2079",
+            "content": "sha256:292b937834bdb9186cc4f70c74a2530c61145ba90ec03909a86395ca3c3a762c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/bootstrap.md"
+          },
+          "id": "RLZ-3QBDFJ"
+        },
+        {
+          "after": {
+            "blob": "505cc68c8b2746b0647bad55ca885922972572fb",
+            "content": "sha256:bd0005d8fd93fc642f8fb01d0125f64c5fb886eb54213c139fbf3710fdd5953c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/architect.md"
+          },
+          "before": {
+            "blob": "505cc68c8b2746b0647bad55ca885922972572fb",
+            "content": "sha256:bd0005d8fd93fc642f8fb01d0125f64c5fb886eb54213c139fbf3710fdd5953c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/architect.md"
+          },
+          "id": "RLZ-59K606"
+        },
+        {
+          "after": {
+            "blob": "505cc68c8b2746b0647bad55ca885922972572fb",
+            "content": "sha256:bd0005d8fd93fc642f8fb01d0125f64c5fb886eb54213c139fbf3710fdd5953c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/architect.md"
+          },
+          "before": {
+            "blob": "505cc68c8b2746b0647bad55ca885922972572fb",
+            "content": "sha256:bd0005d8fd93fc642f8fb01d0125f64c5fb886eb54213c139fbf3710fdd5953c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/architect.md"
+          },
+          "id": "RLZ-5WT1RY"
+        },
+        {
+          "after": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-BKYWR9"
+        },
+        {
+          "after": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-CG94JY"
+        },
+        {
+          "after": {
+            "blob": "ba302ee5ee35f8341db142ae02dcb244ca25fb98",
+            "content": "sha256:437e6f806dde78f7c9456423b3cbc6836650c18e17f4d9a1ffbdff032f4f8f4a",
+            "locator": {
+              "end": 14,
+              "kind": "line_range",
+              "start": 4
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/implementation.md"
+          },
+          "before": {
+            "blob": "ba302ee5ee35f8341db142ae02dcb244ca25fb98",
+            "content": "sha256:437e6f806dde78f7c9456423b3cbc6836650c18e17f4d9a1ffbdff032f4f8f4a",
+            "locator": {
+              "end": 14,
+              "kind": "line_range",
+              "start": 4
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/implementation.md"
+          },
+          "id": "RLZ-DRT32D"
+        },
+        {
+          "after": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:f772e069ab6a1763092cc0b7652db92fa96e9e93eff8109eb299d811344ca6f8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "7078d6ce5b7937746739fa1b5365d35ba25633c2",
+            "content": "sha256:5770bb8aa601f579483e9ef4ee36fa41dacdddb98d4381d70e18822b21905297",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-EK6J3B"
+        },
+        {
+          "after": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:caa6e71283697d0f00e695e140786b6a766d742b969d0000fe40967407d2e04e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-EQZH1P"
+        },
+        {
+          "after": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:58dabadd958b5e81a3c2791f182d52dce67353f328ff48d12deb60a844407b01",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "before": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:58dabadd958b5e81a3c2791f182d52dce67353f328ff48d12deb60a844407b01",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "id": "RLZ-GRG1X8"
+        },
+        {
+          "after": {
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:2e145f81eed6da695aaa9d876343d0c8a93c6b8be5b2b047e5d47da34af9efd5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:7ec1b64d97ed610195230930050b411c44ea76435b63d80e46c2075a7c3662a1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-JSEK7Q"
+        },
+        {
+          "after": {
+            "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+            "content": "sha256:7eeb6d6038c807e2dd5a72a5d9512a4ebc78ed2e95b45e21aba044daf8efc5d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "before": {
+            "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+            "content": "sha256:7eeb6d6038c807e2dd5a72a5d9512a4ebc78ed2e95b45e21aba044daf8efc5d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "id": "RLZ-K6HJZY"
+        },
+        {
+          "after": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:be69237d51638aae6440a674cf8b917773d7f382c4fb366b8b898edf08448330",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:be69237d51638aae6440a674cf8b917773d7f382c4fb366b8b898edf08448330",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-MA5C8F"
+        },
+        {
+          "after": {
+            "blob": "682428dee782b38ba4bf88f8dbb30183662f2079",
+            "content": "sha256:292b937834bdb9186cc4f70c74a2530c61145ba90ec03909a86395ca3c3a762c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/bootstrap.md"
+          },
+          "before": {
+            "blob": "682428dee782b38ba4bf88f8dbb30183662f2079",
+            "content": "sha256:292b937834bdb9186cc4f70c74a2530c61145ba90ec03909a86395ca3c3a762c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/bootstrap.md"
+          },
+          "id": "RLZ-NVBKRR"
+        },
+        {
+          "after": {
+            "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+            "content": "sha256:d2360988751dabc47f00450db0e31b989a056af220f09283247f3eea165bb0f8",
+            "locator": {
+              "end": 14,
+              "kind": "line_range",
+              "start": 4
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "before": {
+            "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+            "content": "sha256:d2360988751dabc47f00450db0e31b989a056af220f09283247f3eea165bb0f8",
+            "locator": {
+              "end": 14,
+              "kind": "line_range",
+              "start": 4
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "id": "RLZ-Q1RJX3"
+        },
+        {
+          "after": {
+            "blob": "6a63e05ad44a1cc23203aa0cc2ca606714fb6bf6",
+            "content": "sha256:5c093fea021c330d2c618bb11ee7902c52a15b4e661c6dbcceb21dffa645efd8",
+            "locator": {
+              "kind": "symbol",
+              "name": "shipped_skill_tree"
+            },
+            "path": "mcp/src/agents_remember/application/skill_resources/provider.py"
+          },
+          "before": {
+            "blob": "6a63e05ad44a1cc23203aa0cc2ca606714fb6bf6",
+            "content": "sha256:5c093fea021c330d2c618bb11ee7902c52a15b4e661c6dbcceb21dffa645efd8",
+            "locator": {
+              "kind": "symbol",
+              "name": "shipped_skill_tree"
+            },
+            "path": "mcp/src/agents_remember/application/skill_resources/provider.py"
+          },
+          "id": "RLZ-QW55JK"
+        },
+        {
+          "after": {
+            "blob": "08b4c4d998f66086c8f3d9031f1533bedb3565b1",
+            "content": "sha256:35061894452db0bee7830d570ee580a92a91cbd7e7c770bee4280c220fd323c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/orchestrator.md"
+          },
+          "before": {
+            "blob": "08b4c4d998f66086c8f3d9031f1533bedb3565b1",
+            "content": "sha256:35061894452db0bee7830d570ee580a92a91cbd7e7c770bee4280c220fd323c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/orchestrator.md"
+          },
+          "id": "RLZ-RT5KYP"
+        },
+        {
+          "after": {
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
+            "content": "sha256:c4a4a49ec03b84585928d95d0cb53d14642c3cf4181e809a439fcc621a62c6bc",
+            "locator": {
+              "end": 19,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "content": "sha256:c979ca9105fea01ce5e22274b0717f1de8744555efd1075e9b0d1a95dd0cae59",
+            "locator": {
+              "end": 19,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-VXHQMN"
+        },
+        {
+          "after": {
+            "blob": "08b4c4d998f66086c8f3d9031f1533bedb3565b1",
+            "content": "sha256:35061894452db0bee7830d570ee580a92a91cbd7e7c770bee4280c220fd323c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/orchestrator.md"
+          },
+          "before": {
+            "blob": "08b4c4d998f66086c8f3d9031f1533bedb3565b1",
+            "content": "sha256:35061894452db0bee7830d570ee580a92a91cbd7e7c770bee4280c220fd323c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/orchestrator.md"
+          },
+          "id": "RLZ-YVX677"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-SSMV21",
+      "items": [
+        "sha256:4458103268c4c0d54b3895da6164047840e95323e06bf2ad338a02e9b6d4f12c"
+      ],
+      "reason": "Canonical skills/ text and its generated package_data runtime copy were reworded in lockstep (matching sha256 updates in capsule-budgets-current.json), confirming the existing propagation guarantee; no anchor span shifted and the invariant statement is unchanged.",
+      "revision": 3,
+      "subject": "INV-NNQR91"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:56d0732b0494a1da79b5919edb30a533de76a2cd8a5882d97cac39b313703fba",
+            "locator": {
+              "kind": "symbol",
+              "name": "IDENTITY MISMATCH: while parent is in a turn is held and flushed when parent turn ends, with zero seat wakes"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "before": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:56d0732b0494a1da79b5919edb30a533de76a2cd8a5882d97cac39b313703fba",
+            "locator": {
+              "kind": "symbol",
+              "name": "IDENTITY MISMATCH: while parent is in a turn is held and flushed when parent turn ends, with zero seat wakes"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "id": "PRF-6JFT9V"
+        },
+        {
+          "after": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:61d45b0a72bc82478c1fe40a54bf2f36eac9d06d80ea8328103db66cf13ec27f",
+            "locator": {
+              "end": 131,
+              "kind": "line_range",
+              "start": 101
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "before": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:61d45b0a72bc82478c1fe40a54bf2f36eac9d06d80ea8328103db66cf13ec27f",
+            "locator": {
+              "end": 131,
+              "kind": "line_range",
+              "start": 101
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "id": "PRF-6TEHD1"
+        },
+        {
+          "after": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:fc2ce571378b11e6a0d5752c045c8e39934e78056e369228aa80eb5d1a261be8",
+            "locator": {
+              "kind": "symbol",
+              "name": "IDENTITY MISMATCH: falls back to current Manager of master when recorded parent is archived"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "before": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:fc2ce571378b11e6a0d5752c045c8e39934e78056e369228aa80eb5d1a261be8",
+            "locator": {
+              "kind": "symbol",
+              "name": "IDENTITY MISMATCH: falls back to current Manager of master when recorded parent is archived"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "id": "PRF-74R3FP"
+        },
+        {
+          "after": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:a9d9d9262bffd07d6f774092a3634fa9fd86425eb528be3c811dc659783beb78",
+            "locator": {
+              "kind": "symbol",
+              "name": "extractIdentityMismatchLine ignores non-matching, lowercase, empty, and unreadable text"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "before": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:a9d9d9262bffd07d6f774092a3634fa9fd86425eb528be3c811dc659783beb78",
+            "locator": {
+              "kind": "symbol",
+              "name": "extractIdentityMismatchLine ignores non-matching, lowercase, empty, and unreadable text"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "id": "PRF-7RC35Q"
+        },
+        {
+          "after": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:9bd677b5e8c27a323e891d74a27b089a9e3870237cffc022eb1a297238625580",
+            "locator": {
+              "kind": "symbol",
+              "name": "IDENTITY MISMATCH: cancels any prior pending seat wake or open declared wait"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "before": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:9bd677b5e8c27a323e891d74a27b089a9e3870237cffc022eb1a297238625580",
+            "locator": {
+              "kind": "symbol",
+              "name": "IDENTITY MISMATCH: cancels any prior pending seat wake or open declared wait"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "id": "PRF-A6ZFSS"
+        },
+        {
+          "after": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:b67c68d479e26069347027b70390a90c5b9739020078f98565f508f8e42afc34",
+            "locator": {
+              "kind": "symbol",
+              "name": "wrapped IDENTITY MISMATCH: line strips outer quote/backticks cleanly and preserves silentEnds count"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "before": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:b67c68d479e26069347027b70390a90c5b9739020078f98565f508f8e42afc34",
+            "locator": {
+              "kind": "symbol",
+              "name": "wrapped IDENTITY MISMATCH: line strips outer quote/backticks cleanly and preserves silentEnds count"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "id": "PRF-DKTMYG"
+        },
+        {
+          "after": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:69d24359d3a5ac1dc7330e57a10f036865fd89927ce3280846fae4e05c7850f7",
+            "locator": {
+              "kind": "symbol",
+              "name": "extractIdentityMismatchLine recognizes plain and Markdown-wrapped prefixes, preserving payload"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "before": {
+            "blob": "9812ce4594a4b5d3d1f8130aa415d8b7d94caa46",
+            "content": "sha256:69d24359d3a5ac1dc7330e57a10f036865fd89927ce3280846fae4e05c7850f7",
+            "locator": {
+              "kind": "symbol",
+              "name": "extractIdentityMismatchLine recognizes plain and Markdown-wrapped prefixes, preserving payload"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.test.ts"
+          },
+          "id": "PRF-EM8Z16"
+        },
+        {
+          "after": {
+            "blob": "789d7ee7555456feb7a9fa602495076ce5e4fac6",
+            "content": "sha256:2ece15f3a21c3ed0ecf517fddd1ce2e49f17644ef1e143ba4b1696da8e172cea",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_parent_role_sources_carry_identity_mismatch_handling_rule"
+            },
+            "path": "mcp/tests/test_launch_identity_brief.py"
+          },
+          "before": {
+            "blob": "789d7ee7555456feb7a9fa602495076ce5e4fac6",
+            "content": "sha256:2ece15f3a21c3ed0ecf517fddd1ce2e49f17644ef1e143ba4b1696da8e172cea",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_parent_role_sources_carry_identity_mismatch_handling_rule"
+            },
+            "path": "mcp/tests/test_launch_identity_brief.py"
+          },
+          "id": "PRF-Y0ZJWW"
+        },
+        {
+          "after": {
+            "blob": "08b4c4d998f66086c8f3d9031f1533bedb3565b1",
+            "content": "sha256:9f730060211a5cbc77fa7bc68b604b7a1a4e496b49eee6d4f467dcef011103b3",
+            "locator": {
+              "end": 14,
+              "kind": "line_range",
+              "start": 14
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/orchestrator.md"
+          },
+          "before": {
+            "blob": "08b4c4d998f66086c8f3d9031f1533bedb3565b1",
+            "content": "sha256:9f730060211a5cbc77fa7bc68b604b7a1a4e496b49eee6d4f467dcef011103b3",
+            "locator": {
+              "end": 14,
+              "kind": "line_range",
+              "start": 14
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/orchestrator.md"
+          },
+          "id": "RLZ-73J1NM"
+        },
+        {
+          "after": {
+            "blob": "cb6055b074ff090db41960cb498070113888327f",
+            "content": "sha256:bb1442bcdea7e06112ff533a2dd2cf16612ed39935e6c571a3f2398500dfa970",
+            "locator": {
+              "kind": "symbol",
+              "name": "extractIdentityMismatchLine"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.ts"
+          },
+          "before": {
+            "blob": "cb6055b074ff090db41960cb498070113888327f",
+            "content": "sha256:bb1442bcdea7e06112ff533a2dd2cf16612ed39935e6c571a3f2398500dfa970",
+            "locator": {
+              "kind": "symbol",
+              "name": "extractIdentityMismatchLine"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.ts"
+          },
+          "id": "RLZ-8MCEEC"
+        },
+        {
+          "after": {
+            "blob": "505cc68c8b2746b0647bad55ca885922972572fb",
+            "content": "sha256:9f730060211a5cbc77fa7bc68b604b7a1a4e496b49eee6d4f467dcef011103b3",
+            "locator": {
+              "end": 24,
+              "kind": "line_range",
+              "start": 24
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/architect.md"
+          },
+          "before": {
+            "blob": "505cc68c8b2746b0647bad55ca885922972572fb",
+            "content": "sha256:9f730060211a5cbc77fa7bc68b604b7a1a4e496b49eee6d4f467dcef011103b3",
+            "locator": {
+              "end": 24,
+              "kind": "line_range",
+              "start": 24
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/architect.md"
+          },
+          "id": "RLZ-8NHFW6"
+        },
+        {
+          "after": {
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:fa893e4431b3ccf54666c3faffc086072c2efa58e51d72b13e17f2b691ca984d",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-PSB0M3"
+        },
+        {
+          "after": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-SZ8YKS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-TTH9NM",
+      "items": [
+        "sha256:bf33c3c884b1d5b7e0c009aa305a602c508c495726e0c9f40ee92f4c94528014"
+      ],
+      "reason": "manager.md line 16 was reworded only in the Guided-pipeline Curator seat clause; the IDENTITY MISMATCH archive/inspect/replacement instruction inside that same realization is byte-identical before and after, and all proof and other realization anchors are untouched with unchanged spans, so the turn-end bypass and parent-recovery guarantee is unaffected.",
+      "revision": 1,
+      "subject": "INV-VD1BVN"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cd121404d7425c31f017cda16c297d05e8389f39",
+            "content": "sha256:7b28be7fb88a09b807354ec028eb4e60bfc58b06f23c325b969f2c3e70c5365b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
+            "content": "sha256:5cd46aed55711e2fd4b9fe1fcb157df49679a78290590e940e391ea73c411405",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9J6CEC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-VC7PZK",
+      "items": [
+        "sha256:cf3122e41133e5bdf8608dd2c18a692c23344347d93fa27598a08cb5b01e169f"
+      ],
+      "reason": "Anchor RLZ-9J6CEC (mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json) shifted because the declared copy was re-measured and re-hashed for the shortened curator/manager instruction texts; the single-entry-point computation guarantee is unchanged.",
+      "revision": 1,
+      "subject": "INV-EHJV8E"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cd121404d7425c31f017cda16c297d05e8389f39",
+            "content": "sha256:7b28be7fb88a09b807354ec028eb4e60bfc58b06f23c325b969f2c3e70c5365b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "1819cb1fa53af35e5b1fbcd73a4b978f0fecce3d",
+            "content": "sha256:5cd46aed55711e2fd4b9fe1fcb157df49679a78290590e940e391ea73c411405",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-RHRQZQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-VCB3GK",
+      "items": [
+        "sha256:50a54bb7eb90921b7de3f88ec09b0ddbc8dd240fcbfdbb7b9ea77c805f8d80f2"
+      ],
+      "reason": "Anchor content shifted because instruction renewal regenerated the manager/curator token measurements and the curation/curator/manager source identities in capsule-budgets-current.json; the invariant statement (renewal regenerates measurements without changing authored ceilings) still holds verbatim, and the authored ceiling raises belong to the record's developer-decision exclusion, so no meaning change is claimed.",
+      "revision": 3,
+      "subject": "INV-4HZG3V"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-04TFQ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-5MFB9S",
+          "revision": 2
+        },
+        {
+          "id": "INV-BPDGMZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-BT54AJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-D5BANQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-ET2ZX0",
+          "revision": 1
+        },
+        {
+          "id": "INV-JV7S6Y",
+          "revision": 6
+        },
+        {
+          "id": "INV-S2G66K",
+          "revision": 1
+        },
+        {
+          "id": "INV-VD1BVN",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-W3NCT0",
+      "items": [
+        "sha256:067d12adb8335b3ffc6b538e94f96c65354f69a662af8ef00bc9d3c0733a71fb"
+      ],
+      "reason": "The only member reached is INV-VD1BVN: manager.md line 16 was reworded solely in the Guided-pipeline Curator seat clause, while the IDENTITY MISMATCH archive/check-task-folder/check-reported-binding/start-a-replacement instruction inside that same realization is byte-identical before and after, and all proof and other realization anchors keep unchanged spans. No binding publication, peer registry, ancestry confirmation, held-seat open, turn-end plug-in delivery or role_message sender-attribution code changed in this diff (only wire_budget.py ceilings, regenerated capsule measurements and compressed role/operation prose). The started-seat-works-only-under-its-own-identity guarantee is unchanged, so the family is no_impact.",
+      "revision": 6,
+      "subject": "FAM-N6S3XT"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0HBDV3",
+          "revision": 1
+        },
+        {
+          "id": "INV-19Y5AJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-2CGGW5",
+          "revision": 1
+        },
+        {
+          "id": "INV-4ZDDA6",
+          "revision": 1
+        },
+        {
+          "id": "INV-85BP34",
+          "revision": 1
+        },
+        {
+          "id": "INV-A5WT5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-BSWZCR",
+          "revision": 1
+        },
+        {
+          "id": "INV-C8SVFY",
+          "revision": 2
+        },
+        {
+          "id": "INV-FJ1BZ2",
+          "revision": 1
+        },
+        {
+          "id": "INV-GVKHPX",
+          "revision": 1
+        },
+        {
+          "id": "INV-H8XBMZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-JSBGXW",
+          "revision": 1
+        },
+        {
+          "id": "INV-KK7SWT",
+          "revision": 1
+        },
+        {
+          "id": "INV-MH04VZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-MMN8Z2",
+          "revision": 1
+        },
+        {
+          "id": "INV-MP02G2",
+          "revision": 1
+        },
+        {
+          "id": "INV-N2WNZM",
+          "revision": 1
+        },
+        {
+          "id": "INV-NZ0Z70",
+          "revision": 1
+        },
+        {
+          "id": "INV-QJANTP",
+          "revision": 1
+        },
+        {
+          "id": "INV-QV56TX",
+          "revision": 1
+        },
+        {
+          "id": "INV-R6C4VE",
+          "revision": 1
+        },
+        {
+          "id": "INV-RAA1VA",
+          "revision": 1
+        },
+        {
+          "id": "INV-TNKAMP",
+          "revision": 1
+        },
+        {
+          "id": "INV-V4BFZ8",
+          "revision": 1
+        },
+        {
+          "id": "INV-VRRSAF",
+          "revision": 1
+        },
+        {
+          "id": "INV-VXWT7K",
+          "revision": 1
+        },
+        {
+          "id": "INV-W0SB05",
+          "revision": 1
+        },
+        {
+          "id": "INV-X5YYNC",
+          "revision": 1
+        },
+        {
+          "id": "INV-YQV5CY",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-WZSAST",
+      "items": [
+        "sha256:9636edc82ac4c98a15a716ba18dba8b9bed40530338e19be76664fa67d295373"
+      ],
+      "reason": "Reached via INV-C8SVFY only: the curation.md workflow sentence was reworded solely by dropping the 'Use'/'Call' lead-ins for the restored wire budget, shifting one realization anchor while the four proofs and the paseo_launch/agent_binding realizations are untouched, so the invariant moves with no meaning change. No other member's anchors shifted, no member changed, and no new invariant joins; the joint guarantee (one seat server per thread of the seat's build, race-free private placement, idle self-termination, reload-free recovery, protocol-mismatch reload notice, truthful serving reports) still holds verbatim, so the family record stands unchanged.",
+      "revision": 2,
+      "subject": "FAM-120T9N"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7HBKZR",
+          "revision": 2
+        },
+        {
+          "id": "INV-AF2DN3",
+          "revision": 1
+        },
+        {
+          "id": "INV-AW14ZP",
+          "revision": 1
+        },
+        {
+          "id": "INV-CV3MW4",
+          "revision": 3
+        },
+        {
+          "id": "INV-K76Z77",
+          "revision": 1
+        },
+        {
+          "id": "INV-S9H78W",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-Z4MQTW",
+      "items": [
+        "sha256:7e486a7272e1909a7ac0c0abe6ef1a92cbb8ea7362e292c4d9b99987734f83b5"
+      ],
+      "reason": "The only member reached by this change is INV-CV3MW4, whose manager.md line 16 paragraph and curator.md seat clause were compressed to restore the wire token budgets; the review-round-number prohibition and the stage-end facet holdings are unaffected and its wording-suite proofs plus reviewer/worker realizations are untouched, so the member moves without a meaning change. The numeric raises in mcp/src/agents_remember/application/role_capsules/wire_budget.py (curator/curation 3_100->3_200, manager/coordination 3_800->3_900) are developer-authored ceilings, not the live settings budget or recorded approved extras, and the regenerated measurements in capsule-budgets-current.json carry no accounting claim. The remaining members (INV-K76Z77, INV-AF2DN3, INV-AW14ZP, INV-7HBKZR, INV-S9H78W) have no touched anchor in this diff. The settings-owned accounting guarantee is unchanged, so the family is no_impact.",
+      "revision": 3,
+      "subject": "FAM-K65H24"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:9ea95dbde29745f7b3570cf73a1b4a6ddfb58e612062e7b73d1398fc6dd9710d",
+      "record": "DEC-JCDMW3",
+      "revision": 17,
+      "writer": {
+        "at": "2026-12-18T21:37:08+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "curator-pipeline",
+        "leaf": "261112-BUG-L104",
+        "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+        "role": "curator",
+        "seat": "26121820-0001-4000-8000-261112000104",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:a02d7effbda9d462b9b2f9a87b3f858a6807fb899fe5ee1dc06c0ab7b85702ce",
+      "record": "INV-7RHM8E",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-18T21:49:53+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "curator-pipeline",
+        "leaf": "261112-BUG-L104",
+        "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+        "role": "curator",
+        "seat": "26121820-0001-4000-8000-261112000104",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:33d822386288f7ea1bbdd50c7c6cceb325cc0d886c5fef4addac4cf7521be5bc",
+      "record": "INV-ZVD184",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-18T21:49:53+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "curator-pipeline",
+        "leaf": "261112-BUG-L104",
+        "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+        "role": "curator",
+        "seat": "26121820-0001-4000-8000-261112000104",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e237539295f2c194c6a60818c87ddab054a80dc1",
-    "commit": "4ace52ffede585c62fdb434ffc49de55be662bf1",
+    "codeTree": "c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a",
+    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
     "role": "curator",
-    "statement": "Verified docs/reference/runtime-layout.md existing statements remain accurate after adding ar-curator-observer refusal in role_launch_preparation.py and hostAgentExists mutual exclusion in role_registry_recovery.py.",
-    "task": "261112-BUG-L101",
+    "statement": "docs/reference/runtime-layout.md matches current server-binding confirmation semantics after L112 changed only 'PIDs' to 'process IDs' in role_launch_confirmation.py diagnostics.",
+    "task": "261112-BUG-L112",
     "uncommitted": true
   },
   "document": "docs/reference/runtime-layout.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 28,
+  "revision": 29,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -114,7 +114,7 @@
     },
     {
       "anchor": {
-        "blob": "6df40d56dc41324ed8fce98e91c7fb892b2b8006",
+        "blob": "2fb7e1b97d34d60877171a9effb5efb760aff29c",
         "content": "sha256:5abe583d508dc9e8daed324fe1c97aed89ecbd8e64bdc1d15b050b21d30d5224",
         "locator": {
           "kind": "symbol",
@@ -355,7 +355,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+      "blob": "c078e1e17d0524aa889e28d07afc5a3cba78c9e5",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
     },
@@ -366,14 +366,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T05:04:56+01:00",
+    "at": "2026-12-22T13:34:41+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L101",
+    "leaf": "261112-BUG-L112",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121703-0002-4000-8000-261112000101",
+    "seat": "26122212-0001-4000-8000-261112000112",
     "task": "261112-BUG"
   }
 }

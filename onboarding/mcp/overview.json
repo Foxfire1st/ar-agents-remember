@@ -3,84 +3,13 @@
   "proves": [],
   "realizes": [],
   "references": {
-    "1": {
-      "note": "**Retained historical source account — superseded by the current route account:** The facts and where they come from.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "2d718557700dd292314a87ca2a53e39191504035",
-            "content": "sha256:64f927a98d9a1e5fa4b6fb3e19ae42bf1de7b3557b2c9d966d0c341db1c3f764",
-            "locator": {
-              "end": 33,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/review_change_kinds.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "10": {
-      "note": "**Retained historical source account — superseded by the current route account:** The placement guard.\n\nAnchor: \"def require_task_document_in_place(\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b62764d58773b7137b2e0509d759e6df21fc8461",
-            "content": "sha256:e6584c09e9aecd5d9370b777f4eb632869ba4e102abfa86cf5efcc55a812a286",
-            "locator": {
-              "end": 156,
-              "kind": "line_range",
-              "start": 140
-            },
-            "path": "mcp/src/agents_remember/tasks/leaf_doc.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "100": {
-      "note": "**Retained historical source account — superseded by the current route account:** The realization admission owner.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "befd12b921e3b8573570475a960e0a1992be5913",
-            "content": "sha256:2359fb8b3985149c2d6b7b4a47e5686a3860c7daedf6204c6fcf4347c18ccbc4",
-            "locator": {
-              "kind": "symbol",
-              "name": "realization_refusal"
-            },
-            "path": "mcp/src/agents_remember/application/curator_realization_authoring.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "102": {
-      "note": "**Retained historical source account — superseded by the current route account:** The package-owned template copy stating the target element shape.\n\nAnchor: `rationale, role`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "25ccdee3a72d8b54b4ef991f862a406836b5e531",
-            "content": "sha256:4710af61537fd21e70eb7a5e5306512604e4df033c9388f897345432bd64939d",
-            "locator": {
-              "end": 11,
-              "kind": "line_range",
-              "start": 9
-            },
-            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/templates/curator-handoff-list.md"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "103": {
       "note": "The current umbrella parser registers converted knowledge authoring, `curate`, and the read-only handoff-check command, and it registers no review-record-comparison command.",
       "targets": [
         {
           "anchor": {
-            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
-            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
+            "blob": "09e43b7371f6f853df718d3d78db5f01e9122993",
+            "content": "sha256:b05e8ecf606e18cb662317956bb9807c313282661bd171f3d699a1dd11160ef2",
             "locator": {
               "kind": "file"
             },
@@ -101,175 +30,6 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "106": {
-      "note": "**Retained historical source account — superseded by the current route account:** **The seal's omission set, which is why naming a predecessor changes the derived id — the fact behind the carried non-idempotence limitation.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "251e7c89eb87aa6086e0059351fa20f921d94638",
-            "content": "sha256:55264320a7f56bb3b5bd6ed460e6a5f397fee7ef24bd87ae6794dda269ab0a28",
-            "locator": {
-              "end": 119,
-              "kind": "line_range",
-              "start": 119
-            },
-            "path": "mcp/src/agents_remember/application/review_comparison_generation.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "11": {
-      "note": "**Retained historical source account — superseded by the current route account:** The one classification and where it differs from the gate.\n\nAnchor: \"An entry supplies a range on a side only at its own recorded blob.\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b552aae89dd4d8f6559c8fcc46fb27b8769a6fe4",
-            "content": "sha256:1d08ad48bb183092ae91e6f56a11de9f703293d5f2631dca1f90228fdd050053",
-            "locator": {
-              "end": 33,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/review_lane_classification.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "118": {
-      "note": "**Retained historical source account — superseded by the current route account:** Custody and release remain; creation is retired",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "912d1707bae355645c256a55af1b52aeb7276c9f",
-            "content": "sha256:8a42dc6b7bcee527e6e8e183306a265ac7762ed3aebdab6174cd9937bd3b9951",
-            "locator": {
-              "kind": "symbol",
-              "name": "code_object_custody"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/code_object_retention.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "912d1707bae355645c256a55af1b52aeb7276c9f",
-            "content": "sha256:76e1344c022398ef8d50dd167e4a7ea60196db6ebcd824cd1664f9a2729d6cbf",
-            "locator": {
-              "kind": "symbol",
-              "name": "release_retained_code_object"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/code_object_retention.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "12": {
-      "note": "**Retained historical source account — superseded by the current route account:** The three reads.\n\nAnchor: \"Three reads over one comparison of four Git trees, all through the one classification of\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "7e2ec2dcf562f64fc775743c1c947df082391a05",
-            "content": "sha256:f0e2a36363dec6cb5d4561fca1fdbe8d7afb1dc0a6a6b5996950c824b408c33e",
-            "locator": {
-              "end": 27,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/review_unexplained_lane.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "121": {
-      "note": "**Retained historical source account — superseded by the current route account:** Exact retained comparison after cleanup/restart/later landing\n\nAnchor: `test_a_closed_leaf_serves_its_recorded_comparison_byte_for_byte` `test_a_fresh_process_reconstructs_the_same_recorded_comparison` `test_a_later_task_does_not_contaminate_the_recorded_comparison`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "4fa05fd24da80adda010fde105fb9d1f55f08d6a",
-            "content": "sha256:559a51d453e9eeef62c3f1e4cf5bf326a241e0c9769bf4e54574fd36c7dd902c",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_a_closed_leaf_serves_its_recorded_comparison_byte_for_byte"
-            },
-            "path": "mcp/tests/test_historical_committed_leaf_review.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "4fa05fd24da80adda010fde105fb9d1f55f08d6a",
-            "content": "sha256:04e8055bea0e55512a30f7180869204f0ac58e8cc22163086695a58ab010404a",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_a_fresh_process_reconstructs_the_same_recorded_comparison"
-            },
-            "path": "mcp/tests/test_historical_committed_leaf_review.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "4fa05fd24da80adda010fde105fb9d1f55f08d6a",
-            "content": "sha256:13019ce5e337dbce16ab2984912d5c3aee6d8eebb485398f648afec896e33698",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_a_later_task_does_not_contaminate_the_recorded_comparison"
-            },
-            "path": "mcp/tests/test_historical_committed_leaf_review.py"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "122": {
-      "note": "**Retained historical source account — superseded by the current route account:** The new module's whole surface, and the rule that a side's state is read rather than inferred from an empty string.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "56666dc93a6726525e67f850eb7fbe4fdf2988f0",
-            "content": "sha256:432e5393826c8b731f0a64a0aa65899dd9818e56cd74a73ec6a6643e71eae315",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/review_statement_sides.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "123": {
-      "note": "**Retained historical source account — superseded by the current route account:** **The projection that keeps a present structured value out of the absence slot, and the contract that makes `None` mean absence.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "56666dc93a6726525e67f850eb7fbe4fdf2988f0",
-            "content": "sha256:ca5e40a13ef3f5dc67e0e73be19c58df5f8e36bc3948c61d5c51d15e632dcaae",
-            "locator": {
-              "kind": "symbol",
-              "name": "structured_value_text"
-            },
-            "path": "mcp/src/agents_remember/application/review_statement_sides.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e298bc656619aa09b3566b8e7baeb7a8453b656f",
-            "content": "sha256:00a15a918aabb193f8ca16983f8b9b62fe497700df2763586687f3a29fae4cc3",
-            "locator": {
-              "kind": "symbol",
-              "name": "ReviewFieldChange"
-            },
-            "path": "mcp/src/agents_remember/models/knowledge/review.py"
           },
           "kind": "code"
         }
@@ -348,123 +108,12 @@
         }
       ]
     },
-    "126": {
-      "note": "**Retained historical source account — superseded by the current route account:** The added and the removed statement, each keeping its complete available text beside the named absent side.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "014e498e91f9f4b99f786496f96a843a2594a264",
-            "content": "sha256:2c88cb7e4ccc6e6f31b85f6737cf90ce462e537c5625002e27cbb567f7f15df2",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_an_added_statement_renders_its_after_text_beside_a_named_absent_before"
-            },
-            "path": "mcp/tests/test_knowledge_review_one_sided_statements.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "014e498e91f9f4b99f786496f96a843a2594a264",
-            "content": "sha256:a66dedf43017f357632ebd53db6a7da972e44024adeed1da988bc30787095c62",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_a_removed_statement_renders_its_before_text_beside_a_named_absent_after"
-            },
-            "path": "mcp/tests/test_knowledge_review_one_sided_statements.py"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "127": {
-      "note": "**Retained historical source account — superseded by the current route account:** The renderer that decides the four branches from declared state.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "852114571550da1e7ba230e8256f02359df8f87a",
-            "content": "sha256:a667fc3ff593802fe44012abfe3ffac077cc366db14fe4ddade1cf72080370b8",
-            "locator": {
-              "kind": "symbol",
-              "name": "KnowledgeStatements"
-            },
-            "path": "dashboard/src/panels/review/KnowledgeStatements.tsx"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "128": {
-      "note": "**Retained historical source account — superseded by the current route account:** Published intent selects converted memory and its derived index",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "7d88cffcf1a7db9f2bdb175ec644ef6785c7d436",
-            "content": "sha256:3f1eb06bc6c22dfba7737013ff6fbe9017836fa91db8afecfaa0ea24e85a0e13",
-            "locator": {
-              "end": 215,
-              "kind": "line_range",
-              "start": 190
-            },
-            "path": "mcp/src/agents_remember/application/published_intent.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7d88cffcf1a7db9f2bdb175ec644ef6785c7d436",
-            "content": "sha256:a56cd95724a9653f5f3408b27fe5ed5e2b068771d39873d496de3957451fcdfa",
-            "locator": {
-              "end": 244,
-              "kind": "line_range",
-              "start": 231
-            },
-            "path": "mcp/src/agents_remember/application/published_intent.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "13": {
-      "note": "**Retained historical source account — superseded by the current route account:** The lane's shapes and validators.\n\nAnchor: \"fixes the three shapes the lane is served in\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "8782327a6e099b3956ac7cc1f62a33f5e9f70502",
-            "content": "sha256:804ef4f34ce6510d01f61cc142905f86d8dfbf6d8279fd6e22c1edceba7547b6",
-            "locator": {
-              "end": 34,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/models/knowledge/review_lane.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "131": {
-      "note": "**Retained historical source account — superseded by the current route account:** File-only ingest arguments/dispatch\n\nAnchor: `add_arguments` `run`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "17a7fa6f65e138b2e9443d952932013a30658963",
-            "content": "sha256:11cc051886f07abab366b3c18cfbf5f009536cb2e7c4328260f8ff83732b5397",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/knowledge_ingest.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "133": {
       "note": "Four mounted knowledge operations are registered here: the read, the diff, the integrity check and the write.",
       "targets": [
         {
           "anchor": {
-            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
             "content": "sha256:f11e58ea821e6720184e3bb473453cd052de565f5578e75c717551dc7820a53a",
             "locator": {
               "end": 49,
@@ -477,193 +126,30 @@
         }
       ]
     },
-    "14": {
-      "note": "**Retained historical source account — superseded by the current route account:** The worklist registrant: what is read, the triggers, route and superseded rulings, the items.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "39a062302204dca79815d9031898c3e0821e1045",
-            "content": "sha256:9775c934ec37b706cb94c1b9b1631ce2f08317168a0a76232d878fdbcd90b11d",
-            "locator": {
-              "end": 39,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_worklist/reconsideration.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "142": {
-      "note": "**Retained historical source account — superseded by the current route account:** Read-side index preflight without canonical placement",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "dd22c4941955ad551d6ed094c6503a0289de477b",
-            "content": "sha256:ea63a36aa8c761106e39cb214d7a62520e306ebf1b01377b6acdbc12191c9c98",
-            "locator": {
-              "kind": "symbol",
-              "name": "read_dataset_identity"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_before_half.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "dd22c4941955ad551d6ed094c6503a0289de477b",
-            "content": "sha256:cbf487aabaf96a0839e0247af46bb2daa53dd79b9bb960b38916942a91c652c6",
-            "locator": {
-              "kind": "symbol",
-              "name": "unreadable_half_refusal"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_before_half.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "15": {
-      "note": "**Retained historical source account — superseded by the current route account:** The writer's rows, the refresh and its link states.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "a9640d916bc1fb5ff79c2a85ca957b2ed07fccfb",
-            "content": "sha256:34c779c42613615167bbf6a607ab8c05e4b7aaeeeee18deb9e84573e487212a5",
-            "locator": {
-              "end": 54,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_writer/reconsideration.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "150": {
-      "note": "**Retained historical source account — superseded by the current route account:** Development commands, budgets, diagnostic metrics and isolation.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "8de363d3a88644e3581bff2145e9a4281ad2cbe8",
-            "content": "sha256:3b5effc5323ead6491f8aed14da41b120c01b13a40dcd5df80f694b90effe379",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "docs/design/python-pytest-bootstrap.md"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "151": {
-      "note": "**Retained historical source account — superseded by the current route account:** Certifying publication and accepting consumers.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "345e9e4cdeb8701bb31e267faa00c4e6b6bbeb44",
-            "content": "sha256:18466b9f2e8066e1d7eb376d22cb06a18e97de4d6193b7f1006074ebe18687f6",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "docs/design/python-test-evidence.md"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "152": {
-      "note": "**Retained historical source account — superseded by the current route account:** Exact contract scope, full check and curator worklist publication.",
+      "note": "Exact contract scope, full check, and curator checklist/worklist publication (`application/memory_quality/controller.py`).",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "153": {
-      "note": "**Retained historical source account — superseded by the current route account:** Interactive catalog names missing authority without eligibility.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:d81b89961aa9f6111073416b7d9db6242c5d1caddb566ef889f16800de227eb4",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
             "locator": {
               "kind": "symbol",
-              "name": "_attach_final_full_catalog"
+              "name": "_execute_memory_quality"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "156": {
-      "note": "**Retained historical source account — superseded by the current route account:** A ledger view is derived from Git and cache write failure is only an availability result.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "56e4309b65e11f619e3c2a4722f4afab53fd94c8",
-            "content": "sha256:5a0c8c8d38f12b2a398e74c1a64f73ee81bb882375a5dcb2200c28c603c7f6fe",
-            "locator": {
-              "kind": "symbol",
-              "name": "refresh_memory_cache"
-            },
-            "path": "mcp/src/agents_remember/kernel/memory_cache.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "56e4309b65e11f619e3c2a4722f4afab53fd94c8",
-            "content": "sha256:ea1d987c140051b594ad30280582128ace4e4fb085a34d95d14fc369a5a66131",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:2e9bddf74af59bb1665cdfd85fa1eddc4d70422cb364eef4a327231fa9b0d560",
             "locator": {
               "kind": "symbol",
-              "name": "derive_memory_ledger"
+              "name": "_attach_curator_checklist"
             },
-            "path": "mcp/src/agents_remember/kernel/memory_cache.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "157": {
-      "note": "**Retained historical source account — superseded by the current route account:** Existing preparation retains actual Git binding and allows a distinct memory content view.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "337cecab7fcfa32371b4cbd4f0a2ee55762042bc",
-            "content": "sha256:bbcd4e1d1f99efd4533caa111346953dde2eddef61b100d5ffa15df67eadeb6a",
-            "locator": {
-              "kind": "symbol",
-              "name": "ExistingGitPreparationBinding"
-            },
-            "path": "mcp/src/agents_remember/kernel/git_preparation.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "158": {
-      "note": "**Retained historical source account — superseded by the current route account:** Baseline adoption commits memory content and returns a cache observation. Source caption: `adopt_initial_baseline` `memory_content_commit`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "74906e090cbaf56d8b60a978f4ada2a8b13bda8f",
-            "content": "sha256:be71c21f5de73a0908ebd9adc82d4cce3135ae301dfa00065e8fc7b838ac9a7e",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/memory/baseline.py"
+            "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
           "kind": "code"
         }
@@ -685,23 +171,6 @@
         }
       ]
     },
-    "16": {
-      "note": "**Retained historical source account — superseded by the current route account:** The manifest lookup.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "2c338bc95b7c3356425cae3d82c0c83cf08a2667",
-            "content": "sha256:3da4a039b41e690cfdc147dff1a290d7c9f6cc1bae61b1dd9a23430300a4ddf2",
-            "locator": {
-              "kind": "symbol",
-              "name": "requirement_approval"
-            },
-            "path": "mcp/src/agents_remember/memory/knowledge/requirement_endpoint.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "161": {
       "note": "The launch compiler routes task-attached requests through _compile_admitted_task, resolves the canonical task document, and compiles the admitted task capsule.",
       "targets": [
@@ -715,22 +184,6 @@
               "start": 293
             },
             "path": "mcp/src/agents_remember/application/role_capsules/launch.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "162": {
-      "note": "**Retained historical source account — superseded by the current route account:** D13's repair, on the registered operation's own resolution path.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "c6a03cb33adb566e7cf8b84f07ab8c3061e46a19",
-            "content": "sha256:3a9901a2e97f135d22cf248feb567981637b66d0a9ba6b12f5af46ddaf87ad90",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/skill_resources/capsule.py"
           },
           "kind": "code"
         }
@@ -777,58 +230,6 @@
               "name": "worktree_closeout_apply_payload"
             },
             "path": "mcp/src/agents_remember/mcp/tools/worktree.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "17": {
-      "note": "**Retained historical source account — superseded by the current route account:** The reorder guard, registered on import.\n\nAnchor: `RECONSIDERATION_RULES`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "9852c4fa906f02f3ecb23e4e745cc44de82d82ae",
-            "content": "sha256:7dc5c973932d0b73a66a3d59f0da70245c5457734900871232b8b563571ad96f",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_reconsideration.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "170": {
-      "note": "**Retained historical source account — superseded by the current route account:** The storage home and the one-way import direction, declared as charter wording only.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "946b0b09ca01affe6a24433db462d0e9aef8d168",
-            "content": "sha256:00d440558bd114fff2b419abbdeeb9bb03fa80ef5048aa4a8cb0484ea4784960",
-            "locator": {
-              "end": 221,
-              "kind": "line_range",
-              "start": 205
-            },
-            "path": "layers.toml"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "171": {
-      "note": "**Retained historical source account — superseded by the current route account:** The storage package's own boundary statement.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "efc073000dc65803fb024200db57f962af308567",
-            "content": "sha256:ee8ffd9a51b84cc6138fed06297f9b25583673f7597668a3798f346156d48821",
-            "locator": {
-              "end": 7,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/memory/knowledge/__init__.py"
           },
           "kind": "code"
         }
@@ -914,23 +315,6 @@
         }
       ]
     },
-    "19": {
-      "note": "**Retained historical source account — superseded by the current route account:** The reader's entry point: one read-only question per call, the envelope and the typed failures.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "57eae152b75c3cf71ceefce6627a0696f14fdb51",
-            "content": "sha256:5994963e88a2b6ee153ed4662f3c4d9ea6ff3a85775501bf515ba7689ab5c74d",
-            "locator": {
-              "kind": "symbol",
-              "name": "read_knowledge_reader"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_reader/__init__.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "190": {
       "note": "The typed request the query string parses into, with no path among its inputs.\n\nAnchor: \"def review_request_from_query(\"",
       "targets": [
@@ -1003,7 +387,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:de3480384d11accab6912d4ddc26c36b2e6b607f10df723e5bb9d3d892c797e0",
             "locator": {
               "end": 288,
@@ -1016,7 +400,7 @@
         },
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:d3a8ce5d1b7af884ab6e33c1d87cb6bf5dcd35c9bfa1f7dff8cf9b8233c07ca2",
             "locator": {
               "end": 360,
@@ -1029,8 +413,8 @@
         },
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
-            "content": "sha256:fa9f6938d53f5a590cdcc97d788b97a2ec67bb8ccd62c9be218bc0e6a6e8145a",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "content": "sha256:6d53174b259069b772adfbae4dd01f04a323cef0c449de1f0857c62ad0b6230f",
             "locator": {
               "end": 458,
               "kind": "line_range",
@@ -1043,16 +427,14 @@
       ]
     },
     "195": {
-      "note": "**The two-shape status idiom the routes inherit, `503` included; the signature now accepts all three typed results.**\n\nAnchor: \"def _status_for(\"",
+      "note": "**The two-shape status idiom the routes inherit, `503` included; the signature now accepts all three typed results.**\n\nAnchor: symbol _status_for",
       "targets": [
         {
           "anchor": {
             "blob": "ed8054d89b75d1c84c3a9cc3535e0c82a039dd40",
-            "content": "sha256:e769df1bb35f950f52c8ae707badbe970073631ad07a6265ed66656b667b56de",
+            "content": "sha256:fa864e669dbfedd01379c34331bb1c84befe5f7c38ec113245eabddeae24485f",
             "locator": {
-              "end": 624,
-              "kind": "line_range",
-              "start": 539
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/serving/review.py"
           },
@@ -1061,16 +443,14 @@
       ]
     },
     "197": {
-      "note": "**The two-shape status idiom both routes inherit, `503` included; the signature now accepts both typed results.**\n\nAnchor: \"def _status_for(\"",
+      "note": "**The two-shape status idiom the review routes inherit, `503` included; the signature now accepts all three typed results.**\n\nAnchor: symbol _status_for",
       "targets": [
         {
           "anchor": {
             "blob": "ed8054d89b75d1c84c3a9cc3535e0c82a039dd40",
-            "content": "sha256:e769df1bb35f950f52c8ae707badbe970073631ad07a6265ed66656b667b56de",
+            "content": "sha256:fa864e669dbfedd01379c34331bb1c84befe5f7c38ec113245eabddeae24485f",
             "locator": {
-              "end": 624,
-              "kind": "line_range",
-              "start": 539
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/serving/review.py"
           },
@@ -1133,58 +513,6 @@
         }
       ]
     },
-    "199": {
-      "note": "**Retained historical source account — superseded by the current route account:** Current contract-scoped file writing",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "19dcfe69c391f0df0341bdd52a11db4c0fcb86ff",
-            "content": "sha256:b14ab972d1ae2deeae394903120b0286f3014e94b8a489b939aac1c9ba2d98cc",
-            "locator": {
-              "kind": "symbol",
-              "name": "run_leaf_write"
-            },
-            "path": "mcp/src/agents_remember/cli/knowledge_write_route.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "2": {
-      "note": "**Retained historical source account — superseded by the current route account:** Their vocabulary.\n\nAnchor: \"The **primary** kind is the highest established fact in the precedence\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "866b77ee12e6af9e4aad4ba8adb9cae9e0e06fdf",
-            "content": "sha256:7f056608ded35814ccc0b26ebf1ecf490270ba1b4a36cc8c1bcb800cde1755ee",
-            "locator": {
-              "end": 34,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/models/knowledge/review_change_kinds.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "20": {
-      "note": "**Retained historical source account — superseded by the current route account:** The route: 200 for typed answers, 400 for invalid requests, 503 unwired.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "5a6a6a6cc08e05910840b647dd35ffc152e0a4c5",
-            "content": "sha256:5781c8215b5a6f6de9beb976f79d707fcd24810e3bf4859034a1508daa19895d",
-            "locator": {
-              "kind": "symbol",
-              "name": "register_knowledge_reader_route"
-            },
-            "path": "mcp/src/agents_remember/serving/knowledge_reader.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "203": {
       "note": "Knowledge ingest is the contract-scoped converted file writer; unconverted memory is refused with conversion guidance, not a callable prior-task database publication route.",
       "targets": [
@@ -1240,33 +568,6 @@
         }
       ]
     },
-    "208": {
-      "note": "**Retained historical source account — superseded by the current route account:** **The new application module on this package's route, and the shipped read it delegates to rather than duplicating.** Anchor: `published_intent_block` `open_read_context` `read_knowledge_scope`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "7d88cffcf1a7db9f2bdb175ec644ef6785c7d436",
-            "content": "sha256:22405ae8c267c60c8722a28eeb29dda22e8c4a7550ce90a9de39d55f5f7f1ab6",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/published_intent.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9d2460c7b39373ba3a888ebd88da47468cc93266",
-            "content": "sha256:ca739f3b2996c442fd9c6e03488e5ff8b46ff05da0437375a48061f73df7d72f",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_read.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "209": {
       "note": "Historical published_intent response carrier; current strict ReadArFilesResponse names files and overview locations with state/refusal metadata and has no published_intent field.",
       "targets": [
@@ -1280,24 +581,6 @@
               "start": 132
             },
             "path": "mcp/src/agents_remember/models/read_files.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "21": {
-      "note": "**Retained historical source account — superseded by the current route account:** The Knowledge area's own statement.\n\nAnchor: \"The Knowledge area (MIK-R29)\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
-            "content": "sha256:eeea18fce31670594773285748382ab80ebef29fa8f873cca3cf1bb425162e15",
-            "locator": {
-              "end": 7,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
           },
           "kind": "code"
         }
@@ -1391,77 +674,6 @@
               "name": "_UNWIRED_SOURCE_CONTENT"
             },
             "path": "mcp/src/agents_remember/serving/review.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "215": {
-      "note": "**Retained historical source account — superseded by the current route account:** **The application owner the port carries: the admitted paths (a changed path of a measured change set, or unchanged context a recorded realization of the same comparison links — decided by the admission owner), both bound trees read by object id, and the per-side states.**\n\nAnchor: line range",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b081fc1c2db4c25e3240f3e29df43e569997fe7e",
-            "content": "sha256:aabc0d96a693678e5ae84b4e46e8321bbc0c2f108e6f3b0a90accda586fce1b6",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_content.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bd53a560b89553bb10e18692e31319e6d580a0cc",
-            "content": "sha256:fb8ebcbda1f115906d1c9fc1d958e558c3fe21bdab2a41779c4ed901c3be5e02",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_admission.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "216": {
-      "note": "**Retained historical source account — superseded by the current route account:** The composition root's third review port, and the registration call that passes all three collaborators. Anchor: `read_review_source_content`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
-            "content": "sha256:a783d946310d10210b8e1d1fdc7c363cd86a383ea0874b0a27e7145e4faf3b29",
-            "locator": {
-              "end": 360,
-              "kind": "line_range",
-              "start": 348
-            },
-            "path": "mcp/src/agents_remember/cli/dashboard.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
-            "content": "sha256:f8d2f4f48a6c2d3de5e22aea3cc9ccff969f7a04cb1869dee82016b3ff19cdc9",
-            "locator": {
-              "end": 447,
-              "kind": "line_range",
-              "start": 445
-            },
-            "path": "mcp/src/agents_remember/cli/dashboard.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f5a42aa6211b36d5e747bdbd53b6e2d3254653ba",
-            "content": "sha256:6c9f0b508c6761d91dc59b44c289511fb9a5a67eecd54aa2ff8d11addefa7801",
-            "locator": {
-              "end": 241,
-              "kind": "line_range",
-              "start": 235
-            },
-            "path": "mcp/src/agents_remember/serving/app.py"
           },
           "kind": "code"
         }
@@ -1579,24 +791,6 @@
         }
       ]
     },
-    "22": {
-      "note": "**Retained historical source account — superseded by the current route account:** The entries module statement.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "8d2088f751c314d70bb5e6695af663a578d0e7df",
-            "content": "sha256:c56b60809d8b723995fe5062aeadb76116d6af82dd95b56671609a622684ea22",
-            "locator": {
-              "end": 19,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/review_tree_entries.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "220": {
       "note": "**The two actions the bodies gained, and the not-found body's offending input.**",
       "targets": [
@@ -1643,23 +837,6 @@
         }
       ]
     },
-    "222": {
-      "note": "**Retained historical source account — superseded by the current route account:** The crossing owner's route of knowledge-ingest.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "19dcfe69c391f0df0341bdd52a11db4c0fcb86ff",
-            "content": "sha256:7abee631cbd98b1be6bf46d650a38e3b9130f5514bcd969fdd7ff5567a592dff",
-            "locator": {
-              "kind": "symbol",
-              "name": "run_crossing_write"
-            },
-            "path": "mcp/src/agents_remember/cli/knowledge_write_route.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "223": {
       "note": "`_run` writes converted memory through `run_wave_write` and refuses unconverted memory with the cutover-lock or conversion message.\n\nAnchor: `run_wave_write`",
       "targets": [
@@ -1678,22 +855,6 @@
         }
       ]
     },
-    "225": {
-      "note": "**Retained historical source account — superseded by the current route account:** The lock every memory route asks.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "3bd023143e8a8eaa549af0bc726fdb101140b570",
-            "content": "sha256:299e20bd8b429ee9b9bd297e5e884b38171e7a4d9e485b633f99fbb8d7188da1",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/worktrees/cutover_lock.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "226": {
       "note": "A copied Git index keeps the index file's modification time.",
       "targets": [
@@ -1706,22 +867,6 @@
               "name": "copy_git_index"
             },
             "path": "mcp/src/agents_remember/kernel/git_command.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "227": {
-      "note": "**Retained historical source account — superseded by the current route account:** The cache's ignore rule alone. Anchor: `ignore_memory_cache`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "56e4309b65e11f619e3c2a4722f4afab53fd94c8",
-            "content": "sha256:18ef6e19aeaad49110833b62e2abd3f946316acb8477eac4c4cf047847272c4b",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/kernel/memory_cache.py"
           },
           "kind": "code"
         }
@@ -1759,35 +904,31 @@
       ]
     },
     "229": {
-      "note": "The repeatable saved launch call contains the agent identity, workspace, first-message state, parent identity and configured task tool-server binding.\n\nAnchor: \"agentId\"",
+      "note": "The repeatable saved launch call contains the agent identity, workspace, first-message state, parent identity and configured task tool-server binding.\n\nAnchor: lines 557-572, 604-610",
       "targets": [
         {
           "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
-            "content": "sha256:fee6656df9e4e98d498871d7686652fb88b3fdfdcb3293c02ccadfd3bb122dab",
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
+            "content": "sha256:67bc35675ae7f3bf489f1772775d3c39e9e5f1241da06a379350f808586a81b6",
             "locator": {
-              "end": 548,
+              "end": 572,
               "kind": "line_range",
-              "start": 484
+              "start": 557
             },
             "path": "mcp/src/agents_remember/cli/paseo_launch.py"
           },
           "kind": "code"
-        }
-      ]
-    },
-    "23": {
-      "note": "**Retained historical source account — superseded by the current route account:** The on-demand cards read at the route.",
-      "targets": [
+        },
         {
           "anchor": {
-            "blob": "09e53d009129ef34a064f78b8b5b2b4953f19c53",
-            "content": "sha256:2b503815a29318a562d9b6c64e121c7f5c79e8dffae6ba23ee9f5ee3c040273c",
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
+            "content": "sha256:719224a463123e47d483c5851130db95be3b5a99dd807f42ec640df8d5643f50",
             "locator": {
-              "kind": "symbol",
-              "name": "MAX_ENTRY_INVARIANTS"
+              "end": 610,
+              "kind": "line_range",
+              "start": 604
             },
-            "path": "mcp/src/agents_remember/serving/review_trees.py"
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
           },
           "kind": "code"
         }
@@ -1959,48 +1100,12 @@
         }
       ]
     },
-    "24": {
-      "note": "**Retained historical source account — superseded by the current route account:** The card component's own statement.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "0fa33172926a8edc7c43a05636f416c938416d49",
-            "content": "sha256:21ceee1a7e928822b003a059be69fcb6364a266cd84e023fa8544ca4b8a06e0d",
-            "locator": {
-              "end": 7,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "dashboard/src/panels/review/ExpressionCards.tsx"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "240": {
-      "note": "**Retained historical source account — superseded by the current route account:** The composition root creates the process owner.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
-            "content": "sha256:d708711af3ec0cc5ee281a0ac8dfb225d985a1b81896621096e6312099a6f299",
-            "locator": {
-              "end": 174,
-              "kind": "line_range",
-              "start": 174
-            },
-            "path": "mcp/src/agents_remember/cli/dashboard.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "241": {
       "note": "It supplies the owner's shutdown to the app.",
       "targets": [
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:4ce049854be13bba580c5684ac2f05d80c9bc63ef456a345001e5ece2c7a2ab0",
             "locator": {
               "end": 432,
@@ -2082,38 +1187,6 @@
         }
       ]
     },
-    "246": {
-      "note": "**Retained historical source account — superseded by the current route account:** A recording block collects the rows of one computation.\n\nAnchor: `recorded_reads`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "8a23691198bebbe2d0f859101a6f6dab3b9b29d0",
-            "content": "sha256:8ffb4484face95cb08e182c862449827b752195befae946dae537bed77adfd2e",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/kernel/recorded_reads.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "247": {
-      "note": "**Retained historical source account — superseded by the current route account:** A kept set is checked with its path selections first.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "8a23691198bebbe2d0f859101a6f6dab3b9b29d0",
-            "content": "sha256:8ffb4484face95cb08e182c862449827b752195befae946dae537bed77adfd2e",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/kernel/recorded_reads.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "248": {
       "note": "A conflict or an unreadable row is a failed observation.",
       "targets": [
@@ -2126,42 +1199,6 @@
               "name": "has_failed_observation"
             },
             "path": "mcp/src/agents_remember/kernel/recorded_reads.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "249": {
-      "note": "**Retained historical source account — superseded by the current route account:** The contract loader reads through the recorder.  Anchor: `load_contract`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "eec3603c25934205a0b50a0943b1bdb15a9b0571",
-            "content": "sha256:bfec3a3775045fe3fe7e3a92d32691cdcd15bb5f228b4411aa801ec873ff97a9",
-            "locator": {
-              "end": 501,
-              "kind": "line_range",
-              "start": 470
-            },
-            "path": "mcp/src/agents_remember/worktrees/worktree_contract.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "25": {
-      "note": "**Retained historical source account — superseded by the current route account:** The chain module statement.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "eb894372006811f11309935ff863c9c9fe7e4639",
-            "content": "sha256:20a8c999d4e7c1b3685657a9422be222a6347b1838f3b27518443c68d8d26eea",
-            "locator": {
-              "end": 26,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_leaf/chain.py"
           },
           "kind": "code"
         }
@@ -2217,57 +1254,6 @@
         }
       ]
     },
-    "255": {
-      "note": "**Retained historical source account — superseded by the current route account:** The layout-marker test both commands use.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
-            "content": "sha256:a112b2c3820ab58c029bff65415f3dd36e0fdcb72fc9d69ca74a838382440604",
-            "locator": {
-              "kind": "symbol",
-              "name": "is_converted"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_write_route.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "256": {
-      "note": "**Retained historical source account — superseded by the current route account:** The writer refuses an unconverted memory tree.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "75d9d88f6d887f6eb321c31cadd4aba2fa68a554",
-            "content": "sha256:ddc54a1d609b26aa73aab617bb80e631c4b24c0510c9aa059a1015bb8f084f8c",
-            "locator": {
-              "kind": "symbol",
-              "name": "UNCONVERTED"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "258": {
-      "note": "**Retained historical source account — superseded by the current route account:** **The production port the cases drive, and the two states F09 collapsed.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
-            "content": "sha256:63ff878621f13c5db77e0cadc5debbfd014d988bf2954a9361a4bd3b7d407a10",
-            "locator": {
-              "kind": "symbol",
-              "name": "review_port"
-            },
-            "path": "mcp/src/agents_remember/cli/dashboard.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "259": {
       "note": "**The keystone record: the manifest, its layout under the one durable root, the re-derived id and the directory-name agreement.**",
       "targets": [
@@ -2280,23 +1266,6 @@
               "name": "ComparisonGenerationManifest"
             },
             "path": "mcp/src/agents_remember/application/review_comparison_generation.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "26": {
-      "note": "**Retained historical source account — superseded by the current route account:** The compact row with its family seed.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "eb894372006811f11309935ff863c9c9fe7e4639",
-            "content": "sha256:794f0ffb1389207a1356e5f273cc770345d0f64fed5684f4bb27da001f2c7fbf",
-            "locator": {
-              "kind": "symbol",
-              "name": "chain_row"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_leaf/chain.py"
           },
           "kind": "code"
         }
@@ -2341,7 +1310,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ded37e5d08a80b0de79fcb98dd19feeb735c91c",
+            "blob": "bd6d54a709a0aab94960d9edce9aeef0622e3944",
             "content": "sha256:8d2cdc2c8974142bc9972b5768feccd855dacd33a33b7ed6cc31a21a9fdaf4bd",
             "locator": {
               "kind": "symbol",
@@ -2438,57 +1407,6 @@
         }
       ]
     },
-    "268": {
-      "note": "The shared collaborators bind the knowledge-review and entry-list ports and the listed source-content port.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
-            "content": "sha256:f8d2f4f48a6c2d3de5e22aea3cc9ccff969f7a04cb1869dee82016b3ff19cdc9",
-            "locator": {
-              "end": 447,
-              "kind": "line_range",
-              "start": 445
-            },
-            "path": "mcp/src/agents_remember/cli/dashboard.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "269": {
-      "note": "**Retained historical source account — superseded by the current route account:** The four-tree comparison, pinned and recorded.\n\nAnchor: `ComparisonRecordBinding`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "251e7c89eb87aa6086e0059351fa20f921d94638",
-            "content": "sha256:c9150b4c6814ed6e50f4c4cea4115c966d2881137f619f854fab26b2d0b943a0",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/review_comparison_generation.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "27": {
-      "note": "**Retained historical source account — superseded by the current route account:** The family seed on the mounted read.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "cb555efcf61550390f3cd0e770ef7ac59e679676",
-            "content": "sha256:15d773d2870340bf74179440b77dd787a93638ced7d1f6f7f34f542d32b0c47e",
-            "locator": {
-              "kind": "symbol",
-              "name": "_family_response"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_paging/tree_read.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "270": {
       "note": "The owner resolves each requirement endpoint; unresolved is reported.",
       "targets": [
@@ -2536,34 +1454,6 @@
         }
       ]
     },
-    "273": {
-      "note": "**Retained historical source account — superseded by the current route account:** The one workspace rule and the selection that follows it.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "9ed77cba4caacd019fd87b683ea11e0653cb7ad1",
-            "content": "sha256:8be3cd340cd462f44b5ad7be88d5d48f83a79fcc78e8800da01e41e774a56708",
-            "locator": {
-              "kind": "symbol",
-              "name": "workspace_identity"
-            },
-            "path": "mcp/src/agents_remember/application/role_capsules/launch.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "29fcf81063bb258507e45da4a75c16d0a9db554f",
-            "content": "sha256:125b72817befd46674986f2091bb50b1b3f062c29eac249e0d0ebf42addd173a",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/serving/launch_capsule.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "274": {
       "note": "The launch compiler routes task-attached requests through _compile_admitted_task, resolves the canonical task document, and compiles the admitted task capsule.",
       "targets": [
@@ -2587,7 +1477,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
             "content": "sha256:96bc0c55d923fccac492c445b50588764bef6161f5e9ff78f1cf723a3c302e62",
             "locator": {
               "kind": "symbol",
@@ -2599,7 +1489,7 @@
         },
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
             "content": "sha256:ce1a7e9d1de20f3e03a8e38b4cfc3e085db082b5646c9b81f638d73e52c12186",
             "locator": {
               "kind": "symbol",
@@ -2652,7 +1542,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e2b1708e97690c4e20aefa3f606cbbd06952ce6c",
+            "blob": "574d2d0fe06f61ad8e39564af34f569426f53aa7",
             "content": "sha256:5d6c940c8baeb801aea32abf3fcb5070a4ff0b9e68d006b6d7712d56afba0181",
             "locator": {
               "end": 24,
@@ -2691,153 +1581,14 @@
         },
         {
           "anchor": {
-            "blob": "dda6f2a9e201cf1a4d26bf1b3f213c1dd6cd15c5",
+            "blob": "06fe51e0dc0105fa662293bb10a2b0b776eb3074",
             "content": "sha256:8231a631e68b412e798b03b24e7915a6b33ebada2442887e77644d07b14f53bd",
             "locator": {
-              "end": 270,
+              "end": 274,
               "kind": "line_range",
-              "start": 233
+              "start": 237
             },
             "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "289": {
-      "note": "**Retained historical source account — superseded by the current route account:** Skills registrar installs resources and mandatory methods; no tools or capability grant",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "0893b6627f9bd4da04fb89e3060ca9f5da2f6745",
-            "content": "sha256:be7c987f8283ae03c1d0b761d158a9b4f92828ca73c549f9fd11ec544d9252d5",
-            "locator": {
-              "kind": "symbol",
-              "name": "build_skills_extension"
-            },
-            "path": "mcp/src/agents_remember/mcp/registration/capsule_serving.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "0893b6627f9bd4da04fb89e3060ca9f5da2f6745",
-            "content": "sha256:1de9f3b69015756e93e3918f7821d2fe3c4bc6d363f5238ed0148dd2c86b9096",
-            "locator": {
-              "end": 19,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/mcp/registration/capsule_serving.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "29": {
-      "note": "**Retained historical source account — superseded by the current route account:** The two kinds and the coverage lookup.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "73b5abe6bc826ea186befe492b6f6bddbf0e6fce",
-            "content": "sha256:bc94153dc45ded3d55492c1ee3f241b5b7e8d7b3b040200079337486a47cc163",
-            "locator": {
-              "end": 35,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_worklist/unexplained.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "294": {
-      "note": "**Retained historical source account — superseded by the current route account:** Ingest plans by default, writes files only, and refuses unconverted memory",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "17a7fa6f65e138b2e9443d952932013a30658963",
-            "content": "sha256:959cb943e0ec307965eff2e8ceb57f50934f9b98e1ec6a4b75957fde1e0f38e2",
-            "locator": {
-              "end": 35,
-              "kind": "line_range",
-              "start": 9
-            },
-            "path": "mcp/src/agents_remember/cli/knowledge_ingest.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "17a7fa6f65e138b2e9443d952932013a30658963",
-            "content": "sha256:2e6d62d0e4049d61bf1de35ae1926de164c87e91ca3637a7fa0377c193d089cb",
-            "locator": {
-              "end": 103,
-              "kind": "line_range",
-              "start": 91
-            },
-            "path": "mcp/src/agents_remember/cli/knowledge_ingest.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "295": {
-      "note": "**Retained historical source account — superseded by the current route account:** Worklist scope is one-pass and insertion/deletion linkage is side-specific",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
-            "content": "sha256:34251018de14885c370fffa99211c45c8c2ae9ce35251ab3eb6329fbbe5fb9ed",
-            "locator": {
-              "end": 32,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "296": {
-      "note": "**Retained historical source account — superseded by the current route account:** Closeout invokes mandatory candidate gate before publication",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "d02ab2dfa46b85ac8cfde5565f1f510161df9de8",
-            "content": "sha256:ae899856cf647c28b4c8448e2d8eca379ccb6dbcb50c9eb5d0ac887b6764c4a3",
-            "locator": {
-              "end": 931,
-              "kind": "line_range",
-              "start": 929
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/closeout.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d02ab2dfa46b85ac8cfde5565f1f510161df9de8",
-            "content": "sha256:5efb6f0492fecfca6112b104aed53bfcd7f1b0c33d11ebe518fb908e4f1d9351",
-            "locator": {
-              "end": 880,
-              "kind": "line_range",
-              "start": 855
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/closeout.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d02ab2dfa46b85ac8cfde5565f1f510161df9de8",
-            "content": "sha256:feac14e46e2bd4d18b661ef61130ad86774f9a153e58761cf9e3f1786bf64c29",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/closeout.py"
           },
           "kind": "code"
         }
@@ -2930,152 +1681,6 @@
         }
       ]
     },
-    "299": {
-      "note": "**Retained historical source account — superseded by the current route account:** Raw quality status and combined coherence readiness remain distinct; a coherence refusal retains its code and next action",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:0c161eccbe0bd6e26018eb3d037bf32dc5e85f85f1361db82da57796944e207e",
-            "locator": {
-              "kind": "symbol",
-              "name": "_attach_coherence_readiness"
-            },
-            "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "3": {
-      "note": "**Retained historical source account — superseded by the current route account:** The gate over a leaf's exact candidate. Anchor: `evaluate_leaf_gate` `judge`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:4e21c23e6b7765bbf824e872f1e6d1f6ecb7b72ba0c01a80ae0e749d1ab1aef4",
-            "locator": {
-              "kind": "symbol",
-              "name": "evaluate_leaf_gate"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "30": {
-      "note": "**Retained historical source account — superseded by the current route account:** The subjects and the gate predicate.\n\nAnchor: `unexplained_satisfied_by`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "cb79edf633cadb4bd29fd54e3d43c163348e7cff",
-            "content": "sha256:5116f7604155cb1f7a59b53a4fb841dd6a27b74e687f387a5fe6fb250474be98",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/models/knowledge_files/unexplained.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "301": {
-      "note": "**Retained historical source account — superseded by the current route account:** Investigator refuses leaf selection and validates canonical topology",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "e99cbd8edad10a663933895a4feaf2c6aeb2b18a",
-            "content": "sha256:05888860c04f6e9d1ec2f1bd77c8ff55e3028fd4d4cdda1f2c4e291bacf57098",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/role_launch_context.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "302": {
-      "note": "**Retained historical source account — superseded by the current route account:** Leaf sibling handover supplies canonical role/task arguments.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "a38ae098ac55eed26a4213152dd59c474e8b3f3b",
-            "content": "sha256:5d18007d7c41c667d4f32c74f467bcdf21f4b9af3e1997092a65ba673d4e9bab",
-            "locator": {
-              "end": 848,
-              "kind": "line_range",
-              "start": 829
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "303": {
-      "note": "Retained historical source account — superseded by the current route account:** Replay retains agent identity and typed created/refused/no-answer outcomes. Held launch calls omit the first host prompt.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
-            "content": "sha256:7e8c1e25beb88371fb7b473028da883b9d4842ca7912b0ceb1273d57b1329311",
-            "locator": {
-              "end": 138,
-              "kind": "line_range",
-              "start": 119
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
-            "content": "sha256:fee6656df9e4e98d498871d7686652fb88b3fdfdcb3293c02ccadfd3bb122dab",
-            "locator": {
-              "end": 548,
-              "kind": "line_range",
-              "start": 484
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
-            "content": "sha256:18beaa19a70ae19359336fc397f1820656826124e146277ed0f93d6176d3ed02",
-            "locator": {
-              "end": 797,
-              "kind": "line_range",
-              "start": 715
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "307": {
-      "note": "**Retained historical source account — superseded by the current route account:** Git includes a fourth bulk-remote timeout and fixed parsed-diff options",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "bec2898dde768b6f3a3162dc5c7e54c107b1b5fd",
-            "content": "sha256:33f1d32477b37638c86ec184e8c16b16d0a5476d58ae37993cd8a98b469d5a69",
-            "locator": {
-              "end": 109,
-              "kind": "line_range",
-              "start": 61
-            },
-            "path": "mcp/src/agents_remember/kernel/git_command.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "308": {
       "note": "Finalization delegates task-document resolution/publication and checks blockers before cleanup/publication",
       "targets": [
@@ -3119,24 +1724,6 @@
         }
       ]
     },
-    "309": {
-      "note": "**Retained historical source account — superseded by the current route account:** Current declared collected-case budgets supersede historical totals",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-            "content": "sha256:4eaf913583adc97708111cd7ade739a0f30d50b79cfac37e3f8a9d1e36cc0d52",
-            "locator": {
-              "end": 322,
-              "kind": "line_range",
-              "start": 321
-            },
-            "path": "pyproject.toml"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "31": {
       "note": "A delete-only hunk is linked only by a K_B range (and, since MIK-R09, an insertion-only hunk only by a K_C range).  Anchor: \"def _linked(\"; \"hunk.new_count > 0 and any(hits_new(hunk, span) for span in candidate_spans)\"  The Anchor caption above records the historical `_linked`/`candidate_spans` spelling. Current enforcement is `linkage._classify_hunk`: the before and after comprehensions require changed lines on their own side (`old_count > 0` with `hits_old`, and `new_count > 0` with `hits_new`).",
       "targets": [
@@ -3173,12 +1760,12 @@
         },
         {
           "anchor": {
-            "blob": "ab2c3079fa0dfbb319903446c1c65e6af771f3d2",
+            "blob": "e00678560f042bb5142feff38080c39c69ed78cb",
             "content": "sha256:44a4a3c46c23bb58709ed5a5622cc1fd4d8a18c4400f8d5214151d68a146c18d",
             "locator": {
-              "end": 252,
+              "end": 258,
               "kind": "line_range",
-              "start": 248
+              "start": 254
             },
             "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
           },
@@ -3186,12 +1773,12 @@
         },
         {
           "anchor": {
-            "blob": "ab2c3079fa0dfbb319903446c1c65e6af771f3d2",
+            "blob": "e00678560f042bb5142feff38080c39c69ed78cb",
             "content": "sha256:f3934786bc2aa73ea0f877a636640e2bdd73297b7d9c02aa46f373af420bd23d",
             "locator": {
-              "end": 771,
+              "end": 777,
               "kind": "line_range",
-              "start": 741
+              "start": 747
             },
             "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
           },
@@ -3315,12 +1902,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+            "blob": "d0d04b41ef82547c5ddfa04e12d12b96f711f369",
             "content": "sha256:ee024c46e11dd69a99ae879a6178508692907da75e6bea6bc285903adf52d5b2",
             "locator": {
-              "end": 292,
+              "end": 296,
               "kind": "line_range",
-              "start": 286
+              "start": 290
             },
             "path": "mcp/src/agents_remember/application/knowledge_write_route.py"
           },
@@ -3328,12 +1915,12 @@
         },
         {
           "anchor": {
-            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
-            "content": "sha256:35ff3e3d5b94e10c0b04db7893f3f4239235faa3f4cfd304554e94d2f2f28156",
+            "blob": "d0d04b41ef82547c5ddfa04e12d12b96f711f369",
+            "content": "sha256:8548bece7cb5fc6c7a9ee1a70c2d0c5ee95c1b6d9cc2c84556e85be73f5f00e9",
             "locator": {
-              "end": 424,
+              "end": 435,
               "kind": "line_range",
-              "start": 365
+              "start": 369
             },
             "path": "mcp/src/agents_remember/application/knowledge_write_route.py"
           },
@@ -3372,22 +1959,6 @@
         }
       ]
     },
-    "317": {
-      "note": "**Retained historical source account — superseded by the current route account:** The mounted read's leaf response, of a path or (since MIK-R05) a family seed.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "cb555efcf61550390f3cd0e770ef7ac59e679676",
-            "content": "sha256:ee7bc87ba5a43e8165dd696177fdfb4012bc8471cf21e01db7f35f8c709b4ea1",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_paging/tree_read.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "318": {
       "note": "Historical published-intent response carrier. The current strict response uses NamedFile rows with optional brief data and has no published_intent field.",
       "targets": [
@@ -3403,40 +1974,6 @@
             "path": "mcp/src/agents_remember/models/read_files.py"
           },
           "kind": "code"
-        }
-      ]
-    },
-    "320": {
-      "note": "**Retained historical source account — superseded by the current route account:** **The case that holds the carrier to the payload's real field spellings instead of a second vocabulary.**",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "cd50c836b3a508d134fe508a83afa7f4f6e5e0a9",
-            "content": "sha256:f3ab3f5f550064a33b571010a4b2b533e8d00dce981cbfbf811be0d30c03ac82",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_the_carrier_uses_the_field_spellings_the_answer_returns"
-            },
-            "path": "mcp/tests/test_read_ar_files.py"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "322": {
-      "note": "Retained historical caption, superseded: the served-value change was described as measured through real composition. The current structured-value case explicitly retires its fixture-driven round-trip and retains only helper key-order equality.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "014e498e91f9f4b99f786496f96a843a2594a264",
-            "content": "sha256:056271f4deb8b666d2f45b67c4eafddeeffb39380e30e41e997ff4244a1f8a04",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_a_structured_field_value_is_rendered_as_its_own_text_and_never_as_an_absence"
-            },
-            "path": "mcp/tests/test_knowledge_review_one_sided_statements.py"
-          },
-          "kind": "test"
         }
       ]
     },
@@ -3504,12 +2041,12 @@
       ]
     },
     "326": {
-      "note": "Replayed role launch publishes receipt identity before invoking its host launch call.\n\nAnchor: `_execute_prepared_launch`",
+      "note": "Replayed role launch publishes receipt identity before invoking its host launch call.",
       "targets": [
         {
           "anchor": {
-            "blob": "2e733bd0c01810c18f94bafb02b430752c590c0b",
-            "content": "sha256:ca5fd4c2c993b5f349d038904f5eb71fba0502a7d297686a549e57ec06e48511",
+            "blob": "733d9b4acde1be1c8d31a79891acbd691f36db92",
+            "content": "sha256:2c53e62f47cde366185216730c7e99e4a131768633f80cc4b2d9c83932fa665b",
             "locator": {
               "kind": "file"
             },
@@ -3571,22 +2108,6 @@
         }
       ]
     },
-    "33": {
-      "note": "**Retained historical source account — superseded by the current route account:** The four-tree comparison, pinned and recorded.\n\nAnchor: `ComparisonRecordBinding`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "251e7c89eb87aa6086e0059351fa20f921d94638",
-            "content": "sha256:c9150b4c6814ed6e50f4c4cea4115c966d2881137f619f854fab26b2d0b943a0",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/review_comparison_generation.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "330": {
       "note": "User alternatives select by manual, prior or threshold facts. Mode comes from the alternative row, and other scope-bound choices are cleared across scopes.",
       "targets": [
@@ -3610,12 +2131,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a972ce4ce0b8955ea2a85aa521b5b8750e8a181d",
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
             "content": "sha256:467324e8ddf314c3ef5335b7e8c42cde7859dfd0092001b1d5267f981430ac12",
             "locator": {
-              "end": 316,
+              "end": 337,
               "kind": "line_range",
-              "start": 309
+              "start": 330
             },
             "path": "mcp/src/agents_remember/worktrees/review_history.py"
           },
@@ -3628,8 +2149,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
-            "content": "sha256:501eaac03f605d1e2f4e83abaae0804a3705575ac546c2626f04ad6fc8a5db40",
+            "blob": "2d99bb2eb03e0411fcfe7f0006c11289f2b454f9",
+            "content": "sha256:b0dc959ad97e115e51aea3a20a3a143035ebceae8d5a5c8d917f00d36c1742de",
             "locator": {
               "kind": "file"
             },
@@ -3639,8 +2160,8 @@
         },
         {
           "anchor": {
-            "blob": "2e733bd0c01810c18f94bafb02b430752c590c0b",
-            "content": "sha256:ca5fd4c2c993b5f349d038904f5eb71fba0502a7d297686a549e57ec06e48511",
+            "blob": "733d9b4acde1be1c8d31a79891acbd691f36db92",
+            "content": "sha256:2c53e62f47cde366185216730c7e99e4a131768633f80cc4b2d9c83932fa665b",
             "locator": {
               "kind": "file"
             },
@@ -3786,24 +2307,6 @@
         }
       ]
     },
-    "34": {
-      "note": "**Retained historical source account — superseded by the current route account:** The archive hook's identity sources and confinement.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "fa6ce4022ab0fb7213d6278a443bc98689f60604",
-            "content": "sha256:d20e718fe4ac01af4f9d62935a22f0f41513ae0fb5d3eb4f399c4c6e81d3c919",
-            "locator": {
-              "end": 41,
-              "kind": "line_range",
-              "start": 25
-            },
-            "path": "mcp/src/agents_remember/application/review_artifact_cleanup.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "340": {
       "note": "Raw Git output prevents newline normalization from collapsing pathname identities.",
       "targets": [
@@ -3879,12 +2382,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
-            "content": "sha256:e1727558bc399ae17878c0fed039f0cd70ce35670de1bfb80b9a09af461dceb2",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "content": "sha256:e20d1a7e0880fca165024f349600903d9a0fb6a8124182b9f653d0d2257ed2a0",
             "locator": {
-              "end": 343,
+              "end": 346,
               "kind": "line_range",
-              "start": 327
+              "start": 331
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },
@@ -3892,12 +2395,12 @@
         },
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
-            "content": "sha256:9bbb915b34641b1b996d8cd679b5bbff623d351540c344306961f66c4ae770d5",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+            "content": "sha256:67ced4aac5b3a47050140d8badbb1e7604a0c65e71f731227a6af227dc0b542e",
             "locator": {
-              "end": 347,
+              "end": 444,
               "kind": "line_range",
-              "start": 331
+              "start": 444
             },
             "path": "mcp/src/agents_remember/cli/dashboard.py"
           },
@@ -3937,7 +2440,7 @@
       ]
     },
     "346": {
-      "note": "Numbered summaries observe the comparison directory and resolve the named comparison.\n\nAnchor: \"def _initial(\"; \"def review_intent_summary_port(\"",
+      "note": "Numbered summaries observe the comparison directory and resolve the named comparison.",
       "targets": [
         {
           "anchor": {
@@ -3955,11 +2458,11 @@
         {
           "anchor": {
             "blob": "39676f2c358e17e06a079cf21aaa2e322cee4cdd",
-            "content": "sha256:ad7541398153f246918b9b28d0fd7e0a46aa1ad18714a051dda22ea6fd1ac421",
+            "content": "sha256:515acfeee18a2245e21553ce7318eae6d67a34b228655958fe910d1e5b0d291a",
             "locator": {
-              "end": 72,
+              "end": 116,
               "kind": "line_range",
-              "start": 42
+              "start": 92
             },
             "path": "mcp/src/agents_remember/cli/dashboard_review_summary.py"
           },
@@ -3972,7 +2475,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:e6e54074a360cfcbdedcae66143c7a4386096c4558c086b9fbc0542a3511331f",
             "locator": {
               "end": 896,
@@ -3985,7 +2488,7 @@
         },
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:0646fa469573ee43c8513cae3562d1583576da52dc0603c63ac09499fcf165d4",
             "locator": {
               "end": 89,
@@ -3998,7 +2501,7 @@
         },
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:b9a6cc9215f7f9530085fb0b484040ee81cd65026bb45ee98b2aba277cb3a97e",
             "locator": {
               "end": 93,
@@ -4011,7 +2514,7 @@
         },
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:da448e8e235301bc52d4004a9bd1f379a175c63b8c18150f248b12d532eed742",
             "locator": {
               "end": 93,
@@ -4073,25 +2576,8 @@
         }
       ]
     },
-    "35": {
-      "note": "**Retained historical source account — superseded by the current route account:** The tree view route.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "09e53d009129ef34a064f78b8b5b2b4953f19c53",
-            "content": "sha256:4e04896190ec4ee3ddee5f2918736f8a53c103eb001c8d0f721c475a7824c586",
-            "locator": {
-              "kind": "symbol",
-              "name": "KNOWLEDGE_REVIEW_TREES_ROUTE"
-            },
-            "path": "mcp/src/agents_remember/serving/review_trees.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "350": {
-      "note": "The server validates picks, provenance, references and decoded byte bounds before filing.\n\nAnchor: \"MAX_PICKS = 20\"; \"def _prepare(\"",
+      "note": "The server validates picks, provenance, references and decoded byte bounds before filing.",
       "targets": [
         {
           "anchor": {
@@ -4109,11 +2595,11 @@
         {
           "anchor": {
             "blob": "6fc0da6636a5d10becf907ed3c29fdec5778ef9a",
-            "content": "sha256:985663727c66030bec9258b9b108aa6366cac9f17bc6b56f2472a06349782c08",
+            "content": "sha256:84c1aa9130c7c42f907a68403f7aef98f5c1e4ffb159c0af69a6199cf42c7de7",
             "locator": {
-              "end": 137,
+              "end": 413,
               "kind": "line_range",
-              "start": 110
+              "start": 316
             },
             "path": "mcp/src/agents_remember/cli/developer_messages.py"
           },
@@ -4157,12 +2643,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab2c3079fa0dfbb319903446c1c65e6af771f3d2",
+            "blob": "e00678560f042bb5142feff38080c39c69ed78cb",
             "content": "sha256:c968c1884cff2af1a86b7b33d364870c7af2cc16de93126ea32c6bee30f4b8f2",
             "locator": {
-              "end": 1208,
+              "end": 1214,
               "kind": "line_range",
-              "start": 1147
+              "start": 1153
             },
             "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
           },
@@ -4170,12 +2656,12 @@
         },
         {
           "anchor": {
-            "blob": "ab2c3079fa0dfbb319903446c1c65e6af771f3d2",
+            "blob": "e00678560f042bb5142feff38080c39c69ed78cb",
             "content": "sha256:14a3c70b338ddd80b68af4f59bec9ef9c5cc6d9b2408feb2ae6ed36e86d8ed28",
             "locator": {
-              "end": 1237,
+              "end": 1243,
               "kind": "line_range",
-              "start": 1176
+              "start": 1182
             },
             "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
           },
@@ -4237,7 +2723,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
             "content": "sha256:3b05264c61e0963c6435de4b2d097372feb06bfc2632913c714f3d21f726fdb9",
             "locator": {
               "end": 29,
@@ -4304,28 +2790,12 @@
         }
       ]
     },
-    "36": {
-      "note": "**Retained historical source account — superseded by the current route account:** The index format bump for the seal fix.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
-            "content": "sha256:8906ab0b7319050c3a03d7bf9bf6e3630a589302453274a9419c5f4bb3ad1269",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/memory/knowledge_index/schema.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "360": {
       "note": "The composition root supplies the application adapters to the serving collaborators. Anchor: `ServingCollaborators`",
       "targets": [
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:490f5d08ce9bd723f6e4e3c86f3e68e73a32da1b79a3d0d92a1935ea17ca89c5",
             "locator": {
               "end": 458,
@@ -4343,7 +2813,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:f8d2f4f48a6c2d3de5e22aea3cc9ccff969f7a04cb1869dee82016b3ff19cdc9",
             "locator": {
               "end": 447,
@@ -4361,7 +2831,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:f8d2f4f48a6c2d3de5e22aea3cc9ccff969f7a04cb1869dee82016b3ff19cdc9",
             "locator": {
               "end": 447,
@@ -4374,7 +2844,7 @@
         },
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:2dae3aec489721fcdc90f59c268a6511d01604649beeddcc199fda0c99e739ff",
             "locator": {
               "end": 346,
@@ -4479,7 +2949,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:64f996fc0ef576998b70475499dfe493ca03ceafeb0f1e7e4a979aa8b21b075c",
             "locator": {
               "kind": "symbol",
@@ -4574,7 +3044,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
             "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
             "locator": {
               "kind": "symbol",
@@ -4599,7 +3069,7 @@
         },
         {
           "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
             "content": "sha256:569b3fc95bef4c7460f98479b170814d3432d59ef20e21f97448ec77bccb1cbe",
             "locator": {
               "end": 242,
@@ -4630,7 +3100,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:fdb5da4fc7af1e5539b9c6605cb56d514cc702763bec151b051b87e84cf34daf",
             "locator": {
               "end": 300,
@@ -4716,7 +3186,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+            "blob": "d0d04b41ef82547c5ddfa04e12d12b96f711f369",
             "content": "sha256:a112b2c3820ab58c029bff65415f3dd36e0fdcb72fc9d69ca74a838382440604",
             "locator": {
               "kind": "symbol",
@@ -4733,7 +3203,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f99e617b07190c713afb9beb63dc2d0233a0678",
+            "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
             "content": "sha256:63ff878621f13c5db77e0cadc5debbfd014d988bf2954a9361a4bd3b7d407a10",
             "locator": {
               "kind": "symbol",
@@ -4750,7 +3220,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
             "content": "sha256:83134ee5dc47b605c8a1ca03b4b36d2212655972487faec7b23598b73d442c88",
             "locator": {
               "kind": "symbol",
@@ -4767,30 +3237,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
-            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
+            "blob": "09e43b7371f6f853df718d3d78db5f01e9122993",
+            "content": "sha256:b05e8ecf606e18cb662317956bb9807c313282661bd171f3d699a1dd11160ef2",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/cli/__main__.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "38": {
-      "note": "**Retained historical source account — superseded by the current route account:** The content rules and derived reads.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "aa48f8380a2084f6763db85c434d6acd394a2d0f",
-            "content": "sha256:e5c452e79e68b4dab2e311d2b26087ed9027dfc4a3165f61750aa6da2d28364b",
-            "locator": {
-              "end": 25,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/models/knowledge_files/decisions.py"
           },
           "kind": "code"
         }
@@ -4934,7 +3386,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
+            "blob": "801e28bec5254d8bdae9056c413ee48f6b64c735",
             "content": "sha256:c66af9c85cd326f4a585ffaf27da472e2b8490f9b8ccc51ed0f0e125ca59bfbd",
             "locator": {
               "kind": "symbol",
@@ -4997,22 +3449,6 @@
         }
       ]
     },
-    "39": {
-      "note": "**Retained historical source account — superseded by the current route account:** The five registered decision rules.\n\nAnchor: `DECISION_RULES`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "0dc8698f6b27df068fed1ae69ebc0dc3dc618b5a",
-            "content": "sha256:9d5e7c536a108e9dd131f56de232a8614e961caa1b3f47bba2ad85207eb22547",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_decisions.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "390": {
       "note": "Citation preview adds modes to the existing declaration.",
       "targets": [
@@ -5035,7 +3471,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
             "content": "sha256:8374e3dc382b08b50ac8f50109ad331c38a4b01e0d828c38655c983f07c19ff8",
             "locator": {
               "end": 178,
@@ -5061,8 +3497,8 @@
         },
         {
           "anchor": {
-            "blob": "23dcd3de3a275a6566abc1b99d3e02fe3a9b642c",
-            "content": "sha256:9d0b1ed70dd545899d2317f069e96833e13c1514db3321cf5556af445a36c61a",
+            "blob": "801e28bec5254d8bdae9056c413ee48f6b64c735",
+            "content": "sha256:743a99446803e2818ec4a484590f59c6b97112be9e874382bd0bd57c15ae0f4e",
             "locator": {
               "end": 290,
               "kind": "line_range",
@@ -5216,24 +3652,6 @@
               "name": "wrap_registered_tool"
             },
             "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "4": {
-      "note": "**Retained historical source account — superseded by the current route account:** Each kind's own predicate, registered beside the kind.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
-            "content": "sha256:e649894afd7b9e62df54a712b563d037ff37d821a56d18025254434e4d13f71b",
-            "locator": {
-              "end": 355,
-              "kind": "line_range",
-              "start": 347
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
           },
           "kind": "code"
         }
@@ -5484,12 +3902,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9d9d753cbb6a7a17354ea3cfe28efc4ccfc86581",
+            "blob": "859fdc7a6d50c2dd125842bab4c99e778e1728bc",
             "content": "sha256:c55b6c1a0535f953c8a25f66e8fb8b461b07edb45c0d82d4e3b00c74677c2210",
             "locator": {
-              "end": 139,
+              "end": 141,
               "kind": "line_range",
-              "start": 119
+              "start": 121
             },
             "path": "mcp/src/agents_remember/cli/role_start_execution.py"
           },
@@ -5536,7 +3954,7 @@
         },
         {
           "anchor": {
-            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
             "content": "sha256:6daac49a83eb0b7c79bbe4dbb277ed6a341c659a431857dd52bba3517cb57c5d",
             "locator": {
               "end": 399,
@@ -5549,7 +3967,7 @@
         },
         {
           "anchor": {
-            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
             "content": "sha256:cec2848662b116aa16ccfc4e988a9d9375ccdf665f777f63378bbcfa958fd9a5",
             "locator": {
               "end": 469,
@@ -5562,7 +3980,7 @@
         },
         {
           "anchor": {
-            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
             "content": "sha256:fc3b182dbc53f58a15f50d78898120b350a083ade0d375d33991919d9c063b5e",
             "locator": {
               "end": 589,
@@ -5580,7 +3998,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
             "content": "sha256:b4fd32d47e3e4d3008d98f87a5e9d950193d9c6a0ff8ff3efeb69a03e39b0a37",
             "locator": {
               "end": 371,
@@ -5593,7 +4011,7 @@
         },
         {
           "anchor": {
-            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
             "content": "sha256:97504366f9da7c1af4b264edb05eef9a592df204edfeb099162bb6467753cb62",
             "locator": {
               "end": 556,
@@ -5606,7 +4024,7 @@
         },
         {
           "anchor": {
-            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
             "content": "sha256:d404cd58769bfa7c2f69daf66d58e0df6d3fe80804a854cdf5120fe9f2b33c75",
             "locator": {
               "end": 733,
@@ -5619,7 +4037,7 @@
         },
         {
           "anchor": {
-            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
             "content": "sha256:98995d13e12caa2233c05fbc2a282a604e44aaab99876d4258742e2854b16dc4",
             "locator": {
               "end": 878,
@@ -5632,7 +4050,7 @@
         },
         {
           "anchor": {
-            "blob": "bfc3c6e4530802e60c48ad876e338ea0f3f7d8cf",
+            "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
             "content": "sha256:f66ae3ea84b30c53cafb4af9078fe5e8acf39ae35764436ec796c75aa8b44f7c",
             "locator": {
               "end": 936,
@@ -5640,40 +4058,6 @@
               "start": 922
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "41": {
-      "note": "**Retained historical source account — superseded by the current route account:** The writer reports each endpoint of the records the run touched.\n\nAnchor: `requirement_endpoints`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "ca45c13cbedb2dcb7a89b993d6423e60ba43e1ff",
-            "content": "sha256:b57eb5f7305a3251302b60bd58e5f6215f016f40f02a593ba03fd0133b22e61b",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_writer/requirement_links.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "42": {
-      "note": "**Retained historical source account — superseded by the current route account:** A decision is never an export.\n\nAnchor: \"if isinstance(record, DecisionRecord):\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "0bd0d6d33936331c10113b5b70a0316631637054",
-            "content": "sha256:2208746a1a33b3fdea0cb67417fbed8e562c0adf174452631e3fa247a61bcafc",
-            "locator": {
-              "end": 214,
-              "kind": "line_range",
-              "start": 213
-            },
-            "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_admission.py"
           },
           "kind": "code"
         }
@@ -5781,8 +4165,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
-            "content": "sha256:30050c65e1ce1df9b1613dd8b01e8cbb311662a1865dcdb8ba9980c796e3ed18",
+            "blob": "c078e1e17d0524aa889e28d07afc5a3cba78c9e5",
+            "content": "sha256:0d01a0a87ed731a3db83cf770fe0a0a643ed828600b1bc1cf91a31cc21a85ada",
             "locator": {
               "kind": "file"
             },
@@ -5792,8 +4176,8 @@
         },
         {
           "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
-            "content": "sha256:621bf37ffee23734e96379c5af4ccdbd197ab5e3a8eec8adac8961113d82e398",
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
+            "content": "sha256:8eb6cee0d6274d0480e45c92d0e99474aa2a69bfccc830bc1aa6d448afd2d257",
             "locator": {
               "kind": "file"
             },
@@ -5859,24 +4243,6 @@
         }
       ]
     },
-    "43": {
-      "note": "**Retained historical source account — superseded by the current route account:** The leaf package statement.\n\nAnchor: \"The family-complete leaf read of a converted memory tree\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "1045a920290aba9733f9dc7bb2df5d36dd002f83",
-            "content": "sha256:b683199d568bac4b81ffc5921d088311e0ee4b6b68a813af04209ae185731a70",
-            "locator": {
-              "end": 13,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_leaf/__init__.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "431": {
       "note": "Window-scoped provider-limit suppression persists `recordedAt` and suppressions in `provider-limit-suppressions.json` via `serving/paseo/provider_limit_suppressions.py` and `provider_limits.py`, hooks bound live tool calls off-loop in `mcp/server.py`, and exposes `agents-remember provider-limits` (`status`, `suppress`, `unsuppress`) via `cli/__main__.py` and `cli/provider_limit_hold.py`.",
       "targets": [
@@ -5926,8 +4292,8 @@
         },
         {
           "anchor": {
-            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
-            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
+            "blob": "09e43b7371f6f853df718d3d78db5f01e9122993",
+            "content": "sha256:b05e8ecf606e18cb662317956bb9807c313282661bd171f3d699a1dd11160ef2",
             "locator": {
               "kind": "file"
             },
@@ -5971,7 +4337,7 @@
         },
         {
           "anchor": {
-            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "blob": "c078e1e17d0524aa889e28d07afc5a3cba78c9e5",
             "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
             "locator": {
               "kind": "symbol",
@@ -5983,7 +4349,7 @@
         },
         {
           "anchor": {
-            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "blob": "c078e1e17d0524aa889e28d07afc5a3cba78c9e5",
             "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
             "locator": {
               "kind": "symbol",
@@ -6013,7 +4379,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
             "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
             "locator": {
               "kind": "symbol",
@@ -6025,7 +4391,7 @@
         },
         {
           "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
             "content": "sha256:341936375ec570d34356178b872880d84b052f58349188f42fc6354aeea3b16e",
             "locator": {
               "kind": "symbol",
@@ -6153,23 +4519,6 @@
               "name": "spawn"
             },
             "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "44": {
-      "note": "**Retained historical source account — superseded by the current route account:** A path seed of the published-intent block is read as a leaf.\n\nAnchor: `prepare_leaf`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "7d88cffcf1a7db9f2bdb175ec644ef6785c7d436",
-            "content": "sha256:c90096cfc6d76d958d4b4375a74d01ed03f1c2a27eefb85db8e3e51adadd8e02",
-            "locator": {
-              "kind": "symbol",
-              "name": "_tree_page_block"
-            },
-            "path": "mcp/src/agents_remember/application/published_intent.py"
           },
           "kind": "code"
         }
@@ -6529,7 +4878,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
             "content": "sha256:48948bccd36f8e9187fcfecbf4a6a122bef0bd005a7a59336c66aa4819c16c32",
             "locator": {
               "kind": "symbol",
@@ -6541,7 +4890,7 @@
         },
         {
           "anchor": {
-            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "blob": "c078e1e17d0524aa889e28d07afc5a3cba78c9e5",
             "content": "sha256:41ecad646d5753ff354ea57ddc83bc19c83af4f58c409233731d80786fe999e9",
             "locator": {
               "kind": "symbol",
@@ -6553,7 +4902,7 @@
         },
         {
           "anchor": {
-            "blob": "ab2c3079fa0dfbb319903446c1c65e6af771f3d2",
+            "blob": "e00678560f042bb5142feff38080c39c69ed78cb",
             "content": "sha256:27bffef2eaa1de77cecad3fd3c4151503330f62f351f9016b9d1a517a3b38dd1",
             "locator": {
               "kind": "symbol",
@@ -6593,8 +4942,8 @@
         },
         {
           "anchor": {
-            "blob": "4dfee5759c941babada0802c43e18614e706f32a",
-            "content": "sha256:feb4145c7ee6cdbfcbdf2c54321e0714a54453d66474b98cbd6561880c66f6d8",
+            "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
+            "content": "sha256:6094e05dc88bbe7f6457d07aec67566ac95fa2d18573b133235eba7e4ef8e86d",
             "locator": {
               "kind": "file"
             },
@@ -6620,7 +4969,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
+            "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
             "content": "sha256:37a542051054cc772afbd2e7670eacd9522841373cd23e283e775356f0e73cdf",
             "locator": {
               "kind": "symbol",
@@ -6632,7 +4981,7 @@
         },
         {
           "anchor": {
-            "blob": "090ffeeb638ab2de3d11dfff56a484e2746346b3",
+            "blob": "70d0fb330156b9ebf3b7988c9c41ce0f340d4979",
             "content": "sha256:74b2e219b5799f79ec7794fbfd6baac123b06f85ed6efe4929664b0533471790",
             "locator": {
               "kind": "symbol",
@@ -6645,12 +4994,12 @@
       ]
     },
     "453": {
-      "note": "`cli/curate.py` (`add_arguments`, `run`) is registered via `cli/__main__.py._register_curation_commands` to run one leaf's 4-stage guided curation in-process without starting an MCP server.",
+      "note": "`cli/curate.py` (`add_arguments`, `_run_check`, `run`) is registered via `cli/__main__.py._register_curation_commands` to run read-only preflight or one leaf's 4-stage guided curation in-process without starting an MCP server.",
       "targets": [
         {
           "anchor": {
-            "blob": "db505edbcd58e3f1fbb4958b326c86296bf92082",
-            "content": "sha256:9dc511b8c966a856a19837ea520618125131046e29fed73fad91f0546da472ac",
+            "blob": "92c79b2b5dfe4bbc5f3296eac79fb0e623ba2d61",
+            "content": "sha256:ec696533561a35b5a771f0180ac428b9faf860d3b6908c1d9b5ffca48ed5c48e",
             "locator": {
               "kind": "file"
             },
@@ -6660,82 +5009,12 @@
         },
         {
           "anchor": {
-            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
-            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
+            "blob": "09e43b7371f6f853df718d3d78db5f01e9122993",
+            "content": "sha256:b05e8ecf606e18cb662317956bb9807c313282661bd171f3d699a1dd11160ef2",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/cli/__main__.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "46": {
-      "note": "**Retained historical source account — superseded by the current route account:** The module statement.\n\nAnchor: \"family routes maintained with the code\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "8f90f9839dbdd9ba5edfc21185c487e4f39ce335",
-            "content": "sha256:653915f30c406347d1ac43eb8fb4c8f49e95f5fb0e22098132ed113d682ea555",
-            "locator": {
-              "end": 50,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_worklist/route_conditions.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "47": {
-      "note": "**Retained historical source account — superseded by the current route account:** The stored predicate for the gate.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "8f90f9839dbdd9ba5edfc21185c487e4f39ce335",
-            "content": "sha256:9cea7ea48b09818e67ebcefe632ca4d929f2758a22de3d8e30a54fa7c82e55d0",
-            "locator": {
-              "kind": "symbol",
-              "name": "family_route_item_open"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_worklist/route_conditions.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "48": {
-      "note": "**Retained historical source account — superseded by the current route account:** Step 6 of the run.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "88c44bba670be8e62051d40c51f0864a6962a72e",
-            "content": "sha256:819d4ad74e6b71226fe3f393197fc02580e6a65b1b529af46a6679bf8904538b",
-            "locator": {
-              "kind": "symbol",
-              "name": "_route_items"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "49": {
-      "note": "**Retained historical source account — superseded by the current route account:** The admission rule's module statement.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "0bd0d6d33936331c10113b5b70a0316631637054",
-            "content": "sha256:685be5bc223b1cfeb78b0fb46e58fff95e4c815181d045b53bbf2f54342d7015",
-            "locator": {
-              "end": 37,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_admission.py"
           },
           "kind": "code"
         }
@@ -6801,185 +5080,16 @@
         }
       ]
     },
-    "51": {
-      "note": "**Retained historical source account — superseded by the current route account:** The export test.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "0bd0d6d33936331c10113b5b70a0316631637054",
-            "content": "sha256:ea17ccdd0945abadf165282bdc72a4f0dfb830e132696250b0d74b9fb6f1da72",
-            "locator": {
-              "kind": "symbol",
-              "name": "_exported"
-            },
-            "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_admission.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "52": {
-      "note": "**Retained historical source account — superseded by the current route account:** The reconciliation module statement.\n\nAnchor: \"Planned invariant effects reconciliation (MIK-R11@v2)\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "d6988bceaf54360e16df0add0b9fab7a65147fa6",
-            "content": "sha256:89e26290d1ee6377663ae5198808dba5413b98d58fb24b59e312795ce30833d2",
-            "locator": {
-              "end": 27,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_worklist/planned_effects.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "53": {
-      "note": "**Retained historical source account — superseded by the current route account:** The declaration on the task document.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "2d6a03291a0180acbf5af12f07a9f509d0238911",
-            "content": "sha256:b7073534eac3f4df0419c5df44e853a6378c3c6d1c07ca9fd5885220f8010212",
-            "locator": {
-              "kind": "symbol",
-              "name": "ExpectedKnowledgeEffect"
-            },
-            "path": "mcp/src/agents_remember/tasks/document.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "54": {
-      "note": "**Retained historical source account — superseded by the current route account:** The planned row.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "a9c8feabf9afdfa2d5f409a812aee3236f1cf8b4",
-            "content": "sha256:621bc2e6a508d74aa5f647066d6609eb5b704b98b1ae0c35578a234bf946e695",
-            "locator": {
-              "kind": "symbol",
-              "name": "PlannedEffectRow"
-            },
-            "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "55": {
-      "note": "**Retained historical source account — superseded by the current route account:** The task owner's strict lookup and decision answer.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "8523622c29830697532e04aa8a2449229bde4575",
-            "content": "sha256:d03ff7754fdb4e0ea88666ceb7d348e0aff60c9d3bf5932f56eb38a0e4dfac6c",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/tasks/leaf_decisions.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "56": {
-      "note": "**Retained historical source account — superseded by the current route account:** The paging package statement.\n\nAnchor: \"Bounded pages of a memory tree's knowledge\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "9971a9a20ea8939e5551d9ebc3877799e6fad18a",
-            "content": "sha256:fb7d5c05c20e988d4b65538fb47e3b021c3bfdc18145f8ce3a33416371daadd4",
-            "locator": {
-              "end": 30,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_paging/__init__.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "57": {
-      "note": "**Retained historical source account — superseded by the current route account:** The mounted read's converted-tree branch.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "cb555efcf61550390f3cd0e770ef7ac59e679676",
-            "content": "sha256:ee7bc87ba5a43e8165dd696177fdfb4012bc8471cf21e01db7f35f8c709b4ea1",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_paging/tree_read.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "58": {
-      "note": "**Retained historical source account — superseded by the current route account:** The whole-block bound of the published-intent block.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "2d10c30230af8a19eb691102524e70a13b507781",
-            "content": "sha256:26b495a4b771e6ac17ccba2e352355bce05be6cebe8f860e5a82c472b7cdfd82",
-            "locator": {
-              "kind": "symbol",
-              "name": "bounded_block"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_paging/block_pages.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "59": {
-      "note": "**Retained historical source account — superseded by the current route account:** The rule's statement for converted trees.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "f6091818f7a3fdfaef7337e48da6b832bbe01f71",
-            "content": "sha256:68496a976de08c95ef5dfc14f6d119503805006ec3079b584ac23c4dcb2180c9",
-            "locator": {
-              "end": 27,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/onboarding_trace.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "6": {
-      "note": "**Retained historical source account — superseded by the current route account:** The history-row rule over every file's subjects and the leaf's own file.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "d5ff95165ff9cbbddb100cfe4115ff178e96be29",
-            "content": "sha256:35264d9396f06bb490d712f1eefc1112ffc1d4e2bdde1a45b0149de94d2cabfe",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_history.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "60": {
-      "note": "**Retained historical source account — superseded by the current route account:** The memory-quality dispatch between the two gates.",
+      "note": "The memory-quality controller runs the converted history-file onboarding trace gate (`_onboarding_refresh_gate`) and returns an `INCOMPLETE_CODE` repair finding when converted memory sides are absent.",
       "targets": [
         {
           "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
+            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "content": "sha256:6463ae48eea95244cea5e8b82e5a35b01859fb3bd5d564f7493aa05b81af995b",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_onboarding_refresh_gate"
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -7005,44 +5115,47 @@
         }
       ]
     },
-    "62": {
-      "note": "**Retained historical source account — superseded by the current route account:** The package statement.\n\nAnchor: \"Stale invariants flagged at read time\"",
+    "64": {
+      "note": "The published-intent surface (`read_published_intent`, `_TREE_SCOPES`).\n\nAnchor: `358-359`; `403-403`",
       "targets": [
         {
           "anchor": {
-            "blob": "aa930a22add4a3e8f46e5b28649a097faca20b21",
-            "content": "sha256:6fe77bc4e20d84f6c40bd3859c622bf684a576a1fd012b3bf748aa61e6a76060",
-            "locator": {
-              "end": 14,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_currentness/__init__.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "63": {
-      "note": "**Retained historical source account — superseded by the current route account:** The `knowledge_read` surface, reached through the per-page extras since MIK-R02.\n\nAnchor: `WalkCurrentness`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "4dfee5759c941babada0802c43e18614e706f32a",
-            "content": "sha256:7fffdcb7bb12a477931fce751c44f0d545603e6735db5c1c9686e85f414e6491",
+            "blob": "7d88cffcf1a7db9f2bdb175ec644ef6785c7d436",
+            "content": "sha256:5be26a3a71d66ee5e95d4c7c1cb3a5049375cd567aaefe7db04b6dbbcb789b91",
             "locator": {
               "kind": "symbol",
-              "name": "_tree_extras"
+              "name": "read_published_intent"
             },
-            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+            "path": "mcp/src/agents_remember/application/published_intent.py"
           },
           "kind": "code"
-        }
-      ]
-    },
-    "64": {
-      "note": "**Retained historical source account — superseded by the current route account:** The published-intent surface. Anchor: `read_published_intent` `_TREE_SCOPE`",
-      "targets": [
+        },
+        {
+          "anchor": {
+            "blob": "7d88cffcf1a7db9f2bdb175ec644ef6785c7d436",
+            "content": "sha256:8d9dbd220a9ad7fcdf10f7d8a4fa086ae3bf4d0536ea54e6b4f57635c2857425",
+            "locator": {
+              "end": 359,
+              "kind": "line_range",
+              "start": 358
+            },
+            "path": "mcp/src/agents_remember/application/published_intent.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7d88cffcf1a7db9f2bdb175ec644ef6785c7d436",
+            "content": "sha256:4324403aa453c2801231f1db7a83f276f241221aaba45a5571debae3fa1e6d98",
+            "locator": {
+              "end": 403,
+              "kind": "line_range",
+              "start": 403
+            },
+            "path": "mcp/src/agents_remember/application/published_intent.py"
+          },
+          "kind": "code"
+        },
         {
           "anchor": {
             "blob": "7d88cffcf1a7db9f2bdb175ec644ef6785c7d436",
@@ -7087,298 +5200,6 @@
         }
       ]
     },
-    "66": {
-      "note": "**Retained historical source account — superseded by the current route account:** The CLI subcommand.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "abd56ff1b0bbd5429ef9f78d1d5c32451a4d3a27",
-            "content": "sha256:97cd344f19d42b6c31f34c24424242951f78e50312d434da1b2784252ae9001c",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/knowledge_worklist.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "67": {
-      "note": "**Retained historical source account — superseded by the current route account:** The two readings of proofs.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "9263656abe29085377d6de1d58a3fe846b22ecb0",
-            "content": "sha256:a93149acd13b28d7cc7269bf7f544c108ebe08ce280d1bf40c5793d63595321a",
-            "locator": {
-              "kind": "symbol",
-              "name": "tree_view_proofs"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_proofs.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9263656abe29085377d6de1d58a3fe846b22ecb0",
-            "content": "sha256:8333fbf13d5462c4ac2852b0cd31fd32c954fec10fd08db8e7cc7d97e6202200",
-            "locator": {
-              "kind": "symbol",
-              "name": "invariants_without_proof"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_proofs.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "68": {
-      "note": "**Retained historical source account — superseded by the current route account:** The package template copy's proof guidance (`proofs`, line-range case proofs, and the rule that cases that do not run prove nothing and refuse).",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
-            "content": "sha256:0ee60e3eeb4fdf59686da1133882e15127a526f58876bf27d1668254eb4774dd",
-            "locator": {
-              "end": 152,
-              "kind": "line_range",
-              "start": 151
-            },
-            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "69": {
-      "note": "Retained historical source account — superseded by the current route account:** The umbrella registers the conversion command.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
-            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/__main__.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "70": {
-      "note": "**Retained historical source account — superseded by the current route account:** The command converts, validates before writing, and commits nothing.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "5edff91c427661cc617bc9022414d7bf4dddbf24",
-            "content": "sha256:e631c1b11216c787ff9129d0c0258450160d463f25b66772f9dd5615d6796756",
-            "locator": {
-              "kind": "symbol",
-              "name": "run"
-            },
-            "path": "mcp/src/agents_remember/cli/knowledge_convert.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "71": {
-      "note": "**Retained historical source account — superseded by the current route account:** The pinned conversion-format version.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "2c089317e88d6adbfe8075934ce42527187dfe15",
-            "content": "sha256:99a15c7917b4c9f702d22c5448dcbf99c67a7fd8975c16ec72405239cc934f70",
-            "locator": {
-              "kind": "symbol",
-              "name": "CONVERSION_FORMAT_VERSION"
-            },
-            "path": "mcp/src/agents_remember/memory/conversion/convert.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "72": {
-      "note": "**Retained historical source account — superseded by the current route account:** A raw three-way line merge that writes nothing.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "bec2898dde768b6f3a3162dc5c7e54c107b1b5fd",
-            "content": "sha256:c8e601b2afcab622ae91ef823d293c4bb88c0940043fea6600a5d8b5d197ffb5",
-            "locator": {
-              "kind": "symbol",
-              "name": "merge_file_bytes"
-            },
-            "path": "mcp/src/agents_remember/kernel/git_command.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "73": {
-      "note": "**Retained historical source account — superseded by the current route account:** A new memory repository is created with the layout marker.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "7561a22168aa55196dbf16cc07bef9ddfac74131",
-            "content": "sha256:b7c70df72a0edef3458b02428b0556c7960dbc8dd3926584f6d6b0cc3cb521f6",
-            "locator": {
-              "kind": "symbol",
-              "name": "LAYOUT_MARKER_TEXT"
-            },
-            "path": "mcp/src/agents_remember/kernel/memory_init.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7561a22168aa55196dbf16cc07bef9ddfac74131",
-            "content": "sha256:f8476a4a9bd418d7ccb9cbdaaf8f04c73c2956c31312a47eb084ccbcae842490",
-            "locator": {
-              "kind": "symbol",
-              "name": "_holds_legacy_memory"
-            },
-            "path": "mcp/src/agents_remember/kernel/memory_init.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "74": {
-      "note": "**Retained historical source account — superseded by the current route account:** A converted overview's sidecar feeds the hot-path hints.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "42226a3c88e687bc861b886ac7680b5a82729e51",
-            "content": "sha256:f03bc90acc91c048f7f63fc627cb1375b09937a3b089d8fdad717203496eb50d",
-            "locator": {
-              "kind": "symbol",
-              "name": "_route_sidecar_hint_text"
-            },
-            "path": "mcp/src/agents_remember/kernel/route_index.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "75": {
-      "note": "**Retained historical source account — superseded by the current route account:** The rule 9 refusal for a leaf whose official line is converted and, since L37, the cutover lock for every other unconverted tree.\n\nAnchor: `unconverted_line_refusal`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "1bd9e82bcc3a9339d513291bf8724241880ad221",
-            "content": "sha256:951d610f5929ba7ec37554507c5c693c8e77970153d096c4b8a7b27e9dec8d3a",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/worktrees/knowledge_crossing.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "8": {
-      "note": "**Retained historical source account — superseded by the current route account:** The one rule, named for its three writers.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "4568c29f3b900b0d0b94dce225776b17f1e981be",
-            "content": "sha256:9088b84a19015a1c79d2a52ddc77cfec084c3f0aa4fe087ff1223d471cde5d34",
-            "locator": {
-              "end": 190,
-              "kind": "line_range",
-              "start": 172
-            },
-            "path": "mcp/src/agents_remember/tasks/master_sync.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "80": {
-      "note": "Retained historical source account — superseded by the current route account:** The subcommand registration.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
-            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/__main__.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "81": {
-      "note": "**Retained historical source account — superseded by the current route account:** Inventory pins the baseline and writes through the census writer.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "4c0f6d5efe3fe3984d7a7dceec5c5593e0d5513a",
-            "content": "sha256:30b97be2830443f316fa7c586ae8f4d0093f88bb587d584217aa3f84afeb0e6c",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_inventory"
-            },
-            "path": "mcp/src/agents_remember/cli/knowledge_census.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "82": {
-      "note": "**Retained historical source account — superseded by the current route account:** The writer refuses an unconverted memory tree.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "75d9d88f6d887f6eb321c31cadd4aba2fa68a554",
-            "content": "sha256:ddc54a1d609b26aa73aab617bb80e631c4b24c0510c9aa059a1015bb8f084f8c",
-            "locator": {
-              "kind": "symbol",
-              "name": "UNCONVERTED"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "83": {
-      "note": "Retained historical source account — superseded by the current route account:** The subcommand registration.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
-            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/__main__.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "84": {
-      "note": "**Retained historical source account — superseded by the current route account:** The command reads the families and prints them; it writes nothing.\n\nAnchor: `run`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "7fd56cd4af2c83f48b6525b91c15a7c1327483db",
-            "content": "sha256:36bcb102793793f05f9237b0828f328ad9885d6aa069b3e107e38ec8cfa5ab6d",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/knowledge_routes.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "85": {
       "note": "The seven route rules in the registry.",
       "targets": [
@@ -7395,167 +5216,18 @@
         }
       ]
     },
-    "86": {
-      "note": "Retained historical source account — superseded by the current route account:** The subcommand registration.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
-            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/__main__.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "87": {
-      "note": "**Retained historical source account — superseded by the current route account:** The command's report and exit statuses.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "024a5e9a79e479cf538c32ad1588938722d72d20",
-            "content": "sha256:5ce111dfb249b928117d5ca772d38bb2c1ff11b7304c33ea69e4ae3079f2d31a",
-            "locator": {
-              "kind": "symbol",
-              "name": "run"
-            },
-            "path": "mcp/src/agents_remember/cli/knowledge_index.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "88": {
-      "note": "**Retained historical source account — superseded by the current route account:** The one dataset resolution every knowledge read applies. Anchor: `select_knowledge_dataset`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "7d88cffcf1a7db9f2bdb175ec644ef6785c7d436",
-            "content": "sha256:22405ae8c267c60c8722a28eeb29dda22e8c4a7550ce90a9de39d55f5f7f1ab6",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/published_intent.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "9": {
-      "note": "**Retained historical source account — superseded by the current route account:** The finalizer dispatches a leaf with a named master to _named_parent and a leaf without that name to _folder_parent.\n\nAnchor: file",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "a5fdc792c529205fd36769bc5c1793e6f7b6d9d9",
-            "content": "sha256:b375deed746d8ee86bb9895da44c9155f52da37b843cd9b21acc69f05aa5787e",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/worktrees/modules/finalize_task_documents.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "90": {
-      "note": "Retained historical source account — superseded by the current route account:** The subcommand registration.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
-            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/__main__.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "91": {
-      "note": "**Retained historical source account — superseded by the current route account:** The command's inputs, scope answer and exit statuses.\n\nAnchor: `run`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "0f13aa36add4fd90f876d70606d7d3d78fb18891",
-            "content": "sha256:372195841d094e06b210b477bcb0e83a251450c677f6fc3d8982d5ef57c5bf22",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/knowledge_validate.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "92": {
       "note": "The current shared predicate excludes generated route-index caches.",
       "targets": [
         {
           "anchor": {
-            "blob": "9606a8a953bd9ced47fc9d504ed8d6cffae55b1d",
+            "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
             "content": "sha256:16c71a5be091ef28e6bbc5e00c9c31757940febf3bbafadfc8e5518f3ffd0221",
             "locator": {
               "kind": "symbol",
               "name": "is_excluded_from_knowledge"
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/trees.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "94": {
-      "note": "**Retained historical source account — superseded by the current route account:** The format package's own map and its shape-only boundary.\n\nAnchor: \"The text knowledge format\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "a8ac4dd703c29a4c4d267adce8f4f66840cef8cb",
-            "content": "sha256:935c51babbca94ade943a3660093064d8a48ab25836b52ed674b2001ea32dfdc",
-            "locator": {
-              "end": 1,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/models/knowledge_files/__init__.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "95": {
-      "note": "Retained historical source account — superseded by the current route account:** The subcommand registration.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
-            "content": "sha256:972aba63da963b29c0c4aaee71b539b534287f5c30a07c3618deeeeb3676c74a",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/__main__.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "96": {
-      "note": "**Retained historical source account — superseded by the current route account:** The command's exit statuses.\n\nAnchor: \"Exit status: 0 when every file is canonical\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "e09b3eacede7c4b7bba1049696e3e1042aa0c9bf",
-            "content": "sha256:62a65e23014aa6518250679fda941c0011f4a49c16e0bb3129a702440ab2f73c",
-            "locator": {
-              "end": 13,
-              "kind": "line_range",
-              "start": 12
-            },
-            "path": "mcp/src/agents_remember/cli/knowledge_format.py"
           },
           "kind": "code"
         }

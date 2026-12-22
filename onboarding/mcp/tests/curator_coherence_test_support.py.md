@@ -16,8 +16,7 @@ coherence authority or its Markdown projection.
 
 ### Logic
 
-`write_curator_task_topology` writes the exact organizational master and commanding sprint around
-an already-authored leaf and returns the sprint reference that may publish as architect.
+`write_curator_task_topology` writes the canonical parent series/master (using `"atomic"` mode when `contract.parent_contract_path` matches an existing `canonical_series` file at `:45-56, 72`, and `"organizational"` otherwise) and commanding sprint around an already-authored leaf and returns the sprint reference that may publish as architect.
 `write_curator_evidence` preserves an existing attestation's candidate tuples during task-only
 fixture refreshes, writes the structured `ar-curator-memory-quality/v1` source attestation, builds
 one explicit judgment per tuple, then performs prepare and publish with all optimistic-concurrency
@@ -95,7 +94,7 @@ base, repository, or path checks.
 The fixture now captures the exact code/memory candidate trees and declares them in the
 attestation dependencies (worker handover: notes/reports/260902-CCR-L03-worker-delivery.md).
 
-- The fixture writes a complete leaf/master/sprint lineage and returns the architect's exact sprint reference. [1]
+- The fixture writes a complete leaf/master/sprint lineage (using `"atomic"` mode only when `contract.parent_contract_path` matches an existing `canonical_series` file at `:45-56, 72`, else `"organizational"`) and returns the architect's exact sprint reference. [1]
 - The fixture authors structured source evidence and routes prepare/publish through the production action owner with exact CAS identities. [2]
 - Production requires the exact leaf and master, includes their commanding sprint when present, and rejects missing required topology. [3]
 - Production publication refuses a changed contract before atomically replacing the authority. [4]

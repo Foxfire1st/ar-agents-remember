@@ -242,8 +242,8 @@
         },
         {
           "anchor": {
-            "blob": "8680fd46cad97de032bd2ea9052b4d722721ada6",
-            "content": "sha256:e3588177fc1fbf110ba76a3dc4da21a37893632b85ae281adb76da8a93b838b7",
+            "blob": "612c5dac5a6b70df3ca9ea23f0199fed4bc846b3",
+            "content": "sha256:4e67420202a5bd41e91c0a9da37093aba64bfd49b13da381830125bb20d20a94",
             "locator": {
               "end": 34,
               "kind": "line_range",
@@ -255,8 +255,8 @@
         },
         {
           "anchor": {
-            "blob": "36bd4068726be3d2d2eb5b37d13f57519971251b",
-            "content": "sha256:cca3e42c62bdb35ccb5be6ba1cda7d81801d484b0483b5c4eb792e4cb8efb951",
+            "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
+            "content": "sha256:af9416ce2fd738d1696ff631e0266d7692a9493dee7d09b06d28f8d03395d198",
             "locator": {
               "end": 496,
               "kind": "line_range",
@@ -281,7 +281,7 @@
         },
         {
           "anchor": {
-            "blob": "828cbe8df7835d41ad985938b858d959015eac7c",
+            "blob": "62d63a284783ba4799cae561c4cca9216d37e63b",
             "content": "sha256:31d6a17c01f0f9a79634ee3b316f52b86e83100943daa18e366e2e77aafec5bf",
             "locator": {
               "end": 208,
@@ -294,8 +294,8 @@
         },
         {
           "anchor": {
-            "blob": "828cbe8df7835d41ad985938b858d959015eac7c",
-            "content": "sha256:7680517dfa5c5f896e7aa847fb2aa288c33b944a129ddd31f4c4d88a572c6cbd",
+            "blob": "62d63a284783ba4799cae561c4cca9216d37e63b",
+            "content": "sha256:3a9b4d1f09b1b38a0bc7ae72b745987806c96dbcb6fa8309e48741eb06a44c0a",
             "locator": {
               "end": 430,
               "kind": "line_range",
@@ -307,12 +307,12 @@
         },
         {
           "anchor": {
-            "blob": "ab2c3079fa0dfbb319903446c1c65e6af771f3d2",
+            "blob": "e00678560f042bb5142feff38080c39c69ed78cb",
             "content": "sha256:f633e9b58ad2567a3f1a80672465bb4923934912e7457c0d55a59b5291eebc2b",
             "locator": {
-              "end": 1209,
+              "end": 1215,
               "kind": "line_range",
-              "start": 1182
+              "start": 1188
             },
             "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
           },
@@ -320,12 +320,12 @@
         },
         {
           "anchor": {
-            "blob": "828cbe8df7835d41ad985938b858d959015eac7c",
+            "blob": "62d63a284783ba4799cae561c4cca9216d37e63b",
             "content": "sha256:b58660a74bd0fb1a36afac1e8a9222be4b37f80185a5dd65ce7c85a80513ab48",
             "locator": {
-              "end": 927,
+              "end": 931,
               "kind": "line_range",
-              "start": 888
+              "start": 892
             },
             "path": "mcp/src/agents_remember/cli/role_held_messages.py"
           },
@@ -333,12 +333,12 @@
         },
         {
           "anchor": {
-            "blob": "828cbe8df7835d41ad985938b858d959015eac7c",
+            "blob": "62d63a284783ba4799cae561c4cca9216d37e63b",
             "content": "sha256:7b0666d0444a8d98615d4dbfaee57996f4c4ea0c59ef14f0ab7ac6910c02fef8",
             "locator": {
-              "end": 979,
+              "end": 983,
               "kind": "line_range",
-              "start": 962
+              "start": 966
             },
             "path": "mcp/src/agents_remember/cli/role_held_messages.py"
           },

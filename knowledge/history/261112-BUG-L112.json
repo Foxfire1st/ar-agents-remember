@@ -1,0 +1,2921 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L112",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-22T14:36:04+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L112",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26122212-0001-4000-8000-261112000112",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-22T14:36:04+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261112-BUG-L112",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26122211-0001-4000-8000-261112000112",
+      "task": "261112-BUG"
+    },
+    "round": 2,
+    "tree": "f9a53e1b9ebac18267c9a1329aa4cdbbe4b5ea18",
+    "verdictRef": "notes/reports/reviewer/26122211-0001-4000-8000-261112000112/role-launch/261112-BUG-L112-memory-review-r2-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-04MDTP",
+      "items": [
+        "sha256:c9f6c96a7a842e790187b3a79c007f10e3f198fd5b6655b1b6b759571d1cd617"
+      ],
+      "reason": "Calls _is_anchored_memory_only_doc from _new_orphan_file_sidecars in rules_references.py; direct call-site wiring for the new §2.1-memory-only-sidecar invariant.",
+      "subject": "hunk:sha256:c9f6c96a7a842e790187b3a79c007f10e3f198fd5b6655b1b6b759571d1cd617"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7E3JNX",
+          "revision": 1
+        },
+        {
+          "id": "INV-QN22D9",
+          "revision": 1
+        },
+        {
+          "id": "INV-RKGNF8",
+          "revision": 1
+        },
+        {
+          "id": "INV-V7M37D",
+          "revision": 5
+        },
+        {
+          "id": "INV-W24J6Q",
+          "revision": 2
+        },
+        {
+          "id": "INV-W58B84",
+          "revision": 4
+        },
+        {
+          "id": "INV-ZNJ14G",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-0BWK04",
+      "items": [
+        "sha256:312bd7af4c7e3c7f31d1d6bba6f0f93f6445010a75a4c43652af65f3a857eb89"
+      ],
+      "reason": "Examined all seven members after test_leaf_handover_review_rounds.py fixture update on INV-V7M37D; direct leaf-seat loop guarantee holds unchanged.",
+      "revision": 5,
+      "subject": "FAM-83BTBD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0RNK1M",
+      "items": [
+        "sha256:3dec05eb7ac8913dbc93bff7769bb0f0c2b718ae4de1d260a5227d300823ec46"
+      ],
+      "reason": "Removes old non_claude_host_seat_reason symbol from preflight.py __all__; delete-only rename cleanup.",
+      "subject": "hunk:sha256:3dec05eb7ac8913dbc93bff7769bb0f0c2b718ae4de1d260a5227d300823ec46"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+            "content": "sha256:c052c057599a26c06bf796aabf6d9558fe4d0b0e608c35ea36fb011fd29c5e1b",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_sync"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+          },
+          "before": {
+            "blob": "a2b94ccdd08e85cee093e6bade7f8bb6cb0af283",
+            "content": "sha256:082cab09ab7894853bc81c9ca696c927abadbd0192e26fa03ffd051c29b98c62",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_sync"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+          },
+          "id": "RLZ-EX1X7C"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-0T370G",
+      "items": [
+        "sha256:aca585fd316db822d63db1bea0191c354a7a90a64a9d5e250ec4c90d594258a6"
+      ],
+      "reason": "Tightened worktree_sync docstring in registration/worktrees.py while preserving sync_source='repository-default' contract; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-STH8F0"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 2
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 5
+        },
+        {
+          "id": "INV-2DTB4P",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E37XZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-3MWC9J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 6
+        },
+        {
+          "id": "INV-7SXCCJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-8KCFR6",
+          "revision": 1
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 6
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-CBAE78",
+          "revision": 2
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-HB9Z0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 2
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 4
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 3
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 2
+        },
+        {
+          "id": "INV-PY8BDJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 4
+        },
+        {
+          "id": "INV-T15CA9",
+          "revision": 5
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 1
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 5
+        },
+        {
+          "id": "INV-XTE4NE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y5KK6A",
+          "revision": 1
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 5
+        }
+      ],
+      "id": "ROW-1D53D6",
+      "items": [
+        "sha256:3e3a566656c946ec603a45a0fb878dd1bc17333c08a9d9e1092b1ac4a53428e3"
+      ],
+      "reason": "Examined all 28 members after paseo_bridge.mjs header documentation of agent-has-event on INV-2DTB4P; guided-curation in-process guarantee holds unchanged.",
+      "revision": 11,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "content": "sha256:e96961a4cba7011774f7a1b055769e687ac518558768df46b6802128e9e444d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "before": {
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+            "content": "sha256:4b1a287cab1e804b67cc375601e4e00c0eaaa4c18eb6b578999faa0714f62f7d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "id": "RLZ-8907S7"
+        },
+        {
+          "after": {
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:25a6e9a59b28fd2a8c9ed8d1ca50d274561f9e2bf818a7f17cf4e2f099ca192e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_orientation_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "before": {
+            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "content": "sha256:ea06350c08b93e7aea3a52295d75d1f582868ee94280513442d19fa5c80d5960",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_orientation_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "id": "RLZ-MTTNJ1"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-1RXABA",
+      "items": [
+        "sha256:782113595263f758473f7f8da17b298932f91953c4fad074018bc61703359199"
+      ],
+      "reason": "Tightened docstrings in registration/core.py and registration/knowledge.py without changing lazy payload loading or startup collaborators; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-990KQM"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-1S4V0Q",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md after L112 refreshed mcp/certification-profile-v1.json digests for v3.7.0; prose remains current.",
+      "revision": 72,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-25DAZD",
+      "items": [
+        "sha256:46c20232c4d5d7be7f00232534e24f592f0618d526ff3b38a6f30e7ceee0f8b0",
+        "sha256:9dbc153e4aba621b6f5092ef91e7ddc5237359611f74b5861f87f1c5ae286771"
+      ],
+      "reason": "Re-confirmed docs/design/python-test-evidence.md after lines 54-65 were corrected to name both product callers of run_strict_code_quality_gate (gate_staged_code and master_full_check._run_isolated_dagger_full_check via cli/master_full_check.py, cli/verify_master_push.py, and integrate.py local_series_master_full_check_gate) and added those four files to stands_on.",
+      "revision": 7,
+      "subject": "DPD-6ZHCCN"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "before": {
+            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "content": "sha256:639984062a91945c72e53ce7f94d0744a60cc778e06614ec50817906d8b94a7c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "id": "RLZ-GEQTSN"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-2B0MAS",
+      "items": [
+        "sha256:471388bc1797217d340e9c5f61e5dee1911020e74f9decf5e9b10f42a6f872fd"
+      ],
+      "reason": "Tightened core.py tool docstrings without altering launch server definition or Codex/Claude tool allowlists; meaning unchanged.",
+      "revision": 4,
+      "subject": "INV-N9D91D"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0T84PZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-0XMNQZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-2Q8RPR",
+          "revision": 5
+        },
+        {
+          "id": "INV-49E649",
+          "revision": 5
+        },
+        {
+          "id": "INV-656CYW",
+          "revision": 2
+        },
+        {
+          "id": "INV-89A5AN",
+          "revision": 1
+        },
+        {
+          "id": "INV-9ZBTVA",
+          "revision": 1
+        },
+        {
+          "id": "INV-ANKPPE",
+          "revision": 1
+        },
+        {
+          "id": "INV-BEYEV2",
+          "revision": 1
+        },
+        {
+          "id": "INV-D2HZQ8",
+          "revision": 2
+        },
+        {
+          "id": "INV-FYZQK0",
+          "revision": 1
+        },
+        {
+          "id": "INV-G0Y4VR",
+          "revision": 2
+        },
+        {
+          "id": "INV-GSEMMW",
+          "revision": 3
+        },
+        {
+          "id": "INV-HR2JKQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HWAWFT",
+          "revision": 5
+        },
+        {
+          "id": "INV-KTMBMN",
+          "revision": 1
+        },
+        {
+          "id": "INV-MS9BMJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-N5RBFK",
+          "revision": 1
+        },
+        {
+          "id": "INV-WC2EYG",
+          "revision": 1
+        },
+        {
+          "id": "INV-WV1YQE",
+          "revision": 3
+        },
+        {
+          "id": "INV-XN0FG8",
+          "revision": 3
+        },
+        {
+          "id": "INV-YZ45D7",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZGFZXT",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-2H86KM",
+      "items": [
+        "sha256:693614bf920d94eabefa627bb2fd720aaf1e5804c98dcbd17bca7f8db0c922b1"
+      ],
+      "reason": "Examined all 23 members after test_knowledge_reopen.py refusal-format alignment on INV-MS9BMJ; gated leaf-publication guarantee holds unchanged.",
+      "revision": 8,
+      "subject": "FAM-61DY2V"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:d693a08715312cf66e5c09b0d646930b2cae7e1b0a929badb57b52708b0b460e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:48523759112d4d04d034d9970174d6fe3db5a127c0059d8104395f01c9c0bbb2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3NDWBT",
+      "items": [
+        "sha256:6666eb7a75de98f72e738e6f8f7d6ef9c36c7611efd554a17c84155a4dd916f8"
+      ],
+      "reason": "Refreshed lockDigest and profileDigest in mcp/certification-profile-v1.json for v3.7.0 without altering Pyrefly hook or rail execution; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3TMYYC",
+      "items": [
+        "sha256:b368b2d8608248abb79c799c9c2c1eacda46f4c780e9956b726b4edbe14ac086"
+      ],
+      "reason": "Rewords verify_host_seat_preflight docstring in preflight.py to remove raw harness literal; comment hygiene supporting §2.1-harness-exclusion.",
+      "subject": "hunk:sha256:b368b2d8608248abb79c799c9c2c1eacda46f4c780e9956b726b4edbe14ac086"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-3XDG1F",
+      "items": [],
+      "reason": "Confirmed docs/install/pi.md after L112 centralized host_seat exclusion helpers in application/agent_binding.py; Pi install prose remains current.",
+      "revision": 25,
+      "subject": "DPD-2B7PTY"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:d693a08715312cf66e5c09b0d646930b2cae7e1b0a929badb57b52708b0b460e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:48523759112d4d04d034d9970174d6fe3db5a127c0059d8104395f01c9c0bbb2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-KGQVY0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-40AT6R",
+      "items": [
+        "sha256:3874ce745415ab07dbad989e7bf0e5397e730c0e843750209244faa4965ae19a"
+      ],
+      "reason": "Refreshed lockDigest and profileDigest in mcp/certification-profile-v1.json for updated mcp/uv.lock while preserving Dagger Playwright image tag alignment; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-EKZD14"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-45CVQX",
+      "items": [
+        "sha256:1fad2fff6bbf47ed167a0db042ad5554be74d1044d186e319e4d0c6ecee0111c"
+      ],
+      "reason": "Updated knowledge_read raw description summary (367 chars <= 500) and re-authored references 10-13, 22, and 23.",
+      "sources": [
+        {
+          "blob": "968489cde4105258657906317093bc3b382ae2a5",
+          "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/knowledge.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4CPHHZ",
+      "items": [
+        "sha256:44c4ee1bd12a308fef1e16027406baf9ba21ebfb9803cf6cc9ad7793b3fb7055"
+      ],
+      "reason": "Updated preflight.py card prose and reference 1 for agent_binding delegation and unsupported_host_seat_reason rename.",
+      "sources": [
+        {
+          "blob": "ef24beb01a600457e6a5b39c7d6dc23dd27c8303",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/preflight.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/backends/preflight.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c078e1e17d0524aa889e28d07afc5a3cba78c9e5",
+            "content": "sha256:fea5acd7c6fde3aa3b1e25917242f7faace134e1f120a0eb6862e73c970c6aba",
+            "locator": {
+              "kind": "symbol",
+              "name": "_confirm_single_external"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:646120c182c8527dc6ed040b68044431117ab4f04e60d9e9ecdea9cab33365e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_confirm_single_external"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-7577BJ"
+        },
+        {
+          "after": {
+            "blob": "c078e1e17d0524aa889e28d07afc5a3cba78c9e5",
+            "content": "sha256:905840f319425b4343bf12a67f90bcad05b888003173817813daff4144770e21",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_without_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:760f9b92780e0ecb60d61528dd1dc01749e0e832200fafb8fc6be7f591ec4800",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_without_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-JYAD5S"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5GJQFG",
+      "items": [
+        "sha256:ccd00103d16fa14eb8731fa566f300aa83ffffebd376adaba308b7c7f78b7720"
+      ],
+      "reason": "Replaced '(PIDs:' with '(process IDs:' in _confirm_single_external and _evaluate_without_roots diagnostics without changing exclusive seat-binding confirmation; meaning unchanged.",
+      "revision": 6,
+      "subject": "INV-JV7S6Y"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5MPG3K",
+      "items": [
+        "sha256:c1de45f774d52d5427d55d4c418a6ca9926479f60b115a52bc95720503c32425",
+        "sha256:d850b2fdeb8d8a7a21069964056b68fe370d7bbfbfa29fd98d378464b9c8ce7b"
+      ],
+      "reason": "Re-authored references 2 and 4 after advancing refs/heads/main in test_refused_record_landing_writes_nothing; card prose remains accurate.",
+      "sources": [
+        {
+          "blob": "e6e2b6f5075b75836fe0c615f829387d701c7e3b",
+          "path": "mcp/tests/test_integration_refusal_footprint.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_integration_refusal_footprint.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5NKTSB",
+      "items": [
+        "sha256:7ba31d0ee04f890128d17f3103bd2179142a3d025109f88bc0d2a5dfb8af7870"
+      ],
+      "reason": "Documented _knowledge_read_body extraction keeping one _tool_payload call site per public handler and re-authored references 1, 68, 70, and 79.",
+      "sources": [
+        {
+          "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/knowledge.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f7aaa0fc0499bc8f814254f59b26c1fc84f25934",
+            "content": "sha256:8227ef9ce24626d5ec8e8f9e5d799f693369d29b75fe9d86bf7dd8ea5daf701c",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel"
+            },
+            "path": "mcp/tests/test_serving_owner_accounting.py"
+          },
+          "before": {
+            "blob": "050c9b56ec0d4d874877cac32558776def711d5f",
+            "content": "sha256:c465c1c62ea7c826910e57cbb1eda7be3cf41dd3e227f127043aaf75156af6db",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel"
+            },
+            "path": "mcp/tests/test_serving_owner_accounting.py"
+          },
+          "id": "PRF-X8MSAG"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5W4QDZ",
+      "items": [
+        "sha256:d3ccc38dff9833816150a22ce68ee4b90380fc57e982e588480905510a82945c"
+      ],
+      "reason": "Added pipeline_recovery=None to fake _ServingRuntime in test_serving_owner_accounting.py so the recurring-owner proof runs cleanly; invariant meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-0NSFFW"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5W521D",
+      "items": [
+        "sha256:ae059d975d21eb7dd5e1a60fba576509b00f3705e4030ecef90620b6c6bf4fe2"
+      ],
+      "reason": "Declares EXCLUSION_SUPPORTED_HARNESS = 'claude' in application/agent_binding.py directly supporting exclusion_supported_harness() and unsupported_host_seat_exclusion_reason() under the new §2.1-harness-exclusion invariant.",
+      "subject": "hunk:sha256:ae059d975d21eb7dd5e1a60fba576509b00f3705e4030ecef90620b6c6bf4fe2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6GN7J0",
+      "items": [
+        "sha256:4547977e5f39efec85c64c528699f785ef8fb70e99decd85eb73fe283e98bb7b"
+      ],
+      "reason": "Re-authored references 1, 5, 10, 53 (updated knowledge.py:742-842 range), and 73; overview prose remains accurate.",
+      "sources": [
+        {
+          "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:d693a08715312cf66e5c09b0d646930b2cae7e1b0a929badb57b52708b0b460e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:48523759112d4d04d034d9970174d6fe3db5a127c0059d8104395f01c9c0bbb2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-6X7YMA",
+      "items": [
+        "sha256:a856bdfbb94aecc7c83b1f780f0f1fd84162ffccc098b0560d868eae8e19b62f"
+      ],
+      "reason": "Refreshed lockDigest and profileDigest in mcp/certification-profile-v1.json for v3.7.0 without altering Python 3.14 or uv minor runtime checks; meaning unchanged.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "deferralIds": [
+        "DFR-W0WGK5"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-6YECWX",
+      "items": [
+        "sha256:a1bab4c96ec21a7b51da373f2cfa82112e4c6a899eac663537ec0a13d079ba38"
+      ],
+      "reason": "Confirmed README.md after bumping Status version from 3.6.1 to 3.7.0 and re-deferred DFR-QZ1CS9 onto the new README.md blob because deferred lines 80-82 did not change.",
+      "revision": 39,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:d693a08715312cf66e5c09b0d646930b2cae7e1b0a929badb57b52708b0b460e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:48523759112d4d04d034d9970174d6fe3db5a127c0059d8104395f01c9c0bbb2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DJZTEV"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-8AEYZN",
+      "items": [
+        "sha256:30460a3c065647f5e71266212d48e352ae2be485377a075481ff8fc1fa195f3b"
+      ],
+      "reason": "test_l2_it2_coherence.py remains registered in REPOSITORY_TEST_INPUT_CONSUMERS with canonical profileDigest; lockDigest values moved solely because L112 bumped mcp/uv.lock from 3.6.1 to 3.7.0 under INV-JFXH4G; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-8BG44C",
+      "items": [
+        "sha256:2d704ab0516b9bbc97f0e2d365eed99f34e0cac5efd9a55c6fb39b22385dec61",
+        "sha256:37a63020a00f43ecc5a1943e11780f98fd371d854590fb73b6e492c4ae7c6722",
+        "sha256:81a81a86d162d993bd8fd854c45aa270d1888d0688c9451dbbdc2484139d028e",
+        "sha256:c1761c90a1fed7d404d2cfab415e4863388d8b2c8fc5762725bc6c0dbafaafda"
+      ],
+      "reason": "Refreshed reference 1 anchor after routing settings write through user_settings_path_for_write(); fixture card prose remains accurate.",
+      "sources": [
+        {
+          "blob": "a6553dd2549c983cc5b95ba738b08eac2b8d918b",
+          "path": "mcp/tests/curation_pipeline_repair_fixtures.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/curation_pipeline_repair_fixtures.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8F2NDM",
+      "items": [],
+      "reason": "Refreshed reconsider_on anchor link 6 on _confirm_single_external after L112 reworded '(PIDs:' to '(process IDs:' at line 277 without changing decision meaning.",
+      "revision": 3,
+      "subject": "DEC-EMAXB9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:25a6e9a59b28fd2a8c9ed8d1ca50d274561f9e2bf818a7f17cf4e2f099ca192e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_orientation_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "before": {
+            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "content": "sha256:ea06350c08b93e7aea3a52295d75d1f582868ee94280513442d19fa5c80d5960",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_orientation_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "id": "RLZ-FK555Z"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-8HP2MB",
+      "items": [
+        "sha256:59d69d223971934dfb7310d4c6606105b412c460ede6e89fadf04a1043b97550"
+      ],
+      "reason": "Tightened orientation tool docstrings in core.py while continuing to use exclusively public mcp 2.3.0 SDK APIs; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-RX14F5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9S98B4",
+      "items": [
+        "sha256:43d515e400d97be88b5b6fbef7a9558a5ef9cafbc2247914030e30307f923146"
+      ],
+      "reason": "Added EXCLUSION_SUPPORTED_HARNESS, exclusion_supported_harness, and unsupported_host_seat_exclusion_reason prose and citation to the card.",
+      "sources": [
+        {
+          "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
+          "path": "mcp/src/agents_remember/application/agent_binding.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/agent_binding.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AC7416",
+      "items": [
+        "sha256:2c1a65d31655e62878c5a94faee80c7f253dfe49ac777b143ead20b42e17e47c"
+      ],
+      "reason": "Updated registration overview for tightened knowledge_read/task_doc descriptions, TaskDocReviewInput six-field + extra='allow' boundary, and _knowledge_read_body line numbers.",
+      "sources": [
+        {
+          "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+          "path": "mcp/src/agents_remember/mcp/registration/core.py"
+        },
+        {
+          "blob": "968489cde4105258657906317093bc3b382ae2a5",
+          "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+        },
+        {
+          "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+          "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+        },
+        {
+          "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+          "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c078e1e17d0524aa889e28d07afc5a3cba78c9e5",
+            "content": "sha256:905840f319425b4343bf12a67f90bcad05b888003173817813daff4144770e21",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_without_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:760f9b92780e0ecb60d61528dd1dc01749e0e832200fafb8fc6be7f591ec4800",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_without_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-G65852"
+        },
+        {
+          "after": {
+            "blob": "c078e1e17d0524aa889e28d07afc5a3cba78c9e5",
+            "content": "sha256:fea5acd7c6fde3aa3b1e25917242f7faace134e1f120a0eb6862e73c970c6aba",
+            "locator": {
+              "kind": "symbol",
+              "name": "_confirm_single_external"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:646120c182c8527dc6ed040b68044431117ab4f04e60d9e9ecdea9cab33365e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_confirm_single_external"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-ZS6QZE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ARJP8C",
+      "items": [
+        "sha256:8e64a2a410ae049a1b83936f9baf8b936c97ffb0778ac4394ac4bbfa2b37f836"
+      ],
+      "reason": "Replaced '(PIDs:' with '(process IDs:' in two role_launch_confirmation.py error messages without altering detached seat-record exclusion or create-mode settle behavior; meaning unchanged.",
+      "revision": 2,
+      "subject": "INV-BT54AJ"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0NSFFW",
+          "revision": 1
+        },
+        {
+          "id": "INV-1F0XGE",
+          "revision": 1
+        },
+        {
+          "id": "INV-3XG15P",
+          "revision": 1
+        },
+        {
+          "id": "INV-84PT5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-AD1MRN",
+          "revision": 1
+        },
+        {
+          "id": "INV-BMZ47D",
+          "revision": 2
+        },
+        {
+          "id": "INV-BY8XBH",
+          "revision": 1
+        },
+        {
+          "id": "INV-D0551J",
+          "revision": 3
+        },
+        {
+          "id": "INV-FKE909",
+          "revision": 2
+        },
+        {
+          "id": "INV-GDTTHF",
+          "revision": 1
+        },
+        {
+          "id": "INV-GP90VQ",
+          "revision": 2
+        },
+        {
+          "id": "INV-H9TEKD",
+          "revision": 1
+        },
+        {
+          "id": "INV-RGGEX3",
+          "revision": 1
+        },
+        {
+          "id": "INV-RJWTW8",
+          "revision": 1
+        },
+        {
+          "id": "INV-RQNDH6",
+          "revision": 2
+        },
+        {
+          "id": "INV-S8GHB9",
+          "revision": 1
+        },
+        {
+          "id": "INV-TMY6DW",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-B0F9ED",
+      "items": [
+        "sha256:8b53edc9366cdee24cc3aeb9640937d7160a8a28e34e69732a29870e9dc044d8"
+      ],
+      "reason": "Examined all 17 members after test_serving_owner_accounting.py fake-runtime fix on INV-0NSFFW; paced dashboard background-work guarantee holds unchanged.",
+      "revision": 5,
+      "subject": "FAM-CAG581"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "content": "sha256:e96961a4cba7011774f7a1b055769e687ac518558768df46b6802128e9e444d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "before": {
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+            "content": "sha256:4b1a287cab1e804b67cc375601e4e00c0eaaa4c18eb6b578999faa0714f62f7d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "id": "RLZ-TTEVYQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-B6T9WF",
+      "items": [
+        "sha256:183283e31b3f3b1fa97bedd2569f00c27091a8f43b7005023b0d5f3f7da7dbcf"
+      ],
+      "reason": "Tightened knowledge_read docstring to 367 raw chars within role byte budgets while preserving all 12 views, optional memoryRoot, nullable compact, and zero added parameters; meaning unchanged.",
+      "revision": 5,
+      "subject": "INV-KTGZFV"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e00678560f042bb5142feff38080c39c69ed78cb",
+            "content": "sha256:a4d95724dfbcf010a3c8d7fe77f6a327a8d202a0900ab6fe6bbd06665079ebbf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+          },
+          "before": {
+            "blob": "ab2c3079fa0dfbb319903446c1c65e6af771f3d2",
+            "content": "sha256:9e80d813f4b5829ba70925379451d5f279370734e3d37e043046b2c371307e1d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+          },
+          "id": "RLZ-RN18BC"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-BHXGCG",
+      "items": [
+        "sha256:0b268c0eb6cf7bce84156c6e6fe22b76e17b2cf02147f2e6abdac9a429a03c43"
+      ],
+      "reason": "Documented agent-has-event in cli/paseo_bridge.mjs header comments matching existing agentHasEvent implementation; foreground observer attach/resume/archive meaning unchanged.",
+      "revision": 2,
+      "subject": "INV-2DTB4P"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-32YB23",
+          "revision": 1
+        },
+        {
+          "id": "INV-7VSV2E",
+          "revision": 1
+        },
+        {
+          "id": "INV-FM7P08",
+          "revision": 2
+        },
+        {
+          "id": "INV-KTGZFV",
+          "revision": 5
+        },
+        {
+          "id": "INV-TT65V5",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-BJ4HG5",
+      "items": [
+        "sha256:b7da86be65320afbf9b636e974ed532297c328928db70b84a46dd853c25fae61"
+      ],
+      "reason": "Examined all five members after knowledge_read docstring tightening on INV-KTGZFV; bounded knowledge_read query guarantee holds unchanged.",
+      "revision": 3,
+      "subject": "FAM-ZPQR9K"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-BJFAD9",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "Refreshed moved/stale reference anchors only; card prose on canonical profileDigest and lockDigest remains accurate.",
+      "sources": [
+        {
+          "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CK10S6",
+      "items": [
+        "sha256:a46c36d357ae9b6b629313ec533bf06616dfad167daeb436cbb53cbf2fdbd5fb"
+      ],
+      "reason": "Re-authored references 25, 31, and 37 after updating line 263 refusal-format assertion; card prose remains accurate.",
+      "sources": [
+        {
+          "blob": "551518493876a801a60616e38b6ad679a15d3c08",
+          "path": "mcp/tests/test_knowledge_reopen.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_reopen.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CS3K78",
+      "items": [
+        "sha256:e2fd6554c7848563004e6e367823881ffa129bca98bcb1f793cd69c1fbbfd7a1"
+      ],
+      "reason": "Re-authored reference 14 after v3.7.0 version.py update; overview prose remains accurate.",
+      "sources": [
+        {
+          "blob": "2b0f5551b5bbf6a1411d4d836c6d03ca017515d8",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D1NTGF",
+      "items": [
+        "sha256:67d7fdbd89f0ff7f98b9c40ccad732f4d9f05e2da9e0344b3a7e2b240290b39e"
+      ],
+      "reason": "Re-authored references 15, 23, 25, 33, and 34 after advancing refs/heads/main and splitting route/gate unreadable-pair assertions; card prose remains accurate.",
+      "sources": [
+        {
+          "blob": "f804dc7acaa83dbc8b95c7b83a7c96323d879375",
+          "path": "mcp/tests/test_knowledge_gate_routes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_gate_routes.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-D60K0V",
+      "items": [
+        "sha256:b51e6b4f61dcadb6e212341ecc26d6bbecc7902d3ceff2403527c1ef92aa9293"
+      ],
+      "reason": "Refreshed stale reference anchors only; MCP package overview prose remains accurate.",
+      "sources": [
+        {
+          "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "e00678560f042bb5142feff38080c39c69ed78cb",
+          "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+        },
+        {
+          "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
+          "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+        },
+        {
+          "blob": "b610d2bf177ccdb1fa04af00b6735b16e65b6dcd",
+          "path": "mcp/src/agents_remember/cli/pipeline/options.py"
+        },
+        {
+          "blob": "c078e1e17d0524aa889e28d07afc5a3cba78c9e5",
+          "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+        },
+        {
+          "blob": "c041bef2baac47b7848cc68c6d8642f63ab5d46c",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DB58S8",
+      "items": [
+        "sha256:1b3b4529890bee48073f73b31ea8249fd7bc5cc63936f86837d3f9bfa601e6ba"
+      ],
+      "reason": "Delegates preflight.SUPPORTED_HOST_SEAT_HARNESS to agent_binding.exclusion_supported_harness(); constant delegation supporting §2.1-harness-exclusion.",
+      "subject": "hunk:sha256:1b3b4529890bee48073f73b31ea8249fd7bc5cc63936f86837d3f9bfa601e6ba"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "content": "sha256:20bcf2d2d7f2bd0bae949abb3e0977f4d294566eaa7a6493a0cd4a6113651a1a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "content": "sha256:58f55d781d67ab18246081438d2f470ebb5e0a3fe6afe394407cafb28a870efc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "c041bef2baac47b7848cc68c6d8642f63ab5d46c",
+            "content": "sha256:933d03ec21cb9b52d810ac1a4dd6f4d5e6be7176e2d57814a8dce526d02204a6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "faee4cf43ddb8228ebd30b4323b82cce22a769b6",
+            "content": "sha256:3bc13bd2e51d8019e7c88dcc82ff67644f2eaf7a170b69db734f249cfbd97d85",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "c041bef2baac47b7848cc68c6d8642f63ab5d46c",
+            "content": "sha256:933d03ec21cb9b52d810ac1a4dd6f4d5e6be7176e2d57814a8dce526d02204a6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "faee4cf43ddb8228ebd30b4323b82cce22a769b6",
+            "content": "sha256:3bc13bd2e51d8019e7c88dcc82ff67644f2eaf7a170b69db734f249cfbd97d85",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-DMFMCV",
+      "items": [
+        "sha256:88bc4b0677b4045a250dbaa32312d922a79219e1dfdfed15bfb78e558807d933"
+      ],
+      "reason": "Bumped package version to 3.7.0 in mcp/pyproject.toml and mcp/uv.lock while preserving mcp>=2.3.0,<3 and resolved 2.x release; meaning unchanged.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DN8P9C",
+      "items": [
+        "sha256:6a1038c23c6e3116383433e2bdb6bc6cce0174282a7b347c129027aff723523d"
+      ],
+      "reason": "Updated factory.py card prose and reference 1 from non_claude_host_seat_reason to unsupported_host_seat_reason.",
+      "sources": [
+        {
+          "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/factory.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/backends/factory.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
+            "content": "sha256:b93837a47b92e55efd33a90025a6408e7958e9c6cf74ee45fc824e196a037368",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "before": {
+            "blob": "3a0916022482590b426ed44e46b016e60d840bf4",
+            "content": "sha256:d6d4e9fc8191c03a2ac9304c4e34da7ae5b58cf16e002550d1d9a34cec6e9877",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "id": "RLZ-5R1WWT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-DY8D7W",
+      "items": [
+        "sha256:3b34b35339b4af392bbc44a203f88620093a01b06259f07f364b128582257ac9"
+      ],
+      "reason": "Updated README.md Status version from 3.6.1 to 3.7.0 matching mcp/pyproject.toml with zero release-candidate phrasing; meaning unchanged.",
+      "revision": 4,
+      "subject": "INV-MG3HK1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EE5V4F",
+      "items": [
+        "sha256:eb6be21f3b86004bc3cada5fcd6c2edc5b9202016548ec9bb2bd12cb568680bc"
+      ],
+      "reason": "Advances refs/heads/main to merge_tip in test_knowledge_gate_routes.py fixture setup so post-merge hand-closed refusal reaches the knowledge gate.",
+      "subject": "hunk:sha256:eb6be21f3b86004bc3cada5fcd6c2edc5b9202016548ec9bb2bd12cb568680bc"
+    },
+    {
+      "considered": [
+        "FAM-61DY2V"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-EETFP0",
+      "items": [
+        "sha256:59abb064f614fbf2bb8edd72853031a6c881adfe2330b199d6fe08f2d870eb5e"
+      ],
+      "reason": "Refines R22.6-anchor-path admission for non-source onboarding cards independently of FAM-61DY2V leaf-publication transaction guarantees.",
+      "revision": 1,
+      "subject": "membership:INV-N7DACC"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EXXYJ9",
+      "items": [
+        "sha256:50c62f63f587553dc8c8f2399a563039c02c0b56860a300ca27a05fa5656b751"
+      ],
+      "reason": "Documented _is_anchored_memory_only_doc admission under R22.6-anchor-path and re-authored references 3, 4, and 7.",
+      "sources": [
+        {
+          "blob": "63fd82c3a9c53c70f7fe577e82a83e750d201b07",
+          "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_references.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/knowledge_validator/rules_references.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
+            "content": "sha256:6621f82adf2242b89c12e9036b76b619062922ca3ab81a33d9056eedd31cf206",
+            "locator": {
+              "kind": "symbol",
+              "name": "opening_first_message_id"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:d0f5978048d0cb8d6386cbecfc8ec3972966df2af23ef2fe7d96d79e0ec670db",
+            "locator": {
+              "kind": "symbol",
+              "name": "opening_first_message_id"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-XFYPG4"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-FWHXSH",
+      "items": [
+        "sha256:82c4ec97a1c34a7a5419c4c8cda801a061e527dd4b789e0d782ae053420e1e5d"
+      ],
+      "reason": "Reworded opening_first_message_id docstring in cli/paseo_launch.py to remove forbidden package/bridge literals while keeping pinned Paseo 0.17.4 inspection attribution; meaning unchanged.",
+      "revision": 3,
+      "subject": "INV-0TCWT9"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-002A1G",
+          "revision": 1
+        },
+        {
+          "id": "INV-1Q4W04",
+          "revision": 1
+        },
+        {
+          "id": "INV-7DMXZ3",
+          "revision": 4
+        },
+        {
+          "id": "INV-AFTG56",
+          "revision": 2
+        },
+        {
+          "id": "INV-N9D91D",
+          "revision": 4
+        },
+        {
+          "id": "INV-VKTCC4",
+          "revision": 1
+        },
+        {
+          "id": "INV-WT3VCM",
+          "revision": 1
+        },
+        {
+          "id": "INV-YDDMGJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-FXSWNC",
+      "items": [
+        "sha256:f5b1713baabdcdc5e886ca8084e7d3dfc292c91123bfa331b9d8a6b6189677be"
+      ],
+      "reason": "Examined all eight members after core.py docstring tightening on INV-N9D91D; launch-choice resolution guarantee holds unchanged.",
+      "revision": 6,
+      "subject": "FAM-N17BB4"
+    },
+    {
+      "considered": [
+        "FAM-QDEPNF",
+        "FAM-N6S3XT"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-FYCNS2",
+      "items": [
+        "sha256:a029cfaa471ab016d1296b22cdb73a2b989b0410d3cb8e88b4fc907ab11eff2c"
+      ],
+      "reason": "Governs static RULE6_MODULES harness-name hygiene across exclusion helpers and launch diagnostics rather than changing FAM-QDEPNF per-launch exclusion policy or FAM-N6S3XT seat-identity guarantees.",
+      "revision": 1,
+      "subject": "membership:INV-TYCH7W"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FZ1C5Q",
+      "items": [
+        "sha256:0f4715f3356a8c7c0458f808a6af03d3ecb1ef956a8d7a03e9d8971d65870d82",
+        "sha256:855f301e76d842106e2bcb6e24cfdbc7fb475d0044c1249f71a9ea2528626de8",
+        "sha256:ac7d27e7e663af3b132e7fb84d9bfdccba38f8701d910ab7f001763dfa16440f",
+        "sha256:bb765c64ca6b37b6267a8a5b5386ee2d2790c6c272313295f7fbf85713b601e9"
+      ],
+      "reason": "Re-authored reference 1 after unsupported_host_seat_reason import update; test card prose remains accurate.",
+      "sources": [
+        {
+          "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+          "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_review_repair.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c041bef2baac47b7848cc68c6d8642f63ab5d46c",
+            "content": "sha256:36ef5bcfd1a98648a5e58fe222749a1697cebbd9b74fa96111ff2ac96a8c225b",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "faee4cf43ddb8228ebd30b4323b82cce22a769b6",
+            "content": "sha256:9355b873aa0ae3d63d7574b9c57396abb2820a0283ac514cd52a7ba2eb1e114f",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-7M3P2R"
+        },
+        {
+          "after": {
+            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "content": "sha256:999488a01529ffe522c06e25742d666165ffbbdcf97a28763f504bf21091dbc6",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "content": "sha256:51a4ca1d57012b5bb708b093f9cffd533cb95c5849b7ceed9a92c8444038aea5",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-A4TZZ0"
+        },
+        {
+          "after": {
+            "blob": "2b0f5551b5bbf6a1411d4d836c6d03ca017515d8",
+            "content": "sha256:fb4d4d376431fac3d4bfc0bf03d2f8c10d37ac1cf6243b3df9407236ec57a47d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "before": {
+            "blob": "53aa11149df206d6791a5c3a05ed8f50de5fc14c",
+            "content": "sha256:03564d1b17646f248210b812828b05627a27692db8f86a68cf202c03b98cf404",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "id": "RLZ-YGKGJR"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-HF4QG5",
+      "items": [
+        "sha256:6f2df94b34c0fe229e7f73649ac06667455667caa17dab9be554018ad914a170"
+      ],
+      "reason": "Bumped package version cleanly from 3.6.1 to 3.7.0 across mcp/pyproject.toml, mcp/uv.lock, and kernel/primitives/version.py so all three report identical version 3.7.0; meaning unchanged.",
+      "revision": 4,
+      "subject": "INV-BQFZCR"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "804be4fa470297ca5bb160877eeff8e5b096a3fc",
+            "content": "sha256:96f098cb9b154eff4214fae6eb9b1ff7c80913ededfac1116509761f30219498",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_reviewer_binding_opens_repairs_and_preserves_sealed_round_limits"
+            },
+            "path": "mcp/tests/test_leaf_handover_review_rounds.py"
+          },
+          "before": {
+            "blob": "c76a06f881a62f89253d23e7da5292ef78691947",
+            "content": "sha256:aaad0c73da094948840606a6cfe074cc7b3132f6764c609fbbcd558d0a510466",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_reviewer_binding_opens_repairs_and_preserves_sealed_round_limits"
+            },
+            "path": "mcp/tests/test_leaf_handover_review_rounds.py"
+          },
+          "id": "PRF-PMEN4W"
+        },
+        {
+          "after": {
+            "blob": "804be4fa470297ca5bb160877eeff8e5b096a3fc",
+            "content": "sha256:5e7e9d508c95e62a70988fc6c4d62893940d2b1006ab0e7829fdfd1eaa015105",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_leaf_handover_review_rounds.py"
+          },
+          "before": {
+            "blob": "c76a06f881a62f89253d23e7da5292ef78691947",
+            "content": "sha256:6e1b71790d47efcabefe63c8e99f3605536a867ac10fc07322b604d7f959527a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_leaf_handover_review_rounds.py"
+          },
+          "id": "RLZ-68PVA6"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-HQ11TB",
+      "items": [
+        "sha256:57a8fc8b793a3a1a08e922dcddf00c121544366f7ca404c8b657adf2d11b24a4"
+      ],
+      "reason": "Added required 'description' field to successor finding fixture in test_leaf_handover_review_rounds.py without altering separate code/memory review-lane semantics; meaning unchanged.",
+      "revision": 5,
+      "subject": "INV-V7M37D"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-J20SD4",
+      "items": [
+        "sha256:780545b5bb02aac68a6c511d1b9812c1a58de3839de19322485c30fa464ef198"
+      ],
+      "reason": "Updated source-checkout fallback version prose from 3.6.1 to 3.7.0 and re-authored references 1 and 2.",
+      "sources": [
+        {
+          "blob": "2b0f5551b5bbf6a1411d4d836c6d03ca017515d8",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/version.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-J3JF62",
+      "items": [],
+      "reason": "Confirmed docs/reference/harnesses.md after L112 reworded inspection comments in cli/paseo_launch.py; harness documentation remains current.",
+      "revision": 22,
+      "subject": "DPD-PYMM5P"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-04TFQ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-5MFB9S",
+          "revision": 2
+        },
+        {
+          "id": "INV-BPDGMZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-BT54AJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-D5BANQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-ET2ZX0",
+          "revision": 1
+        },
+        {
+          "id": "INV-JV7S6Y",
+          "revision": 6
+        },
+        {
+          "id": "INV-S2G66K",
+          "revision": 1
+        },
+        {
+          "id": "INV-VD1BVN",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-JBYMN9",
+      "items": [
+        "sha256:067d12adb8335b3ffc6b538e94f96c65354f69a662af8ef00bc9d3c0733a71fb"
+      ],
+      "reason": "Examined all nine members after diagnostic '(PIDs:' -> '(process IDs:' rewording on INV-BT54AJ and INV-JV7S6Y; bound-seat identity guarantee holds unchanged.",
+      "revision": 6,
+      "subject": "FAM-N6S3XT"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-C9SY1X",
+          "revision": 1
+        },
+        {
+          "id": "INV-EMEW6K",
+          "revision": 2
+        },
+        {
+          "id": "INV-GKNF5W",
+          "revision": 1
+        },
+        {
+          "id": "INV-HFREW1",
+          "revision": 2
+        },
+        {
+          "id": "INV-P8F6BT",
+          "revision": 1
+        },
+        {
+          "id": "INV-XJJ3NX",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZKEF8F",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZKV9B3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-JM0XCX",
+      "items": [
+        "sha256:0131009bc7710a742ae3ac1f01d2f04dc1cb34c36c5c3a8ff5da73a04a9686ca"
+      ],
+      "reason": "Examined all eight members after delegating host_seat exclusion refusal wording from preflight.py to agent_binding.py on INV-ZKEF8F; per-launch product-tool exclusion guarantee holds unchanged.",
+      "revision": 2,
+      "subject": "FAM-QDEPNF"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 2
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 2
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-JZRW5W",
+      "items": [
+        "sha256:2c3afa4e32bac0def49ed451232a6442824b604e7198040d17bc17e942f83cd4"
+      ],
+      "reason": "Examined all seven members after core.py docstring tightening on INV-47NR7E; file-brief delivery and start-notice guarantee holds unchanged.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-KX40BB",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Examined all four members after certification-profile digest refresh on INV-Y2SXDZ; single Python 3.14 runtime guarantee holds unchanged.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:d693a08715312cf66e5c09b0d646930b2cae7e1b0a929badb57b52708b0b460e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:48523759112d4d04d034d9970174d6fe3db5a127c0059d8104395f01c9c0bbb2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KZGD0Z",
+      "items": [
+        "sha256:f41556f1bf981acdf5bf48fe48189550daf6471504037a0031c610386c82e99b"
+      ],
+      "reason": "Renewed mcp/certification-profile-v1.json digests against updated mcp/uv.lock without altering surviving rails or lane catalogs; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "content": "sha256:6f20036674209be20e269f989b83e4a784cf2087681177781dcd87d42a6d51d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "before": {
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:2fc3218d2f8e534320d54b1fab6e79af42d19baa0882252f5cd9e316a3823aa6",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "id": "RLZ-4CGNR7"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MCJSEB",
+      "items": [
+        "sha256:0ea12099749a45be8f1c809cbbb588aa5a54f4c010d9caac1cb5480de981fecc"
+      ],
+      "reason": "TaskDocReviewInput retains RepairDirective publication and StrictBool/StrictInt admission on producerChecksConfirmed/additionalRounds with six explicit fields plus extra='allow' pass-through for downstream review_history validation; meaning unchanged and RLZ-4CGNR7 rationale updated.",
+      "revision": 1,
+      "subject": "INV-FDAR22"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MJZXBT",
+      "items": [
+        "sha256:0fe8f90d5b2318aaab669b049803f66b8d38b28dee81449c530a5169e2f7f08b"
+      ],
+      "reason": "Updated read_ar_files raw character count (301 chars <= 500) and re-authored references 5, 6, 8, and 9.",
+      "sources": [
+        {
+          "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+          "path": "mcp/src/agents_remember/mcp/registration/core.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/core.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MNGC68",
+      "items": [
+        "sha256:f8eb5e820d2cafae2851004faa9a1e3d4b20af2c0972287295712a0970a553b4"
+      ],
+      "reason": "Rewords preflight.py module docstring to remove raw harness literal; comment hygiene supporting §2.1-harness-exclusion.",
+      "subject": "hunk:sha256:f8eb5e820d2cafae2851004faa9a1e3d4b20af2c0972287295712a0970a553b4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
+            "content": "sha256:cab2a910ea160730a411c1fca35fea47e2dbc829a79765f6d603c9fc3b3f5e33",
+            "locator": {
+              "kind": "symbol",
+              "name": "knowledge_read_payload"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "before": {
+            "blob": "4dfee5759c941babada0802c43e18614e706f32a",
+            "content": "sha256:c1bc6f56eaba0b6da03b808ebbf32360d007b8d0f3ae9584ea8012b73e9021fc",
+            "locator": {
+              "kind": "symbol",
+              "name": "knowledge_read_payload"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "id": "RLZ-6MJ03T"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MPKGWH",
+      "items": [
+        "sha256:be875a0b12bca3bfccc9cb894e534886e11ef99a4eacfe7761a6abbe764370cb"
+      ],
+      "reason": "Extracted _knowledge_read_body in mcp/tools/knowledge.py so knowledge_read_payload returns through one _tool_payload call site without altering curation_bundle dispatch or output; meaning unchanged.",
+      "revision": 4,
+      "subject": "INV-4JD2MT"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MPT659",
+      "items": [
+        "sha256:d95d1e5782f586bbebaf1ea15919d09a31a98c9c21081d95dca07fe9f66c4f8d"
+      ],
+      "reason": "Exports unsupported_host_seat_reason in preflight.py __all__; mechanical export alignment for §2.1-harness-exclusion.",
+      "subject": "hunk:sha256:d95d1e5782f586bbebaf1ea15919d09a31a98c9c21081d95dca07fe9f66c4f8d"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-N27RCD",
+      "items": [
+        "sha256:1242e35c8cc498fec448c6528ef8cc78a04db109bcb3a0e490705bb297d4bab5"
+      ],
+      "reason": "Reviewed mcp/tests overview after unit test alignments; test-suite overview prose remains accurate.",
+      "sources": [
+        {
+          "blob": "a6553dd2549c983cc5b95ba738b08eac2b8d918b",
+          "path": "mcp/tests/curation_pipeline_repair_fixtures.py"
+        },
+        {
+          "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+          "path": "mcp/tests/test_curation_pipeline_review_repair.py"
+        },
+        {
+          "blob": "e6e2b6f5075b75836fe0c615f829387d701c7e3b",
+          "path": "mcp/tests/test_integration_refusal_footprint.py"
+        },
+        {
+          "blob": "f804dc7acaa83dbc8b95c7b83a7c96323d879375",
+          "path": "mcp/tests/test_knowledge_gate_routes.py"
+        },
+        {
+          "blob": "551518493876a801a60616e38b6ad679a15d3c08",
+          "path": "mcp/tests/test_knowledge_reopen.py"
+        },
+        {
+          "blob": "54d48ccdaea9e2b69cabdc12029f5cb1d09c9b86",
+          "path": "mcp/tests/test_landing_unreadable_inputs.py"
+        },
+        {
+          "blob": "804be4fa470297ca5bb160877eeff8e5b096a3fc",
+          "path": "mcp/tests/test_leaf_handover_review_rounds.py"
+        },
+        {
+          "blob": "ab3c303def2cc682eec808ea87c3b6339e3e679b",
+          "path": "mcp/tests/test_paseo_catalog.py"
+        },
+        {
+          "blob": "f7aaa0fc0499bc8f814254f59b26c1fc84f25934",
+          "path": "mcp/tests/test_serving_owner_accounting.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ef24beb01a600457e6a5b39c7d6dc23dd27c8303",
+            "content": "sha256:af567fc8e3efc05a0fbd6dfc8b36be9dacc70d9145f91b813c4958490290c2e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "host_seat_exclusion_error"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/preflight.py"
+          },
+          "before": {
+            "blob": "26ed3babf049351e99e18cfd787cada1f65f5b8d",
+            "content": "sha256:d133d29df2f9640db65db167b5be37591422ffe4c60d6d74d68ea612415dc0f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "host_seat_exclusion_error"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/preflight.py"
+          },
+          "id": "RLZ-R4WJCA"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ND7MYG",
+      "items": [
+        "sha256:de37e92cfc77ecbd51f961cae6c38d9702d37deb472ab8b04b356e13fe676ef5"
+      ],
+      "reason": "Renamed preflight.non_claude_host_seat_reason to unsupported_host_seat_reason delegating to agent_binding.unsupported_host_seat_exclusion_reason while keeping host_seat_exclusion_error fail-closed for non-Claude harnesses on pinned Paseo 0.17.4; meaning unchanged.",
+      "revision": 2,
+      "subject": "INV-ZKEF8F"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
+            "content": "sha256:8eb6cee0d6274d0480e45c92d0e99474aa2a69bfccc830bc1aa6d448afd2d257",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "content": "sha256:621bf37ffee23734e96379c5af4ccdbd197ab5e3a8eec8adac8961113d82e398",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-2GJ47Y"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-NQ86QE",
+      "items": [
+        "sha256:65e04a2d2eeed27f2f7ef8b6f49bae015fb6ed0a217e3df2d4f7d9490bc24634"
+      ],
+      "reason": "Reworded two comments in cli/paseo_launch.py to satisfy single-path hygiene without altering extraArgs overlay or confinement semantics; meaning unchanged.",
+      "revision": 2,
+      "subject": "INV-9DMNQS"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-P6F82H",
+      "items": [
+        "sha256:0fd96025dfebb42ad46d4411e3a5535b02e3bd0e282e84356b17dd7fd6cabff4",
+        "sha256:8b4e8ee08f5004194629ab03b32aa298395ccdb98ad3ff1f9f11bcdd2081d94b"
+      ],
+      "reason": "Reviewed test_landing_unreadable_inputs.py after patching _master_history_ownership_check; card prose remains accurate.",
+      "sources": [
+        {
+          "blob": "54d48ccdaea9e2b69cabdc12029f5cb1d09c9b86",
+          "path": "mcp/tests/test_landing_unreadable_inputs.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_landing_unreadable_inputs.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QKG596",
+      "items": [
+        "sha256:68933fc8b78767305c682b469209339e300239b3639ea2ad5d9a6f663127a9f3"
+      ],
+      "reason": "Refreshed stale reference anchor 550 only; application overview prose remains accurate.",
+      "sources": [
+        {
+          "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
+          "path": "mcp/src/agents_remember/application/agent_binding.py"
+        },
+        {
+          "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/factory.py"
+        },
+        {
+          "blob": "ef24beb01a600457e6a5b39c7d6dc23dd27c8303",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/backends/preflight.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-QM1TFV",
+      "items": [],
+      "reason": "Confirmed docs/reference/runtime-layout.md after L112 reworded '(PIDs:' to '(process IDs:' in role_launch_confirmation.py; runtime layout documentation remains current.",
+      "revision": 29,
+      "subject": "DPD-327MNX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QQFFE9",
+      "items": [
+        "sha256:3583bceb422e41fd1971dfe1e307d84bda7a7a848850f41e463d8565a44c7e85"
+      ],
+      "reason": "Updated reference 2 note and lines 197-241 after adding pipeline_recovery=None to the fake _ServingRuntime.",
+      "sources": [
+        {
+          "blob": "f7aaa0fc0499bc8f814254f59b26c1fc84f25934",
+          "path": "mcp/tests/test_serving_owner_accounting.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_serving_owner_accounting.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "551518493876a801a60616e38b6ad679a15d3c08",
+            "content": "sha256:f2597d2d0a3918fb049ce0875cd78cf42f228b96ce8623670cfa790b64d92b9c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_reopened_leaf_writes_its_next_attempt_and_its_history_is_every_file"
+            },
+            "path": "mcp/tests/test_knowledge_reopen.py"
+          },
+          "before": {
+            "blob": "f59fbbe4476cea3c4b5ba7a3bfdb2589a1f567ef",
+            "content": "sha256:8f6110c95b537fefb7947932717f78acfa26df04f6e18b493990747f38d99548",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_reopened_leaf_writes_its_next_attempt_and_its_history_is_every_file"
+            },
+            "path": "mcp/tests/test_knowledge_reopen.py"
+          },
+          "id": "PRF-PX3B3D"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-QVSQ6J",
+      "items": [
+        "sha256:fd016911d561239c0c63928b9d7111823db80f81983c5ea697f6acc69cce8356"
+      ],
+      "reason": "Updated test_knowledge_reopen.py:263 assertion to match current '[knowledge-history-not-closed] <file>:' refusal formatting without altering frozen closeout-history enforcement; meaning unchanged.",
+      "revision": 4,
+      "subject": "INV-MS9BMJ"
+    },
+    {
+      "considered": [
+        "FAM-ZPQR9K",
+        "FAM-0TR1G5"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-QWGZF5",
+      "items": [
+        "sha256:ba17fda6522dae0aa2430ab79d6487b9c52fab1cec3735f3d28fbeab2c5ad208"
+      ],
+      "reason": "Governs cross-role COMPACT_BYTE_BUDGETS ceilings across four registration modules rather than a single tool family's semantic guarantee.",
+      "revision": 1,
+      "subject": "membership:INV-SXGZQN"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RVKFJ4",
+      "items": [
+        "sha256:1a5e6593a63a6e2ada7476c680b5e79ef132466c5ab810777b15f99dfed3b605"
+      ],
+      "reason": "Re-authored references 1-5 and 7 after diagnostic '(PIDs:' -> '(process IDs:' rewording; card prose remains accurate.",
+      "sources": [
+        {
+          "blob": "c078e1e17d0524aa889e28d07afc5a3cba78c9e5",
+          "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_confirmation.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SC5H56",
+      "items": [
+        "sha256:9d54a142300cb5d0525d9c1646a128626b919e952f25a6e34c7f546757d85214"
+      ],
+      "reason": "Advances refs/heads/main in test_knowledge_gate_routes.py fixture setup so the test reaches the intended R22.3-markers gate refusal under landing-target reachability.",
+      "subject": "hunk:sha256:9d54a142300cb5d0525d9c1646a128626b919e952f25a6e34c7f546757d85214"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T0WAWD",
+      "items": [
+        "sha256:f3ff968118994d7a577b18f826a222c922fc8019352fc039dd744ad27e60cb8b"
+      ],
+      "reason": "Updates test_knowledge_gate_routes.py to assert both route-level commit-not-on-landing-target refusal and direct _knowledge_gate_refusal unreadable-pair behavior on converted memory.",
+      "subject": "hunk:sha256:f3ff968118994d7a577b18f826a222c922fc8019352fc039dd744ad27e60cb8b"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T3MSNB",
+      "items": [
+        "sha256:c0642356b01eb7024407de91c67f6e966deb13489d0626abd891284ebff071f4"
+      ],
+      "reason": "Updates test_knowledge_gate_routes.py to assert both route-level commit-not-on-landing-target refusal and direct _knowledge_gate_refusal unreadable-pair behavior on legacy memory.",
+      "subject": "hunk:sha256:c0642356b01eb7024407de91c67f6e966deb13489d0626abd891284ebff071f4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:1ba789759be14ef32ac3cbe14ac1dc2ef4d3b46422f5d1759bc64998ef30fd04",
+            "locator": {
+              "end": 81,
+              "kind": "line_range",
+              "start": 81
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "before": {
+            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "content": "sha256:c264e30e1f78b57b354d8bebd582f85fe39788a72700620eb407210f227616d1",
+            "locator": {
+              "end": 81,
+              "kind": "line_range",
+              "start": 81
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "id": "RLZ-3Y3JWS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-T4K5R3",
+      "items": [
+        "sha256:1de424bb54db409faff454dc9f05d04463c342df94e2007ad3fd6d757eea5182"
+      ],
+      "reason": "Tightened read_ar_files docstring at core.py:81 within role byte budgets while keeping saved-brief and task_context contract substrings; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-47NR7E"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T91S10",
+      "items": [
+        "sha256:0d630d6a4fc12b39a40844cd1b97ba5e95a9a1a26882019791aa8476f1f904d8"
+      ],
+      "reason": "Advances refs/heads/main in test_knowledge_gate_routes.py fixture setup so the test reaches the intended R09-history-rows gate refusal under landing-target reachability.",
+      "subject": "hunk:sha256:0d630d6a4fc12b39a40844cd1b97ba5e95a9a1a26882019791aa8476f1f904d8"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-TET4WY",
+      "items": [
+        "sha256:2c1047872f75d4f2fff1b4997dbb25a156299166281e4965d8a127ac3d166a73"
+      ],
+      "reason": "Refreshed reference 1 anchor after adding required finding description fixture; card prose remains accurate.",
+      "sources": [
+        {
+          "blob": "804be4fa470297ca5bb160877eeff8e5b096a3fc",
+          "path": "mcp/tests/test_leaf_handover_review_rounds.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_leaf_handover_review_rounds.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TFPWTF",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "Updated version references 19, 20, and 21 from 3.6.1 to 3.7.0 and refreshed stale citation anchors.",
+      "sources": [
+        {
+          "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-TPEQRC",
+      "items": [],
+      "reason": "Confirmed docs/FAQ.md after L112 tightened core.py tool descriptions; FAQ claims remain current.",
+      "revision": 21,
+      "subject": "DPD-A3XZ3Q"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-V5F485",
+      "items": [
+        "sha256:8e5dc9f0f72bbf4000d300d99d4e166a60b8b1d44ed370450255656f7009ac0d"
+      ],
+      "reason": "Removes renamed non_claude_host_seat_reason import from factory.py; delete-only cleanup supporting §2.1-harness-exclusion.",
+      "subject": "hunk:sha256:8e5dc9f0f72bbf4000d300d99d4e166a60b8b1d44ed370450255656f7009ac0d"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-VQD47Q",
+      "items": [
+        "sha256:cd7cf66875b6935ecd26c980688eff9d7b8857095583847f39bc4c80751d64bc"
+      ],
+      "reason": "role_launch_confirmation.py::_confirm_single_external changed only the diagnostic wording from '(PIDs: {pids})' to '(process IDs: {pids})' at line 277 to satisfy test_paseo_no_harness_name.py; neither Hermes attachment behavior nor cross-seat misbinding changed, so rejecting attached-only confirmation and Hermes-specific bypasses still holds.",
+      "subject": "reconsider:DEC-EMAXB9#1"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-VXDBQ3",
+      "items": [
+        "sha256:7479f3d1d2b36a17f029c5482182fae2712d2e0199453b61829606ee05eca6d1"
+      ],
+      "reason": "Reviewed options.py card after unsupported_host_seat_reason rename; prose mentions no old symbol name and remains accurate.",
+      "sources": [
+        {
+          "blob": "b610d2bf177ccdb1fa04af00b6735b16e65b6dcd",
+          "path": "mcp/src/agents_remember/cli/pipeline/options.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/pipeline/options.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f7aaa0fc0499bc8f814254f59b26c1fc84f25934",
+            "content": "sha256:8227ef9ce24626d5ec8e8f9e5d799f693369d29b75fe9d86bf7dd8ea5daf701c",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel"
+            },
+            "path": "mcp/tests/test_serving_owner_accounting.py"
+          },
+          "before": {
+            "blob": "050c9b56ec0d4d874877cac32558776def711d5f",
+            "content": "sha256:c465c1c62ea7c826910e57cbb1eda7be3cf41dd3e227f127043aaf75156af6db",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel"
+            },
+            "path": "mcp/tests/test_serving_owner_accounting.py"
+          },
+          "id": "PRF-65X504"
+        },
+        {
+          "after": {
+            "blob": "f7aaa0fc0499bc8f814254f59b26c1fc84f25934",
+            "content": "sha256:8227ef9ce24626d5ec8e8f9e5d799f693369d29b75fe9d86bf7dd8ea5daf701c",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel"
+            },
+            "path": "mcp/tests/test_serving_owner_accounting.py"
+          },
+          "before": {
+            "blob": "050c9b56ec0d4d874877cac32558776def711d5f",
+            "content": "sha256:c465c1c62ea7c826910e57cbb1eda7be3cf41dd3e227f127043aaf75156af6db",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel"
+            },
+            "path": "mcp/tests/test_serving_owner_accounting.py"
+          },
+          "id": "RLZ-F905SV"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-W18R2S",
+      "items": [
+        "sha256:e49f70ac0ce42d72cbb4b4eb22c732485c105c08928c6efba4e93b376a8a3757"
+      ],
+      "reason": "Added pipeline_recovery=None alongside existing usage_read=None on the fake _ServingRuntime in test_serving_owner_accounting.py; invariant meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-85Z94Y"
+    },
+    {
+      "considered": [
+        "FAM-Q20PAQ",
+        "FAM-ZPQR9K"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-X5TY4Z",
+      "items": [
+        "sha256:c791ebfe68959f2e1664909f086f09a41e170a1f196728957634de86cf35ae52"
+      ],
+      "reason": "Governs static header, comment-hygiene, and _tool_payload call-site conformance across three unrelated modules with no shared joint semantic guarantee.",
+      "revision": 1,
+      "subject": "membership:INV-T5WFR4"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-X7582G",
+      "items": [
+        "sha256:29c51d940e0a19eacbe0bfcd6d832e31cae2718e717bd3d5a7a9c6206f0aa02e",
+        "sha256:94112d1cacfc8404a36ef74122a48d284adc0b6b7e3e6f986278c20fc797efc9",
+        "sha256:9de36a281d81f97865b482458d254f2c257bff812a0a9fe1b1bc9e2526862440",
+        "sha256:c8f98c3a08c7192ccb1696beb61856371fd8078bbd0d6db5ebc98384ae4f9d4f"
+      ],
+      "reason": "Refreshed reference 1 line range after SimpleNamespace(role=...) stub fix; card prose remains accurate.",
+      "sources": [
+        {
+          "blob": "ab3c303def2cc682eec808ea87c3b6339e3e679b",
+          "path": "mcp/tests/test_paseo_catalog.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_paseo_catalog.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "before": {
+            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "content": "sha256:639984062a91945c72e53ce7f94d0744a60cc778e06614ec50817906d8b94a7c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "id": "RLZ-1HMR42"
+        },
+        {
+          "after": {
+            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+            "content": "sha256:9d9c60c4af7be5c5f47eabb3b9fadafbfe61b8f801736c07330db9b45dccec1a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+          },
+          "before": {
+            "blob": "a2b94ccdd08e85cee093e6bade7f8bb6cb0af283",
+            "content": "sha256:025cd73c3787c2534e7365684264f0ca2b09f52f3690ccd6be5609f646656a93",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+          },
+          "id": "RLZ-6CYDPZ"
+        },
+        {
+          "after": {
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "before": {
+            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "content": "sha256:fc2efe3ce911378bc1ecfe692487aba4a083edca2959bec6fed3e28b3f621c33",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "id": "RLZ-9NQ3DF"
+        },
+        {
+          "after": {
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "before": {
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+            "content": "sha256:6d6146a8141502a12c30c50d46c8257162f774aafe5599299e48eef1d74f663f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "id": "RLZ-GDNVPK"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-XP3M6S",
+      "items": [
+        "sha256:a47dcd407786432d0a3d0b8e858b778678c9f47cbd47e6b66ccee8c7ad41ece5"
+      ],
+      "reason": "All four tightened registration files (core.py, knowledge.py, tasks.py, worktrees.py) keep descriptions well below 500 raw characters while preserving pinned contract substrings and docs pointers; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-06MGX9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-YNCPVC",
+      "items": [
+        "sha256:09b7e047fdb9c67da18efeaa513c63e4e0a1eed45eb7e586c0a7e9fdfffde4b6"
+      ],
+      "reason": "Reviewed memory_quality overview after _is_anchored_memory_only_doc addition; file-level detail belongs in rules_references.py card and overview remains accurate.",
+      "sources": [
+        {
+          "blob": "63fd82c3a9c53c70f7fe577e82a83e750d201b07",
+          "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_references.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YXVVRW",
+      "items": [
+        "sha256:d8aa305c9b62f69cd4c081015d1230d95bbae68c5d922a2a3ba0c27723d9b27e"
+      ],
+      "reason": "Updates factory.py import from non_claude_host_seat_reason to unsupported_host_seat_reason; mechanical import rename supporting §2.1-harness-exclusion.",
+      "subject": "hunk:sha256:d8aa305c9b62f69cd4c081015d1230d95bbae68c5d922a2a3ba0c27723d9b27e"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:293b0461594aaea8a44683bf70bd7f4897a5fef3f0e4c0a33677f605f61a24a9",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:fe569dbbb3bedb914f6f94506254824f7c58c0e8eafc1bd0eb18b5a8daeb8b2e",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:83621363ab8a430ff930844693f3e274baee292b12e36859aff999bc1b8082b9",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:3c05b46aec37e73f11b7e2849989e83139ff047128fd236774545d2956755311",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-Z3F40G",
+      "items": [
+        "sha256:c00cf220ae145f3e5b9d3d7eb0db4c1cbf512e9d9a36fc2304a2565db767f161"
+      ],
+      "reason": "Regenerated all 28 rail lockDigest values and canonical profileDigest in mcp/certification-profile-v1.json via repository_profile_digest after mcp/uv.lock changed for v3.7.0; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:293b0461594aaea8a44683bf70bd7f4897a5fef3f0e4c0a33677f605f61a24a9",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+            "content": "sha256:fe569dbbb3bedb914f6f94506254824f7c58c0e8eafc1bd0eb18b5a8daeb8b2e",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ZDBEBE",
+      "items": [
+        "sha256:11cb91634d1c225478ff192741644c334accb001e1491ea553be0453793988eb"
+      ],
+      "reason": "Recomputed canonical profileDigest in mcp/certification-profile-v1.json after v3.7.0 lockDigest refresh while preserving exact declared test consumers and configurationDigest; meaning unchanged.",
+      "revision": 5,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZE6RS8",
+      "items": [
+        "sha256:ea7f804e8851c78b7c8e858b598e07abd4773129236e53079b46fc034da8fdc8"
+      ],
+      "reason": "Updated worktree_sync raw description count (257 chars <= 500) and re-authored references 2, 11, 13, and 14.",
+      "sources": [
+        {
+          "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+          "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/worktrees.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c041bef2baac47b7848cc68c6d8642f63ab5d46c",
+            "content": "sha256:933d03ec21cb9b52d810ac1a4dd6f4d5e6be7176e2d57814a8dce526d02204a6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "faee4cf43ddb8228ebd30b4323b82cce22a769b6",
+            "content": "sha256:3bc13bd2e51d8019e7c88dcc82ff67644f2eaf7a170b69db734f249cfbd97d85",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "content": "sha256:20bcf2d2d7f2bd0bae949abb3e0977f4d294566eaa7a6493a0cd4a6113651a1a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "content": "sha256:58f55d781d67ab18246081438d2f470ebb5e0a3fe6afe394407cafb28a870efc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ZF5VKS",
+      "items": [
+        "sha256:a7e6fe79bec8c98d95a7c073532e62327ce4cf913ad7ad2a27ecc6f1810faf43"
+      ],
+      "reason": "Bumped agents-remember-mcp from 3.6.1 to 3.7.0 in mcp/pyproject.toml and regenerated mcp/uv.lock via uv lock --offline with zero dependency-range drift; meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZK2KDK",
+      "items": [
+        "sha256:045f7fa2b3fa5dc5a1a9607ea5fdc3a9a88da2387eb8d04b5d8d6445e80dcbc2"
+      ],
+      "reason": "Re-authored reference 13 on opening_first_message_id after single-path comment cleanup; card prose remains accurate.",
+      "sources": [
+        {
+          "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
+          "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_launch.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZQJC26",
+      "items": [
+        "sha256:0b92c8454555fb9fae143fd0bcde8a3b9e9883099722e03d5c0de87cb408a482"
+      ],
+      "reason": "Updated tasks.py card for compact _TASK_DOC_TOOL_DESCRIPTION (:84, 234 chars), lifecycle_finalize_task (:71), and TaskDocReviewInput six-field + extra='allow' schema.",
+      "sources": [
+        {
+          "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+          "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/tasks.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ZQMVGY",
+      "items": [],
+      "reason": "Confirmed docs/reference/repository-certification-profile.md after L112 bumped mcp/pyproject.toml to 3.7.0 and refreshed mcp/certification-profile-v1.json digests; profile documentation remains current.",
+      "revision": 34,
+      "subject": "DPD-FR0VZP"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:a3b7523083d36817cbf6f48a3e16b1b99400328d779b09f866168e9efc500b82",
+      "record": "DEC-EMAXB9",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-22T13:34:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L112",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122212-0001-4000-8000-261112000112",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:12058472f6ce63408ed10ebe733d0d78a85d439b139957e3c332f490e3bc19cb",
+      "record": "DPD-2B7PTY",
+      "revision": 25,
+      "writer": {
+        "at": "2026-12-22T13:34:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L112",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122212-0001-4000-8000-261112000112",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:937dd42e603f2b2c56897205754fd36c0c61ba936dc154c600d623ea487993b5",
+      "record": "DPD-327MNX",
+      "revision": 29,
+      "writer": {
+        "at": "2026-12-22T13:34:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L112",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122212-0001-4000-8000-261112000112",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d2ca6d89f5faec793e396374093d4feee00d8d60631d8d64ec021f0819ec2a6e",
+      "record": "DPD-6ZHCCN",
+      "revision": 7,
+      "writer": {
+        "at": "2026-12-22T14:24:57+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L112",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122212-0001-4000-8000-261112000112",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6015469b825892e4aa91ad56f02c36a6f7060c25c6ef63b975871f25ffe3f0f9",
+      "record": "DPD-78737N",
+      "revision": 72,
+      "writer": {
+        "at": "2026-12-22T13:34:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L112",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122212-0001-4000-8000-261112000112",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:1592d1f52306a667c7f8acc36807e519f78380f641891f623b552156b5f4b51b",
+      "record": "DPD-A3XZ3Q",
+      "revision": 21,
+      "writer": {
+        "at": "2026-12-22T13:34:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L112",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122212-0001-4000-8000-261112000112",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:3c51e32ba5c0baab16267ef5778c3a42026eafa6f012e2f873aa23cae2704f2b",
+      "record": "DPD-CZBR1Q",
+      "revision": 39,
+      "writer": {
+        "at": "2026-12-22T13:34:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L112",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122212-0001-4000-8000-261112000112",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:2b385ad646a9ddd9978d2fee40ae818645906f8949a8f42c329f8f3c3ac2aef7",
+      "record": "DPD-FR0VZP",
+      "revision": 34,
+      "writer": {
+        "at": "2026-12-22T13:34:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L112",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122212-0001-4000-8000-261112000112",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:114e1fa928f5d1ddc218b218c4fe37a6d1241d927685cd9388ee895cb61a9088",
+      "record": "DPD-PYMM5P",
+      "revision": 22,
+      "writer": {
+        "at": "2026-12-22T13:34:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L112",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122212-0001-4000-8000-261112000112",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:641119ac93a1cc46fd95129c332b98781244fcf69f667a6298b1d8e1b6e87e42",
+      "record": "INV-N7DACC",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T13:34:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L112",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122212-0001-4000-8000-261112000112",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e7e33c46b5f6e8cddd2b63a975754dc2b81ddc8a48ff0dc8e934cb0a842fd981",
+      "record": "INV-SXGZQN",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T13:34:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L112",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122212-0001-4000-8000-261112000112",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:876cc033244ab0200f3f4128de851b6143f4d2d89b48f17bf6e2177a00e6f06f",
+      "record": "INV-T5WFR4",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T13:34:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L112",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122212-0001-4000-8000-261112000112",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d7ea6562af8c2340e5e17729e8a893a76ac1c03524ae6fef45eb3faa9334ddc7",
+      "record": "INV-TYCH7W",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T13:34:41+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L112",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122212-0001-4000-8000-261112000112",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

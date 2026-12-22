@@ -201,12 +201,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac83299d9d3037c91b21a3dc5cb939646aa6a01f",
+            "blob": "930ef972a8c091d003262ddcc77fa0885a28c5cd",
             "content": "sha256:55be5fee7c89003afce15b29002151f9a33cb7f945235d819ae9ba151b99d893",
             "locator": {
-              "end": 305,
+              "end": 307,
               "kind": "line_range",
-              "start": 265
+              "start": 267
             },
             "path": "mcp/tests/test_knowledge_conversion_toolchain.py"
           },
@@ -214,8 +214,8 @@
         },
         {
           "anchor": {
-            "blob": "ac83299d9d3037c91b21a3dc5cb939646aa6a01f",
-            "content": "sha256:6fc034bc83c523ec47b2047f2f652c60c7aa3fc11d1034eaf03fb14a079fe1ef",
+            "blob": "930ef972a8c091d003262ddcc77fa0885a28c5cd",
+            "content": "sha256:4509a8effd4f2768182a5f643aaf73f744d28ca08da0c7163c4c6c43b522fd90",
             "locator": {
               "kind": "file"
             },

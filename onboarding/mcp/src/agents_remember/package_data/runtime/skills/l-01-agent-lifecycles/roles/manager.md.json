@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-        "content": "sha256:caa6e71283697d0f00e695e140786b6a766d742b969d0000fe40967407d2e04e",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
+        "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-        "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+        "blob": "318bcd074003cc759502334bed00273e3e25be40",
+        "content": "sha256:fa893e4431b3ccf54666c3faffc086072c2efa58e51d72b13e17f2b691ca984d",
         "locator": {
           "end": 16,
           "kind": "line_range",
@@ -44,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
             "content": "sha256:9a74bb2d53098d8b1b421544cc20ba13cba1ccdeab155dafd9d73a1ef63ad0be",
             "locator": {
               "end": 26,
@@ -57,52 +57,14 @@
       ]
     },
     "10": {
-      "note": "Selected-master scope, bound leaf loop, evidence inspection and AR publication ownership.",
+      "note": "Selected-master scope, bound leaf loop, evidence inspection and AR publication ownership.\n\nAnchor: `role_start`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:ef2bc3e3a4200e7fa0efc6698a5da7984e4bf127171ea606f89eddd65b1efbb2",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 12,
-              "kind": "line_range",
-              "start": 8
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
-            "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:4c3c6d19e9f7837542216868bceafeeaa7d52510a0ccb6402842df905c822a10",
-            "locator": {
-              "end": 20,
-              "kind": "line_range",
-              "start": 20
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:18bf591a5202cbb35697979591a63006dff4613d73649389493c8335e81f5ecf",
-            "locator": {
-              "end": 34,
-              "kind": "line_range",
-              "start": 34
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -110,40 +72,14 @@
       ]
     },
     "11": {
-      "note": "The packaged Manager is the master-scoped owner of the leaf closeout chain.",
+      "note": "The packaged Manager is the master-scoped owner of the leaf closeout chain.\n\nAnchor: `task_doc`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:b9df053446c56931d6430a9fe43d3d571f000bfe2c0fcab6da419cb53ddb5046",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 8,
-              "kind": "line_range",
-              "start": 6
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
-            "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:4c3c6d19e9f7837542216868bceafeeaa7d52510a0ccb6402842df905c822a10",
-            "locator": {
-              "end": 20,
-              "kind": "line_range",
-              "start": 20
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -155,7 +91,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
             "content": "sha256:cb1ba595a43ba578cf122cc5b532baad12380ca57461d67ebcbe178ded6246e8",
             "locator": {
               "end": 8,
@@ -167,7 +103,7 @@
         },
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
             "content": "sha256:6de36376de7275f5d5b70108de423ae5f52ff9fef9c440b887d6377e773a6f25",
             "locator": {
               "end": 32,
@@ -184,7 +120,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
             "content": "sha256:847bd0926577248dddacb2917df1eb124584b4ddc92bda891e9113d2f1ebbaaa",
             "locator": {
               "end": 12,
@@ -294,7 +230,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
             "content": "sha256:fdfccfb4db755109fba8bf63894f77d8026aae1010092554008730a6ef940b03",
             "locator": {
               "end": 26,
@@ -307,28 +243,14 @@
       ]
     },
     "8": {
-      "note": "The Manager hands over a whole stage (not a chain of steps), repairs its own mistakes and names repairs in the report, and stops for open permissions, standing refusals (except covered-write recovery), out-of-authority questions or outside effects.",
+      "note": "The Manager hands over a whole stage (not a chain of steps), repairs its own mistakes and names repairs in the report, and stops for open permissions, standing refusals (except covered-write recovery), out-of-authority questions or outside effects.\n\nAnchor: `role_start_set`",
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:18bf591a5202cbb35697979591a63006dff4613d73649389493c8335e81f5ecf",
-            "locator": {
-              "end": 34,
-              "kind": "line_range",
-              "start": 34
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -340,12 +262,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1ab347f31373cfefd33c108cb0e18d0a6d7ead75",
-            "content": "sha256:be257b8328b9a73e0c64132aa668af7e6a63bdee85bd3abf17306fe1b985bad7",
+            "blob": "318bcd074003cc759502334bed00273e3e25be40",
+            "content": "sha256:ac02f852e31d363e2dacf6c09ec763383e925b3fabbf14c829fd2cb51f3f946c",
             "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 16
+              "kind": "file"
             }
           },
           "kind": "code"

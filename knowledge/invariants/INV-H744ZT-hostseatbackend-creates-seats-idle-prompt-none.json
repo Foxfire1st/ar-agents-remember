@@ -8,9 +8,9 @@
   },
   "applicability": "Every model call served by HostSeatBackend across Turn 1, reused turns, proactive rotations, and mid-leaf recovery rotations.",
   "conditions": [
-    "HostSeatBackend calls on_seat_change('minted', agent_id) before HostPort.run_launch, 'created' on confirmed launch, 'uncertain' on post-create-entry launch failure or exception (clearing pre-create-entry aborts where not entered_create), 'lost' on outcome.lost_agent_id, and 'archived' only after confirmed archival or absence of a confirmed seat, exposing the owed_seat_ids property for durability reconciliation.",
+    "When an on_seat_change callback is supplied (detached runs; optional and omitted on direct CLI at host_seat.py:413-424,628-630, factory.py:42), HostSeatBackend notifies ('minted', agent_id) before HostPort.run_launch, 'created' on confirmed launch, 'uncertain' on post-create-entry launch failure or exception (clearing pre-create-entry aborts where not entered_create), 'lost' on outcome.lost_agent_id, and 'archived' only after confirmed archival or absence of a confirmed seat, exposing owed_seat_ids so unresolved launches or failed archival attempts (:652-665) remain owed debt.",
     "Every turn including Turn 1 executes via HostPort.send_message and bounded 40-second HostPort.read_turn slices with reuseSession=True Turn-1 shared_prefix deduplication, dual retained/billed token accounting, proactive pre-turn rotation below the 24,576-token compaction margin, and single fresh-seat recovery retry.",
-    "Seat retirement unlinks only that seat's tracked prompt files and archives live and lost seats on every exit including permission refusal and BaseException."
+    "Seat retirement unlinks only that seat's tracked prompt files and attempts to archive live and lost seats on every exit including permission refusal and BaseException (recording failed archival as owed_seat_ids debt at host_seat.py:652-665)."
   ],
   "exclusions": [
     "Direct HTTP exchanges served by OpenAICompatBackend.",
@@ -28,20 +28,20 @@
     "leaf": "261210-GCP-L1",
     "task": "261210-GCP"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "HostSeatBackend creates seats idle (prompt=None), persists every minted inner agent_id via on_seat_change before run_launch and reconciles lost_agent_id / owed_seat_ids on exit so unresolved Cloud seat creations stay owed debt until archival settles, runs every turn including Turn 1 via HostPort.send_message and bounded 40-second HostPort.read_turn slices (propagating turn_id on running, classifying read.later_turn and unavailable seats fail-closed), deduplicates shared_prefix on reused seats (sending only on Turn 1 or hash change), tracks dual retained (Turn-1-only system_prompt) and cumulative billed tokens with proactive pre-turn rotation below the 24,576-token compaction margin, retries once on a fresh seat after recoverable mid-leaf seat loss, unlinks only the retiring seat's tracked prompt files, and archives live and lost seats on every exit including permission refusal and BaseException.",
+  "statement": "HostSeatBackend creates seats idle (prompt=None), notifies optional on_seat_change callbacks (supplied on detached runs, omitted on direct CLI at host_seat.py:413-424,628-630 and factory.py:42) before run_launch and reconciles lost_agent_id / owed_seat_ids on exit so unresolved Cloud seat creations or failed archival attempts (:652-665) stay owed debt until archival settles, runs every turn including Turn 1 via HostPort.send_message and bounded 40-second HostPort.read_turn slices (propagating turn_id on running, classifying read.later_turn and unavailable seats fail-closed), deduplicates shared_prefix on reused seats (sending only on Turn 1 or hash change), tracks dual retained (Turn-1-only system_prompt) and cumulative billed tokens with proactive pre-turn rotation below the 24,576-token compaction margin, retries once on a fresh seat after recoverable mid-leaf seat loss, unlinks only the retiring seat's tracked prompt files, and attempts archival of live and lost seats on every exit including permission refusal and BaseException.",
   "supersedes": [],
   "title": "Curated host seats run send_message/read_turn with rotation and dual tokens",
   "writer": {
-    "at": "2026-12-13T00:41:53+01:00",
+    "at": "2026-12-20T14:02:24+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L4",
+    "leaf": "261112-BUG-L108",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121204-0001-4000-8000-261212000003",
-    "task": "261210-GCP"
+    "seat": "26122011-0002-4000-8000-261112000108",
+    "task": "261112-BUG"
   }
 }

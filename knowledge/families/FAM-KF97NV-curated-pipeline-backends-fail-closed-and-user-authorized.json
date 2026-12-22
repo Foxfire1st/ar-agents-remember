@@ -3,9 +3,9 @@
     "criteria": [
       "joint_guarantee"
     ],
-    "justification": "User-layer settings authority, verified tool exclusion, idle-seat read_turn execution, scratch/seat retirement, and strict JSON/cap/redaction guards jointly promise isolated, secret-safe, non-truncating curated-pipeline model exchanges that no single module guarantees alone."
+    "justification": "User-layer settings authority, verified tool exclusion, idle-seat read_turn execution, scratch/seat retirement, and strict JSON/cap/status-error-and-preflight redaction guards jointly promise isolated, secret-safe, non-truncating curated-pipeline model exchanges that no single module guarantees alone."
   },
-  "guarantee": "Guided curation pipeline backends and the synthetic 'curator-pipeline' Curator harness selector are configured solely from the user settings layer (refusing repository-layer curatorPipeline or curator-pipeline declarations and stripping repo-layer curator hijack overrides when user settings resolve curator-pipeline, with exact case-sensitive profile ID matching, override isolation, and read-only curate --check pre-flight) with required positive maxContext on both profile kinds, finite positive bounds, and five single-owned defaults in kernel/_agentic_settings_core.py; host-seat launches enforce pre-mutation Claude-only verified ambient-tool exclusion on pinned Paseo without altering ordinary task-server-less launches, reuse one fixed owner-checked 0o700 per-user seat folder (<state>/agents-remember/ar-curation-pipeline) outside all repository/workspace/coordination roots holding only live O_CREAT|O_EXCL|O_NOFOLLOW 0o600 prompt files of running seats, persist every minted inner agent_id via on_seat_change before run_launch and track owed_seat_ids so unresolved Cloud seat creations stay owed debt until archival settles, execute every turn including Turn 1 via send_message and bounded read_turn slices with reuseSession=True Turn-1 shared_prefix deduplication, dual retained/billed token accounting, proactive pre-turn rotation below the 24,576-token compaction margin, and single fresh-seat recovery retry, archive seats and unlink only each retiring seat's own tracked prompt files on every exit, and both host-seat and OpenAI-compatible backends parse strict JSON first, enforce a single fail-closed prompt_budget() with no 160K ceiling and profile.max_tokens pass-through, refuse over-budget requests as slice_overflow without truncation, and redact API secrets before response truncation.",
+  "guarantee": "Guided curation pipeline backends and the synthetic 'curator-pipeline' Curator harness selector are configured in settings solely from the user settings layer (refusing repository-layer curatorPipeline or curator-pipeline declarations and stripping repo-layer curator hijack overrides when user settings resolve curator-pipeline, distinct from explicit curator start-call selection of agentId='curator-pipeline' + user-configured profile ID in cli/pipeline/options.py and cli/pipeline/dispatch.py, with exact case-sensitive profile ID matching, override isolation, and read-only curate --check pre-flight including live OpenAI-compatible structuredOutput probing) with required positive maxContext on both profile kinds, finite positive bounds, and single-owned defaults in kernel/_agentic_settings_core.py (including context-aware 65,536/16,384 default_max_tokens_for_context and structuredOutput modes, with zero kernel->models.curation_pipeline edges); host-seat launches enforce pre-mutation Claude-only verified ambient-tool exclusion on pinned Paseo without altering ordinary task-server-less launches, reuse one fixed owner-checked 0o700 per-user seat folder (<state>/agents-remember/ar-curation-pipeline) outside all repository/workspace/coordination roots holding O_CREAT|O_EXCL|O_NOFOLLOW 0o600 prompt files (sweeping only eligible >24h regular prompt files at startup, so recently orphaned files may remain), notify minted inner agent_ids via optional on_seat_change before run_launch (supplied on detached runs, omitted on direct CLI) and track owed_seat_ids so unresolved Cloud seat creations or failed archival attempts stay owed debt until archival settles, execute every turn including Turn 1 via send_message and bounded read_turn slices with reuseSession=True Turn-1 shared_prefix deduplication, dual retained/billed token accounting, proactive pre-turn rotation below the 24,576-token compaction margin, and single fresh-seat recovery retry, unlink only each retiring seat's own tracked prompt files and attempt seat archival on exit; OpenAI-compatible requests attach Pydantic-generated response_format schemas (leaving caller extraBody.response_format intact when generated response_format is omitted for expect_json=False or mode='none') with zero-regex HTTP error-body classifiers (HTTP-400 context/schema classifiers plus gateway finish_reason=length error-message inspection such as HTTP 502 structured_output_failed, distinct from scraping model reply prose) driving schema-only json_schema->json_object fallback marked in _exchange and cached in complete_json only after a verified HTTP-200 JSON dict completion, keep provider reasoning channels strictly in telemetry, classify non-empty-reasoning empty-content length truncation into typed reasoning_exhausted_tokens via module-level _parse_body, and verify HTTP-200 chat completion JSON carrying Boolean ok is True at preflight (redacting probe content before extraction and diagnostics before clipping); and both backends extract JSON via a zero-regex <=55-line strict/single-fence extractor, enforce a single fail-closed prompt_budget() with no 160K ceiling and profile.effective_max_tokens pass-through, refuse over-budget initial requests without truncation (with repair-turn budget re-checking in OpenAICompatBackend.complete_json only, while HostSeatBackend sends repairs directly via _send_repair), extract successful completions as received in complete_json, and redact API secrets across full HTTP status-error bodies before 400-char clipping in _read_response/_status_error.",
   "id": "FAM-KF97NV",
   "members": [
     "INV-JD22A4",
@@ -13,7 +13,8 @@
     "INV-ZKDE8P",
     "INV-BP59VR",
     "INV-H2CWNN",
-    "INV-BNB5P1"
+    "INV-BNB5P1",
+    "INV-K78K4Z"
   ],
   "origin": {
     "handoff": {
@@ -23,7 +24,7 @@
     "leaf": "261210-GCP-L1",
     "task": "261210-GCP"
   },
-  "revision": 3,
+  "revision": 5,
   "routes": [
     "mcp/src/agents_remember/application",
     "mcp/src/agents_remember/cli",
@@ -33,14 +34,14 @@
   "schema": "ar-family/v1",
   "title": "Curated-pipeline backends run fail-closed under user-authorized profiles",
   "writer": {
-    "at": "2026-12-13T00:41:53+01:00",
+    "at": "2026-12-21T03:24:05+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L4",
+    "leaf": "261112-BUG-L110",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121204-0001-4000-8000-261212000003",
-    "task": "261210-GCP"
+    "seat": "26122101-0001-4000-8000-261112000110",
+    "task": "261112-BUG"
   }
 }

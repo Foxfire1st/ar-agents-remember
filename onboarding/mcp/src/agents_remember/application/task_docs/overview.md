@@ -31,16 +31,9 @@ verdict reference. A changed repair tree needs a fresh routed verdict for closeo
 
 Recording a memory review captures the actual recorder from its launch binding and the handover from the leaf’s registered seats for the first recording of that round, and validates any supplied `verdictRef` via `require_bound_memory_verdict_ref` against the bound leaf contract (never a series contract) on both ordinary and record-only paths, accepting existing absolute, `role-reports/<rel>`, or `notes/reports/<rel>` paths and refusing invalid ones with `review-verdict-ref-invalid` (`TaskDocError`); omitted `verdictRef`, code rounds, and route reviews keep their existing rules. The generic memory-review edit carries those facts into its own recorded round. Code route-review evidence has its own operation.
 
-> **Retained historical source account — superseded by the current route account:**
-> The MCP payload adapter calls `task_doc_tool`. The dispatcher handles create, replace, field and checklist edits, review operations, and special operations. Sprint linkage and execution-graph authoring publish through their own functions; their operation payloads are merged with the standard document identity through `_sprint_doc_identity`. `read_steps` is a focused read-only checklist projection.
-
-> **Retained historical source account — superseded by the current route account:**
-> Ordinary candidates pass retirement-proof preservation, disposition and route-review authority, unresolved-unit preservation, terminal-status checks, master completion, register shape, and execution-topology validation before publication. Route-review preparation binds the selected source path and contract context. The exact semantic admission predicate inside that owner remains a bounded verification uncertainty here. The existing strict `TaskDocResponse` wire-shape claim likewise remains pending confirmation of its response-model owner.
-
 ### Publication And Projection Scope
 
-> **Retained historical source account — superseded by the current route account:**
-> `task_doc_publication.py` owns accepted JSON/Markdown source snapshots, exact source-conflict reporting, prepared-document publication, and preview. Dry-run preflight checks source currency and resolves the affected scope union through the same owners used by apply. Publication also refreshes task-document copies; a copy-refresh failure attempts restoration of the accepted source snapshots.
+`task_doc_publication.py` owns accepted JSON/Markdown source snapshots, exact source-conflict reporting, prepared-document publication, copy refresh with source restoration on failure, and preview.
 
 `task_doc_queue_scope.py` uses the closed field-effect classification to skip changes that do not invalidate projections and derive the canonical old/new affected sprint union for those that do. Task truth is the authoring authority; queue state is a disposable scheduling projection. A planning change does not itself establish lifecycle evidence or change downstream activation state. Per-contract activation and retained sync state remain downstream authorities whose next-admission behavior is not independently established by this bounded read.
 
@@ -57,8 +50,6 @@ Create and replace share `task_doc_section_scaffolding.py`. It validates a suppl
 `_build_doc` rejects the removed `light` kind. Without an explicit kind it derives `subTask` from a leaf contract and otherwise defaults to `master`. With a resolved contract it stamps the series path and, for a leaf contract, enclosure registration and applicable lifecycle identity.
 
 Current publication rechecks accepted JSON/Markdown source bytes and derives the candidate scope union through `validate_task_doc_transaction`. For a subTask without an explicit master field, that central guard resolves its folder master and requires the master kind and matching subtask number; a path-existence-only local guard is not publication authority. Other addressed master references remain candidate-validation responsibilities. `task_doc_tool` invokes `run_task_doc_call` before source preparation; nested publication is refused and the central transaction uses the same repository task-root lock through validation, publication, refresh and rollback. Keyed questions and flat-list edit types belong to `task_flat_list_edits`; the set-field allowlist belongs to `task_doc_phrases`.
-
-Historical pre-central-publication account, not a current route: `_require_bindable_leaf_authoring` checked only whether `task_root/task.json` existed. Its stated first-start/attach binding intent did not prove a valid master from those bytes. That helper is retired; its former limitation does not authorize current orphan planning or publication.
 
 ### Checklist Operations
 
@@ -86,9 +77,7 @@ Whole-sprint archiving surveys every still-live commanded master at readiness ad
 
 ### Recovery And Refresh Checks
 
-Unstarted-task evidence is derived from canonical task and lifecycle facts rather than waiting-queue state. Missing, unreadable, and started evidence remain distinct; commit evidence uses the four actual output cells, while a readable enclosure independently establishes started evidence.
-
-The shared `validate_memory_refresh_attestations` composes sidecar and route-overview body checks, collecting either surface's error before refusing. A current memory-quality caller supplies separate evidence for the two surfaces. The original assertion that curator preparation and closeout each call it independently is retained as an integration claim awaiting confirmation of both caller paths; it is not evidence that validation ran for this proposal.
+Unstarted-task evidence is derived from canonical task and lifecycle facts rather than waiting-queue state. Missing, unreadable, and started evidence remain distinct; commit evidence uses the four actual output cells, while a readable enclosure independently establishes started evidence. Converted onboarding refresh validation is owned by the history-file trace gate (`application/memory_quality/controller.py::_onboarding_refresh_gate`).
 
 ## Invariants And Boundaries
 
@@ -103,35 +92,12 @@ The shared `validate_memory_refresh_attestations` composes sidecar and route-ove
 - Declared knowledge effects are leaf-only normative task intent. Role authorization remains procedural; declaration-shape validation does not establish that a knowledge subject exists.
 - Ordinary declaration handling does not read knowledge. Retirement delegates cleanup with the memory-repository path, so the original package-wide claim of no memory-repository contact is too broad. Direct coordination-ledger access was not independently established or excluded by this bounded read.
 
-## Lifecycle And Historical Context
-
-The prior card records that these modules moved from flat `application/` into this package, and that extracting the step plane reduced a dispatcher reported at 1,243 lines against an armed 1,200-line limit. Those are historical accounts, not current size or acceptance evidence; their historical authority was not inspected.
-
-The prior card also records developer authorization of reasoned removal from done units and Completed documents, architect/approved-worker authorship of knowledge-effect declarations with adversarial packet review, and the standing restriction that no real task document may carry the field before the L37 install because older installed runtimes reject unknown fields. The removal exceptions are visible in current source. The procedural rulings, install milestone, and current installed-runtime authority are not resolved here; no current lifecycle status or release acceptance is asserted.
-
-The existing statement that finalizing a master never archives it remains an integration claim pending inspection of the finalization owner. No tests, validation commands, writes, or acceptance actions were executed for this proposal.
-
-## External grant display, separate authoring
-
-> **Retained historical source account — superseded by the current route account:**
-> Task get/preview may display readable external grants; publication reads a batch-local census, but grants are not authored TaskDocument fields. Branch review uses explicit canonical leaf opt-in and current grant with exact series binding. Enclosed leaf start/attach keeps its enclosure; granted role preparation does not create one.
-
-## Historical Citation Provenance
-
-> **Retained historical source account — superseded by the current route account:** Task-first publication and projection refresh, with shared preview and source preflight; atomic-lock intent has the disclosed discrepancy. (original reference 1, retained provenance only)
-> **Retained historical source account — superseded by the current route account:** Zero-or-one graph-bearing publication batch and in-memory title context. (original reference 2, retained provenance only)
-> **Retained historical source account — superseded by the current route account:** Atomic raw-section shape validation and missing-register scaffolding. (original reference 3, retained provenance only)
-> **Retained historical source account — superseded by the current route account:** The step plane owns exact addressing, mutations, and the focused read projection. (original reference 4, retained provenance only)
-> **Retained historical source account — superseded by the current route account:** Execution evidence checks real code and memory output cells. (original reference 6, retained provenance only)
-> **Retained historical source account — superseded by the current route account:** Canonical task, locator, enclosure, operation, seat, and report facts determine unstarted evidence. (original reference 7, retained provenance only)
-> **Retained historical source account — superseded by the current route account:** The sprint retirement route publishes the sprint edit with the folder move and restores sources and folder on pre-archival failure. (original reference 8, retained provenance only)
-> **Retained historical source account — superseded by the current route account:** The lone-master route writes its proof into the master's folder and moves that folder. (original reference 9, retained provenance only)
-> **Retained historical source account — superseded by the current route account:** Caught archive-hook exceptions are reported failures. (original reference 10, retained provenance only)
-> **Retained historical source account — superseded by the current route account:** Generic task-document edits preserve complete retired rows. (original reference 11, retained provenance only)
-> **Retained historical source account — superseded by the current route account:** The shared fact publisher performs publication, then invalidation and independent rebuild without acquiring a lock in this function. (original reference 12, retained provenance only)
-> **Retained historical source account — superseded by the current route account:** Commanded-master completion requires abandonment or Completed without completion blockers. (original reference 14, retained provenance only)
-
 A newly created subTask with no supplied `intentReview` receives `pending`. The shared candidate guard prevents erasing an existing answer, permits its change only by the bound Architect or a developer without a seat binding, and refuses an open-review transition from planning or abandoned to `inProgress`. Replace preserves the answer when omitted. Master and sprint archive hooks also receive the task-derived explainer root: preview lists would-retire environments without retiring them, and partial or failed environment cleanup remains failed hook evidence after the task retirement.
+
+
+### Review Operation Ownership
+
+[task_doc_route_review.py](task_doc_route_review.py.md) (`apply_review_operation`) owns `begin_review`, `record_review`, and `record_route_review` dispatch and forwards leaf `memory_root` to `record_task_review` so [task_doc_tools.py](task_doc_tools.py.md) stays below the facade size limit.
 
 ## Evidence
 
@@ -151,6 +117,7 @@ A newly created subTask with no supplied `intentReview` receives `pending`. The 
 - Whole-sprint readiness collects all live-master refusals; pending row surveys are read-only; moving-master enclosure plans use current-folder contracts and safe abandonment, with pending retirement retained in resumed previews. \[20] [20]
 
 - The dispatcher derives stamps for memory review from the bound task and repository. [25]
+
 - A generic `record_review` call validates supplied memory `verdictRef` values through `require_bound_memory_verdict_ref` and can publish a route BLOCK when it records a sanctioned code addition through `addedFindings` and prior route evidence exists. [26]
 
 - Source preparation and central publication use the repository lock, exclude nested publication and validate accepted bytes; the unbound-subTask guard reads its actual master and matching row number rather than only path existence. [13]
@@ -158,3 +125,5 @@ A newly created subTask with no supplied `intentReview` receives `pending`. The 
 - task_doc authoring no longer exposes successful get/read_steps projections or step_payloads. The early operation-removed answer guides canonical JSON/rendered-file reading. Ordinary writes deliver bounded phrases, create retains renderedPath, changed reviewState stays visible, and dry answers carry wouldLose/diff with independently retained locations; rich identity/preview/masterSync remains whole-result custody and a validly addressed parent-sync failure is an answered refusal. Invalid caller master references are refused by the shared master_json_path_from_ref resolver with TaskDocError during candidate validation after retirement-proof comparison, before publication; a changed or Order-refreshed parent must also pass the in-place document guard. Linkage reporting writes its facts JSON and delivers counts/location; attach/detach retain per-document previews internally. Shared task_doc_phrases owns the actual mutable allowlist, excluding seriesContractPath/enclosures. Publication refreshes the own leaf plus declared requirement copies with rollback, without turning copies into task authority. Strict model facts come from models/task_doc.py; no historical pending-model statement certifies a live session. [15]
 
 - Task authoring defaults and preserves the intent-review answer; its candidate guard checks caller and stage. The existing archive hook carries the task-derived explainer root and retains cleanup failures. [18]
+
+- `apply_review_operation` centralizes review dispatch and memory-root binding outside `task_doc_tools.py`. [27]

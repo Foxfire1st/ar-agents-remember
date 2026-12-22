@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
-        "content": "sha256:639984062a91945c72e53ce7f94d0744a60cc778e06614ec50817906d8b94a7c",
+        "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+        "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
         "locator": {
           "kind": "file"
         }
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
-        "content": "sha256:c264e30e1f78b57b354d8bebd582f85fe39788a72700620eb407210f227616d1",
+        "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+        "content": "sha256:1ba789759be14ef32ac3cbe14ac1dc2ef4d3b46422f5d1759bc64998ef30fd04",
         "locator": {
           "end": 81,
           "kind": "line_range",
@@ -40,8 +40,26 @@
     },
     {
       "anchor": {
-        "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
-        "content": "sha256:ea06350c08b93e7aea3a52295d75d1f582868ee94280513442d19fa5c80d5960",
+        "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+        "content": "sha256:25a6e9a59b28fd2a8c9ed8d1ca50d274561f9e2bf818a7f17cf4e2f099ca192e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_register_orientation_tools"
+        }
+      },
+      "id": "RLZ-7D01Z8",
+      "invariant": "INV-SXGZQN",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-schema-budgets",
+        "leaf": "261112-BUG-L112"
+      },
+      "rationale": "Tightens server_info, context_packet, and read_ar_files short descriptions within role byte budgets while preserving all pinned contract substrings and documentation pointers.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+        "content": "sha256:25a6e9a59b28fd2a8c9ed8d1ca50d274561f9e2bf818a7f17cf4e2f099ca192e",
         "locator": {
           "kind": "symbol",
           "name": "_register_orientation_tools"
@@ -58,8 +76,8 @@
     },
     {
       "anchor": {
-        "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
-        "content": "sha256:639984062a91945c72e53ce7f94d0744a60cc778e06614ec50817906d8b94a7c",
+        "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+        "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
         "locator": {
           "kind": "file"
         }
@@ -75,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
-        "content": "sha256:ea06350c08b93e7aea3a52295d75d1f582868ee94280513442d19fa5c80d5960",
+        "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+        "content": "sha256:25a6e9a59b28fd2a8c9ed8d1ca50d274561f9e2bf818a7f17cf4e2f099ca192e",
         "locator": {
           "kind": "symbol",
           "name": "_register_orientation_tools"
@@ -98,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
             "content": "sha256:6aa9581369be83431efb8a064530ac17f4d3d865b2ef278c449c0691e5bc93e6",
             "locator": {
               "kind": "symbol",
@@ -114,7 +132,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
             "content": "sha256:1b70873998b0c5fd487687ea2829697f7a9bc4f1f8398664742da378ecacbdfe",
             "locator": {
               "kind": "symbol",
@@ -174,7 +192,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
             "content": "sha256:48834fafcae3d9b9a0c8bd7ba2366e8a3f8e4621a5578d96ed223cefe32dc7ee",
             "locator": {
               "kind": "symbol",
@@ -186,15 +204,14 @@
       ]
     },
     "5": {
-      "note": "Frozen implementation of `_register_identity_tools` supporting the stated file behavior.",
+      "note": "Frozen implementation of `_register_identity_tools` supporting the stated file behavior.\n\nAnchor: `_register_identity_tools`",
       "targets": [
         {
           "anchor": {
-            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
-            "content": "sha256:aa46cbd9a49964e6afdbfa9a57e7220bab22291fcd53fdede7a6759bbf1358cc",
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
             "locator": {
-              "kind": "symbol",
-              "name": "_register_identity_tools"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -202,15 +219,14 @@
       ]
     },
     "6": {
-      "note": "`_register_orientation_tools` declares `context_packet` and `read_ar_files` (naming `TaskScopedReaderContext` input fields `(task_document_ref, contract_path)`) and omits the obsolete `refresh` argument from the advertised schema via `SkipJsonSchema[Any]`.",
+      "note": "`_register_orientation_tools` declares `context_packet` and `read_ar_files` (naming `TaskScopedReaderContext` input fields `(task_document_ref, contract_path)`) and omits the obsolete `refresh` argument from the advertised schema via `SkipJsonSchema[Any]`.\n\nAnchor: `_register_orientation_tools`",
       "targets": [
         {
           "anchor": {
-            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
-            "content": "sha256:ea06350c08b93e7aea3a52295d75d1f582868ee94280513442d19fa5c80d5960",
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
             "locator": {
-              "kind": "symbol",
-              "name": "_register_orientation_tools"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -222,7 +238,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
             "content": "sha256:6aa9581369be83431efb8a064530ac17f4d3d865b2ef278c449c0691e5bc93e6",
             "locator": {
               "kind": "symbol",
@@ -234,15 +250,14 @@
       ]
     },
     "8": {
-      "note": "The packet description states what `include_drift` measures and that omitting it measures nothing.",
+      "note": "The packet description states what `include_drift` measures and that omitting it measures nothing.\n\nAnchor: `context_packet`",
       "targets": [
         {
           "anchor": {
-            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
-            "content": "sha256:8aeef5ae7a9c584e2568ed4a23121e7a0d91e474cd520c3ad45c5849eddf7aeb",
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
             "locator": {
-              "kind": "symbol",
-              "name": "context_packet"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -250,15 +265,14 @@
       ]
     },
     "9": {
-      "note": "The identity tool retains its explicit read-only/non-destructive/idempotent/closed-world annotations without restoring ping.",
+      "note": "The identity tool retains its explicit read-only/non-destructive/idempotent/closed-world annotations without restoring ping.\n\nAnchor: `server_info`",
       "targets": [
         {
           "anchor": {
-            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
-            "content": "sha256:386cc863606c3916adacf065fefdcb20c4fc33191e5ad7494bd07a0894b8a8a6",
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
             "locator": {
-              "kind": "symbol",
-              "name": "server_info"
+              "kind": "file"
             }
           },
           "kind": "code"

@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "24b8f9004e075ca77f2db930807fe7572a941fb4",
-        "content": "sha256:0c1abeba75e22de75e554b2ef8be8bdd74dca94dc89af615b657419618b701b9",
+        "blob": "83609311c3aa437069cdc97cff267839f22a8efa",
+        "content": "sha256:4f8f2ff765d560567785c37a0ad254b26842bf2bca906d8d4c950e4814445ceb",
         "locator": {
           "kind": "symbol",
           "name": "test_uncovered_unexplained_hunks_1_item_per_file_and_oversized_diff_fallback"
@@ -20,31 +20,31 @@
     },
     {
       "anchor": {
-        "blob": "24b8f9004e075ca77f2db930807fe7572a941fb4",
-        "content": "sha256:58e2af289398a81be03f3ec39feddf74e152005d239a573a5c67315463bf58e4",
+        "blob": "83609311c3aa437069cdc97cff267839f22a8efa",
+        "content": "sha256:9b035f08afe040c4d542da878cc7258ce61b5d7b733805a4345ea3eddc60013d",
         "locator": {
           "kind": "symbol",
-          "name": "test_citation_source_guard_and_pass2_unresolved_monotonicity"
+          "name": "test_citation_source_guard_and_unresolved_rollback"
         }
       },
-      "facet": "Proves citation-cell source validation rejects scheme prefixes/absent files and Pass-2 catches newly introduced unresolved targets.",
-      "id": "PRF-QXD8NT",
+      "facet": "Proves citation source guards and individual card/sidecar byte rollback in apply_card_plan when a create/update introduces a new unresolved target.",
+      "id": "PRF-R251N0",
       "invariant": "INV-YAWCR1",
       "origin": {
-        "handoffEntry": "E-YAWCR1",
-        "leaf": "261210-GCP-L3"
+        "handoffEntry": "BUG-R109-upd-YAWCR1",
+        "leaf": "261112-BUG-L109"
       }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Stage 1 guard tests prove citation-cell source validation, Pass-2 unresolved-target monotonicity, withdrawn-ref normalization, counted onboarding traces, and oversized-diff summary fallback.\n\nAnchor: `test_citation_source_guard_and_pass2_unresolved_monotonicity`; `test_withdrawn_refs_normalization_and_neutral_dropped_marker_hint`; `test_onboarding_trace_uses_counted_change`; `test_uncovered_unexplained_hunks_1_item_per_file_and_oversized_diff_fallback`",
+      "note": "Stage 1 guard tests prove citation source validation, `apply_card_plan` unresolved-target rollback, `StrictInt` withdrawn-ref and dropped-marker guards, counted onboarding traces, and oversized-diff summary fallback.",
       "targets": [
         {
           "anchor": {
-            "blob": "24b8f9004e075ca77f2db930807fe7572a941fb4",
-            "content": "sha256:500ef93cecd0786e96bea2608f2edbfc614f775612f74ecbe1612104c5c8a815",
+            "blob": "83609311c3aa437069cdc97cff267839f22a8efa",
+            "content": "sha256:7bf41fd1bd6f15a6037d6227904b02a8e6a310784c570b4d8078eaccba680f23",
             "locator": {
               "kind": "file"
             }

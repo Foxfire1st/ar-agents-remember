@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
+        "blob": "1f68996893cd0772f9eb35817bc0bf88671b38c7",
         "content": "sha256:ff2053ad34a3730fe33e5a280dee5ad5bb6955667853895afe238448e24d31ec",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
-        "content": "sha256:d03d4c736101238910528038e70bfa073bfcfb596179db1b4d83782540ecd57d",
+        "blob": "1f68996893cd0772f9eb35817bc0bf88671b38c7",
+        "content": "sha256:869d7f26fdff4360fab644b6805a0ab15d84f08f8e42185fcadd9fee657451eb",
         "locator": {
           "kind": "symbol",
           "name": "converted_citation_fix"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
+        "blob": "1f68996893cd0772f9eb35817bc0bf88671b38c7",
         "content": "sha256:dd885bbb1f80765a1302360db086ab4671a1520994c3f0aaf0d260019051f3db",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
-        "content": "sha256:d03d4c736101238910528038e70bfa073bfcfb596179db1b4d83782540ecd57d",
+        "blob": "1f68996893cd0772f9eb35817bc0bf88671b38c7",
+        "content": "sha256:869d7f26fdff4360fab644b6805a0ab15d84f08f8e42185fcadd9fee657451eb",
         "locator": {
           "kind": "symbol",
           "name": "converted_citation_fix"
@@ -80,8 +80,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
-            "content": "sha256:d03d4c736101238910528038e70bfa073bfcfb596179db1b4d83782540ecd57d",
+            "blob": "1f68996893cd0772f9eb35817bc0bf88671b38c7",
+            "content": "sha256:869d7f26fdff4360fab644b6805a0ab15d84f08f8e42185fcadd9fee657451eb",
             "locator": {
               "kind": "symbol",
               "name": "converted_citation_fix"
@@ -96,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
+            "blob": "1f68996893cd0772f9eb35817bc0bf88671b38c7",
             "content": "sha256:5341d23a5b03cdaf667bbe234478e3c94a2691baa313b75ef28be5ff47e59ab9",
             "locator": {
               "kind": "symbol",
@@ -112,11 +112,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
+            "blob": "1f68996893cd0772f9eb35817bc0bf88671b38c7",
             "content": "sha256:ff2053ad34a3730fe33e5a280dee5ad5bb6955667853895afe238448e24d31ec",
             "locator": {
               "kind": "symbol",
               "name": "citation_fix_status"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`converted_citation_fix` accumulates manifest paths across all selected documents and materializes `writeManifest` once.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1f68996893cd0772f9eb35817bc0bf88671b38c7",
+            "content": "sha256:869d7f26fdff4360fab644b6805a0ab15d84f08f8e42185fcadd9fee657451eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "converted_citation_fix"
             }
           },
           "kind": "code"

@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
+        "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
+        "content": "sha256:2c9c0f4b645133a1b07f8dcb68d7a61c8e2c00948784b7b8c6ab13db48d66813",
+        "locator": {
+          "kind": "symbol",
+          "name": "_patch_body_problems"
+        }
+      },
+      "id": "RLZ-143B63",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Emits explicit declared expected_kind and observed_kind metadata for stands_on_patch body fields (keep_unchanged, add, remove, update).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
         "content": "sha256:6552680cd32fca515c04a7fbdfd1e21b6e168951fd2a118a615c8a969d2ff6e7",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
+        "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
+        "content": "sha256:7609cd832a3181e740fc8165abef42d774af38c236ab5137e5fa6054db6c7a0a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_patch_target_list_problems"
+        }
+      },
+      "id": "RLZ-JDTMS8",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Emits explicit declared expected_kind ('list') and observed_kind metadata when validating stands_on_patch add and remove target lists (:537-541; update lists are handled by _patch_body_problems and _patch_one_update_problems at :542-551).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
         "content": "sha256:a9aac09667715c776d336e7f46bdd97865f20e7efe3c785849eeb6cb75d0bb61",
         "locator": {
           "kind": "symbol",
@@ -39,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
+        "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
         "content": "sha256:5959f4ac424befccf4e647b4fa179af13e97a4db0dbe332014109ef28a6cc4b2",
         "locator": {
           "kind": "symbol",
@@ -54,6 +90,24 @@
       },
       "rationale": "Entry point for two-step stands_on_patch expansion into clean descriptors stripped of carried blobs, content, and revisions before live tip re-capture.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
+        "content": "sha256:6d25603b839a43cfd8154b3ad940738aa37c15284e6df762d4b616db96d289bd",
+        "locator": {
+          "kind": "symbol",
+          "name": "_patch_one_update_problems"
+        }
+      },
+      "id": "RLZ-ZCAFMB",
+      "invariant": "INV-RDQ7E7",
+      "origin": {
+        "handoffEntry": "M04-INV-RDQ7E7",
+        "leaf": "261112-BUG-L107"
+      },
+      "rationale": "Emits explicit declared expected_kind and observed_kind metadata for individual stands_on_patch update entries.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -62,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
+            "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
             "content": "sha256:bf1f9d29d5f71201509eafe1356530cd5ccfe05b2f6e45c944ab93fe83a4c485",
             "locator": {
               "kind": "symbol",
@@ -73,8 +127,8 @@
         },
         {
           "anchor": {
-            "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
-            "content": "sha256:f07b6dc882de1ab3f502492e866d6043ab9516db23738124059bce05fa23a622",
+            "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
+            "content": "sha256:069d0eee5d3567088cd6410f9ecb01649125f42e2b0cd6642e6265054ae98461",
             "locator": {
               "kind": "symbol",
               "name": "stands_on_patch_problems"
@@ -89,7 +143,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
+            "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
             "content": "sha256:a9aac09667715c776d336e7f46bdd97865f20e7efe3c785849eeb6cb75d0bb61",
             "locator": {
               "kind": "symbol",
@@ -100,7 +154,7 @@
         },
         {
           "anchor": {
-            "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
+            "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
             "content": "sha256:b7335f77dd253a3fdfcb62f1c8195131c600c5e02547720ccf2d579f52eb7744",
             "locator": {
               "kind": "symbol",
@@ -111,7 +165,7 @@
         },
         {
           "anchor": {
-            "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
+            "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
             "content": "sha256:54f51325225df427b0816e47ee45fe16f16baaee3876e49d5645ee14702c03c5",
             "locator": {
               "kind": "symbol",
@@ -127,7 +181,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
+            "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
             "content": "sha256:5959f4ac424befccf4e647b4fa179af13e97a4db0dbe332014109ef28a6cc4b2",
             "locator": {
               "kind": "symbol",
@@ -138,7 +192,7 @@
         },
         {
           "anchor": {
-            "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
+            "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
             "content": "sha256:6552680cd32fca515c04a7fbdfd1e21b6e168951fd2a118a615c8a969d2ff6e7",
             "locator": {
               "kind": "symbol",
@@ -149,11 +203,26 @@
         },
         {
           "anchor": {
-            "blob": "4a5c749cae2670a545ccf365405140fd5a87ed65",
+            "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
             "content": "sha256:cd9a3de49ae16c23da231d2a7d0683ce89d5717b2fbe36bf06ea8d5f969a3f9d",
             "locator": {
               "kind": "symbol",
               "name": "_order_updates_sink_first"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`stands_on_patch` propagates structured field and kind diagnostics alongside existing refusal messages.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "bf63479fab00947f4290cebb085df74dedec9ab5",
+            "content": "sha256:ced4e41a40d3421970ac9aff5116a5425d9873a6528e9f687341a70b5a0fc2f7",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"

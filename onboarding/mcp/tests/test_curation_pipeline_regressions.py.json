@@ -3,31 +3,31 @@
   "proves": [
     {
       "anchor": {
-        "blob": "0526d5f03018faca1a83fc15531c7b0231f4e325",
-        "content": "sha256:e26e583b4eef046ace18356873f354f5adf0444e8451b4b0a298bcccd7be27e5",
+        "blob": "4bd61cea52e89343b686f808ff576b957bb0942e",
+        "content": "sha256:1cb1815f2328bcd4f00521686fc6b15b3500ed6da07f349dd40b78916e69e5f4",
         "locator": {
           "kind": "symbol",
-          "name": "test_flip_ban_baseline_precedence_post_alignment_and_atomic_added_covers"
+          "name": "test_flip_ban_baseline_precedence_and_post_alignment"
         }
       },
-      "facet": "Proves baseline_dispositions precedence, post-patch alignment flip-ban enforcement, and atomic added-covers commit.",
-      "id": "PRF-RGRGK5",
+      "facet": "Proves multi-round baseline_dispositions precedence and post-patch alignment flip-ban enforcement (preventing silent disposition flips under enforce_flip_ban=True).",
+      "id": "PRF-05HXGB",
       "invariant": "INV-0GBWN7",
       "origin": {
-        "handoffEntry": "E-0GBWN7",
-        "leaf": "261210-GCP-L3"
+        "handoffEntry": "BUG-R109-upd-0GBWN7",
+        "leaf": "261112-BUG-L109"
       }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Cross-stage regression tests prove flip-ban baseline precedence, `unassigned_invariant` partitioning, unexplained `no_invariant`/nested-patch/re-ask sanitization guards, and isolated provenance/host-seat telemetry flushing.\n\nAnchor: `test_flip_ban_baseline_precedence_post_alignment_and_atomic_added_covers`; `test_stage2b_unassigned_invariant_partition_no_family_and_assigned`; `test_stage2_unexplained_no_invariant_file_subject_same_file_keep_nested_patch_and_reask_sanitize`; `test_provenance_host_seat_telemetry_finally_isolation_and_resource_bounds`",
+      "note": "Cross-stage regression tests prove flip-ban baseline precedence, `unassigned_invariant` partitioning, unexplained `no_invariant`/nested-patch/re-ask sanitization guards, and isolated provenance/host-seat telemetry flushing.",
       "targets": [
         {
           "anchor": {
-            "blob": "0526d5f03018faca1a83fc15531c7b0231f4e325",
-            "content": "sha256:815929f216bad7fc822c62ddfd3844d7cfe5a5367a9e3c28947ecb0f47edbdb0",
+            "blob": "4bd61cea52e89343b686f808ff576b957bb0942e",
+            "content": "sha256:8d2e68497df49302c11c8c1c2ed786359fa9cde3d010e0a6e1157a2fe1473c8f",
             "locator": {
               "kind": "file"
             }

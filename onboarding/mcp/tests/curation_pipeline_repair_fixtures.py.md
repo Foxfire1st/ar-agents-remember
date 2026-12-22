@@ -6,17 +6,17 @@
 
 ## Purpose
 
-Provides shared hermetic temp-world, Git worktree, checkpoint, canonical `memoryReviewState`, scripted backend, and isolated Paseo impact fixtures for the L5 review-repair and scoped-repair test suites.
+Provides shared hermetic temp-world, Git worktree, checkpoint, canonical `memoryReviewState`, scripted backend, isolated candidate-transaction, and isolated Paseo impact fixtures for the review-repair, scoped-repair, and curator-pipeline integration test suites.
 
 ## Code Commentary
 
-Registered as a permanent `internal-canonical` `shared-support` artifact in `mcp/tests/evidence-lifecycle.toml` with exact consumers `test_curation_pipeline_review_repair.py` and `test_curation_pipeline_scoped_repair.py`. Exposes `init_git_repo`, `ScriptedBackend`, `build_leaf_world`, `sample_checkpoint`, `make_review_state`, `write_mem_state`, `setup_block_auth_world`, `build_paseo_impact_fixture`, `write_repair_verdict_fixture`, `build_full_repair_backend`, and `make_repair_receipt_fixture`.
+Registered as a permanent `internal-canonical` `shared-support` artifact in `mcp/tests/evidence-lifecycle.toml` with exact consumers `test_curation_pipeline_review_repair.py`, `test_curation_pipeline_scoped_repair.py`, `test_curator_pipeline_observer_integration.py`, `test_curator_pipeline_r100_edge_integration.py`, and `test_curator_pipeline_r100_integration.py`. Exposes `init_git_repo`, `ScriptedBackend`, `SingleBatchBackend`, `build_leaf_world`, `sample_checkpoint`, `make_review_state` and `write_repair_verdict_fixture` (embedding typed `RepairDirective`s), `write_mem_state`, `setup_block_auth_world`, `build_paseo_impact_fixture`, `build_full_repair_backend`, `make_repair_receipt_fixture`, and isolated transaction/publication helpers (`TxWorld`, `build_tx_world`, `live_surface`, `make_briefs_hook`, `make_leaf_cfg`, `kic_ok`, `coh_seq`, `patch_bridge`, `entities_doc`, `make_r1_fake_stages_body`, `make_route_index_world`, `run_tx_probe`).
 
 ## Relationships
 
-Shared test fixture helper imported by `test_curation_pipeline_review_repair.py` and `test_curation_pipeline_scoped_repair.py`.
+Shared test fixture helper imported by `test_curation_pipeline_review_repair.py`, `test_curation_pipeline_scoped_repair.py`, and the `test_curator_pipeline_*_integration.py` suites.
 
 ## Evidence
 
 
-- `build_leaf_world`, `sample_checkpoint`, `setup_block_auth_world`, `build_paseo_impact_fixture`, and `make_repair_receipt_fixture` supply hermetic fixtures for review-repair, scoped-repair, and isolated Paseo impact tests. [1]
+- `build_leaf_world`, `sample_checkpoint`, `setup_block_auth_world`, `build_paseo_impact_fixture`, `make_repair_receipt_fixture`, `TxWorld`, `build_tx_world`, `SingleBatchBackend`, `patch_bridge`, and `run_tx_probe` supply hermetic fixtures for review-repair, scoped-repair, isolated transaction/publisher, and Paseo impact tests. [1]

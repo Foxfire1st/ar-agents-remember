@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/curate_outcome.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`_finalize_and_deliver`, `_record_terminal_failure`, and `_commit_and_deliver` commit terminal state and delivery intents atomically through `PipelineSeatStore` (deferring `authority_mismatch` to supervisor reconciliation without child notices or drain), emit `run_terminal`, write reports non-fatally, and drain other intents outside locks.\n\nAnchor: `_finalize_and_deliver`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5f9f01f2822561568d5ba6a194840769d732c1cd",
+            "content": "sha256:53734a1b29c149ba7f213d1c91b1e77084503213b921dc72c45ef933248440e3",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

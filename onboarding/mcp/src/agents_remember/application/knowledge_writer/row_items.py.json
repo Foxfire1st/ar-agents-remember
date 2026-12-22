@@ -7,10 +7,26 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c94a275c0c210a1a9b82e227bfb081ffaa8aedf9",
-            "content": "sha256:7d6b304dbabff96611a09365da3b6b5ad66eac846adf01f3853d70a20615827e",
+            "blob": "b7804ec6c05ea39562fa8732a106f6fae249a6b4",
+            "content": "sha256:ef2a422d7f119b23b0ebbcd120ce29d45fb8236d9b600f7e1bc59b3ffa4153ee",
             "locator": {
               "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`read_row_items` emits typed field and declared kind metadata without reparsing messages.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b7804ec6c05ea39562fa8732a106f6fae249a6b4",
+            "content": "sha256:f6606ef373c3dfa96a9b868a9c0f5526a96a1d3afce053b1d4fc406860b69580",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_row_items"
             }
           },
           "kind": "code"

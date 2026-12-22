@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
-        "content": "sha256:8ab74a1c208cfd58db8cf54722b59ec3606c2423ac874643036d31f52c920b04",
+        "blob": "1cb78a9adec6ea1a69df8fadb06f6d847a0b53f5",
+        "content": "sha256:d3ad0ad0839a681495fef01b8b3097b349216a55d87a20b8277f34fd85bf97f3",
         "locator": {
           "kind": "file"
         }
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
-        "content": "sha256:e163b9e7cd4fe4db080460f7588205368f73a93bb750c009fa7ec22c60e0b287",
+        "blob": "1cb78a9adec6ea1a69df8fadb06f6d847a0b53f5",
+        "content": "sha256:6579c8d403556559c0d7a61bb73d3f7fad2d312aa1df102c245d5e9d9435555c",
         "locator": {
           "kind": "symbol",
           "name": "_retire_seat"
@@ -39,25 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
-        "content": "sha256:bb2cab9d2886d223c95670f1ea537d02aaa6d96351d130f774f582177b474e3a",
-        "locator": {
-          "kind": "symbol",
-          "name": "_stop_pipeline_for_retire"
-        }
-      },
-      "id": "RLZ-A2A7C7",
-      "invariant": "INV-2DTB4P",
-      "origin": {
-        "handoffEntry": "BUG-R101@v2 R2",
-        "leaf": "261112-BUG-L101"
-      },
-      "rationale": "Settles outer observer archival in strict order after process exit and innerSeatIds archival during retire_child.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+        "blob": "1cb78a9adec6ea1a69df8fadb06f6d847a0b53f5",
         "content": "sha256:3267675a8d33405402df76ac127eed0e18cb7e7904a308d02975f820614f5b32",
         "locator": {
           "kind": "symbol",
@@ -75,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
-        "content": "sha256:8ab74a1c208cfd58db8cf54722b59ec3606c2423ac874643036d31f52c920b04",
+        "blob": "1cb78a9adec6ea1a69df8fadb06f6d847a0b53f5",
+        "content": "sha256:d3ad0ad0839a681495fef01b8b3097b349216a55d87a20b8277f34fd85bf97f3",
         "locator": {
           "kind": "file"
         }
@@ -92,7 +74,7 @@
     },
     {
       "anchor": {
-        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+        "blob": "1cb78a9adec6ea1a69df8fadb06f6d847a0b53f5",
         "content": "sha256:1a7e89431c0e75a80d3ded10338a12aa844516ec681f322f80278d8abc878c4c",
         "locator": {
           "kind": "symbol",
@@ -110,8 +92,8 @@
     },
     {
       "anchor": {
-        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
-        "content": "sha256:23f47d429224590e90816bb90f16705506907aeb699d42ac7dbfb54b12494237",
+        "blob": "1cb78a9adec6ea1a69df8fadb06f6d847a0b53f5",
+        "content": "sha256:dceab0d63f21a2efee58e443a1e45eb91dd9c6e69ec325c81296eb632faea0b2",
         "locator": {
           "kind": "symbol",
           "name": "_retire_pipeline_seat"
@@ -128,8 +110,8 @@
     },
     {
       "anchor": {
-        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
-        "content": "sha256:bf5a11ca8bcc9cc4dcab22f4f70424c09aedecc3ebab5987520ab434408f84f5",
+        "blob": "1cb78a9adec6ea1a69df8fadb06f6d847a0b53f5",
+        "content": "sha256:0ebe2069e6979d9d88fa0376d4e16013f80542e8bb53d65c85d7a33a20ef9afa",
         "locator": {
           "kind": "symbol",
           "name": "_require_no_open_children"
@@ -146,7 +128,7 @@
     },
     {
       "anchor": {
-        "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+        "blob": "1cb78a9adec6ea1a69df8fadb06f6d847a0b53f5",
         "content": "sha256:535213604e3ec8a67ea3f314c680bc12ecdfa47879c98b00a4d916cc034d07d4",
         "locator": {
           "kind": "symbol",
@@ -165,15 +147,14 @@
   ],
   "references": {
     "1": {
-      "note": "`_retire_seat` locates a unique receipt, checks caller scope via `retirement_scope_refusal`, refuses unresolved launches, and handles authorized `already-retired` repeats before host archival.",
+      "note": "`_retire_seat` locates a unique receipt, checks caller scope via `retirement_scope_refusal`, refuses unresolved launches, and handles authorized `already-retired` repeats before host archival.\n\nAnchor: `_retire_seat`",
       "targets": [
         {
           "anchor": {
-            "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
-            "content": "sha256:e163b9e7cd4fe4db080460f7588205368f73a93bb750c009fa7ec22c60e0b287",
+            "blob": "1cb78a9adec6ea1a69df8fadb06f6d847a0b53f5",
+            "content": "sha256:d3ad0ad0839a681495fef01b8b3097b349216a55d87a20b8277f34fd85bf97f3",
             "locator": {
-              "kind": "symbol",
-              "name": "_retire_seat"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -185,7 +166,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
+            "blob": "1cb78a9adec6ea1a69df8fadb06f6d847a0b53f5",
             "content": "sha256:1a7e89431c0e75a80d3ded10338a12aa844516ec681f322f80278d8abc878c4c",
             "locator": {
               "kind": "symbol",
@@ -197,12 +178,12 @@
       ]
     },
     "3": {
-      "note": "`_archive_retiree` and `_stop_pipeline_for_retire` check open children, settle uncreated deferred held seats locally, stop pipeline processes and archive inner Cloud seats then outer observer seats in strict order, and settle via `_finish_retirement` with retryable `retire-record-failed` custody.\n\nAnchor: `_stop_pipeline_for_retire`; `_archive_retiree`",
+      "note": "`_archive_retiree` (ordinary Paseo seats, settling via `_finish_retirement` at `:195-217` with retryable `retire-record-failed` custody) and `_retire_pipeline_seat` (guided-pipeline seats, delegating teardown and settlement to `cli/pipeline/worker_lifecycle.py::teardown_pipeline_seat` and `_commit_settled_teardown`) check open children (including nonclosed guided children) and settle uncreated deferred held seats locally.\n\nAnchor: file",
       "targets": [
         {
           "anchor": {
-            "blob": "fe3f8af544885ffcf1e18de901c724caccd74ef2",
-            "content": "sha256:8ab74a1c208cfd58db8cf54722b59ec3606c2423ac874643036d31f52c920b04",
+            "blob": "1cb78a9adec6ea1a69df8fadb06f6d847a0b53f5",
+            "content": "sha256:d3ad0ad0839a681495fef01b8b3097b349216a55d87a20b8277f34fd85bf97f3",
             "locator": {
               "kind": "file"
             }
