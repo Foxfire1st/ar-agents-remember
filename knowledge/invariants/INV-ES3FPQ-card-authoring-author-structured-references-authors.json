@@ -8,8 +8,8 @@
   },
   "applicability": "Converted card citation authoring and in-place reference note revision in mcp/src/agents_remember/memory/conversion/card_authoring.py.",
   "conditions": [
-    "author_structured_references resolves StructuredCitation items through card_authoring's shared row_reference resolver, unfenced layout rules (:734), and fresh placeholder-only sidecar semantics matching author_card_references and returns WriteManifest.",
-    "_scan_markers (:715-728) walks paragraph offsets with a monotone forward cursor and zero reverse line scans (verified on 10-item and 100-item batches by counting 1 unfenced_lines call, 2 _scan_markers calls, 0 find_markers calls, and 0 reverse visits), while inline-code run scanning still delegates to markers._prose_spans.",
+    "author_structured_references resolves StructuredCitation items through card_authoring's shared row_reference resolver, unfenced layout rules, fresh placeholder-only sidecar semantics, and _new_file_sidecar_source_problem missing/symlink source refusal for new file sidecars matching author_card_references (_author_card) and returns WriteManifest.",
+    "_scan_markers walks paragraph offsets with a monotone forward cursor and zero reverse line scans (verified on 10-item and 100-item batches by counting 1 unfenced_lines call, 2 _scan_markers calls, 0 find_markers calls, and 0 reverse visits), while inline-code run scanning still delegates to markers._prose_spans.",
     "_write_card_pair_atomically restores prior card and sidecar bytes or absence on either first-write post-replace _fsync_directory failure or second-write failure.",
     "revise_reference_note skips rewriting when the note text is unchanged and emits WriteManifest."
   ],
@@ -30,20 +30,20 @@
     "leaf": "261112-BUG-L107",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "card_authoring.author_structured_references authors typed StructuredCitation items directly into canonical converted card Markdown and JSON sidecars with row-resolution, placeholder-only fresh-card sidecar, and unfenced-rendering (:734) parity to author_card_references, monotone-cursor _scan_markers (:715-728) paragraph-offset pass counts without reverse line scans (while inline-code run scanning delegates to markers._prose_spans), atomic rollback across both first-write post-replace _fsync_directory and second-write failures, early empty-list short-circuit only when no prior sidecar exists (:850-872; existing sidecars still traverse validation even on dry_run=True and prune uncited references when dry_run=False), and exact WriteManifest reporting while keeping author_card_references (prepare-all-before-write at :441-462) and no-op revise_reference_note guarantees intact.",
+  "statement": "card_authoring.author_structured_references authors typed StructuredCitation items directly into canonical converted card Markdown and JSON sidecars with row-resolution, placeholder-only fresh-card sidecar, missing/symlink source refusal for new file sidecars (_new_file_sidecar_source_problem), and unfenced-rendering parity to author_card_references, monotone-cursor _scan_markers paragraph-offset pass counts without reverse line scans (while inline-code run scanning delegates to markers._prose_spans), atomic rollback across both first-write post-replace _fsync_directory and second-write failures, early empty-list short-circuit only when no prior sidecar exists (existing sidecars still traverse validation even on dry_run=True and prune uncited references when dry_run=False), and exact WriteManifest reporting while keeping author_card_references (prepare-all-before-write) and no-op revise_reference_note guarantees intact.",
   "supersedes": [],
   "title": "Structured card authoring matches interactive parity with atomic rollback",
   "writer": {
-    "at": "2026-12-20T06:10:55+01:00",
+    "at": "2026-12-22T02:02:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
+    "leaf": "261112-BUG-L111",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
+    "seat": "26122200-0001-4000-8000-261112000111",
     "task": "261112-BUG"
   }
 }

@@ -10,8 +10,8 @@
   "conditions": [
     "json_extract.py (54 LOC, zero regexes) runs unmodified json.loads on outer-whitespace-stripped text first, falls back only to stripping a single outer Markdown fence via _unfenced (preparse_reason='strip_markdown_fence'), and fails closed via format_diagnostic (exact line, column, +/-80-char caret window); _scan_values, strip_think_block, and strip_trailing_comma are removed.",
     "compute_prompt_budget computes max_context - max_tokens - overhead_tokens - PROTOCOL_AND_TOKENIZER_MARGIN_TOKENS (4,096) with no 160K ceiling, charging overhead_tokens=0 for OpenAICompatBackend and raising CurationBackendError when below MIN_PROMPT_BUDGET_TOKENS (8,192).",
-    "check_request_budget refuses over-budget initial requests fail-closed with slice_overflow before send without truncating on both backends; OpenAICompatBackend.complete_json additionally re-checks repair-turn message token counts (_messages_token_count) against budget before JSON retries (reporting prompt_budget_exceeded), whereas HostSeatBackend checks only the initial request and sends repair turns directly via _send_repair.",
-    "OpenAICompatBackend._payload (:298-322) builds requests with profile.effective_max_tokens when request.max_tokens is None (overriding duplicate extra_body keys while honoring explicit request.max_tokens overrides and leaving extraBody.response_format intact when generated response_format is omitted); complete_json (:167-170) extracts successful completions as received; _post_once (:264-275) converts httpx.InvalidURL and transport failures into structured errors; and _read_response/_status_error (:277-291) convert non-2xx statuses into structured LLMCallResult failures while redacting API secrets across full HTTP status-error bodies before 400-char clipping (preflight.py redacts probe content before extraction and diagnostics before clipping)."
+    "check_request_budget refuses over-budget initial requests fail-closed with slice_overflow before send without truncating on both backends; OpenAICompatBackend.complete_json additionally routes typed exchange.error=='json_invalid' responses (from non-length structured_output_failed HTTP errors carrying redacted json_error_detail) alongside malformed JSON completions into bounded JSON repair retries and re-checks repair-turn message token counts (_messages_token_count) against budget before each retry (reporting prompt_budget_exceeded), whereas HostSeatBackend checks only the initial request and sends repair turns directly via _send_repair.",
+    "OpenAICompatBackend._payload builds requests with profile.effective_max_tokens when request.max_tokens is None (overriding duplicate extra_body keys while honoring explicit request.max_tokens overrides and leaving extraBody.response_format intact when generated response_format is omitted); complete_json extracts successful completions as received; _post_once converts httpx.InvalidURL and transport failures into structured errors; and _read_response/_status_error convert non-2xx statuses into structured LLMCallResult failures while redacting API secrets across full HTTP status-error bodies before 400-char clipping (preflight.py redacts probe content before extraction and diagnostics before clipping)."
   ],
   "exclusions": [
     "Calls with expect_json=False, which bypass JSON extraction.",
@@ -29,20 +29,20 @@
     "leaf": "261210-GCP-L1",
     "task": "261210-GCP"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "Curation backends extract JSON in a zero-regex <=55-line extractor accepting only strict JSON or one outer Markdown fence (failing closed with exact line/column caret diagnostics on surrounding prose, think tags, or malformed JSON), compute one fail-closed prompt_budget() from required max_context with no arbitrary 160K ceiling (charging harness_overhead_tokens only to host_seat and refusing budgets below MIN_PROMPT_BUDGET_TOKENS=8,192), honour profile.effective_max_tokens when request.max_tokens is None, refuse over-budget initial requests fail-closed without truncation across both backends (and re-check repair-turn message token counts in OpenAICompatBackend.complete_json, reporting prompt_budget_exceeded, whereas HostSeatBackend checks the initial request via check_request_budget and sends JSON repair turns directly via _send_repair), extract successful OpenAI completions as received in complete_json while redacting API secrets across full HTTP status-error bodies before 400-char clipping in _read_response/_status_error (with preflight.py redacting probe content before extraction and diagnostics before clipping), and convert httpx.InvalidURL (_post_once) and non-2xx statuses (_read_response/_status_error) into structured LLMCallResult failures.",
+  "statement": "Curation backends extract JSON in a zero-regex <=55-line extractor accepting only strict JSON or one outer Markdown fence (failing closed with exact line/column caret diagnostics on surrounding prose, think tags, or malformed JSON), compute one fail-closed prompt_budget() from required max_context with no arbitrary 160K ceiling (charging harness_overhead_tokens only to host_seat and refusing budgets below MIN_PROMPT_BUDGET_TOKENS=8,192), honour profile.effective_max_tokens when request.max_tokens is None, refuse over-budget initial requests fail-closed without truncation across both backends (and re-check repair-turn message token counts in OpenAICompatBackend.complete_json, reporting prompt_budget_exceeded, across both malformed JSON replies and typed exchange.error=='json_invalid' gateway failures, whereas HostSeatBackend checks the initial request via check_request_budget and sends JSON repair turns directly via _send_repair), extract successful OpenAI completions as received in complete_json while redacting API secrets across full HTTP status-error bodies before 400-char clipping in _read_response/_status_error (with preflight.py redacting probe content before extraction and diagnostics before clipping), and convert httpx.InvalidURL (_post_once) and non-2xx statuses (_read_response/_status_error) into structured LLMCallResult failures.",
   "supersedes": [],
   "title": "Curation backends parse strict JSON, enforce prompt budgets, and redact keys",
   "writer": {
-    "at": "2026-12-20T14:02:24+01:00",
+    "at": "2026-12-22T02:02:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L108",
+    "leaf": "261112-BUG-L111",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122011-0002-4000-8000-261112000108",
+    "seat": "26122200-0001-4000-8000-261112000111",
     "task": "261112-BUG"
   }
 }

@@ -7,8 +7,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2814c787dfea85e7594bff0fea3de5c8924d3379",
-            "content": "sha256:6b5dde48a19cf0c6405e10a3e98a6d7d6917a25b129164a3871dd7161a611788",
+            "blob": "d25cec70a5b24d676f8684f281eb5a9ec5b246a9",
+            "content": "sha256:1509f8550b13608e2697c20356d86989f3451a9ba7d0f3bbb98c7c47cda80f70",
             "locator": {
               "kind": "symbol",
               "name": "test_census_accepts_repaired_current_onboarding_metadata"
@@ -23,8 +23,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2814c787dfea85e7594bff0fea3de5c8924d3379",
-            "content": "sha256:67facc70754a8f60a8e5912a6cf9adac79bdacd2ce35e0226d9ba24f96a00762",
+            "blob": "d25cec70a5b24d676f8684f281eb5a9ec5b246a9",
+            "content": "sha256:87e9c0df2423d5a2b597e1f26961f72ac7866b939d54720f6682b855db5b9022",
             "locator": {
               "kind": "symbol",
               "name": "test_census_repaired_old_association_does_not_veto_current_mapping"
@@ -39,8 +39,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2814c787dfea85e7594bff0fea3de5c8924d3379",
-            "content": "sha256:53199c3ee714f0c252b2e89f8314f9b625da18b510d8695e3867fdf78034571f",
+            "blob": "d25cec70a5b24d676f8684f281eb5a9ec5b246a9",
+            "content": "sha256:f446f47fc81779381ef037cc4d8a71bbab9e2dfff7c5e4bce785f59a1cbec41d",
             "locator": {
               "kind": "symbol",
               "name": "test_census_retains_historical_removal_row_without_mapping_validation"
@@ -55,8 +55,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2814c787dfea85e7594bff0fea3de5c8924d3379",
-            "content": "sha256:bd3a417ab1925730ebed13993870e2ddb4daf9016818900bbb36934eebff12d4",
+            "blob": "d25cec70a5b24d676f8684f281eb5a9ec5b246a9",
+            "content": "sha256:e573126f8db56452f80f9b25ff25318728d0006e8a90147c427ae204bc3a4001",
             "locator": {
               "kind": "symbol",
               "name": "test_census_move_retains_old_and_new_rows"
@@ -71,7 +71,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2814c787dfea85e7594bff0fea3de5c8924d3379",
+            "blob": "d25cec70a5b24d676f8684f281eb5a9ec5b246a9",
             "content": "sha256:5ec0d982ddcc407a74c1a297df3903b5b82eb9349e612aea9b39bb94154dacc3",
             "locator": {
               "kind": "symbol",
@@ -87,7 +87,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2814c787dfea85e7594bff0fea3de5c8924d3379",
+            "blob": "d25cec70a5b24d676f8684f281eb5a9ec5b246a9",
             "content": "sha256:0bdd9a864398ba39862a3b786e9266f751ccc56845929fa96791ee7798ad0f32",
             "locator": {
               "kind": "symbol",

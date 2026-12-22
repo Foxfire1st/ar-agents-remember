@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
-        "content": "sha256:9bddd7625a02cfa704520aa58864979406d2604516d7c2de7b46665becbc43ac",
+        "blob": "7151cb32fde75671eaba15ad46172c593d2f9277",
+        "content": "sha256:492d456ac7a28dd6555ac3c497a051e13a15304ca0a2a530deb29d7ecb11bc34",
         "locator": {
           "kind": "symbol",
           "name": "OpenAICompatBackend._exchange"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
+        "blob": "7151cb32fde75671eaba15ad46172c593d2f9277",
         "content": "sha256:da0e8dbc862134fc58cb7a35d5c018b4ed78735fc87d57256c96ca3ea42b1991",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
+        "blob": "7151cb32fde75671eaba15ad46172c593d2f9277",
         "content": "sha256:7691c91c94b61bb2b41501b8bfeadab52ff97a69b212f0c60cd24406f7f586b9",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
+        "blob": "7151cb32fde75671eaba15ad46172c593d2f9277",
         "content": "sha256:8d0e55f5d2b0d1429a7c3d7200ef3ac7e7a36605670fa8550e0cd9bab88ac2aa",
         "locator": {
           "kind": "symbol",
@@ -75,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
-        "content": "sha256:9809d9f1f203337ab9f8d84fb8f58cb872c753c3d8425f22f2015717cf2c92ee",
+        "blob": "7151cb32fde75671eaba15ad46172c593d2f9277",
+        "content": "sha256:30bdddd69940588369cd75e70c10ceddf707f5aa942924571cc6f80616e51a5b",
         "locator": {
           "kind": "symbol",
           "name": "OpenAICompatBackend.complete_json"
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
+        "blob": "7151cb32fde75671eaba15ad46172c593d2f9277",
         "content": "sha256:7f45900fc47547e8d5c673b972e3e0efc1e3e058fa069e6f6c87e418fbcbaf47",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
+        "blob": "7151cb32fde75671eaba15ad46172c593d2f9277",
         "content": "sha256:bc07ff5677f549af415073c15fb6b374f04320dc80d1abfc5354b736368fdc2b",
         "locator": {
           "kind": "symbol",
@@ -130,12 +130,12 @@
   ],
   "references": {
     "1": {
-      "note": "`OpenAICompatBackend` enforces fail-closed `prompt_budget()`, pre-call `check_request_budget` (`slice_overflow`), and repair-turn budget re-checks (`prompt_budget_exceeded`), emits generated `response_format` for JSON calls outside `none` (leaving `extraBody.response_format` intact when omitted) with zero-regex HTTP-400 classification (`_exchange` marks `json_schema`->`json_object` fallback; `complete_json` caches it after a valid dict reply), keeps reasoning channels strictly for telemetry (module-level `_parse_body` requires non-empty reasoning with empty content and `finish_reason == \"length\"` for `reasoning_exhausted_tokens`), extracts successful replies as received while redacting API keys across full status-error bodies before 400-char clipping, and reads two-tier cache telemetry.\n\nAnchor: file",
+      "note": "`OpenAICompatBackend` enforces fail-closed `prompt_budget()`, pre-call `check_request_budget` (`slice_overflow`), and repair-turn budget re-checks (`prompt_budget_exceeded`), emits generated `response_format` for JSON calls outside `none` (leaving `extraBody.response_format` intact when omitted) with zero-regex HTTP-400 classification (`_exchange` marks `json_schema`->`json_object` fallback; `complete_json` caches it after a valid dict reply), routes non-length `structured_output_failed` HTTP errors into typed `json_invalid` repair retries with redacted detail while keeping length exhaustion and reasoning channels strictly typed/telemetry-only, extracts successful replies as received while redacting API keys across full status-error bodies before 400-char clipping, and reads two-tier cache telemetry.",
       "targets": [
         {
           "anchor": {
-            "blob": "55fbf643e5ff5301fc6ba8246f78fc3d521e3ba9",
-            "content": "sha256:d93fdd7d86c09ed8307c76826428b4b6a061e20d88f9d26532ba8753705b615b",
+            "blob": "7151cb32fde75671eaba15ad46172c593d2f9277",
+            "content": "sha256:e2db5774a6efa8fdc4f5729fe5fec5322919eb4aaf7c5b45d996d0e0da7c7b7b",
             "locator": {
               "kind": "file"
             }

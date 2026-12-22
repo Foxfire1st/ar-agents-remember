@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "76bf34201dc38ba596d6779003ec60755111f712",
-    "commit": "cd220cb1553c614d91b7d57989a294c440eaf74f",
+    "codeTree": "a7d59e05c4ba822bbac0687232c632307f4bd494",
+    "commit": "e68a9918213dc6f19c479967f8b694f74101a08c",
     "role": "curator",
-    "statement": "Verified docs/design/python-evidence-system.md (lines 1-295, especially Durable evidence lifecycle lines 93-147) remains accurate after mcp/tests/evidence-lifecycle.toml added test consumer paths mcp/tests/test_curation_pipeline_backends.py (line 1348) and mcp/tests/test_curation_pipeline_scoped_repair.py (line 1433).",
-    "task": "261112-BUG-L108",
+    "statement": "Verified docs/design/python-evidence-system.md remains accurate at L111 candidate tree a7d59e05c4ba after mcp/tests/evidence-lifecycle.toml added test consumer paths for L111 tests without altering durable evidence lifecycle rules.",
+    "task": "261112-BUG-L111",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 62,
+  "revision": 63,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -71,7 +71,7 @@
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "239215e97dcfb9890b9ccee874f44ddfac1f5014",
+      "blob": "3198026520227375192f099d3002c511bc23f66b",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T12:37:06+01:00",
+    "at": "2026-12-22T02:02:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L108",
+    "leaf": "261112-BUG-L111",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122011-0002-4000-8000-261112000108",
+    "seat": "26122200-0001-4000-8000-261112000111",
     "task": "261112-BUG"
   }
 }

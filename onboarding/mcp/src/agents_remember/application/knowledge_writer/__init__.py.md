@@ -64,6 +64,7 @@ The package surface.
 
 
 
+
 - The module map names the reconsideration rows and the task-document question (MIK-R14). [3]
 - Requirement-owner observations include writer refusal of new or changed unresolved links with a coordination root; the writer requires converted memory and has no database-ingest fallback. [4]
 

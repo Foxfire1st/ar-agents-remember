@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
-        "content": "sha256:eac2f56202bead65b70dbe182743d2f99e6a056ef55bb2191d766a9bbfb90da1",
+        "blob": "9bedda2c1316bafca39a1f5656bde64c1fb89420",
+        "content": "sha256:5ffbd326b50cee181aece0d7629e25b1f4cb6f5a1039ae9a8d960f759a722b04",
         "locator": {
           "kind": "symbol",
           "name": "collect_coherence_truth"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
-        "content": "sha256:6b37348290654afb5f4f6d6724848fa91b54a1c9ec7888218ecfffa4b683789c",
+        "blob": "9bedda2c1316bafca39a1f5656bde64c1fb89420",
+        "content": "sha256:0726084fcb1f7fc2c2c0b3474ef5a85d0c98bec3d5207bba4ee7577205b840f4",
         "locator": {
           "kind": "symbol",
           "name": "detect_coherence_truth_contradictions"
@@ -40,12 +40,12 @@
   ],
   "references": {
     "1": {
-      "note": "`CoherenceTruthContext`, `CoherenceCandidateTruth`, and `collect_coherence_truth` compute Git diff and untracked status across code and memory roots and attach `fallback_evidence_ref` when both source and card are deleted.",
+      "note": "`CoherenceTruthContext`, `CoherenceCandidateTruth`, and `collect_coherence_truth` compute Git diff and untracked status across code and memory roots, entity backing-source truth via `parse_entity_census_rows`, exact route `changed_route_sources`, `fallback_evidence_changed`, bare-hunk changed-lines-only line-bounded `source_diff_excerpt`, and `fallback_evidence_ref` when both source and card are deleted.",
       "targets": [
         {
           "anchor": {
-            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
-            "content": "sha256:8fa35aa4b8d4508c436aacfe666229618d65ac4d8f502ea196ecbfdc1fd99330",
+            "blob": "9bedda2c1316bafca39a1f5656bde64c1fb89420",
+            "content": "sha256:d7b85c62d3c6e48540b80301fb60a43aaec8adad378eb1dfa82da601196d89fd",
             "locator": {
               "kind": "symbol",
               "name": "CoherenceTruthContext"
@@ -55,8 +55,8 @@
         },
         {
           "anchor": {
-            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
-            "content": "sha256:b778aad3bc01e862ee0270679693ad3388761574353d206e11b162d0a6204e97",
+            "blob": "9bedda2c1316bafca39a1f5656bde64c1fb89420",
+            "content": "sha256:45f0d6808b8a9a8ff65867ecebf7b1e6d15f60b0303a96ebef8fcdc83aa0d27d",
             "locator": {
               "kind": "symbol",
               "name": "CoherenceCandidateTruth"
@@ -66,8 +66,8 @@
         },
         {
           "anchor": {
-            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
-            "content": "sha256:eac2f56202bead65b70dbe182743d2f99e6a056ef55bb2191d766a9bbfb90da1",
+            "blob": "9bedda2c1316bafca39a1f5656bde64c1fb89420",
+            "content": "sha256:5ffbd326b50cee181aece0d7629e25b1f4cb6f5a1039ae9a8d960f759a722b04",
             "locator": {
               "kind": "symbol",
               "name": "collect_coherence_truth"
@@ -82,7 +82,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
+            "blob": "9bedda2c1316bafca39a1f5656bde64c1fb89420",
             "content": "sha256:98b5651f675a781164fc6219ecf57c17f22b1135f2717506d7f18397cf9cb17b",
             "locator": {
               "kind": "symbol",
@@ -93,7 +93,7 @@
         },
         {
           "anchor": {
-            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
+            "blob": "9bedda2c1316bafca39a1f5656bde64c1fb89420",
             "content": "sha256:0b265b5a2a29eb15d86990ccfc05adf9fe3c1a1f697876554aa9e4c5ea48a73a",
             "locator": {
               "kind": "symbol",
@@ -105,23 +105,23 @@
       ]
     },
     "3": {
-      "note": "`_has_unnegated_claim` and `detect_coherence_truth_contradictions` emit typed `ValidationProblem`s when rationale contradicts prose or card-existence facts or cites a deleted source or card as `evidenceRef`.",
+      "note": "`_first_unnegated_claim` and `detect_coherence_truth_contradictions` emit typed `ValidationProblem`s when rationale contradicts prose or card-existence facts or cites a deleted source or card as `evidenceRef`.",
       "targets": [
         {
           "anchor": {
-            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
-            "content": "sha256:65bf514f620807fa275373a949f107f663de28a2c01cfc3950812f0378421662",
+            "blob": "9bedda2c1316bafca39a1f5656bde64c1fb89420",
+            "content": "sha256:6bc784fbd2a74c6fda3c237a64662a1e18674cff95cdbccd4f071e063a5bc68d",
             "locator": {
               "kind": "symbol",
-              "name": "_has_unnegated_claim"
+              "name": "_first_unnegated_claim"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "6749b41df4f6a3e06f6cc5dde8d90c0dbad9431e",
-            "content": "sha256:6b37348290654afb5f4f6d6724848fa91b54a1c9ec7888218ecfffa4b683789c",
+            "blob": "9bedda2c1316bafca39a1f5656bde64c1fb89420",
+            "content": "sha256:0726084fcb1f7fc2c2c0b3474ef5a85d0c98bec3d5207bba4ee7577205b840f4",
             "locator": {
               "kind": "symbol",
               "name": "detect_coherence_truth_contradictions"

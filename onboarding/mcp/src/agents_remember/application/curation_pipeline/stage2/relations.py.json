@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2ac2ba391770626f5bc064af31937ff4f2a67887",
-        "content": "sha256:1ae008eb50347ddf62c1484d61f2d458caf209a97f42b154d60b36fa5b667e3f",
+        "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+        "content": "sha256:b47adbf0dc96a74708f209b702cdd2d4a949c85f4b79f59dd66a16fe088d0120",
         "locator": {
           "kind": "symbol",
           "name": "_validate_dependent_reply"
@@ -22,12 +22,12 @@
   ],
   "references": {
     "1": {
-      "note": "`run_stage2b`, `_run_families`, `_collect_family_items`, `_disk_spillover_families`, and `_validate_family_reply` reconcile reached families, spillover families, newly authored entries, and unassigned invariant memberships using bounded family briefs.",
+      "note": "`run_stage2b`, `_run_families`, `_collect_family_items`, `_disk_spillover_families`, and `_validate_family_reply` reconcile reached families, spillover families (including reached retired families whose members were touched), newly authored entries, and unassigned invariant memberships using bounded family briefs.",
       "targets": [
         {
           "anchor": {
-            "blob": "2ac2ba391770626f5bc064af31937ff4f2a67887",
-            "content": "sha256:a206d52e512305af776f1c796edb27da754c7f01a09865bbf5d154efbd949956",
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:fb6a4e9c968913d13a7cd60b3520190874138a095006ad1c2396b00fc6284d64",
             "locator": {
               "kind": "symbol",
               "name": "_validate_family_reply"
@@ -37,8 +37,8 @@
         },
         {
           "anchor": {
-            "blob": "2ac2ba391770626f5bc064af31937ff4f2a67887",
-            "content": "sha256:3bbf918c053dc252b466e1d5bcf4c2e933cae99432d8cbecf4dabf14ebe41ccc",
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:4878caf22b4091d30979247b04bca3fb879694747f221d4b26af1d7d8952660b",
             "locator": {
               "kind": "symbol",
               "name": "_disk_spillover_families"
@@ -48,8 +48,8 @@
         },
         {
           "anchor": {
-            "blob": "2ac2ba391770626f5bc064af31937ff4f2a67887",
-            "content": "sha256:c887c2288c187c11f657400fff44a898c68aa53d0afd2e60a66a5056816420bd",
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:365a0eb78d920d455baa30cf5c15d6cd5e7b1915ac8287bb5d8e99eee80c01e5",
             "locator": {
               "kind": "symbol",
               "name": "_collect_family_items"
@@ -59,8 +59,8 @@
         },
         {
           "anchor": {
-            "blob": "2ac2ba391770626f5bc064af31937ff4f2a67887",
-            "content": "sha256:8df1c0d85d4dc1dd8cd97c8e603ed57f8f1a1437f94ab9b98838b29359a15117",
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:35df31ded6bfb95d89da605b9a08cb2968fe2665fcf122d29c673a6385689661",
             "locator": {
               "kind": "symbol",
               "name": "_run_families"
@@ -70,7 +70,7 @@
         },
         {
           "anchor": {
-            "blob": "2ac2ba391770626f5bc064af31937ff4f2a67887",
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
             "content": "sha256:7abe68e066b1cf6f2f381221c9f5c60e223ddb8582f4fbdc18e882ecaae6c530",
             "locator": {
               "kind": "symbol",
@@ -82,12 +82,12 @@
       ]
     },
     "2": {
-      "note": "`_run_dependents`, `_collect_dependent_items`, `_validate_dependent_reply`, `_run_generic`, and `_validate_generic_reply` reconcile changed-document and touched-stale dependents plus generic worklist items into `HandoffDraft` and `ProvenanceLedger` via `_emit2b`.",
+      "note": "`_run_dependents`, `_collect_dependent_items`, `_validate_dependent_reply`, `_run_generic`, and `_validate_generic_reply` reconcile changed-document and touched-stale dependents (forbidding `redefer` on edited documents) plus generic worklist items into `HandoffDraft` and `ProvenanceLedger` via `_emit2b`.",
       "targets": [
         {
           "anchor": {
-            "blob": "2ac2ba391770626f5bc064af31937ff4f2a67887",
-            "content": "sha256:1ae008eb50347ddf62c1484d61f2d458caf209a97f42b154d60b36fa5b667e3f",
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:b47adbf0dc96a74708f209b702cdd2d4a949c85f4b79f59dd66a16fe088d0120",
             "locator": {
               "kind": "symbol",
               "name": "_validate_dependent_reply"
@@ -97,8 +97,8 @@
         },
         {
           "anchor": {
-            "blob": "2ac2ba391770626f5bc064af31937ff4f2a67887",
-            "content": "sha256:80a9fdaf8ae772e3a04d25f8f9247d3f4cb1770399c063bab3e16129d172dda0",
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:66ee485d3fc4f2a90db5fbf7e18723d375b55befb43adfbac5753bd5e940d5e4",
             "locator": {
               "kind": "symbol",
               "name": "_validate_generic_reply"
@@ -108,8 +108,8 @@
         },
         {
           "anchor": {
-            "blob": "2ac2ba391770626f5bc064af31937ff4f2a67887",
-            "content": "sha256:274a54eee93cbd4111f9d666f73c075e06716bcace9a4850b65340b84c422aaa",
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:b86ca2625f13b459e12d784c064ec65949383a9253174cef3d98795ac1672b73",
             "locator": {
               "kind": "symbol",
               "name": "_collect_dependent_items"
@@ -119,7 +119,7 @@
         },
         {
           "anchor": {
-            "blob": "2ac2ba391770626f5bc064af31937ff4f2a67887",
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
             "content": "sha256:c271487271a920c0e5fdb6407bf9c49ee38e84bcb823e32e5b5a87673e649084",
             "locator": {
               "kind": "symbol",
@@ -130,8 +130,8 @@
         },
         {
           "anchor": {
-            "blob": "2ac2ba391770626f5bc064af31937ff4f2a67887",
-            "content": "sha256:f0fbb364c6957f2eb67d82e28720476db8aea131ae76b01bcc534198a39f32aa",
+            "blob": "9cfad3e40a98f9f3f82ba61908ffc883c5947825",
+            "content": "sha256:425e9d8ddead992c23e9560a164d96c353fae8d797c1cec504450977cfcc08f6",
             "locator": {
               "kind": "symbol",
               "name": "_run_generic"

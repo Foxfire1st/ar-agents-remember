@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "76bf34201dc38ba596d6779003ec60755111f712",
-    "commit": "cd220cb1553c614d91b7d57989a294c440eaf74f",
+    "codeTree": "a7d59e05c4ba822bbac0687232c632307f4bd494",
+    "commit": "e68a9918213dc6f19c479967f8b694f74101a08c",
     "role": "curator",
-    "statement": "Verified docs/reference/knowledge-system.md (lines 1-620, especially curation_bundle at lines 452-470 and --bundle-dir at lines 581-590) remains accurate after mcp/src/agents_remember/application/knowledge_curation_bundle/view.py added internal BundleRequest.memory_worktree override in _contract_sides (lines 473-511) without changing public MCP/CLI contracts.",
-    "task": "261112-BUG-L108",
+    "statement": "Verified docs/reference/knowledge-system.md remains accurate at L111 candidate tree a7d59e05c4ba after report.py added carried_history_subjects/questions_staged, handoff.py validated non-list covers, and writer.py excluded symlinks via has_regular_file without altering public knowledge-system schemas or contracts.",
+    "task": "261112-BUG-L111",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 36,
+  "revision": 37,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -140,8 +140,8 @@
     },
     {
       "anchor": {
-        "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
-        "content": "sha256:a85d47b875961cc1c72c7086dd1bce5e5da59ddf7fc4da12e3a358f1983a96e5",
+        "blob": "1125b2ab086609aaf214980f1d4e69bf2fe5c15e",
+        "content": "sha256:c1cfe4af795a53db0fa1acb185f6ac4362b997cc5ccd51f28fe119836374267d",
         "locator": {
           "kind": "symbol",
           "name": "WriteReport"
@@ -187,7 +187,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "8eb6142b03704aca459c6f643a12276ec3e98386",
+      "blob": "4116826939c9d827b0790781ceef3c928e418bd4",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/handoff.py"
     },
@@ -227,7 +227,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_write_command.py"
     },
     {
-      "blob": "381de8c2c4087febb7c8e1ef7f8cb8e7c8df9407",
+      "blob": "c17bd080ebffcafafe1389502ff527144994d46f",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
     },
@@ -492,14 +492,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T12:37:06+01:00",
+    "at": "2026-12-22T02:02:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L108",
+    "leaf": "261112-BUG-L111",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122011-0002-4000-8000-261112000108",
+    "seat": "26122200-0001-4000-8000-261112000111",
     "task": "261112-BUG"
   }
 }

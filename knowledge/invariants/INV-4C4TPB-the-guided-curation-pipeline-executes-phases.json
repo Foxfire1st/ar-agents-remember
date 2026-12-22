@@ -9,7 +9,7 @@
   },
   "applicability": "Every guided curation run invoked through agents-remember curate, run_curation_pipeline, and InProcessARBridge in cli/curate.py and application/curation_pipeline/.",
   "conditions": [
-    "InProcessARBridge delegates build_bundle, citation_fix, author_structured_references, revise_reference_note, route_index_refresh, write_handoff (enforcing leaf writer admission and wrapping direct live commit=True leaf_write_report inside defer_sigterm_during_commit), memory_quality_check (with stage3/mqc.py::extract_structured_mqc_findings and extract_open_worklist_items preserving distinct item IDs across mixed worklists with zero Markdown table scraping), and curator_coherence (lowercase caller.role='curator') directly in-process.",
+    "InProcessARBridge delegates build_bundle, citation_fix, author_structured_references, revise_reference_note, route_index_refresh, write_handoff (enforcing leaf writer admission, buffering scratch-phase questions through StagingOpenQuestions in place of allow_developer_raise per DEC-DNPA7K, returning carriedHistorySubjects/questionsStaged, and wrapping direct live commit=True leaf_write_report inside defer_sigterm_during_commit), knowledge_integrity_check (with LeafCommit(frozen=closed_out_memory(contract)) parity and stage3/publish.py::_run_pre_coherence_kic pre-coherence gate), memory_quality_check (with stage3/mqc.py::extract_structured_mqc_findings and extract_open_worklist_items preserving distinct item IDs across mixed worklists with zero Markdown table scraping), and curator_coherence (lowercase caller.role='curator') directly in-process.",
     "run_curation_pipeline delegates to _run_managed_curation, which completes setup (constructing OutputPaths, bridge, backend, contract, client, draft, provenance, and _StageExecEnv) before entering try/finally (unlinking stale handoff.json inside try), handles TerminationRequested cleanly (attaching exc.run_result and re-raising after finalize), executes Stages 0-3 inside enter_scratch_transaction promoted via Publisher.promote_and_finalize, preserves brief refresh manifests and partial status via _apply_publication_summary, reconciles evidence_flushed and backend.owed_seat_ids without masking computationOk (_build_provenance_doc pinning conditional hostSeat telemetry while omitting handoffDelivered), and isolates profile_fingerprint(), client.close(), and write_strict_handoff errors inside _finalize_run so a handoff.json OSError still flushes llm_calls.jsonl and run_provenance.json (only an llm_calls.jsonl write error prevents writing run_provenance.json).",
     "cli/curate.py::run supports read-only --check pre-flight, enforces require_leaf_memory_writer_scope, acquires the unified non-nesting resolved-memoryRoot writer lease shared with _curate-execution, installs sigterm_guard, enforces Claude-only host_seat pre-flight before mutation, closes the backend on config refusal, and returns exit codes 0 (closed), 1 (stopped/failed/terminated), or 2 (refused)."
   ],
@@ -26,20 +26,20 @@
     "leaf": "261210-GCP-L2",
     "task": "261210-GCP"
   },
-  "revision": 5,
+  "revision": 6,
   "schema": "ar-invariant/v1",
-  "statement": "The guided curation pipeline executes Stages 0-3 exclusively in-process through canonical AR application routes inside an isolated Git-backed MemoryTransaction promoted via Publisher (reading structured MQC/worklist dicts directly in stage3/mqc.py preserving distinct typed item IDs with zero fake MCP shims or Markdown scraping), enforces configured leaf writer admission before mutation, is wired through agents-remember curate (including read-only --check, unified resolved-memoryRoot writer lease exclusion, and sigterm_guard) under _run_finite_command, defers SIGTERM up to 30 s through promotion and finalization (and direct commit=True leaf_write_report), pins hashed profileFingerprint, contractSha256, briefsManifest/briefsProblem, conditional hostSeat telemetry, and distinct computationOk/evidenceFlushed/innerSeatsArchived status dimensions in run_provenance.json (built by _build_provenance_doc, omitting optional handoffDelivered), and after setup enters _run_managed_curation's try/finally whose _finalize_run isolates profile_fingerprint, backend close, and handoff.json write errors from llm_calls.jsonl and run_provenance.json flushing (recording evidence_flush_failed / inner_seat_archive_owed on errors; only an I/O failure writing llm_calls.jsonl prevents reaching run_provenance.json).",
+  "statement": "The guided curation pipeline executes Stages 0-3 exclusively in-process through canonical AR application routes inside an isolated Git-backed MemoryTransaction promoted via Publisher (reading structured MQC/worklist dicts directly in stage3/mqc.py preserving distinct typed item IDs with zero fake MCP shims or Markdown scraping, buffering scratch-phase developer questions via StagingOpenQuestions instead of allow_developer_raise, carrying exact carriedHistorySubjects authorization, and running LeafCommit(frozen=closed_out_memory(contract)) pre-coherence KIC parity in stage3/publish.py::_run_pre_coherence_kic), enforces configured leaf writer admission before mutation, is wired through agents-remember curate (including read-only --check, unified resolved-memoryRoot writer lease exclusion, and sigterm_guard) under _run_finite_command, defers SIGTERM up to 30 s through promotion and finalization (and direct commit=True leaf_write_report), pins hashed profileFingerprint, contractSha256, briefsManifest/briefsProblem, conditional hostSeat telemetry, and distinct computationOk/evidenceFlushed/innerSeatsArchived status dimensions in run_provenance.json (built by _build_provenance_doc, omitting optional handoffDelivered), and after setup enters _run_managed_curation's try/finally whose _finalize_run isolates profile_fingerprint, backend close, and handoff.json write errors from llm_calls.jsonl and run_provenance.json flushing (recording evidence_flush_failed / inner_seat_archive_owed on errors; only an I/O failure writing llm_calls.jsonl prevents reaching run_provenance.json).",
   "supersedes": [],
   "title": "Guided curation runs Stages 0-3 in-process via CLI with isolated finalization",
   "writer": {
-    "at": "2026-12-20T21:02:57+01:00",
+    "at": "2026-12-22T02:02:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L109",
+    "leaf": "261112-BUG-L111",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122019-0001-4000-8000-261112000109",
+    "seat": "26122200-0001-4000-8000-261112000111",
     "task": "261112-BUG"
   }
 }

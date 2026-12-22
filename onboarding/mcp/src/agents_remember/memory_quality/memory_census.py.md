@@ -12,7 +12,7 @@ Builds the deterministic governed-memory census from the contract-owned exact Gi
 
 ### Logic
 
-`_Tree` reads exact Git members and metadata without silently normalizing paths. `_Census.sidecars` validates current canonical mappings and carries a historical mapping forward only when its path is absent from the candidate tree. `_Census.edited_documents` treats current metadata as authoritative, blocks current missing metadata, and uses a historical-only document to retain an absent row without a removal blocker. `_Census.add` records the expected final presence and preserves pre-existing absent rows for curator accountability. `_Census` records governed identities, presence, source paths, and reasons across sidecars, inline blocks, route overviews, edited documents, and entity rows. `build_memory_census` assembles the ordered result from the route-owned `MemoryCensusScope`.
+`_Tree` reads exact Git members and metadata without silently normalizing paths. `build_memory_census` unconditionally binds `code_after = _Tree(Path(pair.codeRoot), scope.code_input.targetCodeTree)` from the route-owned `MemoryCensusScope` (no synthetic-scope fallback). `_Census._is_regular_code_file` restricts onboarding mirror requirements and unonboarded recording to regular Git files (`_REGULAR_FILE_MODES = {"100644", "100755"}`, excluding symlinks and submodules). `_Census.sidecars` validates current canonical mappings and carries a historical mapping forward only when its path is absent from the candidate tree. `_Census.edited_documents` treats current metadata as authoritative, blocks current missing metadata, invokes `_check_edited_file_onboarding` (refusing newly added cards for missing or non-regular sources as `orphan-onboarding-card`, and refusing deleted base cards that leave a regular sidecar-managed source without its canonical card as `uncovered-source`), and uses a historical-only document to retain an absent row without a removal blocker. `_Census.add` records the expected final presence and preserves pre-existing absent rows for curator accountability. `_Census` records governed identities, presence, source paths, and reasons across sidecars, inline blocks, route overviews, edited documents, and entity rows. `build_memory_census` assembles the ordered result from the route-owned `MemoryCensusScope`.
 
 **Converted memory (L37 fix round P1b).** `_Tree.converted` is true when the tree holds the layout marker. For
 such a tree `_Tree` loads each card's kind and source through `_load_converted_metadata`: the sidecars are
@@ -47,13 +47,14 @@ No configured Domain Documentation source applies; the repository source is the 
 ### Repo-Internal References
 
 - Exact Git members and metadata are read through the private tree reader. [2]
-- Current sidecar mappings are authoritative, while historical mappings survive only for paths removed from the candidate tree. [3]
-- Edited current metadata is checked for missing or contradictory artifact type and mapping; historical-only documents retain an absent row without a removal blocker. [4]
-- Structural rows are accumulated for inline onboarding, route overviews, and entities. [5]
-- The route-owned scope is converted into one ordered census result. [6]
+- Current sidecar mappings are authoritative, while historical mappings survive only for paths removed from the candidate tree; regular-file eligibility gates required mirrors. [3]
+- Edited current metadata is checked for missing or contradictory artifact type and mapping, newly added orphan cards (`orphan-onboarding-card`), and deleted base cards leaving regular sources uncovered (`uncovered-source`); historical-only documents retain an absent row without a removal blocker. [4]
+- Structural rows are accumulated for inline onboarding (regular-file gated), route overviews, and entities. [5]
+- The route-owned scope (including required `code_after`) is converted into one ordered census result. [6]
 
 - A converted tree's cards get their kind and source from the converted format, sidecars read in one batch. [7]
 - On a converted tree a sidecar's counted change is its card's edit; anchor-only re-recording is not. [8]
+
 - The census compares the candidate with the scope's comparison tree. [9]
 
 ### Cross-Repo References

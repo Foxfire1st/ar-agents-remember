@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+        "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
         "content": "sha256:9ad9655454efd63103f1aa7e93d02c870abe7af91bf2e1170e45a93a866e4282",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+        "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
         "content": "sha256:36aeeb517c3102f2089ce162146307e418019147b10fd84d2ec65857a3f1a471",
         "locator": {
           "kind": "symbol",
@@ -40,11 +40,11 @@
   ],
   "references": {
     "1": {
-      "note": "`PipelineConfig` requires absolute caller-supplied paths, non-blank `authorization_ref`, and optional `event_sink`/`writer_lease_held`; `PipelineEventSink`/`emit_pipeline_event` provide best-effort live telemetry; `StopReason`, `MODEL_STOP_WORDS`, and `HarnessAbort` (with `overflow_kind`) fix the end-word vocabulary; `merge_strip_roots` deduplicates strip roots.",
+      "note": "`PipelineConfig` requires absolute caller-supplied paths, non-blank `authorization_ref`, and optional `event_sink`/`writer_lease_held` (with `allow_developer_raise` retired); `PipelineEventSink`/`emit_pipeline_event` provide best-effort live telemetry; `StopReason`, `MODEL_STOP_WORDS`, and `HarnessAbort` (with `overflow_kind`) fix the end-word vocabulary; `merge_strip_roots` deduplicates strip roots.",
       "targets": [
         {
           "anchor": {
-            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
             "content": "sha256:9ad9655454efd63103f1aa7e93d02c870abe7af91bf2e1170e45a93a866e4282",
             "locator": {
               "kind": "symbol",
@@ -55,7 +55,7 @@
         },
         {
           "anchor": {
-            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
             "content": "sha256:6559931dae58bdd850986a011c669ee1108ea9a51b0d9213e7d3a556bb28d711",
             "locator": {
               "kind": "symbol",
@@ -66,7 +66,7 @@
         },
         {
           "anchor": {
-            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
             "content": "sha256:fbd142061f5a07acb39f2c6e873bdc879f5b5aa88d0fac3fff63c9959807434e",
             "locator": {
               "kind": "symbol",
@@ -77,7 +77,7 @@
         },
         {
           "anchor": {
-            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
             "content": "sha256:36aeeb517c3102f2089ce162146307e418019147b10fd84d2ec65857a3f1a471",
             "locator": {
               "kind": "symbol",
@@ -88,7 +88,7 @@
         },
         {
           "anchor": {
-            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
             "content": "sha256:df9a6395024c65b96bf44453e118929261646e482a8a9472f638a3fe0517df6e",
             "locator": {
               "kind": "symbol",
@@ -99,8 +99,8 @@
         },
         {
           "anchor": {
-            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
-            "content": "sha256:131a96540f86f04cdaf8194c53c9e23103c38d436fbf363b71e31be9df95f900",
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
+            "content": "sha256:71289ed403a7161346601b19692efa58ebc05958b2b5564b0d36f272a0f90ca3",
             "locator": {
               "kind": "symbol",
               "name": "PipelineConfig"
@@ -110,7 +110,7 @@
         },
         {
           "anchor": {
-            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
             "content": "sha256:1bbc605bdcd2c64d6661427797faf5e3cd4a89b0e23116b5796e818e5defe9cb",
             "locator": {
               "kind": "symbol",
@@ -126,7 +126,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7dd8173e2b1aae2c28feeb2bb9941669c2300ea8",
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
             "content": "sha256:3deb3e5341f5acb5d7b4d5b2c72c6fb27cb461b1882f2e29b7ddaed29988dfe7",
             "locator": {
               "kind": "symbol",

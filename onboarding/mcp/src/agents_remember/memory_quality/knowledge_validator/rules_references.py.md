@@ -21,7 +21,7 @@
   conversion, or for carried debt while migration is incomplete; new debt refuses immediately
   elsewhere, and carried debt refuses once every onboarding route is migrated/excluded.
 - `R22.5-family-members`: every family member exists; the route rules are left to MIK-R04.
-- `R22.6-anchor-path`: an anchor with no equal counterpart in any base must name a file in the paired code tree. For an entry the counterpart is the same entry ID; for a reference target, the same sidecar path. Skipped for a standalone conversion.
+- `R22.6-anchor-path`: an anchor with no equal counterpart in any base must name a file in the paired code tree, and `_new_orphan_file_sidecars` (invoked by `check_anchor_paths`) refuses any newly added file sidecar whose declared source path is absent or non-regular in the paired code tree. For an entry the counterpart is the same entry ID; for a reference target, the same sidecar path. Skipped for a standalone conversion.
 - `R22.6-carried-stale` (**merge_reports**, writer-reported): a carried anchor at an absent code path
   refuses commit/landing, reports at sync/standalone conversion, and is reported by the writer for
   repair. No code tree means no path check; content-stale anchors are refused by
@@ -81,7 +81,7 @@ No meaningful cross-repo references found: the validator reads one memory tree a
 
 No cross-repo boundary is crossed by this file.
 
-- Added anchors must name existing paths; carried absent-path anchors refuse off merge and report for sync/conversion or writer repair. [3]
+- Added anchors and newly added file sidecars (`_new_orphan_file_sidecars`) must name existing regular paths; carried absent-path anchors refuse off merge and report for sync/conversion or writer repair. [3]
 - Eight reference rules: two migration_debt, one merge_reports/writer-reported, no permanent report-only waiver. [4]
 - Current source delta inspected statically: Repair debt keys and carried-anchor route disposition throughout prose/captions; retain carry and currentness scope. [7]
 

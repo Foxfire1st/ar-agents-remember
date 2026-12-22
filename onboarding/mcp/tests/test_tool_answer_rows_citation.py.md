@@ -28,4 +28,5 @@ No Domain Documentation sources are configured; the evidence below is repository
 - Converted citation tests assert clean, stale, unreadable-sidecar and two-document projections, bounded delivery and a pathological overflow control. [1]
 
 
+
 - The converted-citation row cases share a short real fixture root and local XDG paths through fixed_width_row_case_root. They measure emitted results on those paths. [2]

@@ -78,7 +78,9 @@ The memory-quality description names findings, counts, and checklist location (n
 
 
 
+
 - The typed sync/start/poll payload builders. Anchor: `memory_quality_check_payload` [3]
+
 
 
 
@@ -92,7 +94,9 @@ The memory-quality description names findings, counts, and checklist location (n
 
 
 
+
 - The payload builder for the report-filing apply. Anchor: `memory_carryover_apply_payload` [7]
+
 
 
 
@@ -106,6 +110,7 @@ The memory-quality description names findings, counts, and checklist location (n
 
 
 
+
 - The typed start payload builder. Anchor: `memory_quality_check_start_payload` [9]
 
 
@@ -113,7 +118,9 @@ The memory-quality description names findings, counts, and checklist location (n
 
 
 
+
 - The typed poll payload builder. Anchor: `memory_quality_check_poll_payload` [10]
+
 
 
 

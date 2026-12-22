@@ -113,14 +113,14 @@
       ]
     },
     "102": {
-      "note": "Pre-publication validation refusals write no memory file or question (`writer.py:246-249`), whereas external task questions appended during a `raise` batch before a later memory-file refusal remain durable in `questionsPublished` (`report.py:189`) and `writeManifest.external_written`.\n\nAnchor: lines 246-263, 518-536, 148-154, 182-189",
+      "note": "Pre-publication validation refusals write no memory file or question (`writer.py:246-254`), whereas external task questions appended during a `raise` batch before a later memory-file refusal remain durable in `questionsPublished` (`report.py:201`) and `writeManifest.external_written`.",
       "targets": [
         {
           "anchor": {
-            "blob": "381de8c2c4087febb7c8e1ef7f8cb8e7c8df9407",
-            "content": "sha256:5a4ac8b3fffed7ab46c441a0ba3bad1b0610a6add83e4e575afae827759fcfee",
+            "blob": "c17bd080ebffcafafe1389502ff527144994d46f",
+            "content": "sha256:08a9aa482cf68849d5675d74e5fded3ef2d93a662d3067bc50ca0e64086207ac",
             "locator": {
-              "end": 263,
+              "end": 255,
               "kind": "line_range",
               "start": 246
             },
@@ -130,12 +130,12 @@
         },
         {
           "anchor": {
-            "blob": "381de8c2c4087febb7c8e1ef7f8cb8e7c8df9407",
+            "blob": "c17bd080ebffcafafe1389502ff527144994d46f",
             "content": "sha256:12ba8c7a5fc2864f0ce5eac749437473c3b40510d9da55f61192caa002feb576",
             "locator": {
-              "end": 536,
+              "end": 550,
               "kind": "line_range",
-              "start": 518
+              "start": 532
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
           },
@@ -143,12 +143,12 @@
         },
         {
           "anchor": {
-            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
+            "blob": "1125b2ab086609aaf214980f1d4e69bf2fe5c15e",
             "content": "sha256:016ded82fbc4b874b3e6943da5dcbe930d548e6af4d3201c61d3c5487e817a02",
             "locator": {
-              "end": 154,
+              "end": 165,
               "kind": "line_range",
-              "start": 148
+              "start": 159
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/report.py"
           },
@@ -156,12 +156,12 @@
         },
         {
           "anchor": {
-            "blob": "d32274c9af9fa5493306d107da839c3e5829a051",
-            "content": "sha256:27c649b2ff0ecdda283dd649af7510f87f2260ff56019b1ba74c2d06ae05f941",
+            "blob": "1125b2ab086609aaf214980f1d4e69bf2fe5c15e",
+            "content": "sha256:c6359f7e9f2c9b98510a5401389ecc87f5430fef275626e66bdeaee54a850939",
             "locator": {
-              "end": 189,
+              "end": 203,
               "kind": "line_range",
-              "start": 182
+              "start": 194
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/report.py"
           },
@@ -1392,7 +1392,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8eb6142b03704aca459c6f643a12276ec3e98386",
+            "blob": "4116826939c9d827b0790781ceef3c928e418bd4",
             "content": "sha256:5de0c82ede22912e641fd734f65b4e233a9e069a31c0c8a2c42804066325559d",
             "locator": {
               "end": 512,
@@ -1405,7 +1405,7 @@
         },
         {
           "anchor": {
-            "blob": "381de8c2c4087febb7c8e1ef7f8cb8e7c8df9407",
+            "blob": "c17bd080ebffcafafe1389502ff527144994d46f",
             "content": "sha256:9b6d1a212554071ee118e57d287c7882ca8befc04490eaa4ff1595d943c8cf46",
             "locator": {
               "end": 145,

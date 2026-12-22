@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
-        "content": "sha256:33d6022be9775fbb589fd80ada6454f2846f4fd8159af2d56877caf6116b04dd",
+        "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+        "content": "sha256:3c29c12a3eb3bb641c1576a3064a8edcfd22f1230e14177217452cc1c4952025",
         "locator": {
           "kind": "symbol",
           "name": "_attach_entries_grounded"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
-        "content": "sha256:cb968d30df8434f2b0b57a481d2a5218c7a05f19779b6c78e62bf356d991c166",
+        "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+        "content": "sha256:78b209068a3a2793819054afcaf019cb2d3925a464a8b8a2d31ec64d5f649ec7",
         "locator": {
           "kind": "symbol",
           "name": "validate_invariant_reply"
@@ -40,12 +40,12 @@
   ],
   "references": {
     "1": {
-      "note": "`Stage2Result`, `Stage2Inputs`, `prepare_invariant_payload`, `validate_invariant_reply`, `_run_invariants`, `_run_same_file`, and `run_stage2` run typed quote-grounded Stage 2A invariant and same-file triage and hand off to `run_stage2b`.",
+      "note": "`Stage2Result`, `Stage2Inputs`, `prepare_invariant_payload`, `validate_invariant_reply`, `_run_invariants`, `_run_same_file`, and `run_stage2` run typed quote-grounded Stage 2A invariant and same-file triage (with exact `max_items_per_batch`, `record_brief_telemetry`, and `check_non_changed_invariant_edits`/`check_required_covers`) and hand off to `run_stage2b`.",
       "targets": [
         {
           "anchor": {
-            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
-            "content": "sha256:a32681e4a4273d66c49d2dd4e70009eb5269c7526b71087c216b02dc9589331e",
+            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "content": "sha256:3b9681b02291658e471299df33c1f5c7cf1c6359b32e95b986e89e7ba3f27482",
             "locator": {
               "kind": "symbol",
               "name": "Stage2Result"
@@ -55,7 +55,7 @@
         },
         {
           "anchor": {
-            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
             "content": "sha256:df542602605892c3c47801a4399a4b1285605315c6215d2ec1e7076555e1131f",
             "locator": {
               "kind": "symbol",
@@ -66,7 +66,7 @@
         },
         {
           "anchor": {
-            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
             "content": "sha256:a5c63c7628a4d25af7788dbff4ed99400b19a41840ea2a1195dce2dd6b89dfde",
             "locator": {
               "kind": "symbol",
@@ -77,8 +77,8 @@
         },
         {
           "anchor": {
-            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
-            "content": "sha256:cb968d30df8434f2b0b57a481d2a5218c7a05f19779b6c78e62bf356d991c166",
+            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "content": "sha256:78b209068a3a2793819054afcaf019cb2d3925a464a8b8a2d31ec64d5f649ec7",
             "locator": {
               "kind": "symbol",
               "name": "validate_invariant_reply"
@@ -88,8 +88,8 @@
         },
         {
           "anchor": {
-            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
-            "content": "sha256:7fa01b24d5cfa890b2e5a943d5c4bccb196658cbbeb4eb4cf47622e46e5f02a5",
+            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "content": "sha256:de35af376f2749d43f9e4ec31a3e2b6d31b388851d65afd3a16e338ff57e7d75",
             "locator": {
               "kind": "symbol",
               "name": "_run_invariants"
@@ -99,8 +99,8 @@
         },
         {
           "anchor": {
-            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
-            "content": "sha256:43a6b7a0996a561b6aea925cce0ac149a87df722c01c31fe6c0b60daef765b65",
+            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "content": "sha256:ccfcf44b68956dc06ea6b64e9714932ea63cdf440cea4a5bd4ef7f0bfe21899a",
             "locator": {
               "kind": "symbol",
               "name": "_run_same_file"
@@ -110,8 +110,8 @@
         },
         {
           "anchor": {
-            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
-            "content": "sha256:10d9335d9d00f171d4e39f34b0c2a25146d06d2087752a4c7fc3fdce6b8ec675",
+            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "content": "sha256:c44363c766b6ba271a461e32ca7cc56ae9266067f3cef6c02ee471226b878d90",
             "locator": {
               "kind": "symbol",
               "name": "run_stage2"
@@ -122,11 +122,11 @@
       ]
     },
     "2": {
-      "note": "`_validate_unexplained`, `load_same_file_live_invariants`, `_attach_entries_grounded`, and `_run_unexplained` validate unexplained replies, verify per-target path and quote grounding on `attach`, downgrade ungrounded attaches across grouped subjects, and handle `file:`/`hunk:` subjects canonically.",
+      "note": "`_validate_unexplained`, `load_same_file_live_invariants`, `_attach_entries_grounded`, and `_run_unexplained` validate unexplained replies, verify per-target path and quote grounding on `attach` (using `_raw_diff`), downgrade ungrounded attaches across grouped subjects, and handle `file:`/`hunk:` subjects canonically.",
       "targets": [
         {
           "anchor": {
-            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
             "content": "sha256:600fdd4facda54c0c4ed7faf855d3a7c0d9a1976398c4509c14df18dbb807cf5",
             "locator": {
               "kind": "symbol",
@@ -137,7 +137,7 @@
         },
         {
           "anchor": {
-            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
+            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
             "content": "sha256:0f37052adea20b91a7a168877e449aa03b4a3aff6389b553a154f3bb86873bc3",
             "locator": {
               "kind": "symbol",
@@ -148,8 +148,8 @@
         },
         {
           "anchor": {
-            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
-            "content": "sha256:33d6022be9775fbb589fd80ada6454f2846f4fd8159af2d56877caf6116b04dd",
+            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "content": "sha256:3c29c12a3eb3bb641c1576a3064a8edcfd22f1230e14177217452cc1c4952025",
             "locator": {
               "kind": "symbol",
               "name": "_attach_entries_grounded"
@@ -159,8 +159,8 @@
         },
         {
           "anchor": {
-            "blob": "5487abda894101b8ffa99ef26422f86ef0907fc4",
-            "content": "sha256:128e5caf72bed646105c2bd2b69de97b1d02ba13f3e2e5d5e1de45dc89d8e584",
+            "blob": "e67aca6d33f0c2ec8a5df95e1a8cca1c46ce1dad",
+            "content": "sha256:99687c323dd92e700963439cc932ba2775193191ae7ae1b628dc6ac605b4f20a",
             "locator": {
               "kind": "symbol",
               "name": "_run_unexplained"

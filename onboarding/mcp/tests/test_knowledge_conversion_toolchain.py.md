@@ -120,6 +120,7 @@ No cross-repo boundary is crossed by this file.
 
 
 
+
 - The reference check and fixer. [2]
 
 
@@ -132,9 +133,11 @@ No cross-repo boundary is crossed by this file.
 
 - The census compares a converting leaf with its converted base. [7]
 
+
 - Citation rows author a converted card's sidecar with resolved anchors. [8]
 
 - One converted card is fixed by its document alone; unconverted fixing refuses with the conversion step. [9]
+
 
 
 
@@ -142,10 +145,12 @@ No cross-repo boundary is crossed by this file.
 
 
 
+
 - A leftover citation marker causes a refusal and leaves the card bytes intact. After the marker is removed, the tree-wide authoring pass retains reference 2, and the named pass removes it while retaining reference numbers 1 and 3. [12]
 
 
 - Two tables with no blank line between them are refused by name. [14]
+
 
 
 

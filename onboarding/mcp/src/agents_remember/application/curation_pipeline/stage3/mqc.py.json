@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "00a1aa99684107e7955154022452435a9310e72a",
+        "blob": "1776739747856f74a0f45b0515729691580598e6",
         "content": "sha256:0d5cb286674d224ab0b5e2a1ae292c4b6f4adf4c6dff20637e2b9e095a549f8c",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "00a1aa99684107e7955154022452435a9310e72a",
+        "blob": "1776739747856f74a0f45b0515729691580598e6",
         "content": "sha256:14a685ffdf5b3e987e1768faffd9c822684930beab50883d319e699914598a2d",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "00a1aa99684107e7955154022452435a9310e72a",
+        "blob": "1776739747856f74a0f45b0515729691580598e6",
         "content": "sha256:b9150f2bf8eccb86ca432ed8d01e04e368ac7d437aa4d83917fe7620e0f1be52",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "00a1aa99684107e7955154022452435a9310e72a",
+        "blob": "1776739747856f74a0f45b0515729691580598e6",
         "content": "sha256:1d955f004b9b95390dd725526b412f13b28a2c42fd5d7ccf55ad9e06d8f68a72",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "00a1aa99684107e7955154022452435a9310e72a",
+        "blob": "1776739747856f74a0f45b0515729691580598e6",
         "content": "sha256:d3d8c1b4fd6655c2526da7ed64b640cd4d32df35aeda889f28f83592ba9574ea",
         "locator": {
           "kind": "symbol",
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "00a1aa99684107e7955154022452435a9310e72a",
-        "content": "sha256:3ae42688ee0d56ccc2bc50201dd0e169dfeb70acd9bdf11e98b586839c93e297",
+        "blob": "1776739747856f74a0f45b0515729691580598e6",
+        "content": "sha256:643be3c5c44bc8990c6d4ed488c00bda59807d0ad65f08fd7312bd5a623138b0",
         "locator": {
           "kind": "symbol",
           "name": "_select_affected"
@@ -116,8 +116,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "00a1aa99684107e7955154022452435a9310e72a",
-            "content": "sha256:415eb19645cd58aa75b67eb04c70e6030f0f223d4bf9887198301193ff369ac3",
+            "blob": "1776739747856f74a0f45b0515729691580598e6",
+            "content": "sha256:ee89ef34a8407a8eb2e4d4a6dab2b5b4256c0f7b982460c12414558581d75540",
             "locator": {
               "kind": "symbol",
               "name": "_run_prewrite_alignments"
@@ -127,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "00a1aa99684107e7955154022452435a9310e72a",
+            "blob": "1776739747856f74a0f45b0515729691580598e6",
             "content": "sha256:0d5cb286674d224ab0b5e2a1ae292c4b6f4adf4c6dff20637e2b9e095a549f8c",
             "locator": {
               "kind": "symbol",
@@ -138,7 +138,7 @@
         },
         {
           "anchor": {
-            "blob": "00a1aa99684107e7955154022452435a9310e72a",
+            "blob": "1776739747856f74a0f45b0515729691580598e6",
             "content": "sha256:d3d8c1b4fd6655c2526da7ed64b640cd4d32df35aeda889f28f83592ba9574ea",
             "locator": {
               "kind": "symbol",
@@ -150,11 +150,11 @@
       ]
     },
     "2": {
-      "note": "`_validate_patch_pre`, `_select_affected`, `_apply_staged_commit`, and `_stage_and_commit_mqc_patch` pre-validate patch shapes and per-subject cover ownership, isolate failing rows, and perform deep-copy transactional incremental MQC commits.",
+      "note": "`_validate_patch_pre`, `_select_affected`, `_apply_staged_commit`, and `_stage_and_commit_mqc_patch` pre-validate patch shapes and per-subject cover ownership, isolate failing rows (including unmatched new-invariant refusals), and perform deep-copy transactional incremental MQC commits.",
       "targets": [
         {
           "anchor": {
-            "blob": "00a1aa99684107e7955154022452435a9310e72a",
+            "blob": "1776739747856f74a0f45b0515729691580598e6",
             "content": "sha256:819bf6cd0c35e2476dcd67343bb9e9bfc6619c65a8cad4f90f5b7691c0c3210d",
             "locator": {
               "kind": "symbol",
@@ -165,8 +165,8 @@
         },
         {
           "anchor": {
-            "blob": "00a1aa99684107e7955154022452435a9310e72a",
-            "content": "sha256:3ae42688ee0d56ccc2bc50201dd0e169dfeb70acd9bdf11e98b586839c93e297",
+            "blob": "1776739747856f74a0f45b0515729691580598e6",
+            "content": "sha256:643be3c5c44bc8990c6d4ed488c00bda59807d0ad65f08fd7312bd5a623138b0",
             "locator": {
               "kind": "symbol",
               "name": "_select_affected"
@@ -176,7 +176,7 @@
         },
         {
           "anchor": {
-            "blob": "00a1aa99684107e7955154022452435a9310e72a",
+            "blob": "1776739747856f74a0f45b0515729691580598e6",
             "content": "sha256:9c9f8ecb7739c9f31751a57bd254ff2cf1b7326813411d876d56d6080fbb21c1",
             "locator": {
               "kind": "symbol",
@@ -187,7 +187,7 @@
         },
         {
           "anchor": {
-            "blob": "00a1aa99684107e7955154022452435a9310e72a",
+            "blob": "1776739747856f74a0f45b0515729691580598e6",
             "content": "sha256:14a685ffdf5b3e987e1768faffd9c822684930beab50883d319e699914598a2d",
             "locator": {
               "kind": "symbol",
@@ -199,11 +199,11 @@
       ]
     },
     "3": {
-      "note": "`extract_open_worklist_items`, `extract_structured_mqc_findings`, `_commit_scoped_rejudgments`, `run_scoped_directive_patch`, and `_run_one_mqc_batch` project structured MQC findings without regexes and execute bounded MQC and scoped repair batches.",
+      "note": "`extract_open_worklist_items`, `extract_structured_mqc_findings`, `_commit_scoped_rejudgments`, `run_scoped_directive_patch`, and `_run_one_mqc_batch` project structured MQC findings without regexes and execute bounded MQC and scoped repair batches (preserving persisted `row_id_to_subject` bindings and structured scoped diffs).",
       "targets": [
         {
           "anchor": {
-            "blob": "00a1aa99684107e7955154022452435a9310e72a",
+            "blob": "1776739747856f74a0f45b0515729691580598e6",
             "content": "sha256:b9150f2bf8eccb86ca432ed8d01e04e368ac7d437aa4d83917fe7620e0f1be52",
             "locator": {
               "kind": "symbol",
@@ -214,7 +214,7 @@
         },
         {
           "anchor": {
-            "blob": "00a1aa99684107e7955154022452435a9310e72a",
+            "blob": "1776739747856f74a0f45b0515729691580598e6",
             "content": "sha256:1d955f004b9b95390dd725526b412f13b28a2c42fd5d7ccf55ad9e06d8f68a72",
             "locator": {
               "kind": "symbol",
@@ -225,7 +225,7 @@
         },
         {
           "anchor": {
-            "blob": "00a1aa99684107e7955154022452435a9310e72a",
+            "blob": "1776739747856f74a0f45b0515729691580598e6",
             "content": "sha256:2867c8e61aee8d6aee2a9a09674b22a5946ca3a99a87932390e74b84d3adc85d",
             "locator": {
               "kind": "symbol",
@@ -236,8 +236,8 @@
         },
         {
           "anchor": {
-            "blob": "00a1aa99684107e7955154022452435a9310e72a",
-            "content": "sha256:0b482792e4cdae7347bc78e6f201d74bd514622c9333db488d7207ef21050dac",
+            "blob": "1776739747856f74a0f45b0515729691580598e6",
+            "content": "sha256:592e3250d2eb253dd90658e2c461c9684f82f624d18fa4770feeabfbdf780e27",
             "locator": {
               "kind": "symbol",
               "name": "run_scoped_directive_patch"
@@ -247,7 +247,7 @@
         },
         {
           "anchor": {
-            "blob": "00a1aa99684107e7955154022452435a9310e72a",
+            "blob": "1776739747856f74a0f45b0515729691580598e6",
             "content": "sha256:f01797a0cf4644e18fbaaeabd1c0f616c038d8de0bed5abd2b6ae91e0532e828",
             "locator": {
               "kind": "symbol",

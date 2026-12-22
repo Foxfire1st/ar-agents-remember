@@ -39,7 +39,7 @@ in the `unit-regression` lane, using real Git repository fixtures. This card rec
   outside the named sync-merge exception.
 - **A moved row relocates its entry** (leaf 260928-MIK-L06, ruling Q6):
   `test_a_moved_row_whose_after_names_another_path_relocates_the_entry` moves a file with `git mv` and
-  prepares the destination Markdown before ingestion (entries-only cardless sidecars carrying `realizes`/`proves` without `references` are admitted by `rules_references.py:365-370` and `test_cardless_sidecar_validation.py:50-76`, whereas a cardless sidecar carrying non-empty `references` refuses as migration debt). The fixture preparation is not broader writer acceptance. An
+  prepares the destination Markdown before ingestion (entries-only cardless sidecars carrying `realizes`/`proves` without `references` are admitted by `rules_references.py:387-392` and `test_cardless_sidecar_validation.py:50-76`, whereas a cardless sidecar carrying non-empty `references` refuses as migration debt). The fixture preparation is not broader writer acceptance. An
   `extended` row that only relocates the existing entry is refused because it covers no added entry; the current parser no longer blanket-refuses its path solely for that disposition. A cover path `../outside.py`,
   `/abs/landing.py` or `""`, and a cover with both `remove` and `path`, are each refused as a named problem
   with the memory tree byte-identical (review F1 and N7). A `moved` row relocates `RLZ-BASE01` into
@@ -141,6 +141,7 @@ The leaf fixtures supply the persisted worklist the current admission requires. 
 - The validator refusal reports no committed records, entries, rows or carries. [18]
 
 - Every kind through the command line. Anchor: `test_the_command_line_round_trips_every_kind` [2]
+
 
 - The bootstrap command dispatch. Anchor: `test_the_bootstrap_command_dispatches_converted_memory_to_the_file_writer` [6]
 - A master line's crossing records its rows through the writer. Anchor: `test_a_master_line_crossing_records_its_rows_through_the_writer` [15]

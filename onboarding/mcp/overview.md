@@ -505,6 +505,7 @@ The consolidated 18-file `cli/pipeline/` package (17 cohesive `<= 650`-line modu
 
 - The shared writer uses the contract's recorded memory base for card comparison and passes it with the contract-bound code worktree and the on-demand resolved leaf worklist (`resolve_leaf_worklist`, which reads a current persisted worklist or computes it in memory without persisting). It supplies no card base if the recorded commit cannot be established. [315]
 
+
 - `register_server_binding` writes per-PID binding/ancestry records under `runtime/server-bindings/`, `live_server_bindings` reclaims dead/recycled records, `harness_root_pids` locates root harness PIDs via `/proc`, and `check_record_ancestors_for_foreign_seat` inspects recorded ancestors with PID-reuse, capability-protected same-UID skip (`skipped_ancestors`), and fail-closed guards. [426]
 - Opening brief identity self-check and Paseo plugin `IDENTITY MISMATCH:` turn-end interception forward the verbatim mismatch line directly to the parent without waking the seat. [428]
 - Public closeout payload delegates the current task-bound request. [165]

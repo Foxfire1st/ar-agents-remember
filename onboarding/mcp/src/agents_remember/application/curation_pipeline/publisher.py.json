@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+        "blob": "be93adfa0652d9a377940beff4cb528dc9dfd98f",
         "content": "sha256:34fc2c4362fb89ca264bf3fed8d31f7c91a3a4cda2ba80021d4adf86ba2e0ff7",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
-        "content": "sha256:a31aba6268b6609344eed50147a37a73555fc534e1589ed074188db1726ceebb",
+        "blob": "be93adfa0652d9a377940beff4cb528dc9dfd98f",
+        "content": "sha256:372f604da51a10b92531b249df1a11a4a17e8ca0299eb747fae1dada534cccfa",
         "locator": {
           "kind": "symbol",
           "name": "Publisher.promote_and_finalize"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+        "blob": "be93adfa0652d9a377940beff4cb528dc9dfd98f",
         "content": "sha256:a295d82d3810d4570367c6db31d5dd4c86f7370339c95bb4b8fab8d6acd70303",
         "locator": {
           "kind": "symbol",
@@ -58,12 +58,12 @@
   ],
   "references": {
     "1": {
-      "note": "`PublicationResult` and `_PromotionState` capture CAS promotion outcomes, briefs/route-index refresh status, live gate results, and rollback-tracked path manifests without holding file bytes in RAM.",
+      "note": "`PublicationResult` and `_PromotionState` capture CAS promotion outcomes, briefs/route-index refresh status, live gate results, `questionsPublished`/`externalWritten` outputs, and rollback-tracked path manifests without holding file bytes in RAM.",
       "targets": [
         {
           "anchor": {
-            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
-            "content": "sha256:420518c6913f828bbbd367bedbe4ea79a4c0722d60a8e11bc80802c923ebd580",
+            "blob": "be93adfa0652d9a377940beff4cb528dc9dfd98f",
+            "content": "sha256:eaaca55b262e071b14882809203817e493a02690edf84e2fb570c01270787046",
             "locator": {
               "kind": "symbol",
               "name": "PublicationResult"
@@ -73,7 +73,7 @@
         },
         {
           "anchor": {
-            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "blob": "be93adfa0652d9a377940beff4cb528dc9dfd98f",
             "content": "sha256:28bae91dfc733f7f2d5e3e7294446552f09b35e3c09b7579974b983f28c7d1ce",
             "locator": {
               "kind": "symbol",
@@ -89,7 +89,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "blob": "be93adfa0652d9a377940beff4cb528dc9dfd98f",
             "content": "sha256:0ca5d1ccc10ba9db7c4b2ae88fb1b2782bb3522b0c3ba17eb628985d38da6707",
             "locator": {
               "kind": "symbol",
@@ -100,7 +100,7 @@
         },
         {
           "anchor": {
-            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "blob": "be93adfa0652d9a377940beff4cb528dc9dfd98f",
             "content": "sha256:11b6d6088e7d59b88c3fce37ae9c7e5f23b7d4c3c3564aaef1f41c9de0a86fff",
             "locator": {
               "kind": "symbol",
@@ -111,7 +111,7 @@
         },
         {
           "anchor": {
-            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "blob": "be93adfa0652d9a377940beff4cb528dc9dfd98f",
             "content": "sha256:49d2a1573063e17659e69d4183b2e6d163ace232478f7561ec6f2fc804278c6e",
             "locator": {
               "kind": "symbol",
@@ -122,7 +122,7 @@
         },
         {
           "anchor": {
-            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "blob": "be93adfa0652d9a377940beff4cb528dc9dfd98f",
             "content": "sha256:d40f5dd1b1ddb90ea5ef1e16419948464e337b804e69de9b4a4703e381941260",
             "locator": {
               "kind": "symbol",
@@ -133,7 +133,7 @@
         },
         {
           "anchor": {
-            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "blob": "be93adfa0652d9a377940beff4cb528dc9dfd98f",
             "content": "sha256:10f387c131bc6c36a468362ffe03e025882c66ea74ea4cd1cf38084a16a4939f",
             "locator": {
               "kind": "symbol",
@@ -144,7 +144,7 @@
         },
         {
           "anchor": {
-            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
+            "blob": "be93adfa0652d9a377940beff4cb528dc9dfd98f",
             "content": "sha256:34fc2c4362fb89ca264bf3fed8d31f7c91a3a4cda2ba80021d4adf86ba2e0ff7",
             "locator": {
               "kind": "symbol",
@@ -156,12 +156,12 @@
       ]
     },
     "3": {
-      "note": "`rollback_live_promotion`, `_run_live_gates`, `Publisher`, and `_mqc_passed` run zero-LLM post-promote route-index/brief refresh and live MQC/coherence gates under SIGTERM deferral, retaining completed publications on post-commit deferred SIGTERM and rolling back owned `pre_tree` paths, derived caches, and the quality pair on pre-completion failure (preserving outside edits, excluding secondary storage failures).\n\nAnchor: symbols rollback_live_promotion, _run_live_gates, Publisher, _mqc_passed",
+      "note": "`rollback_live_promotion`, `_run_live_gates`, `Publisher`, and `_mqc_passed` run zero-LLM post-promote route-index/brief refresh, live MQC, pre-coherence staged `openQuestions` flush (`flush_staged_questions_for_coherence`), and live coherence under SIGTERM deferral, retaining completed publications on post-commit deferred SIGTERM and rolling back owned `pre_tree` paths, derived caches, binding state, and the quality pair on pre-completion failure (preserving outside edits, excluding secondary storage failures).",
       "targets": [
         {
           "anchor": {
-            "blob": "cb187d0adde75240ca4b821f66d6adbc8e5668ff",
-            "content": "sha256:bd8a46dcca06370e522e19cff719639b85270a2cdbdd77adbc2c019ee2375d08",
+            "blob": "be93adfa0652d9a377940beff4cb528dc9dfd98f",
+            "content": "sha256:dcce44b35aa51d7fb7e525b2d8c96a69af9fa22a229af9140348ce5efa233746",
             "locator": {
               "kind": "file"
             }

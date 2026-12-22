@@ -21,7 +21,7 @@ on a converted tree) calls `author_card_references` to turn it into references.
   the cards that passed: the Markdown, and the sidecar in canonical formatting. The report holds `authoredReferences`,
   `reauthoredReferences`, `removedReferences`, `authoredCards`, `createdSidecars`, `unresolvedTargets` and `refused`.
 - `_load`: a card is taken up when it holds a citation table, or when it is the one named with `only`. A named card with no citation table and no prior sidecar returns `None` and creates no sidecar; a card with a citation table and no sidecar gets one from `_new_sidecar`: `ar-onboarding-file/v1` with `path` the card's source and `realizes: []`, or for an `overview.md` `ar-onboarding-route/v1` with `path` the route (`.` for the root). Malformed input (an unparseable sidecar, merged tables, or conflicting `[n]` reuse) raises `_Refused` for that card without writing it, while a bulk run can still write other passing cards consecutively.
-- `_author_card` removes each citation table's header and separator lines and authors every row (`_author_row`):
+- `_author_card` enforces `_new_file_sidecar_source_problem` when creating a new file sidecar (refusing missing or symlink source paths in the paired code tree before authoring), removes each citation table's header and separator lines and authors every row (`_author_row`):
   - a placeholder row (anchor and source both empty or a no-citation marker) keeps its finding as prose;
   - otherwise the row becomes `- <finding> [n]`, and `references[n]` is `citations.row_reference(...)` resolved
     against the **code working tree**, captured once per run in `_Code`. The cached context holds code
@@ -68,7 +68,7 @@ on a converted tree) calls `author_card_references` to turn it into references.
 
 ### `author_structured_references`, Monotone-Cursor Marker Scanning, and Atomic Pair Rollback
 
-`author_structured_references` authors typed `StructuredCitation` items directly into converted card Markdown and JSON sidecars with row-resolution, placeholder-only fresh-card sidecar, and unfenced-rendering parity to `author_card_references`, returning `WriteManifest`. An empty `citations=[]` list short-circuits early only when no prior sidecar exists; when an existing sidecar is present, even `citations=[]` traverses sidecar validation (and prunes uncited references when `dry_run=False`, whereas `dry_run=True` returns an empty `WriteManifest` without writing after validation). `_scan_markers` walks paragraph offsets with a monotone forward cursor and zero reverse line scans (while `_index_card_layout` uses `unfenced_lines` for layout) and delegates inline-code splitting to `_prose_spans` (`memory_quality/knowledge_validator/markers.py`), which still searches `runs[index+1:]` and calls `runs.index(closing)` per inline-code pair (so total work is not unconditionally linear for paragraphs with repeated inline-code spans). `_write_card_pair_atomically` restores prior bytes or absence on either first-write flush or second-write failure for structured authoring (distinct from interactive `author_card_references`, which prepares and collects refusals for every card before writing passing cards via consecutive `write_text` calls and emits `writeManifest`), and `revise_reference_note` skips writing when the note is unchanged and emits `writeManifest`.
+`author_structured_references` authors typed `StructuredCitation` items directly into converted card Markdown and JSON sidecars with `_new_file_sidecar_source_problem` missing/symlink source refusal on new file sidecars, row-resolution, placeholder-only fresh-card sidecar, and unfenced-rendering parity to `author_card_references`, returning `WriteManifest`. An empty `citations=[]` list short-circuits early only when no prior sidecar exists; when an existing sidecar is present, even `citations=[]` traverses sidecar validation (and prunes uncited references when `dry_run=False`, whereas `dry_run=True` returns an empty `WriteManifest` without writing after validation). `_scan_markers` walks paragraph offsets with a monotone forward cursor and zero reverse line scans (while `_index_card_layout` uses `unfenced_lines` for layout) and delegates inline-code splitting to `_prose_spans` (`memory_quality/knowledge_validator/markers.py`), which still searches `runs[index+1:]` and calls `runs.index(closing)` per inline-code pair (so total work is not unconditionally linear for paragraphs with repeated inline-code spans). `_write_card_pair_atomically` restores prior bytes or absence on either first-write flush or second-write failure for structured authoring (distinct from interactive `author_card_references`, which prepares and collects refusals for every card before writing passing cards via consecutive `write_text` calls and emits `writeManifest`), and `revise_reference_note` skips writing when the note is unchanged and emits `writeManifest`.
 
 ## Evidence
 
@@ -89,7 +89,7 @@ No configured live documentation source was available for this pass.
 
 - The entry: author in memory first, then write the cards that passed. [2]
 
-- One card: its tables removed, its rows authored, a leftover line refused, unused references removed for the named card. [3]
+- One card: new file sidecars refuse missing or symlink sources, tables are removed, rows authored, a leftover line refused, unused references removed for the named card. [3]
 - A re-authoring is refused while another evidence line still cites its number. [5]
 - The sidecar a card without one gets. [6]
 
@@ -103,7 +103,7 @@ No configured live documentation source was available for this pass.
 - Two tables with no blank line between them are refused when either holds citations. [8]
 - A delimiter row: every cell three dashes or more. [9]
 
-- Merged tables are refused by name and nothing is written; a single-dash row is a placeholder. Anchor: `test_two_tables_with_no_blank_line_between_them_are_refused_by_name` [10]
+- Merged tables are refused by name and nothing is written; a single-dash row is a placeholder. [10]
 
 
 ### Cross-Repo References
@@ -115,5 +115,5 @@ No cross-repo boundary is crossed by this file.
 - One row: a placeholder stays prose; otherwise a numbered line and a reference resolved through the once-captured blob/symlink context. Symbol targets do not parse symlink target bytes. [4]
 - Current source delta inspected statically: Explain cached symlink paths and RowContext forwarding; retain citation numbering, re-authoring and refusal boundaries. [12]
 
-- `author_structured_references`, `_scan_markers`, and `_write_card_pair_atomically` provide structured citation authoring (empty-input no-op only with no prior sidecar, pruning on existing sidecars unless `dry_run=True`), monotone forward-cursor marker scanning without reverse line scans, atomic pair rollback, and `WriteManifest` reporting. [13]
+- `author_structured_references`, `_scan_markers`, and `_write_card_pair_atomically` provide structured citation authoring (refusing missing/symlink sources on new file sidecars, empty-input no-op only with no prior sidecar, pruning on existing sidecars unless `dry_run=True`), monotone forward-cursor marker scanning without reverse line scans, atomic pair rollback, and `WriteManifest` reporting. [13]
 - `revise_reference_note` avoids rewriting unchanged sidecars and emits `writeManifest`. [14]

@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Keep an ordinary leaf writer's new history judgments consistent with the supplied leaf worklist before anything is published. The leaf route (`knowledge_write_route.py:396`, `leaf_worklist_resolver.py:77-102, 192`) may reuse a current persisted worklist or recompute it in memory with `persist=False`; `worklist_checks` supplies shape checks (`writer.py:158`) and same-run refusals over that supplied worklist without computing a replacement worklist, deciding an invariant's meaning, publishing questions, or writing memory.
+Keep an ordinary leaf writer's new history judgments consistent with the supplied leaf worklist before anything is published. The leaf route (`knowledge_write_route.py:397`, `leaf_worklist_resolver.py:77-102, 192`) may reuse a current persisted worklist or recompute it in memory with `persist=False`; `worklist_checks` supplies shape checks (`writer.py:158`) and same-run refusals over that supplied worklist without computing a replacement worklist, deciding an invariant's meaning, publishing questions, or writing memory.
 
 ## Code Commentary
 
@@ -18,7 +18,7 @@ The writer checks that boundary before virtual authoring for a leaf. `worklist_p
 
 ### Subject admission
 
-A non-raise `still_rejected`, `planned:` or `hunk:` request must answer an existing worklist subject. An unmatched request names the subject and the recompute-or-correct remedy. Handles authored by the same document are resolved through the authoring operation's handle map.
+A non-raise `still_rejected`, `planned:` or `hunk:` request must answer an existing worklist subject or a subject already held in this leaf's trusted pre-authoring history (`prior_subjects = _prior_own_subjects(operation)` hoisted ahead of both checks so repair passes re-emitting superseded `reconsider:*` or other own-leaf rows remain admitted when recomputation drops the item). An unmatched request names the subject and the recompute-or-correct remedy. Handles authored by the same document are resolved through the authoring operation's handle map.
 
 A genuinely new row about a record whose origin names this leaf is refused when no worklist subject names it. A subject already held in this leaf's trusted pre-authoring history may instead renew its existing row without that worklist subject. `_prior_own_subjects` reads immutable `MemoryState.files`, not the candidate rows already authored into mutable documents; checking the latter would let a new row authorize itself. `raise` rows retain their existing exemption, while their question/publication authority stays with the other owners.
 
@@ -51,7 +51,7 @@ No Domain Documentation entries are configured in `system/sources.md`. These are
 
 - Item scalar types, actual integer base revisions and consumed collection shapes are checked without claiming full-schema validation. [2]
 
-- Own-origin records need a worklist subject for a genuinely new judgment; trusted pre-operation same-owner history permits existing-row renewal without authorizing candidate-created or foreign rows. [3]
+- Own-origin records and repair-pass `still_rejected`/`planned:`/`hunk:` rows need a worklist subject for a genuinely new judgment; hoisted trusted pre-operation same-owner history (`_prior_own_subjects`) permits existing-row renewal (including superseded `reconsider:*` rows) without authorizing candidate-created or foreign rows. [3]
 
 - Renewal eligibility comes from parseable pre-authoring own-leaf history bytes; current-operation rows, foreign history and unreadable documents grant none. [10]
 

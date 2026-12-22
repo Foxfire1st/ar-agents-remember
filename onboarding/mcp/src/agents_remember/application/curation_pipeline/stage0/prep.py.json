@@ -7,7 +7,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a2a277ab7e3d01b0f45f36f61e8c26adba65977b",
+            "blob": "4275102b6a55c4c5f9882b81f1628816241d8528",
             "content": "sha256:715c95fe4c62cfc76bfc2e435fe0bd72024d2f82630fae3ab950d0d90ef9840d",
             "locator": {
               "kind": "symbol",
@@ -18,7 +18,7 @@
         },
         {
           "anchor": {
-            "blob": "a2a277ab7e3d01b0f45f36f61e8c26adba65977b",
+            "blob": "4275102b6a55c4c5f9882b81f1628816241d8528",
             "content": "sha256:2c128df91f6b7b37c6aca2ebdfb958f2ba467de432ea6ab05adce31cec0903e6",
             "locator": {
               "kind": "symbol",
@@ -29,7 +29,7 @@
         },
         {
           "anchor": {
-            "blob": "a2a277ab7e3d01b0f45f36f61e8c26adba65977b",
+            "blob": "4275102b6a55c4c5f9882b81f1628816241d8528",
             "content": "sha256:ebee284f18d5c51164024591e00a09359382794201045dd9f1a2fd699913076a",
             "locator": {
               "kind": "symbol",
@@ -40,7 +40,7 @@
         },
         {
           "anchor": {
-            "blob": "a2a277ab7e3d01b0f45f36f61e8c26adba65977b",
+            "blob": "4275102b6a55c4c5f9882b81f1628816241d8528",
             "content": "sha256:1ba8c0759344f0e4a575354fb59fcd55f6177dc77df39430ff7c5fc3b2a54263",
             "locator": {
               "kind": "symbol",
@@ -52,11 +52,11 @@
       ]
     },
     "2": {
-      "note": "`STAGE_PROMPT_HEADROOM_TOKENS`, `build_shared_prefix_if_fits`, `capture_file_diffs`, `scan_test_files`, `scan_python_tests`, and `scan_ts_js_tests` enforce non-truncating shared-prefix sizing, fail-closed tracked and synthesized untracked diff capture, and static Python AST / TS-JS test discovery.",
+      "note": "`STAGE_PROMPT_HEADROOM_TOKENS`, `build_shared_prefix_if_fits`, `capture_file_diffs`, `scan_test_files`, `scan_python_tests`, and `scan_ts_js_tests` enforce non-truncating shared-prefix sizing, fail-closed tracked and synthesized untracked diff capture, and static Python AST (`Test*`/`*Test`/`*Tests`/`*TestCase` + `TestCase` subclasses) / TS-JS test discovery.",
       "targets": [
         {
           "anchor": {
-            "blob": "a2a277ab7e3d01b0f45f36f61e8c26adba65977b",
+            "blob": "4275102b6a55c4c5f9882b81f1628816241d8528",
             "content": "sha256:e27fe33b4885a7defc9416c5807c3caa6ef72642fbcc2ca5ec2ee88d1b4394ef",
             "locator": {
               "kind": "symbol",
@@ -67,7 +67,7 @@
         },
         {
           "anchor": {
-            "blob": "a2a277ab7e3d01b0f45f36f61e8c26adba65977b",
+            "blob": "4275102b6a55c4c5f9882b81f1628816241d8528",
             "content": "sha256:a69e9c18efd07b5b40afb9a3105f0ba16373166abceeaa87413f760a5c06b51c",
             "locator": {
               "kind": "symbol",
@@ -78,7 +78,7 @@
         },
         {
           "anchor": {
-            "blob": "a2a277ab7e3d01b0f45f36f61e8c26adba65977b",
+            "blob": "4275102b6a55c4c5f9882b81f1628816241d8528",
             "content": "sha256:e69c64f79685379e3d99b875559f45920783c96b9d7b19bb4100a25b334bf43c",
             "locator": {
               "kind": "symbol",
@@ -89,7 +89,7 @@
         },
         {
           "anchor": {
-            "blob": "a2a277ab7e3d01b0f45f36f61e8c26adba65977b",
+            "blob": "4275102b6a55c4c5f9882b81f1628816241d8528",
             "content": "sha256:753ab29ff7c9f553c5b4f6ccbe9fb6fdc8c5a1e38efec7c0e2269b27832038ab",
             "locator": {
               "kind": "symbol",
@@ -100,8 +100,8 @@
         },
         {
           "anchor": {
-            "blob": "a2a277ab7e3d01b0f45f36f61e8c26adba65977b",
-            "content": "sha256:6aaf8d84bf06a922d3f5bfab0c83e16385aecbc61bf53d20922d90d409b76976",
+            "blob": "4275102b6a55c4c5f9882b81f1628816241d8528",
+            "content": "sha256:36eff0d0e2cd2042573d8f1a5bce549d5d40f8ddbbc9013365c4ea4cd4d527fb",
             "locator": {
               "kind": "symbol",
               "name": "scan_python_tests"
@@ -111,7 +111,7 @@
         },
         {
           "anchor": {
-            "blob": "a2a277ab7e3d01b0f45f36f61e8c26adba65977b",
+            "blob": "4275102b6a55c4c5f9882b81f1628816241d8528",
             "content": "sha256:176392cbaa4193b6625baf3467ffce1e878798c8e6ebd6908ec7e9cdff8311bd",
             "locator": {
               "kind": "symbol",

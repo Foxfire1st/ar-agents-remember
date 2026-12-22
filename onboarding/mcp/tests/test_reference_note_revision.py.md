@@ -19,11 +19,15 @@ The module also covers `author_structured_references` (byte-for-byte parity with
 - A note revision keeps the recorded anchor the installed table-row route would have moved [1]
 - Every other reference and the card are untouched and no number is minted [2]
 - A missing key, a stale base digest and an empty note are refused by name with the sidecar unchanged [3]
+
 - A card operand cannot leave the admitted memory tree [4]
+
 - The tool revises one note and records the contract's leaf as author [5]
 
 
+
 - A mechanical re-point changes the anchor and not the note Anchor: `test_a_repoint_changes_the_anchor_and_not_the_note` [6]
+
 
 
 

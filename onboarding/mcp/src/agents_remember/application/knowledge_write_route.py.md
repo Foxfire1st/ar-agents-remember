@@ -24,8 +24,7 @@ The leaf route establishes the contract's recorded memory base before passing it
   `leaf_owner` and `handoff_label` name the record's owner and the hand-off document for `origin`.
 - `leaf_write_report` assembles the leaf run: the converted check, the contract, the hand-off document
   (`read_handoff_document`), fail-fast parse validation via `_handoff_refusal` (calling `handoff.read_handoff` **before** `resolve_leaf_worklist` and `index_before_write` so parse refusals return immediately without worklist or index cost while keeping `index_before_write` in the route), the leaf's decisions (`leaf_decisions` → `DecisionResolver`), the leaf's memory
-  base (`_leaf_memory_base`), on-demand leaf worklist resolution (`leaf_worklist_resolver.py::resolve_leaf_worklist`, which reuses a persisted `knowledge-worklist.json` only when current against live sides and task inputs — with fail-closed `K_B`-only fallback via `_only_missing_memory_base` / `_matches_without_memory_base` — and otherwise recomputes in memory with `persist=False` inside `capture_candidate_side()` without writing `knowledge-worklist.json`, forwarding pre-parsed models into `write_knowledge`) and, when a
-  `raise` row needs one, the question port (`LeafQuestions`).
+  base (`_leaf_memory_base`), on-demand leaf worklist resolution (`leaf_worklist_resolver.py::resolve_leaf_worklist`, which reuses a persisted `knowledge-worklist.json` only when current against live sides and task inputs — with fail-closed `K_B`-only fallback via `_only_missing_memory_base` / `_matches_without_memory_base` — and otherwise recomputes in memory with `persist=False` inside `capture_candidate_side()` without writing `knowledge-worklist.json`, forwarding pre-parsed models into `write_knowledge`) and, when a `raise` row needs one, an optional `questions: OpenQuestions | None = None` port (defaulting to `LeafQuestions(contract, config=config, command=command)`, so scratch curation injects `StagingOpenQuestions` while ordinary callers keep `LeafQuestions`).
 - `LeafQuestions` publishes a raised question through `task_doc` with the settings the **caller** supplies —
   the command line's discovered settings or the mounted server's own — so a `raise` is never left without a
   task-document authority; without usable settings it is refused.
@@ -65,7 +64,7 @@ No additional work is asserted by this card.
 ## Evidence
 
 
-- Both entry points share leaf-write admission and pass the request's owner, question port and caller stamp to the writer. [3]
+- Both entry points share leaf-write admission and pass the request's owner, question port (optional `questions` override defaulting to `LeafQuestions`), and caller stamp to the writer. [3]
 
 
 - The caller stamp comes from the runtime binding and receipt, with a reason when the coordination root is missing. [10]
@@ -98,4 +97,4 @@ None: one memory worktree, named by the contract the caller supplies.
 
 - When `commit=True` and `refresh_briefs=True` (default), after a written leaf report the route refreshes briefs from changed and removed memory paths and records its outcome in notes (`refresh_briefs=False` skips refresh). [13]
 
-- `leaf_write_report` accepts `refresh_briefs: bool = True` and `_with_briefs` merges exact and partial brief paths into `WriteReport`. [14]
+- `leaf_write_report` accepts `refresh_briefs: bool = True` and optional `questions: OpenQuestions | None = None`, and `_with_briefs` merges exact and partial brief paths into `WriteReport`. [14]

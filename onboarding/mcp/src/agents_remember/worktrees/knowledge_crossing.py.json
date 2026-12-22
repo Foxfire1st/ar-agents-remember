@@ -320,12 +320,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac83299d9d3037c91b21a3dc5cb939646aa6a01f",
+            "blob": "930ef972a8c091d003262ddcc77fa0885a28c5cd",
             "content": "sha256:fef5fc8b8d44972009908cf142f4d9428eb12eb7bc3603a764804faee30237dd",
             "locator": {
-              "end": 262,
+              "end": 264,
               "kind": "line_range",
-              "start": 222
+              "start": 224
             },
             "path": "mcp/tests/test_knowledge_conversion_toolchain.py"
           },

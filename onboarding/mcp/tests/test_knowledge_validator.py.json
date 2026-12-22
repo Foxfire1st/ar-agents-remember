@@ -761,12 +761,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f733d24914c53e9a394f450ad93e8cce9aa70c02",
+            "blob": "dbf1286368dd981010ad42bfffcd076829e8e3e7",
             "content": "sha256:0c4aded6e6bee9ab9a6f2722c21400cdba03cd92aaf1e76e624559b12aa402c6",
             "locator": {
-              "end": 74,
+              "end": 241,
               "kind": "line_range",
-              "start": 58
+              "start": 225
             },
             "path": "mcp/tests/test_validator_link_targets.py"
           },

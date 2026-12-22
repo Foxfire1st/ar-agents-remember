@@ -42,8 +42,7 @@ checks the document's own shape and collects every problem, so one refusal names
   kind may go. Only a dependent record whose document the task deleted is removed here; a weakness is closed
   and every older kind is retired (MIK-R124 rule 5).
 - **History rows** are `{subject, disposition, reason, items?, covers?, effect?, because?, examined?, considered?, ref?}`.
-  `id`, `revision` and source snapshots (`sources`) are writer-owned; unknown keys (a misspelled `cover`), a non-list `because` and a
-  non-object `ref` are refused. `ref` (MIK-R11) is carried to `RowRequest.ref` for a planned row; what it
+  `id`, `revision` and source snapshots (`sources`) are writer-owned; unknown keys (a misspelled `cover`), a non-list `covers` (validated in `_row` before enumeration, emitting a field-specific `Problem(field="covers", expected_kind="list")` rather than raising `TypeError`), a non-list `because` and a non-object `ref` are refused. `ref` (MIK-R11) is carried to `RowRequest.ref` for a planned row; what it
   names is checked by the planned-row authoring path and its delegated resolver, not here. `considered` is an explicitly supplied list of
   nonblank family-ID strings: an intentional empty list is accepted, but a malformed list or member
   is a named refusal rather than silently erased. The writer fills candidate record revisions and
@@ -270,12 +269,7 @@ Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py
 
 
 
-- History input refuses caller-owned id/revision/sources and malformed considered examinations; the empty list remains intentional. [19]
-
-
-
-
-
+- History input refuses caller-owned id/revision/sources, non-list `covers`, and malformed considered examinations; the empty list remains intentional. [19]
 - The row keys and the request field a planned row's `ref` travels in. [20]
 
 

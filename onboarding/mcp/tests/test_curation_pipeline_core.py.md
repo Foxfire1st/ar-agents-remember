@@ -19,4 +19,5 @@ Tests `application/curation_pipeline/{prompts,batching,draft,ar_bridge,config,or
 ## Evidence
 
 - End-to-end stubbed-bridge orchestrator, monkeypatched `InProcessARBridge` write/coherence/`citation_fix` delegation, and direct `build_for_request` bundle parity / dry-run `converted_citation_fix` tests prove 4-stage execution (with call-log and provenance flushing on completion), backend close plus `run_provenance.json` flushing on `HarnessAbort`, and Stage 0–2 collector parity on a temporary git fixture. [1]
+
 - Core unit tests prove AR-literal prompt vocabularies, determinism and KV-cache static prefixes, dual-bound batch packing and omitted-id re-ask, quote grounding, provider reasoning telemetry-only isolation, `draft`/`LocalHandleAllocator` flip-ban and `<= 24k` brief bounds, deterministic `stage2/closure` alignments, structured MQC extraction, and Stage 0 registry/shared-prefix/test scanners. [2]

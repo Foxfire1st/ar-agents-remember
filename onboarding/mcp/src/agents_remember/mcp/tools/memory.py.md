@@ -10,7 +10,7 @@ Adapt retained memory quality, citations, route indexes, initialization, baselin
 
 ## Code Commentary
 
-The bounded citation fix projection carries briefsProblem when the later derived refresh reports an issue. The ordinary citation repair counts and refusal details keep their own fields.
+The bounded citation fix projection and `_NOTE_REVISION_ANSWER_KEYS` (`citation_note_revision`) each carry `briefsProblem` when the later derived brief refresh reports an issue. The ordinary citation repair and note-revision counts and refusal details keep their own fields.
 
 
 The payload now computes whole first and supplies the filtered answer only for legacy-format; full is still handed to _tool_payload. Other changes defer cutover imports with the same error semantics.

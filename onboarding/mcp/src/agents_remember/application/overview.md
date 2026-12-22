@@ -474,7 +474,9 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 - A bare test module without a proof written in that file is reported unresolvable. [275]
 
 - The package map. [277]
+
 - The writer's carry. [279]
+
 - The package map. [281]
 - The check order and the cache contract. [282]
 
@@ -776,6 +778,7 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 - The writer validates before finishing and appends raised questions before it writes the knowledge files. [462]
 
 
+
 - Retained historical reference account — the mechanism described below is retired/superseded; references and targets are preserved for custody. Current boundary: Current knowledge store retains reads/index operations; canonical create_revision is retired. Historical account: The storage operation this seam delegates to. [133]
 - **Historical source-bound reference account, not an operative override:** The summary: preflight, both sides read, classification. [257]
 - Index-only outline enumeration and leaf worklist/currentness drive review composition. [481]
@@ -794,6 +797,7 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 
 
 
+
 - Planned history rows and their reference resolution moved to the inherited history-row owner. [302]
 - The inherited row owner authors explicit no-invariant dispositions. [332]
 
@@ -804,6 +808,7 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 
 
 - The write route resolves the caller outside the handoff and supplies the owner-specific stamp. [539]
+
 
 
 - `knowledge_gate/document_staleness.py` classifies incremental and master-end dependent-document staleness, attributing own-leaf debt, checking post-landing parent repairs, filtering tip-only unverifiable links, and rendering per-kind answers and refusal messages. [543]
@@ -844,12 +849,17 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 
 - Quality (`attach_quality_contracts`) and write entry points attach uniform `WriteManifest` and `ValidationProblem` contracts; `citation_fix_tool` and `leaf_write_report` (not quality checks) expose `refresh_briefs: bool = True`. [554]
 
+
 - The typed quality controller owns sync/start/poll execution and checklist publication without changing verification metadata. [116]
 - The rule 9 refusal in the quality controller. [271]
 - The controller's informational input to the checklist. [276]
+
 - `OpenAICompatBackend`, `extract_json`, `compute_prompt_budget`, `check_request_budget`, and `build_backend` implement the local-AI structured-I/O HTTP plugin, zero-regex strict/single-fence JSON extraction, fail-closed prompt budgeting, and profile-to-backend factory. [550]
 
+
 - `InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with isolated transactions, attempting backend close and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, and conditional `hostSeat` telemetry) in `_finalize_run` after protected stage execution while recording close/flush errors on failure. [551]
+
 - `stage1/renderer.py`, `apply.py`, `draft.py`, `stage2/{dtos,closure}.py`, `repair/scoped_repair.py`, `batching.py`, and `stage3/mqc.py` delegate parsing/validation to AR's canonical rules and enforce typed `CardDecision` rendering, opaque handle allocation, dual-bound coarse batching with shared recursive halving, quote grounding, multi-round flip blocking, canonical `stands_on_patch` sanitization, isolated-transaction MQC repair, and prose-invariant `RepairDirective` scoped repair. [552]
+
 
 - `HostSeatBackend` enforces `HostPort`-only access, verified `serverExclusion`, idle `prompt=None` launch in one fixed owner-checked `0o700` reusable folder (`ensure_scratch_root`), bounded `read_turn` slices via `await_turn` (`later_turn` classification), `reuse_session=True` prefix dedup and proactive pre-turn rotation, exclusive `0o600` per-seat prompt files with `>24h` stale sweep (leaving recent orphans), and best-effort per-seat prompt unlink (warning on `OSError`) plus seat archival (recording owed debt on failure) on exit. [553]

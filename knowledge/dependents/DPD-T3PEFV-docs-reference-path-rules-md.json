@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "76bf34201dc38ba596d6779003ec60755111f712",
-    "commit": "cd220cb1553c614d91b7d57989a294c440eaf74f",
+    "codeTree": "a7d59e05c4ba822bbac0687232c632307f4bd494",
+    "commit": "e68a9918213dc6f19c479967f8b694f74101a08c",
     "role": "curator",
-    "statement": "Verified docs/reference/path-rules.md (lines 1-145) remains accurate after mcp/src/agents_remember/application/memory_quality/controller.py refactored _attach_curator_checklist by extracting evaluate_leaf_onboarding_gate (lines 721-729, 772-790) with identical behavior.",
-    "task": "261112-BUG-L108",
+    "statement": "Verified docs/reference/path-rules.md remains accurate at L111 candidate tree a7d59e05c4ba after check_missing_onboarding.py and memory_census.py enforced regular-file symlink exclusion via trees.has_regular_file and Git regular-file modes (100644/100755) without altering repository path rules.",
+    "task": "261112-BUG-L111",
     "uncommitted": true
   },
   "document": "docs/reference/path-rules.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 7,
+  "revision": 8,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,12 +41,12 @@
       "path": "mcp/src/agents_remember/kernel/coordination_context/paths.py"
     },
     {
-      "blob": "f1c7b82e4146f0ca94137b49d845adef38178ff5",
+      "blob": "89a34d9642e567af22ba1cf1fd38bc05316bf7db",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/integrity/check_missing_onboarding.py"
     },
     {
-      "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
+      "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/memory_census.py"
     },
@@ -67,14 +67,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T12:37:06+01:00",
+    "at": "2026-12-22T02:02:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L108",
+    "leaf": "261112-BUG-L111",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122011-0002-4000-8000-261112000108",
+    "seat": "26122200-0001-4000-8000-261112000111",
     "task": "261112-BUG"
   }
 }

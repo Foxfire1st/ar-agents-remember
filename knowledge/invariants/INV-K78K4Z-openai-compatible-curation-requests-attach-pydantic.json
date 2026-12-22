@@ -10,8 +10,8 @@
   "applicability": "Every JSON-expecting model call and preflight check served by OpenAICompatBackend and probe_openai_structured_output in application/curation_pipeline/backends/.",
   "conditions": [
     "models/curation_pipeline/calls.py::stage_response_schema generates phase-specific JSON Schemas from Pydantic stage response models for LLMCallRequest.response_schema.",
-    "OpenAICompatBackend._payload emits generated core response_format (overriding duplicate extra_body keys) when expect_json is set and structuredOutput != 'none' (leaving caller-supplied extraBody.response_format intact when _response_format returns None); _exchange and _structured_length_exhaustion (openai_compat.py:239-254,444-461) inspect HTTP error response text/JSON via zero-regex classifiers (HTTP-400 is_context_length_error_body/is_schema_rejection_error_body plus gateway error messages for finish_reason=length such as HTTP 502 structured_output_failed — text inspection stays inside HTTP backend error classification and never scrapes model reply prose), retrying json_schema as json_object and marking used_schema_fallback=True on HTTP-200 error-free replies while complete_json caches effective_structured_output='json_object' only when not request.expect_json or extract_json returns a valid dict.",
-    "Module-level _parse_body and _structured_length_exhaustion keep message.reasoning_content / message.reasoning strictly in LLMCallResult telemetry (never passed to extract_json) and classify non-empty reasoning with empty content and finish_reason=='length' (or gateway structured_output_failed length aborts) as typed reasoning_exhausted_tokens.",
+    "OpenAICompatBackend._payload emits generated core response_format (overriding duplicate extra_body keys) when expect_json is set and structuredOutput != 'none' (leaving caller-supplied extraBody.response_format intact when _response_format returns None); _exchange and _structured_length_exhaustion inspect HTTP error response text/JSON via zero-regex classifiers (HTTP-400 is_context_length_error_body/is_schema_rejection_error_body plus gateway structured_output_failed error messages for finish_reason=length or non-length JSON syntax failures — text inspection stays inside HTTP backend error classification and never scrapes model reply prose), retrying json_schema as json_object and marking used_schema_fallback=True on HTTP-200 error-free replies while complete_json caches effective_structured_output='json_object' only when not request.expect_json or extract_json returns a valid dict.",
+    "Module-level _parse_body and _structured_length_exhaustion keep message.reasoning_content / message.reasoning strictly in LLMCallResult telemetry (never passed to extract_json), classify non-empty reasoning with empty content and finish_reason=='length' (or gateway structured_output_failed length aborts) as typed reasoning_exhausted_tokens, and classify non-length structured_output_failed HTTP errors as typed error='json_invalid' carrying redacted json_error_detail.",
     "preflight.probe_openai_structured_output validates HTTP-200 chat completion shape (choices[0].message.content) whose extracted JSON dict carries Boolean ok is True (allowing extra keys or a single outer Markdown fence while rejecting non-boolean values like 1) on direct and schema-400 fallback paths, refuses context-length 400 without fallback, and redacts API secrets before JSON extraction (_validate_probe_content) and before diagnostic clipping (_redact_and_clip)."
   ],
   "exclusions": [
@@ -30,20 +30,20 @@
     "leaf": "261112-BUG-L108",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "OpenAI-compatible curation requests attach Pydantic-generated response_format schemas with HTTP-400 schema-only fallback from json_schema to json_object cached in complete_json only after a verified HTTP-200 usable JSON object completion, validate HTTP-200 chat completions whose extracted JSON object carries Boolean ok is True at preflight while redacting API keys before JSON extraction or diagnostic clipping, keep provider reasoning channels strictly in telemetry, and classify length/context exhaustion into typed results via zero-regex HTTP error-body classifiers (HTTP-400 context/schema classifiers and gateway finish_reason=length error-message inspection such as HTTP 502 structured_output_failed) without scraping model reply prose.",
+  "statement": "OpenAI-compatible curation requests attach Pydantic-generated response_format schemas with HTTP-400 schema-only fallback from json_schema to json_object cached in complete_json only after a verified HTTP-200 usable JSON object completion, validate HTTP-200 chat completions whose extracted JSON object carries Boolean ok is True at preflight while redacting API keys before JSON extraction or diagnostic clipping, keep provider reasoning channels strictly in telemetry, and classify length/context exhaustion and non-length gateway structured_output_failed HTTP errors into typed results (reasoning_exhausted_tokens and json_invalid with redacted json_error_detail) via zero-regex HTTP error-body classifiers without scraping model reply prose.",
   "supersedes": [],
   "title": "OpenAI-compat response_format, verified fallback, reasoning telemetry, & probe",
   "writer": {
-    "at": "2026-12-20T14:02:24+01:00",
+    "at": "2026-12-22T02:02:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L108",
+    "leaf": "261112-BUG-L111",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122011-0002-4000-8000-261112000108",
+    "seat": "26122200-0001-4000-8000-261112000111",
     "task": "261112-BUG"
   }
 }

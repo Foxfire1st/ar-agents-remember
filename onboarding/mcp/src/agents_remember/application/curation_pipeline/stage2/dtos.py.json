@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
-        "content": "sha256:ac13d5c5aaef5e7325ae643f810f0985e01bb0ae3161b149ef5ad6ec848a6b81",
+        "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+        "content": "sha256:23857a1a7b68f40a3afa893be94398750e89fb2c05e829c9deadba5a83fd208a",
         "locator": {
           "kind": "symbol",
           "name": "validate_entry_problems"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
-        "content": "sha256:833978762cca991075b7453c2614ce7ffe2e1d6e962c6646d4d519c523358dea",
+        "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+        "content": "sha256:c9b9d2e93d63ce428cb00e0069364b1c3a2acaf2f6df7145447e58119ba5b4fc",
         "locator": {
           "kind": "symbol",
           "name": "validate_patch_pre"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+        "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
         "content": "sha256:c2e99198fa53afbd677f564db5bcd4da92d944ce42cd7edd547a260cf8a2e854",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
-        "content": "sha256:65eb670944d6d67fb82875e79b0e9e336d419d6658f2786108280bad71f28b13",
+        "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+        "content": "sha256:9dce6d74261f3ddc2f61def50c55c9bf72b8f7c482f64bb302487c268f67831e",
         "locator": {
           "kind": "symbol",
           "name": "LocalHandleAllocator"
@@ -80,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
             "content": "sha256:826d184b64972788083bb5196389b5dfe3519d6a9d872f75f8d1d17e6e43df11",
             "locator": {
               "kind": "symbol",
@@ -91,7 +91,7 @@
         },
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
             "content": "sha256:8d2450c5c2ca5ded26c10f0f23871d5effa596629798944e447b30bc730f0a6a",
             "locator": {
               "kind": "symbol",
@@ -102,7 +102,7 @@
         },
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
             "content": "sha256:48076f93c0dcd926d9d3906be9c2ca937b3cf94311d7bdee984820e24cbb4d52",
             "locator": {
               "kind": "symbol",
@@ -118,7 +118,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
             "content": "sha256:c2e99198fa53afbd677f564db5bcd4da92d944ce42cd7edd547a260cf8a2e854",
             "locator": {
               "kind": "symbol",
@@ -129,8 +129,8 @@
         },
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
-            "content": "sha256:65eb670944d6d67fb82875e79b0e9e336d419d6658f2786108280bad71f28b13",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:9dce6d74261f3ddc2f61def50c55c9bf72b8f7c482f64bb302487c268f67831e",
             "locator": {
               "kind": "symbol",
               "name": "LocalHandleAllocator"
@@ -141,12 +141,12 @@
       ]
     },
     "3": {
-      "note": "`ProblemBag`, `validate_covers_ownership`, `validate_entry_problems`, `validate_stands_on_patch_problems`, `validate_handoff_payload_problems`, and `format_validation_problems` delegate directly to AR decoders (`read_handoff_shapes`, `read_entry_keep_and_scope`, `read_title`, `stands_on_patch_problems`) and emit structured `ValidationProblem` diagnostics.",
+      "note": "`ProblemBag`, `validate_covers_ownership`, `validate_entry_problems`, `validate_stands_on_patch_problems`, `validate_handoff_payload_problems`, and `format_validation_problems` delegate directly to AR decoders (`read_handoff_shapes`, `read_entry_keep_and_scope`, `read_title`, `stands_on_patch_problems`), type-check non-list `admission.criteria`/`covers`, reject `guarded_by_test` without `proofs[]` and history keys inside record `fields`, and emit structured `ValidationProblem` diagnostics.",
       "targets": [
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
-            "content": "sha256:d88faafc4600473e30f1c3e012be5db1791a78e8c506ce65a97dceef77a2373e",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:b9d5aeca1044557387823122d421766df027ac8e878615b5419392193d1243af",
             "locator": {
               "kind": "symbol",
               "name": "ProblemBag"
@@ -156,8 +156,8 @@
         },
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
-            "content": "sha256:e6ca50f33df566470d589e785e9535044b64e38b31eb84271439260bb5c097f0",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:903ee1f77056b1a338def1f9f059817a71c5be299fb1e6b28228c9e84d4f9011",
             "locator": {
               "kind": "symbol",
               "name": "validate_covers_ownership"
@@ -167,8 +167,8 @@
         },
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
-            "content": "sha256:ac13d5c5aaef5e7325ae643f810f0985e01bb0ae3161b149ef5ad6ec848a6b81",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:23857a1a7b68f40a3afa893be94398750e89fb2c05e829c9deadba5a83fd208a",
             "locator": {
               "kind": "symbol",
               "name": "validate_entry_problems"
@@ -178,8 +178,8 @@
         },
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
-            "content": "sha256:6b83a46b5945768a9abcd890f469f39869a231ab51dbc886b77ba2013e055c95",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:ac9d216d7a3854ad70356ba10ccb1d70a299d44a002aafca28438b28173db5f6",
             "locator": {
               "kind": "symbol",
               "name": "validate_stands_on_patch_problems"
@@ -189,8 +189,8 @@
         },
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
-            "content": "sha256:5a116213c33013533a0b7051d7a3f40e041bb1e221df97e4f2c7619257e3782f",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:1c1e9d7e3023c7fc2506d31188816f4b9b3c1ca1a70fbc53ded04d92b025d856",
             "locator": {
               "kind": "symbol",
               "name": "validate_handoff_payload_problems"
@@ -200,8 +200,8 @@
         },
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
-            "content": "sha256:e9f9435da8ff39790784591e9800f48a0fdfd7724b10c1428512549f09b60675",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:6d7e52d3feb340430442b5969005744293a7b910ffba91e33517ca4bad5a4984",
             "locator": {
               "kind": "symbol",
               "name": "format_validation_problems"
@@ -216,8 +216,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
-            "content": "sha256:aaba4b07b27fc810d607fe59414c94ce329b283b0ba6ac12ffb0d37077f49831",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:af7ea7883593338991bb587e750274164d9cc64460cb545c0250574a5407e179",
             "locator": {
               "kind": "symbol",
               "name": "collect_owned_entry_ids"
@@ -227,7 +227,7 @@
         },
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
             "content": "sha256:16d4ea7061861452ba62ff895fe94ae425de9f39fbad9ba89f0847ab33fb3d51",
             "locator": {
               "kind": "symbol",
@@ -238,8 +238,8 @@
         },
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
-            "content": "sha256:116c78d252c7819d6d13b7300c4fa465711fd6f013d18b89baa18047ed5363fb",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:466e2d09c299efa7d2d9a72dc5e466ca778973317b31a5f68a485cf9a743e3da",
             "locator": {
               "kind": "symbol",
               "name": "_check_patch_history_row"
@@ -249,8 +249,8 @@
         },
         {
           "anchor": {
-            "blob": "b4f6a7c347a6b9d875540f6acdbbe7e3607547eb",
-            "content": "sha256:833978762cca991075b7453c2614ce7ffe2e1d6e962c6646d4d519c523358dea",
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:c9b9d2e93d63ce428cb00e0069364b1c3a2acaf2f6df7145447e58119ba5b4fc",
             "locator": {
               "kind": "symbol",
               "name": "validate_patch_pre"

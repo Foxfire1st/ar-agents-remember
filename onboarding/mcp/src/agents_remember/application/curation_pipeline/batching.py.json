@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
-        "content": "sha256:add03d093ecb8eb4a0daf0e92c8c9d313952221c79588cddfa44c3b64aa95666",
+        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+        "content": "sha256:3dde493bc3c693e5d6e94fd3aabcb1561c1332c24e9b3c1fbfa5e480c1bdf374",
         "locator": {
           "kind": "symbol",
           "name": "execute_batched_items"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
+        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
         "content": "sha256:4ee89332a5cf2564163c04707120657c541093dee4a3a5b0828b1de122376a5f",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
+        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
         "content": "sha256:40df29c5562d6ea9d768d77b1ea2229243b5dc15869af1d02d92e9582f982b08",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
+        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
         "content": "sha256:9142e8d841f980d28b18c16d326b7f29b35ee99602c47eeb0ccb64339915ec55",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
+        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
         "content": "sha256:8158eacd5bda03ac698443293ea9363aa84ca05fe6da851e1e264da0ef242988",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
+        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
         "content": "sha256:56a5f77f9174c20c2ae2064993156de86e2422cebb10d7edf1935f50d0bf880e",
         "locator": {
           "kind": "symbol",
@@ -111,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
-        "content": "sha256:f6b8d43319301a663197b2085ca25543f5dcfc84d6d02ab5de19d681ca5dde73",
+        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+        "content": "sha256:4a4bd160dbf0fcadbcb666a2db51e835a6a2f24ca085664fec43dfc1ff17f1b4",
         "locator": {
           "kind": "symbol",
           "name": "BatchModelClient._record_and_unwrap"
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
+        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
         "content": "sha256:beb42a9e52ef914a08cab544c317ae9b2f58ecdea9ea47ae22aed1c91b75f0a4",
         "locator": {
           "kind": "symbol",
@@ -147,8 +147,8 @@
     },
     {
       "anchor": {
-        "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
-        "content": "sha256:38a51876913083fe600d0e1a714fb258dbaa0db05798af6bdf759b518be7e93b",
+        "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+        "content": "sha256:34e8bd27ed00984f46c9a152222584f87239e85f5f7bbad824ae026ed826f3e0",
         "locator": {
           "kind": "symbol",
           "name": "_reask_single_item"
@@ -166,11 +166,11 @@
   ],
   "references": {
     "1": {
-      "note": "`pack_batches`, `pack_heading_ranges`, `validate_quote_grounding`, `BatchModelClient` (including `stage_response_schema` attachment, typed overflow classification, in-memory `CallRecord` logging of returned replies, and `call_started`/`call_completed` events), `run_halving_batches`, `execute_batched_items`, and `_index_reply_items` enforce dual-bound coarse batching (minimum-1 output cap), recursive overflow halving (with `batch_halved` emitted by `execute_batched_items`), hunk-bounded normalized quote grounding, duplicate reply ID rejection, fail-closed `SLICE_OVERFLOW`, and sanitized single-item re-asks.",
+      "note": "`pack_batches`, `pack_heading_ranges`, `validate_quote_grounding`, `BatchModelClient` (including `stage_response_schema` attachment, `brief_chars_scope` telemetry, typed overflow classification, in-memory `CallRecord` logging of returned replies, and `call_started`/`call_completed` events), `run_halving_batches`, `execute_batched_items`, and `_index_reply_items` enforce exact dual-bound coarse batching (exact `max_items_per_batch` and minimum-1 output cap), recursive overflow halving (with `batch_halved` emitted by `execute_batched_items`), hunk-bounded normalized quote grounding, duplicate reply ID rejection, fail-closed `SLICE_OVERFLOW`, and sanitized single-item re-asks.",
       "targets": [
         {
           "anchor": {
-            "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
+            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
             "content": "sha256:56a5f77f9174c20c2ae2064993156de86e2422cebb10d7edf1935f50d0bf880e",
             "locator": {
               "kind": "symbol",
@@ -181,7 +181,7 @@
         },
         {
           "anchor": {
-            "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
+            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
             "content": "sha256:0837647d83678bd119a051ec2cc98e908d2abe27878e54b11d4d0a3ca18bfe44",
             "locator": {
               "kind": "symbol",
@@ -192,7 +192,7 @@
         },
         {
           "anchor": {
-            "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
+            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
             "content": "sha256:beb42a9e52ef914a08cab544c317ae9b2f58ecdea9ea47ae22aed1c91b75f0a4",
             "locator": {
               "kind": "symbol",
@@ -203,8 +203,8 @@
         },
         {
           "anchor": {
-            "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
-            "content": "sha256:21b34c6156d9225552df3a17861d87ffbddc63fccecf9ecbcd16ac5a4bc8d514",
+            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+            "content": "sha256:68abce8db4b66153c0eb200a0bff5695da88f64f5eab38f433fd595820d52930",
             "locator": {
               "kind": "symbol",
               "name": "BatchModelClient"
@@ -214,7 +214,7 @@
         },
         {
           "anchor": {
-            "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
+            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
             "content": "sha256:8158eacd5bda03ac698443293ea9363aa84ca05fe6da851e1e264da0ef242988",
             "locator": {
               "kind": "symbol",
@@ -225,8 +225,8 @@
         },
         {
           "anchor": {
-            "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
-            "content": "sha256:add03d093ecb8eb4a0daf0e92c8c9d313952221c79588cddfa44c3b64aa95666",
+            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+            "content": "sha256:3dde493bc3c693e5d6e94fd3aabcb1561c1332c24e9b3c1fbfa5e480c1bdf374",
             "locator": {
               "kind": "symbol",
               "name": "execute_batched_items"
@@ -236,8 +236,8 @@
         },
         {
           "anchor": {
-            "blob": "2c866998e2a22f7af9209686437a062ed2910dc0",
-            "content": "sha256:aae3a44b34da6b534ad2ee02513e8099a33313af35af80062de4dc6f32d50800",
+            "blob": "0d58725061eb30ed553fb4f267ca55f7218bbaff",
+            "content": "sha256:6a6cbe09d19993b4722351a0eb6210ff0418f81129c5db7b7d0aa9aefc6f272d",
             "locator": {
               "kind": "symbol",
               "name": "_index_reply_items"

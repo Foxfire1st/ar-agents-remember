@@ -6,7 +6,7 @@
 
 ## Purpose
 
-`citation_census_tool` measures captured leaf-pair inputs, returns at most 200 target rows and writes the complete population to a named artifact with digest, measured identities and retention. `citation_note_revision_tool` requires a converted leaf card, reference key, replacement note and exact base digest. It records the repairing leaf, preserves targets and numbering, and returns named no-write refusals for admission or revision errors. Preview is distinct from write, and a successful unchanged note reports `changed=false`.
+`citation_census_tool` measures captured leaf-pair inputs, returns at most 200 target rows and writes the complete population to a named artifact with digest, measured identities and retention. `citation_note_revision_tool` requires a real `McpRuntimeConfig`, a converted leaf card, reference key, replacement note, and exact base digest. It records the repairing leaf, preserves targets and numbering, returns named no-write refusals for admission or revision errors, and on `not dry_run and changed` refreshes source briefs via `after_memory_files_written` (merging `writing.write_manifest` into `writeManifest` via `WriteManifest.merge` and surfacing any refresh issue in `briefsProblem`). Preview is distinct from write, and a successful unchanged note reports `changed=false`.
 
 `memory_tools.py` is the typed application entry point surface for onboarding drift, citation work,
 route-index refresh, memory initialization, baseline adoption, and memory carryover. Memory-quality
@@ -303,3 +303,5 @@ is the case that holds that boundary, and the docstring states it.
 
 - The controller attaches the curator checklist and enclosure-local worklist for the full scoped publication. [17]
 - Citation fixing and route-index apply use the ordinary leaf write guard (also exported as `require_leaf_memory_writer_scope`) or the measured converted pre-baseline admission. [27]
+
+- `citation_note_revision_tool` refreshes affected source briefs via `after_memory_files_written` on non-dry-run changes, merging `BriefWriteReport.write_manifest` via `WriteManifest.merge` and surfacing `briefsProblem` on refresh failure. [47]

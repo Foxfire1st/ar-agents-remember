@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "76bf34201dc38ba596d6779003ec60755111f712",
-    "commit": "cd220cb1553c614d91b7d57989a294c440eaf74f",
+    "codeTree": "a7d59e05c4ba822bbac0687232c632307f4bd494",
+    "commit": "e68a9918213dc6f19c479967f8b694f74101a08c",
     "role": "curator",
-    "statement": "Verified docs/guides/adopt-existing-memory.md (lines 1-135) remains accurate after mcp/src/agents_remember/application/memory_tools.py exported public wrapper require_leaf_memory_writer_scope (lines 232-245) without changing baseline status, adoption, or citation_fix behavior.",
-    "task": "261112-BUG-L108",
+    "statement": "Verified docs/guides/adopt-existing-memory.md remains accurate at L111 candidate tree a7d59e05c4ba after mcp/src/agents_remember/application/memory_tools.py added brief refresh and WriteManifest.merge to citation_note_revision_tool without altering memory adoption or baseline flows.",
+    "task": "261112-BUG-L111",
     "uncommitted": true
   },
   "document": "docs/guides/adopt-existing-memory.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 8,
+  "revision": 9,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/memory/baseline.py"
     },
     {
-      "blob": "5bbe9f892d2ef79cbcf35ca52ca4576a2cc9c0b4",
+      "blob": "0c50e3e082e27cd8fc5f0e200157741fc0f6c15f",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_tools.py"
     },
@@ -47,14 +47,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T12:37:06+01:00",
+    "at": "2026-12-22T02:02:15+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L108",
+    "leaf": "261112-BUG-L111",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122011-0002-4000-8000-261112000108",
+    "seat": "26122200-0001-4000-8000-261112000111",
     "task": "261112-BUG"
   }
 }

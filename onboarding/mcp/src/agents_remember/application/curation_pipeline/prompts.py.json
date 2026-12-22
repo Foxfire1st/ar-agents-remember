@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
-        "content": "sha256:8b351d1b59de2a3e9af7d8ec98e8cc76f68bf798bcec4796167c14489019c3b7",
+        "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+        "content": "sha256:732a0ab2e82db38098a545e89bd761b2e21d6ec0aeeb77a24ee05141c1f220c4",
         "locator": {
           "kind": "symbol",
           "name": "build_stage3_repair_prompt"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+        "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
         "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
         "locator": {
           "kind": "symbol",
@@ -40,11 +40,11 @@
   ],
   "references": {
     "1": {
-      "note": "`CANONICAL_VOCABULARIES`, `build_system_contract`, `contract_sha256`, and `sanitize_prompt_value` generate AR-literal contracts and zero-regex field-aware deterministic prompts (preserving `_PRESERVED_CONTENT_KEYS` and normalizing `_VOLATILE_META_KEYS`).",
+      "note": "`CANONICAL_VOCABULARIES`, `build_system_contract`, `contract_sha256`, and `sanitize_prompt_value` generate AR-literal contracts aligned with typed validators and zero-regex field-aware deterministic prompts (preserving `_PRESERVED_CONTENT_KEYS` and normalizing `_VOLATILE_META_KEYS`).",
       "targets": [
         {
           "anchor": {
-            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
             "content": "sha256:fe01dbb78175774f7bfb00df20d273dc35171de0d80609187a1bdfdf87916929",
             "locator": {
               "kind": "symbol",
@@ -55,7 +55,7 @@
         },
         {
           "anchor": {
-            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
             "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
             "locator": {
               "kind": "symbol",
@@ -66,8 +66,8 @@
         },
         {
           "anchor": {
-            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
-            "content": "sha256:81db4ba62fb5d6cfca31e27f1586640e8ab574d107cd332607f7cf36a27fce0a",
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:7705f6989d374a04299d011324bdb352864b394fab5ebf3f9fa029cb88538de7",
             "locator": {
               "kind": "symbol",
               "name": "build_system_contract"
@@ -77,7 +77,7 @@
         },
         {
           "anchor": {
-            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
             "content": "sha256:7104737432ef1e6f178d1a7f3357c1933a351f816d0017512abdb606fa97877f",
             "locator": {
               "kind": "symbol",
@@ -89,12 +89,12 @@
       ]
     },
     "2": {
-      "note": "Structured prompt builders render Stage 1 typed cards, Stage 2A knowledge, Stage 2B relations/dependents (with static-first lifted family briefs), Stage 3 repair, and Stage 3 coherence prompts.",
+      "note": "Structured prompt builders render Stage 1 typed cards, Stage 2A knowledge, Stage 2B relations/dependents (with static-first lifted family briefs), Stage 3 repair, and Stage 3 coherence prompts grounded in structured truth fields.",
       "targets": [
         {
           "anchor": {
-            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
-            "content": "sha256:fdfdff1e28da9e229ea8c1398d99a409c2d32e7fe1819dfb4cfeb453b13bca91",
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:489d5a186c1a1758bcdb5207cc4864feac0c9b4419e15ed31184a9946c4ac75c",
             "locator": {
               "kind": "symbol",
               "name": "build_stage1_cards_prompt"
@@ -104,8 +104,8 @@
         },
         {
           "anchor": {
-            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
-            "content": "sha256:41990f75ef7e22c6674f45206a99f705dab0504dd82bdc36ecf0881a3cf29b9d",
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:9d8c715a306569f117c3fee7a51e4721d2b5c8ed81d13486757034947c68261b",
             "locator": {
               "kind": "symbol",
               "name": "build_stage2a_knowledge_prompt"
@@ -115,8 +115,8 @@
         },
         {
           "anchor": {
-            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
-            "content": "sha256:2dfe8932d8fda5416de5cb130e9232b6213c422d7dddc4269adc73cc97a73d09",
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:b06f03a8f62bd125cbaa6d018724abcd798c8f9539e71e44b98ebefe5403b34e",
             "locator": {
               "kind": "symbol",
               "name": "build_stage2b_prompt"
@@ -126,8 +126,8 @@
         },
         {
           "anchor": {
-            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
-            "content": "sha256:8b351d1b59de2a3e9af7d8ec98e8cc76f68bf798bcec4796167c14489019c3b7",
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:732a0ab2e82db38098a545e89bd761b2e21d6ec0aeeb77a24ee05141c1f220c4",
             "locator": {
               "kind": "symbol",
               "name": "build_stage3_repair_prompt"
@@ -137,8 +137,8 @@
         },
         {
           "anchor": {
-            "blob": "fc1b5bae6fb881ddda3e6ba7a8dfddda69231c0d",
-            "content": "sha256:1a874d8413aeb572182782469ff0e85de07fc7298737a6760dce5b4e388e7e52",
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:f556e6cfc7faba42b732b47b8566767e8073833c55c310e477e05633bd658438",
             "locator": {
               "kind": "symbol",
               "name": "build_stage3_coherence_prompt"

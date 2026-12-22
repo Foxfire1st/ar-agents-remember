@@ -7,8 +7,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
-            "content": "sha256:0a6ef378479a7c76a1c4fc8e0600c54b5686b960f8b264dcbcf4253b7fc4c099",
+            "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
+            "content": "sha256:66d08ba4770f4193a7f56ab57225868e861e2eec974c2bca38a06c538c4eed34",
             "locator": {
               "kind": "symbol",
               "name": "build_memory_census"
@@ -23,11 +23,23 @@
       "targets": [
         {
           "anchor": {
-            "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
-            "content": "sha256:f799382c56e27d96a5dc748d896aee482e4459ea99b200b1db44de1faf89be3f",
+            "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
+            "content": "sha256:622176c8b9a58ee89a7ba9b6a09f4d91b27955091de5bfd7113064e9b1ee46c0",
             "locator": {
               "kind": "symbol",
               "name": "_Tree"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
+            "content": "sha256:6ad9d9a0b77b2b52190b1dc84438cb51b8bcf96e7ec07d718b3584b13183cfd0",
+            "locator": {
+              "end": 178,
+              "kind": "line_range",
+              "start": 55
             }
           },
           "kind": "code"
@@ -35,16 +47,16 @@
       ]
     },
     "3": {
-      "note": "Current sidecar mappings are authoritative, while historical mappings survive only for paths removed from the candidate tree.\n\nAnchor: \"def sidecars(\"",
+      "note": "Current sidecar mappings are authoritative, while historical mappings survive only for paths removed from the candidate tree; regular-file eligibility gates required mirrors.\n\nAnchor: `sidecars`",
       "targets": [
         {
           "anchor": {
-            "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
-            "content": "sha256:bad08508a81ec87307d3d3a12fd15fd7161b60cda4bfa8a0ea02c9a8281ab24b",
+            "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
+            "content": "sha256:51a6ceec07036a6b216b151e3cbbb3aed262d4724bc81ed9f5c5535a7f03307f",
             "locator": {
-              "end": 365,
+              "end": 371,
               "kind": "line_range",
-              "start": 300
+              "start": 306
             }
           },
           "kind": "code"
@@ -52,12 +64,12 @@
       ]
     },
     "4": {
-      "note": "Edited current metadata is checked for missing or contradictory artifact type and mapping; historical-only documents retain an absent row without a removal blocker.",
+      "note": "Edited current metadata is checked for missing or contradictory artifact type and mapping, newly added orphan cards (`orphan-onboarding-card`), and deleted base cards leaving regular sources uncovered (`uncovered-source`); historical-only documents retain an absent row without a removal blocker.",
       "targets": [
         {
           "anchor": {
-            "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
-            "content": "sha256:baf8140a6e01e6221f19cca6e84328cbdb045e5a2effacd6f13970cf0efc2dbd",
+            "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
+            "content": "sha256:e5e0aefe1c5894578e356ddb2685f46f19dd42c748ffaede5ce853e2158bc601",
             "locator": {
               "kind": "symbol",
               "name": "edited_documents"
@@ -68,12 +80,12 @@
       ]
     },
     "5": {
-      "note": "Structural rows are accumulated for inline onboarding, route overviews, and entities.",
+      "note": "Structural rows are accumulated for inline onboarding (regular-file gated), route overviews, and entities.",
       "targets": [
         {
           "anchor": {
-            "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
-            "content": "sha256:bce289ab851c86abb6371bb6a56c61a12e160d66deb2623a68ebd2c2e98349d7",
+            "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
+            "content": "sha256:be0ac379a6c752bbff264acc4319f7d79879354c3e7756b3d8ad847daa57d6e9",
             "locator": {
               "kind": "symbol",
               "name": "inline"
@@ -83,7 +95,7 @@
         },
         {
           "anchor": {
-            "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
+            "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
             "content": "sha256:fbc5ff0a43f352c4a7a58ea76e03709e1ab3182dd7dd32210844877e758ad950",
             "locator": {
               "kind": "symbol",
@@ -94,7 +106,7 @@
         },
         {
           "anchor": {
-            "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
+            "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
             "content": "sha256:6f9af5b876f59b8d639ac7e8863036dda052a4ee6a2edbb4479f5f3cb126fee2",
             "locator": {
               "kind": "symbol",
@@ -106,12 +118,12 @@
       ]
     },
     "6": {
-      "note": "The route-owned scope is converted into one ordered census result.",
+      "note": "The route-owned scope (including required `code_after`) is converted into one ordered census result.",
       "targets": [
         {
           "anchor": {
-            "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
-            "content": "sha256:0a6ef378479a7c76a1c4fc8e0600c54b5686b960f8b264dcbcf4253b7fc4c099",
+            "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
+            "content": "sha256:66d08ba4770f4193a7f56ab57225868e861e2eec974c2bca38a06c538c4eed34",
             "locator": {
               "kind": "symbol",
               "name": "build_memory_census"
@@ -126,7 +138,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
+            "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
             "content": "sha256:b14317a8629781d2f6c440f01982632ea4d32c23e9e78633a5f47e127daca0fd",
             "locator": {
               "kind": "symbol",
@@ -142,7 +154,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
+            "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
             "content": "sha256:d8b3c6087ef5ebdbacc1a150737592f1fb26fbfd1cc3887ccb8253e5320de376",
             "locator": {
               "kind": "symbol",
@@ -158,8 +170,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "919b68f2b22e3faaf05016ea3a6a49eaf9a3881a",
-            "content": "sha256:0a6ef378479a7c76a1c4fc8e0600c54b5686b960f8b264dcbcf4253b7fc4c099",
+            "blob": "5d12cc2ccaec510e75649e25dd2118fe58767ff5",
+            "content": "sha256:66d08ba4770f4193a7f56ab57225868e861e2eec974c2bca38a06c538c4eed34",
             "locator": {
               "kind": "symbol",
               "name": "build_memory_census"

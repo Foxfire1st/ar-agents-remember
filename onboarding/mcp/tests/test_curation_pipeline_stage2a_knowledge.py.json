@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "23c7f3d64b97821e1207863bc8a96ed43c02b8a8",
-        "content": "sha256:7f1de7e34997a7d4c5826ff31049de585fd7d83492dec5a4664454a7af90b3fc",
+        "blob": "7d84281f6871639d44151044d6c9de391cd1484a",
+        "content": "sha256:df3c39979ef1fc426901f674e4e68385087e6c3139ac1647866eea6a1baddae4",
         "locator": {
           "kind": "symbol",
           "name": "test_stage2a_entry_shapes_use_read_handoff_shapes_and_proof_validation"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "23c7f3d64b97821e1207863bc8a96ed43c02b8a8",
+        "blob": "7d84281f6871639d44151044d6c9de391cd1484a",
         "content": "sha256:c19cb66fd4b7d43f533c78bb7d1820760d4946b4f3355c4e35d31b3d3026f0ad",
         "locator": {
           "kind": "symbol",
@@ -43,8 +43,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "23c7f3d64b97821e1207863bc8a96ed43c02b8a8",
-            "content": "sha256:93d6a31d49e346b7e7ca41a7608bb000c650606934b8db1d64895db3cc263da8",
+            "blob": "7d84281f6871639d44151044d6c9de391cd1484a",
+            "content": "sha256:140278569eeb9c07a34d25406879a47ac4daec5d19010af0d9aa4cf540c23a61",
             "locator": {
               "kind": "file"
             }

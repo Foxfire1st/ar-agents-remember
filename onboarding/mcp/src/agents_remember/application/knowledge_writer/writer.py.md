@@ -37,9 +37,8 @@ A committing leaf forwards its admitted owner to file publication. When records 
   `reconsiderations`, so a `still_rejected` row refreshes the links whose trigger fired on its item; without it no
   link is refreshed. `WriteRequest.questions` (optional) is the leaf task document's `openQuestions` port, handed to
   `Authoring` as `questions`; without it a `raise` is refused. After validation passes and **before `_finish`**,
-  `_append_raised` submits the queued `raise` questions in one `append_many` batch in a committing run; any refusal refuses the operation with
-  a problem at `openQuestions` ("the raise is refused: …"), and no knowledge file is written — while any questions already appended remain durable and are recorded on `questions_published` and `external_written` (`writer.py:249-263, 518-536`). A planned run appends
-  nothing (the question was already checked by a dry run during authoring). The leaf route resolves the worklist on demand via `resolve_leaf_worklist` (`knowledge_write_route.py:396`, reusing a current persisted `knowledge-worklist.json` or recomputing in memory with `persist=False`) and supplies a lazy `LeafQuestions` port (`application/knowledge_write_route.py`).
+  `_append_raised` submits the queued `raise` questions in one `append_many` batch in a committing run; `_record_raised_questions` records staged-only scratch ports (`getattr(questions, "staged_only", False)`) onto `questions_staged` (leaving `questions_published` and `external_written` empty) while live ports record durable `questions_published` and `external_written` (`writer.py:250-254, 518-551`). Any refusal refuses the operation with a problem at `openQuestions` ("the raise is refused: …"), and no knowledge file is written. A planned run appends
+  nothing (the question was already checked by a dry run during authoring). The leaf route resolves the worklist on demand via `resolve_leaf_worklist` (`knowledge_write_route.py:397`, reusing a current persisted `knowledge-worklist.json` or recomputing in memory with `persist=False`) and supplies a lazy `LeafQuestions` port (`application/knowledge_write_route.py`).
 - An unconverted memory tree is refused by name (`UNCONVERTED`, placed at `LAYOUT_MARKER_PATH`) before C is
   captured.
 - Problems from reading, authoring, the history check, rendering, and `touched_record_history_problems` are all collected; any of them refuses
@@ -47,8 +46,7 @@ A committing leaf forwards its admitted owner to file publication. When records 
 - **Carry-forward.** After authoring and before the history check, every operation
   calls `carry.carry_entries(state, snapshot, owner)`: each `realizes` or `proves` entry whose file's blob
   moved at C while its anchored content is identical is re-recorded at C (`blob`, and a line range's lines),
-  and this owner's own open history row that still names the old anchor as `after` follows it. The IDs go
-  into `WriteReport.carried`. This is the mechanical update the worklist's `carried` class promises, so such
+  and this owner's own open history row that still names the old anchor as `after` follows it. The returned `CarryResult` populates `WriteReport.carried` and `WriteReport.carried_history_subjects`. When validating the candidate tree with `validate_tree`, `CodePathSet.paths` excludes `snapshot.symlinks` (`frozenset(snapshot.blobs) - snapshot.symlinks`) for regular-file parity while `CodeSnapshot` retains symlink blobs for trace subjects. This is the mechanical update the worklist's `carried` class promises, so such
   an entry needs no disposition. The carry runs over the whole tree, not only the leaf's changed paths.
 - `_writer_split` uses `writer_reported_rule_ids()` from the registry, not a fixed three-rule list.
   Alongside the original added-route/Coverage/Non-empty rules, the registry includes R53
@@ -146,8 +144,7 @@ The operation and its stages.
 - Committing question append returns published keys and refusals [6]
 
 
-- The carry-forward call and its report field. [29]
-
+- The carry-forward call and its report fields (`carried`, `carried_history_subjects`). [29]
 - The carry itself. [8]
 
 
@@ -191,13 +188,12 @@ No cross-repo boundary is crossed by this file.
 
 - A stored derived superseded field refuses before canonical rendering. [25]
 
-- After validation, committing runs publish raised questions before knowledge files; a refused append prevents file publication while keeping any already-appended question paths durable. [28]
-
+- After validation, committing runs publish or stage raised questions before knowledge files; a refused append prevents file publication while keeping any already-appended live question paths durable. [28]
 - The writer checks leaf worklist shape and resulting item applicability and refuses new or changed unresolved endpoints when the root is supplied. Those checks precede validation and file publication. [37]
 
 - The committing writer supplies the admitted owner to file publication. A leaf mutation that changes a record or onboarding bytes participates in the tracked brief ignore preparation. [47]
 
-- The operation reads and authors, carries entries, checks history, renders, validates the entire candidate and finishes or refuses. [3]
+- The operation reads and authors, carries entries, checks history, renders, validates the entire candidate (excluding symlinks from `CodePathSet.paths`) and finishes or refuses. [3]
 
 - Before candidate capture, `write_knowledge` checks the shape of the supplied leaf worklist (`writer.py:158`; `leaf_write_report` resolves it from disk or in memory with `persist=False`), while question publication has its separate task-owner port. [4]
 
@@ -210,5 +206,4 @@ No cross-repo boundary is crossed by this file.
 - The authoring operation assigns an unknown stamp with a reason when no caller was resolved. [46]
 
 - `write_knowledge` projects supplied `reached_family` member facts via `reached_family_facts(request.worklist)` into `Authoring.reached_family_members`. [48]
-
-- `write_knowledge` and `_published_question_paths` record published external question paths on `WriteReport` across success and refusal. [49]
+- `write_knowledge` and `_published_question_paths` record published external question paths on `WriteReport` across success and refusal (keeping `staged_only` scratch questions in `questions_staged`). [49]

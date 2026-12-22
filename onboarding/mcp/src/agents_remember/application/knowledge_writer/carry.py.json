@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "57755dbe9aff5204421da8c3384af01e2d9f142d",
+            "blob": "3d92c552c93da9ffe90d6f5436d31c770820a22e",
             "content": "sha256:f781243a8e82eed0142c91eeac34e7ec0cbe1b43ce32e2ea8b40e0b5f3fc5b11",
             "locator": {
               "end": 18,
@@ -25,7 +25,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "57755dbe9aff5204421da8c3384af01e2d9f142d",
+            "blob": "3d92c552c93da9ffe90d6f5436d31c770820a22e",
             "content": "sha256:0497a1854e8ad506f07199c34c2ec284b9dd26f4a9acb2d8ca5e3735a7107da5",
             "locator": {
               "kind": "symbol",
@@ -41,7 +41,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "57755dbe9aff5204421da8c3384af01e2d9f142d",
+            "blob": "3d92c552c93da9ffe90d6f5436d31c770820a22e",
             "content": "sha256:48fdd0a92fa2376148fa4fcc817fa5b512733364a633108b03530885244f95b3",
             "locator": {
               "kind": "symbol",
@@ -70,12 +70,12 @@
       ]
     },
     "5": {
-      "note": "Every carried entry of the tree is re-recorded.",
+      "note": "Every carried entry of the tree is re-recorded and returned in `CarryResult(entry_ids, history_subjects)`.",
       "targets": [
         {
           "anchor": {
-            "blob": "57755dbe9aff5204421da8c3384af01e2d9f142d",
-            "content": "sha256:2b685fa9dea29491d7787bb4f65cbc9bfd94a13ea7e20a62e94d0aaad9637e44",
+            "blob": "3d92c552c93da9ffe90d6f5436d31c770820a22e",
+            "content": "sha256:5d3c81277aa30d60d612ed5b169c53eb0c780c70c6e892e256ef49aaeebb650e",
             "locator": {
               "kind": "symbol",
               "name": "carry_entries"
@@ -86,14 +86,15 @@
       ]
     },
     "6": {
-      "note": "Only the owner's open row with the old `after` is updated.\n\nAnchor: `_carry_rows`",
+      "note": "Only the owner's open row with the old `after` is updated, returning updated history subjects.",
       "targets": [
         {
           "anchor": {
-            "blob": "57755dbe9aff5204421da8c3384af01e2d9f142d",
-            "content": "sha256:dce89ad61ebb4a5ed4e78cf6bda9a1bc7bc9ab0825964ff24eb45888833ebb2f",
+            "blob": "3d92c552c93da9ffe90d6f5436d31c770820a22e",
+            "content": "sha256:59b5226798eacaa55cbf0788353abd29e8ae04c40166b87a820400c9b44d1caa",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_carry_rows"
             }
           },
           "kind": "code"
@@ -101,12 +102,12 @@
       ]
     },
     "7": {
-      "note": "The writer calls carry_entries after authoring and before checking the owner’s history.",
+      "note": "The writer calls carry after authoring and before checking the owner’s history.",
       "targets": [
         {
           "anchor": {
-            "blob": "381de8c2c4087febb7c8e1ef7f8cb8e7c8df9407",
-            "content": "sha256:3f87edf8c07c7b3127661d4099c999ef868b78f14488f3ead434784fb55c0931",
+            "blob": "c17bd080ebffcafafe1389502ff527144994d46f",
+            "content": "sha256:0f18338a84a981327fa1b70370d8a2c50b4850cca6ba0138f210ec930a446f9f",
             "locator": {
               "end": 183,
               "kind": "line_range",

@@ -226,10 +226,12 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 
 - The per-check reader bounds file reads, preserves citation verification and reports skipped sources. [98]
 
+
 - Named converted-base refusal depends on the supplied port; no-port HEAD reads can yield no bases; reported base failure withholds anchor-path refusals.  Anchor: `_comparison_bases` `converted_knowledge_check` [81]
 
 
 - The memory registrar exposes `memory_quality_check` to agents and routes it to the start, poll or whole-run payload. Anchor: `memory_quality_check_payload` [2]
+
 
 - Retained reference account (no fresh execution or acceptance inferred): The application surface projects readiness with no affected-closure plan. [16]
 - Interactive catalog projection supplies no affected-closure plan and does not claim certification eligibility. [89]

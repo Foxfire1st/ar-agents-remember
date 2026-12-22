@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
-        "content": "sha256:7cdbe7bece47961bd389196faf81c731593492d46f1c15d42a69a0e1100fce69",
+        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+        "content": "sha256:08c4c93b1709bbbc7ca402ca368faa2210238f62dd304739b46243afe3a0bfd6",
         "locator": {
           "kind": "symbol",
           "name": "MemoryTransaction.validate_authorized_effects"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
-        "content": "sha256:ee0a57ac8c900039e1a4c7adda94109e93f7cc3d93e0a91340bab37725215c5e",
+        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+        "content": "sha256:b3439da6cf26f0254c1462c51ca129a6d3b2da5cb46f7621b4da975da2f97d3d",
         "locator": {
           "kind": "symbol",
           "name": "MemoryTransaction.validate_confinement"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
-        "content": "sha256:1fbdbf9f688d3e45b8db21ae56cc3c8c32c4faea0369f69088f66548c47d2bc7",
+        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+        "content": "sha256:9e9cbe36e3585667565aa70aa171d875309d01d726179a6ec3646cc1a76637bd",
         "locator": {
           "kind": "symbol",
           "name": "MemoryTransaction"
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
+        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
         "content": "sha256:cdcc9f20d5d47ce3252416ab0db6ce7802b68fb7d0e7be2cabd90e0159afea16",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
+        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
         "content": "sha256:0af3f8ace6c899c6fedea1358302ec9a5bd358b5dedbe5fd2523fddcb0096a53",
         "locator": {
           "kind": "symbol",
@@ -98,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
             "content": "sha256:e44039bbf755a837029ed8b05470fc04b0d4ae40decb7011b4650da6603515b6",
             "locator": {
               "kind": "symbol",
@@ -109,7 +109,7 @@
         },
         {
           "anchor": {
-            "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
             "content": "sha256:e36129400d889fe99afbc4f74b413dfc3bb5b8192309a7a26c142f64f480d4f3",
             "locator": {
               "kind": "symbol",
@@ -120,7 +120,7 @@
         },
         {
           "anchor": {
-            "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
             "content": "sha256:a2f79bc544e2a91244c90798b48f95d8185cede4f7b263dd2c8dc17ced690357",
             "locator": {
               "kind": "symbol",
@@ -131,7 +131,7 @@
         },
         {
           "anchor": {
-            "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
             "content": "sha256:3955571b902e26878da9128c238a5d14a3aa30bf0567cdd1f5f8375d5f415691",
             "locator": {
               "kind": "symbol",
@@ -147,7 +147,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
             "content": "sha256:f952f981985bc026d38d549ad8889b50e30047406ad735d3a95c90fd7c8001ff",
             "locator": {
               "kind": "symbol",
@@ -158,7 +158,7 @@
         },
         {
           "anchor": {
-            "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
             "content": "sha256:e474a65d3d38540e2beb776832da7c0fb21ee80baa18f27dc765d2ac2aa2019b",
             "locator": {
               "kind": "symbol",
@@ -169,7 +169,7 @@
         },
         {
           "anchor": {
-            "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
             "content": "sha256:a42a577e154e22a5733c11ddba98aa78c071c069a14ae35f595120369ca0044b",
             "locator": {
               "kind": "symbol",
@@ -180,7 +180,7 @@
         },
         {
           "anchor": {
-            "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
             "content": "sha256:cdcc9f20d5d47ce3252416ab0db6ce7802b68fb7d0e7be2cabd90e0159afea16",
             "locator": {
               "kind": "symbol",
@@ -191,7 +191,7 @@
         },
         {
           "anchor": {
-            "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
             "content": "sha256:71533b379d784f7a29d125e586ba459a79983f7d05cfa57a602b15796ab2fdda",
             "locator": {
               "kind": "symbol",
@@ -203,12 +203,12 @@
       ]
     },
     "3": {
-      "note": "`MemoryTransaction` and `enter_scratch_transaction` manage detached scratch worktree lifecycle, lease ownership, authorized-effect and target-scope confinement validation, frozen delta promotion, and scratch bridge/strip-root binding.",
+      "note": "`MemoryTransaction` and `enter_scratch_transaction` manage detached scratch worktree lifecycle, lease ownership, staged `openQuestions` port binding, authorized-effect and target-scope confinement validation, frozen delta promotion, and scratch bridge/strip-root binding.",
       "targets": [
         {
           "anchor": {
-            "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
-            "content": "sha256:1fbdbf9f688d3e45b8db21ae56cc3c8c32c4faea0369f69088f66548c47d2bc7",
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "content": "sha256:9e9cbe36e3585667565aa70aa171d875309d01d726179a6ec3646cc1a76637bd",
             "locator": {
               "kind": "symbol",
               "name": "MemoryTransaction"
@@ -218,7 +218,7 @@
         },
         {
           "anchor": {
-            "blob": "c52f99fd3e2a52c9150368df0f1158d2e5849eea",
+            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
             "content": "sha256:0af3f8ace6c899c6fedea1358302ec9a5bd358b5dedbe5fd2523fddcb0096a53",
             "locator": {
               "kind": "symbol",

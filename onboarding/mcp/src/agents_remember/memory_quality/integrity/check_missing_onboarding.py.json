@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f1c7b82e4146f0ca94137b49d845adef38178ff5",
+        "blob": "89a34d9642e567af22ba1cf1fd38bc05316bf7db",
         "content": "sha256:a0ca51b1aa39ba72dd693c05c6e2bed106093b8e3a86fa61aa3afe099fadefae",
         "locator": {
           "kind": "symbol",
@@ -73,7 +73,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f1c7b82e4146f0ca94137b49d845adef38178ff5",
+            "blob": "89a34d9642e567af22ba1cf1fd38bc05316bf7db",
             "content": "sha256:a913d9dc81d27cff5f47e651ed413e4af66e6f47f2043133b9864bf62282a5da",
             "locator": {
               "kind": "symbol",
@@ -139,6 +139,33 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/git_command.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "`worktree_added_sources` and `parse_raw_diff_tree` inspect `git diff-tree --raw` modes and keep only regular-file (`100644`/`100755`) additions, copies, and renames, excluding tracked symlinks and submodules.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "89a34d9642e567af22ba1cf1fd38bc05316bf7db",
+            "content": "sha256:58b3811a8f13c6624f41a5ebe68fb2ee604e41200a617858910b18a8d2abe47c",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_added_sources"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "89a34d9642e567af22ba1cf1fd38bc05316bf7db",
+            "content": "sha256:bb823d410d83078fc9216daa32affbdd1f94955da93c910a13d708d42efe148c",
+            "locator": {
+              "kind": "symbol",
+              "name": "parse_raw_diff_tree"
+            }
           },
           "kind": "code"
         }
