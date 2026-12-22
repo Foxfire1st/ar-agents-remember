@@ -38,6 +38,23 @@
     {
       "anchor": {
         "blob": "09b29a56cae8601ca0741e3ab07db71e410be39a",
+        "content": "sha256:f861fb6d2e8445b1ac9e9628e2b4ba37de93e58aee9bdbf60f8af77a8ac40f0c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_read_ar_files_description_names_task_scoped_reader_inputs"
+        }
+      },
+      "facet": "Proves compacted read_ar_files description preserves task_context (task_document_ref, contract_path).",
+      "id": "PRF-65DQ98",
+      "invariant": "INV-SXGZQN",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-schema-budgets",
+        "leaf": "261112-BUG-L112"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "09b29a56cae8601ca0741e3ab07db71e410be39a",
         "content": "sha256:734fbca6777cb77caf32b1698ac25466588ba8cf2e54f89cbabb758f8afd5cd9",
         "locator": {
           "kind": "symbol",

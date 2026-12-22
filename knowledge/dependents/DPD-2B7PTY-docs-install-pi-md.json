@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "318e5bd940b12222077444777a8bf2a4f0274de8",
-    "commit": "d87e39104c26b153c496527e3d9a7d76076b3572",
+    "codeTree": "c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a",
+    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
     "role": "curator",
-    "statement": "Verified docs/install/pi.md remains accurate after cli/paseo_catalog.py, cli/role_start_answer.py, and cli/role_launch_routes.py updated internal cli/pipeline/ imports without changing Pi launch or tool-server behavior.",
-    "task": "261112-BUG-L110",
+    "statement": "docs/install/pi.md remains accurate after L112 centralized host_seat exclusion helpers in application/agent_binding.py without altering Pi role-agent launching.",
+    "task": "261112-BUG-L112",
     "uncommitted": true
   },
   "document": "docs/install/pi.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 24,
+  "revision": 25,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,7 +41,7 @@
       "path": "mcp/src/agents_remember/application/caller_harness.py"
     },
     {
-      "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+      "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
@@ -87,14 +87,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-21T02:19:48+01:00",
+    "at": "2026-12-22T13:34:41+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L110",
+    "leaf": "261112-BUG-L112",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122101-0001-4000-8000-261112000110",
+    "seat": "26122212-0001-4000-8000-261112000112",
     "task": "261112-BUG"
   }
 }

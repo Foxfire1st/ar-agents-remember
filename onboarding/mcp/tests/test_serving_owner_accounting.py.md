@@ -21,4 +21,4 @@ Local implementation and executable evidence do not replace requirement authorit
 ## Evidence
 
 - F01/F02: exact thread CPU through the actual recurring owner callers. [1]
-- The controlled recurring-owner proof supplies the optional usage port [2]
+- The controlled recurring-owner proof supplies the optional usage, host, explainer, and pipeline_recovery ports. [2]

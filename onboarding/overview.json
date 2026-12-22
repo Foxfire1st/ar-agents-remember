@@ -1679,8 +1679,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
-            "content": "sha256:6d6146a8141502a12c30c50d46c8257162f774aafe5599299e48eef1d74f663f",
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
             "locator": {
               "kind": "file"
             },
@@ -4437,12 +4437,12 @@
         },
         {
           "anchor": {
-            "blob": "ab2c3079fa0dfbb319903446c1c65e6af771f3d2",
+            "blob": "e00678560f042bb5142feff38080c39c69ed78cb",
             "content": "sha256:1a6e6dc9976bc5cb33ad76b970e2d99db586205bfdf736f01e6ab77c0bcf5901",
             "locator": {
-              "end": 946,
+              "end": 952,
               "kind": "line_range",
-              "start": 907
+              "start": 913
             },
             "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
           },
@@ -5024,7 +5024,7 @@
         },
         {
           "anchor": {
-            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
             "content": "sha256:f0f86837c5b0e93e1d29357ac762bdf74094855f79e75f1eb3aa9f0a3cd3f3cb",
             "locator": {
               "end": 11,
@@ -5133,8 +5133,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "345e9e4cdeb8701bb31e267faa00c4e6b6bbeb44",
-            "content": "sha256:18466b9f2e8066e1d7eb376d22cb06a18e97de4d6193b7f1006074ebe18687f6",
+            "blob": "230a607aa281e8f12342e1a8b1918a707f7282a7",
+            "content": "sha256:fe9653c34bad3f4c70648548ee7df7b5a1c69f424eb6ce5c8ee37fe91292207d",
             "locator": {
               "kind": "file"
             },

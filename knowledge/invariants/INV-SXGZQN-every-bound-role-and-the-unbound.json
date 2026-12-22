@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans four MCP registration modules (tasks.py, core.py, worktrees.py, knowledge.py) and is guarded by role-scope, description, schema-compaction, task-doc review, and doctrine-parity tests."
+  },
+  "applicability": "Compacted MCP list_tools() wire schemas across all nine bound roles and the unbound server registered by mcp/registration/{tasks,core,worktrees,knowledge}.py.",
+  "conditions": [
+    "Every bound role and the unbound server stay within fixed COMPACT_BYTE_BUDGETS ceilings (including reviewer <= 19,500 B, investigator <= 14,500 B, worker <= 11,000 B, unbound <= 55,000 B) without raising ceilings.",
+    "TaskDocReviewInput preserves RepairDirective publication, StrictBool producerChecksConfirmed, StrictInt additionalRounds, and extra='allow' pass-through for downstream review_history validation alongside every pinned description substring."
+  ],
+  "exclusions": [
+    "Explainer-only tool schemas outside the 44 ordinary PUBLIC_TOOLS."
+  ],
+  "id": "INV-SXGZQN",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_role_tool_scope.py mcp/tests/test_tool_descriptions.py mcp/tests/test_tool_schema_compaction.py mcp/tests/test_task_doc_review_public.py mcp/tests/test_enclosure_doctrine_parity.py (all pass; reviewer=18466B, investigator=13383B, worker=10790B on tree c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a)"
+      ],
+      "path": "L112-curator-handoff"
+    },
+    "handoffEntry": "BUG-R112@v1 §2.1-schema-budgets",
+    "leaf": "261112-BUG-L112",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Every bound role and the unbound MCP server remain within their fixed COMPACT_BYTE_BUDGETS ceilings (reviewer 18,466 <= 19,500 B, investigator 13,383 <= 14,500 B, worker 10,790 <= 11,000 B, unbound 48,415 <= 55,000 B) without raising ceilings while preserving RepairDirective publication, strict scalar admission, and all pinned tool description contracts.",
+  "supersedes": [],
+  "title": "Bound-role and unbound MCP schemas hold fixed byte ceilings",
+  "writer": {
+    "at": "2026-12-22T13:34:41+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L112",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122212-0001-4000-8000-261112000112",
+    "task": "261112-BUG"
+  }
+}

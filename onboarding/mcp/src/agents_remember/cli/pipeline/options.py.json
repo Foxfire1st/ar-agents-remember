@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+        "blob": "b610d2bf177ccdb1fa04af00b6735b16e65b6dcd",
         "content": "sha256:7ede5cbe042af21c84be67d8bcc30a9e71fa10925161156e48970b7a3cff8e51",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+        "blob": "b610d2bf177ccdb1fa04af00b6735b16e65b6dcd",
         "content": "sha256:fc37bf5420686d82f2796996cc10807905871348e25770d33c49e1756446f133",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+        "blob": "b610d2bf177ccdb1fa04af00b6735b16e65b6dcd",
         "content": "sha256:7ede5cbe042af21c84be67d8bcc30a9e71fa10925161156e48970b7a3cff8e51",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+        "blob": "b610d2bf177ccdb1fa04af00b6735b16e65b6dcd",
         "content": "sha256:6ec399d869095dcebcd01f5b672792fbac57f402aff4cdf010dbe93da2168589",
         "locator": {
           "kind": "symbol",
@@ -72,6 +72,24 @@
       },
       "rationale": "Clears effort, serviceTier, mode, featureValues, and extraArgs for curator-pipeline while isolating explicit Paseo overrides.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b610d2bf177ccdb1fa04af00b6735b16e65b6dcd",
+        "content": "sha256:f027e1e01269b5653e2fac27e76e1ec27acbef65bb4b00ea803d491d2473ceec",
+        "locator": {
+          "kind": "symbol",
+          "name": "_profile_model_option"
+        }
+      },
+      "id": "RLZ-HJ47ZN",
+      "invariant": "INV-TYCH7W",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-harness-exclusion",
+        "leaf": "261112-BUG-L112"
+      },
+      "rationale": "Reports unavailable host_seat profiles via preflight.unsupported_host_seat_reason without naming a harness directly.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -80,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+            "blob": "b610d2bf177ccdb1fa04af00b6735b16e65b6dcd",
             "content": "sha256:7ede5cbe042af21c84be67d8bcc30a9e71fa10925161156e48970b7a3cff8e51",
             "locator": {
               "kind": "symbol",
@@ -96,7 +114,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+            "blob": "b610d2bf177ccdb1fa04af00b6735b16e65b6dcd",
             "content": "sha256:6ec399d869095dcebcd01f5b672792fbac57f402aff4cdf010dbe93da2168589",
             "locator": {
               "kind": "symbol",
@@ -112,7 +130,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "647437c2c6d9a31eaed392caac6323e74164be65",
+            "blob": "b610d2bf177ccdb1fa04af00b6735b16e65b6dcd",
             "content": "sha256:47ceb416f23bb9bbba1292510cb5d20eff24c729e8be7ad962e5994c95605066",
             "locator": {
               "kind": "symbol",

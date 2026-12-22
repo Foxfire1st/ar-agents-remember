@@ -156,7 +156,7 @@
       ]
     },
     "14": {
-      "note": "Remaining opt-in memory-cap planning, report retention/redaction and package/source version resolution keep their primitive owners; removed inbox backoff and deleted `provider_degradation_settings.py` supply no current scheduler or parser.\n\nAnchor: file",
+      "note": "Remaining opt-in memory-cap planning, report retention/redaction and package/source version resolution keep their primitive owners; removed inbox backoff and deleted `provider_degradation_settings.py` supply no current scheduler or parser.",
       "targets": [
         {
           "anchor": {
@@ -182,8 +182,8 @@
         },
         {
           "anchor": {
-            "blob": "53aa11149df206d6791a5c3a05ed8f50de5fc14c",
-            "content": "sha256:7766fdd39bbf2b24a9dabb16d49156837dd9aa402ebdf161860a61c1d154762b",
+            "blob": "2b0f5551b5bbf6a1411d4d836c6d03ca017515d8",
+            "content": "sha256:a1bee1f00505c6284d3cfd3604767d58fbe2e2980ff477f7d5da4b3d3ac4b736",
             "locator": {
               "kind": "file"
             },
@@ -254,7 +254,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
             "content": "sha256:fee6656df9e4e98d498871d7686652fb88b3fdfdcb3293c02ccadfd3bb122dab",
             "locator": {
               "end": 548,
@@ -267,7 +267,7 @@
         },
         {
           "anchor": {
-            "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+            "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
             "content": "sha256:18beaa19a70ae19359336fc397f1820656826124e146277ed0f93d6176d3ed02",
             "locator": {
               "end": 797,

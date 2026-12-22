@@ -27,6 +27,23 @@
           "name": "test_failed_identity_reads_refuse_around_a_real_mutation"
         }
       },
+      "facet": "Proves TaskDocReviewInput publishes RepairDirective and enforces StrictBool/StrictInt while preserving extra='allow' review keys.",
+      "id": "PRF-81CXQC",
+      "invariant": "INV-SXGZQN",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-schema-budgets",
+        "leaf": "261112-BUG-L112"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5690ffd64f0debd6300491638d2ed42b0a4f690e",
+        "content": "sha256:dce01341773f6a47c4770d32093f30105f546a2aee42d0bbc7f203224813ba5a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_failed_identity_reads_refuse_around_a_real_mutation"
+        }
+      },
       "facet": "Proves the public task_doc MCP schema exposes directives and enforces StrictBool producerChecksConfirmed and StrictInt additionalRounds.",
       "id": "PRF-910PKV",
       "invariant": "INV-FDAR22",

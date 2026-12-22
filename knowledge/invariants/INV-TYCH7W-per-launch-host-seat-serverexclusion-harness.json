@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans five production modules across application/ and cli/ and is guarded by test_paseo_no_harness_name.py and test_curation_pipeline_review_repair.py."
+  },
+  "applicability": "Per-launch host_seat serverExclusion harness lookup, refusal wording, and launch-confirmation diagnostics across application/agent_binding.py, curation_pipeline/backends/, and cli/.",
+  "conditions": [
+    "EXCLUSION_SUPPORTED_HARNESS, exclusion_supported_harness(), and unsupported_host_seat_exclusion_reason() live solely in application/agent_binding.py (the RULE6_MODULES owner).",
+    "preflight.py, factory.py, cli/pipeline/options.py, and cli/role_launch_confirmation.py remain free of raw harness tokens (including 'PIDs' which splits into 'PI')."
+  ],
+  "exclusions": [
+    "Other explicitly admitted modules in RULE21_MODULES and PRESENTER_MODULES of mcp/tests/test_paseo_no_harness_name.py."
+  ],
+  "id": "INV-TYCH7W",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python -m pytest -q mcp/tests/test_paseo_no_harness_name.py mcp/tests/test_curation_pipeline_review_repair.py (pass; included in whole-population 10477 passed, 0 failed on tree c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a)"
+      ],
+      "path": "L112-curator-handoff"
+    },
+    "handoffEntry": "BUG-R112@v1 §2.1-harness-exclusion",
+    "leaf": "261112-BUG-L112",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Per-launch host_seat serverExclusion harness ownership lives exclusively in application/agent_binding.py (the RULE6_MODULES owner), while preflight.py, factory.py, cli/pipeline/options.py, and cli/role_launch_confirmation.py stay free of raw harness names.",
+  "supersedes": [],
+  "title": "Host-seat serverExclusion harness ownership stays in agent_binding",
+  "writer": {
+    "at": "2026-12-22T13:34:41+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L112",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122212-0001-4000-8000-261112000112",
+    "task": "261112-BUG"
+  }
+}

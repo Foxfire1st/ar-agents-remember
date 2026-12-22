@@ -28,6 +28,23 @@
           "name": "QualityProductionTests.test_sync_failure_derives_the_largest_case"
         }
       },
+      "facet": "Proves orphan file sidecars without valid regular-file anchors retain their blocking R22.6 findings (preserving all 179 curator-actionable findings).",
+      "id": "PRF-EBNT6W",
+      "invariant": "INV-N7DACC",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-memory-only-sidecar",
+        "leaf": "261112-BUG-L112"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "e19d61306631059fe7fb25bd876f56e4e616c0db",
+        "content": "sha256:8d4e682002117ebcfda5db183cf7b0b25112a58064eb9d263a618441d1de6a13",
+        "locator": {
+          "kind": "symbol",
+          "name": "QualityProductionTests.test_sync_failure_derives_the_largest_case"
+        }
+      },
       "facet": "Proves memory_quality_check projects missing-only, stale-only, and mixed blocking populations into ValidationProblem alongside WriteManifest.",
       "id": "PRF-K6F23Y",
       "invariant": "INV-RDQ7E7",

@@ -208,6 +208,23 @@
     {
       "anchor": {
         "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+        "content": "sha256:063923f9fbccf7ccfa57cbb5f01cef7d8e047a1f37631db8ad11c14ebf7e1ee2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_architect_schema_budget_holds_on_the_bound_and_unbound_server"
+        }
+      },
+      "facet": "Proves every bound role and the unbound server stay within fixed COMPACT_BYTE_BUDGETS byte ceilings.",
+      "id": "PRF-RDTYHY",
+      "invariant": "INV-SXGZQN",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-schema-budgets",
+        "leaf": "261112-BUG-L112"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
         "content": "sha256:8de16b038258f0e120ce3411a4c3ad24dfa1e2337c3129761b3eb6fa9cd739cc",
         "locator": {
           "kind": "symbol",
@@ -405,23 +422,22 @@
       ]
     },
     "6": {
-      "note": "The floor case checks `mcp>=2.3.0,<3` in `mcp/pyproject.toml`, installed `mcp` compliance, `MCPServer.remove_tool`, and unbound and worker-bound `list_tools()`.",
+      "note": "The floor case checks `mcp>=2.3.0,<3` in `mcp/pyproject.toml`, installed `mcp` compliance, `MCPServer.remove_tool`, and unbound and worker-bound `list_tools()`.\n\nAnchor: `test_installed_mcp_meets_declared_floor_and_server_lists_tools`",
       "targets": [
         {
           "anchor": {
             "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
-            "content": "sha256:53a45f11a56925a16c8a326094ff4fb152274ab994674bebacb441093ded2f9d",
+            "content": "sha256:bb8994018ac28b750fe40cb8ec8779429df2dee61526266aca510d26741111c5",
             "locator": {
-              "kind": "symbol",
-              "name": "test_installed_mcp_meets_declared_floor_and_server_lists_tools"
+              "kind": "file"
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
-            "content": "sha256:58f55d781d67ab18246081438d2f470ebb5e0a3fe6afe394407cafb28a870efc",
+            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "content": "sha256:20bcf2d2d7f2bd0bae949abb3e0977f4d294566eaa7a6493a0cd4a6113651a1a",
             "locator": {
               "kind": "file"
             },

@@ -202,15 +202,14 @@
       ]
     },
     "4": {
-      "note": "The version comparator uses installed package metadata with the source-checkout release fallback.",
+      "note": "The version comparator uses installed package metadata with the source-checkout release fallback.\n\nAnchor: `_resolve_server_version`",
       "targets": [
         {
           "anchor": {
-            "blob": "53aa11149df206d6791a5c3a05ed8f50de5fc14c",
-            "content": "sha256:03564d1b17646f248210b812828b05627a27692db8f86a68cf202c03b98cf404",
+            "blob": "2b0f5551b5bbf6a1411d4d836c6d03ca017515d8",
+            "content": "sha256:a1bee1f00505c6284d3cfd3604767d58fbe2e2980ff477f7d5da4b3d3ac4b736",
             "locator": {
-              "kind": "symbol",
-              "name": "_resolve_server_version"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/version.py"
           },

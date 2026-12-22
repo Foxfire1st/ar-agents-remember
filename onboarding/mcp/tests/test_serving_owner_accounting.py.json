@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "050c9b56ec0d4d874877cac32558776def711d5f",
-        "content": "sha256:c465c1c62ea7c826910e57cbb1eda7be3cf41dd3e227f127043aaf75156af6db",
+        "blob": "f7aaa0fc0499bc8f814254f59b26c1fc84f25934",
+        "content": "sha256:8227ef9ce24626d5ec8e8f9e5d799f693369d29b75fe9d86bf7dd8ea5daf701c",
         "locator": {
           "kind": "symbol",
           "name": "ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "050c9b56ec0d4d874877cac32558776def711d5f",
-        "content": "sha256:c465c1c62ea7c826910e57cbb1eda7be3cf41dd3e227f127043aaf75156af6db",
+        "blob": "f7aaa0fc0499bc8f814254f59b26c1fc84f25934",
+        "content": "sha256:8227ef9ce24626d5ec8e8f9e5d799f693369d29b75fe9d86bf7dd8ea5daf701c",
         "locator": {
           "kind": "symbol",
           "name": "ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel"
@@ -39,8 +39,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "050c9b56ec0d4d874877cac32558776def711d5f",
-        "content": "sha256:c465c1c62ea7c826910e57cbb1eda7be3cf41dd3e227f127043aaf75156af6db",
+        "blob": "f7aaa0fc0499bc8f814254f59b26c1fc84f25934",
+        "content": "sha256:8227ef9ce24626d5ec8e8f9e5d799f693369d29b75fe9d86bf7dd8ea5daf701c",
         "locator": {
           "kind": "symbol",
           "name": "ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel"
@@ -62,10 +62,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "050c9b56ec0d4d874877cac32558776def711d5f",
-            "content": "sha256:6850d72b89b834c9db100a54c88aa85fed6f9005cb8b3a34cefe027773988838",
+            "blob": "f7aaa0fc0499bc8f814254f59b26c1fc84f25934",
+            "content": "sha256:8227ef9ce24626d5ec8e8f9e5d799f693369d29b75fe9d86bf7dd8ea5daf701c",
             "locator": {
-              "end": 232,
+              "end": 241,
               "kind": "line_range",
               "start": 197
             }
@@ -75,14 +75,14 @@
       ]
     },
     "2": {
-      "note": "The controlled recurring-owner proof supplies the optional usage port",
+      "note": "The controlled recurring-owner proof supplies the optional usage, host, explainer, and pipeline_recovery ports.",
       "targets": [
         {
           "anchor": {
-            "blob": "050c9b56ec0d4d874877cac32558776def711d5f",
-            "content": "sha256:6850d72b89b834c9db100a54c88aa85fed6f9005cb8b3a34cefe027773988838",
+            "blob": "f7aaa0fc0499bc8f814254f59b26c1fc84f25934",
+            "content": "sha256:8227ef9ce24626d5ec8e8f9e5d799f693369d29b75fe9d86bf7dd8ea5daf701c",
             "locator": {
-              "end": 232,
+              "end": 241,
               "kind": "line_range",
               "start": 197
             }

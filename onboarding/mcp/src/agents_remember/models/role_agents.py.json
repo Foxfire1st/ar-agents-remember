@@ -451,12 +451,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+            "blob": "86e419e66ef760d2e04e000982f5aca8018f2078",
             "content": "sha256:fac90a2efce29481db2fcdc3a5c2dc171b06d8d4d191e9f1c71198db08e26988",
             "locator": {
-              "end": 97,
+              "end": 116,
               "kind": "line_range",
-              "start": 88
+              "start": 107
             },
             "path": "mcp/src/agents_remember/application/agent_binding.py"
           },

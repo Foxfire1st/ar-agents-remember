@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "c76a06f881a62f89253d23e7da5292ef78691947",
-        "content": "sha256:aaad0c73da094948840606a6cfe074cc7b3132f6764c609fbbcd558d0a510466",
+        "blob": "804be4fa470297ca5bb160877eeff8e5b096a3fc",
+        "content": "sha256:96f098cb9b154eff4214fae6eb9b1ff7c80913ededfac1116509761f30219498",
         "locator": {
           "kind": "symbol",
           "name": "test_reviewer_binding_opens_repairs_and_preserves_sealed_round_limits"
@@ -22,8 +22,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c76a06f881a62f89253d23e7da5292ef78691947",
-        "content": "sha256:6e1b71790d47efcabefe63c8e99f3605536a867ac10fc07322b604d7f959527a",
+        "blob": "804be4fa470297ca5bb160877eeff8e5b096a3fc",
+        "content": "sha256:5e7e9d508c95e62a70988fc6c4d62893940d2b1006ab0e7829fdfd1eaa015105",
         "locator": {
           "kind": "file"
         }
@@ -44,8 +44,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c76a06f881a62f89253d23e7da5292ef78691947",
-            "content": "sha256:6e1b71790d47efcabefe63c8e99f3605536a867ac10fc07322b604d7f959527a",
+            "blob": "804be4fa470297ca5bb160877eeff8e5b096a3fc",
+            "content": "sha256:5e7e9d508c95e62a70988fc6c4d62893940d2b1006ab0e7829fdfd1eaa015105",
             "locator": {
               "kind": "file"
             }

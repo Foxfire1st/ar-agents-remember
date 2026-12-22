@@ -307,12 +307,12 @@
         },
         {
           "anchor": {
-            "blob": "ab2c3079fa0dfbb319903446c1c65e6af771f3d2",
+            "blob": "e00678560f042bb5142feff38080c39c69ed78cb",
             "content": "sha256:f633e9b58ad2567a3f1a80672465bb4923934912e7457c0d55a59b5291eebc2b",
             "locator": {
-              "end": 1209,
+              "end": 1215,
               "kind": "line_range",
-              "start": 1182
+              "start": 1188
             },
             "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
           },

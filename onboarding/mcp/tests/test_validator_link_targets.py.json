@@ -17,6 +17,23 @@
         "handoffEntry": "L54-curator-proof-MIK-R54-v1-rule-11-wave-76",
         "leaf": "260928-MIK-L54"
       }
+    },
+    {
+      "anchor": {
+        "blob": "dbf1286368dd981010ad42bfffcd076829e8e3e7",
+        "content": "sha256:1c58da717da407130c66fd89f4a77b498ef0f78c8c3737bfd250f7bab46d27c4",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_added_anchor_must_name_an_existing_path"
+        }
+      },
+      "facet": "Proves newly added sidecars naming absent or invalid anchor paths remain refused under R22.6-anchor-path.",
+      "id": "PRF-HZC2DP",
+      "invariant": "INV-N7DACC",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-memory-only-sidecar",
+        "leaf": "261112-BUG-L112"
+      }
     }
   ],
   "realizes": [],

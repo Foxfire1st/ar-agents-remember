@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b0b0ce7437474ecae33487229d0fd01a6aa44dff",
+        "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
         "content": "sha256:aa6f61a5450ba4f50ec17fb2a9fbb2a909d694ee376c4061ee3c2cf824d8b8bf",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "b0b0ce7437474ecae33487229d0fd01a6aa44dff",
+        "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
+        "content": "sha256:a5526bc3b3c331f4d1dd7bc9a7ed6ff1c110eed7204cd01a16bb2b7219d1c24c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_backend_for"
+        }
+      },
+      "id": "RLZ-G8KXK2",
+      "invariant": "INV-TYCH7W",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-harness-exclusion",
+        "leaf": "261112-BUG-L112"
+      },
+      "rationale": "Routes unsupported host_seat harness refusal through preflight.unsupported_host_seat_reason.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
         "content": "sha256:1fa0b828d6b89f9a7a1437dc4bcfdd7e298b71b05e7499175e49f7a37f8927d8",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "b0b0ce7437474ecae33487229d0fd01a6aa44dff",
+        "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
         "content": "sha256:d6c8063b660df47898733407b988e067ee50121af582d1240a864a66cfad2869",
         "locator": {
           "kind": "symbol",
@@ -58,48 +76,14 @@
   ],
   "references": {
     "1": {
-      "note": "`build_backend` resolves named or default profiles, refuses missing/malformed configurations or non-Claude `host_seat` harnesses with `CurationBackendError`, forwards `effective_max_tokens` and `max_items_per_batch`, and validates/forwards `structured_output` on `openai_compatible` profiles.",
+      "note": "`build_backend` resolves named or default profiles, refuses missing/malformed configurations or unsupported `host_seat` harnesses via `unsupported_host_seat_reason` with `CurationBackendError`, forwards `effective_max_tokens` and `max_items_per_batch`, and validates/forwards `structured_output` on `openai_compatible` profiles.\n\nAnchor: `build_backend`; `_backend_for`; `_host_seat_profile`; `_openai_profile`",
       "targets": [
         {
           "anchor": {
-            "blob": "b0b0ce7437474ecae33487229d0fd01a6aa44dff",
-            "content": "sha256:0b0868d7ecf56094a79083da59920bc0c449ff5387ae585b7a2173b74c29968d",
+            "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
+            "content": "sha256:4b456da3b5dfa17b759af7feffd0eeeda985394ac1479569d609b23aab5da6f5",
             "locator": {
-              "kind": "symbol",
-              "name": "build_backend"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b0b0ce7437474ecae33487229d0fd01a6aa44dff",
-            "content": "sha256:3c3fd4361ca06d0516f083bc7b9ac749cbb61ba1fae9f0dd7bfc4667f026ad83",
-            "locator": {
-              "kind": "symbol",
-              "name": "_backend_for"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b0b0ce7437474ecae33487229d0fd01a6aa44dff",
-            "content": "sha256:d6c8063b660df47898733407b988e067ee50121af582d1240a864a66cfad2869",
-            "locator": {
-              "kind": "symbol",
-              "name": "_host_seat_profile"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b0b0ce7437474ecae33487229d0fd01a6aa44dff",
-            "content": "sha256:aa6f61a5450ba4f50ec17fb2a9fbb2a909d694ee376c4061ee3c2cf824d8b8bf",
-            "locator": {
-              "kind": "symbol",
-              "name": "_openai_profile"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -111,7 +95,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b0b0ce7437474ecae33487229d0fd01a6aa44dff",
+            "blob": "a2c606adbfb366e8a35d8ce571ccf92247065e8c",
             "content": "sha256:1fa0b828d6b89f9a7a1437dc4bcfdd7e298b71b05e7499175e49f7a37f8927d8",
             "locator": {
               "kind": "symbol",

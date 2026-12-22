@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "26ed3babf049351e99e18cfd787cada1f65f5b8d",
+        "blob": "ef24beb01a600457e6a5b39c7d6dc23dd27c8303",
         "content": "sha256:c298e6062dcf0811c26c04aea7bdfe727a123bdb4447ac8634f63d3cd311c894",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "26ed3babf049351e99e18cfd787cada1f65f5b8d",
+        "blob": "ef24beb01a600457e6a5b39c7d6dc23dd27c8303",
         "content": "sha256:71baa64cc2940930aa2d03794b3d2f4aa2c207d8b2b1eb0911e4818bf8aabdf6",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "26ed3babf049351e99e18cfd787cada1f65f5b8d",
+        "blob": "ef24beb01a600457e6a5b39c7d6dc23dd27c8303",
+        "content": "sha256:2aa34acd02e4d45de1e37a841199bb5d0a48241dee94eb27fe06309366a9a469",
+        "locator": {
+          "kind": "symbol",
+          "name": "unsupported_host_seat_reason"
+        }
+      },
+      "id": "RLZ-F56YEZ",
+      "invariant": "INV-TYCH7W",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-harness-exclusion",
+        "leaf": "261112-BUG-L112"
+      },
+      "rationale": "Delegates host_seat exclusion harness lookup and refusal wording to agent_binding without spelling raw harness names in preflight.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ef24beb01a600457e6a5b39c7d6dc23dd27c8303",
         "content": "sha256:63b7a371312f37982cd619bc8d379a7f6aed6bf47c3cd7dfc8e1cd802605e604",
         "locator": {
           "kind": "symbol",
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "26ed3babf049351e99e18cfd787cada1f65f5b8d",
-        "content": "sha256:d133d29df2f9640db65db167b5be37591422ffe4c60d6d74d68ea612415dc0f3",
+        "blob": "ef24beb01a600457e6a5b39c7d6dc23dd27c8303",
+        "content": "sha256:af567fc8e3efc05a0fbd6dfc8b36be9dacc70d9145f91b813c4958490290c2e5",
         "locator": {
           "kind": "symbol",
           "name": "host_seat_exclusion_error"
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "26ed3babf049351e99e18cfd787cada1f65f5b8d",
+        "blob": "ef24beb01a600457e6a5b39c7d6dc23dd27c8303",
         "content": "sha256:527052d478117525ca190e899c2990b7626e6fb0105967599c266d4deb27bd40",
         "locator": {
           "kind": "symbol",
@@ -94,37 +112,14 @@
   ],
   "references": {
     "1": {
-      "note": "Enforces exact profile ID matching and builds actionable non-Claude `host_seat` refusal messages naming the pinned Paseo version.",
+      "note": "Enforces exact profile ID matching and delegates `host_seat` exclusion harness lookup and refusal wording to `agent_binding` with the pinned Paseo version.\n\nAnchor: `SUPPORTED_HOST_SEAT_HARNESS`; `unsupported_host_seat_reason`; `resolve_profile_name`",
       "targets": [
         {
           "anchor": {
-            "blob": "26ed3babf049351e99e18cfd787cada1f65f5b8d",
-            "content": "sha256:b588d939c2bf79b2cc2f573079e1017e777a977cf320590b98451e65325a038f",
+            "blob": "ef24beb01a600457e6a5b39c7d6dc23dd27c8303",
+            "content": "sha256:f822ec8f9300f0cdfcb0ca068d0d152c21d0c2118cb899c1395ccf28f590d656",
             "locator": {
-              "kind": "symbol",
-              "name": "SUPPORTED_HOST_SEAT_HARNESS"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "26ed3babf049351e99e18cfd787cada1f65f5b8d",
-            "content": "sha256:74b2e13a2c09ba8aa63cb9a987f2bc68ab091862280007d851737f7a7e819550",
-            "locator": {
-              "kind": "symbol",
-              "name": "non_claude_host_seat_reason"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "26ed3babf049351e99e18cfd787cada1f65f5b8d",
-            "content": "sha256:78d43560fc521b73e1a139d757750dc0e671f2dcdbe2578c5ea40d53be4a3fc4",
-            "locator": {
-              "kind": "symbol",
-              "name": "resolve_profile_name"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -132,12 +127,12 @@
       ]
     },
     "2": {
-      "note": "Verifies Claude-only `serverExclusion` through `HostPort.build_launch` and `keeps_tool_copy_out` before mutation, probes OpenAI-compatible `structuredOutput` capability with HTTP-400 `json_schema`->`json_object` fallback (checking HTTP 200 chat-completion shape and an extracted JSON dict with Boolean `ok` is `True` while redacting API secrets before extraction and clipping), and runs read-only `ar-curate-check/v1` pre-flight checks for `host_seat` and `openai_compatible` profiles.\n\nAnchor: symbols verify_host_seat_preflight, probe_openai_structured_output, run_profile_preflight",
+      "note": "Verifies `serverExclusion` through `HostPort.build_launch` and `keeps_tool_copy_out` before mutation, probes OpenAI-compatible `structuredOutput` capability with HTTP-400 `json_schema`->`json_object` fallback (checking HTTP 200 chat-completion shape and an extracted JSON dict with Boolean `ok` is `True` while redacting API secrets before extraction and clipping), and runs read-only `ar-curate-check/v1` pre-flight checks for `host_seat` and `openai_compatible` profiles.",
       "targets": [
         {
           "anchor": {
-            "blob": "26ed3babf049351e99e18cfd787cada1f65f5b8d",
-            "content": "sha256:49c68fdd927a413fc7e77544bf7910c8dae1bc9a0c063ab6ac2444e088d2554b",
+            "blob": "ef24beb01a600457e6a5b39c7d6dc23dd27c8303",
+            "content": "sha256:f822ec8f9300f0cdfcb0ca068d0d152c21d0c2118cb899c1395ccf28f590d656",
             "locator": {
               "kind": "file"
             }

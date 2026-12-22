@@ -14,9 +14,9 @@ Closeout/coherence/finalize/reopen/task_doc declarations retain canonical light 
 
 ### Current Contract
 
-`task_doc` exposes a compact `_TASK_DOC_TOOL_DESCRIPTION` (`:89`, within the 500-character raw ceiling) naming its kind vocabulary (`subTask` or `master`), write and sprint-linkage operations (including `put_open_question`, `retire_master`, and `archive_sprint`), canonical `.md` file reading, `alignmentSweep` on packet writes, and memory-block `directives`, pointing to `docs/reference/mcp-tools.md` for full behavior. Detailed write/dry-run response shapes, `operation-removed` handling for removed `get`/`read_steps`, `discard-unstarted` planning discard, forwarded `fields_file`/`section_body_file` inputs, review transitions, and retirement semantics live in the application owners (`application/task_docs/`), not in the compact registration docstring.
+`task_doc` exposes a compact `_TASK_DOC_TOOL_DESCRIPTION` (`:84`, 234 raw chars, within the 500-character raw ceiling) naming its kind vocabulary (`subTask` or `master`), support for edits, reviews, execution graphs, and `archive_sprint`, canonical `.md` file reading, `alignmentSweep` on packet writes, and memory-block `directives`, pointing to `docs/reference/mcp-tools.md` for full behavior. Detailed write/dry-run response shapes, `operation-removed` handling for removed `get`/`read_steps`, `discard-unstarted` planning discard, forwarded `fields_file`/`section_body_file` inputs, review transitions, and retirement semantics live in the application owners (`application/task_docs/`), not in the compact registration docstring.
 
-`lifecycle_finalize_task` packs its three document arguments into `FinalizeTaskDocs(task_doc_path, master_doc_path, subtask_number)` and keeps `dry_run` separate. Its compact docstring (`:76`) summarizes proving the landed edge, completing a task once all steps are done, reconciling its parent row (ancestors are not completed; leaves require a master), and its states (`finalized`, `would-finalize`, `blocked`), pointing to `docs/reference/mcp-tools.md`. A leaf requires its contract-bound task document and exact master row (from the named parent or folder master), while a series master may complete its own master document; finalizing a master does not archive it.
+`lifecycle_finalize_task` packs its three document arguments into `FinalizeTaskDocs(task_doc_path, master_doc_path, subtask_number)` and keeps `dry_run` separate. Its compact docstring (`:71`) summarizes proving the landed edge, completing a task once all steps are done, reconciling its parent row (ancestors are not completed; leaves require a master), and its states (`finalized`, `would-finalize`, `blocked`), pointing to `docs/reference/mcp-tools.md`. A leaf requires its contract-bound task document and exact master row (from the named parent or folder master), while a series master may complete its own master document; finalizing a master does not archive it.
 
 `task_reopen` delegates to `application/task_docs/task_reopen.py` (`:30-32`) and `worktrees/reopen.py` (`:209-212`), supporting reopening of both landed leaves (`worktrees/reopen.py:458-483`, which refuses live leaf worktrees) and completed series/masters (`worktrees/reopen_series.py:831-858, 886-920`, which dispatches series reopening separately and can collect a completed master with pending cleanup while resetting prior completion state and clearing completed review history).
 
@@ -24,19 +24,22 @@ Closeout/coherence/finalize/reopen/task_doc declarations retain canonical light 
 
 ### Typed Public `task_doc` Review Input Schema
 
-Publishes `TaskDocReviewFindingInput`, `TaskDocAddedFindingInput`, and `TaskDocReviewInput` on the `task_doc` MCP tool schema, exposing `directives` (`tuple[RepairDirective, ...]`) and enforcing `StrictBool` on `producerChecksConfirmed` and `StrictInt` on `additionalRounds` at the public boundary without loosening cold-import rules or exceeding the 500-character description budget.
+Publishes `TaskDocReviewFindingInput`, `TaskDocAddedFindingInput`, and `TaskDocReviewInput` on the `task_doc` MCP tool schema. To hold every bound role's schema byte ceiling (`COMPACT_BYTE_BUDGETS`), `TaskDocReviewInput` retains `ConfigDict(extra="allow")` plus six explicit fields (`candidateTree`, `verdictRef`, `findings`, `addedFindings`, `StrictBool producerChecksConfirmed`, `StrictInt additionalRounds`), exposing `directives` (`tuple[RepairDirective, ...]`) and enforcing strict scalar admission at the public boundary while optional review keys (`reviewKind`, `verdict`, `remainingFindingIds`, `approval`, `routes`) pass through `extra="allow"` and remain validated downstream in `worktrees/review_history.py`.
 
 ## Evidence
 
 - The `task_doc` / `task_reopen` payload builders. [1]
 
-- The `lifecycle_finalize_task` docstring (`:76`): proves the landed edge, completes a task once all steps are done, and reconciles its parent row (leaves require a master; ancestors are not completed). [2]
+- The `lifecycle_finalize_task` docstring (`:71`): proves the landed edge, completes a task once all steps are done, and reconciles its parent row (leaves require a master; ancestors are not completed). [2]
 
 - The finalize builder. [3]
 - `FinalizeTaskDocs`. [4]
-- The compact `_TASK_DOC_TOOL_DESCRIPTION` (`:89`) lists `retire_master` among the operation vocabulary and points to `docs/reference/mcp-tools.md` for detailed write/dry-run and retirement rules. [5]
-- The compact `_TASK_DOC_TOOL_DESCRIPTION` (`:89`) names kind (`subTask` or `master`), write/linkage operations, canonical `.md` file reading, `alignmentSweep` on packet writes, and `directives` on memory block findings; detailed authoring, dry-run, `discard-unstarted`, and `operation-removed` semantics remain in the application owners. [6]
-- Descriptions include `put_open_question` and require a master for leaf finalization. [7]
+
+- The compact `_TASK_DOC_TOOL_DESCRIPTION` (`:84`) summarizes edits, reviews, execution graphs, and `archive_sprint` and points to `docs/reference/mcp-tools.md` for full operation and retirement rules. [5]
+- The compact `_TASK_DOC_TOOL_DESCRIPTION` (`:84`) names kind (`subTask` or `master`), canonical `.md` file reading, `alignmentSweep` on packet writes, and `directives` on memory block findings; detailed authoring, dry-run, `discard-unstarted`, and `operation-removed` semantics remain in the application owners. [6]
+- Compact task descriptions summarize edits, reviews, and `archive_sprint` and require a master for leaf finalization. [7]
+
 - Closeout/coherence/finalize/reopen/`task_doc` declarations retain canonical light models; `task_doc` operation/edit/target constructors load inside its call. [8]
-- Compact `_TASK_DOC_TOOL_DESCRIPTION` names `alignmentSweep` advice on packet writes. [9]
-- `TaskDocReviewFindingInput`, `TaskDocAddedFindingInput`, and `TaskDocReviewInput` expose typed directives and strict `StrictBool`/`StrictInt` fields on the public `task_doc` registration schema. [10]
+
+- Compact `_TASK_DOC_TOOL_DESCRIPTION` (`:84`) names `alignmentSweep` advice on packet writes. [9]
+- `TaskDocReviewFindingInput`, `TaskDocAddedFindingInput`, and `TaskDocReviewInput` (six explicit fields plus `extra="allow"`) expose typed directives and strict `StrictBool`/`StrictInt` fields on the public `task_doc` registration schema. [10]

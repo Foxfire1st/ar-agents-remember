@@ -72,12 +72,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "345e9e4cdeb8701bb31e267faa00c4e6b6bbeb44",
+            "blob": "230a607aa281e8f12342e1a8b1918a707f7282a7",
             "content": "sha256:1b490afc7a2f73cf4ea622b3eb6b6d4f0daac20db5d3da3bdf21796ebcfe3a2f",
             "locator": {
-              "end": 76,
+              "end": 84,
               "kind": "line_range",
-              "start": 70
+              "start": 78
             },
             "path": "docs/design/python-test-evidence.md"
           },

@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
             "content": "sha256:de5df3329e36596ea337b524294bf7c688692d7f345903ba3be15e1ecf15e733",
             "locator": {
               "kind": "symbol",
@@ -118,12 +118,12 @@
       ]
     },
     "17": {
-      "note": "Worktree `worktree_sync` and `worktree_pause` tool registrations (`worktrees.py:149-178`).\n\nAnchor: `149-178`",
+      "note": "Worktree `worktree_sync` and `worktree_pause` tool registrations (`worktrees.py:149-178`).",
       "targets": [
         {
           "anchor": {
-            "blob": "a2b94ccdd08e85cee093e6bade7f8bb6cb0af283",
-            "content": "sha256:549ac168ada48d670578c0df4a7a5ee0065157236ba6d19885bf2eae5a0536c8",
+            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+            "content": "sha256:10dc77413b2fa5ae709f44aab786efb0b49ad8cb39cc34746d805dcdac045aa8",
             "locator": {
               "end": 178,
               "kind": "line_range",
@@ -136,12 +136,12 @@
       ]
     },
     "2": {
-      "note": "Compact `knowledge_read` docstring (`knowledge.py:83`) listing the 12 public views, compact defaults, auto-pairing, CLI write commands, and docs reference; detailed reader behavior lives in application delegates.\n\nAnchor: `83-83`",
+      "note": "Compact `knowledge_read` docstring (`knowledge.py:83`) listing the 12 public views, auto-pairing, `INV-/FAM-/WKN-/DPD-` IDs, CLI write commands, and docs reference; detailed reader behavior lives in application delegates.",
       "targets": [
         {
           "anchor": {
-            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
-            "content": "sha256:348af2ecfbf2bdb67850929623a3d2f96ccf337b39bd324d10eb05a7c50181dd",
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "content": "sha256:faf05f4794452964fd92050cfab5268ac26b5c44d9f58507be8fa78c3b211600",
             "locator": {
               "end": 83,
               "kind": "line_range",
@@ -154,12 +154,12 @@
       ]
     },
     "22": {
-      "note": "The mounted knowledge tool registrar delegates read, diff, integrity and writing to their distinct registrations.",
+      "note": "The mounted knowledge tool registrar delegates read, diff, integrity, and writing to their distinct registrations.",
       "targets": [
         {
           "anchor": {
-            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
-            "content": "sha256:6d6146a8141502a12c30c50d46c8257162f774aafe5599299e48eef1d74f663f",
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
             "locator": {
               "kind": "file"
             },
@@ -208,8 +208,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
-            "content": "sha256:639984062a91945c72e53ce7f94d0744a60cc778e06614ec50817906d8b94a7c",
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
             "locator": {
               "kind": "file"
             },
@@ -240,8 +240,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
-            "content": "sha256:6d6146a8141502a12c30c50d46c8257162f774aafe5599299e48eef1d74f663f",
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
             "locator": {
               "kind": "file"
             },
@@ -322,39 +322,14 @@
       ]
     },
     "33": {
-      "note": "The task registrar composes closeout queue, curator coherence, task reopen and finalizer tools with task_doc registration; the shared task_doc description names write operations and alignmentSweep.",
+      "note": "The task registrar composes closeout queue, curator coherence, task reopen, and finalizer tools with `task_doc` registration; the shared `task_doc` description names edits, reviews, execution graphs, `archive_sprint`, `alignmentSweep`, and `directives`.\n\nAnchor: `_register_closeout_queue_tools`; `register_task_tools`; `_TASK_DOC_TOOL_DESCRIPTION`",
       "targets": [
         {
           "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:adfa105be7c86e4b1b4391b65a61c2c954504c68e3b148d17caa407bba4ab236",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
             "locator": {
-              "kind": "symbol",
-              "name": "_register_closeout_queue_tools"
-            },
-            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:ce1a7e9d1de20f3e03a8e38b4cfc3e085db082b5646c9b81f638d73e52c12186",
-            "locator": {
-              "kind": "symbol",
-              "name": "register_task_tools"
-            },
-            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:fcc99ecc7f6da4d28db35e218d37507fbbb3b11b9b2a9b048f57b96bbd415552",
-            "locator": {
-              "kind": "symbol",
-              "name": "_TASK_DOC_TOOL_DESCRIPTION"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
           },
@@ -363,7 +338,7 @@
       ]
     },
     "38": {
-      "note": "The current composed ordinary source has 44 public names, including the mounted user_settings_init, explainer_control and citation_note_revision. Family registrars keep their existing request/response/application owners while using compact descriptions and docs/reference/mcp-tools.md for the longer account. Task write operations accept forwarded fields_file/section_body_file inputs; removed reads guide canonical file reading. Sync accepts the exact continue/cancel action and the repository-default sync source, not a knowledge_resolution input; memory content resolution remains file-authored and staged under its transaction owner. Reachable task-state refusals and role outcomes are bounded answers, not new authority from a docstring or a finished tool turn.",
+      "note": "The current composed ordinary source has 44 public names, including the mounted `user_settings_init`, `explainer_control`, and `citation_note_revision`.",
       "targets": [
         {
           "anchor": {
@@ -389,8 +364,8 @@
         },
         {
           "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:fc2efe3ce911378bc1ecfe692487aba4a083edca2959bec6fed3e28b3f621c33",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
             "locator": {
               "kind": "file"
             },
@@ -411,8 +386,8 @@
         },
         {
           "anchor": {
-            "blob": "a2b94ccdd08e85cee093e6bade7f8bb6cb0af283",
-            "content": "sha256:025cd73c3787c2534e7365684264f0ca2b09f52f3690ccd6be5609f646656a93",
+            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+            "content": "sha256:9d9c60c4af7be5c5f47eabb3b9fadafbfe61b8f801736c07330db9b45dccec1a",
             "locator": {
               "kind": "file"
             },
@@ -427,8 +402,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
-            "content": "sha256:6d6146a8141502a12c30c50d46c8257162f774aafe5599299e48eef1d74f663f",
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
             "locator": {
               "kind": "file"
             },
@@ -503,15 +478,14 @@
       ]
     },
     "43": {
-      "note": "`mcp/registration/tasks.py` publishes `TaskDocReviewInput` on the public `task_doc` schema.",
+      "note": "`mcp/registration/tasks.py` publishes `TaskDocReviewInput` on the public `task_doc` schema.\n\nAnchor: `TaskDocReviewInput`",
       "targets": [
         {
           "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:2fc3218d2f8e534320d54b1fab6e79af42d19baa0882252f5cd9e316a3823aa6",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
             "locator": {
-              "kind": "symbol",
-              "name": "TaskDocReviewInput"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
           },
@@ -520,12 +494,12 @@
       ]
     },
     "5": {
-      "note": "`knowledge_read`'s docstring advertises all twelve views (including `curation_bundle`), compact defaults, optional `memoryRoot`, and both CLI writer commands inside the 500-character raw description ceiling.",
+      "note": "`knowledge_read`'s docstring (`knowledge.py:83`) advertises all twelve views (including `curation_bundle`), optional `memoryRoot`, `INV-/FAM-/WKN-/DPD-` IDs, and both CLI writer commands inside the 500-character raw description ceiling.",
       "targets": [
         {
           "anchor": {
-            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
-            "content": "sha256:6d6146a8141502a12c30c50d46c8257162f774aafe5599299e48eef1d74f663f",
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
             "locator": {
               "kind": "file"
             },
@@ -540,7 +514,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
             "content": "sha256:6c47c5717f2fcc701d0fe68aa7a23acc893ed3ac03b981a876834095c845b59d",
             "locator": {
               "kind": "symbol",
@@ -557,7 +531,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
             "content": "sha256:f11e58ea821e6720184e3bb473453cd052de565f5578e75c717551dc7820a53a",
             "locator": {
               "kind": "symbol",

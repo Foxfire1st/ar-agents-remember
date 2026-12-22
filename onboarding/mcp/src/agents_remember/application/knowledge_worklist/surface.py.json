@@ -57,12 +57,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4dfee5759c941babada0802c43e18614e706f32a",
+            "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
             "content": "sha256:0db9e2433f3b9b4f873c4de9cb281a6131d173726c3c66ed79e4dedf58072b44",
             "locator": {
-              "end": 1355,
+              "end": 1374,
               "kind": "line_range",
-              "start": 1342
+              "start": 1361
             },
             "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
           },

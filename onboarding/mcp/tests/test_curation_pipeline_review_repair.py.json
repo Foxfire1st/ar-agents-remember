@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
         "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
         "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
         "content": "sha256:b7d3d4d5fac334e600d34de0df515db8e5b8e47a9d462b0b3dae259ef7b6cdf5",
         "locator": {
           "kind": "symbol",
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
         "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
         "locator": {
           "kind": "symbol",
@@ -139,7 +139,24 @@
     },
     {
       "anchor": {
-        "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
+        "locator": {
+          "kind": "symbol",
+          "name": "CurationPipelineReviewRepairTests.test_paseo_0174_revisit_triggers_and_isolated_impact_reads"
+        }
+      },
+      "facet": "Proves non-Claude host_seat refusal wording delegates through preflight.unsupported_host_seat_reason while remaining fail-closed on pinned Paseo 0.17.4.",
+      "id": "PRF-RXNV6W",
+      "invariant": "INV-TYCH7W",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-harness-exclusion",
+        "leaf": "261112-BUG-L112"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -158,12 +175,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`CurationPipelineReviewRepairTests` proves post-MQC checkpoint drift guards, canonical BLOCK authentication and round-budget enforcement, canonical `reviewState`/`memoryReviewState` handling including same-round corrections (without Markdown-verdict authority parsing), observer provider/journal/detached-exclusion unit invariants, real-authority scoped-repair rollback (including late-gate evidence drift) and deferred-SIGTERM publication preservation, and isolated Paseo 0.17.4 impact reads.\n\nAnchor: file",
+      "note": "`CurationPipelineReviewRepairTests` proves post-MQC checkpoint drift guards, canonical BLOCK authentication and round-budget enforcement, canonical `reviewState`/`memoryReviewState` handling including same-round corrections (without Markdown-verdict authority parsing), observer provider/journal/detached-exclusion unit invariants, real-authority scoped-repair rollback (including late-gate evidence drift) and deferred-SIGTERM publication preservation, and isolated Paseo 0.17.4 impact reads.",
       "targets": [
         {
           "anchor": {
-            "blob": "0298b90690e0733cdcfb9f0372f087810983a338",
-            "content": "sha256:72e307c944ad1f82da3acaf91f70f429817abf08bb00e7269db105bab749d946",
+            "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+            "content": "sha256:3139506de70b96b167cfe9a4cfd8011ee48d4ab496fcdc2a3ba0abaa0c2cee6e",
             "locator": {
               "kind": "file"
             }

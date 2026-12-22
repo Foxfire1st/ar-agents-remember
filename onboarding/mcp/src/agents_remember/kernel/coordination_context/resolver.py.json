@@ -91,12 +91,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3817940555ea17f9d31013646c648a96699094b4",
+            "blob": "f804dc7acaa83dbc8b95c7b83a7c96323d879375",
             "content": "sha256:5bae2b601a32ad52c309042834bab9db010b8ecb0c5f31b4a592b44e74cfe2c6",
             "locator": {
-              "end": 1046,
+              "end": 1074,
               "kind": "line_range",
-              "start": 1013
+              "start": 1041
             },
             "path": "mcp/tests/test_knowledge_gate_routes.py"
           },

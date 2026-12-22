@@ -4,6 +4,23 @@
     {
       "anchor": {
         "blob": "50ac1fcdc8681a1e38829b0ad79556cd035bd0cd",
+        "content": "sha256:e6998b59d11a52e6347319eeeb14296feda2b9627e23e668377c1df95aee72fb",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_documented_next_actions_are_registered"
+        }
+      },
+      "facet": "Proves every documented MCP next action remains registered under the tightened schema surface.",
+      "id": "PRF-6EFB9J",
+      "invariant": "INV-SXGZQN",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-schema-budgets",
+        "leaf": "261112-BUG-L112"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "50ac1fcdc8681a1e38829b0ad79556cd035bd0cd",
         "content": "sha256:49ec53d4b526b6117887cab7e45333e7c1cdf89c50a0d0c71bcd8cf557960eaa",
         "locator": {
           "kind": "symbol",

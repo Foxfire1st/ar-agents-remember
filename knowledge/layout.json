@@ -804,6 +804,9 @@
     "file:mcp/src/agents_remember/cli/knowledge_worklist.py": [
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json"
     ],
+    "file:mcp/src/agents_remember/cli/master_full_check.py": [
+      "knowledge/dependents/DPD-6ZHCCN-docs-design-python-test-evidence-md.json"
+    ],
     "file:mcp/src/agents_remember/cli/paseo_bridge.mjs": [
       "knowledge/dependents/DPD-GHEXS9-docs-install-hermes-md.json",
       "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json"
@@ -1051,6 +1054,9 @@
     ],
     "file:mcp/src/agents_remember/cli/upgrade_user_settings.py": [
       "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json"
+    ],
+    "file:mcp/src/agents_remember/cli/verify_master_push.py": [
+      "knowledge/dependents/DPD-6ZHCCN-docs-design-python-test-evidence-md.json"
     ],
     "file:mcp/src/agents_remember/controlplane/closeout_queue_store.py": [
       "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
@@ -2112,6 +2118,7 @@
       "knowledge/dependents/DPD-XAARS1-docs-workflows-md.json"
     ],
     "file:mcp/src/agents_remember/worktrees/modules/integrate.py": [
+      "knowledge/dependents/DPD-6ZHCCN-docs-design-python-test-evidence-md.json",
       "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json",
       "knowledge/dependents/DPD-EG5TYT-docs-features-md.json",
       "knowledge/dependents/DPD-XAARS1-docs-workflows-md.json"
@@ -2155,6 +2162,7 @@
       "knowledge/dependents/DPD-FR0VZP-docs-reference-repository-certification-profile-md.json"
     ],
     "file:mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py": [
+      "knowledge/dependents/DPD-6ZHCCN-docs-design-python-test-evidence-md.json",
       "knowledge/dependents/DPD-9K25G8-docs-reference-worktrees-c09-md.json"
     ],
     "file:mcp/src/agents_remember/worktrees/modules/record_landing.py": [

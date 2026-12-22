@@ -38,6 +38,23 @@
     {
       "anchor": {
         "blob": "600e4b0bf603cde018dc3f55ac9004ab4ed8602e",
+        "content": "sha256:2450dc5e83c70af1649757e74e4be1370e3704b9c78b21777755a800119be35b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_public_plan_and_apply_keep_each_document_kind_with_its_sidecar"
+        }
+      },
+      "facet": "Proves newly added paired entry-less entity-catalog and memory-only-note sidecars with regular-file anchors pass R22.6 during carryover.",
+      "id": "PRF-4HZE5F",
+      "invariant": "INV-N7DACC",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-memory-only-sidecar",
+        "leaf": "261112-BUG-L112"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "600e4b0bf603cde018dc3f55ac9004ab4ed8602e",
         "content": "sha256:c84513471cb9677c5dc0d3ed12f8ca02ba31cc78b7b0afb8ea4b776fa0f27a1b",
         "locator": {
           "kind": "symbol",

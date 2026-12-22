@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
-    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
+    "codeTree": "c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a",
+    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
     "role": "curator",
-    "statement": "Verified CONTRIBUTING.md remains accurate across both 261112-BUG-L107 (test-evidence-lanes.toml architecture-fitness lane and 10,500 unit-case budget) and 261130-FEA-L10 (MITNC-1.0 relicense and 3.6.1 certification-profile/dashboard package.json updates).",
-    "task": "261112-BUG-L107",
+    "statement": "CONTRIBUTING.md matches current certification-profile usage after L112 refreshed mcp/certification-profile-v1.json digests for v3.7.0; no prose change is needed.",
+    "task": "261112-BUG-L112",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 71,
+  "revision": 72,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+      "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -210,5 +210,16 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/execution/sandbox.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-22T13:34:41+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L112",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122212-0001-4000-8000-261112000112",
+    "task": "261112-BUG"
+  }
 }

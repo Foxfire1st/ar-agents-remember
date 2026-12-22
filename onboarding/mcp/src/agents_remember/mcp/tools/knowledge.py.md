@@ -26,7 +26,7 @@ Integrity runs the knowledge validator and retains the latest leaf worklist and 
 
 - A partial index is never complete.
 - Unheld selectors refuse rather than implying no change.
-- Each public payload uses the shared response-model choke point.
+- Each public payload uses the shared response-model choke point: `knowledge_read_payload` delegates branch assembly to `_knowledge_read_body` so each of the four public handlers (`knowledge_read_payload`, `knowledge_diff_payload`, `knowledge_integrity_check_payload`, `knowledge_write_payload`) returns through exactly one `_tool_payload(...)` call site.
 
 ### Logic
 
@@ -211,12 +211,9 @@ No cross-repository contract is established by this file.
 
 - The writer route publishes a full validated response via `write_answer` and a bounded inline answer via `compact_write_answer` (3-entry caps with total counts, grouped summaries, and report path). [86]
 
-- The public read projects names from its selected rich page; code-source observation and internally prepared proof/currentness extras remain distinct. [1]
-
+- The public read projects names from its selected rich page; code-source observation and internally prepared proof/currentness extras remain distinct, and `knowledge_read_payload` routes `_knowledge_read_body` through one `_tool_payload` call site. [1]
 - A converted tree's read is handed to the paged tree read right after selection. [68]
-
 - A refused read states the threshold block beside its refusal code and detail; a page states the same block in its own answer. [70]
-
 - The mounted reader dispatches `BUNDLE_VIEW` (`curation_bundle`), `QUERY_VIEWS` (`records`, `impact`, `search`), writers aggregate, record, and mark views through `_one_view`. [79]
 
 - Admitted views include `records`, `impact`, `search`, and `curation_bundle`; `knowledge_views/marks_rows.py::marks_rows` applies `folder` filtering and compact dependent projection. [87]

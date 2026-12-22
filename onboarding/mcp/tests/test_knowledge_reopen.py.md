@@ -90,7 +90,7 @@ The same-size, same-second Git rewrite scenario imports the single `rewrite_in_t
 
 
 
-- `test_a_reopened_leaf_writes_its_next_attempt_and_its_history_is_every_file` owns the current boundary described above. Anchor: `test_a_reopened_leaf_writes_its_next_attempt_and_its_history_is_every_file` [25]
+- `test_a_reopened_leaf_writes_its_next_attempt_and_its_history_is_every_file` owns the current boundary described above. [25]
 
 
 

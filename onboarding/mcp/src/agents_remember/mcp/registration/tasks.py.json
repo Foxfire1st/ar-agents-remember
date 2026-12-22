@@ -4,8 +4,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-        "content": "sha256:2fc3218d2f8e534320d54b1fab6e79af42d19baa0882252f5cd9e316a3823aa6",
+        "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+        "content": "sha256:6f20036674209be20e269f989b83e4a784cf2087681177781dcd87d42a6d51d2",
+        "locator": {
+          "kind": "symbol",
+          "name": "TaskDocReviewInput"
+        }
+      },
+      "id": "RLZ-0KXHRA",
+      "invariant": "INV-SXGZQN",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-schema-budgets",
+        "leaf": "261112-BUG-L112"
+      },
+      "rationale": "Retains extra='allow' plus the six contract-required/strict review fields (candidateTree, verdictRef, findings, addedFindings, StrictBool producerChecksConfirmed, StrictInt additionalRounds) and tightens _TASK_DOC_TOOL_DESCRIPTION while preserving Kind, alignmentSweep, archive_sprint, directives, and docs pointer.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+        "content": "sha256:6f20036674209be20e269f989b83e4a784cf2087681177781dcd87d42a6d51d2",
         "locator": {
           "kind": "symbol",
           "name": "TaskDocReviewInput"
@@ -17,13 +35,13 @@
         "handoffEntry": "BUG-R107@v1 §2.1",
         "leaf": "261112-BUG-L107"
       },
-      "rationale": "Publishes the typed review, finding, added-finding, RepairDirective, StrictBool producerChecksConfirmed, and StrictInt additionalRounds contract on the public task_doc MCP registration schema.",
+      "rationale": "Publishes TaskDocReviewFindingInput, TaskDocAddedFindingInput, and TaskDocReviewInput (six explicit fields: candidateTree, verdictRef, findings, addedFindings, StrictBool producerChecksConfirmed, StrictInt additionalRounds; optional reviewKind/verdict/remainingFindingIds/approval/routes pass through extra='allow' for downstream validation in worktrees/review_history.py) on the public task_doc MCP schema within fixed role byte ceilings.",
       "role": "propagation-persistence"
     },
     {
       "anchor": {
-        "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-        "content": "sha256:fc2efe3ce911378bc1ecfe692487aba4a083edca2959bec6fed3e28b3f621c33",
+        "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+        "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
         "locator": {
           "kind": "file"
         }
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+        "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
         "content": "sha256:2159a7a078c9f2fed47d5123c45ce23769d3990120d7f34afbd794c0827f404f",
         "locator": {
           "kind": "symbol",
@@ -87,37 +105,14 @@
       ]
     },
     "10": {
-      "note": "`TaskDocReviewFindingInput`, `TaskDocAddedFindingInput`, and `TaskDocReviewInput` expose typed directives and strict `StrictBool`/`StrictInt` fields on the public `task_doc` registration schema.",
+      "note": "`TaskDocReviewFindingInput`, `TaskDocAddedFindingInput`, and `TaskDocReviewInput` (six explicit fields plus `extra=\"allow\"`) expose typed directives and strict `StrictBool`/`StrictInt` fields on the public `task_doc` registration schema.\n\nAnchor: `TaskDocReviewFindingInput`; `TaskDocAddedFindingInput`; `TaskDocReviewInput`",
       "targets": [
         {
           "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:251c5dbc3b58cf459a86979fd9d6459ad9b1c98c872082f639bc7abb77992d0b",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
             "locator": {
-              "kind": "symbol",
-              "name": "TaskDocReviewFindingInput"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:0edd7153355090b6548c01b0dc08f9d5c08470a756eff05d558116bec20485c4",
-            "locator": {
-              "kind": "symbol",
-              "name": "TaskDocAddedFindingInput"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:2fc3218d2f8e534320d54b1fab6e79af42d19baa0882252f5cd9e316a3823aa6",
-            "locator": {
-              "kind": "symbol",
-              "name": "TaskDocReviewInput"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -129,12 +124,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
             "content": "sha256:c8f1d9eca69a2b34f6777dd04f44196e81b26c77c6b79027a3de34d39f7c133c",
             "locator": {
-              "end": 76,
+              "end": 71,
               "kind": "line_range",
-              "start": 76
+              "start": 71
             }
           },
           "kind": "code"
@@ -177,15 +172,14 @@
       ]
     },
     "5": {
-      "note": "The `task_doc` description lists `retire_master` among the compact operation vocabulary and points to `docs/reference/mcp-tools.md` for the longer account.",
+      "note": "The compact `_TASK_DOC_TOOL_DESCRIPTION` (`:84`) summarizes edits, reviews, execution graphs, and `archive_sprint` and points to `docs/reference/mcp-tools.md` for full operation and retirement rules.\n\nAnchor: `_TASK_DOC_TOOL_DESCRIPTION`",
       "targets": [
         {
           "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:fcc99ecc7f6da4d28db35e218d37507fbbb3b11b9b2a9b048f57b96bbd415552",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
             "locator": {
-              "kind": "symbol",
-              "name": "_TASK_DOC_TOOL_DESCRIPTION"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -193,26 +187,14 @@
       ]
     },
     "6": {
-      "note": "The compact `task_doc` description names kind (`subTask` or `master`), write/linkage operations, canonical `.md` file reading, and `alignmentSweep` on packet writes; application owners enforce `operation-removed` for `get`/`read_steps`, forwarded `fields_file`/`section_body_file` inputs, and review/linkage/retirement/coherence authorities.",
+      "note": "The compact `_TASK_DOC_TOOL_DESCRIPTION` (`:84`) names kind (`subTask` or `master`), canonical `.md` file reading, `alignmentSweep` on packet writes, and `directives` on memory block findings; detailed authoring, dry-run, `discard-unstarted`, and `operation-removed` semantics remain in the application owners.\n\nAnchor: `_TASK_DOC_TOOL_DESCRIPTION`; `_register_task_document_tools`",
       "targets": [
         {
           "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:fcc99ecc7f6da4d28db35e218d37507fbbb3b11b9b2a9b048f57b96bbd415552",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
             "locator": {
-              "kind": "symbol",
-              "name": "_TASK_DOC_TOOL_DESCRIPTION"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:2159a7a078c9f2fed47d5123c45ce23769d3990120d7f34afbd794c0827f404f",
-            "locator": {
-              "kind": "symbol",
-              "name": "_register_task_document_tools"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -220,26 +202,14 @@
       ]
     },
     "7": {
-      "note": "Descriptions include keyed open-question writes and require master authority for finalization.",
+      "note": "Compact task descriptions summarize edits, reviews, and `archive_sprint` and require a master for leaf finalization.\n\nAnchor: `_register_task_finalizer_tools`; `_TASK_DOC_TOOL_DESCRIPTION`",
       "targets": [
         {
           "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:1ae4d562b82ceb955eefcf47b5e24ec80a48df4a6bec851941b9bf1dc43074b2",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
             "locator": {
-              "kind": "symbol",
-              "name": "_register_task_finalizer_tools"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:fcc99ecc7f6da4d28db35e218d37507fbbb3b11b9b2a9b048f57b96bbd415552",
-            "locator": {
-              "kind": "symbol",
-              "name": "_TASK_DOC_TOOL_DESCRIPTION"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -251,7 +221,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
             "content": "sha256:ce1a7e9d1de20f3e03a8e38b4cfc3e085db082b5646c9b81f638d73e52c12186",
             "locator": {
               "kind": "symbol",
@@ -263,16 +233,16 @@
       ]
     },
     "9": {
-      "note": "Task-doc compact description names alignmentSweep advice.",
+      "note": "Compact `_TASK_DOC_TOOL_DESCRIPTION` (`:84`) names `alignmentSweep` advice on packet writes.",
       "targets": [
         {
           "anchor": {
-            "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
-            "content": "sha256:fcc99ecc7f6da4d28db35e218d37507fbbb3b11b9b2a9b048f57b96bbd415552",
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "content": "sha256:1dd5630dccc3517a55e0f63f852ccfccf409fd01fe51816bd8303dff66eaac10",
             "locator": {
-              "end": 89,
+              "end": 84,
               "kind": "line_range",
-              "start": 89
+              "start": 84
             }
           },
           "kind": "code"

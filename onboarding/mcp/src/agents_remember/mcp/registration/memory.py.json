@@ -210,15 +210,14 @@
       ]
     },
     "14": {
-      "note": "The drift description states the anchor measurement, the non-blocking stale rule, and the no-repair boundary.",
+      "note": "The drift description states the anchor measurement, the non-blocking stale rule, and the no-repair boundary.\n\nAnchor: `context_packet`",
       "targets": [
         {
           "anchor": {
-            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
-            "content": "sha256:8aeef5ae7a9c584e2568ed4a23121e7a0d91e474cd520c3ad45c5849eddf7aeb",
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
             "locator": {
-              "kind": "symbol",
-              "name": "context_packet"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/mcp/registration/core.py"
           },

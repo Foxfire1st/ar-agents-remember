@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
-    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
+    "codeTree": "c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a",
+    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
     "role": "curator",
-    "statement": "Verified docs/reference/repository-certification-profile.md remains accurate across both 261112-BUG-L107 (errors.py DirectiveValidationError/CardAuthoringError additions) and 261130-FEA-L10 (refreshed certification-profile-v1.json and mcp/pyproject.toml digests).",
-    "task": "261112-BUG-L107",
+    "statement": "docs/reference/repository-certification-profile.md matches the current profile schema and digest procedure after L112 bumped mcp/pyproject.toml to 3.7.0 and refreshed mcp/certification-profile-v1.json digests.",
+    "task": "261112-BUG-L112",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 33,
+  "revision": 34,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "b77d1e3fcccf9bfc28c82c73f507e44b226cd992",
+      "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,9 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+      "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-22T13:34:41+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L112",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122212-0001-4000-8000-261112000112",
+    "task": "261112-BUG"
+  }
 }

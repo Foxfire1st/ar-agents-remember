@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "318e5bd940b12222077444777a8bf2a4f0274de8",
-    "commit": "d87e39104c26b153c496527e3d9a7d76076b3572",
+    "codeTree": "c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a",
+    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
     "role": "curator",
-    "statement": "Verified docs/reference/harnesses.md remains accurate after L110 consolidated cli/role_pipeline_chat.py into cli/pipeline/observer_session.py and updated cli/pipeline/ imports in paseo_catalog.py, role_start_answer.py, and role_launch_routes.py without changing user-facing harness admission, ar-curator-observer, or step-up semantics.",
-    "task": "261112-BUG-L110",
+    "statement": "docs/reference/harnesses.md remains accurate after L112 reworded two internal inspection comments in cli/paseo_launch.py without changing launch behavior.",
+    "task": "261112-BUG-L112",
     "uncommitted": true
   },
   "document": "docs/reference/harnesses.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 21,
+  "revision": 22,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -133,7 +133,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     },
     {
-      "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+      "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
       "heading": "The harness ids of the role settings",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
@@ -152,14 +152,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-21T02:19:48+01:00",
+    "at": "2026-12-22T13:34:41+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L110",
+    "leaf": "261112-BUG-L112",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122101-0001-4000-8000-261112000110",
+    "seat": "26122212-0001-4000-8000-261112000112",
     "task": "261112-BUG"
   }
 }

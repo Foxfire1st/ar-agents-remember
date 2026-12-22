@@ -21,6 +21,23 @@
     {
       "anchor": {
         "blob": "d7b99acb421461e348634cce2c506586c455fdd7",
+        "content": "sha256:156d31627c3fc37609e5201e83a673c3f2c5c92fd7478c14acd98309446360de",
+        "locator": {
+          "kind": "symbol",
+          "name": "BridgeScriptHeaderTests.test_the_script_lists_every_command_and_non_public_entry_point_it_uses"
+        }
+      },
+      "facet": "Proves paseo_bridge.mjs header comments document every command registered in COMMANDS, including agent-has-event.",
+      "id": "PRF-DSW02P",
+      "invariant": "INV-T5WFR4",
+      "origin": {
+        "handoffEntry": "BUG-R112@v1 §2.1-baseline-conformance",
+        "leaf": "261112-BUG-L112"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d7b99acb421461e348634cce2c506586c455fdd7",
         "content": "sha256:82342e3701ede4a47bc9859fd14c1e792d1dc5ff0c363fac4b55de067ec11210",
         "locator": {
           "kind": "symbol",
