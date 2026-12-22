@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "8d7654123792463abd0ce5e3e4371dad9684d32a",
-    "commit": "cb050de4f1cc26c82502f1c07e7289fc981c5fb6",
+    "codeTree": "acb3c10145e47594db4a8391e05b3c3a07f42133",
+    "commit": "a9a18146936d327e9b18784b312da77edc5c4ed4",
     "role": "curator",
-    "statement": "Additive optional TaskDocument.workerAssumptions and backward-compatible AssumptionRecord attributions/assessments preserve all review-page and explainer behaviors in docs/guides/review-page-and-explainer.md.",
-    "task": "261222-FV3-L1",
+    "statement": "Additive ProofPackageRecord and FormalClaimRecord models in records.py leave all dashboard review-page and explainer workflows in docs/guides/review-page-and-explainer.md accurate.",
+    "task": "261222-FV3-L2",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 40,
+  "revision": 41,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -211,7 +211,7 @@
       "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
     },
     {
-      "blob": "c5f874d81a27efeaddfdfadf5736395b4018097a",
+      "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
     },
@@ -350,14 +350,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T16:49:26+01:00",
+    "at": "2026-12-22T18:33:43+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L1",
+    "leaf": "261222-FV3-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8001-261222000001",
+    "seat": "26122201-f300-4300-8002-261222000001",
     "task": "261222-FV3"
   }
 }

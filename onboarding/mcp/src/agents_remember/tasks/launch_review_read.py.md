@@ -28,7 +28,9 @@ The governing workflow opens an independent memory review after CODE PASS on the
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [5]
 
 
+
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [1]
+
 
 
 

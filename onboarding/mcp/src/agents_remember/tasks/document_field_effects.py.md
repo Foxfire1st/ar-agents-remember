@@ -87,7 +87,7 @@ None.
 
 ## Current Contract
 
-The review evidence plane includes `memoryReviewState`, `workerAssumptions`, `ReviewState.recordedRounds`, `RepairDirective` (`action`, `target`, `refNumbers`, `reason`), `ReviewFinding` (`findingId`, `description`, `directives`), `AddedFindingRef` (`findingId`, `route`), `AddedFindingRound`, every `ReviewRound` field (`round`, `kind`, `findingsRemain`, `verdictRef`, `memoryTree`, `recordedBy`, `handedOverBy`, `verdict`, `producerChecksConfirmed`, and `assumptions`), and the assumption handoff models (`ProducerAssumptionAccount`, `ProducerAssumptionEntry`, and `DurableRef`). It also includes `ReviewState.addedFindings`, `ReviewState.addedFindingRounds`, and `RouteReviewRecord.addedFindingIds`. Submitted `AddedFinding` values are converted into persisted `ReviewFinding` records at `worktrees/review_history.py:574-584` and are not a separate persisted taxonomy key. Recursive classification treats these deltas as acceptance evidence and requires complete coverage of persisted fields. The caller authenticates verdicts and owns launch escalation.
+The review evidence plane includes `memoryReviewState`, `workerAssumptions`, `ReviewState.recordedRounds`, `RepairDirective` (`action`, `target`, `refNumbers`, `reason`), `ReviewFinding` (`findingId`, `description`, `directives`), `AddedFindingRef` (`findingId`, `route`), `AddedFindingRound`, every `ReviewRound` field (`round`, `kind`, `findingsRemain`, `verdictRef`, `memoryTree`, `recordedBy`, `handedOverBy`, `verdict`, `producerChecksConfirmed`, `assumptions`, and `formalReplay`), the assumption handoff models (`ProducerAssumptionAccount`, `ProducerAssumptionEntry`, and `DurableRef`), and the formal replay models (`FormalReplayAttestation` and `FormalReplayRun`). It also includes `ReviewState.addedFindings`, `ReviewState.addedFindingRounds`, and `RouteReviewRecord.addedFindingIds`. Submitted `AddedFinding` values are converted into persisted `ReviewFinding` records in `worktrees/review_history.py::_record_added_findings` and are not a separate persisted taxonomy key. Recursive classification treats these deltas as acceptance evidence and requires complete coverage of persisted fields. The caller authenticates verdicts and owns launch escalation.
 
 ## Review-base evidence classification
 
@@ -96,7 +96,7 @@ RouteReviewRecord.baseCommit is classified EVIDENCE beside candidateTree. The fi
 
 ### Directives and Producer-Check Field Classification
 
-The exhaustive task-document field-effect taxonomy classifies `RepairDirective` members (`action`, `target`, `refNumbers`, `reason`), `ReviewFinding.directives`, `AddedFindingRef` (`findingId`, `route`), `ReviewRound.producerChecksConfirmed`, `TaskDocument.workerAssumptions`, `ReviewRound.assumptions`, `ProducerAssumptionAccount`, `ProducerAssumptionEntry`, and `DurableRef` as `EVIDENCE` (submitted `AddedFinding` converts to `ReviewFinding` in `worktrees/review_history.py`).
+The exhaustive task-document field-effect taxonomy classifies `RepairDirective` members (`action`, `target`, `refNumbers`, `reason`), `ReviewFinding.directives`, `AddedFindingRef` (`findingId`, `route`), `ReviewRound.producerChecksConfirmed`, `TaskDocument.workerAssumptions`, `ReviewRound.assumptions`, `ReviewRound.formalReplay`, `ProducerAssumptionAccount`, `ProducerAssumptionEntry`, `FormalReplayAttestation`, `FormalReplayRun`, and `DurableRef` as `EVIDENCE` (submitted `AddedFinding` converts to `ReviewFinding` in `worktrees/review_history.py`).
 
 ## Evidence
 
@@ -138,9 +138,7 @@ None; this is the task-schema authority inside agents-remember.
 - Runtime schema discovery refuses missing, stale, or empty classifications. [8]
 
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [12]
-
-
-- R04 taxonomy and task-first projection scope remain separate owners; the root map now classifies completedAt as audit, waitsFor as topology, and nonGoals/acceptance as intent. Invalidation follows recursive classified deltas, never operation-name inference. [1]
+- R04 taxonomy and task-first projection scope remain separate owners; the root map classifies completedAt as audit, waitsFor as topology, and nonGoals/acceptance as intent. Invalidation follows recursive classified deltas, never operation-name inference. [1]
 
 
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [15]
@@ -151,4 +149,4 @@ None; this is the task-schema authority inside agents-remember.
 - The exhaustive map covers root and nested persisted models, including the four new root fields; display-only major counting does not weaken nested readiness memberships. [5]
 
 
-- `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, `ReviewRound.producerChecksConfirmed`, `TaskDocument.workerAssumptions`, `ReviewRound.assumptions`, `ProducerAssumptionAccount`, `ProducerAssumptionEntry`, and `DurableRef` are classified as `EVIDENCE` in `TASK_DOCUMENT_FIELD_EFFECTS`. [20]
+- `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, `ReviewRound.producerChecksConfirmed`, `TaskDocument.workerAssumptions`, `ReviewRound.assumptions`, `ReviewRound.formalReplay`, `ProducerAssumptionAccount`, `ProducerAssumptionEntry`, `FormalReplayAttestation`, `FormalReplayRun`, and `DurableRef` are classified as `EVIDENCE` in `TASK_DOCUMENT_FIELD_EFFECTS`. [20]

@@ -6,9 +6,9 @@
 
 ## Purpose
 
-**The twelve global record kinds, one JSON file per truth under `knowledge/<kind-dir>/` (MIK-R21 rule
+**The fourteen global record kinds, one JSON file per truth under `knowledge/<kind-dir>/` (MIK-R21 rule
 4).** Each record declares `schema: ar-<kind>/v1`, its stable `id`, its `origin` and a `revision` (≥1,
-increments only when meaning changes). The current revision can carry a product-owned `writer` stamp. Invariants, families and facets use `status: retired` when retired. Decisions carry their own status and weaknesses carry `state` (`open` or `closed`). The module also fixes
+increments only when meaning changes). The current revision can carry a product-owned `writer` stamp. Invariants, families, facets, proof packages, and formal claims use `status: retired` when retired. Decisions carry their own status and weaknesses carry `state` (`open` or `closed`). The module also fixes
 **relationship ownership** (Doc14 §2): a relationship is written once, on its owner's side, and the
 models refuse the fields that would give it a second owner.
 
@@ -48,6 +48,8 @@ models refuse the fields that would give it a second owner.
   that repeat the same kind and value — a `heading` does not tell them apart — an empty
   `stands_on`, duplicate deferral IDs, an empty `deferrals` list, an anchor link with no path, and extra fields. It stores neither the document's text
   nor whether the document is stale; that is derived.
+- `ProofPackageRecord` (`ar-proof-package/v1`) declares a flat formal proof package (`PPK-*`, `status: RecordStatus | None`, `title`, `engine: Literal["bend2"]`, `toolchainResolutionId`, `entrypoint: FormalSourcePath`, non-empty unique `sourceFiles`, and optional `latestRun: FormalRunEvidence` using `outcome`, never `status`).
+- `FormalClaimRecord` (`ar-formal-claim/v1`) declares one checked formal claim (`FCL-*`, `status: RecordStatus | None`, `title`, `packageId`, `declarationName`, `declarationDigest`, `covers: GuaranteeRef`, unique `assumptions`, `codeScope`, `dependsOnClaims` with self-dependency refusal, and optional `exception: FormalException`).
 - `RECORD_MODELS` maps kind → model; `schema_name(kind)` spells `ar-<kind>/v1` with `-` for `_`;
   `record_status(record)` returns a weakness's own state or a kind's stored lifecycle word. It returns empty for legacy standing words and for a dependent, whose currency is computed when read.
 
@@ -56,7 +58,7 @@ models refuse the fields that would give it a second owner.
 - The relation vocabulary is closed per kind: decision {explains, constrains, motivated_change_to,
   reconsider_on}; incident {violated, exposed_gap_in, occurred_at, led_to}; failure_mode {threatens,
   occurs_at}; assumption {conditions, underlies}; limitation {bounds}; scenario {exercises};
-  diagnostic {diagnoses}; term {defines_term_in}; weakness {burdens}; dependent none; invariant and
+  diagnostic {diagnoses}; term {defines_term_in}; weakness {burdens}; dependent, proof_package, formal_claim, invariant and
   family have none.
 
 ### Invariants And Boundaries
@@ -123,9 +125,8 @@ No cross-repo boundary is crossed by this file.
 - The invariant model permits an optional display title and refuses relationship fields owned elsewhere. [6]
 
 - The per-kind relation vocabulary. [1]
-
-
 - The kind → model table. [8]
+- `ProofPackageRecord` and `FormalClaimRecord` declare flat `ar-proof-package/v1` and `ar-formal-claim/v1` schemas with unique `sourceFiles`/collections and self-dependency refusal. [11]
 
 
 - `AssumptionRecord` extends `ar-assumption/v1` with append-only `attributions` and `assessments` tuples while omitting empty tuples on serialization to keep legacy records byte-identical. [10]

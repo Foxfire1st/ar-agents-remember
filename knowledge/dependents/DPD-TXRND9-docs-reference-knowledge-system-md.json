@@ -7,6 +7,21 @@
     "task": "261222-FV3-L1",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/reference/knowledge-system.md",
+        "note": "Document proof-packages/formal-claims record directories and opaque knowledge/formal-sources/** formatter/crossing carve-outs."
+      },
+      "createdAt": "2026-12-22T17:33:45.469993Z",
+      "createdByLeaf": "261222-FV3-L2",
+      "fileBlob": "a2772e966760233adc5aa4fb0d261bb5191f1c28",
+      "id": "DFR-1S0TKW",
+      "owner": "261222-FV3",
+      "passage": "docs/reference/knowledge-system.md lines 12-24 (record directories & layout table), line 599 (knowledge-format), and lines 611-614 (Memory merges in a sync)",
+      "reason": "FV3-R02@v1 adds flat 1-level proof-packages (PPK-) and formal-claims (FCL-) record directories and opaque raw proof sources under knowledge/formal-sources/** that bypass knowledge-format and structural JSON crossing merges; Curator cannot edit code-repo docs."
+    }
+  ],
   "document": "docs/reference/knowledge-system.md",
   "id": "DPD-TXRND9",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 38,
+  "revision": 39,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -492,14 +507,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T16:49:26+01:00",
+    "at": "2026-12-22T18:33:43+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L1",
+    "leaf": "261222-FV3-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8001-261222000001",
+    "seat": "26122201-f300-4300-8002-261222000001",
     "task": "261222-FV3"
   }
 }

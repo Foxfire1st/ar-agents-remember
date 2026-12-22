@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans touched_records.py, directives.py, draft.py, records_batch.py, and knowledge_search.py and is guarded by worklist, directive, draft, and knowledge_read tests."
+  },
+  "applicability": "Worklist touched_record detection, memory-block RepairDirective target grammar, curation pipeline record subdirectory resolution, and knowledge_read records/search projections for PPK- and FCL-.",
+  "conditions": [
+    "touched_records.py excludes PPK and FCL prefixes from TOUCHED_RECORD_PREFIXES so formal records never trigger prose touched_record history obligations.",
+    "worktrees/review/directives.py::_RECS recognizes PPK and FCL canonical IDs for update_record directives, and draft.py::RECORD_SUBDIR_BY_PREFIX derives subdirectories from RECORD_PREFIXES and RECORD_DIRECTORIES within the 650-line rail.",
+    "records_batch._DOC_FIELD_EXTRACTORS and knowledge_search._single_record_paths project formal_claim and proof_package fields and codeScope paths cleanly."
+  ],
+  "exclusions": [
+    "Decision and facet record prefixes still monitored by touched_records.py."
+  ],
+  "id": "INV-1P7PPF",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r02_formal_opaque_and_index.py::test_touched_records_excludes_formal_kinds_and_directives_and_draft_recognize_them (428 passed)"
+      ],
+      "path": "261222-FV3-L2-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R02@v1 §2.4.1-§2.4.2",
+    "leaf": "261222-FV3-L2",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Proof packages (PPK-) and formal claims (FCL-) are excluded from touched_record worklist obligations, recognized by memory-block RepairDirectives and curation pipeline record directories, and projected cleanly by knowledge_read record and search views.",
+  "supersedes": [],
+  "title": "PPK-/FCL- worklist exclusion, directives, draft map, and read views",
+  "writer": {
+    "at": "2026-12-22T18:33:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8002-261222000001",
+    "task": "261222-FV3"
+  }
+}

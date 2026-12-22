@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d58c652925fff6fb6fb68049996157dd8eb47041",
+        "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
         "content": "sha256:f22eb1896fd37b9357c9c01eec4e933fa43576201ebce97e58a24f236aca30c2",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,26 @@
     },
     {
       "anchor": {
-        "blob": "d58c652925fff6fb6fb68049996157dd8eb47041",
-        "content": "sha256:a7d4b37ba96ca162c91283a7a8b7a6977a95fecc589bfad85ea6ef7b001246f6",
+        "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+        "content": "sha256:f9991a79f975ceb6872e99bf971a39adc7a58eb44fac76d950f8a24ffe5ad174",
+        "locator": {
+          "kind": "symbol",
+          "name": "_single_record_paths"
+        }
+      },
+      "id": "RLZ-CQDHXH",
+      "invariant": "INV-1P7PPF",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.1-§2.4.2",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Extracts codeScope paths and clauseSummary statements for formal_claim and proof_package hits in knowledge_read view='search'.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+        "content": "sha256:f9991a79f975ceb6872e99bf971a39adc7a58eb44fac76d950f8a24ffe5ad174",
         "locator": {
           "kind": "symbol",
           "name": "_single_record_paths"
@@ -44,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d58c652925fff6fb6fb68049996157dd8eb47041",
+            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
             "content": "sha256:f22eb1896fd37b9357c9c01eec4e933fa43576201ebce97e58a24f236aca30c2",
             "locator": {
               "kind": "symbol",
@@ -60,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d58c652925fff6fb6fb68049996157dd8eb47041",
+            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
             "content": "sha256:fb27d47713643e99e7f8445069338824da7efc10d608980a6aad446a7df3ef0d",
             "locator": {
               "kind": "symbol",
@@ -76,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d58c652925fff6fb6fb68049996157dd8eb47041",
+            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
             "content": "sha256:dcccf8d2138403b78469af0b37093909b55300ac1713be68349e46be3e87b912",
             "locator": {
               "kind": "symbol",
@@ -88,12 +106,34 @@
       ]
     },
     "4": {
-      "note": "`_single_record_paths` extracts `route:` and anchor path targets from `assumption` record `links` so file- and folder-scoped `knowledge_read(view=\"search\")` finds matching `ASM-*` records.",
+      "note": "`_single_record_paths` dispatches `assumption` to `_assumption_paths` (`route:` and anchor targets) and `formal_claim` to `_formal_claim_paths` (`codeScope` paths), while `_primary_statement` projects `formal_claim` `clauseSummary` and `proof_package` `entrypoint`/`title`.",
       "targets": [
         {
           "anchor": {
-            "blob": "d58c652925fff6fb6fb68049996157dd8eb47041",
-            "content": "sha256:a7d4b37ba96ca162c91283a7a8b7a6977a95fecc589bfad85ea6ef7b001246f6",
+            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+            "content": "sha256:aafb54c217d48e55f9e53a7fb565c446b7638323871b8f17ea04a957869ae04c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assumption_paths"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+            "content": "sha256:eae4925a0da6ad13ab3aeb2210c2be7de01dc9db6f39d6fbab3291d0e8f4fdce",
+            "locator": {
+              "kind": "symbol",
+              "name": "_formal_claim_paths"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+            "content": "sha256:f9991a79f975ceb6872e99bf971a39adc7a58eb44fac76d950f8a24ffe5ad174",
             "locator": {
               "kind": "symbol",
               "name": "_single_record_paths"
@@ -103,12 +143,11 @@
         },
         {
           "anchor": {
-            "blob": "d58c652925fff6fb6fb68049996157dd8eb47041",
-            "content": "sha256:de32c39f324a7949afb486f3e26fe0226e7cfa13442f8f80b675b649aa6a75b6",
+            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+            "content": "sha256:4b7cf07646972e9d80da052710ecb85ddd310fb1c6578e4642c1e4035daabd60",
             "locator": {
-              "end": 260,
-              "kind": "line_range",
-              "start": 240
+              "kind": "symbol",
+              "name": "_primary_statement"
             }
           },
           "kind": "code"

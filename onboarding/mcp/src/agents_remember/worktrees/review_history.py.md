@@ -33,20 +33,18 @@ None.
 
 ## Current Contract
 
-reviewKind defaults to code and explicitly selects memoryReviewState only for memory; other values refuse. Begin and record operate on the selected lane and preserve sibling code state. Ordinary successors retain the sealed baseline and can shrink the outstanding finding IDs. The current settings limit, cumulative approved extras and unchanged-candidate guards continue to apply. Successful pending results append one typed `ReviewRound` with the then-remaining Boolean, persisted `verdict` on both code and memory rounds, and code-only `producerChecksConfirmed` and `assumptions` (`ProducerAssumptionAccount`, keeping `memoryTree`, `recordedBy`, and `handedOverBy` `None` on code rounds so `INV-AV04NY` remains intact). A memory round also records the named `memoryTree`, verdict, and the recorder and handover stamps supplied by the task-document layer. The first recording takes the recorder's stamp from its launch binding and dates the sole eligible registered Curator or Consolidator's handover stamp with that recording time. An unresolved handover receives an unknown stamp with the reason. A same-candidate record-only correction keeps the typed row's `kind`, `findingsRemain`, `memoryTree` and original handover stamp, and can renew `verdictRef`, `verdict` (code or memory), code-round `producerChecksConfirmed` and `assumptions`, and the memory recorder's stamp. A sanctioned code finding reopens a recorded verdict, preserves its outstanding IDs, and stores the reopened round and the new finding routes. The amendment spends no review round or Worker try. The next admitted round counts the review of the repair. Worker tries count failed code rows; both Curator and Consolidator tries count failed memory rows (`:234,338-345`). Missing state is zero; incomplete/nonsequential typed history or launch-recovered unreadable evidence is unavailable, not guessed from legacy rounds. Other roles count zero. require_pending_review remains code-only compatibility. No transition here steps a model up, authenticates a reviewer or creates a grant.
+reviewKind defaults to code and explicitly selects memoryReviewState only for memory; other values refuse. Begin and record operate on the selected lane and preserve sibling code state. Ordinary successors retain the sealed baseline and can shrink the outstanding finding IDs. The current settings limit, cumulative approved extras and unchanged-candidate guards continue to apply. Successful pending results append one typed `ReviewRound` with the then-remaining Boolean, persisted `verdict` on both code and memory rounds, code-only `producerChecksConfirmed` and `assumptions` (`ProducerAssumptionAccount`, keeping `memoryTree`, `recordedBy`, and `handedOverBy` `None` on code rounds so `INV-AV04NY` remains intact), and memory-only optional `formalReplay` (`FormalReplayAttestation`). A memory round also records the named `memoryTree`, verdict, and the recorder and handover stamps supplied by the task-document layer. The first recording takes the recorder's stamp from its launch binding and dates the sole eligible registered Curator or Consolidator's handover stamp with that recording time. An unresolved handover receives an unknown stamp with the reason. A same-candidate record-only correction keeps the typed row's `kind`, `findingsRemain`, `memoryTree` and original handover stamp, and can renew `verdictRef`, `verdict` (code or memory), code-round `producerChecksConfirmed` and `assumptions`, memory-round `formalReplay`, and the memory recorder's stamp. A sanctioned code finding reopens a recorded verdict, preserves its outstanding IDs, and stores the reopened round and the new finding routes. The amendment spends no review round or Worker try. The next admitted round counts the review of the repair. Worker tries count failed code rows; both Curator and Consolidator tries count failed memory rows (`_REVIEW_LANE_OF_AUTHOR`, `failed_role_tries`, `failed_review_tries`). Missing state is zero; incomplete/nonsequential typed history or launch-recovered unreadable evidence is unavailable, not guessed from legacy rounds. Other roles count zero. require_pending_review remains code-only compatibility. No transition here steps a model up, authenticates a reviewer or creates a grant.
 
-A try is a recorded code round with findings remaining for Worker, or an independent recorded memory round with findings remaining for Curator or Consolidator (`:234,338-345`). Record-only checks are not tries. Other roles are on-request only. At the configured threshold the starter starts a successor from user-configured step-up choices; no new review round or allowance follows. Mode/permission features belong to the user-selected harness/model and are not borrowed across differing scopes; omitted cross-scope choices use host defaults. Counting and launch execution remain with their actual owners.
+A try is a recorded code round with findings remaining for Worker, or an independent recorded memory round with findings remaining for Curator or Consolidator (`_REVIEW_LANE_OF_AUTHOR`, `failed_role_tries`, `failed_review_tries`). Record-only checks are not tries. Other roles are on-request only. At the configured threshold the starter starts a successor from user-configured step-up choices; no new review round or allowance follows. Mode/permission features belong to the user-selected harness/model and are not borrowed across differing scopes; omitted cross-scope choices use host defaults. Counting and launch execution remain with their actual owners.
 
-### Fail-Closed Blocking Memory Directives and Code Producer Confirmation
+### Fail-Closed Blocking Memory Directives and Lane Attestation Validation
 
-`record_task_review` accepts `memory_root: Path | None = None` and invokes `validate_memory_block_directives` with the explicit `candidateTree` for every newly submitted blocking memory baseline finding and memory amendment (`addedFindings`). `_validate_publication_fields` accepts optional boolean `producerChecksConfirmed` and optional `ProducerAssumptionAccount` `assumptions` on code review rounds only (refusing `assumptions` on memory rounds or invalid assumption payloads with `review-publication-invalid`).
+`record_task_review` accepts `memory_root: Path | None = None` and invokes `validate_memory_block_directives` with the explicit `candidateTree` for every newly submitted blocking memory baseline finding and memory amendment (`addedFindings`). `_validate_publication_fields` delegates to `_validate_lane_attestations`, accepting optional boolean `producerChecksConfirmed` and `ProducerAssumptionAccount` `assumptions` on code review rounds only and optional `FormalReplayAttestation` `formalReplay` on memory review rounds only (refusing wrong-lane or invalid payloads with `review-publication-invalid`).
 
 ## Evidence
 
 
-- The review transition puts the memory tree and memory verdict beside the two product-captured stamps. [16]
-
-
+- The review transition puts the memory tree, memory verdict, and optional `formalReplay` beside the two product-captured stamps. [16]
 - Record-only corrections update permitted facts on the same row and preserve the original tree and handover. [17]
 
 
@@ -83,14 +81,6 @@ No configured external source applies.
 - Review admission uses a typed error boundary, the settings-owned round cap and an explicit pending round. [1]
 
 - The review owner validates reported fields, parses the governing approval and records the sealed baseline. [2]
-
-
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [4]
-
-
-
 - The review owner binds the recorded round to the admitted result. A record-only correction preserves first handover attribution. [8]
-
-
-
-- `record_task_review` validates newly submitted blocking memory findings and amendments against `candidateTree` via `validate_memory_block_directives` and validates and persists code-only `producerChecksConfirmed` and `assumptions`. [20]
+- `record_task_review` validates newly submitted blocking memory findings and amendments against `candidateTree` via `validate_memory_block_directives`, and `_validate_lane_attestations`/`_validate_publication_fields` validate code-only `producerChecksConfirmed`/`assumptions` and memory-only `formalReplay`. [20]

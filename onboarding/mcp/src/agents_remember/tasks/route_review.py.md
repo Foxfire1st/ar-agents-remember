@@ -37,7 +37,7 @@ None.
 
 ## Current Contract
 
-ReviewRound records positive round number, finite code/memory kind, whether findings remained when that round was recorded, optional verdict reference, persisted `verdict` (stored on both code and memory rounds, while `memoryTree`, `recordedBy`, and `handedOverBy` remain memory-only), optional code-round `producerChecksConfirmed` (`bool | None`, omitted when absent), and optional code-only `assumptions: ProducerAssumptionAccount | None = None` (rejected on `kind == "memory"` by `_require_code_only_assumptions` and omitted on serialization when `None`). The writer fields validate as `WriterStamp` objects. Older rounds keep their serialized shape by omitting absent fields. An explicit `block` remains blocked even with no outstanding findings. Only a legacy round without a verdict can infer a pass from having no remaining findings. A verdict reference qualifies only as nonempty printable text within the reference bound after trimming. `ReviewState` keeps a default-empty `recordedRounds` list and its baseline, remaining-finding and approval consistency checks. A sanctioned addition records its amended round in `addedFindingRounds` without appending a counted row. The finding description lives in `baselineFindings`, and each `AddedFindingRef` in `addedFindings` stores the finding ID and its route. A blocking `RouteReviewRecord` can name the added findings in `addedFindingIds` while preserving prior route units. MemoryReviewState is an Annotated ReviewState with an after-validator refusing any recorded row whose kind is not memory. Complete ordered history is checked by review_count_unavailable at counting time, not guaranteed by this list declaration; legacy records are not backfilled or reinterpreted. Each lane shares the same settings-limit/extra-round protocol without sharing a counter or baseline.
+ReviewRound records positive round number, finite code/memory kind, whether findings remained when that round was recorded, optional verdict reference, persisted `verdict` (stored on both code and memory rounds, while `memoryTree`, `recordedBy`, and `handedOverBy` remain memory-only), optional code-round `producerChecksConfirmed` (`bool | None`, omitted when absent), optional code-only `assumptions: ProducerAssumptionAccount | None = None`, and optional memory-only `formalReplay: FormalReplayAttestation | None = None` (lane exclusivity enforced by `_require_lane_specific_attestations`, both omitted on serialization when `None`). The writer fields validate as `WriterStamp` objects. Older rounds keep their serialized shape by omitting absent fields. An explicit `block` remains blocked even with no outstanding findings. Only a legacy round without a verdict can infer a pass from having no remaining findings. A verdict reference qualifies only as nonempty printable text within the reference bound after trimming. `ReviewState` keeps a default-empty `recordedRounds` list and its baseline, remaining-finding and approval consistency checks. A sanctioned addition records its amended round in `addedFindingRounds` without appending a counted row. The finding description lives in `baselineFindings`, and each `AddedFindingRef` in `addedFindings` stores the finding ID and its route. A blocking `RouteReviewRecord` can name the added findings in `addedFindingIds` while preserving prior route units. MemoryReviewState is an Annotated ReviewState with an after-validator refusing any recorded row whose kind is not memory. Complete ordered history is checked by review_count_unavailable at counting time, not guaranteed by this list declaration; legacy records are not backfilled or reinterpreted. Each lane shares the same settings-limit/extra-round protocol without sharing a counter or baseline.
 
 ## Plane-stamped review base
 
@@ -46,7 +46,7 @@ RouteReviewRecord adds optional baseCommit with the same object-ID shape as cand
 
 ### Typed Repair Directives and Producer-Check Confirmation
 
-`ReviewFinding` and `AddedFinding` carry optional `directives: tuple[RepairDirective, ...] | None = None` (omitted on serialization when `None` to preserve historical task-document read compatibility). `ReviewRound` carries optional `producerChecksConfirmed: bool | None = None` and code-only `assumptions: ProducerAssumptionAccount | None = None` for code-review PASS intake.
+`ReviewFinding` and `AddedFinding` carry optional `directives: tuple[RepairDirective, ...] | None = None` (omitted on serialization when `None` to preserve historical task-document read compatibility). `ReviewRound` carries optional `producerChecksConfirmed: bool | None = None` and code-only `assumptions: ProducerAssumptionAccount | None = None` for code-review PASS intake, plus memory-only `formalReplay: FormalReplayAttestation | None = None` for read-only Reviewer formal replay attestation.
 
 ## Evidence
 
@@ -79,16 +79,6 @@ No configured external source applies.
 - Route and child-intent model shapes. [1]
 
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [4]
-
-
-
-
 - Fixed-list finding, round-cap permission fields, and review-state validation. [2]
-
-
-
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [7]
-
-
-
-- `ReviewFinding` and `AddedFinding` carry optional `directives`, and `ReviewRound` carries optional `producerChecksConfirmed` and code-only `assumptions` (refused on memory rounds and omitted when `None`). [15]
+- `ReviewFinding` and `AddedFinding` carry optional `directives`, and `ReviewRound` carries optional `producerChecksConfirmed`, code-only `assumptions`, and memory-only `formalReplay` (each omitted when `None`). [15]

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
-        "content": "sha256:564f0a9d625ef44820754c5eeac44d914a8e422d75459daf1e97acc12c03f5dc",
+        "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
+        "content": "sha256:568acaf27dcb85159feb7905ed136b1e231a056e076f1028705140dbde0ac742",
         "locator": {
           "kind": "symbol",
           "name": "RECORD_DIRECTORIES"
@@ -18,6 +18,24 @@
       },
       "rationale": "The two kinds take their own folders under the knowledge tree here, so a record of either kind is found by the same walk that finds every other kind.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
+        "content": "sha256:568acaf27dcb85159feb7905ed136b1e231a056e076f1028705140dbde0ac742",
+        "locator": {
+          "kind": "symbol",
+          "name": "RECORD_DIRECTORIES"
+        }
+      },
+      "id": "RLZ-9VFN99",
+      "invariant": "INV-S37XHR",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.1",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Maps proof_package to proof-packages and formal_claim to formal-claims for canonical 3-segment record paths.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
@@ -26,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
             "content": "sha256:5e5e22e6741d3a1b6deb093efb10d4807b8ce4f2dad47cb9dca4120b8d279017",
             "locator": {
               "end": 6,
@@ -56,14 +74,26 @@
       ]
     },
     "2": {
-      "note": "The schema table includes owner history, converted review facts and the four census schemas.\n\nAnchor: `SCHEMA_MODELS`",
+      "note": "The directory and schema tables include all fourteen record kinds (including `proof-packages` and `formal-claims`), owner history, converted review facts, and the four census schemas.",
       "targets": [
         {
           "anchor": {
-            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
-            "content": "sha256:932b6476c531a3908e8880d3999d8d467ffce419165d1239a850c1105f99d339",
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
+            "content": "sha256:568acaf27dcb85159feb7905ed136b1e231a056e076f1028705140dbde0ac742",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "RECORD_DIRECTORIES"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
+            "content": "sha256:6770b1a7f2687a105adfa7bc83d56758ccaf7dbf23b4c7caa44f8db4167cc09f",
+            "locator": {
+              "kind": "symbol",
+              "name": "SCHEMA_MODELS"
             }
           },
           "kind": "code"
@@ -75,12 +105,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
             "content": "sha256:3eabbf087921d877cb9120ba32f6cedb2a1f6df4a2f44834d27c46de703264f4",
             "locator": {
-              "end": 93,
+              "end": 95,
               "kind": "line_range",
-              "start": 85
+              "start": 87
             }
           },
           "kind": "code"
@@ -92,7 +122,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
             "content": "sha256:78d89ba17192f51af2d2efb3e48efaa2744e16a64a761e0b1c2f767da139d473",
             "locator": {
               "kind": "symbol",
@@ -108,7 +138,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
             "content": "sha256:a0b56890204683f9ffedf70a407c8f654fb7f46ec78467636be7bde1e184fb43",
             "locator": {
               "kind": "symbol",
@@ -119,7 +149,7 @@
         },
         {
           "anchor": {
-            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
             "content": "sha256:661bb77185893191411eed5dc12d3bc8f367dcca3fdad810df18c109a341b0e5",
             "locator": {
               "kind": "symbol",
@@ -135,7 +165,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
             "content": "sha256:0e14a0cc2449655a53074bfc8857a5c396b2b4fec62829abe0e8b812d488280d",
             "locator": {
               "kind": "symbol",
@@ -146,7 +176,7 @@
         },
         {
           "anchor": {
-            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
             "content": "sha256:71311d676cc0fa5bed3e19f1de73fee8ec27d48a0bbdde43ffa531d4fe48b12a",
             "locator": {
               "kind": "symbol",
@@ -162,7 +192,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
             "content": "sha256:3e3b9ca453335e459c9046b02bb9379a76f657b3b7f14586a1c8f02ccf177d14",
             "locator": {
               "kind": "symbol",
@@ -178,7 +208,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
             "content": "sha256:a6fcf22f2f60f6d0f9cf2b21b8be819e0ca04fc0352f7a6c946b0dd91853597f",
             "locator": {
               "kind": "symbol",

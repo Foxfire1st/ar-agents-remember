@@ -17,12 +17,12 @@ also holds the one table of record kinds and their prefixes, the two entry kinds
 
 ### Logic
 
-- `RECORD_PREFIXES` maps the twelve record kinds (`invariant`→`INV`, `family`→`FAM`, `decision`→`DEC`,
+- `RECORD_PREFIXES` maps the fourteen record kinds (`invariant`→`INV`, `family`→`FAM`, `decision`→`DEC`,
   `incident`→`INC`, `assumption`→`ASM`, `limitation`→`LIM`, `failure_mode`→`FLM`, `scenario`→`SCN`,
-  `diagnostic`→`DGN`, `term`→`TRM`, `weakness`→`WKN`, `dependent`→`DPD`); `ENTRY_PREFIXES` maps
+  `diagnostic`→`DGN`, `term`→`TRM`, `weakness`→`WKN`, `dependent`→`DPD`, `proof_package`→`PPK`, `formal_claim`→`FCL`); `ENTRY_PREFIXES` maps
   `realization`→`RLZ` and `proof`→`PRF`;
   `ROW_PREFIXES` maps the one row kind `history_row`→`ROW`; `DEFERRAL_PREFIXES` maps `DeferralKind`
-  (`deferral`→`DFR`).
+  (`deferral`→`DFR`). Typed pattern aliases `AssumptionId`, `ProofPackageId`, and `FormalClaimId` bind those prefixes.
 - `id_pattern(*prefixes)` builds the anchored regex: prefix, `-`, six Crockford characters, optionally
   two more. `RECORD_ID_PATTERN`, `REALIZATION_ID_PATTERN`, `PROOF_ID_PATTERN`, `ENTRY_ID_PATTERN`
   (either entry prefix), `ROW_ID_PATTERN`, and `DEFERRAL_ID_PATTERN` are built from it and used by `shapes.py`,
@@ -75,7 +75,7 @@ No configured live documentation source was available for this pass.
 The patterns built here are the only ID spellings the rest of the package accepts.
 
 
-- The kind tables, declared once. [1]
+- The kind tables, declared once (fourteen record prefixes including `PPK` and `FCL`, entry, row, and deferral prefixes). [1]
 
 
 - The entry and row ID patterns history rows use. [2]

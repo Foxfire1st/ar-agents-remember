@@ -1,0 +1,196 @@
+{
+  "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_formal.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+        "content": "sha256:3075674fa4341412836f404d3c86fb8248ca1dad59da0d11c95a8d627caf2219",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_formal_declaration_digests"
+        }
+      },
+      "id": "RLZ-2XVKGD",
+      "invariant": "INV-TH8207",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.3",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Verifies every live formal claim's declarationDigest agrees offline with its referenced package's latestRun.checkedDeclarations.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+        "content": "sha256:3fb68c0a06d9489f9ccf5e9b6dda0c67ab3691c9dd6603455c78646a03cd4083",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_formal_unique_declarations"
+        }
+      },
+      "id": "RLZ-4Q2354",
+      "invariant": "INV-TH8207",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.3",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Enforces unique declarationName per packageId across live (non-retired) FormalClaimRecord records.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+        "content": "sha256:e4e04f7f2c7fbd370c4c11a1cd5c8b5613d3c0a6272b4c84dc7079c8631e9aa0",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_formal_claim_cycles"
+        }
+      },
+      "id": "RLZ-RDXVYR",
+      "invariant": "INV-TH8207",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.3",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Detects and refuses any directed cycle in FormalClaimRecord.dependsOnClaims.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+        "content": "sha256:4ba1e0467f03e94a7cfda8e7e77a1076fccc651eddd76fbfb6b71c10c681406a",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_formal_claim_targets"
+        }
+      },
+      "id": "RLZ-TP9HNT",
+      "invariant": "INV-TH8207",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.3",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Verifies every formal claim's packageId, covers.targetId, assumptions, and dependsOnClaims resolve to records of the required kinds.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+        "content": "sha256:84807aebb98367e009b4c8259168f2645cf3cdd37e3a04b66c091cd0680c240a",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_formal_packages"
+        }
+      },
+      "id": "RLZ-YCR8GQ",
+      "invariant": "INV-TH8207",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.3",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Verifies formal-source path confinement, entrypoint inclusion in sourceFiles, file presence in KnowledgeTree.files, and exact SHA-256 byte equality.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`check_formal_packages` validates source-path confinement, entrypoint inclusion, `KnowledgeTree` presence, and exact SHA-256 byte equality.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+            "content": "sha256:84807aebb98367e009b4c8259168f2645cf3cdd37e3a04b66c091cd0680c240a",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_formal_packages"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+            "content": "sha256:3f3370215a7d56008be9732359bdce79470e22ae868561ba6358cf40a68c47f9",
+            "locator": {
+              "end": 103,
+              "kind": "line_range",
+              "start": 64
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`check_formal_claim_targets` and `check_formal_claim_cycles` validate `PPK-`/`INV-`/`FAM-`/`ASM-`/`FCL-` target resolution and `dependsOnClaims` acyclicity.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+            "content": "sha256:4ba1e0467f03e94a7cfda8e7e77a1076fccc651eddd76fbfb6b71c10c681406a",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_formal_claim_targets"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+            "content": "sha256:e4e04f7f2c7fbd370c4c11a1cd5c8b5613d3c0a6272b4c84dc7079c8631e9aa0",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_formal_claim_cycles"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`check_formal_unique_declarations` and `check_formal_declaration_digests` enforce unique live `(packageId, declarationName)` and offline `declarationDigest` agreement against `PPK-.latestRun.checkedDeclarations`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+            "content": "sha256:3fb68c0a06d9489f9ccf5e9b6dda0c67ab3691c9dd6603455c78646a03cd4083",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_formal_unique_declarations"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+            "content": "sha256:3075674fa4341412836f404d3c86fb8248ca1dad59da0d11c95a8d627caf2219",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_formal_declaration_digests"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`FORMAL_RULES` registers all five refusing rules (`FV2.1` through `FV2.5`) on module import.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+            "content": "sha256:d10dda8a6c0feaca07c3a7ade785fbe23c7e4edd264e29caa6c63ba03e8b4307",
+            "locator": {
+              "kind": "symbol",
+              "name": "FORMAL_RULES"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

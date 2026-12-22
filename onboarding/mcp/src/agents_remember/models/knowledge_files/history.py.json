@@ -757,12 +757,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
             "content": "sha256:6770b1a7f2687a105adfa7bc83d56758ccaf7dbf23b4c7caa44f8db4167cc09f",
             "locator": {
-              "end": 83,
+              "end": 85,
               "kind": "line_range",
-              "start": 75
+              "start": 77
             },
             "path": "mcp/src/agents_remember/models/knowledge_files/documents.py"
           },

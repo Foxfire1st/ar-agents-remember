@@ -22,7 +22,7 @@ selected_path)`) into `build_route_review`, so the stamped review binds the cano
 
 ### Settings and record-only seams
 
-`review_settings_limit` loads `orchestration.loops.defaults.maxRounds` afresh and translates a settings refusal to `review-settings-unreadable`. `_begin_task_review_bound` passes the selected number to the transition. `candidate_root_for_review` selects the contract memory worktree or configured memory root for memory reviews; code/default still prefers an existing leaf code worktree and otherwise uses the configured repository root; unresolved identity cannot admit a same-round result. Generic and route recorders pass both the settings limit and authority-resolved identity. `_state_payload` takes `candidateTree` from the route builder (not from caller route evidence) and forwards code-only `producerChecksConfirmed` and `assumptions` into generic `reviewState`, while `_route_payload` excludes both `producerChecksConfirmed` and `assumptions` from `RouteReviewRecord` validation so `RouteReviewRecord.recordDigest` is unaffected.
+`review_settings_limit` loads `orchestration.loops.defaults.maxRounds` afresh and translates a settings refusal to `review-settings-unreadable`. `_begin_task_review_bound` passes the selected number to the transition. `candidate_root_for_review` selects the contract memory worktree or configured memory root for memory reviews; code/default still prefers an existing leaf code worktree and otherwise uses the configured repository root; unresolved identity cannot admit a same-round result. Generic and route recorders pass both the settings limit and authority-resolved identity. `_state_payload` takes `candidateTree` from the route builder (not from caller route evidence) and forwards code-only `producerChecksConfirmed` and `assumptions` plus memory-only `formalReplay` into generic `reviewState`/`memoryReviewState`, while `_route_payload` excludes `producerChecksConfirmed`, `assumptions`, and `formalReplay` from `RouteReviewRecord` validation so `RouteReviewRecord.recordDigest` is unaffected.
 
 
 ### Logic
@@ -155,4 +155,4 @@ semantics. Part of the landed L25 candidate `99dc249b`.
 
 - `apply_review_operation` dispatches review operations and forwards the bound `memory_root` into `record_task_review` for fail-closed directive validation. [19]
 
-- `_state_payload` forwards code-only `assumptions` alongside `producerChecksConfirmed` into `reviewState`, while `_route_payload` excludes both so `RouteReviewRecord.recordDigest` stays unchanged. [20]
+- `_state_payload` forwards code-only `assumptions`/`producerChecksConfirmed` and memory-only `formalReplay` into review state, while `_route_payload` excludes all three so `RouteReviewRecord.recordDigest` stays unchanged. [20]

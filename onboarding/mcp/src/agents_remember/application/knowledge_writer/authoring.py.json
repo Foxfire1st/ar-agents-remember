@@ -887,12 +887,12 @@
         },
         {
           "anchor": {
-            "blob": "c5f874d81a27efeaddfdfadf5736395b4018097a",
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
             "content": "sha256:5cd2080047a44536e4d5ce6d980404ecc045113e6eecc0c272913b7d5267b2a3",
             "locator": {
-              "end": 377,
+              "end": 391,
               "kind": "line_range",
-              "start": 363
+              "start": 377
             },
             "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
           },

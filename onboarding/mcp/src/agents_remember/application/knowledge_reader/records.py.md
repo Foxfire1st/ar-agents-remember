@@ -20,7 +20,7 @@ and 3).** Every other reader module builds its rows from these four shapes:
 
 ### Logic
 
-- **Titles.** `summary_of` reads the title from the kind's field (`_TITLE_FIELDS`: a family's `title`, an
+- **Titles.** `summary_of` reads the title from the kind's field (`_TITLE_FIELDS`: a family's, proof package's, or formal claim's `title`, an
   invariant's `statement`, a decision's `context`, a facet's leading field) and shortens it with L05's
   `derived_title`, except for a family, whose title is kept whole.
 - **Decisions, read once per view.** `Decisions` parses every decision of the tree into `DecisionRecord`
@@ -80,7 +80,7 @@ No configured live documentation source was available for this pass.
 
 - The module's own statement that a decision is shown whole wherever it appears. [1]
 
-- The title field per kind. [2]
+- The title field per kind (including `proof_package` and `formal_claim` mapped to `title`). [2]
 
 - A record's summary, or `missing`. [3]
 - Every decision of the tree read once; the superseding map. [4]

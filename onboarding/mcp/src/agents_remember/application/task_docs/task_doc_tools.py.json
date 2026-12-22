@@ -566,12 +566,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b3eb5e636dbef19c4dede76c4c8350fb9079a868",
+            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
             "content": "sha256:bf5acec652c95bfd9f6bcd4a65b6552acfd85e5daaa3d61da73bdec1228bc8ec",
             "locator": {
-              "end": 183,
+              "end": 187,
               "kind": "line_range",
-              "start": 183
+              "start": 187
             },
             "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
           },
@@ -579,12 +579,12 @@
         },
         {
           "anchor": {
-            "blob": "b3eb5e636dbef19c4dede76c4c8350fb9079a868",
+            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
             "content": "sha256:1d6e7d0990e843d357c7d547d9a1a175a67b015180df4a504c907f1710f0bf9d",
             "locator": {
-              "end": 185,
+              "end": 189,
               "kind": "line_range",
-              "start": 185
+              "start": 189
             },
             "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
           },
@@ -1041,12 +1041,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "713d021a99332ef2725919c802368d56a3c31870",
-            "content": "sha256:5099e9e7fe20491a46f77742bbd0445988f4df3ad406439ddd71e4fd6cf9de41",
+            "blob": "4848edabebbce3798d114ddda17fc43a47d7b5b4",
+            "content": "sha256:3ad6622dd71a680bc9d8125a546cc2c58d45b5097be73e9a26b8812023b1e023",
             "locator": {
-              "end": 357,
+              "end": 368,
               "kind": "line_range",
-              "start": 279
+              "start": 288
             },
             "path": "mcp/src/agents_remember/worktrees/review_history.py"
           },
@@ -1077,7 +1077,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa9daecaf7716ac6248dcccd4b8e23fcd29e7e98",
+            "blob": "25b32877ad6d7949645ff994edb462457ea76aa0",
             "content": "sha256:90f0dd1b3aad214ad2d499dda3753cc514d16cabd606ee0021a9a7c6e84ed456",
             "locator": {
               "end": 319,

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+        "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
         "content": "sha256:7913a4958197c551c45163b791c631b85ec98c4f9a3047b00a058db38d49bf8e",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+        "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
         "content": "sha256:226a3e24fee37317c790c4088d0902fbe4ff8007fe7cd304e50f4397e6c849eb",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+        "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
+        "content": "sha256:16c88a0f4c837b739557921d4780ea9bcb77a04a2e130970dcac802994b944aa",
+        "locator": {
+          "kind": "symbol",
+          "name": "_formal_claim_fields"
+        }
+      },
+      "id": "RLZ-M7HSX7",
+      "invariant": "INV-9TTR0S",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.4",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Indexes live FCL-* title, clauseSummary, uncoveredClauses, declarationName, targetId, and codeScope in ix_fts while _excluded_from_live_fts omits retired formal records.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
         "content": "sha256:ad726de2e38439390ad586190d1e1a29422b582f31f29fba0fe1c746c8d59ad8",
         "locator": {
           "kind": "symbol",
@@ -62,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+            "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
             "content": "sha256:e3a4b13fafae1a00354f07bdaed0c0f3f5fcae122cf49cc2f58fe051aeb221d8",
             "locator": {
               "kind": "symbol",
@@ -78,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+            "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
             "content": "sha256:ad726de2e38439390ad586190d1e1a29422b582f31f29fba0fe1c746c8d59ad8",
             "locator": {
               "kind": "symbol",
@@ -89,12 +107,12 @@
         },
         {
           "anchor": {
-            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+            "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
             "content": "sha256:d2c9e0099d90be96c2b68de1007b57251f39f634c50bde21dd262d0f6995c8cf",
             "locator": {
-              "end": 150,
+              "end": 152,
               "kind": "line_range",
-              "start": 100
+              "start": 102
             }
           },
           "kind": "code"
@@ -106,7 +124,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+            "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
             "content": "sha256:226a3e24fee37317c790c4088d0902fbe4ff8007fe7cd304e50f4397e6c849eb",
             "locator": {
               "kind": "symbol",
@@ -118,12 +136,12 @@
       ]
     },
     "4": {
-      "note": "`_excluded_from_live_fts` filters out retired invariants, retired assumptions, and closed weaknesses from the live FTS table.",
+      "note": "`_excluded_from_live_fts` filters out retired invariants, retired assumptions, retired proof packages, retired formal claims, and closed weaknesses from the live FTS table.",
       "targets": [
         {
           "anchor": {
-            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
-            "content": "sha256:b2c45b83a6a81575a7cbc74a3b76bbf342c05a9301f2475895e0225f88a99453",
+            "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
+            "content": "sha256:02ca34058dafae1a391283a0dcef1d72d15f6ec3145b14673ae2caa877e0d173",
             "locator": {
               "kind": "symbol",
               "name": "_excluded_from_live_fts"
@@ -134,11 +152,11 @@
       ]
     },
     "5": {
-      "note": "`_assumption_fields` and `_KIND_EXTRACTORS` index live `AssumptionRecord` `proposition`, `basis`, and `attributions`/`assessments` summaries into `ix_fts`.",
+      "note": "`_KIND_EXTRACTORS` indexes live `AssumptionRecord`, `ProofPackageRecord`, and `FormalClaimRecord` fields into `ix_fts` via `_assumption_fields`, `_proof_package_fields`, and `_formal_claim_fields`.",
       "targets": [
         {
           "anchor": {
-            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+            "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
             "content": "sha256:7913a4958197c551c45163b791c631b85ec98c4f9a3047b00a058db38d49bf8e",
             "locator": {
               "kind": "symbol",
@@ -149,8 +167,30 @@
         },
         {
           "anchor": {
-            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
-            "content": "sha256:6b41ca62178b217ea3903d3d37c9e0a6538e823f49ea960261317ae485d22285",
+            "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
+            "content": "sha256:b893d4c67a41ab4d2ff3b9b955797b80ebebd8e46460406218998f74513c1ee9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_proof_package_fields"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
+            "content": "sha256:16c88a0f4c837b739557921d4780ea9bcb77a04a2e130970dcac802994b944aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "_formal_claim_fields"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
+            "content": "sha256:f02fe3e65880dd7f0e2175da796a2a72d2af258bb83efeba8f0660af51a8a7d8",
             "locator": {
               "kind": "symbol",
               "name": "_KIND_EXTRACTORS"

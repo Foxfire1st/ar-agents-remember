@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans formal.py, route_review.py, document_field_effects.py, task_doc_route_review.py, review_history.py, and mcp/registration/tasks.py and is guarded by replay round-trip and schema-budget tests."
+  },
+  "applicability": "FormalReplayAttestation / FormalReplayRun on memory ReviewRound, TASK_DOCUMENT_FIELD_EFFECTS, _route_payload, record_task_review, and MCP TaskDocReviewInput.",
+  "conditions": [
+    "formalReplay is memory-lane only (refused on code rounds), omitted when None so older rounds stay byte-identical, and mapped as EVIDENCE in TASK_DOCUMENT_FIELD_EFFECTS.",
+    "_route_payload excludes formalReplay so RouteReviewRecord.recordDigest is unaffected, and FormalReplayRun.evidenceRef reuses DurableRef.",
+    "TaskDocReviewInput validates formalReplay at the MCP boundary while keeping Reviewer and all bound role wire schemas within fixed COMPACT_BYTE_BUDGETS ceilings and candidate memory 100% read-only."
+  ],
+  "exclusions": [
+    "Code-lane review rounds and any Reviewer mutation of PPK-*.json or FCL-*.json in candidate memory."
+  ],
+  "id": "INV-9JBXHG",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r02_formal_opaque_and_index.py::test_formal_replay_round_trips_memory_only_and_keeps_reviewer_read_only and mcp/tests/test_role_tool_scope.py (428 passed)"
+      ],
+      "path": "261222-FV3-L2-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R02@v1 §2.2",
+    "leaf": "261222-FV3-L2",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Read-only Reviewer formal replay attestation is persisted as optional formalReplay (FormalReplayAttestation) on memory ReviewRound only, mapped as EVIDENCE in TASK_DOCUMENT_FIELD_EFFECTS, omitted when absent, excluded from route-review payloads, and validated on task_doc(record_review) while keeping the Reviewer MCP schema within budget and the candidate memory tree read-only.",
+  "supersedes": [],
+  "title": "Memory-only read-only Reviewer formalReplay on ReviewRound",
+  "writer": {
+    "at": "2026-12-22T18:33:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8002-261222000001",
+    "task": "261222-FV3"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans schema.py, formal.py, and fts.py and is guarded by v9 table/reverse-index and live/retired FTS indexing tests."
+  },
+  "applicability": "Derived SQLite knowledge index construction (INDEX_FORMAT='ar-knowledge-index/v9', RECORD_MODEL_REVISION=2) across schema.py, formal.py, build.py, and fts.py.",
+  "conditions": [
+    "INDEX_DDL declares exactly three strict formal tables (ix_formal_package, ix_formal_claim, ix_formal_edge) plus reverse index ix_formal_edge_target(target_kind, target_id).",
+    "write_formal_rows populates all five edge relations (covers, package, assumption, code_scope, depends_on_claim) deterministically in sorted record_id order without adding uncalled SQL query methods.",
+    "fts.py indexes live FCL-* (title, clauseSummary, uncoveredClauses, declarationName, targetId, codeScope) and PPK-* metadata into ix_fts while omitting retired FCL-* and PPK-* records."
+  ],
+  "exclusions": [
+    "Uncalled SQL query methods and Git lineageCommit cache keys, which are banned under FV3-D06."
+  ],
+  "id": "INV-9TTR0S",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r02_formal_opaque_and_index.py::test_sqlite_index_v9_formal_tables_and_reverse_index and test_sqlite_index_v9_live_fts_and_knowledge_read (428 passed)"
+      ],
+      "path": "261222-FV3-L2-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R02@v1 §2.4.4",
+    "leaf": "261222-FV3-L2",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Derived SQLite index format ar-knowledge-index/v9 adds exactly three strict tables (ix_formal_package, ix_formal_claim, ix_formal_edge) with reverse edge index ix_formal_edge_target on (target_kind, target_id) covering covers, package, assumption, code_scope, and depends_on_claim, indexes live FCL-* titles/clauses/uncoveredClauses and PPK-* metadata in ix_fts while excluding retired FCL-*/PPK-*, and introduces zero uncalled SQL query methods.",
+  "supersedes": [],
+  "title": "Derived SQLite index v9 strict formal tables and live FTS indexing",
+  "writer": {
+    "at": "2026-12-22T18:33:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8002-261222000001",
+    "task": "261222-FV3"
+  }
+}

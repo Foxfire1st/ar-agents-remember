@@ -630,12 +630,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "713d021a99332ef2725919c802368d56a3c31870",
-            "content": "sha256:5099e9e7fe20491a46f77742bbd0445988f4df3ad406439ddd71e4fd6cf9de41",
+            "blob": "4848edabebbce3798d114ddda17fc43a47d7b5b4",
+            "content": "sha256:3ad6622dd71a680bc9d8125a546cc2c58d45b5097be73e9a26b8812023b1e023",
             "locator": {
-              "end": 357,
+              "end": 368,
               "kind": "line_range",
-              "start": 279
+              "start": 288
             },
             "path": "mcp/src/agents_remember/worktrees/review_history.py"
           },

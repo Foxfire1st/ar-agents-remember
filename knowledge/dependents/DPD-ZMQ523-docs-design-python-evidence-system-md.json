@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "8d7654123792463abd0ce5e3e4371dad9684d32a",
-    "commit": "cb050de4f1cc26c82502f1c07e7289fc981c5fb6",
+    "codeTree": "acb3c10145e47594db4a8391e05b3c3a07f42133",
+    "commit": "a9a18146936d327e9b18784b312da77edc5c4ed4",
     "role": "curator",
-    "statement": "Registering three FV3-R01 test modules in test-evidence-lanes.toml and evidence-lifecycle.toml preserves all evidence-system architecture and catalog rules in docs/design/python-evidence-system.md.",
-    "task": "261222-FV3-L1",
+    "statement": "Registering the two FV3-R02 test modules in test-evidence-lanes.toml and evidence-lifecycle.toml preserves every lane rule and evidence-catalog contract documented in docs/design/python-evidence-system.md.",
+    "task": "261222-FV3-L2",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 64,
+  "revision": 65,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
+      "blob": "bd2771928b65cdc0bdc7c7b1078631655954f4d2",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "b6a92489ca78d4769de9a5c37629f7fcb204216a",
+      "blob": "1c380f6e7880475aa8159c3d154137d70308b2fd",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T16:49:26+01:00",
+    "at": "2026-12-22T18:33:43+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L1",
+    "leaf": "261222-FV3-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8001-261222000001",
+    "seat": "26122201-f300-4300-8002-261222000001",
     "task": "261222-FV3"
   }
 }

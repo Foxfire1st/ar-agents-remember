@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e09b3eacede7c4b7bba1049696e3e1042aa0c9bf",
-        "content": "sha256:f2ca79362c322b5140484a1be3ead378e583235896169f6fcb4d5b6d1c57c2cc",
+        "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
+        "content": "sha256:6c842b18571449fa9ba89caf5a7d5ca5ed04632d0a36c8d67a1404d88529eb4e",
         "locator": {
           "kind": "symbol",
           "name": "_directory_json_files"
@@ -19,6 +19,24 @@
       },
       "rationale": "Uses the existing converted-memory predicate to bind dot-directory traversal to the resolved knowledge roots and still skips route-index caches.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
+        "content": "sha256:6c842b18571449fa9ba89caf5a7d5ca5ed04632d0a36c8d67a1404d88529eb4e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_directory_json_files"
+        }
+      },
+      "id": "RLZ-ZDH273",
+      "invariant": "INV-YZKXAH",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.3",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Skips opaque knowledge/formal-sources/** JSON files from formatter walks and direct targets while preserving converted dot-directory formatting.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -27,7 +45,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e09b3eacede7c4b7bba1049696e3e1042aa0c9bf",
+            "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
             "content": "sha256:59d6797cdfe276925773aa379520e22400ea84cfb55c9262dac47adc36bc5707",
             "locator": {
               "kind": "symbol",
@@ -39,12 +57,34 @@
       ]
     },
     "2": {
-      "note": "Directory operands include dot paths within the knowledge or onboarding subtrees of a converted memory root. The directory walk shares the validator’s generated-cache exclusion.",
+      "note": "Directory and direct operands include dot paths within converted `knowledge/` and `onboarding/` subtrees while skipping generated route caches and opaque `knowledge/formal-sources/**` files.",
       "targets": [
         {
           "anchor": {
-            "blob": "e09b3eacede7c4b7bba1049696e3e1042aa0c9bf",
-            "content": "sha256:f2ca79362c322b5140484a1be3ead378e583235896169f6fcb4d5b6d1c57c2cc",
+            "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
+            "content": "sha256:1a7c50cfda762e1f1ff6e1ad61b12edab79348aff23b6def138441a70da0f599",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_opaque_formal_source_path"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
+            "content": "sha256:f70dec38c80609266e6cd6250369e53fe76b500a213ad00eb364e3632d4080c5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_prune_subdirectories"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
+            "content": "sha256:6c842b18571449fa9ba89caf5a7d5ca5ed04632d0a36c8d67a1404d88529eb4e",
             "locator": {
               "kind": "symbol",
               "name": "_directory_json_files"
@@ -54,13 +94,12 @@
         },
         {
           "anchor": {
-            "blob": "6dbc09c29a537fb4b9ec8314e5d6755a95ec509e",
-            "content": "sha256:16c71a5be091ef28e6bbc5e00c9c31757940febf3bbafadfc8e5518f3ffd0221",
+            "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
+            "content": "sha256:a494301d0a87f0a59809052d665b56eda6e31770d71d1c36072901ee8ad4d0aa",
             "locator": {
               "kind": "symbol",
-              "name": "is_excluded_from_knowledge"
-            },
-            "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/trees.py"
+              "name": "iter_json_files"
+            }
           },
           "kind": "code"
         }
@@ -71,7 +110,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e09b3eacede7c4b7bba1049696e3e1042aa0c9bf",
+            "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
             "content": "sha256:eb5fd9546e0db5a1f81f94a4cc67fb856a4ad1e5292ff29d2e069695feb1b7ef",
             "locator": {
               "kind": "symbol",

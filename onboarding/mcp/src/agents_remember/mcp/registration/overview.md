@@ -104,14 +104,13 @@ The memory family extends the existing `citation_fix` declaration with flat `mod
 
 ### Typed `task_doc` Review Registration Schema
 
-[tasks.py](tasks.py.md) exposes `TaskDocReviewFindingInput`, `TaskDocAddedFindingInput`, and `TaskDocReviewInput` (seven explicit fields including write-time validated `assumptions`, plus `extra="allow"` to stay within role schema byte ceilings) on `task_doc` with strict `StrictBool`/`StrictInt` scalar validation and `RepairDirective` fields.
+[tasks.py](tasks.py.md) exposes `TaskDocReviewFindingInput`, `TaskDocAddedFindingInput`, and `TaskDocReviewInput` (eight explicit fields including write-time validated `assumptions` and `formalReplay`, plus `extra="allow"` to stay within role schema byte ceilings) on `task_doc` with strict `StrictBool`/`StrictInt` scalar validation and `RepairDirective` fields.
 
 ## Evidence
 
 - The role-agent registrar mounts `role_start`, `role_start_set`, `user_settings_init`, and `role_message`; the callables preserve their declared argument shapes and delegate to their application payload owners. [24]
 
 - The task registrar composes closeout queue, curator coherence, task reopen, and finalizer tools with `task_doc` registration; the shared `task_doc` description names edits, reviews, execution graphs, `archive_sprint`, `alignmentSweep`, and `directives`. [33]
-
 - The current composed ordinary source has 44 public names, including the mounted `user_settings_init`, `explainer_control`, and `citation_note_revision`. [38]
 
 
@@ -134,7 +133,7 @@ The memory family extends the existing `citation_fix` declaration with flat `mod
 - `knowledge_read`'s docstring (`knowledge.py:83`) advertises all twelve views (including `curation_bundle`), optional `memoryRoot`, `INV-/FAM-/WKN-/DPD-` IDs, and both CLI writer commands inside the 500-character raw description ceiling. [5]
 - The mounted knowledge tool registrar delegates read, diff, integrity, and writing to their distinct registrations. [22]
 
-- `mcp/registration/tasks.py` publishes `TaskDocReviewInput` on the public `task_doc` schema. [43]
+- `mcp/registration/tasks.py` publishes `TaskDocReviewInput` (including write-time validated `assumptions` and `formalReplay`) on the public `task_doc` schema. [43]
 
 - Compact `knowledge_read` docstring (`knowledge.py:83`) listing the 12 public views, auto-pairing, `INV-/FAM-/WKN-/DPD-` IDs, CLI write commands, and docs reference; detailed reader behavior lives in application delegates. [2]
 

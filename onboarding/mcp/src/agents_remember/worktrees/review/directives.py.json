@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+        "blob": "c0f886b0b85e0a7b8e120f6ee2b44a2d712d507e",
+        "content": "sha256:05ce75e5bcb841e193c5ec44ead5af72f8071ad5fbcddc26bc008ad565c33e1c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_RECS"
+        }
+      },
+      "id": "RLZ-2QKVJ7",
+      "invariant": "INV-1P7PPF",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.1-§2.4.2",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Recognizes PPK- and FCL- canonical IDs for update_record directives during memory block directive validation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c0f886b0b85e0a7b8e120f6ee2b44a2d712d507e",
         "content": "sha256:9ac52aa0df879b14a31c40de5b8201ba283d1d2f9f0fe8b88628d27c05745bd7",
         "locator": {
           "kind": "symbol",
@@ -26,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "blob": "c0f886b0b85e0a7b8e120f6ee2b44a2d712d507e",
             "content": "sha256:9ac52aa0df879b14a31c40de5b8201ba283d1d2f9f0fe8b88628d27c05745bd7",
             "locator": {
               "kind": "symbol",
@@ -37,7 +55,7 @@
         },
         {
           "anchor": {
-            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "blob": "c0f886b0b85e0a7b8e120f6ee2b44a2d712d507e",
             "content": "sha256:72ed6b9be71b864a24b646658be2484ecbb51834402e33171ca10699ad077784",
             "locator": {
               "kind": "symbol",
@@ -48,7 +66,7 @@
         },
         {
           "anchor": {
-            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "blob": "c0f886b0b85e0a7b8e120f6ee2b44a2d712d507e",
             "content": "sha256:95c707512bddc519563a5d38ea6d962f64bf77a608bbac25608916941447194c",
             "locator": {
               "kind": "symbol",
@@ -64,7 +82,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "blob": "c0f886b0b85e0a7b8e120f6ee2b44a2d712d507e",
             "content": "sha256:748b3729a2aa03db1f482e043a8af51b4941f4c3f2438ef378ea950d1280864b",
             "locator": {
               "kind": "symbol",
@@ -75,7 +93,7 @@
         },
         {
           "anchor": {
-            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "blob": "c0f886b0b85e0a7b8e120f6ee2b44a2d712d507e",
             "content": "sha256:501aca7ddd41cc1d66fcda52bab10454da038a218cb58040ecd6395f3167f288",
             "locator": {
               "kind": "symbol",
@@ -86,7 +104,7 @@
         },
         {
           "anchor": {
-            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "blob": "c0f886b0b85e0a7b8e120f6ee2b44a2d712d507e",
             "content": "sha256:e857af9cad17f67a2f8ebef4ad240c69b86a444701efd0867d4aae60ef97aac8",
             "locator": {
               "kind": "symbol",
@@ -97,7 +115,7 @@
         },
         {
           "anchor": {
-            "blob": "53cae5c11cf4c965a815d583da70418c2c1bb772",
+            "blob": "c0f886b0b85e0a7b8e120f6ee2b44a2d712d507e",
             "content": "sha256:979555fcc6b3b46e6440b542ce37e0342af19d1a0243926cd278d64d906d4f3f",
             "locator": {
               "kind": "symbol",

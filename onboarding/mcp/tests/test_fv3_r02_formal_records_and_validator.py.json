@@ -1,0 +1,180 @@
+{
+  "path": "mcp/tests/test_fv3_r02_formal_records_and_validator.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "a5b2ab8b955f199454527caeef9e48dd2444baf0",
+        "content": "sha256:471d70b122870c94798860b38511d31e1d1e06cb208f01107e9d71c23875ad25",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_formal_record_schemas_round_trip_and_enforce_outcome_and_path_rules"
+        }
+      },
+      "facet": "Proves PPK-/FCL- 3-segment schemas round-trip, FormalRunEvidence enforces outcome and refuses status, and invalid paths are rejected.",
+      "id": "PRF-25NP78",
+      "invariant": "INV-S37XHR",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.1",
+        "leaf": "261222-FV3-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a5b2ab8b955f199454527caeef9e48dd2444baf0",
+        "content": "sha256:a4fd414e275992abf64757fe1f2e0ed6e605c8e777b5461ea177d621c39e426d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_rules_formal_rejects_missing_tampered_unlisted_and_traversal_sources"
+        }
+      },
+      "facet": "Proves FV2.1 refuses missing sources, tampered SHA-256 bytes, unlisted entrypoints, and traversal paths.",
+      "id": "PRF-644N7F",
+      "invariant": "INV-TH8207",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.3",
+        "leaf": "261222-FV3-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a5b2ab8b955f199454527caeef9e48dd2444baf0",
+        "content": "sha256:859c587f49f49e8050ae01e60dc198d2b922a96f8991fcf8b54886166ef66e72",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_rules_formal_accepts_valid_package_and_claim_graph"
+        }
+      },
+      "facet": "Proves valid proof-package and formal-claim graphs pass all five FV2 rules.",
+      "id": "PRF-J4VAHV",
+      "invariant": "INV-TH8207",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.3",
+        "leaf": "261222-FV3-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a5b2ab8b955f199454527caeef9e48dd2444baf0",
+        "content": "sha256:871817da16615b62b77e3788255f0b3818b617fc44f4489cf2d7f939bfbeb9e9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_knowledge_write_authors_stamps_updates_and_validates_formal_records"
+        }
+      },
+      "facet": "Proves knowledge_write authors, stamps, updates, retires, and atomically validates PPK-* and FCL-* records.",
+      "id": "PRF-R8R680",
+      "invariant": "INV-S37XHR",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.1",
+        "leaf": "261222-FV3-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a5b2ab8b955f199454527caeef9e48dd2444baf0",
+        "content": "sha256:4976c44ec960b19e0c40675432cbca906c27b621d726a23aa00694e195d5386b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_rules_formal_rejects_missing_targets_cycles_duplicates_and_digest_mismatches"
+        }
+      },
+      "facet": "Proves FV2.2-FV2.5 refuse missing PPK/INV/FAM/ASM/FCL targets, dependsOnClaims cycles, duplicate live declarationName per package, and declarationDigest mismatches.",
+      "id": "PRF-YGZDDM",
+      "invariant": "INV-TH8207",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.3",
+        "leaf": "261222-FV3-L2"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Tests `ProofPackageRecord`/`FormalClaimRecord` schema round-trips, `FormalRunEvidence.outcome` (refusing `status`), and `FormalSourcePath` confinement refusals.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a5b2ab8b955f199454527caeef9e48dd2444baf0",
+            "content": "sha256:471d70b122870c94798860b38511d31e1d1e06cb208f01107e9d71c23875ad25",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_formal_record_schemas_round_trip_and_enforce_outcome_and_path_rules"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "a5b2ab8b955f199454527caeef9e48dd2444baf0",
+            "content": "sha256:0194e322fc7ce55a84d3dd0d1da0324757c84a22e61f542d56c3e81d978ad890",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_formal_source_path_rejects_traversal_and_outside_paths"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Tests `rules_formal.py` acceptance of valid graphs and refusal of missing/tampered/unlisted/traversal source files.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a5b2ab8b955f199454527caeef9e48dd2444baf0",
+            "content": "sha256:859c587f49f49e8050ae01e60dc198d2b922a96f8991fcf8b54886166ef66e72",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_rules_formal_accepts_valid_package_and_claim_graph"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "a5b2ab8b955f199454527caeef9e48dd2444baf0",
+            "content": "sha256:a4fd414e275992abf64757fe1f2e0ed6e605c8e777b5461ea177d621c39e426d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_rules_formal_rejects_missing_tampered_unlisted_and_traversal_sources"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Tests `rules_formal.py` refusal of missing targets, `dependsOnClaims` cycles, duplicate live declarations, and `declarationDigest` mismatches.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a5b2ab8b955f199454527caeef9e48dd2444baf0",
+            "content": "sha256:4976c44ec960b19e0c40675432cbca906c27b621d726a23aa00694e195d5386b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_rules_formal_rejects_missing_targets_cycles_duplicates_and_digest_mismatches"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Tests atomic `knowledge_write` authoring, stamping, updating, retirement, and refusal rollback for `PPK-*` and `FCL-*`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a5b2ab8b955f199454527caeef9e48dd2444baf0",
+            "content": "sha256:871817da16615b62b77e3788255f0b3818b617fc44f4489cf2d7f939bfbeb9e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_knowledge_write_authors_stamps_updates_and_validates_formal_records"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

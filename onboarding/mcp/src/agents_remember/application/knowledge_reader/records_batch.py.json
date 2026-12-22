@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
+        "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
         "content": "sha256:ac932f3f4d8b1a618c07ab40577741e84117d0c8bebb1f7817ba7bbd68c404ef",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
+        "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+        "content": "sha256:db48264280245b9a050d8e4522a942da3fe3b69856f9297326578e0882904a21",
+        "locator": {
+          "kind": "symbol",
+          "name": "_DOC_FIELD_EXTRACTORS"
+        }
+      },
+      "id": "RLZ-0BDD60",
+      "invariant": "INV-1P7PPF",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.1-§2.4.2",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Projects structured proof_package and formal_claim fields in knowledge_read view='records'.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
         "content": "sha256:8784074639bfb1b1d6c75c4e013b866658d70acac40c61ef9c63add52cd31ec2",
         "locator": {
           "kind": "symbol",
@@ -44,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
+            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
             "content": "sha256:ac932f3f4d8b1a618c07ab40577741e84117d0c8bebb1f7817ba7bbd68c404ef",
             "locator": {
               "kind": "symbol",
@@ -60,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
+            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
             "content": "sha256:87c49e564737f8e729a512f6e88035f8c7c7df0208e27f017f7afe77b8c331f7",
             "locator": {
               "kind": "symbol",
@@ -76,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
+            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
             "content": "sha256:a5d2600798c961171f6d39d9b23f15bd633b23af933ca041852186539d1bff01",
             "locator": {
               "kind": "symbol",
@@ -92,11 +110,49 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
+            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
             "content": "sha256:8784074639bfb1b1d6c75c4e013b866658d70acac40c61ef9c63add52cd31ec2",
             "locator": {
               "kind": "symbol",
               "name": "_assumption_fields"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`_DOC_FIELD_EXTRACTORS` dispatches `proof_package` and `formal_claim` records to `_proof_package_fields` and `_formal_claim_fields` in `knowledge_read(view=\"records\")`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+            "content": "sha256:e0d3e9ef2ff756ccc09821e69a06d112e3449d9d2aed98b752676fcb65cd5701",
+            "locator": {
+              "kind": "symbol",
+              "name": "_proof_package_fields"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+            "content": "sha256:5bd73d798ab0f8a4c125a6b0c1a43c476d034a1bc5fa357aaa7b14f1ffeccf5f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_formal_claim_fields"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+            "content": "sha256:db48264280245b9a050d8e4522a942da3fe3b69856f9297326578e0882904a21",
+            "locator": {
+              "kind": "symbol",
+              "name": "_DOC_FIELD_EXTRACTORS"
             }
           },
           "kind": "code"

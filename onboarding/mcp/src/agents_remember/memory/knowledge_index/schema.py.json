@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+        "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
         "content": "sha256:d9147d5bb7619c835403b2c4dc3016ee85e4446b5cb141ba09e0a0a1446b3bc1",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+        "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
         "content": "sha256:403ae1b30d25353428ddb6e141b250dbbb8cc26e496ba44ba3977c49709c461b",
         "locator": {
           "end": 30,
@@ -40,8 +40,26 @@
     },
     {
       "anchor": {
-        "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
-        "content": "sha256:f61ff90ad55a72997f889194460750d2b84ef6c6457f7cb95c6d3e37bb45439f",
+        "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
+        "content": "sha256:0dde16159b6f6e99782e50981728f4fc49dc6eb1f261bb7ac5efce40155a369a",
+        "locator": {
+          "kind": "symbol",
+          "name": "INDEX_DDL"
+        }
+      },
+      "id": "RLZ-MR4EF9",
+      "invariant": "INV-9TTR0S",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.4",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Bumps INDEX_FORMAT to ar-knowledge-index/v9 and declares strict tables ix_formal_package, ix_formal_claim, ix_formal_edge, and reverse index ix_formal_edge_target.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
+        "content": "sha256:cc7469edd61aeba04b262c232205e320c6f8d4405a54c00c048bdfe89e02652c",
         "locator": {
           "kind": "file"
         }
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
-        "content": "sha256:26a6f86e96d0c678f7b14b970f10d1346f37339aad5954e0c8db73d298c992a9",
+        "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
+        "content": "sha256:ee8574fcc1b537cb1341e2a55a62035d7679f24ad963e82925bffb8eb991698c",
         "locator": {
           "kind": "symbol",
           "name": "INDEX_FORMAT"
@@ -76,14 +94,15 @@
   ],
   "references": {
     "5": {
-      "note": "The index format name a cached file must carry is v8.",
+      "note": "The index format name a cached file must carry is `ar-knowledge-index/v9`.",
       "targets": [
         {
           "anchor": {
-            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
-            "content": "sha256:f61ff90ad55a72997f889194460750d2b84ef6c6457f7cb95c6d3e37bb45439f",
+            "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
+            "content": "sha256:ee8574fcc1b537cb1341e2a55a62035d7679f24ad963e82925bffb8eb991698c",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "INDEX_FORMAT"
             }
           },
           "kind": "code"
@@ -91,14 +110,15 @@
       ]
     },
     "6": {
-      "note": "The `ix_*` tables, reverse lookups, and `ix_fts` virtual table are defined in the derived index layout.",
+      "note": "The `ix_*` tables (including strict `ix_formal_package`, `ix_formal_claim`, `ix_formal_edge`), reverse lookups (`ix_formal_edge_target`), and `ix_fts` virtual table are defined in `INDEX_DDL`.",
       "targets": [
         {
           "anchor": {
-            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
-            "content": "sha256:f61ff90ad55a72997f889194460750d2b84ef6c6457f7cb95c6d3e37bb45439f",
+            "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
+            "content": "sha256:0dde16159b6f6e99782e50981728f4fc49dc6eb1f261bb7ac5efce40155a369a",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "INDEX_DDL"
             }
           },
           "kind": "code"
@@ -110,12 +130,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+            "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
             "content": "sha256:01fa4fe982e23e1db8f4bde0fb785c58beedfb302297a1b64b2f0d1a7f250941",
             "locator": {
-              "end": 117,
+              "end": 119,
               "kind": "line_range",
-              "start": 107
+              "start": 109
             }
           },
           "kind": "code"
@@ -127,12 +147,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+            "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
             "content": "sha256:ee5d5036ee488668410a0f91e0aefd2ae1029dfae06e6e3d3146c4285acb2e66",
             "locator": {
-              "end": 128,
+              "end": 130,
               "kind": "line_range",
-              "start": 119
+              "start": 121
             }
           },
           "kind": "code"
@@ -144,7 +164,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+            "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
             "content": "sha256:d9147d5bb7619c835403b2c4dc3016ee85e4446b5cb141ba09e0a0a1446b3bc1",
             "locator": {
               "kind": "symbol",

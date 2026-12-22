@@ -12,7 +12,7 @@
 
 ### Logic
 
-- `is_indexed_path(path)` is the file filter: it selects JSON files under `knowledge/` and `onboarding/`, including dot-directory paths. The shared `is_excluded_from_knowledge` predicate leaves out generated `*.index.json` route caches. The census reader owns the files under `knowledge/census/`. `with_prose_companions` additionally carries nonexcluded onboarding Markdown and a knowledge record's Markdown when its indexed JSON sibling exists. Those bytes serve card/record comparison and are never parsed as JSON. Onboarding Markdown needs no JSON sibling: the source helper docstring's blanket sibling restriction is broader than its executable branch. Other files contribute to the key only.
+- `is_indexed_path(path)` is the file filter: it selects JSON files under `knowledge/` and `onboarding/`, including dot-directory paths. The shared `is_excluded_from_knowledge` predicate leaves out generated `*.index.json` route caches. Files under `knowledge/census/` and opaque proof sources under `knowledge/formal-sources/` are excluded from indexed JSON paths without altering cache keys. `with_prose_companions` additionally carries nonexcluded onboarding Markdown and a knowledge record's Markdown when its indexed JSON sibling exists. Those bytes serve card/record comparison and are never parsed as JSON. Onboarding Markdown needs no JSON sibling: the source helper docstring's blanket sibling restriction is broader than its executable branch. Other files contribute to the key only.
 - `git_tree_snapshot(repository, revision)` resolves `revision^{tree}`, lists it with `read_git_tree_bytes`, and reads every indexed blob with one `kernel.git_command.read_git_blobs_bytes` call, bytes unchanged.
 - `MemoryTreeSnapshot.blob_ids` records the Git blob each indexed path was read from; `blob_id(path)` answers that recorded id, or derives the bytes' own hash for a snapshot built without one. The parse store keys an entry by this id and the path.
 - `directory_snapshot(directory)` refuses a directory outside a Git working tree, then captures: `_capture` copies the repository's own index (for its stat cache) into a temporary directory, selectively clears `assume-unchanged` and `skip-worktree` on the copy (`_clear_index_flags`, one `update-index` per flag because it applies only the last such option), runs `git add --all -- .` and `git write-tree [--prefix=…]` with an isolated index and object directory whose alternate is the real object database, and lists the captured tree. A path that sparse checkout leaves out keeps its committed blob in the capture (`_captured_bytes` reads it through objects); a file absent without that flag is captured as deleted (MIK-R74 rule 5). It then reads the files from disk and checks each against its captured blob id (`_blob_id`, SHA-1 or SHA-256 by the tree id's length); a mismatch retakes the capture, up to three attempts, and then raises `MemoryTreeError`.
@@ -72,15 +72,15 @@ No meaningful cross-repo references found: the index reads one memory tree, addr
 No cross-repo boundary is crossed by this file.
 
 - The two sources, the captured-state key and what the capture never writes. [1]
-- The indexed JSON filter, sharing the validator's exclusion predicate. [3]
+- The indexed JSON filter uses the validator’s route-cache exclusion, includes dot directories under knowledge or onboarding, and excludes `knowledge/census/` and opaque `knowledge/formal-sources/`. [3]
 
 
 
 
 - Snapshots captured from Git and from a working directory both carry the associated repository. [13]
-
-- The directory reader and its key, with the blob-id check and retry. [5]
 - The snapshot value and the read error. [2]
 - The Git-object reader: one batch read, nothing checked out. [4]
+
+- The directory reader and its key, with the blob-id check and retry. [5]
 - The isolated capture and the index-flag clearing on the scratch copy. [6]
 - The capture copies the index with its time. [9]

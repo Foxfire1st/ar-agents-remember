@@ -94,7 +94,7 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 
 ### Typed Finding Directives and Producer Checks
 
-[route_review.py](route_review.py.md) adds optional `directives` to `ReviewFinding`/`AddedFinding` and optional `producerChecksConfirmed` to `ReviewRound`; submitted `AddedFinding` converts to `ReviewFinding` at `worktrees/review_history.py:574-584`, and [document_field_effects.py](document_field_effects.py.md) (`:234-249, 273-283`) classifies `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, and `ReviewRound.producerChecksConfirmed` as `EVIDENCE`.
+[route_review.py](route_review.py.md) adds optional `directives` to `ReviewFinding`/`AddedFinding`, optional `producerChecksConfirmed` and code-only `assumptions` to `ReviewRound`, and optional memory-only `formalReplay` (`FormalReplayAttestation`) to `ReviewRound`; submitted `AddedFinding` converts to `ReviewFinding` in `worktrees/review_history.py::_record_added_findings`, and [document_field_effects.py](document_field_effects.py.md) classifies `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, `ReviewRound.producerChecksConfirmed`, `ReviewRound.assumptions`, `ReviewRound.formalReplay`, `ProducerAssumptionAccount`, `ProducerAssumptionEntry`, `FormalReplayAttestation`, `FormalReplayRun`, and `DurableRef` as `EVIDENCE`.
 
 ## Evidence
 
@@ -193,7 +193,7 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 - A document that begins to claim the leaf is not hidden by a kept view. [30]
 
 
-- The persisted round distinguishes code and memory evidence and carries optional reviewed-tree and writer facts. [61]
+- The persisted round distinguishes code and memory evidence and carries optional reviewed-tree, writer, and lane-specific attestation facts (`assumptions` on code rounds, `formalReplay` on memory rounds). [61]
 
 
 - Closeout records a memory review fact only when the memory review lane has no open findings and its last recorded round passes, carries a usable verdict reference, and names the exact pre-write memory tree. A later block leaves an earlier pass ineligible. An open finding withholds the fact even when the earlier passing round remains recorded. [62]
@@ -205,7 +205,4 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 
 
 - Code `reviewState` and the candidate’s pre-closeout `memoryReviewState` are independent persisted evidence lanes. Recorded rounds retain their kind and findings-remain facts for step-up counts; record-only checks add no try, and a memory result cannot reset passed code. Ordinary reads remain strict. The private launch-only fallback preserves malformed raw review evidence without making it a counted or accepted round; in-flight pre-rollout memory checks are not migrated. [55]
-
-
-
-- Task review models add optional `directives` on `ReviewFinding`/`AddedFinding` and `producerChecksConfirmed` on `ReviewRound`, with persisted `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, and `ReviewRound.producerChecksConfirmed` classified as `EVIDENCE` in `document_field_effects.py`. [63]
+- Task review models add optional `directives` on `ReviewFinding`/`AddedFinding`, `producerChecksConfirmed` and code-only `assumptions` on `ReviewRound`, and memory-only `formalReplay` on `ReviewRound`, with all fields classified as `EVIDENCE` in `document_field_effects.py`. [63]

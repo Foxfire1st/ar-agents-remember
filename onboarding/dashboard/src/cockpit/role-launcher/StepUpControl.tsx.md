@@ -25,7 +25,9 @@ This is candidate-source onboarding, not execution, CODE/MEMORY acceptance, serv
 
 
 
+
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [1]
+
 
 
 

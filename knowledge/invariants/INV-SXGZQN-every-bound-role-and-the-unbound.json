@@ -26,20 +26,20 @@
     "leaf": "261112-BUG-L112",
     "task": "261112-BUG"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "Every bound role and the unbound MCP server remain within their fixed COMPACT_BYTE_BUDGETS ceilings (reviewer 18,554 <= 19,500 B, investigator 13,471 <= 14,500 B, worker 10,878 <= 11,000 B, unbound 48,503 <= 55,000 B) without raising ceilings while preserving RepairDirective publication, strict scalar admission, and all pinned tool description contracts.",
+  "statement": "Every bound role and the unbound MCP server remain within their fixed COMPACT_BYTE_BUDGETS ceilings (reviewer 18,643 <= 19,500 B, investigator 13,560 <= 14,500 B, worker 10,967 <= 11,000 B, unbound 48,592 <= 55,000 B) without raising ceilings while preserving RepairDirective publication, strict scalar admission, and all pinned tool description contracts.",
   "supersedes": [],
   "title": "Bound-role and unbound MCP schemas hold fixed byte ceilings",
   "writer": {
-    "at": "2026-12-22T16:49:26+01:00",
+    "at": "2026-12-22T18:33:43+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L1",
+    "leaf": "261222-FV3-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8001-261222000001",
+    "seat": "26122201-f300-4300-8002-261222000001",
     "task": "261222-FV3"
   }
 }

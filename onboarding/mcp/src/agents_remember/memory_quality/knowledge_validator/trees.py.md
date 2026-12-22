@@ -70,7 +70,7 @@ The predicate, the tree types and the two readers.
 
 - Git tree selection keeps regular blobs, and the knowledge reader reads their exact bytes in one batch. [6]
 
-- The formatter uses the shared cache predicate and includes dot directories under converted knowledge and onboarding roots. [7]
+- The formatter uses the shared cache predicate, includes dot directories under converted knowledge and onboarding roots, and skips opaque `knowledge/formal-sources/**` files. [7]
 
 - A dot-named card and its sidecar are validated. [8]
 

@@ -77,7 +77,9 @@ An explicit `waitsFor` field on `create`/`replace`/`set_field`, or a changed nor
 - Removed `get`/`read_steps` are refused; rendered/projected grant display is separate from canonical task JSON. [30]
 - Ordinary and remove operations prepare per-root document pairs for the same source-CAS transaction. [34]
 
+
 - Completed typed rounds supply worker and curator counts; record-only correction revises its existing round. [35]
+
 
 - Reason admission, threshold, and differing-harness/model inheritance boundary. [36]
 - Record-only memory identity comes from memory authority, never the sibling code root. [37]

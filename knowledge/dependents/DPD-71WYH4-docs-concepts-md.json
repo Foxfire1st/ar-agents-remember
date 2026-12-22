@@ -10,6 +10,19 @@
   "deferrals": [
     {
       "condition": {
+        "file": "docs/concepts.md",
+        "note": "Update ### Knowledge record to include proof_package (PPK-), formal_claim (FCL-), and opaque knowledge/formal-sources/**."
+      },
+      "createdAt": "2026-12-22T17:33:45.487222Z",
+      "createdByLeaf": "261222-FV3-L2",
+      "fileBlob": "26384a35d805a28ee555f8156c738ee682611391",
+      "id": "DFR-2KBTZ1",
+      "owner": "261222-FV3",
+      "passage": "docs/concepts.md ### Knowledge record lines 384-387",
+      "reason": "Lines 384-387 exhaustively enumerate the 12 pre-FV3-R02 record kinds and omit proof_package (PPK-), formal_claim (FCL-), and opaque raw files under knowledge/formal-sources/**; Curator cannot edit code-repo docs (existing DFR-XEE2X5 preserved)."
+    },
+    {
+      "condition": {
         "file": "docs/concepts.md"
       },
       "createdAt": "2026-12-02T16:55:10.267822Z",
@@ -31,7 +44,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 44,
+  "revision": 45,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -664,14 +677,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-02T17:55:08+01:00",
+    "at": "2026-12-22T18:33:43+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L4",
+    "leaf": "261222-FV3-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
-    "task": "261130-FEA"
+    "seat": "26122201-f300-4300-8002-261222000001",
+    "task": "261222-FV3"
   }
 }

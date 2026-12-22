@@ -155,12 +155,12 @@
         },
         {
           "anchor": {
-            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
             "content": "sha256:a6fcf22f2f60f6d0f9cf2b21b8be819e0ca04fc0352f7a6c946b0dd91853597f",
             "locator": {
-              "end": 209,
+              "end": 211,
               "kind": "line_range",
-              "start": 200
+              "start": 202
             },
             "path": "mcp/src/agents_remember/models/knowledge_files/documents.py"
           },

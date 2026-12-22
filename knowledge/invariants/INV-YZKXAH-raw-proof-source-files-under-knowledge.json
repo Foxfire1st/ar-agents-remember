@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans parsed.py, tree.py, build.py, cli/knowledge_format.py, and memory/conversion/crossing.py and is guarded by end-to-end 4-site carve-out tests including invalid raw JSON fixtures."
+  },
+  "applicability": "Raw proof sources (including .bend, .md, and raw .json fixtures) stored beneath knowledge/formal-sources/** in paired Git memory.",
+  "conditions": [
+    "KnowledgeTree.files retains exact raw bytes under knowledge/formal-sources/** without excluding them in trees.py::is_excluded_from_knowledge.",
+    "parsed.py skips knowledge/formal-sources/** alongside census; tree.py::is_indexed_path and build.py::parse_tree exclude it without lineageCommit cache hacks.",
+    "cli/knowledge_format.py skips opaque formal sources in both directory walks and direct file operands; memory/conversion/crossing.py skips card alignment and merges divergent opaque files strictly as raw bytes via _merge_opaque_file."
+  ],
+  "exclusions": [
+    "Prefix near-miss directories outside knowledge/formal-sources/ (e.g. knowledge/formal-sources-other/) and dot-directory cards under knowledge/ or onboarding/."
+  ],
+  "id": "INV-YZKXAH",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r02_formal_opaque_and_index.py::test_four_site_opaque_formal_sources_carve_out (428 passed)"
+      ],
+      "path": "261222-FV3-L2-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R02@v1 §2.3",
+    "leaf": "261222-FV3-L2",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Raw proof source files under knowledge/formal-sources/** remain retained as raw bytes in KnowledgeTree.files while being explicitly excluded from record parsing, index parsing/indexing, canonical JSON formatting, and JSON-merge crossing (even for .json files inside knowledge/formal-sources/**) across the four designated carve-out sites.",
+  "supersedes": [],
+  "title": "Four-site opaque knowledge/formal-sources/** carve-out",
+  "writer": {
+    "at": "2026-12-22T18:33:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8002-261222000001",
+    "task": "261222-FV3"
+  }
+}

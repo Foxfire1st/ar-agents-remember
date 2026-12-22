@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "8d7654123792463abd0ce5e3e4371dad9684d32a",
-    "commit": "cb050de4f1cc26c82502f1c07e7289fc981c5fb6",
+    "codeTree": "acb3c10145e47594db4a8391e05b3c3a07f42133",
+    "commit": "a9a18146936d327e9b18784b312da77edc5c4ed4",
     "role": "curator",
-    "statement": "Adding three FV3-R01 test modules to test-evidence-lanes.toml does not alter pytest bootstrap behavior documented in docs/design/python-pytest-bootstrap.md.",
-    "task": "261222-FV3-L1",
+    "statement": "Adding the two FV3-R02 unit-regression test modules to test-evidence-lanes.toml leaves all bootstrap, marker, command, and case-budget statements in docs/design/python-pytest-bootstrap.md accurate.",
+    "task": "261222-FV3-L2",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 75,
+  "revision": 76,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
+      "blob": "bd2771928b65cdc0bdc7c7b1078631655954f4d2",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,8 +103,8 @@
     },
     {
       "anchor": {
-        "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
-        "content": "sha256:4bd2dea1daa5a03c31c40d41f799342bd4d9982a949db3d57379b4215a8c19e5",
+        "blob": "bd2771928b65cdc0bdc7c7b1078631655954f4d2",
+        "content": "sha256:bd2c5fa85962fca7fb89f9ca6fc229a7116fc370acf5ae013a2e198ccd5a758c",
         "locator": {
           "end": 950,
           "kind": "line_range",
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T16:49:26+01:00",
+    "at": "2026-12-22T18:33:43+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L1",
+    "leaf": "261222-FV3-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8001-261222000001",
+    "seat": "26122201-f300-4300-8002-261222000001",
     "task": "261222-FV3"
   }
 }

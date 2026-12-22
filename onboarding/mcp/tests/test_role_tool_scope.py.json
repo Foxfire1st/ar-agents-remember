@@ -191,6 +191,23 @@
     {
       "anchor": {
         "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+        "content": "sha256:063923f9fbccf7ccfa57cbb5f01cef7d8e047a1f37631db8ad11c14ebf7e1ee2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_architect_schema_budget_holds_on_the_bound_and_unbound_server"
+        }
+      },
+      "facet": "Proves all bound roles (including reviewer <= 19,500 B and worker <= 11,000 B) and the unbound server stay within COMPACT_BYTE_BUDGETS with TaskDocReviewInput.formalReplay registered.",
+      "id": "PRF-N3B2DM",
+      "invariant": "INV-9JBXHG",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.2",
+        "leaf": "261222-FV3-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
         "content": "sha256:ecb7681a5dfd900a55e69c81b510c1ee8586afab67c2c8cc419e19d91d4eaafa",
         "locator": {
           "kind": "symbol",
