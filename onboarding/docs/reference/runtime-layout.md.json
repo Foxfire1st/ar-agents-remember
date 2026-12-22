@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "bf44e51bd85a2ec280ae59036e62c87d64d19263",
-        "content": "sha256:a88053bb00e868fad2aa3f2f32b7d46491317cff6e824d5fe13cf170ac173c34",
+        "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
+        "content": "sha256:5bbc76b3e22a21edfa051ce368d8bec2cb69e57060efb809ffb5df521aa61141",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "bf44e51bd85a2ec280ae59036e62c87d64d19263",
-        "content": "sha256:a88053bb00e868fad2aa3f2f32b7d46491317cff6e824d5fe13cf170ac173c34",
+        "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
+        "content": "sha256:5bbc76b3e22a21edfa051ce368d8bec2cb69e57060efb809ffb5df521aa61141",
         "locator": {
           "kind": "file"
         }
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "bf44e51bd85a2ec280ae59036e62c87d64d19263",
+        "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
         "content": "sha256:35d3c706696fea1f6081c522065b3652bc1d21024fcbffdb485e9213a6df76e2",
         "locator": {
           "end": 193,
@@ -56,7 +56,24 @@
     },
     {
       "anchor": {
-        "blob": "bf44e51bd85a2ec280ae59036e62c87d64d19263",
+        "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
+        "content": "sha256:5bbc76b3e22a21edfa051ce368d8bec2cb69e57060efb809ffb5df521aa61141",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-HWSHH1",
+      "invariant": "INV-NSE31F",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.3-commands-and-docs",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Documents the single verification cache root (~/.cache/agents-remember/verification/), AR_VERIFICATION_CACHE override, install-receipt.json, operator verification subcommands, and runtime_install verificationReady.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
         "content": "sha256:60220a1d2848b8aa69bd65ff647101a07b06fc03265180c23243593cc8329f1c",
         "locator": {
           "end": 107,
@@ -80,7 +97,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bf44e51bd85a2ec280ae59036e62c87d64d19263",
+            "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
             "content": "sha256:bd9cc49920f8fd7df553506585078036e6e66277139f51844f9ff1daa979f346",
             "locator": {
               "end": 55,
@@ -93,12 +110,12 @@
       ]
     },
     "3": {
-      "note": "Per-role scratch and report folders (including `role-launch/` nested `<stem>.details/` and offload sidecars), `/var/tmp/agents-remember/` outside scratch, `~/.local/state/agents-remember/grammars` (`AR_LANGUAGE_CACHE`), and handover-locator paths.\n\nAnchor: \"docs/reference/runtime-layout.md\"",
+      "note": "Per-role scratch and report folders (including `role-launch/` nested `<stem>.details/` and offload sidecars), `/var/tmp/agents-remember/` outside scratch, `~/.local/state/agents-remember/grammars` (`AR_LANGUAGE_CACHE`), `~/.cache/agents-remember/verification/` (`AR_VERIFICATION_CACHE`), and handover-locator paths.",
       "targets": [
         {
           "anchor": {
-            "blob": "bf44e51bd85a2ec280ae59036e62c87d64d19263",
-            "content": "sha256:a88053bb00e868fad2aa3f2f32b7d46491317cff6e824d5fe13cf170ac173c34",
+            "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
+            "content": "sha256:5bbc76b3e22a21edfa051ce368d8bec2cb69e57060efb809ffb5df521aa61141",
             "locator": {
               "kind": "file"
             }
@@ -112,7 +129,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bf44e51bd85a2ec280ae59036e62c87d64d19263",
+            "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
             "content": "sha256:94406831926ad00d3a94b238e5fe25715d365cb6a190e1b91add0c034ed0e810",
             "locator": {
               "end": 197,

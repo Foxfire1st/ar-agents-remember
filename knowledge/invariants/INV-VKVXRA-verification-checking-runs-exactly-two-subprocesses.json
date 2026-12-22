@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Guarded by fail-closed warning/kernel tests and parametrized negative-control classification tests and required for the family's sound proof-verification guarantee."
+  },
+  "applicability": "Every verification check run through run_verification_check or execute_binaries_check, with or without --negative-control.",
+  "conditions": [
+    "Positive checks execute exactly two subprocesses (bend -o failing closed on TODO/safe_emit/out-of-scope stderr warnings, then bendtt requiring exact ALL PROOFS CHECK without SOME PROOFS FAIL).",
+    "Negative controls pass only on exit 1 with targeted proof/typecheck rejection diagnostics and never on I/O, missing-binary, TODO, out-of-scope, usage, launch, or timeout exits."
+  ],
+  "exclusions": [
+    "Not-ready or unsupported-platform runs, which return typed non-pass results before spawning any binary."
+  ],
+  "id": "INV-VKVXRA",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest mcp/tests/test_fv3_r03_verification_runner.py + real Bend2/BendTT multi-file PPK check with negative control on clean-copy tree 3f4013543046f58fb520e4297108335486566483"
+      ],
+      "path": "261222-fv3-l3-curator-handoff"
+    },
+    "handoffEntry": "FV3-R03@v1 §2.2.3-runner-and-negative-control",
+    "leaf": "261222-FV3-L3",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Verification checking runs exactly two subprocesses (bend -o failing closed on TODO or safe_emit omission warnings, then bendtt requiring ALL PROOFS CHECK) and requires targeted proof or typecheck rejection diagnostics for --negative-control while refusing I/O, missing-binary, TODO, out-of-scope, or timeout exits as passing controls.",
+  "supersedes": [],
+  "title": "Two-subprocess Bend2 + BendTT runner fails closed with targeted controls",
+  "writer": {
+    "at": "2026-12-22T20:58:47+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8003-261222000001",
+    "task": "261222-FV3"
+  }
+}

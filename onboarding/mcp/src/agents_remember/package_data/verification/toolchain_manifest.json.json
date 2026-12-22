@@ -1,0 +1,40 @@
+{
+  "path": "mcp/src/agents_remember/package_data/verification/toolchain_manifest.json",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "fbaf1e212028bd1027caa5775d870484bb581548",
+        "content": "sha256:c33b0960a74a19927bdbd734f270b2358dff7712ba4384cc30e970ed689eedff",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-2N110Q",
+      "invariant": "INV-RWDM6W",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.1-manifest",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Pins the authentic Bend2 v2.0.41 and Lean v4.34.0 linux-x64 release archive, binary, base.bend, bendtt.lean, effs tree, and smoke emitted SHA-256 digests with no hardcoded expectedKernelBinarySha256.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Pins Bend2 v2.0.41 and Lean v4.34.0 linux-x64 archive, binary, base.bend, bendtt.lean, effs tree, and deterministic smoke digests without any hardcoded compiled kernel binary SHA-256.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fbaf1e212028bd1027caa5775d870484bb581548",
+            "content": "sha256:c33b0960a74a19927bdbd734f270b2358dff7712ba4384cc30e970ed689eedff",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

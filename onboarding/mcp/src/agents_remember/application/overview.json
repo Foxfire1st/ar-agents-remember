@@ -8280,6 +8280,36 @@
         }
       ]
     },
+    "555": {
+      "note": "`application/verification.py` exposes rank-21 typed manifest, readiness, bootstrap, and check entry points delegating to `memory_quality/verification/`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "79e2e98296843b42534987a4719ccc0d32d0c768",
+            "content": "sha256:7339861328039b510f6708231034776b5ebfb00bdf642ee93783e001d2c017ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "verification_check"
+            },
+            "path": "mcp/src/agents_remember/application/verification.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "79e2e98296843b42534987a4719ccc0d32d0c768",
+            "content": "sha256:28a7a47ebab9677ee2bbe9332fcbb04edd5f9305851ded293dac32787c6642cd",
+            "locator": {
+              "end": 89,
+              "kind": "line_range",
+              "start": 76
+            },
+            "path": "mcp/src/agents_remember/application/verification.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "57": {
       "note": "**The pane that reads the partition instead of recomputing it, with every count scoped or reasoned.**",
       "targets": [
@@ -8493,7 +8523,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bd6d54a709a0aab94960d9edce9aeef0622e3944",
+            "blob": "5bdf58386766c620d8819be50bdbb82aab65ee7e",
             "content": "sha256:8d2cdc2c8974142bc9972b5768feccd855dacd33a33b7ed6cc31a21a9fdaf4bd",
             "locator": {
               "kind": "symbol",
@@ -8505,7 +8535,7 @@
         },
         {
           "anchor": {
-            "blob": "bd6d54a709a0aab94960d9edce9aeef0622e3944",
+            "blob": "5bdf58386766c620d8819be50bdbb82aab65ee7e",
             "content": "sha256:6f59dd1ce2de981f4831d18db96083f8b33665595c83a8a5042db183f0a47d72",
             "locator": {
               "kind": "symbol",

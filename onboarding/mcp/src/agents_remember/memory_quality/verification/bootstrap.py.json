@@ -1,0 +1,208 @@
+{
+  "path": "mcp/src/agents_remember/memory_quality/verification/bootstrap.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "b2f52f76934ae391704e1441e652c9a14faa118d",
+        "content": "sha256:208efdac28af196f2d6e61b73cb56013f20a2868332c6b634c12fdeed8018d5f",
+        "locator": {
+          "kind": "symbol",
+          "name": "_publish_staged_toolchain"
+        }
+      },
+      "id": "RLZ-0EE70Y",
+      "invariant": "INV-E989ZH",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.1-bootstrap",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Atomically swaps the verified toolchain directory and install-receipt.json into cache_root with rollback on publish failure.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "b2f52f76934ae391704e1441e652c9a14faa118d",
+        "content": "sha256:f97d4e36b28b8d797e2617e9d0586f7faf5aa194c51abcdcc9d238ec8cc6d3a2",
+        "locator": {
+          "kind": "symbol",
+          "name": "bootstrap_toolchain"
+        }
+      },
+      "id": "RLZ-HRTZNW",
+      "invariant": "INV-E989ZH",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.1-bootstrap",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Coordinates explicit flock-locked download, verification, compilation, smoke testing, idempotent already_ready short-circuiting, and atomic receipt publication.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b2f52f76934ae391704e1441e652c9a14faa118d",
+        "content": "sha256:f8f4dec6e314007713c433279d33c5c8a8aa7625484c83c9fc6c6f9ac2f08dbc",
+        "locator": {
+          "kind": "symbol",
+          "name": "_compile_bendtt_kernel"
+        }
+      },
+      "id": "RLZ-NQP3ZZ",
+      "invariant": "INV-E989ZH",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.1-bootstrap",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Verifies pinned Lean version and compiles staged bendtt.lean to the local bendtt binary via lean -c and leanc under bounded allowlisted subprocess execution.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b2f52f76934ae391704e1441e652c9a14faa118d",
+        "content": "sha256:614af89af7c9d77dd08019160fabe776eeac420b2dcfc41fb8353038c5cde448",
+        "locator": {
+          "kind": "symbol",
+          "name": "_verify_smoke_suite"
+        }
+      },
+      "id": "RLZ-PR7TDK",
+      "invariant": "INV-E989ZH",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.1-bootstrap",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Runs both the pinned positive smoke proof (checking expectedSmokeEmittedSha256 and expectedSmokeDeclarations) and the false-control smoke proof before publishing.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Safely extracts tar archives rejecting path traversal, devices, hardlinks, and unconfined symlinks.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b2f52f76934ae391704e1441e652c9a14faa118d",
+            "content": "sha256:1c086d4e4115372ac4af03f418c7a741dde7e26935822aabbb11299dd9e29686",
+            "locator": {
+              "kind": "symbol",
+              "name": "_safe_extract_tar"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b2f52f76934ae391704e1441e652c9a14faa118d",
+            "content": "sha256:9bbb3f7556e56f3f6d5abdefb9dbc4687b32fd8d5031284139d9f68d3ad29f03",
+            "locator": {
+              "end": 138,
+              "kind": "line_range",
+              "start": 95
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Verifies Lean version and compiles bendtt.lean into the local bendtt kernel binary under allowlisted bounded subprocess execution.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b2f52f76934ae391704e1441e652c9a14faa118d",
+            "content": "sha256:f8f4dec6e314007713c433279d33c5c8a8aa7625484c83c9fc6c6f9ac2f08dbc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compile_bendtt_kernel"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b2f52f76934ae391704e1441e652c9a14faa118d",
+            "content": "sha256:0edf840c94b54af5c3409f9d40bc7b97c17a7c2cc414aff506a6e6f96641823c",
+            "locator": {
+              "end": 212,
+              "kind": "line_range",
+              "start": 152
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Verifies positive smoke emitted SHA/declarations and false-control targeted rejection before publication.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b2f52f76934ae391704e1441e652c9a14faa118d",
+            "content": "sha256:614af89af7c9d77dd08019160fabe776eeac420b2dcfc41fb8353038c5cde448",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_smoke_suite"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b2f52f76934ae391704e1441e652c9a14faa118d",
+            "content": "sha256:bccecce062bd5c1d4e81bf6bec4bb8658383c72f869fefd04adce4478d39eda3",
+            "locator": {
+              "end": 248,
+              "kind": "line_range",
+              "start": 215
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Atomically replaces toolchain/ and install-receipt.json with backup rollback on failure.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b2f52f76934ae391704e1441e652c9a14faa118d",
+            "content": "sha256:208efdac28af196f2d6e61b73cb56013f20a2868332c6b634c12fdeed8018d5f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_publish_staged_toolchain"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Coordinates flock-locked idempotent bootstrap, digest verification, compilation, smoke check, and receipt publication.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b2f52f76934ae391704e1441e652c9a14faa118d",
+            "content": "sha256:f97d4e36b28b8d797e2617e9d0586f7faf5aa194c51abcdcc9d238ec8cc6d3a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "bootstrap_toolchain"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b2f52f76934ae391704e1441e652c9a14faa118d",
+            "content": "sha256:055989b1db4648009b0266d4e2519b13fc89c8e837e3144ac50878d458ee3e89",
+            "locator": {
+              "end": 464,
+              "kind": "line_range",
+              "start": 381
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

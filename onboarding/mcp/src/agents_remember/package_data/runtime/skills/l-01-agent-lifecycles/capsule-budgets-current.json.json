@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d28b9de3dac56913009e02e0f61711b0ec708af1",
-        "content": "sha256:772e7dceab27e24cb461482b391ada7178465687e950783e3a15bda384fc6460",
+        "blob": "1211bc233dd260df46048c71a78f812150e63a24",
+        "content": "sha256:7607610dd5b769c6a078ffa3274db93aabf295595208da62af159312300667f6",
         "locator": {
           "kind": "file"
         }
@@ -21,12 +21,12 @@
   ],
   "references": {
     "2": {
-      "note": "The packaged budget registry records approved word ceilings and the current renewal measurements for instruction capsules; this renewal re-measured the `curator/*` and `manager/*` capsule word counts and the `operations/curation.md`, `roles/curator.md` and `roles/manager.md` source sizes and digests, without changing any authored ceiling.",
+      "note": "The packaged budget registry records approved word ceilings and the current renewal measurements for instruction capsules and declared details (including `reference/knowledge/commands.md` at 2,717 words), without changing any authored ceiling.",
       "targets": [
         {
           "anchor": {
-            "blob": "d28b9de3dac56913009e02e0f61711b0ec708af1",
-            "content": "sha256:772e7dceab27e24cb461482b391ada7178465687e950783e3a15bda384fc6460",
+            "blob": "1211bc233dd260df46048c71a78f812150e63a24",
+            "content": "sha256:7607610dd5b769c6a078ffa3274db93aabf295595208da62af159312300667f6",
             "locator": {
               "kind": "file"
             }

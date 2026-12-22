@@ -1,0 +1,44 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Guarded by deterministic stubbed bootstrap, fail-closed refusal, and unsupported-platform tests and required for the family's reproducible local-compilation trust anchor."
+  },
+  "applicability": "Explicit agents-remember verification bootstrap executions on linux-x64.",
+  "conditions": [
+    "Bootstrap acquires exclusive fcntl.flock on <cache>/.bootstrap.lock, short-circuits already_ready without downloading when force is false, verifies archive and extracted payload digests, compiles bendtt.lean via Lean v4.34.0, passes positive and false-control smoke tests, and atomically publishes toolchain/ and install-receipt.json."
+  ],
+  "exclusions": [
+    "Non-linux-x64 hosts, where bootstrap returns unsupported_platform without downloading."
+  ],
+  "id": "INV-E989ZH",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest mcp/tests/test_fv3_r03_verification_bootstrap_and_cli.py + real Lean v4.34.0 bendtt compilation bootstrap E2E on clean-copy tree 3f4013543046f58fb520e4297108335486566483"
+      ],
+      "path": "261222-fv3-l3-curator-handoff"
+    },
+    "handoffEntry": "FV3-R03@v1 §2.2.1-bootstrap",
+    "leaf": "261222-FV3-L3",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Explicit flock-locked bootstrap verifies pinned Bend2 and Lean archives and extracted payload digests, compiles bendtt.lean locally with Lean v4.34.0, runs positive and false-control smoke verification, and atomically publishes install-receipt.json only after all checks pass.",
+  "supersedes": [],
+  "title": "Explicit flock-locked bootstrap compiles bendtt and publishes receipt",
+  "writer": {
+    "at": "2026-12-22T20:58:47+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8003-261222000001",
+    "task": "261222-FV3"
+  }
+}

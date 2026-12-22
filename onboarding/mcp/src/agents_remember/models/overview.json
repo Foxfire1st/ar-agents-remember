@@ -3740,8 +3740,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "17cdf340ee66cdd49834beb352cc6d9c3098bf2b",
-            "content": "sha256:89145352b8b58ae0365cf8a4e98d66bd5401e9f36b5a598e26ccbddd2e9f7f98",
+            "blob": "d83a546a51bc4496a2da4c3eaeef7c398a85b3d3",
+            "content": "sha256:4e579d0b3343338e9c09630eeb106d221d619e3225058b84adc324e44390f9ff",
             "locator": {
               "kind": "file"
             },
@@ -4181,7 +4181,7 @@
         },
         {
           "anchor": {
-            "blob": "17cdf340ee66cdd49834beb352cc6d9c3098bf2b",
+            "blob": "d83a546a51bc4496a2da4c3eaeef7c398a85b3d3",
             "content": "sha256:bd294cb63ff6b993b4e361884296bae2d357242ec2ebe51ca22f844c5d94bc18",
             "locator": {
               "kind": "symbol",
@@ -4834,7 +4834,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "17cdf340ee66cdd49834beb352cc6d9c3098bf2b",
+            "blob": "d83a546a51bc4496a2da4c3eaeef7c398a85b3d3",
             "content": "sha256:333201f187b41ee930ef52be503736779fc0ce24c41edcaa97b8cc87bc728a44",
             "locator": {
               "end": 188,
@@ -5143,6 +5143,61 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/models/curation_pipeline/__init__.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "354": {
+      "note": "`models/verification/` declares frozen extra-forbidding manifest, receipt, closure-digest, and readiness/bootstrap/check result models.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dc7083e92cdfe3348fdf2a279e29d03f09e1e401",
+            "content": "sha256:0a3cadcc8521de8c4b6be6f97d3524a86a70aeca0fbc32560f0416b815b0a200",
+            "locator": {
+              "kind": "symbol",
+              "name": "ToolchainManifest"
+            },
+            "path": "mcp/src/agents_remember/models/verification/manifest.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "43008b8071004be2cb66ec50d79d1572bbe936f1",
+            "content": "sha256:7458e34c0f88e551227003ae26a68c3a0b0e3847d662e928914c2d917169bcc9",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReadinessReport"
+            },
+            "path": "mcp/src/agents_remember/models/verification/results.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dc7083e92cdfe3348fdf2a279e29d03f09e1e401",
+            "content": "sha256:babc92f62a8e88f44e452392e5eabb2b8b98ea350cdbd4b38e2a46e058f28d9c",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 93
+            },
+            "path": "mcp/src/agents_remember/models/verification/manifest.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "43008b8071004be2cb66ec50d79d1572bbe936f1",
+            "content": "sha256:37fb080a7f7cce3eb61d7f7fe862b3ae05091a5dd6da9ca4ed62f6b80f3de286",
+            "locator": {
+              "end": 82,
+              "kind": "line_range",
+              "start": 55
+            },
+            "path": "mcp/src/agents_remember/models/verification/results.py"
           },
           "kind": "code"
         }

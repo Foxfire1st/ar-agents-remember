@@ -39,6 +39,8 @@ MCP tool dispatch and finite CLI handlers establish the operation boundary; the 
 
 `memory_quality/dependent_flags.py` appends four non-blocking `dependent_flags` entries (`pre_base_stale_confirmation`, `deferral_lifted`, `deferral_orphaned`, `deferral_due_warning`) to `reportOnlyFindings` during converted task checks without changing `ok`, `findingCount`, or staleness computation.
 
+`memory_quality/verification/` owns the offline packaged Bend2 `v2.0.41` + Lean `v4.34.0` `linux-x64` toolchain manifest loader (`importlib.resources`), single cache-root resolution (`~/.cache/agents-remember/verification/` or `AR_VERIFICATION_CACHE`) and read-only `install-receipt.json` tamper checks (`manifest.py`), explicit `fcntl.flock`-locked bootstrap with local `bendtt.lean` compilation and positive/false-control smoke verification (`bootstrap.py`), read-only `0o444`/`0o555` staging and allowlisted `os.killpg` bounded subprocess execution (`staging.py`), isolated 2-subprocess fail-closed runner with targeted `--negative-control` classification (`runner.py`), and single-regex emitted `.bendtt` header scanner with injective `bendtt_name`/`decode_bendtt_name` and zero custom AST parsers (`headers.py`).
+
 ## Construction And Ownership
 
 A detached quality computation starts its own request memo and definition scopes. The run registry keeps its existing result ownership and repeatable poll behavior. A retained result has a separate lifetime from the computation that produced it.
@@ -245,6 +247,7 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 
 
 - Finite command handlers enter definition_scope; parser registration leaves the dashboard handler unwrapped. [102]
+- `memory_quality/verification/` loads the packaged manifest via `importlib.resources`, runs explicit flock-locked bootstrap, and executes the isolated 2-subprocess Bend2 + BendTT runner with single-regex header scanning. [105]
 
 - The background quality worker starts in a fresh context and opens its own request memo and definition scopes for the computation. [103]
 

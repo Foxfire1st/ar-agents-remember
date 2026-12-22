@@ -283,7 +283,7 @@ The consolidated 18-file `cli/pipeline/` package (17 cohesive `<= 650`-line modu
 - The catalogue receives the exact optional comparison number and composes developer routes with the review leaf-memory resolver. [344]
 
 
-- The current umbrella parser registers converted knowledge authoring, `curate`, and the read-only handoff-check command, and it registers no review-record-comparison command. [103]
+- The current umbrella parser registers converted knowledge authoring, `curate`, `verification`, and the read-only handoff-check command, and it registers no review-record-comparison command. [103]
 
 
 - The composition root's adapters for the review, the entry list, the source-content read, the tree view and the knowledge reader, each bound to this configuration. [193]
@@ -552,3 +552,4 @@ The consolidated 18-file `cli/pipeline/` package (17 cohesive `<= 650`-line modu
 - Exact contract scope, full check, and curator checklist/worklist publication (`application/memory_quality/controller.py`). [152]
 
 - `cli/curate.py` (`add_arguments`, `_run_check`, `run`) is registered via `cli/__main__.py._register_curation_commands` to run read-only preflight or one leaf's 4-stage guided curation in-process without starting an MCP server. [453]
+- `cli/verification.py` (`add_arguments`, `run`) is registered via `cli/__main__.py._register_knowledge_commands` to expose `agents-remember verification {readiness, manifest, bootstrap, check}` backed by `package_data/verification/toolchain_manifest.json`. [454]

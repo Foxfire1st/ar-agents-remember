@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d35efbe2f746a2455624c834e9fc56d8b8229750",
-    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
+    "codeTree": "3f4013543046f58fb520e4297108335486566483",
+    "commit": "a6a76c2a30800abc307427acf52f4e4b61cd9ef9",
     "role": "curator",
-    "statement": "Audited docs/reference/resolver-c08.md against DEP-R05a@v1 candidate d35efbe2f746: resolver contracts remain unchanged.",
-    "task": "261125-DEP-L5",
+    "statement": "docs/reference/resolver-c08.md remains accurate after tool_answer.py added verificationReady to RUNTIME_INSTALL_ANSWER_FIELDS without changing resolver answer bounds.",
+    "task": "261222-FV3-L3",
     "uncommitted": true
   },
   "document": "docs/reference/resolver-c08.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 11,
+  "revision": 12,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -68,7 +68,7 @@
       "path": "mcp/src/agents_remember/kernel/git_facts.py"
     },
     {
-      "blob": "17cdf340ee66cdd49834beb352cc6d9c3098bf2b",
+      "blob": "d83a546a51bc4496a2da4c3eaeef7c398a85b3d3",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/tools/tool_answer.py"
     },
@@ -79,14 +79,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T13:45:45+01:00",
+    "at": "2026-12-22T20:58:47+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
+    "leaf": "261222-FV3-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "26122201-f300-4300-8003-261222000001",
+    "task": "261222-FV3"
   }
 }

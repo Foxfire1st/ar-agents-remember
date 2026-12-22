@@ -60,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8305a84bff28ad307d34188b02abf824187b0c9",
+            "blob": "6aa0e3c597e87f3ffbf332e77bf59258253e8987",
             "content": "sha256:be26165859dfe0965812002585f16cc0f47d2314b4f5ad0a17c66813d33473f9",
             "locator": {
               "kind": "symbol",
@@ -94,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8305a84bff28ad307d34188b02abf824187b0c9",
+            "blob": "6aa0e3c597e87f3ffbf332e77bf59258253e8987",
             "content": "sha256:42177258d3478085014935889d03303ecb36215c82f8d7cf1fff986ea1718da4",
             "locator": {
               "kind": "symbol",
@@ -156,16 +156,15 @@
       ]
     },
     "7": {
-      "note": "Ordinary and largest install fixtures pin copiedFiles=2 and createdDirs=10/9 as projection-equality fixtures under the existing answer bounds.\n\nAnchor: `` `_INSTALL_ORDINARY_CASE` `_INSTALL_LARGEST_CASE` ``",
+      "note": "Ordinary and largest install fixtures pin copiedFiles=2, createdDirs=10/9, and compact verificationReady as projection-equality fixtures under the existing answer bounds.",
       "targets": [
         {
           "anchor": {
-            "blob": "f8305a84bff28ad307d34188b02abf824187b0c9",
-            "content": "sha256:520d62a40d2867090b4100215dbe9e4f6624a4fa40933c785554b61b4e9d7a11",
+            "blob": "6aa0e3c597e87f3ffbf332e77bf59258253e8987",
+            "content": "sha256:b3e23cc9b1a5b9490000ee7a1d8daaa316dc6456ccadaf97c3e8ab1f3691a6ab",
             "locator": {
-              "end": 173,
-              "kind": "line_range",
-              "start": 133
+              "kind": "symbol",
+              "name": "_INSTALL_ORDINARY_CASE"
             },
             "path": "mcp/tests/tool_answer_table_support.py"
           },
@@ -173,12 +172,11 @@
         },
         {
           "anchor": {
-            "blob": "f8305a84bff28ad307d34188b02abf824187b0c9",
-            "content": "sha256:eea5d6a2c290c4b7553407505897564e9bfc272e426e0d108bad44f95863c030",
+            "blob": "6aa0e3c597e87f3ffbf332e77bf59258253e8987",
+            "content": "sha256:5ba515b385a69f39765e27b911ee9b05d62403579f0bc8249c1ad5b01acb3a5e",
             "locator": {
-              "end": 231,
-              "kind": "line_range",
-              "start": 181
+              "kind": "symbol",
+              "name": "_INSTALL_LARGEST_CASE"
             },
             "path": "mcp/tests/tool_answer_table_support.py"
           },

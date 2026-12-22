@@ -4,12 +4,12 @@
   "realizes": [],
   "references": {
     "103": {
-      "note": "The current umbrella parser registers converted knowledge authoring, `curate`, and the read-only handoff-check command, and it registers no review-record-comparison command.",
+      "note": "The current umbrella parser registers converted knowledge authoring, `curate`, `verification`, and the read-only handoff-check command, and it registers no review-record-comparison command.",
       "targets": [
         {
           "anchor": {
-            "blob": "09e43b7371f6f853df718d3d78db5f01e9122993",
-            "content": "sha256:b05e8ecf606e18cb662317956bb9807c313282661bd171f3d699a1dd11160ef2",
+            "blob": "86ac05ed97a7b3f5f9cf7235f509b8688b547205",
+            "content": "sha256:c151cc935167d6ff39cc815eccb2ced0c76560aaa9ae29f955160a5daedbd1e0",
             "locator": {
               "kind": "file"
             },
@@ -1310,7 +1310,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bd6d54a709a0aab94960d9edce9aeef0622e3944",
+            "blob": "5bdf58386766c620d8819be50bdbb82aab65ee7e",
             "content": "sha256:8d2cdc2c8974142bc9972b5768feccd855dacd33a33b7ed6cc31a21a9fdaf4bd",
             "locator": {
               "kind": "symbol",
@@ -3237,8 +3237,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "09e43b7371f6f853df718d3d78db5f01e9122993",
-            "content": "sha256:b05e8ecf606e18cb662317956bb9807c313282661bd171f3d699a1dd11160ef2",
+            "blob": "86ac05ed97a7b3f5f9cf7235f509b8688b547205",
+            "content": "sha256:c151cc935167d6ff39cc815eccb2ced0c76560aaa9ae29f955160a5daedbd1e0",
             "locator": {
               "kind": "file"
             },
@@ -4292,8 +4292,8 @@
         },
         {
           "anchor": {
-            "blob": "09e43b7371f6f853df718d3d78db5f01e9122993",
-            "content": "sha256:b05e8ecf606e18cb662317956bb9807c313282661bd171f3d699a1dd11160ef2",
+            "blob": "86ac05ed97a7b3f5f9cf7235f509b8688b547205",
+            "content": "sha256:c151cc935167d6ff39cc815eccb2ced0c76560aaa9ae29f955160a5daedbd1e0",
             "locator": {
               "kind": "file"
             },
@@ -5009,12 +5009,53 @@
         },
         {
           "anchor": {
-            "blob": "09e43b7371f6f853df718d3d78db5f01e9122993",
-            "content": "sha256:b05e8ecf606e18cb662317956bb9807c313282661bd171f3d699a1dd11160ef2",
+            "blob": "86ac05ed97a7b3f5f9cf7235f509b8688b547205",
+            "content": "sha256:c151cc935167d6ff39cc815eccb2ced0c76560aaa9ae29f955160a5daedbd1e0",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/cli/__main__.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "454": {
+      "note": "`cli/verification.py` (`add_arguments`, `run`) is registered via `cli/__main__.py._register_knowledge_commands` to expose `agents-remember verification {readiness, manifest, bootstrap, check}` backed by `package_data/verification/toolchain_manifest.json`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "16d06b80c5323b211fc25e3ba0eca9c41ff5c445",
+            "content": "sha256:92f26f7fc5833e82027d2a22ec34171b2da55d98a58a0b226e30107d2eb2e42d",
+            "locator": {
+              "kind": "symbol",
+              "name": "add_arguments"
+            },
+            "path": "mcp/src/agents_remember/cli/verification.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16d06b80c5323b211fc25e3ba0eca9c41ff5c445",
+            "content": "sha256:626067b76ddf8f5d7a1f01b2b1b70640eefdf1228f3506bec0ad55ac4728ead1",
+            "locator": {
+              "end": 133,
+              "kind": "line_range",
+              "start": 45
+            },
+            "path": "mcp/src/agents_remember/cli/verification.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fbaf1e212028bd1027caa5775d870484bb581548",
+            "content": "sha256:c33b0960a74a19927bdbd734f270b2358dff7712ba4384cc30e970ed689eedff",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/verification/toolchain_manifest.json"
           },
           "kind": "code"
         }

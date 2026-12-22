@@ -38,6 +38,23 @@
     {
       "anchor": {
         "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+        "content": "sha256:10d8adcd08bda2d93f0385994ecfd8a6b63334305c97806a9294b259616daee1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_checkout_has_no_finding"
+        }
+      },
+      "facet": "Verifies updated runtime-layout.md and dependency-policy.md pass check-public-docs with zero findings.",
+      "id": "PRF-6B4003",
+      "invariant": "INV-NSE31F",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.3-commands-and-docs",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
         "content": "sha256:c1dfb66168f5529b56a26cac7a50b6c84eb10021d445bf11fd0f0a3a98630508",
         "locator": {
           "kind": "symbol",

@@ -183,12 +183,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:f2b7b92d5c7180b892f55df7729709b02ac154a1a580eb8d113ac18395eabeed",
             "locator": {
-              "end": 93,
+              "end": 94,
               "kind": "line_range",
-              "start": 76
+              "start": 77
             },
             "path": "mcp/src/agents_remember/install/runtime.py"
           },

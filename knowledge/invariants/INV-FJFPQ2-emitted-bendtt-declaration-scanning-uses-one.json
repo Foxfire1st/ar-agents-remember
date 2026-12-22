@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Guarded by injective round-trip, strict-LF, digest-stability, and opaque/duplicate/empty rejection tests and enforces the family's zero-AST-parser boundary."
+  },
+  "applicability": "All emitted .bendtt text scanned by scan_emitted_headers to populate FormalRunEvidence.checkedDeclarations.",
+  "conditions": [
+    "Normalizes CRLF/CR to LF and splits strictly on LF (never str.splitlines()), matching unindented non-# headers with the single _EMITTED_HEADER_RE regex and zero custom Bend2 or Lean AST parsers.",
+    "Rejects opaque stubs, duplicate emitted or decoded names, malformed unindented headers, and empty outputs; decodes names via injective bendtt_name/decode_bendtt_name and hashes signatures through formal_declaration_digest."
+  ],
+  "exclusions": [
+    "Indented proof bodies and # comment lines, which are ignored so proof-body refactors preserve declarationDigest."
+  ],
+  "id": "INV-FJFPQ2",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest mcp/tests/test_fv3_r03_verification_runner.py + real Bend2 emitted header decode (helper_3a_id__nat -> helper:id_nat) on clean-copy tree 3f4013543046f58fb520e4297108335486566483"
+      ],
+      "path": "261222-fv3-l3-curator-handoff"
+    },
+    "handoffEntry": "FV3-R03@v1 §2.2.4-header-scan",
+    "leaf": "261222-FV3-L3",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Emitted .bendtt declaration scanning uses one line-header regex without custom Bend2 or Lean AST parsers, splits strictly on LF after normalizing CRLF and CR, rejects opaque stubs and duplicate headers, applies Bend2's injective bendtt_name mapping, and computes declarationDigest through formal_declaration_digest.",
+  "supersedes": [],
+  "title": "Single-regex emitted BendTT header scan with zero custom AST parsers",
+  "writer": {
+    "at": "2026-12-22T20:58:47+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8003-261222000001",
+    "task": "261222-FV3"
+  }
+}

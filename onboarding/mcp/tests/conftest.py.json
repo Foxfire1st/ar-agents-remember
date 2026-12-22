@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+        "blob": "181789e2831b88f63ca6907b28870a56248e7153",
         "content": "sha256:9392681c953bac42fb44df39ae54c2d270371e4c328bd0e11e72a82af6da35ce",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+        "blob": "181789e2831b88f63ca6907b28870a56248e7153",
         "content": "sha256:4b6630a829f00cbb2d79a4f1bc91f9eb2e61a56a77f4d933ecca34d89a3f6b9e",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+        "blob": "181789e2831b88f63ca6907b28870a56248e7153",
         "content": "sha256:ee6f124a8665b090980a38b3f49843e9c37801611b7796d966354ab4af3e7119",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+        "blob": "181789e2831b88f63ca6907b28870a56248e7153",
         "content": "sha256:35e7bfcccbd13acb41a5a0e20411fa30d33a1be6e48f139eb3b2444702f31788",
         "locator": {
           "end": 57,
@@ -76,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+        "blob": "181789e2831b88f63ca6907b28870a56248e7153",
         "content": "sha256:1f78339b267dbf512433fc26e76bff3fb8440b7fbf624613bc473f67f87aaac5",
         "locator": {
           "kind": "symbol",
@@ -94,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+        "blob": "181789e2831b88f63ca6907b28870a56248e7153",
         "content": "sha256:768050c6c8a24d732cfd082b924de6d7c3d96a4f34448d9af26a57f5cf809123",
         "locator": {
           "kind": "symbol",
@@ -112,8 +112,8 @@
     },
     {
       "anchor": {
-        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
-        "content": "sha256:d114e302f55a5db6ac6c771a66752afd5e57d2f97517016636c7fe3179fac673",
+        "blob": "181789e2831b88f63ca6907b28870a56248e7153",
+        "content": "sha256:b3b1b0d9ca962a66682322b655f0662955e6b460b1b89a25e2c96fe92048706e",
         "locator": {
           "kind": "file"
         }
@@ -129,8 +129,8 @@
     },
     {
       "anchor": {
-        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
-        "content": "sha256:4bb8964a6358c7b79f7a90de9993444f1f71565c51c227c9f492d2636be0d94b",
+        "blob": "181789e2831b88f63ca6907b28870a56248e7153",
+        "content": "sha256:a33681c5e3174c39d68bc6596e20e6ff89d57be683b74eb6a4f24a562a80b187",
         "locator": {
           "kind": "symbol",
           "name": "_strip_inherited_service_inputs"
@@ -147,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+        "blob": "181789e2831b88f63ca6907b28870a56248e7153",
         "content": "sha256:99469b50542a8925d77a5c8fa5db018ef021fcd6ca7c78de086f498b252fddbb",
         "locator": {
           "kind": "symbol",
@@ -165,7 +165,7 @@
     },
     {
       "anchor": {
-        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+        "blob": "181789e2831b88f63ca6907b28870a56248e7153",
         "content": "sha256:7716b0fc6f4492586181089d9da952259b1b4a1e6e0d7c8925f4f1b4ea477114",
         "locator": {
           "kind": "symbol",
@@ -183,7 +183,7 @@
     },
     {
       "anchor": {
-        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+        "blob": "181789e2831b88f63ca6907b28870a56248e7153",
         "content": "sha256:c7d8f4406fe2def04179681a7b2c0b664152b3997d29df933bea8e870028838c",
         "locator": {
           "kind": "symbol",
@@ -206,7 +206,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:2729620b8d53ef465294050c5f2e38382ba11614eaa743e3243a0a4c5a399262",
             "locator": {
               "kind": "symbol",
@@ -222,7 +222,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:2a2b5e86e74073160c61db344a3d6b0f2454bc3d75b3c4a3b47bf58000aeb26a",
             "locator": {
               "kind": "symbol",
@@ -238,7 +238,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:7716b0fc6f4492586181089d9da952259b1b4a1e6e0d7c8925f4f1b4ea477114",
             "locator": {
               "kind": "symbol",
@@ -271,7 +271,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:7716b0fc6f4492586181089d9da952259b1b4a1e6e0d7c8925f4f1b4ea477114",
             "locator": {
               "kind": "symbol",
@@ -287,7 +287,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:ae9093134d130c34a20652295246a8e21d03f68ed038e18dbad4769c68c37f9c",
             "locator": {
               "kind": "symbol",
@@ -303,7 +303,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:4b6630a829f00cbb2d79a4f1bc91f9eb2e61a56a77f4d933ecca34d89a3f6b9e",
             "locator": {
               "kind": "symbol",
@@ -315,14 +315,14 @@
       ]
     },
     "18": {
-      "note": "Inherited tmux launcher variables are scrubbed from the test environment.\n\nAnchor: \"TMUX_PANE\"",
+      "note": "Inherited tmux launcher variables and `AR_VERIFICATION_CACHE` are scrubbed from the test environment.\n\nAnchor: \"TMUX_PANE\"",
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
-            "content": "sha256:4bb8964a6358c7b79f7a90de9993444f1f71565c51c227c9f492d2636be0d94b",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
+            "content": "sha256:a33681c5e3174c39d68bc6596e20e6ff89d57be683b74eb6a4f24a562a80b187",
             "locator": {
-              "end": 128,
+              "end": 129,
               "kind": "line_range",
               "start": 102
             }
@@ -336,7 +336,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:dfabba512af7646f9d773a90070b856af5e42bc9ca7e18086ff0d8779bc7e0a6",
             "locator": {
               "kind": "symbol",
@@ -347,12 +347,12 @@
         },
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:391cc45c96b7bb40508304b19bb04bb2d83d754495553bf7bad0b91a75381362",
             "locator": {
-              "end": 383,
+              "end": 384,
               "kind": "line_range",
-              "start": 351
+              "start": 352
             }
           },
           "kind": "test"
@@ -364,7 +364,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:c7d8f4406fe2def04179681a7b2c0b664152b3997d29df933bea8e870028838c",
             "locator": {
               "kind": "symbol",
@@ -380,12 +380,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:708eaa66fe096f688ed9fc5a9d65c2668880443e6308491fbe232d419bf522a0",
             "locator": {
-              "end": 215,
+              "end": 216,
               "kind": "line_range",
-              "start": 158
+              "start": 159
             }
           },
           "kind": "test"
@@ -397,7 +397,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:c7d8f4406fe2def04179681a7b2c0b664152b3997d29df933bea8e870028838c",
             "locator": {
               "kind": "symbol",
@@ -413,7 +413,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:7171243a6f2ffe461142bb7aa1384a6d7b4f1fac76d551b8dd9b7086496eed1e",
             "locator": {
               "kind": "symbol",
@@ -429,7 +429,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:f6cfa9c9114bb478696ea6932cf4cc88bd4f0ab3ab9a872d03ec0f6d0c2f4b3b",
             "locator": {
               "kind": "symbol",
@@ -445,7 +445,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:c5fd6518a2d5c334ecfc5e958e96bcde80ed2de7f5faca4a6c7538b5a3f98184",
             "locator": {
               "kind": "symbol",
@@ -461,7 +461,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:481fdab23f82ab9d11b96075a52668351ba4183e9b0124f8b6983da051ee5460",
             "locator": {
               "kind": "symbol",
@@ -477,12 +477,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:4b6630a829f00cbb2d79a4f1bc91f9eb2e61a56a77f4d933ecca34d89a3f6b9e",
             "locator": {
-              "end": 412,
+              "end": 413,
               "kind": "line_range",
-              "start": 399
+              "start": 400
             }
           },
           "kind": "test"
@@ -494,7 +494,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:1ec101db41c1ed8275c9f7d87ff545f27c3d845711c5fe2d43e5dd8dbfbeb08c",
             "locator": {
               "end": 60,
@@ -507,12 +507,12 @@
       ]
     },
     "9": {
-      "note": "The removal of inherited opt-ins and credentials, including the live-host opt-in `AR_LIVE_PASEO_HOST`, by one function over any mutable mapping, applied to the process environment at import.",
+      "note": "The removal of inherited opt-ins, credentials, and `AR_VERIFICATION_CACHE`, including the live-host opt-in `AR_LIVE_PASEO_HOST`, by one function over any mutable mapping, applied to the process environment at import.",
       "targets": [
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
-            "content": "sha256:4bb8964a6358c7b79f7a90de9993444f1f71565c51c227c9f492d2636be0d94b",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
+            "content": "sha256:a33681c5e3174c39d68bc6596e20e6ff89d57be683b74eb6a4f24a562a80b187",
             "locator": {
               "kind": "symbol",
               "name": "_strip_inherited_service_inputs"

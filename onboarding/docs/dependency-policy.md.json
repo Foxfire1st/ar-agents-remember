@@ -3,8 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2097b0f3ada48e7250a4f29e07d95df5f20f1642",
-        "content": "sha256:19cc92333ba57042e0eacee240e9a3896c9a3a8f68203286af1147a8be89585b",
+        "blob": "8a893b290c9deda169703d4346dd9b3da58f0a6d",
+        "content": "sha256:209f7fb30cded62de2ab179ba81ba43bfaa8f57e9978c3eb69f937ee2ac668ca",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-63DGXJ",
+      "invariant": "INV-NSE31F",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.3-commands-and-docs",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Documents the pinned offline verification toolchain manifest exception in package_data/verification/toolchain_manifest.json.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "8a893b290c9deda169703d4346dd9b3da58f0a6d",
+        "content": "sha256:d574b10051b93c69f9731911dd1646da52d37f84cc94d3547f38a498eb14a7ac",
         "locator": {
           "end": 104,
           "kind": "line_range",
@@ -22,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "2097b0f3ada48e7250a4f29e07d95df5f20f1642",
-        "content": "sha256:1921744ca8536345510c9ffdc95b8fc593de9c7b2b3a4aa50e62927c8fcb8d48",
+        "blob": "8a893b290c9deda169703d4346dd9b3da58f0a6d",
+        "content": "sha256:209f7fb30cded62de2ab179ba81ba43bfaa8f57e9978c3eb69f937ee2ac668ca",
         "locator": {
           "kind": "file"
         }
@@ -39,8 +56,8 @@
     },
     {
       "anchor": {
-        "blob": "2097b0f3ada48e7250a4f29e07d95df5f20f1642",
-        "content": "sha256:80ce2d8e79991886721333f5c603feac730c7fa5aabf9ede9859f7f2b8e2c443",
+        "blob": "8a893b290c9deda169703d4346dd9b3da58f0a6d",
+        "content": "sha256:0af9a72921dccb3231ea7467996b679092691e18d9f9133f493eb3089c212e53",
         "locator": {
           "end": 74,
           "kind": "line_range",

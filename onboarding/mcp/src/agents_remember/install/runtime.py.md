@@ -9,6 +9,7 @@ The current source facts below are the operative account. Original paragraphs, e
 - Every accepted install removes the retired coordinator startup files `AGENTS.md`, `system/AGENTS.md` and `tasks/AGENTS.md`, selected experiment or not, and writes none of them.
 - The `runtime_install` result carries `mcpSettings`: the one-time copy of the workspace's `.claude/mcp/agents-remember-settings.json` to the user's MCP settings file (`install/mcp_settings.py`), reported as `copied`, `would-copy`, `already-present`, `no-source`, `permission` or `refused`.
 - `install_runtime_from_config` also provisions the managed memory-repository `pre-push` hook (`kernel.memory_init.provision_memory_pre_push_hook`) for each configured repository whose external `memory_root/.git` exists, reporting per-repository outcomes under `memoryPrePushHooks` when non-empty.
+- `install_runtime_from_config` includes a compact read-only `verificationReady` summary (`{ready, status, resolutionId}`) directly via `_verification_readiness_summary()` calling `memory_quality.verification.check_readiness().to_compact_summary()` without creating a separate `install/verification.py` wrapper, downloading anything, or writing to disk.
 - The explicit upgrade copies the complete settings bytes and metadata to an exclusively created user file before removing the old file. R137 then closes file permissions to0444 and its folder to0555; permission bits are deliberately normalized, not preserved unchanged. Closure OSError leaves the completed move and a permissionsNote/protection report. Dry-run performs no transfer or closure. This read does not run an upgrade or edit the user file.
 
 - Every accepted install removes the three retired coordinator startup files. [19]
@@ -29,7 +30,7 @@ The current source facts below are the operative account. Original paragraphs, e
 
 - Source comparison: `mcp/src/agents_remember/install/runtime.py:244-288` (`upgrade_user_settings`).
 - Source comparison: `mcp/src/agents_remember/install/runtime.py:591-668` (`_install_assets` / `_install_runtime`).
-- Source comparison: `mcp/src/agents_remember/install/runtime.py:671-746` (`install_runtime_from_config`).
+- Source comparison: `mcp/src/agents_remember/install/runtime.py:678-754` (`install_runtime_from_config`).
 
 Source inspection supplies no new test, native-host, whole-build, landing or memory acceptance. Retained internal services and historical fixtures do not re-advertise deleted MCP tools. Numbered references retain historical custody and may include disclosed inherited stale targets; currentness or proof truth is not inferred from them.
 
@@ -238,3 +239,5 @@ fields the entry point reads cannot drift apart.
 - The MCP application entry point forwards one typed request to the installer. [1]
 - The application entry that composes the host step onto the lower service result. [11]
 - The application entry adds the dashboard ensure and the running-server inventory to the install result. Anchor: `server_inventory(config)` [21]
+
+- `_verification_readiness_summary` computes the compact read-only `verificationReady` summary surfaced in `install_runtime_from_config` without downloading or creating cache directories. [22]

@@ -1055,6 +1055,9 @@
     "file:mcp/src/agents_remember/cli/upgrade_user_settings.py": [
       "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json"
     ],
+    "file:mcp/src/agents_remember/cli/verification.py": [
+      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json"
+    ],
     "file:mcp/src/agents_remember/cli/verify_master_push.py": [
       "knowledge/dependents/DPD-6ZHCCN-docs-design-python-test-evidence-md.json"
     ],
@@ -1587,6 +1590,12 @@
     "file:mcp/src/agents_remember/memory_quality/style/citations/test_cases.py": [
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json"
     ],
+    "file:mcp/src/agents_remember/memory_quality/verification/bootstrap.py": [
+      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json"
+    ],
+    "file:mcp/src/agents_remember/memory_quality/verification/manifest.py": [
+      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json"
+    ],
     "file:mcp/src/agents_remember/models/build_currentness.py": [
       "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
       "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
@@ -1850,6 +1859,9 @@
     ],
     "file:mcp/src/agents_remember/package_data/paseo_plugin/server/turn_log.ts": [
       "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json"
+    ],
+    "file:mcp/src/agents_remember/package_data/verification/toolchain_manifest.json": [
+      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json"
     ],
     "file:mcp/src/agents_remember/serving/_app_lifespan.py": [
       "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json"

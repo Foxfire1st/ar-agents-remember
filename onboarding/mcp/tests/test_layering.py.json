@@ -1,6 +1,24 @@
 {
   "path": "mcp/tests/test_layering.py",
-  "proves": [],
+  "proves": [
+    {
+      "anchor": {
+        "blob": "23b0782366b995fd3bfd4e6bf0d6cba8823b7190",
+        "content": "sha256:8634c8f5df1c9b416ed5622d65e3842802bc40169ba0bdab0ad630a90a36c137",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_clean_tree_passes"
+        }
+      },
+      "facet": "Verifies verification modules introduce zero rank violations or layers.toml exceptions.",
+      "id": "PRF-F0YMVK",
+      "invariant": "INV-AF465E",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.1-cli-and-application",
+        "leaf": "261222-FV3-L3"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {

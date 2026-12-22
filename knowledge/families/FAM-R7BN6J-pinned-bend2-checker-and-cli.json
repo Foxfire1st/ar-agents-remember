@@ -1,0 +1,55 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "Offline manifest pinning, local receipt-checked compilation, isolated 2-subprocess checking with single-regex header scanning, CLI/install exposure, and command-budget compliance jointly guarantee reproducible fail-closed formal proof execution on linux-x64, which no individual invariant guarantees alone."
+  },
+  "guarantee": "Agents Remember ships an offline importlib.resources manifest pinning Bend2 v2.0.41 and Lean v4.34.0 for linux-x64 with no hardcoded cross-linker kernel digest, bootstraps and compiles bendtt.lean locally under an exclusive flock with smoke and false-control verification recorded in tamper-checked install-receipt.json, executes isolated read-only 2-subprocess checks with targeted negative-control rejection and single-regex emitted header scanning without custom AST parsers, and exposes verification subcommands, a compact read-only runtime_install readiness hook, and budget-compliant commands.md documentation without layers.toml exceptions.",
+  "id": "FAM-R7BN6J",
+  "members": [
+    "INV-RWDM6W",
+    "INV-TFNN71",
+    "INV-E989ZH",
+    "INV-4KH8C5",
+    "INV-VKVXRA",
+    "INV-FJFPQ2",
+    "INV-AF465E",
+    "INV-NZYC8F",
+    "INV-NSE31F"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261222-fv3-l3-curator-handoff"
+    },
+    "handoffEntry": "fam-pinned-bend2-checker",
+    "leaf": "261222-FV3-L3",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "routes": [
+    "docs",
+    "mcp/src/agents_remember/application",
+    "mcp/src/agents_remember/cli",
+    "mcp/src/agents_remember/install",
+    "mcp/src/agents_remember/memory_quality/verification",
+    "mcp/src/agents_remember/models/tools",
+    "mcp/src/agents_remember/models/verification",
+    "mcp/src/agents_remember/package_data/verification",
+    "mcp/test_support/agents_remember_test_support/testing",
+    "skills/l-01-agent-lifecycles/reference/knowledge"
+  ],
+  "schema": "ar-family/v1",
+  "title": "Pinned Bend2 + Lean bendtt verification checker, bootstrap, and CLI",
+  "writer": {
+    "at": "2026-12-22T20:58:47+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8003-261222000001",
+    "task": "261222-FV3"
+  }
+}

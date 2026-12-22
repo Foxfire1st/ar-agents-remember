@@ -130,12 +130,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "09e43b7371f6f853df718d3d78db5f01e9122993",
+            "blob": "86ac05ed97a7b3f5f9cf7235f509b8688b547205",
             "content": "sha256:2808210ac1923f37f17837a1fd0172c7f133f9b08b8d710540b8bd0375f6c1a8",
             "locator": {
-              "end": 166,
+              "end": 167,
               "kind": "line_range",
-              "start": 161
+              "start": 162
             },
             "path": "mcp/src/agents_remember/cli/__main__.py"
           },

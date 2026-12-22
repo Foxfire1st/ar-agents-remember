@@ -42,6 +42,8 @@ Memory-tree reads carry their selected tree/index, completeness and bounded cont
 
 `models/knowledge_files/` defines `DeferralCondition`, `DependentDeferral`, `DependentRecord.deferrals` (omitted when empty), `DEFERRAL_PREFIXES` (`DFR-`), `deferrals` canonical sorting in `IDENTIFIED_ENTRY_KEYS`, and DPD-only `RecordRow` deferral dispositions (`deferred`, `re_deferred`, `deferral_lifted`) plus `deferralIds`.
 
+`models/verification/` defines the frozen `extra="forbid"` offline toolchain manifest (`ToolchainManifest`, `BendToolchainPin`, `LeanToolchainPin`, `SmokeVerificationPin`), local install receipt (`InstallReceipt`), canonical `formal_source_closure_sha256`, and readiness/bootstrap/check/negative-control result models (`ReadinessReport` with three-key `to_compact_summary()` for `runtime_install`, `BootstrapReport`, `VerificationCheckResult`, `NegativeControlOutcome`).
+
 ## Construction And Ownership
 
 DirectExecutionGrant is external task-local authority; observer directGrant is display-only. Direct response adds candidateTree/candidatePaths/codeCommitMessage facts, and lifecycle direct input carries exact canonical leaf plus prospective codeBefore. No task-document flag or anticipated commit hash is introduced.
@@ -641,6 +643,7 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 - `compact_tool_schema` returns a lossless, deep-copied MCP tool JSON Schema that strips only schema-level `title`, redundant `default: null`, and immediate top-level `$defs` model descriptions while preserving literal property names and all wire constraints. [343]
 
 - Shaped bounds, final rows, interim ownership and exceptions each participate in bound resolution. [298]
+- `models/verification/` declares frozen extra-forbidding manifest, receipt, closure-digest, and readiness/bootstrap/check result models. [354]
 - The public roster declares 44 tool names; SHAPED_TOOL_BOUNDS includes worktree_sync at 550 tokens, role_start at 600, and direct_execution_grant at 150. [315]
 
 - `core.py` declares the closed serving-way names, the four running-server role constants and the strict serving-way payload. [347]

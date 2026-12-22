@@ -3,12 +3,29 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+        "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
+        "content": "sha256:b024d278f44a9c50aa7a84861349e09314f46d38af9e96871bfe7f910b3e647f",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-2CPRGK",
+      "invariant": "INV-NSE31F",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.3-commands-and-docs",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Documents only verification check for agents while trimming redundant prose to 2717 words (33 words below the 2750-word delivery ceiling).",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
         "content": "sha256:76cff30584bfa738d4420a7990db3973b6b6396afec98358cd09c4ad38ed1510",
         "locator": {
-          "end": 80,
+          "end": 81,
           "kind": "line_range",
-          "start": 80
+          "start": 81
         }
       },
       "id": "RLZ-59FG0Y",
@@ -22,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+        "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
         "content": "sha256:bb44bf43a448c2aa01568d1fcfba52052aeaa0d64c23517434e0c2ace4dfea2d",
         "locator": {
           "end": 36,
@@ -41,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+        "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
         "content": "sha256:2545f4afd1342b36e468538939400a02c0aeef5e5be04014fecd045af0c38c03",
         "locator": {
           "end": 17,
@@ -60,12 +77,12 @@
     },
     {
       "anchor": {
-        "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+        "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
         "content": "sha256:3588289e4f62a9f22d76c4fb72ba738526f8e6616745d0fef25808c7c438075a",
         "locator": {
-          "end": 82,
+          "end": 83,
           "kind": "line_range",
-          "start": 82
+          "start": 83
         }
       },
       "id": "RLZ-D7DJK9",
@@ -79,7 +96,7 @@
     },
     {
       "anchor": {
-        "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+        "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
         "content": "sha256:45b505b53a32ee5530ce71b2bf039267248b23cec2475eedb89547c0b38a258c",
         "locator": {
           "end": 34,
@@ -98,12 +115,12 @@
     },
     {
       "anchor": {
-        "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+        "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
         "content": "sha256:3d7818a51e905a12026b489b3527c55c9a796aa6ac3ed764144c5b3c34210cfc",
         "locator": {
-          "end": 66,
+          "end": 67,
           "kind": "line_range",
-          "start": 59
+          "start": 60
         }
       },
       "id": "RLZ-MXJ1QP",
@@ -117,12 +134,12 @@
     },
     {
       "anchor": {
-        "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+        "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
         "content": "sha256:76cff30584bfa738d4420a7990db3973b6b6396afec98358cd09c4ad38ed1510",
         "locator": {
-          "end": 80,
+          "end": 81,
           "kind": "line_range",
-          "start": 80
+          "start": 81
         }
       },
       "id": "RLZ-YK10GS",
@@ -141,8 +158,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "554f9de2627738dc37e648392498dd6670ab69de",
-            "content": "sha256:d05f6d65122c2249237e5fc674daae70b3c4f338dff54402944185304925982f",
+            "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
+            "content": "sha256:826e1cf3157b2e0f3b297eb8193b8415177892eb960def4bb7c7c8fe6c1db2c2",
             "locator": {
               "end": 17,
               "kind": "line_range",
@@ -154,14 +171,14 @@
       ]
     },
     "2": {
-      "note": "The public CLI tables give each subcommand's effect, caller and example (including `knowledge-worklist` over `B`/`C` and `K_B`/`K_C`, captured objects/cache, `--contract` persistence unless `--no-persist`, `--bundle-dir` fixed `curation-bundle.{json,md}`, `curate`, `memory-briefs`, and `provider-limits`), and name the internal dispatcher branch.\n\nAnchor: \"Choose a public command-line subcommand\"",
+      "note": "The public CLI tables give each subcommand's effect, caller and example (including `knowledge-worklist` over `B`/`C` and `K_B`/`K_C`, captured objects/cache, `--contract` persistence unless `--no-persist`, `--bundle-dir` fixed `curation-bundle.{json,md}`, `curate`, `memory-briefs`, `verification check`, and `provider-limits`), and name the internal dispatcher branch.",
       "targets": [
         {
           "anchor": {
-            "blob": "554f9de2627738dc37e648392498dd6670ab69de",
-            "content": "sha256:4d6cf3f962f7e0977605c7efa1958b25333d435d8e11cedcaf07b2d4194a43d5",
+            "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
+            "content": "sha256:dec393e4e5c5aeca5f5df67027b0b933a5fce2b3899e8137e946f460c03ae203",
             "locator": {
-              "end": 57,
+              "end": 58,
               "kind": "line_range",
               "start": 19
             }
@@ -175,12 +192,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+            "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
             "content": "sha256:dfaf8fe70ce43adc387e9956dd79c934b84cb6fdc4820a9432a81b90369b9438",
             "locator": {
-              "end": 94,
+              "end": 95,
               "kind": "line_range",
-              "start": 59
+              "start": 60
             }
           },
           "kind": "code"
@@ -192,12 +209,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+            "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
             "content": "sha256:e8bb51b4344bd4907dee10a451655eb5bcd517153e4323d3f606650da2e4111b",
             "locator": {
-              "end": 100,
+              "end": 101,
               "kind": "line_range",
-              "start": 96
+              "start": 97
             }
           },
           "kind": "code"
@@ -209,12 +226,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+            "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
             "content": "sha256:3ae3fdbcd27f3fe30663c279dd63b0b5a97c0d79f52c2324bc62cd803e063ef0",
             "locator": {
-              "end": 129,
+              "end": 130,
               "kind": "line_range",
-              "start": 102
+              "start": 103
             }
           },
           "kind": "code"
@@ -226,12 +243,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "554f9de2627738dc37e648392498dd6670ab69de",
+            "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
             "content": "sha256:2e3205e5c7c758ecb4aaae3e66cbbe544da52cfece19a57cbc6d73224f3cf892",
             "locator": {
-              "end": 137,
+              "end": 138,
               "kind": "line_range",
-              "start": 131
+              "start": 132
             }
           },
           "kind": "code"
@@ -243,8 +260,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "554f9de2627738dc37e648392498dd6670ab69de",
-            "content": "sha256:826f61f9e727b26b487c043e58db5c1e5b8ab45dffd2812f51f279ddba0132b6",
+            "blob": "9d1cdc40f82c06ef5a1473745cc7f5ec38367835",
+            "content": "sha256:b024d278f44a9c50aa7a84861349e09314f46d38af9e96871bfe7f910b3e647f",
             "locator": {
               "kind": "file"
             }

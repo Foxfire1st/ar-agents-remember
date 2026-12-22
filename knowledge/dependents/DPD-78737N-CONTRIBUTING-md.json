@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "acb3c10145e47594db4a8391e05b3c3a07f42133",
-    "commit": "a9a18146936d327e9b18784b312da77edc5c4ed4",
+    "codeTree": "3f4013543046f58fb520e4297108335486566483",
+    "commit": "a6a76c2a30800abc307427acf52f4e4b61cd9ef9",
     "role": "curator",
-    "statement": "Adding two FV3-R02 unit-regression test modules to test-evidence-lanes.toml leaves all lane definitions, budgets, and commands in CONTRIBUTING.md accurate.",
-    "task": "261222-FV3-L2",
+    "statement": "CONTRIBUTING.md remains accurate after conftest.py added AR_VERIFICATION_CACHE scrubbing and test-evidence-lanes.toml registered the two FV3-R03 verification unit-regression suites.",
+    "task": "261222-FV3-L3",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 74,
+  "revision": 75,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -51,12 +51,12 @@
       "path": ".githooks/_gate.sh"
     },
     {
-      "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+      "blob": "181789e2831b88f63ca6907b28870a56248e7153",
       "kind": "file",
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "bd2771928b65cdc0bdc7c7b1078631655954f4d2",
+      "blob": "5cea331da1af0e6a7ef9308a54410d5e2f443d1f",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T18:33:43+01:00",
+    "at": "2026-12-22T20:58:47+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L2",
+    "leaf": "261222-FV3-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8002-261222000001",
+    "seat": "26122201-f300-4300-8003-261222000001",
     "task": "261222-FV3"
   }
 }

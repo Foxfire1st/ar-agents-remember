@@ -342,7 +342,7 @@
         },
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:2c974185c97c32e3a03ecb066ade1806a9f10f0ec48a1a395edc602a9457ea6f",
             "locator": {
               "end": 20,
@@ -396,12 +396,12 @@
         },
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:cdb54e0ac5059b2ef23570765fb083db3535872b1f04eae495834182b6a9be36",
             "locator": {
-              "end": 266,
+              "end": 267,
               "kind": "line_range",
-              "start": 252
+              "start": 253
             },
             "path": "mcp/tests/conftest.py"
           },

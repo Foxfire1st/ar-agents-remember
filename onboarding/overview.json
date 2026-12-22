@@ -477,8 +477,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "09e43b7371f6f853df718d3d78db5f01e9122993",
-            "content": "sha256:b05e8ecf606e18cb662317956bb9807c313282661bd171f3d699a1dd11160ef2",
+            "blob": "86ac05ed97a7b3f5f9cf7235f509b8688b547205",
+            "content": "sha256:c151cc935167d6ff39cc815eccb2ced0c76560aaa9ae29f955160a5daedbd1e0",
             "locator": {
               "kind": "file"
             },
@@ -1266,7 +1266,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bf44e51bd85a2ec280ae59036e62c87d64d19263",
+            "blob": "8ee064d8a505ca9cb1da6fcac1060b9f6d3f3897",
             "content": "sha256:bbfd1937021076d96de292d1b156ca0ecfcc2ad34b7afac7ab45dbb9ed15bd80",
             "locator": {
               "end": 134,
@@ -2012,7 +2012,7 @@
       ]
     },
     "314": {
-      "note": "Knowledge authoring is in memory; evidence and working files are outside it, with report/task and scratch custody separated. Runtime install records leftover stores of removed parts under removedPartStores and deletes none of them.\n\nAnchor: `removedPartStores`",
+      "note": "Knowledge authoring is in memory; evidence and working files are outside it, with report/task and scratch custody separated. Runtime install records leftover stores of removed parts under removedPartStores and deletes none of them.",
       "targets": [
         {
           "anchor": {
@@ -2027,8 +2027,8 @@
         },
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
-            "content": "sha256:eccb5607486ef138e5c3011e7149082f6c511d19fc05c3a8994e58706114904a",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+            "content": "sha256:be101a1f4b034315c6561d661bc18571789228ebc3e396b8b87d1d022515932b",
             "locator": {
               "kind": "file"
             },
@@ -4941,8 +4941,8 @@
         },
         {
           "anchor": {
-            "blob": "d28b9de3dac56913009e02e0f61711b0ec708af1",
-            "content": "sha256:772e7dceab27e24cb461482b391ada7178465687e950783e3a15bda384fc6460",
+            "blob": "1211bc233dd260df46048c71a78f812150e63a24",
+            "content": "sha256:7607610dd5b769c6a078ffa3274db93aabf295595208da62af159312300667f6",
             "locator": {
               "kind": "file"
             },
@@ -5486,7 +5486,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "17cdf340ee66cdd49834beb352cc6d9c3098bf2b",
+            "blob": "d83a546a51bc4496a2da4c3eaeef7c398a85b3d3",
             "content": "sha256:d67e21d7649904d6c2f9d967b13b6b58bb329e812fb724568dc964eb40feee53",
             "locator": {
               "end": 134,

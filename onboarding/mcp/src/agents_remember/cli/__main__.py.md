@@ -10,7 +10,7 @@
 that dispatches subcommands. Its subcommands include `dashboard`, `memory-citations`,
 `memory-backfill`, `memory-briefs`, `handoff-check`, `knowledge-ingest`, `knowledge-bootstrap`, `knowledge-format`,
 `knowledge-convert`, `knowledge-convert-states`, `knowledge-validate`, `knowledge-index`, `knowledge-worklist`, `knowledge-routes`,
-`knowledge-census`, `knowledge-copies`, `curate`, `languages`, `explainer-browser`, `tool-log-stats` (MIK-R108 rule 8), `paseo`, `provider-limits`, `upgrade-user-settings` and `removed-stores` — and
+`knowledge-census`, `knowledge-copies`, `curate`, `languages`, `explainer-browser`, `verification`, `tool-log-stats` (MIK-R108 rule 8), `paseo`, `provider-limits`, `upgrade-user-settings` and `removed-stores` — and
 further CLI adapters slot in as subparsers. Backed by the
 `agents-remember = agents_remember.cli.__main__:main` console script.
 
@@ -34,8 +34,9 @@ each subparser through its adapter's own `add_arguments`. Finite commands dispat
 `knowledge_census.add_arguments`/`knowledge_census.run`,
 `knowledge_copies.add_arguments`/`knowledge_copies.run`,
 `curate.add_arguments`/`curate.run` (registered under `_register_curation_commands` to run one leaf's 4-stage guided curation in-process),
-`languages.add_arguments`/`languages.run` (registered under `_register_memory_commands` to scan repository languages and warm pinned wheels in the external grammar cache),
+`languages.add_arguments`/`languages.run` (registered under `_register_runtime_commands` to scan repository languages and warm pinned wheels in the external grammar cache),
 `explainer_browser.add_arguments`/`explainer_browser.run`,
+`verification.add_arguments`/`verification.run` (registered under `_register_knowledge_commands` for pinned Bend2 + BendTT formal verification manifest, readiness, bootstrap, and check),
 `paseo_runtime.add_arguments`/`paseo_runtime.run`, `provider_limit_hold.add_arguments`/`provider_limit_hold.run` and
 `tool_log_stats.add_arguments`/`tool_log_stats.run`. For public commands, `main(argv=None)`
 parses and dispatches to `args.func(args)`, returning its int exit code. Before that public parser,
@@ -124,7 +125,8 @@ Dispatches internal hidden command `_curate-execution` (`curate_execution.COMMAN
 
 ## Evidence
 
-- The command parser registers text conversion and standing/state conversion separately. [24]
+- The command parser registers text conversion, standing/state conversion, explainer-browser, and verification under `_register_knowledge_commands`. [24]
+
 - The derived-state adapter selects a plan by default and exposes an explicit apply operation. [25]
 
 ### Repo-Internal References
@@ -164,15 +166,11 @@ The original source already registered upgrade-user-settings and its adapter bef
 - **The `knowledge-census` subparser: the migration census’s inventory and report.** [14]
 
 
-- Frozen implementation of `build_parser` supporting the stated file behavior (delegating to four registration helpers: memory, knowledge, curation, and runtime). [16]
+- Implementation of `build_parser` delegating to four registration helpers: memory, knowledge, curation, and runtime. [16]
 
 - The `dashboard` subcommand adapter this dispatches to. [1]
 
-
-- Frozen implementation of `main` supporting the stated file behavior. [17]
-
-
-- The runtime-command registry registers `provider-limits` and `upgrade-user-settings` with their adapters; `handoff-check` is registered separately in the knowledge-command registry, and `curate` is registered under `_register_curation_commands`. [18]
-
-
+- Implementation of `main` dispatching internal commands and the umbrella parser under `definition_scope`. [17]
+- The runtime-command registry registers `provider-limits`, `upgrade-user-settings`, `removed-stores`, and `languages`; `handoff-check` and `verification` are registered under `_register_knowledge_commands`, and `curate` under `_register_curation_commands`. [18]
 - Registers `memory-briefs` under `_register_memory_commands` to refresh derived `briefs/` in a converted external memory checkout. [26]
+- Registers the `verification` subparser under `_register_knowledge_commands` delegating to `verification.add_arguments` and `verification.run`. [27]

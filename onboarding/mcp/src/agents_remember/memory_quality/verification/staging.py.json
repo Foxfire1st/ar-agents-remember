@@ -1,0 +1,180 @@
+{
+  "path": "mcp/src/agents_remember/memory_quality/verification/staging.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "3ffaa4ba585284e28d8c2fe76f1ede115f9aaef1",
+        "content": "sha256:7fdd0c72737735551f2b31b8b635e2976a2ced74fbcefd4d76dfaad80ce11205",
+        "locator": {
+          "kind": "symbol",
+          "name": "allowlisted_subprocess_env"
+        }
+      },
+      "id": "RLZ-4BH6RZ",
+      "invariant": "INV-4KH8C5",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.2-staging-isolation",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Strips ambient secrets from subprocess environments while setting isolated HOME/TMPDIR, BEND_NO_TELEMETRY=1, and LEAN_STACK_SIZE_KB=4194304.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3ffaa4ba585284e28d8c2fe76f1ede115f9aaef1",
+        "content": "sha256:8d5c72de5d8aaa43cd8666079c920643332dd26f3f16f4c7d3f1bbba0a07802d",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_bounded_subprocess"
+        }
+      },
+      "id": "RLZ-E620N3",
+      "invariant": "INV-4KH8C5",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.2-staging-isolation",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Launches each checker subprocess in its own process session and terminates the entire process group via os.killpg (SIGTERM then SIGKILL) on timeout.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3ffaa4ba585284e28d8c2fe76f1ede115f9aaef1",
+        "content": "sha256:98d6657932f9c6870f6e24fbf97bb46c6e271ea955c480b44a8bfbf30c80f64b",
+        "locator": {
+          "kind": "symbol",
+          "name": "isolated_readonly_stage"
+        }
+      },
+      "id": "RLZ-E62VHA",
+      "invariant": "INV-4KH8C5",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.2-staging-isolation",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Copies validated source files into a temporary directory with 0o444 file permissions and 0o555 directory permissions and restores permissions to delete the staging tree in finally.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3ffaa4ba585284e28d8c2fe76f1ede115f9aaef1",
+        "content": "sha256:33a050b8b0c623547aee72f76b771e4d0979f8bd1557f7ae0e0467d11800cf15",
+        "locator": {
+          "kind": "symbol",
+          "name": "load_package_spec"
+        }
+      },
+      "id": "RLZ-YKPTB2",
+      "invariant": "INV-4KH8C5",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.2-staging-isolation",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Loads PPK-*.json, directory, or single-file closures while rejecting symlinks, path escapes, and PPK sourceFiles SHA-256 mismatches.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Constructs the minimal allowlisted subprocess environment with BEND_NO_TELEMETRY=1 and LEAN_STACK_SIZE_KB=4194304.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3ffaa4ba585284e28d8c2fe76f1ede115f9aaef1",
+            "content": "sha256:7fdd0c72737735551f2b31b8b635e2976a2ced74fbcefd4d76dfaad80ce11205",
+            "locator": {
+              "kind": "symbol",
+              "name": "allowlisted_subprocess_env"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3ffaa4ba585284e28d8c2fe76f1ede115f9aaef1",
+            "content": "sha256:484774cc53a09db0197ac178e8015d8c00125bceefeddee71eb2623ed3738f52",
+            "locator": {
+              "end": 61,
+              "kind": "line_range",
+              "start": 50
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Runs each subprocess in a new session and terminates the entire process group via os.killpg (SIGTERM then unconditional SIGKILL) on timeout.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3ffaa4ba585284e28d8c2fe76f1ede115f9aaef1",
+            "content": "sha256:8d5c72de5d8aaa43cd8666079c920643332dd26f3f16f4c7d3f1bbba0a07802d",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_bounded_subprocess"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3ffaa4ba585284e28d8c2fe76f1ede115f9aaef1",
+            "content": "sha256:6dd5d4e317f27aa67682bbd1495fae187d3ab665de3e112b4b4a426bc9b2eb43",
+            "locator": {
+              "end": 133,
+              "kind": "line_range",
+              "start": 80
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Loads PPK-*.json, directory, or single-file closures with confinement, symlink refusal, SHA-256 checks, and canonical sourceClosureSha256.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3ffaa4ba585284e28d8c2fe76f1ede115f9aaef1",
+            "content": "sha256:33a050b8b0c623547aee72f76b771e4d0979f8bd1557f7ae0e0467d11800cf15",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_package_spec"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3ffaa4ba585284e28d8c2fe76f1ede115f9aaef1",
+            "content": "sha256:d776e5294edb7106425d3f9eb97ac0c862b5aa0ccb521de9f0caf0dcf4a59fd3",
+            "locator": {
+              "end": 290,
+              "kind": "line_range",
+              "start": 266
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Stages source files at 0o444 and directories at 0o555 in an isolated temp tree with guaranteed permission restore and cleanup.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3ffaa4ba585284e28d8c2fe76f1ede115f9aaef1",
+            "content": "sha256:98d6657932f9c6870f6e24fbf97bb46c6e271ea955c480b44a8bfbf30c80f64b",
+            "locator": {
+              "kind": "symbol",
+              "name": "isolated_readonly_stage"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

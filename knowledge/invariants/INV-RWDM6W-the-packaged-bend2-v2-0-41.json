@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans packaged manifest JSON, rank-2 manifest/receipt models, and rank-11 verification loader/verifier, and is guarded by manifest and parametrized tamper-detection tests."
+  },
+  "applicability": "Offline packaged verification toolchain manifest loading and local cache integrity verification on linux-x64.",
+  "conditions": [
+    "package_data/verification/toolchain_manifest.json loads strictly through importlib.resources and validates against extra-forbidding ToolchainManifest.",
+    "No cross-linker expectedKernelBinarySha256 is hardcoded in the manifest; verify_installed_toolchain checks install-receipt.json and all manifest-pinned digests plus local bendtt binary SHA-256 read-only."
+  ],
+  "exclusions": [
+    "Non-linux-x64 hosts, which return typed unsupported_platform without inspecting local binaries."
+  ],
+  "id": "INV-RWDM6W",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest mcp/tests/test_fv3_r03_verification_runner.py + real Bend2 v2.0.41 / Lean v4.34.0 E2E tamper check on clean-copy tree 3f4013543046f58fb520e4297108335486566483"
+      ],
+      "path": "261222-fv3-l3-curator-handoff"
+    },
+    "handoffEntry": "FV3-R03@v1 §2.1-manifest",
+    "leaf": "261222-FV3-L3",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The packaged Bend2 v2.0.41 and Lean v4.34.0 linux-x64 verification toolchain manifest loads offline via importlib.resources without any hardcoded cross-linker expectedKernelBinarySha256 and verifies locally compiled bendtt binaries through install-receipt.json tamper checks.",
+  "supersedes": [],
+  "title": "Packaged Bend2 + Lean manifest uses importlib.resources and local receipt",
+  "writer": {
+    "at": "2026-12-22T20:58:47+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8003-261222000001",
+    "task": "261222-FV3"
+  }
+}

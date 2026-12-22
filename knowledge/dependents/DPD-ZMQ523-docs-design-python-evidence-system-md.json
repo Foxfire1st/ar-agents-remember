@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "acb3c10145e47594db4a8391e05b3c3a07f42133",
-    "commit": "a9a18146936d327e9b18784b312da77edc5c4ed4",
+    "codeTree": "3f4013543046f58fb520e4297108335486566483",
+    "commit": "a6a76c2a30800abc307427acf52f4e4b61cd9ef9",
     "role": "curator",
-    "statement": "Registering the two FV3-R02 test modules in test-evidence-lanes.toml and evidence-lifecycle.toml preserves every lane rule and evidence-catalog contract documented in docs/design/python-evidence-system.md.",
-    "task": "261222-FV3-L2",
+    "statement": "docs/design/python-evidence-system.md remains accurate after registering the two new FV3-R03 test modules in test-evidence-lanes.toml and evidence-lifecycle.toml.",
+    "task": "261222-FV3-L3",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 65,
+  "revision": 66,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "bd2771928b65cdc0bdc7c7b1078631655954f4d2",
+      "blob": "5cea331da1af0e6a7ef9308a54410d5e2f443d1f",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "1c380f6e7880475aa8159c3d154137d70308b2fd",
+      "blob": "87e263fe5a3f165964c7398c928f69f8b51074b8",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T18:33:43+01:00",
+    "at": "2026-12-22T20:58:47+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L2",
+    "leaf": "261222-FV3-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8002-261222000001",
+    "seat": "26122201-f300-4300-8003-261222000001",
     "task": "261222-FV3"
   }
 }

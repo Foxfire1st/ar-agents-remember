@@ -11,6 +11,19 @@
     {
       "condition": {
         "file": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md",
+        "note": "Re-sync packaged tool-details.md after adding verificationReady to docs/tool-details.md lines 161-194."
+      },
+      "createdAt": "2026-12-22T19:58:50.239997Z",
+      "createdByLeaf": "261222-FV3-L3",
+      "fileBlob": "c8ef234ec6663b0dccc9c3b1c658772aa6c7cc3c",
+      "id": "DFR-6KCW9N",
+      "owner": "261222-FV3-L3",
+      "passage": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md lines 161-194 (runtime copy of runtime_install delivered Answer fields list)",
+      "reason": "261222-FV3-L3 added the compact read-only verificationReady summary field to install/runtime.py and RUNTIME_INSTALL_ANSWER_FIELDS; the packaged runtime copy updates with docs/tool-details.md via sync-runtime.py."
+    },
+    {
+      "condition": {
+        "file": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md",
         "note": "Re-sync after updating docs/tool-details.md lines 511-515 and 549-552."
       },
       "createdAt": "2026-12-17T04:04:59.434783Z",
@@ -32,7 +45,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 41,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -440,14 +453,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-17T05:04:56+01:00",
+    "at": "2026-12-22T20:58:47+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L101",
+    "leaf": "261222-FV3-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121703-0002-4000-8000-261112000101",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8003-261222000001",
+    "task": "261222-FV3"
   }
 }

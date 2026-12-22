@@ -1,0 +1,88 @@
+{
+  "path": "mcp/src/agents_remember/cli/verification.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "16d06b80c5323b211fc25e3ba0eca9c41ff5c445",
+        "content": "sha256:92f26f7fc5833e82027d2a22ec34171b2da55d98a58a0b226e30107d2eb2e42d",
+        "locator": {
+          "kind": "symbol",
+          "name": "add_arguments"
+        }
+      },
+      "id": "RLZ-6EWMRC",
+      "invariant": "INV-AF465E",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.1-cli-and-application",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Defines the readiness, manifest, bootstrap, and check subparsers and flags for agents-remember verification.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "16d06b80c5323b211fc25e3ba0eca9c41ff5c445",
+        "content": "sha256:3e71acd3b6253f43a8190a2597ab773567455ebe3e5baefc9d9168e6a293d012",
+        "locator": {
+          "kind": "symbol",
+          "name": "run"
+        }
+      },
+      "id": "RLZ-MGFMKX",
+      "invariant": "INV-AF465E",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.1-cli-and-application",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Dispatches parsed verification CLI actions into application.verification and maps pass/failure outcomes to process exit codes.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Defines readiness, manifest, bootstrap, and check subparsers and CLI flags for agents-remember verification.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "16d06b80c5323b211fc25e3ba0eca9c41ff5c445",
+            "content": "sha256:92f26f7fc5833e82027d2a22ec34171b2da55d98a58a0b226e30107d2eb2e42d",
+            "locator": {
+              "kind": "symbol",
+              "name": "add_arguments"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16d06b80c5323b211fc25e3ba0eca9c41ff5c445",
+            "content": "sha256:626067b76ddf8f5d7a1f01b2b1b70640eefdf1228f3506bec0ad55ac4728ead1",
+            "locator": {
+              "end": 133,
+              "kind": "line_range",
+              "start": 45
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Dispatches parsed verification CLI actions to application.verification and maps pass/fail/error outcomes to exit codes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "16d06b80c5323b211fc25e3ba0eca9c41ff5c445",
+            "content": "sha256:3e71acd3b6253f43a8190a2597ab773567455ebe3e5baefc9d9168e6a293d012",
+            "locator": {
+              "kind": "symbol",
+              "name": "run"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

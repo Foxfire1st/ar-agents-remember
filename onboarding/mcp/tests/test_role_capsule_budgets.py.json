@@ -34,6 +34,23 @@
         "handoffEntry": "L8-CURATION-INV-Y6GVZ7",
         "leaf": "261112-BUG-L8"
       }
+    },
+    {
+      "anchor": {
+        "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
+        "content": "sha256:2abf9d4546b7a4abcf852a0e364d0b92f53f6813b9a74eb39782482cba9e2292",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_no_capsule_exceeds_its_recorded_budget"
+        }
+      },
+      "facet": "Verifies renewed commands.md and capsule-budgets-current.json measurements remain within all authored ceilings.",
+      "id": "PRF-HCMFCD",
+      "invariant": "INV-NSE31F",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.3-commands-and-docs",
+        "leaf": "261222-FV3-L3"
+      }
     }
   ],
   "realizes": [

@@ -12,7 +12,7 @@ The current size record keeps authored capsule, detail and digest ceilings separ
 
 The generated curation entries record 480 words for the Curator and 749 for the Manager, the Curator capsules measure 685 (`orientation`) and 405 (`recovery`), the Reviewer capsules measure 647 (`orientation`), 507 (`review`, `:6213`), and 395 (`recovery`) words, and the Consolidator capsules measure 682 (`orientation`), 458 (`consolidation`), and 430 (`recovery`) words.
 
-The generated approved source sizes for the changed instruction files record `operations/curation.md` at 286 words, `roles/curator.md` at 300 words and `roles/manager.md` at 650 words, each with its current source digest. The coherence-judgments detail measures 674 words and `reference/consolidation-pass.md` measures 740 words. These measurements sit below the authored ceilings.
+The generated approved source sizes for the changed instruction files record `operations/curation.md` at 286 words, `roles/curator.md` at 300 words, `roles/manager.md` at 650 words, and `reference/knowledge/commands.md` at 2,717 words (under the 2,750-word detail ceiling), each with its current source digest. The coherence-judgments detail measures 674 words and `reference/consolidation-pass.md` measures 740 words. These measurements sit below the authored ceilings.
 
 The generated measurement for the Curator handoff ingestion template is 4,669 words and carries the current source digest. The measurement leaves the authored ceilings unchanged.
 
@@ -43,9 +43,5 @@ not the active renewal or a new source measurement.
 - The decision block retains authority and frozen historical registry and predecessor identities. [1]
 
 
-- The generated size record holds the current curation capsule (480 Curator, 749 Manager) and judgment detail (674) measurements. [8]
-
-
-
-
+- The generated size record holds the current curation capsule (480 Curator, 749 Manager), judgment detail (674), and `reference/knowledge/commands.md` (2,717) measurements. [8]
 - Generated measurements cover current capsules, declared details and the shared digest without individual item limits. [2]

@@ -1,0 +1,196 @@
+{
+  "path": "mcp/src/agents_remember/memory_quality/verification/runner.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "7210a6e1d03feb4c21d40ebdcab7cf9c79a3a26c",
+        "content": "sha256:e5cb04345c77d75ef80f5914972882f88b9dbb13f076eb31bf83e49e482aefed",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_verification_check"
+        }
+      },
+      "id": "RLZ-1CKVRY",
+      "invariant": "INV-VKVXRA",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.3-runner-and-negative-control",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Gates check execution on read-only verify_installed_toolchain readiness before loading packages and invoking execute_binaries_check.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7210a6e1d03feb4c21d40ebdcab7cf9c79a3a26c",
+        "content": "sha256:b436145dd71120fb042c4e927b9538232505565b9ca740f2246d2fdefb0eee9d",
+        "locator": {
+          "kind": "symbol",
+          "name": "execute_binaries_check"
+        }
+      },
+      "id": "RLZ-2W3X07",
+      "invariant": "INV-VKVXRA",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.3-runner-and-negative-control",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Executes the 2-subprocess Bend2 emit and BendTT kernel verification flow plus optional negative control and builds FormalRunEvidence.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "7210a6e1d03feb4c21d40ebdcab7cf9c79a3a26c",
+        "content": "sha256:ce56d75a4d37915653bf5a300bc7c0cbc40c613d3fd1491054d922c3803acf7a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_classify_negative_control_bendtt"
+        }
+      },
+      "id": "RLZ-BH16VN",
+      "invariant": "INV-VKVXRA",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.3-runner-and-negative-control",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Accepts a BendTT negative-control failure only on exit 1 starting with SOME PROOFS FAIL without infrastructure error indicators and fails if ALL PROOFS CHECK or exit 0 occurs.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7210a6e1d03feb4c21d40ebdcab7cf9c79a3a26c",
+        "content": "sha256:030c88dd0606bc526117f9b5633e865443dfb239be012afc73f75251f769d876",
+        "locator": {
+          "kind": "symbol",
+          "name": "_classify_negative_control_bend"
+        }
+      },
+      "id": "RLZ-FHVPFC",
+      "invariant": "INV-VKVXRA",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.3-runner-and-negative-control",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Accepts a Bend2 negative-control failure only on exit 1 with SOME PROOFS FAIL and proof/typecheck diagnostics while refusing I/O, TODO, out-of-scope, usage, timeout, and launch errors.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Classifies Bend2 negative-control failures, requiring exit 1 with SOME PROOFS FAIL and proof/typecheck diagnostics while refusing I/O, TODO, out-of-scope, usage, timeout, and launch errors.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7210a6e1d03feb4c21d40ebdcab7cf9c79a3a26c",
+            "content": "sha256:030c88dd0606bc526117f9b5633e865443dfb239be012afc73f75251f769d876",
+            "locator": {
+              "kind": "symbol",
+              "name": "_classify_negative_control_bend"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7210a6e1d03feb4c21d40ebdcab7cf9c79a3a26c",
+            "content": "sha256:7a142b64f803d78a01905ba9a7fe0b71cd2ac94e734832c41d27f7914cb8fe9d",
+            "locator": {
+              "end": 204,
+              "kind": "line_range",
+              "start": 160
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Classifies BendTT kernel negative-control failures, requiring exit 1 starting with SOME PROOFS FAIL without infrastructure needles.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7210a6e1d03feb4c21d40ebdcab7cf9c79a3a26c",
+            "content": "sha256:ce56d75a4d37915653bf5a300bc7c0cbc40c613d3fd1491054d922c3803acf7a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_classify_negative_control_bendtt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7210a6e1d03feb4c21d40ebdcab7cf9c79a3a26c",
+            "content": "sha256:6f004a238a0dc8be28936c2669753220fd2e6866f2001757059d9aaa006ddbcc",
+            "locator": {
+              "end": 247,
+              "kind": "line_range",
+              "start": 207
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Fails closed on bend launch errors, timeouts, non-zero exits, and TODO/safe_emit stderr omission warnings.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7210a6e1d03feb4c21d40ebdcab7cf9c79a3a26c",
+            "content": "sha256:37e8f16f163124cee17ccb0e8252b2646220feda77dc4b63444162ffda796f4f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_bend_outcome"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7210a6e1d03feb4c21d40ebdcab7cf9c79a3a26c",
+            "content": "sha256:f593540be2eb867b74ffdc2365a2cadda16e672dae65b9dcf413b3a5f8f2c28e",
+            "locator": {
+              "end": 346,
+              "kind": "line_range",
+              "start": 324
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Executes the 2-subprocess bend emit and bendtt kernel check plus optional negative control, building FormalRunEvidence.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7210a6e1d03feb4c21d40ebdcab7cf9c79a3a26c",
+            "content": "sha256:b436145dd71120fb042c4e927b9538232505565b9ca740f2246d2fdefb0eee9d",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_binaries_check"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Gates read-only verification checks on verify_installed_toolchain before loading closures and invoking execute_binaries_check.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7210a6e1d03feb4c21d40ebdcab7cf9c79a3a26c",
+            "content": "sha256:e5cb04345c77d75ef80f5914972882f88b9dbb13f076eb31bf83e49e482aefed",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_verification_check"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

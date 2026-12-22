@@ -348,7 +348,7 @@ Membership selects evidence without proving invocation.
 
 
 
-- The parsed catalog declares each module path once across the seven lanes (including `test_cli_curate.py` and the fifteen `test_curation_pipeline_*.py` modules (`unit-regression` plus `test_curation_pipeline_rails.py` in `architecture-fitness`), adding `test_curation_pipeline_review_repair.py` and `test_curation_pipeline_scoped_repair.py`). [938]
+- The parsed catalog declares each module path once across the seven lanes (including `test_cli_curate.py`, the fifteen `test_curation_pipeline_*.py` modules, and the FV3-R03 verification suites `test_fv3_r03_verification_bootstrap_and_cli.py` and `test_fv3_r03_verification_runner.py` in `unit-regression`). [938]
 
 
 

@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/memory_quality/verification/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Re-exports rank-11 verification manifest, bootstrap, staging, header-scan, and runner APIs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1d03ba713c088373d81d6f71695e797c5721422f",
+            "content": "sha256:1b998bec59654eb7605a06d974b477293bfb4004d09f4a3c85bfd950037b9d6f",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
