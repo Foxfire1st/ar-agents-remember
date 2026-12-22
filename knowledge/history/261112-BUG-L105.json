@@ -1,0 +1,416 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L105",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-22T10:08:08+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L105",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26122208-0003-4000-8000-261112000105",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-22T10:08:08+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261112-BUG-L105",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26122208-0002-4000-8000-261112000105",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "97f65d8a9651d52156a07bfd5a13429af2671b41",
+    "verdictRef": "notes/reports/reviewer/26122208-0002-4000-8000-261112000105/role-launch/261112-BUG-L105-memory-review.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-442V08",
+      "items": [
+        "sha256:2b4b64e0417b31da2b1e7eae01d2c4b9e0436dc48b6fd620912eadeb173f635f"
+      ],
+      "reason": "Updated Knowledge read commentary for contract-scoped curation_bundle invalid-input refusals, contextual non-argument exclusions, and the report mutant control, and re-authored reference 5.",
+      "sources": [
+        {
+          "blob": "42525d29cb93ae5b1501fd3ebddb4ac85f41390b",
+          "path": "mcp/tests/test_l84_capsule_delivery_proofs.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_l84_capsule_delivery_proofs.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6XF9R7",
+      "items": [
+        "sha256:88feb184effff82b663efe4a99d6b83001338ef4fe4a3aa2495031e93e408a9f",
+        "sha256:d1aa03b6557833dd650de04cc9472f95630fe41ce860ca9ef244e0b114f211b8"
+      ],
+      "reason": "Documented test_producer_checks_and_review_truth_criteria_keep_their_own_homes in Code Commentary and re-authored reference 1 to symbol anchor.",
+      "sources": [
+        {
+          "blob": "e42d6a1ea8d434df9cf7d282958d226908eac5ee",
+          "path": "mcp/tests/test_curator_instruction_wording.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curator_instruction_wording.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-7C92AF",
+      "items": [
+        "sha256:77ab78faf5f3e1d698aab5d440a09d6dd31b646fa00ed573f621675c8848b34d"
+      ],
+      "reason": "Reviewed mcp/tests overview against the seven test-only expectation and fixture edits; no overview-owned route semantics changed and its stale blob anchor was refreshed mechanically.",
+      "sources": [
+        {
+          "blob": "b0084f1056d3d43046f785f92036204973762292",
+          "path": "mcp/tests/role_first_message_support.py"
+        },
+        {
+          "blob": "e42d6a1ea8d434df9cf7d282958d226908eac5ee",
+          "path": "mcp/tests/test_curator_instruction_wording.py"
+        },
+        {
+          "blob": "42525d29cb93ae5b1501fd3ebddb4ac85f41390b",
+          "path": "mcp/tests/test_l84_capsule_delivery_proofs.py"
+        },
+        {
+          "blob": "e0f03a20f64b5e52a4e6a4270d9a4af5ae60aabf",
+          "path": "mcp/tests/test_previous_host_removed.py"
+        },
+        {
+          "blob": "63233ae2bc62d6dd60b98ad3254706c0466c8ad7",
+          "path": "mcp/tests/test_role_capsule_manifest_edges.py"
+        },
+        {
+          "blob": "87e9945e3397459b9bb0a881892377f09b3176ab",
+          "path": "mcp/tests/test_role_first_message_guards.py"
+        },
+        {
+          "blob": "5ca7030a052dfe9a4f2140e2a294a0fa315ed921",
+          "path": "mcp/tests/test_role_launch_terminal_publication.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7E3JNX",
+          "revision": 1
+        },
+        {
+          "id": "INV-QN22D9",
+          "revision": 1
+        },
+        {
+          "id": "INV-RKGNF8",
+          "revision": 1
+        },
+        {
+          "id": "INV-V7M37D",
+          "revision": 5
+        },
+        {
+          "id": "INV-W24J6Q",
+          "revision": 2
+        },
+        {
+          "id": "INV-W58B84",
+          "revision": 4
+        },
+        {
+          "id": "INV-ZNJ14G",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-8S6DPT",
+      "items": [
+        "sha256:312bd7af4c7e3c7f31d1d6bba6f0f93f6445010a75a4c43652af65f3a857eb89"
+      ],
+      "reason": "Examined all seven members of FAM-83BTBD; only INV-ZNJ14G had a re-anchored test wording-pin realization (RLZ-N0ZABH) with unchanged meaning and revision, so the family guarantee and routes remain unchanged.",
+      "revision": 5,
+      "subject": "FAM-83BTBD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9AQD5W",
+      "items": [
+        "sha256:e362e571f2829f6342345ba2c10ffa4dc2da0e127f6557be69edbcdeccfa53f4"
+      ],
+      "reason": "Documented paseo_bridge.bridge_call patching and _CatalogRuntime._daemon_config/_agent_send isolation in Code Commentary and re-authored references 1-3 to symbol anchors.",
+      "sources": [
+        {
+          "blob": "b0084f1056d3d43046f785f92036204973762292",
+          "path": "mcp/tests/role_first_message_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/role_first_message_support.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BBY0M6",
+      "items": [
+        "sha256:2fa48c5e5929c52cc97d87a162744f46707e431a922f42fc62a5c44c01aeafa2"
+      ],
+      "reason": "Adds paseo_bridge to the bridge_call patch tuple in FirstMessageMatrixBase.setUp for test fixture isolation; no product invariant changed or introduced.",
+      "subject": "hunk:sha256:2fa48c5e5929c52cc97d87a162744f46707e431a922f42fc62a5c44c01aeafa2"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-E1T5M3",
+      "items": [
+        "sha256:508b018e257613b0836556ffcf6d632199e20b7dc8d2465a84b4105b05ca317b"
+      ],
+      "reason": "Reviewed route overview against leaf_instruction_wording.py wording-pin refresh; overview prose remains accurate and its stale blob anchor was refreshed mechanically.",
+      "sources": [
+        {
+          "blob": "49217d6bc6083b85e5cda64b7f1363f04fa78b10",
+          "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-G46PAA",
+      "items": [
+        "sha256:8abf6e7799e332ca4f64b5ad191d9f15fa7f923a44a7f75d1f043cd024a45a03"
+      ],
+      "reason": "Updated held-seat commentary to note pre-drain deferred reservation assertions and re-authored references 1-3 to test symbol anchors.",
+      "sources": [
+        {
+          "blob": "87e9945e3397459b9bb0a881892377f09b3176ab",
+          "path": "mcp/tests/test_role_first_message_guards.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_role_first_message_guards.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "49217d6bc6083b85e5cda64b7f1363f04fa78b10",
+            "content": "sha256:8e5622e949c85197c5f1db7b4f1cb15b986b905fc56c3abfd29e0df0727da761",
+            "locator": {
+              "end": 328,
+              "kind": "line_range",
+              "start": 321
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "before": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:1487e37e54e6c08891d8d7ac6aa14a2e954672c77fa164bc4a37b4ca3fbe26a9",
+            "locator": {
+              "end": 327,
+              "kind": "line_range",
+              "start": 321
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "id": "RLZ-N0ZABH"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GQQM96",
+      "items": [
+        "sha256:c5033b579cf0f6792d0943c2af127eb90c72653bbe666a906c8a1233ab13e0aa"
+      ],
+      "reason": "Re-anchored RLZ-N0ZABH to lines 321-328 in leaf_instruction_wording.py after refreshing REVIEW_CLAUSES['pass to curator'] to match shipped operations/review.md:26 verbatim; invariant meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-ZNJ14G"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H5C29D",
+      "items": [
+        "sha256:eb5a09c38dd5c340f7cbf66acf984e40629a3dde2c3326ec3a8b4155163d14fe"
+      ],
+      "reason": "Adds hermetic _CatalogRuntime._daemon_config and _agent_send test-double handlers in mcp/tests/role_first_message_support.py for fixture isolation; no product invariant changed or introduced.",
+      "subject": "hunk:sha256:eb5a09c38dd5c340f7cbf66acf984e40629a3dde2c3326ec3a8b4155163d14fe"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "63233ae2bc62d6dd60b98ad3254706c0466c8ad7",
+            "content": "sha256:fb7c9fd01e792255dc07e80c519c939c90be14e759821292a44f9dbdf06922ae",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_role_capsule_manifest_edges.py"
+          },
+          "before": {
+            "blob": "4478e1f80847fafc1cf681abe9f797d9bb0960ce",
+            "content": "sha256:b570e2a642a1e275880fcec6a95cb8d5dafa82aa975127052d55e5decb3a7a56",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_role_capsule_manifest_edges.py"
+          },
+          "id": "RLZ-GWCXJE"
+        },
+        {
+          "after": {
+            "blob": "49217d6bc6083b85e5cda64b7f1363f04fa78b10",
+            "content": "sha256:dd3f4a68adca861e54d3fae89e0260f8c2c6fac2d2f233bd6c9c7bad69e85491",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "before": {
+            "blob": "f1ac492ff1ddabbedd45058ed2a3a1bae8432aa9",
+            "content": "sha256:226fba7a589f7ea69c9ce0a437f9df65a1e7fdabeeab05fb565153d41e7967f5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+          },
+          "id": "RLZ-W1Y0X0"
+        },
+        {
+          "after": {
+            "blob": "42525d29cb93ae5b1501fd3ebddb4ac85f41390b",
+            "content": "sha256:1eb70cb9cc5914ad9b30dd53ba0440fa212fca63a4b4f08970fdf5ea8d91c950",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_l84_capsule_delivery_proofs.py"
+          },
+          "before": {
+            "blob": "f775b64cf59f4b2ae63942fa18c0d153165a8aed",
+            "content": "sha256:67ae6b64e65313281cac039466b4e167ca6807ce1ee65f14849074867daa64a4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_l84_capsule_delivery_proofs.py"
+          },
+          "id": "RLZ-XPQV39"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KKB7NT",
+      "items": [
+        "sha256:6eb42e733d239344dfba6b9c9ee2506d13daa637e6a82e84c85dcd9820888566"
+      ],
+      "reason": "Re-anchored whole-file realizations in leaf_instruction_wording.py, test_l84_capsule_delivery_proofs.py, and test_role_capsule_manifest_edges.py after test-only expectation updates aligning with current shipped contracts; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-AZTTPZ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-M71M8R",
+      "items": [
+        "sha256:036039dbe99d198689e34fac6ca1ce827910dde8dcc2e0a9ea4eba4b1ebe3bc7"
+      ],
+      "reason": "Imports paseo_bridge in mcp/tests/role_first_message_support.py to patch bridge_call hermetically in test fixtures; no product invariant changed or introduced.",
+      "subject": "hunk:sha256:036039dbe99d198689e34fac6ca1ce827910dde8dcc2e0a9ea4eba4b1ebe3bc7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-P1SB0X",
+      "items": [
+        "sha256:35f2e7a5a89af0201550e5b375cdb360490e3832b2f74999c97df98fb50871df"
+      ],
+      "reason": "Updated complete-diff rule commentary and reference 15 to reflect case-insensitive matching on roles/reviewer.md and reference/knowledge/use.md.",
+      "sources": [
+        {
+          "blob": "63233ae2bc62d6dd60b98ad3254706c0466c8ad7",
+          "path": "mcp/tests/test_role_capsule_manifest_edges.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_role_capsule_manifest_edges.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PANZ9K",
+      "items": [
+        "sha256:b7df22362c10391dd7468d9bdfc3f2afdc7a42f276fc9591e1368014d6bdb9a7",
+        "sha256:c7f4febdf87429bfb01af8ba11789454719c83ecfb8c39c009245d7c5cc3cbe3",
+        "sha256:da2c60dc88caf0093f4c208ad737c30d260f86287ee27fcc38e495d08c1f7078"
+      ],
+      "reason": "Updated _RoleStartFixture commentary for paseo_bridge.bridge_call monkeypatching in role_start and re-authored reference 2 to symbol anchor.",
+      "sources": [
+        {
+          "blob": "5ca7030a052dfe9a4f2140e2a294a0fa315ed921",
+          "path": "mcp/tests/test_role_launch_terminal_publication.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_role_launch_terminal_publication.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "87e9945e3397459b9bb0a881892377f09b3176ab",
+            "content": "sha256:de52815c195f1b4f2ba24569f510efa85131877316ddd35dccb01e23dfeb4444",
+            "locator": {
+              "kind": "symbol",
+              "name": "FirstMessageMatrixTests.test_a_held_seat_opens_through_the_delivery_path"
+            },
+            "path": "mcp/tests/test_role_first_message_guards.py"
+          },
+          "before": {
+            "blob": "d15f31045cf03ebd7d74fec214a40840a299bc2e",
+            "content": "sha256:97114e5d36926f5e2f8c552d1fdc522ad4b6219f77b3eaf87cda12d7309b71d0",
+            "locator": {
+              "kind": "symbol",
+              "name": "FirstMessageMatrixTests.test_a_held_seat_opens_through_the_delivery_path"
+            },
+            "path": "mcp/tests/test_role_first_message_guards.py"
+          },
+          "id": "PRF-92WQRG"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-S8FJ2P",
+      "items": [
+        "sha256:b207d41dd5bb2f586eaca90c7613b65ea62c7ecf8cd3ad136d034059169a2221"
+      ],
+      "reason": "Re-anchored proof PRF-92WQRG in test_role_first_message_guards.py after adding pre-drain deferred held-seat reservation assertions to test_a_held_seat_opens_through_the_delivery_path; invariant meaning is unchanged.",
+      "revision": 5,
+      "subject": "INV-ZVD184"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YSNNY8",
+      "items": [
+        "sha256:469d2271c79fde665e0eb397108ad2fcec121ad5b30436b9a93f9585b6ff9913",
+        "sha256:6face0c524e75d2b521b8c871aa61aca7abee746338724916f73c42c4301888b"
+      ],
+      "reason": "Updated Conventions commentary and reference 4 to describe ALLOWED_IDENTIFIERS scoped cross-word-boundary entries including errorCategory in observer_journal.py and curator_events.ts, and re-authored reference 1.",
+      "sources": [
+        {
+          "blob": "e0f03a20f64b5e52a4e6a4270d9a4af5ae60aabf",
+          "path": "mcp/tests/test_previous_host_removed.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_previous_host_removed.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-YTQF4C",
+      "items": [
+        "sha256:ef0a3b0732a88e43dc37f336b8b3d94d4769f98f5cac871b792a9817990ba927"
+      ],
+      "reason": "Reviewed card against updated REVIEW_CLAUSES literals; current prose remains accurate and citation anchors were refreshed mechanically.",
+      "sources": [
+        {
+          "blob": "49217d6bc6083b85e5cda64b7f1363f04fa78b10",
+          "path": "mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/leaf_instruction_wording.py"
+    }
+  ],
+  "schema": "ar-history/v1"
+}

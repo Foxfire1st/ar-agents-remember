@@ -35,7 +35,11 @@ host outside the allow-list. `words_of()` splits identifier tokens into words. `
 ### Conventions
 
 `ROUTES` and `FORMER_ROUTES` are the two inventories a route case needs; `METHODS` fixes the methods a
-former path is probed with. `ALLOWED_IDENTIFIERS` admits `importDescriptorCache` only in the copied Claude fixture file and `resolveCursorCatalogModels` only in the copied Cursor fixture file. The scanner still checks other tokens in both files.
+former path is probed with. `ALLOWED_IDENTIFIERS` admits named cross-word-boundary identifiers only in
+their explicitly listed files (including `importDescriptorCache` and `resolveCursorCatalogModels` in copied
+fixture bytes and `errorCategory` strictly in `mcp/src/agents_remember/cli/pipeline/observer_journal.py`
+and `mcp/src/agents_remember/package_data/paseo_plugin/server/curator_events.ts`). The scanner still checks
+every other token in each listed file.
 
 ### Invariants And Boundaries
 
@@ -59,6 +63,5 @@ Current source: The test source asserts that tracked paths/content name the prev
 
 - The fixed allowance includes exactly two incidental matches in judge-claude-usage-real.json. The declared reason distinguishes the retained encoded carrier from its decoded accounting projection; this is source-owned allowance data, not a new decode, recording or execution result. These are source assertions/support behavior, not a fresh invocation, host result or AR acceptance. [3]
 
-- Two exact identifier and file matches allow incidental strings in unchanged copied fixture bytes. Other tokens in those files remain subject to the same scan. [4]
-
+- Exact identifier-to-file entries in `ALLOWED_IDENTIFIERS` admit named cross-word-boundary identifiers only in their listed files (including `errorCategory` strictly in `cli/pipeline/observer_journal.py` and `package_data/paseo_plugin/server/curator_events.ts`); other tokens in those files remain subject to the same scan. [4]
 - The test source asserts that tracked paths/content name the previous host only under its counted allow-list and that a settings file carrying the former block loads as if absent. Those are declared regression assertions, not a fresh tracked-tree scan or runtime result. [1]

@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "d15f31045cf03ebd7d74fec214a40840a299bc2e",
-        "content": "sha256:97114e5d36926f5e2f8c552d1fdc522ad4b6219f77b3eaf87cda12d7309b71d0",
+        "blob": "87e9945e3397459b9bb0a881892377f09b3176ab",
+        "content": "sha256:de52815c195f1b4f2ba24569f510efa85131877316ddd35dccb01e23dfeb4444",
         "locator": {
           "kind": "symbol",
           "name": "FirstMessageMatrixTests.test_a_held_seat_opens_through_the_delivery_path"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "d15f31045cf03ebd7d74fec214a40840a299bc2e",
+        "blob": "87e9945e3397459b9bb0a881892377f09b3176ab",
         "content": "sha256:5087c01a53c9cb42ec59b790f8a3783a6f6404fba90e7b0b242c7c3c39aa1a0e",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "d15f31045cf03ebd7d74fec214a40840a299bc2e",
+        "blob": "87e9945e3397459b9bb0a881892377f09b3176ab",
         "content": "sha256:17356a9c2c3c9d914e0d55281e7bffe3b560983ea30fe2991b196a5889a26910",
         "locator": {
           "kind": "symbol",
@@ -56,14 +56,16 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Only the admitted bootstrap pair may hold one value twice, and the control fails every other pair.",
+      "note": "Only the admitted bootstrap pair may hold one value twice, and the control fails every other pair.\n\nAnchor: `FirstMessageMatrixTests.test_the_repeat_check_exempts_only_the_bootstrap_pair`",
       "targets": [
         {
           "anchor": {
-            "blob": "d15f31045cf03ebd7d74fec214a40840a299bc2e",
-            "content": "sha256:f8040eed9a44c8b0882a0fd8c993adf3a90087fb80fca98132e7bd1eaa219d86",
+            "blob": "87e9945e3397459b9bb0a881892377f09b3176ab",
+            "content": "sha256:a01871a938388883f62f9c3b0c9b8353389dad6989a4730eccdb8ea54ed6f3a3",
             "locator": {
-              "kind": "file"
+              "end": 39,
+              "kind": "line_range",
+              "start": 32
             }
           },
           "kind": "test"
@@ -71,14 +73,16 @@
       ]
     },
     "2": {
-      "note": "The path check reads a whitespace-bearing path whole and runs on the message the host was handed.",
+      "note": "The path check reads a whitespace-bearing path whole and runs on the message the host was handed.\n\nAnchor: `FirstMessageMatrixTests.test_the_path_check_reads_a_whitespace_path_whole_and_runs_at_send`",
       "targets": [
         {
           "anchor": {
-            "blob": "d15f31045cf03ebd7d74fec214a40840a299bc2e",
-            "content": "sha256:f8040eed9a44c8b0882a0fd8c993adf3a90087fb80fca98132e7bd1eaa219d86",
+            "blob": "87e9945e3397459b9bb0a881892377f09b3176ab",
+            "content": "sha256:e5dc81226b903b07e743fe9c62031557f405db9a5f542bc983a81394cd8f3d4e",
             "locator": {
-              "kind": "file"
+              "end": 136,
+              "kind": "line_range",
+              "start": 82
             }
           },
           "kind": "test"
@@ -86,14 +90,16 @@
       ]
     },
     "3": {
-      "note": "A held seat opens through the real delivery path, and the delivered turn begins with its saved opening.",
+      "note": "A held seat starts as a deferred reservation without creating a host agent, then opens through the real delivery path with the delivered turn beginning with its saved opening.\n\nAnchor: `FirstMessageMatrixTests.test_a_held_seat_opens_through_the_delivery_path`",
       "targets": [
         {
           "anchor": {
-            "blob": "d15f31045cf03ebd7d74fec214a40840a299bc2e",
-            "content": "sha256:f8040eed9a44c8b0882a0fd8c993adf3a90087fb80fca98132e7bd1eaa219d86",
+            "blob": "87e9945e3397459b9bb0a881892377f09b3176ab",
+            "content": "sha256:e1607eecac075806dd2433d8ddba9a95f2a1b9256e148a8f797a66bb6e45b8d4",
             "locator": {
-              "kind": "file"
+              "end": 205,
+              "kind": "line_range",
+              "start": 137
             }
           },
           "kind": "test"

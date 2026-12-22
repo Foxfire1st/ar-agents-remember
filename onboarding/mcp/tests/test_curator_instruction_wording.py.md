@@ -35,6 +35,7 @@ text a seat receives, with `STARTERS` naming the starter roles the manifest desc
 - **Manifest descriptions.** `test_manifest_descriptions_follow_the_coordination_default` keeps each
   description on the coordination default rather than a local variant.
 - **Writer admission.** `test_the_curator_writer_is_admitted_for_the_selected_runtime` pins the admission in the role, detail, publication-report and operation texts (including leaf `memory_quality_check` parameters `codeTreeId="working-tree"`, `view="dependent"`, `staleOnly=true`, candidate matching before/after the read, and recording `memoryTree.treeKey`, `counts.total` and receipt) and requires the parser to refuse the removed options with exit 2.
+- **Producer checks and review truth criteria.** `test_producer_checks_and_review_truth_criteria_keep_their_own_homes` pins the verbatim Curator-handoff sentence in `operations/review.md` (including held guided-pipeline seats), the `handoff-check` producer requirement in `reference/knowledge/commands.md`, whole-body repair in `criteria/onboarding-memory.md`, and RV-6 standing-check truth in `criteria/report-verification.md`.
 - **Grants.** `test_the_manifest_grants_the_role_tools_to_the_roles_that_may_use_them` checks the manifest
   grants `role_message` to every launcher role except `bootstrap`, grants `role_start` to exactly the
   starter roles and names no tool outside `models.tools.public_roster`; the launcher roles come through

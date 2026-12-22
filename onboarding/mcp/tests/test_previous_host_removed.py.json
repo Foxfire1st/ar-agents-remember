@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "13d0d86534afb3b986a5cb7c5d1355ac81592785",
+        "blob": "e0f03a20f64b5e52a4e6a4270d9a4af5ae60aabf",
         "content": "sha256:ec4baf3a73e6d6211644eb8434a114d0b3f0d36750811f120e1beb85ed3219c6",
         "locator": {
           "kind": "symbol",
@@ -26,12 +26,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "13d0d86534afb3b986a5cb7c5d1355ac81592785",
-            "content": "sha256:a8225c27970ee47832d66a565f6b5491d62e715a02f4c1dac30f9c7444ed5b63",
+            "blob": "e0f03a20f64b5e52a4e6a4270d9a4af5ae60aabf",
+            "content": "sha256:20c7b39e3d2d26f6d17dd53ed79956a5e5ebe7ca570d9ab3a8bd9a854efca552",
             "locator": {
-              "end": 622,
-              "kind": "line_range",
-              "start": 1
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -43,7 +41,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "13d0d86534afb3b986a5cb7c5d1355ac81592785",
+            "blob": "e0f03a20f64b5e52a4e6a4270d9a4af5ae60aabf",
             "content": "sha256:8aad748ebbf9a30d7d0081c87a3b25d65ece21cfb7eb749e27a801611934ce1b",
             "locator": {
               "kind": "symbol",
@@ -59,24 +57,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "13d0d86534afb3b986a5cb7c5d1355ac81592785",
+            "blob": "e0f03a20f64b5e52a4e6a4270d9a4af5ae60aabf",
             "content": "sha256:d841ae7f1a30a39d1a1f380f290283ae72714822e0a3cf31db65a642e7a0ceca",
             "locator": {
-              "end": 106,
+              "end": 112,
               "kind": "line_range",
-              "start": 98
+              "start": 104
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "13d0d86534afb3b986a5cb7c5d1355ac81592785",
+            "blob": "e0f03a20f64b5e52a4e6a4270d9a4af5ae60aabf",
             "content": "sha256:ffeea60df3860199864abe1f570549b8d558f98cca06cd3d6f34f2e4c31b4d12",
             "locator": {
-              "end": 254,
+              "end": 260,
               "kind": "line_range",
-              "start": 217
+              "start": 223
             }
           },
           "kind": "test"
@@ -84,28 +82,26 @@
       ]
     },
     "4": {
-      "note": "Two exact identifier and file matches allow incidental strings in unchanged copied fixture bytes. Other tokens in those files remain subject to the same scan.",
+      "note": "Exact identifier-to-file entries in `ALLOWED_IDENTIFIERS` admit named cross-word-boundary identifiers only in their listed files (including `errorCategory` strictly in `cli/pipeline/observer_journal.py` and `package_data/paseo_plugin/server/curator_events.ts`); other tokens in those files remain subject to the same scan.",
       "targets": [
         {
           "anchor": {
-            "blob": "13d0d86534afb3b986a5cb7c5d1355ac81592785",
-            "content": "sha256:a118e87bbb48c32f47f1fccced86d75b4681d89cd1763601850d7d44dbda72ac",
+            "blob": "e0f03a20f64b5e52a4e6a4270d9a4af5ae60aabf",
+            "content": "sha256:75e1ba3a20ff5734b44657286556e546e650835bdee646e4fabda0d96995a51e",
             "locator": {
-              "end": 86,
-              "kind": "line_range",
-              "start": 54
+              "kind": "symbol",
+              "name": "ALLOWED_IDENTIFIERS"
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "13d0d86534afb3b986a5cb7c5d1355ac81592785",
-            "content": "sha256:81519785df5bbe29b9cb3d5158954212b7e3049b6337d4a88678bc411e70dc01",
+            "blob": "e0f03a20f64b5e52a4e6a4270d9a4af5ae60aabf",
+            "content": "sha256:1189aad91c6c595f7569d9814cace95cce5749606b6f5d2cbc7f784c92700eb4",
             "locator": {
-              "end": 143,
-              "kind": "line_range",
-              "start": 117
+              "kind": "symbol",
+              "name": "named_in"
             }
           },
           "kind": "test"
