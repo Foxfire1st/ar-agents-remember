@@ -46,12 +46,12 @@ cit:([`require_current_curator_coherence`, `_require_current_dependencies`], mcp
 
 **The mandatory invariant gate (MIK-R09 rule 3, leaf 260928-MIK-L09).** After every other check passes,
 `require_current_curator_coherence` calls `_require_knowledge_gate(contract, observation)`, which asks
-`worktrees.knowledge_gate.leaf_gate_refusal` over the very code and memory candidate trees this authority binds
-(`observation.code_candidate_tree`, `observation.memory_candidate_tree`). On converted memory the gate judges those exact trees using a compatible retained verdict or a fresh worklist and validator evaluation against the parent line's memory tip. An open non-advisory item, incomplete run or refusing violation raises `curator-coherence-knowledge-gate-refused`
+`worktrees.knowledge_gate.leaf_pre_review_gate_refusal` over the very code and memory candidate trees this authority binds
+(`observation.code_candidate_tree`, `observation.memory_candidate_tree`), deferring missing Reviewer `formalReplay` to strict closeout/landing while still enforcing passing formal runs, valid bindings, and all invariant/validator obligations. On converted memory the gate judges those exact trees using a compatible retained verdict or a fresh worklist and validator evaluation against the parent line's memory tip. An open non-advisory item, incomplete run or refusing violation raises `curator-coherence-knowledge-gate-refused`
 with next action `memory_quality_check`, naming every refusing finding. Open advisory items remain report-only and do not cause this refusal. A converted leaf with no bound gate refuses
 (`GATE_UNBOUND`). An unconverted leaf is refused here with the central `legacy-format` message; a failed marker probe keeps its named error rather than being classified as legacy. The curator-coherence record,
 its identity checks and pair identity are unchanged (MIK-R09 Preservation): the gate is one more refusal after them.
-Because the curator publication computed the same memo key, this read is normally served from the gate's memo.
+Because the curator publication computed the same pre-review memo key, this read is normally served from the gate's memo.
 cit:([`_require_knowledge_gate`, "_require_knowledge_gate(contract, observation)"], mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py:377-426).
 
 ### Conventions
@@ -172,7 +172,7 @@ card).
 - Candidate task context resolves the selected leaf and master, passes the commanding sprint executionGraph when present, and passes no authored graph for a standalone master. [5]
 - Currentness rederives the declared dependencies, validates the complete attestation and requires its measured quality binding. `_QualityAttestationSource` retains the attestation/report paths, pair identity and both candidate trees. [7]
 
-- The closeout validator's gate over the exact candidate, refusing with every finding (MIK-R09). [9]
+- The closeout validator's pre-review gate over the exact candidate via leaf_pre_review_gate_refusal, refusing with every blocking finding while deferring missing Reviewer formalReplay to closeout and landing. [9]
 
 - The closeout validator refuses until the gate passes and never runs ungated. Anchor: `test_the_closeout_validator_refuses_until_the_gate_passes_and_never_runs_ungated` [10]
 

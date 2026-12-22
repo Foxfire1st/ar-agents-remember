@@ -70,9 +70,13 @@ An explicit `waitsFor` field on `create`/`replace`/`set_field`, or a changed nor
 - The live operation list incorporates sprint-linkage operations from `task_sprint_linkage`; removed `get`/`read_steps` are not listed. [29]
 - The field's `LIFECYCLE` classification and `expectedKnowledgeEffects` test coverage. [23] [25]
 
+
 - The shared settable allowlist belongs to `task_doc_phrases`, including `knowledgeMaintenanceScope`; the extracted applier consumes it. [22]
 
+
+
 - The shared settable allowlist belongs to `task_doc_phrases`, including `expectedKnowledgeEffects`; model validation remains the declaration-shape backstop. [24]
+
 
 - Removed `get`/`read_steps` are refused; rendered/projected grant display is separate from canonical task JSON. [30]
 - Ordinary and remove operations prepare per-root document pairs for the same source-CAS transaction. [34]

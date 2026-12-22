@@ -1,0 +1,174 @@
+{
+  "path": "mcp/src/agents_remember/application/verification_impact/engine.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "831af41e3dc05fbdeeb57a6e0a5c5cad786547c7",
+        "content": "sha256:d885422d13f3edfa4c6c41f1f9d6341ef9e83b6ffcc81ef5a4bcc6afa3169624",
+        "locator": {
+          "kind": "symbol",
+          "name": "_snapshot_problems"
+        }
+      },
+      "id": "RLZ-06A4VS",
+      "invariant": "INV-F75C33",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.1.3",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Surfaces unavailable snapshots and formal/knowledge parse problems as explicit FormalIncompleteDiagnostic entries.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "831af41e3dc05fbdeeb57a6e0a5c5cad786547c7",
+        "content": "sha256:c9759bf0284b2ce454906762a3d2ca7b8c69f2e24549630991089951cd257cd5",
+        "locator": {
+          "kind": "symbol",
+          "name": "_finalize_claim"
+        }
+      },
+      "id": "RLZ-236MHF",
+      "invariant": "INV-F75C33",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.1.3",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Assigns status='incomplete' whenever a claim accumulated incomplete diagnostics, taking precedence over verified or stale.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "831af41e3dc05fbdeeb57a6e0a5c5cad786547c7",
+        "content": "sha256:f32a36a1c091e1c5d73ddccfe5f4d6a26141f80e2b6dfd513534a9ccb2fe57a9",
+        "locator": {
+          "kind": "symbol",
+          "name": "analyze_formal_paths_impact"
+        }
+      },
+      "id": "RLZ-4413S3",
+      "invariant": "INV-5B6V6G",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.1.2",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Runs narrow single-snapshot impact analysis seeded from claims matching changed_code_paths without enumerating unrelated repository claims.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "831af41e3dc05fbdeeb57a6e0a5c5cad786547c7",
+        "content": "sha256:404367e85d8e32b4cd14f760da3fee43ed1a9e666bf22bde7a95600ae9b7c9bc",
+        "locator": {
+          "kind": "symbol",
+          "name": "_propagate_upstream_bfs"
+        }
+      },
+      "id": "RLZ-JG0C5B",
+      "invariant": "INV-5B6V6G",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.1.2",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Performs iterative breadth-first propagation along dependsOnClaims across the union of base and candidate edges, including removed dependency edges and conservative cascade on upstream artifact digest changes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "831af41e3dc05fbdeeb57a6e0a5c5cad786547c7",
+        "content": "sha256:3e95c8e5b9be40b4cc9538c4b429e6a81dd6d65fd98db39083e3cd07fe5fe666",
+        "locator": {
+          "kind": "symbol",
+          "name": "analyze_formal_impact"
+        }
+      },
+      "id": "RLZ-Z4QESY",
+      "invariant": "INV-5B6V6G",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.1.2",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Orchestrates base-and-candidate snapshot comparison, trigger evaluation, upstream BFS propagation, exception verification, and claim status finalization over any FormalGraphView pair.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Surfaces unavailable snapshots and formal/knowledge parse problems as explicit FormalIncompleteDiagnostic entries.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "831af41e3dc05fbdeeb57a6e0a5c5cad786547c7",
+            "content": "sha256:d885422d13f3edfa4c6c41f1f9d6341ef9e83b6ffcc81ef5a4bcc6afa3169624",
+            "locator": {
+              "kind": "symbol",
+              "name": "_snapshot_problems"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "831af41e3dc05fbdeeb57a6e0a5c5cad786547c7",
+            "content": "sha256:845e82b3a81988809f13a5d815030b234bab7ef66cba206a86b9126c335b1a41",
+            "locator": {
+              "end": 120,
+              "kind": "line_range",
+              "start": 98
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Performs iterative BFS propagation along dependsOnClaims with removed-edge detection and conservative upstream artifact-digest cascade.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "831af41e3dc05fbdeeb57a6e0a5c5cad786547c7",
+            "content": "sha256:404367e85d8e32b4cd14f760da3fee43ed1a9e666bf22bde7a95600ae9b7c9bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_propagate_upstream_bfs"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Assigns explicit incomplete, exception, failed, stale, or verified status per claim without promoting valid exceptions to verified.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "831af41e3dc05fbdeeb57a6e0a5c5cad786547c7",
+            "content": "sha256:c9759bf0284b2ce454906762a3d2ca7b8c69f2e24549630991089951cd257cd5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finalize_claim"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Orchestrates full base-vs-candidate 6-trigger analysis and narrow path-seeded analysis over any FormalGraphView.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "831af41e3dc05fbdeeb57a6e0a5c5cad786547c7",
+            "content": "sha256:3e95c8e5b9be40b4cc9538c4b429e6a81dd6d65fd98db39083e3cd07fe5fe666",
+            "locator": {
+              "kind": "symbol",
+              "name": "analyze_formal_impact"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -103,12 +103,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:d933a755a1153049feff1f7157f4afed912fe5f0ff83b43663061e60bc24506f",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:c9ea9c6617da0812624186eae94c6f775e1738ba0012d61c0717487cc3a0e782",
             "locator": {
-              "end": 275,
+              "end": 338,
               "kind": "line_range",
-              "start": 256
+              "start": 272
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
           },
@@ -116,12 +116,12 @@
         },
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:4e21c23e6b7765bbf824e872f1e6d1f6ecb7b72ba0c01a80ae0e749d1ab1aef4",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:4973862e78e64042241c2be0a08e88fbb1fd4496f934c9a690886f4eed4cb634",
             "locator": {
-              "end": 323,
+              "end": 354,
               "kind": "line_range",
-              "start": 278
+              "start": 293
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
           },

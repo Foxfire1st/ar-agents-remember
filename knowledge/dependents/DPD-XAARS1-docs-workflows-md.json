@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "8d7654123792463abd0ce5e3e4371dad9684d32a",
-    "commit": "cb050de4f1cc26c82502f1c07e7289fc981c5fb6",
+    "codeTree": "446f236f242b221caf4a9d80c3bba524bbdceba0",
+    "commit": "74cc154f593fca4bc498422fa740c645f05cd8f6",
     "role": "curator",
-    "statement": "Adding optional TaskDocument.workerAssumptions preserves all workflow procedures documented in docs/workflows.md.",
-    "task": "261222-FV3-L1",
+    "statement": "Confirmed docs/workflows.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: optional TaskDocument.proofRequiredTargets leaves documented task workflow stages, states, and intent-review rules unchanged.",
+    "task": "261222-FV3-L4",
     "uncommitted": true
   },
   "document": "docs/workflows.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 28,
+  "revision": 29,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/application/task_docs/task_doc_tools.py"
     },
     {
-      "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+      "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
       "kind": "file",
       "path": "mcp/src/agents_remember/tasks/document.py"
     },
@@ -36,7 +36,7 @@
       "path": "mcp/src/agents_remember/tasks/store.py"
     },
     {
-      "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
+      "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
       "kind": "file",
       "path": "mcp/src/agents_remember/tasks/task_intent.py"
     },
@@ -194,14 +194,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T16:49:26+01:00",
+    "at": "2026-12-22T23:09:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L1",
+    "leaf": "261222-FV3-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8001-261222000001",
+    "seat": "26122201-f300-4300-8004-261222000001",
     "task": "261222-FV3"
   }
 }

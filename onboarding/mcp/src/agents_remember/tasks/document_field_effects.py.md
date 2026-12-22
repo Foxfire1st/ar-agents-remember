@@ -75,11 +75,10 @@ follows the complete classified delta, not the retirement operation's name.
   `task-intent/v1` schema change, because `_validate_allowlisted_classifications` refuses a normative slot
   outside the intent. As a `LIFECYCLE` field, a change to it is an `operational-audit` mutation and never
   invalidates a closeout projection.
-- **`expectedKnowledgeEffects` is `NORMATIVE` (MIK-R11 rule 1: `NORMATIVE_INTENT`).** Unlike
-  `knowledgeMaintenanceScope`, a leaf's declared knowledge effects are part of what it intends, so the field
-  and the three fields of `ExpectedKnowledgeEffect` (`subject`, `effect`, `requirementRef`) are classified
-  `NORMATIVE`, and MIK-R11 adds the matching optional slot to `task-intent/v1` (`task_intent.py`), which keeps
-  `_validate_allowlisted_classifications` symmetric. A change to it is an `intent` mutation.
+- **`expectedKnowledgeEffects` and `proofRequiredTargets` are `NORMATIVE` (`NORMATIVE_INTENT`).** Unlike
+  `knowledgeMaintenanceScope`, a leaf's declared knowledge effects and required formal proof targets are part of what it intends, so `expectedKnowledgeEffects`, the three fields of `ExpectedKnowledgeEffect` (`subject`, `effect`, `requirementRef`), and `proofRequiredTargets` are classified
+  `NORMATIVE` in `TASK_DOCUMENT_FIELD_EFFECTS` and carry matching optional slots in `task-intent/v1` (`task_intent.py`), keeping
+  `_validate_allowlisted_classifications` symmetric. A change to either is an `intent` mutation.
 
 ### Todos
 
@@ -138,15 +137,21 @@ None; this is the task-schema authority inside agents-remember.
 - Runtime schema discovery refuses missing, stale, or empty classifications. [8]
 
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [12]
+
 - R04 taxonomy and task-first projection scope remain separate owners; the root map classifies completedAt as audit, waitsFor as topology, and nonGoals/acceptance as intent. Invalidation follows recursive classified deltas, never operation-name inference. [1]
+
+
 
 
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [15]
 
 
+
 - intentReview and its state/decisionRef/agreedRevision, plus revisionId/sha256/packetVersions, are NORMATIVE fields. [17]
+
 
 - The exhaustive map covers root and nested persisted models, including the four new root fields; display-only major counting does not weaken nested readiness memberships. [5]
 
 
-- `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, `ReviewRound.producerChecksConfirmed`, `TaskDocument.workerAssumptions`, `ReviewRound.assumptions`, `ReviewRound.formalReplay`, `ProducerAssumptionAccount`, `ProducerAssumptionEntry`, `FormalReplayAttestation`, `FormalReplayRun`, and `DurableRef` are classified as `EVIDENCE` in `TASK_DOCUMENT_FIELD_EFFECTS`. [20]
+
+- `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, `ReviewRound.producerChecksConfirmed`, `TaskDocument.workerAssumptions`, `ReviewRound.assumptions`, `ReviewRound.formalReplay`, `ProducerAssumptionAccount`, `ProducerAssumptionEntry`, `FormalReplayAttestation`, `FormalReplayRun`, and `DurableRef` are classified as `EVIDENCE`, and `TaskDocument.proofRequiredTargets` is classified as `NORMATIVE` in `TASK_DOCUMENT_FIELD_EFFECTS`. [20]

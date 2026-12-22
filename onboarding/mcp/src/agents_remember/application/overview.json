@@ -480,7 +480,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:b9c3b6fbb6f4b5ae523ee6888de143b18da1674d8d42ec868401b25daea26060",
             "locator": {
               "kind": "symbol",
@@ -492,7 +492,7 @@
         },
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:d66282011e6104457e201a03a8626244577dc026812a91ef41972743328fa8d1",
             "locator": {
               "kind": "symbol",
@@ -504,7 +504,7 @@
         },
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:daf3217ecae8b4eaad292db942e50c17acee95b05ae749a557801f04457bc3a2",
             "locator": {
               "kind": "symbol",
@@ -516,7 +516,7 @@
         },
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:2e9bddf74af59bb1665cdfd85fa1eddc4d70422cb364eef4a327231fa9b0d560",
             "locator": {
               "kind": "symbol",
@@ -2926,7 +2926,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:cfa30751124f755658c6c25d14e7066280a4b526fd361e30f78861eeebb42bd8",
             "locator": {
               "kind": "symbol",
@@ -3036,7 +3036,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:2e9bddf74af59bb1665cdfd85fa1eddc4d70422cb364eef4a327231fa9b0d560",
             "locator": {
               "kind": "symbol",
@@ -3088,7 +3088,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:121580f2c2ff5e13ae6e5ac2a6c6735a48e9a9c7effc23a0d653b8fa42d3978f",
             "locator": {
               "kind": "symbol",
@@ -3232,12 +3232,12 @@
       ]
     },
     "288": {
-      "note": "The curator run's converted history-file trace gate (`onboarding_trace_gate_for_context` at `controller.py:961-972`), returning an `INCOMPLETE_CODE` repair finding (`:973-980`) when converted memory sides are absent.\n\nAnchor: symbol _onboarding_refresh_gate",
+      "note": "The curator run's converted history-file trace gate (`onboarding_trace_gate_for_context` at `controller.py:961-972`), returning an `INCOMPLETE_CODE` repair finding (`:973-980`) when converted memory sides are absent.",
       "targets": [
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
-            "content": "sha256:ff47bd580b1509ec98b439965e8d8d7700608fd1eab5853435307838165c517c",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
+            "content": "sha256:2e706e307d38e7d22afa45546c56b8847ee42d5399830de3236fcf75081d239e",
             "locator": {
               "kind": "file"
             },
@@ -4040,7 +4040,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:e3eed057ca2ce1987b93c26ff3a0d4086762ea0473199bc965a64601abdf36a8",
             "locator": {
               "kind": "symbol",
@@ -4719,8 +4719,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:4e21c23e6b7765bbf824e872f1e6d1f6ecb7b72ba0c01a80ae0e749d1ab1aef4",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:32d48fa70c5d8a9afa4d3f590e20aafe13dc7dc0c63e804106c3114657ed06e7",
             "locator": {
               "kind": "symbol",
               "name": "evaluate_leaf_gate"
@@ -4736,8 +4736,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:8c4ff7c0343bf4308c09e727c553da6dd66cb7d18b9ddf3abe7a863edc4fc667",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:979f791b3730f564a090aa56af90e7e47ff8f4cfb7e6f137d6eec91628b865dd",
             "locator": {
               "kind": "file"
             },
@@ -4781,12 +4781,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
-            "content": "sha256:fc5b1857eb705a0c5740e4b7026f0e94f8be12b9cf0a3839a72ffffdd852c11d",
+            "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
+            "content": "sha256:ad656400cc0cc27e37e8bd50a43aac56f746fda369e15c6245867f84819a7d86",
             "locator": {
-              "end": 165,
+              "end": 174,
               "kind": "line_range",
-              "start": 122
+              "start": 126
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/memo.py"
           },
@@ -4799,8 +4799,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
-            "content": "sha256:c1243b5f983dee79ba64887a4f5c08192ed224dd81a1b7d78cf9fb011e8c3203",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
+            "content": "sha256:b6b04de9d6ff610a767fe8848a0260494b1b28898996a6891719a9a3e2a89f5b",
             "locator": {
               "kind": "symbol",
               "name": "_knowledge_gate"
@@ -4811,7 +4811,7 @@
         },
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:f46bff14ccf15ad96dfaf4add6284831b1be86fc914733e91c17558c139f1fdb",
             "locator": {
               "kind": "symbol",
@@ -4867,12 +4867,12 @@
         },
         {
           "anchor": {
-            "blob": "fa4d3f95c8965368e5462086f84d9d1a1a35fc94",
+            "blob": "1b4b0e2e1a42316c335c43de74e41e8b2e8251e6",
             "content": "sha256:68743e488b0d1f182058d945730f81f693aa2dbdb19d4968473f4e85536264af",
             "locator": {
-              "end": 370,
+              "end": 372,
               "kind": "line_range",
-              "start": 353
+              "start": 355
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/direct.py"
           },
@@ -5091,7 +5091,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:1e4695090e86243d29edfa20d74d1f551cd102d5e79638d560e9fe6a6c6fbf17",
             "locator": {
               "kind": "symbol",
@@ -5149,8 +5149,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:4e21c23e6b7765bbf824e872f1e6d1f6ecb7b72ba0c01a80ae0e749d1ab1aef4",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:32d48fa70c5d8a9afa4d3f590e20aafe13dc7dc0c63e804106c3114657ed06e7",
             "locator": {
               "kind": "symbol",
               "name": "evaluate_leaf_gate"
@@ -6143,7 +6143,7 @@
         },
         {
           "anchor": {
-            "blob": "06fe51e0dc0105fa662293bb10a2b0b776eb3074",
+            "blob": "c595803355d41daecb2a3f7bd35f370087592a99",
             "content": "sha256:8231a631e68b412e798b03b24e7915a6b33ebada2442887e77644d07b14f53bd",
             "locator": {
               "end": 274,
@@ -6156,12 +6156,12 @@
         },
         {
           "anchor": {
-            "blob": "06fe51e0dc0105fa662293bb10a2b0b776eb3074",
+            "blob": "c595803355d41daecb2a3f7bd35f370087592a99",
             "content": "sha256:8f1a1dffd9570183af418ba6b01a28b3992186d0e629b7a1acc0d496322694ce",
             "locator": {
-              "end": 361,
+              "end": 367,
               "kind": "line_range",
-              "start": 361
+              "start": 367
             },
             "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
           },
@@ -6644,12 +6644,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "06fe51e0dc0105fa662293bb10a2b0b776eb3074",
+            "blob": "c595803355d41daecb2a3f7bd35f370087592a99",
             "content": "sha256:e8df6fefff046eb0a151b93b772c1cf4915783cce287a4ae829913e1be2a441b",
             "locator": {
-              "end": 369,
+              "end": 375,
               "kind": "line_range",
-              "start": 324
+              "start": 330
             },
             "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
           },
@@ -6657,7 +6657,7 @@
         },
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:ad94b61145628f97b362b95667d27fadf055c3a23b9246e7949920b6ea06065e",
             "locator": {
               "end": 621,
@@ -6809,12 +6809,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "248836913592993fa0ded83aa53a6002022ae5cf",
+            "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
             "content": "sha256:25f1e60e009285e2e8defde6a9f74ebfcdb27135c493d5c2e7d5fea3548018b5",
             "locator": {
-              "end": 276,
+              "end": 281,
               "kind": "line_range",
-              "start": 251
+              "start": 256
             },
             "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
           },
@@ -6827,7 +6827,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:df83a4975e4f926d3ae61796d410d3b2ef7f6a1ce838b58670775dadc1844d53",
             "locator": {
               "end": 942,
@@ -7689,12 +7689,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:20a8a2eb01814c2edfb730b0af54e648ef2356594c6927a8515d78c7b88aeef2",
             "locator": {
-              "end": 446,
+              "end": 503,
               "kind": "line_range",
-              "start": 412
+              "start": 469
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
           },
@@ -8305,6 +8305,36 @@
               "start": 76
             },
             "path": "mcp/src/agents_remember/application/verification.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "556": {
+      "note": "`application/verification_impact/` and `application/knowledge_gate/{formal,formal_policy}.py` implement dual Tree/SQLite formal dependency impact across 6 triggers and gate-only phase-aware formal enforcement outside `POST_LANDING_DEBT_CODES`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "831af41e3dc05fbdeeb57a6e0a5c5cad786547c7",
+            "content": "sha256:3e95c8e5b9be40b4cc9538c4b429e6a81dd6d65fd98db39083e3cd07fe5fe666",
+            "locator": {
+              "kind": "symbol",
+              "name": "analyze_formal_impact"
+            },
+            "path": "mcp/src/agents_remember/application/verification_impact/engine.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4bf453e882eca30a1db323edaf6e71cca75fddab",
+            "content": "sha256:d4f651ab96d7d1ab8371d24f31cbd858c11cb66262dd151fbff4be2dc84aaac4",
+            "locator": {
+              "end": 456,
+              "kind": "line_range",
+              "start": 213
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/formal.py"
           },
           "kind": "code"
         }

@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
-        "content": "sha256:74f549a05d6dd64f041345d765a7095f272ac43c38b02f1cd7b8ed394a98d644",
+        "blob": "024d087cbe05aabea63037ec2b13f2124cde580c",
+        "content": "sha256:7bce567699f15ebc04849e675391d9d5fa8e372e2fe269cb938beaea5323ca23",
         "locator": {
           "kind": "symbol",
           "name": "_MUTABLE_FIELDS"
@@ -27,7 +27,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+            "blob": "024d087cbe05aabea63037ec2b13f2124cde580c",
             "content": "sha256:8b4f96adc9f62d07d7758f99629f05dff2bd040fa859ec55407fccdf04d22e1b",
             "locator": {
               "kind": "symbol",
@@ -43,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+            "blob": "024d087cbe05aabea63037ec2b13f2124cde580c",
             "content": "sha256:23fe257db9e5bde1d136bc6898c1d17678b45b6d745efd90fbb85c6ffd68e6d5",
             "locator": {
               "kind": "symbol",
@@ -59,22 +59,22 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
-            "content": "sha256:4695074f2fdf78c401745b0262b4fdbf4ae89e7d1f904dbaf021ac91763b3096",
+            "blob": "024d087cbe05aabea63037ec2b13f2124cde580c",
+            "content": "sha256:5a6a12a5d6ba0ee5973ca000581f961ae1cafe437987b4d403f516cade6b94c2",
             "locator": {
-              "end": 163,
+              "end": 165,
               "kind": "line_range",
-              "start": 157
+              "start": 159
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
-            "content": "sha256:f246ae00573dc181f190911016378e781bbb7bdb07e8db6f9f98102280cafde4",
+            "blob": "024d087cbe05aabea63037ec2b13f2124cde580c",
+            "content": "sha256:fcaefb24c20bfd195c5c30f4e61838123b58aa627591f3df43b99ced970f7718",
             "locator": {
-              "end": 46,
+              "end": 47,
               "kind": "line_range",
               "start": 22
             }
@@ -83,12 +83,12 @@
         },
         {
           "anchor": {
-            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
-            "content": "sha256:f3ef1975f8eec493bcd76793fd5d34788da84651d606f6b0a6a0caa7f06f5119",
+            "blob": "024d087cbe05aabea63037ec2b13f2124cde580c",
+            "content": "sha256:6b6d71d8d624e4d3bbc23f321a6788391069f42e8099e24821d7dc6f7ddde9a6",
             "locator": {
-              "end": 166,
+              "end": 168,
               "kind": "line_range",
-              "start": 160
+              "start": 162
             }
           },
           "kind": "code"
@@ -100,7 +100,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+            "blob": "024d087cbe05aabea63037ec2b13f2124cde580c",
             "content": "sha256:e84d285273c94d086b59cd7e7d062893e35166b1488c3e1640f22abcb0fcc1bc",
             "locator": {
               "kind": "symbol",
@@ -116,8 +116,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
-            "content": "sha256:a2b09663b6b651f7481323f8696ff9974dcf2650ab20b9ab8b9137da9040f52a",
+            "blob": "024d087cbe05aabea63037ec2b13f2124cde580c",
+            "content": "sha256:2fd7373c59c2e4fbc273f97f35d86892774a16df7710c784afc2e3cb188a954d",
             "locator": {
               "kind": "file"
             }
@@ -127,27 +127,15 @@
       ]
     },
     "6": {
-      "note": "`_MUTABLE_FIELDS` admits `workerAssumptions` alongside `consolidationList` and `intentReview` so `task_doc set_field` reports Worker assumption updates.",
+      "note": "`_MUTABLE_FIELDS` admits `proofRequiredTargets` and `workerAssumptions` alongside `consolidationList` and `intentReview` so `task_doc set_field` reports updates to required formal targets and Worker assumptions.",
       "targets": [
         {
           "anchor": {
-            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
-            "content": "sha256:74f549a05d6dd64f041345d765a7095f272ac43c38b02f1cd7b8ed394a98d644",
+            "blob": "024d087cbe05aabea63037ec2b13f2124cde580c",
+            "content": "sha256:7bce567699f15ebc04849e675391d9d5fa8e372e2fe269cb938beaea5323ca23",
             "locator": {
               "kind": "symbol",
               "name": "_MUTABLE_FIELDS"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
-            "content": "sha256:c099c3ca01560ea1d2d7134474b986300bb01cc618ca1576a25a50c3f3efe8c9",
-            "locator": {
-              "end": 52,
-              "kind": "line_range",
-              "start": 32
             }
           },
           "kind": "code"

@@ -13,7 +13,7 @@ the rendered markdown; the JSON document is the source of truth.
 
 Leaf render prints state, decision and strict agreement fields; master order labels an open review, while older absent fields retain unchanged rendering.
 
-When `doc.consolidationList` is present, `_consolidation_list_line` renders one header line `**Consolidation list:**` naming the pass's listed family and rule IDs in listed order.
+When `doc.consolidationList` is present, `_consolidation_list_line` renders one header line `**Consolidation list:**` naming the pass's listed family and rule IDs in listed order. When `doc.proofRequiredTargets` is non-empty, `_declared_scope_lines` appends `**Proof-required targets:**` listing each target ID in backticks (omitted when empty).
 
 ### Logic
 
@@ -172,6 +172,6 @@ and one-way; markdown never becomes authority.
 
 
 
-- Leaf render prints the intent-review state, decision and strict agreed revision, and a document without an intent review gets no such line, so older renders stay identical. [11]
+- Leaf render prints the intent-review state, decision, strict agreed revision, and non-empty proofRequiredTargets in _declared_scope_lines, omitting absent/empty lines so older renders stay identical. [11]
 
 - `render_markdown` and `_worker_assumption_lines` render a conditional `Worker Assumptions` section after `Route Review` whenever `doc.workerAssumptions is not None`. [12]

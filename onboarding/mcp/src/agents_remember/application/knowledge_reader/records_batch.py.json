@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
-        "content": "sha256:ac932f3f4d8b1a618c07ab40577741e84117d0c8bebb1f7817ba7bbd68c404ef",
+        "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+        "content": "sha256:010582e6ee6daeec41c04b73031d8b953f6b0b5f571722bcecd0ae2550fff40d",
         "locator": {
           "kind": "symbol",
           "name": "records_view"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+        "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
         "content": "sha256:db48264280245b9a050d8e4522a942da3fe3b69856f9297326578e0882904a21",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+        "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+        "content": "sha256:010582e6ee6daeec41c04b73031d8b953f6b0b5f571722bcecd0ae2550fff40d",
+        "locator": {
+          "kind": "symbol",
+          "name": "records_view"
+        }
+      },
+      "id": "RLZ-ABHJAZ",
+      "invariant": "INV-43Q4BS",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.4",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Attaches computed formalStatus to formal_claim entries returned by knowledge_read records batch queries.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
         "content": "sha256:8784074639bfb1b1d6c75c4e013b866658d70acac40c61ef9c63add52cd31ec2",
         "locator": {
           "kind": "symbol",
@@ -58,12 +76,12 @@
   ],
   "references": {
     "1": {
-      "note": "`records_view` enforces 25-ID cap, 20-record page cap, 4,650-token budget, and cursor validation.",
+      "note": "`records_view` enforces 25-ID cap, 20-record page cap, 4,650-token budget, cursor validation, and passes `selection` to `_format_record` for live `formalStatus` projection on `formal_claim` records.",
       "targets": [
         {
           "anchor": {
-            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
-            "content": "sha256:ac932f3f4d8b1a618c07ab40577741e84117d0c8bebb1f7817ba7bbd68c404ef",
+            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+            "content": "sha256:010582e6ee6daeec41c04b73031d8b953f6b0b5f571722bcecd0ae2550fff40d",
             "locator": {
               "kind": "symbol",
               "name": "records_view"
@@ -78,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
             "content": "sha256:87c49e564737f8e729a512f6e88035f8c7c7df0208e27f017f7afe77b8c331f7",
             "locator": {
               "kind": "symbol",
@@ -94,7 +112,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
             "content": "sha256:a5d2600798c961171f6d39d9b23f15bd633b23af933ca041852186539d1bff01",
             "locator": {
               "kind": "symbol",
@@ -110,7 +128,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
             "content": "sha256:8784074639bfb1b1d6c75c4e013b866658d70acac40c61ef9c63add52cd31ec2",
             "locator": {
               "kind": "symbol",
@@ -126,7 +144,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
             "content": "sha256:e0d3e9ef2ff756ccc09821e69a06d112e3449d9d2aed98b752676fcb65cd5701",
             "locator": {
               "kind": "symbol",
@@ -137,7 +155,7 @@
         },
         {
           "anchor": {
-            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
             "content": "sha256:5bd73d798ab0f8a4c125a6b0c1a43c476d034a1bc5fa357aaa7b14f1ffeccf5f",
             "locator": {
               "kind": "symbol",
@@ -148,11 +166,27 @@
         },
         {
           "anchor": {
-            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
             "content": "sha256:db48264280245b9a050d8e4522a942da3fe3b69856f9297326578e0882904a21",
             "locator": {
               "kind": "symbol",
               "name": "_DOC_FIELD_EXTRACTORS"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "`_format_record` attaches live `formalStatus` and optional `formalTriggers` from `formal_claim_read_status` on `formal_claim` entries.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+            "content": "sha256:f5a55023fa58ea1ebb32f80ac997794289e9f426e9ecb5d1cbc3a709d58483ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "_format_record"
             }
           },
           "kind": "code"

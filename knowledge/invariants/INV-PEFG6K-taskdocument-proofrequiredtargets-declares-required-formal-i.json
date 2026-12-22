@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans tasks/{document,document_field_effects,task_intent,render}.py and application/knowledge_gate/formal_policy.py, and is guarded by schema/intent and missing-claim blocking tests."
+  },
+  "applicability": "TaskDocument schema, field-effect taxonomy, task-intent projection, Markdown rendering, and leaf/master formal gates.",
+  "conditions": [
+    "TaskDocument.proofRequiredTargets is an optional unique tuple of InvariantId or FamilyId omitted when empty, classified as NORMATIVE in TASK_DOCUMENT_FIELD_EFFECTS, projected into task-intent/v1 when non-empty, and rendered in _declared_scope_lines.",
+    "formal_policy.proof_required_findings blocks closeout and landing whenever any declared target lacks a live covering FCL-* claim unless an active Developer DEC-* or TaskDocument decision explicitly exempts that target and scope."
+  ],
+  "exclusions": [
+    "Empty proofRequiredTargets, which serializes omitted and leaves legacy task-intent digests and renders byte-identical."
+  ],
+  "id": "INV-PEFG6K",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r04_formal_gates_and_bundle.py::test_proof_required_targets_schema_normative_intent_and_set_field; mcp/tests/test_fv3_r04_formal_gates_and_bundle.py::test_proof_required_targets_blocks_deleted_or_omitted_claim_until_developer_decision"
+      ],
+      "path": "261222-fv3-l4-curator-handoff"
+    },
+    "handoffEntry": "FV3-R04@v1 §2.2.2",
+    "leaf": "261222-FV3-L4",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "TaskDocument.proofRequiredTargets declares required formal invariant or family targets as NORMATIVE_INTENT independently of claim existence, blocking closeout and landing if a claim is missing, omitted, or deleted unless explicitly exempted by a Developer decision.",
+  "supersedes": [],
+  "title": "TaskDocument.proofRequiredTargets closes the zero-FCL missing-claim loophole",
+  "writer": {
+    "at": "2026-12-22T23:09:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
+  }
+}

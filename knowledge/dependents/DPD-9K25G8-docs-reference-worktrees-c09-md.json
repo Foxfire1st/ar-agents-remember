@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
-    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
+    "codeTree": "446f236f242b221caf4a9d80c3bba524bbdceba0",
+    "commit": "74cc154f593fca4bc498422fa740c645f05cd8f6",
     "role": "curator",
-    "statement": "Verified docs/reference/worktrees-c09.md remains accurate because operations/review.md added blocking memory directives guidance without changing worktree lifecycle contracts.",
-    "task": "261112-BUG-L107",
+    "statement": "Confirmed docs/reference/worktrees-c09.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: formal gate findings stay outside POST_LANDING_DEBT_CODES, preserving all documented closeout, landing, and post-landing-debt rules.",
+    "task": "261222-FV3-L4",
     "uncommitted": true
   },
   "document": "docs/reference/worktrees-c09.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 29,
+  "revision": 30,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -169,7 +169,7 @@
     },
     {
       "anchor": {
-        "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
+        "blob": "bb5706c6e2054d922ecc5c0767f0134ca4dad667",
         "content": "sha256:1dc6f2f24e5bab62fc6c0e7867ad5b32ddcf8beab9f504b32c1e843967994deb",
         "locator": {
           "kind": "symbol",
@@ -204,7 +204,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "af50b84c3bb022f65ab1395c0a83873939794448",
+      "blob": "f417f335a0fb65395face4c62cb701fa56efac15",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
     },
@@ -279,7 +279,7 @@
       "path": "mcp/src/agents_remember/worktrees/modules/cleanup.py"
     },
     {
-      "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+      "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
     },
@@ -363,14 +363,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T04:44:38+01:00",
+    "at": "2026-12-22T23:09:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
+    "leaf": "261222-FV3-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
   }
 }

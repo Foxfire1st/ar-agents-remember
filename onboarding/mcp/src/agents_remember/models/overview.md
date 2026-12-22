@@ -42,7 +42,7 @@ Memory-tree reads carry their selected tree/index, completeness and bounded cont
 
 `models/knowledge_files/` defines `DeferralCondition`, `DependentDeferral`, `DependentRecord.deferrals` (omitted when empty), `DEFERRAL_PREFIXES` (`DFR-`), `deferrals` canonical sorting in `IDENTIFIED_ENTRY_KEYS`, and DPD-only `RecordRow` deferral dispositions (`deferred`, `re_deferred`, `deferral_lifted`) plus `deferralIds`.
 
-`models/verification/` defines the frozen `extra="forbid"` offline toolchain manifest (`ToolchainManifest`, `BendToolchainPin`, `LeanToolchainPin`, `SmokeVerificationPin`), local install receipt (`InstallReceipt`), canonical `formal_source_closure_sha256`, and readiness/bootstrap/check/negative-control result models (`ReadinessReport` with three-key `to_compact_summary()` for `runtime_install`, `BootstrapReport`, `VerificationCheckResult`, `NegativeControlOutcome`).
+`models/verification/` defines the frozen `extra="forbid"` offline toolchain manifest (`ToolchainManifest`, `BendToolchainPin`, `LeanToolchainPin`, `SmokeVerificationPin`), local install receipt (`InstallReceipt`), canonical `formal_source_closure_sha256`, readiness/bootstrap/check/negative-control result models (`ReadinessReport` with three-key `to_compact_summary()` for `runtime_install`, `BootstrapReport`, `VerificationCheckResult`, `NegativeControlOutcome`), and the rank-2 formal dependency graph protocol and impact report models (`graph.py`: 12-method `@runtime_checkable` `FormalGraphView` Protocol, immutable node dataclasses, 6 exact triggers in `FORMAL_IMPACT_TRIGGERS`, `FormalClaimStatus`, `FormalTriggerHit`, `FormalIncompleteDiagnostic`, `FormalClaimImpact`, and `FormalImpactReport` with `to_bundle_summary()`). `models/knowledge_files/history_product.py::ReviewFact` also declares optional `formal_replay` (alias `formalReplay`, omitted when `None`) to persist independent Reviewer replay attestations in closed history for master landing.
 
 ## Construction And Ownership
 
@@ -654,3 +654,5 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - `models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies (including `"unstructured_review_directives"`), profile configs importing kernel defaults (`max_context` required, `reuse_session=True`, `structured_output`, `effective_max_tokens`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult` with Pydantic stage response schemas (`stage_response_schema`), and run telemetry records. [352]
 - Rank-2 shared foundation contracts (`RepairDirective`, `WriteManifest`, `ValidationProblem`) live in `models/curation_pipeline/contracts.py` and are re-exported by `models/curation_pipeline/__init__.py`. [353]
+
+- `models/verification/graph.py` declares the 12-method FormalGraphView Protocol, immutable node views, 6 exact triggers, and FormalImpactReport.to_bundle_summary(), while `ReviewFact` persists optional `formalReplay`. [355]

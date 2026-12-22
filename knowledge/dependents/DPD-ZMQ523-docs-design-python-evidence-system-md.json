@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "3f4013543046f58fb520e4297108335486566483",
-    "commit": "a6a76c2a30800abc307427acf52f4e4b61cd9ef9",
+    "codeTree": "446f236f242b221caf4a9d80c3bba524bbdceba0",
+    "commit": "74cc154f593fca4bc498422fa740c645f05cd8f6",
     "role": "curator",
-    "statement": "docs/design/python-evidence-system.md remains accurate after registering the two new FV3-R03 test modules in test-evidence-lanes.toml and evidence-lifecycle.toml.",
-    "task": "261222-FV3-L3",
+    "statement": "Confirmed docs/design/python-evidence-system.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: registering the two FV3-R04 unit test modules in test-evidence-lanes.toml and evidence-lifecycle.toml preserves the evidence catalog design.",
+    "task": "261222-FV3-L4",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 66,
+  "revision": 67,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "5cea331da1af0e6a7ef9308a54410d5e2f443d1f",
+      "blob": "0216b0689ce36935c44d9bb18a95637f842f7965",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "87e263fe5a3f165964c7398c928f69f8b51074b8",
+      "blob": "3f81a4e8276153574aa37780fc2c2253a0df782d",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T20:58:47+01:00",
+    "at": "2026-12-22T23:09:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L3",
+    "leaf": "261222-FV3-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8003-261222000001",
+    "seat": "26122201-f300-4300-8004-261222000001",
     "task": "261222-FV3"
   }
 }

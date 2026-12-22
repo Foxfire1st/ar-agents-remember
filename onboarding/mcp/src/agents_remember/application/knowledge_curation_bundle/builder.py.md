@@ -14,7 +14,7 @@ Projects one completed `WorklistRun` and its paired code/knowledge sides into a 
 
 `_clamped` enforces `max_bundle_bytes` strictly by clamping `diffText` strings on whole-line boundaries (`truncated: true`, `truncationReason: "diff_text_clamped"`, `diffTruncated: true` on clamped hunks) and returns `None` if zero-diff metadata alone exceeds the cap so items are never silently dropped. `bundleDigest` (`sha256:<64hex>`) is computed over canonical pre-insertion JSON (with `bundleDigest` omitted) and pre-insertion Markdown bytes, then inserted into the JSON and as the leading Markdown comment line so the digest is non-self-referential and recomputable.
 
-Diff reading is delegated to `diff_reader.py::DiffReader` (which derives `git diff` flags from `BLOB_DIFF_ARGS`, forwards `object_inputs`, and computes canonical `diffBlockHeader` and exact single-newline fallback diffs), and non-core obligations projection (the 10 non-core worklist kinds, `R198.1` stale anchors, `DFR-*` deferrals, and `B..C`-touched stale `DPD-*` dependents) is delegated to `obligations.py::build_obligations` (degrading `obligations` alone on failure while keeping core `linkedItems`/`unexplainedHunks` complete).
+Diff reading is delegated to `diff_reader.py::DiffReader` (which derives `git diff` flags from `BLOB_DIFF_ARGS`, forwards `object_inputs`, and computes canonical `diffBlockHeader` and exact single-newline fallback diffs), non-core obligations projection (the 10 non-core worklist kinds, `R198.1` stale anchors, `DFR-*` deferrals, and `B..C`-touched stale `DPD-*` dependents) is delegated to `obligations.py::build_obligations` (degrading `obligations` alone on failure while keeping core `linkedItems`/`unexplainedHunks` complete), and zero-SQLite formal dependency impact (`_formal_impact`) builds base and candidate `TreeFormalGraphView.from_knowledge_side` views with on-demand formal-source readers (`_git_source_reader`, `_cand_source_reader` using `BundleInputs.memory_worktree`) and attaches `formalImpact` only when a formal surface exists without touching `registry.py` or `SUPPORTED_ITEM_KINDS`.
 
 ## Relationships
 
@@ -22,7 +22,11 @@ Consumes `WorklistRun` and `LinkedHunk` from `knowledge_worklist/compute.py` and
 
 ## Evidence
 
+
 - `build_curation_bundle` converts non-complete worklists, unreadable inputs, and metadata-cap overflow into explicit incomplete bundles and computes the non-self-referential `bundleDigest`. [1]
-- `_payload` builds normalized `invariantCatalog`/`familyCatalog`, 1:1 `linkedItems`, `unexplainedHunks`, and the separate `obligations` projection from one `WorklistRun`. [2]
+
+- `_payload` builds normalized `invariantCatalog`/`familyCatalog`, 1:1 `linkedItems`, `unexplainedHunks`, the separate `obligations` projection, and optional zero-SQLite `formalImpact` from one `WorklistRun`. [2]
+- `_formal_impact` computes zero-SQLite formal impact via TreeFormalGraphView with on-demand source readers and omits formalImpact when no formal surface exists. [7]
 - `_clamped` trims only `diffText` strings inside `max_bundle_bytes` and returns `None` when metadata alone exceeds the cap. [3]
+
 - `_invariant_catalog` and `_family_catalog` select candidate records first (falling back to base) and project candidate-first canonical lifecycle `"status": record_status(record) or None` and exact `recordPath` into lossless JSON catalogs. [6]

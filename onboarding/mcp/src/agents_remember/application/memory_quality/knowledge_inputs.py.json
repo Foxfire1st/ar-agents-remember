@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ba7c38064edca4cdc5377d3210ff8a13f7f2f6ab",
+        "blob": "f841618a118960712310412826a2e098cef1199a",
         "content": "sha256:277d6b613f81b6db9f6f3e260d1f26f80100367077f4c168a9bea006b6db54ee",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "ba7c38064edca4cdc5377d3210ff8a13f7f2f6ab",
+        "blob": "f841618a118960712310412826a2e098cef1199a",
         "content": "sha256:0edefe8588ada3ba9348f660637bc20d309b85d40188815e804bf03241088752",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "ba7c38064edca4cdc5377d3210ff8a13f7f2f6ab",
+        "blob": "f841618a118960712310412826a2e098cef1199a",
         "content": "sha256:0edefe8588ada3ba9348f660637bc20d309b85d40188815e804bf03241088752",
         "locator": {
           "kind": "symbol",
@@ -58,14 +58,15 @@
   ],
   "references": {
     "1": {
-      "note": "Prepares derived route-index inputs and compact worklist/gate/proof-coverage summaries without taking over their judgments. Building an absent cache is distinct from refreshing a stale index. Without-proof inventory is not actionable merely because it is populated, and a summary never recomputes or accepts the worklist or gate.",
+      "note": "Prepares derived route-index inputs and compact worklist/gate/proof-coverage summaries (including optional `formalGate` from `gate.formal_summary`) without taking over their judgments.",
       "targets": [
         {
           "anchor": {
-            "blob": "ba7c38064edca4cdc5377d3210ff8a13f7f2f6ab",
-            "content": "sha256:f854b5d3ea5af8d259902d9fff85aeaf2ff20e6bb31fc5f6c5b8cad7a794ccc1",
+            "blob": "f841618a118960712310412826a2e098cef1199a",
+            "content": "sha256:448f84972307b7429ca0520883e319e301d8682065a3260f6f7aaf5cdba39d27",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "knowledge_briefs"
             }
           },
           "kind": "code"

@@ -16,7 +16,7 @@ Read-only guarantees hold across all three mutation surfaces: dirty code worktre
 
 `_leaf_completed` preserves 1:1 digest parity with `leaf_worklist` by consuming `leaf_expected_effects`, `leaf_maintenance_scope`, and `leaf_consolidation_list` loaded by `_contract_sides` into `_Sides` (plus `contract.coordination_root`), reading changed-file candidate blobs from the run's candidate tree via the capture's alternates (`_leaf_code_blobs`), running `worklist_onboarding(..., cache_directory=None)` with `PreloadedTraceFiles` (reusing already-opened `sides.base.files` and `sides.candidate.files` without re-parsing), and settling uncovered items via `leaf_completion.py::settled_unexplained`.
 
-`run_curation_bundle_view` resolves the enclosure or day-detail reports directory (`resolve_reports_dir`), publishes via `knowledge_reports.py::write_report_pair`, and returns the bounded inline payload (`report`, `markdownReport`, `bundleDigest`, `gitMeta`, `summary`, `obligationsSummary`, `formattedBytes`, `estimatedReads`, `readOn`). `write_bundle_pair` writes fixed `curation-bundle.json` and `curation-bundle.md` files for CLI `--bundle-dir`.
+`run_curation_bundle_view` resolves the enclosure or day-detail reports directory (`resolve_reports_dir`), publishes via `knowledge_reports.py::write_report_pair`, and returns the bounded inline payload (`report`, `markdownReport`, `bundleDigest`, `gitMeta`, `summary`, `obligationsSummary`, optional `formalImpactSummary` when the bundle carries `formalImpact`, `formattedBytes`, `estimatedReads`, `readOn`). `build_for_request` passes `memory_worktree` to `BundleInputs` for zero-SQLite on-demand formal source reading. `write_bundle_pair` writes fixed `curation-bundle.json` and `curation-bundle.md` files for CLI `--bundle-dir`.
 
 ## Relationships
 
@@ -25,7 +25,8 @@ Dispatched by `mcp/tools/knowledge.py::_bundle_read` / `_curation_bundle_view` (
 ## Evidence
 
 
-- `build_for_request` resolves sides, runs `compute_worklist_run` and `_leaf_completed`, checks persisted-worklist parity read-only, builds the bundle, and closes captures in `finally`. [1]
+- `build_for_request` resolves sides, passes `memory_worktree` into `BundleInputs`, runs `compute_worklist_run` and `_leaf_completed`, checks persisted-worklist parity read-only, builds the bundle, and closes captures in `finally`. [1]
+- `_answer` attaches compact `formalImpactSummary` to the inline curation_bundle response whenever `formalImpact` is present. [5]
 
 
 - `_leaf_completed` composes `worklist_onboarding` (`cache_directory=None`, scratch-store blobs) and `settled_unexplained` for 1:1 `leaf_worklist` digest parity. [2]

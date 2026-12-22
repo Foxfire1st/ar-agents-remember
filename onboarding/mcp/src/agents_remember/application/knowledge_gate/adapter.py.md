@@ -15,7 +15,8 @@ services.
 
 ### Logic
 
-- `leaf_refusal(contract, candidate, *, parent_memory_tip, persist_worklist=True)` forwards the captured trees, optional judged memory commit and persistence choice to the leaf gate, with the parent memory tip the caller read. It returns the gate refusal or `None` when the gate passes or does not apply.
+- `leaf_refusal(contract, candidate, *, parent_memory_tip, persist_worklist=True)` forwards the captured trees, optional judged memory commit and persistence choice to the strict leaf gate, with the parent memory tip the caller read. It returns the gate refusal or `None` when the gate passes or does not apply.
+- `pre_review_leaf_refusal(contract, candidate, *, parent_memory_tip=None, persist_worklist=True)` forwards to `evaluate_pre_review_leaf_gate` so pre-review Curator checks defer missing Reviewer `formalReplay` to closeout and landing while enforcing all other formal and invariant gate rules.
 - `direct_verdict(contract, *, code_commit, memory_tree)` delegates to `direct.direct_verdict`.
 - `landing_refusal(request)` delegates to `landing.landing_refusal`.
 - `landing_verdict(request)` delegates to `landing.landing_verdict`, returning the typed `LandingGateVerdict` (structured findings, stale entries, stale documents, and inherited open history) across `KnowledgeGatePort`.
@@ -60,6 +61,8 @@ No configured live documentation source was available for this pass.
 - The direct and landing answers. [3]
 
 - The default composition binds it. [4]
+
+- Provides pre_review_leaf_refusal delegating to evaluate_pre_review_leaf_gate alongside strict leaf_refusal. [5]
 
 ### Cross-Repo References
 

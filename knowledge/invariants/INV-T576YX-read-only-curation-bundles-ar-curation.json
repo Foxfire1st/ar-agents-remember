@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans knowledge_curation_bundle/{builder,view,render_md}.py and is guarded by a bundle test that monkeypatches apsw.Connection to fail and verifies registry kinds remain unchanged."
+  },
+  "applicability": "ar-curation-bundle/v1 JSON, Markdown, and inline MCP response produced by application/knowledge_curation_bundle/{builder,view,render_md}.py.",
+  "conditions": [
+    "builder._formal_impact builds base and candidate TreeFormalGraphView snapshots with zero-SQLite on-demand formal-source readers and attaches formalImpact only when a formal surface exists.",
+    "view._answer surfaces formalImpactSummary and render_md._formal_impact_section renders ## Formal impact without touching registry.py or SUPPORTED_ITEM_KINDS."
+  ],
+  "exclusions": [
+    "Leaves with no formal claims and no formal incomplete diagnostics, which omit formalImpact and formalImpactSummary."
+  ],
+  "id": "INV-T576YX",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r04_formal_gates_and_bundle.py::test_curation_bundle_includes_zero_sqlite_formal_impact_and_keeps_worklist_kinds"
+      ],
+      "path": "261222-fv3-l4-curator-handoff"
+    },
+    "handoffEntry": "FV3-R04@v1 §2.3",
+    "leaf": "261222-FV3-L4",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Read-only curation bundles (ar-curation-bundle/v1) attach a compact zero-SQLite formalImpact summary via TreeFormalGraphView when formal claims exist, without modifying registry.py or SUPPORTED_ITEM_KINDS.",
+  "supersedes": [],
+  "title": "Read-only curation_bundle attaches zero-SQLite formalImpact summary",
+  "writer": {
+    "at": "2026-12-22T23:09:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
+  }
+}

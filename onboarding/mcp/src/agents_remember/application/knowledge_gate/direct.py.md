@@ -21,7 +21,7 @@ commit's tree and K_C the memory checkout's exact candidate tree. The worktree l
 - **`direct_verdict`** returns `DirectGateVerdict(applies, owner, refusal)`; a missing memory repository or a series
   line with no head refuses; a `SubprocessError` anywhere is a named refusal through `git_failure`.
 - **`_source`** recognizes a no-publication replay only when the memory head's code trailer and tree equal the requested inputs, returning `applies=false`. Otherwise it selects the explicit or inferred owner. `direct_verdict` checks the retained source identity before asking `_verdict` to recompute and judge the exact series sides. The closing write may set `closed` and store the qualifying review fact on an open or newly created history file. A closed source keeps its bytes.
-- **`_verdict`** recomputes the selected owner's worklist and judges it against the series memory head and published code base. Supplying `leaf_id` changes owner selection; non-advisory items still require current answers, while open advisory items remain report-only.
+- **`_verdict`** recomputes the selected owner's worklist and judges it against the series memory head and published code base, passing `task_root=contract.task_root` and strict `require_reviewer_replay=True` in `GateTrees` so direct landing strictly enforces formal verification claims, `proofRequiredTargets`, and independent Reviewer `formalReplay`. Supplying `leaf_id` changes owner selection; non-advisory items still require current answers, while open advisory items remain report-only.
 - **`_worklist`:** an unpublished or non-ancestor B is `incomplete` (`pairing`); the owner's task document is read
   strictly (`strict_leaf_doc`, fail closed: `LeafDocumentUnresolved` is `incomplete`, the L11 carry); the run goes
   through `leaf.worklist_over` (L08's run, MIK-R30's onboarding items, MIK-R10's settling) over `ExplicitSides`; a
@@ -87,6 +87,8 @@ No configured live documentation source was available for this pass.
 
 
 - The route test. Anchor: `test_direct_landing_gates_names_its_leaf_closes_its_history_and_restores_on_refusal` [13]
+
+- Direct landing passes task_root and strict require_reviewer_replay=True into GateTrees before judging. [17]
 
 
 

@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans knowledge_gate/{formal,gate,landing}.py, models/knowledge_files/history_product.py, and worktrees/review_fact_source.py, and is guarded by master-landing non-debt and ReviewFact replay tests."
+  },
+  "applicability": "Leaf closeout, direct landing, checkpoint landing, and master landing gates over converted memory with formal proof records or proofRequiredTargets.",
+  "conditions": [
+    "Formal verification enforcement runs strictly inside knowledge_gate using TreeFormalGraphView with zero SQLite and zero new worklist item kinds in SUPPORTED_ITEM_KINDS.",
+    "Dedicated formal-* finding codes stay outside POST_LANDING_DEBT_CODES so formal failures are never staged into .ar-sidecars/post-landing-debt.json, and closeout persists passed ReviewRound.formalReplay onto ReviewFact for master landing."
+  ],
+  "exclusions": [
+    "Unconverted legacy memory lines, which retain their cutover refusal."
+  ],
+  "id": "INV-XQEJBJ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r04_formal_gates_and_bundle.py::test_master_landing_enforces_formal_replay_from_review_fact_and_never_stages_debt"
+      ],
+      "path": "261222-fv3-l4-curator-handoff"
+    },
+    "handoffEntry": "FV3-R04@v1 §2.2.1",
+    "leaf": "261222-FV3-L4",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Formal verification enforcement runs gate-only across leaf closeout, direct landing, and master landing using dedicated non-debt finding codes with zero new worklist item kinds and persisted ReviewFact.formalReplay evidence.",
+  "supersedes": [],
+  "title": "Gate-only formal enforcement uses non-debt codes and ReviewFact.formalReplay",
+  "writer": {
+    "at": "2026-12-22T23:09:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
+  }
+}

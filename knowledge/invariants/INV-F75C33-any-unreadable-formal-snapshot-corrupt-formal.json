@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans rank-2 FormalImpactReport and rank-21 engine snapshot/finalization logic, and is guarded by corrupt, missing, and unreadable input tests across both views."
+  },
+  "applicability": "Every formal impact analysis and formal gate evaluation encountering missing, corrupt, or unreadable snapshots, records, formal sources, diffs, or code blobs.",
+  "conditions": [
+    "Unavailable snapshots, corrupt formal/knowledge records, missing package/guarantee/assumption/source targets, manifest errors, and code-diff or blob lookup failures emit explicit FormalIncompleteDiagnostic entries and set state='incomplete' and claim status='incomplete'.",
+    "Incomplete diagnostics take precedence over verified, stale, or exception status and are never folded into clean or deleted."
+  ],
+  "exclusions": [
+    "Repositories with zero formal packages, zero formal claims, and empty proofRequiredTargets where probes succeed cleanly."
+  ],
+  "id": "INV-F75C33",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r04_formal_impact_views.py::test_unreadable_corrupt_or_missing_inputs_return_explicit_incomplete"
+      ],
+      "path": "261222-fv3-l4-curator-handoff"
+    },
+    "handoffEntry": "FV3-R04@v1 §2.1.3",
+    "leaf": "261222-FV3-L4",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Any unreadable formal snapshot, corrupt formal record, missing package/guarantee/assumption/source target, or unavailable code diff/blob produces explicit incomplete status and diagnostics instead of silently collapsing to clean or deleted.",
+  "supersedes": [],
+  "title": "Unreadable or missing formal inputs always surface explicit incomplete",
+  "writer": {
+    "at": "2026-12-22T23:09:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
+  }
+}

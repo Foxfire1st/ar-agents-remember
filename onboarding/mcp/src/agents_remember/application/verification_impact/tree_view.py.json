@@ -1,0 +1,88 @@
+{
+  "path": "mcp/src/agents_remember/application/verification_impact/tree_view.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "962cd9bedd53422721486722aecdc708d1ba63fd",
+        "content": "sha256:4bf97ce6bdcbca1c1e30040e00c67256396073fae204d187924f3112c319ab18",
+        "locator": {
+          "kind": "symbol",
+          "name": "TreeFormalGraphView"
+        }
+      },
+      "id": "RLZ-SMPDDN",
+      "invariant": "INV-R8DHTF",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.1.1",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Provides the zero-SQLite in-memory FormalGraphView over exact KnowledgeTree and CallParsePool snapshots for closeout gates and curation bundles.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Indexes formal records, family member anchors, and reverse lookup maps strictly in memory without SQLite.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "962cd9bedd53422721486722aecdc708d1ba63fd",
+            "content": "sha256:4bf97ce6bdcbca1c1e30040e00c67256396073fae204d187924f3112c319ab18",
+            "locator": {
+              "kind": "symbol",
+              "name": "TreeFormalGraphView"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "962cd9bedd53422721486722aecdc708d1ba63fd",
+            "content": "sha256:31bfd0dd491bd27fb11d5608cb90c32a1d5b5e874b6b6fabb5c59eca172f143f",
+            "locator": {
+              "end": 123,
+              "kind": "line_range",
+              "start": 48
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Builds zero-SQLite views from KnowledgeSide with optional on-demand formal source reader or from KnowledgeTree reusing CallParsePool.\n\nAnchor: `TreeFormalGraphView.from_tree`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "962cd9bedd53422721486722aecdc708d1ba63fd",
+            "content": "sha256:930beca2ae2022190b48257dd33a940d2b2b28db44d4ecdee9e0228391d5a5c3",
+            "locator": {
+              "end": 182,
+              "kind": "line_range",
+              "start": 125
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Hashes raw formal-source bytes from tree files or on-demand reader without SQLite.\n\nAnchor: `TreeFormalGraphView.formal_source_sha256`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "962cd9bedd53422721486722aecdc708d1ba63fd",
+            "content": "sha256:e5738deab07923fbcf0ef1818d05ddf46de4e6c2732081318f4c87d22ee347ac",
+            "locator": {
+              "end": 246,
+              "kind": "line_range",
+              "start": 241
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

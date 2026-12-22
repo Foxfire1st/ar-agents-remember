@@ -7,7 +7,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d044599b0d12328da1b22fa1eb4018e1353276cd",
+            "blob": "90752622c86c84c3e28694d52c028a1e99a284e2",
             "content": "sha256:f7026e30304f9733cb8434021145c1b24d8f8b3a3f90d17e89498ea9a15c73f3",
             "locator": {
               "end": 22,
@@ -20,16 +20,15 @@
       ]
     },
     "2": {
-      "note": "The public surface.\n\nAnchor: \"from agents_remember.application.knowledge_gate.adapter import KnowledgeGate\"",
+      "note": "The public surface re-exports KnowledgeGate, GateResult, GateTrees, evaluate_leaf_gate, evaluate_pre_review_leaf_gate, judge, recompute_for_gate, and gate predicates.",
       "targets": [
         {
           "anchor": {
-            "blob": "d044599b0d12328da1b22fa1eb4018e1353276cd",
-            "content": "sha256:1f5b4b647ce23a33d93e36ee0a0039636be364c7b9cd6cdb7a401ac30794af02",
+            "blob": "90752622c86c84c3e28694d52c028a1e99a284e2",
+            "content": "sha256:7f235f185249a221b93aa4c11356305c976206fa0a5e12f4aaf536f88a237c27",
             "locator": {
-              "end": 56,
-              "kind": "line_range",
-              "start": 26
+              "kind": "symbol",
+              "name": "__all__"
             }
           },
           "kind": "code"

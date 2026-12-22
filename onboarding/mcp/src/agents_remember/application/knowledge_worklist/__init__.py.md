@@ -143,7 +143,9 @@ No configured live documentation source was available for this pass.
 
 
 
+
 - On a memo miss the mandatory gate computes its exact candidate worklist through leaf_worklist. An unsuccessful Git read reports the git input. [14]
+
 
 
 

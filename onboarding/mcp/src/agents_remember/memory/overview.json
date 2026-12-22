@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
+            "blob": "acf2fce2378c47a5776119930e74bb700d202195",
             "content": "sha256:2b2a8e6ba33037590165eb786328c443ad7445808de1c575c162fdf710339c68",
             "locator": {
               "kind": "symbol",
@@ -317,7 +317,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
+            "blob": "acf2fce2378c47a5776119930e74bb700d202195",
             "content": "sha256:180f6b20120e23836587447f5aca479a3d6eaad25b8250f9e364bdcb2086892e",
             "locator": {
               "end": 359,
@@ -330,7 +330,7 @@
         },
         {
           "anchor": {
-            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
+            "blob": "acf2fce2378c47a5776119930e74bb700d202195",
             "content": "sha256:3221a86238001c33500bbad81bf286b5bab780327c041996360bcfce6afdbc36",
             "locator": {
               "end": 373,
@@ -505,12 +505,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
+            "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
             "content": "sha256:ab8c43d7462271b00d28215b0e6389d0cdc911c320e0f8965db1a09a52f004d8",
             "locator": {
-              "end": 164,
+              "end": 173,
               "kind": "line_range",
-              "start": 154
+              "start": 163
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/memo.py"
           },
@@ -716,12 +716,12 @@
       ]
     },
     "142": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The owner records the two resolutions and the packet's bytes.\n\nAnchor: `_approved_packet_ref`",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): The owner records the two resolutions and the packet's bytes.",
       "targets": [
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
-            "content": "sha256:9dd05c561299097e2391331336cbf06a3036cc935f4a44f59b73bcb3897ed15f",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+            "content": "sha256:8434c1e8aafa731f9f4a480ae587d2ac436b6981d730e175540557dbe5b289da",
             "locator": {
               "kind": "file"
             },
@@ -968,7 +968,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
+            "blob": "acf2fce2378c47a5776119930e74bb700d202195",
             "content": "sha256:a85e6eaa7c8b474a58179a87ebe3f4d365c18c9173121d58ddf112b156392c15",
             "locator": {
               "kind": "symbol",
@@ -980,7 +980,7 @@
         },
         {
           "anchor": {
-            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
+            "blob": "acf2fce2378c47a5776119930e74bb700d202195",
             "content": "sha256:3221a86238001c33500bbad81bf286b5bab780327c041996360bcfce6afdbc36",
             "locator": {
               "kind": "symbol",
@@ -1220,16 +1220,16 @@
       ]
     },
     "162": {
-      "note": "Packet owner confinement (`_approved_packet_ref`), gate observation recording (`gate.py:303-322`), and selection-before-bytes rechecking (`recorded_reads.py:230-241`) support gate memo invalidation before byte rechecks.\n\nAnchor: `_approved_packet_ref`; `303-322`; `230-241`",
+      "note": "Packet owner confinement (`_approved_packet_ref`), gate observation recording (`gate.py:305-331`), and selection-before-bytes rechecking (`recorded_reads.py:230-241`) support gate memo invalidation before byte rechecks.",
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:390c0300fcdf53fd8dd2e14b526228419d19d67c9a5cf9d8f97fe12e20f4d0fe",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:42d94627506bd7c40a23f93b4d6e897860dfd46102760aedd18fb3c57f90f653",
             "locator": {
-              "end": 322,
+              "end": 331,
               "kind": "line_range",
-              "start": 303
+              "start": 305
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
           },
@@ -1250,8 +1250,8 @@
         },
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
-            "content": "sha256:9dd05c561299097e2391331336cbf06a3036cc935f4a44f59b73bcb3897ed15f",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+            "content": "sha256:8434c1e8aafa731f9f4a480ae587d2ac436b6981d730e175540557dbe5b289da",
             "locator": {
               "kind": "file"
             },
@@ -2276,7 +2276,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
+            "blob": "acf2fce2378c47a5776119930e74bb700d202195",
             "content": "sha256:5dc8ec52cf7693ff4fa4fbd834fc135364d2e31d6e7ed3fd73e0dd275cb41cc4",
             "locator": {
               "end": 383,
@@ -2289,7 +2289,7 @@
         },
         {
           "anchor": {
-            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
+            "blob": "acf2fce2378c47a5776119930e74bb700d202195",
             "content": "sha256:76ce7fcc317f33415c60183e1edc66109d76e84b007dfbb21ddbcedc51c8c069",
             "locator": {
               "end": 394,
@@ -2367,7 +2367,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
+            "blob": "acf2fce2378c47a5776119930e74bb700d202195",
             "content": "sha256:ff22ce74d89455c338683a9ecf27c766db0138afb981d78e1c606023bb4142d6",
             "locator": {
               "kind": "symbol",
@@ -2379,7 +2379,7 @@
         },
         {
           "anchor": {
-            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
+            "blob": "acf2fce2378c47a5776119930e74bb700d202195",
             "content": "sha256:9a02dd06cf30365264fcb0945d256140ec0dd3f493802e14137551f87a5376fd",
             "locator": {
               "kind": "symbol",
@@ -2391,7 +2391,7 @@
         },
         {
           "anchor": {
-            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
+            "blob": "acf2fce2378c47a5776119930e74bb700d202195",
             "content": "sha256:b83fdf3507fb1e00e319968ae8d043309d5e1f97dfa77ecff7ef9266225f9917",
             "locator": {
               "kind": "symbol",
@@ -2502,7 +2502,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
+            "blob": "acf2fce2378c47a5776119930e74bb700d202195",
             "content": "sha256:d1baf68323ea7e84c98308667a6543746d29ee2008cc29f63f681307017fb8f6",
             "locator": {
               "kind": "symbol",
@@ -2535,7 +2535,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
+            "blob": "acf2fce2378c47a5776119930e74bb700d202195",
             "content": "sha256:0b5929a879acb62ec3f73f0a0a5b84bc212860a29742cbb28d4d639d26ab2237",
             "locator": {
               "kind": "symbol",

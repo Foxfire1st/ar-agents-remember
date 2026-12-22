@@ -6,8 +6,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
-            "content": "sha256:5be18e47f8e3ffcc8875b845a6eb06eb133e2fb3323fb2eb8a9fdd952ae01be7",
+            "blob": "dd8611242e968c2aecdd33e2739e4e8135d4612e",
+            "content": "sha256:a16bc694891587a9a138c82e1ce3faeadff6e85788608541471c9b966bb2f7e8",
             "locator": {
               "kind": "file"
             },
@@ -103,7 +103,7 @@
         },
         {
           "anchor": {
-            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
+            "blob": "dd8611242e968c2aecdd33e2739e4e8135d4612e",
             "content": "sha256:9a942279a04710ae0a33f77a0ed60316191d0ea813303f045151c6949fae105b",
             "locator": {
               "kind": "symbol",
@@ -137,8 +137,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
-            "content": "sha256:5be18e47f8e3ffcc8875b845a6eb06eb133e2fb3323fb2eb8a9fdd952ae01be7",
+            "blob": "dd8611242e968c2aecdd33e2739e4e8135d4612e",
+            "content": "sha256:a16bc694891587a9a138c82e1ce3faeadff6e85788608541471c9b966bb2f7e8",
             "locator": {
               "kind": "file"
             },
@@ -284,7 +284,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:ef7c7f2eb19eff303710ff1dd6a8fc657a881c5414037183600e4e1d31fe430f",
             "locator": {
               "kind": "symbol",
@@ -296,7 +296,7 @@
         },
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:6463ae48eea95244cea5e8b82e5a35b01859fb3bd5d564f7493aa05b81af995b",
             "locator": {
               "kind": "symbol",
@@ -313,12 +313,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0128a19705acdc7591b4eace20b300c727e972b6",
+            "blob": "bb5706c6e2054d922ecc5c0767f0134ca4dad667",
             "content": "sha256:eef13987a34229cd649ed3696f96e29fac806a2224f5b4e826951aa8a4314f2b",
             "locator": {
-              "end": 248,
+              "end": 249,
               "kind": "line_range",
-              "start": 198
+              "start": 199
             },
             "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
           },

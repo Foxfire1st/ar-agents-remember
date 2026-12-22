@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "acb3c10145e47594db4a8391e05b3c3a07f42133",
-    "commit": "a9a18146936d327e9b18784b312da77edc5c4ed4",
+    "codeTree": "446f236f242b221caf4a9d80c3bba524bbdceba0",
+    "commit": "74cc154f593fca4bc498422fa740c645f05cd8f6",
     "role": "curator",
-    "statement": "Additive ProofPackageRecord and FormalClaimRecord models in records.py leave all dashboard review-page and explainer workflows in docs/guides/review-page-and-explainer.md accurate.",
-    "task": "261222-FV3-L2",
+    "statement": "Confirmed docs/guides/review-page-and-explainer.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: optional TaskDocument.proofRequiredTargets does not change the review page or explainer guide.",
+    "task": "261222-FV3-L4",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 41,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -126,7 +126,7 @@
       "path": "mcp/src/agents_remember/mcp/tools/explainer_control.py"
     },
     {
-      "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+      "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
       "kind": "file",
       "path": "mcp/src/agents_remember/tasks/document.py"
     },
@@ -350,14 +350,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T18:33:43+01:00",
+    "at": "2026-12-22T23:09:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L2",
+    "leaf": "261222-FV3-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8002-261222000001",
+    "seat": "26122201-f300-4300-8004-261222000001",
     "task": "261222-FV3"
   }
 }

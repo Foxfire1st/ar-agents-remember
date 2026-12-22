@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+        "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
         "content": "sha256:20a8a2eb01814c2edfb730b0af54e648ef2356594c6927a8515d78c7b88aeef2",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+        "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
         "content": "sha256:f93a30d149077f7e73e3f11be574d3d0a9ebcc9e342219cd941562dbaac5378d",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+        "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
         "content": "sha256:1557b61d8f9f64ea72f61cb3d47d899a22625aadf36044fd5f6bf1a4cfa9d0d4",
         "locator": {
           "kind": "symbol",
@@ -58,8 +58,26 @@
     },
     {
       "anchor": {
-        "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-        "content": "sha256:2c6dc496bed7ae521946d4bdf3e6c00d28625aefe1132e6bbc470d85003d4e91",
+        "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+        "content": "sha256:839ed5f6a3c4ada6dee249fc608aa2f2d22e282f19311eb3584b6103bb6afad0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_leaf_gate"
+        }
+      },
+      "id": "RLZ-B2TN6H",
+      "invariant": "INV-87JXWC",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.5",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Binds leaf gate memo lookups to the active phase, toolchain manifest digest, and leaf task-document digest while refusing to cache incomplete formal results.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+        "content": "sha256:060322d1bf6ce7aeb00fec0020249fe89dc9196c6eff490b8ad65b6540bc9071",
         "locator": {
           "kind": "symbol",
           "name": "judge"
@@ -76,8 +94,8 @@
     },
     {
       "anchor": {
-        "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-        "content": "sha256:4e21c23e6b7765bbf824e872f1e6d1f6ecb7b72ba0c01a80ae0e749d1ab1aef4",
+        "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+        "content": "sha256:32d48fa70c5d8a9afa4d3f590e20aafe13dc7dc0c63e804106c3114657ed06e7",
         "locator": {
           "kind": "symbol",
           "name": "evaluate_leaf_gate"
@@ -94,8 +112,26 @@
     },
     {
       "anchor": {
-        "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-        "content": "sha256:2c6dc496bed7ae521946d4bdf3e6c00d28625aefe1132e6bbc470d85003d4e91",
+        "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+        "content": "sha256:9ffb9cbd91709b2dac49986442fd3e0691e6b88de70f3753967b314800495322",
+        "locator": {
+          "kind": "symbol",
+          "name": "evaluate_pre_review_leaf_gate"
+        }
+      },
+      "id": "RLZ-FRR2JX",
+      "invariant": "INV-T461WT",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.3",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Runs the leaf gate in pre-review mode (require_reviewer_replay=False) for Curator MQC and curator_coherence while keeping evaluate_leaf_gate strict.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+        "content": "sha256:060322d1bf6ce7aeb00fec0020249fe89dc9196c6eff490b8ad65b6540bc9071",
         "locator": {
           "kind": "symbol",
           "name": "judge"
@@ -112,8 +148,8 @@
     },
     {
       "anchor": {
-        "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-        "content": "sha256:ec58dcabaf24d1ee5a45173e01420d9374a37de7f98376adacca1a5c9e7ca263",
+        "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+        "content": "sha256:4a80cb0931cddc74bd1827a684dcffb08e0446f6db94b0b4e86e7fa0a4d472ca",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate"
@@ -130,7 +166,25 @@
     },
     {
       "anchor": {
-        "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+        "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+        "content": "sha256:4a80cb0931cddc74bd1827a684dcffb08e0446f6db94b0b4e86e7fa0a4d472ca",
+        "locator": {
+          "kind": "symbol",
+          "name": "_evaluate"
+        }
+      },
+      "id": "RLZ-RKTWPG",
+      "invariant": "INV-XQEJBJ",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.1",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Invokes formal_leaf_gate_findings inside the leaf gate evaluation and excludes formal-impact-incomplete from memoizable results.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
         "content": "sha256:603ab78a8bfed55c489570bb6b2723afd01ef15dff43c7a421e0e80e3703ea9b",
         "locator": {
           "kind": "symbol",
@@ -148,8 +202,8 @@
     },
     {
       "anchor": {
-        "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-        "content": "sha256:4e21c23e6b7765bbf824e872f1e6d1f6ecb7b72ba0c01a80ae0e749d1ab1aef4",
+        "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+        "content": "sha256:32d48fa70c5d8a9afa4d3f590e20aafe13dc7dc0c63e804106c3114657ed06e7",
         "locator": {
           "kind": "symbol",
           "name": "evaluate_leaf_gate"
@@ -171,7 +225,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:92e8dd7884583dddeb79fa994756c0f42711be2f945f72040cc477b74ba74b34",
             "locator": {
               "end": 16,
@@ -183,7 +237,7 @@
         },
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:ed85d601d3d5be61cb9f76b13a9a1e2f5748a84422aa515a6701771822827f9d",
             "locator": {
               "end": 27,
@@ -195,12 +249,12 @@
         },
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:3c843169d145958cbd2f6ecde98357467687c6cdd26fe563b4c6959ac441695e",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:6d869fd6dd6ab72ab4cf6482bf2103ceaaec840348070e42a84830156b3bb5e4",
             "locator": {
-              "end": 323,
+              "end": 331,
               "kind": "line_range",
-              "start": 296
+              "start": 299
             }
           },
           "kind": "code"
@@ -246,7 +300,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:1557b61d8f9f64ea72f61cb3d47d899a22625aadf36044fd5f6bf1a4cfa9d0d4",
             "locator": {
               "kind": "symbol",
@@ -262,7 +316,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:ee396c2f7e34b571e447ffdf355dad7fd2a1f32c3f18f68a2a7d82020fc34e2b",
             "locator": {
               "kind": "symbol",
@@ -291,15 +345,15 @@
       ]
     },
     "15": {
-      "note": "The gate reads the leaf's memory HEAD beside the parent tip, and keys its memo on both. Anchor: `evaluate_leaf_gate`",
+      "note": "evaluate_leaf_gate (strict) and evaluate_pre_review_leaf_gate (require_reviewer_replay=False) share _run_leaf_gate for applicability, tip/HEAD resolution, phase-keyed memo reuse, and exact-candidate evaluation.",
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:4e21c23e6b7765bbf824e872f1e6d1f6ecb7b72ba0c01a80ae0e749d1ab1aef4",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:9ffb9cbd91709b2dac49986442fd3e0691e6b88de70f3753967b314800495322",
             "locator": {
               "kind": "symbol",
-              "name": "evaluate_leaf_gate"
+              "name": "evaluate_pre_review_leaf_gate"
             }
           },
           "kind": "code"
@@ -311,7 +365,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:00e8d3c2644548425cdaf3a7df1b879b6c11e4353bb44cae12464f1ba9e0ac17",
             "locator": {
               "kind": "symbol",
@@ -327,7 +381,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:77a0a195ed0edbb32108aed3e34a5581ea4c853012dfae7fa18fb3a23d2d1833",
             "locator": {
               "kind": "symbol",
@@ -343,7 +397,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:603ab78a8bfed55c489570bb6b2723afd01ef15dff43c7a421e0e80e3703ea9b",
             "locator": {
               "kind": "symbol",
@@ -376,7 +430,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:fd1c2453eab711c730a817cd061eb137272c4a519a223ec660826f949f200f7e",
             "locator": {
               "kind": "symbol",
@@ -387,7 +441,7 @@
         },
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:8a568b536b4ae188bd7d81571bc2bc7d76953c74f7a8c911d3cdf2639fad9382",
             "locator": {
               "kind": "symbol",
@@ -403,12 +457,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:0b622ee3b70c202bfd649eb2a591639c55aef22260e6d6bd8a945a13ef5b272b",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:42d94627506bd7c40a23f93b4d6e897860dfd46102760aedd18fb3c57f90f653",
             "locator": {
-              "end": 323,
+              "end": 331,
               "kind": "line_range",
-              "start": 304
+              "start": 305
             }
           },
           "kind": "code"
@@ -420,12 +474,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:216abfd0f2a80a4e47e21f3f5de60cdc430163ab17d88e736033f42aa871dee9",
             "locator": {
-              "end": 352,
+              "end": 402,
               "kind": "line_range",
-              "start": 344
+              "start": 394
             }
           },
           "kind": "code"
@@ -437,7 +491,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:f449236e1b03d7287bd83a549f8c75ac32aff35f68a4280565e0af10d1db4d28",
             "locator": {
               "kind": "symbol",
@@ -453,7 +507,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:d0c49ae423140791b73f6eb5ffc4094a9e2e0aeec5cafdec34031fd597b8a1b9",
             "locator": {
               "kind": "symbol",
@@ -465,12 +519,12 @@
       ]
     },
     "3": {
-      "note": "The exact candidate the gate judges.",
+      "note": "GateTrees binds the candidate code/memory trees, bases, coordination/task roots, and require_reviewer_replay phase flag.",
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:982021c8e619107eff7c4a53105044bb3aead79083580fe39fb375a7a8b85c2d",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:99f43bf12c198f07de01ee0c47a93816072779bfa5abb000a0338e664402e8b1",
             "locator": {
               "kind": "symbol",
               "name": "GateTrees"
@@ -481,15 +535,27 @@
       ]
     },
     "4": {
-      "note": "The verdict: memoisable, brief and refusal.\n\nAnchor: \"def memoisable(self)\"; \"def brief(self)\"; \"def refusal(self)\"",
+      "note": "GateResult tracks findings, reports, optional formal_summary (surfaced in brief() as formalGate), and excludes formal-impact-incomplete from memoisable.",
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:740c17c91d0fc3c65e5ed3530761e8e984c2510390b236c50389c77dbe5d5432",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:5e353f3615e732ec75d76e60c1041e3e1c66136d1fbf2a72bf67478f46e54064",
             "locator": {
               "kind": "symbol",
               "name": "GateResult"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:a202fa047562d16e24405a778f651b2d3485fc08a783f181b000b4a77a1c806b",
+            "locator": {
+              "end": 255,
+              "kind": "line_range",
+              "start": 186
             }
           },
           "kind": "code"
@@ -501,7 +567,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:d933a755a1153049feff1f7157f4afed912fe5f0ff83b43663061e60bc24506f",
             "locator": {
               "kind": "symbol",
@@ -517,24 +583,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:4e21c23e6b7765bbf824e872f1e6d1f6ecb7b72ba0c01a80ae0e749d1ab1aef4",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:4973862e78e64042241c2be0a08e88fbb1fd4496f934c9a690886f4eed4cb634",
             "locator": {
-              "end": 323,
+              "end": 354,
               "kind": "line_range",
-              "start": 278
+              "start": 293
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:984efc3ca96d84cbc75f65b18768f4e13df6222af24facd984319414f025e877",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:fc2a4078ad04deec9bb6f01ecb9076edb4e91a263773412c790ac45864e4dd74",
             "locator": {
-              "end": 359,
+              "end": 466,
               "kind": "line_range",
-              "start": 344
+              "start": 443
             }
           },
           "kind": "code"
@@ -546,24 +612,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:ec58dcabaf24d1ee5a45173e01420d9374a37de7f98376adacca1a5c9e7ca263",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:4a80cb0931cddc74bd1827a684dcffb08e0446f6db94b0b4e86e7fa0a4d472ca",
             "locator": {
-              "end": 409,
+              "end": 466,
               "kind": "line_range",
-              "start": 373
+              "start": 423
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:2c6dc496bed7ae521946d4bdf3e6c00d28625aefe1132e6bbc470d85003d4e91",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:060322d1bf6ce7aeb00fec0020249fe89dc9196c6eff490b8ad65b6540bc9071",
             "locator": {
-              "end": 505,
+              "end": 574,
               "kind": "line_range",
-              "start": 449
+              "start": 506
             }
           },
           "kind": "code"
@@ -575,7 +641,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:9bccbfbff0661145377577f7087e3964e1c724f0825bc87bfcecf99a8fdf4a84",
             "locator": {
               "kind": "symbol",
@@ -586,7 +652,7 @@
         },
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:15e4109da4c18ecb3ae57aca4269ee660bb93f8af9032624151dcba152be5af5",
             "locator": {
               "kind": "symbol",
@@ -602,7 +668,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:603ab78a8bfed55c489570bb6b2723afd01ef15dff43c7a421e0e80e3703ea9b",
             "locator": {
               "kind": "symbol",
@@ -613,7 +679,7 @@
         },
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:cba31d7e6cdb7ddbc1ae81b2bfd2b43ffea73bd6575b3ff3ee5040f50514e3e2",
             "locator": {
               "kind": "symbol",

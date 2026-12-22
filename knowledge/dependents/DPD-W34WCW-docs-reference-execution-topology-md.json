@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "8d7654123792463abd0ce5e3e4371dad9684d32a",
-    "commit": "cb050de4f1cc26c82502f1c07e7289fc981c5fb6",
+    "codeTree": "446f236f242b221caf4a9d80c3bba524bbdceba0",
+    "commit": "74cc154f593fca4bc498422fa740c645f05cd8f6",
     "role": "curator",
-    "statement": "Adding subTask-only optional TaskDocument.workerAssumptions does not alter sprint/master/leaf execution topology rules in docs/reference/execution-topology.md.",
-    "task": "261222-FV3-L1",
+    "statement": "Confirmed docs/reference/execution-topology.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: optional TaskDocument.proofRequiredTargets leaves sprint executionNature and executionGraph authoring unchanged.",
+    "task": "261222-FV3-L4",
     "uncommitted": true
   },
   "document": "docs/reference/execution-topology.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 13,
+  "revision": 14,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/src/agents_remember/application/task_docs/task_sprint_archive.py"
     },
     {
-      "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+      "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
       "kind": "file",
       "path": "mcp/src/agents_remember/tasks/document.py"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T16:49:26+01:00",
+    "at": "2026-12-22T23:09:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L1",
+    "leaf": "261222-FV3-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8001-261222000001",
+    "seat": "26122201-f300-4300-8004-261222000001",
     "task": "261222-FV3"
   }
 }

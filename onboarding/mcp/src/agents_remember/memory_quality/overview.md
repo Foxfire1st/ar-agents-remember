@@ -183,7 +183,9 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 
 - Retained reference account (no fresh execution or acceptance inferred): The registering import. [68]
 - Retained reference account (no fresh execution or acceptance inferred): The leaf-publication route of the adapter. [69]
+
 - The rendered worklist section itself counts nothing; the mandatory knowledge gate converts each open non-advisory item into a refusing repair finding while diverting open advisory items (such as weaknesses) to report-only output (`GateResult.reports`). [70]
+
 - Retained reference account (no fresh execution or acceptance inferred): A converted card's kind and source. [71]
 - Retained reference account (no fresh execution or acceptance inferred): What the task edited on a converted tree. [72]
 

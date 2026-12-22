@@ -430,12 +430,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
             "content": "sha256:d933a755a1153049feff1f7157f4afed912fe5f0ff83b43663061e60bc24506f",
             "locator": {
-              "end": 275,
+              "end": 283,
               "kind": "line_range",
-              "start": 256
+              "start": 264
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
           },
@@ -448,7 +448,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa4d3f95c8965368e5462086f84d9d1a1a35fc94",
+            "blob": "1b4b0e2e1a42316c335c43de74e41e8b2e8251e6",
             "content": "sha256:dca6357e78b53c4494f58e37ea69d2ce737ff44d1c082412601fcc8077e5d5d6",
             "locator": {
               "kind": "symbol",

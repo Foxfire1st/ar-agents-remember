@@ -10,7 +10,7 @@ Prepares derived route-index inputs and compact worklist/gate/proof-coverage sum
 
 ## Code Commentary
 
-build_route_indexes calls the missing-index owner, which leaves existing stale bytes untouched. An absent onboarding collection produces zero routes and no build error; invalid-root exceptions propagate from the owner. without_proof accepts an optional per-call `shared_parses: CallParsePool | None = None`: when `shared_parses.working_candidate(memory_root)` holds the working-tree `(KnowledgeTree, ParsedTree)` recorded by `converted_knowledge_check`, it projects `invariants_without_proof_from_parsed` directly without opening or rebuilding a SQLite index, falling back to `invariants_without_proof` when absent; it returns None when unavailable under that owner. knowledge_briefs summarizes only already supplied worklist and gate results, omitting absent inputs.
+build_route_indexes calls the missing-index owner, which leaves existing stale bytes untouched. An absent onboarding collection produces zero routes and no build error; invalid-root exceptions propagate from the owner. without_proof accepts an optional per-call `shared_parses: CallParsePool | None = None`: when `shared_parses.working_candidate(memory_root)` holds the working-tree `(KnowledgeTree, ParsedTree)` recorded by `converted_knowledge_check`, it projects `invariants_without_proof_from_parsed` directly without opening or rebuilding a SQLite index, falling back to `invariants_without_proof` when absent; it returns None when unavailable under that owner. knowledge_briefs summarizes only already supplied worklist and gate results, omitting absent inputs, and attaches `formalGate` when `gate.formal_summary` is present.
 
 ## Invariants And Boundaries
 
@@ -23,4 +23,4 @@ This source account is not a test result or an execution, permission, CODE/MEMOR
 ## Evidence
 
 
-- Prepares derived route-index inputs and compact worklist/gate/proof-coverage summaries without taking over their judgments. Building an absent cache is distinct from refreshing a stale index. Without-proof inventory is not actionable merely because it is populated, and a summary never recomputes or accepts the worklist or gate. [1]
+- Prepares derived route-index inputs and compact worklist/gate/proof-coverage summaries (including optional `formalGate` from `gate.formal_summary`) without taking over their judgments. [1]

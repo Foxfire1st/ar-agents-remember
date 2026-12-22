@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
             "content": "sha256:b479503be445e8b1660ea875d81d5a69432d8c51acd8192bcf92e97b87a3e9e0",
             "locator": {
               "kind": "symbol",
@@ -71,7 +71,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
             "content": "sha256:542add22319edf16d9261747894ffc133e9b95cf87f19387da3795cde510bbfb",
             "locator": {
               "kind": "symbol",
@@ -129,7 +129,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+            "blob": "901608060600c93bdf9f1872f1d6aab94af1dd12",
             "content": "sha256:0df2ed738f173bbac2215763230cbab2036a71fc0fa02a330ff7ad358920024d",
             "locator": {
               "kind": "symbol",
@@ -146,12 +146,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
             "content": "sha256:18c03e5b7dfcd87d1b8c680f4c0f1d0a2c360e3f949f533c07f9bf16db74891d",
             "locator": {
-              "end": 727,
+              "end": 728,
               "kind": "line_range",
-              "start": 725
+              "start": 726
             },
             "path": "mcp/src/agents_remember/tasks/document.py"
           },
@@ -159,12 +159,12 @@
         },
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
             "content": "sha256:db858789ca3aa914c98fd790427e71d30c620e9082de56a1b6a5e6bcaf43ec48",
             "locator": {
-              "end": 1047,
+              "end": 1048,
               "kind": "line_range",
-              "start": 1045
+              "start": 1046
             },
             "path": "mcp/src/agents_remember/tasks/document.py"
           },
@@ -177,7 +177,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
             "content": "sha256:bf5acec652c95bfd9f6bcd4a65b6552acfd85e5daaa3d61da73bdec1228bc8ec",
             "locator": {
               "end": 187,
@@ -190,7 +190,7 @@
         },
         {
           "anchor": {
-            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
             "content": "sha256:1d6e7d0990e843d357c7d547d9a1a175a67b015180df4a504c907f1710f0bf9d",
             "locator": {
               "end": 189,
@@ -208,7 +208,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+            "blob": "901608060600c93bdf9f1872f1d6aab94af1dd12",
             "content": "sha256:8b79b912cbb9537bec62927ca4bc3a49d02902c52ec8e0d571c76ac590569b82",
             "locator": {
               "end": 299,
@@ -226,12 +226,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
             "content": "sha256:bb0890e9ff00458176ac02b36bda5b109cbb4138532fc7ec51813e872332b8af",
             "locator": {
-              "end": 1138,
+              "end": 1144,
               "kind": "line_range",
-              "start": 1133
+              "start": 1139
             },
             "path": "mcp/src/agents_remember/tasks/document.py"
           },
@@ -257,12 +257,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
             "content": "sha256:a3708a4a6a894925bf1ecf58df345d4a1d4c8a129d386d1cff2c0b977d22ff8e",
             "locator": {
-              "end": 730,
+              "end": 731,
               "kind": "line_range",
-              "start": 728
+              "start": 729
             },
             "path": "mcp/src/agents_remember/tasks/document.py"
           },
@@ -270,12 +270,12 @@
         },
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
             "content": "sha256:0b5470421412c2136767f4ea27ff882448054a5aecb7997919508708ce94143e",
             "locator": {
-              "end": 1050,
+              "end": 1051,
               "kind": "line_range",
-              "start": 1048
+              "start": 1049
             },
             "path": "mcp/src/agents_remember/tasks/document.py"
           },
@@ -288,7 +288,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
             "content": "sha256:32fc15d6eb25299ccdc78f1b30b6ffaeb5b9e5fa0027ed57c5a3169f6bc4edb9",
             "locator": {
               "kind": "symbol",
@@ -305,7 +305,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
             "content": "sha256:f6adbb532f421f1b7ced4fdac5a720e08bd1cc11f08f58d598ce785c6685ed30",
             "locator": {
               "end": 190,
@@ -318,12 +318,12 @@
         },
         {
           "anchor": {
-            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
             "content": "sha256:6d4e408bb816f366df596be9bed03bb9fbd3b4a3e00dffae3150b874caa8b56b",
             "locator": {
-              "end": 376,
+              "end": 377,
               "kind": "line_range",
-              "start": 372
+              "start": 373
             },
             "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
           },
@@ -331,7 +331,7 @@
         },
         {
           "anchor": {
-            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
             "content": "sha256:54cd3c8190fb0392574c7a66f56c6795e7355449c00a2bd44457c3596a827db9",
             "locator": {
               "end": 190,
@@ -344,12 +344,12 @@
         },
         {
           "anchor": {
-            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
             "content": "sha256:36ea23db1c3db012fc05f73163d4fa4440dbd8c79775eecb66063ec36bb1662b",
             "locator": {
-              "end": 379,
+              "end": 380,
               "kind": "line_range",
-              "start": 375
+              "start": 376
             },
             "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
           },
@@ -358,12 +358,12 @@
       ]
     },
     "21": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The optional intent slot, absent when undeclared.\n\nAnchor: `TaskIntentExpectedKnowledgeEffect` `canonical_value`",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): The optional intent slot, absent when undeclared.",
       "targets": [
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
-            "content": "sha256:9dd05c561299097e2391331336cbf06a3036cc935f4a44f59b73bcb3897ed15f",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+            "content": "sha256:8434c1e8aafa731f9f4a480ae587d2ac436b6981d730e175540557dbe5b289da",
             "locator": {
               "kind": "file"
             },
@@ -378,7 +378,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+            "blob": "901608060600c93bdf9f1872f1d6aab94af1dd12",
             "content": "sha256:e7ee2765a949c941bfe1892e54cb36640926e88e202614bce8ebc93f095452b0",
             "locator": {
               "kind": "symbol",
@@ -489,12 +489,12 @@
       ]
     },
     "28": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The packet owner: recorded resolutions, confinement before the read, bytes recorded under the caller's locator.\n\nAnchor: `_approved_packet_ref`",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): The packet owner: recorded resolutions, confinement before the read, bytes recorded under the caller's locator.",
       "targets": [
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
-            "content": "sha256:9dd05c561299097e2391331336cbf06a3036cc935f4a44f59b73bcb3897ed15f",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+            "content": "sha256:8434c1e8aafa731f9f4a480ae587d2ac436b6981d730e175540557dbe5b289da",
             "locator": {
               "kind": "file"
             },
@@ -586,12 +586,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
             "content": "sha256:0c7c8dcfdc9438f9246386ee82160720791a66e64d007a0737f6707c7f968da9",
             "locator": {
-              "end": 527,
+              "end": 528,
               "kind": "line_range",
-              "start": 519
+              "start": 520
             },
             "path": "mcp/src/agents_remember/tasks/document.py"
           },
@@ -599,12 +599,12 @@
         },
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
             "content": "sha256:31d1061fd41033680594b708b8ba282eafb5212fb75a985d87230138f8a60e0c",
             "locator": {
-              "end": 531,
+              "end": 532,
               "kind": "line_range",
-              "start": 523
+              "start": 524
             },
             "path": "mcp/src/agents_remember/tasks/document.py"
           },
@@ -811,7 +811,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
             "content": "sha256:7797fce17a19d4ce6aa361624920dd63f12724edb7472c68660f80c5564acde2",
             "locator": {
               "kind": "symbol",
@@ -824,12 +824,12 @@
       ]
     },
     "40": {
-      "note": "Kind separation and leaf-only expected effects are explicit in the TaskDocument after-validator, which also checks sprint rows and seats.\n\nAnchor: `_check_kind_fields`; `TaskDocument`",
+      "note": "Kind separation and leaf-only expected effects are explicit in the TaskDocument after-validator, which also checks sprint rows and seats.",
       "targets": [
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
-            "content": "sha256:1707a50e0f9089269ef13cea46989d7acb6c847617ee6c6181ca837ec7bcf6fc",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
+            "content": "sha256:a4561d552298f106fc43c2b705761c5b4bfcaffb41aed1ca8edba04e3aaf63a7",
             "locator": {
               "kind": "file"
             },
@@ -878,7 +878,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
             "content": "sha256:e04927094ef5db07cd0f4474a9f0112e8387f8ac05e9141b7c77147e3e6406d8",
             "locator": {
               "end": 119,
@@ -891,10 +891,10 @@
         },
         {
           "anchor": {
-            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
-            "content": "sha256:29872af4699aa4d6d67ac8d5841d9259747579afce4fccfe640f8342f6fe8919",
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
+            "content": "sha256:3f30a51498a39cf5d83e609776bd88d1659bda78a6054b78861080bde6f2a0e2",
             "locator": {
-              "end": 225,
+              "end": 226,
               "kind": "line_range",
               "start": 162
             },
@@ -904,7 +904,7 @@
         },
         {
           "anchor": {
-            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
             "content": "sha256:4e77b2a1a88bc765ec36507e0e735caefa2e8b5fc79ab93ed78346ea10fddc65",
             "locator": {
               "end": 121,
@@ -918,22 +918,11 @@
       ]
     },
     "44": {
-      "note": "Exact requirements remain mandatory beside packets; resolution and confinement precede packet bytes\n\nAnchor: `_requirements` `_approved_packet_ref`",
+      "note": "Exact requirements remain mandatory beside packets; resolution and confinement precede packet bytes",
       "targets": [
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
-            "content": "sha256:9dd05c561299097e2391331336cbf06a3036cc935f4a44f59b73bcb3897ed15f",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/tasks/task_intent.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
             "content": "sha256:32fc15d6eb25299ccdc78f1b30b6ffaeb5b9e5fa0027ed57c5a3169f6bc4edb9",
             "locator": {
               "kind": "symbol",
@@ -945,11 +934,22 @@
         },
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
             "content": "sha256:df438c1059a150464aff29c529918b232f745101d7b828b9186a70c42c5ca9e1",
             "locator": {
               "kind": "symbol",
               "name": "_approved_packet_ref"
+            },
+            "path": "mcp/src/agents_remember/tasks/task_intent.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+            "content": "sha256:8434c1e8aafa731f9f4a480ae587d2ac436b6981d730e175540557dbe5b289da",
+            "locator": {
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/tasks/task_intent.py"
           },
@@ -1123,7 +1123,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+            "blob": "901608060600c93bdf9f1872f1d6aab94af1dd12",
             "content": "sha256:8139caea92c6724240cc28d18f596e5b348b96e0fe463fa0bda59ebabde6484b",
             "locator": {
               "kind": "symbol",
@@ -1259,12 +1259,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
             "content": "sha256:2e3af8724d23f4609f6c7a0c342dc20c52b948a50ed323e5cae771070b600987",
             "locator": {
-              "end": 293,
+              "end": 294,
               "kind": "line_range",
-              "start": 283
+              "start": 284
             },
             "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
           },
@@ -1272,12 +1272,12 @@
         },
         {
           "anchor": {
-            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
             "content": "sha256:646814c90d5daa9fda4778ee2bdad1b002add88f6c64243cad57dc151fe69bf1",
             "locator": {
-              "end": 340,
+              "end": 341,
               "kind": "line_range",
-              "start": 329
+              "start": 330
             },
             "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
           },
@@ -1290,7 +1290,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
             "content": "sha256:736ad19832ca176531804bda064dfea4f1b1f0ea00ca651a485403f30e32032b",
             "locator": {
               "kind": "symbol",
@@ -1302,7 +1302,7 @@
         },
         {
           "anchor": {
-            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+            "blob": "901608060600c93bdf9f1872f1d6aab94af1dd12",
             "content": "sha256:506be68fce706e1d457facf8ecc86abe5f76ada4a4e97a22766c19b32ed52df4",
             "locator": {
               "end": 203,
@@ -1315,12 +1315,12 @@
         },
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
-            "content": "sha256:2fff2d6b4d7b6b4a8fd6dca9e9821fd408f99eed6aef84d272b195f39f7e04ad",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
+            "content": "sha256:5f34f9ddca7592b5a0ab2c060e104207b4c6ba54cfd0c096f343f0f2550d0266",
             "locator": {
-              "end": 733,
+              "end": 735,
               "kind": "line_range",
-              "start": 703
+              "start": 705
             },
             "path": "mcp/src/agents_remember/tasks/document.py"
           },
@@ -1328,12 +1328,12 @@
         },
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
-            "content": "sha256:550a539ed995de387b5ed22663e837a524e609c09ef19a4f50045a83bb2f7177",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
+            "content": "sha256:b4f3db397d5fa4d3081d790788005e70fea775ee45554068236c94a900149baf",
             "locator": {
-              "end": 700,
+              "end": 702,
               "kind": "line_range",
-              "start": 671
+              "start": 673
             },
             "path": "mcp/src/agents_remember/tasks/document.py"
           },
@@ -1341,12 +1341,12 @@
         },
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
-            "content": "sha256:d6da14c6a8c0b19a846b40ef7c08b229361903687089261e79dc4e101de153b1",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
+            "content": "sha256:9a371e0bf5d77b552cb66d3ae26906ed64c79370a05f8bbae6199228a3f5d996",
             "locator": {
-              "end": 760,
+              "end": 762,
               "kind": "line_range",
-              "start": 749
+              "start": 751
             },
             "path": "mcp/src/agents_remember/tasks/document.py"
           },
@@ -1380,10 +1380,10 @@
         },
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
-            "content": "sha256:9dd05c561299097e2391331336cbf06a3036cc935f4a44f59b73bcb3897ed15f",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+            "content": "sha256:8434c1e8aafa731f9f4a480ae587d2ac436b6981d730e175540557dbe5b289da",
             "locator": {
-              "end": 462,
+              "end": 470,
               "kind": "line_range",
               "start": 1
             },
@@ -1430,7 +1430,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+            "blob": "a61d2700f210051eb37f75143dc230b07814735e",
             "content": "sha256:d22ffdf50b1d404388965867ce2f010b210b430bd30626f960f240f3cd3a06b3",
             "locator": {
               "kind": "symbol",
@@ -1443,12 +1443,12 @@
       ]
     },
     "63": {
-      "note": "Task review models add optional `directives` on `ReviewFinding`/`AddedFinding`, `producerChecksConfirmed` and code-only `assumptions` on `ReviewRound`, and memory-only `formalReplay` on `ReviewRound`, with all fields classified as `EVIDENCE` in `document_field_effects.py`.\n\nAnchor: `ReviewRound`",
+      "note": "Task review models add optional `directives` on `ReviewFinding`/`AddedFinding`, `producerChecksConfirmed` and code-only `assumptions` on `ReviewRound`, and memory-only `formalReplay` on `ReviewRound`, with all fields classified as `EVIDENCE` in `document_field_effects.py`.",
       "targets": [
         {
           "anchor": {
-            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
-            "content": "sha256:019432ed0a4f1a1186740bd56bae3c5e02a60354555a3f21e0d1921bcafeefaf",
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
+            "content": "sha256:303451b1a970146c214d4bf01959557c473bd2b14f9d0cd826deb42eb55b4ee7",
             "locator": {
               "kind": "symbol",
               "name": "TASK_DOCUMENT_FIELD_EFFECTS"
@@ -1470,13 +1470,43 @@
         }
       ]
     },
-    "7": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The task-document renderer regenerates markdown from the validated TaskDocument.\n\nAnchor: `render_markdown`",
+    "64": {
+      "note": "`TaskDocument.proofRequiredTargets` is declared unique and omitted when empty, classified `NORMATIVE` in `TASK_DOCUMENT_FIELD_EFFECTS`, projected in `task_intent.py`, and rendered in `render.py`.",
       "targets": [
         {
           "anchor": {
-            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
-            "content": "sha256:13185740f59f89caa8aca81969b579f253a21bef56a50d6e27f453fb8bc382e4",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
+            "content": "sha256:f64dbfe0332544e6613c0fb0e67eefb81dbb282773bbda7a0e2d7b3ba44b96f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocument"
+            },
+            "path": "mcp/src/agents_remember/tasks/document.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
+            "content": "sha256:ab45831a4215be0cca364f561c60e3de6116a3d55dda777f5dcd3ae2389fd09f",
+            "locator": {
+              "end": 194,
+              "kind": "line_range",
+              "start": 188
+            },
+            "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "Retained reference account (no fresh execution or acceptance inferred): The task-document renderer regenerates markdown from the validated TaskDocument.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "901608060600c93bdf9f1872f1d6aab94af1dd12",
+            "content": "sha256:cdcbf0c071b4e31b163d82118e1d1da3c73f057eab13b4ceffba1f658b839410",
             "locator": {
               "kind": "file"
             },

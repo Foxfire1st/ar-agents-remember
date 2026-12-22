@@ -19,6 +19,19 @@
       "owner": "261112-BUG",
       "passage": "docs/reference/mcp-tools.md ## Tool answers _DECLARED_FIELDS table (lines 49-62): omits the new curator_coherence (ok=true and ok=false) declared short-form field rows added in 261112-BUG-L86.",
       "reason": "261112-BUG-L107 edited docs/reference/mcp-tools.md only at lines 638-650 (record_review directives and producerChecksConfirmed) and left the deferred ## Tool answers _DECLARED_FIELDS curator_coherence rows passage (lines 49-62) untouched, so DFR-BE6RPP is re-deferred onto the L107 candidate blob with owner and condition unchanged."
+    },
+    {
+      "condition": {
+        "file": "docs/reference/mcp-tools.md",
+        "note": "Document optional formalGate on memory_quality_check, formalStatus/formalClaims on knowledge_read, and formalImpact/formalImpactSummary on curation_bundle."
+      },
+      "createdAt": "2026-12-22T22:09:29.670704Z",
+      "createdByLeaf": "261222-FV3-L4",
+      "fileBlob": "fc7aa559150d780372b92e878612a2e6f43e225a",
+      "id": "DFR-CJB67F",
+      "owner": "261222-FV3",
+      "passage": "docs/reference/mcp-tools.md lines 134, 214, and 295-315 (memory_quality_check, knowledge_read, and curation_bundle payloads)",
+      "reason": "FV3-R04@v1 added optional formalGate on memory_quality_check, live formalStatus/formalClaims on knowledge_read, and optional formalImpact/formalImpactSummary on curation_bundle; docs/reference/mcp-tools.md was outside L4 code edits and already carries open deferral DFR-B8A782."
     }
   ],
   "document": "docs/reference/mcp-tools.md",
@@ -31,7 +44,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 56,
+  "revision": 57,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -625,14 +638,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T04:44:38+01:00",
+    "at": "2026-12-22T23:09:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
+    "leaf": "261222-FV3-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
   }
 }

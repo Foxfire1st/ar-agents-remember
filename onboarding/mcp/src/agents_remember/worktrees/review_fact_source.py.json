@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
-        "content": "sha256:5362b929e98767c15c8bc8a5a9bf1ae311a52f7767a2bcbcb4cc0d7ec18dbe9d",
+        "blob": "a61d2700f210051eb37f75143dc230b07814735e",
+        "content": "sha256:69a16888a3e0dd7e728bc6ce70663c4c3294725d4ecb9ef0125bce456ace49be",
         "locator": {
           "kind": "symbol",
           "name": "_review_fact"
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+        "blob": "a61d2700f210051eb37f75143dc230b07814735e",
+        "content": "sha256:69a16888a3e0dd7e728bc6ce70663c4c3294725d4ecb9ef0125bce456ace49be",
+        "locator": {
+          "kind": "symbol",
+          "name": "_review_fact"
+        }
+      },
+      "id": "RLZ-2V09NG",
+      "invariant": "INV-XQEJBJ",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.1",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Carries formalReplay from the passed memory ReviewRound into the durable ReviewFact written during closeout.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "a61d2700f210051eb37f75143dc230b07814735e",
         "content": "sha256:44b4f94a2799693e4a1946ca7a8118463e54f17e8fdabf8885c978b1446d6f62",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+        "blob": "a61d2700f210051eb37f75143dc230b07814735e",
         "content": "sha256:91c58418fbc59efd938b5036aa39ae8695adf448dd924c14de7b877c76f16122",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+        "blob": "a61d2700f210051eb37f75143dc230b07814735e",
         "content": "sha256:91c58418fbc59efd938b5036aa39ae8695adf448dd924c14de7b877c76f16122",
         "locator": {
           "kind": "symbol",
@@ -80,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+            "blob": "a61d2700f210051eb37f75143dc230b07814735e",
             "content": "sha256:d22ffdf50b1d404388965867ce2f010b210b430bd30626f960f240f3cd3a06b3",
             "locator": {
               "kind": "symbol",
@@ -92,12 +110,12 @@
       ]
     },
     "2": {
-      "note": "`_review_fact` fails closed on second-read disappearance (`task-document-vanished`) or read/parse failure (`task-document-invalid`), maps usable `verdictRef` through `collected_verdict_ref`, and preserves recorded attribution with reasoned unknown values.",
+      "note": "`_review_fact` fails closed on second-read disappearance (`task-document-vanished`) or read/parse failure (`task-document-invalid`), maps usable `verdictRef` through `collected_verdict_ref`, preserves recorded attribution, and carries `round_.formalReplay` onto `ReviewFact` when present.",
       "targets": [
         {
           "anchor": {
-            "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
-            "content": "sha256:5362b929e98767c15c8bc8a5a9bf1ae311a52f7767a2bcbcb4cc0d7ec18dbe9d",
+            "blob": "a61d2700f210051eb37f75143dc230b07814735e",
+            "content": "sha256:69a16888a3e0dd7e728bc6ce70663c4c3294725d4ecb9ef0125bce456ace49be",
             "locator": {
               "kind": "symbol",
               "name": "_review_fact"
@@ -112,7 +130,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+            "blob": "a61d2700f210051eb37f75143dc230b07814735e",
             "content": "sha256:91c58418fbc59efd938b5036aa39ae8695adf448dd924c14de7b877c76f16122",
             "locator": {
               "kind": "symbol",

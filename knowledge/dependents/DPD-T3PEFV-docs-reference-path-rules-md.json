@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a7d59e05c4ba822bbac0687232c632307f4bd494",
-    "commit": "e68a9918213dc6f19c479967f8b694f74101a08c",
+    "codeTree": "446f236f242b221caf4a9d80c3bba524bbdceba0",
+    "commit": "74cc154f593fca4bc498422fa740c645f05cd8f6",
     "role": "curator",
-    "statement": "Verified docs/reference/path-rules.md remains accurate at L111 candidate tree a7d59e05c4ba after check_missing_onboarding.py and memory_census.py enforced regular-file symlink exclusion via trees.has_regular_file and Git regular-file modes (100644/100755) without altering repository path rules.",
-    "task": "261112-BUG-L111",
+    "statement": "Confirmed docs/reference/path-rules.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: switching pre-review MQC in controller.py to evaluate_pre_review_leaf_gate leaves onboarding path-rule matching unchanged.",
+    "task": "261222-FV3-L4",
     "uncommitted": true
   },
   "document": "docs/reference/path-rules.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 8,
+  "revision": 9,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -61,20 +61,20 @@
       "path": "mcp/src/agents_remember/kernel/route_index_census.py"
     },
     {
-      "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+      "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
     }
   ],
   "writer": {
-    "at": "2026-12-22T02:02:15+01:00",
+    "at": "2026-12-22T23:09:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L111",
+    "leaf": "261222-FV3-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122200-0001-4000-8000-261112000111",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
   }
 }

@@ -127,23 +127,12 @@
       ]
     },
     "5": {
-      "note": "The task-intent owner that confines a declared packet path, reads it and verifies its header.\n\nAnchor: `task_intent_projection` `task_intent_master_projection` `TaskIntentRequirementPacket` `TaskIntentRequirementText`",
+      "note": "The task-intent owner that confines a declared packet path, reads it and verifies its header.",
       "targets": [
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
-            "content": "sha256:9dd05c561299097e2391331336cbf06a3036cc935f4a44f59b73bcb3897ed15f",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/tasks/task_intent.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
-            "content": "sha256:2a70823b6fcbaac6b53faf06e6bc8fabff91aaa0530b4e089bb8e3e1f9f98ef0",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+            "content": "sha256:3576c0679cb35477ce750d20301f780662f675293eaac885bc42b891a71bae21",
             "locator": {
               "kind": "symbol",
               "name": "task_intent_projection"
@@ -154,8 +143,8 @@
         },
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
-            "content": "sha256:6191af59d49f6b911565b097ac156b6be95343e2ba33b495b938234e24bc5403",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+            "content": "sha256:59ad420c391e84e92559dbb8c7e14cd7ede947454b31b18782fd30d4643547a5",
             "locator": {
               "kind": "symbol",
               "name": "task_intent_master_projection"
@@ -166,7 +155,7 @@
         },
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
             "content": "sha256:dcefc55d834bc8588186080ff4b2f4e5d43f89d6aafcfc949ac7e85b8469feb0",
             "locator": {
               "kind": "symbol",
@@ -178,11 +167,22 @@
         },
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
             "content": "sha256:c4ddce62e8dae7f3f18e6715bcecc32bf6a46db3379911e66ca0051d27969cc0",
             "locator": {
               "kind": "symbol",
               "name": "TaskIntentRequirementText"
+            },
+            "path": "mcp/src/agents_remember/tasks/task_intent.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+            "content": "sha256:8434c1e8aafa731f9f4a480ae587d2ac436b6981d730e175540557dbe5b289da",
+            "locator": {
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/tasks/task_intent.py"
           },

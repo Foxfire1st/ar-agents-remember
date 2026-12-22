@@ -17,7 +17,7 @@ verdicts.
 
 ### The key
 
-`memo_key(contract, candidate, parent_memory_tip, leaf_memory_head)` returns a `GateMemoKey`, or `None`
+`memo_key(contract, candidate, parent_memory_tip, leaf_memory_head, *, require_reviewer_replay=True)` returns a `GateMemoKey`, or `None`
 when an input cannot be identified; the gate then computes without the memo. The key holds:
 
 - the candidate's code tree and memory tree;
@@ -25,7 +25,8 @@ when an input cannot be identified; the gate then computes without the memo. The
 - the parent line's memory tip, the recorded memory base commit and the judged memory commit or the leaf's own memory `HEAD`;
 - the SHA-256 of the leaf's task document, found through the strict lookup `strict_leaf_doc` (an empty
   digest input when the leaf has no document);
-- the build stamp (`measuring_build_stamp`) as sorted JSON.
+- the build stamp (`measuring_build_stamp`) as sorted JSON;
+- `require_reviewer_replay` (separating pre-review Curator MQC from strict closeout/landing) and `manifest_digest` (the `importlib.resources` `toolchain_manifest_digest()`, returning `None` on `VerificationError` so unreadable manifests never memoize).
 
 An unreadable contract, a leaf document that cannot be established, or a build stamp that cannot be
 produced gives no key. Contract bytes and a found task document are read through `_read_bytes`, which
@@ -74,13 +75,13 @@ replay does not turn incomplete or conflicting inputs into cacheable results.
 - The module docstring: what the key names, the inputs outside the trees, the bounds, what is never kept.
 - The sixteen-verdict capacity bound.
 
-- The gate key includes the recorded memory base commit and the judged memory commit or leaf HEAD. [12]
+- GateMemoKey includes the recorded memory base commit, judged memory commit or leaf HEAD, require_reviewer_replay phase, and packaged toolchain manifest_digest. [12]
 
 - A kept verdict is current when no recorded observation changed. 
 
 
 
-- The memo key binds exact contract and task bytes, the build stamp, and the recorded and judged or observed memory commits. [14]
+- The memo key binds exact contract and task bytes, the build stamp, memory commits, require_reviewer_replay phase, and importlib.resources toolchain_manifest_digest (refusing memo on VerificationError). [14]
 
 
 
@@ -93,7 +94,7 @@ replay does not turn incomplete or conflicting inputs into cacheable results.
 
 
 
-- The gate asks the memo, records its reads and offers the verdict. Anchor: `evaluate_leaf_gate` [17]
+- The leaf gate asks the memo with phase and manifest digest, records its reads, and offers memoisable results. [17]
 
 
 
@@ -113,7 +114,9 @@ replay does not turn incomplete or conflicting inputs into cacheable results.
 
 
 
+
 - Contract and found task-document reads record their digest or read failure while constructing the exact memo key. [24]
+
 
 - A valid memo hit replays its kept observations; memo admission still excludes failed observations.
 

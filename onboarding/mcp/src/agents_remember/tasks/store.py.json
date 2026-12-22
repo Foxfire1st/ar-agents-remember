@@ -82,12 +82,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
             "content": "sha256:6d683b80d214bd8ed682d805971fc4ef31e5bbd353bb39318d5e9333000d9e5f",
             "locator": {
-              "end": 871,
+              "end": 872,
               "kind": "line_range",
-              "start": 673
+              "start": 674
             },
             "path": "mcp/src/agents_remember/tasks/document.py"
           },
@@ -124,7 +124,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+            "blob": "901608060600c93bdf9f1872f1d6aab94af1dd12",
             "content": "sha256:b216ab052f07e5c35de4de742e26222cea5358c44d57b81548225005668336c9",
             "locator": {
               "end": 94,
@@ -137,7 +137,7 @@
         },
         {
           "anchor": {
-            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+            "blob": "901608060600c93bdf9f1872f1d6aab94af1dd12",
             "content": "sha256:5540d28ae163b36589ebcd66da327039ff347b2d608c5d0b33314c9eb8b8a46a",
             "locator": {
               "end": 188,

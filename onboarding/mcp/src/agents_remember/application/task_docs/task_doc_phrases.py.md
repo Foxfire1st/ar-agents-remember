@@ -18,7 +18,7 @@ Step updates describe only `_STEP_UPDATE_KEYS`; parent and id address the step a
 
 The shared allowlist now includes `nonGoals`, `acceptance`, and `waitsFor`. `_phrase_set_field` still claims only allowlisted keys; dependency validation and write authorization do not live in this presentation owner.
 
-`consolidationList` and `workerAssumptions` are likewise in the shared mutable-field allowlist so `task_doc set_field` reports updates to a consolidation leaf's target list and a leaf's Worker reliance assumptions.
+`consolidationList`, `proofRequiredTargets`, and `workerAssumptions` are likewise in the shared mutable-field allowlist so `task_doc set_field` reports updates to a consolidation leaf's target list, required formal proof targets, and Worker reliance assumptions.
 
 ## Evidence
 
@@ -26,7 +26,9 @@ The shared allowlist now includes `nonGoals`, `acceptance`, and `waitsFor`. `_ph
 - Step phrases separate addressing keys from allowed changes. [2]
 
 
+
 - Field phrases omit keys outside the shared allowlist, now also containing `nonGoals`, `acceptance`, and `waitsFor`; this is a presentation filter, not dependency admission. [3]
+
 
 
 
@@ -34,7 +36,9 @@ The shared allowlist now includes `nonGoals`, `acceptance`, and `waitsFor`. `_ph
 - Operation-specific phrase builders have one dispatch owner and an explicit fallback. [4]
 
 
+
 - intentReview is an admitted mutable native field, so set_field records the developer answer instead of silently ignoring it. [5]
 
 
-- `_MUTABLE_FIELDS` admits `workerAssumptions` alongside `consolidationList` and `intentReview` so `task_doc set_field` reports Worker assumption updates. [6]
+
+- `_MUTABLE_FIELDS` admits `proofRequiredTargets` and `workerAssumptions` alongside `consolidationList` and `intentReview` so `task_doc set_field` reports updates to required formal targets and Worker assumptions. [6]

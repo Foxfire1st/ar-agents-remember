@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans formal_policy.py, gate.py, direct.py, memory_quality/controller.py, and curation_pipeline/scratch_routes.py, and is guarded by phase-aware MQC vs closeout/direct-landing tests."
+  },
+  "applicability": "Pre-review Curator MQC (controller.py, scratch_routes.py, curator_coherence.py) versus strict closeout, direct landing, and master landing gates.",
+  "conditions": [
+    "Pre-review Curator MQC runs evaluate_pre_review_leaf_gate (require_reviewer_replay=False), blocking stale/failed/incomplete claims and bad bindings while reporting missing Reviewer formalReplay as non-blocking pending_reviewer_replay outside curatorActionableCount.",
+    "Closeout, direct landing, and master landing require matching independent Reviewer formalReplay attestation across exact packageRevision, sourceClosureSha256, emittedBendttSha256, resolutionId, outcome='passed', negativeControlPassed=True, and correspondenceReviewed=True."
+  ],
+  "exclusions": [
+    "Claims covered by a valid Developer-authorized FormalException, which do not require replay while bindings hold."
+  ],
+  "id": "INV-T461WT",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r04_formal_gates_and_bundle.py::test_phase_aware_mqc_vs_closeout_and_direct_landing"
+      ],
+      "path": "261222-fv3-l4-curator-handoff"
+    },
+    "handoffEntry": "FV3-R04@v1 §2.2.3",
+    "leaf": "261222-FV3-L4",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Pre-review Curator MQC reports missing Reviewer formalReplay as non-blocking pending_reviewer_replay while enforcing passing latestRun and valid claim bindings, whereas closeout, direct landing, and master landing strictly require matching independent Reviewer formalReplay attestation.",
+  "supersedes": [],
+  "title": "Phase-aware MQC defers missing replay while closeout and landing enforce it",
+  "writer": {
+    "at": "2026-12-22T23:09:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
+  }
+}

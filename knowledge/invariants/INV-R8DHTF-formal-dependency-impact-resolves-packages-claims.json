@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans rank-2 FormalGraphView protocol, Tree and SQLite adapters, and KnowledgeIndex.query_rows, and is guarded by a SQLite query-spy test preventing whole-repo deserialization."
+  },
+  "applicability": "Every formal dependency-impact query across knowledge gates, curation bundles, and knowledge_read.",
+  "conditions": [
+    "models/verification/graph.py defines the single 12-method FormalGraphView Protocol shared by TreeFormalGraphView and SqliteFormalGraphView.",
+    "TreeFormalGraphView runs strictly in memory with zero SQLite access; SqliteFormalGraphView runs targeted indexed SQL via KnowledgeIndex.query_rows without whole-repository deserialization."
+  ],
+  "exclusions": [
+    "Ad-hoc repository scans or duplicate formal graph resolution engines."
+  ],
+  "id": "INV-R8DHTF",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r04_formal_impact_views.py::test_sqlite_single_file_impact_query_avoids_whole_repo_deserialization; report /home/firefox/projects/ar-coordination/worktrees/agents-remember/261222-fv3-l4-ar/role-reports/worker/26122201-f300-4100-8004-261222000001/role-launch/261222-FV3-L4-worker-26122201-f300-4100-8004-261222000001.md"
+      ],
+      "path": "261222-fv3-l4-curator-handoff"
+    },
+    "handoffEntry": "FV3-R04@v1 §2.1.1",
+    "leaf": "261222-FV3-L4",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Formal dependency impact resolves packages, claims, guarantees, assumptions, and formal sources through one shared FormalGraphView protocol backed by a zero-SQLite TreeFormalGraphView adapter and a targeted-SQL SqliteFormalGraphView adapter that avoids whole-repository deserialization.",
+  "supersedes": [],
+  "title": "Dual Tree and SQLite FormalGraphView adapters share one rank-2 protocol",
+  "writer": {
+    "at": "2026-12-22T23:09:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
+  }
+}

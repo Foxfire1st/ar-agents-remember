@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "3f4013543046f58fb520e4297108335486566483",
-    "commit": "a6a76c2a30800abc307427acf52f4e4b61cd9ef9",
+    "codeTree": "446f236f242b221caf4a9d80c3bba524bbdceba0",
+    "commit": "74cc154f593fca4bc498422fa740c645f05cd8f6",
     "role": "curator",
-    "statement": "docs/reference/runtime-layout.md accurately documents the single ~/.cache/agents-remember/verification/ cache root, AR_VERIFICATION_CACHE/XDG_CACHE_HOME resolution, install-receipt.json, explicit verification bootstrap writer, and read-only verification and runtime_install (verificationReady) readers.",
-    "task": "261222-FV3-L3",
+    "statement": "Confirmed docs/reference/runtime-layout.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: adding toolchain_manifest_digest() in manifest.py leaves runtime and verification cache layout unchanged.",
+    "task": "261222-FV3-L4",
     "uncommitted": true
   },
   "document": "docs/reference/runtime-layout.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 30,
+  "revision": 31,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -371,7 +371,7 @@
       "path": "mcp/src/agents_remember/package_data/verification/toolchain_manifest.json"
     },
     {
-      "blob": "709e5af209ca3fb6a5baa5424698bc2c9e5e393e",
+      "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
       "heading": "Files outside the coordination root",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/verification/manifest.py"
@@ -390,14 +390,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T20:58:47+01:00",
+    "at": "2026-12-22T23:09:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L3",
+    "leaf": "261222-FV3-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8003-261222000001",
+    "seat": "26122201-f300-4300-8004-261222000001",
     "task": "261222-FV3"
   }
 }

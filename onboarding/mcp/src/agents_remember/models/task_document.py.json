@@ -20,12 +20,12 @@
         },
         {
           "anchor": {
-            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
             "content": "sha256:1aa882612b7932f7d7e7d487eadb49954f04dcf128b750a5be95ca00618a6db2",
             "locator": {
-              "end": 48,
+              "end": 49,
               "kind": "line_range",
-              "start": 48
+              "start": 49
             },
             "path": "mcp/src/agents_remember/tasks/document.py"
           },

@@ -7,7 +7,7 @@
 
 Reference maintenance is composed here by `memory_tools` and `citation_fix_converted.py` (`converted_citation_fix`, entering shared per-call grammar, definition, authoring, and working-files scopes): `census_inputs` captures the paired bytes, and `census_artifacts` owns complete artifact addressing and reclamation. The note-revision entry changes one reference note under the leaf contract. Knowledge writing passes candidate code blobs and repository authority into validation, so the shared reference-anchor rule can judge the candidate bytes rather than only a path set. `tool_inline_summaries.py`, `citation_fix_answer.py`, `knowledge_integrity_answer.py` (`integrity_answer`, `summarize_routes`, `summarize_worklist`, and base-unchanged `inheritedOpenHistory` detection), `knowledge_write_answer.py::compact_write_answer`, `memory_quality/answer.py` (`_WORKLIST_QUALITY_FAILURE_CODES` narrowing a non-string `code` before the worklist/gate failure check), and `landing_answer_shapes.py` (`_bound_sync_resolution`, `LANDING_KEPT_KEYS` keeping `detail` on `knowledge-gate-refused`, `_KEEP_GATE_DETAIL_CODES` narrowing a non-string `code` before the gate-detail lookup and keeping `detail` when `state` is `knowledge-gate-refused`, `ruleTotals`, `inheritedOpenHistory`, and `postLandingDebt` on `retire_master` dry-run/apply answers) project large citation, integrity, write, quality, landing, and sync conflict lists into bounded inline answers while keeping full validated payloads in the daily tool log. `knowledge_gate/adapter.py::KnowledgeGate` additionally implements `landing_verdict` returning typed `LandingGateVerdict` (carrying structured findings, stale entries, stale documents, and base-unchanged `inheritedOpenHistory` from `knowledge_gate/landing.py`), and `worktree_tools.py::worktree_record_landing_tool` accepts and forwards `checkpoint: bool = False`.
 
-`mcp/src/agents_remember/application/` composes operations from admitted runtime configuration, canonical task authority and typed requests. It connects source/onboarding reads, converted knowledge, memory quality, task authoring, role launch, structural coordination, formal verification (`application/verification.py` forwarding typed manifest/readiness/bootstrap/check requests into `memory_quality/verification/`), and worktree services without making transport adapters a second implementation of domain policy. A typed handle records an admission already established by an owner; constructing the handle does not confer authority.
+`mcp/src/agents_remember/application/` composes operations from admitted runtime configuration, canonical task authority and typed requests. It connects source/onboarding reads, converted knowledge, memory quality, task authoring, role launch, structural coordination, formal verification (`application/verification.py` forwarding typed manifest/readiness/bootstrap/check requests into `memory_quality/verification/`, `application/verification_impact/` owning dual zero-SQLite `TreeFormalGraphView` and targeted-SQL `SqliteFormalGraphView` adapters, the shared 6-trigger iterative-BFS impact engine, `FormalException` binding verification, and live `knowledge_read` status projection, and `application/knowledge_gate/{formal,formal_policy}.py` owning gate-only phase-aware formal enforcement with non-debt `formal-*` codes, `proofRequiredTargets`, non-self-authorizable `FormalException`, and `importlib.resources` manifest-digest `GateMemoKey`), and worktree services without making transport adapters a second implementation of domain policy. A typed handle records an admission already established by an owner; constructing the handle does not confer authority.
 
 The current account is the converted-text and native role route after MIK-R74 and MIK-R112. The earlier KS/ICR database, publication, generation-freeze and supporting-record accounts explain inherited intent and historical defects; they do not establish that retired capabilities remain public or that their earlier deliveries were freshly accepted.
 
@@ -565,13 +565,17 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 
 
 
+
 - The gate over a leaf's exact candidate: probe, tip, memo, recorded evaluation. [363]
+
 
 
 - Rule 2's invariant and family rows. [365]
 
 
+
 - The gate memo’s key binds the recorded memory base and the judged memory commit or observed leaf HEAD. Reuse rechecks the reads consumed by the verdict. [366]
+
 
 
 
@@ -588,7 +592,9 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 - A seed the tree does not hold is refused. [377]
 - The history file an owner writes, with a reopened leaf's attempt. [378]
 
+
 - The gate reads the leaf's memory HEAD and keys its memo on it. [380]
+
 
 
 - An invariant the leaf changed is answered only by its changed row. [381]
@@ -736,10 +742,14 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 
 
 - The controller's recompute. [280]
+
 - The curator run's converted history-file trace gate (`onboarding_trace_gate_for_context` at `controller.py:961-972`), returning an `INCOMPLETE_CODE` repair finding (`:973-980`) when converted memory sides are absent. [288]
+
 - The checklist keeps needed onboarding rows out of the unnecessary report. [331]
 
+
 - The curator publication counts each gate finding once. [367]
+
 
 - The memory-quality run refuses unconverted memory at both scopes. [379]
 - Canonical task/contract admission derives scoped reader roots; the admitted leaf base is resolved independently for landing observations and is passed by controller and drift adapter; the answer projection carries bounded cut/add rows without changing validator classification. [455]
@@ -801,7 +811,9 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 - Planned history rows and their reference resolution moved to the inherited history-row owner. [302]
 - The inherited row owner authors explicit no-invariant dispositions. [332]
 
+
 - The findings over one recomputed worklist. [364]
+
 
 
 - Complete whole-file dependent version tokens are compared using exact confirmation and selected-tree project versions; unchanged other bytes and prefix identity are preserved, without claiming semantic package ownership for identical dependency tokens. [522]
@@ -867,3 +879,5 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 - `HostSeatBackend` enforces `HostPort`-only access, verified `serverExclusion`, idle `prompt=None` launch in one fixed owner-checked `0o700` reusable folder (`ensure_scratch_root`), bounded `read_turn` slices via `await_turn` (`later_turn` classification), `reuse_session=True` prefix dedup and proactive pre-turn rotation, exclusive `0o600` per-seat prompt files with `>24h` stale sweep (leaving recent orphans), and best-effort per-seat prompt unlink (warning on `OSError`) plus seat archival (recording owed debt on failure) on exit. [553]
 
 - `application/verification.py` exposes rank-21 typed manifest, readiness, bootstrap, and check entry points delegating to `memory_quality/verification/`. [555]
+
+- `application/verification_impact/` and `application/knowledge_gate/{formal,formal_policy}.py` implement dual Tree/SQLite formal dependency impact across 6 triggers and gate-only phase-aware formal enforcement outside `POST_LANDING_DEBT_CODES`. [556]

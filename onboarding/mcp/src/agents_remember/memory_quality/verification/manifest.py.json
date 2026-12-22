@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "709e5af209ca3fb6a5baa5424698bc2c9e5e393e",
+        "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
+        "content": "sha256:cb2a18614950854fdaa61a00bf886b666b4deebd787398797d7fbfb9af89ecd9",
+        "locator": {
+          "kind": "symbol",
+          "name": "toolchain_manifest_digest"
+        }
+      },
+      "id": "RLZ-25FVSD",
+      "invariant": "INV-87JXWC",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.5",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Computes a deterministic SHA-256 digest of the packaged verification toolchain manifest loaded via importlib.resources with zero hardcoded source paths.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
         "content": "sha256:43ad1edeba921d6791e368ec1153e544c698bc9c7f93236e978138b97c2d8035",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "709e5af209ca3fb6a5baa5424698bc2c9e5e393e",
+        "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
         "content": "sha256:3fe062f5d232062b5e302adbe4119fe8f240efcb804f24b5c47a591658fdeb20",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "709e5af209ca3fb6a5baa5424698bc2c9e5e393e",
+        "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
         "content": "sha256:6bc3f98ab3f2d6ce7828889963e9a849cbead504c3cfb514f72e0229ac64ebdf",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "709e5af209ca3fb6a5baa5424698bc2c9e5e393e",
+        "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
         "content": "sha256:36dca38eed91ba8b89f9e8b9c96f2b29a7eccffce53dbce1e68a5e063411ac93",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "709e5af209ca3fb6a5baa5424698bc2c9e5e393e",
+        "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
         "content": "sha256:85077c32d286d9c4b38e05e06156d8ae0fd56303fd5b84a55deee40bdeb6b502",
         "locator": {
           "kind": "symbol",
@@ -98,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "709e5af209ca3fb6a5baa5424698bc2c9e5e393e",
+            "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
             "content": "sha256:6bc3f98ab3f2d6ce7828889963e9a849cbead504c3cfb514f72e0229ac64ebdf",
             "locator": {
               "kind": "symbol",
@@ -109,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "709e5af209ca3fb6a5baa5424698bc2c9e5e393e",
+            "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
             "content": "sha256:6b2abac0d6511e0619369ed5efa3374bab23689343b3afc5aaa58c6de4b8765e",
             "locator": {
               "end": 65,
@@ -126,7 +144,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "709e5af209ca3fb6a5baa5424698bc2c9e5e393e",
+            "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
             "content": "sha256:85077c32d286d9c4b38e05e06156d8ae0fd56303fd5b84a55deee40bdeb6b502",
             "locator": {
               "kind": "symbol",
@@ -137,7 +155,7 @@
         },
         {
           "anchor": {
-            "blob": "709e5af209ca3fb6a5baa5424698bc2c9e5e393e",
+            "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
             "content": "sha256:894c43a41d003628cc1dfbcf23685ff3e966a5b17f9089df6765c62e3beaa5af",
             "locator": {
               "end": 80,
@@ -154,7 +172,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "709e5af209ca3fb6a5baa5424698bc2c9e5e393e",
+            "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
             "content": "sha256:3fe062f5d232062b5e302adbe4119fe8f240efcb804f24b5c47a591658fdeb20",
             "locator": {
               "kind": "symbol",
@@ -165,12 +183,12 @@
         },
         {
           "anchor": {
-            "blob": "709e5af209ca3fb6a5baa5424698bc2c9e5e393e",
+            "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
             "content": "sha256:a77e3cb3eed0453c0abda6a5f5dfc04cacfc70797cbc42fbc38daac4721aabf8",
             "locator": {
-              "end": 340,
+              "end": 352,
               "kind": "line_range",
-              "start": 234
+              "start": 246
             }
           },
           "kind": "code"
@@ -182,11 +200,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "709e5af209ca3fb6a5baa5424698bc2c9e5e393e",
+            "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
             "content": "sha256:36dca38eed91ba8b89f9e8b9c96f2b29a7eccffce53dbce1e68a5e063411ac93",
             "locator": {
               "kind": "symbol",
               "name": "check_readiness"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Computes deterministic sha256 digest of the packaged verification toolchain manifest loaded via importlib.resources.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
+            "content": "sha256:cb2a18614950854fdaa61a00bf886b666b4deebd787398797d7fbfb9af89ecd9",
+            "locator": {
+              "kind": "symbol",
+              "name": "toolchain_manifest_digest"
             }
           },
           "kind": "code"

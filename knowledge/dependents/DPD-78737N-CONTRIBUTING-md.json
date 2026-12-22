@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "3f4013543046f58fb520e4297108335486566483",
-    "commit": "a6a76c2a30800abc307427acf52f4e4b61cd9ef9",
+    "codeTree": "446f236f242b221caf4a9d80c3bba524bbdceba0",
+    "commit": "74cc154f593fca4bc498422fa740c645f05cd8f6",
     "role": "curator",
-    "statement": "CONTRIBUTING.md remains accurate after conftest.py added AR_VERIFICATION_CACHE scrubbing and test-evidence-lanes.toml registered the two FV3-R03 verification unit-regression suites.",
-    "task": "261222-FV3-L3",
+    "statement": "Confirmed CONTRIBUTING.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: adding the two FV3-R04 unit test modules to test-evidence-lanes.toml preserves all contributor workflow and evidence-lane rules.",
+    "task": "261222-FV3-L4",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 75,
+  "revision": 76,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "5cea331da1af0e6a7ef9308a54410d5e2f443d1f",
+      "blob": "0216b0689ce36935c44d9bb18a95637f842f7965",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T20:58:47+01:00",
+    "at": "2026-12-22T23:09:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L3",
+    "leaf": "261222-FV3-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8003-261222000001",
+    "seat": "26122201-f300-4300-8004-261222000001",
     "task": "261222-FV3"
   }
 }

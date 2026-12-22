@@ -1,0 +1,3330 @@
+{
+  "closed": true,
+  "leaf": "261222-FV3-L4",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-22T23:32:35+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261222-FV3-L4",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26122201-f300-4300-8004-261222000001",
+      "task": "261222-FV3"
+    },
+    "reviewer": {
+      "at": "2026-12-22T23:32:35+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261222-FV3-L4",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26122201-f300-4200-8004-261222000001",
+      "task": "261222-FV3"
+    },
+    "round": 1,
+    "tree": "f150c86043aab81841fa3ba1f565e9ecf143fbfa",
+    "verdictRef": "notes/reports/reviewer/26122201-f300-4200-8004-261222000001/261222-FV3-L4-memory-review-round1-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0T84PZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-0XMNQZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-2Q8RPR",
+          "revision": 5
+        },
+        {
+          "id": "INV-49E649",
+          "revision": 5
+        },
+        {
+          "id": "INV-656CYW",
+          "revision": 2
+        },
+        {
+          "id": "INV-89A5AN",
+          "revision": 1
+        },
+        {
+          "id": "INV-9ZBTVA",
+          "revision": 1
+        },
+        {
+          "id": "INV-ANKPPE",
+          "revision": 1
+        },
+        {
+          "id": "INV-BEYEV2",
+          "revision": 1
+        },
+        {
+          "id": "INV-D2HZQ8",
+          "revision": 2
+        },
+        {
+          "id": "INV-FYZQK0",
+          "revision": 1
+        },
+        {
+          "id": "INV-G0Y4VR",
+          "revision": 2
+        },
+        {
+          "id": "INV-GSEMMW",
+          "revision": 3
+        },
+        {
+          "id": "INV-HR2JKQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HWAWFT",
+          "revision": 5
+        },
+        {
+          "id": "INV-KTMBMN",
+          "revision": 1
+        },
+        {
+          "id": "INV-MS9BMJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-N5RBFK",
+          "revision": 1
+        },
+        {
+          "id": "INV-WC2EYG",
+          "revision": 1
+        },
+        {
+          "id": "INV-WV1YQE",
+          "revision": 3
+        },
+        {
+          "id": "INV-XN0FG8",
+          "revision": 3
+        },
+        {
+          "id": "INV-YZ45D7",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZGFZXT",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-08TN10",
+      "items": [
+        "sha256:693614bf920d94eabefa627bb2fd720aaf1e5804c98dcbd17bca7f8db0c922b1"
+      ],
+      "reason": "Examined all 23 member invariant(s) of FAM-61DY2V; every touched member retained its exact meaning and guarantee with no_impact under FV3-R04@v1.",
+      "revision": 8,
+      "subject": "FAM-61DY2V"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0AYMH1",
+      "items": [
+        "sha256:e24538c65cbc2d81e2599effb38f75c1b517a5da7d8cb0dc1565b9643f4001cd"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/tasks/overview to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
+          "path": "mcp/src/agents_remember/tasks/document.py"
+        },
+        {
+          "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
+          "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+        },
+        {
+          "blob": "901608060600c93bdf9f1872f1d6aab94af1dd12",
+          "path": "mcp/src/agents_remember/tasks/render.py"
+        },
+        {
+          "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+          "path": "mcp/src/agents_remember/tasks/task_intent.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0C30GS",
+      "items": [
+        "sha256:5a77fe0bae97d7bb6ff3903bf58b56cf87545cee26ab85519e469757eda13454"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/worktrees/knowledge_gate.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "bb5706c6e2054d922ecc5c0767f0134ca4dad667",
+          "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/knowledge_gate.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0S10KT",
+      "items": [
+        "sha256:116f31d3bcd042e15f53c280ee36d13de2298249864b82dad56efeb18489f0d1",
+        "sha256:d08f57559962bb62324b4c76b2717a3fefd39152d96b2e2824c88fbeb2879282"
+      ],
+      "reason": "Authored new file card and evidence citations for mcp/src/agents_remember/models/verification/graph.py introduced by FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "183e09ae18f23c1d4b19615dbd9a808b9c88c805",
+          "path": "mcp/src/agents_remember/models/verification/graph.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/verification/graph.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-0TPXNS",
+      "items": [],
+      "reason": "Confirmed docs/reference/worktrees-c09.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: formal gate findings stay outside POST_LANDING_DEBT_CODES, preserving all documented closeout, landing, and post-landing-debt rules.",
+      "revision": 30,
+      "subject": "DPD-9K25G8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:060322d1bf6ce7aeb00fec0020249fe89dc9196c6eff490b8ad65b6540bc9071",
+            "locator": {
+              "kind": "symbol",
+              "name": "judge"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+          },
+          "before": {
+            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "content": "sha256:2c6dc496bed7ae521946d4bdf3e6c00d28625aefe1132e6bbc470d85003d4e91",
+            "locator": {
+              "kind": "symbol",
+              "name": "judge"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+          },
+          "id": "RLZ-C7446V"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-12JN60",
+      "items": [
+        "sha256:5e030af78cf9d1d66cab0a1ce9d611506bb0cf99aa78effb4e8f4b641d3f08f9"
+      ],
+      "reason": "Invoking formal_leaf_gate_findings beside deferral_gate_findings in gate.py::judge preserves closeout deferral gating and non-blocking worktree_sync.",
+      "revision": 1,
+      "subject": "INV-XT13GK"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-14KAYW",
+      "items": [
+        "sha256:97e3d77524684877fc4dc955db264498ffb5f3e3c40c06b816ff98440f39773b"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:97e3d77524684877fc4dc955db264498ffb5f3e3c40c06b816ff98440f39773b"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-82NDFH",
+          "revision": 1
+        },
+        {
+          "id": "INV-8CNH3X",
+          "revision": 2
+        },
+        {
+          "id": "INV-MH7M10",
+          "revision": 1
+        },
+        {
+          "id": "INV-N6WPHK",
+          "revision": 1
+        },
+        {
+          "id": "INV-NW74GN",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q2KM31",
+          "revision": 1
+        },
+        {
+          "id": "INV-XT13GK",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-16ESFP",
+      "items": [
+        "sha256:cb398d22be792a7f7951d09b42413f80c9e09ba505ad7508258518b13f80291c"
+      ],
+      "reason": "Examined all 7 member invariant(s) of FAM-FQ8TF2; every touched member retained its exact meaning and guarantee with no_impact under FV3-R04@v1.",
+      "revision": 2,
+      "subject": "FAM-FQ8TF2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1973FW",
+      "items": [
+        "sha256:5570acca7600fd50237ac7244a14e08da32666daa5c9d83b286c3ddcde7f15c5"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/tasks/task_intent.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:5570acca7600fd50237ac7244a14e08da32666daa5c9d83b286c3ddcde7f15c5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1J1EA1",
+      "items": [
+        "sha256:62475c09e679e1196157f3ddd5db28a181cc430260236c4d0d4f78152edb46e1"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/application/knowledge_gate/memo.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:62475c09e679e1196157f3ddd5db28a181cc430260236c4d0d4f78152edb46e1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2BA4Y9",
+      "items": [
+        "sha256:474fa346b7ebe64a31b4fcf2da4ff58c6d61b39ed56b60edcf7e57b5c3934af8"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/memory_quality/knowledge_inputs.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "f841618a118960712310412826a2e098cef1199a",
+          "path": "mcp/src/agents_remember/application/memory_quality/knowledge_inputs.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/memory_quality/knowledge_inputs.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2GYBHK",
+      "items": [
+        "sha256:6c9c1e0cd304dfed7dbdbee033ca406b12168b52d6038f75ddd3a4f8b58c8398"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/memory_quality/controller.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:6c9c1e0cd304dfed7dbdbee033ca406b12168b52d6038f75ddd3a4f8b58c8398"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a61d2700f210051eb37f75143dc230b07814735e",
+            "content": "sha256:69a16888a3e0dd7e728bc6ce70663c4c3294725d4ecb9ef0125bce456ace49be",
+            "locator": {
+              "kind": "symbol",
+              "name": "_review_fact"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_fact_source.py"
+          },
+          "before": {
+            "blob": "685b4ec1da2cc904bde5a9042f1a331f1e4447cb",
+            "content": "sha256:5362b929e98767c15c8bc8a5a9bf1ae311a52f7767a2bcbcb4cc0d7ec18dbe9d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_review_fact"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_fact_source.py"
+          },
+          "id": "RLZ-2G8FW1"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-2W166E",
+      "items": [
+        "sha256:360105e31229f5424ff01ccb2efbbe80ca59428876691cc35480044e74ab7849"
+      ],
+      "reason": "Propagating optional ReviewRound.formalReplay onto ReviewFact in _review_fact leaves owner_review_fact None vs TaskDocumentRefError error propagation unchanged.",
+      "revision": 1,
+      "subject": "INV-DJSJFP"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0216b0689ce36935c44d9bb18a95637f842f7965",
+            "content": "sha256:cbd4cceb3fb6d7c0c3d5bad269c82055e3d688ba670efd777c7ce409e7b73c0a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "5cea331da1af0e6a7ef9308a54410d5e2f443d1f",
+            "content": "sha256:e5b2cbaa546a988e37154e4ae0f426c7526d3e0ac0e655adc528fd05a6d86612",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "3f81a4e8276153574aa37780fc2c2253a0df782d",
+            "content": "sha256:e35a63b3244acf58897edc54648ba2d9146c2119efea02c6a228d18f86ab67a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "87e263fe5a3f165964c7398c928f69f8b51074b8",
+            "content": "sha256:eb0fcd09e1a4e7638bd2508f8f7f3894ae2968b0b381aa836caa16076c84ca63",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-2WCA9V",
+      "items": [
+        "sha256:6f7993d46373016f00c1d1b8f42a78f4ba07a4ad0d5589a934d4e78461425950"
+      ],
+      "reason": "Registering the two new FV3-R04 unit test modules in test-evidence-lanes.toml and evidence-lifecycle.toml does not affect private enclosure scratch roots.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:060322d1bf6ce7aeb00fec0020249fe89dc9196c6eff490b8ad65b6540bc9071",
+            "locator": {
+              "kind": "symbol",
+              "name": "judge"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+          },
+          "before": {
+            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "content": "sha256:2c6dc496bed7ae521946d4bdf3e6c00d28625aefe1132e6bbc470d85003d4e91",
+            "locator": {
+              "kind": "symbol",
+              "name": "judge"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+          },
+          "id": "RLZ-KN37RY"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3XNXMB",
+      "items": [
+        "sha256:10dbaded055291d5af3c518abf64ebc7a56328bfa5d0801bedf5d2e4b823e5d7"
+      ],
+      "reason": "Invoking formal_leaf_gate_findings beside deferral_gate_findings in gate.py::judge preserves leaf entry-currentness gating.",
+      "revision": 1,
+      "subject": "INV-WC2EYG"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-46SCW2",
+      "items": [],
+      "reason": "Confirmed docs/reference/runtime-layout.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: adding toolchain_manifest_digest() in manifest.py leaves runtime and verification cache layout unchanged.",
+      "revision": 31,
+      "subject": "DPD-327MNX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-46XQA1",
+      "items": [
+        "sha256:337b83b2f9f44018d47396ddcbf5b22ca1bc5e641018108220fadcc6c5c03f34"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:337b83b2f9f44018d47396ddcbf5b22ca1bc5e641018108220fadcc6c5c03f34"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4MWZ21",
+      "items": [
+        "sha256:cf4713be1c01fb900f4e43135b2170b1c52c382739fcf039ce68d96eb2cb3dcf"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/memory_quality/verification/manifest.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:cf4713be1c01fb900f4e43135b2170b1c52c382739fcf039ce68d96eb2cb3dcf"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c595803355d41daecb2a3f7bd35f370087592a99",
+            "content": "sha256:79a0e30a7d5ba5c5d362a899cffafc876c39b7772919e3f4c164b7253890fcc6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attach_knowledge_summaries"
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
+          },
+          "before": {
+            "blob": "06fe51e0dc0105fa662293bb10a2b0b776eb3074",
+            "content": "sha256:e8c02dcbb292dfc550326df780db04870a11b5eec075e4b8a283f6523a1ff890",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attach_knowledge_summaries"
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
+          },
+          "id": "RLZ-Y4SJ9E"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-51BXX5",
+      "items": [
+        "sha256:b599a7e7531b80eafca697b58e9fa9793b98d407841e6664d89873cd69acd1ef"
+      ],
+      "reason": "Forwarding optional formalGate onto knowledgeGateSummary and answer preserves all existing status projection counts, grouped summaries, and lossless logs.",
+      "revision": 2,
+      "subject": "INV-1V9ARB"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-59YBQH",
+      "items": [
+        "sha256:34ff43986346476fd0d1f44c16769901849de16349e7da9cc88f34df7fd2fbf2",
+        "sha256:d3b3c1ca7d9924937a125f3660865b2b0918113f842a1d6e5a7835188480f998"
+      ],
+      "reason": "Authored new file card and evidence citations for mcp/src/agents_remember/application/verification_impact/sqlite_view.py introduced by FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "1536a60c397d8874ea250ffec4273b51e2acc632",
+          "path": "mcp/src/agents_remember/application/verification_impact/sqlite_view.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/verification_impact/sqlite_view.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-5CWJT7",
+      "items": [],
+      "reason": "Confirmed docs/workflows.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: optional TaskDocument.proofRequiredTargets leaves documented task workflow stages, states, and intent-review rules unchanged.",
+      "revision": 29,
+      "subject": "DPD-XAARS1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5Z7M8J",
+      "items": [
+        "sha256:4f26eecfdd7c52e80a8602a88cb336bd3cddf5aed8a2627a51ff7f3961978b91"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/knowledge_curation_bundle/view.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "80faaf67bbfec0bc03821e2366c5c394585050cb",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6DC9W7",
+      "items": [
+        "sha256:2ee10ec0fb800a54e51484396d21dc9d5ef925733bf7f1621e85b0e9a82db4dd"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/knowledge_gate/gate.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:2ee10ec0fb800a54e51484396d21dc9d5ef925733bf7f1621e85b0e9a82db4dd"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6KJF3V",
+      "items": [
+        "sha256:a08fa8d26df8e1e18976d086a585d921e3b6b50c9486cb6a3a36e95c6df811be"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/knowledge_gate/memo.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/memo.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/memo.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-72QCP1",
+      "items": [
+        "sha256:8ab62ab7d74d2c91940e84b5162cf9dc767790d0cb093024fa82750086958d20"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "dd8611242e968c2aecdd33e2739e4e8135d4612e",
+          "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-32YB23",
+          "revision": 1
+        },
+        {
+          "id": "INV-7VSV2E",
+          "revision": 1
+        },
+        {
+          "id": "INV-FM7P08",
+          "revision": 2
+        },
+        {
+          "id": "INV-KTGZFV",
+          "revision": 5
+        },
+        {
+          "id": "INV-TT65V5",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-7AJ7YD",
+      "items": [
+        "sha256:cf4e82e13123b6049b6b0fdbe8309396c7a8e45f6ae9ff850d39cf0503831874"
+      ],
+      "reason": "Examined all 5 member invariant(s) of FAM-ZPQR9K; every touched member retained its exact meaning and guarantee with no_impact under FV3-R04@v1.",
+      "revision": 4,
+      "subject": "FAM-ZPQR9K"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7B6HDP",
+      "items": [
+        "sha256:7c00c4bd1cfe5d754741222247b09ff9061552c4d82d085520540bc83d7ec56e",
+        "sha256:fef61faa35c74beeeb97fe10e5956bd2abae008a87c00524961c894bded874b4"
+      ],
+      "reason": "Authored new file card and evidence citations for mcp/src/agents_remember/application/verification_impact/reader_status.py introduced by FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "155d76db4f82960354af5721e43b3f56860d95ce",
+          "path": "mcp/src/agents_remember/application/verification_impact/reader_status.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/verification_impact/reader_status.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:32d48fa70c5d8a9afa4d3f590e20aafe13dc7dc0c63e804106c3114657ed06e7",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_leaf_gate"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+          },
+          "before": {
+            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "content": "sha256:4e21c23e6b7765bbf824e872f1e6d1f6ecb7b72ba0c01a80ae0e749d1ab1aef4",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_leaf_gate"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+          },
+          "id": "RLZ-EGANR0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-7S4YA1",
+      "items": [
+        "sha256:e3273059b8ec4f3b47e20091025d3f58700f83eaff3e6fad049be7392d14d7f1"
+      ],
+      "reason": "Delegating evaluate_leaf_gate through _run_leaf_gate with require_reviewer_replay=True leaves weakness advisory, dependent confirmation, and master debt splitting unchanged.",
+      "revision": 2,
+      "subject": "INV-ZHTFZ9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "032378ff7af90ce26d55360d13d5334e1cf6dea1",
+            "content": "sha256:572174621a07839f12ba274cff1445ed3e3d34b17e808068d0270b8b9016e6cb",
+            "locator": {
+              "kind": "symbol",
+              "name": "render_curation_bundle_markdown"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+          },
+          "before": {
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:5c0e4590b1b9ef34e15c5703a3622642335ff2bd71fe57a6434fa1df09b17f04",
+            "locator": {
+              "kind": "symbol",
+              "name": "render_curation_bundle_markdown"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+          },
+          "id": "RLZ-6YXR6C"
+        },
+        {
+          "after": {
+            "blob": "80faaf67bbfec0bc03821e2366c5c394585050cb",
+            "content": "sha256:5fcea9513443295c5c455484d61e0f0a1e7d0ff51f575262c46919e96749ed23",
+            "locator": {
+              "kind": "symbol",
+              "name": "_answer"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
+          },
+          "before": {
+            "blob": "502f9067a9252150c9160e03c6cf52789a109423",
+            "content": "sha256:e25b53c0de4cd6ade7be9d51de14b5f2a0d3b3741f277f118e304c98724a828f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_answer"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
+          },
+          "id": "RLZ-GPXMVN"
+        },
+        {
+          "after": {
+            "blob": "80faaf67bbfec0bc03821e2366c5c394585050cb",
+            "content": "sha256:61cf7a3dcd1de2c1831e2ae5045e2f0db7d781dd0f85575e3716913fe12090b9",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_for_request"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
+          },
+          "before": {
+            "blob": "502f9067a9252150c9160e03c6cf52789a109423",
+            "content": "sha256:56f6d28f2c9f7e6d55cba9d342dc47865a63166d212e2f38625c7217b00c0717",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_for_request"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
+          },
+          "id": "RLZ-HWG18Y"
+        },
+        {
+          "after": {
+            "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+            "content": "sha256:c9a28a022c97ecc638ceb1671d7d9ae392ff6dbe636e71b9a96c7443b8172404",
+            "locator": {
+              "kind": "symbol",
+              "name": "_payload"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
+          },
+          "before": {
+            "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+            "content": "sha256:699c3108b3c8209ae33cd9064fba81950a9acd9a53032d2dea1e1cca27ce2169",
+            "locator": {
+              "kind": "symbol",
+              "name": "_payload"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
+          },
+          "id": "RLZ-NMFHZ7"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-7TQD3P",
+      "items": [
+        "sha256:5ca8f3e33b6098c98bf2f55672e3e6e701cf1ec61a03893b6c48d214825bd7b2"
+      ],
+      "reason": "Attaching optional zero-SQLite formalImpact and formalImpactSummary when formal claims exist preserves deterministic read-only ar-curation-bundle/v1 parity, PUBLIC_TOOLS, and zero SQLite/worklist-kind additions.",
+      "revision": 4,
+      "subject": "INV-4JD2MT"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-84N8GN",
+      "items": [
+        "sha256:22fcdd8e1f385a0857a9e2a5f96a91bd62b15d3c4c413081360949febb988baf"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/application/knowledge_gate/landing.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:22fcdd8e1f385a0857a9e2a5f96a91bd62b15d3c4c413081360949febb988baf"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-87VSAV",
+      "items": [],
+      "reason": "Confirmed docs/reference/execution-topology.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: optional TaskDocument.proofRequiredTargets leaves sprint executionNature and executionGraph authoring unchanged.",
+      "revision": 14,
+      "subject": "DPD-W34WCW"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8FFN0P",
+      "items": [
+        "sha256:e146ea04d071d9b0eedbb26573001cd27e5b9a5786f5ecb9e8e925af7b1366a0"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/knowledge_gate/gate.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:e146ea04d071d9b0eedbb26573001cd27e5b9a5786f5ecb9e8e925af7b1366a0"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8MCEDB",
+      "items": [],
+      "reason": "Confirmed docs/design/python-pytest-bootstrap.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: registering the two FV3-R04 unit test modules in test-evidence-lanes.toml leaves pytest bootstrap unchanged.",
+      "revision": 78,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9408XX",
+      "items": [
+        "sha256:0985a633d576463d4f3154ad478b2e6f80e9cca0b585c008fa2994f00e894be8",
+        "sha256:6d2e5a72ce16178fcaa638a00470ef177117a040a972a061a7cab9a60acdf129"
+      ],
+      "reason": "Authored new file card and evidence citations for mcp/src/agents_remember/application/verification_impact/tree_view.py introduced by FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "962cd9bedd53422721486722aecdc708d1ba63fd",
+          "path": "mcp/src/agents_remember/application/verification_impact/tree_view.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/verification_impact/tree_view.py"
+    },
+    {
+      "deferralIds": [
+        "DFR-CJB67F"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-97Z5N9",
+      "items": [],
+      "reason": "FV3-R04@v1 added optional formalGate on memory_quality_check, live formalStatus/formalClaims on knowledge_read, and optional formalImpact/formalImpactSummary on curation_bundle; docs/reference/mcp-tools.md was outside L4 code edits and already carries open deferral DFR-B8A782.",
+      "revision": 57,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9KRP2H",
+      "items": [
+        "sha256:8ac0906e9d9664381dce384da0aa52aa5baa3c74ef6cfb9f90585548f99d382e"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/knowledge_reader/records_batch.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:8ac0906e9d9664381dce384da0aa52aa5baa3c74ef6cfb9f90585548f99d382e"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:4a80cb0931cddc74bd1827a684dcffb08e0446f6db94b0b4e86e7fa0a4d472ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+          },
+          "before": {
+            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "content": "sha256:ec58dcabaf24d1ee5a45173e01420d9374a37de7f98376adacca1a5c9e7ca263",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+          },
+          "id": "RLZ-MN92E8"
+        },
+        {
+          "after": {
+            "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
+            "content": "sha256:e4eba3587bdbfcd441f5834c8c0751f8dd8a34efb76e060c11e1f1cf5eeb87ce",
+            "locator": {
+              "kind": "symbol",
+              "name": "memo_key"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/memo.py"
+          },
+          "before": {
+            "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
+            "content": "sha256:a9db3af14d40cf1a85efc3f3908a6614b7718f3859750e77a623a46588420b77",
+            "locator": {
+              "kind": "symbol",
+              "name": "memo_key"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/memo.py"
+          },
+          "id": "RLZ-SMW899"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-9VZESZ",
+      "items": [
+        "sha256:3888469cf1a5b728f201d3f66af78424993c192ae8799c12d0bd2f0693221aa6"
+      ],
+      "reason": "Threading _LeafEvalOptions and manifest_digest through gate.py::_evaluate and memo.py::memo_key preserves recorded memory-base ancestry validation.",
+      "revision": 1,
+      "subject": "INV-YV48D0"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-A114CJ",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: adding the two FV3-R04 unit test modules to test-evidence-lanes.toml preserves all contributor workflow and evidence-lane rules.",
+      "revision": 76,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AFMGK5",
+      "items": [
+        "sha256:3d2a316143cbaef791f8cd969f101408aa42b08e3163cbfce1309245f5d5ae6a",
+        "sha256:a23b6be88d4fc56d4d831287d48481d53b5a2db74626b57d2021ae1390476064"
+      ],
+      "reason": "Authored new file card and evidence citations for mcp/tests/test_fv3_r04_formal_gates_and_bundle.py introduced by FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "f8854319658091fb3bde7360887494f052565922",
+          "path": "mcp/tests/test_fv3_r04_formal_gates_and_bundle.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_fv3_r04_formal_gates_and_bundle.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AKTBPA",
+      "items": [
+        "sha256:da03aba31d4d0e915cad7a4a972f6c6d4d6f94de61c9a143a2bfb6ebbc889aeb"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/knowledge_gate/gate.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/gate.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
+            "content": "sha256:e4eba3587bdbfcd441f5834c8c0751f8dd8a34efb76e060c11e1f1cf5eeb87ce",
+            "locator": {
+              "kind": "symbol",
+              "name": "memo_key"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/memo.py"
+          },
+          "before": {
+            "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
+            "content": "sha256:a9db3af14d40cf1a85efc3f3908a6614b7718f3859750e77a623a46588420b77",
+            "locator": {
+              "kind": "symbol",
+              "name": "memo_key"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/memo.py"
+          },
+          "id": "RLZ-CCQGJK"
+        },
+        {
+          "after": {
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:32d48fa70c5d8a9afa4d3f590e20aafe13dc7dc0c63e804106c3114657ed06e7",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_leaf_gate"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+          },
+          "before": {
+            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "content": "sha256:4e21c23e6b7765bbf824e872f1e6d1f6ecb7b72ba0c01a80ae0e749d1ab1aef4",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_leaf_gate"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+          },
+          "id": "RLZ-ZVCKFC"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ARWDTN",
+      "items": [
+        "sha256:75c729bd176645582becb18204451716f8fdc3b4462eb2a1cb7aa99b7baa6c24"
+      ],
+      "reason": "Adding require_reviewer_replay and manifest_digest to GateMemoKey and refactoring evaluate_leaf_gate via _run_leaf_gate preserves recorded coordination-read dependency checks.",
+      "revision": 1,
+      "subject": "INV-7PGZ9Y"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AS9AE4",
+      "items": [
+        "sha256:faf29b91b403674bc15ce9ad358f2ac6805037d0558b49d432611411f59924c7"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/task_docs/task_doc_phrases.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "024d087cbe05aabea63037ec2b13f2124cde580c",
+          "path": "mcp/src/agents_remember/application/task_docs/task_doc_phrases.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/task_docs/task_doc_phrases.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-030V4M",
+          "revision": 1
+        },
+        {
+          "id": "INV-MHQBEE",
+          "revision": 1
+        },
+        {
+          "id": "INV-VGBBBK",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZK0X8M",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZZF7K5",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-AVPVVA",
+      "items": [
+        "sha256:9c968ba294d25c966eea8ee0d8dc198a988057518b549b86d79ee063caed1cdc"
+      ],
+      "reason": "Examined all 5 member invariant(s) of FAM-PBAB60; every touched member retained its exact meaning and guarantee with no_impact under FV3-R04@v1.",
+      "revision": 1,
+      "subject": "FAM-PBAB60"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B47WYW",
+      "items": [
+        "sha256:f882c94db77e6be095ac053fe9d6758ddba5533a3a1b92ae15fac305974b275f"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/tasks/task_intent.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:f882c94db77e6be095ac053fe9d6758ddba5533a3a1b92ae15fac305974b275f"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B72J4A",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/tests/test-evidence-lanes.toml to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "0216b0689ce36935c44d9bb18a95637f842f7965",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1P7PPF",
+          "revision": 1
+        },
+        {
+          "id": "INV-9JBXHG",
+          "revision": 1
+        },
+        {
+          "id": "INV-9TTR0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-S37XHR",
+          "revision": 1
+        },
+        {
+          "id": "INV-TH8207",
+          "revision": 1
+        },
+        {
+          "id": "INV-YZKXAH",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-BG5818",
+      "items": [
+        "sha256:ebedb70dcfa1f47c0ceab664c0ca696683ebb406643e0e885ef6e1c568d6e87f"
+      ],
+      "reason": "Examined all 6 member invariant(s) of FAM-VGJ2ZV; every touched member retained its exact meaning and guarantee with no_impact under FV3-R04@v1.",
+      "revision": 1,
+      "subject": "FAM-VGJ2ZV"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BX0BFJ",
+      "items": [
+        "sha256:8ad1b4a13e126b78e3a5cebdf49b4497d9fd843938fa4d7b4d888ee8ad4bf352"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/models/knowledge_files/history_product.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "a10b2f30bcb8d32545de6d2175712c03e11a3be1",
+          "path": "mcp/src/agents_remember/models/knowledge_files/history_product.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/knowledge_files/history_product.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f96da0578ca3a70c403ffcd9cbb8424a34c841a2",
+            "content": "sha256:ad52385cc63a8ac7346c240737f54a386a73b3810f70539c799819b8aa2c6294",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_scratch_mqc"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/scratch_routes.py"
+          },
+          "before": {
+            "blob": "f79c758b2add45b54531fff6d97804648706265e",
+            "content": "sha256:8fe3079b934f2dd3f85d4eddfe3d8b510f1dfb3a358f2316318a7284ffa11b06",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_scratch_mqc"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/scratch_routes.py"
+          },
+          "id": "RLZ-J5M968"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-C0FN2G",
+      "items": [
+        "sha256:d6ccebb8352852c5c4fd77ccc65bfa62660eb5d87b60393c4ffc200abc8c52a1"
+      ],
+      "reason": "Routing scratch MQC through evaluate_pre_review_leaf_gate defers missing Reviewer formalReplay without changing isolated MemoryTransaction, scratch gates, or CAS Publisher semantics.",
+      "revision": 4,
+      "subject": "INV-7SXCCJ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C3R9KM",
+      "items": [
+        "sha256:14856b0650262289fac49d374d9208478aa4ced20566689f4ec36bccf57f1527",
+        "sha256:57bb5ccfd0a936e805747d27e44f2fbecc97969d6e15ed57cd7695f9b85110a0"
+      ],
+      "reason": "Authored new file card and evidence citations for mcp/src/agents_remember/application/verification_impact/_exceptions.py introduced by FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "0c464ea602b5c0d73d9432a173bfc148e3dbe510",
+          "path": "mcp/src/agents_remember/application/verification_impact/_exceptions.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/verification_impact/_exceptions.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C4KHGR",
+      "items": [
+        "sha256:b4868c5aba1a3a6e1a461e006ebc8acbb273168f9f814c1a4e7c78fe00cd93e6"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/overview to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "f96da0578ca3a70c403ffcd9cbb8424a34c841a2",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/scratch_routes.py"
+        },
+        {
+          "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
+        },
+        {
+          "blob": "032378ff7af90ce26d55360d13d5334e1cf6dea1",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+        },
+        {
+          "blob": "80faaf67bbfec0bc03821e2366c5c394585050cb",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
+        },
+        {
+          "blob": "90752622c86c84c3e28694d52c028a1e99a284e2",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/__init__.py"
+        },
+        {
+          "blob": "05d983ff518bc92fcf8f7aa26254f65353bf1225",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/adapter.py"
+        },
+        {
+          "blob": "1b4b0e2e1a42316c335c43de74e41e8b2e8251e6",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/direct.py"
+        },
+        {
+          "blob": "4bf453e882eca30a1db323edaf6e71cca75fddab",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/formal.py"
+        },
+        {
+          "blob": "f43060dbc88bdf7fa9c13c2982f991e5707eb474",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/formal_policy.py"
+        },
+        {
+          "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
+        },
+        {
+          "blob": "f417f335a0fb65395face4c62cb701fa56efac15",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
+        },
+        {
+          "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/memo.py"
+        },
+        {
+          "blob": "209f57d6e79113de6df58692249f51834838e687",
+          "path": "mcp/src/agents_remember/application/knowledge_impact.py"
+        },
+        {
+          "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+        },
+        {
+          "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+        },
+        {
+          "blob": "c595803355d41daecb2a3f7bd35f370087592a99",
+          "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
+        },
+        {
+          "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
+          "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
+        },
+        {
+          "blob": "f841618a118960712310412826a2e098cef1199a",
+          "path": "mcp/src/agents_remember/application/memory_quality/knowledge_inputs.py"
+        },
+        {
+          "blob": "525e4306ae4108b4c16233868396c60f9d5f3745",
+          "path": "mcp/src/agents_remember/application/verification_impact/__init__.py"
+        },
+        {
+          "blob": "0c464ea602b5c0d73d9432a173bfc148e3dbe510",
+          "path": "mcp/src/agents_remember/application/verification_impact/_exceptions.py"
+        },
+        {
+          "blob": "5509738680c92595c1a38d21caf02bf38a143d6b",
+          "path": "mcp/src/agents_remember/application/verification_impact/_normalize.py"
+        },
+        {
+          "blob": "0898d973c707440ca36aed62e26d9a83110c23df",
+          "path": "mcp/src/agents_remember/application/verification_impact/_triggers.py"
+        },
+        {
+          "blob": "831af41e3dc05fbdeeb57a6e0a5c5cad786547c7",
+          "path": "mcp/src/agents_remember/application/verification_impact/engine.py"
+        },
+        {
+          "blob": "155d76db4f82960354af5721e43b3f56860d95ce",
+          "path": "mcp/src/agents_remember/application/verification_impact/reader_status.py"
+        },
+        {
+          "blob": "1536a60c397d8874ea250ffec4273b51e2acc632",
+          "path": "mcp/src/agents_remember/application/verification_impact/sqlite_view.py"
+        },
+        {
+          "blob": "962cd9bedd53422721486722aecdc708d1ba63fd",
+          "path": "mcp/src/agents_remember/application/verification_impact/tree_view.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C5RNSN",
+      "items": [
+        "sha256:c25b4f6aeadc555741dd58a6c6554f22952c140f90cf69632f0252c312ac6049"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/knowledge_gate/gate.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:c25b4f6aeadc555741dd58a6c6554f22952c140f90cf69632f0252c312ac6049"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C71EF7",
+      "items": [
+        "sha256:8290e1945f243b6f205893d597a4c00c43b514a2dfec2ee72e872efb829757cf"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/knowledge_gate/gate.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:8290e1945f243b6f205893d597a4c00c43b514a2dfec2ee72e872efb829757cf"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0R04WY",
+          "revision": 1
+        },
+        {
+          "id": "INV-1QE8YM",
+          "revision": 1
+        },
+        {
+          "id": "INV-5GEDEX",
+          "revision": 2
+        },
+        {
+          "id": "INV-69M737",
+          "revision": 1
+        },
+        {
+          "id": "INV-793X8F",
+          "revision": 2
+        },
+        {
+          "id": "INV-AV04NY",
+          "revision": 2
+        },
+        {
+          "id": "INV-B79B38",
+          "revision": 1
+        },
+        {
+          "id": "INV-BNDKC8",
+          "revision": 1
+        },
+        {
+          "id": "INV-CZXJCP",
+          "revision": 1
+        },
+        {
+          "id": "INV-DJSJFP",
+          "revision": 1
+        },
+        {
+          "id": "INV-G8AX2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-JAFF6J",
+          "revision": 1
+        },
+        {
+          "id": "INV-KPK1WT",
+          "revision": 2
+        },
+        {
+          "id": "INV-PD5ZD5",
+          "revision": 1
+        },
+        {
+          "id": "INV-TRMMZA",
+          "revision": 1
+        },
+        {
+          "id": "INV-X8FRT8",
+          "revision": 2
+        },
+        {
+          "id": "INV-Z0FRT0",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-CBFHMD",
+      "items": [
+        "sha256:2b2b1cdd0ad2db15238eb0a9efaf499202d17931f6d2d2049b5599e614a315d5"
+      ],
+      "reason": "Examined all 17 member invariant(s) of FAM-7NBVYB; every touched member retained its exact meaning and guarantee with no_impact under FV3-R04@v1.",
+      "revision": 5,
+      "subject": "FAM-7NBVYB"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CKPSNY",
+      "items": [
+        "sha256:3fdcdb639da9d62781ff7ce642cd59b540209ac7c234a8d60d81cd684e838cf1",
+        "sha256:ae670eacfca306da2dca1eca55835b845d040c0ddb6a32d4c248439e70434fcb"
+      ],
+      "reason": "Authored new file card and evidence citations for mcp/src/agents_remember/application/knowledge_gate/formal.py introduced by FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "4bf453e882eca30a1db323edaf6e71cca75fddab",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/formal.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/formal.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CRS2A6",
+      "items": [
+        "sha256:2748a955c6cdb460761f54d211d0227c3c0edb4b07623858bf16d9064e2b7ae7",
+        "sha256:9bc35dcdd54e06308a381df63f67f780eeb65e2294f19a96ddfa8e4499dd1dc0"
+      ],
+      "reason": "Authored new file card and evidence citations for mcp/src/agents_remember/application/knowledge_gate/formal_policy.py introduced by FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "f43060dbc88bdf7fa9c13c2982f991e5707eb474",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/formal_policy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/formal_policy.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CT377N",
+      "items": [
+        "sha256:10419cb87b5dab9ae5385f47599c0870f8c7e00d6b2a846e443b3da7e91f4c34"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/knowledge_impact.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "209f57d6e79113de6df58692249f51834838e687",
+          "path": "mcp/src/agents_remember/application/knowledge_impact.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_impact.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CX7DAM",
+      "items": [
+        "sha256:26b64082dac1f6ae069a5f99fe7083cda8b60e4a6bc97d9f6d2e60582bcf29b4"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/worktrees/knowledge_gate.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:26b64082dac1f6ae069a5f99fe7083cda8b60e4a6bc97d9f6d2e60582bcf29b4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-D2F4Z7",
+      "items": [
+        "sha256:772cf7e9343366813245fdc71d3dac99b709c8152b10f56290e0d63ebed31a62"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:772cf7e9343366813245fdc71d3dac99b709c8152b10f56290e0d63ebed31a62"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DCPN7G",
+      "items": [
+        "sha256:54c636fda139b1723af316ae80e4c07783e7e8c64d36e3a65b7475f62fb4f35f"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/knowledge_impact.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:54c636fda139b1723af316ae80e4c07783e7e8c64d36e3a65b7475f62fb4f35f"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dd8611242e968c2aecdd33e2739e4e8135d4612e",
+            "content": "sha256:3cc0451240dc1f68beee007789126027f1213dfefdba7910c616b2501d3a7cf8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_knowledge_gate"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py"
+          },
+          "before": {
+            "blob": "a6475473f9eb4c9b3a5742448b180349932734d8",
+            "content": "sha256:0c6065bf187b32be76f3860179342e379edcd9b607ff558d73654ecfef532826",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_knowledge_gate"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py"
+          },
+          "id": "RLZ-FMEP47"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-E01MVX",
+      "items": [
+        "sha256:903d6a6426fd8361ea506283fd20fcfe4582e772f18d47d08f83b300118309d1"
+      ],
+      "reason": "Routing pre-review coherence gate checks through leaf_pre_review_gate_refusal preserves unconditional legacy-format conversion refusal.",
+      "revision": 4,
+      "subject": "INV-JT28KJ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EMD23M",
+      "items": [
+        "sha256:1b3b683133591e85d061f252ee5eab5f6e1d9a58389024aead9d71803fc145cb"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:1b3b683133591e85d061f252ee5eab5f6e1d9a58389024aead9d71803fc145cb"
+    },
+    {
+      "deferralIds": [
+        "DFR-5CS7FC"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-F5HFB0",
+      "items": [],
+      "reason": "FV3-R04@v1 added optional formalGate on knowledgeGate, optional formalImpact/formalImpactSummary on curation_bundle, and live formalStatus/formalClaims on knowledge_read; docs/reference/knowledge-system.md was outside L4 code edits and already carries open deferral DFR-1S0TKW.",
+      "revision": 40,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
+            "content": "sha256:303451b1a970146c214d4bf01959557c473bd2b14f9d0cd826deb42eb55b4ee7",
+            "locator": {
+              "kind": "symbol",
+              "name": "TASK_DOCUMENT_FIELD_EFFECTS"
+            },
+            "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+          },
+          "before": {
+            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "content": "sha256:019432ed0a4f1a1186740bd56bae3c5e02a60354555a3f21e0d1921bcafeefaf",
+            "locator": {
+              "kind": "symbol",
+              "name": "TASK_DOCUMENT_FIELD_EFFECTS"
+            },
+            "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+          },
+          "id": "RLZ-Z68P2S"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-FBYYR7",
+      "items": [
+        "sha256:347c30e540cc295e230dba976f249844eef4eabe4b6003087ddd60922cbf2603"
+      ],
+      "reason": "Classifying TaskDocument.proofRequiredTargets as NORMATIVE in TASK_DOCUMENT_FIELD_EFFECTS leaves memory-only ReviewRound.formalReplay EVIDENCE classification unchanged.",
+      "revision": 1,
+      "subject": "INV-9JBXHG"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FGRWJT",
+      "items": [
+        "sha256:b5c2148bd9ccce878e56dcadf9285d2b77cb5353c69fe7305866f5dd42281fad"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/application/knowledge_gate/memo.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:b5c2148bd9ccce878e56dcadf9285d2b77cb5353c69fe7305866f5dd42281fad"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FNKNHN",
+      "items": [
+        "sha256:777df2b2e4e773e8ee4084af20a0b04e61937de15292cc1bffd4b2f6a2fb4ca4"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/tasks/render.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "901608060600c93bdf9f1872f1d6aab94af1dd12",
+          "path": "mcp/src/agents_remember/tasks/render.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/render.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-G07RCM",
+      "items": [
+        "sha256:73963f1fd1b7d1eefe38ea9ed7627f07a063b500cbd14ea6df4e7e31ea0580ab"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/memory_quality/overview to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
+          "path": "mcp/src/agents_remember/memory_quality/verification/manifest.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1V9ARB",
+          "revision": 2
+        },
+        {
+          "id": "INV-701KQ9",
+          "revision": 1
+        },
+        {
+          "id": "INV-REPB8B",
+          "revision": 1
+        },
+        {
+          "id": "INV-VH0QZ1",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-G58JNH",
+      "items": [
+        "sha256:c0261cee3f1a3f9902b3e16eb35bf2629143b475e5d9d9556bcb8f80c10d324e"
+      ],
+      "reason": "Examined all 4 member invariant(s) of FAM-ZVFPWJ; every touched member retained its exact meaning and guarantee with no_impact under FV3-R04@v1.",
+      "revision": 2,
+      "subject": "FAM-ZVFPWJ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-G5KEBB",
+      "items": [
+        "sha256:27b5a57ff052814c5275a5672e604d903cc9fc6d9b626c2b08cef7047c97c758"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/models/knowledge_files/history_product.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:27b5a57ff052814c5275a5672e604d903cc9fc6d9b626c2b08cef7047c97c758"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-G6R5X2",
+      "items": [
+        "sha256:f77126d708dd839f6f87c98ab6fedd9c2be46eb2cf24c8496ce15ebf4a4a1c49"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/application/knowledge_reader/records_batch.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:f77126d708dd839f6f87c98ab6fedd9c2be46eb2cf24c8496ce15ebf4a4a1c49"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GTJXYB",
+      "items": [
+        "sha256:715feed5f6113fa379908ff41b32a6fd203e551330ae485c197f08c5f94533c0"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "032378ff7af90ce26d55360d13d5334e1cf6dea1",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HD25D9",
+      "items": [
+        "sha256:55f38de6fcdb5aed07f1fc543cd6c4910cfd52b7fb706293d5fda47f61c3ba0f",
+        "sha256:c6e0a79ee0a97303cbc5d16150595dc20363368b00c845cc9acf96e2e83d150b"
+      ],
+      "reason": "Authored new file card and evidence citations for mcp/src/agents_remember/application/verification_impact/engine.py introduced by FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "831af41e3dc05fbdeeb57a6e0a5c5cad786547c7",
+          "path": "mcp/src/agents_remember/application/verification_impact/engine.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/verification_impact/engine.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HNA2DH",
+      "items": [
+        "sha256:fcd8aff659344cba0d7e1e2d0eb15612efc4e13c37fad30899def5a80330af96"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/application/knowledge_impact.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:fcd8aff659344cba0d7e1e2d0eb15612efc4e13c37fad30899def5a80330af96"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HRMWAN",
+      "items": [
+        "sha256:14f0bfeb6b7aed5502dd9f93654967cdfb59e97fd9d0632d600f240d91f259fd"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/tasks/task_intent.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+          "path": "mcp/src/agents_remember/tasks/task_intent.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/task_intent.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-J5BRQW",
+      "items": [
+        "sha256:2600daa2dd05b9c1c7186137070a38b749fb0e383b48eb9abc2d21b5443074d9"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/worktrees/knowledge_gate.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:2600daa2dd05b9c1c7186137070a38b749fb0e383b48eb9abc2d21b5443074d9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-J6NMNW",
+      "items": [
+        "sha256:fb7870cb27a71c6e99cbfecf5c5c3de56a0f003fcc26e1a77adcb01aa82ecfff"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/knowledge_gate/gate.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:fb7870cb27a71c6e99cbfecf5c5c3de56a0f003fcc26e1a77adcb01aa82ecfff"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JK8JQM",
+      "items": [
+        "sha256:7dcdd7be49b019864d275b1d6496886932fe06d08a29cc91a9e7e654072b6e52"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/knowledge_gate/gate.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:7dcdd7be49b019864d275b1d6496886932fe06d08a29cc91a9e7e654072b6e52"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JYTA39",
+      "items": [
+        "sha256:bfbf26f110d5b2b8669bc2f3a3e4579c48baea2b0d63f98ef649939e6d8dd178"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/knowledge_gate/direct.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:bfbf26f110d5b2b8669bc2f3a3e4579c48baea2b0d63f98ef649939e6d8dd178"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KECDRQ",
+      "items": [
+        "sha256:691192c539b69948433c551c5c1892b836070b18f935ea6d0b793316f95def8f",
+        "sha256:f54b9ffd06efb17e92b0fc96b163ceb3ba79c45a34c57f1683c28bf877b30727"
+      ],
+      "reason": "Authored new file card and evidence citations for mcp/src/agents_remember/application/verification_impact/__init__.py introduced by FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "525e4306ae4108b4c16233868396c60f9d5f3745",
+          "path": "mcp/src/agents_remember/application/verification_impact/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/verification_impact/__init__.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-M84M2A",
+      "items": [
+        "sha256:9f3b3429a118f8eeed52ff80879d818a40d3e35afccd33421d6a0bfcb5c4db6a"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/knowledge_gate/direct.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "1b4b0e2e1a42316c335c43de74e41e8b2e8251e6",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/direct.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/direct.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MXMK25",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/tests/evidence-lifecycle.toml to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "3f81a4e8276153574aa37780fc2c2253a0df782d",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 2
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 5
+        },
+        {
+          "id": "INV-2DTB4P",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E37XZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-3MWC9J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 6
+        },
+        {
+          "id": "INV-7SXCCJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-8KCFR6",
+          "revision": 1
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 6
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-CBAE78",
+          "revision": 2
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-HB9Z0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 2
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 4
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 3
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 2
+        },
+        {
+          "id": "INV-PY8BDJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 4
+        },
+        {
+          "id": "INV-T15CA9",
+          "revision": 5
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 1
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 5
+        },
+        {
+          "id": "INV-XTE4NE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y5KK6A",
+          "revision": 1
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 5
+        }
+      ],
+      "id": "ROW-NAER5X",
+      "items": [
+        "sha256:3e3a566656c946ec603a45a0fb878dd1bc17333c08a9d9e1092b1ac4a53428e3"
+      ],
+      "reason": "Examined all 28 member invariant(s) of FAM-Q20PAQ; every touched member retained its exact meaning and guarantee with no_impact under FV3-R04@v1.",
+      "revision": 11,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NQ4SFA",
+      "items": [
+        "sha256:5dc5e57e7fb5e05fd6ac1ae009707ef1d48a4b5dd661f80c2e4f69c696ef873a"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:5dc5e57e7fb5e05fd6ac1ae009707ef1d48a4b5dd661f80c2e4f69c696ef873a"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
+            "content": "sha256:9db3016c910775207e489a6ca95d21d86fd4f371e12ce8ec9d151034f62557d4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "before": {
+            "blob": "248836913592993fa0ded83aa53a6002022ae5cf",
+            "content": "sha256:97c051708c9274c936911b2fbb3ee9f7fff2af78c4940908d27d7cbd1fae741d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "id": "RLZ-E734EQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-NTYHB3",
+      "items": [
+        "sha256:1c75dfd39959d6bbde4a83ab19656f308f47b68af74d8d2815e06aeab7f24a10"
+      ],
+      "reason": "Attaching optional formalStatus for formal_claim records in truth.py leaves under_reconsideration display unchanged.",
+      "revision": 1,
+      "subject": "INV-3TJKFH"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3f81a4e8276153574aa37780fc2c2253a0df782d",
+            "content": "sha256:e35a63b3244acf58897edc54648ba2d9146c2119efea02c6a228d18f86ab67a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "87e263fe5a3f165964c7398c928f69f8b51074b8",
+            "content": "sha256:eb0fcd09e1a4e7638bd2508f8f7f3894ae2968b0b381aa836caa16076c84ca63",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "0216b0689ce36935c44d9bb18a95637f842f7965",
+            "content": "sha256:cbd4cceb3fb6d7c0c3d5bad269c82055e3d688ba670efd777c7ce409e7b73c0a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "5cea331da1af0e6a7ef9308a54410d5e2f443d1f",
+            "content": "sha256:e5b2cbaa546a988e37154e4ae0f426c7526d3e0ac0e655adc528fd05a6d86612",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PC32P1",
+      "items": [
+        "sha256:b87a16840c67f79fcf5e2349144d9f645d675b4a07703e587a78bda96b04ff61"
+      ],
+      "reason": "Registering the two new FV3-R04 test modules in evidence-lifecycle.toml and test-evidence-lanes.toml preserves exact unique catalog registrations.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "realized_elsewhere",
+      "id": "ROW-PEES6A",
+      "items": [
+        "sha256:f387ee2613f3293426cdb62c78ae83773b90dee3622a170b7488eacfc173637b"
+      ],
+      "reason": "Delivered by the nine new FV3-R04@v1 invariants (INV-R8DHTF, INV-5B6V6G, INV-F75C33, INV-XQEJBJ, INV-PEFG6K, INV-T461WT, INV-43Q4BS, INV-87JXWC, INV-T576YX) and new family FAM-FKC8YJ (formal-dependency-impact-and-landing-gate).",
+      "ref": {
+        "invariant": "INV-R8DHTF"
+      },
+      "subject": "planned:new:formal-dependency-impact-and-landing-gate#introduce"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PJDT8P",
+      "items": [
+        "sha256:2cfd68e80d1c4ef78de57e92d2f5649a27dcd1e45b269ce2bce8f9d9f2cb106f",
+        "sha256:4db050421d8bc619d396c87a61cd3b907d7ff230b8d6814c4fdd0afa4a49f17a"
+      ],
+      "reason": "Authored new file card and evidence citations for mcp/tests/test_fv3_r04_formal_impact_views.py introduced by FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "f6e28fa59d81bfcf3379a7d09efc5a2a3eca043a",
+          "path": "mcp/tests/test_fv3_r04_formal_impact_views.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_fv3_r04_formal_impact_views.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PW0XBF",
+      "items": [
+        "sha256:5853e3d8aa77e061f5d3eee223dff4a8a12bf59fe819230a8f200ff94b3ff5dd"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/knowledge_reader/records_batch.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:5853e3d8aa77e061f5d3eee223dff4a8a12bf59fe819230a8f200ff94b3ff5dd"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
+            "content": "sha256:9db3016c910775207e489a6ca95d21d86fd4f371e12ce8ec9d151034f62557d4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "before": {
+            "blob": "248836913592993fa0ded83aa53a6002022ae5cf",
+            "content": "sha256:97c051708c9274c936911b2fbb3ee9f7fff2af78c4940908d27d7cbd1fae741d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "id": "RLZ-6KMKCS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PXBNS6",
+      "items": [
+        "sha256:2483379d5b3321af2613d6bf6d6ebc3a447390515fb2ddb5bc8a03cacbb56b23"
+      ],
+      "reason": "Attaching optional formalStatus for formal_claim records in truth.py leaves disk-backed history reuse unchanged.",
+      "revision": 1,
+      "subject": "INV-DFA51A"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0216b0689ce36935c44d9bb18a95637f842f7965",
+            "content": "sha256:cbd4cceb3fb6d7c0c3d5bad269c82055e3d688ba670efd777c7ce409e7b73c0a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "5cea331da1af0e6a7ef9308a54410d5e2f443d1f",
+            "content": "sha256:e5b2cbaa546a988e37154e4ae0f426c7526d3e0ac0e655adc528fd05a6d86612",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-Q306PT",
+      "items": [
+        "sha256:2c5cac05273f330c31b123fbabec90ae2a2e02b965529cf3b23a288e79a5faad"
+      ],
+      "reason": "Registering the two new existing FV3-R04 test modules in test-evidence-lanes.toml preserves catalog alignment with surviving test modules.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QFBC4A",
+      "items": [
+        "sha256:bce8a4f2916f6a00f0e3d1224b5dc4890f1d39d9b892a82356955819604ccccd"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/worktrees/review_fact_source.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "a61d2700f210051eb37f75143dc230b07814735e",
+          "path": "mcp/src/agents_remember/worktrees/review_fact_source.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/review_fact_source.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QHQRZP",
+      "items": [
+        "sha256:255a8755b30f23aeefdbcc1d21c019a8681b20523d766a3208d6faee563f5a97"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/memory_quality/verification/manifest.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "0571b0a855746bfd63a6176c177528f4cc38067e",
+          "path": "mcp/src/agents_remember/memory_quality/verification/manifest.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/verification/manifest.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QTM8GK",
+      "items": [
+        "sha256:e003e19813790f297f387152155d109c2d0fb2a6aa10088b097255e6aeb45673",
+        "sha256:ed887bdbd842ba39b759106cf4fd096fed4e6dd8935d7d74b036c73182d1655f"
+      ],
+      "reason": "Authored new file card and evidence citations for mcp/src/agents_remember/application/verification_impact/_triggers.py introduced by FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "0898d973c707440ca36aed62e26d9a83110c23df",
+          "path": "mcp/src/agents_remember/application/verification_impact/_triggers.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/verification_impact/_triggers.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-R2NB8S",
+      "items": [
+        "sha256:5e65e674931338c426db9e6cb3db471143813089309a2cdf4bb6bbee9d1a3743"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7F81PT",
+          "revision": 1
+        },
+        {
+          "id": "INV-KS5H7X",
+          "revision": 1
+        },
+        {
+          "id": "INV-T3TNTX",
+          "revision": 1
+        },
+        {
+          "id": "INV-TXS01Y",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-R9J0TX",
+      "items": [
+        "sha256:df241f9500918b36cdbfd5a7251285e383bece7444015f8db1849a29f8d4da6a"
+      ],
+      "reason": "Examined all 4 member invariant(s) of FAM-6VTYRH; every touched member retained its exact meaning and guarantee with no_impact under FV3-R04@v1.",
+      "revision": 2,
+      "subject": "FAM-6VTYRH"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RKN04G",
+      "items": [
+        "sha256:924c60c1980586f6acbcd2ff6b18059d62dadd600f3174423d8fed8177a532d8"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/memory_quality/controller.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
+          "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/memory_quality/controller.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+            "content": "sha256:010582e6ee6daeec41c04b73031d8b953f6b0b5f571722bcecd0ae2550fff40d",
+            "locator": {
+              "kind": "symbol",
+              "name": "records_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+          },
+          "before": {
+            "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+            "content": "sha256:ac932f3f4d8b1a618c07ab40577741e84117d0c8bebb1f7817ba7bbd68c404ef",
+            "locator": {
+              "kind": "symbol",
+              "name": "records_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+          },
+          "id": "RLZ-022399"
+        },
+        {
+          "after": {
+            "blob": "209f57d6e79113de6df58692249f51834838e687",
+            "content": "sha256:7766514e2c44a7ee837109af81e5ca0836947d240b2e883cab04173e294f09f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "impact_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_impact.py"
+          },
+          "before": {
+            "blob": "9c69ff80b63175222a7347bf5c1cdd386db37791",
+            "content": "sha256:cd6107dd343f95f106274cc0aaa1d2e1270554b35efed79c54d389729df93d05",
+            "locator": {
+              "kind": "symbol",
+              "name": "impact_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_impact.py"
+          },
+          "id": "RLZ-X8GMXT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-RKXWN8",
+      "items": [
+        "sha256:2bd8be6497084dff274c46e6cf01155e91fb360e3055a5a5416e9cff68dcec62"
+      ],
+      "reason": "Attaching optional formalStatus/formalTriggers in records_batch.py and optional formalClaims in knowledge_impact.py preserves read-only bounded query contracts.",
+      "revision": 2,
+      "subject": "INV-FM7P08"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SF0YTM",
+      "items": [
+        "sha256:4c87c0a40eb16404dd7a148c6a4bb7c1bd3ab9f2c343579761346a041feefc27",
+        "sha256:5255a3c38c34c3cf2e5035b4b8e66ee68076ada9f62d7109c39c61d89544f6d1",
+        "sha256:912ebb06abdeaa71873e1fcffe60ff30433f0e3531c0879a24e1fe191bc015c7"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/knowledge_gate/__init__.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "90752622c86c84c3e28694d52c028a1e99a284e2",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/__init__.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0216b0689ce36935c44d9bb18a95637f842f7965",
+            "content": "sha256:cbd4cceb3fb6d7c0c3d5bad269c82055e3d688ba670efd777c7ce409e7b73c0a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "5cea331da1af0e6a7ef9308a54410d5e2f443d1f",
+            "content": "sha256:e5b2cbaa546a988e37154e4ae0f426c7526d3e0ac0e655adc528fd05a6d86612",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "3f81a4e8276153574aa37780fc2c2253a0df782d",
+            "content": "sha256:e35a63b3244acf58897edc54648ba2d9146c2119efea02c6a228d18f86ab67a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "87e263fe5a3f165964c7398c928f69f8b51074b8",
+            "content": "sha256:eb0fcd09e1a4e7638bd2508f8f7f3894ae2968b0b381aa836caa16076c84ca63",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-SS7BMG",
+      "items": [
+        "sha256:480038abde11d786fdb7b8eaceb6134c4fef898284beada6cb849d03a8ab4567"
+      ],
+      "reason": "Registering the two new FV3-R04 unit test modules in test-evidence-lanes.toml and evidence-lifecycle.toml does not affect silent role-agent turn-end policy.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SWDK8J",
+      "items": [
+        "sha256:a4c1da4ea709403138912feb9ea4a4a46315701c26109f2214179e2dd9169130"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/knowledge_impact.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:a4c1da4ea709403138912feb9ea4a4a46315701c26109f2214179e2dd9169130"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
+            "content": "sha256:ef793c7c50730b488a646ad4872b5e141d1211b005dca5e8a887b378565c5582",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "before": {
+            "blob": "248836913592993fa0ded83aa53a6002022ae5cf",
+            "content": "sha256:d6202ce2490710b9e6edeff594e0421d3fd9fb8d5aa059030b85557af8566c2d",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "id": "RLZ-XHS6FD"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-SWKQQX",
+      "items": [
+        "sha256:00e9683e7fd2c557227f6d95d9597c81a432e3ba61cc598353dfdbffcf1a1dd6"
+      ],
+      "reason": "Attaching optional formalStatus for formal_claim records in truth.py leaves dependent deferral state display unchanged.",
+      "revision": 1,
+      "subject": "INV-MH7M10"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-T9BA2S",
+      "items": [],
+      "reason": "Confirmed docs/guides/review-page-and-explainer.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: optional TaskDocument.proofRequiredTargets does not change the review page or explainer guide.",
+      "revision": 42,
+      "subject": "DPD-PMZ21Z"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TGTTQ5",
+      "items": [
+        "sha256:a493c65daadb1bac8cad50e79f8432b1f9a0c21e0207eeacdbe601192253b80e"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/tests/overview to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "3f81a4e8276153574aa37780fc2c2253a0df782d",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "0216b0689ce36935c44d9bb18a95637f842f7965",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "f8854319658091fb3bde7360887494f052565922",
+          "path": "mcp/tests/test_fv3_r04_formal_gates_and_bundle.py"
+        },
+        {
+          "blob": "f6e28fa59d81bfcf3379a7d09efc5a2a3eca043a",
+          "path": "mcp/tests/test_fv3_r04_formal_impact_views.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TSPBDK",
+      "items": [
+        "sha256:8296e70a815b521cb6196f99d903a994f446dd709b11f184fdeb216b2b6d6945"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/tasks/document.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
+          "path": "mcp/src/agents_remember/tasks/document.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/document.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-61S4SA",
+          "revision": 1
+        },
+        {
+          "id": "INV-64SF86",
+          "revision": 1
+        },
+        {
+          "id": "INV-A2P54N",
+          "revision": 1
+        },
+        {
+          "id": "INV-H5V43V",
+          "revision": 1
+        },
+        {
+          "id": "INV-N9A19X",
+          "revision": 1
+        },
+        {
+          "id": "INV-XNMKM3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-TXD9TB",
+      "items": [
+        "sha256:a8d41a346fe4ea6c78b2ae575ab213464b88f90e0354c76efb0670aa1411bc22"
+      ],
+      "reason": "Examined all 6 member invariant(s) of FAM-JGJEJY; every touched member retained its exact meaning and guarantee with no_impact under FV3-R04@v1.",
+      "revision": 1,
+      "subject": "FAM-JGJEJY"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V081EK",
+      "items": [
+        "sha256:9e72448d66a038a55ca1984d4c1c3c30d78f4c0573a2fae66aae36c12f217801"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/curation_pipeline/scratch_routes.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "f96da0578ca3a70c403ffcd9cbb8424a34c841a2",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/scratch_routes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/scratch_routes.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
+            "content": "sha256:ef793c7c50730b488a646ad4872b5e141d1211b005dca5e8a887b378565c5582",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "before": {
+            "blob": "248836913592993fa0ded83aa53a6002022ae5cf",
+            "content": "sha256:d6202ce2490710b9e6edeff594e0421d3fd9fb8d5aa059030b85557af8566c2d",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "id": "RLZ-YHME1A"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-V74HXN",
+      "items": [
+        "sha256:ab212f29c46a054c4e90f1933160947b8a04eb57ea641761f48a3acb8c6bed3c"
+      ],
+      "reason": "Attaching optional formalStatus for formal_claim records in truth.py leaves closed-weakness commit attribution unchanged.",
+      "revision": 1,
+      "subject": "INV-ZK0X8M"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+            "content": "sha256:fc3ba08fb172447672073470d7219b836e7d252bcd733e2ae9421be658bdfcbe",
+            "locator": {
+              "end": 132,
+              "kind": "line_range",
+              "start": 130
+            },
+            "path": "mcp/src/agents_remember/tasks/task_intent.py"
+          },
+          "before": {
+            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
+            "content": "sha256:d9ed4674f4881ff0e65120e61e6eb1d07b3b971438654eeb617e11741d3cc6ea",
+            "locator": {
+              "end": 132,
+              "kind": "line_range",
+              "start": 130
+            },
+            "path": "mcp/src/agents_remember/tasks/task_intent.py"
+          },
+          "id": "RLZ-8379RC"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-VD1X3A",
+      "items": [
+        "sha256:1092432726f78bb0d461e24d113dcd9d5e9fe2522343bcb6afe4d120f349653d"
+      ],
+      "reason": "Adding optional proofRequiredTargets to TaskIntentV1 and its None-omission loop leaves optional nonGoals and acceptance placement and behavior unchanged.",
+      "revision": 1,
+      "subject": "INV-T3TNTX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
+            "content": "sha256:f64dbfe0332544e6613c0fb0e67eefb81dbb282773bbda7a0e2d7b3ba44b96f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocument"
+            },
+            "path": "mcp/src/agents_remember/tasks/document.py"
+          },
+          "before": {
+            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "content": "sha256:af1d725006e5233d7e5e46b3e03dee333b9e21bde9b7091594c1fb929e3ccade",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocument"
+            },
+            "path": "mcp/src/agents_remember/tasks/document.py"
+          },
+          "id": "RLZ-KX3NVE"
+        },
+        {
+          "after": {
+            "blob": "024d087cbe05aabea63037ec2b13f2124cde580c",
+            "content": "sha256:7bce567699f15ebc04849e675391d9d5fa8e372e2fe269cb938beaea5323ca23",
+            "locator": {
+              "kind": "symbol",
+              "name": "_MUTABLE_FIELDS"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_phrases.py"
+          },
+          "before": {
+            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+            "content": "sha256:74f549a05d6dd64f041345d765a7095f272ac43c38b02f1cd7b8ed394a98d644",
+            "locator": {
+              "kind": "symbol",
+              "name": "_MUTABLE_FIELDS"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_phrases.py"
+          },
+          "id": "RLZ-WZ08VG"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-VFAQZF",
+      "items": [
+        "sha256:0dca265b34f3a0db1526045ecc51acab4401767ed42654e5456e3acf8087b3bd"
+      ],
+      "reason": "Adding optional proofRequiredTargets to TaskDocument and _MUTABLE_FIELDS leaves intentReview default, gating, and authority rules unchanged.",
+      "revision": 1,
+      "subject": "INV-7AJ0ZW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
+            "content": "sha256:f64dbfe0332544e6613c0fb0e67eefb81dbb282773bbda7a0e2d7b3ba44b96f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocument"
+            },
+            "path": "mcp/src/agents_remember/tasks/document.py"
+          },
+          "before": {
+            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "content": "sha256:af1d725006e5233d7e5e46b3e03dee333b9e21bde9b7091594c1fb929e3ccade",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocument"
+            },
+            "path": "mcp/src/agents_remember/tasks/document.py"
+          },
+          "id": "RLZ-DAWVTX"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-VKAGDC",
+      "items": [
+        "sha256:bc82233a75ad672d109a931c015bb6bb8b6eb41017f8d1ccb280d50a2d8b3b57"
+      ],
+      "reason": "Adding optional proofRequiredTargets to TaskDocument leaves 3-state workerAssumptions and code-only ReviewRound.assumptions unchanged.",
+      "revision": 1,
+      "subject": "INV-A2P54N"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VX5FYB",
+      "items": [
+        "sha256:6e45221131b15eac18c69b624a4629da33e583e9989d2bb762b12ffd6841ce7a"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/tasks/document_field_effects.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
+          "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/document_field_effects.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VX81Q6",
+      "items": [
+        "sha256:7136cf6c8a8f68d4ffeb954a105746682db06e6c18855170fb889ce8ebba5ac6"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/knowledge_gate/landing.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "f417f335a0fb65395face4c62cb701fa56efac15",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/landing.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VZ7R1Z",
+      "items": [
+        "sha256:a50e187ce9dbcf765994ebc2fce783ef6fe7ea85a87eb8c658137af2dcefa6ce"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/knowledge_reader/truth.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_reader/truth.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W3BM4H",
+      "items": [
+        "sha256:2905bb4840c07fe757a227dfc7fc2067245b69fa1c3da81efe7d1a47a0270639"
+      ],
+      "reason": "Supporting structural field, re-export, parameter forwarding, or helper wiring in mcp/src/agents_remember/application/knowledge_reader/records_batch.py backing FV3-R04@v1 invariants INV-R8DHTF..INV-T576YX without establishing a separate standalone invariant.",
+      "subject": "hunk:sha256:2905bb4840c07fe757a227dfc7fc2067245b69fa1c3da81efe7d1a47a0270639"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W989G6",
+      "items": [
+        "sha256:f3db9b09fbbb1f80f8afd4fbc3d6fc21839b1962807a124a42a8f0454579f3dc"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/memory_quality/answer.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "c595803355d41daecb2a3f7bd35f370087592a99",
+          "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/memory_quality/answer.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WV7AZG",
+      "items": [
+        "sha256:ba4672592beda16e359827ae91e0eaeb6c345a0bc58969186dc86818b83c16a6"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:ba4672592beda16e359827ae91e0eaeb6c345a0bc58969186dc86818b83c16a6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f417f335a0fb65395face4c62cb701fa56efac15",
+            "content": "sha256:a09cd254afbac46fb47602ee01e68797d8da3b071483a0c6f878d9feaf71c9c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_verdict"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
+          },
+          "before": {
+            "blob": "af50b84c3bb022f65ab1395c0a83873939794448",
+            "content": "sha256:bfb854a2b8775553bf156bcbbb70a628ed7d0e3e00be73ea6d424beb0376e55b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_verdict"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
+          },
+          "id": "RLZ-8NCQGV"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-WXPBSE",
+      "items": [
+        "sha256:680b3f6965a41f7a5f82536b3fcb5a65ccd140d88542409e814a3facf510de8c"
+      ],
+      "reason": "Appending formal_landing_gate_findings in landing.py::_evaluate_verdict keeps formal-* codes outside POST_LANDING_DEBT_CODES and leaves master-end document staleness unchanged.",
+      "revision": 2,
+      "subject": "INV-PVTE0M"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WZRXCE",
+      "items": [
+        "sha256:eef66e9e94207c1a621a5bbee9c642b80cbf2034c6240d53b8f9b715d9aa98d5"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/memory/overview to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "acf2fce2378c47a5776119930e74bb700d202195",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/query.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-X7B7TC",
+      "items": [
+        "sha256:9df1cdfed8b747c0de4edb15d7b674c228063e0c091ad93c787c13f69771c7ee",
+        "sha256:f169e582b029e5ebcc089ebc7cb2f04ccf0e419e93b3f082b23478417e71ffae"
+      ],
+      "reason": "Authored new file card and evidence citations for mcp/src/agents_remember/application/verification_impact/_normalize.py introduced by FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "5509738680c92595c1a38d21caf02bf38a143d6b",
+          "path": "mcp/src/agents_remember/application/verification_impact/_normalize.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/verification_impact/_normalize.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XKBQZP",
+      "items": [
+        "sha256:236ab2ae5dc814d2dd9f83b4a692c3c03019de496976928c0099e0a23064bd65"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/tasks/document.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:236ab2ae5dc814d2dd9f83b4a692c3c03019de496976928c0099e0a23064bd65"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XMW0SQ",
+      "items": [
+        "sha256:91ca265beb77707c593ada8a36993272a2024068960a77e63e74bb1320d7fb2c"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/application/memory_quality/controller.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:91ca265beb77707c593ada8a36993272a2024068960a77e63e74bb1320d7fb2c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y36ZTT",
+      "items": [
+        "sha256:0c943c419c505a283b7f28d1e53cd2f79312bc44a78faf7cbad2209f8a18268c",
+        "sha256:281fbe24131a5beb371602d519e98593b59d20bc9aedddac79371c4c9c9c4d16",
+        "sha256:86559f556f44996ca588d11e18b7ceca05983059d259e303e7779cba13b1051b"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/knowledge_gate/adapter.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "05d983ff518bc92fcf8f7aa26254f65353bf1225",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/adapter.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/adapter.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Y81AT7",
+      "items": [
+        "sha256:3330d0bf2404f7e28ef81a9bc3d838265f4c2adf1433eb563d413fb64ed72485"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/application/memory_quality/knowledge_inputs.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:3330d0bf2404f7e28ef81a9bc3d838265f4c2adf1433eb563d413fb64ed72485"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y8NFZ2",
+      "items": [
+        "sha256:08941214801a273afdd7f6d1d9e1f22f31c3a3a50418ad8293eb4c0befbbf887",
+        "sha256:7a91af7bfda53b478bc821b434d5435f58a699ac0e94cb5c0c31213428aabb1d",
+        "sha256:7aeb3dc174264997a3d2ff39c5fe2975300e4737faa1d4b28bb2b86f3e614769",
+        "sha256:be8e1a1599aefc7e9ba2a3b0460812d284a75af65168d57ee0345679940b5d45"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/models/verification/__init__.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "470bb028712612a3abae3d9845973deb0bccbe63",
+          "path": "mcp/src/agents_remember/models/verification/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/verification/__init__.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y9SRKX",
+      "items": [
+        "sha256:593e038fd4ccce14ff59e28caac681a96de7b762f031eacaaacac297a81ac58a"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/worktrees/overview to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "bb5706c6e2054d922ecc5c0767f0134ca4dad667",
+          "path": "mcp/src/agents_remember/worktrees/knowledge_gate.py"
+        },
+        {
+          "blob": "a61d2700f210051eb37f75143dc230b07814735e",
+          "path": "mcp/src/agents_remember/worktrees/review_fact_source.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YKAJK9",
+      "items": [
+        "sha256:fc244d54c0bd075fe390036fd5d23d73ddfd35a7743f8162feaba4b0270b2b79"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/task_docs/overview to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "024d087cbe05aabea63037ec2b13f2124cde580c",
+          "path": "mcp/src/agents_remember/application/task_docs/task_doc_phrases.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/task_docs/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YMZ01V",
+      "items": [
+        "sha256:5b55b941e8e107e64d8bc98b0f6dfc23fe40bb98a945c183d9c99d53fe4b158a"
+      ],
+      "reason": "Mechanical import, dataclass option, or pre-review delegation wiring in mcp/src/agents_remember/application/curation_pipeline/scratch_routes.py supporting FV3-R04@v1 without introducing a separate standalone invariant.",
+      "subject": "hunk:sha256:5b55b941e8e107e64d8bc98b0f6dfc23fe40bb98a945c183d9c99d53fe4b158a"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YQ9RKE",
+      "items": [],
+      "reason": "Confirmed docs/design/python-evidence-system.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: registering the two FV3-R04 unit test modules in test-evidence-lanes.toml and evidence-lifecycle.toml preserves the evidence catalog design.",
+      "revision": 67,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YTHN7Q",
+      "items": [
+        "sha256:107a2ef302ac4eb7eefb72d810514898eccda9de1947f7789000cca323626c2b"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/application/knowledge_reader/records_batch.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YVW411",
+      "items": [],
+      "reason": "Confirmed docs/reference/path-rules.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: switching pre-review MQC in controller.py to evaluate_pre_review_leaf_gate leaves onboarding path-rule matching unchanged.",
+      "revision": 9,
+      "subject": "DPD-T3PEFV"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "901608060600c93bdf9f1872f1d6aab94af1dd12",
+            "content": "sha256:302928eac44f05897d212f9f49ed92160db786aafd2a5f2b94ea575d2882b193",
+            "locator": {
+              "kind": "symbol",
+              "name": "_declared_scope_lines"
+            },
+            "path": "mcp/src/agents_remember/tasks/render.py"
+          },
+          "before": {
+            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+            "content": "sha256:8d8238ef5b5ffd081ca5afb01e4d73d881c6f082383a7aa7b0705116acf35fb0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_declared_scope_lines"
+            },
+            "path": "mcp/src/agents_remember/tasks/render.py"
+          },
+          "id": "RLZ-0095N0"
+        },
+        {
+          "after": {
+            "blob": "92e71f5521c1da4421825c1efe1523d82ea71d79",
+            "content": "sha256:303451b1a970146c214d4bf01959557c473bd2b14f9d0cd826deb42eb55b4ee7",
+            "locator": {
+              "kind": "symbol",
+              "name": "TASK_DOCUMENT_FIELD_EFFECTS"
+            },
+            "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+          },
+          "before": {
+            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "content": "sha256:019432ed0a4f1a1186740bd56bae3c5e02a60354555a3f21e0d1921bcafeefaf",
+            "locator": {
+              "kind": "symbol",
+              "name": "TASK_DOCUMENT_FIELD_EFFECTS"
+            },
+            "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+          },
+          "id": "RLZ-5W1DER"
+        },
+        {
+          "after": {
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+            "content": "sha256:e73541215cf855771e8329691c386a28c7b361d61c059376ad7b16f16bdedc57",
+            "locator": {
+              "kind": "symbol",
+              "name": "_ROOT_FIELDS"
+            },
+            "path": "mcp/src/agents_remember/tasks/task_intent.py"
+          },
+          "before": {
+            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
+            "content": "sha256:153158efb360377b85cab93ac2914daf0fda29829e553446feee808e9d6aaa3b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_ROOT_FIELDS"
+            },
+            "path": "mcp/src/agents_remember/tasks/task_intent.py"
+          },
+          "id": "RLZ-F83B71"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-YZFFSE",
+      "items": [
+        "sha256:a4b9e1048c5ca94ab06f52be4bd16915137e8f3f964783770526207052a27a47"
+      ],
+      "reason": "Adding optional proofRequiredTargets beside intentReview in render.py, document_field_effects.py, and task_intent.py leaves intentReview rendering, classification, and ready filtering unchanged.",
+      "revision": 1,
+      "subject": "INV-C5R8JZ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZEZ3Z9",
+      "items": [
+        "sha256:502900fcd0c3466a5ff378818c7638eb3e34661b1a745c284471d3ef28d9900e"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/worktrees/integration/closeout/overview to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "dd8611242e968c2aecdd33e2739e4e8135d4612e",
+          "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/closeout/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZNJA1W",
+      "items": [
+        "sha256:0f3751e3f44450841b7898c3b43d112c80ac491b7c105f4487213ea937c60f04"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/memory/knowledge_index/query.py to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "acf2fce2378c47a5776119930e74bb700d202195",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/query.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/query.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZS1NPN",
+      "items": [
+        "sha256:795cdc90e62b04686ab722283e98558ec6ff94ca3b61ef42b1997e83b01fe48a"
+      ],
+      "reason": "Updated card/overview prose and/or refreshed citations for mcp/src/agents_remember/models/overview to reflect FV3-R04@v1.",
+      "sources": [
+        {
+          "blob": "a10b2f30bcb8d32545de6d2175712c03e11a3be1",
+          "path": "mcp/src/agents_remember/models/knowledge_files/history_product.py"
+        },
+        {
+          "blob": "470bb028712612a3abae3d9845973deb0bccbe63",
+          "path": "mcp/src/agents_remember/models/verification/__init__.py"
+        },
+        {
+          "blob": "183e09ae18f23c1d4b19615dbd9a808b9c88c805",
+          "path": "mcp/src/agents_remember/models/verification/graph.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/overview"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:46a5ae341d0dc46883a6dfe1d8265dc6d70e8a2fb95c34d29962e5d4f0b57ace",
+      "record": "DPD-327MNX",
+      "revision": 31,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:157c6cb865291d5448da599de6575a702315b8b616937c8c1e23f71421d0f136",
+      "record": "DPD-78737N",
+      "revision": 76,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:9a95349b4a6a312a7ed199184cd65228726e13faf68668a5043e454c5cfa9036",
+      "record": "DPD-9K25G8",
+      "revision": 30,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:fa5f5a98d3c5ad294c1f7a3bb0cd48a23ce818e47344e3fbd352814b166b980b",
+      "record": "DPD-PMZ21Z",
+      "revision": 42,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:8a619fcd0077f82243b245c3cc94d0119aecb28f2dcb6ace6baee6416913f685",
+      "record": "DPD-T3PEFV",
+      "revision": 9,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:d6a6c985dcb16a5c36aad666ebd8a522431ab75988a40b4d8e37dbe75cf0e4d1",
+      "record": "DPD-TXRND9",
+      "revision": 40,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:a4c07cb0987105005de0660ebcee7773d44d3b0bf591cb10c0459d1febdef766",
+      "record": "DPD-W34WCW",
+      "revision": 14,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:360c88b7284b9950fbf199563febff579c5fe67842fe827daa8f4a848901aeaa",
+      "record": "DPD-X6G7K3",
+      "revision": 57,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:148069005f33e15301f09ba9c38aa612ce8926c33535fed9f6b086c40fc6ce66",
+      "record": "DPD-XAARS1",
+      "revision": 29,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:141d056bbddabc61d2159aab0828755203b3dd5b780f787ccc6f7e7aff36ec4b",
+      "record": "DPD-ZMQ523",
+      "revision": 67,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:b48619c581b4830923562f86628887b5085f580a627b82dedacf7ea02c13b69f",
+      "record": "DPD-ZT8YY7",
+      "revision": 78,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:86410f5d9fa4a5d1641776d592a2b689da184b8b69689e9ef52f31e5d133c9e2",
+      "record": "FAM-FKC8YJ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:f1ad08aaf094751425d1939f09a8c6a0ffd1c6262e93c379bf1243e20f85c917",
+      "record": "INV-43Q4BS",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:12ac637ba8c97f14a8206263096339954594cead697f4905a65e817ba13aeb68",
+      "record": "INV-5B6V6G",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:8a78465fb812ef9211edec29a2c573b1ed7053675c99f0143e93aee1a2167a62",
+      "record": "INV-87JXWC",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:cc5569f33f2a819d4d2638b9eda0833f9ef1eb9e2be2d42a991b99e1b635750d",
+      "record": "INV-F75C33",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:8a7622a6bba05abd54191552b2f7832de3c06a03e9e310fbe7e5804f47657adf",
+      "record": "INV-PEFG6K",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:30d0a09dde11d781abc8392de200bb242bc079d7d550aa35ebbd53df935e8a71",
+      "record": "INV-R8DHTF",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:f31acfea676b888f97c8293d84bd78072574c7b1d35d3a53e9f2b9288853041a",
+      "record": "INV-T461WT",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:83b52191349d8075813691eedde02c3a0356e607360a40455a84d41c1f70073c",
+      "record": "INV-T576YX",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:2c895ef1f6a84c8d4c6cb83f0e04f5e426cea50784728dc72059108f0baa2399",
+      "record": "INV-XQEJBJ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T23:09:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L4",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8004-261222000001",
+        "task": "261222-FV3"
+      }
+    }
+  ]
+}

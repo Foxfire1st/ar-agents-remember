@@ -1,0 +1,86 @@
+{
+  "path": "mcp/src/agents_remember/application/verification_impact/_exceptions.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "0c464ea602b5c0d73d9432a173bfc148e3dbe510",
+        "content": "sha256:84d010751fe7027b8d1dcbb32b560154bae074c84e35574407d90e8a0290e82b",
+        "locator": {
+          "kind": "symbol",
+          "name": "eval_exception_binding"
+        }
+      },
+      "id": "RLZ-DQJ2YH",
+      "invariant": "INV-43Q4BS",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.4",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Verifies boundTargetRevision, boundAssumptionRevisions, and boundCodeScopeBlobs against the candidate snapshot and marks drifted bindings invalid so status reverts to 'stale'.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Checks boundTargetRevision and live status of the covered guarantee against the candidate snapshot.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0c464ea602b5c0d73d9432a173bfc148e3dbe510",
+            "content": "sha256:dfc245e905df4fba464503aed801e7b0cf7f74736ba397617641da12e941129d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_exception_target"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Checks boundAssumptionRevisions and emits explicit incomplete diagnostics when an assumption is missing.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0c464ea602b5c0d73d9432a173bfc148e3dbe510",
+            "content": "sha256:4715f968918c8329e29f1144a39747d0ddcf5c187e4e6ff7823ece20d9be9f97",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_exception_assumptions"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "0c464ea602b5c0d73d9432a173bfc148e3dbe510",
+            "content": "sha256:496c0a767b6c8ff6eafa09c34a232e4c1af3e0bcc5b45d0fe253cbf99abf34ba",
+            "locator": {
+              "end": 75,
+              "kind": "line_range",
+              "start": 46
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Checks boundCodeScopeBlobs against candidate code blobs and marks drifted exceptions invalid via eval_exception_binding.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0c464ea602b5c0d73d9432a173bfc148e3dbe510",
+            "content": "sha256:84d010751fe7027b8d1dcbb32b560154bae074c84e35574407d90e8a0290e82b",
+            "locator": {
+              "kind": "symbol",
+              "name": "eval_exception_binding"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -7,12 +7,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3931c2960d8f48b8245345f39ea66fa314071e37",
+            "blob": "05d983ff518bc92fcf8f7aa26254f65353bf1225",
             "content": "sha256:c0f9f92b5354e3fece40cef0b8a7ba1b77998cdb24310a6150cd2dccbf30dedb",
             "locator": {
-              "end": 44,
+              "end": 47,
               "kind": "line_range",
-              "start": 29
+              "start": 32
             }
           },
           "kind": "code"
@@ -24,12 +24,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3931c2960d8f48b8245345f39ea66fa314071e37",
+            "blob": "05d983ff518bc92fcf8f7aa26254f65353bf1225",
             "content": "sha256:c0f9f92b5354e3fece40cef0b8a7ba1b77998cdb24310a6150cd2dccbf30dedb",
             "locator": {
-              "end": 44,
+              "end": 47,
               "kind": "line_range",
-              "start": 29
+              "start": 32
             }
           },
           "kind": "code"
@@ -41,24 +41,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3931c2960d8f48b8245345f39ea66fa314071e37",
+            "blob": "05d983ff518bc92fcf8f7aa26254f65353bf1225",
             "content": "sha256:f10d37ba4e7f6db150572373878db5fad883cad21227a845cec0bbe1b0de1aa1",
             "locator": {
-              "end": 60,
+              "end": 77,
               "kind": "line_range",
-              "start": 45
+              "start": 62
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "3931c2960d8f48b8245345f39ea66fa314071e37",
+            "blob": "05d983ff518bc92fcf8f7aa26254f65353bf1225",
             "content": "sha256:52a47b90aced3ef39cfe72ce87955c6e18d48b31aed192a55763f4917dcfe796",
             "locator": {
-              "end": 75,
+              "end": 92,
               "kind": "line_range",
-              "start": 74
+              "start": 91
             }
           },
           "kind": "code"
@@ -78,6 +78,23 @@
               "start": 125
             },
             "path": "mcp/src/agents_remember/application/worktree_services.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Provides pre_review_leaf_refusal delegating to evaluate_pre_review_leaf_gate alongside strict leaf_refusal.\n\nAnchor: `KnowledgeGate.pre_review_leaf_refusal`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "05d983ff518bc92fcf8f7aa26254f65353bf1225",
+            "content": "sha256:51db985c1164c8a5578e74c1611d5ca81408bba2da17271fbce4906ef00d84b7",
+            "locator": {
+              "end": 61,
+              "kind": "line_range",
+              "start": 47
+            }
           },
           "kind": "code"
         }

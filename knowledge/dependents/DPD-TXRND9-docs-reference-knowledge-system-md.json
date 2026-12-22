@@ -20,6 +20,19 @@
       "owner": "261222-FV3",
       "passage": "docs/reference/knowledge-system.md lines 12-24 (record directories & layout table), line 599 (knowledge-format), and lines 611-614 (Memory merges in a sync)",
       "reason": "FV3-R02@v1 adds flat 1-level proof-packages (PPK-) and formal-claims (FCL-) record directories and opaque raw proof sources under knowledge/formal-sources/** that bypass knowledge-format and structural JSON crossing merges; Curator cannot edit code-repo docs."
+    },
+    {
+      "condition": {
+        "file": "docs/reference/knowledge-system.md",
+        "note": "Document optional formalGate on knowledgeGate, formalImpact on curation_bundle, and formalStatus/formalClaims on knowledge_read."
+      },
+      "createdAt": "2026-12-22T22:09:29.654756Z",
+      "createdByLeaf": "261222-FV3-L4",
+      "fileBlob": "a2772e966760233adc5aa4fb0d261bb5191f1c28",
+      "id": "DFR-5CS7FC",
+      "owner": "261222-FV3",
+      "passage": "docs/reference/knowledge-system.md lines 374 (knowledgeGate block table) and 457-465 (curation_bundle and knowledge_read views)",
+      "reason": "FV3-R04@v1 added optional formalGate on knowledgeGate, optional formalImpact/formalImpactSummary on curation_bundle, and live formalStatus/formalClaims on knowledge_read; docs/reference/knowledge-system.md was outside L4 code edits and already carries open deferral DFR-1S0TKW."
     }
   ],
   "document": "docs/reference/knowledge-system.md",
@@ -32,7 +45,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 39,
+  "revision": 40,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -507,14 +520,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T18:33:43+01:00",
+    "at": "2026-12-22T23:09:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L2",
+    "leaf": "261222-FV3-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8002-261222000001",
+    "seat": "26122201-f300-4300-8004-261222000001",
     "task": "261222-FV3"
   }
 }

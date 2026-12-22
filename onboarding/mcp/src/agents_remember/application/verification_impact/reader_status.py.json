@@ -1,0 +1,70 @@
+{
+  "path": "mcp/src/agents_remember/application/verification_impact/reader_status.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "155d76db4f82960354af5721e43b3f56860d95ce",
+        "content": "sha256:8822cde6345cf7909ac932e72eac78928b76c87e5ea2b4e45b2244c309f1463c",
+        "locator": {
+          "kind": "symbol",
+          "name": "formal_claim_read_status"
+        }
+      },
+      "id": "RLZ-V1CTYJ",
+      "invariant": "INV-43Q4BS",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.4",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Evaluates live FormalClaim status over SqliteFormalGraphView for knowledge_read so valid exceptions surface as 'exception' and drifted exceptions revert to 'stale'.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Evaluates live single-claim formalStatus over SqliteFormalGraphView with paired code blobs for record and records views.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "155d76db4f82960354af5721e43b3f56860d95ce",
+            "content": "sha256:8822cde6345cf7909ac932e72eac78928b76c87e5ea2b4e45b2244c309f1463c",
+            "locator": {
+              "kind": "symbol",
+              "name": "formal_claim_read_status"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "155d76db4f82960354af5721e43b3f56860d95ce",
+            "content": "sha256:6098b788b91c860b6f634cfe05152f3b9e3def09bf0eadb73b48608e4115bae7",
+            "locator": {
+              "end": 79,
+              "kind": "line_range",
+              "start": 60
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Evaluates scoped live formalClaims summaries for impact_view seeded from changed paths and target IDs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "155d76db4f82960354af5721e43b3f56860d95ce",
+            "content": "sha256:82e78b05ed6ae2ff111d781c8c5e6362b94dc902197390a807cf246d6f8c9fba",
+            "locator": {
+              "kind": "symbol",
+              "name": "formal_claims_for_scope"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

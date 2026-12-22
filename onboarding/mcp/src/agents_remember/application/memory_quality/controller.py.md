@@ -235,11 +235,7 @@ The report-only findings pass through the filter.
 The curator publication is one of MIK-R09's leaf routes. `_execute_memory_quality` now calls
 `_knowledge_gate_and_worklist(scope, candidate_inputs)` right after the census:
 
-- **`_knowledge_gate`** evaluates `knowledge_gate.evaluate_leaf_gate(contract, CandidateTrees(code_tree,
-  memory_tree))` over the exact candidate this publication attests (`_curator_candidate_inputs`, captured before the
-  scan). It returns `None` for a scope that publishes no curator report, a non-leaf or non-external scope, and every
-  unconverted leaf, whose run is unchanged. The gate returns the worklist from a compatible retained verdict or fresh evaluation. It persists the result for the contract. The controller summarizes and renders that worklist. Where no gate applies, `_knowledge_worklist`
-  recomputes as before.
+- **`_knowledge_gate`** evaluates `knowledge_gate.evaluate_pre_review_leaf_gate(contract, CandidateTrees(code_tree, memory_tree))` over the exact candidate this publication attests (`_curator_candidate_inputs`, captured before the scan), enforcing passing formal runs, valid bindings, and all invariant/validator obligations while reporting missing Reviewer `formalReplay` as non-blocking `pending_reviewer_replay` in `gate.reports` (excluded from `curatorActionableCount`). It returns `None` for a scope that publishes no curator report, a non-leaf or non-external scope, and every unconverted leaf, whose run is unchanged. The gate returns the worklist from a compatible retained verdict or fresh evaluation. It persists the result for the contract. The controller summarizes and renders that worklist. Where no gate applies, `_knowledge_worklist` recomputes as before.
 - **`_knowledge_briefs`**, imported from `memory_quality.knowledge_inputs`, adds
   `knowledgeWorklist` and, when the gate ran, `knowledgeGate` (`GateResult.brief()`:
   state, owner, worklist state/digest/path, and the finding, open-item, incomplete, violation and report-only
@@ -517,7 +513,10 @@ measured at all.
 
 
 
+
 - The controller summarizes the worklist returned by the exact candidate gate. That gate can reuse an observed verdict or compute one. [3]
+
+
 
 
 
@@ -551,7 +550,10 @@ measured at all.
 
 
 
+
+
 - Converted dispatch captures traced-path candidate blobs and forwards `code_blobs` to `onboarding_trace_gate_for_context`; capture/read failure, unreadable worklist groups (with empty path when the worklist is absent), and missing converted sides each return a named `INCOMPLETE_CODE` repair finding rather than an empty success or legacy fallback. [9]
+
 
 
 
@@ -579,7 +581,7 @@ measured at all.
 
 
 
-- The gate over the exact curator candidate; `None` where it does not apply. [16]
+- The pre-review gate over the exact curator candidate via `evaluate_pre_review_leaf_gate`; `None` where it does not apply. [16]
 
 
 

@@ -269,7 +269,9 @@ Numbered findings [116] and [149] describe converted carryover planning, convers
 
 - Retained reference account (no fresh execution or acceptance inferred): The owner the packet question is handed to. [141]
 
+
 - Retained reference account (no fresh execution or acceptance inferred): The owner records the two resolutions and the packet's bytes. [142]
+
 
 - Retained reference account (no fresh execution or acceptance inferred): An unreadable baseline is refused. [143]
 
@@ -308,7 +310,9 @@ Numbered findings [116] and [149] describe converted carryover planning, convers
 
 - Requirement approval records exact manifest reads and distinguishes approved, not approved and unknown. [161]
 
-- Packet owner confinement (`_approved_packet_ref`), gate observation recording (`gate.py:303-322`), and selection-before-bytes rechecking (`recorded_reads.py:230-241`) support gate memo invalidation before byte rechecks. [162]
+
+- Packet owner confinement (`_approved_packet_ref`), gate observation recording (`gate.py:305-331`), and selection-before-bytes rechecking (`recorded_reads.py:230-241`) support gate memo invalidation before byte rechecks. [162]
+
 
 - Interactive `author_card_references` prepares all cards, reports refusals, writes passing Markdown and sidecar files consecutively, and emits `writeManifest` (distinct from structured authoring's atomic pair rollback). [163]
 

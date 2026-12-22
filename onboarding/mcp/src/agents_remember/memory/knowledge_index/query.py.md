@@ -25,6 +25,7 @@ Index queries also expose consolidation outcomes from `ix_revision` and `ix_reco
 - `history_row(row_id)` (MIK-R74 rule 4) answers every row filed under that ID, each with the path of the file that holds it: two closed files may hold the same row ID, so the lookup names every match and the caller picks by path. The reader uses it to name the
   record a row is about when a link's source is a history row.
 - `search_fts(query_text, *, kinds=None, limit=None)` runs deterministic FTS5 keyword search over `ix_fts` via `fts.search_fts` and wraps the `FtsHit` tuple in `Answer` carrying `IndexState`, so partial-index search results never claim completeness.
+- `query_rows(sql, parameters=())` executes one read-only parameterized SQL SELECT against the opened connection and returns rows as a tuple of tuples, enabling targeted indexed lookups such as `SqliteFormalGraphView` without whole-repository deserialization.
 
 ### Conventions
 
@@ -150,3 +151,5 @@ No cross-repo boundary is crossed by this file.
 - The directory condition and the prefix it is built from. [9]
 
 - Deterministic FTS5 keyword search over live records wrapped in `Answer` with `IndexState`. [24]
+
+- Exposes read-only parameterized SQL row querying via query_rows for targeted indexed lookups without whole-repo deserialization. [25]
