@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
-        "content": "sha256:5910ca4d9a24a24b4d8470cbf78ada2750899144e1641c586fe6bcd16222c871",
+        "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+        "content": "sha256:d9147d5bb7619c835403b2c4dc3016ee85e4446b5cb141ba09e0a0a1446b3bc1",
         "locator": {
           "kind": "symbol",
           "name": "RECORD_MODEL_REVISION"
@@ -21,8 +21,27 @@
     },
     {
       "anchor": {
-        "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
-        "content": "sha256:8906ab0b7319050c3a03d7bf9bf6e3630a589302453274a9419c5f4bb3ad1269",
+        "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+        "content": "sha256:403ae1b30d25353428ddb6e141b250dbbb8cc26e496ba44ba3977c49709c461b",
+        "locator": {
+          "end": 30,
+          "kind": "line_range",
+          "start": 25
+        }
+      },
+      "id": "RLZ-6Q9NE0",
+      "invariant": "INV-XNMKM3",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.2",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Bumps RECORD_MODEL_REVISION from 1 to 2 so cached SQLite knowledge indexes rebuild cleanly to populate assumption FTS entries.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+        "content": "sha256:f61ff90ad55a72997f889194460750d2b84ef6c6457f7cb95c6d3e37bb45439f",
         "locator": {
           "kind": "file"
         }
@@ -38,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
+        "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
         "content": "sha256:26a6f86e96d0c678f7b14b970f10d1346f37339aad5954e0c8db73d298c992a9",
         "locator": {
           "kind": "symbol",
@@ -61,8 +80,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
-            "content": "sha256:8906ab0b7319050c3a03d7bf9bf6e3630a589302453274a9419c5f4bb3ad1269",
+            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+            "content": "sha256:f61ff90ad55a72997f889194460750d2b84ef6c6457f7cb95c6d3e37bb45439f",
             "locator": {
               "kind": "file"
             }
@@ -76,8 +95,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
-            "content": "sha256:8906ab0b7319050c3a03d7bf9bf6e3630a589302453274a9419c5f4bb3ad1269",
+            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+            "content": "sha256:f61ff90ad55a72997f889194460750d2b84ef6c6457f7cb95c6d3e37bb45439f",
             "locator": {
               "kind": "file"
             }
@@ -91,12 +110,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
+            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
             "content": "sha256:01fa4fe982e23e1db8f4bde0fb785c58beedfb302297a1b64b2f0d1a7f250941",
             "locator": {
-              "end": 115,
+              "end": 117,
               "kind": "line_range",
-              "start": 105
+              "start": 107
             }
           },
           "kind": "code"
@@ -108,12 +127,28 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
+            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
             "content": "sha256:ee5d5036ee488668410a0f91e0aefd2ae1029dfae06e6e3d3146c4285acb2e66",
             "locator": {
-              "end": 126,
+              "end": 128,
               "kind": "line_range",
-              "start": 117
+              "start": 119
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "`RECORD_MODEL_REVISION` is `2` so cached SQLite indexes rebuild cleanly to index live `AssumptionRecord` fields into `ix_fts` while excluding retired `ASM-*` records.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+            "content": "sha256:d9147d5bb7619c835403b2c4dc3016ee85e4446b5cb141ba09e0a0a1446b3bc1",
+            "locator": {
+              "kind": "symbol",
+              "name": "RECORD_MODEL_REVISION"
             }
           },
           "kind": "code"

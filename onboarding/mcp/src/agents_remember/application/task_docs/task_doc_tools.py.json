@@ -218,12 +218,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d6a03291a0180acbf5af12f07a9f509d0238911",
+            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
             "content": "sha256:6d683b80d214bd8ed682d805971fc4ef31e5bbd353bb39318d5e9333000d9e5f",
             "locator": {
-              "end": 870,
+              "end": 871,
               "kind": "line_range",
-              "start": 672
+              "start": 673
             },
             "path": "mcp/src/agents_remember/tasks/document.py"
           },
@@ -232,53 +232,14 @@
       ]
     },
     "11": {
-      "note": "The renderer this author drives accepts supplied graph titles, direct-grant evidence and master Order; it does not derive Order or read files.",
+      "note": "The renderer accepts supplied graph titles, direct-grant evidence, and master Order without deriving Order or reading files.",
       "targets": [
         {
           "anchor": {
-            "blob": "97c8f09833f38b5d7d420d5cdc36af16c805817b",
-            "content": "sha256:c592deabbfffb076308befcacd1c04cf02dffb89b3df4d3814043ccd22b3f641",
+            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+            "content": "sha256:033460a0813b421bacec6d93f7fac8dfd5c21aee9cc4a8c05feb33b1dad3f7da",
             "locator": {
-              "end": 90,
-              "kind": "line_range",
-              "start": 54
-            },
-            "path": "mcp/src/agents_remember/tasks/render.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "97c8f09833f38b5d7d420d5cdc36af16c805817b",
-            "content": "sha256:7672c33f9daed6456f3d7e3ed29840faef97c11406e925ed4807966e96fc941f",
-            "locator": {
-              "end": 150,
-              "kind": "line_range",
-              "start": 111
-            },
-            "path": "mcp/src/agents_remember/tasks/render.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "97c8f09833f38b5d7d420d5cdc36af16c805817b",
-            "content": "sha256:0ad8d30d2d35687fb6b6fd463cf8ee6eb897bb43adb172054e35de3a82810a1a",
-            "locator": {
-              "end": 165,
-              "kind": "line_range",
-              "start": 153
-            },
-            "path": "mcp/src/agents_remember/tasks/render.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "97c8f09833f38b5d7d420d5cdc36af16c805817b",
-            "content": "sha256:ddf7bdb26707cdc0cd8b0d97733fce2556f65c92be705efef62698ad0d9601ac",
-            "locator": {
-              "end": 91,
+              "end": 93,
               "kind": "line_range",
               "start": 55
             },
@@ -288,12 +249,12 @@
         },
         {
           "anchor": {
-            "blob": "97c8f09833f38b5d7d420d5cdc36af16c805817b",
-            "content": "sha256:12c3925765bc8cc86ce7f5a521634700e5ce3d2de67d3d1b849d7b7fb455c6ee",
+            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+            "content": "sha256:7672c33f9daed6456f3d7e3ed29840faef97c11406e925ed4807966e96fc941f",
             "locator": {
-              "end": 151,
+              "end": 163,
               "kind": "line_range",
-              "start": 112
+              "start": 124
             },
             "path": "mcp/src/agents_remember/tasks/render.py"
           },
@@ -301,12 +262,51 @@
         },
         {
           "anchor": {
-            "blob": "97c8f09833f38b5d7d420d5cdc36af16c805817b",
+            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+            "content": "sha256:0ad8d30d2d35687fb6b6fd463cf8ee6eb897bb43adb172054e35de3a82810a1a",
+            "locator": {
+              "end": 178,
+              "kind": "line_range",
+              "start": 166
+            },
+            "path": "mcp/src/agents_remember/tasks/render.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+            "content": "sha256:b216ab052f07e5c35de4de742e26222cea5358c44d57b81548225005668336c9",
+            "locator": {
+              "end": 94,
+              "kind": "line_range",
+              "start": 56
+            },
+            "path": "mcp/src/agents_remember/tasks/render.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+            "content": "sha256:12c3925765bc8cc86ce7f5a521634700e5ce3d2de67d3d1b849d7b7fb455c6ee",
+            "locator": {
+              "end": 164,
+              "kind": "line_range",
+              "start": 125
+            },
+            "path": "mcp/src/agents_remember/tasks/render.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
             "content": "sha256:63f72ff72365a4db1f1b611cb3eec730e64dc71373c92331e0a9d8cea1533ee6",
             "locator": {
-              "end": 166,
+              "end": 179,
               "kind": "line_range",
-              "start": 154
+              "start": 167
             },
             "path": "mcp/src/agents_remember/tasks/render.py"
           },
@@ -531,12 +531,12 @@
       ]
     },
     "22": {
-      "note": "The shared settable allowlist belongs to task_doc_phrases, including `knowledgeMaintenanceScope`; the extracted applier consumes it.",
+      "note": "The shared settable allowlist belongs to `task_doc_phrases`, including `knowledgeMaintenanceScope`; the extracted applier consumes it.",
       "targets": [
         {
           "anchor": {
-            "blob": "e86a6ec1a1f09d24eec3d703febaab570656f088",
-            "content": "sha256:1e971af2bfaa8e94f5aaade5208c944e16d8c9adb562fbd5d6416185668fa4e0",
+            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+            "content": "sha256:f246ae00573dc181f190911016378e781bbb7bdb07e8db6f9f98102280cafde4",
             "locator": {
               "end": 46,
               "kind": "line_range",
@@ -566,12 +566,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b010ee8be01ebc357101e6b9ccc26a5449598ea9",
+            "blob": "b3eb5e636dbef19c4dede76c4c8350fb9079a868",
             "content": "sha256:bf5acec652c95bfd9f6bcd4a65b6552acfd85e5daaa3d61da73bdec1228bc8ec",
             "locator": {
-              "end": 178,
+              "end": 183,
               "kind": "line_range",
-              "start": 178
+              "start": 183
             },
             "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
           },
@@ -579,12 +579,12 @@
         },
         {
           "anchor": {
-            "blob": "b010ee8be01ebc357101e6b9ccc26a5449598ea9",
+            "blob": "b3eb5e636dbef19c4dede76c4c8350fb9079a868",
             "content": "sha256:1d6e7d0990e843d357c7d547d9a1a175a67b015180df4a504c907f1710f0bf9d",
             "locator": {
-              "end": 180,
+              "end": 185,
               "kind": "line_range",
-              "start": 180
+              "start": 185
             },
             "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
           },
@@ -593,12 +593,12 @@
       ]
     },
     "24": {
-      "note": "The shared settable allowlist belongs to task_doc_phrases, including `expectedKnowledgeEffects`; model validation remains the declaration-shape backstop.",
+      "note": "The shared settable allowlist belongs to `task_doc_phrases`, including `expectedKnowledgeEffects`; model validation remains the declaration-shape backstop.",
       "targets": [
         {
           "anchor": {
-            "blob": "e86a6ec1a1f09d24eec3d703febaab570656f088",
-            "content": "sha256:1e971af2bfaa8e94f5aaade5208c944e16d8c9adb562fbd5d6416185668fa4e0",
+            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+            "content": "sha256:f246ae00573dc181f190911016378e781bbb7bdb07e8db6f9f98102280cafde4",
             "locator": {
               "end": 46,
               "kind": "line_range",
@@ -859,12 +859,12 @@
         },
         {
           "anchor": {
-            "blob": "97c8f09833f38b5d7d420d5cdc36af16c805817b",
+            "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
             "content": "sha256:b0bc66ae55811c1948db9349d9248be170a946d8f0b7ebd49925236a0c4960b7",
             "locator": {
-              "end": 290,
+              "end": 303,
               "kind": "line_range",
-              "start": 254
+              "start": 267
             },
             "path": "mcp/src/agents_remember/tasks/render.py"
           },
@@ -1037,16 +1037,16 @@
       ]
     },
     "35": {
-      "note": "Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round.",
+      "note": "Completed typed rounds supply worker and curator counts; record-only correction revises its existing round.",
       "targets": [
         {
           "anchor": {
-            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
-            "content": "sha256:c7c79927454963da106d970989aeede9f11e52a3b1c434b8d0026da84729bc6d",
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:5099e9e7fe20491a46f77742bbd0445988f4df3ad406439ddd71e4fd6cf9de41",
             "locator": {
-              "end": 346,
+              "end": 357,
               "kind": "line_range",
-              "start": 270
+              "start": 279
             },
             "path": "mcp/src/agents_remember/worktrees/review_history.py"
           },
@@ -1077,7 +1077,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
+            "blob": "fa9daecaf7716ac6248dcccd4b8e23fcd29e7e98",
             "content": "sha256:90f0dd1b3aad214ad2d499dda3753cc514d16cabd606ee0021a9a7c6e84ed456",
             "locator": {
               "end": 319,

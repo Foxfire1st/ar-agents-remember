@@ -360,6 +360,7 @@ Numbered findings [116] and [149] describe converted carryover planning, convers
 - The declared cache schema stores both current standing and per-revision writer evidence. [190]
 
 
+
 - Revision-standing conversion plans stored state-word removal and companion review facts. [191]
 
 - Crossing merges authored fields and applies selected-side or product writer evidence. [192]
@@ -381,6 +382,7 @@ Numbered findings [116] and [149] describe converted carryover planning, convers
 
 
 - The schema's v2 record explains the inaugural cache rebuild after the payload-seal change. A cached index whose format differs from the current format is rebuilt. [9]
+
 
 
 - Retained reference account (no fresh execution or acceptance inferred): Retired records are left out of the projection. [104]

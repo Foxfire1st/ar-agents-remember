@@ -542,7 +542,7 @@
       ]
     },
     "124": {
-      "note": "`worktrees/review/directives.py` enforces fail-closed `candidateTree` directive validation for `worktrees/review_history.py::record_task_review`.\n\nAnchor: `validate_memory_block_directives`; `record_task_review`",
+      "note": "`worktrees/review/directives.py` enforces fail-closed `candidateTree` directive validation for `worktrees/review_history.py::record_task_review`.",
       "targets": [
         {
           "anchor": {
@@ -557,8 +557,8 @@
         },
         {
           "anchor": {
-            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
-            "content": "sha256:57e745eea660f8016378ef7a48432d2f25c728cc2c3922a2e12146e5da80ca17",
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:1b49b6897b034dc5f317247fadf7c045b7368e161459a99ae6bafae624cdea32",
             "locator": {
               "kind": "file"
             },

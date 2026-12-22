@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans memory/knowledge_index/{fts,schema}.py, application/knowledge_reader/records_batch.py, and application/knowledge_search.py and is proved by unit tests verifying FTS indexing, retired exclusion, and index cache rebuild."
+  },
+  "applicability": "Derived SQLite knowledge index construction, FTS5 search, file/folder search scoping, and batch record retrieval for AssumptionRecord documents.",
+  "conditions": [
+    "memory/knowledge_index/fts.py::_assumption_fields indexes live proposition, basis, and attribution/assessment summaries while _excluded_from_live_fts excludes retired ASM-* records.",
+    "RECORD_MODEL_REVISION is 2 in memory/knowledge_index/schema.py so cached SQLite indexes rebuild cleanly; records_batch._assumption_fields projects full assumption fields and knowledge_search._single_record_paths extracts route and anchor link paths."
+  ],
+  "exclusions": [
+    "Retired ASM-* records (status='retired'), which are omitted from ix_fts."
+  ],
+  "id": "INV-XNMKM3",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r01_assumptions_and_handoff.py::test_sqlite_index_fts_and_code_link_currentness_for_assumptions"
+      ],
+      "path": "261222-FV3-L1-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R01@v1 §2.2",
+    "leaf": "261222-FV3-L1",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Live AssumptionRecord propositions, bases, and attribution or assessment summaries are indexed into ix_fts with retired assumptions excluded and RECORD_MODEL_REVISION bumped to 2 to rebuild cached indexes.",
+  "supersedes": [],
+  "title": "Derived index v2 indexes live ASM-* records in ix_fts excluding retired",
+  "writer": {
+    "at": "2026-12-22T16:49:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8001-261222000001",
+    "task": "261222-FV3"
+  }
+}

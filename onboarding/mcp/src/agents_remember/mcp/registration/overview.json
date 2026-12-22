@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
             "content": "sha256:de5df3329e36596ea337b524294bf7c688692d7f345903ba3be15e1ecf15e733",
             "locator": {
               "kind": "symbol",
@@ -322,12 +322,12 @@
       ]
     },
     "33": {
-      "note": "The task registrar composes closeout queue, curator coherence, task reopen, and finalizer tools with `task_doc` registration; the shared `task_doc` description names edits, reviews, execution graphs, `archive_sprint`, `alignmentSweep`, and `directives`.\n\nAnchor: `_register_closeout_queue_tools`; `register_task_tools`; `_TASK_DOC_TOOL_DESCRIPTION`",
+      "note": "The task registrar composes closeout queue, curator coherence, task reopen, and finalizer tools with `task_doc` registration; the shared `task_doc` description names edits, reviews, execution graphs, `archive_sprint`, `alignmentSweep`, and `directives`.",
       "targets": [
         {
           "anchor": {
-            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
-            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
+            "content": "sha256:8b9a6c3cac57342fb2bb5902558887a993e4f907b1bfc82cf942550dd8976824",
             "locator": {
               "kind": "file"
             },
@@ -364,8 +364,8 @@
         },
         {
           "anchor": {
-            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
-            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
+            "content": "sha256:8b9a6c3cac57342fb2bb5902558887a993e4f907b1bfc82cf942550dd8976824",
             "locator": {
               "kind": "file"
             },
@@ -478,12 +478,12 @@
       ]
     },
     "43": {
-      "note": "`mcp/registration/tasks.py` publishes `TaskDocReviewInput` on the public `task_doc` schema.\n\nAnchor: `TaskDocReviewInput`",
+      "note": "`mcp/registration/tasks.py` publishes `TaskDocReviewInput` on the public `task_doc` schema.",
       "targets": [
         {
           "anchor": {
-            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
-            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
+            "content": "sha256:8b9a6c3cac57342fb2bb5902558887a993e4f907b1bfc82cf942550dd8976824",
             "locator": {
               "kind": "file"
             },

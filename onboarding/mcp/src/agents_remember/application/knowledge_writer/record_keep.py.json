@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+        "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
         "content": "sha256:715523fb045df8d3dacaa9c64414d1e659093283a6f16bdc54eca7da05971803",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+        "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
         "content": "sha256:6c8f8c83cf25b65a3ee80c8ff550687b7633ecd2287d5450ec2f6317c9449315",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
-        "content": "sha256:ad0d2dfeb38d7111e1ec63c0ed9ef286f70a6232eacfb21dd38d9b1074685b85",
+        "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
+        "content": "sha256:6832eeb6d449b926b059b6dbc120712e07722041db2b821f9a98829a15609ae4",
         "locator": {
           "kind": "symbol",
           "name": "assemble_record_document"
@@ -57,7 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+        "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
+        "content": "sha256:87c713f18a2bec8ee157cbd4e5146760eb2054cd5f54e22a585b7928df1a6404",
+        "locator": {
+          "kind": "symbol",
+          "name": "_merge_assumption_append_only"
+        }
+      },
+      "id": "RLZ-931X06",
+      "invariant": "INV-61S4SA",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1c",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Refuses deletion, mutation, or reordering of stored attributions and assessments while deduplicating exact repeated entries on retried writes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
         "content": "sha256:665b4bf01cabfd5dc4031664e8ba33d4bab92bd2b70ba00bd42858b833966921",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+        "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
         "content": "sha256:9bb06cafe7068ab762da1014d81d50c433fed9ecb9cf88df1858282bcca4912f",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+        "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
         "content": "sha256:922d87fa061679c49e70cb3bbf631577548aa18e3fe1b22c488f44e6879ee918",
         "locator": {
           "kind": "symbol",
@@ -111,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+        "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
         "content": "sha256:9990963e2fbeee7e2e34671301760e1b8dc55b437b94caee9f78906e66226833",
         "locator": {
           "kind": "symbol",
@@ -129,7 +147,25 @@
     },
     {
       "anchor": {
-        "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+        "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
+        "content": "sha256:6832eeb6d449b926b059b6dbc120712e07722041db2b821f9a98829a15609ae4",
+        "locator": {
+          "kind": "symbol",
+          "name": "assemble_record_document"
+        }
+      },
+      "id": "RLZ-WJVRR4",
+      "invariant": "INV-61S4SA",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1c",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Invokes append-only assumption merging before persisting updated records so refused updates abort atomically before any file write.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
         "content": "sha256:a779396ed87254bc5b28f7018d0cb4629193697a3bddfc7f678d0a663005bb0a",
         "locator": {
           "kind": "symbol",
@@ -152,7 +188,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+            "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
             "content": "sha256:715523fb045df8d3dacaa9c64414d1e659093283a6f16bdc54eca7da05971803",
             "locator": {
               "kind": "symbol",
@@ -163,7 +199,7 @@
         },
         {
           "anchor": {
-            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+            "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
             "content": "sha256:83b96c80634ebf64787ea7fabf72881dac60d94e43293dc63b765502e9a0e951",
             "locator": {
               "kind": "symbol",
@@ -175,12 +211,12 @@
       ]
     },
     "2": {
-      "note": "`assemble_record_document` and `_account_for_base_fields` expand kept fields canonically, refuse retired base records without explicit `status`, and refuse silent drops of stored keepable base fields.",
+      "note": "`assemble_record_document`, `_merge_assumption_append_only`, and `_account_for_base_fields` enforce append-only `AssumptionRecord` attributions/assessments with retry dedup alongside fail-closed `keep` expansion.",
       "targets": [
         {
           "anchor": {
-            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
-            "content": "sha256:ad0d2dfeb38d7111e1ec63c0ed9ef286f70a6232eacfb21dd38d9b1074685b85",
+            "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
+            "content": "sha256:6832eeb6d449b926b059b6dbc120712e07722041db2b821f9a98829a15609ae4",
             "locator": {
               "kind": "symbol",
               "name": "assemble_record_document"
@@ -190,11 +226,11 @@
         },
         {
           "anchor": {
-            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
-            "content": "sha256:a779396ed87254bc5b28f7018d0cb4629193697a3bddfc7f678d0a663005bb0a",
+            "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
+            "content": "sha256:87c713f18a2bec8ee157cbd4e5146760eb2054cd5f54e22a585b7928df1a6404",
             "locator": {
               "kind": "symbol",
-              "name": "_account_for_base_fields"
+              "name": "_merge_assumption_append_only"
             }
           },
           "kind": "code"
@@ -206,7 +242,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+            "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
             "content": "sha256:665b4bf01cabfd5dc4031664e8ba33d4bab92bd2b70ba00bd42858b833966921",
             "locator": {
               "kind": "symbol",
@@ -222,8 +258,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
-            "content": "sha256:9719b2d382c3ba219595c9b11c3ef3d95f13b1414d0399c507c545b9d0cd2aa7",
+            "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
+            "content": "sha256:cbb0c1b58e5953071e9fa966f6c78ae0d019932115da53fdcecc3c7a618d7d2f",
             "locator": {
               "kind": "file"
             }

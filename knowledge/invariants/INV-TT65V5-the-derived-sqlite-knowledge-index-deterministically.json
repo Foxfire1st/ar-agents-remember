@@ -10,7 +10,7 @@
   "applicability": "Derived SQLite knowledge index construction under INDEX_FORMAT ar-knowledge-index/v8.",
   "conditions": [
     "Declares ix_fts as an FTS5 virtual table with tokenize='porter unicode61' over record_id, kind, title, statement, conditions, and applicability.",
-    "Populates ix_fts in deterministic record_id order strictly from live records, excluding history files, retired invariants, and closed weaknesses without altering canonical memory JSON schemas.",
+    "Populates ix_fts in deterministic record_id order strictly from live records (including live AssumptionRecord proposition, basis, attributions, and assessments), excluding history files, retired invariants, retired assumptions, and closed weaknesses.",
     "Ranks FTS5 queries with column weights, exact-phrase boost, per-term coverage counts, and deterministic record_id tie-breaking."
   ],
   "exclusions": [
@@ -28,20 +28,20 @@
     "leaf": "261112-KNO-L7",
     "task": "261112-KNO"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The derived SQLite knowledge index deterministically builds an ix_fts FTS5 virtual table using porter unicode61 over live records only, excluding history, retired invariants, and closed weaknesses without changing memory-repo schemas.",
+  "statement": "The derived SQLite knowledge index deterministically builds an ix_fts FTS5 virtual table using porter unicode61 over live records only, indexing live assumptions' proposition, basis, and attribution/assessment summaries while excluding history, retired invariants, retired assumptions, and closed weaknesses.",
   "supersedes": [],
   "title": "Derived index builds deterministic Porter FTS5 ix_fts over live records",
   "writer": {
-    "at": "2026-11-27T02:47:05+01:00",
+    "at": "2026-12-22T16:49:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L7",
+    "leaf": "261222-FV3-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "92d1979d-aa09-5e69-88b1-e28ab7609b7e",
-    "task": "261112-KNO"
+    "seat": "26122201-f300-4300-8001-261222000001",
+    "task": "261222-FV3"
   }
 }

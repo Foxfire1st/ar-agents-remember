@@ -2,7 +2,7 @@
 
 ## Current paired source contract — scoped assertions and incoming catalogs
 
-The settings-guard and portable Node-lockfile artifact rows each declare the file-brief, moment, product-start, writer-title, checkpoint-ignore and worktree-brief test modules as exact consumers. These six modules extend 16 existing artifact consumer lists. Existing artifact consumer lists also declare the three BUG-R58@v2 deferred held-seat test modules (`mcp/tests/test_deferred_held_seat.py`, `mcp/tests/test_deferred_held_seat_archive.py`, and `mcp/tests/test_deferred_held_seat_closing.py`), `mcp/tests/test_held_reset_delivery.py`, and the four held-store retry and wait-split test modules (`mcp/tests/test_paseo_role_messages_wait.py`, `mcp/tests/test_retried_held_store_callers.py`, `mcp/tests/test_retried_held_store_migration.py`, and `mcp/tests/test_retried_held_store_remediation.py`) on the five shared support/fixture consumer rows (`_user_settings_guard.py`, `fixtures/repository_profiles/node/package-lock.json`, `paseo_launch_test_support.py`, `paseo_role_tools_test_support.py`, and `paseo_runtime_test_support.py`) as exact consumers without adding contracts or artifacts (retaining 19 contracts and 134 artifacts; dependency reachability, not execution). Under `261112-KNO-L12`, the catalog adds one permanent `shared-support` artifact `mcp/tests/multi_language_soundness_fixtures.py` (`owner = "multi-language-catalog-soundness"`, replacement node `node:mcp/tests/test_multi_language_catalog_soundness.py::test_15_core_pilots_positive_binding_wrappers_and_negative_soundness`, exact consumer `mcp/tests/test_multi_language_catalog_soundness.py`), and declares `mcp/tests/test_multi_language_catalog_soundness.py` on `_user_settings_guard.py`, portable Node `package-lock.json`, and `knowledge_conversion_test_support.py`. Under `261112-KNO-L13`, `mcp/tests/test_unified_tree_sitter_highlights.py` is declared as an exact consumer of `_user_settings_guard.py` and the portable Node `package-lock.json` fixture without adding contracts or artifacts. `mcp/tests/test_knowledge_read_fast_dependent.py` is likewise declared as an exact consumer of `_user_settings_guard.py` and the portable Node `package-lock.json` fixture without adding contracts or artifacts. `mcp/tests/test_knowledge_read_defaults.py` is declared as an exact consumer on six existing support/fixture rows (`_user_settings_guard.py`, `fixtures/repository_profiles/node/package-lock.json`, `knowledge_conversion_test_support.py`, `knowledge_index_test_support.py`, `knowledge_rows_test_support.py`, and `writer_worklist_test_support.py`) without adding contracts or artifacts. `mcp/tests/test_fast_reference_anchor_validation.py` is declared as an exact consumer on twelve existing support/fixture rows (`_user_settings_guard.py`, the nine `fixtures/knowledge_files/` Doc14 fixture rows, `fixtures/repository_profiles/node/package-lock.json`, and `knowledge_validator_test_support.py`) without adding contracts or artifacts. `mcp/tests/test_curator_pipeline_r100_edge_integration.py` and `mcp/tests/test_curator_pipeline_r100_integration.py` are declared as exact consumers on three existing support/fixture rows (`_user_settings_guard.py`, `curation_pipeline_repair_fixtures.py`, and `fixtures/repository_profiles/node/package-lock.json`) without adding contracts or artifacts (dependency reachability, not execution).
+The settings-guard and portable Node-lockfile artifact rows each declare the file-brief, moment, product-start, writer-title, checkpoint-ignore and worktree-brief test modules as exact consumers. These six modules extend 16 existing artifact consumer lists. Existing artifact consumer lists also declare the three BUG-R58@v2 deferred held-seat test modules (`mcp/tests/test_deferred_held_seat.py`, `mcp/tests/test_deferred_held_seat_archive.py`, and `mcp/tests/test_deferred_held_seat_closing.py`), `mcp/tests/test_held_reset_delivery.py`, and the four held-store retry and wait-split test modules (`mcp/tests/test_paseo_role_messages_wait.py`, `mcp/tests/test_retried_held_store_callers.py`, `mcp/tests/test_retried_held_store_migration.py`, and `mcp/tests/test_retried_held_store_remediation.py`) on the five shared support/fixture consumer rows (`_user_settings_guard.py`, `fixtures/repository_profiles/node/package-lock.json`, `paseo_launch_test_support.py`, `paseo_role_tools_test_support.py`, and `paseo_runtime_test_support.py`) as exact consumers without adding contracts or artifacts (retaining 19 contracts and 134 artifacts; dependency reachability, not execution). Under `261112-KNO-L12`, the catalog adds one permanent `shared-support` artifact `mcp/tests/multi_language_soundness_fixtures.py` (`owner = "multi-language-catalog-soundness"`, replacement node `node:mcp/tests/test_multi_language_catalog_soundness.py::test_15_core_pilots_positive_binding_wrappers_and_negative_soundness`, exact consumer `mcp/tests/test_multi_language_catalog_soundness.py`), and declares `mcp/tests/test_multi_language_catalog_soundness.py` on `_user_settings_guard.py`, portable Node `package-lock.json`, and `knowledge_conversion_test_support.py`. Under `261112-KNO-L13`, `mcp/tests/test_unified_tree_sitter_highlights.py` is declared as an exact consumer of `_user_settings_guard.py` and the portable Node `package-lock.json` fixture without adding contracts or artifacts. `mcp/tests/test_knowledge_read_fast_dependent.py` is likewise declared as an exact consumer of `_user_settings_guard.py` and the portable Node `package-lock.json` fixture without adding contracts or artifacts. `mcp/tests/test_knowledge_read_defaults.py` is declared as an exact consumer on six existing support/fixture rows (`_user_settings_guard.py`, `fixtures/repository_profiles/node/package-lock.json`, `knowledge_conversion_test_support.py`, `knowledge_index_test_support.py`, `knowledge_rows_test_support.py`, and `writer_worklist_test_support.py`) without adding contracts or artifacts. `mcp/tests/test_fast_reference_anchor_validation.py` is declared as an exact consumer on twelve existing support/fixture rows (`_user_settings_guard.py`, the nine `fixtures/knowledge_files/` Doc14 fixture rows, `fixtures/repository_profiles/node/package-lock.json`, and `knowledge_validator_test_support.py`) without adding contracts or artifacts. `mcp/tests/test_fv3_r01_assumption_materialization.py`, `mcp/tests/test_fv3_r01_assumptions_and_handoff.py`, and `mcp/tests/test_fv3_r01_task_doc_handoff.py` are declared as exact consumers on existing shared support/fixture rows (`_user_settings_guard.py`, `fixtures/repository_profiles/node/package-lock.json`, `curation_pipeline_test_support.py`, `knowledge_conversion_test_support.py`, and `writer_worklist_test_support.py`) without adding contracts or artifacts (retaining 19 contracts and 134 artifacts; dependency reachability, not execution). `mcp/tests/test_curator_pipeline_r100_edge_integration.py` and `mcp/tests/test_curator_pipeline_r100_integration.py` are declared as exact consumers on three existing support/fixture rows (`_user_settings_guard.py`, `curation_pipeline_repair_fixtures.py`, and `fixtures/repository_profiles/node/package-lock.json`) without adding contracts or artifacts (dependency reachability, not execution).
 
 ## Live-host world artifacts
 
@@ -920,6 +920,7 @@ These are retained prior measurements, not renewed source locations or present r
 
 - Knowledge-writer test support lists the crossing dependent writer test as a consumer. [341]
 
+
 - The settings guard and Node lockfile each declare the after-discovery, publication-merge-admission and landing-workflow-setting tests as consumers. The after-discovery regression asserts that scheduling follows the discovery answer and that the first call starts the same work when discovery was skipped. [568]
 
 - The catalog declares 26 recording artifacts with their consumer ownership. Issue 414 owns the general derivation limitation. [570]
@@ -938,15 +939,18 @@ These are retained prior measurements, not renewed source locations or present r
 - `mcp/tests/test_family_row_writer_gate_alignment.py` is declared as an exact consumer of `_user_settings_guard.py`, `fixtures/repository_profiles/node/package-lock.json`, `knowledge_writer_test_support.py`, and `writer_worklist_test_support.py` (19 contracts, 134 artifacts). [573]
 
 
+
 - The catalog declares 26 recording artifacts with their consumer ownership. Issue 414 owns the general derivation limitation. [570]
 
 - The lifecycle catalog declares `mcp/tests/test_review_open_stages.py` as an exact consumer of `mcp/tests/_user_settings_guard.py` and the portable Node-profile `package-lock.json`. [588]
+
 
 - The stand-in tool server's artifact row, owned by the live-host world contract. [589]
 - The live-host world's artifact row and its permanence rationale. [590]
 - The contract `paseo-live-host-world` and its evidence node. [591]
 
 - The catalog declares test_landing_state_refusals.py, test_tool_answer_rows_l111.py among the exact consumers of mcp/tests/knowledge_writer_test_support.py. These are current membership declarations, not a new addition, invocation or acceptance account. [287]
+
 
 - The seat forwarder support is a permanent `seat-tool-server` shared-support artifact with five exact consumers and the twenty-threads node as its replacement contract. [592]
 
@@ -1131,6 +1135,7 @@ These are retained prior measurements, not renewed source locations or present r
 
 
 
+
 - The held consumers of mcp/tests/anchor_fixture_models.py include mcp/tests/test_landing_state_refusals.py, mcp/tests/test_tool_answer_rows_l111.py. [529]
 - The held consumers of mcp/tests/knowledge_rows_test_support.py include mcp/tests/test_landing_state_refusals.py, mcp/tests/test_tool_answer_rows_l111.py. [530]
 - The read_boundary_oracle_test_support.py artifact declares test_abandoned_series_closeout.py, test_closeout_refusal_aftermath.py, test_direct_landing_leaf_identity.py, test_enclosure_without_remains.py, test_knowledge_gate_routes.py and test_master_chain_public_routes.py among its exact consumers, alongside its retained metadata and other consumers. [531]
@@ -1232,7 +1237,9 @@ These are retained prior measurements, not renewed source locations or present r
 
 
 
+
 - The portable Node lockfile lists the crossing dependent writer test as a consumer. [543]
+
 
 
 
@@ -1349,7 +1356,9 @@ These are retained prior measurements, not renewed source locations or present r
 
 
 
+
 - The canonical _user_settings_guard.py artifact declares test_task_document_order.py as an exact consumer; membership is not execution. [556]
+
 
 
 
@@ -1387,7 +1396,9 @@ These are retained prior measurements, not renewed source locations or present r
 
 
 
+
 - The Node package-lock artifact declares test_route_review_clean_sync_door.py as an exact consumer. [561]
+
 
 
 
@@ -1403,7 +1414,9 @@ These are retained prior measurements, not renewed source locations or present r
 
 
 
+
 - The settings-guard artifact declares test_developer_messages.py as an exact consumer. [563]
+
 
 
 
@@ -1430,7 +1443,9 @@ These are retained prior measurements, not renewed source locations or present r
 
 
 
+
 - The current settings-guard and Node-lockfile artifact rows both declare test_task_document_order.py as a consumer. [566]
+
 
 
 
@@ -1489,6 +1504,7 @@ These are retained prior measurements, not renewed source locations or present r
 
 
 
+
 - The catalog includes the permanent local-composition tool_answer_l111_test_support artifact and tool-answer-l111-shaped-rows replacement contract. [584]
 
 
@@ -1499,94 +1515,139 @@ These are retained prior measurements, not renewed source locations or present r
 
 
 
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result. [586]
 
 - The lifecycle catalog declares mcp/tests/test_githooks_l29_repairs.py and mcp/tests/test_sync_commit_check.py as exact consumers on the user-settings guard and portable Node-lockfile artifacts. [343]
 
+
 - The four DEP-R07 type-checker defect regression modules are declared as exact consumers on the settings-guard and Node-lockfile rows, and test_organizational_completion_repair.py is also declared on node/package.json and repository_profile_test_support.py. [346]
+
 
 - The catalog declares nine fixture artifacts under mcp/tests/fixtures/knowledge_files/, each introduced by 260928-MIK-L21 and each naming node:mcp/tests/test_knowledge_census_files.py::test_every_census_file_parses_by_schema_and_is_canonical as its replacement contract. [515]
 
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [516]
+
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [517]
 
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [518]
+
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [519]
 
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [520]
+
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [521]
 
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [522]
+
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [523]
 
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [524]
+
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [526]
 
+
 - The role-agent and role-message consumer declarations belong to the existing settings-guard, Node-lockfile, Paseo-launch and Paseo-runtime artifact rows; declarations establish reachability, not execution. [527]
+
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [528]
 
+
 - The native-worklist support artifact mcp/tests/writer_worklist_test_support.py declares mcp/tests/test_closeout_live_gate.py and mcp/tests/test_workspace_wake_zero_census.py as exact consumers. [533]
 
-- The exact consumer populations across `mcp/tests/evidence-lifecycle.toml` are eight for `test_comparison_changeset.py` (lines 224, 1029, 1679, 3014, 4213, 4273, 4315, 5083), twelve for `test_knowledge_overview_order.py` (lines 435, 2139, 2182, 2225, 2268, 2311, 2354, 2397, 2440, 2483, 3225, 4434), and thirteen for `test_cleanup_repeated_archive_ready.py` (lines 201, 1028, 1259, 1415, 2991, 3818, 3986, 4133, 4314, 4578, 5165, 5688, 5772); `reviewer_worklist_process_test_support.py` is a declared artifact (`:5244`), and `conversation_open_test_support.py` and `eve_adapter_event_test_support.py` have no artifact record. [534]
+
+- The exact consumer populations across `mcp/tests/evidence-lifecycle.toml` remain eight for `test_comparison_changeset.py`, twelve for `test_knowledge_overview_order.py`, and thirteen for `test_cleanup_repeated_archive_ready.py`; `reviewer_worklist_process_test_support.py` is a declared artifact, and `conversation_open_test_support.py` and `eve_adapter_event_test_support.py` have no artifact record. [534]
+
 
 - The five test_review_evidence_ modules — bounded_collections, eof, intended, packet and residuals — are declared as exact consumers of _user_settings_guard.py and the portable Node package-lock fixture, and of no other artifact. [535]
 
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [536]
+
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [537]
 
+
 - The catalog declares the browser suite as a consumer of the settings-guard and portable Node-lockfile artifacts. [538]
+
 
 - The existing user-settings guard and portable Node-lockfile artifact rows each declare the digest, manifest and pointer instruction-renewal test modules as exact consumers. [539]
 
+
 - The two new modules appear on the settings-guard, coherence-support, L110-rows and Node-lockfile consumer lists. [540]
+
 
 - The existing artifact rows name the two Lean modules as consumers. [541]
 
+
 - The lifecycle catalog declares mcp/tests/test_code_quality_dashboard_lint_scope.py as an exact consumer of _user_settings_guard.py and the Node-profile package-lock.json fixture. [544]
+
 - The current lifecycle catalog declares test_converted_onboarding_drift.py as an exact consumer of _user_settings_guard.py, converted_onboarding_drift_support.py, curator_coherence_test_support.py, and fixtures/repository_profiles/node/package-lock.json (and not knowledge_conversion_test_support.py). [545]
+
 
 - The current lifecycle catalog declares test_knowledge_paging.py as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, knowledge_rows_test_support.py, and tool_entry_point_world.py. [546]
 
+
 - The current lifecycle catalog declares test_planned_knowledge_effects.py as an exact consumer of _user_settings_guard.py, fixtures/repository_profiles/node/package-lock.json, and reconsideration_test_support.py. [547]
+
 
 - The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [548]
 
+
 - The current lifecycle catalog declares test_unexplained_change_disposition.py as an exact consumer of _user_settings_guard.py, fixtures/repository_profiles/node/package-lock.json, and reconsideration_test_support.py. [549]
+
 
 - The current lifecycle catalog declares test_knowledge_route_chain.py on ten exact artifact consumer lists. [550]
 
+
 - The current lifecycle catalog declares test_reconsideration_surfacing.py as an exact consumer of _user_settings_guard.py, fixtures/repository_profiles/node/package-lock.json, and reconsideration_test_support.py. [551]
 
+
 - The current lifecycle catalog declares test_worktree_own_environment.py as an exact consumer of _user_settings_guard.py, curator_coherence_test_support.py, and fixtures/repository_profiles/node/package-lock.json. [552]
+
 
 - The catalog declares test_tool_answer_rows_l111.py among the exact consumers of mcp/tests/curator_coherence_test_support.py. [554]
 
 - The reopened-workspace module test_paseo_reopened_workspace.py is declared as a consumer on the existing settings guard, Node lockfile and Paseo-runtime support artifacts. [557]
 
+
 - The settings-guard and Node-lockfile artifact lists both declare test_sync_cancel_deletions.py as an exact consumer. [558]
 
+
 - The current lifecycle catalog declares `test_curator_instruction_wording.py` as an exact consumer of ten artifacts (`_user_settings_guard.py`, `curator_coherence_test_support.py`, `node/package-lock.json`, `knowledge_conversion_test_support.py`, `lifecycle_enclosure_test_support.py`, `paseo_launch_test_support.py`, `paseo_role_tools_test_support.py`, `paseo_runtime_test_support.py`, `role_first_message_support.py`, `writer_worklist_test_support.py`). [565]
+
 
 - The catalog declares test_terminal_notice_commit_recovery.py among the exact consumers of mcp/tests/curator_coherence_test_support.py and mcp/tests/read_boundary_oracle_test_support.py. [567]
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts; both settings-guard and Node-lockfile rows declare the four surviving unit-regression L192 retired-provider tests (the five removed suites including test_l192_projection_watch_roots.py are absent), plus the after-discovery, publication merge admission and landing workflow setting cases. [569]
 
+
 - mcp/tests/test_master_end_document_staleness.py is declared as an exact consumer of _user_settings_guard.py and the portable Node-profile package-lock.json artifact, and of no other artifact. [571]
+
 
 - mcp/tests/test_state_conversion_worklist.py is declared as an exact consumer of _user_settings_guard.py and the portable Node-profile package-lock.json. [572]
 
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 134 artifacts. These source declarations establish no execution or passing result. [576]
 
+
 - mcp/tests/test_provider_limit_suppression.py is declared as an exact consumer of _user_settings_guard.py, fixtures/repository_profiles/node/package-lock.json, and paseo_runtime_test_support.py. [587]
+
 - The settings guard and the Node lockfile declare the seat tool-server modules as exact consumers. [593]
+
 - The explainer-host, canvas-host and launch support rows declare the adopted-seat, seat-record and tool-server start modules. [594]
+
 - The lifecycle catalog declares `mcp/tests/curation_pipeline_test_support.py` as a permanent shared-support artifact and lists `mcp/tests/test_curation_pipeline_core.py` on `_user_settings_guard.py`, `curation_pipeline_test_support.py`, and portable Node `package-lock.json`. [598]
+
 
 - The `curator_coherence_test_support.py` and `writer_worklist_test_support.py` exact consumer lists declare `mcp/tests/test_master_full_check_and_sync_debt_integration.py` in canonical ascending order between `mcp/tests/test_lifecycle_playthrough_end_to_end.py` and `mcp/tests/test_master_landing_r93_repairs_integration.py`; membership is dependency accounting rather than execution. [599]

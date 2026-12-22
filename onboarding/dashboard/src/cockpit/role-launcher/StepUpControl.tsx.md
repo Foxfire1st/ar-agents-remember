@@ -28,6 +28,7 @@ This is candidate-source onboarding, not execution, CODE/MEMORY acceptance, serv
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [1]
 
 
+
 - The backend checks the explicit reason and the configured failed-review threshold. A step-up reads mode from its own settings row. Other launch fields follow the same-harness and model inheritance rule.
 
 

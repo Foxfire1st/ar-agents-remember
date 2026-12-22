@@ -6,7 +6,7 @@
 
 ## Purpose
 
-**The index's own `ix_*` tables (MIK-R23 rule 3) and its format name.** The index file holds the eight logical tables the projection fills alongside these lookup tables, so the existing read code runs over the index unchanged. `INDEX_FORMAT` is `ar-knowledge-index/v8` and `RECORD_MODEL_REVISION` names the parsed record model; a cached file of another format or record model is rebuilt.
+**The index's own `ix_*` tables (MIK-R23 rule 3) and its format name.** The index file holds the eight logical tables the projection fills alongside these lookup tables, so the existing read code runs over the index unchanged. `INDEX_FORMAT` is `ar-knowledge-index/v8` and `RECORD_MODEL_REVISION` (`2`, indexing live `AssumptionRecord` fields into `ix_fts` while excluding retired `ASM-*` records) names the parsed record model; a cached file of another format or record model is rebuilt.
 
 ## Code Commentary
 
@@ -29,8 +29,12 @@ Under `ar-knowledge-index/v8`, `ix_revision` also stores a `consolidation` colum
 
 
 
+
 - The derived revision table keys each row by record and revision. [8]
 
 
 
 - The `ix_*` tables, reverse lookups, and `ix_fts` virtual table are defined in the derived index layout. [6]
+
+
+- `RECORD_MODEL_REVISION` is `2` so cached SQLite indexes rebuild cleanly to index live `AssumptionRecord` fields into `ix_fts` while excluding retired `ASM-*` records. [9]

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a7d59e05c4ba822bbac0687232c632307f4bd494",
-    "commit": "e68a9918213dc6f19c479967f8b694f74101a08c",
+    "codeTree": "8d7654123792463abd0ce5e3e4371dad9684d32a",
+    "commit": "cb050de4f1cc26c82502f1c07e7289fc981c5fb6",
     "role": "curator",
-    "statement": "Verified docs/reference/knowledge-system.md remains accurate at L111 candidate tree a7d59e05c4ba after report.py added carried_history_subjects/questions_staged, handoff.py validated non-list covers, and writer.py excluded symlinks via has_regular_file without altering public knowledge-system schemas or contracts.",
-    "task": "261112-BUG-L111",
+    "statement": "Backward-compatible AssumptionRecord attribution/assessment fields and append-only record_keep preservation keep every record layout, validator, index, and writer rule in docs/reference/knowledge-system.md accurate.",
+    "task": "261222-FV3-L1",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 37,
+  "revision": 38,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+      "blob": "c5f874d81a27efeaddfdfadf5736395b4018097a",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
     },
@@ -128,7 +128,7 @@
     },
     {
       "anchor": {
-        "blob": "4dfee5759c941babada0802c43e18614e706f32a",
+        "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
         "content": "sha256:2ec8f3f4402f70629ceaa69f1c75b3d6d19beac1cb187289d850ab77a39851e3",
         "locator": {
           "kind": "symbol",
@@ -456,7 +456,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_writer/stands_on_patch.py"
     },
     {
-      "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+      "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/record_keep.py"
     },
@@ -492,14 +492,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T02:02:15+01:00",
+    "at": "2026-12-22T16:49:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L111",
+    "leaf": "261222-FV3-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122200-0001-4000-8000-261112000111",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8001-261222000001",
+    "task": "261222-FV3"
   }
 }

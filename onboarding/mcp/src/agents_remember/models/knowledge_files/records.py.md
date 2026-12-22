@@ -26,7 +26,7 @@ models refuse the fields that would give it a second owner.
   `active` | `under_reconsideration` — `superseded` is derived from a later record's `supersedes`,
   never stored.
 - `_FacetRecord` carries a revision and an optional stored lifecycle word. The parser also accepts old `proposed` and `accepted` words so older trees can be read. The lifecycle helper treats those old words as empty, and standing is derived from the selected tree. Facets carry no `admission`.
-- IncidentRecord requires recovery and corrective_actions unless applicability is unresolved. The other six facet record classes declare their text-file meanings directly. The canonical-database facet payload models and the old cross-model field-set comparison were retired by MIK-R26; these records remain the text format's own declarations.
+- IncidentRecord requires recovery and corrective_actions unless applicability is unresolved. The other six facet record classes declare their text-file meanings directly. `AssumptionRecord` (`ar-assumption/v1`) additionally carries append-only `attributions: tuple[AssumptionAttribution, ...] = ()` and `assessments: tuple[AssumptionAssessment, ...] = ()` (defined in `models/knowledge_files/assumptions.py`), with wrap serializer `_omit_empty_attribution_history` omitting empty tuples so legacy records stay byte-identical. The canonical-database facet payload models and the old cross-model field-set comparison were retired by MIK-R26; these records remain the text format's own declarations.
 - `WeaknessRecord` (`ar-weakness/v1`, MIK-R118) records a weakness of the code where it occurs:
   `kind` (one of `context`, `compute`, `storage`, `time`, `fault`, `debt`), a one-sentence
   `statement`, an `anchor` that must name its file, `seen` (`{task, role}`), `state` (`open` |
@@ -109,6 +109,7 @@ The facet payload models this mirrors live in the shipped knowledge vocabulary.
 - Text facet records declare their own fields, with current kind parsing and malformed-field checks. [9]
 
 
+
 ### Cross-Repo References
 
 No meaningful cross-repo references found: the module reads and writes only files of the memory
@@ -123,4 +124,8 @@ No cross-repo boundary is crossed by this file.
 
 - The per-kind relation vocabulary. [1]
 
+
 - The kind → model table. [8]
+
+
+- `AssumptionRecord` extends `ar-assumption/v1` with append-only `attributions` and `assessments` tuples while omitting empty tuples on serialization to keep legacy records byte-identical. [10]

@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e86a6ec1a1f09d24eec3d703febaab570656f088",
-        "content": "sha256:80f163c9706ca6e6414eec8ba1908ab5fd8a2e6b62a98b232ed3c3a0faa15b06",
+        "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+        "content": "sha256:74f549a05d6dd64f041345d765a7095f272ac43c38b02f1cd7b8ed394a98d644",
         "locator": {
           "kind": "symbol",
           "name": "_MUTABLE_FIELDS"
@@ -27,7 +27,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e86a6ec1a1f09d24eec3d703febaab570656f088",
+            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
             "content": "sha256:8b4f96adc9f62d07d7758f99629f05dff2bd040fa859ec55407fccdf04d22e1b",
             "locator": {
               "kind": "symbol",
@@ -43,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e86a6ec1a1f09d24eec3d703febaab570656f088",
+            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
             "content": "sha256:23fe257db9e5bde1d136bc6898c1d17678b45b6d745efd90fbb85c6ffd68e6d5",
             "locator": {
               "kind": "symbol",
@@ -59,20 +59,20 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e86a6ec1a1f09d24eec3d703febaab570656f088",
+            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
             "content": "sha256:4695074f2fdf78c401745b0262b4fdbf4ae89e7d1f904dbaf021ac91763b3096",
             "locator": {
-              "end": 162,
+              "end": 163,
               "kind": "line_range",
-              "start": 156
+              "start": 157
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "e86a6ec1a1f09d24eec3d703febaab570656f088",
-            "content": "sha256:1e971af2bfaa8e94f5aaade5208c944e16d8c9adb562fbd5d6416185668fa4e0",
+            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+            "content": "sha256:f246ae00573dc181f190911016378e781bbb7bdb07e8db6f9f98102280cafde4",
             "locator": {
               "end": 46,
               "kind": "line_range",
@@ -83,12 +83,12 @@
         },
         {
           "anchor": {
-            "blob": "e86a6ec1a1f09d24eec3d703febaab570656f088",
+            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
             "content": "sha256:f3ef1975f8eec493bcd76793fd5d34788da84651d606f6b0a6a0caa7f06f5119",
             "locator": {
-              "end": 165,
+              "end": 166,
               "kind": "line_range",
-              "start": 159
+              "start": 160
             }
           },
           "kind": "code"
@@ -100,7 +100,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e86a6ec1a1f09d24eec3d703febaab570656f088",
+            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
             "content": "sha256:e84d285273c94d086b59cd7e7d062893e35166b1488c3e1640f22abcb0fcc1bc",
             "locator": {
               "kind": "symbol",
@@ -116,10 +116,38 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e86a6ec1a1f09d24eec3d703febaab570656f088",
-            "content": "sha256:2f7b104a1a91a407172dbf5bde5a0de3d992eb01849e70ac432c26ddc3309d14",
+            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+            "content": "sha256:a2b09663b6b651f7481323f8696ff9974dcf2650ab20b9ab8b9137da9040f52a",
             "locator": {
               "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "`_MUTABLE_FIELDS` admits `workerAssumptions` alongside `consolidationList` and `intentReview` so `task_doc set_field` reports Worker assumption updates.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+            "content": "sha256:74f549a05d6dd64f041345d765a7095f272ac43c38b02f1cd7b8ed394a98d644",
+            "locator": {
+              "kind": "symbol",
+              "name": "_MUTABLE_FIELDS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+            "content": "sha256:c099c3ca01560ea1d2d7134474b986300bb01cc618ca1576a25a50c3f3efe8c9",
+            "locator": {
+              "end": 52,
+              "kind": "line_range",
+              "start": 32
             }
           },
           "kind": "code"

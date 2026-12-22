@@ -6,7 +6,7 @@
 
 ## Purpose
 
-The canonical evidence-lane catalog: which test modules belong to which lane, so a leaf's checks can name the population they ran. Membership declares the selected population, never that an invocation ran or passed. The current parsed catalog declares the unit-regression lane (including `test_wave1a_tool_inspections.py` alongside `test_multi_language_catalog_soundness.py`, `test_developer_messages_taskless.py`, `test_language_catalog_and_lazy_cache.py`, `test_language_set_and_tags_engine.py`, `test_code_quality_dashboard_lint_scope.py`, `test_family_row_writer_gate_alignment.py`, `test_fast_reference_anchor_validation.py`, `test_crossing_merge_writer_stamp.py`, `test_dependent_deferrals.py`, `test_dependent_deferrals_gate_and_replay.py`, `test_held_reset_delivery.py`, `test_kno_r07_briefs_and_pairing.py`, `test_kno_r07_knowledge_queries.py`, `test_knowledge_index_parse_cache.py`, `test_knowledge_read_defaults.py`, `test_knowledge_read_fast_dependent.py`, `test_knowledge_state_conversion_verdict_ref.py`, `test_launch_identity_brief.py`, `test_launch_identity_confirmation.py`, `test_master_end_document_staleness.py`, `test_memory_verdict_ref.py`, `test_provider_limit_suppression.py`, `test_review_master_claim.py`, `test_review_prewarm.py`, `test_review_open_stages.py`, `test_review_side_build.py`, `test_server_bindings.py`, `test_state_conversion_worklist.py`, and `test_unified_tree_sitter_highlights.py`), the public-contract and integration lanes (including `test_standalone_master_pr_finalize.py`), and the architecture-fitness and stress-durability lanes; stress-durability selects the native stdio memory regression, provider-conformance selects only the opt-in live-host module `test_paseo_live_host_evidence.py`, and migration is empty. No module sits in two lanes, no lane repeats a module, and every named module exists on this tree. The `unit-regression` lane also declares `test_curation_pipeline_backends.py`, `test_curation_pipeline_core.py`, `test_curation_pipeline_settings.py`, `test_l2_it2_writer_shorthand.py`, `test_l2_it3_authoring_fixes.py`, `test_paseo_role_messages_wait.py`, `test_retried_held_store_callers.py`, `test_retried_held_store_migration.py`, and `test_retried_held_store_remediation.py` (source declarations, not execution), and the `integration` lane declares `test_checkpoint_base_cutoff_integration.py`, `test_curator_pipeline_r100_edge_integration.py`, `test_curator_pipeline_r100_integration.py`, `test_l2_it2_coherence.py`, `test_closed_held_store.py`, and `test_role_launch_terminal_publication.py` (source declarations, not execution).
+The canonical evidence-lane catalog: which test modules belong to which lane, so a leaf's checks can name the population they ran. Membership declares the selected population, never that an invocation ran or passed. The current parsed catalog declares the unit-regression lane (including `test_wave1a_tool_inspections.py` alongside `test_multi_language_catalog_soundness.py`, `test_developer_messages_taskless.py`, `test_language_catalog_and_lazy_cache.py`, `test_language_set_and_tags_engine.py`, `test_code_quality_dashboard_lint_scope.py`, `test_family_row_writer_gate_alignment.py`, `test_fast_reference_anchor_validation.py`, `test_crossing_merge_writer_stamp.py`, `test_dependent_deferrals.py`, `test_dependent_deferrals_gate_and_replay.py`, `test_held_reset_delivery.py`, `test_kno_r07_briefs_and_pairing.py`, `test_kno_r07_knowledge_queries.py`, `test_knowledge_index_parse_cache.py`, `test_knowledge_read_defaults.py`, `test_knowledge_read_fast_dependent.py`, `test_knowledge_state_conversion_verdict_ref.py`, `test_launch_identity_brief.py`, `test_launch_identity_confirmation.py`, `test_master_end_document_staleness.py`, `test_memory_verdict_ref.py`, `test_provider_limit_suppression.py`, `test_review_master_claim.py`, `test_review_prewarm.py`, `test_review_open_stages.py`, `test_review_side_build.py`, `test_server_bindings.py`, `test_state_conversion_worklist.py`, and `test_unified_tree_sitter_highlights.py`), the public-contract and integration lanes (including `test_standalone_master_pr_finalize.py`), and the architecture-fitness and stress-durability lanes; stress-durability selects the native stdio memory regression, provider-conformance selects only the opt-in live-host module `test_paseo_live_host_evidence.py`, and migration is empty. No module sits in two lanes, no lane repeats a module, and every named module exists on this tree. The `unit-regression` lane also declares `test_fv3_r01_assumption_materialization.py`, `test_fv3_r01_assumptions_and_handoff.py`, and `test_fv3_r01_task_doc_handoff.py` (source declarations, not execution). The `unit-regression` lane also declares `test_curation_pipeline_backends.py`, `test_curation_pipeline_core.py`, `test_curation_pipeline_settings.py`, `test_l2_it2_writer_shorthand.py`, `test_l2_it3_authoring_fixes.py`, `test_paseo_role_messages_wait.py`, `test_retried_held_store_callers.py`, `test_retried_held_store_migration.py`, and `test_retried_held_store_remediation.py` (source declarations, not execution), and the `integration` lane declares `test_checkpoint_base_cutoff_integration.py`, `test_curator_pipeline_r100_edge_integration.py`, `test_curator_pipeline_r100_integration.py`, `test_l2_it2_coherence.py`, `test_closed_held_store.py`, and `test_role_launch_terminal_publication.py` (source declarations, not execution).
 
 The integration lane selects the crossing dependent writer test once. It checks that the mounted dry plan uses the settled code tree and that the branch name resolves to its commit.
 
@@ -300,7 +300,9 @@ Membership selects evidence without proving invocation.
 
 
 
+
 - The current lane catalog declares test populations; no invocation or pass is implied. [926]
+
 
 
 
@@ -316,7 +318,9 @@ Membership selects evidence without proving invocation.
 
 
 
+
 - The seven lane identities remain declared; this is membership, not execution. [928]
+
 
 
 
@@ -332,7 +336,9 @@ Membership selects evidence without proving invocation.
 
 
 
+
 - The parsed catalog declares each module path once across the seven lanes (including `test_cli_curate.py` and the fifteen `test_curation_pipeline_*.py` modules (`unit-regression` plus `test_curation_pipeline_rails.py` in `architecture-fitness`), adding `test_curation_pipeline_review_repair.py` and `test_curation_pipeline_scoped_repair.py`). [938]
+
 
 
 

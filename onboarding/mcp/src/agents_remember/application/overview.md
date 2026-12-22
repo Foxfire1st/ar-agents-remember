@@ -859,7 +859,9 @@ The frame store accepts WebM and MP4 through the usual asset admission and publi
 
 - `InProcessARBridge` and `run_curation_pipeline` execute Stages 0–3 in-process over canonical AR routes with isolated transactions, attempting backend close and flushing `llm_calls.jsonl` and `run_provenance.json` (`profileFingerprint`, `contractSha256`, `bridgeStats`, and conditional `hostSeat` telemetry) in `_finalize_run` after protected stage execution while recording close/flush errors on failure. [551]
 
+
 - `stage1/renderer.py`, `apply.py`, `draft.py`, `stage2/{dtos,closure}.py`, `repair/scoped_repair.py`, `batching.py`, and `stage3/mqc.py` delegate parsing/validation to AR's canonical rules and enforce typed `CardDecision` rendering, opaque handle allocation, dual-bound coarse batching with shared recursive halving, quote grounding, multi-round flip blocking, canonical `stands_on_patch` sanitization, isolated-transaction MQC repair, and prose-invariant `RepairDirective` scoped repair. [552]
+
 
 
 - `HostSeatBackend` enforces `HostPort`-only access, verified `serverExclusion`, idle `prompt=None` launch in one fixed owner-checked `0o700` reusable folder (`ensure_scratch_root`), bounded `read_turn` slices via `await_turn` (`later_turn` classification), `reuse_session=True` prefix dedup and proactive pre-turn rotation, exclusive `0o600` per-seat prompt files with `>24h` stale sweep (leaving recent orphans), and best-effort per-seat prompt unlink (warning on `OSError`) plus seat archival (recording owed debt on failure) on exit. [553]

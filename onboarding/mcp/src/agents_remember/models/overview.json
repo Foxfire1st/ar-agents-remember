@@ -2330,12 +2330,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+            "blob": "c5f874d81a27efeaddfdfadf5736395b4018097a",
             "content": "sha256:a563a91d6da2485e53c35c99e6c30e8d79574f580a2b9bd8dcf40efdf18a07ed",
             "locator": {
-              "end": 188,
+              "end": 192,
               "kind": "line_range",
-              "start": 169
+              "start": 173
             },
             "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
           },
@@ -2972,12 +2972,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+            "blob": "c5f874d81a27efeaddfdfadf5736395b4018097a",
             "content": "sha256:8519d657496c95ffbf3f69c61a5c305082c63a50b04c9a2dd5b1b2a08156be8c",
             "locator": {
-              "end": 166,
+              "end": 170,
               "kind": "line_range",
-              "start": 142
+              "start": 146
             },
             "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
           },
@@ -4921,12 +4921,12 @@
         },
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+            "blob": "c5f874d81a27efeaddfdfadf5736395b4018097a",
             "content": "sha256:3d6cbb0ec886a65ac38a284a1b9c229e15e9b17590faea2b272b788c27fd80a1",
             "locator": {
-              "end": 159,
+              "end": 163,
               "kind": "line_range",
-              "start": 142
+              "start": 146
             },
             "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
           },

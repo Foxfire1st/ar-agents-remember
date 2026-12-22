@@ -177,6 +177,7 @@ Source: mcp/src/agents_remember/models/task_doc.py
 
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [8]
 
+
 - The application entry point builds the optional `masterSync` payload for real and dry-run leaf writes. [4]
 
 - The response model declares optional retirement record, state, readiness, preview and archive-result fields for `retire_master`. [6]

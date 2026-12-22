@@ -1,0 +1,125 @@
+{
+  "path": "mcp/tests/test_fv3_r01_task_doc_handoff.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "ede13fa0fbc694f75e110626285de4fc674424e9",
+        "content": "sha256:f7b3e11ab5afcc836cfc33a698f78997872319c5a63c231eabe0690e761a95fa",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_mcp_task_doc_write_time_guard_and_canonical_intake"
+        }
+      },
+      "facet": "Proves MCP task_doc and TaskDocReviewInput reject host, scratch, and secret refs immediately at write time while staying within role schema budgets.",
+      "id": "PRF-0D8D54",
+      "invariant": "INV-N9A19X",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1b",
+        "leaf": "261222-FV3-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ede13fa0fbc694f75e110626285de4fc674424e9",
+        "content": "sha256:25a146777ae156939dc35daeb31705dfabbc470e410b8ba61a2d892d7c5c8968",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stage2_allows_assumption_record_kind_in_dtos_and_repair_prompts"
+        }
+      },
+      "facet": "Proves STAGE2_ALLOWED_RECORD_KINDS admits assumption in _check_patch_rec and build_stage3_repair_prompt includes ASM-id and assumption guidance.",
+      "id": "PRF-BG53NX",
+      "invariant": "INV-H5V43V",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.4",
+        "leaf": "261222-FV3-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ede13fa0fbc694f75e110626285de4fc674424e9",
+        "content": "sha256:f7b3e11ab5afcc836cfc33a698f78997872319c5a63c231eabe0690e761a95fa",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_mcp_task_doc_write_time_guard_and_canonical_intake"
+        }
+      },
+      "facet": "Proves 3-state gap classification, code-only ReviewRound enforcement, and canonical CodePassEvidence assumption intake independent of producer_list_checked.",
+      "id": "PRF-SKB32T",
+      "invariant": "INV-A2P54N",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.3",
+        "leaf": "261222-FV3-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ede13fa0fbc694f75e110626285de4fc674424e9",
+        "content": "sha256:8da2ac9d8d939218f8bc4aa2437ac04c65413d6aa0ee4b92653eb14f9eafb1bb",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_task_doc_field_effects_gate_memo_and_route_digest_isolation"
+        }
+      },
+      "facet": "Proves EVIDENCE classification, GateMemoKey invalidation on assumption edits, and byte-identical RouteReviewRecord.recordDigest isolation.",
+      "id": "PRF-XFACK4",
+      "invariant": "INV-A2P54N",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.3",
+        "leaf": "261222-FV3-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Tests `EVIDENCE` classification, `GateMemoKey` invalidation, and `RouteReviewRecord.recordDigest` isolation for assumption fields.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ede13fa0fbc694f75e110626285de4fc674424e9",
+            "content": "sha256:8da2ac9d8d939218f8bc4aa2437ac04c65413d6aa0ee4b92653eb14f9eafb1bb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_task_doc_field_effects_gate_memo_and_route_digest_isolation"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Tests MCP write-time durable-ref refusal, code-only review enforcement, and canonical `CodePassEvidence` intake.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ede13fa0fbc694f75e110626285de4fc674424e9",
+            "content": "sha256:f7b3e11ab5afcc836cfc33a698f78997872319c5a63c231eabe0690e761a95fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_mcp_task_doc_write_time_guard_and_canonical_intake"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Tests Stage 2 `\"assumption\"` record-kind admission in `stage2/dtos.py` and Stage 3 repair prompt guidance in `prompts.py`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ede13fa0fbc694f75e110626285de4fc674424e9",
+            "content": "sha256:25a146777ae156939dc35daeb31705dfabbc470e410b8ba61a2d892d7c5c8968",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_stage2_allows_assumption_record_kind_in_dtos_and_repair_prompts"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,312 @@
+{
+  "path": "mcp/src/agents_remember/models/knowledge_files/assumptions.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+        "content": "sha256:34f422d99f12770b187ee353686af8c65f71f80a77e0279596f8e7a6204be1db",
+        "locator": {
+          "kind": "symbol",
+          "name": "AssumptionAssessment"
+        }
+      },
+      "id": "RLZ-2CAWAD",
+      "invariant": "INV-64SF86",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1a",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Defines the typed append-only assessment entry binding Reviewer, Curator, or Developer stance to an exact assessedAssertionDigest and optional round.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+        "content": "sha256:0b24f0a812b7f7b3e5817ae08fc66efc36706a69f312a9d6206b419c61c860bc",
+        "locator": {
+          "kind": "symbol",
+          "name": "AssumptionAttribution"
+        }
+      },
+      "id": "RLZ-420R6X",
+      "invariant": "INV-64SF86",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1a",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Defines the typed append-only attribution entry recording role, task, summary, canonical assertionDigest, and optional durable ref.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+        "content": "sha256:bd9fe727d5fd8a65ae4dbd981407c686f3af782869a41e5db3b95b9834388f57",
+        "locator": {
+          "kind": "symbol",
+          "name": "assumption_account_state"
+        }
+      },
+      "id": "RLZ-5F8X2Y",
+      "invariant": "INV-A2P54N",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.3",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Classifies None as absent, empty entries as none-declared, and non-empty entries as present without conflating missing accounts with empty declarations.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+        "content": "sha256:2d9c1b94474a8ecc69d20f38f53f59456e672f725750605d86c3aecf9ea01363",
+        "locator": {
+          "kind": "symbol",
+          "name": "validate_durable_ref"
+        }
+      },
+      "id": "RLZ-9TG6W8",
+      "invariant": "INV-N9A19X",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1b",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Owns the single shared refusal check rejecting host paths, Windows drives, file URLs, scratch roots, and secret or credential filenames.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+        "content": "sha256:fceca1e7a22813f260019fc733b4a4c3f8c5191a0bb8f52374e00d2305e03768",
+        "locator": {
+          "kind": "symbol",
+          "name": "current_assessment_for"
+        }
+      },
+      "id": "RLZ-9TTFSH",
+      "invariant": "INV-64SF86",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1a",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Resolves the latest assessment matching an exact assertion digest and returns None when the assertion changed after an earlier acceptance.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+        "content": "sha256:dc143c4974a17c79dc2da59d31ccb70e5370cde94b87467cd2e09d730d7d5b9c",
+        "locator": {
+          "kind": "symbol",
+          "name": "assertion_targets_from_links"
+        }
+      },
+      "id": "RLZ-GG3K8X",
+      "invariant": "INV-64SF86",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1a",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Extracts canonical target strings from a stored AssumptionRecord's links so digest computation matches stored records consistently.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+        "content": "sha256:4329b9eee7a4715c6ccf8fc2248c85af3b6256945bcd51f8f0a126f9a84b97f1",
+        "locator": {
+          "kind": "symbol",
+          "name": "ProducerAssumptionAccount"
+        }
+      },
+      "id": "RLZ-HRDTNV",
+      "invariant": "INV-A2P54N",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.3",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Defines the single shared producer assumption account model carried by both TaskDocument and code ReviewRound.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+        "content": "sha256:63e5c57ad8d467c6a49b93796593ed72888a32d2942b22a88c820fbb2cfac0a6",
+        "locator": {
+          "kind": "symbol",
+          "name": "compute_assertion_digest"
+        }
+      },
+      "id": "RLZ-KJZBGM",
+      "invariant": "INV-64SF86",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1a",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Computes the deterministic canonical SHA-256 digest over proposition, basis, and targets that distinguishes original assertions from later edits.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+        "content": "sha256:cf2065f7f06d9087747c618ce289ad158c8ab966f9426d05d33066f020a755c2",
+        "locator": {
+          "kind": "symbol",
+          "name": "DurableRef"
+        }
+      },
+      "id": "RLZ-S5PWXT",
+      "invariant": "INV-N9A19X",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1b",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Applies validate_durable_ref on every constructed reference shared by stored AssumptionRecord entries and producer handoff accounts.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`validate_durable_ref` and `DurableRef` enforce the single shared refusal guard against host, scratch/ephemeral, and secret/credential paths.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+            "content": "sha256:2d9c1b94474a8ecc69d20f38f53f59456e672f725750605d86c3aecf9ea01363",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_durable_ref"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+            "content": "sha256:cf2065f7f06d9087747c618ce289ad158c8ab966f9426d05d33066f020a755c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "DurableRef"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`compute_assertion_digest`, `assertion_targets_from_links`, and `current_assessment_for` bind assessments to exact canonical assertion digests so revised assertions never inherit prior acceptance.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+            "content": "sha256:63e5c57ad8d467c6a49b93796593ed72888a32d2942b22a88c820fbb2cfac0a6",
+            "locator": {
+              "kind": "symbol",
+              "name": "compute_assertion_digest"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+            "content": "sha256:dc143c4974a17c79dc2da59d31ccb70e5370cde94b87467cd2e09d730d7d5b9c",
+            "locator": {
+              "kind": "symbol",
+              "name": "assertion_targets_from_links"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+            "content": "sha256:fceca1e7a22813f260019fc733b4a4c3f8c5191a0bb8f52374e00d2305e03768",
+            "locator": {
+              "kind": "symbol",
+              "name": "current_assessment_for"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+            "content": "sha256:dbfd1550d6d79407eeaf82cb6bfb7b361396a01520fee5ace0f3eee9f5307896",
+            "locator": {
+              "end": 294,
+              "kind": "line_range",
+              "start": 281
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`AssumptionAttribution` and `AssumptionAssessment` define the typed append-only provenance models while rejecting explicit nulls inside nested `ref`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+            "content": "sha256:0b24f0a812b7f7b3e5817ae08fc66efc36706a69f312a9d6206b419c61c860bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "AssumptionAttribution"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+            "content": "sha256:34f422d99f12770b187ee353686af8c65f71f80a77e0279596f8e7a6204be1db",
+            "locator": {
+              "kind": "symbol",
+              "name": "AssumptionAssessment"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`ProducerAssumptionEntry`, `ProducerAssumptionAccount`, and `assumption_account_state` define typed producer assumption handoff with exact 3-state gap semantics (`absent`, `none-declared`, `present`).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+            "content": "sha256:8d798e1fd7dfca2353a8846efebb38e54413e80fade37c0ff24567c5b7578ed8",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProducerAssumptionEntry"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+            "content": "sha256:4329b9eee7a4715c6ccf8fc2248c85af3b6256945bcd51f8f0a126f9a84b97f1",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProducerAssumptionAccount"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+            "content": "sha256:bd9fe727d5fd8a65ae4dbd981407c686f3af782869a41e5db3b95b9834388f57",
+            "locator": {
+              "kind": "symbol",
+              "name": "assumption_account_state"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

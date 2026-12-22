@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
-    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
+    "codeTree": "8d7654123792463abd0ce5e3e4371dad9684d32a",
+    "commit": "cb050de4f1cc26c82502f1c07e7289fc981c5fb6",
     "role": "curator",
-    "statement": "Verified docs/workflows.md remains accurate because task_doc_tools.py preserved workflow operations while delegating review binding to task_doc_route_review.py.",
-    "task": "261112-BUG-L107",
+    "statement": "Adding optional TaskDocument.workerAssumptions preserves all workflow procedures documented in docs/workflows.md.",
+    "task": "261222-FV3-L1",
     "uncommitted": true
   },
   "document": "docs/workflows.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 27,
+  "revision": 28,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/application/task_docs/task_doc_tools.py"
     },
     {
-      "blob": "2d6a03291a0180acbf5af12f07a9f509d0238911",
+      "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
       "kind": "file",
       "path": "mcp/src/agents_remember/tasks/document.py"
     },
@@ -194,14 +194,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T04:44:38+01:00",
+    "at": "2026-12-22T16:49:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
+    "leaf": "261222-FV3-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8001-261222000001",
+    "task": "261222-FV3"
   }
 }

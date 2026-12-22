@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Proved by unit tests in test_fv3_r01_assumptions_and_handoff.py and prevents subsequent knowledge writes from silently erasing prior Worker or Reviewer assumption provenance."
+  },
+  "applicability": "Every records[] update targeting kind='assumption' processed by application/knowledge_writer/record_keep.py.",
+  "conditions": [
+    "Prior attributions and assessments must remain intact verbatim as a prefix; deleting, mutating, or reordering any stored entry refuses the write atomically before file mutation.",
+    "Exact duplicate attribution or assessment entries on retried writes deduplicate idempotently without duplicating stored history."
+  ],
+  "exclusions": [
+    "Non-assumption record kinds, which do not carry append-only attributions or assessments."
+  ],
+  "id": "INV-61S4SA",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r01_assumptions_and_handoff.py::test_record_keep_append_only_dedup_and_atomic_refusal"
+      ],
+      "path": "261222-FV3-L1-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R01@v1 §2.1c",
+    "leaf": "261222-FV3-L1",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Updating an AssumptionRecord enforces append-only preservation of prior attributions and assessments with exact-entry idempotent retry deduplication and zero partial mutations on refusal.",
+  "supersedes": [],
+  "title": "AssumptionRecord updates enforce append-only history and retry dedup",
+  "writer": {
+    "at": "2026-12-22T16:49:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8001-261222000001",
+    "task": "261222-FV3"
+  }
+}

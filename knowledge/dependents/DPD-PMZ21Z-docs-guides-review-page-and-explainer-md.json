@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "318e5bd940b12222077444777a8bf2a4f0274de8",
-    "commit": "d87e39104c26b153c496527e3d9a7d76076b3572",
+    "codeTree": "8d7654123792463abd0ce5e3e4371dad9684d32a",
+    "commit": "cb050de4f1cc26c82502f1c07e7289fc981c5fb6",
     "role": "curator",
-    "statement": "Verified docs/guides/review-page-and-explainer.md remains accurate after cli/role_launch_routes.py and cli/paseo_catalog.py updated internal cli/pipeline/ imports without changing review-page or explainer behavior.",
-    "task": "261112-BUG-L110",
+    "statement": "Additive optional TaskDocument.workerAssumptions and backward-compatible AssumptionRecord attributions/assessments preserve all review-page and explainer behaviors in docs/guides/review-page-and-explainer.md.",
+    "task": "261222-FV3-L1",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 39,
+  "revision": 40,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -126,7 +126,7 @@
       "path": "mcp/src/agents_remember/mcp/tools/explainer_control.py"
     },
     {
-      "blob": "2d6a03291a0180acbf5af12f07a9f509d0238911",
+      "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
       "kind": "file",
       "path": "mcp/src/agents_remember/tasks/document.py"
     },
@@ -211,7 +211,7 @@
       "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
     },
     {
-      "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+      "blob": "c5f874d81a27efeaddfdfadf5736395b4018097a",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
     },
@@ -350,14 +350,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-21T02:19:48+01:00",
+    "at": "2026-12-22T16:49:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L110",
+    "leaf": "261222-FV3-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122101-0001-4000-8000-261112000110",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8001-261222000001",
+    "task": "261222-FV3"
   }
 }

@@ -1477,7 +1477,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
             "content": "sha256:96bc0c55d923fccac492c445b50588764bef6161f5e9ff78f1cf723a3c302e62",
             "locator": {
               "kind": "symbol",
@@ -1489,7 +1489,7 @@
         },
         {
           "anchor": {
-            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
             "content": "sha256:ce1a7e9d1de20f3e03a8e38b4cfc3e085db082b5646c9b81f638d73e52c12186",
             "locator": {
               "kind": "symbol",
@@ -2131,12 +2131,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
             "content": "sha256:467324e8ddf314c3ef5335b7e8c42cde7859dfd0092001b1d5267f981430ac12",
             "locator": {
-              "end": 337,
+              "end": 348,
               "kind": "line_range",
-              "start": 330
+              "start": 341
             },
             "path": "mcp/src/agents_remember/worktrees/review_history.py"
           },
@@ -3220,7 +3220,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
             "content": "sha256:83134ee5dc47b605c8a1ca03b4b36d2212655972487faec7b23598b73d442c88",
             "locator": {
               "kind": "symbol",

@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-        "content": "sha256:39be1e02513a865f55f0fd02e20cb92bcc0d7521ca04f5850f77ae6952bf89fa",
+        "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+        "content": "sha256:fa4042901ecb87fe6b69b1e3fcec4900660cb6473ccd1208aad1c7218f5afb48",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_code_pass_evidence"
+        }
+      },
+      "id": "RLZ-41XZ50",
+      "invariant": "INV-A2P54N",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.3",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Reads canonical workerAssumptions and code ReviewRound.assumptions into CodePassEvidence independently of producer_list_checked.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+        "content": "sha256:5fd0af894b97e5fa85ea37c685cec4599604f5660251c2133fa29678fa9e7e4c",
         "locator": {
           "kind": "symbol",
           "name": "open_held_pipeline_seat"
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-        "content": "sha256:17937ae739bfc6342f2fb6b0d561bef55e8e9ed1fe5d83849ced981bc4c49931",
+        "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+        "content": "sha256:fa4042901ecb87fe6b69b1e3fcec4900660cb6473ccd1208aad1c7218f5afb48",
         "locator": {
           "kind": "symbol",
           "name": "verify_code_pass_evidence"
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-        "content": "sha256:39be1e02513a865f55f0fd02e20cb92bcc0d7521ca04f5850f77ae6952bf89fa",
+        "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+        "content": "sha256:5fd0af894b97e5fa85ea37c685cec4599604f5660251c2133fa29678fa9e7e4c",
         "locator": {
           "kind": "symbol",
           "name": "open_held_pipeline_seat"
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-        "content": "sha256:caa2392e332ebee3f110a82f1ae5090e1e824662d059973d3124f1d7b2868a89",
+        "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+        "content": "sha256:ac5e2527b7bb418d034aba5674e05ac2f7b0cbe544cd8d23adf82c334ba46077",
         "locator": {
           "kind": "symbol",
           "name": "validate_canonical_code_pass_state"
@@ -76,14 +94,15 @@
   ],
   "references": {
     "1": {
-      "note": "`validate_canonical_code_pass_state` enforces the zero-regex canonical `reviewState` code-PASS predicate (verdict, `producerChecksConfirmed`, closure, and `routeReview` when present).\n\nAnchor: `validate_canonical_code_pass_state`",
+      "note": "`validate_canonical_code_pass_state` enforces the zero-regex canonical `reviewState` code-PASS predicate (verdict, `producerChecksConfirmed`, optional assumption account validation, closure, and `routeReview` when present).",
       "targets": [
         {
           "anchor": {
-            "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-            "content": "sha256:f707c036ead56ddc0af5342379773ff57dab3f1ac5b1b56bee077ca9e7117302",
+            "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+            "content": "sha256:ac5e2527b7bb418d034aba5674e05ac2f7b0cbe544cd8d23adf82c334ba46077",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "validate_canonical_code_pass_state"
             }
           },
           "kind": "code"
@@ -91,14 +110,15 @@
       ]
     },
     "2": {
-      "note": "`verify_code_pass_evidence` and `determine_direct_start_intake` compare live `candidateIdentity` against canonical `reviewState` or admit explicit direct-start standalone-dashboard mode without Markdown scraping.\n\nAnchor: `verify_code_pass_evidence`",
+      "note": "`verify_code_pass_evidence` and `determine_direct_start_intake` compare live `candidateIdentity`, read canonical `workerAssumptions` and `ReviewRound.assumptions` into `CodePassEvidence` with 3-state gap visibility, or admit explicit direct-start standalone-dashboard mode without Markdown scraping.",
       "targets": [
         {
           "anchor": {
-            "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-            "content": "sha256:f707c036ead56ddc0af5342379773ff57dab3f1ac5b1b56bee077ca9e7117302",
+            "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+            "content": "sha256:fa4042901ecb87fe6b69b1e3fcec4900660cb6473ccd1208aad1c7218f5afb48",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "verify_code_pass_evidence"
             }
           },
           "kind": "code"
@@ -106,14 +126,15 @@
       ]
     },
     "3": {
-      "note": "`open_held_pipeline_seat` validates checked Reviewer evidence on held wakes, attaches the foreground observer, and spawns the detached worker via `spawn_pipeline_worker`.\n\nAnchor: `open_held_pipeline_seat`",
+      "note": "`open_held_pipeline_seat` validates checked Reviewer evidence on held wakes, attaches the foreground observer, and spawns the detached worker via `spawn_pipeline_worker`.",
       "targets": [
         {
           "anchor": {
-            "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-            "content": "sha256:f707c036ead56ddc0af5342379773ff57dab3f1ac5b1b56bee077ca9e7117302",
+            "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+            "content": "sha256:5fd0af894b97e5fa85ea37c685cec4599604f5660251c2133fa29678fa9e7e4c",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "open_held_pipeline_seat"
             }
           },
           "kind": "code"

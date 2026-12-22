@@ -1,0 +1,169 @@
+{
+  "path": "mcp/tests/test_fv3_r01_assumptions_and_handoff.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "9e15af7e9538c1f30a2460be7b0d6bb747415a18",
+        "content": "sha256:a4b65cfba5ffaad8bd57336c8d302c484a58f802af6ebe4f90ab817ef0729ad4",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_sqlite_index_fts_and_code_link_currentness_for_assumptions"
+        }
+      },
+      "facet": "Proves RECORD_MODEL_REVISION=2 rebuilds indexes with live ASM-* FTS entries, excludes retired ASM-* records, projects full assumption fields in view='records', scopes file/folder search, and checks code-link currentness.",
+      "id": "PRF-47W4K3",
+      "invariant": "INV-XNMKM3",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.2",
+        "leaf": "261222-FV3-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9e15af7e9538c1f30a2460be7b0d6bb747415a18",
+        "content": "sha256:34f1c566925f9a2e54f53f590ff00ff4843aa78b901f4d541432bb7cb719848e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_durable_ref_accepts_durable_paths_and_assumption_record_preserves_legacy_bytes"
+        }
+      },
+      "facet": "Proves legacy AssumptionRecord JSON without attributions or assessments serializes byte-identically while durable refs round-trip.",
+      "id": "PRF-5WX836",
+      "invariant": "INV-64SF86",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1a",
+        "leaf": "261222-FV3-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9e15af7e9538c1f30a2460be7b0d6bb747415a18",
+        "content": "sha256:60c7cb2202066c1d139b90c486f813612adfeff60a33390b684014c2fd1b66e1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_durable_ref_guard_rejects_host_scratch_and_secret_paths"
+        }
+      },
+      "facet": "Proves validate_durable_ref and DurableRef reject host absolute paths, Windows drives, file URLs, scratch paths, and credential/secret paths.",
+      "id": "PRF-CCHHY0",
+      "invariant": "INV-N9A19X",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1b",
+        "leaf": "261222-FV3-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9e15af7e9538c1f30a2460be7b0d6bb747415a18",
+        "content": "sha256:a516d7ab989e0ae616f37b2a116fe4aeda2471312a860ac03a32bfd3986b4a41",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_worker_revision_changes_assertion_digest_and_never_inherits_prior_acceptance"
+        }
+      },
+      "facet": "Proves editing proposition, basis, or targets changes assertionDigest so current_assessment_for returns None instead of inheriting an earlier Reviewer acceptance.",
+      "id": "PRF-MGGZDR",
+      "invariant": "INV-64SF86",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1a",
+        "leaf": "261222-FV3-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9e15af7e9538c1f30a2460be7b0d6bb747415a18",
+        "content": "sha256:ac5af05206dba19427124a71e0df1cb978fe3a3b32b642ab7609a802b5b236ac",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_record_keep_append_only_dedup_and_atomic_refusal"
+        }
+      },
+      "facet": "Proves assemble_record_document preserves prior attributions and assessments append-only, deduplicates exact retries, and leaves zero file mutations on refused erasure or reordering.",
+      "id": "PRF-MT6Q29",
+      "invariant": "INV-61S4SA",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1c",
+        "leaf": "261222-FV3-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Tests durable-ref refusal of host/scratch/secret paths and legacy `AssumptionRecord` byte preservation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9e15af7e9538c1f30a2460be7b0d6bb747415a18",
+            "content": "sha256:60c7cb2202066c1d139b90c486f813612adfeff60a33390b684014c2fd1b66e1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_durable_ref_guard_rejects_host_scratch_and_secret_paths"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9e15af7e9538c1f30a2460be7b0d6bb747415a18",
+            "content": "sha256:34f1c566925f9a2e54f53f590ff00ff4843aa78b901f4d541432bb7cb719848e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_durable_ref_accepts_durable_paths_and_assumption_record_preserves_legacy_bytes"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Tests assertion-digest sensitivity so Worker revisions never inherit earlier Reviewer acceptance.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9e15af7e9538c1f30a2460be7b0d6bb747415a18",
+            "content": "sha256:a516d7ab989e0ae616f37b2a116fe4aeda2471312a860ac03a32bfd3986b4a41",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_worker_revision_changes_assertion_digest_and_never_inherits_prior_acceptance"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Tests append-only preservation, idempotent retry deduplication, and atomic refusal in `record_keep.py`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9e15af7e9538c1f30a2460be7b0d6bb747415a18",
+            "content": "sha256:ac5af05206dba19427124a71e0df1cb978fe3a3b32b642ab7609a802b5b236ac",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_record_keep_append_only_dedup_and_atomic_refusal"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Tests `RECORD_MODEL_REVISION=2`, live `ASM-*` FTS indexing, retired exclusion, records batch projection, and code-link currentness.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9e15af7e9538c1f30a2460be7b0d6bb747415a18",
+            "content": "sha256:a4b65cfba5ffaad8bd57336c8d302c484a58f802af6ebe4f90ab817ef0729ad4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_sqlite_index_fts_and_code_link_currentness_for_assumptions"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

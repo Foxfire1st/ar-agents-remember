@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans models/knowledge_files/assumptions.py and models/knowledge_files/records.py and is proved by three tests preventing silent inheritance of prior Reviewer acceptance after a Worker revision."
+  },
+  "applicability": "Every AssumptionRecord (ar-assumption/v1) serialized, validated, or queried for current assessment across models/knowledge_files/{assumptions,records}.py.",
+  "conditions": [
+    "attributions and assessments default to empty tuples and are omitted on serialization when empty so legacy records stay byte-identical.",
+    "compute_assertion_digest hashes canonical trimmed proposition, basis, and sorted targets (extracted via assertion_targets_from_links for stored records), and current_assessment_for matches assessedAssertionDigest verbatim."
+  ],
+  "exclusions": [
+    "Optional attribution actor labels, which are display-only and never act as authority gates."
+  ],
+  "id": "INV-64SF86",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r01_assumptions_and_handoff.py::test_durable_ref_accepts_durable_paths_and_assumption_record_preserves_legacy_bytes, mcp/tests/test_fv3_r01_assumptions_and_handoff.py::test_worker_revision_changes_assertion_digest_and_never_inherits_prior_acceptance, and mcp/tests/test_fv3_r01_assumption_materialization.py::test_assessment_without_digest_never_inherits_revised_worker_or_mismatches_stored_base"
+      ],
+      "path": "261222-FV3-L1-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R01@v1 §2.1a",
+    "leaf": "261222-FV3-L1",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "AssumptionRecord carries backward-compatible append-only attributions and digest-bound assessments so a revised assertion never inherits an earlier Reviewer acceptance.",
+  "supersedes": [],
+  "title": "AssumptionRecord carries append-only attributions and digest-bound assessments",
+  "writer": {
+    "at": "2026-12-22T16:49:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8001-261222000001",
+    "task": "261222-FV3"
+  }
+}

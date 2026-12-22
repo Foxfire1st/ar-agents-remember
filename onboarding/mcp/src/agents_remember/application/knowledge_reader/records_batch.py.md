@@ -14,6 +14,7 @@ Implements `knowledge_read(view="records")` for batch full-text lookup of up to 
 - Preserves requested ID order while collecting absent IDs in `missing`; hydrates `states_at` currentness for found invariants and `index.standings` for all found records.
 - `_format_invariant` returns verbatim `statement` (never trimmed), `applicability`, `conditions`, `exclusions`, `realizedIn`, `proofs`, and `families`; whenever `anchors["stale"] > 0`, includes `staleAnchors` with exact `count` and up to `STALE_ANCHOR_INLINE_CAP = 10` inline entries (`id`, `kind`, `path`, `state`, optional `reason`).
 - `_entry_paths` groups realizations and proofs by normalized path and emits every recorded symbol verbatim as `<path>::<sym1>, <sym2>` with no symbol collapse or cap.
+- `_kind_fields` dispatches `record.kind == "assumption"` to `_assumption_fields`, projecting `proposition`, `basis`, optional `status`, and non-empty `links`, `attributions`, and `assessments` in full.
 - Paginates via `fit_slice_in_budget` using `DEFAULT_RECORDS_BUDGET_TOKENS = 4650` and `MAX_RECORDS_PER_PAGE = 20`.
 
 ## Relationships
@@ -26,3 +27,5 @@ Implements `knowledge_read(view="records")` for batch full-text lookup of up to 
 - `records_view` enforces 25-ID cap, 20-record page cap, 4,650-token budget, and cursor validation. [1]
 - `_format_invariant` returns verbatim statements, conditions, exclusions, and inline `staleAnchors` whenever `stale > 0`. [2]
 - `_entry_paths` preserves every realization and proof symbol locator verbatim per path without collapsing or capping symbols. [3]
+
+- `_kind_fields` and `_assumption_fields` project full `AssumptionRecord` `proposition`, `basis`, optional `status`, `links`, `attributions`, and `assessments` for `knowledge_read(view="records")`. [4]

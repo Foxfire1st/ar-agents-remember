@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "760c8e7aff305d678fa626f31129d0e2bdbc2bce",
+        "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
         "content": "sha256:ac932f3f4d8b1a618c07ab40577741e84117d0c8bebb1f7817ba7bbd68c404ef",
         "locator": {
           "kind": "symbol",
@@ -18,6 +18,24 @@
       },
       "rationale": "Fetches up to 25 requested recordIds verbatim without statement trimming at up to 20 records per page inside the 5,000-token bound, naming bounded staleAnchors inline whenever stale > 0.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
+        "content": "sha256:8784074639bfb1b1d6c75c4e013b866658d70acac40c61ef9c63add52cd31ec2",
+        "locator": {
+          "kind": "symbol",
+          "name": "_assumption_fields"
+        }
+      },
+      "id": "RLZ-CPEJVW",
+      "invariant": "INV-XNMKM3",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.2",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Projects assumption proposition, basis, attributions, and assessments in full for knowledge_read view='records'.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -26,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "760c8e7aff305d678fa626f31129d0e2bdbc2bce",
+            "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
             "content": "sha256:ac932f3f4d8b1a618c07ab40577741e84117d0c8bebb1f7817ba7bbd68c404ef",
             "locator": {
               "kind": "symbol",
@@ -42,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "760c8e7aff305d678fa626f31129d0e2bdbc2bce",
+            "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
             "content": "sha256:87c49e564737f8e729a512f6e88035f8c7c7df0208e27f017f7afe77b8c331f7",
             "locator": {
               "kind": "symbol",
@@ -58,11 +76,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "760c8e7aff305d678fa626f31129d0e2bdbc2bce",
+            "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
             "content": "sha256:a5d2600798c961171f6d39d9b23f15bd633b23af933ca041852186539d1bff01",
             "locator": {
               "kind": "symbol",
               "name": "_entry_paths"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`_kind_fields` and `_assumption_fields` project full `AssumptionRecord` `proposition`, `basis`, optional `status`, `links`, `attributions`, and `assessments` for `knowledge_read(view=\"records\")`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
+            "content": "sha256:8784074639bfb1b1d6c75c4e013b866658d70acac40c61ef9c63add52cd31ec2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assumption_fields"
             }
           },
           "kind": "code"

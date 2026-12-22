@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "81e843b355d8a5679bf5dc7468c487d298e30df6",
-        "content": "sha256:1fe06869d5487dec3cad3a25bb7bce344d7baf4f2c1d1aa8405efd74b1a00e04",
+        "blob": "135b9a893865928b30e53f3fae1b617550970c97",
+        "content": "sha256:5262770be0d333383587f7bb02c57bb7486bc6f6b20db43f0184d0e01e890880",
+        "locator": {
+          "kind": "symbol",
+          "name": "InProcessARBridge.materialize_assumptions"
+        }
+      },
+      "id": "RLZ-240J95",
+      "invariant": "INV-H5V43V",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.4",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Bridges deterministic assumption materialization into the pipeline scratch MemoryTransaction and records authorized write effects.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "135b9a893865928b30e53f3fae1b617550970c97",
+        "content": "sha256:6a373a41d8036304235a9f16ca1bc985af36f9f325cc18b10dadaf7f89996818",
         "locator": {
           "kind": "symbol",
           "name": "InProcessARBridge"
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "81e843b355d8a5679bf5dc7468c487d298e30df6",
+        "blob": "135b9a893865928b30e53f3fae1b617550970c97",
         "content": "sha256:10598587705fb9fec53f450100713ed22ff3b0e7f58d325e02e978ef451822aa",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "81e843b355d8a5679bf5dc7468c487d298e30df6",
+        "blob": "135b9a893865928b30e53f3fae1b617550970c97",
         "content": "sha256:f52718a4b5100db9b22df07030a30f9a57a60656dbd07603ed5c2bfe42d8b520",
         "locator": {
           "kind": "symbol",
@@ -58,23 +76,12 @@
   ],
   "references": {
     "1": {
-      "note": "`InProcessARBridge` delegates curation bundle, citation fix, structured reference authoring, reference note revision, route refresh, leaf write (with `StagingOpenQuestions` scratch buffering and `carriedHistorySubjects` effect authorization), memory quality, integrity check (`LeafCommit(frozen=closed_out_memory(contract))`), and coherence (with scratch-transaction isolation, live zero-LLM `publish_coherence_live`, and lowercase `'curator'` caller) directly in-process while tracking and merging `BridgeStats`.",
+      "note": "`InProcessARBridge` delegates curation bundle, citation fix, structured reference authoring, reference note revision, route refresh, leaf write (with `StagingOpenQuestions` scratch buffering and `carriedHistorySubjects` effect authorization), deterministic `materialize_assumptions`, memory quality, integrity check (`LeafCommit(frozen=closed_out_memory(contract))`), and coherence (with scratch-transaction isolation, live zero-LLM `publish_coherence_live`, and lowercase `'curator'` caller) directly in-process while tracking and merging `BridgeStats`.",
       "targets": [
         {
           "anchor": {
-            "blob": "81e843b355d8a5679bf5dc7468c487d298e30df6",
-            "content": "sha256:fd395dc75d59bbedaa5dd8dd6fddc3ed04d168eaefcc2cb9169db095e3121850",
-            "locator": {
-              "kind": "symbol",
-              "name": "BridgeStats"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "81e843b355d8a5679bf5dc7468c487d298e30df6",
-            "content": "sha256:1fe06869d5487dec3cad3a25bb7bce344d7baf4f2c1d1aa8405efd74b1a00e04",
+            "blob": "135b9a893865928b30e53f3fae1b617550970c97",
+            "content": "sha256:6a373a41d8036304235a9f16ca1bc985af36f9f325cc18b10dadaf7f89996818",
             "locator": {
               "kind": "symbol",
               "name": "InProcessARBridge"
@@ -89,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "81e843b355d8a5679bf5dc7468c487d298e30df6",
+            "blob": "135b9a893865928b30e53f3fae1b617550970c97",
             "content": "sha256:607eb711cd9fa1da9e3dfdc262296a2793c3e345d473b0ef83b784b8b100c711",
             "locator": {
               "kind": "symbol",
@@ -100,7 +107,7 @@
         },
         {
           "anchor": {
-            "blob": "81e843b355d8a5679bf5dc7468c487d298e30df6",
+            "blob": "135b9a893865928b30e53f3fae1b617550970c97",
             "content": "sha256:f1b4fe647e3a406f67cfdcc27b253280005d39dfbd66d7ab2765cb3f9bed521b",
             "locator": {
               "kind": "symbol",

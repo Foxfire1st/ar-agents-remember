@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "da4e34a2a23bc654020e068f36f373390423b376",
+        "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+        "content": "sha256:7913a4958197c551c45163b791c631b85ec98c4f9a3047b00a058db38d49bf8e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_assumption_fields"
+        }
+      },
+      "id": "RLZ-06X7R2",
+      "invariant": "INV-XNMKM3",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.2",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Extracts proposition, basis, and attribution and assessment summaries for live assumptions into ix_fts while returning None for retired records.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
         "content": "sha256:226a3e24fee37317c790c4088d0902fbe4ff8007fe7cd304e50f4397e6c849eb",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "da4e34a2a23bc654020e068f36f373390423b376",
+        "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
         "content": "sha256:ad726de2e38439390ad586190d1e1a29422b582f31f29fba0fe1c746c8d59ad8",
         "locator": {
           "kind": "symbol",
@@ -44,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "da4e34a2a23bc654020e068f36f373390423b376",
+            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
             "content": "sha256:e3a4b13fafae1a00354f07bdaed0c0f3f5fcae122cf49cc2f58fe051aeb221d8",
             "locator": {
               "kind": "symbol",
@@ -56,15 +74,27 @@
       ]
     },
     "2": {
-      "note": "`populate_fts` populates `ix_fts` in sorted `record_id` order while skipping retired invariants and closed weaknesses.",
+      "note": "`populate_fts` populates `ix_fts` in sorted `record_id` order while skipping retired invariants, retired assumptions, and closed weaknesses.",
       "targets": [
         {
           "anchor": {
-            "blob": "da4e34a2a23bc654020e068f36f373390423b376",
+            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
             "content": "sha256:ad726de2e38439390ad586190d1e1a29422b582f31f29fba0fe1c746c8d59ad8",
             "locator": {
               "kind": "symbol",
               "name": "populate_fts"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+            "content": "sha256:d2c9e0099d90be96c2b68de1007b57251f39f634c50bde21dd262d0f6995c8cf",
+            "locator": {
+              "end": 150,
+              "kind": "line_range",
+              "start": 100
             }
           },
           "kind": "code"
@@ -76,7 +106,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "da4e34a2a23bc654020e068f36f373390423b376",
+            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
             "content": "sha256:226a3e24fee37317c790c4088d0902fbe4ff8007fe7cd304e50f4397e6c849eb",
             "locator": {
               "kind": "symbol",
@@ -88,15 +118,42 @@
       ]
     },
     "4": {
-      "note": "`_excluded_from_live_fts` filters out retired invariants and closed weaknesses from the live FTS table.",
+      "note": "`_excluded_from_live_fts` filters out retired invariants, retired assumptions, and closed weaknesses from the live FTS table.",
       "targets": [
         {
           "anchor": {
-            "blob": "da4e34a2a23bc654020e068f36f373390423b376",
-            "content": "sha256:380d84eabb75d9ce29e35efad146bd9f5932c66bd3f791b9e4a31e9eeca0716e",
+            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+            "content": "sha256:b2c45b83a6a81575a7cbc74a3b76bbf342c05a9301f2475895e0225f88a99453",
             "locator": {
               "kind": "symbol",
               "name": "_excluded_from_live_fts"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`_assumption_fields` and `_KIND_EXTRACTORS` index live `AssumptionRecord` `proposition`, `basis`, and `attributions`/`assessments` summaries into `ix_fts`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+            "content": "sha256:7913a4958197c551c45163b791c631b85ec98c4f9a3047b00a058db38d49bf8e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assumption_fields"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+            "content": "sha256:6b41ca62178b217ea3903d3d37c9e0a6538e823f49ea960261317ae485d22285",
+            "locator": {
+              "kind": "symbol",
+              "name": "_KIND_EXTRACTORS"
             }
           },
           "kind": "code"

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
-    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
+    "codeTree": "8d7654123792463abd0ce5e3e4371dad9684d32a",
+    "commit": "cb050de4f1cc26c82502f1c07e7289fc981c5fb6",
     "role": "curator",
-    "statement": "Confirmed docs/design/python-pytest-bootstrap.md against A4 tree baa3a60a19cf: re-anchored its stress-durability selection link to test-evidence-lanes.toml:948-950 (test_mcp_memory_bounded_stdio.py) while the document's bootstrap and budget claims continue to hold unchanged.",
-    "task": "261112-BUG",
+    "statement": "Adding three FV3-R01 test modules to test-evidence-lanes.toml does not alter pytest bootstrap behavior documented in docs/design/python-pytest-bootstrap.md.",
+    "task": "261222-FV3-L1",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 74,
+  "revision": 75,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
+      "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,8 +103,8 @@
     },
     {
       "anchor": {
-        "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
-        "content": "sha256:cd1aadd0727e9055f7406e87eef73a6c7dd5a3457bbfc784c93a7ed4fc7eccc7",
+        "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
+        "content": "sha256:4bd2dea1daa5a03c31c40d41f799342bd4d9982a949db3d57379b4215a8c19e5",
         "locator": {
           "end": 950,
           "kind": "line_range",
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T05:42:56+01:00",
+    "at": "2026-12-22T16:49:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
+    "leaf": "261222-FV3-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8001-261222000001",
+    "task": "261222-FV3"
   }
 }

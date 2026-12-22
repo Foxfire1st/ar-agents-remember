@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "The six FV3-R01 invariants jointly guarantee end-to-end attributable assumption custody from typed MCP intake through deterministic materialization and append-only persistence into live FTS search, which no single layer guarantees alone."
+  },
+  "guarantee": "Worker and Reviewer reliance assumptions travel through typed 3-state EVIDENCE accounts on TaskDocument.workerAssumptions and code-only ReviewRound.assumptions (validated at write time by one shared durable-ref guard without altering RouteReviewRecord digests), materialize deterministically with zero LLM calls into append-only digest-bound ASM-* records across both multi-item and zero-invariant-worklist leaves so a revised assertion never inherits an earlier acceptance, and index live assumption text into derived SQLite ix_fts (RECORD_MODEL_REVISION=2) while strictly excluding retired assumptions.",
+  "id": "FAM-JGJEJY",
+  "members": [
+    "INV-64SF86",
+    "INV-N9A19X",
+    "INV-61S4SA",
+    "INV-XNMKM3",
+    "INV-A2P54N",
+    "INV-H5V43V"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261222-FV3-L1-curator-handoff.json"
+    },
+    "handoffEntry": "fam-fv3-assumptions",
+    "leaf": "261222-FV3-L1",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "routes": [
+    "mcp/src/agents_remember/application",
+    "mcp/src/agents_remember/cli/pipeline",
+    "mcp/src/agents_remember/mcp/registration",
+    "mcp/src/agents_remember/memory/knowledge_index",
+    "mcp/src/agents_remember/models/knowledge_files",
+    "mcp/src/agents_remember/tasks",
+    "mcp/src/agents_remember/worktrees"
+  ],
+  "schema": "ar-family/v1",
+  "title": "Attributable assumptions and typed producer handoff",
+  "writer": {
+    "at": "2026-12-22T16:49:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8001-261222000001",
+    "task": "261222-FV3"
+  }
+}

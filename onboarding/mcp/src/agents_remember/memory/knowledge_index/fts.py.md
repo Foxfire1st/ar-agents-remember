@@ -11,7 +11,7 @@ Deterministic SQLite FTS5 indexing and query module (`ix_fts`) embedded inside t
 ## Code Commentary
 
 - `DEFAULT_SEARCH_KINDS` defaults to `("invariant", "family", "weakness")`; `ALLOWED_SEARCH_KINDS` covers the 12 live record kinds and excludes `history/`.
-- `populate_fts` iterates `sorted(parsed.records)` for byte-reproducible builds, skips retired invariants and closed weaknesses via `_excluded_from_live_fts`, extracts four text columns per record kind, and inserts rows into `ix_fts`.
+- `populate_fts` iterates `sorted(parsed.records)` for byte-reproducible builds, skips retired invariants, retired assumptions, and closed weaknesses via `_excluded_from_live_fts`, dispatches per-kind field extraction through `_KIND_EXTRACTORS` (with `_assumption_fields` indexing live `proposition`, `basis`, and `attributions`/`assessments` summaries into `ix_fts`), and inserts rows into `ix_fts`.
 - `tokenize_query` extracts lowercase `[A-Za-z0-9_]+` tokens, deduplicates in order, and drops single-character tokens when longer tokens exist; empty token lists or empty normalized kinds return `()`.
 - `search_fts` executes an `OR` FTS5 query with `_BM25_WEIGHTS = "0.0, 0.0, 3.0, 2.0, 1.2, 1.0"`, computes distinct-term coverage and multi-term phrase matches, combines BM25 magnitude, coverage, and phrase boost (`+12.0`), and tie-breaks deterministically by `(-score, -phrase_matched, -terms_matched, record_id)`.
 
@@ -23,6 +23,8 @@ Deterministic SQLite FTS5 indexing and query module (`ix_fts`) embedded inside t
 ## Evidence
 
 - Defines default and allowed live search kinds (excluding `history/`) and BM25 column weights. [1]
-- `populate_fts` populates `ix_fts` in sorted `record_id` order while skipping retired invariants and closed weaknesses. [2]
 - `search_fts` ranks hits with BM25, distinct-term coverage, exact-phrase boost, and deterministic `record_id` tie-breaking. [3]
-- `_excluded_from_live_fts` filters out retired invariants and closed weaknesses from the live FTS table. [4]
+
+- `populate_fts` populates `ix_fts` in sorted `record_id` order while skipping retired invariants, retired assumptions, and closed weaknesses. [2]
+- `_excluded_from_live_fts` filters out retired invariants, retired assumptions, and closed weaknesses from the live FTS table. [4]
+- `_assumption_fields` and `_KIND_EXTRACTORS` index live `AssumptionRecord` `proposition`, `basis`, and `attributions`/`assessments` summaries into `ix_fts`. [5]

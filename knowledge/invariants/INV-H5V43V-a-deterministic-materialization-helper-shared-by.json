@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans application/knowledge_writer/assumption_materialization.py and application/curation_pipeline/{ar_bridge,stage0/prep,stage2/dtos,prompts}.py and is proved by four tests covering multi-item, zero-worklist, digest binding, and Stage 2 admission."
+  },
+  "applicability": "Every leaf curation pass running materialize_leaf_assumptions or Stage 0 run_stage0 (including zero-invariant-worklist leaves) and Stage 2/3 patch validation for assumption records.",
+  "conditions": [
+    "build_assumption_handoff and materialize_leaf_assumptions translate workerAssumptions, code ReviewRound.assumptions, and optional Curator entries into ASM-* records deterministically with zero LLM calls and exact assessed-digest resolution.",
+    "InProcessARBridge.materialize_assumptions runs during Stage 0 across both multi-item and zero-invariant-worklist leaves, STAGE2_ALLOWED_RECORD_KINDS admits assumption in stage2/dtos.py, and Stage 3 repair prompts advertise ASM-id guidance."
+  ],
+  "exclusions": [
+    "Unconverted legacy memory trees, where InProcessARBridge.materialize_assumptions returns a safe no-op."
+  ],
+  "id": "INV-H5V43V",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r01_assumption_materialization.py::test_deterministic_materialization_lifecycle_and_zero_worklist_stage0, mcp/tests/test_fv3_r01_assumption_materialization.py::test_assessment_without_digest_never_inherits_revised_worker_or_mismatches_stored_base, mcp/tests/test_fv3_r01_assumption_materialization.py::test_deterministic_materialization_succeeds_on_multi_item_invariant_worklist_leaf, and mcp/tests/test_fv3_r01_task_doc_handoff.py::test_stage2_allows_assumption_record_kind_in_dtos_and_repair_prompts"
+      ],
+      "path": "261222-FV3-L1-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R01@v1 §2.4",
+    "leaf": "261222-FV3-L1",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A deterministic materialization helper shared by Stage 0 and hosted Curators materializes arrived producer assumptions into ASM-* records across both multi-item and zero-invariant-worklist leaves, and Stage 2 admits the assumption record kind.",
+  "supersedes": [],
+  "title": "Deterministic Stage 0 and Curator helper materializes ASM-* records",
+  "writer": {
+    "at": "2026-12-22T16:49:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8001-261222000001",
+    "task": "261222-FV3"
+  }
+}

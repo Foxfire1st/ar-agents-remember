@@ -27,7 +27,7 @@ true, an `**Expected knowledge effects:**` block with one bullet per declaration
 `statusNote` suffix on the
 `**Status:**` line, and `headerNotes` as extra `**Key:** value` lines — R4), then one `_section()` per
 fixed leaf heading (Objective, conditional Non-goals, Requirements, Design, conditional Acceptance,
-Implementation Steps, Route Review, conditional Execution Registrations, Proposed Code Examples, Decision Log, Open Questions,
+Implementation Steps, Route Review, conditional Worker Assumptions (emitted by `_worker_assumption_lines` whenever `doc.workerAssumptions is not None`, rendering `_None declared._` for empty entries or per-entry key/targets/proposition/basis bullets), conditional Execution Registrations, Proposed Code Examples, Decision Log, Open Questions,
 References). The authoring scaffolds `skills/l-01-agent-lifecycles/templates/leaf-task.md` and
 `master-task.md` show that backbone to authors; the renderer follows the task model, not the
 template files. `subTask` docs get a `(Sub-task <id>)` title suffix. A step renders as a `### {id} — {title}` heading;
@@ -171,4 +171,7 @@ and one-way; markdown never becomes authority.
 - render_markdown formats external leaf-grant and supplied graph/master Order inputs; the master emits truthy fixed fields before preserved authored sections and renders full legacy-cycle identity when unfinished cycle work remains. It neither reads the grant store nor derives Order. [10]
 
 
+
 - Leaf render prints the intent-review state, decision and strict agreed revision, and a document without an intent review gets no such line, so older renders stay identical. [11]
+
+- `render_markdown` and `_worker_assumption_lines` render a conditional `Worker Assumptions` section after `Route Review` whenever `doc.workerAssumptions is not None`. [12]

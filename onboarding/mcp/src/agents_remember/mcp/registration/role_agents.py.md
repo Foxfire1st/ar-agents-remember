@@ -33,6 +33,7 @@ The role_message description distinguishes host acceptance from AR acceptance: a
 
 
 
+
 - Reason admission, threshold and differing-harness/model inheritance boundary. [5]
 
 
