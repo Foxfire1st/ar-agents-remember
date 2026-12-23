@@ -7,6 +7,21 @@
     "task": "261222-FV3-L4",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/guides/review-page-and-explainer.md",
+        "note": "Document the Formal proofs (GuaranteeEvidence) section and clickable durable proof-source links in the Intent Reviewer reading column."
+      },
+      "createdAt": "2026-12-23T00:52:15.949170Z",
+      "createdByLeaf": "261222-FV3-L5",
+      "fileBlob": "9b16a64e25f9699785e1a6500a1f6e98aabbcb79",
+      "id": "DFR-AFADT3",
+      "owner": "261222-FV3",
+      "passage": "docs/guides/review-page-and-explainer.md ### The reading column (lines 250-303)",
+      "reason": "FV3-R05@v1 mounted GuaranteeEvidence (Formal proofs) inside FamilyGuarantees, SubjectReview, FamilyReviewCenter, and ReviewWorkspace with clickable knowledge/formal-sources/** links; docs/guides/review-page-and-explainer.md was not edited in this leaf and omits the Formal proofs reading-column section."
+    }
+  ],
   "document": "docs/guides/review-page-and-explainer.md",
   "id": "DPD-PMZ21Z",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 42,
+  "revision": 43,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -350,14 +365,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T23:09:26+01:00",
+    "at": "2026-12-23T01:52:13+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L4",
+    "leaf": "261222-FV3-L5",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8004-261222000001",
+    "seat": "26122201-f300-4300-8005-261222000001",
     "task": "261222-FV3"
   }
 }

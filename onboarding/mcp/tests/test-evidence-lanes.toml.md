@@ -283,11 +283,12 @@ Membership selects evidence without proving invocation.
 
 - `mcp/tests/test_kno_r07_briefs_and_pairing.py` and `mcp/tests/test_kno_r07_knowledge_queries.py` are declared once each in `unit-regression` in canonical order; membership selects evidence and certifies no invocation. [934]
 
-- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 509 (761 `unit-regression`, 3 `public-contract`, 137 `integration`, 26 `architecture-fitness`, 1 `provider-conformance`, 1 `stress-durability`, 0 `migration` = 929 total). [936]
+- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 519 (771 `unit-regression`, 3 `public-contract`, 137 `integration`, 26 `architecture-fitness`, 1 `provider-conformance`, 1 `stress-durability`, 0 `migration` = 939 total). [936]
 
 - Lane lists retain one path per module, with the worktree-environment guard `test_worktree_own_environment.py` registered in unit-regression. [941]
 - Five seat tool-server modules are declared once in `unit-regression`. [942]
-- Three seat tool-server modules (`:875-877`) are declared once in `integration`, beside `test_paseo_tool_server_start.py` (`:855`). [943]
+- Three seat tool-server modules (`:885-887`) are declared once in `integration`, beside `test_paseo_tool_server_start.py` (`:865`). [943]
+
 
 
 
@@ -295,6 +296,8 @@ Membership selects evidence without proving invocation.
 
 
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [925]
+
+
 
 
 
@@ -320,7 +323,11 @@ Membership selects evidence without proving invocation.
 
 
 
+
+
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [927]
+
+
 
 
 
@@ -346,6 +353,8 @@ Membership selects evidence without proving invocation.
 
 
 
+
+
 - The four DEP-R07 type-checker defect regression modules are declared once each in unit-regression in canonical order; membership selects evidence and certifies no invocation. [933]
 
 
@@ -359,7 +368,10 @@ Membership selects evidence without proving invocation.
 
 
 
+
+
 - The parsed catalog declares each module path once across the seven lanes (including `test_cli_curate.py`, the fifteen `test_curation_pipeline_*.py` modules, and the FV3-R03 verification suites `test_fv3_r03_verification_bootstrap_and_cli.py` and `test_fv3_r03_verification_runner.py` in `unit-regression`). [938]
+
 
 
 

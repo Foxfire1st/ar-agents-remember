@@ -2586,14 +2586,14 @@
       ]
     },
     "96": {
-      "note": "An enabled live leaf-wide tree read may start without a comparison number; focused card-entry reads require one. Absence of a number does not imply a dataset review.\n\nAnchor: line range",
+      "note": "An enabled live leaf-wide tree read may start without a comparison number; focused card-entry reads require one. Absence of a number does not imply a dataset review.",
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
-            "content": "sha256:686686f2ebba4d2157ad67a21f258d653311787e9a962844ede132c1b0fbae3e",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+            "content": "sha256:498a397a1fbf8d1cf5a0e75f984643b2db531b5cb5a0c129737b65ea8f8a22b7",
             "locator": {
-              "end": 856,
+              "end": 858,
               "kind": "line_range",
               "start": 1
             },
@@ -2603,8 +2603,8 @@
         },
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
-            "content": "sha256:686686f2ebba4d2157ad67a21f258d653311787e9a962844ede132c1b0fbae3e",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+            "content": "sha256:498a397a1fbf8d1cf5a0e75f984643b2db531b5cb5a0c129737b65ea8f8a22b7",
             "locator": {
               "kind": "file"
             },

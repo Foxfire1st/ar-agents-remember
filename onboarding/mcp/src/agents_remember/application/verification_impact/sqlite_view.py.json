@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1536a60c397d8874ea250ffec4273b51e2acc632",
-        "content": "sha256:e995c06f3e7005718bfe458a191ef0bf5df167e7710e4892e9f4f4f5fa90a1f6",
+        "blob": "539ae17d2fd254a8e3e86b13bd262476c9d414ba",
+        "content": "sha256:389d6d45cc11fac9208f239f2b7b77e7352ba69a42d4e4ef168ce1c36c2ba5da",
+        "locator": {
+          "kind": "symbol",
+          "name": "SqliteFormalGraphView"
+        }
+      },
+      "id": "RLZ-0FRXPN",
+      "invariant": "INV-SB7DMZ",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.2.2",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Provides targeted SQLite index queries for code paths, folders, packages, targets, and assumptions without scanning unrelated records.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "539ae17d2fd254a8e3e86b13bd262476c9d414ba",
+        "content": "sha256:389d6d45cc11fac9208f239f2b7b77e7352ba69a42d4e4ef168ce1c36c2ba5da",
         "locator": {
           "kind": "symbol",
           "name": "SqliteFormalGraphView"
@@ -22,27 +40,15 @@
   ],
   "references": {
     "1": {
-      "note": "Reads single raw formal-source files on demand from memory_root or git cat-file blob without scanning the tree.",
+      "note": "Reads single raw formal-source files lazily on demand from `memory_root` or `git cat-file blob` without scanning the tree.",
       "targets": [
         {
           "anchor": {
-            "blob": "1536a60c397d8874ea250ffec4273b51e2acc632",
-            "content": "sha256:d58dda4cebf4a56cc9ef3b0795b4f28d9560cbed5fb91b9b4355d9585794e533",
+            "blob": "539ae17d2fd254a8e3e86b13bd262476c9d414ba",
+            "content": "sha256:052c68b11f2576797c7ad8b53c90a8860beffb25aeaebc8ae509306ef040b05c",
             "locator": {
               "kind": "symbol",
               "name": "_selection_source_reader"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "1536a60c397d8874ea250ffec4273b51e2acc632",
-            "content": "sha256:125fecfee7458ed9db69e76d46277914db9d827baad16c0471d47c3348c5ec3c",
-            "locator": {
-              "end": 88,
-              "kind": "line_range",
-              "start": 62
             }
           },
           "kind": "code"
@@ -54,12 +60,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1536a60c397d8874ea250ffec4273b51e2acc632",
+            "blob": "539ae17d2fd254a8e3e86b13bd262476c9d414ba",
             "content": "sha256:b446ecc8ded135f2e6134dc943ce3694786e4550845a033c668d8f3925b1c20e",
             "locator": {
-              "end": 271,
+              "end": 314,
               "kind": "line_range",
-              "start": 227
+              "start": 270
             }
           },
           "kind": "code"
@@ -67,12 +73,12 @@
       ]
     },
     "3": {
-      "note": "Resolves per-ID formal claims, packages, guarantees, assumptions, and downstream edges via parameterized SQLite queries.",
+      "note": "Resolves per-ID formal claims, packages, guarantees, assumptions, downstream edges, and targeted scope/folder/package lookups via parameterized SQLite queries.",
       "targets": [
         {
           "anchor": {
-            "blob": "1536a60c397d8874ea250ffec4273b51e2acc632",
-            "content": "sha256:e995c06f3e7005718bfe458a191ef0bf5df167e7710e4892e9f4f4f5fa90a1f6",
+            "blob": "539ae17d2fd254a8e3e86b13bd262476c9d414ba",
+            "content": "sha256:389d6d45cc11fac9208f239f2b7b77e7352ba69a42d4e4ef168ce1c36c2ba5da",
             "locator": {
               "kind": "symbol",
               "name": "SqliteFormalGraphView"

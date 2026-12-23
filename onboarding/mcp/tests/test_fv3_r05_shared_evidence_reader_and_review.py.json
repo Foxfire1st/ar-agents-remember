@@ -1,0 +1,212 @@
+{
+  "path": "mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+        "content": "sha256:f4562fd62c43dac182386b1aff140e281fc41ae4fabb7ee1c4cc757d3c80f506",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_byte_for_byte_parity_across_knowledge_read_and_review_trees"
+        }
+      },
+      "facet": "Proves identical server-computed GuaranteeFormalEvidence across knowledge_read and Intent Reviewer for verified, partial, stale, failed, exception, and unverified guarantees.",
+      "id": "PRF-2JE80A",
+      "invariant": "INV-MA6NGA",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.1",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+        "content": "sha256:21b2a3a41b436f49e021903d296866903393635b351b25c4f9d59bb092c051f9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_search_surfaces_live_formal_records_and_excludes_retired"
+        }
+      },
+      "facet": "Proves search surfaces live ASM-*, FCL-*, and PPK-* with bounded formalStatus/formalEvidence while excluding retired formal records.",
+      "id": "PRF-8J0Z8A",
+      "invariant": "INV-1ZWACF",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.2.3",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+        "content": "sha256:fa49ebebb6acf01c2d45e52e85304c5b78e5ddf6259f4c25d2efb22e7ed5e6a5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_review_cold_open_stage_telemetry_preserved"
+        }
+      },
+      "facet": "Proves attaching formal_evidence preserves INV-1VRJ6K cold-open stage telemetry unchanged.",
+      "id": "PRF-DDH1D9",
+      "invariant": "INV-HNHBTA",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.3.1",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+        "content": "sha256:cfde8eab1cc3e1d0f9fb044c2d08501c2a6f3432056ded8dbc8a0e7f78f3eee8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_review_trees_before_after_exception_drift"
+        }
+      },
+      "facet": "Proves before/after formal_evidence reflects verified-to-exception and exception-to-stale drift across comparison sides.",
+      "id": "PRF-J15G1F",
+      "invariant": "INV-HNHBTA",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.3.1",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+        "content": "sha256:f4562fd62c43dac182386b1aff140e281fc41ae4fabb7ee1c4cc757d3c80f506",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_byte_for_byte_parity_across_knowledge_read_and_review_trees"
+        }
+      },
+      "facet": "Proves complete and overview ReviewTreesResult.formal_evidence match knowledge_read byte-for-byte across all guarantee statuses.",
+      "id": "PRF-JZ23MN",
+      "invariant": "INV-HNHBTA",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.3.1",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+        "content": "sha256:f077f9139f5de449f334b1a07940b11bde6490c751593275c6f76c8103f14a3b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_impact_prefilters_via_sqlite_edges_and_honors_budget"
+        }
+      },
+      "facet": "Proves single-file and folder impact prefilters affected FCL-* and ASM-* via SQLite indexes with zero all_claims() calls inside the 3,150-token compact budget.",
+      "id": "PRF-N1RF8V",
+      "invariant": "INV-SB7DMZ",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.2.2",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+        "content": "sha256:d812cc34ec8865bc618466b57a415e18a378153c8181a9e2c449a42c47241251",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_incomplete_status_never_folds_into_unverified_or_verified"
+        }
+      },
+      "facet": "Proves corrupt proof packages surface incomplete with matching diagnostics on guarantees and embedded claims across review_trees, truth.record_view, record, records, and impact.",
+      "id": "PRF-NWMW5E",
+      "invariant": "INV-MA6NGA",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.1",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+        "content": "sha256:4e76d6fa362edeba380aec45dc11e4439824b2626cca25f91e6a7476d5ac04ed",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_single_opened_code_tree_per_call"
+        }
+      },
+      "facet": "Proves each knowledge_read call opens at most one OpenedCodeTree across currentness, link checks, and formal evidence.",
+      "id": "PRF-SWP61G",
+      "invariant": "INV-MA6NGA",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.1",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+        "content": "sha256:bd570cc9a72d0796f3878920b4969358e9e4deebcc63bf8d7352000b2ef9e496",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_compact_vs_direct_record_budgets"
+        }
+      },
+      "facet": "Proves default/compact INV/FAM/ASM record views emit bounded formalEvidence under 5,000 tokens while direct FCL/PPK reads preserve full run and checkedDeclarations details.",
+      "id": "PRF-VSCAD0",
+      "invariant": "INV-4154WN",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.2.1",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+        "content": "sha256:9dfb8d789bf5b4cace23654c512896c332cf155ceb7f278a97bb41237456a995",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_records_batch_budget_and_parity"
+        }
+      },
+      "facet": "Proves batch records_view preserves formalEvidence parity across mixed record kinds within the 4,650-token page budget.",
+      "id": "PRF-XGWANG",
+      "invariant": "INV-4154WN",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.2.1",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+        "content": "sha256:dc99e19edc52403094d6e58271d259eacd5a5613400843ef7d00fe0ce425a9a5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_formal_proofs_remain_strictly_separate_from_test_proofs_and_without_proof"
+        }
+      },
+      "facet": "Proves PRF-* test proofs and without_proof semantics stay strictly separate from GuaranteeFormalEvidence.",
+      "id": "PRF-Z3MXZE",
+      "invariant": "INV-MA6NGA",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.1",
+        "leaf": "261222-FV3-L5"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Verifies byte-for-byte `GuaranteeFormalEvidence` parity across `knowledge_read` and `read_review_trees`, six-state semantics, budgets, single `OpenedCodeTree`, prefiltered impact, search, `PRF-*` separation, and cold-open telemetry.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+            "content": "sha256:f4562fd62c43dac182386b1aff140e281fc41ae4fabb7ee1c4cc757d3c80f506",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_byte_for_byte_parity_across_knowledge_read_and_review_trees"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

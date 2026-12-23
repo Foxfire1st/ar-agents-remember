@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "155d76db4f82960354af5721e43b3f56860d95ce",
-        "content": "sha256:8822cde6345cf7909ac932e72eac78928b76c87e5ea2b4e45b2244c309f1463c",
+        "blob": "f95f5237b941998d2d9facb9134b3cd8b1dbf954",
+        "content": "sha256:de647dc4f023dcea089be4e022011fd6f8558060a1c2640162d885aff7cf9918",
+        "locator": {
+          "kind": "symbol",
+          "name": "formal_claim_read_status"
+        }
+      },
+      "id": "RLZ-KX5AK2",
+      "invariant": "INV-MA6NGA",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.1",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Delegates legacy formal claim status lookups to FormalEvidenceReader so no second status derivation exists.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "f95f5237b941998d2d9facb9134b3cd8b1dbf954",
+        "content": "sha256:de647dc4f023dcea089be4e022011fd6f8558060a1c2640162d885aff7cf9918",
         "locator": {
           "kind": "symbol",
           "name": "formal_claim_read_status"
@@ -22,27 +40,15 @@
   ],
   "references": {
     "1": {
-      "note": "Evaluates live single-claim formalStatus over SqliteFormalGraphView with paired code blobs for record and records views.",
+      "note": "`formal_claim_read_status` delegates single-claim evaluation to `FormalEvidenceReader.claim_evidence` and formats live status, exception, triggers, and incomplete diagnostics.",
       "targets": [
         {
           "anchor": {
-            "blob": "155d76db4f82960354af5721e43b3f56860d95ce",
-            "content": "sha256:8822cde6345cf7909ac932e72eac78928b76c87e5ea2b4e45b2244c309f1463c",
+            "blob": "f95f5237b941998d2d9facb9134b3cd8b1dbf954",
+            "content": "sha256:de647dc4f023dcea089be4e022011fd6f8558060a1c2640162d885aff7cf9918",
             "locator": {
               "kind": "symbol",
               "name": "formal_claim_read_status"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "155d76db4f82960354af5721e43b3f56860d95ce",
-            "content": "sha256:6098b788b91c860b6f634cfe05152f3b9e3def09bf0eadb73b48608e4115bae7",
-            "locator": {
-              "end": 79,
-              "kind": "line_range",
-              "start": 60
             }
           },
           "kind": "code"
@@ -50,12 +56,12 @@
       ]
     },
     "2": {
-      "note": "Evaluates scoped live formalClaims summaries for impact_view seeded from changed paths and target IDs.",
+      "note": "`formal_claims_for_scope` delegates scoped impact evaluation to `FormalEvidenceReader.scope_evidence` and returns compact `to_impact_claims()` summaries.",
       "targets": [
         {
           "anchor": {
-            "blob": "155d76db4f82960354af5721e43b3f56860d95ce",
-            "content": "sha256:82e78b05ed6ae2ff111d781c8c5e6362b94dc902197390a807cf246d6f8c9fba",
+            "blob": "f95f5237b941998d2d9facb9134b3cd8b1dbf954",
+            "content": "sha256:95cf12b7b2d39872df2f4a760713feee83b23419087bb2f84da2f87bf1cf1edb",
             "locator": {
               "kind": "symbol",
               "name": "formal_claims_for_scope"

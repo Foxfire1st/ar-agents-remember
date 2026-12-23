@@ -33,7 +33,7 @@ and 3).** Every other reader module builds its rows from these four shapes:
   governs (`governs_links`). A decision that cannot be read answers `unreadable` with the reason. Nothing is
   re-derived here: every one of these comes from `models/knowledge_files/decisions`.
 - **Link ends.** `record_link_target` turns a record's link target into a record ID, a route
-  (`route:` prefix), a code anchor or a requirement. `link_document` renders one indexed relationship,
+  (`route:` prefix), a code anchor or a requirement; `_code_target_state` and `_route_target_state` reuse `selection.opened_code_tree()` when a selection is supplied so link checks share one `OpenedCodeTree` per read. `link_document` renders one indexed relationship,
   summarising the record at either end (file, route and history-row sources carry no summary).
 - **References.** `reference_items` lists a sidecar's references in number order, each with every target:
   code and test anchors carry their path (defaulting to the card's own) so they open at their locator;

@@ -10,13 +10,13 @@ Computes live SQLite-backed formal claim status projections for `knowledge_read`
 
 ## Code Commentary
 
-`formal_claim_read_status()` evaluates one `FCL-*` claim over `SqliteFormalGraphView.from_selection(selection)` using `analyze_formal_impact` scoped to `(claim_id,)` and the paired code tree blobs from `open_code_tree`, returning live `status` (`verified`, `exception`, `stale`, `failed`, or `incomplete`), exception details, triggers, and incomplete diagnostics. `formal_claims_for_scope()` seeds claims from `claims_for_code_paths(scope_paths)` and `claims_for_targets(target_ids)` and returns compact live summaries for `impact_view`.
+Delegates directly to the single shared `FormalEvidenceReader` (`application/knowledge_reader/formal_evidence.py`) so `knowledge_read` and Intent Reviewer never diverge on formal verification status, triggers, exceptions, or incomplete diagnostics. `formal_claim_read_status(selection, claim_id, *, reader=None)` evaluates one `FCL-*` claim via `active_reader.claim_evidence(claim_id)` and formats `_claim_summary`; `formal_claims_for_scope(selection, *, scope_paths, target_ids, folder=None, reader=None)` calls `active_reader.scope_evidence(...)` and returns `scope.to_impact_claims()`.
 
 ## Relationships
 
-- Called by `application/knowledge_reader/truth.py::record_view`, `application/knowledge_reader/records_batch.py::_format_record`, and `application/knowledge_impact.py::impact_view`.
+- Thin compatibility facade over `application/knowledge_reader/formal_evidence.py::FormalEvidenceReader`; called by `application/knowledge_reader/truth.py::_attach_formal_evidence` and `application/knowledge_reader/records_batch.py::_attach_batch_formal_evidence`.
 
 ## Evidence
 
-- Evaluates live single-claim formalStatus over SqliteFormalGraphView with paired code blobs for record and records views. [1]
-- Evaluates scoped live formalClaims summaries for impact_view seeded from changed paths and target IDs. [2]
+- `formal_claim_read_status` delegates single-claim evaluation to `FormalEvidenceReader.claim_evidence` and formats live status, exception, triggers, and incomplete diagnostics. [1]
+- `formal_claims_for_scope` delegates scoped impact evaluation to `FormalEvidenceReader.scope_evidence` and returns compact `to_impact_claims()` summaries. [2]

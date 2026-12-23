@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "209f57d6e79113de6df58692249f51834838e687",
+        "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
         "content": "sha256:e382e419e5d6a949a0112a6e5c65122f57c6578c8ca24fd0d06a582c25ccb854",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "209f57d6e79113de6df58692249f51834838e687",
-        "content": "sha256:7766514e2c44a7ee837109af81e5ca0836947d240b2e883cab04173e294f09f5",
+        "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
+        "content": "sha256:986c0a853e67e06fa0e8612a724635dc57415dcc2944acbb7cdc869453426005",
         "locator": {
           "kind": "symbol",
           "name": "impact_view"
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "209f57d6e79113de6df58692249f51834838e687",
+        "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
+        "content": "sha256:a1a0ed5eb159c6bf99ebe80e8a235ef9ab53bb64d4d90dfbe6ad1388996e18a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "_scope_formal"
+        }
+      },
+      "id": "RLZ-KFV8JX",
+      "invariant": "INV-SB7DMZ",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.2.2",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Queries prefiltered formal claims, assumptions, per-guarantee evidence, and incomplete diagnostics for the impact scope inside the compact budget.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
         "content": "sha256:4df747760c168c6ace3abf9072de7c61249b76c7dc3e76fcbbb938b94577ae73",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "209f57d6e79113de6df58692249f51834838e687",
+        "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
         "content": "sha256:4df747760c168c6ace3abf9072de7c61249b76c7dc3e76fcbbb938b94577ae73",
         "locator": {
           "kind": "symbol",
@@ -75,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "209f57d6e79113de6df58692249f51834838e687",
-        "content": "sha256:7766514e2c44a7ee837109af81e5ca0836947d240b2e883cab04173e294f09f5",
+        "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
+        "content": "sha256:986c0a853e67e06fa0e8612a724635dc57415dcc2944acbb7cdc869453426005",
         "locator": {
           "kind": "symbol",
           "name": "impact_view"
@@ -94,12 +112,12 @@
   ],
   "references": {
     "1": {
-      "note": "`impact_view` validates scope and cursor, loads live invariants/families/currentness and scoped `formal_claims_for_scope`, and paginates within `DEFAULT_IMPACT_BUDGET_TOKENS` (`3150`).",
+      "note": "`impact_view` validates scope and cursor, loads live invariants/families/currentness and scoped `_scope_formal` (via `FormalEvidenceReader.scope_evidence`), and paginates within `DEFAULT_IMPACT_BUDGET_TOKENS` (`3150`).",
       "targets": [
         {
           "anchor": {
-            "blob": "209f57d6e79113de6df58692249f51834838e687",
-            "content": "sha256:7766514e2c44a7ee837109af81e5ca0836947d240b2e883cab04173e294f09f5",
+            "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
+            "content": "sha256:986c0a853e67e06fa0e8612a724635dc57415dcc2944acbb7cdc869453426005",
             "locator": {
               "kind": "symbol",
               "name": "impact_view"
@@ -110,27 +128,15 @@
       ]
     },
     "2": {
-      "note": "`_render_impact_page` separates rule and sibling counts, attaches page-0 weaknesses, dependents, and `formalClaims` (with `counts.formalClaims`), and emits multi-page `compact=true` hints.",
+      "note": "`_render_impact_page` separates rule and sibling counts, delegates page-0 weaknesses, dependents, and bounded `formalClaims`, `formalAssumptions`, `formalEvidence`, and `formalIncomplete` to `_attach_first_page_extras`, and emits multi-page `compact=true` hints.",
       "targets": [
         {
           "anchor": {
-            "blob": "209f57d6e79113de6df58692249f51834838e687",
-            "content": "sha256:501021c3a0f2b523253f095bbc1815843ad15c1e216a6a1a470b4a6fcabfc49d",
+            "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
+            "content": "sha256:a8757d6469b9859f04a62c7d79d9f854184ff4b769cb9cf00abc9615ec0d3b5f",
             "locator": {
               "kind": "symbol",
               "name": "_render_impact_page"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "209f57d6e79113de6df58692249f51834838e687",
-            "content": "sha256:4bac6b2670eac07b6e91614aee65e8a1ed7be664fd16a3ab3c543e601b1827ef",
-            "locator": {
-              "end": 265,
-              "kind": "line_range",
-              "start": 217
             }
           },
           "kind": "code"
@@ -142,7 +148,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "209f57d6e79113de6df58692249f51834838e687",
+            "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
             "content": "sha256:5807fa3569225af0fb6ad2e3f05c2499de1cd21f19ff343be4f1814a4725125a",
             "locator": {
               "kind": "symbol",
@@ -158,7 +164,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "209f57d6e79113de6df58692249f51834838e687",
+            "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
             "content": "sha256:4df747760c168c6ace3abf9072de7c61249b76c7dc3e76fcbbb938b94577ae73",
             "locator": {
               "kind": "symbol",
@@ -174,7 +180,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "209f57d6e79113de6df58692249f51834838e687",
+            "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
             "content": "sha256:e382e419e5d6a949a0112a6e5c65122f57c6578c8ca24fd0d06a582c25ccb854",
             "locator": {
               "kind": "symbol",

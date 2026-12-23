@@ -44,8 +44,7 @@
   MIK-R03's `staleMembers` and every member entry not at (file) or under (directory) the path.
 - **Records.** `_links_to` collects `links_to_path` (anchor and route targets) plus each invariant's
   `linked_from`; `_linked_records` summarises each linking record once and attaches a decision in full.
-- **Code currentness.** `states_at` is the reader's one currentness call: MIK-R03's `invariant_currentness` at the
-  selection's code tree, or the reason it failed. `_currentness_block` reports the counts, or the failure
+- **Code currentness.** `states_at` is the reader's one currentness call: MIK-R03's `invariant_currentness` using `selection.opened_code_tree()` (when a code tree is present) so currentness shares the selection's single `OpenedCodeTree`, or the reason it failed. `_currentness_block` reports the counts, or the failure
   with `unverifiableReason`, never an empty state.
 - **Kind and references.** `_path_kind` asks the code tree first, then a sidecar, then file prose, then the
   index; otherwise it is a directory. `_references` reads the file or route sidecar and resolves its
@@ -112,6 +111,11 @@ No configured live documentation source was available for this pass.
 
 No cross-repo boundary is crossed by this file.
 
+
 - The explorer level delegates to the one tree-coverage owner. [13]
+
+
 - The one currentness call, and its failure named. [16]
+
+
 - The without-proof list, filtered by path. [17]

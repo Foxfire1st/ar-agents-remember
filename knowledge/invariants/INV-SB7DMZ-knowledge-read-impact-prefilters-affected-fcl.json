@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans knowledge_impact.py and sqlite_view.py and is guarded by an impact prefiltering and budget regression test proving zero all_claims() scans."
+  },
+  "applicability": "Mounted knowledge_read view='impact' queries over files, unmatched files without sidecars, and folders.",
+  "conditions": [
+    "knowledge_impact._scope_formal delegates to FormalEvidenceReader.scope_evidence backed by targeted SqliteFormalGraphView ix_formal_edge and ix_link queries without calling all_claims() or deserializing unrelated repository records.",
+    "Page 0 emits bounded formalClaims, formalAssumptions, formalEvidence, and formalIncomplete summaries inside the 3,150-token compact budget."
+  ],
+  "exclusions": [
+    "Continuation pages after page 0, which omit page-0 extras.",
+    "Unconverted memory trees without a derived SQLite v9 index."
+  ],
+  "id": "INV-SB7DMZ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py::test_impact_prefilters_via_sqlite_edges_and_honors_budget"
+      ],
+      "path": "L5-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R05@v1 §2.2.2",
+    "leaf": "261222-FV3-L5",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "knowledge_read impact prefilters affected FCL-* and ASM-* records through SQLite ix_formal_edge and ix_link indexes without whole-repo claim deserialization while staying inside the 3,150-token compact budget.",
+  "supersedes": [],
+  "title": "knowledge_read impact prefilters formal evidence via SQLite indexes",
+  "writer": {
+    "at": "2026-12-23T01:52:13+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L5",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8005-261222000001",
+    "task": "261222-FV3"
+  }
+}

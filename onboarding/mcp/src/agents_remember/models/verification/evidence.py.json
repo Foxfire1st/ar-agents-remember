@@ -1,0 +1,86 @@
+{
+  "path": "mcp/src/agents_remember/models/verification/evidence.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "a58c6a5181a545a79dc1bac91880763cc7f7d6b0",
+        "content": "sha256:987726de4c7ae83dc82136f2c3bd33d62677e8f5894607ec84beae12d11b239b",
+        "locator": {
+          "kind": "symbol",
+          "name": "GuaranteeFormalEvidence"
+        }
+      },
+      "id": "RLZ-K2MYEF",
+      "invariant": "INV-MA6NGA",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.1",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Defines the frozen Rank-2 wire model for the six-state formal evidence truth and its bounded compact projection.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Declares the six explicit `FormalEvidenceStatus` literals (`verified`, `stale`, `failed`, `unverified`, `exception`, `incomplete`) and four `FormalScopeState` values.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a58c6a5181a545a79dc1bac91880763cc7f7d6b0",
+            "content": "sha256:5cd34bd1cf1181d3c53ed63defab7b6e13a0ddaa1eee0b0b234f2c5dc451158a",
+            "locator": {
+              "kind": "symbol",
+              "name": "FORMAL_EVIDENCE_STATUSES"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Defines frozen `extra=\"forbid\"` `GuaranteeFormalEvidence` with full (`to_full_dict`) and bounded compact (`to_compact_dict`) wire projections.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a58c6a5181a545a79dc1bac91880763cc7f7d6b0",
+            "content": "sha256:987726de4c7ae83dc82136f2c3bd33d62677e8f5894607ec84beae12d11b239b",
+            "locator": {
+              "kind": "symbol",
+              "name": "GuaranteeFormalEvidence"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a58c6a5181a545a79dc1bac91880763cc7f7d6b0",
+            "content": "sha256:1dd8039ddcdb6d58418d4818945e2bd81d6a765775e3f3e29556df42af93691a",
+            "locator": {
+              "end": 271,
+              "kind": "line_range",
+              "start": 173
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Defines before/after `ReviewSideFormalEvidence` (with `guarantees`, `selector_map`, and `has_formal_surface`) and `ReviewFormalEvidence` for Intent Reviewer.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a58c6a5181a545a79dc1bac91880763cc7f7d6b0",
+            "content": "sha256:04621e565dea304b71402cd031452d522967edcdd1b6317c6c00d1f8130cbaee",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewFormalEvidence"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

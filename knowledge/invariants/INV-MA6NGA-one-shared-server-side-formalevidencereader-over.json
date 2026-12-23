@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans four modules (evidence.py, formal_evidence.py, selection.py, reader_status.py), is guarded by four parity/incomplete/single-tree/separation tests, and anchors the shared formal evidence family."
+  },
+  "applicability": "Every GuaranteeFormalEvidence evaluation across knowledge_read and Intent Reviewer using SqliteFormalGraphView and at most one OpenedCodeTree per call.",
+  "conditions": [
+    "FormalEvidenceReader exposes the exact 6-state GuaranteeFormalEvidence status enum (verified, stale, failed, unverified, exception, incomplete) strictly separate from PRF-* test proofs and INV-8F35XR without_proof.",
+    "Unreadable or partial formal inputs surface incomplete with explicit diagnostics on both guarantees and embedded claims and never fold into verified or unverified; valid developer exceptions stay exception and never promote to verified.",
+    "ReaderSelection.opened_code_tree() shares at most one OpenedCodeTree per call across currentness, link checks, and FormalEvidenceReader, and legacy reader_status.py delegates directly to FormalEvidenceReader."
+  ],
+  "exclusions": [
+    "Offline gate-only TreeFormalGraphView validation, which remains separate from SQLite reader projections.",
+    "Test proof entries (PRF-*), which stay strictly separate from GuaranteeFormalEvidence."
+  ],
+  "id": "INV-MA6NGA",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py::test_byte_for_byte_parity_across_knowledge_read_and_review_trees; mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py::test_incomplete_status_never_folds_into_unverified_or_verified; mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py::test_single_opened_code_tree_per_call; mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py::test_formal_proofs_remain_strictly_separate_from_test_proofs_and_without_proof"
+      ],
+      "path": "L5-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R05@v1 §2.1",
+    "leaf": "261222-FV3-L5",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "One shared server-side FormalEvidenceReader over SqliteFormalGraphView and at most one OpenedCodeTree per call computes the six-state GuaranteeFormalEvidence truth (verified, stale, failed, unverified, exception, incomplete) strictly separate from PRF-* test proofs.",
+  "supersedes": [],
+  "title": "Single server FormalEvidenceReader computes 6-state formal evidence",
+  "writer": {
+    "at": "2026-12-23T01:52:13+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L5",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8005-261222000001",
+    "task": "261222-FV3"
+  }
+}

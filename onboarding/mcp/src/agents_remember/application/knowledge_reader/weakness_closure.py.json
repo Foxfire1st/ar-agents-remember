@@ -138,12 +138,12 @@
         },
         {
           "anchor": {
-            "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
-            "content": "sha256:ef793c7c50730b488a646ad4872b5e141d1211b005dca5e8a887b378565c5582",
+            "blob": "b84cb2ce4ec3e342556496f30edcefd206a3e4f3",
+            "content": "sha256:2d1194d925ccdd2f852d74cce8cca3fb80d2c29a3e21258b5b1708fb67e87f1a",
             "locator": {
-              "end": 138,
+              "end": 137,
               "kind": "line_range",
-              "start": 82
+              "start": 83
             },
             "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
           },

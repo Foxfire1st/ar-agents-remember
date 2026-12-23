@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "5905794dcb41cb557d9944122585175a898edd20",
-        "content": "sha256:a0bd10ab4e7917b3f564dbda9e9b767c9c2ac247da17865a710c9be487ef0d3f",
+        "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
+        "content": "sha256:9979303d9acb571ea8c61fcfe6f292e80857402930f7dd8dc47603fd74db7c8e",
         "locator": {
           "kind": "symbol",
           "name": "bound_record_lists"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "5905794dcb41cb557d9944122585175a898edd20",
-        "content": "sha256:a0bd10ab4e7917b3f564dbda9e9b767c9c2ac247da17865a710c9be487ef0d3f",
+        "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
+        "content": "sha256:9979303d9acb571ea8c61fcfe6f292e80857402930f7dd8dc47603fd74db7c8e",
         "locator": {
           "kind": "symbol",
           "name": "bound_record_lists"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "5905794dcb41cb557d9944122585175a898edd20",
-        "content": "sha256:97a560472dcb3bd7e70d6a30a7f88b3f4202a1b5dafea8adca835b86ceb9f3f7",
+        "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
+        "content": "sha256:694494cafa7d52846eab2bd3bb5e4c3f0452e8cba609bc3e5c96bc80b50d367d",
         "locator": {
           "kind": "symbol",
           "name": "compact_record_answer"
@@ -54,6 +54,24 @@
       },
       "rationale": "It is the single projection that removes raw history documents, meaning diffs and blob hashes while keeping every record's identity, path and state.",
       "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
+        "content": "sha256:9979303d9acb571ea8c61fcfe6f292e80857402930f7dd8dc47603fd74db7c8e",
+        "locator": {
+          "kind": "symbol",
+          "name": "bound_record_lists"
+        }
+      },
+      "id": "RLZ-Z51J0K",
+      "invariant": "INV-4154WN",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.2.1",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Compacts formalEvidence on INV-*, FAM-*, and ASM-* record views while preserving full run and checkedDeclarations details on direct FCL-* and PPK-* reads.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -62,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
             "content": "sha256:662397014ef6996f70a9b778efc44f82ac3d240ead05b5f53754f714b7a61b1f",
             "locator": {
               "kind": "symbol",
@@ -74,12 +92,12 @@
       ]
     },
     "2": {
-      "note": "`bound_record_lists` bounds `outgoing`, `incoming`, and `timeline.events` with counts/truncation flags and delegates `compact=True` to `compact_record_answer`.",
+      "note": "`bound_record_lists` bounds `outgoing`, `incoming`, and `timeline.events` with counts/truncation flags, compacts `formalEvidence` on `INV-*`/`FAM-*`/`ASM-*` via `_compact_formal_evidence` while keeping full `FCL-*`/`PPK-*` details, and delegates `compact=True` to `compact_record_answer`.",
       "targets": [
         {
           "anchor": {
-            "blob": "5905794dcb41cb557d9944122585175a898edd20",
-            "content": "sha256:a0bd10ab4e7917b3f564dbda9e9b767c9c2ac247da17865a710c9be487ef0d3f",
+            "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
+            "content": "sha256:9979303d9acb571ea8c61fcfe6f292e80857402930f7dd8dc47603fd74db7c8e",
             "locator": {
               "kind": "symbol",
               "name": "bound_record_lists"
@@ -89,8 +107,8 @@
         },
         {
           "anchor": {
-            "blob": "5905794dcb41cb557d9944122585175a898edd20",
-            "content": "sha256:97a560472dcb3bd7e70d6a30a7f88b3f4202a1b5dafea8adca835b86ceb9f3f7",
+            "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
+            "content": "sha256:694494cafa7d52846eab2bd3bb5e4c3f0452e8cba609bc3e5c96bc80b50d367d",
             "locator": {
               "kind": "symbol",
               "name": "compact_record_answer"
@@ -105,7 +123,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
             "content": "sha256:de607ff41b5b3c0bca6380f8bf87a7ebbd07fa16cdb97a39722cd3352d6ee861",
             "locator": {
               "kind": "symbol",
@@ -116,7 +134,7 @@
         },
         {
           "anchor": {
-            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
             "content": "sha256:484e4579e617c229e097338ebccf87be679cc3edc79bb895acdcd5e9766008d0",
             "locator": {
               "kind": "symbol",
@@ -132,7 +150,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
             "content": "sha256:c314579c1f94462167b5669956876aa05ddcd2aa4018ffe23f7bbf6293f2b91a",
             "locator": {
               "kind": "symbol",
@@ -143,7 +161,7 @@
         },
         {
           "anchor": {
-            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
             "content": "sha256:4ccc39ad6ec5d783401b0e004453bea23b27cad7861ab23109bdcb6dc7529ee5",
             "locator": {
               "kind": "symbol",
@@ -154,7 +172,7 @@
         },
         {
           "anchor": {
-            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
             "content": "sha256:b43c5a97aeba60680319798430d3efac5b8fce66b6117c99755654c503f39170",
             "locator": {
               "kind": "symbol",
@@ -170,7 +188,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
             "content": "sha256:8a633387971297c5155202e7da92730ef1095ac3c6c8a357db1984aef3329f3d",
             "locator": {
               "kind": "symbol",
@@ -181,7 +199,7 @@
         },
         {
           "anchor": {
-            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
             "content": "sha256:8ac228aebace77b10f51c26e917920c311048572d4c48ce9a6904dde3b270a90",
             "locator": {
               "kind": "symbol",

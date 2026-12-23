@@ -10,6 +10,19 @@
   "deferrals": [
     {
       "condition": {
+        "file": "docs/reference/mcp-tools.md",
+        "note": "Document bounded formalEvidence, formalAssumptions, formalIncomplete, and ASM-/PPK-/FCL- IDs on knowledge_read (record, records, impact, search)."
+      },
+      "createdAt": "2026-12-23T00:52:15.964861Z",
+      "createdByLeaf": "261222-FV3-L5",
+      "fileBlob": "fc7aa559150d780372b92e878612a2e6f43e225a",
+      "id": "DFR-5CVC63",
+      "owner": "261222-FV3",
+      "passage": "docs/reference/mcp-tools.md knowledge_read section (record, records, impact, search payloads and advertised IDs)",
+      "reason": "FV3-R05@v1 added bounded formalEvidence, formalAssumptions, formalIncomplete, and ASM-/PPK-/FCL- IDs to knowledge_read across record, records, impact, and search; docs/reference/mcp-tools.md was outside L5 code edits and already carries open deferrals DFR-B8A782 and DFR-CJB67F."
+    },
+    {
+      "condition": {
         "file": "docs/reference/mcp-tools.md"
       },
       "createdAt": "2026-12-20T03:44:41.522112Z",
@@ -44,7 +57,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 57,
+  "revision": 58,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -638,14 +651,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T23:09:26+01:00",
+    "at": "2026-12-23T01:52:13+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L4",
+    "leaf": "261222-FV3-L5",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8004-261222000001",
+    "seat": "26122201-f300-4300-8005-261222000001",
     "task": "261222-FV3"
   }
 }

@@ -30,7 +30,7 @@ The route has a child review-keymap overview and separate panel/view owners. Key
 
 The review page’s shown-set card reader sorts and deduplicates its invariant IDs, sends chunks of at most 500, and merges chunk answers in order. Its bounded shared answer/in-flight store is keyed on complete task/comparison/chunk identity. Selection makes no card request of its own. Failed acquisitions and transient after-index memory failures remain visible per mount and are retried on Refresh or remount; stable answers and genuinely unconverted record state are retained. This is separate from selected-subject/walk storage.
 
-reviewTrees.ts carries the four code/memory trees and pinning refs, knowledge and index degradation, reopened code-side state, currentness, worklist/history linkage, supplied implementation facts and realization/proof entries on both code sides. Its leaf-wide answer also carries the leaf's highest recorded comparison number, kept apart from the comparison the answer resolved, and the delivered notice: whether the shown comparison is the pair the leaf delivered, with that pair's trees. The leaf-wide result no longer carries an aggregate memory diff grouped by record/source; standalone knowledge-tree comparison is a separate owner. Its vocabulary is snake_case. Requests address live, recorded or numbered comparisons and optionally invariants, not arbitrary paths/tree IDs. Trees, not-converted and refused are distinct answers. The card-entry hook shares in-flight reads and suppresses callbacks after unmount without aborting the shared acquisition; the leaf-wide hook aborts superseded reads and uses sequence guards and retries only reviewer_busy/inputs_changing, up to seven retries after the initial read with delays 1500, 2000, 3000, 4000, 5000, 6000 and 8000 ms. Loading remains until the final outcome, and abort ends the wait. Claims that the server stops work on disconnect require server-path evidence beyond the client abort itself.
+reviewTrees.ts carries the four code/memory trees and pinning refs, knowledge and index degradation, reopened code-side state, currentness, optional server-computed before/after `formal_evidence` (typed and looked up verbatim via `formalEvidence.ts::formalEvidenceForSubject` and `isMemoryChangePath` with zero client-side status recomputation), worklist/history linkage, supplied implementation facts and realization/proof entries on both code sides. Its leaf-wide answer also carries the leaf's highest recorded comparison number, kept apart from the comparison the answer resolved, and the delivered notice: whether the shown comparison is the pair the leaf delivered, with that pair's trees. The leaf-wide result no longer carries an aggregate memory diff grouped by record/source; standalone knowledge-tree comparison is a separate owner. Its vocabulary is snake_case. Requests address live, recorded or numbered comparisons and optionally invariants, not arbitrary paths/tree IDs. Trees, not-converted and refused are distinct answers. The card-entry hook shares in-flight reads and suppresses callbacks after unmount without aborting the shared acquisition; the leaf-wide hook aborts superseded reads and uses sequence guards and retries only reviewer_busy/inputs_changing, up to seven retries after the initial read with delays 1500, 2000, 3000, 4000, 5000, 6000 and 8000 ms. Loading remains until the final outcome, and abort ends the wait. Claims that the server stops work on disconnect require server-path evidence beyond the client abort itself.
 
 Catalogue and summary readers accept an optional recorded comparison number. They transmit it to their own endpoints and include it in their local/retained question identity, preserving the separate leaf-scoped invalidation and generation guards. The summary can wait disabled until the number is known. review.ts no longer declares or exports the source-content expansion client. reviewFamily.ts mirrors selected revisions’ display versions and their writer provenance. Its guarantee comparison retains both snapshot operands when the revision ID is the same, so the selected revision can keep its state on each side.
 
@@ -174,7 +174,9 @@ Retired at the fifth freeze d59c3493: dashboard/src/data/reviewTrees.ts:474-562 
 
 
 
+
 - The leaf-wide tree answer carries optional currentness, worklist, implementation facts and focused entries, not an aggregate memory-diff field. [109]
+
 
 - **The generation pins, the published generation identity, and the pins threaded through both master reads.** [54]
 
@@ -255,30 +257,46 @@ Retired at the fifth freeze d59c3493: dashboard/src/data/reviewTrees.ts:474-562 
 - The module comment: what the adapter carries and the three answers it keeps apart. [60]
 
 
+
 - The answer of the route. [61]
+
+
 
 
 - One entry on both code sides. [62]
 
 
+
+
 - The request, addressed by number, recorded or invariants, with the optional signal. [63]
 
+
 - The transient codes and the retry delays. [64]
+
 
 
 - The bounded retry of a transient refusal. [65]
 
 
+
+
 - One answer as a read state. [66]
+
+
 
 
 - The comparison a payload names; without it no tree read is made. [67]
 
 
+
+
 - The leaf-wide hook: abort on cleanup, sequence number, retry, and the enabled flag. [69]
 
 
+
+
 - Leaf-wide tree retry is bounded and its hook aborts/sequence-guards superseded reads; the card-entry hook shares in-flight acquisitions without aborting them, suppresses callbacks after cleanup and returns only its current question's cached answer. [103]
+
 
 
 - The retained Python source-content model declares six side states; its side validator requires text for present, permits text only for textual states, and keeps absent objects and textless truncation invalid. [43]

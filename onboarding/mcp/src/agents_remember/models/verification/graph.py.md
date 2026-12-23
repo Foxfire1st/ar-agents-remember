@@ -10,7 +10,7 @@ Rank-2 formal dependency graph protocol and frozen impact-analysis value objects
 
 ## Code Commentary
 
-Defines `FORMAL_IMPACT_TRIGGERS`, `FormalImpactTrigger`, `FormalClaimStatus`, `FormalGraphProblem`, immutable normalized node dataclasses (`FormalPackageNode`, `FormalClaimNode`, `FormalGuaranteeNode`, `FormalAssumptionNode`), the 12-method `@runtime_checkable` `FormalGraphView` Protocol, and extra-forbidding Pydantic impact report models (`FormalTriggerHit`, `FormalIncompleteDiagnostic`, `FormalClaimImpact`, `FormalImpactReport`). `FormalImpactReport.to_bundle_summary()` projects the compact deterministic `formalImpact` payload attached to `ar-curation-bundle/v1`.
+Defines `FORMAL_IMPACT_TRIGGERS`, `FormalImpactTrigger`, `FormalClaimStatus`, `FormalGraphProblem`, immutable normalized node dataclasses (`FormalPackageNode`, `FormalClaimNode` with optional `clause_summary` and `uncovered_clauses` defaults, `FormalGuaranteeNode`, `FormalAssumptionNode` with optional `proposition` and `current_reason` defaults), the 12-method `@runtime_checkable` `FormalGraphView` Protocol, and extra-forbidding Pydantic impact report models (`FormalTriggerHit`, `FormalIncompleteDiagnostic`, `FormalClaimImpact`, `FormalImpactReport`). `FormalImpactReport.to_bundle_summary()` projects the compact deterministic `formalImpact` payload attached to `ar-curation-bundle/v1`.
 
 ## Relationships
 
@@ -20,5 +20,7 @@ Defines `FORMAL_IMPACT_TRIGGERS`, `FormalImpactTrigger`, `FormalClaimStatus`, `F
 ## Evidence
 
 - Declares the six exact formal impact triggers and six claim status literals. [1]
+
 - Defines the 12-method runtime-checkable FormalGraphView Protocol shared by Tree and SQLite adapters. [2]
+
 - Defines frozen FormalImpactReport and to_bundle_summary() projecting compact formalImpact summaries. [3]

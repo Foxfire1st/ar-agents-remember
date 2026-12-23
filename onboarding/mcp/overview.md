@@ -533,7 +533,9 @@ The consolidated 18-file `cli/pipeline/` package (17 cohesive `<= 650`-line modu
 - Every `server_info` answer carries the `serving` field. [446]
 - Fallbacks and rejoined threads add one line each to `logs/seat-serving.jsonl`, which keeps its newest 500 lines. [447]
 
+
 - The family-complete internal leaf selection accepts path and family seeds. The mounted reader's public leaf reply projects naming rows from the selection. [45]
+
 
 
 

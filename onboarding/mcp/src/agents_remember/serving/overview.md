@@ -349,7 +349,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 - Serving shutdown calls it on a worker thread before the background tasks are cancelled. [91]
 
 
+
 - An enabled live leaf-wide tree read may start without a comparison number; focused card-entry reads require one. Absence of a number does not imply a dataset review. [96]
+
 
 - A busy default executor cannot delay a tree read. [97]
 

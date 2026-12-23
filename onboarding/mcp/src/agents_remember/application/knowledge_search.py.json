@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
-        "content": "sha256:f22eb1896fd37b9357c9c01eec4e933fa43576201ebce97e58a24f236aca30c2",
+        "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
+        "content": "sha256:1d189a404bf5c74afbb93f0c34d275b2c18095b246faf322741198b2d192ce58",
+        "locator": {
+          "kind": "symbol",
+          "name": "_attach_search_formal"
+        }
+      },
+      "id": "RLZ-5YZY9N",
+      "invariant": "INV-1ZWACF",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.2.3",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Attaches bounded formalStatus and compact formalEvidence to live search hits using one shared FormalEvidenceReader per window.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
+        "content": "sha256:fab6f820cf10605da08ec51df29cd81e5b535ab1096ac79b2f10073e7ddb6697",
         "locator": {
           "kind": "symbol",
           "name": "search_view"
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
-        "content": "sha256:f9991a79f975ceb6872e99bf971a39adc7a58eb44fac76d950f8a24ffe5ad174",
+        "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
+        "content": "sha256:9b734dd43485c560c078a67443d470d2c80d28e5fd4cb836ec65317b332f3db6",
         "locator": {
           "kind": "symbol",
           "name": "_single_record_paths"
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
-        "content": "sha256:f9991a79f975ceb6872e99bf971a39adc7a58eb44fac76d950f8a24ffe5ad174",
+        "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
+        "content": "sha256:9b734dd43485c560c078a67443d470d2c80d28e5fd4cb836ec65317b332f3db6",
         "locator": {
           "kind": "symbol",
           "name": "_single_record_paths"
@@ -62,8 +80,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
-            "content": "sha256:f22eb1896fd37b9357c9c01eec4e933fa43576201ebce97e58a24f236aca30c2",
+            "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
+            "content": "sha256:fab6f820cf10605da08ec51df29cd81e5b535ab1096ac79b2f10073e7ddb6697",
             "locator": {
               "kind": "symbol",
               "name": "search_view"
@@ -78,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+            "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
             "content": "sha256:fb27d47713643e99e7f8445069338824da7efc10d608980a6aad446a7df3ef0d",
             "locator": {
               "kind": "symbol",
@@ -90,12 +108,12 @@
       ]
     },
     "3": {
-      "note": "`_format_hit` formats `termsMatched` (`+phrase`), standing, 80-word trimmed statement, and capped `at` paths (or compact line).",
+      "note": "`_format_hit` formats `termsMatched` (`+phrase`), standing, 80-word trimmed statement, capped `at` paths, and bounded `formalStatus`/`formalEvidence` via `_attach_search_formal` (or compact line).",
       "targets": [
         {
           "anchor": {
-            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
-            "content": "sha256:dcccf8d2138403b78469af0b37093909b55300ac1713be68349e46be3e87b912",
+            "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
+            "content": "sha256:5befe053065786c82d3162fd82541cb3e4107a39dbc4abc966072ac6e0d0510b",
             "locator": {
               "kind": "symbol",
               "name": "_format_hit"
@@ -106,11 +124,11 @@
       ]
     },
     "4": {
-      "note": "`_single_record_paths` dispatches `assumption` to `_assumption_paths` (`route:` and anchor targets) and `formal_claim` to `_formal_claim_paths` (`codeScope` paths), while `_primary_statement` projects `formal_claim` `clauseSummary` and `proof_package` `entrypoint`/`title`.",
+      "note": "`_single_record_paths` dispatches `assumption` to `_assumption_paths`, `formal_claim` to `_formal_claim_paths`, and `proof_package` to `_proof_package_paths`, while `_primary_statement` projects `formal_claim` `clauseSummary` and `proof_package` `entrypoint`/`title`.",
       "targets": [
         {
           "anchor": {
-            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+            "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
             "content": "sha256:aafb54c217d48e55f9e53a7fb565c446b7638323871b8f17ea04a957869ae04c",
             "locator": {
               "kind": "symbol",
@@ -121,7 +139,7 @@
         },
         {
           "anchor": {
-            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+            "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
             "content": "sha256:eae4925a0da6ad13ab3aeb2210c2be7de01dc9db6f39d6fbab3291d0e8f4fdce",
             "locator": {
               "kind": "symbol",
@@ -132,8 +150,8 @@
         },
         {
           "anchor": {
-            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
-            "content": "sha256:f9991a79f975ceb6872e99bf971a39adc7a58eb44fac76d950f8a24ffe5ad174",
+            "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
+            "content": "sha256:9b734dd43485c560c078a67443d470d2c80d28e5fd4cb836ec65317b332f3db6",
             "locator": {
               "kind": "symbol",
               "name": "_single_record_paths"
@@ -143,7 +161,7 @@
         },
         {
           "anchor": {
-            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+            "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
             "content": "sha256:4b7cf07646972e9d80da052710ecb85ddd310fb1c6578e4642c1e4035daabd60",
             "locator": {
               "kind": "symbol",

@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "968489cde4105258657906317093bc3b382ae2a5",
-        "content": "sha256:e96961a4cba7011774f7a1b055769e687ac518558768df46b6802128e9e444d2",
+        "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+        "content": "sha256:92c09b4d5164f3a1dba9861418fe53891d22ddd50533cce22e989804fde7243b",
         "locator": {
           "kind": "symbol",
           "name": "_register_knowledge_read"
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "968489cde4105258657906317093bc3b382ae2a5",
+        "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
         "content": "sha256:0a3fb872d610cd5136cfe573d6064cf5b44f6ba185fe0b2f7a783f1af35c1ea5",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "968489cde4105258657906317093bc3b382ae2a5",
+        "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
         "content": "sha256:8e0fb8eed75882f86a0d75a78ade00d2ac992507628b4bbe6a90982dd241335d",
         "locator": {
           "end": 82,
@@ -59,7 +59,7 @@
     },
     {
       "anchor": {
-        "blob": "968489cde4105258657906317093bc3b382ae2a5",
+        "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
         "content": "sha256:6c47c5717f2fcc701d0fe68aa7a23acc893ed3ac03b981a876834095c845b59d",
         "locator": {
           "kind": "symbol",
@@ -77,8 +77,8 @@
     },
     {
       "anchor": {
-        "blob": "968489cde4105258657906317093bc3b382ae2a5",
-        "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
+        "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+        "content": "sha256:4c81bd188269b6f26ba2d4a6de2975646773255c07f6897ea6e1d63a859f1cd4",
         "locator": {
           "kind": "file"
         }
@@ -94,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "968489cde4105258657906317093bc3b382ae2a5",
+        "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
         "content": "sha256:ee9737faf7b9d564ec2d0453f8303a2445811a5386f82d0d0652690912c37482",
         "locator": {
           "kind": "symbol",
@@ -112,7 +112,7 @@
     },
     {
       "anchor": {
-        "blob": "968489cde4105258657906317093bc3b382ae2a5",
+        "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
         "content": "sha256:f11e58ea821e6720184e3bb473453cd052de565f5578e75c717551dc7820a53a",
         "locator": {
           "kind": "symbol",
@@ -130,7 +130,7 @@
     },
     {
       "anchor": {
-        "blob": "968489cde4105258657906317093bc3b382ae2a5",
+        "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
         "content": "sha256:f3078a4e98981f5d6e048c7f7fb374f92a598b01f561b1203460b72c8507ccf7",
         "locator": {
           "end": 33,
@@ -149,8 +149,8 @@
     },
     {
       "anchor": {
-        "blob": "968489cde4105258657906317093bc3b382ae2a5",
-        "content": "sha256:e96961a4cba7011774f7a1b055769e687ac518558768df46b6802128e9e444d2",
+        "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+        "content": "sha256:92c09b4d5164f3a1dba9861418fe53891d22ddd50533cce22e989804fde7243b",
         "locator": {
           "kind": "symbol",
           "name": "_register_knowledge_read"
@@ -167,7 +167,7 @@
     },
     {
       "anchor": {
-        "blob": "968489cde4105258657906317093bc3b382ae2a5",
+        "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
         "content": "sha256:138cd8e93579c338e3eed8ff267eb6cc2f5c35c613ad49e12214c26bda94ae4c",
         "locator": {
           "kind": "symbol",
@@ -185,8 +185,8 @@
     },
     {
       "anchor": {
-        "blob": "968489cde4105258657906317093bc3b382ae2a5",
-        "content": "sha256:e96961a4cba7011774f7a1b055769e687ac518558768df46b6802128e9e444d2",
+        "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+        "content": "sha256:92c09b4d5164f3a1dba9861418fe53891d22ddd50533cce22e989804fde7243b",
         "locator": {
           "kind": "symbol",
           "name": "_register_knowledge_read"
@@ -200,6 +200,24 @@
       },
       "rationale": "Tightens knowledge_read's short description while advertising all 12 views, INV-/FAM-/WKN-/DPD- prefixes, both writer CLI commands, and docs/reference/mcp-tools.md.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+        "content": "sha256:92c09b4d5164f3a1dba9861418fe53891d22ddd50533cce22e989804fde7243b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_register_knowledge_read"
+        }
+      },
+      "id": "RLZ-YC1P25",
+      "invariant": "INV-1ZWACF",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.2.3",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Documents ASM-/PPK-/FCL- IDs concisely with zero added parameters so the reviewer MCP schema remains within the 19,500-byte ceiling.",
+      "role": "support"
     }
   ],
   "references": {
@@ -208,8 +226,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
-            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:4c81bd188269b6f26ba2d4a6de2975646773255c07f6897ea6e1d63a859f1cd4",
             "locator": {
               "kind": "file"
             }
@@ -234,8 +252,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
-            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:4c81bd188269b6f26ba2d4a6de2975646773255c07f6897ea6e1d63a859f1cd4",
             "locator": {
               "kind": "file"
             }
@@ -245,14 +263,15 @@
       ]
     },
     "12": {
-      "note": "The registered reader names all twelve views (`source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal`, `curation_bundle`), optional `memoryRoot`, `INV-/FAM-/WKN-/DPD-` IDs, and both writer CLI commands within 367 raw characters.\n\nAnchor: `_register_knowledge_read`",
+      "note": "The registered reader names all twelve views (`source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal`, `curation_bundle`), optional `memoryRoot`, `INV-/FAM-/WKN-/DPD-/ASM-/PPK-/FCL-` IDs, and both writer CLI commands within 382 raw characters.",
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
-            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:92c09b4d5164f3a1dba9861418fe53891d22ddd50533cce22e989804fde7243b",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
             }
           },
           "kind": "code"
@@ -264,8 +283,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
-            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:4c81bd188269b6f26ba2d4a6de2975646773255c07f6897ea6e1d63a859f1cd4",
             "locator": {
               "kind": "file"
             }
@@ -279,7 +298,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
             "content": "sha256:b5dcd5dbf4a77fbdbafafdded9807398d79c6d942ec97bd613bfef9625ca03c0",
             "locator": {
               "end": 153,
@@ -291,12 +310,12 @@
         },
         {
           "anchor": {
-            "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
+            "blob": "d89f7c40279098254a3b1e121b1bb3c0b9ce71f2",
             "content": "sha256:8e7c9a32a5512b0e950e88d0ac614b3d937d29bf3f3cc3b73101b5107a856cba",
             "locator": {
-              "end": 1120,
+              "end": 1124,
               "kind": "line_range",
-              "start": 1065
+              "start": 1069
             },
             "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
           },
@@ -309,7 +328,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
             "content": "sha256:6c47c5717f2fcc701d0fe68aa7a23acc893ed3ac03b981a876834095c845b59d",
             "locator": {
               "kind": "symbol",
@@ -320,7 +339,7 @@
         },
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
             "content": "sha256:ca41bcf6c5f11213a3755188206a9451ae1ce6f5da15ebe32b2ec60b8fc3cb83",
             "locator": {
               "kind": "symbol",
@@ -336,7 +355,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
             "content": "sha256:564b77bf897a0fcfc7ac8e6003d362f252a9bc7c6306c2728e63de98058d4d41",
             "locator": {
               "end": 49,
@@ -483,10 +502,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8121fea1f544cb9a3ccd87b069a633537210a70e",
-            "content": "sha256:5e51f1856d20a49f6767ccc99dc8215c45e15b05919f1f30d7a3ae6bbfb8d376",
+            "blob": "89f38ab880d3aad8e173eda77aed715fdc0eef6e",
+            "content": "sha256:107105ac9e2bddbb411c2aa3d52775c47d12eba3a7b12c587d20f91cbd85cb65",
             "locator": {
-              "end": 145,
+              "end": 147,
               "kind": "line_range",
               "start": 79
             },
@@ -496,12 +515,12 @@
         },
         {
           "anchor": {
-            "blob": "8121fea1f544cb9a3ccd87b069a633537210a70e",
+            "blob": "89f38ab880d3aad8e173eda77aed715fdc0eef6e",
             "content": "sha256:56378eecacf2289549c32aa3be01be39ff48699acd6d564caa98ce7f3a1f9f15",
             "locator": {
-              "end": 181,
+              "end": 183,
               "kind": "line_range",
-              "start": 151
+              "start": 153
             },
             "path": "mcp/src/agents_remember/models/tools/knowledge_responses.py"
           },
@@ -509,12 +528,12 @@
         },
         {
           "anchor": {
-            "blob": "8121fea1f544cb9a3ccd87b069a633537210a70e",
+            "blob": "89f38ab880d3aad8e173eda77aed715fdc0eef6e",
             "content": "sha256:091dd6769bd361be62b05193c7e2764dd92a2795301c9097a7f288a3a0dc2ed0",
             "locator": {
-              "end": 217,
+              "end": 219,
               "kind": "line_range",
-              "start": 184
+              "start": 186
             },
             "path": "mcp/src/agents_remember/models/tools/knowledge_responses.py"
           },
@@ -522,8 +541,8 @@
         },
         {
           "anchor": {
-            "blob": "8121fea1f544cb9a3ccd87b069a633537210a70e",
-            "content": "sha256:89797d4b3e98bf0dd454f4c380a5fbee696349c96920b9cf1ff637e0b353f68d",
+            "blob": "89f38ab880d3aad8e173eda77aed715fdc0eef6e",
+            "content": "sha256:67386d91a0e4e888fa37adab817229692ddab832e91ac5184c310f5023a14b5e",
             "locator": {
               "kind": "file"
             },
@@ -534,7 +553,7 @@
       ]
     },
     "22": {
-      "note": "Knowledge read/write/diff/integrity handlers resolve the existing request classes and payload builders through the lazy tools adapter at call time. No second writer or schema is introduced.\n\nAnchor: `_Tools`",
+      "note": "Knowledge read/write/diff/integrity handlers resolve the existing request classes and payload builders through the lazy tools adapter at call time. No second writer or schema is introduced.",
       "targets": [
         {
           "anchor": {
@@ -549,8 +568,8 @@
         },
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
-            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:4c81bd188269b6f26ba2d4a6de2975646773255c07f6897ea6e1d63a859f1cd4",
             "locator": {
               "kind": "file"
             }
@@ -564,8 +583,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
-            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:4c81bd188269b6f26ba2d4a6de2975646773255c07f6897ea6e1d63a859f1cd4",
             "locator": {
               "kind": "file"
             }
@@ -579,7 +598,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
             "content": "sha256:2debcd7477c6ee981563c1dd83c016beac8952f0a496659d28156eb3a60c4857",
             "locator": {
               "end": 25,
@@ -591,7 +610,7 @@
         },
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
             "content": "sha256:f11e58ea821e6720184e3bb473453cd052de565f5578e75c717551dc7820a53a",
             "locator": {
               "end": 49,

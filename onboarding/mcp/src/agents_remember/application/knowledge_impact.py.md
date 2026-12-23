@@ -13,7 +13,7 @@ Implements `knowledge_read(view="impact")` to return a deduplicated, family-grou
 - `impact_view` refuses (`refusalCode="invalid-input"`) when neither `files` nor a non-blank `folder` is supplied, and refuses (`refusalCode="bad_continuation"`) on malformed, mismatched, or out-of-range cursors.
 - Deduplicates live invariants across all realizations and proofs in scope (skipping retired invariants), assigns each invariant to one primary live family (recording secondary families in `otherFamilies`), and orders families and rules deterministically by scope overlap, staleness, and ID.
 - In non-compact mode, every out-of-scope live family member is emitted as a paginatable `_RuleUnit(is_sibling=True)` formatted as `<id>: <title> [paths]` (up to `_SIBLING_FILE_CAP = 3` files), avoiding inline truncation across large families while keeping each page's `familySiblings` a plain list within `_MAX_ITEMS_PER_PAGE = 20`.
-- Paginates inside `DEFAULT_IMPACT_BUDGET_TOKENS = 3150` (staying under the 3,500-token envelope target), reports `counts.totalPages` and a `compact=true` hint on multi-page non-compact views, and attaches open weaknesses, compact dependents, and live SQLite-backed `formalClaims` (plus `counts.formalClaims`, computed via `verification_impact/reader_status.py::formal_claims_for_scope` when formal claims cover scoped paths or target IDs) on page 0.
+- Paginates inside `DEFAULT_IMPACT_BUDGET_TOKENS = 3150` (staying under the 3,500-token envelope target), reports `counts.totalPages` and a `compact=true` hint on multi-page non-compact views, and delegates page-0 extras to `_attach_first_page_extras`: open weaknesses, compact dependents, and prefiltered formal verification summaries computed by `_scope_formal` via `FormalEvidenceReader.scope_evidence` (covering `scope_paths`, `unmatched` files without sidecars, `target_ids`, and `folder` via SQLite `ix_formal_edge`/`ix_link` indexes with zero whole-repo deserialization) — emitting bounded `formalClaims`, `formalAssumptions`, per-target compact `formalEvidence`, and `formalIncomplete` with counts and truncation flags.
 - Non-compact mode trims statements at 80 words; `compact=True` emits one line per rule and omits family `guarantee` and `familySiblings`.
 - `_scope_weaknesses` pre-filters open weaknesses by `scope_set` via `WeaknessRead(paths=...)` when `folder` is `None`, avoiding anchor observation on unrelated weaknesses; `_scope_dependents` returns `[]` immediately when both `scope_paths` and `matched_invs` are empty and otherwise runs one union-filtered `dependent_list` call with `DependentRead(code_path=..., stands_on_records=..., include_moving_commit=False)` before `compact_dependent_rows`.
 
@@ -24,8 +24,12 @@ Implements `knowledge_read(view="impact")` to return a deduplicated, family-grou
 
 ## Evidence
 
-- `impact_view` validates scope and cursor, loads live invariants/families/currentness and scoped `formal_claims_for_scope`, and paginates within `DEFAULT_IMPACT_BUDGET_TOKENS` (`3150`). [1]
-- `_render_impact_page` separates rule and sibling counts, attaches page-0 weaknesses, dependents, and `formalClaims` (with `counts.formalClaims`), and emits multi-page `compact=true` hints. [2]
+
+- `impact_view` validates scope and cursor, loads live invariants/families/currentness and scoped `_scope_formal` (via `FormalEvidenceReader.scope_evidence`), and paginates within `DEFAULT_IMPACT_BUDGET_TOKENS` (`3150`). [1]
+
+
+- `_render_impact_page` separates rule and sibling counts, delegates page-0 weaknesses, dependents, and bounded `formalClaims`, `formalAssumptions`, `formalEvidence`, and `formalIncomplete` to `_attach_first_page_extras`, and emits multi-page `compact=true` hints. [2]
+
 - `_build_rule_units` orders families/rules deterministically and appends out-of-scope family siblings as paginatable units. [3]
 
 - `_scope_dependents` guards an empty scope, runs one union-filtered `dependent_list` call with `include_moving_commit=False`, and projects rows via `compact_dependent_rows`. [4]

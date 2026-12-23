@@ -42,7 +42,7 @@ Memory-tree reads carry their selected tree/index, completeness and bounded cont
 
 `models/knowledge_files/` defines `DeferralCondition`, `DependentDeferral`, `DependentRecord.deferrals` (omitted when empty), `DEFERRAL_PREFIXES` (`DFR-`), `deferrals` canonical sorting in `IDENTIFIED_ENTRY_KEYS`, and DPD-only `RecordRow` deferral dispositions (`deferred`, `re_deferred`, `deferral_lifted`) plus `deferralIds`.
 
-`models/verification/` defines the frozen `extra="forbid"` offline toolchain manifest (`ToolchainManifest`, `BendToolchainPin`, `LeanToolchainPin`, `SmokeVerificationPin`), local install receipt (`InstallReceipt`), canonical `formal_source_closure_sha256`, readiness/bootstrap/check/negative-control result models (`ReadinessReport` with three-key `to_compact_summary()` for `runtime_install`, `BootstrapReport`, `VerificationCheckResult`, `NegativeControlOutcome`), and the rank-2 formal dependency graph protocol and impact report models (`graph.py`: 12-method `@runtime_checkable` `FormalGraphView` Protocol, immutable node dataclasses, 6 exact triggers in `FORMAL_IMPACT_TRIGGERS`, `FormalClaimStatus`, `FormalTriggerHit`, `FormalIncompleteDiagnostic`, `FormalClaimImpact`, and `FormalImpactReport` with `to_bundle_summary()`). `models/knowledge_files/history_product.py::ReviewFact` also declares optional `formal_replay` (alias `formalReplay`, omitted when `None`) to persist independent Reviewer replay attestations in closed history for master landing.
+`models/verification/` defines the frozen `extra="forbid"` offline toolchain manifest (`ToolchainManifest`, `BendToolchainPin`, `LeanToolchainPin`, `SmokeVerificationPin`), local install receipt (`InstallReceipt`), canonical `formal_source_closure_sha256`, readiness/bootstrap/check/negative-control result models (`ReadinessReport` with three-key `to_compact_summary()` for `runtime_install`, `BootstrapReport`, `VerificationCheckResult`, `NegativeControlOutcome`), and the rank-2 formal dependency graph protocol, impact report, and shared formal evidence wire models (`graph.py`: 12-method `@runtime_checkable` `FormalGraphView` Protocol, immutable node dataclasses, 6 exact triggers in `FORMAL_IMPACT_TRIGGERS`, `FormalClaimStatus`, `FormalTriggerHit`, `FormalIncompleteDiagnostic`, `FormalClaimImpact`, and `FormalImpactReport` with `to_bundle_summary()`; `evidence.py`: frozen six-state `GuaranteeFormalEvidence`, `FormalClaimEvidence`, `FormalPackageEvidence`, `FormalRunSummary`, `FormalCheckedDeclarationEvidence`, `FormalAssumptionEvidence`, `FormalExceptionEvidence`, `ReviewSideFormalEvidence`, and `ReviewFormalEvidence` attached onto `ReviewTreesResult.formal_evidence` and `KnowledgeReadResponse.{formalEvidence,formalStatus}`). `models/knowledge_files/history_product.py::ReviewFact` also declares optional `formal_replay` (alias `formalReplay`, omitted when `None`) to persist independent Reviewer replay attestations in closed history for master landing.
 
 ## Construction And Ownership
 
@@ -580,11 +580,15 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - V2 receipt admits only measured bound/moved states; helper also represents unmeasured. [307]
 
+
 - The review models carry the delivered notice value beside the resolved comparison, without becoming a review of that pair. [332]
+
 
 - The full lane reconciles bucket totals for measured and partial results; an unavailable full lane carries no totals. [60]
 
+
 - The tree view's lane and file_classification fields, and the summary's attribution field. [61]
+
 
 - One entry on one side, and on both sides. [57]
 
@@ -613,9 +617,13 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - Both successful landing states share the short-form bound. The next step, stale-entry count and capped keys each stay only if they fit with the exact locator reserved. A fitted count stays when the keys or their omission notice are dropped. Where the count does not fit, the cut omits staleEntries and the named detail retains the whole debt. [342]
 
+
 - The three current responses declare tree read, Git-tree diff and text validation. [270]
 
+
+
 - The optional field (beside the later `currentness`, `families` and, since MIK-R05, `routeChain`) and the docstring boundary. [31]
+
 
 - The two payload versions and the family payload's sealed field set. [111]
 - The sealed payload, with the predecessor set inside the digest and the digest field excluded. [97]
@@ -626,9 +634,13 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 - The family record's routes use it. [24]
 - An invariant record carries no second-owner fields. [263]
 
+
 - The read response's page state and fields, re-read when MIK-R05 added `routeChain`. [33]
 
+
+
 - The optional `families` field on the read response, followed since MIK-R05 by `routeChain`. [45]
+
 
 - The invariant identity and revision aggregate, including the display-label-versus-identity separation. [96]
 - The family identity, the immutable revision aggregate and its self-consistency rules. [108]

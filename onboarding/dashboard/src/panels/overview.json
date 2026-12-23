@@ -32,16 +32,16 @@
       ]
     },
     "109": {
-      "note": "Family/member semantic slots preserve guarantees, meanings, realization resolution, evidence and subject worklist; the reading page owns code blocks.\n\nAnchor: FamilyContent, MemberContent, SelectedSlot, SubjectSection",
+      "note": "Family/member semantic slots preserve guarantees, meanings, realization resolution, evidence and subject worklist; the reading page owns code blocks.",
       "targets": [
         {
           "anchor": {
-            "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
-            "content": "sha256:e6ac73e890b2efcc985471d47fcf14cb6975ec6b93851f3a5c8a8776fb5cc4c5",
+            "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
+            "content": "sha256:4fb0f402f80ccd8b8edf599a56c0c55996fc974ebc03ad27b62ec7b760c3fd4b",
             "locator": {
-              "end": 586,
+              "end": 597,
               "kind": "line_range",
-              "start": 510
+              "start": 511
             },
             "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
           },
@@ -49,12 +49,12 @@
         },
         {
           "anchor": {
-            "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
-            "content": "sha256:f1e8c080f4ef2623c32e066de816f2e7710da3bb4e37a40910a2389d8147aaca",
+            "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
+            "content": "sha256:ed3ad2aed9a0b8624e1a4b4f9a70d876d3e20f930b239a53ab57e6ec9b2b56de",
             "locator": {
-              "end": 701,
+              "end": 718,
               "kind": "line_range",
-              "start": 670
+              "start": 680
             },
             "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
           },
@@ -62,12 +62,12 @@
         },
         {
           "anchor": {
-            "blob": "c954ca8abccc60fe09f526a635ba090b3535e564",
-            "content": "sha256:b719c9c0e64ab46f011ec9ba8fdcb7f563195cbfa5deeda6939d68345fd168dc",
+            "blob": "518f2e0852976a37b495fa187ad6686f8c2142f0",
+            "content": "sha256:051645e50997a0ac4526a9a270bd5722c5b0d0c71bef7a29ebc6c526e1ad3304",
             "locator": {
-              "end": 569,
+              "end": 580,
               "kind": "line_range",
-              "start": 530
+              "start": 539
             },
             "path": "dashboard/src/panels/review/ReviewWorkspace.tsx"
           },
@@ -190,12 +190,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
+            "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
             "content": "sha256:0630fafb57fc6fe33a5e90dd0b661d3007d27148a673975c0c30f78c2c912f4f",
             "locator": {
-              "end": 90,
+              "end": 91,
               "kind": "line_range",
-              "start": 86
+              "start": 87
             },
             "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
           },
@@ -203,12 +203,12 @@
         },
         {
           "anchor": {
-            "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
+            "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
             "content": "sha256:05cb40c48b5f19ebb952580eccc58e766449bbd338175675c5dd0c5ec46b33c0",
             "locator": {
-              "end": 296,
+              "end": 297,
               "kind": "line_range",
-              "start": 285
+              "start": 286
             },
             "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
           },
@@ -397,16 +397,16 @@
       ]
     },
     "122": {
-      "note": "Selected semantic details retain the subject worklist/knowledge notice owner; page-level Worklist is separate.\n\nAnchor: FamilyContent, MemberContent, SelectedSlot, SubjectSection",
+      "note": "Selected semantic details retain the subject worklist/knowledge notice owner; page-level Worklist is separate.",
       "targets": [
         {
           "anchor": {
-            "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
-            "content": "sha256:e6ac73e890b2efcc985471d47fcf14cb6975ec6b93851f3a5c8a8776fb5cc4c5",
+            "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
+            "content": "sha256:4fb0f402f80ccd8b8edf599a56c0c55996fc974ebc03ad27b62ec7b760c3fd4b",
             "locator": {
-              "end": 586,
+              "end": 597,
               "kind": "line_range",
-              "start": 510
+              "start": 511
             },
             "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
           },
@@ -414,12 +414,12 @@
         },
         {
           "anchor": {
-            "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
-            "content": "sha256:f1e8c080f4ef2623c32e066de816f2e7710da3bb4e37a40910a2389d8147aaca",
+            "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
+            "content": "sha256:ed3ad2aed9a0b8624e1a4b4f9a70d876d3e20f930b239a53ab57e6ec9b2b56de",
             "locator": {
-              "end": 701,
+              "end": 718,
               "kind": "line_range",
-              "start": 670
+              "start": 680
             },
             "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
           },
@@ -427,12 +427,12 @@
         },
         {
           "anchor": {
-            "blob": "c954ca8abccc60fe09f526a635ba090b3535e564",
-            "content": "sha256:b719c9c0e64ab46f011ec9ba8fdcb7f563195cbfa5deeda6939d68345fd168dc",
+            "blob": "518f2e0852976a37b495fa187ad6686f8c2142f0",
+            "content": "sha256:051645e50997a0ac4526a9a270bd5722c5b0d0c71bef7a29ebc6c526e1ad3304",
             "locator": {
-              "end": 569,
+              "end": 580,
               "kind": "line_range",
-              "start": 530
+              "start": 539
             },
             "path": "dashboard/src/panels/review/ReviewWorkspace.tsx"
           },
@@ -1262,12 +1262,12 @@
       ]
     },
     "150": {
-      "note": "Selection focus lands locally on the tree after the relevant answer, preserves moved focus and keeps failed/refused requests for retry.\n\nAnchor: `useSelectionFocus`; `landFocus`; `landFailureFocus`",
+      "note": "Selection focus lands locally on the tree after the relevant answer, preserves moved focus and keeps failed/refused requests for retry.",
       "targets": [
         {
           "anchor": {
-            "blob": "c954ca8abccc60fe09f526a635ba090b3535e564",
-            "content": "sha256:798250604add5c7ab15e7fc7f6bafea7b9852ba22847205f49750e1d9a75a913",
+            "blob": "518f2e0852976a37b495fa187ad6686f8c2142f0",
+            "content": "sha256:6a5f6a6ba6de760f8558fe834d285fbb6145a1c5a1ed0c0c2d4c57c42371ac38",
             "locator": {
               "kind": "file"
             },
@@ -1425,8 +1425,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
-            "content": "sha256:26128e8f78d8e54037c2be706d4b233113047f5091f0e4a12eb5d54544cf4de2",
+            "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
+            "content": "sha256:1bfeeb0f41c0ca36b61a9c02e3bdb67352d6b331d3eaba31c3bb5018b3bca607",
             "locator": {
               "kind": "file"
             },
@@ -1496,8 +1496,8 @@
         },
         {
           "anchor": {
-            "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
-            "content": "sha256:26128e8f78d8e54037c2be706d4b233113047f5091f0e4a12eb5d54544cf4de2",
+            "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
+            "content": "sha256:1bfeeb0f41c0ca36b61a9c02e3bdb67352d6b331d3eaba31c3bb5018b3bca607",
             "locator": {
               "kind": "file"
             },
@@ -1653,33 +1653,11 @@
       ]
     },
     "17": {
-      "note": "Each side's text from its own row, the filtered field rows, and the text-first decision.\n\nAnchor: `MemberSides` `authoredSides` `textFirstComparison`",
+      "note": "Each side's text from its own row, the filtered field rows, and the text-first decision.",
       "targets": [
         {
           "anchor": {
-            "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
-            "content": "sha256:b9c5a10b14f877688caa72fb3a2ee6248b43005dc3fcd20eac47e4496bc67037",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "dashboard/src/panels/review/SubjectReview.tsx"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5cd12446c050c2fd85b296b8458d55e4a6c77e2f",
-            "content": "sha256:c697f7e758aa79147adffbe7d9e6b704bee7cc1b0727162e0d6bd3f284e10976",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "dashboard/src/panels/review/statementWording.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
+            "blob": "097729174bf30704c55bf9723ab35af2f2456210",
             "content": "sha256:d3c490352e9734ae3f080556180deffac25a61d7b32beea705546c4cb827ca07",
             "locator": {
               "kind": "symbol",
@@ -1691,7 +1669,7 @@
         },
         {
           "anchor": {
-            "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
+            "blob": "097729174bf30704c55bf9723ab35af2f2456210",
             "content": "sha256:edbbdc924ddd4e4af670009835869aa645976bb41e13bb2c8aeb05c64b5a8356",
             "locator": {
               "kind": "symbol",
@@ -1708,6 +1686,28 @@
             "locator": {
               "kind": "symbol",
               "name": "textFirstComparison"
+            },
+            "path": "dashboard/src/panels/review/statementWording.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "097729174bf30704c55bf9723ab35af2f2456210",
+            "content": "sha256:69bb34c0e756bb044536114e5126c970fd63df5ddff6ea6fe9a385d21d627d64",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/review/SubjectReview.tsx"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5cd12446c050c2fd85b296b8458d55e4a6c77e2f",
+            "content": "sha256:c697f7e758aa79147adffbe7d9e6b704bee7cc1b0727162e0d6bd3f284e10976",
+            "locator": {
+              "kind": "file"
             },
             "path": "dashboard/src/panels/review/statementWording.ts"
           },
@@ -2704,16 +2704,16 @@
       ]
     },
     "211": {
-      "note": "Current family owners for the review page account.\n\nAnchor: FamilyContent, MemberContent, SelectedSlot, SubjectSection",
+      "note": "Current family owners for the review page account.",
       "targets": [
         {
           "anchor": {
-            "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
-            "content": "sha256:e6ac73e890b2efcc985471d47fcf14cb6975ec6b93851f3a5c8a8776fb5cc4c5",
+            "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
+            "content": "sha256:4fb0f402f80ccd8b8edf599a56c0c55996fc974ebc03ad27b62ec7b760c3fd4b",
             "locator": {
-              "end": 586,
+              "end": 597,
               "kind": "line_range",
-              "start": 510
+              "start": 511
             },
             "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
           },
@@ -2721,12 +2721,12 @@
         },
         {
           "anchor": {
-            "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
-            "content": "sha256:f1e8c080f4ef2623c32e066de816f2e7710da3bb4e37a40910a2389d8147aaca",
+            "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
+            "content": "sha256:ed3ad2aed9a0b8624e1a4b4f9a70d876d3e20f930b239a53ab57e6ec9b2b56de",
             "locator": {
-              "end": 701,
+              "end": 718,
               "kind": "line_range",
-              "start": 670
+              "start": 680
             },
             "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
           },
@@ -2734,12 +2734,12 @@
         },
         {
           "anchor": {
-            "blob": "c954ca8abccc60fe09f526a635ba090b3535e564",
-            "content": "sha256:b719c9c0e64ab46f011ec9ba8fdcb7f563195cbfa5deeda6939d68345fd168dc",
+            "blob": "518f2e0852976a37b495fa187ad6686f8c2142f0",
+            "content": "sha256:051645e50997a0ac4526a9a270bd5722c5b0d0c71bef7a29ebc6c526e1ad3304",
             "locator": {
-              "end": 569,
+              "end": 580,
               "kind": "line_range",
-              "start": 530
+              "start": 539
             },
             "path": "dashboard/src/panels/review/ReviewWorkspace.tsx"
           },
@@ -3005,12 +3005,12 @@
       ]
     },
     "219": {
-      "note": "Current focus owners for the review page account.\n\nAnchor: `useSelectionFocus`; `landFocus`; `landFailureFocus`",
+      "note": "Current focus owners for the review page account.",
       "targets": [
         {
           "anchor": {
-            "blob": "c954ca8abccc60fe09f526a635ba090b3535e564",
-            "content": "sha256:798250604add5c7ab15e7fc7f6bafea7b9852ba22847205f49750e1d9a75a913",
+            "blob": "518f2e0852976a37b495fa187ad6686f8c2142f0",
+            "content": "sha256:6a5f6a6ba6de760f8558fe834d285fbb6145a1c5a1ed0c0c2d4c57c42371ac38",
             "locator": {
               "kind": "file"
             },

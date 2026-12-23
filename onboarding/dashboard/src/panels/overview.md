@@ -248,7 +248,9 @@ MIK-R174 and MIK-R175 changed two visible Operations contracts. The started band
 
 - The tree-comparison scope, the statement area and the changed guarantee. [16]
 
+
 - Each side's text from its own row, the filtered field rows, and the text-first decision. [17]
+
 
 - The receipt of the captured bodies (five since L31). [29]
 
@@ -364,11 +366,15 @@ Retired at the fifth freeze d59c3493: dashboard/src/panels/review/ReviewReadCycl
 
 - The hand-kept snapshot payload provides the generated timestamp. [57]
 
-- **The two readers share one hoisted helper — `unlistedPathNote` (`FamilyReviewCenter.tsx:87`), called by the member attribution at `:139` and by the family expression row at `:275` — while each renders a listed path separately: the attribution inlines its own branch and the family side uses `listedOrPlainPath` (`:286`), so no two-shared-owner guarantee holds.** [112]
+- **The two readers share one hoisted helper — `unlistedPathNote` (`FamilyReviewCenter.tsx:88`), called by both the member attribution and the family expression row — while each renders a listed path separately: the attribution inlines its own branch and the family side uses `listedOrPlainPath` (`:287`), so no two-shared-owner guarantee holds.** [112]
+
 
 - Selected family and invariant centers join recorded steps to their own identities and preserve independent guarantee/statement/source/evidence content. [162]
 
+
+
 - Four product destinations, Chats default and retained Operations/File/Knowledge composition Family-center order shares the outline ranking while retaining the semantic revision roster. [164]
+
 
 - The task-page grant switch keys on native planned stage and the document subTask kind; other granted states show bare words. This does not move grant authority into the browser. [193]
 
@@ -407,7 +413,9 @@ Retired at the fifth freeze d59c3493: dashboard/src/panels/review/ReviewReadCycl
 
 - Current layout owners for the review page account. [218]
 
+
 - Current focus owners for the review page account. [219]
+
 
 - useChangeSet owns leaf-wide trees, shown-invariant cards, summary and lane; one model feeds both columns. [127]
 
@@ -435,7 +443,9 @@ Retired at the fifth freeze d59c3493: dashboard/src/panels/review/ReviewReadCycl
 
 - Previously read kept families retain admitted semantic context under the shared page model. [149]
 
+
 - Selection focus lands locally on the tree after the relevant answer, preserves moved focus and keeps failed/refused requests for retry. [150]
+
 
 - The page’s subject content renders recorded effect facts while compact tree rows keep their own single-line presentation. [160]
 
@@ -499,10 +509,16 @@ Retired at the fifth freeze d59c3493: dashboard/src/panels/review/ReviewReadCycl
 - Current worklist owners for the review page account. [217]
 
 - The catalogue client and subject shape serve reviewer subject navigation; task-entry summary and clickability are separate. [62]
+
 - Family/member semantic slots preserve guarantees, meanings, realization resolution, evidence and subject worklist; the reading page owns code blocks. [109]
+
 - History rows show the recorded effect and because targets. Memory targets use links and requirement targets carry an external task-document label. [120]
+
 - Selected semantic details retain the subject worklist/knowledge notice owner; page-level Worklist is separate. [122]
+
+
 - Current family owners for the review page account. [211]
+
 
 - The Records branch gives each record row optional state and writer text through the shared formatter. [234]
 

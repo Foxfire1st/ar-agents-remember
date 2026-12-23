@@ -1,0 +1,3788 @@
+{
+  "closed": true,
+  "leaf": "261222-FV3-L5",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-23T02:19:21+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261222-FV3-L5",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26122201-f300-4300-8005-261222000001",
+      "task": "261222-FV3"
+    },
+    "reviewer": {
+      "at": "2026-12-23T02:19:21+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261222-FV3-L5",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26122201-f300-4200-8005-261222000001",
+      "task": "261222-FV3"
+    },
+    "round": 1,
+    "tree": "0b8acaaa5c351e8e5a5af797377d968bc1d1ee7e",
+    "verdictRef": "notes/reports/reviewer/26122201-f300-4200-8005-261222000001/261222-FV3-L5-memory-review-round1-verdict.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4155177b7031f34032c955d7b793114c65a12484",
+            "content": "sha256:f685f876e2db39eb54397b9390c0b62d4ae92e3cddd58792402e377f6f6d6910",
+            "locator": {
+              "kind": "symbol",
+              "name": "_view"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
+          },
+          "before": {
+            "blob": "b9d685899110493177ae5483ae4b24095dc6256a",
+            "content": "sha256:b5a3be1b3dfe78b43a9be4e978206f48103c6c120cadfc3a8ca5f928931c97c7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_view"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
+          },
+          "id": "RLZ-ZXPVGB"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-0BBJ8X",
+      "items": [
+        "sha256:83c1204fff41569b9fc4356cc4cea072ac7c7ea7699f8ddf115b6ae92234f2ea"
+      ],
+      "reason": "Attaching beside.formal_evidence() in review_tree_knowledge.py::_view preserves failed/timed-out read exclusion from the leaf-wide memo unchanged.",
+      "revision": 5,
+      "subject": "INV-5M9WY3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0KMDCE",
+      "items": [
+        "sha256:7d168c15d0595c86c26a32691581e3d069a7d1c6ba4443ed90369a536d4d4a7b"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0YSZQW",
+      "items": [
+        "sha256:05e30428e903a9f33754e4ce1f0dcbf973961806e357682e26e21342d0742670",
+        "sha256:31c3fdae32323803dcc71f2e773b354a0ccd493ca606eb24a82a6ec8f81d7344",
+        "sha256:5962ead79fd9fbe75c799a79ce3d85c40c289111d46234f60e81211a1488b5d8",
+        "sha256:613a4eaf006ac94f02ab46833b0c7d364a63fec0c482a068d939da53e1856c66",
+        "sha256:781449938135208cb17b7cd01f92596653081b338f6e9eaf814e1e898d76c5ff",
+        "sha256:79a999e302ca81df960e69232fb1abef7513831fd9b22278813e48f964e2d274",
+        "sha256:9134603a1b6b94e2e9d6bff064ae164ff0a11574867f89111464f345d3615616",
+        "sha256:9ae93921aaa477dce8bb7799f87c8a1990c4b78b44810a635cbdeb92cfa664f4",
+        "sha256:b30af9d938f83c9377ca1b082633f08f457313308d241f592525857d16d9ae53",
+        "sha256:be8e1a1599aefc7e9ba2a3b0460812d284a75af65168d57ee0345679940b5d45",
+        "sha256:faf679de2cf6b8912fc042afc68d6c199763bb15f62f5abe474d2b163a797123"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/models/verification/__init__.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "02060bd0f5d2b5faa86edced0e04c386654b8b07",
+          "path": "mcp/src/agents_remember/models/verification/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/verification/__init__.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
+            "content": "sha256:ca53e98dd2271a542bf5d4aaf9be0190ed7c6a790716c0077ecf5ad2ca8de3ec",
+            "locator": {
+              "kind": "symbol",
+              "name": "SelectedCenter"
+            },
+            "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
+          },
+          "before": {
+            "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
+            "content": "sha256:342de7ee0b0ac20377882f8fab5e007c11318857593e649b26183a57f436013e",
+            "locator": {
+              "kind": "symbol",
+              "name": "SelectedCenter"
+            },
+            "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
+          },
+          "id": "RLZ-KPXX9Y7G"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-1EDZXE",
+      "items": [
+        "sha256:0e210b38a90cc9d761bf3dafa10a8f97fb871297e0c7ab16e01162df8e214fa8"
+      ],
+      "reason": "Threading leafTrees and onOpenFromCenter through FamilyReviewCenter.tsx::SelectedCenter preserves the confirmed no-family invariant central reading path unchanged.",
+      "revision": 2,
+      "subject": "INV-BR5MTSTY"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1SZ15M",
+      "items": [
+        "sha256:4961e06b0c13eab797c107e3f5177d0560ac006af3013d336e77ad0603bbc509"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_reader/selection.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:4961e06b0c13eab797c107e3f5177d0560ac006af3013d336e77ad0603bbc509"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-2E7M9G",
+      "items": [],
+      "reason": "Confirmed docs/design/python-pytest-bootstrap.md against candidate tree cb39782da5df after registering FV3-R05 test file in test-evidence-lanes.toml.",
+      "revision": 79,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2K9BTK",
+      "items": [
+        "sha256:17ea02c112d61e1c2b8411e4c23ade3cdb6ae9b093de29bc7ac1643c2a2875a7"
+      ],
+      "reason": "Updated current prose and refreshed citations for dashboard/src/panels/review/FamilyReviewCenter.tsx to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
+          "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/FamilyReviewCenter.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2K9MD2",
+      "items": [
+        "sha256:e2148f385b2f830685651932ee5b73693397aa46f780394ef073af6b540807a0"
+      ],
+      "reason": "Updated current prose and refreshed citations for dashboard/src/panels/review/FamilyGuarantees.tsx to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "0ec1b173e3510bc96d5c47d0ff91d7c582146754",
+          "path": "dashboard/src/panels/review/FamilyGuarantees.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/FamilyGuarantees.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d89f7c40279098254a3b1e121b1bb3c0b9ce71f2",
+            "content": "sha256:d39f0656a293af3dc7e7dd4478b76c8cfe2e6f1b9236ce9a9e888321d98ec405",
+            "locator": {
+              "kind": "symbol",
+              "name": "_record_view"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "before": {
+            "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
+            "content": "sha256:9cd3bdb0c45c1d6a281af20d20e3a42bb2cb8f3b3bf8767efd50d0576487a396",
+            "locator": {
+              "kind": "symbol",
+              "name": "_record_view"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "id": "RLZ-VVDQ78"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-2RV5W6",
+      "items": [
+        "sha256:2a3952391bd41d98ef4f1f4706ea8b741b3e5fb2e79e8be8368e699b4c4dfd7c"
+      ],
+      "reason": "Passing compact_formal_evidence in mcp/tools/knowledge.py::_record_view preserves full anchor, route, and requirement link assessment unchanged.",
+      "revision": 1,
+      "subject": "INV-AJBF9F"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-2ZRVZ8",
+      "items": [
+        "sha256:6658e6812237f6870457fbd819a41049769d57e1dba5df4f6ab97dab4210ca8a"
+      ],
+      "reason": "Reviewed tests overview after adding FV3-R05 unit-regression test and shared-support module with dedicated cards; suite architecture and lane rules are unchanged.",
+      "sources": [
+        {
+          "blob": "fe9652df19e149e35955c213664d9c7667772160",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "bc20254cb67aa3b3ddfd80936fe75019155a5208",
+          "path": "mcp/tests/fv3_r05_evidence_test_support.py"
+        },
+        {
+          "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+          "path": "mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py"
+        },
+        {
+          "blob": "78a9924d19c5f4f7d690d3360ccf0dfdfb4ba78c",
+          "path": "mcp/tests/test_reader_timeline_spill.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-329P96",
+      "items": [
+        "sha256:8788ca35c0b96e08bfce7e04040afd81dbcedf77ba06e23a2cde67b60a936920"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/mcp/tools/knowledge_views/record_views.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:8788ca35c0b96e08bfce7e04040afd81dbcedf77ba06e23a2cde67b60a936920"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-35QZRY",
+      "items": [
+        "sha256:116f31d3bcd042e15f53c280ee36d13de2298249864b82dad56efeb18489f0d1"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/models/verification/graph.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "d3b2a8bb8b8cba077267cef05ea332520db7a064",
+          "path": "mcp/src/agents_remember/models/verification/graph.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/verification/graph.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-383MQ9",
+      "items": [
+        "sha256:0658954767c4185eedfa8a5fb4510a6245b56bf6e1562a244643454fb8d3a318"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/reader_status.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:0658954767c4185eedfa8a5fb4510a6245b56bf6e1562a244643454fb8d3a318"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3AAZKN",
+      "items": [
+        "sha256:8860a7bcabf64403d9a87783101b803132dc4646ad11ea39669679eedcbb3002"
+      ],
+      "reason": "Removed obsolete local formal-status/import helper lines in mcp/src/agents_remember/application/knowledge_impact.py superseded by shared FormalEvidenceReader (delete-only hunk; no separate invariant).",
+      "subject": "hunk:sha256:8860a7bcabf64403d9a87783101b803132dc4646ad11ea39669679eedcbb3002"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0ec1b173e3510bc96d5c47d0ff91d7c582146754",
+            "content": "sha256:4c46742ae98ca460a44d02e17b9b83177596e3fa975b15aaa3eb9b2979e74a15",
+            "locator": {
+              "end": 118,
+              "kind": "line_range",
+              "start": 48
+            },
+            "path": "dashboard/src/panels/review/FamilyGuarantees.tsx"
+          },
+          "before": {
+            "blob": "8cb2d947f4bb7b2a2452fec1b9da932372e55403",
+            "content": "sha256:6b139b2632b10805ebe73e82cbee7e55d9cd4064e84085a8970c9d3d35e7d79a",
+            "locator": {
+              "end": 118,
+              "kind": "line_range",
+              "start": 48
+            },
+            "path": "dashboard/src/panels/review/FamilyGuarantees.tsx"
+          },
+          "id": "RLZ-Y4T9TX"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3BK6AC",
+      "items": [
+        "sha256:55905991e3162039c072acc95e569324a81ae61e6eecef882f1855b92ab6994c"
+      ],
+      "reason": "Wrapping GuaranteeComparisonBody beside GuaranteeEvidence in FamilyGuarantees.tsx::GuaranteeComparisonBlock preserves per-side family guarantee revision states unchanged.",
+      "revision": 1,
+      "subject": "INV-1QE8YM"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3BR1FF",
+      "items": [
+        "sha256:60173cfed31aad66b4c3eadbe2ca018a9b6a80902261813bf7f0163a6cb9343b"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/reader_status.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:60173cfed31aad66b4c3eadbe2ca018a9b6a80902261813bf7f0163a6cb9343b"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b84cb2ce4ec3e342556496f30edcefd206a3e4f3",
+            "content": "sha256:f9de43bc461a044e3502f2fd2de3c656d3f2124d31482d49a026c58887854cba",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "before": {
+            "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
+            "content": "sha256:9db3016c910775207e489a6ca95d21d86fd4f371e12ce8ec9d151034f62557d4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "id": "RLZ-6KMKCS"
+        },
+        {
+          "after": {
+            "blob": "78a9924d19c5f4f7d690d3360ccf0dfdfb4ba78c",
+            "content": "sha256:30def4b13138a59d97a5abb6a81f9fe9a013e40d16bf61a6a9e7c79f00ccdec8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_reader_timeline_spill.py"
+          },
+          "before": {
+            "blob": "0a378c62df372b5fea5b9f702f83f3194507efbf",
+            "content": "sha256:b4e088a16b4843922bf36a64eb713b136a1d19b4c4c04b671c60588083b1d546",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_reader_timeline_spill.py"
+          },
+          "id": "RLZ-HT3E97"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3G17KY",
+      "items": [
+        "sha256:f23b32174832018270179f1f38a0842ebd2b5b9e4938d3ba6df21c6919df69ba"
+      ],
+      "reason": "Attaching formal evidence in truth.py and holding _attach_formal_evidence in test_reader_timeline_spill.py preserves disk-backed timeline spill behavior and caller history-acquisition isolation.",
+      "revision": 1,
+      "subject": "INV-DFA51A"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3M8TQX",
+      "items": [
+        "sha256:998bbb0f2c3d679c1e6fbe20e0ec2279b96583bcc45a9f830de9ec82286bf490",
+        "sha256:f2615ddc612a6995940803f6e37bb5bc100b5dcfa3c09dee3c80c429344440a7"
+      ],
+      "reason": "Authored new file card and cited evidence sidecar for mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py under FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "3dc3ec9348cea9ab24f67d2ea77ea169e638ff92",
+          "path": "mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-46ZRBD",
+      "items": [
+        "sha256:c7e327c4488249375bfadb8b110f21996b29a04ae4685cbc6e72234fb4b19a3d"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/knowledge_reader/records.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "a7a273c6efefc435f1ec53984c92386ad9278c02",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/records.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_reader/records.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4BQYM1",
+      "items": [],
+      "reason": "Refreshed fired reconsider_on anchor link 2 (mcp/src/agents_remember/application/review_tree_knowledge.py) at candidate tree cb39782da5dff42ee6617966f471b30b33bb021d after confirming still_rejected.",
+      "revision": 16,
+      "subject": "DEC-H24NXK"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4C7XN7",
+      "items": [
+        "sha256:c529542cc2355ff954c86ba15611fa63d423ec1d5f9bb126561347c70fbab22a"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_reader/records_batch.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:c529542cc2355ff954c86ba15611fa63d423ec1d5f9bb126561347c70fbab22a"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4PV3CZ",
+      "items": [
+        "sha256:fb9f6bcfe3b84c5d3f3a57f0835a5cadaae0a1bebfd19d8f77fe39598e424fe1"
+      ],
+      "reason": "Updated current prose and refreshed citations for dashboard/src/data/overview to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "44662527ccfb2e8a6ee4627ade589a99b5a50af3",
+          "path": "dashboard/src/data/formalEvidence.ts"
+        },
+        {
+          "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+          "path": "dashboard/src/data/reviewTrees.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/data/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-57YQRB",
+      "items": [
+        "sha256:8ce2c66ca55b1dbe09d0bc61eb79d2d5edeebc3a367bc980bbe52bab2e14ec8a"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/tests/test_reader_timeline_spill.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "78a9924d19c5f4f7d690d3360ccf0dfdfb4ba78c",
+          "path": "mcp/tests/test_reader_timeline_spill.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_reader_timeline_spill.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-82NDFH",
+          "revision": 1
+        },
+        {
+          "id": "INV-8CNH3X",
+          "revision": 2
+        },
+        {
+          "id": "INV-MH7M10",
+          "revision": 1
+        },
+        {
+          "id": "INV-N6WPHK",
+          "revision": 1
+        },
+        {
+          "id": "INV-NW74GN",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q2KM31",
+          "revision": 1
+        },
+        {
+          "id": "INV-XT13GK",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-59TPA0",
+      "items": [
+        "sha256:cb398d22be792a7f7951d09b42413f80c9e09ba505ad7508258518b13f80291c"
+      ],
+      "reason": "Examined all 7 member invariant(s) of FAM-FQ8TF2 (reached via touched:INV-MH7M10); every touched member retained its exact meaning and guarantee with no_impact under FV3-R05@v1.",
+      "revision": 2,
+      "subject": "FAM-FQ8TF2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5NP0JE",
+      "items": [
+        "sha256:0c16dbc1b49b3f5011f5a9aad33716d010d7fb7b56ad0754a652eb9f7856f3b7",
+        "sha256:56078d0311fa1ea49a841ca22dbd430c1226824809243a65a882190dafeb948e"
+      ],
+      "reason": "Authored new file card and cited evidence sidecar for mcp/tests/fv3_r05_evidence_test_support.py under FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "bc20254cb67aa3b3ddfd80936fe75019155a5208",
+          "path": "mcp/tests/fv3_r05_evidence_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/fv3_r05_evidence_test_support.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+            "content": "sha256:47ec7909cd8be8dd43685fe25bf86b9f6e2343e25e645de46f2f4ae9905cffff",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "0216b0689ce36935c44d9bb18a95637f842f7965",
+            "content": "sha256:cbd4cceb3fb6d7c0c3d5bad269c82055e3d688ba670efd777c7ce409e7b73c0a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "fe9652df19e149e35955c213664d9c7667772160",
+            "content": "sha256:0efb2fcbc03f219f3171625de618231b10185906e0dce7f8d8cd5fcd9778e75c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "3f81a4e8276153574aa37780fc2c2253a0df782d",
+            "content": "sha256:e35a63b3244acf58897edc54648ba2d9146c2119efea02c6a228d18f86ab67a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5RN13D",
+      "items": [
+        "sha256:78ba64d5d9b4a3fe441a4c12accc6f71648c55f00ce28b51c5e6694068ae09ee"
+      ],
+      "reason": "Adding FV3-R05 test and support entries to test-evidence-lanes.toml and evidence-lifecycle.toml does not affect enclosure scratch-root identity.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5XK9DM",
+      "items": [
+        "sha256:055f237cd70315db70a040904c055b78f29bd1b69870a09642eb1ee576eccc6e",
+        "sha256:07f6ef3edb0b3b131093fa1b4f31d3d3e703584e95a50d64a8a7035645370a3d"
+      ],
+      "reason": "Authored new file card and cited evidence sidecar for mcp/src/agents_remember/application/knowledge_reader/_formal_evidence_builders.py under FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "ea48003ffc30bc60d45c55bf404ab059e5d77db2",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/_formal_evidence_builders.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_reader/_formal_evidence_builders.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6G5SBQ",
+      "items": [
+        "sha256:2867b4b8124359b7220e9f468a440c2efaedecb877504d0d80861d769319993c"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/sqlite_view.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:2867b4b8124359b7220e9f468a440c2efaedecb877504d0d80861d769319993c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6XH40T",
+      "items": [
+        "sha256:8df99af8587758ff50215987184148af10adcd4f304d44590ea2a98e72d83e4c",
+        "sha256:cac8599e08d5bf3f4663a1a13143f1346c54bec78bbcc1172fc2b6909acde6f5"
+      ],
+      "reason": "Authored new file card and cited evidence sidecar for mcp/src/agents_remember/models/verification/evidence.py under FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "a58c6a5181a545a79dc1bac91880763cc7f7d6b0",
+          "path": "mcp/src/agents_remember/models/verification/evidence.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/verification/evidence.py"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-71TFVA",
+      "items": [
+        "sha256:38b7bd2465bb695196ac7010d0f7ae165cdc072513b32496ffef15f6978c281a"
+      ],
+      "reason": "261222-FV3-L5 only wires side_formal_evidence beside inventory and currentness in review_tree_knowledge.py::_Beside (with a zero-claim fast path skipping open_code_tree when no formal claims exist and preserving INV-1VRJ6K cold-open telemetry); it does not restore the rejected shared parser/memo caches or supply a separately authorized reversal of DEC-H24NXK.",
+      "subject": "reconsider:DEC-H24NXK#1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-72RAQX",
+      "items": [
+        "sha256:37f9d6b6e3088e868d49826d9b03e7a388fcd21b34a3571b5c5368395509ad44"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/reader_status.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:37f9d6b6e3088e868d49826d9b03e7a388fcd21b34a3571b5c5368395509ad44"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b84cb2ce4ec3e342556496f30edcefd206a3e4f3",
+            "content": "sha256:2d1194d925ccdd2f852d74cce8cca3fb80d2c29a3e21258b5b1708fb67e87f1a",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "before": {
+            "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
+            "content": "sha256:ef793c7c50730b488a646ad4872b5e141d1211b005dca5e8a887b378565c5582",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "id": "RLZ-XHS6FD"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-738SX5",
+      "items": [
+        "sha256:b90e4b07add952a87bc6b57b59ebcec3cd8be20f9185c1604b727ff669b7ffc4"
+      ],
+      "reason": "Attaching formalEvidence beside dependent_detail in truth.py::record_view leaves deferred dependent derivation and display untouched.",
+      "revision": 1,
+      "subject": "INV-MH7M10"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-27SPEH",
+          "revision": 1
+        },
+        {
+          "id": "INV-76C676",
+          "revision": 2
+        },
+        {
+          "id": "INV-777108",
+          "revision": 2
+        },
+        {
+          "id": "INV-AY7A8V",
+          "revision": 2
+        },
+        {
+          "id": "INV-CZVMX3",
+          "revision": 1
+        },
+        {
+          "id": "INV-DEDX8T",
+          "revision": 2
+        },
+        {
+          "id": "INV-G869AQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-PKFP2R",
+          "revision": 4
+        },
+        {
+          "id": "INV-QAR0F3",
+          "revision": 2
+        },
+        {
+          "id": "INV-S34RA5",
+          "revision": 2
+        },
+        {
+          "id": "INV-S44D2D",
+          "revision": 1
+        },
+        {
+          "id": "INV-W09GQM",
+          "revision": 4
+        },
+        {
+          "id": "INV-WR2WAJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-Z2XTN1",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZEB6H9",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-7EMV1Q",
+      "items": [
+        "sha256:ba53764528460f74f259a2f890b37e65a909571ed84653639d2ae3e1ac254e92"
+      ],
+      "reason": "Examined all 15 member invariant(s) of FAM-A3YKR5 (reached via touched:INV-76C676); every touched member retained its exact meaning and guarantee with no_impact under FV3-R05@v1.",
+      "revision": 4,
+      "subject": "FAM-A3YKR5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7J1TM1",
+      "items": [
+        "sha256:8e406cd1e8a3088ba5b9ff316a4310f81b5120c5aff131691f29453b026878a3"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_impact.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:8e406cd1e8a3088ba5b9ff316a4310f81b5120c5aff131691f29453b026878a3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7M6GSD",
+      "items": [
+        "sha256:e1fb742ed9997c8fdbd8c44871af2437eaf64cc46379eb820cc08ce3a7c5cbbb"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_search.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:e1fb742ed9997c8fdbd8c44871af2437eaf64cc46379eb820cc08ce3a7c5cbbb"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7MABET",
+      "items": [
+        "sha256:4e8b62769b03d2d955abb82819fc73b20a119dbd9c791dad676280af29ccac77"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in dashboard/src/panels/review/FamilyReviewCenter.tsx for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:4e8b62769b03d2d955abb82819fc73b20a119dbd9c791dad676280af29ccac77"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7MR4JZ",
+      "items": [
+        "sha256:878fbcd7971080c64c8f21872326f1e693161174f1cbcbe196fb394cddca5a20"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_reader/selection.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:878fbcd7971080c64c8f21872326f1e693161174f1cbcbe196fb394cddca5a20"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7XGMRD",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Updated prose line references and unit-regression lane count (771 unit-regression, 939 total) in mcp/tests/test-evidence-lanes.toml.md after L5 registered test_fv3_r05_shared_evidence_reader_and_review.py in unit-regression, and re-anchored shifted citations.",
+      "sources": [
+        {
+          "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+            "content": "sha256:47ec7909cd8be8dd43685fe25bf86b9f6e2343e25e645de46f2f4ae9905cffff",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "0216b0689ce36935c44d9bb18a95637f842f7965",
+            "content": "sha256:cbd4cceb3fb6d7c0c3d5bad269c82055e3d688ba670efd777c7ce409e7b73c0a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-7XMF3F",
+      "items": [
+        "sha256:2237ab647957bf68eb8cb1460ee2b04a98ade4cfb7a863c15cd6e37c942a2d87"
+      ],
+      "reason": "Registering the new existing test_fv3_r05_shared_evidence_reader_and_review.py module in test-evidence-lanes.toml preserves surviving-operation catalog agreement.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-87S1YB",
+      "items": [
+        "sha256:df30d8a3838f81e56c5c8d8858e054111e4300ed68d9770f67ec26ca2f019f1e"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/review_tree_state.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:df30d8a3838f81e56c5c8d8858e054111e4300ed68d9770f67ec26ca2f019f1e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-95Q98Q",
+      "items": [
+        "sha256:351958b7ef63a93b713537773b1a9948824dc96046752a7fb4689f6967c08778"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_impact.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:351958b7ef63a93b713537773b1a9948824dc96046752a7fb4689f6967c08778"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-97RTRX",
+      "items": [
+        "sha256:c11ca18375ecc387d9e1c3095170fbb308c570a0e761ff88afc4e91cc1fda342"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/review_tree_state.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:c11ca18375ecc387d9e1c3095170fbb308c570a0e761ff88afc4e91cc1fda342"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-98E5E1",
+      "items": [
+        "sha256:890b1d216323a9c2485dc80c36ac85aadcdb615eb61135ee593824b131f022f7"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in dashboard/src/panels/review/ReviewWorkspace.tsx for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:890b1d216323a9c2485dc80c36ac85aadcdb615eb61135ee593824b131f022f7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9ARBV5",
+      "items": [
+        "sha256:fc7bb94ea91efc2e5ef9df832907a898ac36a3a0d3613569b0942144a48c2488"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in dashboard/src/panels/review/FamilyReviewCenter.tsx for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:fc7bb94ea91efc2e5ef9df832907a898ac36a3a0d3613569b0942144a48c2488"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9WN176",
+      "items": [
+        "sha256:5c5ad74612f222c8b306ee943262acc52c70bab27f64a9018a176fa901a3c8b9",
+        "sha256:f79bf308c7aaed4d77ae445ebcfce8caca992c65e8dff4c80290f30a5ed41f32"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/knowledge_reader/paths.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "2c4e6162972d3593385e33fcf140c6624537efde",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/paths.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_reader/paths.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:92c09b4d5164f3a1dba9861418fe53891d22ddd50533cce22e989804fde7243b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "before": {
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "content": "sha256:e96961a4cba7011774f7a1b055769e687ac518558768df46b6802128e9e444d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "id": "RLZ-Y6GX74"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9YJ08C",
+      "items": [
+        "sha256:82bd4b7d23dcafed3b4ed9ae3b54a1810a2153a57fbadc5c03a178178a56298e"
+      ],
+      "reason": "Updated measured MCP wire schema byte counts after adding ASM-/PPK-/FCL- (+15 B) to knowledge_read's docstring (reviewer 18,658 <= 19,500 B, investigator 13,575 <= 14,500 B, worker 10,982 <= 11,000 B, unbound 48,607 <= 55,000 B); all fixed ceilings still hold.",
+      "revision": 4,
+      "subject": "INV-SXGZQN"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ABTJ8V",
+      "items": [
+        "sha256:2b5ae39c0438e36ac28a3430a0fc54732909bafddd6477e487d0c884bbbae342"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_reader/records_batch.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:2b5ae39c0438e36ac28a3430a0fc54732909bafddd6477e487d0c884bbbae342"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AJB10F",
+      "items": [
+        "sha256:20f6d8f357cd96a3338d608b5f4a6f13f71586c7fe24218b07c55f6f936eabdc"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/reader_status.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:20f6d8f357cd96a3338d608b5f4a6f13f71586c7fe24218b07c55f6f936eabdc"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AXD791",
+      "items": [
+        "sha256:c4e47592ab76d54fed2b3ec1ff625f84859add702b530f0d5970e080911a2d0b"
+      ],
+      "reason": "Updated current prose and refreshed citations for dashboard/src/data/reviewTrees.ts to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+          "path": "dashboard/src/data/reviewTrees.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/data/reviewTrees.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0R04WY",
+          "revision": 1
+        },
+        {
+          "id": "INV-1QE8YM",
+          "revision": 1
+        },
+        {
+          "id": "INV-5GEDEX",
+          "revision": 2
+        },
+        {
+          "id": "INV-69M737",
+          "revision": 1
+        },
+        {
+          "id": "INV-793X8F",
+          "revision": 2
+        },
+        {
+          "id": "INV-AV04NY",
+          "revision": 2
+        },
+        {
+          "id": "INV-B79B38",
+          "revision": 1
+        },
+        {
+          "id": "INV-BNDKC8",
+          "revision": 1
+        },
+        {
+          "id": "INV-CZXJCP",
+          "revision": 1
+        },
+        {
+          "id": "INV-DJSJFP",
+          "revision": 1
+        },
+        {
+          "id": "INV-G8AX2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-JAFF6J",
+          "revision": 1
+        },
+        {
+          "id": "INV-KPK1WT",
+          "revision": 2
+        },
+        {
+          "id": "INV-PD5ZD5",
+          "revision": 1
+        },
+        {
+          "id": "INV-TRMMZA",
+          "revision": 1
+        },
+        {
+          "id": "INV-X8FRT8",
+          "revision": 2
+        },
+        {
+          "id": "INV-Z0FRT0",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-B6Y5TZ",
+      "items": [
+        "sha256:2b2b1cdd0ad2db15238eb0a9efaf499202d17931f6d2d2049b5599e614a315d5"
+      ],
+      "reason": "Examined all 17 member invariant(s) of FAM-7NBVYB (reached via touched:INV-1QE8YM, touched:INV-5GEDEX); every touched member retained its exact meaning and guarantee with no_impact under FV3-R05@v1.",
+      "revision": 5,
+      "subject": "FAM-7NBVYB"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B87R4X",
+      "items": [
+        "sha256:bdd3ecc40fe919e369142b5432c49c45811a70a7db40a6b253482d9e00e9a214"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in dashboard/src/panels/review/SubjectReview.tsx for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:bdd3ecc40fe919e369142b5432c49c45811a70a7db40a6b253482d9e00e9a214"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0HBKP9",
+          "revision": 1
+        },
+        {
+          "id": "INV-2172NS",
+          "revision": 1
+        },
+        {
+          "id": "INV-5M9WY3",
+          "revision": 5
+        },
+        {
+          "id": "INV-61Y147",
+          "revision": 1
+        },
+        {
+          "id": "INV-656CYW",
+          "revision": 2
+        },
+        {
+          "id": "INV-7MH0BR",
+          "revision": 2
+        },
+        {
+          "id": "INV-9MF6HZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-EKE1RV",
+          "revision": 1
+        },
+        {
+          "id": "INV-N3M9G4",
+          "revision": 3
+        },
+        {
+          "id": "INV-TY4BR7",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8WBTB",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-BC0W5D",
+      "items": [
+        "sha256:9e2d627f87560748c1389225a83c3bd8cf64f443022a4f67f8ccdc8704960966"
+      ],
+      "reason": "Examined all 11 member invariant(s) of FAM-4ZNEN9 (reached via touched:INV-5M9WY3); every touched member retained its exact meaning and guarantee with no_impact under FV3-R05@v1.",
+      "revision": 2,
+      "subject": "FAM-4ZNEN9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C082KA",
+      "items": [
+        "sha256:98ce8a0d76437dc1623ac77d6957922768eed6c0b78cdc4f11c0ba31a86d857f"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/models/verification/graph.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:98ce8a0d76437dc1623ac77d6957922768eed6c0b78cdc4f11c0ba31a86d857f"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C687DS",
+      "items": [
+        "sha256:33d3a608473dd7cbe15c31e0eec2a3c9ce282912265a3253f9d035ecbf207d87"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/mcp/tools/knowledge_views/record_views.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "0465f1093aace930db32b1a47264db2dfb300a72",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_views.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/knowledge_views/record_views.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CJ863Y",
+      "items": [
+        "sha256:46c0d9358d2b5b1e7f42ed518afd46a8d86f26ab49ae9742dc080016299ba4e8",
+        "sha256:6cfe228fa2a508b4bcea1139433f492aba6bcaf637898ff6032e5abd41028350",
+        "sha256:97e0475ed5e38264567fccdcc8554c97a4d73374cf7be53ff19ef530b0cdf349",
+        "sha256:bf97a9ce7ece3bf7c24b100b53611d7cf690d8d2d5d410171bd6ba8ffdb67670",
+        "sha256:dfe7a2630912711ee38c594455cb391ea1f5a8bf3de58d777c2070421d72be8a"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/knowledge_currentness/state.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "4de7a8fb8eadce50e8efaa4a9052a360cd607ab6",
+          "path": "mcp/src/agents_remember/application/knowledge_currentness/state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_currentness/state.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CQV2T3",
+      "items": [
+        "sha256:2bd142679b4a89290b73f5fbc2c9f8cbb102ea3f99c80044af779c107a5de2be",
+        "sha256:9d8e94cc19618d2bb9b83eccc03be2ed6aed2093289dfd5cbeaa1130b9e12bca"
+      ],
+      "reason": "Authored new file card and cited evidence sidecar for dashboard/src/data/formalEvidence.ts under FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "44662527ccfb2e8a6ee4627ade589a99b5a50af3",
+          "path": "dashboard/src/data/formalEvidence.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/data/formalEvidence.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CSSD9K",
+      "items": [
+        "sha256:07de8c53cb04466560fa4cd9897958bde68df6c9e6f2406125a463ac4896a859"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/mcp/tools/knowledge_views/record_views.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:07de8c53cb04466560fa4cd9897958bde68df6c9e6f2406125a463ac4896a859"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b84cb2ce4ec3e342556496f30edcefd206a3e4f3",
+            "content": "sha256:f9de43bc461a044e3502f2fd2de3c656d3f2124d31482d49a026c58887854cba",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "before": {
+            "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
+            "content": "sha256:9db3016c910775207e489a6ca95d21d86fd4f371e12ce8ec9d151034f62557d4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "id": "RLZ-E734EQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CWKR28",
+      "items": [
+        "sha256:22b06236b0e16d23d14c0855a980a41031d985d300c7c751a19a8cc73691b2ef"
+      ],
+      "reason": "Replacing formal_claim_read_status with _attach_formal_evidence in truth.py leaves under_reconsideration display semantics untouched.",
+      "revision": 1,
+      "subject": "INV-3TJKFH"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CXX2FS",
+      "items": [
+        "sha256:1adc913ed353d648fc8f80c924cd4add335c73a8279cfc625d951372be28102f",
+        "sha256:807c61acbdea3692ffa5ae51f42a109a3d701b84ebbca00510c910c82c8e847f"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/models/tools/knowledge_responses.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "89f38ab880d3aad8e173eda77aed715fdc0eef6e",
+          "path": "mcp/src/agents_remember/models/tools/knowledge_responses.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/tools/knowledge_responses.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-D2X5R9",
+      "items": [
+        "sha256:c15b3640ca07b28d031a1cdcb7cdbd82887efc7ce42fca73553141b0df896702"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_impact.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:c15b3640ca07b28d031a1cdcb7cdbd82887efc7ce42fca73553141b0df896702"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
+            "content": "sha256:9979303d9acb571ea8c61fcfe6f292e80857402930f7dd8dc47603fd74db7c8e",
+            "locator": {
+              "kind": "symbol",
+              "name": "bound_record_lists"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py"
+          },
+          "before": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:a0bd10ab4e7917b3f564dbda9e9b767c9c2ac247da17865a710c9be487ef0d3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "bound_record_lists"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py"
+          },
+          "id": "RLZ-26QRE5"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-D4VVSH",
+      "items": [
+        "sha256:839eaba99c0e4052b79276a43bdc14ec7084da3bfab1d79377828e8f2e1a6265"
+      ],
+      "reason": "Adding compact_formal_evidence to record_compact.py::bound_record_lists preserves text ID naming and currentness count definitions unchanged.",
+      "revision": 1,
+      "subject": "INV-QGHZ02"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DDTY72",
+      "items": [
+        "sha256:34ff43986346476fd0d1f44c16769901849de16349e7da9cc88f34df7fd2fbf2"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/verification_impact/sqlite_view.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "539ae17d2fd254a8e3e86b13bd262476c9d414ba",
+          "path": "mcp/src/agents_remember/application/verification_impact/sqlite_view.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/verification_impact/sqlite_view.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d89f7c40279098254a3b1e121b1bb3c0b9ce71f2",
+            "content": "sha256:d39f0656a293af3dc7e7dd4478b76c8cfe2e6f1b9236ce9a9e888321d98ec405",
+            "locator": {
+              "kind": "symbol",
+              "name": "_record_view"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "before": {
+            "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
+            "content": "sha256:9cd3bdb0c45c1d6a281af20d20e3a42bb2cb8f3b3bf8767efd50d0576487a396",
+            "locator": {
+              "kind": "symbol",
+              "name": "_record_view"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "id": "RLZ-JCK04V"
+        },
+        {
+          "after": {
+            "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
+            "content": "sha256:694494cafa7d52846eab2bd3bb5e4c3f0452e8cba609bc3e5c96bc80b50d367d",
+            "locator": {
+              "kind": "symbol",
+              "name": "compact_record_answer"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py"
+          },
+          "before": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:97a560472dcb3bd7e70d6a30a7f88b3f4202a1b5dafea8adca835b86ceb9f3f7",
+            "locator": {
+              "kind": "symbol",
+              "name": "compact_record_answer"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py"
+          },
+          "id": "RLZ-WGJ4M0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-DQ5BPS",
+      "items": [
+        "sha256:9d6ec6f90cab44c26fc70b224790cee1c056f2421d389723c55aa6132e6745f9"
+      ],
+      "reason": "Compacting formalEvidence on INV-*/FAM-*/ASM-* while preserving full FCL-*/PPK-* documents in record_compact.py keeps record(compact=true) within the 5,000-token tool-layer bound.",
+      "revision": 1,
+      "subject": "INV-7VSV2E"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1P7PPF",
+          "revision": 1
+        },
+        {
+          "id": "INV-9JBXHG",
+          "revision": 1
+        },
+        {
+          "id": "INV-9TTR0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-S37XHR",
+          "revision": 1
+        },
+        {
+          "id": "INV-TH8207",
+          "revision": 1
+        },
+        {
+          "id": "INV-YZKXAH",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-DRDDNQ",
+      "items": [
+        "sha256:ebedb70dcfa1f47c0ceab664c0ca696683ebb406643e0e885ef6e1c568d6e87f"
+      ],
+      "reason": "Examined all 6 member invariant(s) of FAM-VGJ2ZV (reached via touched:INV-1P7PPF); every touched member retained its exact meaning and guarantee with no_impact under FV3-R05@v1.",
+      "revision": 1,
+      "subject": "FAM-VGJ2ZV"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E6HBA7",
+      "items": [
+        "sha256:4013e12e289bed63990ac0014e0bc1e8b44eead6616bc75ea0199767997e733d"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in dashboard/src/panels/review/FamilyGuarantees.tsx for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:4013e12e289bed63990ac0014e0bc1e8b44eead6616bc75ea0199767997e733d"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
+            "content": "sha256:eb3fbef03b79e240cd88dceeac014ebb0682f4f7afb45ae68ecdbcc042645273",
+            "locator": {
+              "kind": "symbol",
+              "name": "FamilyContent"
+            },
+            "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
+          },
+          "before": {
+            "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
+            "content": "sha256:9227f3e20934ff85ef4e0dd17475c5b2301b14aac1f3fbc7a3f7beb149c8e014",
+            "locator": {
+              "kind": "symbol",
+              "name": "FamilyContent"
+            },
+            "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
+          },
+          "id": "RLZ-SNB6VM"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-E6JCS9",
+      "items": [
+        "sha256:98c652c4a654c3af275a67a5d56d22153033c279cfdb77ba1677579608a046a3"
+      ],
+      "reason": "Threading leafTrees and onOpenFromCenter through FamilyReviewCenter.tsx::FamilyContent leaves recorded meaning-effect display untouched.",
+      "revision": 2,
+      "subject": "INV-76C676"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-EA0JBH",
+      "items": [],
+      "reason": "Confirmed docs/design/python-evidence-system.md against candidate tree cb39782da5df after registering FV3-R05 test and support artifacts in both test catalogs.",
+      "revision": 68,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
+            "content": "sha256:5f118f878ccf37149e917e87b8d73f0881cc481f8d20b19f4c0242192e91c828",
+            "locator": {
+              "kind": "symbol",
+              "name": "records_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+          },
+          "before": {
+            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+            "content": "sha256:010582e6ee6daeec41c04b73031d8b953f6b0b5f571722bcecd0ae2550fff40d",
+            "locator": {
+              "kind": "symbol",
+              "name": "records_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+          },
+          "id": "RLZ-ABHJAZ"
+        },
+        {
+          "after": {
+            "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
+            "content": "sha256:986c0a853e67e06fa0e8612a724635dc57415dcc2944acbb7cdc869453426005",
+            "locator": {
+              "kind": "symbol",
+              "name": "impact_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_impact.py"
+          },
+          "before": {
+            "blob": "209f57d6e79113de6df58692249f51834838e687",
+            "content": "sha256:7766514e2c44a7ee837109af81e5ca0836947d240b2e883cab04173e294f09f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "impact_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_impact.py"
+          },
+          "id": "RLZ-CBW43K"
+        },
+        {
+          "after": {
+            "blob": "b84cb2ce4ec3e342556496f30edcefd206a3e4f3",
+            "content": "sha256:2d1194d925ccdd2f852d74cce8cca3fb80d2c29a3e21258b5b1708fb67e87f1a",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "before": {
+            "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
+            "content": "sha256:ef793c7c50730b488a646ad4872b5e141d1211b005dca5e8a887b378565c5582",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "id": "RLZ-Q9KQG3"
+        },
+        {
+          "after": {
+            "blob": "f95f5237b941998d2d9facb9134b3cd8b1dbf954",
+            "content": "sha256:de647dc4f023dcea089be4e022011fd6f8558060a1c2640162d885aff7cf9918",
+            "locator": {
+              "kind": "symbol",
+              "name": "formal_claim_read_status"
+            },
+            "path": "mcp/src/agents_remember/application/verification_impact/reader_status.py"
+          },
+          "before": {
+            "blob": "155d76db4f82960354af5721e43b3f56860d95ce",
+            "content": "sha256:8822cde6345cf7909ac932e72eac78928b76c87e5ea2b4e45b2244c309f1463c",
+            "locator": {
+              "kind": "symbol",
+              "name": "formal_claim_read_status"
+            },
+            "path": "mcp/src/agents_remember/application/verification_impact/reader_status.py"
+          },
+          "id": "RLZ-V1CTYJ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-EEHKM2",
+      "items": [
+        "sha256:38bb2b3f55b18af1674cba78b293753b9cadca0fb04bf7cbda9ab0c088635beb"
+      ],
+      "reason": "Routing truth.py, records_batch.py, knowledge_impact.py, and reader_status.py through FormalEvidenceReader preserves Developer-approved FormalException status ('exception', never 'verified') and automatic 'stale' revert on drift.",
+      "revision": 1,
+      "subject": "INV-43Q4BS"
+    },
+    {
+      "deferralIds": [
+        "DFR-AFADT3"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-EK2QW8",
+      "items": [],
+      "reason": "Deferred docs/guides/review-page-and-explainer.md without confirming unedited doc: ### The reading column omits the new Formal proofs (GuaranteeEvidence) section and clickable proof-source links.",
+      "revision": 43,
+      "subject": "DPD-PMZ21Z"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:92c09b4d5164f3a1dba9861418fe53891d22ddd50533cce22e989804fde7243b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "before": {
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "content": "sha256:e96961a4cba7011774f7a1b055769e687ac518558768df46b6802128e9e444d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "id": "RLZ-8907S7"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-EN9VTJ",
+      "items": [
+        "sha256:15be93f79b5e0fb07f16d1de0d2de21796d87890cac64c01b89e8b2b9a0ee090"
+      ],
+      "reason": "Docstring-only update in mcp/registration/knowledge.py preserves lazy payload loading and post-discovery startup behavior unchanged.",
+      "revision": 1,
+      "subject": "INV-990KQM"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FDMMHV",
+      "items": [
+        "sha256:57120db289f7ee2982078104be3cd2e0c6993ac4c87f9d46510e1b802c979186"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/models/knowledge/review_trees.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "b74fd5c8bd22dfb146dff92439e8a4f4e1ea0d5c",
+          "path": "mcp/src/agents_remember/models/knowledge/review_trees.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/knowledge/review_trees.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FFQ51M",
+      "items": [
+        "sha256:3580f45a155c9fadc3a0e22e99184dabe201e69b174cc9ca0a5d229484b8d7e8"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:3580f45a155c9fadc3a0e22e99184dabe201e69b174cc9ca0a5d229484b8d7e8"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FFWHD2",
+      "items": [
+        "sha256:1fad2fff6bbf47ed167a0db042ad5554be74d1044d186e319e4d0c6ecee0111c"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/mcp/registration/knowledge.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+          "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/knowledge.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FRFD9E",
+      "items": [
+        "sha256:c574b6490de2238c58f17e61025fe8b663e0da14289b4c34e6b755f8fb8d536c"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/models/overview to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "b74fd5c8bd22dfb146dff92439e8a4f4e1ea0d5c",
+          "path": "mcp/src/agents_remember/models/knowledge/review_trees.py"
+        },
+        {
+          "blob": "89f38ab880d3aad8e173eda77aed715fdc0eef6e",
+          "path": "mcp/src/agents_remember/models/tools/knowledge_responses.py"
+        },
+        {
+          "blob": "02060bd0f5d2b5faa86edced0e04c386654b8b07",
+          "path": "mcp/src/agents_remember/models/verification/__init__.py"
+        },
+        {
+          "blob": "a58c6a5181a545a79dc1bac91880763cc7f7d6b0",
+          "path": "mcp/src/agents_remember/models/verification/evidence.py"
+        },
+        {
+          "blob": "d3b2a8bb8b8cba077267cef05ea332520db7a064",
+          "path": "mcp/src/agents_remember/models/verification/graph.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FT1A28",
+      "items": [
+        "sha256:0f898fd7705b745116cd4362b72be7197b4c872fced0cebf73770ef58ae5fda7"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_reader/records_batch.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:0f898fd7705b745116cd4362b72be7197b4c872fced0cebf73770ef58ae5fda7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FYTVDE",
+      "items": [
+        "sha256:d7e56180bcd87454849cca5c3dd7112f779860196ccc973e106ed3f9c393efb4"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/engine.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:d7e56180bcd87454849cca5c3dd7112f779860196ccc973e106ed3f9c393efb4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GCH4HA",
+      "items": [
+        "sha256:107a2ef302ac4eb7eefb72d810514898eccda9de1947f7789000cca323626c2b"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/knowledge_reader/records_batch.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GCWQ96",
+      "items": [
+        "sha256:a50e187ce9dbcf765994ebc2fce783ef6fe7ea85a87eb8c658137af2dcefa6ce"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/knowledge_reader/truth.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "b84cb2ce4ec3e342556496f30edcefd206a3e4f3",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_reader/truth.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GRVC8E",
+      "items": [
+        "sha256:55f38de6fcdb5aed07f1fc543cd6c4910cfd52b7fb706293d5fda47f61c3ba0f"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/verification_impact/engine.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "a9427bf0f8906546b31522c4f210639b752a54c4",
+          "path": "mcp/src/agents_remember/application/verification_impact/engine.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/verification_impact/engine.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-32YB23",
+          "revision": 1
+        },
+        {
+          "id": "INV-7VSV2E",
+          "revision": 1
+        },
+        {
+          "id": "INV-FM7P08",
+          "revision": 2
+        },
+        {
+          "id": "INV-KTGZFV",
+          "revision": 5
+        },
+        {
+          "id": "INV-TT65V5",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-GTMYCN",
+      "items": [
+        "sha256:cf4e82e13123b6049b6b0fdbe8309396c7a8e45f6ae9ff850d39cf0503831874"
+      ],
+      "reason": "Examined all 5 member invariant(s) of FAM-ZPQR9K (reached via touched:INV-32YB23, touched:INV-7VSV2E, touched:INV-FM7P08, touched:INV-KTGZFV); every touched member retained its exact meaning and guarantee with no_impact under FV3-R05@v1.",
+      "revision": 4,
+      "subject": "FAM-ZPQR9K"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HFQQBA",
+      "items": [
+        "sha256:d7ed17c5af86094208e3a32af4dc358abe6eefced211d29b925b23f89c3ce58b"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in dashboard/src/panels/review/FamilyReviewCenter.tsx for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:d7ed17c5af86094208e3a32af4dc358abe6eefced211d29b925b23f89c3ce58b"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HRXPHQ",
+      "items": [
+        "sha256:f7a92cbf0de5741ebcdcee531a63ac1ab8580e3756df371e448300ecfbc424e8"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_impact.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:f7a92cbf0de5741ebcdcee531a63ac1ab8580e3756df371e448300ecfbc424e8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HS3CS8",
+      "items": [
+        "sha256:4c71655a06ef0b4b7589a4c01c1dd1bd018ead08c9c791be61203753b86095b1"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_search.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:4c71655a06ef0b4b7589a4c01c1dd1bd018ead08c9c791be61203753b86095b1"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-030V4M",
+          "revision": 1
+        },
+        {
+          "id": "INV-MHQBEE",
+          "revision": 1
+        },
+        {
+          "id": "INV-VGBBBK",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZK0X8M",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZZF7K5",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-HY2HHV",
+      "items": [
+        "sha256:9c968ba294d25c966eea8ee0d8dc198a988057518b549b86d79ee063caed1cdc"
+      ],
+      "reason": "Examined all 5 member invariant(s) of FAM-PBAB60 (reached via touched:INV-ZK0X8M); every touched member retained its exact meaning and guarantee with no_impact under FV3-R05@v1.",
+      "revision": 1,
+      "subject": "FAM-PBAB60"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "518f2e0852976a37b495fa187ad6686f8c2142f0",
+            "content": "sha256:051645e50997a0ac4526a9a270bd5722c5b0d0c71bef7a29ebc6c526e1ad3304",
+            "locator": {
+              "kind": "symbol",
+              "name": "SelectedSlot"
+            },
+            "path": "dashboard/src/panels/review/ReviewWorkspace.tsx"
+          },
+          "before": {
+            "blob": "c954ca8abccc60fe09f526a635ba090b3535e564",
+            "content": "sha256:b719c9c0e64ab46f011ec9ba8fdcb7f563195cbfa5deeda6939d68345fd168dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "SelectedSlot"
+            },
+            "path": "dashboard/src/panels/review/ReviewWorkspace.tsx"
+          },
+          "id": "RLZ-32CDAY"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-J4KNNM",
+      "items": [
+        "sha256:746df46983211d17484f705e49f6d0ce26d5c2ae67155c0b26730b1c79cb281d"
+      ],
+      "reason": "Updating onOpenFromCenter memory-kind routing in ReviewWorkspace.tsx::SelectedSlot preserves retained in-tree family/member context across selections.",
+      "revision": 3,
+      "subject": "INV-NSG0D4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-J53J3P",
+      "items": [
+        "sha256:e32956530da948fb7fc938dfb18696586796e07ada917c7faf209594f1948cf1"
+      ],
+      "reason": "Updated current prose and refreshed citations for dashboard/src/panels/review/SubjectReview.tsx to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "097729174bf30704c55bf9723ab35af2f2456210",
+          "path": "dashboard/src/panels/review/SubjectReview.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/SubjectReview.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JABMKB",
+      "items": [
+        "sha256:d3bf20037efa8fdb8080ebeea259234fd8ff2156fd6572417cfb83249702cece"
+      ],
+      "reason": "Updated current prose and refreshed citations for dashboard/src/panels/review/ReviewWorkspace.tsx to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "518f2e0852976a37b495fa187ad6686f8c2142f0",
+          "path": "dashboard/src/panels/review/ReviewWorkspace.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/ReviewWorkspace.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:4c81bd188269b6f26ba2d4a6de2975646773255c07f6897ea6e1d63a859f1cd4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "before": {
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "id": "RLZ-GDNVPK"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-JB30C1",
+      "items": [
+        "sha256:f7bf3f30cb0f46542e1a38946fc59628a7a2aa9fb98c54d7f4f63db8290390c3"
+      ],
+      "reason": "Appending ASM-/PPK-/FCL- to knowledge_read's docstring keeps its raw length at 382 chars (<= 500 chars) and preserves all pinned contract substrings.",
+      "revision": 1,
+      "subject": "INV-06MGX9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JKGRWF",
+      "items": [
+        "sha256:c7e1954f19cfa2b15e0899509e6ca65784e095a52ed69c6fc4d6df9fa3823794"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/sqlite_view.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:c7e1954f19cfa2b15e0899509e6ca65784e095a52ed69c6fc4d6df9fa3823794"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-21SDZECS",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E8MG43K",
+          "revision": 2
+        },
+        {
+          "id": "INV-49H32B3F",
+          "revision": 2
+        },
+        {
+          "id": "INV-53F058MT",
+          "revision": 4
+        },
+        {
+          "id": "INV-555EHWM8",
+          "revision": 2
+        },
+        {
+          "id": "INV-8VQR13WX",
+          "revision": 1
+        },
+        {
+          "id": "INV-BR5MTSTY",
+          "revision": 2
+        },
+        {
+          "id": "INV-DYDMDD",
+          "revision": 2
+        },
+        {
+          "id": "INV-H8EM1VJR",
+          "revision": 3
+        },
+        {
+          "id": "INV-J1DFZS",
+          "revision": 1
+        },
+        {
+          "id": "INV-KKJYVB40",
+          "revision": 2
+        },
+        {
+          "id": "INV-MC654E0T",
+          "revision": 3
+        },
+        {
+          "id": "INV-MCVSM81V",
+          "revision": 4
+        },
+        {
+          "id": "INV-RT13RESK",
+          "revision": 3
+        },
+        {
+          "id": "INV-VPX81HXV",
+          "revision": 3
+        },
+        {
+          "id": "INV-W5CTZJGD",
+          "revision": 2
+        },
+        {
+          "id": "INV-WQZ2WFCN",
+          "revision": 2
+        },
+        {
+          "id": "INV-XX178P3W",
+          "revision": 2
+        },
+        {
+          "id": "INV-YVVW1XCN",
+          "revision": 2
+        },
+        {
+          "id": "INV-Z385RTQS",
+          "revision": 3
+        },
+        {
+          "id": "INV-ZS9ZS878",
+          "revision": 3
+        },
+        {
+          "id": "INV-ZY0YMXMQ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-JMTNRD",
+      "items": [
+        "sha256:26868110a1c4446857bdbabc17ae88db6ee71c8dbe94575a2f1cbec63a79576e"
+      ],
+      "reason": "Examined all 22 member invariant(s) of FAM-R6R095RW (reached via touched:INV-21SDZECS, touched:INV-BR5MTSTY, touched:INV-DYDMDD, touched:INV-KKJYVB40); every touched member retained its exact meaning and guarantee with no_impact under FV3-R05@v1.",
+      "revision": 8,
+      "subject": "FAM-R6R095RW"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JQDGG1",
+      "items": [
+        "sha256:9fc216a86c4ffc617656268e208fb59bf0a6f60ed56bce9181c0d30ab5d42b1f"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_impact.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:9fc216a86c4ffc617656268e208fb59bf0a6f60ed56bce9181c0d30ab5d42b1f"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "539ae17d2fd254a8e3e86b13bd262476c9d414ba",
+            "content": "sha256:389d6d45cc11fac9208f239f2b7b77e7352ba69a42d4e4ef168ce1c36c2ba5da",
+            "locator": {
+              "kind": "symbol",
+              "name": "SqliteFormalGraphView"
+            },
+            "path": "mcp/src/agents_remember/application/verification_impact/sqlite_view.py"
+          },
+          "before": {
+            "blob": "1536a60c397d8874ea250ffec4273b51e2acc632",
+            "content": "sha256:e995c06f3e7005718bfe458a191ef0bf5df167e7710e4892e9f4f4f5fa90a1f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "SqliteFormalGraphView"
+            },
+            "path": "mcp/src/agents_remember/application/verification_impact/sqlite_view.py"
+          },
+          "id": "RLZ-NZR122"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-JYAV69",
+      "items": [
+        "sha256:ab13baa3f9b1bc4cb48a4dea637c95c104810151e847cd68b8e025e64b568708"
+      ],
+      "reason": "Adding targeted indexed helper queries (from_git_tree, has_formal_claims, guarantee_ids, claims_for_package, claims_for_folder, assumptions_for_scope) and lazy source reading on SqliteFormalGraphView preserves the shared 12-method FormalGraphView protocol with zero whole-repo deserialization.",
+      "revision": 1,
+      "subject": "INV-R8DHTF"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-K0QN5C",
+      "items": [
+        "sha256:24dda8edf1bff53cb53072ff07fae22de8dce7e1b9c679075e738df62e92bcfd"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/sqlite_view.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:24dda8edf1bff53cb53072ff07fae22de8dce7e1b9c679075e738df62e92bcfd"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-K64WDJ",
+      "items": [
+        "sha256:860c1d502ef9c2f5f1654cfb31e3a2669a6c6a402e6f7ef7fe9e6a42e00764ea"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/knowledge_reader/selection.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "1f7f746dcaaf15c7cf8cc4b9f64a01a4c42fb64d",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/selection.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_reader/selection.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d89f7c40279098254a3b1e121b1bb3c0b9ce71f2",
+            "content": "sha256:61abaa3c9217eb3a23044d16e799034a4182c5844c54c5d138039ac179459042",
+            "locator": {
+              "end": 331,
+              "kind": "line_range",
+              "start": 312
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "before": {
+            "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
+            "content": "sha256:5a1734f9f308856cf00a914075d05c2483df9d8a6004bf8a1ce982a57b6b40a8",
+            "locator": {
+              "end": 331,
+              "kind": "line_range",
+              "start": 312
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "id": "RLZ-HC7CKC"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KCHQFV",
+      "items": [
+        "sha256:37c18630ed2d8042fdc4eb2b61d2422b14c90ce332fe9b57cab6b4ce41c8263c"
+      ],
+      "reason": "Passing compact_formal_evidence=request.compact is not False in mcp/tools/knowledge.py::_record_view leaves writers-view grouping and consolidation credit untouched.",
+      "revision": 2,
+      "subject": "INV-5GEDEX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b84cb2ce4ec3e342556496f30edcefd206a3e4f3",
+            "content": "sha256:2d1194d925ccdd2f852d74cce8cca3fb80d2c29a3e21258b5b1708fb67e87f1a",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "before": {
+            "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
+            "content": "sha256:ef793c7c50730b488a646ad4872b5e141d1211b005dca5e8a887b378565c5582",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+          },
+          "id": "RLZ-YHME1A"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KP72J1",
+      "items": [
+        "sha256:8f147d0d21c091caa9a8ad59af790c183df86f15c67ad74d19a7557f7528d0df"
+      ],
+      "reason": "Replacing formal_claim_read_status with _attach_formal_evidence in truth.py::record_view leaves closed-weakness commit attribution untouched.",
+      "revision": 1,
+      "subject": "INV-ZK0X8M"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KR5XP0",
+      "items": [
+        "sha256:878aa4b804ca4f6ca0978c754584944d1eba4549982352d5f0720fd647c375a9"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/mcp/registration/overview to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+          "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KWDQV0",
+      "items": [
+        "sha256:7a52b43456afaee918f4d156f5b0035505c531a388e5df536d5ab61cba1ea7bf"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in dashboard/src/panels/review/FamilyReviewCenter.tsx for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:7a52b43456afaee918f4d156f5b0035505c531a388e5df536d5ab61cba1ea7bf"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+            "content": "sha256:fd609281d557c6f98df012237b139a1b4c90d895e2b8f186e4d55008236e315a",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewTreesResult"
+            },
+            "path": "dashboard/src/data/reviewTrees.ts"
+          },
+          "before": {
+            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
+            "content": "sha256:d746f8b0882237df068829339dc2fbfb9e0c4c0758e00875680931ba18833984",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewTreesResult"
+            },
+            "path": "dashboard/src/data/reviewTrees.ts"
+          },
+          "id": "RLZ-YEGQZR"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KYHVZW",
+      "items": [
+        "sha256:6097804f0f786d981dedb6aabe0b0159bdefdf6f0c2bfaea91cc919a67a76801"
+      ],
+      "reason": "Adding optional formal_evidence?: ReviewFormalEvidence on TypeScript ReviewTreesResult leaves the leaf worklist view and subject-scoped item display untouched.",
+      "revision": 1,
+      "subject": "INV-4GFK5N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
+            "content": "sha256:9979303d9acb571ea8c61fcfe6f292e80857402930f7dd8dc47603fd74db7c8e",
+            "locator": {
+              "kind": "symbol",
+              "name": "bound_record_lists"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py"
+          },
+          "before": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:a0bd10ab4e7917b3f564dbda9e9b767c9c2ac247da17865a710c9be487ef0d3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "bound_record_lists"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py"
+          },
+          "id": "RLZ-DBVN4F"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-M341W9",
+      "items": [
+        "sha256:679350942e198766d0cb0d3d7f6396f72d896b580ff9526ecdfc977296a46aba"
+      ],
+      "reason": "Adding compact_formal_evidence to record_compact.py::bound_record_lists preserves effective_compact defaults for impact and dependent views unchanged.",
+      "revision": 1,
+      "subject": "INV-32YB23"
+    },
+    {
+      "disposition": "realized_elsewhere",
+      "id": "ROW-M5D6BX",
+      "items": [
+        "sha256:7db799a344671e636cec7c59b2a4d3b5379b2dcc51daf9ac9c959ec9dfadeec1"
+      ],
+      "reason": "Delivered by the six new FV3-R05@v1 invariants (INV-MA6NGA, INV-4154WN, INV-SB7DMZ, INV-1ZWACF, INV-HNHBTA, INV-3MGJT6) grouped into the new family FAM-AQC7YR (shared-formal-evidence-reader-and-review-ui).",
+      "ref": {
+        "invariant": "INV-MA6NGA"
+      },
+      "subject": "planned:new:shared-formal-evidence-reader-and-review-ui#introduce"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MFQ4KN",
+      "items": [
+        "sha256:a8762884933407a62fd4157ff56e2de3edfbe9dd1a13eb50dcc1410afe6ca7dd"
+      ],
+      "reason": "Removed obsolete local formal-status/import helper lines in mcp/src/agents_remember/application/verification_impact/sqlite_view.py superseded by shared FormalEvidenceReader (delete-only hunk; no separate invariant).",
+      "subject": "hunk:sha256:a8762884933407a62fd4157ff56e2de3edfbe9dd1a13eb50dcc1410afe6ca7dd"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
+            "content": "sha256:5f118f878ccf37149e917e87b8d73f0881cc481f8d20b19f4c0242192e91c828",
+            "locator": {
+              "kind": "symbol",
+              "name": "records_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+          },
+          "before": {
+            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+            "content": "sha256:010582e6ee6daeec41c04b73031d8b953f6b0b5f571722bcecd0ae2550fff40d",
+            "locator": {
+              "kind": "symbol",
+              "name": "records_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+          },
+          "id": "RLZ-022399"
+        },
+        {
+          "after": {
+            "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
+            "content": "sha256:fab6f820cf10605da08ec51df29cd81e5b535ab1096ac79b2f10073e7ddb6697",
+            "locator": {
+              "kind": "symbol",
+              "name": "search_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_search.py"
+          },
+          "before": {
+            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+            "content": "sha256:f22eb1896fd37b9357c9c01eec4e933fa43576201ebce97e58a24f236aca30c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "search_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_search.py"
+          },
+          "id": "RLZ-9Y4XAZ"
+        },
+        {
+          "after": {
+            "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
+            "content": "sha256:986c0a853e67e06fa0e8612a724635dc57415dcc2944acbb7cdc869453426005",
+            "locator": {
+              "kind": "symbol",
+              "name": "impact_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_impact.py"
+          },
+          "before": {
+            "blob": "209f57d6e79113de6df58692249f51834838e687",
+            "content": "sha256:7766514e2c44a7ee837109af81e5ca0836947d240b2e883cab04173e294f09f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "impact_view"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_impact.py"
+          },
+          "id": "RLZ-X8GMXT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MNHT1E",
+      "items": [
+        "sha256:1bbebb7f867acc728c1b03a02b0fc4ad0d44669449da21af1d33dfb86abf7999"
+      ],
+      "reason": "Integrating bounded formalEvidence, formalAssumptions, formalClaims, and formalIncomplete into records_batch.py, knowledge_impact.py, and knowledge_search.py preserves every view's token budget and field contract.",
+      "revision": 2,
+      "subject": "INV-FM7P08"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:92c09b4d5164f3a1dba9861418fe53891d22ddd50533cce22e989804fde7243b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "before": {
+            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "content": "sha256:e96961a4cba7011774f7a1b055769e687ac518558768df46b6802128e9e444d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "id": "RLZ-TTEVYQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MQGWTH",
+      "items": [
+        "sha256:a0c0bc1dfbe8c9850a3bebfac180211c5e49e301f243564ef8cfd3cca3f29039"
+      ],
+      "reason": "Adding ASM-/PPK-/FCL- to knowledge_read's docstring adds zero parameters and stays within the 500-char ceiling (382 chars) and role schema budgets.",
+      "revision": 5,
+      "subject": "INV-KTGZFV"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-61S4SA",
+          "revision": 1
+        },
+        {
+          "id": "INV-64SF86",
+          "revision": 1
+        },
+        {
+          "id": "INV-A2P54N",
+          "revision": 1
+        },
+        {
+          "id": "INV-H5V43V",
+          "revision": 1
+        },
+        {
+          "id": "INV-N9A19X",
+          "revision": 1
+        },
+        {
+          "id": "INV-XNMKM3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-MVAQ2X",
+      "items": [
+        "sha256:a8d41a346fe4ea6c78b2ae575ab213464b88f90e0354c76efb0670aa1411bc22"
+      ],
+      "reason": "Examined all 6 member invariant(s) of FAM-JGJEJY (reached via touched:INV-XNMKM3); every touched member retained its exact meaning and guarantee with no_impact under FV3-R05@v1.",
+      "revision": 1,
+      "subject": "FAM-JGJEJY"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N8X8VR",
+      "items": [
+        "sha256:411f3e04821029a40510d9c67e50ca450ebd37e4267103d0c60b4e3ef97fd173"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_search.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:411f3e04821029a40510d9c67e50ca450ebd37e4267103d0c60b4e3ef97fd173"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0f02b02918f4c943f6739e13fd581633afe6c6d3",
+            "content": "sha256:2cc963ed535fec63c16d4a23054625d1c6595dd3d11c84f70d9a83326563fa4d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "before": {
+            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
+            "content": "sha256:3dac15a6abc802959b03db748640f96dd8d76c4035cfc7dabbeffb3827ee9e3e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "id": "RLZ-A9Z2XZ"
+        },
+        {
+          "after": {
+            "blob": "b74fd5c8bd22dfb146dff92439e8a4f4e1ea0d5c",
+            "content": "sha256:d9d37578cc0abb30286bf13665f62b0b9eef81965b00ae4b68f23c4adb70dac0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/knowledge/review_trees.py"
+          },
+          "before": {
+            "blob": "214430d732f18ec7eee37028d988408c84ec78b6",
+            "content": "sha256:8f33cf09eea1d867a0328f9e8f86bad12f3da7972f3dc65505abe922a75cc442",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/knowledge/review_trees.py"
+          },
+          "id": "RLZ-ZHZJNK"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-NMF2E4",
+      "items": [
+        "sha256:24b0f2476aeafc8559940cea4560f09cc78f44f0a136cbd413d3a2be3229694a"
+      ],
+      "reason": "Re-exporting side_formal_evidence in review_tree_comparison.py and adding optional formal_evidence on ReviewTreesResult leaves unconverted review legacy-unavailable reporting untouched.",
+      "revision": 3,
+      "subject": "INV-YJZKYC"
+    },
+    {
+      "deferralIds": [
+        "DFR-5CVC63"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-NVDDZ1",
+      "items": [],
+      "reason": "Added FV3-R05 deferral on docs/reference/mcp-tools.md (preserving DFR-B8A782 and DFR-CJB67F) for bounded formalEvidence, formalAssumptions, formalIncomplete, and ASM-/PPK-/FCL- IDs on knowledge_read.",
+      "revision": 58,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P86V70",
+      "items": [
+        "sha256:0d60f23973632383a1793d8d95c4f43bc111c47ded1188bac07e2059e2f6bbb2"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/review_tree_state.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:0d60f23973632383a1793d8d95c4f43bc111c47ded1188bac07e2059e2f6bbb2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PE0J7C",
+      "items": [
+        "sha256:5516dc6ee8d0d3ef680bcab46843010bce5c61d8cf8eb5a5b9120ed65a45871a"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:5516dc6ee8d0d3ef680bcab46843010bce5c61d8cf8eb5a5b9120ed65a45871a"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4155177b7031f34032c955d7b793114c65a12484",
+            "content": "sha256:ae300f2b114076238af68c27dd5724978729454ba54096b3795e4bd7f8e919fe",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
+          },
+          "before": {
+            "blob": "b9d685899110493177ae5483ae4b24095dc6256a",
+            "content": "sha256:6f24f3d71116bbcd22cd1ac981d076691ada91062212e9b170978ff1596a4ada",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
+          },
+          "id": "RLZ-9YB1ER"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PG82XW",
+      "items": [
+        "sha256:4328fd4e18bcc9b1e8588d6e48fcd66e9b20457983976b1e8e3928fa60d828a2"
+      ],
+      "reason": "Retired invariant anchored on review_tree_knowledge.py: wiring side_formal_evidence does not restore the removed head_text_or_none or exported worklist_view symbols.",
+      "revision": 1,
+      "subject": "INV-5FC4T6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PGAT19",
+      "items": [
+        "sha256:88e1219b7d7bfb5107cee5da3bfb6bc86503ad0af06657c1c985ceb6880d4119"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/reader_status.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:88e1219b7d7bfb5107cee5da3bfb6bc86503ad0af06657c1c985ceb6880d4119"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PKPVKT",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Reviewed card after registering fv3_r05_evidence_test_support.py and test_fv3_r05_shared_evidence_reader_and_review.py; catalog format and governance rules are unchanged.",
+      "sources": [
+        {
+          "blob": "fe9652df19e149e35955c213664d9c7667772160",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PM9CVK",
+      "items": [
+        "sha256:a62ddd6b261de51369790298dc3e597667f8aaf1cfc5d42eab8a9f08c1e17365"
+      ],
+      "reason": "Reviewed card after adding a two-line re-export of side_formal_evidence in review_tree_comparison.py; no contract or behavior owned by this module changed (citation_fix refreshed moved anchors).",
+      "sources": [
+        {
+          "blob": "0f02b02918f4c943f6739e13fd581633afe6c6d3",
+          "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_tree_comparison.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PMXP2N",
+      "items": [
+        "sha256:adb623be9770ae9011877508bcd55002875a3828a25bffb92fd07903506bcabc"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_reader/records_batch.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:adb623be9770ae9011877508bcd55002875a3828a25bffb92fd07903506bcabc"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PWW4JT",
+      "items": [
+        "sha256:27039ce873700fa87b2c1f89d594f8b8292fc6795e1da0f192bb61abbd0876cf"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in dashboard/src/panels/review/FamilyGuarantees.tsx for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:27039ce873700fa87b2c1f89d594f8b8292fc6795e1da0f192bb61abbd0876cf"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PXHJP9",
+      "items": [
+        "sha256:9ab96ee684c59bea025fe728e12a2368177ad6096d5054727f44c0dcac2050a2"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_reader/records_batch.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:9ab96ee684c59bea025fe728e12a2368177ad6096d5054727f44c0dcac2050a2"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-9ZKYWQ",
+          "revision": 4
+        },
+        {
+          "id": "INV-BMFR2T",
+          "revision": 2
+        },
+        {
+          "id": "INV-BS5PFE",
+          "revision": 2
+        },
+        {
+          "id": "INV-CK3PTB",
+          "revision": 3
+        },
+        {
+          "id": "INV-MWCCQM",
+          "revision": 3
+        },
+        {
+          "id": "INV-NSG0D4",
+          "revision": 3
+        },
+        {
+          "id": "INV-QZC5AZ",
+          "revision": 4
+        },
+        {
+          "id": "INV-T1ZHP5",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-Q81EXN",
+      "items": [
+        "sha256:a04d3ce643d87f73e1d5a78ec3eb3cb74f898c76f07e253ada784d0b0dac5fb7"
+      ],
+      "reason": "Examined all 8 member invariant(s) of FAM-68H10P (reached via touched:INV-NSG0D4); every touched member retained its exact meaning and guarantee with no_impact under FV3-R05@v1.",
+      "revision": 3,
+      "subject": "FAM-68H10P"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q9YEWR",
+      "items": [
+        "sha256:07d0573b0a6bff9034ae50b8f6e4fb905f22aad03c2f417c5de3b577e0ff03b7"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/reader_status.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:07d0573b0a6bff9034ae50b8f6e4fb905f22aad03c2f417c5de3b577e0ff03b7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+            "content": "sha256:47ec7909cd8be8dd43685fe25bf86b9f6e2343e25e645de46f2f4ae9905cffff",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "0216b0689ce36935c44d9bb18a95637f842f7965",
+            "content": "sha256:cbd4cceb3fb6d7c0c3d5bad269c82055e3d688ba670efd777c7ce409e7b73c0a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "fe9652df19e149e35955c213664d9c7667772160",
+            "content": "sha256:0efb2fcbc03f219f3171625de618231b10185906e0dce7f8d8cd5fcd9778e75c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "3f81a4e8276153574aa37780fc2c2253a0df782d",
+            "content": "sha256:e35a63b3244acf58897edc54648ba2d9146c2119efea02c6a228d18f86ab67a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-QBG5HB",
+      "items": [
+        "sha256:4a2b0361646a251039ce1ef456596d6e85ae27c11a3b1779a13b7f2fca875949"
+      ],
+      "reason": "Adding FV3-R05 test and support entries to test-evidence-lanes.toml and evidence-lifecycle.toml does not touch silent role-agent turn-end notification or wake policy.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QPCKKQ",
+      "items": [
+        "sha256:22fff2e18ec966587255a39db390c473d9b34a08563c528f6803beec8cd2ed8c"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in dashboard/src/panels/review/ReviewWorkspace.tsx for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:22fff2e18ec966587255a39db390c473d9b34a08563c528f6803beec8cd2ed8c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QTHVNA",
+      "items": [
+        "sha256:38c8e94af71c1ea640ae7f73bad1a2d1a5a9e3ab8c3fbcc8b776f5d818f74558"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/mcp/tools/overview to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "d89f7c40279098254a3b1e121b1bb3c0b9ce71f2",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+        },
+        {
+          "blob": "39f7df6d6d609ca15e2dae805530335e197c0c94",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py"
+        },
+        {
+          "blob": "0465f1093aace930db32b1a47264db2dfb300a72",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_views.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QVVGTY",
+      "items": [
+        "sha256:7ba31d0ee04f890128d17f3103bd2179142a3d025109f88bc0d2a5dfb8af7870"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/mcp/tools/knowledge.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "d89f7c40279098254a3b1e121b1bb3c0b9ce71f2",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/knowledge.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-R6YFB1",
+      "items": [
+        "sha256:fb1e2c0ceae204bbab1649752f19f66c898edb20bc44f997460205b6968540d4"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/models/verification/graph.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:fb1e2c0ceae204bbab1649752f19f66c898edb20bc44f997460205b6968540d4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
+            "content": "sha256:9b734dd43485c560c078a67443d470d2c80d28e5fd4cb836ec65317b332f3db6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_single_record_paths"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_search.py"
+          },
+          "before": {
+            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+            "content": "sha256:f9991a79f975ceb6872e99bf971a39adc7a58eb44fac76d950f8a24ffe5ad174",
+            "locator": {
+              "kind": "symbol",
+              "name": "_single_record_paths"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_search.py"
+          },
+          "id": "RLZ-S8TKQ2"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-R9GJMW",
+      "items": [
+        "sha256:306f674556fed06215b56b08c80bad71e14ed22b16fd643dcab5cbd8ed6fbc84"
+      ],
+      "reason": "Adding _proof_package_paths dispatch in knowledge_search.py::_single_record_paths preserves live ASM-* FTS indexing and retired exclusion unchanged.",
+      "revision": 1,
+      "subject": "INV-XNMKM3"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "518f2e0852976a37b495fa187ad6686f8c2142f0",
+            "content": "sha256:051645e50997a0ac4526a9a270bd5722c5b0d0c71bef7a29ebc6c526e1ad3304",
+            "locator": {
+              "kind": "symbol",
+              "name": "SelectedSlot"
+            },
+            "path": "dashboard/src/panels/review/ReviewWorkspace.tsx"
+          },
+          "before": {
+            "blob": "c954ca8abccc60fe09f526a635ba090b3535e564",
+            "content": "sha256:b719c9c0e64ab46f011ec9ba8fdcb7f563195cbfa5deeda6939d68345fd168dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "SelectedSlot"
+            },
+            "path": "dashboard/src/panels/review/ReviewWorkspace.tsx"
+          },
+          "id": "RLZ-TS5M83QM"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-RYWP1S",
+      "items": [
+        "sha256:094a7307aeaefe383469c64abdde3e8b9a0adc6ca106d97662f7f036b099354d"
+      ],
+      "reason": "Updating onOpenFromCenter memory-kind routing in ReviewWorkspace.tsx::SelectedSlot preserves mounted workspace and navigation retention on subject selection.",
+      "revision": 2,
+      "subject": "INV-KKJYVB40"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S61YTH",
+      "items": [
+        "sha256:cabbcbe1d203ce5a7f6e03fb8067d5abd4d0d86b7dce751367230f02d829c538"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/knowledge_search.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
+          "path": "mcp/src/agents_remember/application/knowledge_search.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_search.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SPVJET",
+      "items": [
+        "sha256:476076e4e946b46e2f022efbf82c301e637c5f7a3930520b24e4efd92bf921ed",
+        "sha256:e7ec3d5ee9aae8c9a8a71886d8979577fa548350770fc325193dce49fd8421d3"
+      ],
+      "reason": "Authored new file card and cited evidence sidecar for dashboard/src/panels/review/GuaranteeEvidence.tsx under FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "604b97a52102839155529b2fa1ec62ce13912726",
+          "path": "dashboard/src/panels/review/GuaranteeEvidence.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/GuaranteeEvidence.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SZBWDS",
+      "items": [
+        "sha256:46b73bbf3445c147f7dc78d724f0e205384ea6c9f2caf786de6eda0a618f65e1"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/sqlite_view.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:46b73bbf3445c147f7dc78d724f0e205384ea6c9f2caf786de6eda0a618f65e1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T3M0JV",
+      "items": [
+        "sha256:7a3ed59565a1bf2f438eaad07341e0ea8e2ee9051486af72e80d4dd8adf0903c"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_impact.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:7a3ed59565a1bf2f438eaad07341e0ea8e2ee9051486af72e80d4dd8adf0903c"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "097729174bf30704c55bf9723ab35af2f2456210",
+            "content": "sha256:e2d0794e4965591a403ee99f2db13763cab8112fcfed51c8048c4fed6a023ffd",
+            "locator": {
+              "kind": "symbol",
+              "name": "SelectedStatement"
+            },
+            "path": "dashboard/src/panels/review/SubjectReview.tsx"
+          },
+          "before": {
+            "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
+            "content": "sha256:38918e14ac52f996ea75a7e5f0e4ec30be23035d2e7b6c6c635a8dfe99eb2177",
+            "locator": {
+              "kind": "symbol",
+              "name": "SelectedStatement"
+            },
+            "path": "dashboard/src/panels/review/SubjectReview.tsx"
+          },
+          "id": "RLZ-4BD3B78H"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-T6GVPP",
+      "items": [
+        "sha256:35fd37595203486e02013f4eeb3b4c609148a62136e1cef37c6d5eb1fce29e44"
+      ],
+      "reason": "Mounting GuaranteeEvidence beside SelectedStatement in SubjectReview.tsx preserves primary-owner before/after statement operands and revision selection unchanged.",
+      "revision": 2,
+      "subject": "INV-21SDZECS"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TNP6SW",
+      "items": [
+        "sha256:0748d6844fe20034ad6a1d18d108fbd0f41c23d2ef86fcd140f877680724f21c"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in dashboard/src/panels/review/ReviewWorkspace.tsx for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:0748d6844fe20034ad6a1d18d108fbd0f41c23d2ef86fcd140f877680724f21c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TTAXZ3",
+      "items": [
+        "sha256:8bd564a2e7dbeba6478141fe07123a6be9b3e59e05a3638712216ab0cacc23a9"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_reader/records.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:8bd564a2e7dbeba6478141fe07123a6be9b3e59e05a3638712216ab0cacc23a9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "518f2e0852976a37b495fa187ad6686f8c2142f0",
+            "content": "sha256:051645e50997a0ac4526a9a270bd5722c5b0d0c71bef7a29ebc6c526e1ad3304",
+            "locator": {
+              "kind": "symbol",
+              "name": "SelectedSlot"
+            },
+            "path": "dashboard/src/panels/review/ReviewWorkspace.tsx"
+          },
+          "before": {
+            "blob": "c954ca8abccc60fe09f526a635ba090b3535e564",
+            "content": "sha256:b719c9c0e64ab46f011ec9ba8fdcb7f563195cbfa5deeda6939d68345fd168dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "SelectedSlot"
+            },
+            "path": "dashboard/src/panels/review/ReviewWorkspace.tsx"
+          },
+          "id": "RLZ-MF5CT6"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-V004JX",
+      "items": [
+        "sha256:5277e37e28c8c6d2ea67ef5e9d4b49c2f5e35bc8fd0b60bed0da04efc1280a97"
+      ],
+      "reason": "Updating onOpenFromCenter in ReviewWorkspace.tsx::SelectedSlot to pass 'memory' for knowledge/ and onboarding/ paths opens durable proof sources in the shared comparison viewer without adding per-card Full file controls.",
+      "revision": 2,
+      "subject": "INV-DYDMDD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V0Y4X4",
+      "items": [
+        "sha256:c62eb0bcff3b9bb8887da234b2fe5cf7f09283bda91515c1cc1afc9403e22736"
+      ],
+      "reason": "Updated current prose and refreshed citations for dashboard/src/panels/review/overview to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "0ec1b173e3510bc96d5c47d0ff91d7c582146754",
+          "path": "dashboard/src/panels/review/FamilyGuarantees.tsx"
+        },
+        {
+          "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
+          "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
+        },
+        {
+          "blob": "db9718208ef64255697bbc494f5fbb9b6b0a2a1c",
+          "path": "dashboard/src/panels/review/GuaranteeEvidence.test.tsx"
+        },
+        {
+          "blob": "604b97a52102839155529b2fa1ec62ce13912726",
+          "path": "dashboard/src/panels/review/GuaranteeEvidence.tsx"
+        },
+        {
+          "blob": "518f2e0852976a37b495fa187ad6686f8c2142f0",
+          "path": "dashboard/src/panels/review/ReviewWorkspace.tsx"
+        },
+        {
+          "blob": "097729174bf30704c55bf9723ab35af2f2456210",
+          "path": "dashboard/src/panels/review/SubjectReview.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V1KTW0",
+      "items": [
+        "sha256:8f6d7890385f85ab36b005d194482cf58517d527a0c5924df1b2c56dfe82922b",
+        "sha256:d1ebac0f6881acad6502114aa7916a5831cf7496b7b68b40dce9facdf4c7c8fa",
+        "sha256:f169e582b029e5ebcc089ebc7cb2f04ccf0e419e93b3f082b23478417e71ffae"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/verification_impact/_normalize.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "75fa7b5c680d2a7442cc0365c85daf1fe5998af9",
+          "path": "mcp/src/agents_remember/application/verification_impact/_normalize.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/verification_impact/_normalize.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VBH3JK",
+      "items": [
+        "sha256:a56cea0b0b5c4cf924c90c4ac4dba26fe9bf01009de4b01f947756adddca9d2e"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/reader_status.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:a56cea0b0b5c4cf924c90c4ac4dba26fe9bf01009de4b01f947756adddca9d2e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VHEB4X",
+      "items": [
+        "sha256:26ab5086ceb2c52f46735c872cd99450d1aee0e2ef497584e026b226a5fd4b9b"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/mcp/tools/knowledge_views/record_views.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:26ab5086ceb2c52f46735c872cd99450d1aee0e2ef497584e026b226a5fd4b9b"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
+            "content": "sha256:9b734dd43485c560c078a67443d470d2c80d28e5fd4cb836ec65317b332f3db6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_single_record_paths"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_search.py"
+          },
+          "before": {
+            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+            "content": "sha256:f9991a79f975ceb6872e99bf971a39adc7a58eb44fac76d950f8a24ffe5ad174",
+            "locator": {
+              "kind": "symbol",
+              "name": "_single_record_paths"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_search.py"
+          },
+          "id": "RLZ-CQDHXH"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-VHF3S2",
+      "items": [
+        "sha256:d0909d887e8eaf47daba78b937bce663554ecf9d3bb7f92d2e958acc09741f84"
+      ],
+      "reason": "Adding _proof_package_paths in knowledge_search.py extends proof_package path scoping cleanly without altering PPK-/FCL- worklist exclusion, directives, or record/search projection meaning.",
+      "revision": 1,
+      "subject": "INV-1P7PPF"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1SHA9Y",
+          "revision": 1
+        },
+        {
+          "id": "INV-2K9NMR",
+          "revision": 2
+        },
+        {
+          "id": "INV-31006K",
+          "revision": 1
+        },
+        {
+          "id": "INV-4GFK5N",
+          "revision": 1
+        },
+        {
+          "id": "INV-58S9SG",
+          "revision": 1
+        },
+        {
+          "id": "INV-5RTVBT",
+          "revision": 1
+        },
+        {
+          "id": "INV-6S9JG5",
+          "revision": 1
+        },
+        {
+          "id": "INV-75Y48P",
+          "revision": 1
+        },
+        {
+          "id": "INV-79SPV4",
+          "revision": 3
+        },
+        {
+          "id": "INV-811GC5",
+          "revision": 1
+        },
+        {
+          "id": "INV-9HMJ13",
+          "revision": 1
+        },
+        {
+          "id": "INV-9VPYCZ",
+          "revision": 2
+        },
+        {
+          "id": "INV-A9V761",
+          "revision": 1
+        },
+        {
+          "id": "INV-CC4HSS",
+          "revision": 1
+        },
+        {
+          "id": "INV-DYDMDD",
+          "revision": 2
+        },
+        {
+          "id": "INV-EF52CQ",
+          "revision": 2
+        },
+        {
+          "id": "INV-HC2KB7",
+          "revision": 2
+        },
+        {
+          "id": "INV-J1DFZS",
+          "revision": 1
+        },
+        {
+          "id": "INV-K2NVKC",
+          "revision": 1
+        },
+        {
+          "id": "INV-KBXRZC",
+          "revision": 2
+        },
+        {
+          "id": "INV-NGZMXY",
+          "revision": 1
+        },
+        {
+          "id": "INV-P4Z520",
+          "revision": 2
+        },
+        {
+          "id": "INV-S545PW",
+          "revision": 3
+        },
+        {
+          "id": "INV-STW97J",
+          "revision": 1
+        },
+        {
+          "id": "INV-TEDBFZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-VFT6GP",
+          "revision": 1
+        },
+        {
+          "id": "INV-VPD8AJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-VQFVF8",
+          "revision": 1
+        },
+        {
+          "id": "INV-YZZEZY",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z938DS",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-VP5D0N",
+      "items": [
+        "sha256:bff3b18a10967b3a999c5499c1a10a3c759c5361088e683ecc28b98e6afea2ed"
+      ],
+      "reason": "Examined all 30 member invariant(s) of FAM-AWDGE2 (reached via touched:INV-2K9NMR, touched:INV-4GFK5N, touched:INV-DYDMDD); every touched member retained its exact meaning and guarantee with no_impact under FV3-R05@v1.",
+      "revision": 2,
+      "subject": "FAM-AWDGE2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VQ1Z3E",
+      "items": [
+        "sha256:fef61faa35c74beeeb97fe10e5956bd2abae008a87c00524961c894bded874b4"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/verification_impact/reader_status.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "f95f5237b941998d2d9facb9134b3cd8b1dbf954",
+          "path": "mcp/src/agents_remember/application/verification_impact/reader_status.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/verification_impact/reader_status.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W26WH0",
+      "items": [
+        "sha256:ca40ea75360e34f233a430ba5df9ecda0798f8c0f83c32c486ddec4d653c5845"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_search.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:ca40ea75360e34f233a430ba5df9ecda0798f8c0f83c32c486ddec4d653c5845"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-W5C8P0",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md against candidate tree cb39782da5df after registering FV3-R05 test file in test-evidence-lanes.toml.",
+      "revision": 77,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W881S4",
+      "items": [
+        "sha256:e6e770438d03043787d9cb240ac5d13a7127f1d5282b83ade6023c81a296404d"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/overview to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "4de7a8fb8eadce50e8efaa4a9052a360cd607ab6",
+          "path": "mcp/src/agents_remember/application/knowledge_currentness/state.py"
+        },
+        {
+          "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
+          "path": "mcp/src/agents_remember/application/knowledge_impact.py"
+        },
+        {
+          "blob": "ea48003ffc30bc60d45c55bf404ab059e5d77db2",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/_formal_evidence_builders.py"
+        },
+        {
+          "blob": "66722de38d4a12721d9ed83efa478c4ad021d8c4",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/formal_evidence.py"
+        },
+        {
+          "blob": "2c4e6162972d3593385e33fcf140c6624537efde",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/paths.py"
+        },
+        {
+          "blob": "a7a273c6efefc435f1ec53984c92386ad9278c02",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/records.py"
+        },
+        {
+          "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+        },
+        {
+          "blob": "1f7f746dcaaf15c7cf8cc4b9f64a01a4c42fb64d",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/selection.py"
+        },
+        {
+          "blob": "b84cb2ce4ec3e342556496f30edcefd206a3e4f3",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
+        },
+        {
+          "blob": "57b15e702c857a185fc84794535f8e8f773dca5e",
+          "path": "mcp/src/agents_remember/application/knowledge_search.py"
+        },
+        {
+          "blob": "0f02b02918f4c943f6739e13fd581633afe6c6d3",
+          "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+        },
+        {
+          "blob": "4155177b7031f34032c955d7b793114c65a12484",
+          "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
+        },
+        {
+          "blob": "18c93bf1de48f4959720bce8e509a10916162c96",
+          "path": "mcp/src/agents_remember/application/review_tree_state.py"
+        },
+        {
+          "blob": "75fa7b5c680d2a7442cc0365c85daf1fe5998af9",
+          "path": "mcp/src/agents_remember/application/verification_impact/_normalize.py"
+        },
+        {
+          "blob": "a9427bf0f8906546b31522c4f210639b752a54c4",
+          "path": "mcp/src/agents_remember/application/verification_impact/engine.py"
+        },
+        {
+          "blob": "f95f5237b941998d2d9facb9134b3cd8b1dbf954",
+          "path": "mcp/src/agents_remember/application/verification_impact/reader_status.py"
+        },
+        {
+          "blob": "539ae17d2fd254a8e3e86b13bd262476c9d414ba",
+          "path": "mcp/src/agents_remember/application/verification_impact/sqlite_view.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WH85DF",
+      "items": [
+        "sha256:7c3d23818fb773aa2dd684b4b7f586c9389a0a50b07ae1d09388f0fd45c2e463"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_reader/records.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:7c3d23818fb773aa2dd684b4b7f586c9389a0a50b07ae1d09388f0fd45c2e463"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fe9652df19e149e35955c213664d9c7667772160",
+            "content": "sha256:0efb2fcbc03f219f3171625de618231b10185906e0dce7f8d8cd5fcd9778e75c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "3f81a4e8276153574aa37780fc2c2253a0df782d",
+            "content": "sha256:e35a63b3244acf58897edc54648ba2d9146c2119efea02c6a228d18f86ab67a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+            "content": "sha256:47ec7909cd8be8dd43685fe25bf86b9f6e2343e25e645de46f2f4ae9905cffff",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "0216b0689ce36935c44d9bb18a95637f842f7965",
+            "content": "sha256:cbd4cceb3fb6d7c0c3d5bad269c82055e3d688ba670efd777c7ce409e7b73c0a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-X07JHC",
+      "items": [
+        "sha256:04b54a9502610e8143d1c8579271ad4271cbd725a3996c759f57e7f428e2532e"
+      ],
+      "reason": "Registering test_fv3_r05_shared_evidence_reader_and_review.py and fv3_r05_evidence_test_support.py canonically in both test catalogs preserves exact consumers and zero duplicate identities.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-43Q4BS",
+          "revision": 1
+        },
+        {
+          "id": "INV-5B6V6G",
+          "revision": 1
+        },
+        {
+          "id": "INV-87JXWC",
+          "revision": 1
+        },
+        {
+          "id": "INV-F75C33",
+          "revision": 1
+        },
+        {
+          "id": "INV-PEFG6K",
+          "revision": 1
+        },
+        {
+          "id": "INV-R8DHTF",
+          "revision": 1
+        },
+        {
+          "id": "INV-T461WT",
+          "revision": 1
+        },
+        {
+          "id": "INV-T576YX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XQEJBJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-X1Y6GC",
+      "items": [
+        "sha256:34b455b77c80405876624301811bd47456f7041bf0b9adfe0ddd9a6bcf5a3349"
+      ],
+      "reason": "Examined all 9 member invariant(s) of FAM-FKC8YJ (reached via touched:INV-43Q4BS, touched:INV-R8DHTF); every touched member retained its exact meaning and guarantee with no_impact under FV3-R05@v1.",
+      "revision": 1,
+      "subject": "FAM-FKC8YJ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-X5P5Y7",
+      "items": [
+        "sha256:85bbac1e099750e575bd95c220c6bfbab9f7e06f480ab317229a8d659043412d"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_reader/records_batch.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:85bbac1e099750e575bd95c220c6bfbab9f7e06f480ab317229a8d659043412d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-X64T6R",
+      "items": [
+        "sha256:748ca136cfc2d0016e51a3591ec4df143a2c5ec113fcada374bc49a922198ba5"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_reader/records.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:748ca136cfc2d0016e51a3591ec4df143a2c5ec113fcada374bc49a922198ba5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XCV158",
+      "items": [
+        "sha256:ab3fac281312e0e233489f3cc717db9e34cf3a41e13f3a5d58683ceb3a2657c1",
+        "sha256:fffb8ada46de9394ee8cc71c11662c392bd0cad660fc5f65c63c1825e2bfd0c8"
+      ],
+      "reason": "Authored new file card and cited evidence sidecar for dashboard/src/panels/review/GuaranteeEvidence.test.tsx under FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "db9718208ef64255697bbc494f5fbb9b6b0a2a1c",
+          "path": "dashboard/src/panels/review/GuaranteeEvidence.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/GuaranteeEvidence.test.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XGZVXM",
+      "items": [
+        "sha256:99fae65dd84d5a754d4b1b97fa36889c1fcbb664dc728b62651bb5f916016b65"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in dashboard/src/data/reviewTrees.ts for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:99fae65dd84d5a754d4b1b97fa36889c1fcbb664dc728b62651bb5f916016b65"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y224CS",
+      "items": [
+        "sha256:7a8f864c8067366f4c56739686233f4a82516b045b0cc7541eaf8bfebed61dc6"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/review_tree_state.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "18c93bf1de48f4959720bce8e509a10916162c96",
+          "path": "mcp/src/agents_remember/application/review_tree_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_tree_state.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y8HK6Q",
+      "items": [
+        "sha256:10419cb87b5dab9ae5385f47599c0870f8c7e00d6b2a846e443b3da7e91f4c34"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/knowledge_impact.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "3ded51b43dc01d505cd8790413ceff97bb208b9c",
+          "path": "mcp/src/agents_remember/application/knowledge_impact.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_impact.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YC1NEN",
+      "items": [
+        "sha256:d27d854a7c088a2228045ba86b984da2f408f49c5b65e3880e0ccf926a5aa182",
+        "sha256:d6b7a05ecfa35b9b89c28791a55224b82dfa80b467737099cc9caab082f4f498"
+      ],
+      "reason": "Authored new file card and cited evidence sidecar for mcp/src/agents_remember/application/knowledge_reader/formal_evidence.py under FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "66722de38d4a12721d9ed83efa478c4ad021d8c4",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/formal_evidence.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_reader/formal_evidence.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YF2E3N",
+      "items": [
+        "sha256:98ce43aff9ec9ead96eb24bccfe39a5f77095cb7060d061e3de27848c04b00ef"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in dashboard/src/panels/review/SubjectReview.tsx for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:98ce43aff9ec9ead96eb24bccfe39a5f77095cb7060d061e3de27848c04b00ef"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YHRJH1",
+      "items": [
+        "sha256:ab4a89586e4f40d0e1dff3886586fa72572859fff4c75e459081ed9561285da7"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:ab4a89586e4f40d0e1dff3886586fa72572859fff4c75e459081ed9561285da7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YTANQK",
+      "items": [
+        "sha256:55cd5ee3c978783b1cf200ea59fe9450e504a1951403ef82aa70ad8c0e1d7e8e"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/knowledge_search.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:55cd5ee3c978783b1cf200ea59fe9450e504a1951403ef82aa70ad8c0e1d7e8e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YYG7Q6",
+      "items": [
+        "sha256:4b28b40e397cd921c929a0be93dd524033b2f5fcf7af63bf7fed76479ed2b7bb"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/sqlite_view.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:4b28b40e397cd921c929a0be93dd524033b2f5fcf7af63bf7fed76479ed2b7bb"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YYS2S6",
+      "items": [
+        "sha256:0da0bf321d41cefb8040b955db0da6ba0bb6df1a093e9bbab7f2fcd6f3d061bf"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/reader_status.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:0da0bf321d41cefb8040b955db0da6ba0bb6df1a093e9bbab7f2fcd6f3d061bf"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z2R9SC",
+      "items": [
+        "sha256:c0f1835fbeb1db30e4d3d9df1ed4031c5eda43aa219e0d9e48e3dc6ee9b34143"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/mcp/tools/knowledge_views/record_views.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:c0f1835fbeb1db30e4d3d9df1ed4031c5eda43aa219e0d9e48e3dc6ee9b34143"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZBTPDP",
+      "items": [
+        "sha256:09b24b120c98796f042ce9255f8e1c55ff470acd50391dc1fbac631be21e2556"
+      ],
+      "reason": "Updated current prose and refreshed citations for mcp/src/agents_remember/application/review_tree_knowledge.py to reflect FV3-R05@v1.",
+      "sources": [
+        {
+          "blob": "4155177b7031f34032c955d7b793114c65a12484",
+          "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_tree_knowledge.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZKK02A",
+      "items": [
+        "sha256:307c2a99fa813c4659e19c86ace90f758d95ab6028f1e385277c49be0b0b10af"
+      ],
+      "reason": "Supporting import, type field, helper delegation, or UI prop plumbing in mcp/src/agents_remember/application/verification_impact/reader_status.py for FV3-R05@v1; behavioral guarantees are owned by the six new FV3-R05@v1 invariants.",
+      "subject": "hunk:sha256:307c2a99fa813c4659e19c86ace90f758d95ab6028f1e385277c49be0b0b10af"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b74fd5c8bd22dfb146dff92439e8a4f4e1ea0d5c",
+            "content": "sha256:0d8bd0ad4ce88897eae80435676b1e8024d70c853c68d806b9a7d53539d54dbf",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewTreesResult"
+            },
+            "path": "mcp/src/agents_remember/models/knowledge/review_trees.py"
+          },
+          "before": {
+            "blob": "214430d732f18ec7eee37028d988408c84ec78b6",
+            "content": "sha256:3e1662116c0686f6083f18088abee713c4fd4ed07609f945aa985131f55a9769",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewTreesResult"
+            },
+            "path": "mcp/src/agents_remember/models/knowledge/review_trees.py"
+          },
+          "id": "RLZ-6Q7GD9"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ZKRJY8",
+      "items": [
+        "sha256:ae43484a6073a115724fb091549dd19fccee84a3d5a4ee349a78486d7c19f869"
+      ],
+      "reason": "Adding optional formal_evidence: ReviewFormalEvidence | None to ReviewTreesResult does not reintroduce aggregate knowledge_diff or memory-tree patches.",
+      "revision": 2,
+      "subject": "INV-2K9NMR"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:e9853e812069d4858c899cec3e23650e3a84349ba8da5ce49c0df03ef92ac291",
+      "record": "DEC-H24NXK",
+      "revision": 16,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:9b1b412c2ef2b942c2ca48f4d6c720f0e3da694b3b74bed9ed662656bd697bcc",
+      "record": "DPD-78737N",
+      "revision": 77,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:2106c6ec1e9e3da9f813f62483cb9fadf959349ed95ef622bc924e102313d626",
+      "record": "DPD-PMZ21Z",
+      "revision": 43,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:508a4ca3845c32a5265a07e21f3d989e5e4b80eacb42d217b48e530cdb7c1e30",
+      "record": "DPD-X6G7K3",
+      "revision": 58,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:55a8f4d6f079a7748964c50b6cfcc363b6506c1302813158960591592ac8e1f6",
+      "record": "DPD-ZMQ523",
+      "revision": 68,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:101a8a545e99fa3467ed071123900946b296ba87dbe8783042a8895d24953dda",
+      "record": "DPD-ZT8YY7",
+      "revision": 79,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:9eb89d258abb5fc084f81f262eb72bdea2befa250d95e00364df5105871ec097",
+      "record": "FAM-AQC7YR",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:56bb386bee8b716fa032732ebeb8e1696afe3d8d50348a64a6e6e19c0b579981",
+      "record": "INV-1ZWACF",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:b4b345d046324d634ae0b88c7bce55acb89000a70a71f95bf436da8392c04d13",
+      "record": "INV-3MGJT6",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:5c52bce0f5e2e1b3e82797d237969fe07b6813e7d05387208bc22e2020af0cc4",
+      "record": "INV-4154WN",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:49738822c1ab928b3f16d4ed21218a67d2ac08abb9ba8ad25f9c50b96e68c9a9",
+      "record": "INV-HNHBTA",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:2703cde052e79ba0688bdd4ae91ce73455891b01467292f115a417307a82fc3c",
+      "record": "INV-MA6NGA",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:623e022f2b599e9f7950aa5de88e823b4cf277ac397f40314e258ff973ee066b",
+      "record": "INV-SB7DMZ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:97b938bae6f18c27825e4787cf393f3864be634ab9bd2564a1c188cfeb64ca51",
+      "record": "INV-SXGZQN",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-23T01:52:13+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8005-261222000001",
+        "task": "261222-FV3"
+      }
+    }
+  ]
+}

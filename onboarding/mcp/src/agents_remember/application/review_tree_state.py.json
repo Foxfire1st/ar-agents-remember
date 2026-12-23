@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "88e30f8e12521e0ac310f5477de7ff9a732cbd02",
+        "blob": "18c93bf1de48f4959720bce8e509a10916162c96",
+        "content": "sha256:a0547573e52431c13a145bf2326777b7dc45a47e65539a74ad8f439dd2a15a8f",
+        "locator": {
+          "kind": "symbol",
+          "name": "side_formal_evidence"
+        }
+      },
+      "id": "RLZ-FSG91A",
+      "invariant": "INV-HNHBTA",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.3.1",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Computes before and after GuaranteeFormalEvidence and selector UUID maps for a four-tree review comparison using FormalEvidenceReader.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "18c93bf1de48f4959720bce8e509a10916162c96",
         "content": "sha256:ea6442c4bc3d22d0bbc2140ec45ef2d14072d7e1f939aefbe22c6a694895be5d",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "88e30f8e12521e0ac310f5477de7ff9a732cbd02",
+        "blob": "18c93bf1de48f4959720bce8e509a10916162c96",
         "content": "sha256:084c889820ac13c41ce829ca9da28cc8fd479201ebea643531cd56cf76ae4d5a",
         "locator": {
           "kind": "symbol",
@@ -44,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "88e30f8e12521e0ac310f5477de7ff9a732cbd02",
+            "blob": "18c93bf1de48f4959720bce8e509a10916162c96",
             "content": "sha256:ea6442c4bc3d22d0bbc2140ec45ef2d14072d7e1f939aefbe22c6a694895be5d",
             "locator": {
               "kind": "symbol",
@@ -60,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "88e30f8e12521e0ac310f5477de7ff9a732cbd02",
+            "blob": "18c93bf1de48f4959720bce8e509a10916162c96",
             "content": "sha256:e657b430a0f3de6bc3343194e3701f5c0ce40251d0eb4cdc06e80fe6801aa6d4",
             "locator": {
               "kind": "symbol",
@@ -76,11 +94,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "88e30f8e12521e0ac310f5477de7ff9a732cbd02",
+            "blob": "18c93bf1de48f4959720bce8e509a10916162c96",
             "content": "sha256:084c889820ac13c41ce829ca9da28cc8fd479201ebea643531cd56cf76ae4d5a",
             "locator": {
               "kind": "symbol",
               "name": "_governing"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`side_formal_evidence` computes before/after `ReviewFormalEvidence` (`guarantees`, UUID `selector_map`, `has_formal_surface`) via `FormalEvidenceReader.from_git_tree` on each readable comparison side.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "18c93bf1de48f4959720bce8e509a10916162c96",
+            "content": "sha256:a0547573e52431c13a145bf2326777b7dc45a47e65539a74ad8f439dd2a15a8f",
+            "locator": {
+              "kind": "symbol",
+              "name": "side_formal_evidence"
             }
           },
           "kind": "code"

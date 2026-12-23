@@ -43,7 +43,9 @@ Unknown membership is not confirmed no-family. This module neither reclassifies 
 - A stored mounted test follows the named unknown occurrence and checks its native reason, partial family-state label, matching center reason and target focus. [10]
 - Stored component tests distinguish exact supplied row props, an unreadable roster and an explicitly synthetic healthy-roster positive branch; these are not new producer facts. [11]
 - The main-page membership-reason renderer adds the marker unknown tag while keeping the independently composed change reason. [13]
+
 - MemberTargetLine mounts the unknown marker family label before the invariant statement, steps and judgment. [19]
+
 - Main-page member change facts call useMemberChange with exact family and revision keys before drawing MemberChangeBadge. [20]
 
 ## Historical source-epoch account — superseded where different

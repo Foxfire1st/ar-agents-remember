@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
-        "content": "sha256:010582e6ee6daeec41c04b73031d8b953f6b0b5f571722bcecd0ae2550fff40d",
+        "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
+        "content": "sha256:5f118f878ccf37149e917e87b8d73f0881cc481f8d20b19f4c0242192e91c828",
         "locator": {
           "kind": "symbol",
           "name": "records_view"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+        "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
         "content": "sha256:db48264280245b9a050d8e4522a942da3fe3b69856f9297326578e0882904a21",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
-        "content": "sha256:010582e6ee6daeec41c04b73031d8b953f6b0b5f571722bcecd0ae2550fff40d",
+        "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
+        "content": "sha256:5f118f878ccf37149e917e87b8d73f0881cc481f8d20b19f4c0242192e91c828",
         "locator": {
           "kind": "symbol",
           "name": "records_view"
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+        "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
         "content": "sha256:8784074639bfb1b1d6c75c4e013b866658d70acac40c61ef9c63add52cd31ec2",
         "locator": {
           "kind": "symbol",
@@ -72,16 +72,34 @@
       },
       "rationale": "Projects assumption proposition, basis, attributions, and assessments in full for knowledge_read view='records'.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
+        "content": "sha256:5f118f878ccf37149e917e87b8d73f0881cc481f8d20b19f4c0242192e91c828",
+        "locator": {
+          "kind": "symbol",
+          "name": "records_view"
+        }
+      },
+      "id": "RLZ-F6N8GY",
+      "invariant": "INV-4154WN",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.2.1",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Attaches bounded formalEvidence across batch record reads with one shared FormalEvidenceReader inside the 4,650-token page budget.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`records_view` enforces 25-ID cap, 20-record page cap, 4,650-token budget, cursor validation, and passes `selection` to `_format_record` for live `formalStatus` projection on `formal_claim` records.",
+      "note": "`records_view` enforces 25-ID cap, 20-record page cap, 4,650-token budget, cursor validation, and shares one `FormalEvidenceReader` across formal-evidence kinds.",
       "targets": [
         {
           "anchor": {
-            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
-            "content": "sha256:010582e6ee6daeec41c04b73031d8b953f6b0b5f571722bcecd0ae2550fff40d",
+            "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
+            "content": "sha256:5f118f878ccf37149e917e87b8d73f0881cc481f8d20b19f4c0242192e91c828",
             "locator": {
               "kind": "symbol",
               "name": "records_view"
@@ -96,7 +114,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+            "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
             "content": "sha256:87c49e564737f8e729a512f6e88035f8c7c7df0208e27f017f7afe77b8c331f7",
             "locator": {
               "kind": "symbol",
@@ -112,7 +130,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+            "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
             "content": "sha256:a5d2600798c961171f6d39d9b23f15bd633b23af933ca041852186539d1bff01",
             "locator": {
               "kind": "symbol",
@@ -128,7 +146,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+            "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
             "content": "sha256:8784074639bfb1b1d6c75c4e013b866658d70acac40c61ef9c63add52cd31ec2",
             "locator": {
               "kind": "symbol",
@@ -144,7 +162,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+            "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
             "content": "sha256:e0d3e9ef2ff756ccc09821e69a06d112e3449d9d2aed98b752676fcb65cd5701",
             "locator": {
               "kind": "symbol",
@@ -155,7 +173,7 @@
         },
         {
           "anchor": {
-            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+            "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
             "content": "sha256:5bd73d798ab0f8a4c125a6b0c1a43c476d034a1bc5fa357aaa7b14f1ffeccf5f",
             "locator": {
               "kind": "symbol",
@@ -166,7 +184,7 @@
         },
         {
           "anchor": {
-            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
+            "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
             "content": "sha256:db48264280245b9a050d8e4522a942da3fe3b69856f9297326578e0882904a21",
             "locator": {
               "kind": "symbol",
@@ -178,12 +196,12 @@
       ]
     },
     "6": {
-      "note": "`_format_record` attaches live `formalStatus` and optional `formalTriggers` from `formal_claim_read_status` on `formal_claim` entries.",
+      "note": "`_format_record` attaches compact `formalEvidence` across `INV-*`/`FAM-*`/`ASM-*`/`FCL-*`/`PPK-*` plus live `formalStatus`, optional `formalTriggers`, and package `latestRun` on `formal_claim` rows.",
       "targets": [
         {
           "anchor": {
-            "blob": "18b65ebf6c74b0fc0e3b6279dc887230aa3af927",
-            "content": "sha256:f5a55023fa58ea1ebb32f80ac997794289e9f426e9ecb5d1cbc3a709d58483ea",
+            "blob": "6b353ae3582962eefa72514b3319df6b5f352eb5",
+            "content": "sha256:4cd6d4a8ca683a9b9fcc65ad48c9e21ca53863fa4475aaa5cf984cabc88f0623",
             "locator": {
               "kind": "symbol",
               "name": "_format_record"

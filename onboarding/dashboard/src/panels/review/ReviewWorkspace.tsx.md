@@ -10,7 +10,7 @@ Render a selected subject's own slot around its code, format the subject meta li
 
 ## Code Commentary
 
-`SelectedSlot` uses SlotPlaceContext to draw content under the heading, details after code, or the whole read when no code follows. Only an answered current subject receives FamilyReviewCenter, marker-target note and main facts. Pending state shows that requested subject plus a skeleton whose first-read default is 12rem; failure/refusal carries the owner's labelled problem. An older comparison states that statement and judgment belong on the latest comparison and reads neither as this slot's answer.
+`SelectedSlot` uses SlotPlaceContext to draw content under the heading, details after code, or the whole read when no code follows. Only an answered current subject receives FamilyReviewCenter, marker-target note and main facts; `FamilyState` also mounts `GuaranteeEvidence` via `formalEvidenceForSubject(props.leafTrees, props.subject?.id)`, and both `SelectedSlot` and `FamilyState` route `onOpenFromCenter` clicks on `isMemoryChangePath(path)` (`knowledge/` or `onboarding/`) to the `'memory'` pane of `ChangeSetViewer` so durable proof sources open directly. Pending state shows that requested subject plus a skeleton whose first-read default is 12rem; failure/refusal carries the owner's labelled problem. An older comparison states that statement and judgment belong on the latest comparison and reads neither as this slot's answer.
 
 `SubjectMeta` combines the known subject kind and location/proof populations with answered family context, numeric display revisions and an optional carried-change source chip. Recorded full context can name an invariant's families; confirmed no-family adds none. Partial/unavailable/not-read context gets a compact chip, with a published roster cursor usable when present. Display versions come from the relevant family guarantees or selected invariant rows/revision selection, never raw ID substitution. A moved revision with no own judgment/meaning step is labelled carried only when its recorded writer does not include this leaf; unavailable/unrecorded writers keep those distinctions.
 
@@ -20,7 +20,9 @@ Render a selected subject's own slot around its code, format the subject meta li
 
 ## Evidence
 
+
 - ReviewWorkspace.tsx current behavior at this source owner. [62]
+
 - ReviewWorkspace.tsx current behavior at this source owner. [63]
 - ReviewWorkspace.tsx current behavior at this source owner. [64]
 - ReviewWorkspace.tsx current behavior at this source owner. [65]

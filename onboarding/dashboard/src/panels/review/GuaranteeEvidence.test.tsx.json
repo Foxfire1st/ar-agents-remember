@@ -1,0 +1,110 @@
+{
+  "path": "dashboard/src/panels/review/GuaranteeEvidence.test.tsx",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "db9718208ef64255697bbc494f5fbb9b6b0a2a1c",
+        "content": "sha256:bb1c2ad11cf5dbd4fbee9640620397684379e8ebb6c260a796ca45bdf6f6d462",
+        "locator": {
+          "kind": "symbol",
+          "name": "GuaranteeEvidence > never styles developer exception identically to verified"
+        }
+      },
+      "facet": "Proves developer exception badge styling differs from verified and exception details stay outside disclosures.",
+      "id": "PRF-2NFAPZ",
+      "invariant": "INV-3MGJT6",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.3.3",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "db9718208ef64255697bbc494f5fbb9b6b0a2a1c",
+        "content": "sha256:95ecdfe4881b8824074fb449f0a05e0605373a5d9120ac9034af0fe5b053134b",
+        "locator": {
+          "kind": "symbol",
+          "name": "GuaranteeEvidence > mounts cleanly inside FamilyGuarantees and SubjectReview and resolves via UUID selector_map"
+        }
+      },
+      "facet": "Proves GuaranteeEvidence mounts inside GuaranteeComparisonBlock and SelectedStatement and resolves subjects through UUID selector_map.",
+      "id": "PRF-2XZ9FE",
+      "invariant": "INV-3MGJT6",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.3.3",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "db9718208ef64255697bbc494f5fbb9b6b0a2a1c",
+        "content": "sha256:5962fb1fc0547fb218cadfef61aa0dd9ecb55130aed57d0b1160f414486b5560",
+        "locator": {
+          "kind": "symbol",
+          "name": "GuaranteeEvidence > uses fit layout with zero nested scroll boxes (INV-811GC5) and opens durable proof sources via onOpenFromCenter (INV-DYDMDD)"
+        }
+      },
+      "facet": "Proves fit layout with zero nested scroll containers and clickable knowledge/formal-sources/** links calling onOpenFromCenter with isMemoryChangePath detection.",
+      "id": "PRF-3AQXST",
+      "invariant": "INV-3MGJT6",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.3.3",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "db9718208ef64255697bbc494f5fbb9b6b0a2a1c",
+        "content": "sha256:b60b302cbdb6792eac5ff5298e010781c919171a18bb3802c20f8700ac9413ba",
+        "locator": {
+          "kind": "symbol",
+          "name": "GuaranteeEvidence > keeps stale/failed/incomplete, partial/unknown scope, uncovered clauses, and disputed assumptions outside disclosures (INV-P4Z520)"
+        }
+      },
+      "facet": "Proves non-verified states, partial/unknown scope, uncovered clauses, disputed assumptions, and transitions render outside closed disclosures with data-review-content and readable prose.",
+      "id": "PRF-862H1N",
+      "invariant": "INV-3MGJT6",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.3.3",
+        "leaf": "261222-FV3-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "db9718208ef64255697bbc494f5fbb9b6b0a2a1c",
+        "content": "sha256:aa0eee0c707886dd2ce9ba497f6c46b213c4eeb12e9a8fce02ef8bb821b21c1f",
+        "locator": {
+          "kind": "symbol",
+          "name": "GuaranteeEvidence > caps technical identifiers and hashes to at most one grouped disclosure even with many claims (INV-S545PW)"
+        }
+      },
+      "facet": "Proves hashes and claim/package/run IDs stay in at most one grouped identifiers disclosure even with 12 claims, and zero disclosures when unverified.",
+      "id": "PRF-94QNHS",
+      "invariant": "INV-3MGJT6",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.3.3",
+        "leaf": "261222-FV3-L5"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Tests all six explicit statuses, distinct `exception` vs `verified` styling, `INV-P4Z520`, `INV-S545PW`, `INV-811GC5`, `INV-DYDMDD`, and mounted `FamilyGuarantees`/`SubjectReview` integration.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "db9718208ef64255697bbc494f5fbb9b6b0a2a1c",
+            "content": "sha256:3cefcfd5f19684fad92ab83dd8612b57be7ea6178d1437063185b7958d7665d9",
+            "locator": {
+              "kind": "symbol",
+              "name": "makeEvidence"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

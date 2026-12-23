@@ -1,0 +1,105 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_reader/formal_evidence.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "66722de38d4a12721d9ed83efa478c4ad021d8c4",
+        "content": "sha256:bc9753204b5f9369aa9976a2b67fe29d15b3375750c5578747380ea83e775ea4",
+        "locator": {
+          "kind": "symbol",
+          "name": "FormalEvidenceReader"
+        }
+      },
+      "id": "RLZ-PERRC8",
+      "invariant": "INV-MA6NGA",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.1",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Owns the single shared evaluation of formal claims, packages, assumptions, upstream/downstream chains, and explicit incomplete diagnostics using one SqliteFormalGraphView and at most one OpenedCodeTree per call.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`FormalEvidenceReader` shares one `SqliteFormalGraphView`, one toolchain manifest load, one claim-evaluation memo, and at most one lazy `OpenedCodeTree` per call.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66722de38d4a12721d9ed83efa478c4ad021d8c4",
+            "content": "sha256:bc9753204b5f9369aa9976a2b67fe29d15b3375750c5578747380ea83e775ea4",
+            "locator": {
+              "kind": "symbol",
+              "name": "FormalEvidenceReader"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "66722de38d4a12721d9ed83efa478c4ad021d8c4",
+            "content": "sha256:844d8386defad91b24245778450e4a2dec2d7a069f10c7e03fb528a431bcbac6",
+            "locator": {
+              "end": 137,
+              "kind": "line_range",
+              "start": 70
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`scope_evidence` prefilters claims and assumptions via SQLite indexes without whole-repository scans and attaches per-claim incomplete diagnostics.\n\nAnchor: `FormalEvidenceReader.scope_evidence`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66722de38d4a12721d9ed83efa478c4ad021d8c4",
+            "content": "sha256:df139a17014cf521cc5e25547862fdcfc7bf4d18ec94827830083764ca06e41b",
+            "locator": {
+              "end": 224,
+              "kind": "line_range",
+              "start": 194
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`all_guarantees_evidence` computes guarantee evidence across all live invariants and families in one batched pass with a zero-claim fast path.\n\nAnchor: `FormalEvidenceReader.all_guarantees_evidence`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66722de38d4a12721d9ed83efa478c4ad021d8c4",
+            "content": "sha256:d64c4b22af67070dafb3a918f0158d4d93442e022d928ae194d04b844b72c0f8",
+            "locator": {
+              "end": 272,
+              "kind": "line_range",
+              "start": 226
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`_aggregate` expands upstream claims, propagates global and target/claim-specific incomplete diagnostics into embedded claims, and delegates assembly to `aggregate_guarantee_evidence`.\n\nAnchor: `FormalEvidenceReader._aggregate`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66722de38d4a12721d9ed83efa478c4ad021d8c4",
+            "content": "sha256:898301d14bb4893c3192d6c69e6233930e729b8eb41696615093a3ed5f93207f",
+            "locator": {
+              "end": 567,
+              "kind": "line_range",
+              "start": 524
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

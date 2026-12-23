@@ -63,7 +63,7 @@ The core readers accept a task-scoped reader context where applicable. Their des
 
 Memory quality receives one mode-discriminated request and dispatches sync/start/poll to their corresponding builders. Its compact description states that it checks memory before closeout (findings, counts, checklist location, not semantic certification), accepts `mode` sync/start/poll with `contract_path` for candidate runs, includes `knowledgeWorklist` and `knowledgeGate` in full leaf logs, requires validated `curator_coherence` for ready memory, and points to `docs/tool-details.md`.
 
-The knowledge family selects converted memory roots and mounts four operations: `knowledge_read`, `knowledge_diff`, `knowledge_integrity_check`, and `knowledge_write`. The `knowledge_read` docstring (`knowledge.py:83`) advertises all twelve public views — `source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal`, and `curation_bundle` — notes automatic code-tree pairing (`memoryRoot` optional via `repo_id`/`contractPath`), `INV-`/`FAM-`/`WKN-`/`DPD-` IDs, both CLI write commands (`agents-remember knowledge-ingest` and `agents-remember knowledge-bootstrap`), and `docs/reference/mcp-tools.md`. Separate implementation facts — stable ordering, paging, continuations, route-chain rows, family-complete internal selection, `writers` per-writer aggregates/report paths, and derived index/cache separation — belong to the MCP tool adapter and application reader layers (`mcp/tools/knowledge.py:94-104, 333, 742, 803` -> `application/knowledge_read.py`, `application/knowledge_reader/`, and `application/knowledge_writers_view.py:89`), not to the compact docstring at `knowledge.py:83`.
+The knowledge family selects converted memory roots and mounts four operations: `knowledge_read`, `knowledge_diff`, `knowledge_integrity_check`, and `knowledge_write`. The `knowledge_read` docstring (`knowledge.py:83`) advertises all twelve public views — `source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal`, and `curation_bundle` — notes automatic code-tree pairing (`memoryRoot` optional via `repo_id`/`contractPath`), `INV-`/`FAM-`/`WKN-`/`DPD-`/`ASM-`/`PPK-`/`FCL-` IDs, both CLI write commands (`agents-remember knowledge-ingest` and `agents-remember knowledge-bootstrap`), and `docs/reference/mcp-tools.md`. Separate implementation facts — stable ordering, paging, continuations, route-chain rows, family-complete internal selection, `writers` per-writer aggregates/report paths, and derived index/cache separation — belong to the MCP tool adapter and application reader layers (`mcp/tools/knowledge.py:94-104, 333, 742, 803` -> `application/knowledge_read.py`, `application/knowledge_reader/`, and `application/knowledge_writers_view.py:89`), not to the compact docstring at `knowledge.py:83`.
 
 `knowledge_integrity_check` accepts `memoryRoot`, `codeRoot`, `contractPath`, and `baseCommits`, constructing `IntegrityCheckRequest`. `knowledge_write` delegates curator authoring to the same plan, write, refusal, and report behavior as the CLI route, with server settings for a raise, a default plan, an explicit file-write flag, and no Git commit. Implementation details (such as working-tree diff creating loose unreferenced Git objects without moving refs, index, or working files) belong to the diff/reader delegates and `docs/reference/mcp-tools.md`.
 
@@ -128,14 +128,19 @@ The memory family extends the existing `citation_fix` declaration with flat `mod
 - `citation_fix` repairs moved citation anchors and authors sidecar references in a leaf memory worktree. [23]
 - The ordered ordinary registrar tuple includes explainer control, and the same server adds the bound explainer surface only for a launch that bound it as an explainer seat. [41]
 
+
 - `_register_knowledge_read` binds `knowledge_read` with `view` before optional `memoryRoot` and delegates to `tools.knowledge_read_payload`. [3]
-- `knowledge_read` accepts nullable `compact: bool \| None = None` alongside its pairing and query selectors. [4]
-- `knowledge_read`'s docstring (`knowledge.py:83`) advertises all twelve views (including `curation_bundle`), optional `memoryRoot`, `INV-/FAM-/WKN-/DPD-` IDs, and both CLI writer commands inside the 500-character raw description ceiling. [5]
+
+
+- `knowledge_read` accepts nullable `compact: bool \\| None = None` alongside its pairing and query selectors. [4]
+
+
 - The mounted knowledge tool registrar delegates read, diff, integrity, and writing to their distinct registrations. [22]
 
 - `mcp/registration/tasks.py` publishes `TaskDocReviewInput` (including write-time validated `assumptions` and `formalReplay`) on the public `task_doc` schema. [43]
 
-- Compact `knowledge_read` docstring (`knowledge.py:83`) listing the 12 public views, auto-pairing, `INV-/FAM-/WKN-/DPD-` IDs, CLI write commands, and docs reference; detailed reader behavior lives in application delegates. [2]
+- `knowledge_read`'s docstring (`knowledge.py:83`) advertises all twelve views (including `curation_bundle`), optional `memoryRoot`, `INV-/FAM-/WKN-/DPD-/ASM-/PPK-/FCL-` IDs, and both CLI writer commands inside the 500-character raw description ceiling. [5]
+- Compact `knowledge_read` docstring (`knowledge.py:83`) listing the 12 public views, auto-pairing, `INV-/FAM-/WKN-/DPD-/ASM-/PPK-/FCL-` IDs, CLI write commands, and docs reference; detailed reader behavior lives in application delegates. [2]
 
 - Shared `TaskRef` locator vocabulary used by worktree status/attach registrations. [12]
 - Closeout message input and invalid-field models (`CloseoutMessageInput`, `CloseoutInvalidField`). [13]

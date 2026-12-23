@@ -113,7 +113,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
             "content": "sha256:f11e58ea821e6720184e3bb473453cd052de565f5578e75c717551dc7820a53a",
             "locator": {
               "end": 49,
@@ -269,7 +269,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
+            "blob": "0f02b02918f4c943f6739e13fd581633afe6c6d3",
             "content": "sha256:1e1d4a8a1df739140262bcdae494d75c416f291d819d093fc188ceabf65bb8e0",
             "locator": {
               "kind": "symbol",
@@ -3725,12 +3725,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b128dce5f7fc9fe7789643ac3e09a9b39f1146a8",
+            "blob": "b84cb2ce4ec3e342556496f30edcefd206a3e4f3",
             "content": "sha256:49c03f83b6b07a891485fac8dd253359e8c307156d4ccb429e297bc22f611331",
             "locator": {
-              "end": 398,
+              "end": 424,
               "kind": "line_range",
-              "start": 360
+              "start": 386
             },
             "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
           },
@@ -4942,8 +4942,8 @@
         },
         {
           "anchor": {
-            "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
-            "content": "sha256:6094e05dc88bbe7f6457d07aec67566ac95fa2d18573b133235eba7e4ef8e86d",
+            "blob": "d89f7c40279098254a3b1e121b1bb3c0b9ce71f2",
+            "content": "sha256:7fcf17adcb1d72747d16f29c363ee592a173f6206fd16422999542f132d8c9b1",
             "locator": {
               "kind": "file"
             },

@@ -124,12 +124,12 @@
       ]
     },
     "103": {
-      "note": "Leaf-wide tree retry is bounded and its hook aborts/sequence-guards superseded reads; the card-entry hook shares in-flight acquisitions without aborting them, suppresses callbacks after cleanup and returns only its current question's cached answer.\n\nAnchor: whole file",
+      "note": "Leaf-wide tree retry is bounded and its hook aborts/sequence-guards superseded reads; the card-entry hook shares in-flight acquisitions without aborting them, suppresses callbacks after cleanup and returns only its current question's cached answer.",
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
-            "content": "sha256:686686f2ebba4d2157ad67a21f258d653311787e9a962844ede132c1b0fbae3e",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+            "content": "sha256:498a397a1fbf8d1cf5a0e75f984643b2db531b5cb5a0c129737b65ea8f8a22b7",
             "locator": {
               "kind": "file"
             },
@@ -280,12 +280,12 @@
       ]
     },
     "109": {
-      "note": "The leaf-wide tree answer carries optional currentness, worklist, implementation facts and focused entries, not an aggregate memory-diff field.\n\nAnchor: whole file",
+      "note": "The leaf-wide tree answer carries optional currentness, worklist, implementation facts and focused entries, not an aggregate memory-diff field.",
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
-            "content": "sha256:686686f2ebba4d2157ad67a21f258d653311787e9a962844ede132c1b0fbae3e",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+            "content": "sha256:498a397a1fbf8d1cf5a0e75f984643b2db531b5cb5a0c129737b65ea8f8a22b7",
             "locator": {
               "kind": "file"
             },
@@ -300,7 +300,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
             "content": "sha256:7542b756f670622abecdec2079bad7f41224088d2623e8a53db6a0a24c57e9e3",
             "locator": {
               "kind": "symbol",
@@ -317,7 +317,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
             "content": "sha256:f445d9876c6071b239be4d7baaa1ca91615b50dfec52f16a97fff7f744d85b9a",
             "locator": {
               "kind": "symbol",
@@ -329,7 +329,7 @@
         },
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
             "content": "sha256:35addcb9192d92b8086d49ae0d6a3db7778e0ed7b0fde48a9ca802a794bd1120",
             "locator": {
               "kind": "symbol",
@@ -341,7 +341,7 @@
         },
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
             "content": "sha256:97b55869fcad9deb90967ac5e381293c2453c8330113711936df324e6afbdf6d",
             "locator": {
               "kind": "symbol",
@@ -1559,7 +1559,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
             "content": "sha256:cf5519e02414956742c682ebaa184de29ca2a1237035f55f7b64e0df2eeab89e",
             "locator": {
               "end": 24,
@@ -1573,12 +1573,12 @@
       ]
     },
     "61": {
-      "note": "The answer of the route.\n\nAnchor: whole file",
+      "note": "The answer of the route.",
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
-            "content": "sha256:686686f2ebba4d2157ad67a21f258d653311787e9a962844ede132c1b0fbae3e",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+            "content": "sha256:498a397a1fbf8d1cf5a0e75f984643b2db531b5cb5a0c129737b65ea8f8a22b7",
             "locator": {
               "kind": "file"
             },
@@ -1589,12 +1589,12 @@
       ]
     },
     "62": {
-      "note": "One entry on both code sides.\n\nAnchor: whole file",
+      "note": "One entry on both code sides.",
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
-            "content": "sha256:686686f2ebba4d2157ad67a21f258d653311787e9a962844ede132c1b0fbae3e",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+            "content": "sha256:498a397a1fbf8d1cf5a0e75f984643b2db531b5cb5a0c129737b65ea8f8a22b7",
             "locator": {
               "kind": "file"
             },
@@ -1605,12 +1605,12 @@
       ]
     },
     "63": {
-      "note": "The request, addressed by number, recorded or invariants, with the optional signal.\n\nAnchor: whole file",
+      "note": "The request, addressed by number, recorded or invariants, with the optional signal.",
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
-            "content": "sha256:686686f2ebba4d2157ad67a21f258d653311787e9a962844ede132c1b0fbae3e",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+            "content": "sha256:498a397a1fbf8d1cf5a0e75f984643b2db531b5cb5a0c129737b65ea8f8a22b7",
             "locator": {
               "kind": "file"
             },
@@ -1625,12 +1625,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
             "content": "sha256:6b05bb6f8f5397db18de287811001a9b61522792739f52b9d17d44795c1f7924",
             "locator": {
-              "end": 358,
+              "end": 360,
               "kind": "line_range",
-              "start": 356
+              "start": 358
             },
             "path": "dashboard/src/data/reviewTrees.ts"
           },
@@ -1639,12 +1639,12 @@
       ]
     },
     "65": {
-      "note": "The bounded retry of a transient refusal.\n\nAnchor: whole file",
+      "note": "The bounded retry of a transient refusal.",
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
-            "content": "sha256:686686f2ebba4d2157ad67a21f258d653311787e9a962844ede132c1b0fbae3e",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+            "content": "sha256:498a397a1fbf8d1cf5a0e75f984643b2db531b5cb5a0c129737b65ea8f8a22b7",
             "locator": {
               "kind": "file"
             },
@@ -1655,12 +1655,12 @@
       ]
     },
     "66": {
-      "note": "One answer as a read state.\n\nAnchor: whole file",
+      "note": "One answer as a read state.",
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
-            "content": "sha256:686686f2ebba4d2157ad67a21f258d653311787e9a962844ede132c1b0fbae3e",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+            "content": "sha256:498a397a1fbf8d1cf5a0e75f984643b2db531b5cb5a0c129737b65ea8f8a22b7",
             "locator": {
               "kind": "file"
             },
@@ -1671,12 +1671,12 @@
       ]
     },
     "67": {
-      "note": "The comparison a payload names; without it no tree read is made.\n\nAnchor: whole file",
+      "note": "The comparison a payload names; without it no tree read is made.",
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
-            "content": "sha256:686686f2ebba4d2157ad67a21f258d653311787e9a962844ede132c1b0fbae3e",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+            "content": "sha256:498a397a1fbf8d1cf5a0e75f984643b2db531b5cb5a0c129737b65ea8f8a22b7",
             "locator": {
               "kind": "file"
             },
@@ -1691,7 +1691,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
             "content": "sha256:97b55869fcad9deb90967ac5e381293c2453c8330113711936df324e6afbdf6d",
             "locator": {
               "kind": "symbol",
@@ -1703,12 +1703,12 @@
         },
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
             "content": "sha256:5d63650957fd9323b60edd88bc1925525d8422f17dc6d0b31659174031f5977f",
             "locator": {
-              "end": 565,
+              "end": 567,
               "kind": "line_range",
-              "start": 477
+              "start": 479
             },
             "path": "dashboard/src/data/reviewTrees.ts"
           },
@@ -1717,12 +1717,12 @@
       ]
     },
     "69": {
-      "note": "The leaf-wide hook: abort on cleanup, sequence number, retry, and the enabled flag.\n\nAnchor: whole file",
+      "note": "The leaf-wide hook: abort on cleanup, sequence number, retry, and the enabled flag.",
       "targets": [
         {
           "anchor": {
-            "blob": "5a5600a087e94de51bd045a47eec7f389bb88265",
-            "content": "sha256:686686f2ebba4d2157ad67a21f258d653311787e9a962844ede132c1b0fbae3e",
+            "blob": "d21e743655b5c4172c95b73052e84a9ae6d0a998",
+            "content": "sha256:498a397a1fbf8d1cf5a0e75f984643b2db531b5cb5a0c129737b65ea8f8a22b7",
             "locator": {
               "kind": "file"
             },

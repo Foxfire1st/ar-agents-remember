@@ -24,7 +24,7 @@ The **census view** is MIK-R20's report of each census under `knowledge/census/`
 record by kind with its indexed revision state and writer (the dashboard's lookup); the **code view** is one code file at the selection's code tree,
 opened at a locator.
 
-For `dependent` records, `record_view` attaches `document["dependent"] = dependent_detail(selection, parsed_dependent)` so truth views expose derived dependent state, open deferrals, and moved links. For `formal_claim` records, `record_view` attaches `document["formalStatus"] = formal_claim_read_status(selection, record.id)` (when non-`None`) via `SqliteFormalGraphView` so valid exceptions surface as `"exception"` and drifted exceptions auto-revert to `"stale"`.
+For `dependent` records, `record_view` attaches `document["dependent"] = dependent_detail(selection, parsed_dependent)` so truth views expose derived dependent state, open deferrals, and moved links. For `invariant`, `family`, `assumption`, `formal_claim`, and `proof_package` records, `record_view` invokes `_attach_formal_evidence(selection, record, document)` using one shared `FormalEvidenceReader.from_selection(selection)` to attach full `GuaranteeFormalEvidence` under `document["formalEvidence"]` (and live `document["formalStatus"]` on `formal_claim` records), strictly separate from `PRF-*` test proofs.
 
 ## Code Commentary
 
@@ -99,7 +99,9 @@ No additional work is asserted by this card.
 
 ## Evidence
 
-- The record frame carries indexed state and writer, links, kind detail, derived dependent detail, live `formalStatus` on `formal_claim` records, and a lazily paged timeline. [2]
+
+- The record frame carries indexed state and writer, links, kind detail, derived dependent detail, server-computed `formalEvidence` across formal-evidence kinds (plus `formalStatus` on `formal_claim`), and a lazily paged timeline. [2]
+
 
 - The facet projection removes legacy stored state words and keeps kind-specific lifecycle values. [14]
 - Family member summaries receive indexed revision state and writer alongside code currentness. [15]
@@ -151,7 +153,9 @@ No cross-repo boundary is crossed by this file.
 - The module's own statement of the truth views per kind and the census view. [1]
 
 
+
 - Closed weakness views share one derived closure display between the returned record document and facet, leaving storage untouched. [13]
+
 
 
 - The kind's own part, and the entries that feed its timeline. [3]

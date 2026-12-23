@@ -76,7 +76,9 @@ No configured live documentation source was available for this pass.
 - The compact metadata. [6]
 - The guarantee's compact revision labels, moved here and shared. [7]
 
+
 - The statement label and body that use it. [8]
+
 
 
 - The cases. [9]

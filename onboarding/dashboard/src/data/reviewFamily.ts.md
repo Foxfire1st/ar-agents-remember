@@ -302,4 +302,5 @@ No meaningful cross-repo references found.
 
 - Selected revisions carry owner-supplied display versions and writer facts without browser defaulting. [35]
 
+
 - The tree retains side order and member-row reduction; guarantee rendering lives in FamilyGuarantees and selected statements use their own text-first owner. [32]

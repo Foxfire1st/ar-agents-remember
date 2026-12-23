@@ -24,7 +24,7 @@ Knowledge sides distinguish available, unavailable-history and legacy-unavailabl
 
 ReviewWorklistView carries source/bound metadata, item/history documents, gate-owned item verdicts, linked changes and incomplete items. Its code_changes attribute is excluded from serialization; the root result has a separate public code_changes field. Application owners project document keys and establish binding: the DTO does neither.
 
-The root result carries currentness/worklist/code facts for the leaf-wide read, entries for the focused invariant cards, lane for a files-lane read or file_classification for one file. Optional payloads are carriers, not a claim that all reads populate every field. The earlier 637 KB leaf-wide excerpt measurement is historical motivation for focused entry reads, not a measurement of this candidate.
+The root result carries currentness/worklist/code facts and optional server-computed before/after `formal_evidence: ReviewFormalEvidence | None` for the leaf-wide read (both `complete` and `overview` views), entries for the focused invariant cards, lane for a files-lane read or file_classification for one file. Optional payloads are carriers, not a claim that all reads populate every field. The earlier 637 KB leaf-wide excerpt measurement is historical motivation for focused entry reads, not a measurement of this candidate.
 
 ReviewEntryMemoryState accompanies a card read. It names the after memory tree and available/unavailable state; available carries the index's own complete/partial state, while unavailable can name the failed read in reason. Entries may still be returned without values. The model supplies no state-combination validator authenticating these producer claims.
 
