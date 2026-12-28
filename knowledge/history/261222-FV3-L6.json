@@ -1,0 +1,5424 @@
+{
+  "closed": true,
+  "leaf": "261222-FV3-L6",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-28T12:25:58+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261222-FV3-L6",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26122201-f300-4300-8006-261222000001",
+      "task": "261222-FV3"
+    },
+    "reviewer": {
+      "at": "2026-12-28T12:25:58+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261222-FV3-L6",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26122201-f300-4200-8006-261222000001",
+      "task": "261222-FV3"
+    },
+    "round": 2,
+    "tree": "8335251912fad5e9d9ca65d4fd7a5d993a19c79e",
+    "verdictRef": "notes/reports/reviewer/26122201-f300-4200-8006-261222000001/261222-FV3-L6-memory-review-round2-verdict.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
+            "content": "sha256:63097a972fd6092993792381847592cbec376fb4092c8a9c2c1e5fd6ad0039c1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "before": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:c6942970364040dcedba7f6b46d6d0ad69244cf2c17826cabddc39c2d745456a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "id": "RLZ-76VDXB"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-02V60S",
+      "items": [
+        "sha256:cdb0bc347d4dbe7115de8c6b7d7e1c34cbbf1e12eb9db1d3cffca0c90c817ce5"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-HJ5A68"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-03881Y",
+      "items": [
+        "sha256:9f777008aef41046b037243190a04a6abf97092796c7bb2676a9014c04c14356"
+      ],
+      "reason": "Imports of FORMAL_VERIFICATION_REQUIRED and formal_routing helpers supporting formal preflight refusal realized in _run_bound_pipeline.",
+      "subject": "hunk:sha256:9f777008aef41046b037243190a04a6abf97092796c7bb2676a9014c04c14356"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-0M3M7E",
+      "items": [
+        "sha256:e2fd6554c7848563004e6e367823881ffa129bca98bcb1f793cd69c1fbbfd7a1"
+      ],
+      "reason": "Reviewed onboarding/mcp/src/agents_remember/kernel/primitives/overview.md; card prose remains accurate for the 261222-FV3-L6 candidate change with no contract update required.",
+      "sources": [
+        {
+          "blob": "07b702d286029bb0f50bcbb8d44c778cf6bf87b5",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-0PDRSQ",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "Reviewed onboarding/mcp/certification-profile-v1.json.md; card prose remains accurate for the 261222-FV3-L6 candidate change with no contract update required.",
+      "sources": [
+        {
+          "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0S234B",
+      "items": [
+        "sha256:6a4afc16dd79af6bc173e0fb59acfa0ff77fcfe6c3ec09ef8819b8fbfb3854ba"
+      ],
+      "reason": "Updated onboarding/mcp/tests/overview.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "1c876103b23b8ca7fa3fa6269626cb950c09b53e",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "f529ee1750ed118df39e38c9ea713cb9fdc9a95d",
+          "path": "mcp/tests/fv3_r06_e2e_fixture.py"
+        },
+        {
+          "blob": "3e0d1301f566b70bbde996e0e9947f8c6f204a53",
+          "path": "mcp/tests/fv3_r06_e2e_support.py"
+        },
+        {
+          "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+          "path": "mcp/tests/test_fv3_r03_verification_runner.py"
+        },
+        {
+          "blob": "cdbc1f4bd5f161320b3b3a91977d929ed154364c",
+          "path": "mcp/tests/test_fv3_r06_formal_e2e_offline.py"
+        },
+        {
+          "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+          "path": "mcp/tests/test_fv3_r06_guided_pipeline_preflight.py"
+        },
+        {
+          "blob": "107a37c206fc33807d1c0ba9a93493ba9f49f3ab",
+          "path": "mcp/tests/test_fv3_r06_real_bend2_e2e.py"
+        },
+        {
+          "blob": "0c0237ce9d220ee15f2856c2ec74609229ea0607",
+          "path": "mcp/tests/test_knowledge_database_retired.py"
+        },
+        {
+          "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+          "path": "mcp/tests/test_l84_unique_detail_pointers.py"
+        },
+        {
+          "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+          "path": "mcp/tests/test_memory_citation_agreement.py"
+        },
+        {
+          "blob": "7d5c94c35e60414dffc30080b2178555554f2f12",
+          "path": "mcp/tests/test_public_docs_check.py"
+        },
+        {
+          "blob": "cee1068caa8bd24f29220e7174280ca7d70c9b75",
+          "path": "mcp/tests/test_refusal_references.py"
+        },
+        {
+          "blob": "03437f2e1f3598b5543c7b86a7efcce0dba4da3a",
+          "path": "mcp/tests/test_suite_budget.py"
+        },
+        {
+          "blob": "bd9ec0dd64c8bc66ac03e8cb11b46d28d4919c47",
+          "path": "mcp/tests/test_task_reopen_series_extension.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-0YKHVN",
+      "items": [
+        "sha256:1a2b7a194253c964c04e42d0b7ce611669560328ca21d32437792653e5970c25"
+      ],
+      "reason": "The three stale live memory pins in test_memory_citation_agreement.py remain unchanged after updating the 11000/2000 budget declaration pin; weakness still stands.",
+      "revision": 1,
+      "subject": "WKN-TZWM2C"
+    },
+    {
+      "deferralIds": [
+        "DFR-8T04FF"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-0ZH08E",
+      "items": [
+        "sha256:79b7c1eb7213d8e5c4975bbe4b8ea9f58e30e1892fa157dc0885638126c1c92b"
+      ],
+      "reason": "Confirmed README.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 40,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "deferralIds": [
+        "DFR-596GYE",
+        "DFR-2KBTZ1"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-1JSNZM",
+      "items": [
+        "sha256:cc43e4a58bd5b82c8d21c9f9284fcad4775bff0c05133c9246f8a7bcbb5e5810"
+      ],
+      "reason": "Confirmed docs/concepts.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 46,
+      "subject": "DPD-71WYH4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+            "content": "sha256:810f1c37d18798a8728b0bc32a28decb7eef2ed4b70e848a433a6a43e16b935b",
+            "locator": {
+              "kind": "symbol",
+              "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "before": "absent",
+          "id": "PRF-9VKW9P"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "content": "sha256:37eda90e5e8b7ed65fd5401958390a50dce239ca11cb5f298777b4b155c2fe72",
+            "locator": {
+              "kind": "symbol",
+              "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "id": "PRF-XASF50"
+        },
+        {
+          "after": {
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:78ac6b541627510e77069ecad30b3e04b06d47ffee54cd49d93f4e602f6dc780",
+            "locator": {
+              "end": 395,
+              "kind": "line_range",
+              "start": 395
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "content": "sha256:78ac6b541627510e77069ecad30b3e04b06d47ffee54cd49d93f4e602f6dc780",
+            "locator": {
+              "end": 378,
+              "kind": "line_range",
+              "start": 378
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-WMQ90H"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-20J83B",
+      "items": [
+        "sha256:cab4cecca31985414d5de299ced6f10daf7bc7af1825ad642f55e3d2043fd428"
+      ],
+      "reason": "Updated applicability wording and proof facet from 10500/2000 to 11000/2000 and re-anchored integration_case_budget = 2000 at pyproject.toml:395.",
+      "revision": 6,
+      "subject": "INV-3NAQA6"
+    },
+    {
+      "because": [
+        "DEC-CXX2HY"
+      ],
+      "covers": [
+        {
+          "after": "absent",
+          "before": {
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:10d8adcd08bda2d93f0385994ecfd8a6b63334305c97806a9294b259616daee1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_checkout_has_no_finding"
+            },
+            "path": "mcp/tests/test_public_docs_check.py"
+          },
+          "id": "PRF-08KQHF"
+        },
+        {
+          "after": {
+            "blob": "7d5c94c35e60414dffc30080b2178555554f2f12",
+            "content": "sha256:10d8adcd08bda2d93f0385994ecfd8a6b63334305c97806a9294b259616daee1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_checkout_has_no_finding"
+            },
+            "path": "mcp/tests/test_public_docs_check.py"
+          },
+          "before": "absent",
+          "id": "PRF-ZRG0GD"
+        },
+        {
+          "after": {
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
+            "content": "sha256:da5dfb6b38f4714b22ad5f065974723d92002380535d00bf2f2bc172e5152583",
+            "locator": {
+              "end": 5,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "content": "sha256:a6eabcf74b19b06a70a22383554ee08c844ce5472d4a4f67b23b26286005f18a",
+            "locator": {
+              "end": 5,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-G7BMZB"
+        },
+        {
+          "after": {
+            "blob": "694acf91a46eea233c2a74be01913a8cc77ddc3f",
+            "content": "sha256:da5dfb6b38f4714b22ad5f065974723d92002380535d00bf2f2bc172e5152583",
+            "locator": {
+              "end": 5,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+          },
+          "before": {
+            "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
+            "content": "sha256:f644773f87d0041350437fd491f346ee3aafdd6b9c820433354c5395f371fd83",
+            "locator": {
+              "end": 5,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+          },
+          "id": "RLZ-X4D2AV"
+        },
+        {
+          "after": {
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+            "content": "sha256:e2be0b4fa7a5cec202bc42bcbe6894f65052ad7eae334d77a0716ed6aff63c2c",
+            "locator": {
+              "end": 11,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "content": "sha256:f0f86837c5b0e93e1d29357ac762bdf74094855f79e75f1eb3aa9f0a3cd3f3cb",
+            "locator": {
+              "end": 11,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-YE6TCH"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-262TBJ",
+      "items": [
+        "sha256:d974e816402d35a1d3e67366519ef94e51c4c04800b634c54ca479193d406cd9"
+      ],
+      "reason": "Replaced LicenseRef-MITNC-1.0 / SEE LICENSE IN ../LICENSE package metadata declarations with standard SPDX 'MIT' across mcp/pyproject.toml, dashboard/package.json, and paseo_plugin/package.json per FV3-D08, and updated sidecar rationales and proof facet.",
+      "revision": 2,
+      "subject": "INV-R9WCRC"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-2F85J8",
+      "items": [
+        "sha256:7ecf092d8626da2db1be10133b1dbd713c90005b181474ac68e23327a9b8cd9c"
+      ],
+      "reason": "Reviewed onboarding/mcp/tests/test_l84_unique_detail_pointers.py.md; card prose remains accurate for the 261222-FV3-L6 candidate change with no contract update required.",
+      "sources": [
+        {
+          "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+          "path": "mcp/tests/test_l84_unique_detail_pointers.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_l84_unique_detail_pointers.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
+            "content": "sha256:a8c8cc859fe4ceb67017034551479a964c93211ad6077a748152f000b8acb879",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:d693a08715312cf66e5c09b0d646930b2cae7e1b0a929badb57b52708b0b460e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2WXNHY",
+      "items": [
+        "sha256:1669bb5761ec6163b8c3a1056f1d2ce89e224c6df0b3052d05a8777547cf6223"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "deferralIds": [
+        "DFR-ECEEQM"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-2Y9H4W",
+      "items": [
+        "sha256:6074ba5f97b9536c169434e697375ddba16a2f5214937eec35fd6375e62e23b5"
+      ],
+      "reason": "Confirmed docs/roles.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 38,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3ETS3E",
+      "items": [
+        "sha256:4f3912bee3de0a1e9108483177b58cef92ebef1a1194e4c3da2ea543b691b78a"
+      ],
+      "reason": "Updated onboarding/mcp/tests/test_memory_citation_agreement.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+          "path": "mcp/tests/test_memory_citation_agreement.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_memory_citation_agreement.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3F55R9",
+      "items": [
+        "sha256:32665b1c9658987f11e7bf4c7810301bc7a9816dc935cad02417f078cac35f6a"
+      ],
+      "reason": "Updated onboarding/mcp/tests/test_fv3_r03_verification_runner.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+          "path": "mcp/tests/test_fv3_r03_verification_runner.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_fv3_r03_verification_runner.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+            "content": "sha256:739479d8e1dd9931e664a917c7055d1ef553a2e1651b875b7fd1bcd01aee8f71",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:e04c4a678d78b98573781230d6a31432868076b5814c78593c2aafda9fc89234",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-5Y931E"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3KHMCV",
+      "items": [
+        "sha256:6e0139d7a90c52f6522a6c53e39127f88333f901eb2a6c86d3ede4b8baea3e82"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-JAFF6J"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0d8021efa883fc597496b9800324df3de60340f5",
+            "content": "sha256:b06558bd32fc683c48145405ed84bbc5f1fb7de396274759d6c26d23354f5187",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/guides/review-page-and-explainer.md"
+          },
+          "before": {
+            "blob": "9b16a64e25f9699785e1a6500a1f6e98aabbcb79",
+            "content": "sha256:27fa59554ba43d7483d6a37260b22c3863e922f1264f267dfbbdb7d62764dae0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/guides/review-page-and-explainer.md"
+          },
+          "id": "RLZ-QQVKY7"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3RBK03",
+      "items": [
+        "sha256:d6186ae8a9cbae1e75ab9be1b1a7c1f6577f136b7b4ef36771971149b7e7e0cf"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-453GX6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+            "content": "sha256:e1927a9138f93f3d4a3ae910a1e03b101d5ace2f8bfed0cb6cee910baaf42ca9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "content": "sha256:20bcf2d2d7f2bd0bae949abb3e0977f4d294566eaa7a6493a0cd4a6113651a1a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "150b8a63ba6415ac74d23c23960a5b2984c01a80",
+            "content": "sha256:8d7ac70d7f38f544101cc58c09132e02fb7c6d151419b84993b04c487b927a77",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "c041bef2baac47b7848cc68c6d8642f63ab5d46c",
+            "content": "sha256:933d03ec21cb9b52d810ac1a4dd6f4d5e6be7176e2d57814a8dce526d02204a6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "150b8a63ba6415ac74d23c23960a5b2984c01a80",
+            "content": "sha256:8d7ac70d7f38f544101cc58c09132e02fb7c6d151419b84993b04c487b927a77",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "c041bef2baac47b7848cc68c6d8642f63ab5d46c",
+            "content": "sha256:933d03ec21cb9b52d810ac1a4dd6f4d5e6be7176e2d57814a8dce526d02204a6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-449BRC",
+      "items": [
+        "sha256:01ef844458c3723056bb2d4c545fdd531194b5781d282db36caa2af09b354fa9"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-451VZN",
+      "items": [
+        "sha256:8b1dcd12dc38089397e5a05fea9dbb56aaf189d628a27758af32d35de7a47e78"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/package_data/paseo_plugin/package.json.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "694acf91a46eea233c2a74be01913a8cc77ddc3f",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0R04WY",
+          "revision": 1
+        },
+        {
+          "id": "INV-1QE8YM",
+          "revision": 1
+        },
+        {
+          "id": "INV-5GEDEX",
+          "revision": 2
+        },
+        {
+          "id": "INV-69M737",
+          "revision": 1
+        },
+        {
+          "id": "INV-793X8F",
+          "revision": 2
+        },
+        {
+          "id": "INV-AV04NY",
+          "revision": 2
+        },
+        {
+          "id": "INV-B79B38",
+          "revision": 1
+        },
+        {
+          "id": "INV-BNDKC8",
+          "revision": 1
+        },
+        {
+          "id": "INV-CZXJCP",
+          "revision": 1
+        },
+        {
+          "id": "INV-DJSJFP",
+          "revision": 1
+        },
+        {
+          "id": "INV-G8AX2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-JAFF6J",
+          "revision": 1
+        },
+        {
+          "id": "INV-KPK1WT",
+          "revision": 2
+        },
+        {
+          "id": "INV-PD5ZD5",
+          "revision": 1
+        },
+        {
+          "id": "INV-TRMMZA",
+          "revision": 1
+        },
+        {
+          "id": "INV-X8FRT8",
+          "revision": 2
+        },
+        {
+          "id": "INV-Z0FRT0",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-45DW8M",
+      "items": [
+        "sha256:2b2b1cdd0ad2db15238eb0a9efaf499202d17931f6d2d2049b5599e614a315d5"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 5,
+      "subject": "FAM-7NBVYB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
+            "content": "sha256:0b3eb86b42ddcbefbbf92a0e0cdce67baebeb44559c89b42aadd6b283e9f64b5",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:293b0461594aaea8a44683bf70bd7f4897a5fef3f0e4c0a33677f605f61a24a9",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
+            "content": "sha256:a0e41e6d2dd53fb6f570deb8ede574906d21a485238097fd9db23657cc2ef96f",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:83621363ab8a430ff930844693f3e274baee292b12e36859aff999bc1b8082b9",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4B2RF0",
+      "items": [
+        "sha256:38313cad2fb88c2fdf8138d6969c59ce35bec1ab822b2dc67aeafdf1107b13e4"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4GYZHV",
+      "items": [
+        "sha256:46db68e0af392ba987c9aa794cbd44e42581b49194888bcdfb3cafe6d14425c6"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/cli/pipeline/repair.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+          "path": "mcp/src/agents_remember/cli/pipeline/repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/pipeline/repair.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1531017d26f4f799419a1d59204a84a649b923b4",
+            "content": "sha256:db9010838486c33cacf07febffbc33fc50136d39a2001c495adbd476bcff039f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "7d0147c5f1043bb128dab2526401d730fda3eeaa",
+            "content": "sha256:812654232a5bda0d5e3de009bb55acfe7d16444f9f1e9fcf4b3fb833c7298f8f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-ENHE2G"
+        },
+        {
+          "after": {
+            "blob": "828cb04c97950110b4463b9d3efc72db42bf0cd1",
+            "content": "sha256:0adac7b97ebca1db12277a2d82acbb0fe102491063949fe7cd5b4d1330568dc6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/architecture.md"
+          },
+          "before": {
+            "blob": "615df5791156aec5ed4a7eaae4573053f5345b84",
+            "content": "sha256:59538eced16f4eca8eef0c494b9980ca991b7a17b8bb27a8b24b50991015262c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/architecture.md"
+          },
+          "id": "RLZ-FBQJBC"
+        },
+        {
+          "after": {
+            "blob": "eebf1374fe27bcc534d96565035b2946000a9f16",
+            "content": "sha256:b4874543edbe11bb6a634a5c311cfd51bc5d9842ce3b246fe834054beee0e43e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fc7aa559150d780372b92e878612a2e6f43e225a",
+            "content": "sha256:ad158bf9a75749b5c94f14ff56c260d166af53f6f301ef00460a6f3c2763fbbf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-J6887M"
+        },
+        {
+          "after": {
+            "blob": "f7f08dfb66182d8afa8544ae6c85f09c349e68f5",
+            "content": "sha256:1b73cacf257a5015f8578b27ac9d6b3c2728bc1d38184109f66e634eb44760a8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/concepts.md"
+          },
+          "before": {
+            "blob": "26384a35d805a28ee555f8156c738ee682611391",
+            "content": "sha256:5ef8cd8cc9974c66434651ab977b47b320cbed41bc97910252a3f3b0a86d2f98",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/concepts.md"
+          },
+          "id": "RLZ-MXG2PQ"
+        },
+        {
+          "after": {
+            "blob": "3a921040487e1bcbfe2597113d2cca996a1f3e75",
+            "content": "sha256:9700ee9aebe0a23d2a9e953f0731c991ee3457ddf0b79f83285fc026d2e40758",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "a2772e966760233adc5aa4fb0d261bb5191f1c28",
+            "content": "sha256:991b64405b5fd63d08fc8f65296e89901ce39950126e8d47d4d3c12c7c90a49b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-QTWS6Q"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4P7SCN",
+      "items": [
+        "sha256:ae23db2d46e7b1770f5589a59946d82096a9dfb186406c790fdc0bab76af3fe1"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "694acf91a46eea233c2a74be01913a8cc77ddc3f",
+            "content": "sha256:14a247f50ad8b492e5fa2f06d31a4b71b5fa40846cf3853df74b60282cd083b7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+          },
+          "before": {
+            "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
+            "content": "sha256:11dcda026cbaae3e08c59943d951902e043bc388401c7f9eb04e31f1305b30da",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+          },
+          "id": "RLZ-98MEQ1"
+        },
+        {
+          "after": {
+            "blob": "150b8a63ba6415ac74d23c23960a5b2984c01a80",
+            "content": "sha256:8d7ac70d7f38f544101cc58c09132e02fb7c6d151419b84993b04c487b927a77",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "c041bef2baac47b7848cc68c6d8642f63ab5d46c",
+            "content": "sha256:933d03ec21cb9b52d810ac1a4dd6f4d5e6be7176e2d57814a8dce526d02204a6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
+            "content": "sha256:e70f24aae08a36e10ce37713258131c0defa8a22a6bbd35a3529405978766a70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "content": "sha256:0b32a917e9076e2301b9dab06e0c308e9079f2ed055a356c793550acca6e2d88",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-DQ09BN"
+        },
+        {
+          "after": {
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+            "content": "sha256:e1927a9138f93f3d4a3ae910a1e03b101d5ace2f8bfed0cb6cee910baaf42ca9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "content": "sha256:20bcf2d2d7f2bd0bae949abb3e0977f4d294566eaa7a6493a0cd4a6113651a1a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4X444W",
+      "items": [
+        "sha256:1e392ddb25a2f06b8da095b1135eaf7dce309c12b984503e9aaedeb099cffe87"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+            "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
+            "locator": {
+              "kind": "symbol",
+              "name": "handle_pipeline_block_message"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/repair.py"
+          },
+          "before": {
+            "blob": "f24350eede1923a7355678ff10890ce598c426a7",
+            "content": "sha256:f4c8c306efb7a13c45fd91dd6c28ccdf952dad6c55e9466efaefce07a1fd87e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "handle_pipeline_block_message"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/repair.py"
+          },
+          "id": "RLZ-V1PA6R"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4YWG6Y",
+      "items": [
+        "sha256:ad9597f483e6c833aca16039fdbb04bd5e621ac6263262dd6f354d058d1eb2d1"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 4,
+      "subject": "INV-JFZFKH"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-512X1X",
+      "items": [],
+      "reason": "Confirmed docs/reference/repository-certification-profile.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 36,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5495WR",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "Updated onboarding/mcp/pyproject.toml.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-59DR24",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Updated onboarding/mcp/tests/evidence-lifecycle.toml.md (reconciled all remaining 134->137 artifact counts across 15 prose/reference lines) and revised sidecar reference 573 note to 19 contracts, 137 artifacts.",
+      "sources": [
+        {
+          "blob": "1c876103b23b8ca7fa3fa6269626cb950c09b53e",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
+            "content": "sha256:63097a972fd6092993792381847592cbec376fb4092c8a9c2c1e5fd6ad0039c1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "before": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:c6942970364040dcedba7f6b46d6d0ad69244cf2c17826cabddc39c2d745456a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "id": "RLZ-NWY918"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5AJD8V",
+      "items": [
+        "sha256:de3d34708ac1c907a954c3de0cc96c03baf8d5d8564acaa76cc4c269bbd63f0e"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-Q432XE"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
+            "content": "sha256:63097a972fd6092993792381847592cbec376fb4092c8a9c2c1e5fd6ad0039c1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "before": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:c6942970364040dcedba7f6b46d6d0ad69244cf2c17826cabddc39c2d745456a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "id": "RLZ-APV7WA"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5EYVSQ",
+      "items": [
+        "sha256:e29106231c1c33fb16e1bb51a842fc10dfbe897ec079e6aa86d65e4172d8cf66"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-MQ3K06"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5J4NDS",
+      "items": [
+        "sha256:ce221d9a9d63254678cd8a905a963289470cdb9487dedd120ca0802da8665c6a"
+      ],
+      "reason": "Import of formal_routing supporting formal preflight refusal realized in determine_direct_start_intake, preflight_held_pipeline_intake, and open_held_pipeline_seat.",
+      "subject": "hunk:sha256:ce221d9a9d63254678cd8a905a963289470cdb9487dedd120ca0802da8665c6a"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5QPHBA",
+      "items": [
+        "sha256:16778ed090ddb6f30cbb40448758fec95b66749bbe20eafbb8b5318635b63392",
+        "sha256:c904dd39dd3f81ebc710ae9e070861fb6861e1993bd35f97d3c6c360a8b17507"
+      ],
+      "reason": "Updated onboarding/mcp/tests/fv3_r06_e2e_fixture.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "f529ee1750ed118df39e38c9ea713cb9fdc9a95d",
+          "path": "mcp/tests/fv3_r06_e2e_fixture.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/fv3_r06_e2e_fixture.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-62JXWC",
+      "items": [
+        "sha256:c54e1a9929e7532d284c1a21902fbd2d8c5a9524135b11efd5266646950e8f58"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/cli/pipeline/delivery_handoff.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
+          "path": "mcp/src/agents_remember/cli/pipeline/delivery_handoff.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/pipeline/delivery_handoff.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-64XGAA",
+      "items": [
+        "sha256:eaa84475644f8464896e95438ebbb086dc909d79ac5613d76ae4928804efc301"
+      ],
+      "reason": "Updated onboarding/skills/l-01-agent-lifecycles/capsule-budgets-current.json.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "d661983b925546d00271b903ac6bcfbd47710489",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 2
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 2
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-652Y8N",
+      "items": [
+        "sha256:2c3afa4e32bac0def49ed451232a6442824b604e7198040d17bc17e942f83cd4"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "828cb04c97950110b4463b9d3efc72db42bf0cd1",
+            "content": "sha256:0adac7b97ebca1db12277a2d82acbb0fe102491063949fe7cd5b4d1330568dc6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/architecture.md"
+          },
+          "before": {
+            "blob": "615df5791156aec5ed4a7eaae4573053f5345b84",
+            "content": "sha256:59538eced16f4eca8eef0c494b9980ca991b7a17b8bb27a8b24b50991015262c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/architecture.md"
+          },
+          "id": "RLZ-ER09WE"
+        },
+        {
+          "after": {
+            "blob": "1531017d26f4f799419a1d59204a84a649b923b4",
+            "content": "sha256:db9010838486c33cacf07febffbc33fc50136d39a2001c495adbd476bcff039f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "7d0147c5f1043bb128dab2526401d730fda3eeaa",
+            "content": "sha256:812654232a5bda0d5e3de009bb55acfe7d16444f9f1e9fcf4b3fb833c7298f8f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-Q94ZSY"
+        },
+        {
+          "after": {
+            "blob": "3a921040487e1bcbfe2597113d2cca996a1f3e75",
+            "content": "sha256:9700ee9aebe0a23d2a9e953f0731c991ee3457ddf0b79f83285fc026d2e40758",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "a2772e966760233adc5aa4fb0d261bb5191f1c28",
+            "content": "sha256:991b64405b5fd63d08fc8f65296e89901ce39950126e8d47d4d3c12c7c90a49b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-TV09XR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-674KZG",
+      "items": [
+        "sha256:f0e62337b37e56ea6e1cdcf699b8e023a4f6a9880043eca38a36283f8e0ae13e"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-6753S3",
+      "items": [
+        "sha256:0368b36e6366cd294aea6ffdd44f6ad9977c2e0021cb5341b8222e955590856c",
+        "sha256:084ba60d11f74b2cd989297b716a4a15f60e2084a9956362e9f1d8267f61b840"
+      ],
+      "reason": "Reviewed onboarding/mcp/tests/test_refusal_references.py.md; card prose remains accurate for the 261222-FV3-L6 candidate change with no contract update required.",
+      "sources": [
+        {
+          "blob": "cee1068caa8bd24f29220e7174280ca7d70c9b75",
+          "path": "mcp/tests/test_refusal_references.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_refusal_references.py"
+    },
+    {
+      "deferralIds": [
+        "DFR-X1NTDP",
+        "DFR-5CVC63",
+        "DFR-CJB67F"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-6ABF3R",
+      "items": [
+        "sha256:30f45c1a0291f65d0978a0a235584440def3e86cebcef1c36830bd1a76cf6f02"
+      ],
+      "reason": "Confirmed docs/reference/mcp-tools.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 59,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-6AK4HF",
+      "items": [
+        "sha256:49861c2dcced07caf9572211ae295c0135ea2a70cc33b97fb8ab5f9443f4c609"
+      ],
+      "reason": "Reviewed onboarding/skills/l-01-agent-lifecycles/roles/overview.md; card prose remains accurate for the 261222-FV3-L6 candidate change with no contract update required.",
+      "sources": [
+        {
+          "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
+          "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+        },
+        {
+          "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+          "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+        },
+        {
+          "blob": "45fd2ab5a5cd20012f2e7842224b3bc2cd31e62b",
+          "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
+            "content": "sha256:a8c8cc859fe4ceb67017034551479a964c93211ad6077a748152f000b8acb879",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:d693a08715312cf66e5c09b0d646930b2cae7e1b0a929badb57b52708b0b460e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6JNW7K",
+      "items": [
+        "sha256:1959db729fdc9349a46d93c17a69c1cb2b39555722e99a1bc192c29200836324"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+            "content": "sha256:a1253bc9ef17da7a6c5069bd4154971ff9fedcd5bda2ead83c2034333a2b0185",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_timeout_kills_spawned_grandchild_via_process_group"
+            },
+            "path": "mcp/tests/test_fv3_r03_verification_runner.py"
+          },
+          "before": {
+            "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+            "content": "sha256:0b43153b6828838f06f596b2072a9d4fc8e5f6709ddbda1db47b6956409d1887",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_timeout_kills_spawned_grandchild_via_process_group"
+            },
+            "path": "mcp/tests/test_fv3_r03_verification_runner.py"
+          },
+          "id": "PRF-Z6F19Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6S190X",
+      "items": [
+        "sha256:c1defbd9cbe5d185fb58e61d4d6efe699ac2af31d421ae2ef83f978239b8e8a6"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-4KH8C5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6XS9CA",
+      "items": [
+        "sha256:a7ceeb311a5c25ed8a625cfb36e8ed16560f845f9a27a609e5d7cc2789458f43"
+      ],
+      "reason": "Imports of FORMAL_VERIFICATION_REQUIRED and formal_routing helpers supporting formal preflight refusal realized in _run_bound_pipeline.",
+      "subject": "hunk:sha256:a7ceeb311a5c25ed8a625cfb36e8ed16560f845f9a27a609e5d7cc2789458f43"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-72W2TA",
+      "items": [
+        "sha256:a7a881661a2b6155e766333ef2c0b8661977b7657b3ce93d934de95e430deb7d"
+      ],
+      "reason": "Updated onboarding/mcp/overview.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "a6219e78af7880471e4174ef5ee17cd0650a2f83",
+          "path": "mcp/LICENSE"
+        },
+        {
+          "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "37115f766d02d24a205de346377ef5b28479ac64",
+          "path": "mcp/src/agents_remember/cli/curate.py"
+        },
+        {
+          "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+          "path": "mcp/src/agents_remember/cli/pipeline/curate_execution.py"
+        },
+        {
+          "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
+          "path": "mcp/src/agents_remember/cli/pipeline/delivery_handoff.py"
+        },
+        {
+          "blob": "c7afc9f7968294d340d9065dfb7d86def8237644",
+          "path": "mcp/src/agents_remember/cli/pipeline/formal_routing.py"
+        },
+        {
+          "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+          "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+        },
+        {
+          "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+          "path": "mcp/src/agents_remember/cli/pipeline/repair.py"
+        },
+        {
+          "blob": "d661983b925546d00271b903ac6bcfbd47710489",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/composition-manifest.json"
+        },
+        {
+          "blob": "52bdc21d071c0902470af5927b69c3561e363eb8",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/reference/knowledge/formal-verification.md"
+        },
+        {
+          "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+        },
+        {
+          "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+        },
+        {
+          "blob": "45fd2ab5a5cd20012f2e7842224b3bc2cd31e62b",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/worker.md"
+        },
+        {
+          "blob": "150b8a63ba6415ac74d23c23960a5b2984c01a80",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+            "content": "sha256:59f51e7cc023a451b038932e247fb93e4e651f5404b3343868827df35be75db8",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:c80cf855ef1a729047f10eda66b436687c82f704512166987ac732533dabd18a",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-J9YP1X"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-7FG645",
+      "items": [
+        "sha256:d3dd1c574840a6b819607c8e803783b05af257dd33725a0d17dfd1af88b1cd86"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 4,
+      "subject": "INV-4BJMGY"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7MKR56",
+      "items": [
+        "sha256:8fe821ab6aa68be45854f4afd3fad4ed0a0b370526918fcb0ea10d26e25a8469"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/cli/pipeline/intake.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+          "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/pipeline/intake.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0B3Q36",
+          "revision": 2
+        },
+        {
+          "id": "INV-29DEHG",
+          "revision": 1
+        },
+        {
+          "id": "INV-453GX6",
+          "revision": 1
+        },
+        {
+          "id": "INV-ET42V0",
+          "revision": 1
+        },
+        {
+          "id": "INV-W55VKB",
+          "revision": 1
+        },
+        {
+          "id": "INV-X073BM",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-7YZVHG",
+      "items": [
+        "sha256:c9b9d6eed983c13353b1a0106663f78a5dbd039079c80bc81752d0c40f8454c3"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 2,
+      "subject": "FAM-MS7NC5"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4KH8C5",
+          "revision": 1
+        },
+        {
+          "id": "INV-AF465E",
+          "revision": 1
+        },
+        {
+          "id": "INV-E989ZH",
+          "revision": 1
+        },
+        {
+          "id": "INV-FJFPQ2",
+          "revision": 1
+        },
+        {
+          "id": "INV-NSE31F",
+          "revision": 1
+        },
+        {
+          "id": "INV-NZYC8F",
+          "revision": 1
+        },
+        {
+          "id": "INV-RWDM6W",
+          "revision": 1
+        },
+        {
+          "id": "INV-TFNN71",
+          "revision": 1
+        },
+        {
+          "id": "INV-VKVXRA",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-80AMB3",
+      "items": [
+        "sha256:f1ec4fe074388aea4d23e3444b68a4767935c0836f3310db4c20a2b22f862afe"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 1,
+      "subject": "FAM-R7BN6J"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
+            "content": "sha256:99eb23857d22750cd2b4e8be5684acfb582e6c8dad6bd73ed4bc196a5ebe4680",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+            "content": "sha256:47ec7909cd8be8dd43685fe25bf86b9f6e2343e25e645de46f2f4ae9905cffff",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "1c876103b23b8ca7fa3fa6269626cb950c09b53e",
+            "content": "sha256:ea4ad426ed8f5c34d00b91887528be33089e8e448a885c4717422d62f359a256",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "fe9652df19e149e35955c213664d9c7667772160",
+            "content": "sha256:0efb2fcbc03f219f3171625de618231b10185906e0dce7f8d8cd5fcd9778e75c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-86FRGT",
+      "items": [
+        "sha256:42ed46b763a56ff214bf8e8ee23723a497a0223817e174beca89223a4838c2a1"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8Q021X",
+      "items": [
+        "sha256:f8d99f118e2278bbb36ecb3e3e2252230c25c51e8b42c02568e222cbcc6d5ee7"
+      ],
+      "reason": "Bug fix replacing typoed 'formal-packages' directory name with RECORD_DIRECTORIES['proof_package'] ('proof-packages'); covered by existing formal gate invariants and card.",
+      "subject": "hunk:sha256:f8d99f118e2278bbb36ecb3e3e2252230c25c51e8b42c02568e222cbcc6d5ee7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8YEPJW",
+      "items": [
+        "sha256:22cf4b2b6588df76cb453502bfc0d8cd48097c813d66b98206ac6ed06de324b2"
+      ],
+      "reason": "Imports of formal_routing helpers supporting formal preflight refusal realized in handle_pipeline_block_message.",
+      "subject": "hunk:sha256:22cf4b2b6588df76cb453502bfc0d8cd48097c813d66b98206ac6ed06de324b2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+            "content": "sha256:59f51e7cc023a451b038932e247fb93e4e651f5404b3343868827df35be75db8",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:c80cf855ef1a729047f10eda66b436687c82f704512166987ac732533dabd18a",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-SQ8RXD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9EPCM8",
+      "items": [
+        "sha256:84a9b11fa29380605412cab2da049c5ba65cf265e6e840e22cc66c5fd54c34c4"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-5BPF6M"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9GM58H",
+      "items": [
+        "sha256:a17e81970450c363071371e969ea854dc19313df4b985cf5cb810e506ae5f2f4"
+      ],
+      "reason": "Updated onboarding/mcp/tests/test_task_reopen_series_extension.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "bd9ec0dd64c8bc66ac03e8cb11b46d28d4919c47",
+          "path": "mcp/tests/test_task_reopen_series_extension.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_task_reopen_series_extension.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+            "content": "sha256:f0adb5fe5f4ca0f70b1616437656d1956292de5e5be81155ccce8af0e05ce73b",
+            "locator": {
+              "end": 19,
+              "kind": "line_range",
+              "start": 19
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:cab8154b6376ed70f2c4c02b889e1efa1409e95536110831078b44ded6815b6e",
+            "locator": {
+              "end": 19,
+              "kind": "line_range",
+              "start": 19
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-63V8FT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9GT5M1",
+      "items": [
+        "sha256:59bd1113c9ba85a64ac2224e0f4abe5ab767788d9433aa953ac903394a07c5c6"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-RS2QK8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9PT607",
+      "items": [
+        "sha256:538c0e93a8dd03650e5aa07b63342136a18007de9f75d2f4f076f23866ec8e03"
+      ],
+      "reason": "Docstring comment update noting the 2026-12-28 11000/2000 budget raise alongside updated INV-Z3DDAX.",
+      "subject": "hunk:sha256:538c0e93a8dd03650e5aa07b63342136a18007de9f75d2f4f076f23866ec8e03"
+    },
+    {
+      "disposition": "changed",
+      "effect": "replace",
+      "examined": [
+        {
+          "id": "INV-3NAQA6",
+          "revision": 6
+        },
+        {
+          "id": "INV-F0WP8H",
+          "revision": 6
+        },
+        {
+          "id": "INV-Q2VTFP",
+          "revision": 6
+        },
+        {
+          "id": "INV-RBJQVS",
+          "revision": 6
+        },
+        {
+          "id": "INV-Z3DDAX",
+          "revision": 6
+        }
+      ],
+      "id": "ROW-A3XB1T",
+      "items": [
+        "sha256:1590e36707a76a8096c338668a84dab55e2070daebb57f081d523edad83c02a8"
+      ],
+      "reason": "Updated family guarantee from 10500/2000 to 11000/2000 after FV3-D08 raised unit_case_budget and all screen invariants together.",
+      "revision": 6,
+      "subject": "FAM-QH2SJV"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A4VAK0",
+      "items": [
+        "sha256:ae670eacfca306da2dca1eca55835b845d040c0ddb6a32d4c248439e70434fcb"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/application/knowledge_gate/formal.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "9566d73265b45548ad46f6fa429496ccd3926718",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/formal.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/formal.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d661983b925546d00271b903ac6bcfbd47710489",
+            "content": "sha256:8b8772157a57ee5d34da1f95a5d6a4c889ac6ea4ad2f58b61007fbc8632ecf39",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "1211bc233dd260df46048c71a78f812150e63a24",
+            "content": "sha256:7607610dd5b769c6a078ffa3274db93aabf295595208da62af159312300667f6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9FX5WR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-A92CY3",
+      "items": [
+        "sha256:a5e8610666c9cb52344f3c84e35c0bc453e813d9e150c168e8aa9bc38655506c"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 7,
+      "subject": "INV-Y6GVZ7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+            "content": "sha256:59f51e7cc023a451b038932e247fb93e4e651f5404b3343868827df35be75db8",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:c80cf855ef1a729047f10eda66b436687c82f704512166987ac732533dabd18a",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-9FYETT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AC1CR9",
+      "items": [
+        "sha256:834c7e464f31e27904814fbf380ff489a9bf7f30557e392800be9c7166d2e925"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-47NR7E"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AJ10BG",
+      "items": [
+        "sha256:3fd5baeda85f47a00e875d0aeb37d8c4eb9b6d45fd0a6b00e12f29a73a5831e1",
+        "sha256:43702e66b637d03ebf48e54f3ef3c2d53911af8bb102a05aab06c059bd1e2415"
+      ],
+      "reason": "Updated onboarding/mcp/tests/test_fv3_r06_real_bend2_e2e.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "107a37c206fc33807d1c0ba9a93493ba9f49f3ab",
+          "path": "mcp/tests/test_fv3_r06_real_bend2_e2e.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_fv3_r06_real_bend2_e2e.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AXCEJD",
+      "items": [
+        "sha256:780545b5bb02aac68a6c511d1b9812c1a58de3839de19322485c30fa464ef198"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/kernel/primitives/version.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "07b702d286029bb0f50bcbb8d44c778cf6bf87b5",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/version.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+            "content": "sha256:2d6787cb25babd61db10db21c787abbf90651d5126b3226ca6c4a8610249c9f2",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 15
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:48a07458850a48d008084edb2ab15549d35ba3333baf1e3d9acfec510779c461",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 15
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-PC6PG7"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-B1GE58",
+      "items": [
+        "sha256:6063bc8c5cdcbbf4e6f353f5ed6480df75d5df16bf954627710313f079ea4007"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-K6Q2R4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+            "content": "sha256:a45a0f684db97e2f52821a2edb85e97bf5a1d69b7a0a0452636cdbcf243e596f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_bound_pipeline"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/curate_execution.py"
+          },
+          "before": {
+            "blob": "61b226a57afa53513bddaa91b79f28c0f6019caa",
+            "content": "sha256:7ed660398bd6f330886e2dd33375e9e1d59735c771d47996927dd9c63be64e6c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_bound_pipeline"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/curate_execution.py"
+          },
+          "id": "RLZ-NX92MS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-B4ZAD0",
+      "items": [
+        "sha256:a9215b5b53578e118fa596b414ca3002bf3a37cc4807aa640b245473975ff709"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 5,
+      "subject": "INV-T15CA9"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-B5E5W7",
+      "items": [],
+      "reason": "Confirmed mcp/README.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 56,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-BD0JYZ",
+      "items": [
+        "sha256:4ee6cafa6c72552cdcb493d5df1f70101500fdeb89c839c34b744ba078cea064"
+      ],
+      "reason": "Reviewed onboarding/mcp/src/agents_remember/package_data/paseo_plugin/overview.md; card prose remains accurate for the 261222-FV3-L6 candidate change with no contract update required.",
+      "sources": [
+        {
+          "blob": "694acf91a46eea233c2a74be01913a8cc77ddc3f",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": "absent",
+          "before": {
+            "blob": "1cbd27d44bd98282706c6eb2f2812fef0dc636c8",
+            "content": "sha256:a887ef130b4ab685765bfcf8e17715e36ab3bd7cb50b0c9144258740e63d7925",
+            "locator": {
+              "kind": "symbol",
+              "name": "SeriesExtensionRouteTests.test_the_declared_case_rails_carry_the_developer_ruling"
+            },
+            "path": "mcp/tests/test_task_reopen_series_extension.py"
+          },
+          "id": "PRF-01CVP0"
+        },
+        {
+          "after": {
+            "blob": "bd9ec0dd64c8bc66ac03e8cb11b46d28d4919c47",
+            "content": "sha256:a887ef130b4ab685765bfcf8e17715e36ab3bd7cb50b0c9144258740e63d7925",
+            "locator": {
+              "kind": "symbol",
+              "name": "SeriesExtensionRouteTests.test_the_declared_case_rails_carry_the_developer_ruling"
+            },
+            "path": "mcp/tests/test_task_reopen_series_extension.py"
+          },
+          "before": "absent",
+          "id": "PRF-W497MY"
+        },
+        {
+          "after": {
+            "blob": "bd9ec0dd64c8bc66ac03e8cb11b46d28d4919c47",
+            "content": "sha256:e3260c2b8da05612983d900d74833256a7677a91f5331627100bd995440a3e61",
+            "locator": {
+              "end": 84,
+              "kind": "line_range",
+              "start": 83
+            },
+            "path": "mcp/tests/test_task_reopen_series_extension.py"
+          },
+          "before": {
+            "blob": "1cbd27d44bd98282706c6eb2f2812fef0dc636c8",
+            "content": "sha256:32030f62231e62e3de3742467b39a3e0d082dd84a8d286fde6246ea7c22a38cd",
+            "locator": {
+              "end": 84,
+              "kind": "line_range",
+              "start": 83
+            },
+            "path": "mcp/tests/test_task_reopen_series_extension.py"
+          },
+          "id": "RLZ-PTRC2W"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-BG4SX3",
+      "items": [
+        "sha256:38a12c32296fb269d15bdecd7c104258b7fd35726f0ab5b9f4f24ca2307974e0"
+      ],
+      "reason": "Updated ruled-rail screen RULED_UNIT_BUDGET and proof facet from 10500 to 11000 matching the 2026-12-28 FV3-D08 unit budget raise.",
+      "revision": 6,
+      "subject": "INV-RBJQVS"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7HBKZR",
+          "revision": 2
+        },
+        {
+          "id": "INV-AF2DN3",
+          "revision": 1
+        },
+        {
+          "id": "INV-AW14ZP",
+          "revision": 1
+        },
+        {
+          "id": "INV-CV3MW4",
+          "revision": 3
+        },
+        {
+          "id": "INV-K76Z77",
+          "revision": 1
+        },
+        {
+          "id": "INV-S9H78W",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-BJ8CZY",
+      "items": [
+        "sha256:7e486a7272e1909a7ac0c0abe6ef1a92cbb8ea7362e292c4d9b99987734f83b5"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 3,
+      "subject": "FAM-K65H24"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "150b8a63ba6415ac74d23c23960a5b2984c01a80",
+            "content": "sha256:83dea6acf2852b4318bb0728169339919a1e6e37f98589f832c1f070893faf41",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "c041bef2baac47b7848cc68c6d8642f63ab5d46c",
+            "content": "sha256:36ef5bcfd1a98648a5e58fe222749a1697cebbd9b74fa96111ff2ac96a8c225b",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-7M3P2R"
+        },
+        {
+          "after": {
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+            "content": "sha256:32eb16de7b5ec6f21915048dbca2a863875a7e29acc899603a6c63b20ced35b0",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "content": "sha256:999488a01529ffe522c06e25742d666165ffbbdcf97a28763f504bf21091dbc6",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-A4TZZ0"
+        },
+        {
+          "after": {
+            "blob": "07b702d286029bb0f50bcbb8d44c778cf6bf87b5",
+            "content": "sha256:780b4be23c4575d94fe3cddf12e3120021383fbea20268ec8c426c3f1fb67f0d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "before": {
+            "blob": "2b0f5551b5bbf6a1411d4d836c6d03ca017515d8",
+            "content": "sha256:fb4d4d376431fac3d4bfc0bf03d2f8c10d37ac1cf6243b3df9407236ec57a47d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "id": "RLZ-YGKGJR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-BSMFBZ",
+      "items": [
+        "sha256:31df9d772c1361275549f06c596f47bf71e1b1691ff00c2cfce4922fb3b43e88"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 4,
+      "subject": "INV-BQFZCR"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:4577e19e608b5dc0e4816191a66add6b55bf5db6bcd12e6c08afdf8ea20ed73c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "content": "sha256:0abde99403f3eac0f7d120d84c5fec90254d812b11f84ef7cfe5172375fa7c4e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-G47RTT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-C5E6JF",
+      "items": [
+        "sha256:2bc76ee353df42d9c22bd827afcca4e26f73ae44d3f27045afb67e745d6f9770"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-PDCN3H"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-CC46FJ",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "45fd2ab5a5cd20012f2e7842224b3bc2cd31e62b",
+            "content": "sha256:af1b875802ecae813143fdd59bf3fe2487fcea2cc47bdcc02f4406af703791d3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "before": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:1c7ddee0218a8b19e29ec2c199708d9b0e7b3175c86cb27b69cd4c89d18f0d39",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "id": "RLZ-02MMZJ"
+        },
+        {
+          "after": {
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+            "content": "sha256:f730c256849160348b47da3627af336213bf340156cd91aa07f2e79d3902eacd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-BKYWR9"
+        },
+        {
+          "after": {
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+            "content": "sha256:f730c256849160348b47da3627af336213bf340156cd91aa07f2e79d3902eacd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-CG94JY"
+        },
+        {
+          "after": {
+            "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
+            "content": "sha256:7f5c1ce7ed327f25fa8c4b6835c7e27adf6551d8a54583b7b8fca70b1e9a632d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:f772e069ab6a1763092cc0b7652db92fa96e9e93eff8109eb299d811344ca6f8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-EK6J3B"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CTX09C",
+      "items": [
+        "sha256:d997174f808b2822954c03c30e74ae62b3db3c2e2f67a6bb8d1a450f889e9054"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 3,
+      "subject": "INV-NNQR91"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D3G2NY",
+      "items": [
+        "sha256:8166c520715cc5ef477485567764d168f73b1c29c799a8c75d27a762dbc1e99b"
+      ],
+      "reason": "Updated onboarding/mcp/tests/test_suite_budget.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "03437f2e1f3598b5543c7b86a7efcce0dba4da3a",
+          "path": "mcp/tests/test_suite_budget.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_suite_budget.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-43Q4BS",
+          "revision": 1
+        },
+        {
+          "id": "INV-5B6V6G",
+          "revision": 1
+        },
+        {
+          "id": "INV-87JXWC",
+          "revision": 1
+        },
+        {
+          "id": "INV-F75C33",
+          "revision": 1
+        },
+        {
+          "id": "INV-PEFG6K",
+          "revision": 1
+        },
+        {
+          "id": "INV-R8DHTF",
+          "revision": 1
+        },
+        {
+          "id": "INV-T461WT",
+          "revision": 1
+        },
+        {
+          "id": "INV-T576YX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XQEJBJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-DFACTC",
+      "items": [
+        "sha256:34b455b77c80405876624301811bd47456f7041bf0b9adfe0ddd9a6bcf5a3349"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 1,
+      "subject": "FAM-FKC8YJ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1c876103b23b8ca7fa3fa6269626cb950c09b53e",
+            "content": "sha256:ea4ad426ed8f5c34d00b91887528be33089e8e448a885c4717422d62f359a256",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "fe9652df19e149e35955c213664d9c7667772160",
+            "content": "sha256:0efb2fcbc03f219f3171625de618231b10185906e0dce7f8d8cd5fcd9778e75c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
+            "content": "sha256:99eb23857d22750cd2b4e8be5684acfb582e6c8dad6bd73ed4bc196a5ebe4680",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+            "content": "sha256:47ec7909cd8be8dd43685fe25bf86b9f6e2343e25e645de46f2f4ae9905cffff",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DKNVP6",
+      "items": [
+        "sha256:cea0902b85773d286fa9a202b4efa596ad39f20045bb24b998d6dd105e5d7920"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "covers": [
+        {
+          "after": "absent",
+          "before": {
+            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "content": "sha256:37eda90e5e8b7ed65fd5401958390a50dce239ca11cb5f298777b4b155c2fe72",
+            "locator": {
+              "kind": "symbol",
+              "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "id": "PRF-4CFMQ4"
+        },
+        {
+          "after": {
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+            "content": "sha256:810f1c37d18798a8728b0bc32a28decb7eef2ed4b70e848a433a6a43e16b935b",
+            "locator": {
+              "kind": "symbol",
+              "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "before": "absent",
+          "id": "PRF-4N53BC"
+        },
+        {
+          "after": {
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:b4c60be137befa0eb23bdc00dbe45cf8ccc7838c4de6e95a5f60d117b5cabc91",
+            "locator": {
+              "end": 394,
+              "kind": "line_range",
+              "start": 394
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "content": "sha256:7b7a4ab943cd2f619257337ef90a4d21458611132e4053079a038590171c7843",
+            "locator": {
+              "end": 377,
+              "kind": "line_range",
+              "start": 377
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-YH43T3"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-DWEMJZ",
+      "items": [
+        "sha256:b42e1130f0efb6fa1ee4cfe1bf957109b8c3a87fd8120cb06ca888c8ebfb2468"
+      ],
+      "reason": "Updated declared unit_case_budget from 10500 to 11000 in pyproject.toml:394 and refreshed the test_memory_citation_agreement.py proof facet per FV3-D08.",
+      "revision": 6,
+      "subject": "INV-Q2VTFP"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-E2XREM",
+      "items": [
+        "sha256:4ee294c4919229a962cd0db38d6d735dcce0eddee9361ad2b97649a83bc089d0"
+      ],
+      "reason": "Reviewed onboarding/mcp/test_support/agents_remember_test_support/testing/overview.md; card prose remains accurate for the 261222-FV3-L6 candidate change with no contract update required.",
+      "sources": [
+        {
+          "blob": "e0ef4d433643c84a5cfbad547cea557efb0b1836",
+          "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EB0W37",
+      "items": [
+        "sha256:a1ba125ec8ae2a11804872bfea82a7aac2b45204c87f72391551f2d4be618a62"
+      ],
+      "reason": "Import of evaluate_formal_preflight supporting the formal preflight refusal realized in cli/curate.py::run.",
+      "subject": "hunk:sha256:a1ba125ec8ae2a11804872bfea82a7aac2b45204c87f72391551f2d4be618a62"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-EBQJB8",
+      "items": [],
+      "reason": "Confirmed docs/README.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 27,
+      "subject": "DPD-06057Y"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EM7N78",
+      "items": [
+        "sha256:50c4b34ef222151110e50d1df8bc51a64f64cb6526f71574798275222166cd46"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/cli/curate.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "37115f766d02d24a205de346377ef5b28479ac64",
+          "path": "mcp/src/agents_remember/cli/curate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/curate.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-EP53SW",
+      "items": [],
+      "reason": "Confirmed ROADMAP.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 14,
+      "subject": "DPD-3P9XTZ"
+    },
+    {
+      "deferralIds": [
+        "DFR-M5HAHC"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-EQ8P3E",
+      "items": [
+        "sha256:458d52c5db909b8adb72699f8ece1314a37787c1ee5c9c4079d9a1ba71aeb437"
+      ],
+      "reason": "Confirmed docs/features.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 54,
+      "subject": "DPD-EG5TYT"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EVT537",
+      "items": [
+        "sha256:000d0bb1835bfbb575cf8a1a7db90eaf36bd0d3f014c1d64ddae834a4270b255"
+      ],
+      "reason": "Updated onboarding/overview.md (including line 189 45->46 declared step details matching capsule-budgets-current.json and line 582) and refreshed overview references for 261222-FV3-L6.",
+      "sources": [
+        {
+          "blob": "a6219e78af7880471e4174ef5ee17cd0650a2f83",
+          "path": "LICENSE"
+        },
+        {
+          "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
+          "path": "dashboard/package.json"
+        },
+        {
+          "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+          "path": "pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "deferralIds": [
+        "DFR-1S0TKW",
+        "DFR-5CS7FC"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-F5EC7V",
+      "items": [
+        "sha256:a88f8e6ea1e74e9c1f8cae39fd8f2044d9da057180f2b91b01f429b581bf532f"
+      ],
+      "reason": "Confirmed docs/reference/knowledge-system.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 41,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d661983b925546d00271b903ac6bcfbd47710489",
+            "content": "sha256:8b8772157a57ee5d34da1f95a5d6a4c889ac6ea4ad2f58b61007fbc8632ecf39",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "1211bc233dd260df46048c71a78f812150e63a24",
+            "content": "sha256:7607610dd5b769c6a078ffa3274db93aabf295595208da62af159312300667f6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9J6CEC"
+        },
+        {
+          "after": {
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
+            "content": "sha256:63097a972fd6092993792381847592cbec376fb4092c8a9c2c1e5fd6ad0039c1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "before": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:c6942970364040dcedba7f6b46d6d0ad69244cf2c17826cabddc39c2d745456a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "id": "RLZ-GFYNKH"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-F7XSWE",
+      "items": [
+        "sha256:2e0718b7b224d95bb114c211a7b1b3de327f45324057a02e8d7c2ec26cf0d7eb"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-EHJV8E"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-FNTX7E",
+      "items": [
+        "sha256:15aa791662c842039bbc3ea1b3a78fa29641c922492a783c77d00f276384f8c0"
+      ],
+      "reason": "Confirmed CONTRIBUTING.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 78,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+            "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
+            "locator": {
+              "kind": "symbol",
+              "name": "handle_pipeline_block_message"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/repair.py"
+          },
+          "before": {
+            "blob": "f24350eede1923a7355678ff10890ce598c426a7",
+            "content": "sha256:f4c8c306efb7a13c45fd91dd6c28ccdf952dad6c55e9466efaefce07a1fd87e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "handle_pipeline_block_message"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/repair.py"
+          },
+          "id": "RLZ-A9ZXYP"
+        },
+        {
+          "after": {
+            "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+            "content": "sha256:49fe74ba69c6415a220eb7844e0832aa094900aa4efea20d21be937b3c423a87",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_pipeline_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+          },
+          "before": {
+            "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+            "content": "sha256:5fd0af894b97e5fa85ea37c685cec4599604f5660251c2133fa29678fa9e7e4c",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_pipeline_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+          },
+          "id": "RLZ-G1K5TM"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FNZ8AP",
+      "items": [
+        "sha256:b8a97d6ee974c7e537af65094222ad9b52e84b697c3497f0cc90df59384fe2a1"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-2DTB4P"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FWKMT5",
+      "items": [
+        "sha256:26f9db84319baaa47f7299edbb5d741248644b193ee98f661730065727219b5b"
+      ],
+      "reason": "Master-end CI allowlist addition for derived-index builder module memory/knowledge_index/formal.py in _ROW_WRITERS and matching docstring count.",
+      "subject": "hunk:sha256:26f9db84319baaa47f7299edbb5d741248644b193ee98f661730065727219b5b"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-GDVD6C",
+      "items": [],
+      "reason": "Confirmed docs/FAQ.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 22,
+      "subject": "DPD-A3XZ3Q"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GP1HCY",
+      "items": [
+        "sha256:6337f5917f5b9558cb24f13573ca515ade74919408f2ffbfcd8059c84c419b92"
+      ],
+      "reason": "Updated onboarding/skills/l-01-agent-lifecycles/roles/curator.md.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
+          "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/curator.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
+            "content": "sha256:0b3eb86b42ddcbefbbf92a0e0cdce67baebeb44559c89b42aadd6b283e9f64b5",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:293b0461594aaea8a44683bf70bd7f4897a5fef3f0e4c0a33677f605f61a24a9",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GVFWG7",
+      "items": [
+        "sha256:f2569125b27c269843bc3822c4f5510419fb1a64bfde13568640cc2d0203b658"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 5,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "eebf1374fe27bcc534d96565035b2946000a9f16",
+            "content": "sha256:b4874543edbe11bb6a634a5c311cfd51bc5d9842ce3b246fe834054beee0e43e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fc7aa559150d780372b92e878612a2e6f43e225a",
+            "content": "sha256:ad158bf9a75749b5c94f14ff56c260d166af53f6f301ef00460a6f3c2763fbbf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-7YMNE5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-H8PX76",
+      "items": [
+        "sha256:bbace33619a438659535caa955533d9cc7ed72b4d5a98f6841ec6c453a8261fc"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-6ZZXV3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HAPB6H",
+      "items": [
+        "sha256:1dea039707876da01903d0c92a19195384c54b2af86c5921ea51617e9632438a"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/application/curation_pipeline/config.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "e4752127518d4f8e1bdd6cdf7dbe1165d19efe19",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/config.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/config.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
+            "content": "sha256:49c193c7a7e8082719be68b5d548bb539bc7ffe8c8625811c7b1b32a89a19c0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "compose_failure_notice"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/delivery_handoff.py"
+          },
+          "before": {
+            "blob": "c2510f4f18d508ea39a5865cdf011219df39372c",
+            "content": "sha256:5c9342be038cc232f5d338a7c36443947cfa266633460426f38219d784757ba8",
+            "locator": {
+              "kind": "symbol",
+              "name": "compose_failure_notice"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/delivery_handoff.py"
+          },
+          "id": "RLZ-4TAS9B"
+        },
+        {
+          "after": {
+            "blob": "e4752127518d4f8e1bdd6cdf7dbe1165d19efe19",
+            "content": "sha256:d269d65d484c7a846a9fdab1f0ddba84d0215ffb520a7eabb27bf6b94df57e52",
+            "locator": {
+              "kind": "symbol",
+              "name": "StopReason"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/config.py"
+          },
+          "before": {
+            "blob": "5ec60e2a361952273c90a58f180c7638954e860d",
+            "content": "sha256:9ad9655454efd63103f1aa7e93d02c870abe7af91bf2e1170e45a93a866e4282",
+            "locator": {
+              "kind": "symbol",
+              "name": "StopReason"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/config.py"
+          },
+          "id": "RLZ-602795"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HBGTXA",
+      "items": [
+        "sha256:4b16c2236ef2df3f0f7aacec8df5b06535ee27ab31e8060635c6e536cf5c1dd5"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 6,
+      "subject": "INV-AJHPRF"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+            "content": "sha256:f730c256849160348b47da3627af336213bf340156cd91aa07f2e79d3902eacd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-1MJ3JN"
+        },
+        {
+          "after": {
+            "blob": "45fd2ab5a5cd20012f2e7842224b3bc2cd31e62b",
+            "content": "sha256:af1b875802ecae813143fdd59bf3fe2487fcea2cc47bdcc02f4406af703791d3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "before": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:1c7ddee0218a8b19e29ec2c199708d9b0e7b3175c86cb27b69cd4c89d18f0d39",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "id": "RLZ-DAEBRQ"
+        },
+        {
+          "after": {
+            "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
+            "content": "sha256:7f5c1ce7ed327f25fa8c4b6835c7e27adf6551d8a54583b7b8fca70b1e9a632d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:f772e069ab6a1763092cc0b7652db92fa96e9e93eff8109eb299d811344ca6f8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-ZN9615"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HJ96C0",
+      "items": [
+        "sha256:652a46e2d6a7cb677ebd11dbcdbf2db73ef283d8f83e3e31af59e23c9241e8a9"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-GWA6VR"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HJWJ4Z",
+      "items": [
+        "sha256:943adfb36db41b3feed4662b2aea4656c17fe647d49fb4ee03954bcd13773426"
+      ],
+      "reason": "Bug fix replacing typoed 'formal-packages' directory name with RECORD_DIRECTORIES['proof_package'] ('proof-packages'); covered by existing formal gate invariants and card.",
+      "subject": "hunk:sha256:943adfb36db41b3feed4662b2aea4656c17fe647d49fb4ee03954bcd13773426"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7b16510d29e1dd0c2a6c77aa83d91878796f30d8",
+            "content": "sha256:5345b924a0e67568b0f9a04557104bc5be722d105752aac976f801ba598625cc",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "before": {
+            "blob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
+            "content": "sha256:b93837a47b92e55efd33a90025a6408e7958e9c6cf74ee45fc824e196a037368",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "id": "RLZ-5R1WWT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J41W73",
+      "items": [
+        "sha256:6544554955077f264e584f82cc460892da34d274ff55a8bcce92c8e7ad2e00a8"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 4,
+      "subject": "INV-MG3HK1"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-J55C46",
+      "items": [],
+      "reason": "Confirmed docs/design/python-evidence-system.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 69,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+            "content": "sha256:6c00ee23b5ef447790bcc41ee01a45ebf0409761e865c3ba6d625a1445cac3b1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_negative_control_requires_targeted_proof_rejection"
+            },
+            "path": "mcp/tests/test_fv3_r03_verification_runner.py"
+          },
+          "before": {
+            "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+            "content": "sha256:4046960e4734a5d2d8408b3dbbbe9f4a9a18d3f12cde68c97f60b7072dabf046",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_negative_control_requires_targeted_proof_rejection"
+            },
+            "path": "mcp/tests/test_fv3_r03_verification_runner.py"
+          },
+          "id": "PRF-H2D6J5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J59DWD",
+      "items": [
+        "sha256:9ccd72450d71938cbe4cd482a2d64e0982b9af4a44bffe9c7e68bff2cfabb3a6"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-VKVXRA"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
+            "content": "sha256:63097a972fd6092993792381847592cbec376fb4092c8a9c2c1e5fd6ad0039c1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "before": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:c6942970364040dcedba7f6b46d6d0ad69244cf2c17826cabddc39c2d745456a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "id": "RLZ-T8GFX9"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J9K0H3",
+      "items": [
+        "sha256:0c97dbcd91efda20a551940dc3aefe81dbbd44a032c46f3134b523b94e214eb3"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-40JW44"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JAFGN3",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Updated onboarding/mcp/tests/test-evidence-lanes.toml.md line 286 and sidecar reference 936 note to line 521 and 773 unit-regression / 3 public-contract / 138 integration / 26 architecture-fitness / 1 provider-conformance / 1 stress-durability / 0 migration = 942 total.",
+      "sources": [
+        {
+          "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-JMVNCV",
+      "items": [
+        "sha256:fd69b20e4870de12d6a73459e31a703dd5b41f1b63b6f125aad3d7180e17fe58"
+      ],
+      "reason": "Reviewed onboarding/mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py.md; card prose remains accurate for the 261222-FV3-L6 candidate change with no contract update required.",
+      "sources": [
+        {
+          "blob": "e0ef4d433643c84a5cfbad547cea557efb0b1836",
+          "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-JWZYJS",
+      "items": [
+        "sha256:74c0bd896a5af44a47385d11101f3ebdbf911bb49e556ba1950613317ef42c80"
+      ],
+      "reason": "Confirmed docs/design/python-pytest-bootstrap.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 80,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JZ668F",
+      "items": [
+        "sha256:612652c26fd3a6285850388fcb91300c38241a453aa322887f770211a92dc879"
+      ],
+      "reason": "Updated onboarding/mcp/tests/test_knowledge_database_retired.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "0c0237ce9d220ee15f2856c2ec74609229ea0607",
+          "path": "mcp/tests/test_knowledge_database_retired.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_database_retired.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
+            "content": "sha256:63097a972fd6092993792381847592cbec376fb4092c8a9c2c1e5fd6ad0039c1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "before": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:c6942970364040dcedba7f6b46d6d0ad69244cf2c17826cabddc39c2d745456a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "id": "RLZ-556TMN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-K2Z429",
+      "items": [
+        "sha256:259cc7a0d4f02a1c61d36ff64d45ce0c84050d42dc84d552c1ae5f83f30e7965"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-TKJENS"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-40JW44",
+          "revision": 2
+        },
+        {
+          "id": "INV-7KDG7C",
+          "revision": 2
+        },
+        {
+          "id": "INV-MQ3K06",
+          "revision": 1
+        },
+        {
+          "id": "INV-WR3J18",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZA67WW",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-K9QBE4",
+      "items": [
+        "sha256:cd4cd3b03dc921cbac1451a7d818b24348361abb467afbf23a4963799db73ffb"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 4,
+      "subject": "FAM-N36SWD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KPGT6H",
+      "items": [
+        "sha256:0402b21f105cc3ecf6662d6ccd50e659cf702d66cbfb8fa953cc62d4d8cbcaf8"
+      ],
+      "reason": "Bug fix replacing typoed 'formal-packages' prefix with RECORD_DIRECTORIES['proof_package'] ('proof-packages'); covered by existing formal gate invariants and card.",
+      "subject": "hunk:sha256:0402b21f105cc3ecf6662d6ccd50e659cf702d66cbfb8fa953cc62d4d8cbcaf8"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-KWTPTX",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "deferralIds": [
+        "DFR-AFADT3"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-KXGQ6C",
+      "items": [
+        "sha256:571e342f66df14f0fe8af0f71352297bb0533ee36a378e08ad9570f5e6ef7dee"
+      ],
+      "reason": "Confirmed docs/guides/review-page-and-explainer.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 44,
+      "subject": "DPD-PMZ21Z"
+    },
+    {
+      "disposition": "realized_elsewhere",
+      "id": "ROW-M70KR6",
+      "items": [
+        "sha256:e025282c80412a3d22d14765eec2724eeb96b5ffbfe277e4e2392aba4ad7a33a"
+      ],
+      "reason": "Delivered FV3-R06@v1 formal role guidance (INV-6NAJFZ), read-only guided-pipeline preflight refusal (INV-DNVBHD), and offline/real Bend2 E2E (INV-AV1JR1) invariants grouped under joint family FAM-FDRS6G.",
+      "ref": {
+        "invariant": "INV-DNVBHD"
+      },
+      "subject": "planned:new:formal-role-guidance-preflight-and-e2e#introduce"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "eebf1374fe27bcc534d96565035b2946000a9f16",
+            "content": "sha256:15e9f35d30888772e7f1a46555bc0382d5f35c98ebd0202dd86ea14e56e766dd",
+            "locator": {
+              "end": 652,
+              "kind": "line_range",
+              "start": 647
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fc7aa559150d780372b92e878612a2e6f43e225a",
+            "content": "sha256:590d3c1eb1d2fc5797516ad1559e7e8089fe711e8cdaa2e2c6029edaf07f2ba6",
+            "locator": {
+              "end": 642,
+              "kind": "line_range",
+              "start": 638
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-CEDSYE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-MC8JW8",
+      "items": [
+        "sha256:030732af18889c520a06e6b82a1979ca0d1aae41c5b8a00e81dd2d54cae96094"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-J4MDWS"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MHDAE5",
+      "items": [
+        "sha256:dc4c136f8561341f478e3e7bb259d70299567d0a317c3247bca63145332bb684"
+      ],
+      "reason": "Bug fix replacing typoed 'formal-packages' prefix with RECORD_DIRECTORIES['proof_package'] ('proof-packages'); covered by existing formal gate invariants and card.",
+      "subject": "hunk:sha256:dc4c136f8561341f478e3e7bb259d70299567d0a317c3247bca63145332bb684"
+    },
+    {
+      "covers": [
+        {
+          "after": "absent",
+          "before": {
+            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "content": "sha256:37eda90e5e8b7ed65fd5401958390a50dce239ca11cb5f298777b4b155c2fe72",
+            "locator": {
+              "kind": "symbol",
+              "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "id": "PRF-ASAP0V"
+        },
+        {
+          "after": {
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+            "content": "sha256:810f1c37d18798a8728b0bc32a28decb7eef2ed4b70e848a433a6a43e16b935b",
+            "locator": {
+              "kind": "symbol",
+              "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "before": "absent",
+          "id": "PRF-FRWYBD"
+        },
+        {
+          "after": {
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+            "content": "sha256:178abd3b20f036bdede3517231c2a8a9858c6de9cf58c6aa5a6d9a62ad7542d9",
+            "locator": {
+              "end": 525,
+              "kind": "line_range",
+              "start": 520
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "before": {
+            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "content": "sha256:e476333ab4f33ec1597d66ea126fe4b87d918f3f8b277f57b5c8f738f36a707c",
+            "locator": {
+              "end": 525,
+              "kind": "line_range",
+              "start": 520
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "id": "RLZ-Z3MFC9"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-MKQEGG",
+      "items": [
+        "sha256:dd8fb1046e07d67a61ca13661eb886311b3aeadf8899a83291efbec5cf9dfcb2"
+      ],
+      "reason": "Updated citation-agreement screen declaration pin and proof facet from 10500/2000 to 11000/2000 per FV3-D08.",
+      "revision": 6,
+      "subject": "INV-Z3DDAX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MRQB56",
+      "items": [
+        "sha256:3d0ee894a96ca6117ca563486b2df02286c47b4eb0d19f64929aeeb132f94b61",
+        "sha256:b5c4fc1a47f8003cc870ee7e8d762f19940ea901bcae30c82e21e7fc4b7a9a49"
+      ],
+      "reason": "Updated onboarding/mcp/tests/test_fv3_r06_guided_pipeline_preflight.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+          "path": "mcp/tests/test_fv3_r06_guided_pipeline_preflight.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_fv3_r06_guided_pipeline_preflight.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0V8R02",
+          "revision": 1
+        },
+        {
+          "id": "INV-HJ5A68",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q2HENX",
+          "revision": 2
+        },
+        {
+          "id": "INV-W6HBYY",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-N9YQ6R",
+      "items": [
+        "sha256:5e3b29a070a14504958d50005d1ef3d4714fcda795949b79764a4beb215aaa93"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 1,
+      "subject": "FAM-8DPMB4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NHNXKM",
+      "items": [
+        "sha256:d4b37b3fc36e8e403437279eae95db0e1d08c327b01d29ccc94bc64fc216e297"
+      ],
+      "reason": "Updated onboarding/skills/l-01-agent-lifecycles/composition-manifest.json.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
+          "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/composition-manifest.json"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+            "content": "sha256:f0adb5fe5f4ca0f70b1616437656d1956292de5e5be81155ccce8af0e05ce73b",
+            "locator": {
+              "end": 19,
+              "kind": "line_range",
+              "start": 19
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:cab8154b6376ed70f2c4c02b889e1efa1409e95536110831078b44ded6815b6e",
+            "locator": {
+              "end": 19,
+              "kind": "line_range",
+              "start": 19
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-6258J4"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-NSKHA7",
+      "items": [
+        "sha256:8db6e4b415d97fdd2ffb50c57410c3effdd7f4c1843b100a08ae79524f30c3db"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-BTXVZP"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5BPF6M",
+          "revision": 1
+        },
+        {
+          "id": "INV-8SBKWP",
+          "revision": 1
+        },
+        {
+          "id": "INV-KVQ91Z",
+          "revision": 1
+        },
+        {
+          "id": "INV-WEF33P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-NTZJNR",
+      "items": [
+        "sha256:c13b54ee7c700fdaaac1eb72af7532d8b1171043ff610428b71b854aa98ca456"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 1,
+      "subject": "FAM-CZZ8N4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NW702A",
+      "items": [
+        "sha256:4dc944bb1066ca5aab51893955729f4f59f671dfffa07bb5bd48e3146e78c0a3",
+        "sha256:926335daacb5c62b7fdeff43220408c51429ef97692e6b9a7883381256e9c75f"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/cli/pipeline/formal_routing.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "c7afc9f7968294d340d9065dfb7d86def8237644",
+          "path": "mcp/src/agents_remember/cli/pipeline/formal_routing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/pipeline/formal_routing.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "replace",
+      "examined": [
+        {
+          "id": "INV-8PSVZY",
+          "revision": 2
+        },
+        {
+          "id": "INV-G7N07G",
+          "revision": 2
+        },
+        {
+          "id": "INV-R9WCRC",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-PDP70K",
+      "items": [
+        "sha256:0d830d9d23add0ed17511bd517870abf1cb03e8e5e2334a11b5dc224e16e67fb"
+      ],
+      "reason": "Replaced MITNC-1.0 family guarantee with standard MIT License (SPDX MIT) across all three updated licence carrier invariants per FV3-D08.",
+      "revision": 2,
+      "subject": "FAM-JG1WRE"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d661983b925546d00271b903ac6bcfbd47710489",
+            "content": "sha256:8b8772157a57ee5d34da1f95a5d6a4c889ac6ea4ad2f58b61007fbc8632ecf39",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "1211bc233dd260df46048c71a78f812150e63a24",
+            "content": "sha256:7607610dd5b769c6a078ffa3274db93aabf295595208da62af159312300667f6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-RHRQZQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PE0Z0Z",
+      "items": [
+        "sha256:31690a9f406e20db07e880f6b42b523bbd58d468b63272ec571dde2129951d9b"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 3,
+      "subject": "INV-4HZG3V"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e9fb717fa751dc8d4c38a7c83ec4b2c16882386e",
+            "content": "sha256:f1ce38022644613080b89233953f4d12d2fbb886f4613cbfcd50754ee1733f09",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "before": {
+            "blob": "9e9d0efe1b37da993b8f5fbc21d66b046959c6f7",
+            "content": "sha256:7c49e09d3f886873abc57cc3cdbbb57454cca97524b115e6cf6dbf96512e1ce2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "id": "RLZ-25YEF1"
+        },
+        {
+          "after": {
+            "blob": "eebf1374fe27bcc534d96565035b2946000a9f16",
+            "content": "sha256:b4874543edbe11bb6a634a5c311cfd51bc5d9842ce3b246fe834054beee0e43e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fc7aa559150d780372b92e878612a2e6f43e225a",
+            "content": "sha256:ad158bf9a75749b5c94f14ff56c260d166af53f6f301ef00460a6f3c2763fbbf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-C1M5FZ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PHKYMB",
+      "items": [
+        "sha256:5cfd297ec33a5554a743cf8a3770ff997e4dbc81a5517828c3e94396172cf7eb"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PNK5QH",
+      "items": [
+        "sha256:6d2e5a72ce16178fcaa638a00470ef177117a040a972a061a7cab9a60acdf129"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/application/verification_impact/tree_view.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "dc8599457da90778bee02a9512d75b9965101170",
+          "path": "mcp/src/agents_remember/application/verification_impact/tree_view.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/verification_impact/tree_view.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PVCWBP",
+      "items": [
+        "sha256:12cb3c5240266e92da1a3816f27989b48caf1178feaf143dbe4161c69242f281"
+      ],
+      "reason": "Updated onboarding/skills/l-01-agent-lifecycles/roles/worker.md.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "45fd2ab5a5cd20012f2e7842224b3bc2cd31e62b",
+          "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/worker.md"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 2
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 5
+        },
+        {
+          "id": "INV-2DTB4P",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E37XZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-3MWC9J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 6
+        },
+        {
+          "id": "INV-7SXCCJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-8KCFR6",
+          "revision": 1
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 6
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-CBAE78",
+          "revision": 2
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-HB9Z0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 2
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 4
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 3
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 2
+        },
+        {
+          "id": "INV-PY8BDJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 4
+        },
+        {
+          "id": "INV-T15CA9",
+          "revision": 5
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 1
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 5
+        },
+        {
+          "id": "INV-XTE4NE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y5KK6A",
+          "revision": 1
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 5
+        }
+      ],
+      "id": "ROW-Q5ZPPH",
+      "items": [
+        "sha256:3e3a566656c946ec603a45a0fb878dd1bc17333c08a9d9e1092b1ac4a53428e3"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 11,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "because": [
+        "DEC-CXX2HY"
+      ],
+      "covers": [
+        {
+          "after": "absent",
+          "before": {
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:10d8adcd08bda2d93f0385994ecfd8a6b63334305c97806a9294b259616daee1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_checkout_has_no_finding"
+            },
+            "path": "mcp/tests/test_public_docs_check.py"
+          },
+          "id": "PRF-RA5AXJ"
+        },
+        {
+          "after": {
+            "blob": "7d5c94c35e60414dffc30080b2178555554f2f12",
+            "content": "sha256:10d8adcd08bda2d93f0385994ecfd8a6b63334305c97806a9294b259616daee1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_checkout_has_no_finding"
+            },
+            "path": "mcp/tests/test_public_docs_check.py"
+          },
+          "before": "absent",
+          "id": "PRF-XJ302R"
+        },
+        {
+          "after": {
+            "blob": "a6219e78af7880471e4174ef5ee17cd0650a2f83",
+            "content": "sha256:446dab7b891af682ed7e6710051e17c08bb978ffe22bd68de5ce10a3801f838e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/LICENSE"
+          },
+          "before": {
+            "blob": "6addfb87db7c5eccd83dfbb235bde354124fa034",
+            "content": "sha256:f544dd1b2159b8004b1542a252002916456f2b327575de21d00b1ecb6a989123",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/LICENSE"
+          },
+          "id": "RLZ-2GY0YB"
+        },
+        {
+          "after": {
+            "blob": "a6219e78af7880471e4174ef5ee17cd0650a2f83",
+            "content": "sha256:446dab7b891af682ed7e6710051e17c08bb978ffe22bd68de5ce10a3801f838e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "LICENSE"
+          },
+          "before": {
+            "blob": "6addfb87db7c5eccd83dfbb235bde354124fa034",
+            "content": "sha256:f544dd1b2159b8004b1542a252002916456f2b327575de21d00b1ecb6a989123",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "LICENSE"
+          },
+          "id": "RLZ-35XCA5"
+        },
+        {
+          "after": {
+            "blob": "7d5c94c35e60414dffc30080b2178555554f2f12",
+            "content": "sha256:799b9eaa0c50c7c37eba314ca337d5dfb9a43d272f374ec973cf3189b36d5ed0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assert_project_license_sync"
+            },
+            "path": "mcp/tests/test_public_docs_check.py"
+          },
+          "before": {
+            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
+            "content": "sha256:ccdb3d5a9854a6dfb06185e49fa405fe9ec693311d731e4c2afa6b75c1099144",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assert_project_license_sync"
+            },
+            "path": "mcp/tests/test_public_docs_check.py"
+          },
+          "id": "RLZ-W28P81"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-Q7PTRA",
+      "items": [
+        "sha256:b531c280054e0e8140ca742d2a566a3bb31b7cd94eb75326231b14fb31434ad6"
+      ],
+      "reason": "Replaced MITNC-1.0 license text requirement with verbatim standard MIT License (SPDX MIT) across LICENSE, mcp/LICENSE, and _assert_project_license_sync per FV3-D08, and updated sidecar rationales and proof facet.",
+      "revision": 2,
+      "subject": "INV-8PSVZY"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
+            "content": "sha256:99eb23857d22750cd2b4e8be5684acfb582e6c8dad6bd73ed4bc196a5ebe4680",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+            "content": "sha256:47ec7909cd8be8dd43685fe25bf86b9f6e2343e25e645de46f2f4ae9905cffff",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "1c876103b23b8ca7fa3fa6269626cb950c09b53e",
+            "content": "sha256:ea4ad426ed8f5c34d00b91887528be33089e8e448a885c4717422d62f359a256",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "fe9652df19e149e35955c213664d9c7667772160",
+            "content": "sha256:0efb2fcbc03f219f3171625de618231b10185906e0dce7f8d8cd5fcd9778e75c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QHHWRP",
+      "items": [
+        "sha256:2e7a5be2677258848acb222c2fc673d0b0e252fc4169d6fc8b5d7e041dfbef67"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "659868fe7447b91bc47ac8418cc5004816f2e317",
+            "content": "sha256:92132786f0d87e567307fb3a0b5428ee36a207e747b2719cd29d4dad8fdfa8af",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "before": {
+            "blob": "f000ea801173b3de33bbd20528b40e55a74af0b0",
+            "content": "sha256:d6f7e449c891f584d22bde5cbca3ca24f2bfd1fab65c1b47987fdbcdbde69b3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "id": "RLZ-FS0ZY3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QZKFJG",
+      "items": [
+        "sha256:0ea8fe3d621bd035a126f5d58beccba6fb817cd3186b75af1c55f807cabd9e3a"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-63Z0MN",
+          "revision": 4
+        },
+        {
+          "id": "INV-NNQR91",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-RGKTWQ",
+      "items": [
+        "sha256:b4dfa7ecf96d730f9a2f2aa0cb139e4e33f371034d0dc889e118b27ffb8f54e9"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 8,
+      "subject": "FAM-GDXSJG"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
+            "content": "sha256:a8c8cc859fe4ceb67017034551479a964c93211ad6077a748152f000b8acb879",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:d693a08715312cf66e5c09b0d646930b2cae7e1b0a929badb57b52708b0b460e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DJZTEV"
+        },
+        {
+          "after": {
+            "blob": "3a921040487e1bcbfe2597113d2cca996a1f3e75",
+            "content": "sha256:9700ee9aebe0a23d2a9e953f0731c991ee3457ddf0b79f83285fc026d2e40758",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "a2772e966760233adc5aa4fb0d261bb5191f1c28",
+            "content": "sha256:991b64405b5fd63d08fc8f65296e89901ce39950126e8d47d4d3c12c7c90a49b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-HX636Z"
+        },
+        {
+          "after": {
+            "blob": "eebf1374fe27bcc534d96565035b2946000a9f16",
+            "content": "sha256:b4874543edbe11bb6a634a5c311cfd51bc5d9842ce3b246fe834054beee0e43e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "fc7aa559150d780372b92e878612a2e6f43e225a",
+            "content": "sha256:ad158bf9a75749b5c94f14ff56c260d166af53f6f301ef00460a6f3c2763fbbf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-Q26ZAJ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RMQHSV",
+      "items": [
+        "sha256:a51c1b09658a7dff7c20b678d78fc2030f4410ab9232e157d3bb4f6c12e2268a"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-S0C479",
+      "items": [
+        "sha256:1b768783a80a135b7c0a27dc5636dce58f5eb3cbe65b48cbfd6b482db1efc8ff"
+      ],
+      "reason": "Docstring comment update noting 11000 alongside updated INV-F0WP8H.",
+      "subject": "hunk:sha256:1b768783a80a135b7c0a27dc5636dce58f5eb3cbe65b48cbfd6b482db1efc8ff"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+            "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
+            "locator": {
+              "kind": "symbol",
+              "name": "handle_pipeline_block_message"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/repair.py"
+          },
+          "before": {
+            "blob": "f24350eede1923a7355678ff10890ce598c426a7",
+            "content": "sha256:f4c8c306efb7a13c45fd91dd6c28ccdf952dad6c55e9466efaefce07a1fd87e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "handle_pipeline_block_message"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/repair.py"
+          },
+          "id": "RLZ-6QT2PK"
+        },
+        {
+          "after": {
+            "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+            "content": "sha256:49fe74ba69c6415a220eb7844e0832aa094900aa4efea20d21be937b3c423a87",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_pipeline_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+          },
+          "before": {
+            "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+            "content": "sha256:5fd0af894b97e5fa85ea37c685cec4599604f5660251c2133fa29678fa9e7e4c",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_pipeline_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+          },
+          "id": "RLZ-7E5MJV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SBREAZ",
+      "items": [
+        "sha256:86452b3f32c78acd39f2e83ffddbdb6e28d180246cb2098b36dde9f8e2112c89"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-W8ZTCV"
+    },
+    {
+      "because": [
+        "DEC-CXX2HY"
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "7b16510d29e1dd0c2a6c77aa83d91878796f30d8",
+            "content": "sha256:226d02b3d031571f94b09a6964a2676ac182503c129f10ab290223a4a55e7460",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "README.md"
+          },
+          "before": {
+            "blob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
+            "content": "sha256:b7079cf3a482e9fe4efe5e4e0cff785b508786fdf9132e59fb9894e55087b0dc",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "README.md"
+          },
+          "id": "RLZ-BRW8DP"
+        },
+        {
+          "after": {
+            "blob": "7b16510d29e1dd0c2a6c77aa83d91878796f30d8",
+            "content": "sha256:cb5a076ccc4308c1328614bb297991b78acd7b2a82d55f06564bb354bbe9dfad",
+            "locator": {
+              "end": 214,
+              "kind": "line_range",
+              "start": 214
+            },
+            "path": "README.md"
+          },
+          "before": {
+            "blob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
+            "content": "sha256:ecb82bea161fcd628ea4a738b770d0fff72617d20b577b49db8f8cecf339b885",
+            "locator": {
+              "end": 214,
+              "kind": "line_range",
+              "start": 214
+            },
+            "path": "README.md"
+          },
+          "id": "RLZ-PZTB3K"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-SG952Y",
+      "items": [
+        "sha256:c3240b3d07c62b39d3239e3a8528e8f413d128bc85e97444afa37c9ce04fadc5"
+      ],
+      "reason": "Replaced static MITNC-1.0 badge and licence sentence in README.md with the dynamic GitHub license badge and '[MIT](LICENSE)' per FV3-D08, and updated both sidecar rationales.",
+      "revision": 2,
+      "subject": "INV-G7N07G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SMW3EQ",
+      "items": [
+        "sha256:27ebe720aea6af77ac23704e601d68109c91753e318d5809dd09b44ba6d48045",
+        "sha256:a7b47bb1d365af319ba2b740434a44f37180255eb3126e74cc44d72fbdd93c57"
+      ],
+      "reason": "Updated onboarding/mcp/tests/test_fv3_r06_formal_e2e_offline.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "cdbc1f4bd5f161320b3b3a91977d929ed154364c",
+          "path": "mcp/tests/test_fv3_r06_formal_e2e_offline.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_fv3_r06_formal_e2e_offline.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
+            "content": "sha256:a8c8cc859fe4ceb67017034551479a964c93211ad6077a748152f000b8acb879",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:d693a08715312cf66e5c09b0d646930b2cae7e1b0a929badb57b52708b0b460e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        },
+        {
+          "after": {
+            "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
+            "content": "sha256:99eb23857d22750cd2b4e8be5684acfb582e6c8dad6bd73ed4bc196a5ebe4680",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+            "content": "sha256:47ec7909cd8be8dd43685fe25bf86b9f6e2343e25e645de46f2f4ae9905cffff",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-T055WV",
+      "items": [
+        "sha256:d0c084a9c7f7651638f6d41c80c78262e81020a6cb709ba1241f433473eb3953"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+            "content": "sha256:4d310ec15334ced3b812557684128353ff58a524ce69cf483c2cc9e7fe405ad6",
+            "locator": {
+              "end": 36,
+              "kind": "line_range",
+              "start": 23
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:84d0e88860ed7df4ce699749fee31e2f7f2524b418a500da8a38888b0608f1c9",
+            "locator": {
+              "end": 36,
+              "kind": "line_range",
+              "start": 23
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-165F81"
+        },
+        {
+          "after": {
+            "blob": "45fd2ab5a5cd20012f2e7842224b3bc2cd31e62b",
+            "content": "sha256:749058f8f1ad6a866b4d33d9a83fdf83fb3c6d77d13e228e5fd1be1fb596eb08",
+            "locator": {
+              "end": 24,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "before": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:16edb6e6178580136b51a541412b1b95bbefed7fa2d0aa9bb88e618ba0de8c1b",
+            "locator": {
+              "end": 24,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "id": "RLZ-QDM8GH"
+        },
+        {
+          "after": {
+            "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
+            "content": "sha256:5f8780b6267c7ed34ca8482023a07f573dd2860267383b799992460ea40387bb",
+            "locator": {
+              "end": 32,
+              "kind": "line_range",
+              "start": 19
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:f5bfb4af4d11290afde78d0039dc0618660556d9b35cf08de9e9a0aa74a022ae",
+            "locator": {
+              "end": 32,
+              "kind": "line_range",
+              "start": 19
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-SHXSR1"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-T490FE",
+      "items": [
+        "sha256:69d1d25bbfa035c2e38375420705123b1686502ab6d3f0f76ec4f9d003d3b3d4"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 3,
+      "subject": "INV-CV3MW4"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-T8YSR2",
+      "items": [],
+      "reason": "Confirmed docs/reference/skills.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 14,
+      "subject": "DPD-ZQB4YZ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "03437f2e1f3598b5543c7b86a7efcce0dba4da3a",
+            "content": "sha256:5bbe9f865bf48132a0e15c1ccc8a1725875806691a18807be9f0d98f5631005b",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "mcp/tests/test_suite_budget.py"
+          },
+          "before": {
+            "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
+            "content": "sha256:8bba34ad515227109c3bc799e888d6bcba667c11ac74a24121a56eec97d41569",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "mcp/tests/test_suite_budget.py"
+          },
+          "id": "RLZ-40PJ49"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-V3ZE0T",
+      "items": [
+        "sha256:7c6b8b6f6c980b7fb73f8e15ff285b65cbd207c37be92e47ec4f6211a6b1314e"
+      ],
+      "reason": "Updated suite-budget screen STUB_UNIT from 10500 to 11000 matching the declared 11000/2000 pair per FV3-D08.",
+      "revision": 6,
+      "subject": "INV-F0WP8H"
+    },
+    {
+      "deferralIds": [
+        "DFR-1KW3EG"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-VCFYFD",
+      "items": [
+        "sha256:d7cc961a519b3a526e9530ed0342d5e3fa6772f7fb2552f15865167a2f20389b"
+      ],
+      "reason": "Confirmed docs/architecture.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 45,
+      "subject": "DPD-86HJGF"
+    },
+    {
+      "deferralIds": [
+        "DFR-6NFZGA",
+        "DFR-Z5S1FD"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-VMNNGP",
+      "items": [
+        "sha256:c938fdbebaa4e78e662319d85c5645e0a6a131ff107d5c9474dc08dc98a81b48"
+      ],
+      "reason": "Confirmed docs/tool-details.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 41,
+      "subject": "DPD-10YCT2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
+            "content": "sha256:1b15196f95d135c5ab1fed28f3a4416668c2a219d9fb2f982ee5a9b54162ed67",
+            "locator": {
+              "end": 27,
+              "kind": "line_range",
+              "start": 27
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "content": "sha256:150701e95748efe3a46e906dd02dcea6cadbc48a6b65046d24e1f85b0212525a",
+            "locator": {
+              "end": 27,
+              "kind": "line_range",
+              "start": 27
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-2JHTJ3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-VR98W3",
+      "items": [
+        "sha256:939527be0696253b949fc765e75f79557fdbb92ee6862c3c252a1647069700ae"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 5,
+      "subject": "INV-BCEZZM"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-VXDH5Z",
+      "items": [
+        "sha256:32a9c2ac78eaa962f380b4a1050dcce9d29ddb9511f4eb656bcd6a2fcc35cadb"
+      ],
+      "reason": "Reviewed onboarding/skills/l-01-agent-lifecycles/overview.md; card prose remains accurate for the 261222-FV3-L6 candidate change with no contract update required.",
+      "sources": [
+        {
+          "blob": "d661983b925546d00271b903ac6bcfbd47710489",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
+          "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+        },
+        {
+          "blob": "52bdc21d071c0902470af5927b69c3561e363eb8",
+          "path": "skills/l-01-agent-lifecycles/reference/knowledge/formal-verification.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W6CWDJ",
+      "items": [
+        "sha256:ec801a79b83ef0b3d9ac274599e288753a43470b0c8b9f722332067a908e782a"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/cli/pipeline/curate_execution.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+          "path": "mcp/src/agents_remember/cli/pipeline/curate_execution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/pipeline/curate_execution.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WMHKAM",
+      "items": [
+        "sha256:50024e012994de8c58905c53d3cf28b18c3af72af6fd5ea16b02edca96beec08"
+      ],
+      "reason": "Master-end CI allowlist addition for derived-index builder module memory/knowledge_index/formal.py in _ROW_WRITERS and matching docstring count.",
+      "subject": "hunk:sha256:50024e012994de8c58905c53d3cf28b18c3af72af6fd5ea16b02edca96beec08"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-X3TZCF",
+      "items": [
+        "sha256:79d7629d304a5ecb199c208fa9255cb213f34c58ef7810cd4de8620767164ee0"
+      ],
+      "reason": "Updated onboarding/mcp/tests/test_public_docs_check.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "7d5c94c35e60414dffc30080b2178555554f2f12",
+          "path": "mcp/tests/test_public_docs_check.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_public_docs_check.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "37115f766d02d24a205de346377ef5b28479ac64",
+            "content": "sha256:67d00b4bebc4535f3818ae306332dc97aec41aa85e75c7843dfc7f98f7e9a282",
+            "locator": {
+              "kind": "symbol",
+              "name": "run"
+            },
+            "path": "mcp/src/agents_remember/cli/curate.py"
+          },
+          "before": {
+            "blob": "92c79b2b5dfe4bbc5f3296eac79fb0e623ba2d61",
+            "content": "sha256:7ca4c72b95135b597c3f4143506b852366284799f617360ea3756af5451b5b60",
+            "locator": {
+              "kind": "symbol",
+              "name": "run"
+            },
+            "path": "mcp/src/agents_remember/cli/curate.py"
+          },
+          "id": "RLZ-BFTHPF"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-X8H17W",
+      "items": [
+        "sha256:742d8b27edbb74f04590f0042175e9cf87c731210ae8bb9d388692a184a2c6e0"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 6,
+      "subject": "INV-4C4TPB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dc8599457da90778bee02a9512d75b9965101170",
+            "content": "sha256:985c9cfaec5d67c80f0becfca0d98d51e7c3cd3698b029e0dec3b4470751d8f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "TreeFormalGraphView"
+            },
+            "path": "mcp/src/agents_remember/application/verification_impact/tree_view.py"
+          },
+          "before": {
+            "blob": "962cd9bedd53422721486722aecdc708d1ba63fd",
+            "content": "sha256:4bf97ce6bdcbca1c1e30040e00c67256396073fae204d187924f3112c319ab18",
+            "locator": {
+              "kind": "symbol",
+              "name": "TreeFormalGraphView"
+            },
+            "path": "mcp/src/agents_remember/application/verification_impact/tree_view.py"
+          },
+          "id": "RLZ-SMPDDN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-X9GJVA",
+      "items": [
+        "sha256:de0ac80f1a7bbe0d2c40828c59956e56dddcb2b17953ad7119cba626b4746646"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-R8DHTF"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-X9W5JF",
+      "items": [
+        "sha256:58b8cd067204ebdb7d6d9bc2590d2663d8457e31b7c40318097650e8f2f17832"
+      ],
+      "reason": "Reviewed onboarding/skills/l-01-agent-lifecycles/roles/reviewer.md.md; card prose remains accurate for the 261222-FV3-L6 candidate change with no contract update required.",
+      "sources": [
+        {
+          "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+          "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/reviewer.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+            "content": "sha256:569c4bb85e1836239b1edc7e73f04577edff2225640fae7cee3f926f040a7d8b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_l84_unique_detail_pointers.py"
+          },
+          "before": {
+            "blob": "2d5527f7ac5c497eff36b064cb1af18b1e0550c4",
+            "content": "sha256:88a3f5a69db1323596c64eb5edf45543606138e029b8bd0aa632df07075c868c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_l84_unique_detail_pointers.py"
+          },
+          "id": "RLZ-NRDHDM"
+        },
+        {
+          "after": {
+            "blob": "e0ef4d433643c84a5cfbad547cea557efb0b1836",
+            "content": "sha256:1eeade443afdffb3eca6399745829d69585c000d515ca8de0fce507ce4869f2a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
+          },
+          "before": {
+            "blob": "ac32698686ba85c96072e4a27cadbe2c55c4e1ae",
+            "content": "sha256:905b250c117b6031c210e4fe6e5a706555786614eb8feb2061579c15c74dc8b2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
+          },
+          "id": "RLZ-QKB9HT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-X9YYZM",
+      "items": [
+        "sha256:3f28107b8194ab4ae9b6052dfd2a7acbcb9c0f09dbd4ec86de3d8e6d23910c1c"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-NDGJ3M"
+    },
+    {
+      "deferralIds": [
+        "DFR-461813",
+        "DFR-6KCW9N"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-XFP3XQ",
+      "items": [
+        "sha256:eb8a1c3028765274d623a36b1d1d64bc3734a3e72d9fee7e8ce37002e9d2caee"
+      ],
+      "reason": "Confirmed mcp/src/agents_remember/package_data/runtime/docs/tool-details.md at 261222-FV3-L6 candidate tree (resolving fixed FV3 deferrals and re-deferring unchanged pre-base deferrals where applicable).",
+      "revision": 43,
+      "subject": "DPD-NGC2F6"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-XQXVQM",
+      "items": [
+        "sha256:7b460317f4a8dc7ea9b3c582e862176f2ad57d73896e37d4779ab50aeb73afd6"
+      ],
+      "reason": "docs/reference/knowledge-system.md still omits the agents-remember memory-briefs command after L6 formal-verification edits; weakness still stands.",
+      "revision": 7,
+      "subject": "WKN-97CD8S"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-YD4CSB",
+      "items": [
+        "sha256:126ef4c90a1e9e9afb2896a5a12c491d0909e7e2662736110e36af5a0b41e7d9"
+      ],
+      "reason": "Reviewed onboarding/mcp/src/agents_remember/application/overview.md; card prose remains accurate for the 261222-FV3-L6 candidate change with no contract update required.",
+      "sources": [
+        {
+          "blob": "e4752127518d4f8e1bdd6cdf7dbe1165d19efe19",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/config.py"
+        },
+        {
+          "blob": "5e501d3b84ab8df878807171160d809212916ed3",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/formal_preflight.py"
+        },
+        {
+          "blob": "9566d73265b45548ad46f6fa429496ccd3926718",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/formal.py"
+        },
+        {
+          "blob": "00cd0d14f8b5543679cf0b5dd77a4b5de6392dcb",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/formal_policy.py"
+        },
+        {
+          "blob": "dc8599457da90778bee02a9512d75b9965101170",
+          "path": "mcp/src/agents_remember/application/verification_impact/tree_view.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YSXRM6",
+      "items": [
+        "sha256:8d17cb51057bcd1288db1e86c434618035cc6c38de4a0b1c23c388d2a89ae860",
+        "sha256:d14251c1e01e44d542aab767807ccc5205a409aa68f0edc9c7ceeedb6a298f02"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/application/curation_pipeline/formal_preflight.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "5e501d3b84ab8df878807171160d809212916ed3",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/formal_preflight.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/formal_preflight.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Z2DZ03",
+      "items": [
+        "sha256:82ee64a64b2aa2696a480dbed2e6bb8b97093a1aa612d387a393cab1142eedca",
+        "sha256:fbfaff72c0ef2573caacb1bacd06a59aa80d64b3473a72b673c0a43fc4de6180"
+      ],
+      "reason": "Updated onboarding/mcp/tests/fv3_r06_e2e_support.py.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "3e0d1301f566b70bbde996e0e9947f8c6f204a53",
+          "path": "mcp/tests/fv3_r06_e2e_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/fv3_r06_e2e_support.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-Z6K37C",
+      "items": [
+        "sha256:2748a955c6cdb460761f54d211d0227c3c0edb4b07623858bf16d9064e2b7ae7"
+      ],
+      "reason": "Reviewed onboarding/mcp/src/agents_remember/application/knowledge_gate/formal_policy.py.md; card prose remains accurate for the 261222-FV3-L6 candidate change with no contract update required.",
+      "sources": [
+        {
+          "blob": "00cd0d14f8b5543679cf0b5dd77a4b5de6392dcb",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/formal_policy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/formal_policy.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZHCGBT",
+      "items": [
+        "sha256:5a6522e994a34683113a792798eed8e1566e471d0fc89a2c02bdddcf8b7438d6",
+        "sha256:8178e3fdaa52f63bbbdb48a0a90e87653886053179d6b0d02ea0cc89bcc4d055"
+      ],
+      "reason": "Updated onboarding/skills/l-01-agent-lifecycles/reference/knowledge/formal-verification.md.md prose and/or re-authored evidence references to match 261222-FV3-L6 candidate code, v3.8.0/MIT metadata, 11000/2000 budgets, and formal verification contracts.",
+      "sources": [
+        {
+          "blob": "52bdc21d071c0902470af5927b69c3561e363eb8",
+          "path": "skills/l-01-agent-lifecycles/reference/knowledge/formal-verification.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/reference/knowledge/formal-verification.md"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2KVT5S",
+          "revision": 1
+        },
+        {
+          "id": "INV-2PVK9H",
+          "revision": 1
+        },
+        {
+          "id": "INV-41J2Q6",
+          "revision": 1
+        },
+        {
+          "id": "INV-6ZZXV3",
+          "revision": 2
+        },
+        {
+          "id": "INV-795NRN",
+          "revision": 2
+        },
+        {
+          "id": "INV-ESZKHN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JDZG62",
+          "revision": 1
+        },
+        {
+          "id": "INV-KM9V3K",
+          "revision": 1
+        },
+        {
+          "id": "INV-SDEXYK",
+          "revision": 1
+        },
+        {
+          "id": "INV-VEGPXX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XN49FH",
+          "revision": 1
+        },
+        {
+          "id": "INV-YEQENJ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-ZPDP2G",
+      "items": [
+        "sha256:ed0d776840c4b8f2629d92eb69ca318cc1f3354b465b09e8f8562ce94040d0e3"
+      ],
+      "reason": "Examined all family members at their candidate revisions; FV3-R06@v1 changes preserve the joint guarantee and routes.",
+      "revision": 2,
+      "subject": "FAM-FD58VB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
+            "content": "sha256:63097a972fd6092993792381847592cbec376fb4092c8a9c2c1e5fd6ad0039c1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "before": {
+            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "content": "sha256:c6942970364040dcedba7f6b46d6d0ad69244cf2c17826cabddc39c2d745456a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "id": "RLZ-QF8NBD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZRFDFE",
+      "items": [
+        "sha256:3b5dfd9e7ba8a5fa1dd9f31cdd42d738e78d67186daeedf4c926d8d15829bccc"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 3,
+      "subject": "INV-W6HBYY"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
+            "content": "sha256:a8c8cc859fe4ceb67017034551479a964c93211ad6077a748152f000b8acb879",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+            "content": "sha256:d693a08715312cf66e5c09b0d646930b2cae7e1b0a929badb57b52708b0b460e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-KGQVY0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZZ6T32",
+      "items": [
+        "sha256:d665ebc65d37ce1525ac1fed5e157eefde72dd92e139c7d50c9d80bc1becf7aa"
+      ],
+      "reason": "Re-anchored touched entry after FV3-R06@v1 role guidance, formal preflight, E2E catalog, v3.8.0/MIT, or docs edits; invariant meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-EKZD14"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:2b7db09b889fc40dcb127865cf96ddfac3529d897c607f368f043940d8aa24ed",
+      "record": "DEC-CXX2HY",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:83d7f616c36d5931768e66b036031fe2f75cc197134d27687f023242b37a78a4",
+      "record": "DPD-06057Y",
+      "revision": 27,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:243562143ab7192a37b6f48a491fa5246460fa2e9ea1574686918744aab3f2e8",
+      "record": "DPD-10YCT2",
+      "revision": 41,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:b746aa636105415b7e6a314a56fa47f6af47d68895b41e61f317f77d99a0954a",
+      "record": "DPD-3P9XTZ",
+      "revision": 14,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:0f600cc2c4249fcd2316dfda4166dee3ce39834f8b12e2f1bab8e8c26bfb6655",
+      "record": "DPD-71WYH4",
+      "revision": 46,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:9e0071dd1bbaa81c45134a3c3c25f1dfd467b595665f7810442e96c21520ec46",
+      "record": "DPD-78737N",
+      "revision": 78,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:22cc57d92c4810d0c3eb83c2938442628dfcdb3530c3a626dbf55afb83f75a28",
+      "record": "DPD-86HJGF",
+      "revision": 45,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:1ddc52ae1eb5fad2e34c4ea22f578b3dd695901e5b82b40c6967ed3d2b47da50",
+      "record": "DPD-A3XZ3Q",
+      "revision": 22,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:fac6dbaebae7acf3d6cf3058e59744c6766fa5ebd61a4d334e8cb062f3605743",
+      "record": "DPD-B540GW",
+      "revision": 38,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:36da2c0662a72f9ab521de7f06e94ad1397fc088034cc55286ae1610d31a1629",
+      "record": "DPD-CZBR1Q",
+      "revision": 40,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:b08b8bc4eaa8d3ad2b4f6e1bd935c08463b0883014d405d69ef261d5f0214592",
+      "record": "DPD-EG5TYT",
+      "revision": 54,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:ebf0c929a0daaec3c0abdf9bd7f4782fc4056af0c3d35cf13ac8f4bdd2da7742",
+      "record": "DPD-FR0VZP",
+      "revision": 36,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:10c04ebe03fb5c8543b8b272d580942a998228cd223df9fba86ef43e2c84a4ed",
+      "record": "DPD-NGC2F6",
+      "revision": 43,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:f619044ae8118edbcef17754f9bd03edd29ae69cfc1dc602fbd5b4a84a61eafb",
+      "record": "DPD-PMZ21Z",
+      "revision": 44,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:5e5b5761a802d8816ccea707ed1369bd612e15b14251d5d0bb56cd0f2f4cef28",
+      "record": "DPD-Q4APMS",
+      "revision": 56,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:47ccfd0902efb67dcfb42e423318a4d9c265db6494a134c029ae92b5d5915bc8",
+      "record": "DPD-TXRND9",
+      "revision": 41,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:96d8a09e5b818fe54ca7a6ac6d7ba16168656399994210b7fc1bfacefd086bdd",
+      "record": "DPD-X6G7K3",
+      "revision": 59,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:779394e3b89e662f57599fb57d94462f9b0796d0b7f88c7ff322d31105f8865d",
+      "record": "DPD-ZMQ523",
+      "revision": 69,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:230b2365895a493fb6893b1c17af77459a854b2cf7666b49f3278281a0640cde",
+      "record": "DPD-ZQB4YZ",
+      "revision": 14,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:dacff5d539dbfc01c8c3ac7007cf50dd7f0185d01c067c156c8968e330eaf41b",
+      "record": "DPD-ZT8YY7",
+      "revision": 80,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:fed33310fea31fd6bccfcaf528067b06a6c92539ef03b988610b553da69bb280",
+      "record": "FAM-FDRS6G",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:467e6825a0c5d79ebb958df5b5581460f77c1e3a2b1fc5017ababdad03587b9e",
+      "record": "FAM-JG1WRE",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:1d8b839e5f6c704d93ba0d8e81d80cedc0111b88d024f4d868cd60e5904ab6ed",
+      "record": "FAM-QH2SJV",
+      "revision": 6,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:56faddf5e05a3386531002022d7cb7a9b4b12b969295b07c5a2c15480c41d194",
+      "record": "INV-3NAQA6",
+      "revision": 6,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:5011553dc724aa0f3211f51b16bd06f3406a32607f2554dd4d5a672effb9eedc",
+      "record": "INV-6NAJFZ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:d74ecbf79d5f96bf1b39fad48bd9cc85a6763f91b9ec7accb2b0234921eb4d6e",
+      "record": "INV-8PSVZY",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:0925cef88ed7ca887f44838e86632ef54c8175d0267c903bb4569387572d2266",
+      "record": "INV-AV1JR1",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:f087e90cad63d5bfef24a15b2b987feed053b56f2204ace3d7095a30f7045af8",
+      "record": "INV-DNVBHD",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:82687dfe2204e8013ed667f6246066b2c0f2e5f5ae72825466f8dbba8991e048",
+      "record": "INV-F0WP8H",
+      "revision": 6,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:740e76e8691165cddba230c55329fa5f1a11e468615d218cef56304a7cb069e8",
+      "record": "INV-G7N07G",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:5c8fa0f573f0f64199b143cb765d61345807ce5b0750cd03bcd356f680b6727b",
+      "record": "INV-Q2VTFP",
+      "revision": 6,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:81ddaf823c756d0558f8f967c6c18056a05c93c50ecddc76d7d20e498e8d80df",
+      "record": "INV-R9WCRC",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:05e62b560c8c17c2270eb538af45e0d0055d3cb84a4340f868c670e87a94deec",
+      "record": "INV-RBJQVS",
+      "revision": 6,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:0a793337cc7495e20abb0ad1166f166ab87e6b7fecade24cf8795be713e6446e",
+      "record": "INV-Z3DDAX",
+      "revision": 6,
+      "writer": {
+        "at": "2026-12-28T11:39:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8006-261222000001",
+        "task": "261222-FV3"
+      }
+    }
+  ]
+}

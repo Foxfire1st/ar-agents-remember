@@ -1,50 +1,24 @@
 {
   "confirmed": {
-    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
-    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "Verified docs/reference/mcp-tools.md lines 635-652 accurately document blocking memory directives and code producerChecksConfirmed on record_review at Code R4 PASS tree baa3a60a19cf4b6f1d5aeef615f635d71f0da023 while pre-existing L49-62 curator_coherence _DECLARED_FIELDS omission stays re-deferred outside BUG-R107@v1 scope.",
-    "task": "261112-BUG-L107",
+    "statement": "Confirmed docs/reference/mcp-tools.md formal verification payload and task_doc updates, resolved DFR-5CVC63 and DFR-CJB67F, and re-deferred unchanged pre-base DFR-B8A782.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
-        "file": "docs/reference/mcp-tools.md",
-        "note": "Document bounded formalEvidence, formalAssumptions, formalIncomplete, and ASM-/PPK-/FCL- IDs on knowledge_read (record, records, impact, search)."
-      },
-      "createdAt": "2026-12-23T00:52:15.964861Z",
-      "createdByLeaf": "261222-FV3-L5",
-      "fileBlob": "fc7aa559150d780372b92e878612a2e6f43e225a",
-      "id": "DFR-5CVC63",
-      "owner": "261222-FV3",
-      "passage": "docs/reference/mcp-tools.md knowledge_read section (record, records, impact, search payloads and advertised IDs)",
-      "reason": "FV3-R05@v1 added bounded formalEvidence, formalAssumptions, formalIncomplete, and ASM-/PPK-/FCL- IDs to knowledge_read across record, records, impact, and search; docs/reference/mcp-tools.md was outside L5 code edits and already carries open deferrals DFR-B8A782 and DFR-CJB67F."
-    },
-    {
-      "condition": {
         "file": "docs/reference/mcp-tools.md"
       },
-      "createdAt": "2026-12-20T03:44:41.522112Z",
-      "createdByLeaf": "261112-BUG-L107",
-      "fileBlob": "fc7aa559150d780372b92e878612a2e6f43e225a",
-      "id": "DFR-B8A782",
+      "createdAt": "2026-12-28T10:39:20.018383Z",
+      "createdByLeaf": "261222-FV3-L6",
+      "fileBlob": "eebf1374fe27bcc534d96565035b2946000a9f16",
+      "id": "DFR-X1NTDP",
       "owner": "261112-BUG",
-      "passage": "docs/reference/mcp-tools.md ## Tool answers _DECLARED_FIELDS table (lines 49-62): omits the new curator_coherence (ok=true and ok=false) declared short-form field rows added in 261112-BUG-L86.",
-      "reason": "261112-BUG-L107 edited docs/reference/mcp-tools.md only at lines 638-650 (record_review directives and producerChecksConfirmed) and left the deferred ## Tool answers _DECLARED_FIELDS curator_coherence rows passage (lines 49-62) untouched, so DFR-BE6RPP is re-deferred onto the L107 candidate blob with owner and condition unchanged."
-    },
-    {
-      "condition": {
-        "file": "docs/reference/mcp-tools.md",
-        "note": "Document optional formalGate on memory_quality_check, formalStatus/formalClaims on knowledge_read, and formalImpact/formalImpactSummary on curation_bundle."
-      },
-      "createdAt": "2026-12-22T22:09:29.670704Z",
-      "createdByLeaf": "261222-FV3-L4",
-      "fileBlob": "fc7aa559150d780372b92e878612a2e6f43e225a",
-      "id": "DFR-CJB67F",
-      "owner": "261222-FV3",
-      "passage": "docs/reference/mcp-tools.md lines 134, 214, and 295-315 (memory_quality_check, knowledge_read, and curation_bundle payloads)",
-      "reason": "FV3-R04@v1 added optional formalGate on memory_quality_check, live formalStatus/formalClaims on knowledge_read, and optional formalImpact/formalImpactSummary on curation_bundle; docs/reference/mcp-tools.md was outside L4 code edits and already carries open deferral DFR-B8A782."
+      "passage": "docs/reference/mcp-tools.md ## Tool answers _DECLARED_FIELDS table (lines 49-62): omits the curator_coherence (ok=true and ok=false) declared short-form field rows.",
+      "reason": "261222-FV3-L6 documented formalGate on memory_quality_check (line 134), ASM-/PPK-/FCL- and formalEvidence fields on knowledge_read (lines 234-264), formalImpact on curation_bundle (lines 324-325), and proofRequiredTargets/assumptions/formalReplay on task_doc (lines 612, 647-652), resolving DFR-5CVC63 and DFR-CJB67F while leaving pre-base lines 49-62 untouched; re-deferred onto the L6 candidate blob with owner 261112-BUG unchanged."
     }
   ],
   "document": "docs/reference/mcp-tools.md",
@@ -57,7 +31,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 58,
+  "revision": 59,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -73,7 +47,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "ba7c38064edca4cdc5377d3210ff8a13f7f2f6ab",
+      "blob": "f841618a118960712310412826a2e098cef1199a",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_quality/knowledge_inputs.py"
     },
@@ -98,7 +72,7 @@
       "path": "mcp/src/agents_remember/mcp/registration/closeout.py"
     },
     {
-      "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+      "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/registration/core.py"
     },
@@ -118,7 +92,7 @@
       "path": "mcp/src/agents_remember/mcp/registration/explainer_tools.py"
     },
     {
-      "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+      "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
     },
@@ -148,17 +122,17 @@
       "path": "mcp/src/agents_remember/mcp/registration/skills_extension.py"
     },
     {
-      "blob": "d997b8f482f967abc703f99e87ad4010f09de97e",
+      "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
     },
     {
-      "blob": "a2b94ccdd08e85cee093e6bade7f8bb6cb0af283",
+      "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
     },
     {
-      "blob": "17cdf340ee66cdd49834beb352cc6d9c3098bf2b",
+      "blob": "d83a546a51bc4496a2da4c3eaeef7c398a85b3d3",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/tools/tool_answer.py"
     },
@@ -178,17 +152,17 @@
       "path": "mcp/src/agents_remember/application/role_launch_context.py"
     },
     {
-      "blob": "2bb08fb3a6d9de71145427b5f4c5b47dee26d024",
+      "blob": "f648f8c8ea6fb13129817055696a357bcc76d348",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
     {
-      "blob": "6aaa147ea08607aa5c4e318194a18e1d4370a397",
+      "blob": "2d99bb2eb03e0411fcfe7f0006c11289f2b454f9",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_liveness.py"
     },
     {
-      "blob": "36bd4068726be3d2d2eb5b37d13f57519971251b",
+      "blob": "c3bbf2a860bb159c82693a9bf5c9ac001bb5a1f9",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
@@ -223,12 +197,12 @@
       "path": "mcp/src/agents_remember/application/task_docs/task_doc_field_homes.py"
     },
     {
-      "blob": "7c62909013c56ce981b2cf9789c6a66f9c0fe112",
+      "blob": "4848edabebbce3798d114ddda17fc43a47d7b5b4",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/review_history.py"
     },
     {
-      "blob": "2d6a03291a0180acbf5af12f07a9f509d0238911",
+      "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
       "kind": "file",
       "path": "mcp/src/agents_remember/tasks/document.py"
     },
@@ -283,7 +257,7 @@
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/family_routes.py"
     },
     {
-      "blob": "eac9ef0d0988a52fda8b7f93d15c0c36e9357e8a",
+      "blob": "d0d04b41ef82547c5ddfa04e12d12b96f711f369",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_write_route.py"
     },
@@ -328,7 +302,7 @@
       "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
     },
     {
-      "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+      "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
     },
@@ -348,7 +322,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
     },
     {
-      "blob": "248836913592993fa0ded83aa53a6002022ae5cf",
+      "blob": "b84cb2ce4ec3e342556496f30edcefd206a3e4f3",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_reader/truth.py"
     },
@@ -376,7 +350,7 @@
     },
     {
       "anchor": {
-        "blob": "4dfee5759c941babada0802c43e18614e706f32a",
+        "blob": "d89f7c40279098254a3b1e121b1bb3c0b9ce71f2",
         "content": "sha256:3ebb97025105171a88b5a176c9a9d9e5317c5116b3bc90648c6a27d044a3dbe7",
         "locator": {
           "kind": "symbol",
@@ -388,7 +362,7 @@
     },
     {
       "anchor": {
-        "blob": "17cdf340ee66cdd49834beb352cc6d9c3098bf2b",
+        "blob": "d83a546a51bc4496a2da4c3eaeef7c398a85b3d3",
         "content": "sha256:42d4b3573baea1dc0a2279318b8c4a4b31d5244eb568245ce5c2596ce998443c",
         "locator": {
           "kind": "symbol",
@@ -499,7 +473,7 @@
     },
     {
       "anchor": {
-        "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+        "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
         "content": "sha256:e9e46e1ad1ed522673d5e25515fc933eecbe5231de4a3b3f5ac51f105fbb1b12",
         "locator": {
           "kind": "symbol",
@@ -511,7 +485,7 @@
     },
     {
       "anchor": {
-        "blob": "934e420cf9eba72a6014ff894122634d12aa4d3a",
+        "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -595,22 +569,22 @@
       "kind": "anchor"
     },
     {
-      "blob": "72604c756200474cfd8736b0ca9bc9fd0c848971",
+      "blob": "80faaf67bbfec0bc03821e2366c5c394585050cb",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
     },
     {
-      "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+      "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
     },
     {
-      "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+      "blob": "032378ff7af90ce26d55360d13d5334e1cf6dea1",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
     },
     {
-      "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+      "blob": "c078e1e17d0524aa889e28d07afc5a3cba78c9e5",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
     },
@@ -625,7 +599,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_writer/stands_on_patch.py"
     },
     {
-      "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+      "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/record_keep.py"
     },
@@ -651,14 +625,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-23T01:52:13+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L5",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8005-261222000001",
+    "seat": "26122201-f300-4300-8006-261222000001",
     "task": "261222-FV3"
   }
 }

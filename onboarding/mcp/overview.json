@@ -1506,7 +1506,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "blob": "45fd2ab5a5cd20012f2e7842224b3bc2cd31e62b",
             "content": "sha256:55c76c03bdc1ff9098f4b66cb4e40a26fb6b3a5fbce0e7c3a4484794dd2b062c",
             "locator": {
               "end": 10,
@@ -1520,16 +1520,16 @@
       ]
     },
     "287": {
-      "note": "The root configuration declares the current selected-case ceilings of 10500 unit and 2000 integration; deliberate raises update the declaration and its independent screens together.",
+      "note": "The root configuration declares the current selected-case ceilings of 11000 unit and 2000 integration; deliberate raises update the declaration and its independent screens together.",
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:371ec0ef9a6a2f583c75e555e888036d181197ea1642abfe4e787952577b8d93",
             "locator": {
-              "end": 378,
+              "end": 395,
               "kind": "line_range",
-              "start": 377
+              "start": 394
             },
             "path": "pyproject.toml"
           },
@@ -2091,14 +2091,14 @@
       ]
     },
     "329": {
-      "note": "The current declared pair is 10500 unit and 2000 integration selected cases. Earlier unit-only raises kept their integration ceiling unchanged at that time.",
+      "note": "The current declared pair is 11000 unit and 2000 integration selected cases. Earlier unit-only raises kept their integration ceiling unchanged at that time.",
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-            "content": "sha256:0bd0f3d6a71fdd8b4ce74486bd0c22733bef639726d70570a07d6ccb9ed041b0",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:a9bc6b2d7bd68110825955bb0ca9831e980ad741bc61a42617ae49b916268bf2",
             "locator": {
-              "end": 378,
+              "end": 395,
               "kind": "line_range",
               "start": 363
             },
@@ -2723,7 +2723,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
             "content": "sha256:3b05264c61e0963c6435de4b2d097372feb06bfc2632913c714f3d21f726fdb9",
             "locator": {
               "end": 29,
@@ -4232,8 +4232,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c8ef234ec6663b0dccc9c3b1c658772aa6c7cc3c",
-            "content": "sha256:3282d86929a5171d0772763d4967628f64b5e54922fe117b0b80ba55a52ae7f2",
+            "blob": "5e0a66d0de3f7c373d865f6233a5113004dc772c",
+            "content": "sha256:28bc39b3a0a69222557b445a2507bb3aa56d4ee502aab9ea436d1a6d879e2037",
             "locator": {
               "kind": "file"
             },
@@ -4998,8 +4998,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92c79b2b5dfe4bbc5f3296eac79fb0e623ba2d61",
-            "content": "sha256:ec696533561a35b5a771f0180ac428b9faf860d3b6908c1d9b5ffca48ed5c48e",
+            "blob": "37115f766d02d24a205de346377ef5b28479ac64",
+            "content": "sha256:9bf97db4e46706f642995ff593f4f0922352aec09785d2c53b6120d25e374f3c",
             "locator": {
               "kind": "file"
             },

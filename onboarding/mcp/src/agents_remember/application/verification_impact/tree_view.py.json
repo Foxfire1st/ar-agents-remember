@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "962cd9bedd53422721486722aecdc708d1ba63fd",
-        "content": "sha256:4bf97ce6bdcbca1c1e30040e00c67256396073fae204d187924f3112c319ab18",
+        "blob": "dc8599457da90778bee02a9512d75b9965101170",
+        "content": "sha256:2fab950d186165a87d4611bd12dfd2a85e6cf4f7add5a8bdd759ae583c7690d0",
+        "locator": {
+          "kind": "symbol",
+          "name": "TreeFormalGraphView.all_packages"
+        }
+      },
+      "id": "RLZ-EFRA8G",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Exposes all active and retired proof packages from a memory tree so preflight detects standalone added, removed, or stale PPK-* records even without claims.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "dc8599457da90778bee02a9512d75b9965101170",
+        "content": "sha256:985c9cfaec5d67c80f0becfca0d98d51e7c3cd3698b029e0dec3b4470751d8f0",
         "locator": {
           "kind": "symbol",
           "name": "TreeFormalGraphView"
@@ -26,8 +44,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "962cd9bedd53422721486722aecdc708d1ba63fd",
-            "content": "sha256:4bf97ce6bdcbca1c1e30040e00c67256396073fae204d187924f3112c319ab18",
+            "blob": "dc8599457da90778bee02a9512d75b9965101170",
+            "content": "sha256:985c9cfaec5d67c80f0becfca0d98d51e7c3cd3698b029e0dec3b4470751d8f0",
             "locator": {
               "kind": "symbol",
               "name": "TreeFormalGraphView"
@@ -37,12 +55,22 @@
         },
         {
           "anchor": {
-            "blob": "962cd9bedd53422721486722aecdc708d1ba63fd",
+            "blob": "dc8599457da90778bee02a9512d75b9965101170",
             "content": "sha256:31bfd0dd491bd27fb11d5608cb90c32a1d5b5e874b6b6fabb5c59eca172f143f",
             "locator": {
               "end": 123,
               "kind": "line_range",
               "start": 48
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dc8599457da90778bee02a9512d75b9965101170",
+            "content": "sha256:218f9b5549938cca0b14de7d491028143de89e62ea6c449058ee5c622a0c1ad5",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -54,7 +82,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "962cd9bedd53422721486722aecdc708d1ba63fd",
+            "blob": "dc8599457da90778bee02a9512d75b9965101170",
             "content": "sha256:930beca2ae2022190b48257dd33a940d2b2b28db44d4ecdee9e0228391d5a5c3",
             "locator": {
               "end": 182,
@@ -71,12 +99,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "962cd9bedd53422721486722aecdc708d1ba63fd",
+            "blob": "dc8599457da90778bee02a9512d75b9965101170",
             "content": "sha256:e5738deab07923fbcf0ef1818d05ddf46de4e6c2732081318f4c87d22ee347ac",
             "locator": {
-              "end": 246,
+              "end": 249,
               "kind": "line_range",
-              "start": 241
+              "start": 244
             }
           },
           "kind": "code"

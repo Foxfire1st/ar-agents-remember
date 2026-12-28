@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "75d08b452ae939df96709f629468b0ec9684f5a1",
-    "commit": "b9cd4b5f795b15fe67b5e2e9b1f875a3301ab44b",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "Audited ROADMAP.md (lines 1-156) at candidate tree 75d08b452ae9 over mcp-v3.2.0: lines 137-138 accurately state that a tool searches records by words (resolving DFR-CHCWF5), lines 141-144 add a non-promissory local curation model direction, and all remaining claims hold against all four stands_on targets.",
-    "task": "261130-FEA-L3",
+    "statement": "Verified ROADMAP.md remains accurate after docs/concepts.md formal record-kind additions; sidecar proves entries remain tests alongside formal PPK-/FCL- proof records.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
   "document": "ROADMAP.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 13,
+  "revision": 14,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "dashboard/src/panels/review/tree/ReviewTree.tsx"
     },
     {
-      "blob": "47e6c9d6a41cc0a7245aabc15e52d504562d95ae",
+      "blob": "f7f08dfb66182d8afa8544ae6c85f09c349e68f5",
       "kind": "file",
       "path": "docs/concepts.md"
     },
@@ -42,14 +42,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T21:42:24+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L3",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "00782282-4381-42ae-9f3e-3e9b87b342a5",
-    "task": "261130-FEA"
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
   }
 }

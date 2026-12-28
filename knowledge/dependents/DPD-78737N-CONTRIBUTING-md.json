@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "cb39782da5dff42ee6617966f471b30b33bb021d",
-    "commit": "080d9c917966bdcbdb957593221119c61bd9ae99",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "Confirmed CONTRIBUTING.md against candidate tree cb39782da5dff42ee6617966f471b30b33bb021d: registering test_fv3_r05_shared_evidence_reader_and_review.py in mcp/tests/test-evidence-lanes.toml leaves all documented lane, test, hook, and contribution rules accurate.",
-    "task": "261222-FV3-L5",
+    "statement": "Confirmed CONTRIBUTING.md updated unit_case_budget = 11000 and integration_case_budget = 2000 (line 251) matching pyproject.toml:394-395 and updated test/profile/package links.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 77,
+  "revision": 78,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+      "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
       "kind": "file",
       "path": "pyproject.toml"
     },
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+      "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+      "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -116,7 +116,7 @@
       "path": "scripts/test-under-load.sh"
     },
     {
-      "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+      "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
       "kind": "file",
       "path": "dashboard/package.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-23T01:52:13+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L5",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8005-261222000001",
+    "seat": "26122201-f300-4300-8006-261222000001",
     "task": "261222-FV3"
   }
 }

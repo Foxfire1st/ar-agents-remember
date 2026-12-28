@@ -28,4 +28,5 @@ Uses deterministic executable stubs and temporary directories to test:
 - Verifies read-only tamper detection across receipt, resolutionId, smoke flags, bend, base.bend, bendtt.lean, effs, and local kernel binary. [2]
 - Verifies strict LF splitting, digest stability across proof-body edits, and refusal of opaque/duplicate/malformed/empty headers. [3]
 - Verifies 2-subprocess fail-closed rejection of TODO/safe_emit warnings, opaque stubs, and missing ALL PROOFS CHECK. [4]
+
 - Verifies targeted negative-control acceptance vs refusal of I/O, missing-binary, TODO, out-of-scope, usage, and timeout exits. [5]

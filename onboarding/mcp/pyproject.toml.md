@@ -10,7 +10,7 @@
 metadata, package version, license and project links, runtime dependency boundary, optional development
 dependencies, console scripts, and setuptools package discovery root.
 
-The project declares the PEP 639 licence expression `LicenseRef-MITNC-1.0` with
+The project declares the PEP 639 licence expression `MIT` with
 `license-files = ["LICENSE"]`. The pattern is relative to `mcp/`, so the wheel and the sdist carry
 `mcp/LICENSE`, the byte-identical package copy of the root `LICENSE`. The project also declares
 Homepage, Documentation, Repository and Issues links through `[project.urls]`.
@@ -202,10 +202,10 @@ later reader does not have to reconstruct it from a report.
 - Package data declares the general package-data tree and the canvas Markdown and JavaScript resources. Tests pin the general and Markdown patterns and check the generated capability copy against the source. [18]
 
 
-- The editable locked distribution records version 3.7.0. [19]
-- The package metadata declares version 3.7.0. [20]
-- The runtime reads package metadata and uses version 3.7.0 in an uninstalled checkout. [21]
-- The package metadata declares `license = "LicenseRef-MITNC-1.0"` and `license-files = ["LICENSE"]`, and its classifiers name no licence. [24]
+- The editable locked distribution records version 3.8.0. [19]
+- The package metadata declares version 3.8.0. [20]
+- The runtime reads package metadata and uses version 3.8.0 in an uninstalled checkout. [21]
+- The package metadata declares `license = "MIT"` and `license-files = ["LICENSE"]`, and its classifiers name no licence. [24]
 - The clean-checkout public-docs case requires the root and package licence copies to be byte-identical and the package licence keys to hold, and refuses an OSI licence classifier. [25]
 
 - `httpx>=0.29,<0.30` is declared as a base runtime dependency in `[project.dependencies]` for the curated pipeline's single local-AI HTTP plugin, complying with the `0.x` minor-line range rule. [23]

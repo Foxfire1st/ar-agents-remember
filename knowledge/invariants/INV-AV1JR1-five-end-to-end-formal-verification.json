@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans the split fixture and scenario harness modules, is guarded by ten offline and real-Bend2 E2E tests, and forms the end-to-end verification leg of the FV3-R06 family."
+  },
+  "applicability": "Shared five-scenario formal verification acceptance harness exercised in both deterministic offline unit CI and real installed Bend2 v2.0.41 + Lean v4.34.0 bendtt integration runs.",
+  "conditions": [
+    "Both offline and real-toolchain suites invoke the identical five assert_* workflows parameterized by FormalRunnerHandle.",
+    "Workflow B runs after original workspace disposal with zero code changes via not-required-no-code-change; premise disputes reopen claims to stale while .bend still passes; Developer-authorized FormalException reports status exception (never verified) and reverts to stale on code drift; knowledge_read and Intent Reviewer emit identical GuaranteeFormalEvidence."
+  ],
+  "exclusions": [
+    "The real-toolchain integration suite skips cleanly with an explicit reason on non-linux-x64 hosts or when offline download fails while hard-failing on integrity, compilation, or smoke-check regressions."
+  ],
+  "id": "INV-AV1JR1",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest mcp/tests/test_fv3_r06_formal_e2e_offline.py (5/5 passed); pytest -m '' -n=0 -v -rs mcp/tests/test_fv3_r06_real_bend2_e2e.py (5/5 passed in 66.31s against real Bend2 v2.0.41 + Lean v4.34.0 bendtt)"
+      ],
+      "path": "261222-FV3-L6-curation-handoff.json"
+    },
+    "handoffEntry": "FV3-R06@v1 §2.3(1)",
+    "leaf": "261222-FV3-L6",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Five end-to-end formal verification scenarios (Workflow A in-development proof, Workflow B later proof after workspace disposal via not-required-no-code-change, premise-change reopening while .bend checks, blocking landing gate with Developer-authorized scoped FormalException status exception never verified, and identical GuaranteeFormalEvidence across knowledge_read and Intent Reviewer) pass under both deterministic offline unit CI and real installed Bend2 v2.0.41 + Lean v4.34.0 bendtt.",
+  "supersedes": [],
+  "title": "Five formal verification E2E scenarios pass offline and on real Bend2 + Lean",
+  "writer": {
+    "at": "2026-12-28T11:39:17+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L6",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
+  }
+}

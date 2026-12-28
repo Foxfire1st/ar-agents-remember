@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans application preflight, graph view, and five CLI pipeline entry points, is guarded by five focused preflight tests, prevents local-model guided curation from mutating formal proof trees, and completes the guided-pipeline safety leg of the FV3-R06 family."
+  },
+  "applicability": "All guided curation pipeline entry points: CLI agents-remember curate, direct starts, held-seat wakes, held-seat openings, detached _curate-execution, and memory BLOCK repair rounds.",
+  "conditions": [
+    "evaluate_formal_preflight runs read-only with zero SQLite and zero regexes before any memory mutation, backend creation, writer-lease acquisition, or worker spawn.",
+    "Refusal fires whenever TaskDocument.proofRequiredTargets is non-empty, TreeFormalGraphView detects touched/added/removed/stale active FCL-*/PPK-* or unreadable formal state, or a memory BLOCK RepairDirective names a PPK-*/FCL-* target.",
+    "Seat receipts settle strictly through PipelineSeatStore.transition with StopReason.FORMAL_VERIFICATION_REQUIRED and drain Manager and Reviewer step-up notices through delivery_intents.py."
+  ],
+  "exclusions": [
+    "Leaves with clean, untouched verified formal records and unrelated code edits are not refused.",
+    "Non-formal memory BLOCK directives (such as INV-* targets) do not trigger formal refusal."
+  ],
+  "id": "INV-DNVBHD",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest mcp/tests/test_fv3_r06_guided_pipeline_preflight.py (5/5 passed) + test_curation_pipeline_rails.py + test_curator_pipeline_routing.py + test_curation_pipeline_review_repair.py + test_curator_pipeline_r100_integration.py (all passed)"
+      ],
+      "path": "261222-FV3-L6-curation-handoff.json"
+    },
+    "handoffEntry": "FV3-R06@v1 §2.2",
+    "leaf": "261222-FV3-L6",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The guided curation pipeline deterministically refuses read-only before any memory mutation and routes to a full-capability Curator seat via PipelineSeatStore and delivery_intents.py whenever proofRequiredTargets is non-empty, TreeFormalGraphView detects touched/added/removed/stale active FCL-*/PPK-* (or unreadable formal state), or a memory BLOCK repair carries a PPK-*/FCL-* RepairDirective.",
+  "supersedes": [],
+  "title": "Guided curation refuses formal leaves read-only and routes to full Curator",
+  "writer": {
+    "at": "2026-12-28T11:39:17+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L6",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
+  }
+}

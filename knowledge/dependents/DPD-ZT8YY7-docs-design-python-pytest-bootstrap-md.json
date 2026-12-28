@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "cb39782da5dff42ee6617966f471b30b33bb021d",
-    "commit": "080d9c917966bdcbdb957593221119c61bd9ae99",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "Confirmed docs/design/python-pytest-bootstrap.md against candidate tree cb39782da5dff42ee6617966f471b30b33bb021d: adding test_fv3_r05_shared_evidence_reader_and_review.py to unit-regression in mcp/tests/test-evidence-lanes.toml leaves test policy, budgets, and commands accurate.",
-    "task": "261222-FV3-L5",
+    "statement": "Confirmed docs/design/python-pytest-bootstrap.md updated unit_case_budget = 11000 and integration_case_budget = 2000 (line 19) and re-anchored test-evidence-lanes.toml:951-953.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 79,
+  "revision": 80,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+      "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
       "kind": "file",
       "path": "pyproject.toml"
     },
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+      "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,12 +103,12 @@
     },
     {
       "anchor": {
-        "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+        "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
         "content": "sha256:55f2cfb1a72b3eecc29ff6e1cd1956543e91b4292d6f2bad768137e6f26a4061",
         "locator": {
-          "end": 950,
+          "end": 953,
           "kind": "line_range",
-          "start": 948
+          "start": 951
         },
         "path": "mcp/tests/test-evidence-lanes.toml"
       },
@@ -116,7 +116,7 @@
     },
     {
       "anchor": {
-        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+        "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
         "content": "sha256:920f9c91a233b6fea2889eee929b0c3dcad1799a845c7874bd4a4cb04294cb0c",
         "locator": {
           "end": 109,
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-23T01:52:13+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L5",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8005-261222000001",
+    "seat": "26122201-f300-4300-8006-261222000001",
     "task": "261222-FV3"
   }
 }

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+        "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
         "content": "sha256:3f606a5b53ed762c017c9de24101741c18ffa31307374c105cb2fb50f903d77b",
         "locator": {
           "end": 115,
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+        "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
         "content": "sha256:008118c11012ad848e7e7939f0b59c1cfc5f6506296e15c5ccd9d151dff13c44",
         "locator": {
           "end": 63,
@@ -41,8 +41,8 @@
     },
     {
       "anchor": {
-        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-        "content": "sha256:0abde99403f3eac0f7d120d84c5fec90254d812b11f84ef7cfe5172375fa7c4e",
+        "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+        "content": "sha256:4577e19e608b5dc0e4816191a66add6b55bf5db6bcd12e6c08afdf8ea20ed73c",
         "locator": {
           "kind": "file"
         }
@@ -58,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+        "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
         "content": "sha256:9c98c2a1a32b5b7e8126acbe8e95104fc3d6a70961930e6721469aa23f06f6fc",
         "locator": {
           "end": 102,
@@ -77,7 +77,7 @@
     },
     {
       "anchor": {
-        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+        "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
         "content": "sha256:93d34e96490d4e9d8dde4d690e35d76d047ddf18232fa4ec484e3112a53547f1",
         "locator": {
           "end": 63,
@@ -96,12 +96,12 @@
     },
     {
       "anchor": {
-        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+        "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
         "content": "sha256:78ac6b541627510e77069ecad30b3e04b06d47ffee54cd49d93f4e602f6dc780",
         "locator": {
-          "end": 378,
+          "end": 395,
           "kind": "line_range",
-          "start": 378
+          "start": 395
         }
       },
       "id": "RLZ-WMQ90H",
@@ -115,12 +115,12 @@
     },
     {
       "anchor": {
-        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+        "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
         "content": "sha256:91e08aa19b66e6c5c64c425501446b15aa33a726752164dae11c31db1ff5904e",
         "locator": {
-          "end": 414,
+          "end": 431,
           "kind": "line_range",
-          "start": 409
+          "start": 426
         }
       },
       "id": "RLZ-XDDMZZ",
@@ -134,12 +134,12 @@
     },
     {
       "anchor": {
-        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-        "content": "sha256:7b7a4ab943cd2f619257337ef90a4d21458611132e4053079a038590171c7843",
+        "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+        "content": "sha256:b4c60be137befa0eb23bdc00dbe45cf8ccc7838c4de6e95a5f60d117b5cabc91",
         "locator": {
-          "end": 377,
+          "end": 394,
           "kind": "line_range",
-          "start": 377
+          "start": 394
         }
       },
       "id": "RLZ-YH43T3",
@@ -148,12 +148,12 @@
         "handoffEntry": "MIK-R146@v1 rule 1 — unit declaration",
         "leaf": "260928-MIK-L146"
       },
-      "rationale": "The root declares the current unit selected-case ceiling of 10500; the adjacent dated raise preserves the historical decision without replacing the declaration.",
+      "rationale": "The root declares the current unit selected-case ceiling of 11000; the adjacent dated raise preserves the historical decision without replacing the declaration.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+        "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
         "content": "sha256:168478cc5c8cf55e8a986fda39158b85568d38aab21c78de2db09f49aefb6611",
         "locator": {
           "end": 102,
@@ -177,7 +177,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:3f785072c8662339c2ce7645dfdaa60c854a628ac37c2c86b1e0efa4ab3e7162",
             "locator": {
               "end": 42,
@@ -194,7 +194,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:8676e641465a6551e9e9cffd7faa1e6a42f9b724809813c903d7edcb52f3006f",
             "locator": {
               "end": 164,
@@ -206,7 +206,7 @@
         },
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:81b16cca85b0b25e4e7e136558f566f01f0171aafbc8a615cab157dbcc6ef180",
             "locator": {
               "end": 293,
@@ -218,7 +218,7 @@
         },
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:24329980c91722cff083957188e3f6e6de6c7f24a81a62f06db77bd5fafa166d",
             "locator": {
               "end": 342,
@@ -230,12 +230,12 @@
         },
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:951c55bc824107375d1fc88ec4ce01b536ab8f80c5ffac0a359d4895b3d0a645",
             "locator": {
-              "end": 416,
+              "end": 433,
               "kind": "line_range",
-              "start": 403
+              "start": 420
             }
           },
           "kind": "code"
@@ -243,16 +243,16 @@
       ]
     },
     "11": {
-      "note": "The current enforced pair is 10500 unit and 2000 integration (unit raised from 10000 on 2026-12-01; integration 2000 from D579; earlier 10000/2000, 10000/1000, 6000/1000 and 5000/1000 readings are historical). The collection guard retains its authority.",
+      "note": "The current enforced pair is 11000 unit and 2000 integration (unit raised from 10500 on 2026-12-28; integration 2000 from D579; earlier 10500/2000, 10000/2000, 10000/1000, 6000/1000 and 5000/1000 readings are historical). The collection guard retains its authority.",
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:371ec0ef9a6a2f583c75e555e888036d181197ea1642abfe4e787952577b8d93",
             "locator": {
-              "end": 378,
+              "end": 395,
               "kind": "line_range",
-              "start": 377
+              "start": 394
             }
           },
           "kind": "code"
@@ -260,14 +260,14 @@
       ]
     },
     "12": {
-      "note": "The dated raise block states the headroom, measured scenario costs, preserved refusal directions and the 2026-12-01 unit raise to 10500.",
+      "note": "The dated raise block states the headroom, measured scenario costs, preserved refusal directions and the 2026-12-28 unit raise to 11000.",
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-            "content": "sha256:0bd0f3d6a71fdd8b4ce74486bd0c22733bef639726d70570a07d6ccb9ed041b0",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:a9bc6b2d7bd68110825955bb0ca9831e980ad741bc61a42617ae49b916268bf2",
             "locator": {
-              "end": 378,
+              "end": 395,
               "kind": "line_range",
               "start": 363
             }
@@ -281,7 +281,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:3f606a5b53ed762c017c9de24101741c18ffa31307374c105cb2fb50f903d77b",
             "locator": {
               "end": 115,
@@ -298,7 +298,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:9c98c2a1a32b5b7e8126acbe8e95104fc3d6a70961930e6721469aa23f06f6fc",
             "locator": {
               "end": 102,
@@ -315,7 +315,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:d459f453522304e399e1c2a0362e772aa1cb7318ccc4be26c2c5a077fc108f74",
             "locator": {
               "end": 131,
@@ -332,7 +332,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:1f442416c90f39b61a1a4bb12cf74370eb23b32e31060fec454ec836aa198973",
             "locator": {
               "end": 162,
@@ -349,7 +349,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:8676e641465a6551e9e9cffd7faa1e6a42f9b724809813c903d7edcb52f3006f",
             "locator": {
               "end": 164,
@@ -362,14 +362,14 @@
       ]
     },
     "6": {
-      "note": "The current root declaration is unit_case_budget = 10500 and integration_case_budget = 2000; earlier dated budget raises in the block remain inherited history, not newly certified here.\n\nAnchor: `unit_case_budget = 10500`",
+      "note": "The current root declaration is unit_case_budget = 11000 and integration_case_budget = 2000; earlier dated budget raises in the block remain inherited history, not newly certified here.\n\nAnchor: `unit_case_budget = 11000`",
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-            "content": "sha256:1ccda8581a0b5754474ee9d2859cf75df3bd2f124b33718a33474fdf61471350",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:d38897ba82d029b72c2d6cb1302d1bebf4beae0555d1f06262bbf963ee4f48e6",
             "locator": {
-              "end": 378,
+              "end": 395,
               "kind": "line_range",
               "start": 164
             }
@@ -383,7 +383,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:3c474735527fc75e1b5d70fe5af5f6575b5f9ed4cfce0e11f930dd6eeb1978d8",
             "locator": {
               "end": 245,
@@ -400,7 +400,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:48767497e5fb0fa14513f5c759a89e3fd2492913705a6b01f3e3304c6e9f352f",
             "locator": {
               "end": 286,
@@ -417,12 +417,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:d5bb04ae02b170c0f8e9b8906f1cc58f832a292ddc281709514a9062a0f86314",
             "locator": {
-              "end": 435,
+              "end": 452,
               "kind": "line_range",
-              "start": 435
+              "start": 452
             }
           },
           "kind": "code"

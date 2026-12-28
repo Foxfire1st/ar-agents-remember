@@ -24,8 +24,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
-            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+            "content": "sha256:f730c256849160348b47da3627af336213bf340156cd91aa07f2e79d3902eacd",
             "locator": {
               "kind": "file"
             },

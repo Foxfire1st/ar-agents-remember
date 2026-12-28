@@ -4,44 +4,8 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Wave grouping and segment/lump construction retain producer order; each box uses the qualified task entry for its task word and accessible name, independently of the dependency badge.",
+      "note": "Wave grouping and segment/lump construction retain producer order; each box uses the qualified task entry for its task word and accessible name, independently of the dependency badge.\n\nAnchor: `GraphBox`; `SprintGraphViewImpl`; `SprintGraphView`",
       "targets": [
-        {
-          "anchor": {
-            "blob": "5a995ff889391494f6d68d05f4de87e3777f7460",
-            "content": "sha256:4b97c0b23c1b36662a1d4659733b442bde44f328ce590a10b2386840b86b08b9",
-            "locator": {
-              "kind": "symbol",
-              "name": "GraphBox"
-            },
-            "path": "dashboard/src/panels/sprint-graph/SprintGraphView.tsx"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5a995ff889391494f6d68d05f4de87e3777f7460",
-            "content": "sha256:2aea0e002f184cbb474913641c7579dec80ee3661337bb3bac5e8b95b874f23a",
-            "locator": {
-              "kind": "symbol",
-              "name": "SprintGraphViewImpl"
-            },
-            "path": "dashboard/src/panels/sprint-graph/SprintGraphView.tsx"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5a995ff889391494f6d68d05f4de87e3777f7460",
-            "content": "sha256:8a4a5f2dcba515362fe6b6a071e6e590dd15c409a05344b8ebbd531c82e4c8d2",
-            "locator": {
-              "kind": "symbol",
-              "name": "SprintGraphView"
-            },
-            "path": "dashboard/src/panels/sprint-graph/SprintGraphView.tsx"
-          },
-          "kind": "code"
-        },
         {
           "anchor": {
             "blob": "4e9801e315eb3e0cb3f9d8873ee957b31c30c2b6",
@@ -83,8 +47,19 @@
         },
         {
           "anchor": {
-            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
-            "content": "sha256:0b32a917e9076e2301b9dab06e0c308e9079f2ed055a356c793550acca6e2d88",
+            "blob": "5a995ff889391494f6d68d05f4de87e3777f7460",
+            "content": "sha256:6f5a5c01e4363b57960c454e49402ef105205a13722bb291b90115ddf378c1a3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/sprint-graph/SprintGraphView.tsx"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
+            "content": "sha256:e70f24aae08a36e10ce37713258131c0defa8a22a6bbd35a3529405978766a70",
             "locator": {
               "kind": "file"
             },
@@ -137,8 +112,19 @@
         },
         {
           "anchor": {
-            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
-            "content": "sha256:0b32a917e9076e2301b9dab06e0c308e9079f2ed055a356c793550acca6e2d88",
+            "blob": "4e9801e315eb3e0cb3f9d8873ee957b31c30c2b6",
+            "content": "sha256:1745412435e7d451ae33aea1bfee4aef20a71146dc013e6e03f2acb387e52abb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/sprint-graph/styles.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
+            "content": "sha256:e70f24aae08a36e10ce37713258131c0defa8a22a6bbd35a3529405978766a70",
             "locator": {
               "kind": "file"
             },

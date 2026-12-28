@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "cb39782da5dff42ee6617966f471b30b33bb021d",
-    "commit": "080d9c917966bdcbdb957593221119c61bd9ae99",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "Confirmed docs/design/python-evidence-system.md against candidate tree cb39782da5dff42ee6617966f471b30b33bb021d: adding test_fv3_r05_shared_evidence_reader_and_review.py and fv3_r05_evidence_test_support.py to test-evidence-lanes.toml and evidence-lifecycle.toml follows the canonical catalog rules with no policy change.",
-    "task": "261222-FV3-L5",
+    "statement": "Verified docs/design/python-evidence-system.md pins no catalog byte or count and remains accurate after FV3-R06 lane and lifecycle catalog additions.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 68,
+  "revision": 69,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "97b09957f37b05764d5e4b6338b369231b1d3005",
+      "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "fe9652df19e149e35955c213664d9c7667772160",
+      "blob": "1c876103b23b8ca7fa3fa6269626cb950c09b53e",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-23T01:52:13+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L5",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8005-261222000001",
+    "seat": "26122201-f300-4300-8006-261222000001",
     "task": "261222-FV3"
   }
 }

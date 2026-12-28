@@ -6,7 +6,7 @@
     ],
     "justification": "A stale current-budget declaration or mirror can either prevent all collection or make a green boundary screen prove a ceiling the repository no longer uses."
   },
-  "applicability": "The repository root selected-case budget declarations and this screen's current 10500/2000 policy on the maintained-invariant line.",
+  "applicability": "The repository root selected-case budget declarations and this screen's current 11000/2000 policy.",
   "conditions": [
     "Selected parametrized cases are classified by the integration marker.",
     "The guard reads the root pytest ini configuration; a subsequent deliberate policy raise must update these stated values and mirrors together."
@@ -28,20 +28,20 @@
     "leaf": "260928-MIK-L146",
     "task": "260928-MIK"
   },
-  "revision": 5,
+  "revision": 6,
   "schema": "ar-invariant/v1",
-  "statement": "The citation-agreement screen holds the live tree to the declared 10500/2000 pair.",
+  "statement": "The citation-agreement screen holds the live tree to the declared 11000/2000 pair.",
   "supersedes": [],
-  "title": "Citation-agreement screen holds the live tree to 10500/2000",
+  "title": "Citation-agreement screen holds the live tree to 11000/2000",
   "writer": {
-    "at": "2026-12-01T12:11:07+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L69",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
   }
 }

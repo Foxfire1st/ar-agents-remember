@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a",
-    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "README.md Status section states version 3.7.0 matching mcp/pyproject.toml, and the deferred lines 80-82 role-host passage remains unchanged and re-deferred.",
-    "task": "261112-BUG-L112",
+    "statement": "Confirmed README.md v3.8.0 and MIT license updates (lines 8, 187, 214) and re-deferred unchanged pre-base DFR-W0WGK5.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "README.md"
       },
-      "createdAt": "2026-12-22T12:34:44.595271Z",
-      "createdByLeaf": "261112-BUG-L112",
-      "fileBlob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
-      "id": "DFR-W0WGK5",
+      "createdAt": "2026-12-28T10:39:19.845392Z",
+      "createdByLeaf": "261222-FV3-L6",
+      "fileBlob": "7b16510d29e1dd0c2a6c77aa83d91878796f30d8",
+      "id": "DFR-8T04FF",
       "owner": "261112-BUG",
-      "passage": "README.md lines 80-82 ('Each role is filled by a role agent that the host, Paseo, runs in a harness such as Claude Code or Codex'): pre-base unqualified Paseo-only role-host claim omits detached native guided-pipeline seats (mirroring DFR-QXXGCM on docs/features.md and DFR-JPPZKA on docs/roles.md).",
-      "reason": "261112-BUG-L112 changed README.md only at line 187 (3.6.1 -> 3.7.0), outside the deferred lines 80-82 role-host passage; re-deferred unchanged onto this leaf's candidate blob."
+      "passage": "README.md lines 80-82 ('Each role is filled by a role agent that the host, Paseo, runs in a harness such as Claude Code or Codex'): pre-base unqualified Paseo-only role-host claim omits detached native guided-pipeline seats.",
+      "reason": "261222-FV3-L6 updated README.md at line 8 (dynamic GitHub license badge), line 187 (3.7.0 -> 3.8.0), and line 214 ([MIT](LICENSE)), leaving the pre-base lines 80-82 role-host passage untouched; re-deferred onto the L6 candidate blob with owner 261112-BUG unchanged."
     }
   ],
   "document": "README.md",
@@ -31,11 +31,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 39,
+  "revision": 40,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+      "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -90,7 +90,7 @@
       "path": "dashboard/src/panels/knowledge-reader/PathViews.tsx"
     },
     {
-      "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+      "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
     },
@@ -100,20 +100,20 @@
       "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
     },
     {
-      "blob": "6addfb87db7c5eccd83dfbb235bde354124fa034",
+      "blob": "a6219e78af7880471e4174ef5ee17cd0650a2f83",
       "kind": "file",
       "path": "LICENSE"
     }
   ],
   "writer": {
-    "at": "2026-12-22T13:34:41+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L112",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122212-0001-4000-8000-261112000112",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
   }
 }

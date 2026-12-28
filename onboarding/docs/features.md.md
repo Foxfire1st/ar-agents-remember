@@ -23,4 +23,5 @@ Tours Agents Remember's product capabilities—mirrored cards, sidecars, knowled
 - Reference-anchor blob and content currentness, language-agnostic 75-tree-sitter plus Lean catalog anchoring with lazy `AR_LANGUAGE_CACHE` and `languages.json` overrides, and realization/proof and four-state invariant currentness. [1]
 
 - Knowledge retrieval routes with `read_ar_files` brief-to-compact row degradation and 12-view text-bearing `knowledge_read` (including `curation_bundle`, `impact`, `search`, `records`, and `dependent`). [2]
+
 - MCP tool server read-only versus mutating trust boundaries, role-scoped allowlists, fail-closed bindings, lossless schema compaction, Poka-Yoke refusal pointers, answer token bounds, and tool-log locations. [3]

@@ -1,0 +1,57 @@
+{
+  "path": "mcp/src/agents_remember/cli/pipeline/formal_routing.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "c7afc9f7968294d340d9065dfb7d86def8237644",
+        "content": "sha256:de88e59f2dc1da0a325143b25deca9c174b86046d525bf6a10a948a79a93d9e0",
+        "locator": {
+          "kind": "symbol",
+          "name": "commit_and_route_formal_refusal"
+        }
+      },
+      "id": "RLZ-4C5DZD",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Settles formal-refusal receipts strictly through PipelineSeatStore.transition and drains Manager and Reviewer step-up notices through delivery_intents.py.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`commit_and_route_formal_refusal` and its intake/open/repair helpers settle formal refusals through `PipelineSeatStore.transition` and drain step-up notices through `delivery_intents.py`.\n\nAnchor: `commit_and_route_formal_refusal`; `held_preflight_refusal`; `refuse_held_open_if_formal`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c7afc9f7968294d340d9065dfb7d86def8237644",
+            "content": "sha256:0a858db7a38b9bf62ccff6659927ec2b92719ee542fff380844fde9cebc67d67",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Unit tests verify held-wake, held-open, direct-start, detached execution, and memory BLOCK repair refusals settle receipts and drain delivery intents without spawning workers or mutating memory.\n\nAnchor: `test_trigger3_memory_block_formal_directive_and_held_wake_route_via_delivery_intents`; `test_open_held_pipeline_seat_refuses_formal_before_spawn`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+            "content": "sha256:ab068efc971e48a07fa48b2eb6ce453c3c9da01cfd6afac7b45c2d5ac2f83fc1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_fv3_r06_guided_pipeline_preflight.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

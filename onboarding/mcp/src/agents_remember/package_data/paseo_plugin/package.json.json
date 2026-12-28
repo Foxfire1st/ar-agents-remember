@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
+        "blob": "694acf91a46eea233c2a74be01913a8cc77ddc3f",
         "content": "sha256:b1b3b965c8d2db76051645ed198551e0f50535fb16d52f800d8971506d58f5bb",
         "locator": {
           "end": 19,
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
+        "blob": "694acf91a46eea233c2a74be01913a8cc77ddc3f",
         "content": "sha256:3b33f45b194e28484dc6150eead6241cffbb11c6db8aa31bf10ab4137d7e617b",
         "locator": {
           "end": 20,
@@ -41,8 +41,8 @@
     },
     {
       "anchor": {
-        "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
-        "content": "sha256:11dcda026cbaae3e08c59943d951902e043bc388401c7f9eb04e31f1305b30da",
+        "blob": "694acf91a46eea233c2a74be01913a8cc77ddc3f",
+        "content": "sha256:14a247f50ad8b492e5fa2f06d31a4b71b5fa40846cf3853df74b60282cd083b7",
         "locator": {
           "kind": "file"
         }
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
-        "content": "sha256:f644773f87d0041350437fd491f346ee3aafdd6b9c820433354c5395f371fd83",
+        "blob": "694acf91a46eea233c2a74be01913a8cc77ddc3f",
+        "content": "sha256:da5dfb6b38f4714b22ad5f065974723d92002380535d00bf2f2bc172e5152583",
         "locator": {
           "end": 5,
           "kind": "line_range",
@@ -72,7 +72,7 @@
         "handoffEntry": "FEA-R10@v1 §2.2",
         "leaf": "261130-FEA-L10"
       },
-      "rationale": "Declares explicit private package license metadata ('LicenseRef-MITNC-1.0') for the bundled Paseo plugin package.",
+      "rationale": "Declares explicit private package license metadata ('MIT') for the bundled Paseo plugin package.",
       "role": "primary-authority"
     }
   ],
@@ -82,7 +82,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
+            "blob": "694acf91a46eea233c2a74be01913a8cc77ddc3f",
             "content": "sha256:3b33f45b194e28484dc6150eead6241cffbb11c6db8aa31bf10ab4137d7e617b",
             "locator": {
               "end": 20,
@@ -99,7 +99,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
+            "blob": "694acf91a46eea233c2a74be01913a8cc77ddc3f",
             "content": "sha256:3e76fb0ec26c7120083452690d5918eddfc05f3fdcbce465e30f5aa6ff31e8bf",
             "locator": {
               "end": 17,
@@ -112,12 +112,12 @@
       ]
     },
     "3": {
-      "note": "The private manifest names its licence as `LicenseRef-MITNC-1.0`.",
+      "note": "The private manifest names its licence as `MIT`.",
       "targets": [
         {
           "anchor": {
-            "blob": "69cdc8cd3e75b66b42ff5c5e206a167a82baf3ef",
-            "content": "sha256:f644773f87d0041350437fd491f346ee3aafdd6b9c820433354c5395f371fd83",
+            "blob": "694acf91a46eea233c2a74be01913a8cc77ddc3f",
+            "content": "sha256:da5dfb6b38f4714b22ad5f065974723d92002380535d00bf2f2bc172e5152583",
             "locator": {
               "end": 5,
               "kind": "line_range",

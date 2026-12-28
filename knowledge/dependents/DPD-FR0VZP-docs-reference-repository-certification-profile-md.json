@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "3f4013543046f58fb520e4297108335486566483",
-    "commit": "a6a76c2a30800abc307427acf52f4e4b61cd9ef9",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "docs/reference/repository-certification-profile.md remains accurate after errors.py appended VerificationError without altering certification error classes.",
-    "task": "261222-FV3-L3",
+    "statement": "Verified docs/reference/repository-certification-profile.md pins no concrete profileDigest or lockDigest values and remains accurate after v3.8.0 digest renewal.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 35,
+  "revision": 36,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+      "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+      "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-12-22T20:58:47+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L3",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8003-261222000001",
+    "seat": "26122201-f300-4300-8006-261222000001",
     "task": "261222-FV3"
   }
 }

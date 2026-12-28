@@ -8,14 +8,13 @@
   },
   "applicability": "The agents-remember-mcp project metadata in mcp/pyproject.toml and the license fields of the private dashboard and Paseo plugin npm manifests.",
   "conditions": [
-    "mcp/pyproject.toml declares license = 'LicenseRef-MITNC-1.0' and license-files = ['LICENSE'] and lists no License :: OSI Approved classifier.",
-    "The license-files pattern is relative to mcp/, so builds bundle mcp/LICENSE: the wheel carries the metadata as .dist-info/METADATA and the text as .dist-info/licenses/LICENSE, while the sdist carries the metadata as PKG-INFO and the text as LICENSE under its versioned root folder.",
-    "dashboard/package.json declares license 'SEE LICENSE IN ../LICENSE' and the plugin package.json declares license 'LicenseRef-MITNC-1.0'."
+    "mcp/pyproject.toml declares license = 'MIT' and license-files = ['LICENSE'] and lists no License :: OSI Approved classifier.",
+    "The license-files pattern is relative to mcp/, so builds bundle mcp/LICENSE into wheels and sdists.",
+    "dashboard/package.json and mcp/src/agents_remember/package_data/paseo_plugin/package.json both declare license 'MIT'."
   ],
   "exclusions": [
     "No test reads the license field of either npm manifest; the checkout test holds only the Python metadata keys.",
-    "Licence entries that lockfiles record for third-party packages.",
-    "No test builds or inspects a wheel or sdist: the checkout test proves the declared keys, and the built layouts above rest on the producer's build evidence."
+    "Licence entries that lockfiles record for third-party packages."
   ],
   "id": "INV-R9WCRC",
   "origin": {
@@ -29,20 +28,20 @@
     "leaf": "261130-FEA-L10",
     "task": "261130-FEA"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Package metadata declares PEP 639 license = 'LicenseRef-MITNC-1.0' and license-files = ['LICENSE'] without OSI license classifiers in mcp/pyproject.toml (producing valid wheel/sdist METADATA and bundled licenses/LICENSE), and declares explicit license fields in dashboard/package.json ('SEE LICENSE IN ../LICENSE') and paseo_plugin/package.json ('LicenseRef-MITNC-1.0').",
+  "statement": "Package metadata declares PEP 639 license = 'MIT' and license-files = ['LICENSE'] without OSI license classifiers in mcp/pyproject.toml (producing valid wheel/sdist METADATA and bundled licenses/LICENSE), and declares explicit license = 'MIT' in dashboard/package.json and paseo_plugin/package.json.",
   "supersedes": [],
-  "title": "Python and npm package metadata declare the MITNC-1.0 licence",
+  "title": "Python and npm package metadata declare the standard MIT licence",
   "writer": {
-    "at": "2026-12-20T19:51:34+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
-    "effort": "xhigh",
-    "harness": "claude",
-    "leaf": "261130-FEA-L10",
-    "model": "claude-opus-5-5",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L6",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e8b2c417-3d9a-4f65-a082-5c1e9d7f3246",
-    "task": "261130-FEA"
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
   }
 }

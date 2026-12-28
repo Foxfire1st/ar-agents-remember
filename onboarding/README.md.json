@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
-        "content": "sha256:b93837a47b92e55efd33a90025a6408e7958e9c6cf74ee45fc824e196a037368",
+        "blob": "7b16510d29e1dd0c2a6c77aa83d91878796f30d8",
+        "content": "sha256:5345b924a0e67568b0f9a04557104bc5be722d105752aac976f801ba598625cc",
         "locator": {
           "end": 187,
           "kind": "line_range",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
-        "content": "sha256:b7079cf3a482e9fe4efe5e4e0cff785b508786fdf9132e59fb9894e55087b0dc",
+        "blob": "7b16510d29e1dd0c2a6c77aa83d91878796f30d8",
+        "content": "sha256:226d02b3d031571f94b09a6964a2676ac182503c129f10ab290223a4a55e7460",
         "locator": {
           "end": 8,
           "kind": "line_range",
@@ -36,13 +36,13 @@
         "handoffEntry": "FEA-R10@v1 §2.3",
         "leaf": "261130-FEA-L10"
       },
-      "rationale": "Replaces the dynamic GitHub license badge with the static MITNC-1.0 shields.io badge linking to LICENSE.",
+      "rationale": "Displays the dynamic GitHub license badge (img.shields.io/github/license/Foxfire1st/agents-remember) linking to LICENSE.",
       "role": "presentation"
     },
     {
       "anchor": {
-        "blob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
-        "content": "sha256:ecb82bea161fcd628ea4a738b770d0fff72617d20b577b49db8f8cecf339b885",
+        "blob": "7b16510d29e1dd0c2a6c77aa83d91878796f30d8",
+        "content": "sha256:cb5a076ccc4308c1328614bb297991b78acd7b2a82d55f06564bb354bbe9dfad",
         "locator": {
           "end": 214,
           "kind": "line_range",
@@ -55,7 +55,7 @@
         "handoffEntry": "FEA-R10@v1 §2.3",
         "leaf": "261130-FEA-L10"
       },
-      "rationale": "States the repository license in public front-page prose as 'The license is [MITNC-1.0](LICENSE).'.",
+      "rationale": "States the repository license in public front-page prose as 'The license is [MIT](LICENSE).'.",
       "role": "presentation"
     }
   ],
@@ -65,8 +65,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
-            "content": "sha256:5c241efcc2c9f463b8bc4292196126c915f4878f89b211e37f93c21a16180b43",
+            "blob": "7b16510d29e1dd0c2a6c77aa83d91878796f30d8",
+            "content": "sha256:b12b7a0d62b351726c4377249d0b5bf0b95cd984581059e373f6e52de355d867",
             "locator": {
               "end": 36,
               "kind": "line_range",
@@ -82,7 +82,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
+            "blob": "7b16510d29e1dd0c2a6c77aa83d91878796f30d8",
             "content": "sha256:a7dd2f1db2a5663f0d50ab1d69dc32bbd97bf4ba40e533fe36bf190216a02752",
             "locator": {
               "end": 112,
@@ -99,8 +99,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
-            "content": "sha256:be70468c523c8df94e664738cba7e0b7e0ace417e11e03fbc624b9e9e76ce806",
+            "blob": "7b16510d29e1dd0c2a6c77aa83d91878796f30d8",
+            "content": "sha256:847bebf745536fa77053b2494a4e1fb1f3fdaf93391ca50536c52b1c0108cf1c",
             "locator": {
               "kind": "file"
             }
@@ -110,12 +110,12 @@
       ]
     },
     "4": {
-      "note": "The Status section gives package version 3.7.0 and Python 3.14, then directs readers to the release notes before installation.",
+      "note": "The Status section gives package version 3.8.0 and Python 3.14, then directs readers to the release notes before installation.",
       "targets": [
         {
           "anchor": {
-            "blob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
-            "content": "sha256:5ca5fff2b636129a5dc490367df15688ea74ddb7e1513d21a96a69eb08f81573",
+            "blob": "7b16510d29e1dd0c2a6c77aa83d91878796f30d8",
+            "content": "sha256:c84bb33631bc92a9d22a396b499540ebbd7c6a108068db1ce0d7d248397bbe93",
             "locator": {
               "end": 193,
               "kind": "line_range",
@@ -160,12 +160,12 @@
       ]
     },
     "7": {
-      "note": "The licence badge is a static `MITNC-1.0` badge that links `LICENSE`, and the contributing paragraph names `MITNC-1.0` with a link to `LICENSE`.",
+      "note": "The licence badge is the dynamic GitHub license badge linking `LICENSE`, and the contributing paragraph names `MIT` with a link to `LICENSE`.",
       "targets": [
         {
           "anchor": {
-            "blob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
-            "content": "sha256:b7079cf3a482e9fe4efe5e4e0cff785b508786fdf9132e59fb9894e55087b0dc",
+            "blob": "7b16510d29e1dd0c2a6c77aa83d91878796f30d8",
+            "content": "sha256:226d02b3d031571f94b09a6964a2676ac182503c129f10ab290223a4a55e7460",
             "locator": {
               "end": 8,
               "kind": "line_range",
@@ -176,8 +176,8 @@
         },
         {
           "anchor": {
-            "blob": "0f4f38adf29203447864e2256ae9a8a9152ad9db",
-            "content": "sha256:ecb82bea161fcd628ea4a738b770d0fff72617d20b577b49db8f8cecf339b885",
+            "blob": "7b16510d29e1dd0c2a6c77aa83d91878796f30d8",
+            "content": "sha256:cb5a076ccc4308c1328614bb297991b78acd7b2a82d55f06564bb354bbe9dfad",
             "locator": {
               "end": 214,
               "kind": "line_range",

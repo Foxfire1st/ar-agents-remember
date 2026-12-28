@@ -1,27 +1,12 @@
 {
   "confirmed": {
-    "codeTree": "446f236f242b221caf4a9d80c3bba524bbdceba0",
-    "commit": "74cc154f593fca4bc498422fa740c645f05cd8f6",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "Confirmed docs/guides/review-page-and-explainer.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: optional TaskDocument.proofRequiredTargets does not change the review page or explainer guide.",
-    "task": "261222-FV3-L4",
+    "statement": "Confirmed docs/guides/review-page-and-explainer.md Formal proofs reading-column bullet (lines 277-282) matching knowledge_read statuses and clickable knowledge/formal-sources/ links, resolving DFR-AFADT3.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
-  "deferrals": [
-    {
-      "condition": {
-        "file": "docs/guides/review-page-and-explainer.md",
-        "note": "Document the Formal proofs (GuaranteeEvidence) section and clickable durable proof-source links in the Intent Reviewer reading column."
-      },
-      "createdAt": "2026-12-23T00:52:15.949170Z",
-      "createdByLeaf": "261222-FV3-L5",
-      "fileBlob": "9b16a64e25f9699785e1a6500a1f6e98aabbcb79",
-      "id": "DFR-AFADT3",
-      "owner": "261222-FV3",
-      "passage": "docs/guides/review-page-and-explainer.md ### The reading column (lines 250-303)",
-      "reason": "FV3-R05@v1 mounted GuaranteeEvidence (Formal proofs) inside FamilyGuarantees, SubjectReview, FamilyReviewCenter, and ReviewWorkspace with clickable knowledge/formal-sources/** links; docs/guides/review-page-and-explainer.md was not edited in this leaf and omits the Formal proofs reading-column section."
-    }
-  ],
   "document": "docs/guides/review-page-and-explainer.md",
   "id": "DPD-PMZ21Z",
   "origin": {
@@ -32,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 43,
+  "revision": 44,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -171,7 +156,7 @@
       "path": "dashboard/src/panels/review/SubjectJudgment.tsx"
     },
     {
-      "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
+      "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
       "kind": "file",
       "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
     },
@@ -365,14 +350,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-23T01:52:13+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L5",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8005-261222000001",
+    "seat": "26122201-f300-4300-8006-261222000001",
     "task": "261222-FV3"
   }
 }

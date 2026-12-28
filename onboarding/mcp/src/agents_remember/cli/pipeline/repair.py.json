@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f24350eede1923a7355678ff10890ce598c426a7",
-        "content": "sha256:f4c8c306efb7a13c45fd91dd6c28ccdf952dad6c55e9466efaefce07a1fd87e4",
+        "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+        "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
         "locator": {
           "kind": "symbol",
           "name": "handle_pipeline_block_message"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "f24350eede1923a7355678ff10890ce598c426a7",
-        "content": "sha256:f4c8c306efb7a13c45fd91dd6c28ccdf952dad6c55e9466efaefce07a1fd87e4",
+        "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+        "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
         "locator": {
           "kind": "symbol",
           "name": "handle_pipeline_block_message"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "f24350eede1923a7355678ff10890ce598c426a7",
+        "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
         "content": "sha256:68b218969dc616790a304e1c95390bc30f16878e6170e09595efd6cc14fd3c23",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,26 @@
     },
     {
       "anchor": {
-        "blob": "f24350eede1923a7355678ff10890ce598c426a7",
-        "content": "sha256:f4c8c306efb7a13c45fd91dd6c28ccdf952dad6c55e9466efaefce07a1fd87e4",
+        "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+        "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
+        "locator": {
+          "kind": "symbol",
+          "name": "handle_pipeline_block_message"
+        }
+      },
+      "id": "RLZ-SEJ6PA",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Refuses memory BLOCK repair rounds targeting PPK-*/FCL-* directives before observer reconfirmation or repair spawn.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+        "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
         "locator": {
           "kind": "symbol",
           "name": "handle_pipeline_block_message"
@@ -80,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f24350eede1923a7355678ff10890ce598c426a7",
+            "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
             "content": "sha256:68b218969dc616790a304e1c95390bc30f16878e6170e09595efd6cc14fd3c23",
             "locator": {
               "kind": "symbol",
@@ -92,15 +110,14 @@
       ]
     },
     "2": {
-      "note": "`handle_pipeline_block_message` re-confirms the observer outside the receipt lock, admits the repair trigger under `PipelineSeatStore`, and launches via `spawn_pipeline_worker`.",
+      "note": "`handle_pipeline_block_message` re-confirms the observer outside the receipt lock, admits the repair trigger under `PipelineSeatStore`, and launches via `spawn_pipeline_worker`.\n\nAnchor: `handle_pipeline_block_message`",
       "targets": [
         {
           "anchor": {
-            "blob": "f24350eede1923a7355678ff10890ce598c426a7",
-            "content": "sha256:f4c8c306efb7a13c45fd91dd6c28ccdf952dad6c55e9466efaefce07a1fd87e4",
+            "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+            "content": "sha256:20a8af3419fc813c96942f8ae35b6ae278974142d95a847d9c0bdbf8fe4bacae",
             "locator": {
-              "kind": "symbol",
-              "name": "handle_pipeline_block_message"
+              "kind": "file"
             }
           },
           "kind": "code"

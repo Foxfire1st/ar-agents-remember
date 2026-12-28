@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
         "content": "sha256:fa4042901ecb87fe6b69b1e3fcec4900660cb6473ccd1208aad1c7218f5afb48",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,44 @@
     },
     {
       "anchor": {
-        "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
-        "content": "sha256:5fd0af894b97e5fa85ea37c685cec4599604f5660251c2133fa29678fa9e7e4c",
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+        "content": "sha256:a9ad6cbbd3bec42af7aacb8578aec1493f7aa24c171b8e80dcce156737defce7",
+        "locator": {
+          "kind": "symbol",
+          "name": "determine_direct_start_intake"
+        }
+      },
+      "id": "RLZ-4JNZWE",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Enforces read-only formal preflight refusal on direct guided-pipeline Curator starts before receipt creation, including standalone Dashboard launches.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+        "content": "sha256:49fe74ba69c6415a220eb7844e0832aa094900aa4efea20d21be937b3c423a87",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_held_pipeline_seat"
+        }
+      },
+      "id": "RLZ-6T9S5X",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Re-checks formal preflight at held-seat drain before observer attachment or detached worker spawn.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+        "content": "sha256:49fe74ba69c6415a220eb7844e0832aa094900aa4efea20d21be937b3c423a87",
         "locator": {
           "kind": "symbol",
           "name": "open_held_pipeline_seat"
@@ -39,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
         "content": "sha256:fa4042901ecb87fe6b69b1e3fcec4900660cb6473ccd1208aad1c7218f5afb48",
         "locator": {
           "kind": "symbol",
@@ -57,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
-        "content": "sha256:5fd0af894b97e5fa85ea37c685cec4599604f5660251c2133fa29678fa9e7e4c",
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+        "content": "sha256:49fe74ba69c6415a220eb7844e0832aa094900aa4efea20d21be937b3c423a87",
         "locator": {
           "kind": "symbol",
           "name": "open_held_pipeline_seat"
@@ -75,7 +111,25 @@
     },
     {
       "anchor": {
-        "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+        "content": "sha256:b074680405848c9f34920b01e267e06fc6af3a81edb12f79bff8a111aeb42c52",
+        "locator": {
+          "kind": "symbol",
+          "name": "preflight_held_pipeline_intake"
+        }
+      },
+      "id": "RLZ-QE307P",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Enforces read-only formal preflight refusal on Reviewer-wake held Curator intake before opening the seat or starting curation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
         "content": "sha256:ac5e2527b7bb418d034aba5674e05ac2f7b0cbe544cd8d23adf82c334ba46077",
         "locator": {
           "kind": "symbol",
@@ -98,7 +152,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+            "blob": "462ca650c618bf8994ad60aa765aa98382095168",
             "content": "sha256:ac5e2527b7bb418d034aba5674e05ac2f7b0cbe544cd8d23adf82c334ba46077",
             "locator": {
               "kind": "symbol",
@@ -114,7 +168,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+            "blob": "462ca650c618bf8994ad60aa765aa98382095168",
             "content": "sha256:fa4042901ecb87fe6b69b1e3fcec4900660cb6473ccd1208aad1c7218f5afb48",
             "locator": {
               "kind": "symbol",
@@ -126,15 +180,14 @@
       ]
     },
     "3": {
-      "note": "`open_held_pipeline_seat` validates checked Reviewer evidence on held wakes, attaches the foreground observer, and spawns the detached worker via `spawn_pipeline_worker`.",
+      "note": "`open_held_pipeline_seat` validates checked Reviewer evidence on held wakes, attaches the foreground observer, and spawns the detached worker via `spawn_pipeline_worker`.\n\nAnchor: `open_held_pipeline_seat`",
       "targets": [
         {
           "anchor": {
-            "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
-            "content": "sha256:5fd0af894b97e5fa85ea37c685cec4599604f5660251c2133fa29678fa9e7e4c",
+            "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+            "content": "sha256:38f86583132aefc1bb8183f32a8a2f55755e03079846e965bdaa17dccc288ec6",
             "locator": {
-              "kind": "symbol",
-              "name": "open_held_pipeline_seat"
+              "kind": "file"
             }
           },
           "kind": "code"

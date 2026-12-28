@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "318e5bd940b12222077444777a8bf2a4f0274de8",
-    "commit": "d87e39104c26b153c496527e3d9a7d76076b3572",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "Verified docs/README.md remains accurate after cli/dashboard.py updated only its internal pipeline_recovery_ports import to cli/pipeline/recovery_index.py.",
-    "task": "261112-BUG-L110",
+    "statement": "Verified docs/README.md remains accurate after mcp/pyproject.toml bumped to 3.8.0 and restored standard MIT license.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
   "document": "docs/README.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 26,
+  "revision": 27,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "3ed0ae190b2b1b19ac76f2cc83165aee94802fdf",
+      "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -47,14 +47,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-21T02:19:48+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L110",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122101-0001-4000-8000-261112000110",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
   }
 }

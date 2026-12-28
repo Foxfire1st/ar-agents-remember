@@ -1,0 +1,97 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed restoring standard MIT against retaining MITNC-1.0 per Developer ruling FV3-D08 / D1167, constraining every repository and package license carrier and public-docs sync test."
+  },
+  "alternatives": [
+    {
+      "option": "Restore the verbatim standard MIT License (SPDX MIT) across byte-identical root LICENSE and mcp/LICENSE, PEP 639 license = 'MIT' with license-files = ['LICENSE'] in mcp/pyproject.toml, license 'MIT' in both private npm manifests, dynamic GitHub license badge and '[MIT](LICENSE)' text in README.md, and updated sync enforcement in test_public_docs_check.py.",
+      "reason": "Developer ruling FV3-D08 / D1167 selected standard OSI-recognized MIT terms for the v3.8.0 release while preserving PEP 639 license-files bundling and automated byte-identity checks.",
+      "status": "chosen"
+    },
+    {
+      "option": "Retain the custom MITNC-1.0 (LicenseRef-MITNC-1.0) license adopted in 261130-FEA-L10.",
+      "reason": "Superseded by Developer direction FV3-D08 / D1167 to return to standard MIT licensing before v3.8.0 publication.",
+      "reconsider_when": "Only if the Developer explicitly approves adopting a different license expression in a future release ruling.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "Root LICENSE and bundled mcp/LICENSE carry verbatim MIT License text with Copyright (c) 2026 Readone Mohamed and no MITNC clause.",
+    "mcp/pyproject.toml, dashboard/package.json, and paseo_plugin/package.json all declare SPDX 'MIT', and README.md restores the dynamic GitHub license badge and '[MIT](LICENSE)' sentence.",
+    "FAM-JG1WRE, INV-8PSVZY, INV-R9WCRC, and INV-G7N07G are updated in place to enforce standard MIT consistency across every carrier."
+  ],
+  "context": "Before cutting v3.8.0 at the close of the formal verification series (FV3-D08 / D1167), the Developer directed returning the repository and all shipped packages from the custom MIT + NO CLAUDE License (MITNC-1.0, SPDX LicenseRef-MITNC-1.0) back to the standard verbatim MIT License (SPDX MIT).",
+  "decider": "developer",
+  "id": "DEC-CXX2HY",
+  "links": [
+    {
+      "relation": "motivated_change_to",
+      "target": "FAM-JG1WRE"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-8PSVZY"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-R9WCRC"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-G7N07G"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "7d5c94c35e60414dffc30080b2178555554f2f12",
+        "content": "sha256:799b9eaa0c50c7c37eba314ca337d5dfb9a43d272f374ec973cf3189b36d5ed0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_assert_project_license_sync"
+        },
+        "path": "mcp/tests/test_public_docs_check.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+        "content": "sha256:e2be0b4fa7a5cec202bc42bcbe6894f65052ad7eae334d77a0716ed6aff63c2c",
+        "locator": {
+          "end": 11,
+          "kind": "line_range",
+          "start": 10
+        },
+        "path": "mcp/pyproject.toml"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261222-FV3-L6-curation-handoff.json"
+    },
+    "handoffEntry": "dec-fv3-d08-mit-license",
+    "leaf": "261222-FV3-L6",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-28T11:39:17+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L6",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
+  }
+}

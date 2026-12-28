@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
         "content": "sha256:d17d79316c837d4ae6abc528c6b3ea43784a8ad67d43ce804d2456e551316a69",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
         "content": "sha256:49a27a08457a0f46e798ada9de5c223b3dea674f679f801ee090ced944615bfc",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
         "content": "sha256:c0c81df8300ae562647bb2838482a01e96b0bea2ea3f2ca7e5139c1cf4ef850e",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
         "content": "sha256:cd1c6b4edc6fa612c87d43a6a834d495c14ca2d69ab8aeb1a16830a6b582f23c",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
         "content": "sha256:790b78ec7cb32596c633e95a6ab32cec0af38336ff3da02da062e0d53892717c",
         "locator": {
           "kind": "symbol",
@@ -88,8 +88,8 @@
     },
     {
       "anchor": {
-        "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
-        "content": "sha256:4046960e4734a5d2d8408b3dbbbe9f4a9a18d3f12cde68c97f60b7072dabf046",
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:6c00ee23b5ef447790bcc41ee01a45ebf0409761e865c3ba6d625a1445cac3b1",
         "locator": {
           "kind": "symbol",
           "name": "test_negative_control_requires_targeted_proof_rejection"
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
         "content": "sha256:093e453878c84345b91ade054f430941737957f123bdf4c330a43ae1a800dd45",
         "locator": {
           "kind": "symbol",
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
         "content": "sha256:cb3ae258a1dc876293d9370c9d7bfeb7bca87231dd407866fed560918a87d4f3",
         "locator": {
           "kind": "symbol",
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
         "content": "sha256:5d9fa17779f63f40822d098acaf434666e4f27617d2ea6b3090bbe579c0cbad4",
         "locator": {
           "kind": "symbol",
@@ -156,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
         "content": "sha256:221e4c12035d6a201be5c594dbb9a9fa236f3212e03bb5bbbb29d589909d0f1d",
         "locator": {
           "kind": "symbol",
@@ -173,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
         "content": "sha256:b82d09f7c4689295d14dbdae53f7abc1db19ad518c3a5b8d8b73a6aaec703690",
         "locator": {
           "kind": "symbol",
@@ -190,8 +190,8 @@
     },
     {
       "anchor": {
-        "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
-        "content": "sha256:0b43153b6828838f06f596b2072a9d4fc8e5f6709ddbda1db47b6956409d1887",
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:a1253bc9ef17da7a6c5069bd4154971ff9fedcd5bda2ead83c2034333a2b0185",
         "locator": {
           "kind": "symbol",
           "name": "test_timeout_kills_spawned_grandchild_via_process_group"
@@ -207,7 +207,7 @@
     },
     {
       "anchor": {
-        "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
         "content": "sha256:8be264466e52f8c19e98944561a54a8047fc340a2d9d3ce8593e4d348c7a5914",
         "locator": {
           "kind": "symbol",
@@ -230,7 +230,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+            "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
             "content": "sha256:cb3ae258a1dc876293d9370c9d7bfeb7bca87231dd407866fed560918a87d4f3",
             "locator": {
               "kind": "symbol",
@@ -246,7 +246,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+            "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
             "content": "sha256:5d9fa17779f63f40822d098acaf434666e4f27617d2ea6b3090bbe579c0cbad4",
             "locator": {
               "kind": "symbol",
@@ -262,7 +262,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+            "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
             "content": "sha256:221e4c12035d6a201be5c594dbb9a9fa236f3212e03bb5bbbb29d589909d0f1d",
             "locator": {
               "kind": "symbol",
@@ -278,7 +278,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
+            "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
             "content": "sha256:cd1c6b4edc6fa612c87d43a6a834d495c14ca2d69ab8aeb1a16830a6b582f23c",
             "locator": {
               "kind": "symbol",
@@ -290,15 +290,14 @@
       ]
     },
     "5": {
-      "note": "Verifies targeted negative-control acceptance vs refusal of I/O, missing-binary, TODO, out-of-scope, usage, and timeout exits.",
+      "note": "Verifies targeted negative-control acceptance vs refusal of I/O, missing-binary, TODO, out-of-scope, usage, and timeout exits.\n\nAnchor: `test_negative_control_requires_targeted_proof_rejection`",
       "targets": [
         {
           "anchor": {
-            "blob": "14555ddf7b93b5169b4180f171908548c7e6faef",
-            "content": "sha256:4046960e4734a5d2d8408b3dbbbe9f4a9a18d3f12cde68c97f60b7072dabf046",
+            "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+            "content": "sha256:8e23079ceb3c280e93d452e396cd9234ccae9df1b315e3dba040a1d0187319f7",
             "locator": {
-              "kind": "symbol",
-              "name": "test_negative_control_requires_targeted_proof_rejection"
+              "kind": "file"
             }
           },
           "kind": "test"

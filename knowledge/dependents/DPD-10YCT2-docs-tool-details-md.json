@@ -1,38 +1,24 @@
 {
   "confirmed": {
-    "codeTree": "d9a0dc5a57146bef9a493203f13565907d8706b8",
-    "commit": "b334d48ff76ffe2e319efed26a917eb9a85a44fe",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "Verified docs/tool-details.md remains accurate at candidate tree d9a0dc5a5714: retire_child and role_start_set still accurately describe guided-pipeline Curator retirement, held pipelineLaunchSpec seats, and Reviewer code-review PASS opening after L100 durable notification, recovery-index, and step-up routing changes.",
-    "task": "261112-BUG-L100",
+    "statement": "Confirmed docs/tool-details.md verificationReady update (lines 171-173), replaced deleted role_pipeline_* links with cli/pipeline/* modules, resolved DFR-Z5S1FD, and re-deferred unchanged pre-base DFR-XYSWZ1.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
-        "file": "docs/tool-details.md",
-        "note": "Update retire_child (lines 511-515) and role_start_set (lines 549-552) to reflect foreground ar-curator-observer attachment and outer observer archival."
+        "file": "docs/tool-details.md"
       },
-      "createdAt": "2026-12-17T04:04:59.420875Z",
-      "createdByLeaf": "261112-BUG-L101",
-      "fileBlob": "c8ef234ec6663b0dccc9c3b1c658772aa6c7cc3c",
-      "id": "DFR-XYSWZ1",
+      "createdAt": "2026-12-28T10:39:19.083987Z",
+      "createdByLeaf": "261222-FV3-L6",
+      "fileBlob": "5e0a66d0de3f7c373d865f6233a5113004dc772c",
+      "id": "DFR-6NFZGA",
       "owner": "261112-BUG-L101",
-      "passage": "docs/tool-details.md lines 511-515 ('A native guided-pipeline Curator seat likewise retires without a Paseo chat') and lines 549-552 ('spawns the detached pipeline process directly without creating a host chat or turn')",
-      "reason": "261112-BUG-L101 changed opened curator-pipeline seats to attach a foreground ar-curator-observer Paseo chat when Paseo is reachable and settle outer observer archival separately from inner host_seat seats during retire_child; docs/tool-details.md was outside L101's code edits and requires doc reconciliation."
-    },
-    {
-      "condition": {
-        "file": "docs/tool-details.md",
-        "note": "Add verificationReady ({ready, status, resolutionId}) to the runtime_install delivered answer fields list (lines 161-194)."
-      },
-      "createdAt": "2026-12-22T19:58:50.216889Z",
-      "createdByLeaf": "261222-FV3-L3",
-      "fileBlob": "c8ef234ec6663b0dccc9c3b1c658772aa6c7cc3c",
-      "id": "DFR-Z5S1FD",
-      "owner": "261222-FV3-L3",
-      "passage": "docs/tool-details.md lines 161-194 (runtime_install delivered Answer fields list)",
-      "reason": "261222-FV3-L3 added the compact read-only verificationReady summary field to install/runtime.py and RUNTIME_INSTALL_ANSWER_FIELDS; docs/tool-details.md was outside FV3-R03@v1 §2.3 doc edits and already holds open deferral DFR-XYSWZ1."
+      "passage": "docs/tool-details.md lines 515-518 ('A native guided-pipeline Curator seat likewise retires without a Paseo chat') and lines 553-556 ('spawns the detached pipeline process directly without creating a host chat or turn')",
+      "reason": "261222-FV3-L6 added verificationReady at lines 171-173 (resolving DFR-Z5S1FD) and left the pre-base curator-pipeline observer chat passages at lines 515-518 and 553-556 unchanged; re-deferred onto the L6 candidate blob with owner 261112-BUG-L101 unchanged."
     }
   ],
   "document": "docs/tool-details.md",
@@ -45,7 +31,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 40,
+  "revision": 41,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -84,8 +70,8 @@
     },
     {
       "anchor": {
-        "blob": "ae1b5a6ed0cae313b1f5ce14e2f26dc25dcaf5f4",
-        "content": "sha256:41323e4abe140a22bd55baf7103000883c590d109759a71b5fc9dca64854cec8",
+        "blob": "cbb86a1fb0651c7a23bdc18d9f116b46835accaa",
+        "content": "sha256:67d24ad8a369abb7ea021b1b1238755b7357b0b58f8bb2b31442da2987598ff6",
         "locator": {
           "kind": "symbol",
           "name": "QualitySourceFiles"
@@ -136,7 +122,7 @@
       "path": "mcp/src/agents_remember/mcp/tools/core.py"
     },
     {
-      "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+      "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
       "kind": "file",
       "path": "mcp/src/agents_remember/install/runtime.py"
     },
@@ -176,12 +162,12 @@
       "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
     },
     {
-      "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+      "blob": "ecc25a38279807279fa1c1ec475d496861bf0ae6",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
     },
     {
-      "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+      "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
     },
@@ -196,7 +182,7 @@
       "path": "mcp/src/agents_remember/mcp/registration/memory.py"
     },
     {
-      "blob": "d79d6805c28ff48eb14fc304a37ee67829041dbb",
+      "blob": "1cb78a9adec6ea1a69df8fadb06f6d847a0b53f5",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_retire.py"
     },
@@ -294,7 +280,7 @@
       "path": "mcp/src/agents_remember/install/checkout_environments.py"
     },
     {
-      "blob": "17cdf340ee66cdd49834beb352cc6d9c3098bf2b",
+      "blob": "d83a546a51bc4496a2da4c3eaeef7c398a85b3d3",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/tools/tool_answer.py"
     },
@@ -460,40 +446,45 @@
       "kind": "anchor"
     },
     {
-      "blob": "e3c82030b309cbace21096c7fd07e8723ca2d5df",
+      "blob": "c45d4863964adaae49932a7cec389c5d0e926c33",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_deferred_held.py"
-    },
-    {
-      "blob": "4ba753bb94acc8ec28ef67e8937e79dcbece8091",
-      "kind": "file",
-      "path": "mcp/src/agents_remember/cli/role_pipeline_seat.py"
-    },
-    {
-      "blob": "a28febd767e1b79521e49ccc81793b42847169a5",
-      "kind": "file",
-      "path": "mcp/src/agents_remember/cli/role_pipeline_intake.py"
-    },
-    {
-      "blob": "5c6e1ae18f72aed6d65ed3f8850ccbcf3e7b3c4f",
-      "kind": "file",
-      "path": "mcp/src/agents_remember/cli/role_pipeline_dispatch.py"
     },
     {
       "blob": "d5ff95165ff9cbbddb100cfe4115ff178e96be29",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_history.py"
+    },
+    {
+      "blob": "74fde702e6b5fc3689f7753c2e369c2ee2f1653d",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/pipeline/seat_store.py"
+    },
+    {
+      "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+    },
+    {
+      "blob": "47633d945f13ed6fc75713d2407e2d57fed33f79",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/pipeline/dispatch.py"
+    },
+    {
+      "blob": "c7afc9f7968294d340d9065dfb7d86def8237644",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/pipeline/formal_routing.py"
     }
   ],
   "writer": {
-    "at": "2026-12-22T20:58:47+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L3",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8003-261222000001",
+    "seat": "26122201-f300-4300-8006-261222000001",
     "task": "261222-FV3"
   }
 }

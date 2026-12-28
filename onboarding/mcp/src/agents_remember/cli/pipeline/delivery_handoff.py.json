@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c2510f4f18d508ea39a5865cdf011219df39372c",
-        "content": "sha256:5c9342be038cc232f5d338a7c36443947cfa266633460426f38219d784757ba8",
+        "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
+        "content": "sha256:49c193c7a7e8082719be68b5d548bb539bc7ffe8c8625811c7b1b32a89a19c0c",
         "locator": {
           "kind": "symbol",
           "name": "compose_failure_notice"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "c2510f4f18d508ea39a5865cdf011219df39372c",
+        "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
         "content": "sha256:9856781ba34dfcd8a2af39012cb48e8f69db12eefd0cd4f82d90ee28045e9912",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "c2510f4f18d508ea39a5865cdf011219df39372c",
+        "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
+        "content": "sha256:49c193c7a7e8082719be68b5d548bb539bc7ffe8c8625811c7b1b32a89a19c0c",
+        "locator": {
+          "kind": "symbol",
+          "name": "compose_failure_notice"
+        }
+      },
+      "id": "RLZ-MCPAX6",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Formats full-capability Curator step-up instructions for Manager and Reviewer notices on formal_verification_required failures.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
         "content": "sha256:96d1e5041eeea77bcd92ca8ec7ac687a4fa104f5ce7fa8aaedb20b6ed9833fcc",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "c2510f4f18d508ea39a5865cdf011219df39372c",
+        "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
         "content": "sha256:8d60379a269dfa8086292dcae3e0ae28b9908a8b684aded19bcb67eb59bc6f92",
         "locator": {
           "kind": "symbol",
@@ -80,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c2510f4f18d508ea39a5865cdf011219df39372c",
+            "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
             "content": "sha256:96d1e5041eeea77bcd92ca8ec7ac687a4fa104f5ce7fa8aaedb20b6ed9833fcc",
             "locator": {
               "kind": "symbol",
@@ -92,15 +110,14 @@
       ]
     },
     "2": {
-      "note": "`compose_failure_notice` formats terminal failure notices including `unstructured_review_directives` recovery guidance.",
+      "note": "`compose_failure_notice` formats terminal failure notices including `unstructured_review_directives` recovery guidance.\n\nAnchor: `compose_failure_notice`",
       "targets": [
         {
           "anchor": {
-            "blob": "c2510f4f18d508ea39a5865cdf011219df39372c",
-            "content": "sha256:5c9342be038cc232f5d338a7c36443947cfa266633460426f38219d784757ba8",
+            "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
+            "content": "sha256:f7b757a16ad82a62f8ed8805f21ea56b82dc6774696c748baf38bc46b327dcc8",
             "locator": {
-              "kind": "symbol",
-              "name": "compose_failure_notice"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -112,7 +129,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c2510f4f18d508ea39a5865cdf011219df39372c",
+            "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
             "content": "sha256:8d60379a269dfa8086292dcae3e0ae28b9908a8b684aded19bcb67eb59bc6f92",
             "locator": {
               "kind": "symbol",

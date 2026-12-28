@@ -1,0 +1,41 @@
+{
+  "path": "mcp/tests/fv3_r06_e2e_fixture.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "f529ee1750ed118df39e38c9ea713cb9fdc9a95d",
+        "content": "sha256:ec395e7a2286cc1aa36aa16c24dad299d837c83c01a44e37c8761f0ecffa6568",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_fixture"
+        }
+      },
+      "id": "RLZ-AJANDD",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Provides the paired Git/memory repository fixture, Bend2 runner handle, and formal package/replay helpers shared across the five-scenario E2E harness.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Provides paired Git/memory fixture construction, `FormalRunnerHandle`, offline runner stubs, and formal package/replay/closeout helpers.\n\nAnchor: `FormalRunnerHandle`; `make_offline_runner`; `build_fixture`; `run_and_write_formal_package`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f529ee1750ed118df39e38c9ea713cb9fdc9a95d",
+            "content": "sha256:db65b7b8eddf0e88e6739bead4e8150c1d0ff155d1daf771f1db6a203199c6d5",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

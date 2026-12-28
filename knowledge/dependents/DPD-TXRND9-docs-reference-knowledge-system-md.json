@@ -1,40 +1,12 @@
 {
   "confirmed": {
-    "codeTree": "8d7654123792463abd0ce5e3e4371dad9684d32a",
-    "commit": "cb050de4f1cc26c82502f1c07e7289fc981c5fb6",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "Backward-compatible AssumptionRecord attribution/assessment fields and append-only record_keep preservation keep every record layout, validator, index, and writer rule in docs/reference/knowledge-system.md accurate.",
-    "task": "261222-FV3-L1",
+    "statement": "Confirmed docs/reference/knowledge-system.md formal record directories, opaque knowledge/formal-sources/** preservation rule, optional formalGate/formalImpact, knowledge_read formal fields, and verification CLI entries (lines 16, 23-34, 381, 467-468, 504-506, 616), resolving DFR-1S0TKW and DFR-5CS7FC.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
-  "deferrals": [
-    {
-      "condition": {
-        "file": "docs/reference/knowledge-system.md",
-        "note": "Document proof-packages/formal-claims record directories and opaque knowledge/formal-sources/** formatter/crossing carve-outs."
-      },
-      "createdAt": "2026-12-22T17:33:45.469993Z",
-      "createdByLeaf": "261222-FV3-L2",
-      "fileBlob": "a2772e966760233adc5aa4fb0d261bb5191f1c28",
-      "id": "DFR-1S0TKW",
-      "owner": "261222-FV3",
-      "passage": "docs/reference/knowledge-system.md lines 12-24 (record directories & layout table), line 599 (knowledge-format), and lines 611-614 (Memory merges in a sync)",
-      "reason": "FV3-R02@v1 adds flat 1-level proof-packages (PPK-) and formal-claims (FCL-) record directories and opaque raw proof sources under knowledge/formal-sources/** that bypass knowledge-format and structural JSON crossing merges; Curator cannot edit code-repo docs."
-    },
-    {
-      "condition": {
-        "file": "docs/reference/knowledge-system.md",
-        "note": "Document optional formalGate on knowledgeGate, formalImpact on curation_bundle, and formalStatus/formalClaims on knowledge_read."
-      },
-      "createdAt": "2026-12-22T22:09:29.654756Z",
-      "createdByLeaf": "261222-FV3-L4",
-      "fileBlob": "a2772e966760233adc5aa4fb0d261bb5191f1c28",
-      "id": "DFR-5CS7FC",
-      "owner": "261222-FV3",
-      "passage": "docs/reference/knowledge-system.md lines 374 (knowledgeGate block table) and 457-465 (curation_bundle and knowledge_read views)",
-      "reason": "FV3-R04@v1 added optional formalGate on knowledgeGate, optional formalImpact/formalImpactSummary on curation_bundle, and live formalStatus/formalClaims on knowledge_read; docs/reference/knowledge-system.md was outside L4 code edits and already carries open deferral DFR-1S0TKW."
-    }
-  ],
   "document": "docs/reference/knowledge-system.md",
   "id": "DPD-TXRND9",
   "origin": {
@@ -45,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 40,
+  "revision": 41,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "c5f874d81a27efeaddfdfadf5736395b4018097a",
+      "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
     },
@@ -140,7 +112,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
     },
     {
-      "blob": "af50b84c3bb022f65ab1395c0a83873939794448",
+      "blob": "f417f335a0fb65395face4c62cb701fa56efac15",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
     },
@@ -156,7 +128,7 @@
     },
     {
       "anchor": {
-        "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
+        "blob": "d89f7c40279098254a3b1e121b1bb3c0b9ce71f2",
         "content": "sha256:2ec8f3f4402f70629ceaa69f1c75b3d6d19beac1cb187289d850ab77a39851e3",
         "locator": {
           "kind": "symbol",
@@ -459,7 +431,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "502f9067a9252150c9160e03c6cf52789a109423",
+      "blob": "80faaf67bbfec0bc03821e2366c5c394585050cb",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
     },
@@ -469,12 +441,12 @@
       "path": "mcp/src/agents_remember/cli/knowledge_worklist.py"
     },
     {
-      "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+      "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
     },
     {
-      "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+      "blob": "032378ff7af90ce26d55360d13d5334e1cf6dea1",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
     },
@@ -520,14 +492,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T23:09:26+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L4",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8004-261222000001",
+    "seat": "26122201-f300-4300-8006-261222000001",
     "task": "261222-FV3"
   }
 }

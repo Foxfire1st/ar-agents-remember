@@ -695,7 +695,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac32698686ba85c96072e4a27cadbe2c55c4e1ae",
+            "blob": "e0ef4d433643c84a5cfbad547cea557efb0b1836",
             "content": "sha256:5b094ea565106d8229f98d8e51f01b8d813b5c16017f187614b02ca9d553518c",
             "locator": {
               "end": 29,
@@ -708,10 +708,10 @@
         },
         {
           "anchor": {
-            "blob": "ac32698686ba85c96072e4a27cadbe2c55c4e1ae",
-            "content": "sha256:c880f48902b3114220d46eda54a7946b96bf2ef6a67ba6873221343f391a93ec",
+            "blob": "e0ef4d433643c84a5cfbad547cea557efb0b1836",
+            "content": "sha256:ef9010ec9672ae891665cc54da501fa9e4466038ebd6ae46534fc9be067ea7a4",
             "locator": {
-              "end": 190,
+              "end": 194,
               "kind": "line_range",
               "start": 179
             },
@@ -721,10 +721,10 @@
         },
         {
           "anchor": {
-            "blob": "ac32698686ba85c96072e4a27cadbe2c55c4e1ae",
-            "content": "sha256:f23645618a2aff67ff3d784c3c1e193071f63d4fea9ba86da8434da558a421e6",
+            "blob": "e0ef4d433643c84a5cfbad547cea557efb0b1836",
+            "content": "sha256:d0ee722516dd4270c6f0b5a859b568a148b04f140c4fd3f9e1635aedce3fcc2f",
             "locator": {
-              "end": 224,
+              "end": 228,
               "kind": "line_range",
               "start": 217
             },
@@ -734,12 +734,12 @@
         },
         {
           "anchor": {
-            "blob": "ac32698686ba85c96072e4a27cadbe2c55c4e1ae",
+            "blob": "e0ef4d433643c84a5cfbad547cea557efb0b1836",
             "content": "sha256:2627cdaad19c4fe09396d3b87c43c1af789ff5aba3c27ede4454256f586ed98e",
             "locator": {
-              "end": 416,
+              "end": 419,
               "kind": "line_range",
-              "start": 411
+              "start": 414
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
           },
@@ -747,12 +747,12 @@
         },
         {
           "anchor": {
-            "blob": "ac32698686ba85c96072e4a27cadbe2c55c4e1ae",
+            "blob": "e0ef4d433643c84a5cfbad547cea557efb0b1836",
             "content": "sha256:37ab10dcd269257247ec0281f281bc1ec08dd922a91f0fa379403eed330ee112",
             "locator": {
-              "end": 466,
+              "end": 469,
               "kind": "line_range",
-              "start": 462
+              "start": 465
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
           },

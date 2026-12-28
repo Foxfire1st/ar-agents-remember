@@ -108,4 +108,4 @@ the production path to drive.
 
 
 
-- The lifecycle catalog lists `mcp/tests/test_curator_review_assessment_publication.py` among the exact consumers of `mcp/tests/curator_coherence_test_support.py` (`:1450`) and `mcp/tests/fixtures/repository_profiles/node/package-lock.json` (`:3076`). [8]
+- The lifecycle catalog lists `mcp/tests/test_curator_review_assessment_publication.py` among the exact consumers of `mcp/tests/curator_coherence_test_support.py` (`:1445`) and `mcp/tests/fixtures/repository_profiles/node/package-lock.json` (`:3071`). [8]

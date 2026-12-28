@@ -1,0 +1,56 @@
+{
+  "path": "skills/l-01-agent-lifecycles/reference/knowledge/formal-verification.md",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "52bdc21d071c0902470af5927b69c3561e363eb8",
+        "content": "sha256:f84bf553c3de4cf2782916498b344c1c4e2b5ca3466cd14532787940f78a4613",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-Q9YCNM",
+      "invariant": "INV-6NAJFZ",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.1",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Owns the Tier-2 proving guidance for Workflow A, Workflow B (reusing route_review not-required-no-code-change), premise reopening, guided-pipeline preflight refusal, and evidence status distinctions.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Defines formal record kinds (`ASM-`, `PPK-`, `FCL-`, opaque `knowledge/formal-sources/`), Workflow A (in-development proving), Workflow B (later proof via `not-required-no-code-change`), premise reopening, and guided-pipeline preflight refusal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "52bdc21d071c0902470af5927b69c3561e363eb8",
+            "content": "sha256:f84bf553c3de4cf2782916498b344c1c4e2b5ca3466cd14532787940f78a4613",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Registered as a non-injected `step_detail` reference for Worker, Curator, and Reviewer in the composition manifest.\n\nAnchor: `knowledge/formal-verification`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
+            "content": "sha256:63097a972fd6092993792381847592cbec376fb4092c8a9c2c1e5fd6ad0039c1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -897,8 +897,28 @@
     "file:mcp/src/agents_remember/cli/paseo_warmup.py": [
       "knowledge/dependents/DPD-23C91T-docs-dashboard-md.json"
     ],
+    "file:mcp/src/agents_remember/cli/pipeline/dispatch.py": [
+      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
+      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
+    ],
+    "file:mcp/src/agents_remember/cli/pipeline/formal_routing.py": [
+      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
+      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
+    ],
+    "file:mcp/src/agents_remember/cli/pipeline/intake.py": [
+      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
+      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
+    ],
     "file:mcp/src/agents_remember/cli/pipeline/observer_session.py": [
       "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json"
+    ],
+    "file:mcp/src/agents_remember/cli/pipeline/seat_store.py": [
+      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
+      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
     ],
     "file:mcp/src/agents_remember/cli/role_agent_override.py": [
       "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json"
@@ -1007,23 +1027,8 @@
     "file:mcp/src/agents_remember/cli/role_pipeline_chat.py": [
       "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json"
     ],
-    "file:mcp/src/agents_remember/cli/role_pipeline_dispatch.py": [
-      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
-      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
-      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
-    ],
-    "file:mcp/src/agents_remember/cli/role_pipeline_intake.py": [
-      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
-      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
-      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
-    ],
     "file:mcp/src/agents_remember/cli/role_pipeline_journal.py": [
       "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json"
-    ],
-    "file:mcp/src/agents_remember/cli/role_pipeline_seat.py": [
-      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
-      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
-      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
     ],
     "file:mcp/src/agents_remember/cli/role_registry_recovery.py": [
       "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json"

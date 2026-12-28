@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
+        "blob": "03437f2e1f3598b5543c7b86a7efcce0dba4da3a",
         "content": "sha256:dfb975b002026525cc8ccdf35158210f1e10fc85d8496eecbe06b240ce745b48",
         "locator": {
           "kind": "symbol",
@@ -22,8 +22,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
-        "content": "sha256:8bba34ad515227109c3bc799e888d6bcba667c11ac74a24121a56eec97d41569",
+        "blob": "03437f2e1f3598b5543c7b86a7efcce0dba4da3a",
+        "content": "sha256:5bbe9f865bf48132a0e15c1ccc8a1725875806691a18807be9f0d98f5631005b",
         "locator": {
           "end": 17,
           "kind": "line_range",
@@ -36,7 +36,7 @@
         "handoffEntry": "MIK-R146@v1 rule 3 — budget screen mirror",
         "leaf": "260928-MIK-L146"
       },
-      "rationale": "The deliberate stub mirrors the current 10500 unit and 2000 integration declarations; its independent equality test detects a stale second copy.",
+      "rationale": "The deliberate stub mirrors the current 11000 unit and 2000 integration declarations; its independent equality test detects a stale second copy.",
       "role": "support"
     }
   ],
@@ -46,7 +46,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
+            "blob": "03437f2e1f3598b5543c7b86a7efcce0dba4da3a",
             "content": "sha256:cc3e8849bac0b8d1afbedd3d2f8f3616195f6b014305fb612e86249da44ed182",
             "locator": {
               "kind": "symbol",
@@ -57,7 +57,7 @@
         },
         {
           "anchor": {
-            "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
+            "blob": "03437f2e1f3598b5543c7b86a7efcce0dba4da3a",
             "content": "sha256:1124446ec97f490d03a274ca6bf80efc50758754a3123d210da234cb94b5c5d4",
             "locator": {
               "end": 41,
@@ -74,7 +74,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
+            "blob": "03437f2e1f3598b5543c7b86a7efcce0dba4da3a",
             "content": "sha256:9134ae5e2ff9950b195edf03b1b5b85f02939ac565ab2a0f533db786c703e9a2",
             "locator": {
               "kind": "symbol",
@@ -90,8 +90,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
-            "content": "sha256:bf5ef730ac22c2879c153c6698f3fe9b7356882aa0cb4a1440946d149eba69b3",
+            "blob": "03437f2e1f3598b5543c7b86a7efcce0dba4da3a",
+            "content": "sha256:7686ea090aba5ddbcc1af01963bf4a9dd1d678ad4824e0e2e0f0f4608d54444f",
             "locator": {
               "kind": "file"
             }
@@ -105,7 +105,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
+            "blob": "03437f2e1f3598b5543c7b86a7efcce0dba4da3a",
             "content": "sha256:69ea7da23d36e3a8de6a02e2d18474d5bfd7ee0cc075ce22192fb1651013376c",
             "locator": {
               "kind": "symbol",
@@ -117,14 +117,14 @@
       ]
     },
     "5": {
-      "note": "The current root declaration is 10500 unit and 2000 integration; the synthetic stub and both guard-relative boundary cases follow it.",
+      "note": "The current root declaration is 11000 unit and 2000 integration; the synthetic stub and both guard-relative boundary cases follow it.",
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-            "content": "sha256:0bd0f3d6a71fdd8b4ce74486bd0c22733bef639726d70570a07d6ccb9ed041b0",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:a9bc6b2d7bd68110825955bb0ca9831e980ad741bc61a42617ae49b916268bf2",
             "locator": {
-              "end": 378,
+              "end": 395,
               "kind": "line_range",
               "start": 363
             },

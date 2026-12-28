@@ -283,7 +283,7 @@ Membership selects evidence without proving invocation.
 
 - `mcp/tests/test_kno_r07_briefs_and_pairing.py` and `mcp/tests/test_kno_r07_knowledge_queries.py` are declared once each in `unit-regression` in canonical order; membership selects evidence and certifies no invocation. [934]
 
-- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 519 (771 `unit-regression`, 3 `public-contract`, 137 `integration`, 26 `architecture-fitness`, 1 `provider-conformance`, 1 `stress-durability`, 0 `migration` = 939 total). [936]
+- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 521 (773 `unit-regression`, 3 `public-contract`, 138 `integration`, 26 `architecture-fitness`, 1 `provider-conformance`, 1 `stress-durability`, 0 `migration` = 942 total). [936]
 
 - Lane lists retain one path per module, with the worktree-environment guard `test_worktree_own_environment.py` registered in unit-regression. [941]
 - Five seat tool-server modules are declared once in `unit-regression`. [942]
