@@ -14,7 +14,7 @@ Closeout/coherence/finalize/reopen/task_doc declarations retain canonical light 
 
 ### Current Contract
 
-`task_doc` exposes a compact `_TASK_DOC_TOOL_DESCRIPTION` (`:102`, 234 raw chars, within the 500-character raw ceiling) naming its kind vocabulary (`subTask` or `master`), support for edits, reviews, execution graphs, and `archive_sprint`, canonical `.md` file reading, `alignmentSweep` on packet writes, and memory-block `directives`, pointing to `docs/reference/mcp-tools.md` for full behavior. Detailed write/dry-run response shapes, `operation-removed` handling for removed `get`/`read_steps`, `discard-unstarted` planning discard, forwarded `fields_file`/`section_body_file` inputs, review transitions, and retirement semantics live in the application owners (`application/task_docs/`), not in the compact registration docstring.
+`task_doc` exposes a compact `_TASK_DOC_TOOL_DESCRIPTION` (`:102`, within the 500-character raw ceiling) naming its kind vocabulary (`subTask` or `master`), its operation vocabulary (`create`, `set_field`, `set_step`, `linkage_report`, `retire_master`, `archive_sprint`, `reviews`, `graphs`), canonical `.md` file reading, `alignmentSweep` on packet writes, and `directives` on memory-block findings, pointing to `docs/reference/mcp-tools.md` for full behavior. The compaction replaced the earlier generic wording ("Supports edits, reviews, execution graphs, and archive_sprint") with the named operation list; it advertises no new operation and removes no admitted one. Detailed write/dry-run response shapes, `operation-removed` handling for removed `get`/`read_steps`, `discard-unstarted` planning discard, forwarded `fields_file`/`section_body_file` inputs, review transitions, and retirement semantics live in the application owners (`application/task_docs/`), not in the compact registration docstring.
 
 `lifecycle_finalize_task` packs its three document arguments into `FinalizeTaskDocs(task_doc_path, master_doc_path, subtask_number)` and keeps `dry_run` separate. Its compact docstring (`:89`) summarizes proving the landed edge, completing a task once all steps are done, reconciling its parent row (ancestors are not completed; leaves require a master), and its states (`finalized`, `would-finalize`, `blocked`), pointing to `docs/reference/mcp-tools.md`. A leaf requires its contract-bound task document and exact master row (from the named parent or folder master), while a series master may complete its own master document; finalizing a master does not archive it.
 
@@ -35,12 +35,12 @@ Publishes `TaskDocReviewFindingInput`, `TaskDocAddedFindingInput`, and `TaskDocR
 - The finalize builder. [3]
 - `FinalizeTaskDocs`. [4]
 
-- The compact `_TASK_DOC_TOOL_DESCRIPTION` (`:102`) summarizes edits, reviews, execution graphs, and `archive_sprint` and points to `docs/reference/mcp-tools.md` for full operation and retirement rules. [5]
+- The compact `_TASK_DOC_TOOL_DESCRIPTION` (`:102`) names kind (`subTask` or `master`), the operation vocabulary (`create`, `set_field`, `set_step`, `linkage_report`, `retire_master`, `archive_sprint`, `reviews`, `graphs`), and points to `docs/reference/mcp-tools.md` for full operation and retirement rules. [5]
 - The compact `_TASK_DOC_TOOL_DESCRIPTION` (`:102`) names kind (`subTask` or `master`), canonical `.md` file reading, `alignmentSweep` on packet writes, and `directives` on memory block findings; detailed authoring, dry-run, `discard-unstarted`, and `operation-removed` semantics remain in the application owners. [6]
-- Compact task descriptions summarize edits, reviews, and `archive_sprint` and require a master for leaf finalization. [7]
+- Compact task descriptions summarize the task_doc operation vocabulary and `archive_sprint`, and require a master for leaf finalization. [7]
 
 - Closeout/coherence/finalize/reopen/`task_doc` declarations retain canonical light models; `task_doc` operation/edit/target constructors load inside its call. [8]
 
-- Compact `_TASK_DOC_TOOL_DESCRIPTION` (`:102`) names `alignmentSweep` advice on packet writes. [9]
+- Compact `_TASK_DOC_TOOL_DESCRIPTION` (`:102`) names `alignmentSweep` advice on packet writes and `directives` on memory-block findings. [9]
 
 - `TaskDocReviewFindingInput`, `TaskDocAddedFindingInput`, and `TaskDocReviewInput` (eight explicit fields plus `extra="allow"`) expose typed directives, write-time `ProducerAssumptionAccount` and `FormalReplayAttestation` validation on `assumptions` and `formalReplay`, and strict `StrictBool`/`StrictInt` fields on the public `task_doc` registration schema. [10]

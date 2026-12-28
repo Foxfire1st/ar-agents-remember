@@ -3,12 +3,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The file realizes its current contract at the corrected candidate.",
+      "note": "The inventory lists every changed path of the bound pair with git's own status, keeps awkward and undecodable pathnames addressable, and never turns an unmeasurable measurement into a measured empty set",
       "targets": [
         {
           "anchor": {
-            "blob": "2f717500d3b859f633528b98e41bca9f020cf3d7",
-            "content": "sha256:13745c201f296bd7f72d0ce527d432e439c01c8405e16e6ba7dbba774756180c",
+            "blob": "b38018d6548fe26838ce58e70556a38f34a712af",
+            "content": "sha256:ef453c970760ce50f3e0d9082a664ef5e5955b8a13d143db59991f5110b1b16b",
             "locator": {
               "kind": "file"
             }

@@ -1391,40 +1391,16 @@
       ]
     },
     "73": {
-      "note": "Own servers and fallbacks serve through `run_server`, the seat server through `run_seat_server`; both build the server with `create_server`, whose registered `server_info` calls `server_info_payload`.\n\nAnchor: `server_info`; `create_server`; `run_server`",
+      "note": "Own servers and fallbacks serve through `run_server`, the seat server through `run_seat_server`; both build the server with `create_server`, whose registered `server_info` calls `server_info_payload`. The registration docstrings in `registration/core.py` were reworded (shorter `server_info`, `context_packet` and `read_ar_files` descriptions) without changing the registered call or its arguments.\n\nAnchor: `server_info`",
       "targets": [
         {
           "anchor": {
-            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
-            "content": "sha256:cd2adfc55d59d9fd78fc74f13950608fa5767db40e31f8e79532fd138abe9e36",
-            "locator": {
-              "end": 459,
-              "kind": "line_range",
-              "start": 456
-            },
-            "path": "mcp/src/agents_remember/mcp/seat_server.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
-            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+            "content": "sha256:6d5e7f60b41f398749a67a3b4f869d9b6f39ef12b752ea0f35ef0c036f027ed5",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/mcp/registration/core.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
-            "content": "sha256:515e3ef3b21ac58fd76457ee3a14693be8564e6a58ee7a238388df6a75b84327",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/mcp/server.py"
           },
           "kind": "code"
         }

@@ -90,6 +90,8 @@ KS-L41/L44's caller-owned database/namespace pair, exact detection-run selection
 
 This proposal is source-only at the stated checkout head. The complete supplied card was read in three bounded chunks and its byte hash matched the supplied input hash. No tests, product entrypoint imports, network calls, product tools, syncs, mutations or publication were performed. There is no fresh native-host, build, delivery, landing, memory-quality or acceptance verdict, and no inference of whole-call-path absence from an adapter's missing local guard.
 
+The current source delta on this route is docstring-only: `mcp/src/agents_remember/mcp/registration/core.py` compresses the `server_info`, `context_packet` and `read_ar_files` descriptions without changing the registered builders, their arguments, or the response path. No behavior change is claimed from that wording, and the retained route account above still describes the registered `server_info` call.
+
 ## Retained Route And Coverage Metadata
 
 These inherited tables are retained verbatim for navigation and custody. Their status/coverage cells are not a new lifecycle, test, or acceptance verdict.
@@ -254,7 +256,7 @@ Anchor: `role_start_set_payload`, `role_start_payload`, `role_message_payload`, 
 - Server info adds the answering process's way of serving and reads currentness under the process's running-server role. [70]
 - The inline server-info answer keeps every non-null field other than the envelope fields and replaces only `runningServers` with the compact summary of count, stale count, roles and the newest five. [71]
 - In each of the three ways of serving, the answer names its way and process and counts its own server under that way's role, and the call's log lists it. [72]
-- Own servers and fallbacks serve through `run_server`, the seat server through `run_seat_server`; both build the server with `create_server`, whose registered `server_info` calls `server_info_payload`. [73]
+- Own servers and fallbacks serve through `run_server`, the seat server through `run_seat_server`; both build the server with `create_server`, whose registered `server_info` calls `server_info_payload`. The registration docstrings in `registration/core.py` were reworded (shorter `server_info`, `context_packet` and `read_ar_files` descriptions) without changing the registered call or its arguments. [73]
 
 - Current ordinary model roster has 44 names, including citation_note_revision, nine ordered registrars include explainer control, and the facade exports its DTO/builder; a valid explainer binding adds four tools to the ordinary registration. [63]
 

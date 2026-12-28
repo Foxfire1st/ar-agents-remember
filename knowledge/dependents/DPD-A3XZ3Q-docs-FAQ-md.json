@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
-    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
+    "codeTree": "cbd30bfb4aa1a4c29435c89e23434ce63f0d06a6",
+    "commit": "c7b8eb0b1b0093a6b90bf8ff60f31d049f40fa62",
     "role": "curator",
-    "statement": "Verified docs/FAQ.md remains accurate after roles/worker.md added the formal-verification detail pointer.",
-    "task": "261222-FV3-L6",
+    "statement": "docs/FAQ.md still holds against every stands_on source. This leaf compacted MCP tool descriptions across mcp/src/agents_remember/mcp/registration/core.py (server_info, context_packet, read_ar_files), mcp/src/agents_remember/mcp/registration/worktrees.py (worktree_status, worktree_sync), and mcp/src/agents_remember/mcp/registration/tasks.py (task_doc), and repaired pre-existing integration-test failures across five mcp/tests modules; its only changed stands_on source is mcp/src/agents_remember/mcp/registration/core.py, no FAQ claim about behaviour, settings, or lifecycle changed, and every recorded file and anchor link still resolves unchanged.",
+    "task": "261222-FV3-L7",
     "uncommitted": true
   },
   "document": "docs/FAQ.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 22,
+  "revision": 23,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/src/agents_remember/memory_quality/integrity/onboarding_drift_check/summary.py"
     },
     {
-      "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+      "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/registration/core.py"
     },
@@ -119,14 +119,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2026-12-28T18:53:39+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "261222-FV3-L7",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
+    "seat": "26122201-f300-4303-8007-261222000001",
     "task": "261222-FV3"
   }
 }

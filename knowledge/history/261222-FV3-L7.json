@@ -1,0 +1,809 @@
+{
+  "closed": true,
+  "leaf": "261222-FV3-L7",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-28T19:02:34+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261222-FV3-L7",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26122201-f300-4303-8007-261222000001",
+      "task": "261222-FV3"
+    },
+    "reviewer": {
+      "at": "2026-12-28T19:02:34+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261222-FV3-L7",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26122201-f300-4200-8007-261222000001",
+      "task": "261222-FV3"
+    },
+    "round": 2,
+    "tree": "3f77b864ee02cb4c9ab8ce339d39549d7722fee7",
+    "verdictRef": "notes/reports/reviewer/26122201-f300-4200-8007-261222000001/261222-FV3-L7-memory-review-round2-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1ZWACF",
+          "revision": 1
+        },
+        {
+          "id": "INV-3MGJT6",
+          "revision": 1
+        },
+        {
+          "id": "INV-4154WN",
+          "revision": 1
+        },
+        {
+          "id": "INV-HNHBTA",
+          "revision": 1
+        },
+        {
+          "id": "INV-MA6NGA",
+          "revision": 1
+        },
+        {
+          "id": "INV-SB7DMZ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-0P1ASX",
+      "items": [
+        "sha256:1033d88d7cd23394e3d92340b1b90e3f6612cad016c786f808946d492d199af3"
+      ],
+      "reason": "FAM-AQC7YR was reached solely because this leaf replaced INV-1ZWACF proof facet PRF-CES5YK (18,658 B) with PRF-55QYEW (18,643 B <= 19,500 B) after L7's MCP tool-description compaction in registration/{core,tasks,worktrees}.py. None of the six members' meaning, realizations, routes, FormalEvidenceReader, SqliteFormalGraphView, knowledge_read formal evidence attachment, ReviewTreesResult.formal_evidence, or GuaranteeEvidence UI changed, so the family guarantee stands unchanged.",
+      "revision": 1,
+      "subject": "FAM-AQC7YR"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-18P1HG",
+      "items": [
+        "sha256:18e42cca59ebf468dc6acc9caf7dd2a1189eec5f37bccd9c7ad424f2d2b724c4",
+        "sha256:b5900084b98b8e4b471bcead97e57205e29da10fcaad934649c3fe7cdd0ea632",
+        "sha256:cba3f9b18f2ff00dec3defecf906cae42e2c5874ae86e4ea6e6dc971a61a102d"
+      ],
+      "reason": "Re-authored ref 3 and restricted card prose and ref 3 note to the recorded-series owner, where the series publication fixture advances the memory repository's refs/heads/main to the landed memory commit before publishing (checkpoint and final return before those update-ref calls).",
+      "sources": [
+        {
+          "blob": "3850436d4fb14dad821abc329e868d5359885fd8",
+          "path": "mcp/tests/test_reference_anchor_integration_owners.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_reference_anchor_integration_owners.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
+            "content": "sha256:9b1b99a8fe5da452432fce0daf6b0d55f29d11fb403d5811daf913606187d06a",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_sync"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+          },
+          "before": {
+            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+            "content": "sha256:c052c057599a26c06bf796aabf6d9558fe4d0b0e608c35ea36fb011fd29c5e1b",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_sync"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+          },
+          "id": "RLZ-EX1X7C"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-1WMQTJ",
+      "items": [
+        "sha256:976e8fc6690495256d6c1dcab1389e76f9ad1fe23a74088409367f7f3113fa7b"
+      ],
+      "reason": "Only the worktree_sync description text was reworded; the repository-default sync behaviour the invariant states is unchanged, so the invariant stands and its realization is re-anchored via covers.",
+      "revision": 1,
+      "subject": "INV-STH8F0"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-3AENMN",
+      "items": [
+        "sha256:7f5dd38c33327df44856a3173181ff9da9f16f1e6133c58b7f94b5387cb2abb6"
+      ],
+      "reason": "The only edit to the anchored file mcp/src/agents_remember/mcp/registration/worktrees.py rewrites two tool-description docstrings (worktree_status and worktree_sync) into shorter wording plus a 'States:' enumeration; no executable behaviour, guarantee, or debt-bearing structure in that module changed. The anchored debt therefore still stands exactly as recorded, and the repair of the pre-existing integration test failures (fixture update-ref of refs/heads/main, run_git options signature) does not touch it.",
+      "revision": 3,
+      "subject": "WKN-FRS2Q6"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3JZ56J",
+      "items": [
+        "sha256:db2ce85bacdfc005a68324c1ce919c6b01b37a7bd7194cc33ae10039a1cdfae5"
+      ],
+      "reason": "Reflects fixture-world corrections in the reference-anchor publication-owner suite and the recorded-series parametrization of the integration-owner suite (the memory repository's own refs/heads/main is now advanced beside the code side before each recorded landing attempt, and the legacy-refusal converted-candidate case uses a fast-forward-only merge instead of a forced branch reset) and the counted run_git doubles in the review source-inventory and reviewer-worklist process modules adapting to the runner's optional GitRunnerOptions argument. Assertions and route responsibilities are unchanged, so no behavior change is claimed; ref 1660 was re-authored for the review source-inventory boundary cases.",
+      "sources": [
+        {
+          "blob": "9ce2debb8cc39976bc7b07bca1d8b15e6299914d",
+          "path": "mcp/tests/test_legacy_refusal_envelope.py"
+        },
+        {
+          "blob": "3850436d4fb14dad821abc329e868d5359885fd8",
+          "path": "mcp/tests/test_reference_anchor_integration_owners.py"
+        },
+        {
+          "blob": "80fe013aa452b1516a975e9a87d666de55f2b591",
+          "path": "mcp/tests/test_reference_anchor_publication_owners.py"
+        },
+        {
+          "blob": "b38018d6548fe26838ce58e70556a38f34a712af",
+          "path": "mcp/tests/test_review_source_inventory_boundaries.py"
+        },
+        {
+          "blob": "403414e24dd4144a8d2a3527cf464102aa113cc8",
+          "path": "mcp/tests/test_reviewer_worklist_process.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3VPJCT",
+      "items": [
+        "sha256:182433e3e96209e24f7ca6b55f689d4ff99e36ee34d5d04a09b461f9373af464",
+        "sha256:578300bf740c4a00d005411454331f5c15b38a4e9ef341221f4850b104827680"
+      ],
+      "reason": "Re-authors stale refs 2 and 6 after the converted-candidate fixture advances the converted tip onto the legacy line with `git merge -q --ff-only` instead of force-moving a scratch branch; Code Commentary records the new fixture step.",
+      "sources": [
+        {
+          "blob": "9ce2debb8cc39976bc7b07bca1d8b15e6299914d",
+          "path": "mcp/tests/test_legacy_refusal_envelope.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_legacy_refusal_envelope.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4A2Y3Z",
+      "items": [],
+      "reason": "Re-authored stale ref 14, whose target is the core.py `context_packet` drift description; the compacted wording still states the anchor measurement, the non-blocking stale rule and the no-repair boundary, so the memory card's account stands unchanged.",
+      "sources": [
+        {
+          "blob": "23a1c6ad9f6bd3901eceb246e102a65b4da76578",
+          "path": "mcp/src/agents_remember/mcp/registration/memory.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/memory.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4Y15YP",
+      "items": [
+        "sha256:39e7c41f000960f7a8fe63de6ea940d83dbce149da0181bf9681381b065ce5e8",
+        "sha256:542bc60c27ece44d246021c678728e3345f5db19c5d1399d64b2f3f8bf5424b2",
+        "sha256:a9cafac80e4444cd28816ad5335dfd713c92e9d738c1261b66178826301f67ba",
+        "sha256:bbdb4e199a280f37df602c2085cacd26c2c7f75ab90a06137960a8e2b4347996",
+        "sha256:fcdf6f608895725960a370fc7b117485706fb60e5ce6e11ef35b228815e01caa"
+      ],
+      "reason": "Re-authored ref 1 for the changed whole-file content and replaced the thin Purpose and Code Commentary with what the seven boundary cases actually prove, including the run_git interception that now forwards the optional runner options.",
+      "sources": [
+        {
+          "blob": "b38018d6548fe26838ce58e70556a38f34a712af",
+          "path": "mcp/tests/test_review_source_inventory_boundaries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_source_inventory_boundaries.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-67Q59M",
+      "items": [
+        "sha256:0fe8f90d5b2318aaab669b049803f66b8d38b28dee81449c530a5169e2f7f08b"
+      ],
+      "reason": "Re-authored stale refs 5, 6, 8 and 9 against the changed core.py and recorded that the `server_info`, `context_packet` and `read_ar_files` descriptions were compacted to the same admitted facts; no argument, refusal or delegated owner changed.",
+      "sources": [
+        {
+          "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+          "path": "mcp/src/agents_remember/mcp/registration/core.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/core.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "403414e24dd4144a8d2a3527cf464102aa113cc8",
+            "content": "sha256:de8ead87b584eecaa3a09886bbce80930bfec981472f7d4c26382ec5e7fab779",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_reviewer_worklist_process.py"
+          },
+          "before": {
+            "blob": "4500261a93b7d10284bd541bf35c015953cff7e3",
+            "content": "sha256:cb8a024569d26b45956312e2e99a88d45a88dbafe9fa008b8329fc8a21f45953",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_reviewer_worklist_process.py"
+          },
+          "id": "RLZ-K1YHXZ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-8MMNYM",
+      "items": [
+        "sha256:6ebde97f9aaa9e0e35c2788ad506a05f98bea1a37a6b6b2c73da3ae062d4d894"
+      ],
+      "reason": "Retired invariant; the touched realization anchor only absorbs the new optional GitRunnerOptions argument in a test-local run_git stub, leaving the W03 carriage assertions and all stored invariant fields unchanged.",
+      "revision": 1,
+      "subject": "INV-TJE3KM"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+            "content": "sha256:47c324cfa441bbdd2a903d96d3ccb3c1db7c434403123f3adeff2ff39e6f339d",
+            "locator": {
+              "end": 81,
+              "kind": "line_range",
+              "start": 81
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "before": {
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:1ba789759be14ef32ac3cbe14ac1dc2ef4d3b46422f5d1759bc64998ef30fd04",
+            "locator": {
+              "end": 81,
+              "kind": "line_range",
+              "start": 81
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "id": "RLZ-3Y3JWS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CQ603M",
+      "items": [
+        "sha256:120f70427c1213e77eada72da6fe6a307ca5b2a462b2ed101444b49dd2ef9ebb"
+      ],
+      "reason": "Only the read_ar_files tool description line changed; brief assembly, disk freshness and moved-rule precedence are untouched, so the invariant stands and its touched realization is re-anchored through covers with no new entries.",
+      "revision": 1,
+      "subject": "INV-47NR7E"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+            "content": "sha256:543478df1d3ca71d066df10c2f8b7f92f231e9a82ce608b60e7a2f1c8024a213",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_orientation_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "before": {
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:25a6e9a59b28fd2a8c9ed8d1ca50d274561f9e2bf818a7f17cf4e2f099ca192e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_orientation_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "id": "RLZ-FK555Z"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-DPA1ZH",
+      "items": [
+        "sha256:1bbc084f6e6e7da091043431088b30fa01895b180dc4031eff7dad1a054a4936"
+      ],
+      "reason": "The hunks rewrite tool description prose only; no private SDK attribute or internal module path is introduced, so the public-API-only guarantee is unaffected and the existing realization is re-anchored via covers.",
+      "revision": 1,
+      "subject": "INV-RX14F5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FHFYWY",
+      "items": [
+        "sha256:0b92c8454555fb9fae143fd0bcde8a3b9e9883099722e03d5c0de87cb408a482"
+      ],
+      "reason": "Re-authored stale refs 5, 6, 7 and 9 against the changed tasks.py and recorded the compacted `_TASK_DOC_TOOL_DESCRIPTION`, which now names the task_doc operation vocabulary while keeping kind, alignmentSweep and directives; no operation or response shape changed.",
+      "sources": [
+        {
+          "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
+          "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/tasks.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "403414e24dd4144a8d2a3527cf464102aa113cc8",
+            "content": "sha256:272b910b66871378074e0b3864692d9ef54cf2ad8b27a70ca2d6251e952cd79c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_each_published_diff_command_is_the_argument_list_its_measurement_executes"
+            },
+            "path": "mcp/tests/test_reviewer_worklist_process.py"
+          },
+          "before": {
+            "blob": "4500261a93b7d10284bd541bf35c015953cff7e3",
+            "content": "sha256:42be1e85887e8380aa4e6c443a4b00a393457ad373cc0e3267e89cec9950e2e6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_each_published_diff_command_is_the_argument_list_its_measurement_executes"
+            },
+            "path": "mcp/tests/test_reviewer_worklist_process.py"
+          },
+          "id": "PRF-5TRTHD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GHP2N6",
+      "items": [
+        "sha256:da41fe8c30eabae83c9cd3d25ee3fd9d2a3c337c3f385ebb83bea01babe25aa2"
+      ],
+      "reason": "The test double only absorbs the new GitRunnerOptions parameter so the published-command proof still matches the measurement; the parsed-diff option guarantee is unchanged, so the invariant stands and its touched proof is re-anchored via covers.",
+      "revision": 2,
+      "subject": "INV-HVGENX"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-002A1G",
+          "revision": 1
+        },
+        {
+          "id": "INV-1Q4W04",
+          "revision": 1
+        },
+        {
+          "id": "INV-7DMXZ3",
+          "revision": 4
+        },
+        {
+          "id": "INV-AFTG56",
+          "revision": 2
+        },
+        {
+          "id": "INV-N9D91D",
+          "revision": 4
+        },
+        {
+          "id": "INV-VKTCC4",
+          "revision": 1
+        },
+        {
+          "id": "INV-WT3VCM",
+          "revision": 1
+        },
+        {
+          "id": "INV-YDDMGJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-J2CDP9",
+      "items": [
+        "sha256:f5b1713baabdcdc5e886ca8084e7d3dfc292c91123bfa331b9d8a6b6189677be"
+      ],
+      "reason": "Nothing in this leaf touches launch-choice resolution against Paseo offerings, mode precedence, feature-offering refusal, or the outbound startup grants. The only registration change on this family's route is the server_info description compression ('unused settings keys' to 'unused settings'), which restates the same reported payload and does not alter what an ordinary Claude start grants or how the receipt records the observed mode. The remaining changed files are test repairs (git update-ref/merge plumbing and a run_git signature update in test doubles), which change fixtures and call signatures, not the family guarantee.",
+      "revision": 6,
+      "subject": "FAM-N17BB4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KZH329",
+      "items": [],
+      "reason": "Re-authors stale ref 16 against the further-compressed registered `server_info` description in registration/core.py and records that the builder, its payload fields and its answer shape are unchanged.",
+      "sources": [
+        {
+          "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+          "path": "mcp/src/agents_remember/mcp/tools/core.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/core.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+            "content": "sha256:543478df1d3ca71d066df10c2f8b7f92f231e9a82ce608b60e7a2f1c8024a213",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_orientation_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "before": {
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:25a6e9a59b28fd2a8c9ed8d1ca50d274561f9e2bf818a7f17cf4e2f099ca192e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_orientation_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "id": "RLZ-7D01Z8"
+        },
+        {
+          "after": {
+            "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
+            "content": "sha256:aba65d84e1e596bd16399f2ff36b03f8f2f6c4ba304fc12bfe243166420bf302",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_worktree_observation_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+          },
+          "before": {
+            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+            "content": "sha256:8079226d09d28e68f3fb61e8d60d3c62de610e0075c343bf045c1ea4e779c784",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_worktree_observation_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+          },
+          "id": "RLZ-B6MEHP"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-N6TZZP",
+      "items": [
+        "sha256:89c7803df3bda63bf207d7d945547a7e8b02f47b48805db8a7291715315f5ff9"
+      ],
+      "reason": "Compacted MCP tool descriptions in mcp/src/agents_remember/mcp/registration/{core,tasks,worktrees}.py reduced measured wire-schema bytes under test_role_tool_scope._compact_bytes on candidate tree cbd30bfb (reviewer 18,658 -> 18,643 B <= 19,500 B, investigator 13,575 -> 13,560 B <= 14,500 B, worker 10,982 -> 10,960 B <= 11,000 B, unbound 48,607 -> 48,585 B <= 55,000 B) while keeping all fixed COMPACT_BYTE_BUDGETS ceilings and pinned contracts intact; revised INV-SXGZQN statement to the candidate measurements and re-anchored the touched realizations.",
+      "revision": 5,
+      "subject": "INV-SXGZQN"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NBFDT3",
+      "items": [
+        "sha256:50fb9fae9f21b472e89702275664a5c4f26dfbdf0d8cc21f3086697033005174",
+        "sha256:629a10deb34ef77442c87771380934632b389b75507c583ec8a86acb874055cb",
+        "sha256:9d0ffed193f927f6ec1c530712e4e8f4a147c3d9a953b592c15804ae5e915e57",
+        "sha256:9da6aba8175b261857501c1389c31803faf70b1a8fa51367acb19437c90e4f8c",
+        "sha256:f5cd9954773407c6699508b1a27c6c2ce92fd864b6c1f705251bce65a58f7b94"
+      ],
+      "reason": "Re-authored refs 3 and 4 for the changed recorded-landing tests and extended the commentary to record that each landing stage now moves the memory line's main ref to the memory commit it is about to record.",
+      "sources": [
+        {
+          "blob": "80fe013aa452b1516a975e9a87d666de55f2b591",
+          "path": "mcp/tests/test_reference_anchor_publication_owners.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_reference_anchor_publication_owners.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NGG6ZJ",
+      "items": [
+        "sha256:ea7f804e8851c78b7c8e858b598e07abd4773129236e53079b46fc034da8fdc8"
+      ],
+      "reason": "Re-authors stale refs 2, 11, 13 and 14 against the further-compressed `worktree_status` and `worktree_sync` descriptions, which now name their lifecycle states; the Current Contract section records the new wording. Argument lists, `SyncResolutionInput` packing and forwarding are unchanged.",
+      "sources": [
+        {
+          "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
+          "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/worktrees.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+            "content": "sha256:063923f9fbccf7ccfa57cbb5f01cef7d8e047a1f37631db8ad11c14ebf7e1ee2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_architect_schema_budget_holds_on_the_bound_and_unbound_server"
+            },
+            "path": "mcp/tests/test_role_tool_scope.py"
+          },
+          "before": "absent",
+          "id": "PRF-55QYEW"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "24863658f2ce3b0b44324bf206c516481f6fb68c",
+            "content": "sha256:063923f9fbccf7ccfa57cbb5f01cef7d8e047a1f37631db8ad11c14ebf7e1ee2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_architect_schema_budget_holds_on_the_bound_and_unbound_server"
+            },
+            "path": "mcp/tests/test_role_tool_scope.py"
+          },
+          "id": "PRF-CES5YK"
+        }
+      ],
+      "disposition": "extended",
+      "id": "ROW-P9M0P8",
+      "items": [],
+      "reason": "Replaced stale proof facet PRF-CES5YK (which quoted pre-L7 reviewer schema measurement 18,658 B) with a proof entry carrying the candidate tree cbd30bfb measurement 18,643 B (<= 19,500 B) under test_role_tool_scope._compact_bytes; INV-1ZWACF meaning and revision remain unchanged. Evidence (M1-INV-1ZWACF-proof): mcp/.venv/bin/python -m pytest -q mcp/tests/test_role_tool_scope.py::test_the_architect_schema_budget_holds_on_the_bound_and_unbound_server",
+      "revision": 1,
+      "subject": "INV-1ZWACF"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+            "content": "sha256:543478df1d3ca71d066df10c2f8b7f92f231e9a82ce608b60e7a2f1c8024a213",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_orientation_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "before": {
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:25a6e9a59b28fd2a8c9ed8d1ca50d274561f9e2bf818a7f17cf4e2f099ca192e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_orientation_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "id": "RLZ-MTTNJ1"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PZKQTT",
+      "items": [
+        "sha256:91c91f360f89f5abfe57cb89c51bac46fade64c3d6522cb621654cbca10c3c3d"
+      ],
+      "reason": "Description-text edits in the registration modules leave canonical declarations, lazy operation loading and the post-discovery start latch unchanged; the invariant stands and its touched realization is re-anchored via covers.",
+      "revision": 1,
+      "subject": "INV-990KQM"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+            "content": "sha256:6d5e7f60b41f398749a67a3b4f869d9b6f39ef12b752ea0f35ef0c036f027ed5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "before": {
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "id": "RLZ-1HMR42"
+        },
+        {
+          "after": {
+            "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
+            "content": "sha256:d9c6963eb6e766539b3eafc0914974c65d1e8ab308e54a73fcb110bc1e15526d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+          },
+          "before": {
+            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+            "content": "sha256:9d9c60c4af7be5c5f47eabb3b9fadafbfe61b8f801736c07330db9b45dccec1a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+          },
+          "id": "RLZ-6CYDPZ"
+        },
+        {
+          "after": {
+            "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
+            "content": "sha256:6d2ed486aa1a96aa9ef4a4b42d53f9c5d26b41df57f3c6d794b7a3e9b48973f0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "before": {
+            "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+            "content": "sha256:3a3e0f3eca3fdeaa6d0c10e4585b83b637890627cf8d0ac8dfd34fc000dcb435",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "id": "RLZ-9NQ3DF"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-Q1V5PK",
+      "items": [
+        "sha256:7ad5e727e005aa0030d297bb39e0a54d145911eceeb0f4b618351b107b896fd2"
+      ],
+      "reason": "Docstring-only rewording of three registration modules keeps every pinned substring, doc pointer and the 500 raw-character bound intact; the invariant stands unchanged and its three file-level realizations are re-anchored to the new blobs via covers, with no new target or proof added.",
+      "revision": 1,
+      "subject": "INV-06MGX9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QQPAHW",
+      "items": [
+        "sha256:6384075919d09ef88cd5a3e4c3dfd8ac61a6fa67bf1f442a0a021b0d319a9d42"
+      ],
+      "reason": "Re-authored ref 25 for the changed line range and appended a commentary bullet describing the published-diff-command case, whose interception stub now tolerates the runner options the call carries.",
+      "sources": [
+        {
+          "blob": "403414e24dd4144a8d2a3527cf464102aa113cc8",
+          "path": "mcp/tests/test_reviewer_worklist_process.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_reviewer_worklist_process.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-V5SC5J",
+      "items": [
+        "sha256:14f094edc90bd72693f95d9d924c90d0a7b0d419cff8cc13d7da7c702cd579c5"
+      ],
+      "reason": "DPD-A3XZ3Q went stale solely because mcp/src/agents_remember/mcp/registration/core.py moved (recorded blob 8986669d1 -> observed blob 4970c206f) on a tool-description compaction that changes no documented behaviour. Confirmed docs/FAQ.md against candidate tree cbd30bfb with stands_on unchanged and corrected confirmed.statement to name all three changed registration modules (core.py, worktrees.py, tasks.py), the exact tool names, and the five repaired mcp/tests modules.",
+      "revision": 23,
+      "subject": "DPD-A3XZ3Q"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VQNB1T",
+      "items": [
+        "sha256:d3a001f34c477fd487700c9366ac6716cb279f530e4546e32cd9635903a59f8b"
+      ],
+      "reason": "Re-authored stale refs 17, 26, 33, 38 and 43 against the changed core.py, tasks.py and worktrees.py, and appended the compacted worktree/task/core description facts (named states and the task_doc operation vocabulary) to the worktree/task/publication section.",
+      "sources": [
+        {
+          "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+          "path": "mcp/src/agents_remember/mcp/registration/core.py"
+        },
+        {
+          "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
+          "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+        },
+        {
+          "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
+          "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+            "content": "sha256:6d5e7f60b41f398749a67a3b4f869d9b6f39ef12b752ea0f35ef0c036f027ed5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "before": {
+            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "id": "RLZ-GEQTSN"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-VZDHEV",
+      "items": [
+        "sha256:e1e70f1b1f962d70b3f81307b9afd5b28f2af57fd47c8a1309f738a532029be4"
+      ],
+      "reason": "Docstring-only edits in mcp/src/agents_remember/mcp/registration/core.py; the role-launch MCP definition policy, provider grants, and retired assignment_read grant are untouched, so the invariant stands with its existing realizations re-anchored here.",
+      "revision": 4,
+      "subject": "INV-N9D91D"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 2
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 2
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-ZXE2ST",
+      "items": [
+        "sha256:2c3afa4e32bac0def49ed451232a6442824b604e7198040d17bc17e942f83cd4"
+      ],
+      "reason": "The leaf only compresses MCP tool description strings and repairs pre-existing integration tests. In registration/core.py the read_ar_files description is shortened but still carries the same content the family relies on: the 20-path bound, compact rows giving path/existence/cardStatus/brief path-freshness, fuller rows adding rules, 'Open saved briefs before edits', and 'writes refresh or report briefsProblem'. The server_info and orient descriptions likewise lose only wording, not behaviour. The guarantee that a current source brief carries the detail omitted from a bounded reply, that notices point to saved briefs only when location.current is true, and that landings plus the memory-briefs CLI keep briefs refreshed with refresh failure surfaced strictly as advisory briefsProblem is unchanged; no member invariant's statement, conditions, or exclusions moved, and the test-side edits (git plumbing in legacy-refusal and reference-anchor integration tests) touch fixtures, not the brief-refresh guarantee.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:92a406660bb2dad4b41c7dd089b777b1b8a53894e3082116232f168b158adc52",
+      "record": "DPD-A3XZ3Q",
+      "revision": 23,
+      "writer": {
+        "at": "2026-12-28T18:53:39+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4303-8007-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:32975e02fade4b44ae802d4160c86f90fbec6baeadfbc4557ff4a0de26a502c0",
+      "record": "INV-SXGZQN",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-28T18:53:39+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4303-8007-261222000001",
+        "task": "261222-FV3"
+      }
+    }
+  ]
+}

@@ -79,6 +79,8 @@ The ordinary entry-point world's socket-denial control calls `server_info` with 
 
 For memory work, preparation may discover exact-pair quality findings, commit-owned findings, missing onboarding, stale indexes and source drift before expensive certification. That worklist is not Gate 5. Interactive catalog projection does not acquire affected-closure or code-prefix authority. Final publication remains with the existing prepared-output and lifecycle owners; the finalization helper validates a selected prefix of the original certificates and takes the envelope's memory tree from the current Gate 5 inputs (`certification/certificate_authority.py:158-186`), while an allowed retained prefix can include all five certificates whose recorded inputs differ from the current ones (`certification/certificate_authority.py:285-308,347-361`) — so the helper's validation does not establish equality with the current Gate 5 inputs, and no mounted publication equality follows from it.
 
+The reference-anchor publication-owner suite and the `recorded-series` parametrization of the integration-owner suite now advance the memory repository's own `refs/heads/main` beside the code side before each recorded landing attempt, so the refused stale pair and the repaired adoption are measured against a memory head that matches the landed code rather than a stale memory line. The legacy-refusal converted-candidate case moves its converted tip onto the memory line with a fast-forward-only merge instead of a forced branch reset. The review source-inventory and reviewer-worklist process modules adapt their counted `run_git` doubles to the runner's optional `GitRunnerOptions` argument while keeping their executed-argument observations. These are fixture-world corrections inside the declared assertions; they establish no new execution, acceptance or landing.
+
 ## Construction And Ownership
 
 ### Current reviewer test boundary
@@ -1015,7 +1017,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 - **The no-datasets fixture shape and the selector-less request the task-context cases use.** [1658]
 
-- Real-repository inventory cases cover renames, binary content, spaces, tabs and newlines, non-renderable paths, unavailable or partial inputs and non-UTF8 pathnames. [1660]
+- Real-repository inventory cases cover renames, binary content, spaces, tabs and newlines, non-renderable paths, unavailable or partial inputs and non-UTF8 pathnames; the module's counted run_git doubles now accept the runner's optional GitRunnerOptions argument and forward it while still recording the executed argument lists. These are source assertions over fixture repositories, not a fresh execution or acceptance result. [1660]
 
 - One case keeps a selected knowledge comparison beside a measured empty source inventory. Another checks that an inventory carrying an unnameable path is partial. [1661]
 

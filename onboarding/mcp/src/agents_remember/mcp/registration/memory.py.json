@@ -210,12 +210,12 @@
       ]
     },
     "14": {
-      "note": "The drift description states the anchor measurement, the non-blocking stale rule, and the no-repair boundary.\n\nAnchor: `context_packet`",
+      "note": "The `context_packet` description states the reference-anchor measurement, the non-blocking stale rule, and the no-repair boundary; the compacted wording keeps all three claims.\n\nAnchor: `context_packet`",
       "targets": [
         {
           "anchor": {
-            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
-            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+            "content": "sha256:6d5e7f60b41f398749a67a3b4f869d9b6f39ef12b752ea0f35ef0c036f027ed5",
             "locator": {
               "kind": "file"
             },

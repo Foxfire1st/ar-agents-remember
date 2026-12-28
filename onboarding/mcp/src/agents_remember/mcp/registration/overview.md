@@ -77,6 +77,8 @@ The pause/checkpoint distinction remains explicit in the registered descriptions
 
 Curator coherence's compact description names its four actions (`prepare`, `publish`, `inspect`, `validate`), `semantic_requirement_revision`, `delivery_attempt`, `caller`, either `expected_prepared_binding_digest` (from `prepare`) or the six explicit `expected_*` headers, inline or file-backed judgments (`judgments` or `judgments_file`), and points to `docs/tool-details.md`. Closeout queue's compact description names inspecting or rebuilding a sprint's waiting-only closeout queue (`valid-built`, `invalid-empty`, `blocked`), pointing to `docs/reference/mcp-tools.md`.
 
+Worktree status and sync descriptions are compacted and now name their own states: status reports `worktree-started` and `carryover-pending`; sync reports `synced` and `sync-resolution-required`, while naming the `validate memory` step, pre-sync review marking, the `repository-default` sync source, and the warning that memory merges only through `worktree_sync` and raw `git merge` is an unsupported hand edit. The shared `task_doc` description is compacted to name its operation vocabulary (`create`, `set_field`, `set_step`, `linkage_report`, `retire_master`, `archive_sprint`, `reviews`, `graphs`), `alignmentSweep` on packet writes, and `directives` on memory-block findings. Core's `server_info`, `context_packet` and `read_ar_files` descriptions are compacted to the same admitted facts. These are description-only edits: no argument, refusal code, roster name or delegated owner changed.
+
 ### Skill transport
 
 After proving the catalog servable, `capsule_serving.build_skills_extension` constructs a `SkillsExtension` (SEP-2133 `Extension`) carrying the `io.modelcontextprotocol/skills` capability, `skills/list` and `skills/get` `MethodBinding` entries, and `ResourceBinding` entries for `skill://index.json` and each served skill file, passed to `MCPServer(extensions=[...])` at server construction **before** any tool registrar runs (`mcp/server.py:542-560`; `register_task_tools` and `register_role_agent_tools` are adjacent in `TOOL_REGISTRARS` at `registration/__init__.py:35-45`), with `preserve_handshake_extensions` middleware restoring `capabilities.extensions` and `capabilities.experimental={}` on pre-2026 `initialize` responses. Both method handlers use the catalog registry. The optional directory-read method/capability is deliberately absent.
@@ -110,8 +112,8 @@ The memory family extends the existing `citation_fix` declaration with flat `mod
 
 - The role-agent registrar mounts `role_start`, `role_start_set`, `user_settings_init`, and `role_message`; the callables preserve their declared argument shapes and delegate to their application payload owners. [24]
 
-- The task registrar composes closeout queue, curator coherence, task reopen, and finalizer tools with `task_doc` registration; the shared `task_doc` description names edits, reviews, execution graphs, `archive_sprint`, `alignmentSweep`, and `directives`. [33]
-- The current composed ordinary source has 44 public names, including the mounted `user_settings_init`, `explainer_control`, and `citation_note_revision`. [38]
+- The task registrar composes closeout queue, curator coherence, task reopen, and finalizer tools with `task_doc` registration; the shared `task_doc` description names its operation vocabulary (`create`, `set_field`, `set_step`, `linkage_report`, `retire_master`, `archive_sprint`, `reviews`, `graphs`), `alignmentSweep` on packet writes, and `directives` on memory blocks. [33]
+- The current composed ordinary source has 44 public names, including the mounted `user_settings_init`, `explainer_control`, and `citation_note_revision`; the composed registration modules (including `tasks.py` and `worktrees.py`) keep their declared argument shapes while their descriptions are compacted. [38]
 
 
 - `register_role_agent_tools` owns the mounted role-agent declarations and dispatches them to their existing application payload owners. [40]
@@ -146,5 +148,5 @@ The memory family extends the existing `citation_fix` declaration with flat `mod
 - Closeout message input and invalid-field models (`CloseoutMessageInput`, `CloseoutInvalidField`). [13]
 - Root `PLR0913` per-file ignore at `pyproject.toml:38` exempting registration modules for flat MCP signatures. [14]
 
-- Worktree `worktree_sync` and `worktree_pause` tool registrations (`worktrees.py:149-178`). [17]
-- Core tool registrar (`core.py`: `server_info`, `context_packet`, `read_ar_files`, `runtime_install`). [26]
+- Worktree `worktree_sync` and `worktree_pause` tool registrations (`worktrees.py:149-178`), whose compacted descriptions name the `synced`/`sync-resolution-required` states and keep the memory-merge-only-here warning. [17]
+- Core tool registrar (`core.py`: `server_info`, `context_packet`, `read_ar_files`, `runtime_install`) with compacted descriptions over unchanged signatures. [26]

@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
-        "content": "sha256:9d9c60c4af7be5c5f47eabb3b9fadafbfe61b8f801736c07330db9b45dccec1a",
+        "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
+        "content": "sha256:d9c6963eb6e766539b3eafc0914974c65d1e8ab308e54a73fcb110bc1e15526d",
         "locator": {
           "kind": "file"
         }
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
-        "content": "sha256:8079226d09d28e68f3fb61e8d60d3c62de610e0075c343bf045c1ea4e779c784",
+        "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
+        "content": "sha256:aba65d84e1e596bd16399f2ff36b03f8f2f6c4ba304fc12bfe243166420bf302",
         "locator": {
           "kind": "symbol",
           "name": "_register_worktree_observation_tools"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
-        "content": "sha256:c052c057599a26c06bf796aabf6d9558fe4d0b0e608c35ea36fb011fd29c5e1b",
+        "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
+        "content": "sha256:9b1b99a8fe5da452432fce0daf6b0d55f29d11fb403d5811daf913606187d06a",
         "locator": {
           "kind": "symbol",
           "name": "worktree_sync"
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+        "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
         "content": "sha256:8937309d8fad66f49f7c8774a3d2836e177da632c13969e1658c8faa068562e8",
         "locator": {
           "kind": "symbol",
@@ -80,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+            "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
             "content": "sha256:00d0d0a306b15f3f52edeb7b9282a679f15efec7aeef931627220935bc9f86ea",
             "locator": {
               "kind": "symbol",
@@ -91,7 +91,7 @@
         },
         {
           "anchor": {
-            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+            "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
             "content": "sha256:df69bef048025caafad2fe1a48babc350ad252f93a37b924931e2ae19386b606",
             "locator": {
               "kind": "symbol",
@@ -120,48 +120,12 @@
       ]
     },
     "11": {
-      "note": "The pairing this registrar performs: `worktree_sync` builds `SyncResolutionInput(action=resolution_action, source=sync_source)` from the shared continue/cancel and repository-default vocabulary.",
+      "note": "The pairing this registrar performs: `worktree_sync` builds `SyncResolutionInput(action=resolution_action, source=sync_source)` from the shared continue/cancel and repository-default vocabulary.\n\nAnchor: `SyncResolutionInput`",
       "targets": [
         {
           "anchor": {
-            "blob": "d2208d73d4062c2583751dbacc5882f558fbab77",
-            "content": "sha256:4f2475b65b2a9470e35d676b1721991f967f5828bdd6299c7cefd71c19724142",
-            "locator": {
-              "kind": "symbol",
-              "name": "SyncResolutionInput"
-            },
-            "path": "mcp/src/agents_remember/models/worktree.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d2208d73d4062c2583751dbacc5882f558fbab77",
-            "content": "sha256:43c6fa84ed6466890bc1b6cc0e855becae8a930f815b69ede3453930d87fa2a3",
-            "locator": {
-              "end": 355,
-              "kind": "line_range",
-              "start": 345
-            },
-            "path": "mcp/src/agents_remember/models/worktree.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d2208d73d4062c2583751dbacc5882f558fbab77",
-            "content": "sha256:1057fccc9330b5cdb3ac51c4f6ef33442248993197fb1588c49274f428f2a7e0",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/models/worktree.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
-            "content": "sha256:9d9c60c4af7be5c5f47eabb3b9fadafbfe61b8f801736c07330db9b45dccec1a",
+            "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
+            "content": "sha256:d9c6963eb6e766539b3eafc0914974c65d1e8ab308e54a73fcb110bc1e15526d",
             "locator": {
               "kind": "file"
             }
@@ -175,7 +139,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+            "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
             "content": "sha256:8937309d8fad66f49f7c8774a3d2836e177da632c13969e1658c8faa068562e8",
             "locator": {
               "kind": "symbol",
@@ -187,12 +151,12 @@
       ]
     },
     "13": {
-      "note": "Current sync accepts `contract_path`, `memory_sync_choice`, `resolution_action`, `dry_run` and `sync_source`, packs the continue/cancel action and the repository-default source into one `SyncResolutionInput`, and warns that memory merges only through `worktree_sync` and raw `git merge` is an unsupported hand edit; its compact single-line description is 257 characters raw (within the 500-character raw ceiling in `test_role_tool_scope.py` and the 600-character bound in `test_tool_descriptions.py`).",
+      "note": "Current sync accepts `contract_path`, `memory_sync_choice`, `resolution_action`, `dry_run` and `sync_source`, packs the continue/cancel action and the repository-default source into one `SyncResolutionInput`, warns that memory merges only through `worktree_sync` and raw `git merge` is an unsupported hand edit, and names the states `synced` and `sync-resolution-required`; its compact single-line description stays inside the 500-character raw ceiling in `test_role_tool_scope.py` and the 600-character bound in `test_tool_descriptions.py`.\n\nAnchor: `worktree_sync`",
       "targets": [
         {
           "anchor": {
-            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
-            "content": "sha256:9d9c60c4af7be5c5f47eabb3b9fadafbfe61b8f801736c07330db9b45dccec1a",
+            "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
+            "content": "sha256:d9c6963eb6e766539b3eafc0914974c65d1e8ab308e54a73fcb110bc1e15526d",
             "locator": {
               "kind": "file"
             }
@@ -202,12 +166,12 @@
       ]
     },
     "14": {
-      "note": "Worktree declarations use light `worktree_tool_requests` types and lazily access existing payloads; enclosure adoption resolves its request class with its payload at call time.",
+      "note": "Worktree declarations use light `worktree_tool_requests` types and lazily access existing payloads; enclosure adoption resolves its request class with its payload at call time.\n\nAnchor: `register_worktree_tools`",
       "targets": [
         {
           "anchor": {
-            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
-            "content": "sha256:9d9c60c4af7be5c5f47eabb3b9fadafbfe61b8f801736c07330db9b45dccec1a",
+            "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
+            "content": "sha256:d9c6963eb6e766539b3eafc0914974c65d1e8ab308e54a73fcb110bc1e15526d",
             "locator": {
               "kind": "file"
             }
@@ -217,12 +181,12 @@
       ]
     },
     "2": {
-      "note": "Current public sync takes five arguments and packs the continue/cancel action and the repository-default source into one `SyncResolutionInput`; there is no `knowledge_resolution` argument.",
+      "note": "Current public sync takes five arguments and packs the continue/cancel action and the repository-default source into one `SyncResolutionInput`; there is no `knowledge_resolution` argument.\n\nAnchor: `worktree_sync`",
       "targets": [
         {
           "anchor": {
-            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
-            "content": "sha256:9d9c60c4af7be5c5f47eabb3b9fadafbfe61b8f801736c07330db9b45dccec1a",
+            "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
+            "content": "sha256:d9c6963eb6e766539b3eafc0914974c65d1e8ab308e54a73fcb110bc1e15526d",
             "locator": {
               "kind": "file"
             }

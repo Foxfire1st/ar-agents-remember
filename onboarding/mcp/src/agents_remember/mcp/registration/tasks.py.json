@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+        "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
         "content": "sha256:7d3165c026b2b8bdc8412ecdc78ace9b286d34293038f7e2a184a397fe209469",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+        "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
         "content": "sha256:7d3165c026b2b8bdc8412ecdc78ace9b286d34293038f7e2a184a397fe209469",
         "locator": {
           "kind": "symbol",
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
-        "content": "sha256:3a3e0f3eca3fdeaa6d0c10e4585b83b637890627cf8d0ac8dfd34fc000dcb435",
+        "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
+        "content": "sha256:6d2ed486aa1a96aa9ef4a4b42d53f9c5d26b41df57f3c6d794b7a3e9b48973f0",
         "locator": {
           "kind": "file"
         }
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+        "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
         "content": "sha256:7d3165c026b2b8bdc8412ecdc78ace9b286d34293038f7e2a184a397fe209469",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+        "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
         "content": "sha256:2159a7a078c9f2fed47d5123c45ce23769d3990120d7f34afbd794c0827f404f",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+        "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
         "content": "sha256:7d3165c026b2b8bdc8412ecdc78ace9b286d34293038f7e2a184a397fe209469",
         "locator": {
           "kind": "symbol",
@@ -145,7 +145,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+            "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
             "content": "sha256:7d3165c026b2b8bdc8412ecdc78ace9b286d34293038f7e2a184a397fe209469",
             "locator": {
               "kind": "symbol",
@@ -161,7 +161,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+            "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
             "content": "sha256:c8f1d9eca69a2b34f6777dd04f44196e81b26c77c6b79027a3de34d39f7c133c",
             "locator": {
               "end": 89,
@@ -209,15 +209,14 @@
       ]
     },
     "5": {
-      "note": "The compact `_TASK_DOC_TOOL_DESCRIPTION` (`:102`) summarizes edits, reviews, execution graphs, and `archive_sprint` and points to `docs/reference/mcp-tools.md` for full operation and retirement rules.",
+      "note": "The compact `_TASK_DOC_TOOL_DESCRIPTION` (`:102`) names kind (`subTask` or `master`), the operation vocabulary (`create`, `set_field`, `set_step`, `linkage_report`, `retire_master`, `archive_sprint`, `reviews`, `graphs`), and points to `docs/reference/mcp-tools.md` for full operation and retirement rules.\n\nAnchor: `_TASK_DOC_TOOL_DESCRIPTION`",
       "targets": [
         {
           "anchor": {
-            "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
-            "content": "sha256:1dd5630dccc3517a55e0f63f852ccfccf409fd01fe51816bd8303dff66eaac10",
+            "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
+            "content": "sha256:6d2ed486aa1a96aa9ef4a4b42d53f9c5d26b41df57f3c6d794b7a3e9b48973f0",
             "locator": {
-              "kind": "symbol",
-              "name": "_TASK_DOC_TOOL_DESCRIPTION"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -225,15 +224,14 @@
       ]
     },
     "6": {
-      "note": "The compact `_TASK_DOC_TOOL_DESCRIPTION` (`:102`) names kind (`subTask` or `master`), canonical `.md` file reading, `alignmentSweep` on packet writes, and `directives` on memory block findings; detailed authoring, dry-run, `discard-unstarted`, and `operation-removed` semantics remain in the application owners.",
+      "note": "The compact `_TASK_DOC_TOOL_DESCRIPTION` (`:102`) names kind (`subTask` or `master`), canonical `.md` file reading, `alignmentSweep` on packet writes, and `directives` on memory block findings; detailed authoring, dry-run, `discard-unstarted`, and `operation-removed` semantics remain in the application owners.\n\nAnchor: `_TASK_DOC_TOOL_DESCRIPTION`",
       "targets": [
         {
           "anchor": {
-            "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
-            "content": "sha256:1dd5630dccc3517a55e0f63f852ccfccf409fd01fe51816bd8303dff66eaac10",
+            "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
+            "content": "sha256:6d2ed486aa1a96aa9ef4a4b42d53f9c5d26b41df57f3c6d794b7a3e9b48973f0",
             "locator": {
-              "kind": "symbol",
-              "name": "_TASK_DOC_TOOL_DESCRIPTION"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -241,26 +239,14 @@
       ]
     },
     "7": {
-      "note": "Compact task descriptions summarize edits, reviews, and `archive_sprint` and require a master for leaf finalization.",
+      "note": "Compact task descriptions summarize the task_doc operation vocabulary and `archive_sprint`, and require a master for leaf finalization.\n\nAnchor: `_TASK_DOC_TOOL_DESCRIPTION`",
       "targets": [
         {
           "anchor": {
-            "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
-            "content": "sha256:1dd5630dccc3517a55e0f63f852ccfccf409fd01fe51816bd8303dff66eaac10",
+            "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
+            "content": "sha256:6d2ed486aa1a96aa9ef4a4b42d53f9c5d26b41df57f3c6d794b7a3e9b48973f0",
             "locator": {
-              "kind": "symbol",
-              "name": "_TASK_DOC_TOOL_DESCRIPTION"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
-            "content": "sha256:1ae4d562b82ceb955eefcf47b5e24ec80a48df4a6bec851941b9bf1dc43074b2",
-            "locator": {
-              "kind": "symbol",
-              "name": "_register_task_finalizer_tools"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -272,7 +258,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+            "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
             "content": "sha256:ce1a7e9d1de20f3e03a8e38b4cfc3e085db082b5646c9b81f638d73e52c12186",
             "locator": {
               "kind": "symbol",
@@ -284,16 +270,15 @@
       ]
     },
     "9": {
-      "note": "Compact `_TASK_DOC_TOOL_DESCRIPTION` (`:84`) names `alignmentSweep` advice on packet writes.",
+      "note": "Compact `_TASK_DOC_TOOL_DESCRIPTION` (`:102`) names `alignmentSweep` advice on packet writes and `directives` on memory-block findings.",
       "targets": [
         {
           "anchor": {
-            "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
-            "content": "sha256:1dd5630dccc3517a55e0f63f852ccfccf409fd01fe51816bd8303dff66eaac10",
+            "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
+            "content": "sha256:950219f8b8683432530d7b216886c4704767980435ac485fb35e5e9e38dbf117",
             "locator": {
-              "end": 102,
-              "kind": "line_range",
-              "start": 102
+              "kind": "symbol",
+              "name": "_TASK_DOC_TOOL_DESCRIPTION"
             }
           },
           "kind": "code"

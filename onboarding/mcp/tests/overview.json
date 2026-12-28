@@ -4634,16 +4634,14 @@
       ]
     },
     "1660": {
-      "note": "Real-repository inventory cases cover renames, binary content, spaces, tabs and newlines, non-renderable paths, unavailable or partial inputs and non-UTF8 pathnames.",
+      "note": "Real-repository inventory cases cover renames, binary content, spaces, tabs and newlines, non-renderable paths, unavailable or partial inputs and non-UTF8 pathnames; the module's counted run_git doubles now accept the runner's optional GitRunnerOptions argument and forward it while still recording the executed argument lists. These are source assertions over fixture repositories, not a fresh execution or acceptance result.",
       "targets": [
         {
           "anchor": {
-            "blob": "2f717500d3b859f633528b98e41bca9f020cf3d7",
-            "content": "sha256:56cd71ddb460a89f33bdd8b5b6de5a463bd9fec187e1fea18bef6a2a179c5729",
+            "blob": "b38018d6548fe26838ce58e70556a38f34a712af",
+            "content": "sha256:ef453c970760ce50f3e0d9082a664ef5e5955b8a13d143db59991f5110b1b16b",
             "locator": {
-              "end": 431,
-              "kind": "line_range",
-              "start": 146
+              "kind": "file"
             },
             "path": "mcp/tests/test_review_source_inventory_boundaries.py"
           },
@@ -11006,7 +11004,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4500261a93b7d10284bd541bf35c015953cff7e3",
+            "blob": "403414e24dd4144a8d2a3527cf464102aa113cc8",
             "content": "sha256:1dd92c7757a0fbaf4afdf856231ebaae9e613a26975c90bd1248ab8b2eb11c4f",
             "locator": {
               "kind": "symbol",
@@ -11054,7 +11052,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4500261a93b7d10284bd541bf35c015953cff7e3",
+            "blob": "403414e24dd4144a8d2a3527cf464102aa113cc8",
             "content": "sha256:3fb8e2a96cf5bd585f0d87fa236ff1d553e7f84c2ca578796e7bea069bd1f48b",
             "locator": {
               "end": 1052,
@@ -11067,7 +11065,7 @@
         },
         {
           "anchor": {
-            "blob": "4500261a93b7d10284bd541bf35c015953cff7e3",
+            "blob": "403414e24dd4144a8d2a3527cf464102aa113cc8",
             "content": "sha256:92589e2c29fbaa5f3759be41347d3c11b90571f8513d23228b14250b9b68d565",
             "locator": {
               "end": 1111,

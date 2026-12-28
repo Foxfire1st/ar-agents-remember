@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
-        "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
+        "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+        "content": "sha256:6d5e7f60b41f398749a67a3b4f869d9b6f39ef12b752ea0f35ef0c036f027ed5",
         "locator": {
           "kind": "file"
         }
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
-        "content": "sha256:1ba789759be14ef32ac3cbe14ac1dc2ef4d3b46422f5d1759bc64998ef30fd04",
+        "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+        "content": "sha256:47c324cfa441bbdd2a903d96d3ccb3c1db7c434403123f3adeff2ff39e6f339d",
         "locator": {
           "end": 81,
           "kind": "line_range",
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
-        "content": "sha256:25a6e9a59b28fd2a8c9ed8d1ca50d274561f9e2bf818a7f17cf4e2f099ca192e",
+        "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+        "content": "sha256:543478df1d3ca71d066df10c2f8b7f92f231e9a82ce608b60e7a2f1c8024a213",
         "locator": {
           "kind": "symbol",
           "name": "_register_orientation_tools"
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
-        "content": "sha256:25a6e9a59b28fd2a8c9ed8d1ca50d274561f9e2bf818a7f17cf4e2f099ca192e",
+        "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+        "content": "sha256:543478df1d3ca71d066df10c2f8b7f92f231e9a82ce608b60e7a2f1c8024a213",
         "locator": {
           "kind": "symbol",
           "name": "_register_orientation_tools"
@@ -76,8 +76,8 @@
     },
     {
       "anchor": {
-        "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
-        "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
+        "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+        "content": "sha256:6d5e7f60b41f398749a67a3b4f869d9b6f39ef12b752ea0f35ef0c036f027ed5",
         "locator": {
           "kind": "file"
         }
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
-        "content": "sha256:25a6e9a59b28fd2a8c9ed8d1ca50d274561f9e2bf818a7f17cf4e2f099ca192e",
+        "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+        "content": "sha256:543478df1d3ca71d066df10c2f8b7f92f231e9a82ce608b60e7a2f1c8024a213",
         "locator": {
           "kind": "symbol",
           "name": "_register_orientation_tools"
@@ -116,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
             "content": "sha256:6aa9581369be83431efb8a064530ac17f4d3d865b2ef278c449c0691e5bc93e6",
             "locator": {
               "kind": "symbol",
@@ -132,7 +132,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
             "content": "sha256:1b70873998b0c5fd487687ea2829697f7a9bc4f1f8398664742da378ecacbdfe",
             "locator": {
               "kind": "symbol",
@@ -192,7 +192,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
             "content": "sha256:48834fafcae3d9b9a0c8bd7ba2366e8a3f8e4621a5578d96ed223cefe32dc7ee",
             "locator": {
               "kind": "symbol",
@@ -204,12 +204,12 @@
       ]
     },
     "5": {
-      "note": "Frozen implementation of `_register_identity_tools` supporting the stated file behavior.\n\nAnchor: `_register_identity_tools`",
+      "note": "Frozen implementation of `_register_identity_tools` supporting the stated file behavior; its compacted description names build, roots, repos, unused settings and role binding.\n\nAnchor: `_register_identity_tools`",
       "targets": [
         {
           "anchor": {
-            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
-            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+            "content": "sha256:6d5e7f60b41f398749a67a3b4f869d9b6f39ef12b752ea0f35ef0c036f027ed5",
             "locator": {
               "kind": "file"
             }
@@ -219,12 +219,12 @@
       ]
     },
     "6": {
-      "note": "`_register_orientation_tools` declares `context_packet` and `read_ar_files` (naming `TaskScopedReaderContext` input fields `(task_document_ref, contract_path)`) and omits the obsolete `refresh` argument from the advertised schema via `SkipJsonSchema[Any]`.\n\nAnchor: `_register_orientation_tools`",
+      "note": "`_register_orientation_tools` declares `context_packet` and `read_ar_files` (naming `TaskScopedReaderContext` input fields `(task_document_ref, contract_path)`) with compacted descriptions, and omits the obsolete `refresh` argument from the advertised schema via `SkipJsonSchema[Any]`.\n\nAnchor: `_register_orientation_tools`",
       "targets": [
         {
           "anchor": {
-            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
-            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+            "content": "sha256:6d5e7f60b41f398749a67a3b4f869d9b6f39ef12b752ea0f35ef0c036f027ed5",
             "locator": {
               "kind": "file"
             }
@@ -238,7 +238,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
             "content": "sha256:6aa9581369be83431efb8a064530ac17f4d3d865b2ef278c449c0691e5bc93e6",
             "locator": {
               "kind": "symbol",
@@ -250,12 +250,12 @@
       ]
     },
     "8": {
-      "note": "The packet description states what `include_drift` measures and that omitting it measures nothing.\n\nAnchor: `context_packet`",
+      "note": "The packet description states what `include_drift` measures, that omitting it measures nothing, and that no repair is performed there; the compacted wording keeps all three claims.\n\nAnchor: `context_packet`",
       "targets": [
         {
           "anchor": {
-            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
-            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+            "content": "sha256:6d5e7f60b41f398749a67a3b4f869d9b6f39ef12b752ea0f35ef0c036f027ed5",
             "locator": {
               "kind": "file"
             }
@@ -265,12 +265,12 @@
       ]
     },
     "9": {
-      "note": "The identity tool retains its explicit read-only/non-destructive/idempotent/closed-world annotations without restoring ping.\n\nAnchor: `server_info`",
+      "note": "The identity tool retains its explicit read-only/non-destructive/idempotent/closed-world annotations without restoring ping, and its compacted description reports unused settings.\n\nAnchor: `server_info`",
       "targets": [
         {
           "anchor": {
-            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
-            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+            "content": "sha256:6d5e7f60b41f398749a67a3b4f869d9b6f39ef12b752ea0f35ef0c036f027ed5",
             "locator": {
               "kind": "file"
             }
