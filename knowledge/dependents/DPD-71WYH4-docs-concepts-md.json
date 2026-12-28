@@ -1,26 +1,12 @@
 {
   "confirmed": {
-    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
-    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
+    "codeTree": "035e2386173c66efc419c25600f4e928df42c17d",
+    "commit": "577058fc8ddaf6078e971c8cc13d9fa8c49a1161",
     "role": "curator",
-    "statement": "Confirmed docs/concepts.md formal record-kind additions (lines 382-390), resolved DFR-2KBTZ1, and re-deferred unchanged pre-base DFR-XEE2X5.",
-    "task": "261222-FV3-L6",
+    "statement": "Confirmed docs/concepts.md against 261222-FV3-L7 registration/worktrees.py docstring compaction and 261222-FV3-L8 ### Held deferred-start correction (resolving DFR-596GYE).",
+    "task": "261222-FV3-L8",
     "uncommitted": true
   },
-  "deferrals": [
-    {
-      "condition": {
-        "file": "docs/concepts.md"
-      },
-      "createdAt": "2026-12-28T10:39:19.740890Z",
-      "createdByLeaf": "261222-FV3-L6",
-      "fileBlob": "f7f08dfb66182d8afa8544ae6c85f09c349e68f5",
-      "id": "DFR-596GYE",
-      "owner": "261112-BUG",
-      "passage": "docs/concepts.md ### Held lines 718-724: the held Option C wording still says the role agent 'exists in the host'.",
-      "reason": "261222-FV3-L6 updated ### Knowledge record (lines 382-390) with PPK-, FCL-, and knowledge/formal-sources/ (resolving DFR-2KBTZ1) and left the pre-base ### Held passage (now lines 718-724) untouched; re-deferred onto the L6 candidate blob with owner 261112-BUG unchanged."
-    }
-  ],
   "document": "docs/concepts.md",
   "id": "DPD-71WYH4",
   "origin": {
@@ -31,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 46,
+  "revision": 47,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -155,7 +141,7 @@
       "path": "mcp/src/agents_remember/mcp/registration/memory.py"
     },
     {
-      "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
+      "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
     },
@@ -664,14 +650,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2026-12-28T20:33:37+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "261222-FV3-L8",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
+    "seat": "26122201-f300-4300-8008-261222000001",
     "task": "261222-FV3"
   }
 }

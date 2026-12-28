@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
-    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
+    "codeTree": "035e2386173c66efc419c25600f4e928df42c17d",
+    "commit": "577058fc8ddaf6078e971c8cc13d9fa8c49a1161",
     "role": "curator",
-    "statement": "Verified ROADMAP.md remains accurate after docs/concepts.md formal record-kind additions; sidecar proves entries remain tests alongside formal PPK-/FCL- proof records.",
-    "task": "261222-FV3-L6",
+    "statement": "Confirmed ROADMAP.md remains accurate with zero edits after docs/concepts.md ### Held deferred-start correction.",
+    "task": "261222-FV3-L8",
     "uncommitted": true
   },
   "document": "ROADMAP.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 14,
+  "revision": 15,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "dashboard/src/panels/review/tree/ReviewTree.tsx"
     },
     {
-      "blob": "f7f08dfb66182d8afa8544ae6c85f09c349e68f5",
+      "blob": "f7ab013b0b312434a4913883d744702ffbb00cf8",
       "kind": "file",
       "path": "docs/concepts.md"
     },
@@ -42,14 +42,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2026-12-28T20:33:37+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "261222-FV3-L8",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
+    "seat": "26122201-f300-4300-8008-261222000001",
     "task": "261222-FV3"
   }
 }

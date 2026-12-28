@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
-    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
+    "codeTree": "035e2386173c66efc419c25600f4e928df42c17d",
+    "commit": "577058fc8ddaf6078e971c8cc13d9fa8c49a1161",
     "role": "curator",
-    "statement": "Verified mcp/README.md mentions no version or license and remains accurate after v3.8.0/MIT metadata updates and formal payload documentation in docs/reference/mcp-tools.md.",
-    "task": "261222-FV3-L6",
+    "statement": "Confirmed mcp/README.md remains accurate with zero edits after docs/reference/mcp-tools.md _DECLARED_FIELDS curator_coherence row additions.",
+    "task": "261222-FV3-L8",
     "uncommitted": true
   },
   "document": "mcp/README.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 56,
+  "revision": 57,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,20 +56,20 @@
       "path": "mcp/src/agents_remember/mcp/registration/explainer_surface.py"
     },
     {
-      "blob": "eebf1374fe27bcc534d96565035b2946000a9f16",
+      "blob": "fdeec773e808facdd76a633b1f666de6b9cd94da",
       "kind": "file",
       "path": "docs/reference/mcp-tools.md"
     }
   ],
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2026-12-28T20:33:37+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "261222-FV3-L8",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
+    "seat": "26122201-f300-4300-8008-261222000001",
     "task": "261222-FV3"
   }
 }
