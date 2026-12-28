@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "2d5527f7ac5c497eff36b064cb1af18b1e0550c4",
+        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
         "content": "sha256:b8162e7ca97775171d871363fac0c54ed7811df399db6796cfae6f282d278062",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "2d5527f7ac5c497eff36b064cb1af18b1e0550c4",
+        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
         "content": "sha256:1c4143ac99099cc2fbd9946f6fdfcce1165adc3834289084624ff9e0c1cd1311",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "2d5527f7ac5c497eff36b064cb1af18b1e0550c4",
+        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
         "content": "sha256:b8162e7ca97775171d871363fac0c54ed7811df399db6796cfae6f282d278062",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "2d5527f7ac5c497eff36b064cb1af18b1e0550c4",
+        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
         "content": "sha256:1c4143ac99099cc2fbd9946f6fdfcce1165adc3834289084624ff9e0c1cd1311",
         "locator": {
           "kind": "symbol",
@@ -68,13 +68,47 @@
         "handoffEntry": "CAP-R03@v1 Rule 3",
         "leaf": "261124-CAP-L3"
       }
+    },
+    {
+      "anchor": {
+        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+        "content": "sha256:b8162e7ca97775171d871363fac0c54ed7811df399db6796cfae6f282d278062",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_every_required_detail_has_one_pointer_in_all_real_compiles"
+        }
+      },
+      "facet": "Verifies every real compiled role capsule receives exactly one pointer to each required step detail including reference/knowledge/formal-verification.md.",
+      "id": "PRF-TTQSDK",
+      "invariant": "INV-6NAJFZ",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.1",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+        "content": "sha256:1c4143ac99099cc2fbd9946f6fdfcce1165adc3834289084624ff9e0c1cd1311",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_every_native_first_message_has_one_pointer_per_action"
+        }
+      },
+      "facet": "Verifies every native role opening message carries one unique detail pointer per action without duplicate pointers.",
+      "id": "PRF-Y9PKW4",
+      "invariant": "INV-6NAJFZ",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.1",
+        "leaf": "261222-FV3-L6"
+      }
     }
   ],
   "realizes": [
     {
       "anchor": {
-        "blob": "2d5527f7ac5c497eff36b064cb1af18b1e0550c4",
-        "content": "sha256:88a3f5a69db1323596c64eb5edf45543606138e029b8bd0aa632df07075c868c",
+        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+        "content": "sha256:569c4bb85e1836239b1edc7e73f04577edff2225640fae7cee3f926f040a7d8b",
         "locator": {
           "kind": "file"
         }
@@ -90,12 +124,12 @@
     },
     {
       "anchor": {
-        "blob": "2d5527f7ac5c497eff36b064cb1af18b1e0550c4",
+        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
         "content": "sha256:39b9218d0d119c24ac05377972a7cd63178d14e9f689b5cdc7cbdd070adfdb4b",
         "locator": {
-          "end": 366,
+          "end": 369,
           "kind": "line_range",
-          "start": 358
+          "start": 361
         }
       },
       "id": "RLZ-ZAS7ZK",
@@ -110,15 +144,14 @@
   ],
   "references": {
     "1": {
-      "note": "The complete per-role detail population is listed.",
+      "note": "The complete per-role detail population is listed.\n\nAnchor: `ROLE_DETAILS`",
       "targets": [
         {
           "anchor": {
-            "blob": "2d5527f7ac5c497eff36b064cb1af18b1e0550c4",
-            "content": "sha256:bf371914e265b0bba50578b3c262be76ae5338b508ed7f36452fc81b4a2d5da0",
+            "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+            "content": "sha256:569c4bb85e1836239b1edc7e73f04577edff2225640fae7cee3f926f040a7d8b",
             "locator": {
-              "kind": "symbol",
-              "name": "ROLE_DETAILS"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -252,7 +285,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d5527f7ac5c497eff36b064cb1af18b1e0550c4",
+            "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
             "content": "sha256:571a2668d02e4ac079b2ff39e1d765471e99487bab04e686530235f3f4dc33f1",
             "locator": {
               "kind": "symbol",
@@ -268,7 +301,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d5527f7ac5c497eff36b064cb1af18b1e0550c4",
+            "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
             "content": "sha256:7aca35d11214105853962873230e993bcaef28ecdb0285dac0baee80d6fea4d3",
             "locator": {
               "kind": "symbol",
@@ -284,12 +317,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d5527f7ac5c497eff36b064cb1af18b1e0550c4",
+            "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
             "content": "sha256:1c4143ac99099cc2fbd9946f6fdfcce1165adc3834289084624ff9e0c1cd1311",
             "locator": {
-              "end": 800,
+              "end": 806,
               "kind": "line_range",
-              "start": 748
+              "start": 754
             }
           },
           "kind": "test"
@@ -301,12 +334,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d5527f7ac5c497eff36b064cb1af18b1e0550c4",
+            "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
             "content": "sha256:08804c9b368d287bd076184cb89659e492ae9cbd3c8bd15f2e36dd09ec4733e6",
             "locator": {
-              "end": 858,
+              "end": 864,
               "kind": "line_range",
-              "start": 771
+              "start": 777
             }
           },
           "kind": "test"

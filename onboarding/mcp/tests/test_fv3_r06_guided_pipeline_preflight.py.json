@@ -1,0 +1,109 @@
+{
+  "path": "mcp/tests/test_fv3_r06_guided_pipeline_preflight.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+        "content": "sha256:534d3d0702a30cdde4f539abdfb3228ea2f0d77d9804a996aa2bb44cdad40645",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_held_wake_and_detached_repair_verdict_refuse_before_mutation"
+        }
+      },
+      "facet": "Proves held-wake intake and detached repair_verdict execution refuse formal leaves before backend creation or memory mutation.",
+      "id": "PRF-01A37B",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+        "content": "sha256:04fcaeb6216e50f28ea6ab58248b38da2018915cd747888f7be966aa4c2dae31",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_trigger3_memory_block_formal_directive_and_held_wake_route_via_delivery_intents"
+        }
+      },
+      "facet": "Proves PPK-*/FCL-* memory BLOCK directives refuse before observer/repair, route step-up notices via delivery_intents.py, and ignore non-formal INV-* directives.",
+      "id": "PRF-AYMWRE",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+        "content": "sha256:002342686e6d52a505e46ea0a9817135cfb363550e405fd88aa0641ff7f8d798",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_trigger1_proof_required_targets_refuses_all_entry_points_read_only"
+        }
+      },
+      "facet": "Proves non-empty proofRequiredTargets refuses evaluate_formal_preflight, direct start, CLI curate, and detached execution with zero memory mutation.",
+      "id": "PRF-NPZKH6",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+        "content": "sha256:2b737d7ccfc1b9a6eb8d31d56c3361af818ffce3c42c3184f76feb30d2a669d0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_open_held_pipeline_seat_refuses_formal_before_spawn"
+        }
+      },
+      "facet": "Proves open_held_pipeline_seat refuses formal leaves, releases the held claim, settles failed via PipelineSeatStore, and never calls spawn_pipeline_worker.",
+      "id": "PRF-R3RBPR",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+        "content": "sha256:0d1179ca97faa1d8ce6d33a690bbc16d8d9ef29f993b0db8b529f12bb2284948",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_trigger2_tree_formal_graph_view_covers_added_touched_removed_stale_and_clean"
+        }
+      },
+      "facet": "Proves TreeFormalGraphView refuses touched, added, removed, and stale active FCL-*/PPK-* records while admitting clean untouched formal records.",
+      "id": "PRF-V4ZRG0",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Proves read-only formal preflight refusal on all three triggers across CLI, direct start, held wake, held open, detached execute, and memory BLOCK repair with zero memory mutation.\n\nAnchor: `test_trigger1_proof_required_targets_refuses_all_entry_points_read_only`; `test_trigger2_tree_formal_graph_view_covers_added_touched_removed_stale_and_clean`; `test_trigger3_memory_block_formal_directive_and_held_wake_route_via_delivery_intents`; `test_held_wake_and_detached_repair_verdict_refuse_before_mutation`; `test_open_held_pipeline_seat_refuses_formal_before_spawn`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+            "content": "sha256:ab068efc971e48a07fa48b2eb6ce453c3c9da01cfd6afac7b45c2d5ac2f83fc1",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

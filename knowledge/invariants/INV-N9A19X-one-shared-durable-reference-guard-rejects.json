@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans models/knowledge_files/assumptions.py and mcp/registration/tasks.py and is proved by unit tests preventing workstation, scratch, or secret paths from entering durable knowledge or task records."
+  },
+  "applicability": "Every DurableRef constructed on AssumptionAttribution, AssumptionAssessment, ProducerAssumptionEntry, TaskDocument.workerAssumptions, and MCP TaskDocReviewInput.assumptions.",
+  "conditions": [
+    "validate_durable_ref rejects blank/NUL/backslash/file:// paths, absolute POSIX and Windows drive paths, traversal segments, ephemeral scratch roots, and secret or credential filenames and tokens.",
+    "DurableRef and TaskDocReviewInput._validate_assumptions reuse the single rank-2 validator without duplicating path-guard logic."
+  ],
+  "exclusions": [
+    "Repository-relative durable task, report, code, requirement, and record paths outside ephemeral or credential patterns."
+  ],
+  "id": "INV-N9A19X",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r01_assumptions_and_handoff.py::test_durable_ref_guard_rejects_host_scratch_and_secret_paths and mcp/tests/test_fv3_r01_task_doc_handoff.py::test_mcp_task_doc_write_time_guard_and_canonical_intake"
+      ],
+      "path": "261222-FV3-L1-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R01@v1 §2.1b",
+    "leaf": "261222-FV3-L1",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "One shared durable-reference guard rejects host absolute paths, scratch or ephemeral paths, and secret or credential paths across knowledge records and MCP task or review writes.",
+  "supersedes": [],
+  "title": "Shared durable-ref guard rejects host, scratch, and secret paths at write time",
+  "writer": {
+    "at": "2026-12-22T16:49:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8001-261222000001",
+    "task": "261222-FV3"
+  }
+}

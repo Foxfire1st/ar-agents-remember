@@ -3,61 +3,61 @@
   "proves": [
     {
       "anchor": {
-        "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
-        "content": "sha256:37eda90e5e8b7ed65fd5401958390a50dce239ca11cb5f298777b4b155c2fe72",
+        "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+        "content": "sha256:810f1c37d18798a8728b0bc32a28decb7eef2ed4b70e848a433a6a43e16b935b",
         "locator": {
           "kind": "symbol",
           "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
         }
       },
-      "facet": "Asserts that the root declares 10500 unit and 2000 integration cases and both screen stubs use those declared numbers.",
-      "id": "PRF-4CFMQ4",
+      "facet": "Asserts that the root declares 11000 unit and 2000 integration cases and both screen stubs use those declared numbers.",
+      "id": "PRF-4N53BC",
       "invariant": "INV-Q2VTFP",
       "origin": {
-        "handoffEntry": "L69-I3-budget-INV-Q2VTFP",
-        "leaf": "261112-BUG-L69"
+        "handoffEntry": "m5-prf-inv-q2vtfp",
+        "leaf": "261222-FV3-L6"
       }
     },
     {
       "anchor": {
-        "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
-        "content": "sha256:37eda90e5e8b7ed65fd5401958390a50dce239ca11cb5f298777b4b155c2fe72",
+        "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+        "content": "sha256:810f1c37d18798a8728b0bc32a28decb7eef2ed4b70e848a433a6a43e16b935b",
         "locator": {
           "kind": "symbol",
           "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
         }
       },
-      "facet": "Asserts that the root declares 10500 unit and 2000 integration cases and both screen stubs use those declared numbers.",
-      "id": "PRF-ASAP0V",
-      "invariant": "INV-Z3DDAX",
-      "origin": {
-        "handoffEntry": "L69-I3-budget-INV-Z3DDAX",
-        "leaf": "261112-BUG-L69"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
-        "content": "sha256:37eda90e5e8b7ed65fd5401958390a50dce239ca11cb5f298777b4b155c2fe72",
-        "locator": {
-          "kind": "symbol",
-          "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
-        }
-      },
-      "facet": "Asserts that the root declares 10500 unit and 2000 integration cases and both screen stubs use those declared numbers.",
-      "id": "PRF-XASF50",
+      "facet": "Asserts that the root declares 11000 unit and 2000 integration cases and both screen stubs use those declared numbers.",
+      "id": "PRF-9VKW9P",
       "invariant": "INV-3NAQA6",
       "origin": {
-        "handoffEntry": "L69-I3-budget-INV-3NAQA6",
-        "leaf": "261112-BUG-L69"
+        "handoffEntry": "m5-prf-inv-3naqa6",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+        "content": "sha256:810f1c37d18798a8728b0bc32a28decb7eef2ed4b70e848a433a6a43e16b935b",
+        "locator": {
+          "kind": "symbol",
+          "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
+        }
+      },
+      "facet": "Asserts that the root declares 11000 unit and 2000 integration cases and both screen stubs use those declared numbers.",
+      "id": "PRF-FRWYBD",
+      "invariant": "INV-Z3DDAX",
+      "origin": {
+        "handoffEntry": "m5-prf-inv-z3ddax",
+        "leaf": "261222-FV3-L6"
       }
     }
   ],
   "realizes": [
     {
       "anchor": {
-        "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
-        "content": "sha256:e476333ab4f33ec1597d66ea126fe4b87d918f3f8b277f57b5c8f738f36a707c",
+        "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+        "content": "sha256:178abd3b20f036bdede3517231c2a8a9858c6de9cf58c6aa5a6d9a62ad7542d9",
         "locator": {
           "end": 525,
           "kind": "line_range",
@@ -70,7 +70,7 @@
         "handoffEntry": "MIK-R146@v1 rule 3 — citation agreement pin",
         "leaf": "260928-MIK-L146"
       },
-      "rationale": "This pin is the in-repo citation of the budget; it must name the new value or the screen reds the raised tree.",
+      "rationale": "The declaration assertion pins 11000 unit and 2000 integration cases and checks the matching stub mirrors.",
       "role": "support"
     }
   ],
@@ -111,7 +111,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:3617512dc4dbf5e374d2d4f85eb0bd8a3f5161198c0d05af200570fad0c322d5",
             "locator": {
               "kind": "symbol",
@@ -122,8 +122,8 @@
         },
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
-            "content": "sha256:e7aed0f4b65ad94e36eac93567ab48dead9cd6e51ca8851a90a35f0685f0a2c4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+            "content": "sha256:da294c156bb02bd672147c0b4b5ed97a4a991f59c4b535949fb1a8a0091f5cce",
             "locator": {
               "end": 580,
               "kind": "line_range",
@@ -134,8 +134,8 @@
         },
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
-            "content": "sha256:8096365baacbf06abd075fad9458f1c774039ede1e7434a258646d4f263e458c",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+            "content": "sha256:6919a945c3033b164a0aa3b3d03e3162a876f25cdc7ff6da2124fbd8a1f6c4a2",
             "locator": {
               "kind": "file"
             }
@@ -149,8 +149,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
-            "content": "sha256:b23479fa5918903a6dd285f7c1f79de4efc82e438a270ca3f347db5e0fea81fd",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+            "content": "sha256:2a15fb912c9225f6c751ad01f0881413ff1ace2383d059a3d7bb7a26b71752a4",
             "locator": {
               "end": 581,
               "kind": "line_range",
@@ -166,7 +166,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:a0533a837d54118edf922687e6e7ca47840ddf9fbc25b7c011bccf335d031a97",
             "locator": {
               "kind": "symbol",
@@ -182,7 +182,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:38457f31d232216202dda762edd2bca504e80669fae89451ac0bb01a514f42d4",
             "locator": {
               "end": 441,
@@ -199,7 +199,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:15d4233fbaa6673622b926d00801d66bd8d186f9287968d830398d25fe324a83",
             "locator": {
               "kind": "symbol",
@@ -215,7 +215,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:8268a3728b3438a2db841b6e52f147bebd92c10a15e0f1f4ceb66f466669f5ac",
             "locator": {
               "kind": "symbol",
@@ -231,7 +231,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:c7a67a9dbde4f4dfa0b4336a498387fda043bb5c339047cf6a085308f0235304",
             "locator": {
               "kind": "symbol",
@@ -247,7 +247,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:19afa08bdc6b8b7ab79517bf0fb9866b1799ed3773ca4b4a70e573e94de4a48b",
             "locator": {
               "end": 779,
@@ -264,7 +264,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:020733557db49eaf2146498b58cf5dbc3fa193376bc62de1560864f2a21a8462",
             "locator": {
               "kind": "symbol",
@@ -280,7 +280,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:dbda2f220e377f998116842a262bca1b9f61013ccebfdb659253c5bd2c3670db",
             "locator": {
               "kind": "symbol",
@@ -296,7 +296,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:58a253311ac54442743deebc123ab854f562d8be817078b39f5da2288878ccf5",
             "locator": {
               "end": 220,
@@ -309,12 +309,12 @@
       ]
     },
     "24": {
-      "note": "The budget screen dynamically reads declaration line positions, pins 10,500/2,000 and matching stubs, and bounds the live overview sentence check.",
+      "note": "The budget screen dynamically reads declaration line positions, pins 11,000/2,000 and matching stubs, and bounds the live overview sentence check.",
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
-            "content": "sha256:d783030d45a6bb1679573775ab6c397d8392eafa5f69aa4f185c9ad5b830df97",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+            "content": "sha256:6536ca72878fdf31ddaf390d2fd78a6477ad4fee58a3b57022aa74588b8d1879",
             "locator": {
               "end": 526,
               "kind": "line_range",
@@ -326,23 +326,12 @@
       ]
     },
     "25": {
-      "note": "The repaired sentence held by a case now that its stale entry is gone, so a repair is not a gap.",
+      "note": "The repaired sentence held by a case now that its stale entry is gone, so a repair is not a gap.\n\nAnchor: `test_the_repaired_site_states_the_declared_pair`",
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
-            "content": "sha256:f86cee960573dd4d6139238255e7aef54f395c291e4d1c7d6eb56e182156f360",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_the_repaired_site_states_the_declared_pair"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
-            "content": "sha256:8096365baacbf06abd075fad9458f1c774039ede1e7434a258646d4f263e458c",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+            "content": "sha256:6919a945c3033b164a0aa3b3d03e3162a876f25cdc7ff6da2124fbd8a1f6c4a2",
             "locator": {
               "kind": "file"
             }
@@ -356,7 +345,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:2cfed67e438bd555fa57eb65dda393663da83bf05c174fdbdd7930b42ccfb421",
             "locator": {
               "kind": "symbol",
@@ -372,7 +361,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:a0acded7c248b8bb33a24fefd950d13361836bd9d3e9fbf0b0376dac14aa142f",
             "locator": {
               "kind": "symbol",
@@ -388,7 +377,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:f397c4c27b07fbaf3b964d004d1a10010170c05f8aafee394f2b76a979b7c11f",
             "locator": {
               "kind": "symbol",
@@ -404,12 +393,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
+            "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
             "content": "sha256:f077da38793d14168158a19a2d41f7fbcff188affdbc98de0e9dccf33bef430a",
             "locator": {
-              "end": 401,
+              "end": 413,
               "kind": "line_range",
-              "start": 401
+              "start": 413
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -422,7 +411,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
             "content": "sha256:60c98500e3dc6df435e3cfbef588afe0cea1e92065aa658dc88cf66c762d5a1d",
             "locator": {
               "kind": "symbol",
@@ -434,14 +423,14 @@
       ]
     },
     "33": {
-      "note": "The current declaration assertion pins 10,500 unit/2,000 integration and checks the matching stub mirrors.\n\nAnchor: `unit_case_budget`; `test_the_declaration_is_the_ceiling_this_module_screens`",
+      "note": "The current declaration assertion pins 11,000 unit/2,000 integration and checks the matching stub mirrors.\n\nAnchor: `unit_case_budget`; `test_the_declaration_is_the_ceiling_this_module_screens`",
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-            "content": "sha256:0bd0f3d6a71fdd8b4ce74486bd0c22733bef639726d70570a07d6ccb9ed041b0",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:a9bc6b2d7bd68110825955bb0ca9831e980ad741bc61a42617ae49b916268bf2",
             "locator": {
-              "end": 378,
+              "end": 395,
               "kind": "line_range",
               "start": 363
             },
@@ -451,8 +440,8 @@
         },
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
-            "content": "sha256:8096365baacbf06abd075fad9458f1c774039ede1e7434a258646d4f263e458c",
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+            "content": "sha256:6919a945c3033b164a0aa3b3d03e3162a876f25cdc7ff6da2124fbd8a1f6c4a2",
             "locator": {
               "kind": "file"
             }
@@ -462,42 +451,30 @@
       ]
     },
     "34": {
-      "note": "The declaration assertion and stub screen use 10,500 unit and 2,000 integration cases; the overview citation range is derived from the actual declaration lines.\n\nAnchor: `unit_case_budget`",
+      "note": "The declaration assertion and stub screen use 11,000 unit and 2,000 integration cases; the overview citation range is derived from the actual declaration lines.\n\nAnchor: `test_the_repaired_site_states_the_declared_pair`; `test_the_declaration_is_the_ceiling_this_module_screens`; `unit_case_budget`",
       "targets": [
         {
           "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
-            "content": "sha256:f86cee960573dd4d6139238255e7aef54f395c291e4d1c7d6eb56e182156f360",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:371ec0ef9a6a2f583c75e555e888036d181197ea1642abfe4e787952577b8d93",
             "locator": {
-              "kind": "symbol",
-              "name": "test_the_repaired_site_states_the_declared_pair"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
-            "content": "sha256:37eda90e5e8b7ed65fd5401958390a50dce239ca11cb5f298777b4b155c2fe72",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_the_declaration_is_the_ceiling_this_module_screens"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
-            "locator": {
-              "end": 378,
+              "end": 395,
               "kind": "line_range",
-              "start": 377
+              "start": 394
             },
             "path": "pyproject.toml"
           },
           "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "97a000e80daff94cd6e9bca305c713f2e80d637f",
+            "content": "sha256:6919a945c3033b164a0aa3b3d03e3162a876f25cdc7ff6da2124fbd8a1f6c4a2",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
         }
       ]
     },

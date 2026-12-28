@@ -10,7 +10,7 @@
 in the memory repository become the source of truth for knowledge (D18, Doc14): Markdown for prose,
 canonical JSON for structured facts. This package declares their shapes, IDs, locations and
 formatting, and the validator (MIK-R22), the derived index (MIK-R23), the writer (MIK-R12) and the
-conversion (MIK-R24) are meant to read and write through it rather than restating any of it.
+conversion (MIK-R24) read and write through it rather than restating any of it.
 `__init__.py` holds the format overview (what each submodule owns, the `[n]` marker and escaping
 rule) and re-exports the names those consumers need.
 
@@ -19,7 +19,8 @@ rule) and re-exports the names those consumers need.
 ### Logic
 
 - The module docstring is the format's map: `ids` (branch-safe IDs), `shapes` (anchors, references,
-  links, admission, origin), `records` (the ten global record kinds under `knowledge/`), `sidecars`
+  links, admission, origin), `records` (the fourteen global record kinds under `knowledge/`), `formal`
+  (proof-package, formal-claim, and replay-attestation models plus formal-source path confinement), `sidecars`
   (file and route sidecars under `onboarding/` and the layout marker), `history` (the per-leaf
   history files, `ar-history/v1`, MIK-R07), `documents` (locations and the schema dispatch) and `canonical` (the formatting applied by `agents-remember knowledge-format`).
 - It states the Markdown marker rule once: a file's `[n]` markers are local numbers that resolve
@@ -40,9 +41,7 @@ rule) and re-exports the names those consumers need.
 
 - The models check **shape and formatting only**. Integrity — IDs resolve, markers match
   references, one owner per relationship, family route coverage — belongs to the validator (MIK-R22).
-- **Nothing in the installed runtime reads or writes these files before MIK-R37.** The package is
-  reached only from `agents-remember knowledge-format` and the tests; the live memory repository
-  is still read and written through the SQLite knowledge store until the layout switch.
+- The validator, derived SQLite index, curator writer, formatter, and crossing merge all read and write converted memory through this package's models and `__all__` exports.
 
 ### Todos
 
@@ -62,12 +61,14 @@ No configured live documentation source was available for this pass.
 
 ### Repo-Internal References
 
-The re-export list is what the tests and the formatter command import.
+Production runtime consumers (including the validator, derived SQLite index, curator writer,
+formatter, crossing merge, and CLI `handoff-check`) as well as tests import the package's
+submodules and top-level `__all__` re-exports.
 
 - The format map and the shape-only boundary. [1]
 - The marker and escaping rule the validator will enforce. [2]
-- The public surface. [3]
-- The formatter command is the package's only production consumer. [4]
+- The public surface re-exports the fourteen record models, formal verification models and helpers, sidecars, history, and canonical helpers. [3]
+- The formatter command imports canonical formatting helpers (`format_bytes`, `CanonicalFormatError`) from the package alongside the other production consumers. [4]
 
 ### Cross-Repo References
 

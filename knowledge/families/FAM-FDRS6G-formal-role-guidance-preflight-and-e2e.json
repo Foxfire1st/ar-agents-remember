@@ -1,0 +1,44 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "Combines Tier-2 role guidance, read-only guided-pipeline preflight refusal, and the five-scenario offline/real Bend2 E2E harness into one operational formal-verification loop guarantee that no single member establishes alone."
+  },
+  "guarantee": "Teams using an installed Agents Remember build have one zero-bloat Tier-2 formal-verification workflow guide linked from Worker, Curator, and Reviewer manuals without touching core/every-role.md; the local-model guided curation pipeline deterministically refuses formal leaves read-only before any memory mutation on proofRequiredTargets, TreeFormalGraphView active FCL-*/PPK-* changes/staleness/incompleteness, or formal RepairDirectives and routes them via PipelineSeatStore and delivery_intents.py to a full-capability Curator; and five identical E2E scenarios prove both in-development and later saved-memory workflows, premise-change reopening, blocking landing gates with Developer-authorized scoped FormalException, and knowledge_read/Intent Reviewer GuaranteeFormalEvidence parity both offline and against real installed Bend2 v2.0.41 + Lean v4.34.0 bendtt.",
+  "id": "FAM-FDRS6G",
+  "members": [
+    "INV-6NAJFZ",
+    "INV-DNVBHD",
+    "INV-AV1JR1"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261222-FV3-L6-curation-handoff.json"
+    },
+    "handoffEntry": "fam-fv3-r06",
+    "leaf": "261222-FV3-L6",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "routes": [
+    "mcp/src/agents_remember/application/curation_pipeline",
+    "mcp/src/agents_remember/application/verification_impact",
+    "mcp/src/agents_remember/cli",
+    "mcp/tests",
+    "skills/l-01-agent-lifecycles"
+  ],
+  "schema": "ar-family/v1",
+  "title": "Formal verification role guidance, read-only pipeline preflight, and E2E proof loop",
+  "writer": {
+    "at": "2026-12-28T11:39:17+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L6",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
+  }
+}

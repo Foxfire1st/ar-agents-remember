@@ -79,6 +79,8 @@ The ordinary entry-point world's socket-denial control calls `server_info` with 
 
 For memory work, preparation may discover exact-pair quality findings, commit-owned findings, missing onboarding, stale indexes and source drift before expensive certification. That worklist is not Gate 5. Interactive catalog projection does not acquire affected-closure or code-prefix authority. Final publication remains with the existing prepared-output and lifecycle owners; the finalization helper validates a selected prefix of the original certificates and takes the envelope's memory tree from the current Gate 5 inputs (`certification/certificate_authority.py:158-186`), while an allowed retained prefix can include all five certificates whose recorded inputs differ from the current ones (`certification/certificate_authority.py:285-308,347-361`) — so the helper's validation does not establish equality with the current Gate 5 inputs, and no mounted publication equality follows from it.
 
+The reference-anchor publication-owner suite and the `recorded-series` parametrization of the integration-owner suite now advance the memory repository's own `refs/heads/main` beside the code side before each recorded landing attempt, so the refused stale pair and the repaired adoption are measured against a memory head that matches the landed code rather than a stale memory line. The legacy-refusal converted-candidate case moves its converted tip onto the memory line with a fast-forward-only merge instead of a forced branch reset. The review source-inventory and reviewer-worklist process modules adapt their counted `run_git` doubles to the runner's optional `GitRunnerOptions` argument while keeping their executed-argument observations. These are fixture-world corrections inside the declared assertions; they establish no new execution, acceptance or landing.
+
 ## Construction And Ownership
 
 ### Current reviewer test boundary
@@ -123,7 +125,7 @@ Both reopened-history changed-row refusal cases supply the gate’s worklist to 
 
 Three plugins are registered: pytest bootstrap, evidence lanes and database retirement. The latter is intended to catch production database access/file mutation outside its named allowed modules. `--certify` takes a separate genuine-Dagger admission path; ordinary test bootstrap supplies no lifecycle-worker or Dagger capability. The source policy distinguishes ordinary development feedback from immutable candidate-bound evidence issued by the pinned delivery graph and existing lifecycle owners.
 
-The root `pyproject.toml` owns test paths, default selection, four-worker file distribution, strict markers/configuration and collected-case budgets. The current candidate declares 10,500 unit and 2,000 integration cases (`pyproject.toml:377-378`). The current Python test-policy design note agrees on 10,500/2,000. This is source agreement, not fresh collection or execution. File distribution and collection refusal behavior remain their existing owners’ contracts.
+The root `pyproject.toml` owns test paths, default selection, four-worker file distribution, strict markers/configuration and collected-case budgets. The current candidate declares 11,000 unit and 2,000 integration cases (`pyproject.toml:394-395`). The current Python test-policy design note agrees on 11,000/2,000. This is source agreement, not fresh collection or execution. File distribution and collection refusal behavior remain their existing owners’ contracts.
 
 `test-evidence-lanes.toml` assigns the explicit base lane of every durable test module. The lane loader derives the repository test population and refuses missing/stale members, invalid categories, noncanonical lists and invalid overrides. Collection requires a Git checkout through that dependency discovery. Membership classifies selection, cost and fidelity; it is not execution or acceptance. Derive populations from the manifest instead of pinning counts in this overview.
 
@@ -217,7 +219,7 @@ Recorded-meaning regression uses `compose_review` over converted trees, exact ow
 
 Paseo startup tests check the exact create payload and the grant recorded in the receipt for the seat's own task server. The role-launch fixture covers the full create input for Architect, Orchestrator, Manager and Worker. The catalog fixture checks all seven role choices on Claude, Codex and Pi. Its payload and grants name only the seat's own task server even with a second server in the fixture's configuration. Mounted-server fixtures compare the ordinary and bound explainer advertisements with their respective Codex startup rosters. The explainer host fixture checks the full Codex roster with the four additions and preserves Claude's identity tool with those same additions.
 
-The enforced collected-case pair is 10,500 unit and 2,000 integration cases.
+The enforced collected-case pair is 11,000 unit and 2,000 integration cases.
 
 ## Invariants And Boundaries
 
@@ -231,7 +233,7 @@ Keep fixtures honest about fake inspectors, synthetic profiles, hand-built paylo
 
 ## Historical And Verification Limits
 
-Read the lane manifest for the selected test modules. The current configuration declares 10,500 unit and 2,000 integration selected cases. The testing design document agrees with the current configuration on 10,500 unit and 2,000 integration selected cases.
+Read the lane manifest for the selected test modules. The current configuration declares 11,000 unit and 2,000 integration selected cases. The testing design document agrees with the current configuration on 11,000 unit and 2,000 integration selected cases.
 
 The canonical catalog writer drops gone consumers but never removes an artifact row; its owner decides whether the artifact is retired and the row should be removed.
 
@@ -255,7 +257,7 @@ The route metadata supports navigation and source custody. Their status/coverage
 
 - The made-up-account child asserts its reviewed source and empty fake home on refusal. Recursive population, syntactic scanner and deliberately unexecuted unsafe controls are source-described assertions.
 
-- Candidate successor, changed-target/no-successor and unrelated-supersedes controls protect the boundary. The current configured collected-case budgets are 10,500 unit/2,000 integration. Neither source assertion nor policy declaration is execution evidence.
+- Candidate successor, changed-target/no-successor and unrelated-supersedes controls protect the boundary. The current configured collected-case budgets are 11,000 unit/2,000 integration. Neither source assertion nor policy declaration is execution evidence.
 
 - Recorded-meaning backend source assertions, mounted ReviewSurface capture-based assertions and retained capture/provenance records are distinct source/evidence classes; no new invocation or installed acceptance is inferred.
 
@@ -366,11 +368,11 @@ Four unit-regression modules — `test_organizational_completion_repair.py`, `te
 
 - Source cases retain committed leaf deltas and exclude files already present in an updated base.
 
-The source-file regression exercises the synchronous public quality route with Git fixture repositories. It checks uncited listing and size/count cases, then readable citation mutation and unavailable link/large-file reasons. The current root selected-case ceilings are 10500 unit and 2000 integration; test_memory_quality_source_files.py is declared in integration without weakening the collection guard. `test_master_full_check_and_sync_debt_unit.py` (unit-regression, 4 `unittest.TestCase` methods using `subTest`) and `test_master_full_check_and_sync_debt_integration.py` (integration, registered in `evidence-lifecycle.toml` and `REPOSITORY_TEST_INPUT_CONSUMERS[CERTIFICATION_PROFILE_PATH]`) prove user-layer `masterFullCheck` validation, pure read-only pre-PR previews, local closed-series gating, isolated Dagger attestation retention and code/memory `pre-push` hooks, sync-time `RLZ-*`/`PRF-*` debt propagation via `leaf_worklist`, and real-Git `sync-source-unpushed` refusals.
+The source-file regression exercises the synchronous public quality route with Git fixture repositories. It checks uncited listing and size/count cases, then readable citation mutation and unavailable link/large-file reasons. The current root selected-case ceilings are 11000 unit and 2000 integration; test_memory_quality_source_files.py is declared in integration without weakening the collection guard. `test_master_full_check_and_sync_debt_unit.py` (unit-regression, 4 `unittest.TestCase` methods using `subTest`) and `test_master_full_check_and_sync_debt_integration.py` (integration, registered in `evidence-lifecycle.toml` and `REPOSITORY_TEST_INPUT_CONSUMERS[CERTIFICATION_PROFILE_PATH]`) prove user-layer `masterFullCheck` validation, pure read-only pre-PR previews, local closed-series gating, isolated Dagger attestation retention and code/memory `pre-push` hooks, sync-time `RLZ-*`/`PRF-*` debt propagation via `leaf_worklist`, and real-Git `sync-source-unpushed` refusals.
 
 - **The fixture and the governed contract it is registered under.**
 
-> The root `pyproject.toml` owns test paths, default selection, four-worker file distribution, strict markers/configuration and collected-case budgets. The current candidate declares 10,500 unit and 2,000 integration cases (`pyproject.toml:377-378`). The current Python test-policy design note agrees on 10,500/2,000. This is source agreement, not fresh collection or execution. File distribution and collection refusal behavior remain their existing owners’ contracts.
+> The root `pyproject.toml` owns test paths, default selection, four-worker file distribution, strict markers/configuration and collected-case budgets. The current candidate declares 11,000 unit and 2,000 integration cases (`pyproject.toml:394-395`). The current Python test-policy design note agrees on 11,000/2,000. This is source agreement, not fresh collection or execution. File distribution and collection refusal behavior remain their existing owners’ contracts.
 
 Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence.
 
@@ -713,7 +715,8 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - The renewal family separates digest bindings, manifest routing/no-step authority and pointer withdrawal/refusal controls. [1832]
 
 - The default options select the unit population and four workers. [1]
-- The current repository-root collected-case declarations are 10,500 unit and 2,000 integration. [2]
+
+- The current repository-root collected-case declarations are 11,000 unit and 2,000 integration. [2]
 
 - Integration and stress-durability files are skipped before import when the marker expression is exactly `not integration`. [5]
 
@@ -1014,7 +1017,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 - **The no-datasets fixture shape and the selector-less request the task-context cases use.** [1658]
 
-- Real-repository inventory cases cover renames, binary content, spaces, tabs and newlines, non-renderable paths, unavailable or partial inputs and non-UTF8 pathnames. [1660]
+- Real-repository inventory cases cover renames, binary content, spaces, tabs and newlines, non-renderable paths, unavailable or partial inputs and non-UTF8 pathnames; the module's counted run_git doubles now accept the runner's optional GitRunnerOptions argument and forward it while still recording the executed argument lists. These are source assertions over fixture repositories, not a fresh execution or acceptance result. [1660]
 
 - One case keeps a selected knowledge comparison beside a measured empty source inventory. Another checks that an inventory carrying an unnameable path is partial. [1661]
 
@@ -1058,7 +1061,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 - Review outline and change classification share the RecordChanges definition for known facts. [1713]
 
-- Reconsideration cases assert successor suppression, a still-open changed target without a successor, and an unchanged base item despite an unrelated candidate decision. Pytest declares limits of 10,500 unit and 2,000 integration cases (`pyproject.toml:377-378`), enforced after collection. [1714]
+- Reconsideration cases assert successor suppression, a still-open changed target without a successor, and an unchanged base item despite an unrelated candidate decision. Pytest declares limits of 11,000 unit and 2,000 integration cases (`pyproject.toml:394-395`), enforced after collection. [1714]
 
 - Recorded-meaning regression uses compose_review over converted trees, exact owner/attempt selection, outline and continuation equality, portable L37 historical fixtures and retired/before-only UUID witnesses. [1715]
 
@@ -1102,7 +1105,8 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 - The Python adapter tests and renderer tests use separate fixture values and assert their respective before and after statement behavior. [1765]
 
-- The current collected-case declarations are 10,500 unit and 2,000 integration; neither source assertions nor declarations establish execution. [1768]
+- The current collected-case declarations are 11,000 unit and 2,000 integration; neither source assertions nor declarations establish execution. [1768]
+
 - The changed-row refusal passes `world.gate().worklist` into `WriteRequest`. [1770]
 - The selected static task-entry case asserts authored-stage precedence over host activity and an unknown-host outcome (`test_task_entries.py::test_stage_has_priority_over_host_activity`); event contribution and the known-empty-host outcome are asserted by the module’s other case. Not executed here. [1776]
 - The selected evidence-packet case asserts that a foreign repository with equal trees is never this comparison (`test_review_evidence_packet.py::test_f01_a_foreign_repository_with_equal_trees_is_never_this_comparison`); the packet, read, claim and prepared-address contracts are asserted by the module's other cases, not by this one. [1787]
@@ -1111,8 +1115,8 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 - Capsule-serving cases check catalog escape, an unservable index, a directory-name mismatch and idempotent extension registration. [1801]
 
-- Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 10,500 unit and 2,000 integration cases. The current configuration declares the same pair. Target: docs/design/python-pytest-bootstrap.md. [1830]
-- Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 10,500 unit and 2,000 integration cases. The current configuration declares the same pair. [1831]
+- Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 11,000 unit and 2,000 integration cases. The current configuration declares the same pair. Target: docs/design/python-pytest-bootstrap.md. [1830]
+- Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 11,000 unit and 2,000 integration cases. The current configuration declares the same pair. [1831]
 
 - The retained landing-check method invokes instruction renewal with the running interpreter. [1833]
 
@@ -1169,25 +1173,25 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 - The two modules are declared in the integration lane. [1846]
 
-- The current root and testing design agree on 10500 unit and 2000 integration selected cases; the named tests retain their independent source assertions. Target: mcp/tests/test_landing_report.py. [1814]
-- The current root and testing design agree on 10500 unit and 2000 integration selected cases; the named tests retain their independent source assertions. Target: mcp/tests/test_landing_report.py. [1815]
-- The current root and testing design agree on 10500 unit and 2000 integration selected cases; the named tests retain their independent source assertions. Target: docs/design/python-pytest-bootstrap.md. [1816]
+- The current root and testing design agree on 11000 unit and 2000 integration selected cases; the named tests retain their independent source assertions. Target: mcp/tests/test_landing_report.py. [1814]
+- The current root and testing design agree on 11000 unit and 2000 integration selected cases; the named tests retain their independent source assertions. Target: mcp/tests/test_landing_report.py. [1815]
+- The current root and testing design agree on 11000 unit and 2000 integration selected cases; the named tests retain their independent source assertions. Target: docs/design/python-pytest-bootstrap.md. [1816]
 
-- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: mcp/tests/test_landing_report.py. [1817]
-- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: docs/design/python-pytest-bootstrap.md. [1818]
-- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. [1819]
-- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. [1820]
+- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 11000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: mcp/tests/test_landing_report.py. [1817]
+- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 11000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: docs/design/python-pytest-bootstrap.md. [1818]
+- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 11000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. [1819]
+- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 11000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. [1820]
 
 - Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. [1821]
 - Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. [1822]
 
-- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: mcp/tests/test_landing_report.py. [1824]
-- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: docs/design/python-pytest-bootstrap.md. [1825]
-- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. [1826]
-- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. [1827]
+- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 11000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: mcp/tests/test_landing_report.py. [1824]
+- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 11000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: docs/design/python-pytest-bootstrap.md. [1825]
+- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 11000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. [1826]
+- Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 11000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. [1827]
 
-- Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 10,500 unit and 2,000 integration cases. The current configuration declares the same pair. Target: mcp/tests/test_landing_report.py. [1828]
-- Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 10,500 unit and 2,000 integration cases. The current configuration declares the same pair. Target: mcp/tests/landing_report_test_support.py. [1829]
+- Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 11,000 unit and 2,000 integration cases. The current configuration declares the same pair. Target: mcp/tests/test_landing_report.py. [1828]
+- Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 11,000 unit and 2,000 integration cases. The current configuration declares the same pair. Target: mcp/tests/landing_report_test_support.py. [1829]
 
 - `test_state_conversion_worklist.py` protects `state_conversion_only`, `KnowledgeSide.record_file_changed`, and all three worklist record-comparison sites (source assertions, not execution). [1888]
 
@@ -1211,39 +1215,173 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - Launch, status and document-chat tests share the stateful launch fixture through their own test classes. [1732]
 - The native pidfd fixture asserts one exit invalidation with controlled process identity; this source is not a fresh native-host run. [1777]
 
+
+
+
+
 - The lifecycle catalog declares `test_landing_report.py` among the consumers of `_user_settings_guard.py`, `curator_coherence_test_support.py` and the Node package-lock fixture; this named subset is not its whole declared artifact population. These are declarations and source assertions, not a fresh run. `ENVELOPE_LOSING_RAISERS` is empty; the sweep compares its observed error-arm population with that pin, no executable `STATE_DEPENDENT_RAISERS` or ambient lifecycle-state matrix remains in the sweep support, entry-point world or sweep module, and `lifecycle_finalize_task` has an ordinary contract-addressed dry-run request in the main benign table. [1908]
+
+
+
+
+
 
 - The live-host world: pinned host and packaged plugin through the product's provision and stop, allowlisted environment and a guarded stop. [1923]
 - The host-free checks of the world's confinement and opt-in. [1925]
+
 - Pytest setup isolates the test process and declares three default plugins. Certifying configuration loads a separate bootstrap plugin. [1735]
+
+
 - The isolated pytest setup declares three default plugins: pytest bootstrap, evidence lanes and database retirement. Certifying configuration loads its separate bootstrap plugin. [3]
+
 - The seat tool-server suites `test_seat_forwarder_fallback.py`, `test_seat_forwarder_processes.py`, `test_seat_server_sessions.py` and `test_paseo_tool_server_start.py` are `integration` members, and `test_seat_folder_bounds.py`, `test_seat_forwarder_parts.py`, `test_seat_identity_reader.py`, `test_explainer_seat_tool_server.py` and `test_launch_seat_server_records.py` are `unit-regression` members. [1927]
 - The shared support runs the forwarder through a launcher that replaces the user's socket folder. [1928]
 - Under harness roots, `open-held`, empty roots, and without `/proc`, a launch confirms on the forwarder's attached record and detached records under roots or of other seats neither confirm nor refuse; in create mode with non-empty roots and no attached record, `TestDetachedExternalSpawnerConfirmation` proves exact-1 outside-roots detached confirmation after a 1.0 s settle window (`external-mcp-spawner-detached-seat`). [1929]
 - `test_global_state_isolation.py` runs every loaded reset row, the seat's handed-over children (with exact non-blocking child waits) and the serving way included. [1926]
 
+
+
+
+
 - mcp/tests/test_family_row_writer_gate_alignment.py exercises BUG-R57@v1 writer-gate family-row alignment (empty-family examined admission and departed-member base-revision fallback) and is registered in unit-regression and the lifecycle catalog's four consumer rows. [1901]
+
+
+
+
+
+
+
+
+
 
 - The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1902]
 
+
+
+
+
+
+
+
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1903]
+
+
+
+
+
+
+
+
+
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1904]
 
+
+
+
+
+
+
+
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1905]
+
+
+
+
+
+
+
+
+
 
 - The evidence registry has twelve exact-consumer rows that name mcp/tests/test_terminal_blocker_reasons.py. [1906]
 
+
+
+
+
+
+
+
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1907]
+
+
+
+
+
+
+
+
+
 
 - The current lifecycle catalog declares test_landing_report.py as an exact consumer of _user_settings_guard.py, curator_coherence_test_support.py, fixtures/repository_profiles/node/package-lock.json, and landing_report_test_support.py. [1909]
 
+
+
+
+
+
+
+
+
+
 - The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. [1910]
+
+
+
+
+
+
+
+
+
 
 - `mcp/tests/test_githooks_l29_repairs.py` and `mcp/tests/test_sync_commit_check.py` are selected in `unit-regression` and declared as exact consumers in the evidence lifecycle catalog. [1911]
 
+
+
+
+
+
+
+
+
+
 - mcp/tests/test_master_end_document_staleness.py exercises BUG-R56@v1 master-end document staleness across real repositories and is registered in unit-regression and the lifecycle catalog's settings-guard and Node-lockfile consumer rows. [1912]
+
+
+
+
+
+
+
+
+
 - The current unit-regression lane selects test_knowledge_leaf_read.py and the lifecycle catalog declares it as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1921]
 
+
+
+
+
+
+
+
+
+
 - `mcp/tests/test_provider_limit_suppression.py` exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in `unit-regression` and the lifecycle catalog's three consumer rows. [1922]
-- `test_cli_curate.py` and fourteen `test_curation_pipeline_*.py` suites (`backends`, `core`, `regressions`, `review_repair`, `scoped_repair`, `settings`, `stage1_cards`, `stage1_guards`, `stage2a_knowledge`, `stage2b_records`, `stage2b_relations`, `stage3_commit`, `stage3_mqc_coherence`, `writer_parity`) are registered in `unit-regression` (`:110, 140-153`), `test_curation_pipeline_rails.py` is registered in `architecture-fitness` (`:915-917`), and all sixteen are declared as exact consumers in `evidence-lifecycle.toml` (`:202, 245-259, 2992, 3035-3049`, with `curation_pipeline_test_support.py` and `curation_pipeline_repair_fixtures.py` declared as permanent shared-support artifacts). [1931]
+
+
+
+
+
+
+
+
+
+- `test_cli_curate.py` and fourteen `test_curation_pipeline_*.py` suites (`backends`, `core`, `regressions`, `review_repair`, `scoped_repair`, `settings`, `stage1_cards`, `stage1_guards`, `stage2a_knowledge`, `stage2b_records`, `stage2b_relations`, `stage3_commit`, `stage3_mqc_coherence`, `writer_parity`) are registered in `unit-regression`, `test_curation_pipeline_rails.py` is registered in `architecture-fitness`, and all sixteen are declared as exact consumers in `evidence-lifecycle.toml` (with `curation_pipeline_test_support.py` and `curation_pipeline_repair_fixtures.py` declared as permanent shared-support artifacts). [1931]

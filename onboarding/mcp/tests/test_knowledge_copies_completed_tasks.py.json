@@ -7,8 +7,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3e2a18ae30d3e2589ffdacd8b29157561efc74fe",
-            "content": "sha256:8f5163df6cc7c886020e92da86bd5f5519ba8b7d8c7dc691d25ed442db89d04f",
+            "blob": "3a72d618da4979f807ffccd8f914da776bcf29fd",
+            "content": "sha256:e888ca31aa6fda9858a92aa13751d41171b9f3deea1bd90dc009890ea630cace",
             "locator": {
               "kind": "file"
             }
@@ -18,12 +18,12 @@
       ]
     },
     "2": {
-      "note": "Legacy-copy fixtures build under a working filename and remove derived index tables.",
+      "note": "Legacy-copy fixtures build under a working filename and remove derived index tables (including `ix_formal_*`).",
       "targets": [
         {
           "anchor": {
-            "blob": "3e2a18ae30d3e2589ffdacd8b29157561efc74fe",
-            "content": "sha256:8f5163df6cc7c886020e92da86bd5f5519ba8b7d8c7dc691d25ed442db89d04f",
+            "blob": "3a72d618da4979f807ffccd8f914da776bcf29fd",
+            "content": "sha256:e888ca31aa6fda9858a92aa13751d41171b9f3deea1bd90dc009890ea630cace",
             "locator": {
               "kind": "file"
             }

@@ -78,6 +78,7 @@ Markdown publication reads the external grant census once per batch and coordina
 
 
 
+
 - Application publication batches the leaf and resolved parent when sync changed or waitsFor was explicitly supplied by create/replace/set_field; parent accepted source bytes are required. [3]
 
 

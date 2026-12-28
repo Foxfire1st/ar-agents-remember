@@ -19,7 +19,7 @@ Three spellings are accepted:
 - `leaf:<scope>`: the memory worktree of an active leaf enclosure whose worktree group is `<scope>`, in its
   captured state.
 
-`ReaderSelection` carries optional `leaf_id`, populated from active leaf enclosure metadata in `_leaf_selection` and forwarded through `_directory_selection` so dependent deferral views can resolve the active reading leaf.
+`ReaderSelection` carries optional `leaf_id`, populated from active leaf enclosure metadata in `_leaf_selection` and forwarded through `_directory_selection` so dependent deferral views can resolve the active reading leaf, and caches at most one `OpenedCodeTree` via `opened_code_tree()` (cleared on `close()`) shared across currentness, link checks, and `FormalEvidenceReader`.
 
 ## Code Commentary
 
@@ -107,7 +107,9 @@ No configured live documentation source was available for this pass.
 
 - NUL is rejected explicitly; other non-special spellings are resolved as commit names. [14]
 
+
 - Git resolves a concrete commit; an unresolved name is invalid-request with guidance. [15]
+
 
 
 
@@ -119,7 +121,10 @@ No configured live documentation source was available for this pass.
 - The named read failures (F11). [3]
 - A refusal, typed and named. [4]
 
+
 - The opened selection and the block every answer carries: code tree, source, note and pin. [5]
+
+
 
 
 
@@ -128,10 +133,14 @@ No configured live documentation source was available for this pass.
 
 
 
+
 - A leaf only when an active enclosure has the scope. [7]
 
 
+
 - Published and leaf: not-converted first, the captured tree, `HEAD`, the pin when clean. [8]
+
+
 
 
 
@@ -139,7 +148,10 @@ No configured live documentation source was available for this pass.
 
 
 
+
+
 - `HEAD` of the checkout, with the leaf note; the `Code-Commit` pairing, or the reason there is none. [10]
+
 
 
 - The selector's choices, and a commit list that cannot be read named. [11]

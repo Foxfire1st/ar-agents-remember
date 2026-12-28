@@ -1,0 +1,153 @@
+{
+  "path": "mcp/src/agents_remember/models/knowledge_files/formal.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "8ac489aff8dcf0fe69dda5ac7f4dc8e4727cceaf",
+        "content": "sha256:6c2628711c4fff38af0ec5949145ce8e58c94545cdf5f98590f4bf5608f7ee12",
+        "locator": {
+          "kind": "symbol",
+          "name": "FormalReplayAttestation"
+        }
+      },
+      "id": "RLZ-GDT5HJ",
+      "invariant": "INV-9JBXHG",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.2",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Defines the frozen FormalReplayAttestation and FormalReplayRun replay schemas with DurableRef evidence-path guards.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "8ac489aff8dcf0fe69dda5ac7f4dc8e4727cceaf",
+        "content": "sha256:d189c3772b41f76c2170b236649a4bd4e84af9178782b76710a04ebef7f55639",
+        "locator": {
+          "kind": "symbol",
+          "name": "FormalRunEvidence"
+        }
+      },
+      "id": "RLZ-WCANM2",
+      "invariant": "INV-S37XHR",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.1",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Defines FormalRunEvidence using outcome rather than status, plus FormalSourcePath confinement, CheckedDeclaration, GuaranteeRef, and FormalException.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`FORMAL_SOURCES_PREFIX`, `is_formal_source_path`, `validate_formal_source_path`, `formal_bytes_sha256`, and `formal_declaration_digest` own formal-source path confinement and canonical byte/declaration hashing.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8ac489aff8dcf0fe69dda5ac7f4dc8e4727cceaf",
+            "content": "sha256:5e79f67998c0364d7a0615a68ea46c8b4eab78fbe0acea9de736ae988571ce7e",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_formal_source_path"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8ac489aff8dcf0fe69dda5ac7f4dc8e4727cceaf",
+            "content": "sha256:e3146d41c6be30846f691f795e388fee4ed79d4af81b3be20e6c85e65e9e05c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "formal_bytes_sha256"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`FormalRunEvidence` uses `outcome` (never `status`), strict booleans, and unique declaration names and emitted names.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8ac489aff8dcf0fe69dda5ac7f4dc8e4727cceaf",
+            "content": "sha256:d189c3772b41f76c2170b236649a4bd4e84af9178782b76710a04ebef7f55639",
+            "locator": {
+              "kind": "symbol",
+              "name": "FormalRunEvidence"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8ac489aff8dcf0fe69dda5ac7f4dc8e4727cceaf",
+            "content": "sha256:7ed4d34e7667bdac9df1941c528c58ae963291cac4e4b41ab351225a073f8d6c",
+            "locator": {
+              "end": 128,
+              "kind": "line_range",
+              "start": 102
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`GuaranteeRef` and `FormalException` model guarantee coverage and version-bound developer exceptions.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8ac489aff8dcf0fe69dda5ac7f4dc8e4727cceaf",
+            "content": "sha256:7eef37bdc49dc6c47ec7b67d764064736d9c4a593ddc1bf4857285b5ca8bf069",
+            "locator": {
+              "kind": "symbol",
+              "name": "GuaranteeRef"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8ac489aff8dcf0fe69dda5ac7f4dc8e4727cceaf",
+            "content": "sha256:3b5608357c8c12e2a7d296ff58d904e7ce24bba7398ffaebb3854e4396fd5a31",
+            "locator": {
+              "kind": "symbol",
+              "name": "FormalException"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`FormalReplayRun` (with `DurableRef` `evidenceRef` omitted when `None`) and `FormalReplayAttestation` define read-only memory review replay attestations.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8ac489aff8dcf0fe69dda5ac7f4dc8e4727cceaf",
+            "content": "sha256:a77610ceb89ecf4597db799d8ce1a80580e1e79214367e9792f915e9d1eaea1d",
+            "locator": {
+              "kind": "symbol",
+              "name": "FormalReplayRun"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8ac489aff8dcf0fe69dda5ac7f4dc8e4727cceaf",
+            "content": "sha256:6c2628711c4fff38af0ec5949145ce8e58c94545cdf5f98590f4bf5608f7ee12",
+            "locator": {
+              "kind": "symbol",
+              "name": "FormalReplayAttestation"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

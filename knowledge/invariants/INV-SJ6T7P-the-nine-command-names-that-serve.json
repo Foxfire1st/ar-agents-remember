@@ -3,15 +3,16 @@
     "criteria": [
       "prevents_costly_mistake"
     ],
-    "justification": "A row for one of the thirteen in the agents' command table would present that command to every role that reads the table, so the check refuses the row. Refusing a mention would be the opposite mistake: it would fail the guide lines that tell knowledge-convert to the user of a memory repository cloned before memory_init and the settings and reference lines that tell languages scan and languages warm, so the check requires no mention and refuses none."
+    "justification": "A row for one of the seventeen operator commands in the agents' command table would spend capsule word budget and present installation-only commands to every role, while refusing mentions would break docs/reference/runtime-layout.md and guide references."
   },
-  "applicability": "The thirteen command names of the set UNDOCUMENTED_COMMANDS, in the instruction consistency check and the CLI parser.",
+  "applicability": "The seventeen command names of the set UNDOCUMENTED_COMMANDS, in the instruction consistency check and the CLI parser.",
   "conditions": [
     "The names are registered commands: the real parser yields every one of them.",
     "The check requires no documentation row and no mention for them.",
     "The check refuses a row for one of them in the agents' command table.",
     "The set includes knowledge-convert-states for the operator's one-time state conversion.",
     "The set includes languages, languages scan and languages warm: docs/reference/settings-json.md tells a person at the installation to run the scan and warm commands, docs/reference/knowledge-system.md lists both, and docs/reference/runtime-layout.md names the warm command; no role skill text runs the command.",
+    "The set includes verification, verification readiness, verification manifest and verification bootstrap: docs/reference/runtime-layout.md documents them and ~/.cache/agents-remember/verification/, while only verification check takes a row in commands.md.",
     "knowledge-convert is told in three lines of two guide pages, and explainer-browser on the install page and in the guide."
   ],
   "exclusions": [
@@ -29,23 +30,20 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 5,
+  "revision": 6,
   "schema": "ar-invariant/v1",
-  "statement": "The thirteen command names of the set UNDOCUMENTED_COMMANDS are registered commands outside the agents' command table, now including languages, languages scan and languages warm, which people run at the installation to inspect language detection and pre-warm the grammar cache while no role has a step for them: the consistency check requires no row and no mention for these names and refuses a row for one of them in that table, and every other public command keeps its one complete row.",
+  "statement": "The seventeen command names of the set UNDOCUMENTED_COMMANDS are registered commands outside the agents' command table, now also including verification, verification readiness, verification manifest and verification bootstrap alongside languages, languages scan and languages warm, which operators run at the installation while no role has a step for them: the consistency check requires no row and no mention for these names and refuses a row for one of them in that table, and every other public command (including verification check) keeps its one complete row.",
   "supersedes": [],
   "title": "Undocumented commands stay out of the role command table",
   "writer": {
-    "at": "2026-11-30T17:56:50+01:00",
+    "at": "2026-12-22T20:58:47+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261112-BUG-L75",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L3",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "113c8bd7-6bfd-4f30-8b31-1940052095d4",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "26122201-f300-4300-8003-261222000001",
+    "task": "261222-FV3"
   }
 }

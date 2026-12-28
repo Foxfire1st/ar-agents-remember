@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "baa3a60a19cf4b6f1d5aeef615f635d71f0da023",
-    "commit": "554c0da3c680be69e3049abf8df3fd8fd3c4c03a",
+    "codeTree": "446f236f242b221caf4a9d80c3bba524bbdceba0",
+    "commit": "74cc154f593fca4bc498422fa740c645f05cd8f6",
     "role": "curator",
-    "statement": "Verified docs/reference/execution-topology.md remains accurate because task_doc_tools.py preserved task execution topology contracts while delegating review operations.",
-    "task": "261112-BUG-L107",
+    "statement": "Confirmed docs/reference/execution-topology.md against candidate tree 446f236f242b221caf4a9d80c3bba524bbdceba0: optional TaskDocument.proofRequiredTargets leaves sprint executionNature and executionGraph authoring unchanged.",
+    "task": "261222-FV3-L4",
     "uncommitted": true
   },
   "document": "docs/reference/execution-topology.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 12,
+  "revision": 14,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/src/agents_remember/application/task_docs/task_sprint_archive.py"
     },
     {
-      "blob": "2d6a03291a0180acbf5af12f07a9f509d0238911",
+      "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
       "kind": "file",
       "path": "mcp/src/agents_remember/tasks/document.py"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-20T04:44:38+01:00",
+    "at": "2026-12-22T23:09:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L107",
+    "leaf": "261222-FV3-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122003-0002-4000-8000-261112000107",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
   }
 }

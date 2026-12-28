@@ -1,0 +1,93 @@
+{
+  "path": "mcp/src/agents_remember/application/verification_impact/sqlite_view.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "539ae17d2fd254a8e3e86b13bd262476c9d414ba",
+        "content": "sha256:389d6d45cc11fac9208f239f2b7b77e7352ba69a42d4e4ef168ce1c36c2ba5da",
+        "locator": {
+          "kind": "symbol",
+          "name": "SqliteFormalGraphView"
+        }
+      },
+      "id": "RLZ-0FRXPN",
+      "invariant": "INV-SB7DMZ",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.2.2",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Provides targeted SQLite index queries for code paths, folders, packages, targets, and assumptions without scanning unrelated records.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "539ae17d2fd254a8e3e86b13bd262476c9d414ba",
+        "content": "sha256:389d6d45cc11fac9208f239f2b7b77e7352ba69a42d4e4ef168ce1c36c2ba5da",
+        "locator": {
+          "kind": "symbol",
+          "name": "SqliteFormalGraphView"
+        }
+      },
+      "id": "RLZ-NZR122",
+      "invariant": "INV-R8DHTF",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.1.1",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Provides the SQLite-backed FormalGraphView over ix_formal_* and ix_* index tables with targeted queries and on-demand formal source reading for knowledge_read.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Reads single raw formal-source files lazily on demand from `memory_root` or `git cat-file blob` without scanning the tree.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "539ae17d2fd254a8e3e86b13bd262476c9d414ba",
+            "content": "sha256:052c68b11f2576797c7ad8b53c90a8860beffb25aeaebc8ae509306ef040b05c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_selection_source_reader"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Implements targeted indexed SQL queries across ix_formal_edge, ix_entry, ix_member, and ix_link without whole-repo deserialization.\n\nAnchor: `SqliteFormalGraphView.claims_for_code_paths`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "539ae17d2fd254a8e3e86b13bd262476c9d414ba",
+            "content": "sha256:b446ecc8ded135f2e6134dc943ce3694786e4550845a033c668d8f3925b1c20e",
+            "locator": {
+              "end": 314,
+              "kind": "line_range",
+              "start": 270
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Resolves per-ID formal claims, packages, guarantees, assumptions, downstream edges, and targeted scope/folder/package lookups via parameterized SQLite queries.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "539ae17d2fd254a8e3e86b13bd262476c9d414ba",
+            "content": "sha256:389d6d45cc11fac9208f239f2b7b77e7352ba69a42d4e4ef168ce1c36c2ba5da",
+            "locator": {
+              "kind": "symbol",
+              "name": "SqliteFormalGraphView"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

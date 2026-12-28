@@ -22,7 +22,7 @@ This canonical Worker implements one selected leaf’s approved primary requirem
 
 It declares the `<!-- ar:gives freeze-handoff to reviewer: ... -->` and `<!-- ar:gives producer-list to curator: ... -->` contract markers, keeps candidates uncommitted (running new commands from scratch), forbids role starts, Reviewer/Curator acts, memory/status edits, closeout, commit/merge/push/publish or requirement/packet rewrites, requires repairing own/instrument breaks (naming repairs in the report) and fixing faulty input on the same tool, stops after 3 failed repairs on one item and tells Manager, and marks build `done` via `task_doc(set_step)`.
 
-Its `## Reference index` routes detailed procedures to `reference/knowledge/{use,commands,serving-build}.md`, `reference/tasks/document-authoring.md`, `templates/turn-report.md#shape`, `templates/curator-handoff-list.md`, `reference/writing/visual-explainers.md`, `reference/message-handover.md`, `reference/worker/sync-and-repairs.md`, `reference/sandbox-actors.md`, `operations/orientation.md#ask-for-a-developer-decision`, and `core/acceptance.md`.
+Its `## Reference index` routes detailed procedures to `reference/knowledge/{use,commands,serving-build,formal-verification}.md`, `reference/tasks/document-authoring.md`, `templates/turn-report.md#shape`, `templates/curator-handoff-list.md`, `reference/writing/visual-explainers.md`, `reference/message-handover.md`, `reference/worker/sync-and-repairs.md`, `reference/sandbox-actors.md`, `operations/orientation.md#ask-for-a-developer-decision`, and `core/acceptance.md`.
 
 ## Conventions
 

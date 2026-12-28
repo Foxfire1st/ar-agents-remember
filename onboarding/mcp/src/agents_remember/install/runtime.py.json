@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+        "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
         "content": "sha256:4783839ffb9f4263ff8babc726eeee096a034b7e538f7e4d6ac6d0ab385adf70",
         "locator": {
-          "end": 719,
+          "end": 726,
           "kind": "line_range",
-          "start": 719
+          "start": 726
         }
       },
       "id": "RLZ-13ZE2T",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+        "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
         "content": "sha256:cba32f5e008c1e624e17bde27b2724781142040bb9dcef401e396d64dc308d59",
         "locator": {
           "kind": "symbol",
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
-        "content": "sha256:9e53ac96a8ca1eb1cb64b0b79f50ee73f2509d83b736f566559396486bf96cdf",
+        "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+        "content": "sha256:42511245456b35ceccec19f253bdaa9da118e700dc5bd258bae4e7f4278577d6",
         "locator": {
           "kind": "symbol",
           "name": "install_runtime_from_config"
@@ -58,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+        "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
         "content": "sha256:cba32f5e008c1e624e17bde27b2724781142040bb9dcef401e396d64dc308d59",
         "locator": {
           "kind": "symbol",
@@ -76,7 +76,25 @@
     },
     {
       "anchor": {
-        "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+        "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+        "content": "sha256:462755d10609f94016d1a8f24ea6248e3846bfb73af132c1c6d429a814de8d67",
+        "locator": {
+          "kind": "symbol",
+          "name": "_verification_readiness_summary"
+        }
+      },
+      "id": "RLZ-MP44B7",
+      "invariant": "INV-NZYC8F",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.2-runtime-install-hook",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Calls read-only check_readiness().to_compact_summary() directly inside install/runtime.py to populate payload['verificationReady'] without creating an install/verification.py wrapper.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
         "content": "sha256:3ddacb8bd5f0122befc3730a4c21219d9b5cee1a1ab9ae73fc27f26bb0dd1a2d",
         "locator": {
           "kind": "symbol",
@@ -94,7 +112,7 @@
     },
     {
       "anchor": {
-        "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+        "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
         "content": "sha256:0d4616c9c928bd4215f0cb657bfa5b9ec8bd5764b1eb62c24befb667145c76db",
         "locator": {
           "kind": "symbol",
@@ -112,7 +130,7 @@
     },
     {
       "anchor": {
-        "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+        "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
         "content": "sha256:4a4fbcdc676ad9917989247e03cc4a140247855c8d37a56e5289407799f4d305",
         "locator": {
           "kind": "symbol",
@@ -130,7 +148,7 @@
     },
     {
       "anchor": {
-        "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+        "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
         "content": "sha256:0a1920a2dc1e0b2cc2579092042bd0ceee94bb1fc401b9038a32668a90e8d710",
         "locator": {
           "kind": "symbol",
@@ -187,7 +205,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:cba32f5e008c1e624e17bde27b2724781142040bb9dcef401e396d64dc308d59",
             "locator": {
               "kind": "symbol",
@@ -203,7 +221,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:3ddacb8bd5f0122befc3730a4c21219d9b5cee1a1ab9ae73fc27f26bb0dd1a2d",
             "locator": {
               "kind": "symbol",
@@ -214,7 +232,7 @@
         },
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:4a4fbcdc676ad9917989247e03cc4a140247855c8d37a56e5289407799f4d305",
             "locator": {
               "kind": "symbol",
@@ -230,12 +248,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:2ef38c918d540dc4358ecdd3376fb5320f8fe435146e03808c8d10e624feb0a0",
             "locator": {
-              "end": 600,
+              "end": 601,
               "kind": "line_range",
-              "start": 600
+              "start": 601
             }
           },
           "kind": "code"
@@ -265,7 +283,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:5d9c5e9b23bf1ebd2591444a99b45bd6a3dcb5c14ea375393c4d5521cc611c84",
             "locator": {
               "kind": "symbol",
@@ -281,7 +299,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:12806b18d77784455a5a12d4bb5375195bd0db2501210f860cc12a9491151241",
             "locator": {
               "kind": "symbol",
@@ -297,12 +315,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:5552c36fbc0d5767c7dc66133a7f60156eff82aa35214e13cf0aa8544f767b5c",
             "locator": {
-              "end": 667,
+              "end": 668,
               "kind": "line_range",
-              "start": 619
+              "start": 620
             }
           },
           "kind": "code"
@@ -314,7 +332,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:e50df3e24f617cc0af0d8d9271e33df35749e8c9dab80a6fb473fe38b61cd1de",
             "locator": {
               "kind": "symbol",
@@ -330,12 +348,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:09204618668957ae5998edb89049de83be77d49bd3c750b4b198fd1b3034b742",
             "locator": {
-              "end": 572,
+              "end": 573,
               "kind": "line_range",
-              "start": 523
+              "start": 524
             }
           },
           "kind": "code"
@@ -347,12 +365,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:f8546a93d465903f9e89d81a059c8f1b25a3f3218d7a35895874bfc47428ce49",
             "locator": {
-              "end": 723,
+              "end": 730,
               "kind": "line_range",
-              "start": 716
+              "start": 723
             }
           },
           "kind": "code"
@@ -375,12 +393,28 @@
         }
       ]
     },
+    "22": {
+      "note": "`_verification_readiness_summary` computes the compact read-only `verificationReady` summary surfaced in `install_runtime_from_config` without downloading or creating cache directories.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+            "content": "sha256:462755d10609f94016d1a8f24ea6248e3846bfb73af132c1c6d429a814de8d67",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verification_readiness_summary"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "3": {
       "note": "Every accepted install removes the retired coordinator startup files and writes none of them.",
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:e50df3e24f617cc0af0d8d9271e33df35749e8c9dab80a6fb473fe38b61cd1de",
             "locator": {
               "kind": "symbol",
@@ -396,12 +430,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:a5b1cb83478f813c2f73aa99a54b77277b7d78efd1d1f651906e74bc2a6a8935",
             "locator": {
-              "end": 653,
+              "end": 654,
               "kind": "line_range",
-              "start": 650
+              "start": 651
             }
           },
           "kind": "code"
@@ -413,7 +447,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:abfc956b9e0b363f04aa3a43dbb6fe7a376111e20d784182ec579cca5383d00e",
             "locator": {
               "kind": "symbol",

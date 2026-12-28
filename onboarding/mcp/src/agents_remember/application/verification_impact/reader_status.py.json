@@ -1,0 +1,76 @@
+{
+  "path": "mcp/src/agents_remember/application/verification_impact/reader_status.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "f95f5237b941998d2d9facb9134b3cd8b1dbf954",
+        "content": "sha256:de647dc4f023dcea089be4e022011fd6f8558060a1c2640162d885aff7cf9918",
+        "locator": {
+          "kind": "symbol",
+          "name": "formal_claim_read_status"
+        }
+      },
+      "id": "RLZ-KX5AK2",
+      "invariant": "INV-MA6NGA",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.1",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Delegates legacy formal claim status lookups to FormalEvidenceReader so no second status derivation exists.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "f95f5237b941998d2d9facb9134b3cd8b1dbf954",
+        "content": "sha256:de647dc4f023dcea089be4e022011fd6f8558060a1c2640162d885aff7cf9918",
+        "locator": {
+          "kind": "symbol",
+          "name": "formal_claim_read_status"
+        }
+      },
+      "id": "RLZ-V1CTYJ",
+      "invariant": "INV-43Q4BS",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.4",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Evaluates live FormalClaim status over SqliteFormalGraphView for knowledge_read so valid exceptions surface as 'exception' and drifted exceptions revert to 'stale'.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`formal_claim_read_status` delegates single-claim evaluation to `FormalEvidenceReader.claim_evidence` and formats live status, exception, triggers, and incomplete diagnostics.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f95f5237b941998d2d9facb9134b3cd8b1dbf954",
+            "content": "sha256:de647dc4f023dcea089be4e022011fd6f8558060a1c2640162d885aff7cf9918",
+            "locator": {
+              "kind": "symbol",
+              "name": "formal_claim_read_status"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`formal_claims_for_scope` delegates scoped impact evaluation to `FormalEvidenceReader.scope_evidence` and returns compact `to_impact_claims()` summaries.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f95f5237b941998d2d9facb9134b3cd8b1dbf954",
+            "content": "sha256:95cf12b7b2d39872df2f4a760713feee83b23419087bb2f84da2f87bf1cf1edb",
+            "locator": {
+              "kind": "symbol",
+              "name": "formal_claims_for_scope"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

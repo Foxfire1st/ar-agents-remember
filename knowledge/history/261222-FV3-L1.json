@@ -1,0 +1,2881 @@
+{
+  "closed": true,
+  "leaf": "261222-FV3-L1",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-22T17:08:34+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261222-FV3-L1",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26122201-f300-4300-8001-261222000001",
+      "task": "261222-FV3"
+    },
+    "reviewer": {
+      "at": "2026-12-22T17:08:34+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261222-FV3-L1",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26122201-f300-4200-8001-261222000001",
+      "task": "261222-FV3"
+    },
+    "round": 1,
+    "tree": "307e18bce7ab388b06ea3d03e2a9002531584b68",
+    "verdictRef": "notes/reports/reviewer/26122201-f300-4200-8001-261222000001/261222-FV3-L1-memory-review-round1-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-004NTJ",
+      "items": [
+        "sha256:143976ba5bda9cff1462079831e8fdfcf37f88c687087cee72752fb0fcbdfe5b"
+      ],
+      "reason": "Updated card documenting STAGE2_ALLOWED_RECORD_KINDS admitting assumption and _record_owner proposition fallback.",
+      "sources": [
+        {
+          "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-033K1N",
+      "items": [
+        "sha256:0d4e24bc736d53c4dc176eb8cec5f7916d43e2d093ad6237f9e7ad73fe89e6e1",
+        "sha256:4e5fe45a43a774cf02b8bbbadcdd1120506320b5d629d3c8055a207666adf8e4"
+      ],
+      "reason": "Created file card and sidecar documenting deterministic ASM-* lifecycle, omitted-digest binding, zero-worklist, and multi-item Stage 0 materialization tests.",
+      "sources": [
+        {
+          "blob": "41673937afde1bf132f12ec217092de510445dde",
+          "path": "mcp/tests/test_fv3_r01_assumption_materialization.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_fv3_r01_assumption_materialization.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0JXKW2",
+      "items": [
+        "sha256:3dbb3f9094e5f8910939ef00e517c2eb0c7cc2da9088d4d53e1004bf4df1d0b6"
+      ],
+      "reason": "Updated card documenting preserved assumption content keys and ASM-id/assumption guidance in build_stage3_repair_prompt.",
+      "sources": [
+        {
+          "blob": "2fafd678e4e5a6fdeeecb827e412657d79cde284",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/prompts.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/prompts.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0ND6FJ",
+      "items": [
+        "sha256:8b63260c0dd6bce8f5e61bc2afa2dcf5690dcd9dcf3e46533814ae4d9dec7303"
+      ],
+      "reason": "Supporting Stage 2 assumption constant/owner fallback or line-compaction refactor keeping stage2/dtos.py within 650 LOC; patch admission is realized at _check_patch_rec under FV3-R01@v1 §2.4.",
+      "subject": "hunk:sha256:8b63260c0dd6bce8f5e61bc2afa2dcf5690dcd9dcf3e46533814ae4d9dec7303"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0X2021",
+      "items": [
+        "sha256:b9f943c4d5a9640d3bac7cb589db90720d315930aa300e398fd83e8c01d8d737"
+      ],
+      "reason": "Imports (Any, SerializerFunctionWrapHandler, model_serializer, AssumptionAttribution, AssumptionAssessment) supporting AssumptionRecord (realized under FV3-R01@v1 §2.1a).",
+      "subject": "hunk:sha256:b9f943c4d5a9640d3bac7cb589db90720d315930aa300e398fd83e8c01d8d737"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-0YR7QS",
+      "items": [],
+      "reason": "Confirmed docs/reference/execution-topology.md against candidate tree after 261222-FV3-L1: Adding subTask-only optional TaskDocument.workerAssumptions does not alter sprint/master/leaf execution topology rules in docs/reference/execution-topology.md.",
+      "revision": 13,
+      "subject": "DPD-W34WCW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+            "content": "sha256:af1d725006e5233d7e5e46b3e03dee333b9e21bde9b7091594c1fb929e3ccade",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocument"
+            },
+            "path": "mcp/src/agents_remember/tasks/document.py"
+          },
+          "before": {
+            "blob": "2d6a03291a0180acbf5af12f07a9f509d0238911",
+            "content": "sha256:a7b3b762e76031ed2370487fd27aa1b5c05f9584508233d616d061939bd902f4",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocument"
+            },
+            "path": "mcp/src/agents_remember/tasks/document.py"
+          },
+          "id": "RLZ-KX3NVE"
+        },
+        {
+          "after": {
+            "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+            "content": "sha256:74f549a05d6dd64f041345d765a7095f272ac43c38b02f1cd7b8ed394a98d644",
+            "locator": {
+              "kind": "symbol",
+              "name": "_MUTABLE_FIELDS"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_phrases.py"
+          },
+          "before": {
+            "blob": "e86a6ec1a1f09d24eec3d703febaab570656f088",
+            "content": "sha256:80f163c9706ca6e6414eec8ba1908ab5fd8a2e6b62a98b232ed3c3a0faa15b06",
+            "locator": {
+              "kind": "symbol",
+              "name": "_MUTABLE_FIELDS"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_phrases.py"
+          },
+          "id": "RLZ-WZ08VG"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-0Z6XD4",
+      "items": [
+        "sha256:16144846168fa2b9b94e866bf37e17bec6006bbd104ffacfa128bbc8f23a36ed"
+      ],
+      "reason": "Added optional subTask-only workerAssumptions to TaskDocument and _MUTABLE_FIELDS; intentReview default, blocking, and writer authority rules remain unchanged.",
+      "revision": 1,
+      "subject": "INV-7AJ0ZW"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1F2TBM",
+      "items": [
+        "sha256:fc51d80ae246a585ec8ef129687fc65f8e7d36dcdee8809e0894f89fe1a39859"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:fc51d80ae246a585ec8ef129687fc65f8e7d36dcdee8809e0894f89fe1a39859"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1PJ3BH",
+      "items": [
+        "sha256:13cf118da9e276b153022ba948de3cc6e3e1c635911b8caa44afb1f0c3db5139"
+      ],
+      "reason": "Module docstring, Callable import, _excluded_from_live_fts retired-assumption exclusion, and per-kind FTS extractor dispatch supporting _assumption_fields (realized under FV3-R01@v1 §2.2 and INV-TT65V5).",
+      "subject": "hunk:sha256:13cf118da9e276b153022ba948de3cc6e3e1c635911b8caa44afb1f0c3db5139"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1XX1P4",
+      "items": [
+        "sha256:0a2b59702bb772ecb02f60d16f031783279c36e2d7ec1fe7e1a303f30300a7dd"
+      ],
+      "reason": "Two-line _kind_fields dispatch forwarding record.kind == 'assumption' to _assumption_fields (realized under FV3-R01@v1 §2.2).",
+      "subject": "hunk:sha256:0a2b59702bb772ecb02f60d16f031783279c36e2d7ec1fe7e1a303f30300a7dd"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-226QEZ",
+      "items": [
+        "sha256:c82f2b4f060c6b61dcb3842a1242d69141dd9ec8323f6fae168fb52a2a5b5925"
+      ],
+      "reason": "Updated card documenting code-only ReviewRound.assumptions rejected on memory rounds and omitted when None.",
+      "sources": [
+        {
+          "blob": "79e63d9d670535c0e517887f71d9b12cf1452bcf",
+          "path": "mcp/src/agents_remember/tasks/route_review.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/route_review.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
+            "content": "sha256:2a7b0392b65461eb7374f07a217a1c2d78f530bb359f2754acad5771203e4995",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
+            "content": "sha256:b961600fb2ead7af53fb4cd8efc9d638b25b4c1da749158ac44d7c923f837d31",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-2708H6",
+      "items": [
+        "sha256:9b2ef2838567ca5e3b12b3961bb05346d466650d1d9bdb8381df5446ab688c76"
+      ],
+      "reason": "Added three existing test_fv3_r01_*.py modules to unit-regression in mcp/tests/test-evidence-lanes.toml; all listed test modules exist on this tree and surviving-operation checks remain unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2EV8MM",
+      "items": [
+        "sha256:8079667e045d7cfde5dac90516b2bf74c36d18b114995f08ca3e8700255fbb54"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:8079667e045d7cfde5dac90516b2bf74c36d18b114995f08ca3e8700255fbb54"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2RPCRQ",
+      "items": [
+        "sha256:e165fdd88e9aa91b6644b0e322e06c6bd3508ce46987f1dce440151db12a9ddb"
+      ],
+      "reason": "Supporting Stage 2 assumption constant/owner fallback or line-compaction refactor keeping stage2/dtos.py within 650 LOC; patch admission is realized at _check_patch_rec under FV3-R01@v1 §2.4.",
+      "subject": "hunk:sha256:e165fdd88e9aa91b6644b0e322e06c6bd3508ce46987f1dce440151db12a9ddb"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3AFQWW",
+      "items": [
+        "sha256:3f62592cb7a5727611d611a6cb0e80ea70da09f76f5a5837c8ba2755f89f45ce"
+      ],
+      "reason": "Imports of DurableRef, ProducerAssumptionAccount, and ProducerAssumptionEntry supporting EVIDENCE field-effect classification (realized under FV3-R01@v1 §2.3).",
+      "subject": "hunk:sha256:3f62592cb7a5727611d611a6cb0e80ea70da09f76f5a5837c8ba2755f89f45ce"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 2
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 5
+        },
+        {
+          "id": "INV-2DTB4P",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E37XZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-3MWC9J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 6
+        },
+        {
+          "id": "INV-7SXCCJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-8KCFR6",
+          "revision": 1
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 6
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-CBAE78",
+          "revision": 2
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-HB9Z0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 2
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 4
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 3
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 2
+        },
+        {
+          "id": "INV-PY8BDJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 4
+        },
+        {
+          "id": "INV-T15CA9",
+          "revision": 5
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 1
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 5
+        },
+        {
+          "id": "INV-XTE4NE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y5KK6A",
+          "revision": 1
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 5
+        }
+      ],
+      "id": "ROW-3HW2YZ",
+      "items": [
+        "sha256:3e3a566656c946ec603a45a0fb878dd1bc17333c08a9d9e1092b1ac4a53428e3"
+      ],
+      "reason": "Examined all 28 members; all seven touched members (INV-0GBWN7, INV-2DTB4P, INV-4C4TPB, INV-SXH9ZM, INV-W8ZTCV, INV-XQVGGW, INV-XTE4NE) had no impact, so the guided-curation core guarantee remains unchanged while FV3-R01 materialization lives in the new attributable-assumptions family.",
+      "revision": 11,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3QBD10",
+      "items": [
+        "sha256:777df2b2e4e773e8ee4084af20a0b04e61937de15292cc1bffd4b2f6a2fb4ca4"
+      ],
+      "reason": "Updated card documenting conditional Worker Assumptions rendering via _worker_assumption_lines.",
+      "sources": [
+        {
+          "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+          "path": "mcp/src/agents_remember/tasks/render.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/render.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b3eb5e636dbef19c4dede76c4c8350fb9079a868",
+            "content": "sha256:f715b5563f997484ca2a0838dbccae23e71a064899feefb5192ec52af30f2dd4",
+            "locator": {
+              "kind": "symbol",
+              "name": "TASK_DOCUMENT_FIELD_EFFECTS"
+            },
+            "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+          },
+          "before": {
+            "blob": "b010ee8be01ebc357101e6b9ccc26a5449598ea9",
+            "content": "sha256:5dd5ba63c7f20c6e8e9014cdf46e1735e9eedf8363db409df59e88aca64e3cf5",
+            "locator": {
+              "kind": "symbol",
+              "name": "TASK_DOCUMENT_FIELD_EFFECTS"
+            },
+            "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+          },
+          "id": "RLZ-5W1DER"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3ZATAX",
+      "items": [
+        "sha256:3cc12d44eb21a8ee56a8ebaab290f49d8e870789d89b23237757d31945e16814"
+      ],
+      "reason": "Classified workerAssumptions, ReviewRound.assumptions, ProducerAssumptionAccount, ProducerAssumptionEntry, and DurableRef as EVIDENCE in tasks/document_field_effects.py; intentReview NORMATIVE classification and rendering remain unchanged.",
+      "revision": 1,
+      "subject": "INV-C5R8JZ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4CAKFH",
+      "items": [
+        "sha256:9a40445d6336dbd50ffa88f898a762ec395d67dae724b1d177b610bba74268df"
+      ],
+      "reason": "Updated card to reflect retired assumption exclusion in _excluded_from_live_fts and _assumption_fields/_KIND_EXTRACTORS live FTS extraction.",
+      "sources": [
+        {
+          "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/fts.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/fts.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+            "content": "sha256:5fd0af894b97e5fa85ea37c685cec4599604f5660251c2133fa29678fa9e7e4c",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_pipeline_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+          },
+          "before": {
+            "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
+            "content": "sha256:39be1e02513a865f55f0fd02e20cb92bcc0d7521ca04f5850f77ae6952bf89fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_pipeline_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+          },
+          "id": "RLZ-G1K5TM"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-4EMAQW",
+      "items": [
+        "sha256:d9153fa57a6aae527c32be6177fc2b37efdc3530b984e9dd60bea17728aaaa7d"
+      ],
+      "reason": "Applied mechanical import aliasing in cli/pipeline/intake.py::open_held_pipeline_seat to keep intake.py within 650 LOC; foreground observer attach, resume, and 3-route archive behavior is unchanged.",
+      "revision": 2,
+      "subject": "INV-2DTB4P"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4J68YJ",
+      "items": [
+        "sha256:4c0e8dabd8b8660f6511423c140bbb09534f02137d2841fba9aab9c6a32097c9"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:4c0e8dabd8b8660f6511423c140bbb09534f02137d2841fba9aab9c6a32097c9"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4MVMWN",
+      "items": [],
+      "reason": "Confirmed docs/guides/review-page-and-explainer.md against candidate tree after 261222-FV3-L1: Additive optional TaskDocument.workerAssumptions and backward-compatible AssumptionRecord attributions/assessments preserve all review-page and explainer behaviors in docs/guides/review-page-and-explainer.md.",
+      "revision": 40,
+      "subject": "DPD-PMZ21Z"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4QKMGR",
+      "items": [
+        "sha256:e657a407720ff670b34a0b88e76b0579f17f66372142f63f10f4639a34552282"
+      ],
+      "reason": "Module docstring, Callable import, _excluded_from_live_fts retired-assumption exclusion, and per-kind FTS extractor dispatch supporting _assumption_fields (realized under FV3-R01@v1 §2.2 and INV-TT65V5).",
+      "subject": "hunk:sha256:e657a407720ff670b34a0b88e76b0579f17f66372142f63f10f4639a34552282"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "135b9a893865928b30e53f3fae1b617550970c97",
+            "content": "sha256:6a373a41d8036304235a9f16ca1bc985af36f9f325cc18b10dadaf7f89996818",
+            "locator": {
+              "kind": "symbol",
+              "name": "InProcessARBridge"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+          },
+          "before": {
+            "blob": "81e843b355d8a5679bf5dc7468c487d298e30df6",
+            "content": "sha256:1fe06869d5487dec3cad3a25bb7bce344d7baf4f2c1d1aa8405efd74b1a00e04",
+            "locator": {
+              "kind": "symbol",
+              "name": "InProcessARBridge"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+          },
+          "id": "RLZ-BQHPK3"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-4WG6BW",
+      "items": [
+        "sha256:d02d73f2162bfa80a13e7b2e3a1c74e6197352ad3520d93ce83fc2abadf0d13b"
+      ],
+      "reason": "Added deterministic InProcessARBridge.materialize_assumptions in ar_bridge.py; Stages 0-3 in-process execution, MemoryTransaction isolation, writer lease, and finalization rules remain unchanged.",
+      "revision": 6,
+      "subject": "INV-4C4TPB"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4X73W3",
+      "items": [
+        "sha256:7be8a1bda0e1e4f82268ad86ed84a316f20b01be0982c6aabccf1391083415d9"
+      ],
+      "reason": "Updated card documenting _state_payload forwarding code-only assumptions while _route_payload excludes it from RouteReviewRecord.",
+      "sources": [
+        {
+          "blob": "fa9daecaf7716ac6248dcccd4b8e23fcd29e7e98",
+          "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-579A4Y",
+      "items": [
+        "sha256:4b3108a2229f428eca786efb7926114819633e3d40fc102f556d65aeeaae888a"
+      ],
+      "reason": "Updated card with AssumptionRecord append-only attributions/assessments fields and empty-tuple omission wrap serializer.",
+      "sources": [
+        {
+          "blob": "c5f874d81a27efeaddfdfadf5736395b4018097a",
+          "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/knowledge_files/records.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-5YYMSQ",
+      "items": [
+        "sha256:087da3f112e37f586d4e987d86d59277f40910ed61c275a09096afc301f5431f"
+      ],
+      "reason": "Reviewed tasks overview; JSON-primary TaskDocument, EVIDENCE field-effect classification, and deterministic one-way rendering boundaries remain accurate.",
+      "sources": [
+        {
+          "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+          "path": "mcp/src/agents_remember/tasks/document.py"
+        },
+        {
+          "blob": "b3eb5e636dbef19c4dede76c4c8350fb9079a868",
+          "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+        },
+        {
+          "blob": "2e9525159a3aeed8492073c84cc5ac97034324e1",
+          "path": "mcp/src/agents_remember/tasks/render.py"
+        },
+        {
+          "blob": "79e63d9d670535c0e517887f71d9b12cf1452bcf",
+          "path": "mcp/src/agents_remember/tasks/route_review.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-6GS5HC",
+      "items": [],
+      "reason": "Confirmed docs/design/python-pytest-bootstrap.md against candidate tree after 261222-FV3-L1: Adding three FV3-R01 test modules to test-evidence-lanes.toml does not alter pytest bootstrap behavior documented in docs/design/python-pytest-bootstrap.md.",
+      "revision": 75,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6J3CQH",
+      "items": [
+        "sha256:9a273fed6a85f40357ff4f457d19b4c18e2e23507bd97ce753fd4a18daac92f0"
+      ],
+      "reason": "Supporting Stage 2 assumption constant/owner fallback or line-compaction refactor keeping stage2/dtos.py within 650 LOC; patch admission is realized at _check_patch_rec under FV3-R01@v1 §2.4.",
+      "subject": "hunk:sha256:9a273fed6a85f40357ff4f457d19b4c18e2e23507bd97ce753fd4a18daac92f0"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-6S5ZQC",
+      "items": [],
+      "reason": "Confirmed docs/reference/knowledge-system.md against candidate tree after 261222-FV3-L1: Backward-compatible AssumptionRecord attribution/assessment fields and append-only record_keep preservation keep every record layout, validator, index, and writer rule in docs/reference/knowledge-system.md accurate.",
+      "revision": 38,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7HBKZR",
+          "revision": 2
+        },
+        {
+          "id": "INV-AF2DN3",
+          "revision": 1
+        },
+        {
+          "id": "INV-AW14ZP",
+          "revision": 1
+        },
+        {
+          "id": "INV-CV3MW4",
+          "revision": 3
+        },
+        {
+          "id": "INV-K76Z77",
+          "revision": 1
+        },
+        {
+          "id": "INV-S9H78W",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-6VRK5T",
+      "items": [
+        "sha256:7e486a7272e1909a7ac0c0abe6ef1a92cbb8ea7362e292c4d9b99987734f83b5"
+      ],
+      "reason": "Examined all 6 members; touched INV-7HBKZR had no impact from code-only assumptions on _RoundFacts, so settings-owned review budget accounting guarantee remains unchanged.",
+      "revision": 3,
+      "subject": "FAM-K65H24"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+            "content": "sha256:5fd0af894b97e5fa85ea37c685cec4599604f5660251c2133fa29678fa9e7e4c",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_pipeline_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+          },
+          "before": {
+            "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
+            "content": "sha256:39be1e02513a865f55f0fd02e20cb92bcc0d7521ca04f5850f77ae6952bf89fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_pipeline_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+          },
+          "id": "RLZ-7E5MJV"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-728HJT",
+      "items": [
+        "sha256:ca1a69fae0d7f4a198963e1158c26b5010d806aba9da748acdf726e073ad5066"
+      ],
+      "reason": "Applied mechanical import aliasing in cli/pipeline/intake.py::open_held_pipeline_seat; detached receipt profileEffort and observedValue publication rules remain unchanged.",
+      "revision": 1,
+      "subject": "INV-W8ZTCV"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fa9daecaf7716ac6248dcccd4b8e23fcd29e7e98",
+            "content": "sha256:9a2443e9f2007893f17118b014cc77852d73b022ada85cbce20c96ba3ae71607",
+            "locator": {
+              "end": 473,
+              "kind": "line_range",
+              "start": 445
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "before": {
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
+            "content": "sha256:fe78a4b9a8cf070312d1ed7f63af34789faa8f82c1cd6c5c20aa2bccb3b4eb01",
+            "locator": {
+              "end": 473,
+              "kind": "line_range",
+              "start": 445
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "id": "RLZ-4GBF8D"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-767K5X",
+      "items": [
+        "sha256:16f7ac6f14e11e5655b0ab94bb1b4fb1e15967d2674990ffbf775925471965ad"
+      ],
+      "reason": "Excluded assumptions from _route_payload and forwarded it in _state_payload in task_doc_route_review.py; failed final-check repair and sanctioned finding-addition rules remain unchanged.",
+      "revision": 1,
+      "subject": "INV-WEF33P"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-783CEB",
+      "items": [
+        "sha256:cc81638c3d89b15cb7e482ca617ee2bf68ce2b1415004faf1ab5377113405ccd"
+      ],
+      "reason": "Presentation-only conditional rendering of Worker Assumptions via _worker_assumption_lines in task.md; authoritative storage and 3-state semantics live on TaskDocument (realized under FV3-R01@v1 §2.3).",
+      "subject": "hunk:sha256:cc81638c3d89b15cb7e482ca617ee2bf68ce2b1415004faf1ab5377113405ccd"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-7RJA1V",
+      "items": [
+        "sha256:4e1a0ba81d143e581865ba0b0ecbc119b8e9417d2abbe46968d749666033555f"
+      ],
+      "reason": "261222-FV3-L1 added a 4-line append-only dispatch (_merge_assumption_append_only) for request.kind == 'assumption' in assemble_record_document (record_keep.py:506-509), leaving explicit additive keep allowlists for invariant/family records and live closeoutReady verification completely unchanged without introducing silent scope drift.",
+      "subject": "reconsider:DEC-VEJCWR#1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7RYMTA",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Updated card noting exact consumer registration of the three test_fv3_r01_*.py modules on existing shared support rows.",
+      "sources": [
+        {
+          "blob": "b6a92489ca78d4769de9a5c37629f7fcb204216a",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+            "content": "sha256:fa4042901ecb87fe6b69b1e3fcec4900660cb6473ccd1208aad1c7218f5afb48",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_code_pass_evidence"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+          },
+          "before": {
+            "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
+            "content": "sha256:17937ae739bfc6342f2fb6b0d561bef55e8e9ed1fe5d83849ced981bc4c49931",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_code_pass_evidence"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+          },
+          "id": "RLZ-D1Q24G"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-8BN8H3",
+      "items": [
+        "sha256:a4c84205a9a518c15a95a79e179f931a989176227a2a95c3559d31bbb6189ddf"
+      ],
+      "reason": "Extended verify_code_pass_evidence in cli/pipeline/intake.py to read canonical workerAssumptions and ReviewRound.assumptions into CodePassEvidence; guided-pipeline reservation, intake, lease, and delivery rules remain unchanged.",
+      "revision": 5,
+      "subject": "INV-XQVGGW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fa9daecaf7716ac6248dcccd4b8e23fcd29e7e98",
+            "content": "sha256:525ed477bd38a75eebc0444d397de5b8b0ee8f7889b79b01cd2d901b6be68138",
+            "locator": {
+              "kind": "symbol",
+              "name": "_state_payload"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "before": {
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
+            "content": "sha256:7ec5f607363aa8311d886903cdced821be3662ea649350bb097871c5dad2674d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_state_payload"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "id": "RLZ-9DNBPN"
+        },
+        {
+          "after": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:9330804c30c91bb22dd5412013f1464ed7ea8bdecb24288c60f62f509c9601f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-AM1W4N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-8D6H5P",
+      "items": [
+        "sha256:636eca59212fad7516305ee15bd22b000e56fbac626b45efbbcc96a0be3e358d"
+      ],
+      "reason": "Forwarded code-only assumptions in task_doc_route_review.py::_state_payload and worktrees/review_history.py::record_task_review; same-round record-only candidate identity verification remains unchanged.",
+      "revision": 2,
+      "subject": "INV-EA9XDB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "content": "sha256:fcfa6ac58a5168769e5982ad4f533a8353c8c394dc9ab7aa26adea95f6c0f8c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_entry_problems"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+          },
+          "before": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:23857a1a7b68f40a3afa893be94398750e89fb2c05e829c9deadba5a83fd208a",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_entry_problems"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+          },
+          "id": "RLZ-AA7563"
+        },
+        {
+          "after": {
+            "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+            "content": "sha256:0818459742daa94cd7c753fa3f98a78bdf3308676a6a02673ebb934a116e0fa2",
+            "locator": {
+              "kind": "symbol",
+              "name": "LocalHandleAllocator"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+          },
+          "before": {
+            "blob": "07bcda4eaf33a15e5a6665e6f17fe61db50ef841",
+            "content": "sha256:9dce6d74261f3ddc2f61def50c55c9bf72b8f7c482f64bb302487c268f67831e",
+            "locator": {
+              "kind": "symbol",
+              "name": "LocalHandleAllocator"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+          },
+          "id": "RLZ-VFEQ98"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-8SN50E",
+      "items": [
+        "sha256:1a8c3147f46e27c0100f2d307277b377a5bf69578360e329b84b7b39555c5618"
+      ],
+      "reason": "Compacted formatting in stage2/dtos.py to stay <= 650 LOC while admitting assumption via STAGE2_ALLOWED_RECORD_KINDS; typed DTOs, LocalHandleAllocator, AR decoder validation, and coherence truth remain unchanged.",
+      "revision": 4,
+      "subject": "INV-SXH9ZM"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-91XXPJ",
+      "items": [
+        "sha256:69b13e8e2acb69912c72905c4fe8e84146322ea45a6f0e43c1b83eff1a133be9",
+        "sha256:d8f227686511d438cad4ff8ebe4e9a03be5a8b4f22d2dc82053ffd6f401beac3"
+      ],
+      "reason": "Created file card and sidecar documenting FV3-R01 durable-ref, legacy-bytes, digest-bound assessment, append-only record_keep, and SQLite FTS index tests.",
+      "sources": [
+        {
+          "blob": "9e15af7e9538c1f30a2460be7b0d6bb747415a18",
+          "path": "mcp/tests/test_fv3_r01_assumptions_and_handoff.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_fv3_r01_assumptions_and_handoff.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9EJRCN",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Updated card noting unit-regression registration of the three test_fv3_r01_*.py modules.",
+      "sources": [
+        {
+          "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9JSRQC",
+      "items": [
+        "sha256:8a5686295c5429655fc39a8f49c42b7c0b8899f69d9f6fbff9fbd7e522eea6d1"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:8a5686295c5429655fc39a8f49c42b7c0b8899f69d9f6fbff9fbd7e522eea6d1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:9330804c30c91bb22dd5412013f1464ed7ea8bdecb24288c60f62f509c9601f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-5PQ0AQ"
+        },
+        {
+          "after": {
+            "blob": "61b226a57afa53513bddaa91b79f28c0f6019caa",
+            "content": "sha256:747ca25afb933ba352423f345b17b385bb24699b5a235bf42b1f6021fd4cd9f9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_checked_code_lane"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/curate_execution.py"
+          },
+          "before": {
+            "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+            "content": "sha256:6bef2a51519a8d672ac6ac537d726b00e631eff093d87cb77e60c3125b4852a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_verify_checked_code_lane"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/curate_execution.py"
+          },
+          "id": "RLZ-6Z0SG7"
+        },
+        {
+          "after": {
+            "blob": "fa9daecaf7716ac6248dcccd4b8e23fcd29e7e98",
+            "content": "sha256:525ed477bd38a75eebc0444d397de5b8b0ee8f7889b79b01cd2d901b6be68138",
+            "locator": {
+              "kind": "symbol",
+              "name": "_state_payload"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "before": {
+            "blob": "1d892b8e60130b88beefefab75e8411d269baf3c",
+            "content": "sha256:7ec5f607363aa8311d886903cdced821be3662ea649350bb097871c5dad2674d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_state_payload"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "id": "RLZ-N2Q5AK"
+        },
+        {
+          "after": {
+            "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+            "content": "sha256:ac5e2527b7bb418d034aba5674e05ac2f7b0cbe544cd8d23adf82c334ba46077",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_canonical_code_pass_state"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+          },
+          "before": {
+            "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
+            "content": "sha256:caa2392e332ebee3f110a82f1ae5090e1e824662d059973d3124f1d7b2868a89",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_canonical_code_pass_state"
+            },
+            "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+          },
+          "id": "RLZ-V09PFX"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-9PZ43K",
+      "items": [
+        "sha256:d53db0fee443c37a71b142863bd24881d08e91621dfc81a1bbfa4b95f1cef17f"
+      ],
+      "reason": "Extended validate_canonical_code_pass_state, _verify_checked_code_lane, _state_payload, and record_task_review to validate and carry optional typed assumptions alongside producerChecksConfirmed; zero-regex code-PASS intake and repair-gate rules remain unchanged.",
+      "revision": 1,
+      "subject": "INV-XTE4NE"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9TMXSG",
+      "items": [
+        "sha256:74d92aed3edd60b1a7535194f60e13eeed1138a044ba1d754f09c453daa337ec"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:74d92aed3edd60b1a7535194f60e13eeed1138a044ba1d754f09c453daa337ec"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-9WHQZZ",
+      "items": [
+        "sha256:4261df4a40f21d5a9039730e3e7399d51e9d030a757c14e4b5c0a6aec1f20d16"
+      ],
+      "reason": "Reviewed MCP package overview; pipeline intake and execution high-level boundaries remain accurate while assumption handoff details live on their file cards.",
+      "sources": [
+        {
+          "blob": "61b226a57afa53513bddaa91b79f28c0f6019caa",
+          "path": "mcp/src/agents_remember/cli/pipeline/curate_execution.py"
+        },
+        {
+          "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+          "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-A4ZNBV",
+      "items": [
+        "sha256:a79d61b7ede69c2d46c80055be7cd0d9bd09341b27f11fa005ff353d84266cf7"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:a79d61b7ede69c2d46c80055be7cd0d9bd09341b27f11fa005ff353d84266cf7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-A6K2CF",
+      "items": [
+        "sha256:95a6904173ac3c894785f5e722f40cf984a37ed1a4f3ea3e255490fae7a326e9"
+      ],
+      "reason": "Supporting Stage 2 assumption constant/owner fallback or line-compaction refactor keeping stage2/dtos.py within 650 LOC; patch admission is realized at _check_patch_rec under FV3-R01@v1 §2.4.",
+      "subject": "hunk:sha256:95a6904173ac3c894785f5e722f40cf984a37ed1a4f3ea3e255490fae7a326e9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BC5V5A",
+      "items": [
+        "sha256:8385215f95bedef27f04e3c5fda0082c27d5399e5007d98d6cab80fb00b96796"
+      ],
+      "reason": "Imports (json, ValidationError, AssumptionAttribution, AssumptionAssessment) supporting _merge_assumption_append_only (realized under FV3-R01@v1 §2.1c).",
+      "subject": "hunk:sha256:8385215f95bedef27f04e3c5fda0082c27d5399e5007d98d6cab80fb00b96796"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BNCCJK",
+      "items": [
+        "sha256:5e8181d9b0a82445b70102194e662c26c68af6dec5fcf00a3659dc821f58201f"
+      ],
+      "reason": "Updated card documenting code-only assumptions validation and persistence across record_task_review, _RoundFacts, _with_recorded_round, and _validate_publication_fields.",
+      "sources": [
+        {
+          "blob": "713d021a99332ef2725919c802368d56a3c31870",
+          "path": "mcp/src/agents_remember/worktrees/review_history.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/review_history.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BQBN04",
+      "items": [
+        "sha256:5194b5b250cdc78d612988b1a650ad3ecf249283ef33e881814c6f5d1bd9d6a9"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:5194b5b250cdc78d612988b1a650ad3ecf249283ef33e881814c6f5d1bd9d6a9"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-BSMJGG",
+      "items": [
+        "sha256:6ff62ea49459b4b32b2fc03501f03d02a82f590da339595e5ac7812068121a18"
+      ],
+      "reason": "Refreshed reconsider_on anchor link 4 (record_keep.py::assemble_record_document) at candidate code tree via still_rejected row on reconsider:DEC-VEJCWR#1; chosen explicit-keep decision stands unchanged.",
+      "revision": 2,
+      "subject": "DEC-VEJCWR"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C3MFGY",
+      "items": [
+        "sha256:8908bc2ac89c0fdb01cc0e8354183a0de1e5851c1b99a3a4833aa658b34e85d4"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:8908bc2ac89c0fdb01cc0e8354183a0de1e5851c1b99a3a4833aa658b34e85d4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C5QB5V",
+      "items": [
+        "sha256:b1d3f1594d7c3af0d118a69d39e76a8c85d3c08307eaa709ce974483a9054b92"
+      ],
+      "reason": "Updated card noting RECORD_MODEL_REVISION=2 for live AssumptionRecord FTS indexing and retired ASM-* exclusion.",
+      "sources": [
+        {
+          "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/schema.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/schema.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CDE4HJ",
+      "items": [
+        "sha256:bff21ded97b98ae7877c2ff5357dc002e0c63c284d72747f3ec8e6ac6e660d8f"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:bff21ded97b98ae7877c2ff5357dc002e0c63c284d72747f3ec8e6ac6e660d8f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CN6BHN",
+      "items": [
+        "sha256:1021727143646f60e1d764a3e5ece7547a2f53eae62d7676ec97963b7aca503e"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:1021727143646f60e1d764a3e5ece7547a2f53eae62d7676ec97963b7aca503e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CP1KH6",
+      "items": [
+        "sha256:4da5bb0369a5724961d55dbc03e255423f7808b00ec5de5a41ddb90bcf453b2e"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:4da5bb0369a5724961d55dbc03e255423f7808b00ec5de5a41ddb90bcf453b2e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CW957R",
+      "items": [
+        "sha256:c1dfa34666ee458dd415b0916de2a79688030fe2ad990b5a44fcc0f46c23bd38"
+      ],
+      "reason": "Import of ProducerAssumptionAccount supporting TaskDocument.workerAssumptions (realized under FV3-R01@v1 §2.3).",
+      "subject": "hunk:sha256:c1dfa34666ee458dd415b0916de2a79688030fe2ad990b5a44fcc0f46c23bd38"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-D5PS54",
+      "items": [
+        "sha256:d82a02894e3b43a9eae144ee4268fe852c671b7c7121f54b605aec04642e5ff0"
+      ],
+      "reason": "Import of ProducerAssumptionAccount supporting ReviewRound.assumptions (realized under FV3-R01@v1 §2.3).",
+      "subject": "hunk:sha256:d82a02894e3b43a9eae144ee4268fe852c671b7c7121f54b605aec04642e5ff0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EHRNVC",
+      "items": [
+        "sha256:40b492c0c9ed34ab897092c34904d926a12ff49e91446191cb21a73b8b49a80b"
+      ],
+      "reason": "Imports (json, ValidationError, AssumptionAttribution, AssumptionAssessment) supporting _merge_assumption_append_only (realized under FV3-R01@v1 §2.1c).",
+      "subject": "hunk:sha256:40b492c0c9ed34ab897092c34904d926a12ff49e91446191cb21a73b8b49a80b"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EQVHDQ",
+      "items": [
+        "sha256:c931b7cc50faee9fb1eca05cb232eef0a8a0b403b75412cf295a51957f37b473"
+      ],
+      "reason": "Presentation-only conditional rendering of Worker Assumptions via _worker_assumption_lines in task.md; authoritative storage and 3-state semantics live on TaskDocument (realized under FV3-R01@v1 §2.3).",
+      "subject": "hunk:sha256:c931b7cc50faee9fb1eca05cb232eef0a8a0b403b75412cf295a51957f37b473"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+            "content": "sha256:d9147d5bb7619c835403b2c4dc3016ee85e4446b5cb141ba09e0a0a1446b3bc1",
+            "locator": {
+              "kind": "symbol",
+              "name": "RECORD_MODEL_REVISION"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/schema.py"
+          },
+          "before": {
+            "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
+            "content": "sha256:5910ca4d9a24a24b4d8470cbf78ada2750899144e1641c586fe6bcd16222c871",
+            "locator": {
+              "kind": "symbol",
+              "name": "RECORD_MODEL_REVISION"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/schema.py"
+          },
+          "id": "RLZ-320BPD"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-F5B682",
+      "items": [
+        "sha256:a4fce395cfebbb59d06631593150c30b872bbab986e19f02835301680dd8f2a6"
+      ],
+      "reason": "Bumped RECORD_MODEL_REVISION from 1 to 2 in memory/knowledge_index/schema.py for live ASM-* FTS indexing, exercising index cache namespace rebuild as designed without changing cache identity rules.",
+      "revision": 3,
+      "subject": "INV-AYMK61"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:9330804c30c91bb22dd5412013f1464ed7ea8bdecb24288c60f62f509c9601f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-2JZHTF"
+        },
+        {
+          "after": {
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
+            "content": "sha256:9aeed0c8ddacfd892d78c4ebcfb1d37e73389562d1cd997e931a1f66db5d664b",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "before": {
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "content": "sha256:6f20036674209be20e269f989b83e4a784cf2087681177781dcd87d42a6d51d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "id": "RLZ-4CGNR7"
+        },
+        {
+          "after": {
+            "blob": "79e63d9d670535c0e517887f71d9b12cf1452bcf",
+            "content": "sha256:4b45ded6c33e54f399fa22f91923037d3da5cfb45642abc7bd486d21d563b94f",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewRound"
+            },
+            "path": "mcp/src/agents_remember/tasks/route_review.py"
+          },
+          "before": {
+            "blob": "04bf2cbc5f12d06f19732a40dc05fe15ce09e6de",
+            "content": "sha256:9e28858d36737621d382f603da24c3f71cc8d45b5bd06afa7ba48100dda33fde",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewRound"
+            },
+            "path": "mcp/src/agents_remember/tasks/route_review.py"
+          },
+          "id": "RLZ-AQ80BK"
+        },
+        {
+          "after": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:7582aa38328602e335e0a1c403e58de21879243723bf4592252008a534f5b3a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_publication_fields"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:178ce3d4a57f5baccf3efe1ca429f857ab5358df4ecb437e9eb3b906db90eee1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_publication_fields"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-YT7SM5"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-FJY09N",
+      "items": [
+        "sha256:124292bc759625694e820eb5c69e78cc4a7422d3b15a040bf5c2349c7ea9853a"
+      ],
+      "reason": "Added write-time validated code-only assumptions on TaskDocReviewInput, ReviewRound, and review_history._validate_publication_fields (refused on memory rounds); blocking memory RepairDirectives and strict scalar admission remain unchanged.",
+      "revision": 1,
+      "subject": "INV-FDAR22"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FQYS22",
+      "items": [
+        "sha256:8e0a2be37ac85996d9e1a0850ea1f16e9059137c8498350ddaa40dd46685f1d0"
+      ],
+      "reason": "Supporting Stage 2 assumption constant/owner fallback or line-compaction refactor keeping stage2/dtos.py within 650 LOC; patch admission is realized at _check_patch_rec under FV3-R01@v1 §2.4.",
+      "subject": "hunk:sha256:8e0a2be37ac85996d9e1a0850ea1f16e9059137c8498350ddaa40dd46685f1d0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FZY00K",
+      "items": [
+        "sha256:d8158ee1139691e611a98505bd50eb7f5267b4b83f8f706e32dd22f1d8e207df"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:d8158ee1139691e611a98505bd50eb7f5267b4b83f8f706e32dd22f1d8e207df"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
+            "content": "sha256:6832eeb6d449b926b059b6dbc120712e07722041db2b821f9a98829a15609ae4",
+            "locator": {
+              "kind": "symbol",
+              "name": "assemble_record_document"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_writer/record_keep.py"
+          },
+          "before": {
+            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+            "content": "sha256:ad0d2dfeb38d7111e1ec63c0ed9ef286f70a6232eacfb21dd38d9b1074685b85",
+            "locator": {
+              "kind": "symbol",
+              "name": "assemble_record_document"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_writer/record_keep.py"
+          },
+          "id": "RLZ-84DRQT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-G31M6Z",
+      "items": [
+        "sha256:6e68f6238b0a0d2d33dcf788245b8b89e51b695cb3e0f9c531def022c9af68e7"
+      ],
+      "reason": "Added append-only assumption merging on non-keep assumption updates in record_keep.py::assemble_record_document; explicit additive keep allowlists and fail-closed checks on invariant/family updates remain unchanged.",
+      "revision": 1,
+      "subject": "INV-GAJD3Y"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
+            "content": "sha256:2a7b0392b65461eb7374f07a217a1c2d78f530bb359f2754acad5771203e4995",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
+            "content": "sha256:b961600fb2ead7af53fb4cd8efc9d638b25b4c1da749158ac44d7c923f837d31",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "b6a92489ca78d4769de9a5c37629f7fcb204216a",
+            "content": "sha256:2d674632e262175b319a55948cbaa957717caad5435d2e11ae2ab95f22404776",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "3198026520227375192f099d3002c511bc23f66b",
+            "content": "sha256:7a74a902ffe540d81fec847fb7b28889bdd02668720fff27e8c5db23ca0d6157",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-GDV4XQ",
+      "items": [
+        "sha256:f3b21d3df48338c4d685b82856b3f7f9a3f99b40fb9a33f5b4d4a94bb6fdeb36"
+      ],
+      "reason": "Registered three new test_fv3_r01_*.py modules in test-evidence-lanes.toml and evidence-lifecycle.toml; silent role-agent turn-end notification and wake policy is untouched.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+            "content": "sha256:f61ff90ad55a72997f889194460750d2b84ef6c6457f7cb95c6d3e37bb45439f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/schema.py"
+          },
+          "before": {
+            "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
+            "content": "sha256:8906ab0b7319050c3a03d7bf9bf6e3630a589302453274a9419c5f4bb3ad1269",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/schema.py"
+          },
+          "id": "RLZ-R6HM2T"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-GRYDAE",
+      "items": [
+        "sha256:c6e33fafbd76f8b4d80202fa9dc45dd78f51bf2c0b6b8adcf0c95ad4c6c71fb4"
+      ],
+      "reason": "Extended live ix_fts indexing to AssumptionRecord proposition, basis, and attribution/assessment summaries and added retired ASM-* exclusion under FV3-R01@v1 §2.2 (with RECORD_MODEL_REVISION bumped 1 -> 2).",
+      "revision": 2,
+      "subject": "INV-TT65V5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b6a92489ca78d4769de9a5c37629f7fcb204216a",
+            "content": "sha256:2d674632e262175b319a55948cbaa957717caad5435d2e11ae2ab95f22404776",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "3198026520227375192f099d3002c511bc23f66b",
+            "content": "sha256:7a74a902ffe540d81fec847fb7b28889bdd02668720fff27e8c5db23ca0d6157",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
+            "content": "sha256:2a7b0392b65461eb7374f07a217a1c2d78f530bb359f2754acad5771203e4995",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
+            "content": "sha256:b961600fb2ead7af53fb4cd8efc9d638b25b4c1da749158ac44d7c923f837d31",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-HPF56N",
+      "items": [
+        "sha256:a266df9f2ef5a051f9b37c1f9d1276ad81a1d7b7366c171c39c7d01588ef871a"
+      ],
+      "reason": "Registered three new test_fv3_r01_*.py modules in evidence-lifecycle.toml and test-evidence-lanes.toml (evidence_lifecycle PASS, 134 governed artifacts); catalog uniqueness and exactness remain unchanged.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HPJ9BD",
+      "items": [
+        "sha256:37cab76f1c5e4215ceb9526cbeeac422ce12a654f6e27c08e0bc26658eb63013"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:37cab76f1c5e4215ceb9526cbeeac422ce12a654f6e27c08e0bc26658eb63013"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2fafd678e4e5a6fdeeecb827e412657d79cde284",
+            "content": "sha256:4f30bef2d76561ea5aab80c321a7f53e54d4353802318eb7a7160fd4f8b613e6",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_stage3_repair_prompt"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/prompts.py"
+          },
+          "before": {
+            "blob": "5a372a43a36f019ccdde0f56c52fe7c71276e3c7",
+            "content": "sha256:732a0ab2e82db38098a545e89bd761b2e21d6ec0aeeb77a24ee05141c1f220c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_stage3_repair_prompt"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/prompts.py"
+          },
+          "id": "RLZ-MDDMHV"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-HWFFQF",
+      "items": [
+        "sha256:06daf4e7c9c03e6e7500f2fa19ff8efca7be686c9f7f2f43bb6af80962091d53"
+      ],
+      "reason": "Updated build_stage3_repair_prompt record-shape guidance in prompts.py to include ASM-id/assumption alongside existing kinds; dual-bound batching, AR schema parity, and flip bans remain unchanged.",
+      "revision": 5,
+      "subject": "INV-0GBWN7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-J2JK9M",
+      "items": [
+        "sha256:8ef3e309ea5d43b936ff71b83fce00b929823be9fa6e20621546ce39fa1087b8"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:8ef3e309ea5d43b936ff71b83fce00b929823be9fa6e20621546ce39fa1087b8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
+            "content": "sha256:2a7b0392b65461eb7374f07a217a1c2d78f530bb359f2754acad5771203e4995",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
+            "content": "sha256:b961600fb2ead7af53fb4cd8efc9d638b25b4c1da749158ac44d7c923f837d31",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "b6a92489ca78d4769de9a5c37629f7fcb204216a",
+            "content": "sha256:2d674632e262175b319a55948cbaa957717caad5435d2e11ae2ab95f22404776",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "3198026520227375192f099d3002c511bc23f66b",
+            "content": "sha256:7a74a902ffe540d81fec847fb7b28889bdd02668720fff27e8c5db23ca0d6157",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-JP0T5F",
+      "items": [
+        "sha256:78d45a70f369182b392430debd788fd4f0ff8f6e12ae0e6ad005cf2b405d3fc6"
+      ],
+      "reason": "Registered three new test_fv3_r01_*.py modules in evidence catalogs; private /var/tmp/agents-remember scratch-root generation rules are untouched.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JPZK0T",
+      "items": [
+        "sha256:f77cfcfd67eb02f87141e4925ab6fd6c8f32cac30f9a32cb01089fc071697612"
+      ],
+      "reason": "Supporting Stage 2 assumption constant/owner fallback or line-compaction refactor keeping stage2/dtos.py within 650 LOC; patch admission is realized at _check_patch_rec under FV3-R01@v1 §2.4.",
+      "subject": "hunk:sha256:f77cfcfd67eb02f87141e4925ab6fd6c8f32cac30f9a32cb01089fc071697612"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JTPNDD",
+      "items": [
+        "sha256:e476a0ff7bfe1d8e140361b7ac7170b89f860771f983dadd44033534285bc0e2"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:e476a0ff7bfe1d8e140361b7ac7170b89f860771f983dadd44033534285bc0e2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JY7Z2Q",
+      "items": [
+        "sha256:79f42ab6db3aaa679a685042a2fadf94e2059de1f056067cc87912cd9d591d78"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:79f42ab6db3aaa679a685042a2fadf94e2059de1f056067cc87912cd9d591d78"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-K404QD",
+      "items": [
+        "sha256:107a2ef302ac4eb7eefb72d810514898eccda9de1947f7789000cca323626c2b"
+      ],
+      "reason": "Updated card documenting _assumption_fields full projection for knowledge_read(view='records').",
+      "sources": [
+        {
+          "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0R04WY",
+          "revision": 1
+        },
+        {
+          "id": "INV-1QE8YM",
+          "revision": 1
+        },
+        {
+          "id": "INV-5GEDEX",
+          "revision": 2
+        },
+        {
+          "id": "INV-69M737",
+          "revision": 1
+        },
+        {
+          "id": "INV-793X8F",
+          "revision": 2
+        },
+        {
+          "id": "INV-AV04NY",
+          "revision": 2
+        },
+        {
+          "id": "INV-B79B38",
+          "revision": 1
+        },
+        {
+          "id": "INV-BNDKC8",
+          "revision": 1
+        },
+        {
+          "id": "INV-CZXJCP",
+          "revision": 1
+        },
+        {
+          "id": "INV-DJSJFP",
+          "revision": 1
+        },
+        {
+          "id": "INV-G8AX2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-JAFF6J",
+          "revision": 1
+        },
+        {
+          "id": "INV-KPK1WT",
+          "revision": 2
+        },
+        {
+          "id": "INV-PD5ZD5",
+          "revision": 1
+        },
+        {
+          "id": "INV-TRMMZA",
+          "revision": 1
+        },
+        {
+          "id": "INV-X8FRT8",
+          "revision": 2
+        },
+        {
+          "id": "INV-Z0FRT0",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-K9GHXB",
+      "items": [
+        "sha256:2b2b1cdd0ad2db15238eb0a9efaf499202d17931f6d2d2049b5599e614a315d5"
+      ],
+      "reason": "Examined all 17 members; touched INV-AV04NY had no impact from code-only ReviewRound.assumptions, so review-credit and retained-revision attribution guarantee remains unchanged.",
+      "revision": 5,
+      "subject": "FAM-7NBVYB"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KRVJTZ",
+      "items": [
+        "sha256:86497b64589672ec101b9ce562cdfd1f058e52058bb33adb14231358959691bb"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:86497b64589672ec101b9ce562cdfd1f058e52058bb33adb14231358959691bb"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-MJ42YY",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md against candidate tree after 261222-FV3-L1: Adding three FV3-R01 unit test modules to unit-regression in test-evidence-lanes.toml preserves all documented test commands and lanes in CONTRIBUTING.md.",
+      "revision": 73,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-MM61MF",
+      "items": [
+        "sha256:46ea72a1efdf94a7bd66d536c01ca38f00eef1cb3a6c65ec269b55f3b794f727"
+      ],
+      "reason": "Reviewed application overview; existing writer, reader, search, and curation-pipeline boundaries remain accurate while assumption materialization and append-only details live on their file cards.",
+      "sources": [
+        {
+          "blob": "135b9a893865928b30e53f3fae1b617550970c97",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+        },
+        {
+          "blob": "2fafd678e4e5a6fdeeecb827e412657d79cde284",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/prompts.py"
+        },
+        {
+          "blob": "5014171ffc75f12ce258013a50ae8f99734e53b8",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage0/prep.py"
+        },
+        {
+          "blob": "249bcbbd8a87064ad07d4e3009630bc8fd284c69",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage2/dtos.py"
+        },
+        {
+          "blob": "6b3ceb3b935d3b166575fee4a59dba486fdb54aa",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+        },
+        {
+          "blob": "d58c652925fff6fb6fb68049996157dd8eb47041",
+          "path": "mcp/src/agents_remember/application/knowledge_search.py"
+        },
+        {
+          "blob": "87fc08b409bd94d1930e1375bcdaaafd183400b8",
+          "path": "mcp/src/agents_remember/application/knowledge_writer/assumption_materialization.py"
+        },
+        {
+          "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
+          "path": "mcp/src/agents_remember/application/knowledge_writer/record_keep.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MZKGQQ",
+      "items": [
+        "sha256:3bef52cccdae3b749ad254d9f24cd43b4ed8232ecc4bb580b6ef66ea97e91ecc"
+      ],
+      "reason": "Module docstring, Callable import, _excluded_from_live_fts retired-assumption exclusion, and per-kind FTS extractor dispatch supporting _assumption_fields (realized under FV3-R01@v1 §2.2 and INV-TT65V5).",
+      "subject": "hunk:sha256:3bef52cccdae3b749ad254d9f24cd43b4ed8232ecc4bb580b6ef66ea97e91ecc"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N37TNB",
+      "items": [
+        "sha256:ff3c78913e6e5e885c9812f75a5e1992a3b497c201ee3397c3b95981291635fd"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:ff3c78913e6e5e885c9812f75a5e1992a3b497c201ee3397c3b95981291635fd"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N3NQK4",
+      "items": [
+        "sha256:4f32d32da5452b852a6c36a6d1e3d1eec4eb6e734e53ccd23e2c8b50c68adbb0"
+      ],
+      "reason": "Added assumption content keys (assessments, attributions, basis, proposition) to _PRESERVED_CONTENT_KEYS so prompt sanitization preserves assumption evidence verbatim; no separate invariant beyond INV-0GBWN7 and FV3-R01@v1 §2.4.",
+      "subject": "hunk:sha256:4f32d32da5452b852a6c36a6d1e3d1eec4eb6e734e53ccd23e2c8b50c68adbb0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N7VTX5",
+      "items": [
+        "sha256:f605551c2d834f1251937e98904a80f3de29a7dee92eca32484f7959d857fbbd"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:f605551c2d834f1251937e98904a80f3de29a7dee92eca32484f7959d857fbbd"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NEB10V",
+      "items": [
+        "sha256:c07ceb92592b2b91d5fa0966ad39faa980d745e963852f9749e0b6bf75712cc8"
+      ],
+      "reason": "Imports (Any, SerializerFunctionWrapHandler, model_serializer, AssumptionAttribution, AssumptionAssessment) supporting AssumptionRecord (realized under FV3-R01@v1 §2.1a).",
+      "subject": "hunk:sha256:c07ceb92592b2b91d5fa0966ad39faa980d745e963852f9749e0b6bf75712cc8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NSJAQP",
+      "items": [
+        "sha256:e11dc4cf0e682e38447e4872b5d20eea0baf5e509b4978a95a3096575d4a35d0"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:e11dc4cf0e682e38447e4872b5d20eea0baf5e509b4978a95a3096575d4a35d0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NTHCN7",
+      "items": [
+        "sha256:d93cba099445bb0d0f3e24ab02be4b81f110f957062ea90c146537776962a8d2"
+      ],
+      "reason": "Module docstring, Callable import, _excluded_from_live_fts retired-assumption exclusion, and per-kind FTS extractor dispatch supporting _assumption_fields (realized under FV3-R01@v1 §2.2 and INV-TT65V5).",
+      "subject": "hunk:sha256:d93cba099445bb0d0f3e24ab02be4b81f110f957062ea90c146537776962a8d2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P2REMM",
+      "items": [
+        "sha256:813246c44347e1599683f03aa00d550b2b58b7f694484cd88ac2be9242673dee"
+      ],
+      "reason": "Forwards facts.assumptions into ReviewRound construction inside worktrees/review_history.py::_with_recorded_round (line 323); code-only assumption validation and persistence are realized under FV3-R01@v1 §2.3 (INV-A2P54N).",
+      "subject": "hunk:sha256:813246c44347e1599683f03aa00d550b2b58b7f694484cd88ac2be9242673dee"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P5C9BC",
+      "items": [
+        "sha256:f815ee5202501899955cf0e3cc2a586c65326e57d4473d61981817eeb89f0e0f"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:f815ee5202501899955cf0e3cc2a586c65326e57d4473d61981817eeb89f0e0f"
+    },
+    {
+      "disposition": "realized_elsewhere",
+      "id": "ROW-P5EKPR",
+      "items": [
+        "sha256:3c0794518ae09ce2891e6bcd6a17b707bde8526b337fdcfc76c2f0eecb361ece"
+      ],
+      "reason": "Delivered by the six new FV3-R01@v1 invariants (INV-64SF86, INV-N9A19X, INV-61S4SA, INV-XNMKM3, INV-A2P54N, INV-H5V43V) and family FAM-JGJEJY (Attributable assumptions and typed producer handoff).",
+      "ref": {
+        "invariant": "INV-64SF86"
+      },
+      "subject": "planned:new:attributable-assumptions-and-typed-producer-handoff#introduce"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-P60ZNE",
+      "items": [
+        "sha256:025b14ceb14e4279fe7379f5a0b8962cf3492c6dae29ec26fda56f631fafc541",
+        "sha256:267a1c72ee4232c6c5f126d9c102caec9c01e8388350c28c5b8ce00cca1e866f",
+        "sha256:2b3c8395a782cf6ac3ebce61718e5eb180561af7a4f9d81d4739d811bc810479",
+        "sha256:fda20613986fccc69e573a06fda567f14a13c85ab5570e71d8f21d1e5e560fee"
+      ],
+      "reason": "Updated card documenting Stage 0 deterministic bridge.materialize_assumptions invocation and Stage0State.assumption_materialization.",
+      "sources": [
+        {
+          "blob": "5014171ffc75f12ce258013a50ae8f99734e53b8",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/stage0/prep.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/stage0/prep.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P7V71F",
+      "items": [
+        "sha256:3c8e44eb47c14a29b51de3818adf73a8540094638d24b4ee377e4af6c19258d7"
+      ],
+      "reason": "Added assumption content keys (assessments, attributions, basis, proposition) to _PRESERVED_CONTENT_KEYS so prompt sanitization preserves assumption evidence verbatim; no separate invariant beyond INV-0GBWN7 and FV3-R01@v1 §2.4.",
+      "subject": "hunk:sha256:3c8e44eb47c14a29b51de3818adf73a8540094638d24b4ee377e4af6c19258d7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PK8RJ3",
+      "items": [
+        "sha256:3b334fb5dde038ab829efaa4a4cb1ed809ffdb33ac3ca69a4b4a01a2a3d71409"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:3b334fb5dde038ab829efaa4a4cb1ed809ffdb33ac3ca69a4b4a01a2a3d71409"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PNM7JR",
+      "items": [
+        "sha256:116a70b7c7f77ddc0163963bc544d79279b21795fdf98c32db0faa144322a257"
+      ],
+      "reason": "Reviewed models overview; rank-2 model boundaries remain unchanged while attributable assumption models live on assumptions.py.md and records.py.md.",
+      "sources": [
+        {
+          "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+          "path": "mcp/src/agents_remember/models/knowledge_files/assumptions.py"
+        },
+        {
+          "blob": "c5f874d81a27efeaddfdfadf5736395b4018097a",
+          "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PWB13W",
+      "items": [
+        "sha256:7498dc8222f3028611d081e8aeb1dc4df49dcf9ca9ce6d3f1a0aa8709f364c0e"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:7498dc8222f3028611d081e8aeb1dc4df49dcf9ca9ce6d3f1a0aa8709f364c0e"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Q19C83",
+      "items": [
+        "sha256:96328f62e26b17d66f186ce07c08ad8ff8dcc499e4f40dfd615ba9d0bda016c1"
+      ],
+      "reason": "Updated card documenting InProcessARBridge.materialize_assumptions delegating deterministic ASM-* materialization inside MemoryTransaction.",
+      "sources": [
+        {
+          "blob": "135b9a893865928b30e53f3fae1b617550970c97",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q9ZV72",
+      "items": [
+        "sha256:4730216486e6f5335105647057c565faf29ca04d6648080ea09f54138bc8e7f4"
+      ],
+      "reason": "Presentation-only conditional rendering of Worker Assumptions via _worker_assumption_lines in task.md; authoritative storage and 3-state semantics live on TaskDocument (realized under FV3-R01@v1 §2.3).",
+      "subject": "hunk:sha256:4730216486e6f5335105647057c565faf29ca04d6648080ea09f54138bc8e7f4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QEE9V3",
+      "items": [
+        "sha256:ba37cae94601a3f54d9e1d0714413e76aec5b0cc6f7a82130fdda3d2ddd277a5"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:ba37cae94601a3f54d9e1d0714413e76aec5b0cc6f7a82130fdda3d2ddd277a5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:4518c0671334bfee11d69cac51f9d767375aba89987391399c449cf25a5693e2",
+            "locator": {
+              "end": 314,
+              "kind": "line_range",
+              "start": 227
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:4ead4c0f9a9ee89df902f1787e0bb34917d7333b56db8763701f00d6ed0e4227",
+            "locator": {
+              "end": 314,
+              "kind": "line_range",
+              "start": 227
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-36GKY0"
+        },
+        {
+          "after": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:9330804c30c91bb22dd5412013f1464ed7ea8bdecb24288c60f62f509c9601f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-FD4AK7"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-QH9NS9",
+      "items": [
+        "sha256:1d2a0492fa3709d27b3aeadabe81daca8e9332a9435e57a5abbb232ebcb4e280"
+      ],
+      "reason": "Added code-only assumptions onto ReviewRound in worktrees/review_history.py (explicitly None on memoryReviewState); memory review round stamping and closeout review-fact propagation remain unchanged.",
+      "revision": 2,
+      "subject": "INV-AV04NY"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QHZEG8",
+      "items": [
+        "sha256:b3ccdc76ef78f933d818607813dfa1ae999d2408a4b8d35e4edc8d140c6371a1"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:b3ccdc76ef78f933d818607813dfa1ae999d2408a4b8d35e4edc8d140c6371a1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QZ7MB2",
+      "items": [
+        "sha256:f70aa8bb3c3df0b467ff37c8c7bd988b9581a425af2e3d5ae967a5fef050ee14"
+      ],
+      "reason": "Refreshed stale reference anchors across mcp/tests/overview.md and removed outdated inline line numbers from reference [1931] after registering the three FV3-R01 test modules.",
+      "sources": [
+        {
+          "blob": "b6a92489ca78d4769de9a5c37629f7fcb204216a",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "41673937afde1bf132f12ec217092de510445dde",
+          "path": "mcp/tests/test_fv3_r01_assumption_materialization.py"
+        },
+        {
+          "blob": "9e15af7e9538c1f30a2460be7b0d6bb747415a18",
+          "path": "mcp/tests/test_fv3_r01_assumptions_and_handoff.py"
+        },
+        {
+          "blob": "ede13fa0fbc694f75e110626285de4fc674424e9",
+          "path": "mcp/tests/test_fv3_r01_task_doc_handoff.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
+            "content": "sha256:9aeed0c8ddacfd892d78c4ebcfb1d37e73389562d1cd997e931a1f66db5d664b",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "before": {
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "content": "sha256:6f20036674209be20e269f989b83e4a784cf2087681177781dcd87d42a6d51d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "id": "RLZ-0KXHRA"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-R88W0A",
+      "items": [
+        "sha256:b4844afe7b4503ac56be449c8515c9a137c0dc3e47618b33f3b0ea9a85cdd426"
+      ],
+      "reason": "Updated measured MCP wire schema byte sizes after adding write-time validated TaskDocReviewInput.assumptions (reviewer 18,554 <= 19,500 B, investigator 13,471 <= 14,500 B, worker 10,878 <= 11,000 B, unbound 48,503 <= 55,000 B) while keeping all fixed ceilings unchanged.",
+      "revision": 2,
+      "subject": "INV-SXGZQN"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-REEHFQ",
+      "items": [
+        "sha256:ac7a160b3b27a64695ee38666d404ad90b39027769d99a29a08a974d0bc18eac"
+      ],
+      "reason": "Updated card documenting _merge_assumption_append_only prefix preservation, idempotent retry deduplication, and atomic refusal on assumption updates.",
+      "sources": [
+        {
+          "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
+          "path": "mcp/src/agents_remember/application/knowledge_writer/record_keep.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_writer/record_keep.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RFAF39",
+      "items": [
+        "sha256:8296e70a815b521cb6196f99d903a994f446dd709b11f184fdeb216b2b6d6945"
+      ],
+      "reason": "Updated card documenting optional subTask-only TaskDocument.workerAssumptions (forbidden on master documents).",
+      "sources": [
+        {
+          "blob": "ceedb9ad3cbf3f47cef0edec567b0b97b3adc37d",
+          "path": "mcp/src/agents_remember/tasks/document.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/document.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RJ21VJ",
+      "items": [
+        "sha256:6e45221131b15eac18c69b624a4629da33e583e9989d2bb762b12ffd6841ce7a"
+      ],
+      "reason": "Updated card documenting EVIDENCE classification for workerAssumptions, ReviewRound.assumptions, ProducerAssumptionAccount, ProducerAssumptionEntry, and DurableRef.",
+      "sources": [
+        {
+          "blob": "b3eb5e636dbef19c4dede76c4c8350fb9079a868",
+          "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/document_field_effects.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:9330804c30c91bb22dd5412013f1464ed7ea8bdecb24288c60f62f509c9601f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "f7c6f4206b084952f2a6b0d3f1fa0ce0a4321ecf",
+            "content": "sha256:29c20f8ae6188ff53eed9975da205e074e7ff5758d6c2645662199745d20e38d",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-F6A17D"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-RJEKSY",
+      "items": [
+        "sha256:640104c008084b84c1245a7dd8b4584f3c605407c1eff92f1d87439d175bf2f4"
+      ],
+      "reason": "Added code-only assumptions parsing onto _RoundFacts inside worktrees/review_history.py::record_task_review; effective settings review-limit accounting remains unchanged.",
+      "revision": 2,
+      "subject": "INV-7HBKZR"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S0ABDY",
+      "items": [
+        "sha256:0b92c8454555fb9fae143fd0bcde8a3b9e9883099722e03d5c0de87cb408a482"
+      ],
+      "reason": "Updated card correcting TaskDocReviewInput from six to seven explicit fields and documenting write-time _validate_assumptions within the 19,500 B reviewer ceiling.",
+      "sources": [
+        {
+          "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
+          "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/tasks.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S47W6X",
+      "items": [
+        "sha256:8fe821ab6aa68be45854f4afd3fad4ed0a0b370526918fcb0ea10d26e25a8469"
+      ],
+      "reason": "Updated card documenting canonical assumption account validation in validate_canonical_code_pass_state and 3-state CodePassEvidence fields in verify_code_pass_evidence.",
+      "sources": [
+        {
+          "blob": "876c4d8cc4f71b1bd1bcb70d7c522a52dc2bc377",
+          "path": "mcp/src/agents_remember/cli/pipeline/intake.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/pipeline/intake.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S6D26V",
+      "items": [
+        "sha256:4086534c4f822a9d0020d5011b300840c27d808976702ebaa9bf522f91e82858"
+      ],
+      "reason": "Updated overview correcting TaskDocReviewInput from six to seven explicit fields including write-time validated assumptions.",
+      "sources": [
+        {
+          "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
+          "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S7E4MW",
+      "items": [
+        "sha256:ec801a79b83ef0b3d9ac274599e288753a43470b0c8b9f722332067a908e782a"
+      ],
+      "reason": "Updated card documenting worker_assumptions forwarding in _verify_checked_code_lane.",
+      "sources": [
+        {
+          "blob": "61b226a57afa53513bddaa91b79f28c0f6019caa",
+          "path": "mcp/src/agents_remember/cli/pipeline/curate_execution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/pipeline/curate_execution.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5BPF6M",
+          "revision": 1
+        },
+        {
+          "id": "INV-8SBKWP",
+          "revision": 1
+        },
+        {
+          "id": "INV-KVQ91Z",
+          "revision": 1
+        },
+        {
+          "id": "INV-WEF33P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-S7WWDC",
+      "items": [
+        "sha256:c13b54ee7c700fdaaac1eb72af7532d8b1171043ff610428b71b854aa98ca456"
+      ],
+      "reason": "Examined all 4 members; touched INV-WEF33P had no impact from excluding assumptions in _route_payload, so final-validation code-pass binding guarantee remains unchanged.",
+      "revision": 1,
+      "subject": "FAM-CZZ8N4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-S8SN6G",
+      "items": [
+        "sha256:fe7684a9dc1b890e28438eec8bef59ec535c78002437abfeaf8f3f26e9511a5c"
+      ],
+      "reason": "Added assumption content keys (assessments, attributions, basis, proposition) to _PRESERVED_CONTENT_KEYS so prompt sanitization preserves assumption evidence verbatim; no separate invariant beyond INV-0GBWN7 and FV3-R01@v1 §2.4.",
+      "subject": "hunk:sha256:fe7684a9dc1b890e28438eec8bef59ec535c78002437abfeaf8f3f26e9511a5c"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
+            "content": "sha256:8b9a6c3cac57342fb2bb5902558887a993e4f907b1bfc82cf942550dd8976824",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "before": {
+            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "id": "RLZ-9NQ3DF"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-T5BB46",
+      "items": [
+        "sha256:e803a370041b00dde8498992ff5956f89baa5f422a8226db9d26ff8aa2e5f073"
+      ],
+      "reason": "Added TaskDocReviewInput.assumptions field and validator in mcp/registration/tasks.py without changing any PUBLIC_TOOLS raw description or exceeding the 500-character ceiling.",
+      "revision": 1,
+      "subject": "INV-06MGX9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TGKM5Q",
+      "items": [
+        "sha256:2065dd7395bfb178ae29cece1b2f522e319c534cb3acb581b20b5b3809ae3617"
+      ],
+      "reason": "Imports (json, ValidationError, AssumptionAttribution, AssumptionAssessment) supporting _merge_assumption_append_only (realized under FV3-R01@v1 §2.1c).",
+      "subject": "hunk:sha256:2065dd7395bfb178ae29cece1b2f522e319c534cb3acb581b20b5b3809ae3617"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TM9HE0",
+      "items": [
+        "sha256:2eade3782aa032f95c52bc00fb5384277f01287d64bafa959a762ddb3e633c0e"
+      ],
+      "reason": "Import of ProducerAssumptionAccount supporting code-only review assumptions validation (realized under FV3-R01@v1 §2.3).",
+      "subject": "hunk:sha256:2eade3782aa032f95c52bc00fb5384277f01287d64bafa959a762ddb3e633c0e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TMK5RF",
+      "items": [
+        "sha256:cf0b92a976ff01821b7518b904fe56bacfad211363be5ff5c1cb24dcf6db1123"
+      ],
+      "reason": "Import of MaterializationOptions and materialize_leaf_assumptions supporting InProcessARBridge.materialize_assumptions (realized under FV3-R01@v1 §2.4).",
+      "subject": "hunk:sha256:cf0b92a976ff01821b7518b904fe56bacfad211363be5ff5c1cb24dcf6db1123"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TSGNGA",
+      "items": [
+        "sha256:0be229e8cc2ac0932c3fe31ca61653f8f6e9dc8da1978cd89b31fa88f73cb5fa",
+        "sha256:34051a6719a5aadb135b92d109c4082782752381af1818e7807861a65659b3fa"
+      ],
+      "reason": "Created file card and sidecar documenting FV3-R01 EVIDENCE field effects, RouteReviewRecord digest isolation, MCP write-time validation, canonical intake, and Stage 2 assumption tests.",
+      "sources": [
+        {
+          "blob": "ede13fa0fbc694f75e110626285de4fc674424e9",
+          "path": "mcp/tests/test_fv3_r01_task_doc_handoff.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_fv3_r01_task_doc_handoff.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V0CKH2",
+      "items": [
+        "sha256:22c335d921265e342497c91a31d9e9b7b90ccea96e351ce94b33071c4eeb96ce",
+        "sha256:f986c05198a7060164cceac677406c75a63c7a9a2667ee854add559c47172074"
+      ],
+      "reason": "Created file card and sidecar documenting deterministic build_assumption_handoff, materialize_leaf_assumptions, _stored_record_digest, and _resolve_assessed_digest.",
+      "sources": [
+        {
+          "blob": "87fc08b409bd94d1930e1375bcdaaafd183400b8",
+          "path": "mcp/src/agents_remember/application/knowledge_writer/assumption_materialization.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_writer/assumption_materialization.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VP543Y",
+      "items": [
+        "sha256:faf29b91b403674bc15ce9ad358f2ac6805037d0558b49d432611411f59924c7"
+      ],
+      "reason": "Updated card noting workerAssumptions admission in _MUTABLE_FIELDS.",
+      "sources": [
+        {
+          "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+          "path": "mcp/src/agents_remember/application/task_docs/task_doc_phrases.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/task_docs/task_doc_phrases.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-WJ7F3R",
+      "items": [
+        "sha256:23aa1b087fa98431de5b237f06ae9c26705bdd33afbbfcc69b6767b56cc2c2c7"
+      ],
+      "reason": "Reviewed task_docs overview; mutable-field allowlist and route-review isolation principles remain unchanged while workerAssumptions and assumptions details live on their file cards.",
+      "sources": [
+        {
+          "blob": "d774ceecd2817678661e5ca60e726afff78d56e3",
+          "path": "mcp/src/agents_remember/application/task_docs/task_doc_phrases.py"
+        },
+        {
+          "blob": "fa9daecaf7716ac6248dcccd4b8e23fcd29e7e98",
+          "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/task_docs/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-WNZFF2",
+      "items": [
+        "sha256:da63410994438438a6275c70b85ba09bb0252da417301cb1143398b48a81b940"
+      ],
+      "reason": "Reviewed worktrees overview; fixed-list review transition ownership remains accurate while code-only assumptions validation is documented on review_history.py.md.",
+      "sources": [
+        {
+          "blob": "713d021a99332ef2725919c802368d56a3c31870",
+          "path": "mcp/src/agents_remember/worktrees/review_history.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-32YB23",
+          "revision": 1
+        },
+        {
+          "id": "INV-7VSV2E",
+          "revision": 1
+        },
+        {
+          "id": "INV-FM7P08",
+          "revision": 2
+        },
+        {
+          "id": "INV-KTGZFV",
+          "revision": 5
+        },
+        {
+          "id": "INV-TT65V5",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-WPGDDX",
+      "items": [
+        "sha256:b7da86be65320afbf9b636e974ed532297c328928db70b84a46dd853c25fae61"
+      ],
+      "reason": "Examined all 5 members (including strengthened INV-TT65V5 r2 indexing live AssumptionRecord fields and excluding retired ASM-*); the family's live-record Porter FTS5 search and bounded knowledge_read guarantee holds verbatim without requiring a guarantee rewrite.",
+      "revision": 3,
+      "subject": "FAM-ZPQR9K"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-XKG0HH",
+      "items": [],
+      "reason": "Confirmed docs/design/python-evidence-system.md against candidate tree after 261222-FV3-L1: Registering three FV3-R01 test modules in test-evidence-lanes.toml and evidence-lifecycle.toml preserves all evidence-system architecture and catalog rules in docs/design/python-evidence-system.md.",
+      "revision": 64,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Y71PAF",
+      "items": [],
+      "reason": "Confirmed docs/workflows.md against candidate tree after 261222-FV3-L1: Adding optional TaskDocument.workerAssumptions preserves all workflow procedures documented in docs/workflows.md.",
+      "revision": 28,
+      "subject": "DPD-XAARS1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Y982J9",
+      "items": [
+        "sha256:1f0355e2fbc7d851c7297e4f9294181ffaefb6cb9b6d228e62ccfce8ce2424a3"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:1f0355e2fbc7d851c7297e4f9294181ffaefb6cb9b6d228e62ccfce8ce2424a3"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-YHG1Z0",
+      "items": [
+        "sha256:72fdb8ac734a9bdb6fd140ac28289ce2a7ef0a25fbbe4a6bd95ea839b79fc96e"
+      ],
+      "reason": "Reviewed memory overview; derived v8 SQLite index and record-model-revision cache rebuild mechanics described in the overview hold unchanged for RECORD_MODEL_REVISION=2.",
+      "sources": [
+        {
+          "blob": "3bcf516fe35581fba0ff7c864a67f208dc0ba6a7",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/fts.py"
+        },
+        {
+          "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/schema.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z03MPT",
+      "items": [
+        "sha256:8c5f839da4574bfdd30f19b8e4e0d15b659c2770f69c6dd9bc868f50ef7ac323"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:8c5f839da4574bfdd30f19b8e4e0d15b659c2770f69c6dd9bc868f50ef7ac323"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z0FCBA",
+      "items": [
+        "sha256:972866c870b7293ce638e7476b225a0518bd70116696a092bb4edbd1d823018d"
+      ],
+      "reason": "Supporting imports, CodePassEvidence assumption fields, _validate_assumption_account plumbing, or mechanical module-alias compaction keeping cli/pipeline/intake.py within 650 LOC; canonical intake is realized at verify_code_pass_evidence under FV3-R01@v1 §2.3.",
+      "subject": "hunk:sha256:972866c870b7293ce638e7476b225a0518bd70116696a092bb4edbd1d823018d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z3RYHM",
+      "items": [
+        "sha256:6e9921d9864c258bcedc35929e3f379b81e9a7f02c3e51a73accd97b139e03ad"
+      ],
+      "reason": "Imports (Any, SerializerFunctionWrapHandler, model_serializer, AssumptionAttribution, AssumptionAssessment) supporting AssumptionRecord (realized under FV3-R01@v1 §2.1a).",
+      "subject": "hunk:sha256:6e9921d9864c258bcedc35929e3f379b81e9a7f02c3e51a73accd97b139e03ad"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z5HTJB",
+      "items": [
+        "sha256:f8eefa13facaba4ba2bc074e06b4947a874869def3da08c58dc555f1d54e584e"
+      ],
+      "reason": "Supporting Stage 2 assumption constant/owner fallback or line-compaction refactor keeping stage2/dtos.py within 650 LOC; patch admission is realized at _check_patch_rec under FV3-R01@v1 §2.4.",
+      "subject": "hunk:sha256:f8eefa13facaba4ba2bc074e06b4947a874869def3da08c58dc555f1d54e584e"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZDPD62",
+      "items": [
+        "sha256:cabbcbe1d203ce5a7f6e03fb8067d5abd4d0d86b7dce751367230f02d829c538"
+      ],
+      "reason": "Updated card documenting _single_record_paths extracting route and anchor paths from assumption links.",
+      "sources": [
+        {
+          "blob": "d58c652925fff6fb6fb68049996157dd8eb47041",
+          "path": "mcp/src/agents_remember/application/knowledge_search.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_search.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZJH1YN",
+      "items": [
+        "sha256:3d57a3029c4a27f7bcd4dd5ae0b70bcb2167c84e223e394127106abf2ae25803",
+        "sha256:adf7ce1ac5441a0c24756e75c9596d28dfc7aac27955eb0a532be3078cda7ed3"
+      ],
+      "reason": "Created file card and sidecar documenting rank-2 attributable assumption models, validate_durable_ref/DurableRef guard, canonical assertion digests, and 3-state ProducerAssumptionAccount.",
+      "sources": [
+        {
+          "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+          "path": "mcp/src/agents_remember/models/knowledge_files/assumptions.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/knowledge_files/assumptions.py"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:bc97241c57d74cdb080e5c6054df07c0582374413c8c1b81fb4ed2f07b950f13",
+      "record": "DEC-SX9ZCB",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:058cf4b377cae9afacfc34cfe9efc94c4a4bc5a32f91d38ec5d82078f15b90d1",
+      "record": "DEC-VEJCWR",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:7e519ea395043b17627570f53eeec2ad0b13210943bddffe29d2eeb785a4c6bc",
+      "record": "DPD-78737N",
+      "revision": 73,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:2247d47bcd1484534b0813f19aaa3e584ef8ed9b7704ebdc97b7ea7d77de44be",
+      "record": "DPD-PMZ21Z",
+      "revision": 40,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:eed88bd3f3a9439186a13dfe5765af51aa4876d3cae164de35e8fc5e7ef2d5c3",
+      "record": "DPD-TXRND9",
+      "revision": 38,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:e12cc17044b8236cc222c2d68ed6ffc0845a020f3f71ff759e7e82160e78e53e",
+      "record": "DPD-W34WCW",
+      "revision": 13,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:c7d60e333a5d5095592cb692f6e0148da23795a3bbf35b882d980ebbebe8135e",
+      "record": "DPD-XAARS1",
+      "revision": 28,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:e4a308f22a73d9847e2bcf6ce38a18cfb82faafe154d8351606eb29182611a58",
+      "record": "DPD-ZMQ523",
+      "revision": 64,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:779b5e0ecfc4389247c66fffcf3bd3d08ba1198fb3c3919cb2f313db99d00ec2",
+      "record": "DPD-ZT8YY7",
+      "revision": 75,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:d6077cc1ecfb722e084d94878d12914aadd0e0ee09501b1acf296521c9a58369",
+      "record": "FAM-JGJEJY",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:ab21c4586744ff82d608ef5ee1acba9998af31e32eda7d3a5b943cf5a8a45c7b",
+      "record": "INV-61S4SA",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:727a540f48a1ed11024a960ea48c30a03c58e37565699abfbec83897357a1cc0",
+      "record": "INV-64SF86",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:79e1e29e5d5792ba337fdaad3322c70bf5dc68c5f7978eef8f1f2d03829b2c02",
+      "record": "INV-A2P54N",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:73bf45bf0568c3358a6fc02402674e15b1d0a2bd95a5e4b090619fa9943c7b43",
+      "record": "INV-H5V43V",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:b8d3505410ec8230638f5441a198e264d38cc1f17a601b5c5543708827a7ef59",
+      "record": "INV-N9A19X",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:023e8f655742f5a115ccddbbeb903cea67e4de92b160748e5294b4e62ffef4b2",
+      "record": "INV-SXGZQN",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:46497b7e72d5c0e45a1800413776ba2fc1fd397b86aefc76500e512e665c95b2",
+      "record": "INV-TT65V5",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:42bff53a4fd81a898a821858d7ea173b7c1cb335362e035276fcf47e3026081b",
+      "record": "INV-XNMKM3",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T16:49:26+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8001-261222000001",
+        "task": "261222-FV3"
+      }
+    }
+  ]
+}

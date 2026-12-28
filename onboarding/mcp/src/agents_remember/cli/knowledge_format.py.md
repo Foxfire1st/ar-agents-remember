@@ -8,9 +8,10 @@
 
 **`agents-remember knowledge-format [--check] PATH...` applies canonical knowledge formatting**
 (MIK-R21 rule 8). Each operand can name a file or directory. Directory walks format JSON and
-skip generated route-index caches. Within a converted memory root’s `knowledge/` and
-`onboarding/` subtrees, those walks include dot directories. Elsewhere the walk prunes dot
-directories. The converted validator names `agents-remember knowledge-format <path>` when
+skip generated route-index caches and opaque raw proof sources under `knowledge/formal-sources/**`
+(even for raw `.json` fixtures or direct file operands inside a converted memory root). Within a
+converted memory root’s `knowledge/` and `onboarding/` subtrees, those walks include dot directories.
+Elsewhere the walk prunes dot directories. The converted validator names `agents-remember knowledge-format <path>` when
 it refuses a noncanonical file.
 
 ## Code Commentary
@@ -18,11 +19,7 @@ it refuses a noncanonical file.
 ### Logic
 
 - `add_arguments` declares `paths` (one or more) and `--check`.
-- `iter_json_files` yields a named file as supplied. For a directory it sorts the JSON paths from
-  `_directory_json_files`. That walker resolves the operand and recognizes converted memory
-  ancestors or roots it reaches. It enables dot-directory descent inside their actual
-  `knowledge/` and `onboarding/` subtrees. Same-named directories outside those subtrees
-  retain ordinary pruning. Every walked JSON path uses the validator’s generated-cache filter.
+- `iter_json_files` yields a named file unless `_is_opaque_formal_source_path` identifies it beneath a converted memory root's `knowledge/formal-sources/` subtree. For a directory it sorts the JSON paths from `_directory_json_files`. That walker resolves the operand and recognizes converted memory ancestors or roots it reaches, pruning opaque `knowledge/formal-sources/` subtrees via `_prune_subdirectories` and `is_formal_source_path` while enabling dot-directory descent inside actual `knowledge/` and `onboarding/` subtrees. Same-named directories outside those subtrees retain ordinary pruning. Every walked JSON path uses the validator’s generated-cache filter.
 - `run` reads each file, formats it with `canonical.format_bytes`, and: on `OSError` or
   `CanonicalFormatError` prints `invalid <path>: …` and sets status 2 (file untouched); if already
   canonical, continues; with `--check` prints `not canonical <path>` and sets status ≥1; otherwise
@@ -64,7 +61,7 @@ No configured live documentation source was available for this pass.
 The formatting rules live in the model package; this adapter only walks paths and writes.
 
 - Arguments. [1]
-- Directory operands include dot paths within the knowledge or onboarding subtrees of a converted memory root. The directory walk shares the validator’s generated-cache exclusion. [2]
+- Directory and direct operands include dot paths within converted `knowledge/` and `onboarding/` subtrees while skipping generated route caches and opaque `knowledge/formal-sources/**` files. [2]
 - Exit statuses and the atomic rewrite. [3]
 - Registration in the umbrella.
 - The formatter test checks rewrites across equivalent and containing operands, including hidden memory files, and preserves generated caches and Git metadata. [5]

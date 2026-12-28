@@ -124,16 +124,16 @@
       ]
     },
     "6": {
-      "note": "The install result carries the copy report.",
+      "note": "The install result carries the copy report.\n\nAnchor: \"mcpSettings\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
-            "content": "sha256:7bd157ccf56cd26f993c7db7266b5e384cf07e15337966e223a7e669bd554237",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
+            "content": "sha256:d5393bcaf17ce94fe7cc6bbc99b2fce8ea52b435acc1a1cb4b08637e2d2ff772",
             "locator": {
-              "end": 730,
+              "end": 738,
               "kind": "line_range",
-              "start": 716
+              "start": 723
             },
             "path": "mcp/src/agents_remember/install/runtime.py"
           },

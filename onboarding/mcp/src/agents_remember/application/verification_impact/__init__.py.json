@@ -1,0 +1,23 @@
+{
+  "path": "mcp/src/agents_remember/application/verification_impact/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Exports dual FormalGraphView adapters and shared impact engine entry points via __all__.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "525e4306ae4108b4c16233868396c60f9d5f3745",
+            "content": "sha256:1f9cbebb7332de87ceb6e4df46446bebea1e30439dd845354e7d216bc23743c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "__all__"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

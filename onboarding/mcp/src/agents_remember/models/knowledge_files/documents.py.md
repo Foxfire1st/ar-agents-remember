@@ -17,9 +17,9 @@ dispatches the four census schemas (`ar-census-*/v1`, from `census.py`) and the 
 
 ### Logic
 
-- `RECORD_DIRECTORIES` maps kinds to `knowledge/` directories (`invariants`, `families`, `decisions`,
+- `RECORD_DIRECTORIES` maps the fourteen kinds to flat 1-level `knowledge/` directories (`invariants`, `families`, `decisions`,
   `incidents`, `assumptions`, `limitations`, `failure-modes`, `scenarios`, `diagnostics`, `terms`,
-  `weaknesses`, `dependents`).
+  `weaknesses`, `dependents`, `proof-packages`, `formal-claims`).
 - `SCHEMA_MODELS` is every record schema plus the two sidecar schemas, the layout marker and, since
   MIK-R07, `ar-history/v1` → `history.HistoryFile`; `KnowledgeDocument` gains `HistoryFile` too.
   Since MIK-R20, `**CENSUS_MODELS` adds `ar-census-baseline/v1`, `ar-census-inventory/v1`,
@@ -78,7 +78,7 @@ The models dispatched to come from `records.py` and `sidecars.py`.
 
 - The layout table. [1]
 
-- The schema table includes owner history, converted review facts and the four census schemas. [2]
+- The directory and schema tables include all fourteen record kinds (including `proof-packages` and `formal-claims`), owner history, converted review facts, and the four census schemas. [2]
 
 - Schema dispatch, refusing unknown schemas. [4]
 - A history file is read only at its owner's path, with its attempt for a reopened leaf. 

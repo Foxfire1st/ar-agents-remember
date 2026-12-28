@@ -8,6 +8,8 @@
 
 - Current candidate source supports the operative account; historical sections grant no current tool or execution acceptance.
 
+- The registered `server_info` description in `mcp/src/agents_remember/mcp/registration/core.py` was compressed again (build, roots, repos, unused settings, role binding); the builder it calls, its payload fields and its delivered answer shape are unchanged.
+
 ## Purpose
 
 Build server information, scoped slim orientation and runtime-installation answers. There is no context-resolution adapter in this module.

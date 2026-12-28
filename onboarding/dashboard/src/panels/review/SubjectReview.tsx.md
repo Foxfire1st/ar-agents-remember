@@ -10,7 +10,7 @@ Render only the server-selected subject's statement comparison, using that subje
 
 ## Code Commentary
 
-`selectedRevision` admits revision_selection only when record kind and identity match the requested subject. Without it, SelectedStatement states that no comparison was supplied. `authoredSides` first looks for each selected revision in that side's own recorded member rows; otherwise it uses the knowledge pane's statement/conditions and only field-change rows keyed to the selected revisions. Projected exclusions remain marked, and a missing field stays uncarried.
+`selectedRevision` admits revision_selection only when record kind and identity match the requested subject. Without it, SelectedStatement states that no comparison was supplied while still rendering `<GuaranteeEvidence evidence={formalEvidence} onOpenFromCenter={onOpenFromCenter} />`; when a revision comparison is present, `SelectedStatement` mounts `GuaranteeEvidence` below the statement wording strictly separate from `SubjectJudgment`'s test proofs (`PRF-*`). `authoredSides` first looks for each selected revision in that side's own recorded member rows; otherwise it uses the knowledge pane's statement/conditions and only field-change rows keyed to the selected revisions. Projected exclusions remain marked, and a missing field stays uncarried.
 
 `textFirstComparison` examines those actual authored words, including a same revision whose text differs. Compared/added/removed selections delegate to IntentStatementBody; ambiguous or unresolved selection states show explicit operand states without inventing a diff. Statement labels identify which authored fields changed, one-sided recording, unchanged wording or missing fields. Display labels use carried revision display versions, never raw revision IDs as a replacement; two distinct revisions are not labelled as one.
 
@@ -19,5 +19,8 @@ The label is passed into the wording renderer beside its layout control. Record 
 ## Evidence
 
 - SubjectReview.tsx current behavior at this source owner. [20]
+
 - SubjectReview.tsx current behavior at this source owner. [21]
+
+
 - SubjectReview.tsx current behavior at this source owner. [22]

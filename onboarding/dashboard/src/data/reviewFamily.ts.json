@@ -722,7 +722,7 @@
       ]
     },
     "32": {
-      "note": "The tree retains side order and member-row reduction; guarantee rendering lives in FamilyGuarantees and selected statements use their own text-first owner.\n\nAnchor: memberRows, GuaranteeComparisonBlock, SelectedStatement",
+      "note": "The tree retains side order and member-row reduction; guarantee rendering lives in FamilyGuarantees and selected statements use their own text-first owner.",
       "targets": [
         {
           "anchor": {
@@ -752,12 +752,12 @@
         },
         {
           "anchor": {
-            "blob": "8cb2d947f4bb7b2a2452fec1b9da932372e55403",
-            "content": "sha256:6b139b2632b10805ebe73e82cbee7e55d9cd4064e84085a8970c9d3d35e7d79a",
+            "blob": "0ec1b173e3510bc96d5c47d0ff91d7c582146754",
+            "content": "sha256:8ff1b6512a82e437a6c113fd631b01187eceb5f70d99e743a233a80507ebad4b",
             "locator": {
-              "end": 118,
+              "end": 139,
               "kind": "line_range",
-              "start": 48
+              "start": 50
             },
             "path": "dashboard/src/panels/review/FamilyGuarantees.tsx"
           },
@@ -765,12 +765,12 @@
         },
         {
           "anchor": {
-            "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
-            "content": "sha256:1263aa00e876f584265bca5debe442c4256a688497e425cb2f275a23de005107",
+            "blob": "097729174bf30704c55bf9723ab35af2f2456210",
+            "content": "sha256:e2d0794e4965591a403ee99f2db13763cab8112fcfed51c8048c4fed6a023ffd",
             "locator": {
-              "end": 216,
+              "end": 235,
               "kind": "line_range",
-              "start": 160
+              "start": 162
             },
             "path": "dashboard/src/panels/review/SubjectReview.tsx"
           },

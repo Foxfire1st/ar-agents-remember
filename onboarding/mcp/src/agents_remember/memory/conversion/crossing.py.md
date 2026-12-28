@@ -16,9 +16,9 @@ cause a conflict.
 ### Logic
 
 - `merge_trees(base, ours, theirs, *, repository)` goes path by path. A card both sides changed is aligned
-  first (`_align_cards`): its reference numbers are paired and remapped, and own's and the base's Markdown
+  first (`_align_cards`, skipping `is_formal_source_path` entries): its reference numbers are paired and remapped, and own's and the base's Markdown
   markers move with the same map. Then the merge runs as before: a file only one side changed is taken from
-  that side (a deletion included, counted `own`, `incoming` or `same`). A JSON file both sides changed is
+  that side (a deletion included, counted `own`, `incoming` or `same`). When both sides changed an opaque proof source under `knowledge/formal-sources/**` (including raw `.json` fixtures), `_merge_opaque_file` preserves deterministic raw bytes and records a `(file)` conflict instead of parsing or structurally merging it. Otherwise a JSON file both sides changed is
   merged by key (`_merge_json_file`), and any other file three-way by line (`_merge_text_file`, through
   `kernel/git_command.merge_file_bytes`). A text file deleted on one side and changed on the other
   is a `(file)` conflict.

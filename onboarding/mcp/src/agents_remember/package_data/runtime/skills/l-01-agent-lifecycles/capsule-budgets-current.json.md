@@ -12,4 +12,4 @@ The packaged budget registry records approved word ceilings and the current rene
 
 
 
-- The packaged budget registry records approved word ceilings and the current renewal measurements for instruction capsules; this renewal re-measured the `curator/*` and `manager/*` capsule word counts and the `operations/curation.md`, `roles/curator.md` and `roles/manager.md` source sizes and digests, without changing any authored ceiling. [2]
+- The packaged budget registry records approved word ceilings and the current renewal measurements for instruction capsules and declared details (including `reference/knowledge/commands.md` at 2,717 words), without changing any authored ceiling. [2]

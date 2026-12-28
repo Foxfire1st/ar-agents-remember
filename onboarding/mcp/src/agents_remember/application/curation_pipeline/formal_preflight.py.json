@@ -1,0 +1,57 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/formal_preflight.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "5e501d3b84ab8df878807171160d809212916ed3",
+        "content": "sha256:8acedf7166f56875cb1c962865ac197c4db55d8d5187344b1eabb9a8112c9711",
+        "locator": {
+          "kind": "symbol",
+          "name": "evaluate_formal_preflight"
+        }
+      },
+      "id": "RLZ-AFYK6Q",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Computes the three deterministic read-only formal preflight triggers (proofRequiredTargets, TreeFormalGraphView active claim/package surface and incompleteness, and PPK-*/FCL-* repair directives) without mutating memory or using regexes.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`evaluate_formal_preflight` enforces all three deterministic read-only triggers (`proofRequiredTargets`, `TreeFormalGraphView` active `FCL-`/`PPK-` surface and incompleteness, and `PPK-`/`FCL-` repair directives) without SQLite or regexes.\n\nAnchor: `evaluate_formal_preflight`; `formal_directive_targets`; `FORMAL_VERIFICATION_REQUIRED`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5e501d3b84ab8df878807171160d809212916ed3",
+            "content": "sha256:e6a8a201ffd097eeed3c77b352c7b680e5bbda04f79c007d16dafb51802e8a35",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Unit tests prove all three triggers refuse read-only without mutating memory while clean untouched formal records remain admitted.\n\nAnchor: `test_trigger1_proof_required_targets_refuses_all_entry_points_read_only`; `test_trigger2_tree_formal_graph_view_covers_added_touched_removed_stale_and_clean`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "53d82e568a9b7b243f110cab9bc6a2b88aa305c7",
+            "content": "sha256:ab068efc971e48a07fa48b2eb6ce453c3c9da01cfd6afac7b45c2d5ac2f83fc1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_fv3_r06_guided_pipeline_preflight.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

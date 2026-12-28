@@ -1,0 +1,35 @@
+{
+  "path": "mcp/tests/fv3_r05_evidence_test_support.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Exports `FormalFixture`, `build_fixture`, and `open_selection` building a real paired six-status code/memory repository and leaf series contract.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "bc20254cb67aa3b3ddfd80936fe75019155a5208",
+            "content": "sha256:b9d0cdc139779ffced0cb61f6e9009e82b22fa735d3ce59a8f6095ce54b54449",
+            "locator": {
+              "kind": "symbol",
+              "name": "__all__"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "bc20254cb67aa3b3ddfd80936fe75019155a5208",
+            "content": "sha256:996790b335e3e4f1e98d7ddbb4d12d2815eb368cdd43e9ef4f816a6a5da2e938",
+            "locator": {
+              "end": 39,
+              "kind": "line_range",
+              "start": 35
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

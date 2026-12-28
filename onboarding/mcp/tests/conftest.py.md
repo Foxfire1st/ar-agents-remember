@@ -28,7 +28,8 @@ certifying services.
   or `AR_HOSTED_`, every name that ends with `_API_KEY`, `_ACCESS_TOKEN` or `_AUTH_TOKEN`, every
   harness or cloud credential in `_HARNESS_CREDENTIALS`, and a short list of other named variables,
   among them the live opt-ins `AR_CLAUDE_STREAM_SMOKE`,
-  `AR_CODEX_APP_SERVER_LIVE_SMOKE`, `AR_CODEX_APP_SERVER_LIVE_CONFORMANCE` and `AR_LIVE_PASEO_HOST`.
+  `AR_CODEX_APP_SERVER_LIVE_SMOKE`, `AR_CODEX_APP_SERVER_LIVE_CONFORMANCE`, `AR_LIVE_PASEO_HOST`,
+  and the formal verification cache override `AR_VERIFICATION_CACHE`.
   A test that needs such an input builds its own environment. The live-host lane opts in only with
   the command-line option `--live-paseo-host`, which a run cannot inherit from its shell. The
   function takes any mutable mapping, so `test_paseo_live_host_world.py` checks on a plain
@@ -122,5 +123,5 @@ scope `all-tests`.
 
 - The harness and cloud credentials the suffix rule misses, each removed by name. [22]
 
-- The removal of inherited opt-ins and credentials, including the live-host opt-in `AR_LIVE_PASEO_HOST`, by one function over any mutable mapping, applied to the process environment at import. [9]
-- Inherited tmux launcher variables are scrubbed from the test environment. [18]
+- The removal of inherited opt-ins, credentials, and `AR_VERIFICATION_CACHE`, including the live-host opt-in `AR_LIVE_PASEO_HOST`, by one function over any mutable mapping, applied to the process environment at import. [9]
+- Inherited tmux launcher variables and `AR_VERIFICATION_CACHE` are scrubbed from the test environment. [18]

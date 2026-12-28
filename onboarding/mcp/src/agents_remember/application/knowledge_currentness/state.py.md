@@ -6,7 +6,9 @@
 
 ## Current source contract evidence
 
+
 - Current candidate source supports the operative account; historical sections grant no current tool or execution acceptance. [12]
+
 
 ## Purpose
 
@@ -28,7 +30,7 @@ every read is served from. `knowledge_read` and the published-intent block call 
   (`knowledge.proofs` beside `knowledge.realizations`), so a proof whose test changed or disappeared makes
   its invariant `stale`, even when the realization is current, and a proof-only invariant with a stale
   proof is `stale`, not `unrealized`.
-- `invariant_currentness(code_tree, index, invariants, families)` opens the code tree once, expands each
+- `invariant_currentness(code_tree, index, invariants, families)` accepts a `CodeTree`, an already-opened `OpenedCodeTree` (reusing the caller's single open per read), or `None`, expands each
   named family to its members (a family header counts its stale members, so every member is evaluated
   whether or not the read named it), and observes every entry of every wanted invariant. An ID the index
   does not hold as a record of the right kind is left out rather than guessed at (`_is_record`).
@@ -76,7 +78,9 @@ No configured live documentation source was available for this pass.
 - The state vocabulary in count order. [2]
 - Rule 2: stale, then unverifiable, then unrealized (proofs do not count), then current. [3]
 
+
 - One invariant's complete observed entry list, compact when a read-wide reason explains it; `differing` remains the non-current subset. [4]
+
 
 - The family header with its stale members. [5]
 - The block, its counts and the read-wide reason. [6]

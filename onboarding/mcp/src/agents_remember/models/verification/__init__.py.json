@@ -1,0 +1,23 @@
+{
+  "path": "mcp/src/agents_remember/models/verification/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Re-exports rank-2 formal verification constants, closure digest helper, manifest/receipt schemas, readiness/bootstrap/check result models, FormalGraphView/FormalImpactReport graph contracts, and GuaranteeFormalEvidence wire models.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "02060bd0f5d2b5faa86edced0e04c386654b8b07",
+            "content": "sha256:8674024f69d0a6483e935759f4e58c5f8cb6d6cae195e7dbd77253c7b2fca1d4",
+            "locator": {
+              "kind": "symbol",
+              "name": "__all__"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

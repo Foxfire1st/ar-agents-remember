@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+        "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
         "content": "sha256:ed9d4ac2f4dc69d90c3f0ca23ca818cd902b84d180adc5ed9038f2a157179b4c",
         "locator": {
           "end": 11,
@@ -23,7 +23,7 @@
     },
     {
       "anchor": {
-        "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+        "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
         "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
         "locator": {
           "end": 15,
@@ -42,8 +42,8 @@
     },
     {
       "anchor": {
-        "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
-        "content": "sha256:0b32a917e9076e2301b9dab06e0c308e9079f2ed055a356c793550acca6e2d88",
+        "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
+        "content": "sha256:e70f24aae08a36e10ce37713258131c0defa8a22a6bbd35a3529405978766a70",
         "locator": {
           "kind": "file"
         }
@@ -59,8 +59,8 @@
     },
     {
       "anchor": {
-        "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
-        "content": "sha256:a6eabcf74b19b06a70a22383554ee08c844ce5472d4a4f67b23b26286005f18a",
+        "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
+        "content": "sha256:da5dfb6b38f4714b22ad5f065974723d92002380535d00bf2f2bc172e5152583",
         "locator": {
           "end": 5,
           "kind": "line_range",
@@ -73,12 +73,12 @@
         "handoffEntry": "FEA-R10@v1 §2.2",
         "leaf": "261130-FEA-L10"
       },
-      "rationale": "Declares explicit private package license metadata ('SEE LICENSE IN ../LICENSE') for the dashboard package.",
+      "rationale": "Declares explicit private package license metadata ('MIT') for the dashboard package.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+        "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
         "content": "sha256:559cf60a89cb8847cd34fcd7d6bca042d14b0c345a3d86b4d068d6556e4dda96",
         "locator": {
           "end": 64,
@@ -97,7 +97,7 @@
     },
     {
       "anchor": {
-        "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+        "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
         "content": "sha256:48c2a523d0a46fe9f303d14ed57211140fec5169f3c817e72d0e8de3384a6cbf",
         "locator": {
           "end": 63,
@@ -121,7 +121,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
             "content": "sha256:82650815407469c0cbeee5919694ec239fb2a7f649a08198ac8a1e55d2e804d1",
             "locator": {
               "end": 49,
@@ -138,10 +138,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
-            "content": "sha256:5c25bb4d0f459559699a43e4efaa70d9257c1ece4b77fbf1919bb3a996f89d10",
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
+            "content": "sha256:e70f24aae08a36e10ce37713258131c0defa8a22a6bbd35a3529405978766a70",
             "locator": {
-              "end": 64,
+              "end": 68,
               "kind": "line_range",
               "start": 1
             }
@@ -150,8 +150,8 @@
         },
         {
           "anchor": {
-            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
-            "content": "sha256:0b32a917e9076e2301b9dab06e0c308e9079f2ed055a356c793550acca6e2d88",
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
+            "content": "sha256:e70f24aae08a36e10ce37713258131c0defa8a22a6bbd35a3529405978766a70",
             "locator": {
               "kind": "file"
             }
@@ -165,7 +165,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
             "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
             "locator": {
               "end": 15,
@@ -177,7 +177,7 @@
         },
         {
           "anchor": {
-            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
             "content": "sha256:03fc371df2e29f6dfb325f9ecbd62ae4eb8e227b9f6ece3c8da14c6dcbb76906",
             "locator": {
               "end": 62,
@@ -220,7 +220,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
             "content": "sha256:6d329b47dcd36174ecd64f019c8e4924e150fb0b655a6a9494ece755b9c01db9",
             "locator": {
               "end": 48,
@@ -232,7 +232,7 @@
         },
         {
           "anchor": {
-            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
             "content": "sha256:89caaa9a4ca90074bfe4c9237a9dd73bcf103a3d107c8c8bcceccedea1ec1fdc",
             "locator": {
               "end": 49,
@@ -249,7 +249,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
             "content": "sha256:ed9d4ac2f4dc69d90c3f0ca23ca818cd902b84d180adc5ed9038f2a157179b4c",
             "locator": {
               "end": 11,
@@ -266,7 +266,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
             "content": "sha256:c682cae0049ce38d5d079e9d0f2f07cfdf7e81e864d27bb591121a54a6330051",
             "locator": {
               "end": 64,
@@ -297,12 +297,12 @@
       ]
     },
     "8": {
-      "note": "The private manifest names its licence as `SEE LICENSE IN ../LICENSE`.",
+      "note": "The private manifest names its licence as `MIT`.",
       "targets": [
         {
           "anchor": {
-            "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
-            "content": "sha256:a6eabcf74b19b06a70a22383554ee08c844ce5472d4a4f67b23b26286005f18a",
+            "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
+            "content": "sha256:da5dfb6b38f4714b22ad5f065974723d92002380535d00bf2f2bc172e5152583",
             "locator": {
               "end": 5,
               "kind": "line_range",

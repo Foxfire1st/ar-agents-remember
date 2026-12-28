@@ -7,7 +7,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64ad4159e9a2a8a547b63dec71f20ba36e2ba9f3",
+            "blob": "4de7a8fb8eadce50e8efaa4a9052a360cd607ab6",
             "content": "sha256:420efdfc8746573c34e5f2de73b44e1301a6ca3583f636ac2839e104567643eb",
             "locator": {
               "end": 20,
@@ -57,8 +57,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64ad4159e9a2a8a547b63dec71f20ba36e2ba9f3",
-            "content": "sha256:98215fa1b132b04514ec883edb4392d8b9cfa4f79d0d51ea3baf3ff55493a2fb",
+            "blob": "4de7a8fb8eadce50e8efaa4a9052a360cd607ab6",
+            "content": "sha256:23098ac23787f8066f613f82637c904c71c365a3aeaae511cc7746e44e0d511e",
             "locator": {
               "kind": "file"
             }
@@ -72,7 +72,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64ad4159e9a2a8a547b63dec71f20ba36e2ba9f3",
+            "blob": "4de7a8fb8eadce50e8efaa4a9052a360cd607ab6",
             "content": "sha256:2e96a274286e994a9a12540f854a34ff4a97b0fff1b0eb6a8307b1cc5ca8fd39",
             "locator": {
               "kind": "symbol",
@@ -83,7 +83,7 @@
         },
         {
           "anchor": {
-            "blob": "64ad4159e9a2a8a547b63dec71f20ba36e2ba9f3",
+            "blob": "4de7a8fb8eadce50e8efaa4a9052a360cd607ab6",
             "content": "sha256:1ea3dae5e184984850f05b206d0f41d3095af3dd4298600057f61e9be9bd46e3",
             "locator": {
               "kind": "symbol",
@@ -99,7 +99,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64ad4159e9a2a8a547b63dec71f20ba36e2ba9f3",
+            "blob": "4de7a8fb8eadce50e8efaa4a9052a360cd607ab6",
             "content": "sha256:64561530bfbd39466037f711f36681dd0117cbf4fb4e283a2096002bd22aa2b3",
             "locator": {
               "kind": "symbol",
@@ -111,12 +111,12 @@
       ]
     },
     "4": {
-      "note": "One invariant's complete observed entry list, compact when a read-wide reason explains it; `differing` remains the non-current subset.\n\nAnchor: `InvariantCurrentness` `differing`",
+      "note": "One invariant's complete observed entry list, compact when a read-wide reason explains it; `differing` remains the non-current subset.",
       "targets": [
         {
           "anchor": {
-            "blob": "64ad4159e9a2a8a547b63dec71f20ba36e2ba9f3",
-            "content": "sha256:98215fa1b132b04514ec883edb4392d8b9cfa4f79d0d51ea3baf3ff55493a2fb",
+            "blob": "4de7a8fb8eadce50e8efaa4a9052a360cd607ab6",
+            "content": "sha256:23098ac23787f8066f613f82637c904c71c365a3aeaae511cc7746e44e0d511e",
             "locator": {
               "kind": "file"
             }
@@ -130,7 +130,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64ad4159e9a2a8a547b63dec71f20ba36e2ba9f3",
+            "blob": "4de7a8fb8eadce50e8efaa4a9052a360cd607ab6",
             "content": "sha256:d068fd57d2a4fb12c5b26042d170a680430fcfc2467988823c7b593cbf1fc186",
             "locator": {
               "kind": "symbol",
@@ -146,7 +146,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64ad4159e9a2a8a547b63dec71f20ba36e2ba9f3",
+            "blob": "4de7a8fb8eadce50e8efaa4a9052a360cd607ab6",
             "content": "sha256:091bf6b71ea561b3c32ad2a0fedbb7ed081b6e9ca415a19bc773879778c8b6b4",
             "locator": {
               "kind": "symbol",

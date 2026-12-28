@@ -1,0 +1,52 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "The nine FV3-R04@v1 invariants jointly guarantee sound, zero-SQLite-at-gate, phase-aware formal staleness detection and non-bypassable closeout/landing enforcement across tree, SQLite, task, gate, reader, and bundle boundaries, which no individual invariant guarantees alone."
+  },
+  "guarantee": "Formal dependency impact resolves packages, claims, guarantees, assumptions, and raw formal sources through one rank-2 FormalGraphView protocol backed by zero-SQLite TreeFormalGraphView (for gates and curation bundles) and targeted-SQL SqliteFormalGraphView (for knowledge_read without whole-repository deserialization), evaluating base and candidate snapshots identically across all six triggers (code_or_anchor_changed, guarantee_revised, assumption_changed even while .bend still checks, formal_source_changed, iterative upstream_claim_changed BFS with conservative artifact-digest cascade, and toolchain_changed), removed edges, and explicit incomplete diagnostics. Enforcement runs gate-only across leaf closeout, direct landing, and master landing with dedicated non-debt formal-* codes outside POST_LANDING_DEBT_CODES and zero new worklist item kinds: TaskDocument.proofRequiredTargets (NORMATIVE_INTENT) closes the zero-FCL loophole, pre-review Curator MQC reports missing Reviewer replay as non-blocking pending_reviewer_replay while closeout and landing strictly require matching ReviewRound/ReviewFact.formalReplay, durable FCL-.exception records require Developer approval at leaf closeout and auto-revert from 'exception' to 'stale' on drift, GATE_MEMO keys phase and importlib.resources manifest digest, and ar-curation-bundle/v1 exposes zero-SQLite formalImpact.",
+  "id": "FAM-FKC8YJ",
+  "members": [
+    "INV-R8DHTF",
+    "INV-5B6V6G",
+    "INV-F75C33",
+    "INV-XQEJBJ",
+    "INV-PEFG6K",
+    "INV-T461WT",
+    "INV-43Q4BS",
+    "INV-87JXWC",
+    "INV-T576YX"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261222-fv3-l4-curator-handoff"
+    },
+    "handoffEntry": "fam-fv3-r04",
+    "leaf": "261222-FV3-L4",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "routes": [
+    "mcp/src/agents_remember/application",
+    "mcp/src/agents_remember/memory/knowledge_index",
+    "mcp/src/agents_remember/memory_quality/verification",
+    "mcp/src/agents_remember/models/knowledge_files",
+    "mcp/src/agents_remember/models/verification",
+    "mcp/src/agents_remember/tasks",
+    "mcp/src/agents_remember/worktrees"
+  ],
+  "schema": "ar-family/v1",
+  "title": "Dual-view formal dependency impact and phase-aware closeout/landing gate",
+  "writer": {
+    "at": "2026-12-22T23:09:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
+  }
+}

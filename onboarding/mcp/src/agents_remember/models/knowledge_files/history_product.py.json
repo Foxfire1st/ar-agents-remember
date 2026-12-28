@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a032fb8c639f1e3257864fd9c2be959fbc6b84e4",
+        "blob": "a10b2f30bcb8d32545de6d2175712c03e11a3be1",
+        "content": "sha256:c52d25c6d97a98db093c50782f98b7063187a92efeeae0dfb351791ee8859636",
+        "locator": {
+          "kind": "symbol",
+          "name": "ReviewFact"
+        }
+      },
+      "id": "RLZ-16JXCD",
+      "invariant": "INV-XQEJBJ",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.1",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Persists optional formalReplay attestation on closed history review facts so master landing verifies Reviewer replay without deleted leaf workspaces.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "a10b2f30bcb8d32545de6d2175712c03e11a3be1",
         "content": "sha256:66a5ee68f322f9469e7044e21af740a08705e7eca37e6f995f2ddca29db7d9c4",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "a032fb8c639f1e3257864fd9c2be959fbc6b84e4",
+        "blob": "a10b2f30bcb8d32545de6d2175712c03e11a3be1",
         "content": "sha256:823717931e4215b09271fcac97ba87cc4ae2e470bd0be29e0e6e7cc0eaaecd4a",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "a032fb8c639f1e3257864fd9c2be959fbc6b84e4",
+        "blob": "a10b2f30bcb8d32545de6d2175712c03e11a3be1",
         "content": "sha256:823717931e4215b09271fcac97ba87cc4ae2e470bd0be29e0e6e7cc0eaaecd4a",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "a032fb8c639f1e3257864fd9c2be959fbc6b84e4",
+        "blob": "a10b2f30bcb8d32545de6d2175712c03e11a3be1",
         "content": "sha256:21dcba2317db3f5ef6032e13f0b67d9c5aa6b4eea83ce9aa9d8924b914ed57d3",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "a032fb8c639f1e3257864fd9c2be959fbc6b84e4",
+        "blob": "a10b2f30bcb8d32545de6d2175712c03e11a3be1",
         "content": "sha256:a564a7901cb33b67b2d0a7568d4b9d465539cc228742a903a4827f5883e8b627",
         "locator": {
           "kind": "symbol",
@@ -98,24 +116,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a032fb8c639f1e3257864fd9c2be959fbc6b84e4",
+            "blob": "a10b2f30bcb8d32545de6d2175712c03e11a3be1",
             "content": "sha256:c616a4fa80453695c6dfdb8a52dbabf56d31ec3ad452d6b9b9fc1f173f554532",
             "locator": {
-              "end": 47,
+              "end": 48,
               "kind": "line_range",
-              "start": 35
+              "start": 36
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "a032fb8c639f1e3257864fd9c2be959fbc6b84e4",
+            "blob": "a10b2f30bcb8d32545de6d2175712c03e11a3be1",
             "content": "sha256:7eb4fd68c90ca0cbee8d74986469fcaa1da1995631dd96144a2a0345853127e3",
             "locator": {
-              "end": 105,
+              "end": 106,
               "kind": "line_range",
-              "start": 90
+              "start": 91
             }
           },
           "kind": "code"
@@ -127,7 +145,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a032fb8c639f1e3257864fd9c2be959fbc6b84e4",
+            "blob": "a10b2f30bcb8d32545de6d2175712c03e11a3be1",
             "content": "sha256:ede2cd60ea72cd633acd1193438fd06a37140abfd058cedddd1f78dc2afb6c32",
             "locator": {
               "kind": "symbol",
@@ -139,12 +157,12 @@
       ]
     },
     "3": {
-      "note": "A review fact binds the accepted review round, verdict, tree and attribution.",
+      "note": "A review fact binds the accepted review round, verdict, tree, attribution, and optional formalReplay attestation (omitted when None).",
       "targets": [
         {
           "anchor": {
-            "blob": "a032fb8c639f1e3257864fd9c2be959fbc6b84e4",
-            "content": "sha256:80bf96ea0a460e56bd173e261b9cdf83e58a394cad34f86a1ef145b3f4f7f28e",
+            "blob": "a10b2f30bcb8d32545de6d2175712c03e11a3be1",
+            "content": "sha256:c52d25c6d97a98db093c50782f98b7063187a92efeeae0dfb351791ee8859636",
             "locator": {
               "kind": "symbol",
               "name": "ReviewFact"

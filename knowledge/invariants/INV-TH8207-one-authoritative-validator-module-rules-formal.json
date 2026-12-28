@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans rules_formal.py and validator.py registration and is guarded by comprehensive positive and negative validator tests covering FV2.1 through FV2.5."
+  },
+  "applicability": "Every converted memory tree validated by validate_tree / knowledge_write containing ProofPackageRecord (PPK-*) or FormalClaimRecord (FCL-*) records.",
+  "conditions": [
+    "FV2.1 verifies entrypoint and sourceFiles confinement under knowledge/formal-sources/, entrypoint membership in sourceFiles, file presence in KnowledgeTree.files, and exact SHA-256 byte equality.",
+    "FV2.2 and FV2.3 verify PPK-/INV-/FAM-/ASM-/FCL- target resolution, refuse self-dependencies, and refuse cycles in dependsOnClaims.",
+    "FV2.4 enforces unique live declarationName per packageId (exempting retired claims), and FV2.5 verifies live claim declarationDigest matches PPK-.latestRun.checkedDeclarations offline whenever latestRun is present."
+  ],
+  "exclusions": [
+    "Live Bend2/Lean theorem-prover execution, which belongs to later FV3 leaves and never runs inside offline tree validation."
+  ],
+  "id": "INV-TH8207",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r02_formal_records_and_validator.py::test_rules_formal_accepts_valid_package_and_claim_graph, test_rules_formal_rejects_missing_tampered_unlisted_and_traversal_sources, and test_rules_formal_rejects_missing_targets_cycles_duplicates_and_digest_mismatches (428 passed)"
+      ],
+      "path": "261222-FV3-L2-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R02@v1 §2.4.3",
+    "leaf": "261222-FV3-L2",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "One authoritative validator module rules_formal.py registered in validator.py enforces formal source confinement under knowledge/formal-sources/, entrypoint inclusion, exact sourceFiles existence and SHA-256 byte match against KnowledgeTree.files, target INV-/FAM-/ASM-/PPK-/FCL- existence, dependsOnClaims acyclicity, unique live declarationName per package, and offline declarationDigest agreement against PPK-.latestRun.checkedDeclarations.",
+  "supersedes": [],
+  "title": "Single authoritative rules_formal.py offline validator (FV2.1-FV2.5)",
+  "writer": {
+    "at": "2026-12-22T18:33:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8002-261222000001",
+    "task": "261222-FV3"
+  }
+}

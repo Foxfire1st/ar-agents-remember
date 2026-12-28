@@ -138,12 +138,12 @@
       ]
     },
     "8": {
-      "note": "The statement label and body that use it.\n\nAnchor: `statementLabel` `StatementBody`",
+      "note": "The statement label and body that use it.",
       "targets": [
         {
           "anchor": {
-            "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
-            "content": "sha256:b9c5a10b14f877688caa72fb3a2ee6248b43005dc3fcd20eac47e4496bc67037",
+            "blob": "097729174bf30704c55bf9723ab35af2f2456210",
+            "content": "sha256:69bb34c0e756bb044536114e5126c970fd63df5ddff6ea6fe9a385d21d627d64",
             "locator": {
               "kind": "file"
             },

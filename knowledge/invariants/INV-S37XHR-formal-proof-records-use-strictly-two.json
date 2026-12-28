@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans formal.py, ids.py, records.py, and documents.py and is guarded by schema round-trip and atomic knowledge_write tests."
+  },
+  "applicability": "ProofPackageRecord (PPK- under knowledge/proof-packages/) and FormalClaimRecord (FCL- under knowledge/formal-claims/) models, IDs, and directories.",
+  "conditions": [
+    "Proof packages and formal claims use standard 3-segment paths knowledge/<dir>/<ID>-<slug>.json.",
+    "FormalRunEvidence uses outcome ('passed' | 'failed') and forbids status (INV-B79B38); ProofPackageRecord and FormalClaimRecord admit only status='retired' or absent.",
+    "FormalSourcePath confines entrypoint and sourceFiles paths strictly under knowledge/formal-sources/ with unique sourceFiles paths, unique checkedDeclarations names/emittedNames, and no self-dependency on dependsOnClaims."
+  ],
+  "exclusions": [
+    "Parallel POB-/COR- record hierarchies or 4-segment nested record directories, which are banned under FV3-D06."
+  ],
+  "id": "INV-S37XHR",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r02_formal_records_and_validator.py::test_formal_record_schemas_round_trip_and_enforce_outcome_and_path_rules and test_knowledge_write_authors_stamps_updates_and_validates_formal_records (428 passed)"
+      ],
+      "path": "261222-FV3-L2-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R02@v1 §2.1",
+    "leaf": "261222-FV3-L2",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Formal proof records use strictly two flat 1-level record kinds (proof_package PPK- and formal_claim FCL-) under 3-segment paths knowledge/proof-packages/<ID>-<slug>.json and knowledge/formal-claims/<ID>-<slug>.json, with FormalRunEvidence using outcome (never status) and ProofPackageRecord/FormalClaimRecord admitting only status='retired' or absent.",
+  "supersedes": [],
+  "title": "Flat 1-level PPK-/FCL- formal records use outcome, never status",
+  "writer": {
+    "at": "2026-12-22T18:33:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8002-261222000001",
+    "task": "261222-FV3"
+  }
+}

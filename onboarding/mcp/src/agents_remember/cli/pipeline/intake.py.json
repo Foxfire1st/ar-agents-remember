@@ -3,8 +3,62 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-        "content": "sha256:39be1e02513a865f55f0fd02e20cb92bcc0d7521ca04f5850f77ae6952bf89fa",
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+        "content": "sha256:fa4042901ecb87fe6b69b1e3fcec4900660cb6473ccd1208aad1c7218f5afb48",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_code_pass_evidence"
+        }
+      },
+      "id": "RLZ-41XZ50",
+      "invariant": "INV-A2P54N",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.3",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Reads canonical workerAssumptions and code ReviewRound.assumptions into CodePassEvidence independently of producer_list_checked.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+        "content": "sha256:a9ad6cbbd3bec42af7aacb8578aec1493f7aa24c171b8e80dcce156737defce7",
+        "locator": {
+          "kind": "symbol",
+          "name": "determine_direct_start_intake"
+        }
+      },
+      "id": "RLZ-4JNZWE",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Enforces read-only formal preflight refusal on direct guided-pipeline Curator starts before receipt creation, including standalone Dashboard launches.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+        "content": "sha256:49fe74ba69c6415a220eb7844e0832aa094900aa4efea20d21be937b3c423a87",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_held_pipeline_seat"
+        }
+      },
+      "id": "RLZ-6T9S5X",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Re-checks formal preflight at held-seat drain before observer attachment or detached worker spawn.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+        "content": "sha256:49fe74ba69c6415a220eb7844e0832aa094900aa4efea20d21be937b3c423a87",
         "locator": {
           "kind": "symbol",
           "name": "open_held_pipeline_seat"
@@ -21,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-        "content": "sha256:17937ae739bfc6342f2fb6b0d561bef55e8e9ed1fe5d83849ced981bc4c49931",
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+        "content": "sha256:fa4042901ecb87fe6b69b1e3fcec4900660cb6473ccd1208aad1c7218f5afb48",
         "locator": {
           "kind": "symbol",
           "name": "verify_code_pass_evidence"
@@ -39,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-        "content": "sha256:39be1e02513a865f55f0fd02e20cb92bcc0d7521ca04f5850f77ae6952bf89fa",
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+        "content": "sha256:49fe74ba69c6415a220eb7844e0832aa094900aa4efea20d21be937b3c423a87",
         "locator": {
           "kind": "symbol",
           "name": "open_held_pipeline_seat"
@@ -57,8 +111,26 @@
     },
     {
       "anchor": {
-        "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-        "content": "sha256:caa2392e332ebee3f110a82f1ae5090e1e824662d059973d3124f1d7b2868a89",
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+        "content": "sha256:b074680405848c9f34920b01e267e06fc6af3a81edb12f79bff8a111aeb42c52",
+        "locator": {
+          "kind": "symbol",
+          "name": "preflight_held_pipeline_intake"
+        }
+      },
+      "id": "RLZ-QE307P",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Enforces read-only formal preflight refusal on Reviewer-wake held Curator intake before opening the seat or starting curation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+        "content": "sha256:ac5e2527b7bb418d034aba5674e05ac2f7b0cbe544cd8d23adf82c334ba46077",
         "locator": {
           "kind": "symbol",
           "name": "validate_canonical_code_pass_state"
@@ -76,14 +148,15 @@
   ],
   "references": {
     "1": {
-      "note": "`validate_canonical_code_pass_state` enforces the zero-regex canonical `reviewState` code-PASS predicate (verdict, `producerChecksConfirmed`, closure, and `routeReview` when present).\n\nAnchor: `validate_canonical_code_pass_state`",
+      "note": "`validate_canonical_code_pass_state` enforces the zero-regex canonical `reviewState` code-PASS predicate (verdict, `producerChecksConfirmed`, optional assumption account validation, closure, and `routeReview` when present).",
       "targets": [
         {
           "anchor": {
-            "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-            "content": "sha256:f707c036ead56ddc0af5342379773ff57dab3f1ac5b1b56bee077ca9e7117302",
+            "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+            "content": "sha256:ac5e2527b7bb418d034aba5674e05ac2f7b0cbe544cd8d23adf82c334ba46077",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "validate_canonical_code_pass_state"
             }
           },
           "kind": "code"
@@ -91,14 +164,15 @@
       ]
     },
     "2": {
-      "note": "`verify_code_pass_evidence` and `determine_direct_start_intake` compare live `candidateIdentity` against canonical `reviewState` or admit explicit direct-start standalone-dashboard mode without Markdown scraping.\n\nAnchor: `verify_code_pass_evidence`",
+      "note": "`verify_code_pass_evidence` and `determine_direct_start_intake` compare live `candidateIdentity`, read canonical `workerAssumptions` and `ReviewRound.assumptions` into `CodePassEvidence` with 3-state gap visibility, or admit explicit direct-start standalone-dashboard mode without Markdown scraping.",
       "targets": [
         {
           "anchor": {
-            "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-            "content": "sha256:f707c036ead56ddc0af5342379773ff57dab3f1ac5b1b56bee077ca9e7117302",
+            "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+            "content": "sha256:fa4042901ecb87fe6b69b1e3fcec4900660cb6473ccd1208aad1c7218f5afb48",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "verify_code_pass_evidence"
             }
           },
           "kind": "code"
@@ -110,8 +184,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "84ae50797e76beb6fcaa35f49b0b037abd824624",
-            "content": "sha256:f707c036ead56ddc0af5342379773ff57dab3f1ac5b1b56bee077ca9e7117302",
+            "blob": "462ca650c618bf8994ad60aa765aa98382095168",
+            "content": "sha256:38f86583132aefc1bb8183f32a8a2f55755e03079846e965bdaa17dccc288ec6",
             "locator": {
               "kind": "file"
             }

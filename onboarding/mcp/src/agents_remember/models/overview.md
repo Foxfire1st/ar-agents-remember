@@ -42,6 +42,8 @@ Memory-tree reads carry their selected tree/index, completeness and bounded cont
 
 `models/knowledge_files/` defines `DeferralCondition`, `DependentDeferral`, `DependentRecord.deferrals` (omitted when empty), `DEFERRAL_PREFIXES` (`DFR-`), `deferrals` canonical sorting in `IDENTIFIED_ENTRY_KEYS`, and DPD-only `RecordRow` deferral dispositions (`deferred`, `re_deferred`, `deferral_lifted`) plus `deferralIds`.
 
+`models/verification/` defines the frozen `extra="forbid"` offline toolchain manifest (`ToolchainManifest`, `BendToolchainPin`, `LeanToolchainPin`, `SmokeVerificationPin`), local install receipt (`InstallReceipt`), canonical `formal_source_closure_sha256`, readiness/bootstrap/check/negative-control result models (`ReadinessReport` with three-key `to_compact_summary()` for `runtime_install`, `BootstrapReport`, `VerificationCheckResult`, `NegativeControlOutcome`), and the rank-2 formal dependency graph protocol, impact report, and shared formal evidence wire models (`graph.py`: 12-method `@runtime_checkable` `FormalGraphView` Protocol, immutable node dataclasses, 6 exact triggers in `FORMAL_IMPACT_TRIGGERS`, `FormalClaimStatus`, `FormalTriggerHit`, `FormalIncompleteDiagnostic`, `FormalClaimImpact`, and `FormalImpactReport` with `to_bundle_summary()`; `evidence.py`: frozen six-state `GuaranteeFormalEvidence`, `FormalClaimEvidence`, `FormalPackageEvidence`, `FormalRunSummary`, `FormalCheckedDeclarationEvidence`, `FormalAssumptionEvidence`, `FormalExceptionEvidence`, `ReviewSideFormalEvidence`, and `ReviewFormalEvidence` attached onto `ReviewTreesResult.formal_evidence` and `KnowledgeReadResponse.{formalEvidence,formalStatus}`). `models/knowledge_files/history_product.py::ReviewFact` also declares optional `formal_replay` (alias `formalReplay`, omitted when `None`) to persist independent Reviewer replay attestations in closed history for master landing.
+
 ## Construction And Ownership
 
 DirectExecutionGrant is external task-local authority; observer directGrant is display-only. Direct response adds candidateTree/candidatePaths/codeCommitMessage facts, and lifecycle direct input carries exact canonical leaf plus prospective codeBefore. No task-document flag or anticipated commit hash is introduced.
@@ -78,7 +80,7 @@ Tool requests are narrowed against admitted policy and cannot grant new capabili
 
 `role_capsule_resources.py` and `skill_resources.py` own response/discovery formats, origin-plus-name identity, declared provenance and server-supplied-data trust statements. Enumeration returns references and metadata rather than opening bodies; an observed declared tool set is not applied permission. These model owners do not import the MCP protocol layer. The removed Eve carrier has no current parsing, serialization or environment-vocabulary contract. Retained LaunchCapsule values carry compiled instructions; native writer/launch consumers own their actual reading, delivery and execution admission.
 
-**Text knowledge construction.** `knowledge_files/documents.py` maps the twelve record kinds, layout marker, file/route sidecars, history and four census schemas to models and refuses unknown schemas. `FileModel` is frozen, extra-forbidden and alias-serialized, and refuses explicit null keys at its model boundary. Canonical formatting preserves content. Invariant display titles are optional in stored records and leave invariant meaning and crossing-selection digests stable. IDs distinguish minted six-character suffixes from legacy-derived eight-character suffixes; slugs are display rather than identity. Each relationship has one owning record/sidecar surface, rather than duplicate second-owner fields.
+**Text knowledge construction.** `knowledge_files/documents.py` maps the fourteen record kinds (including flat 1-level `proof_package`/`PPK-` and `formal_claim`/`FCL-`, supported by `knowledge_files/formal.py`), layout marker, file/route sidecars, history and four census schemas to models and refuses unknown schemas. `FileModel` is frozen, extra-forbidden and alias-serialized, and refuses explicit null keys at its model boundary. Canonical formatting preserves content. Invariant display titles are optional in stored records and leave invariant meaning and crossing-selection digests stable. IDs distinguish minted six-character suffixes from legacy-derived eight-character suffixes; slugs are display rather than identity. Each relationship has one owning record/sidecar surface, rather than duplicate second-owner fields.
 
 Repository paths use the confined plain-Git-path rule. `RoutePath` alone also admits `.` for the root route; inherited intent permits a family there only when no narrower home exists. That semantic placement policy is not inferred from the type's ability to represent `.`. Leading-colon pathspec magic is refused, while literal glob characters are permitted as names. Anchor content identity is `sha256:` over the exact blob bytes: one-based inclusive line ranges preserve each terminator and split on newline only; whole-file anchors use all bytes; symbol resolution supplies a range to this shared hasher. It never decodes the bytes to establish identity.
 
@@ -578,11 +580,15 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - V2 receipt admits only measured bound/moved states; helper also represents unmeasured. [307]
 
+
 - The review models carry the delivered notice value beside the resolved comparison, without becoming a review of that pair. [332]
+
 
 - The full lane reconciles bucket totals for measured and partial results; an unavailable full lane carries no totals. [60]
 
+
 - The tree view's lane and file_classification fields, and the summary's attribution field. [61]
+
 
 - One entry on one side, and on both sides. [57]
 
@@ -611,9 +617,13 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - Both successful landing states share the short-form bound. The next step, stale-entry count and capped keys each stay only if they fit with the exact locator reserved. A fitted count stays when the keys or their omission notice are dropped. Where the count does not fit, the cut omits staleEntries and the named detail retains the whole debt. [342]
 
+
 - The three current responses declare tree read, Git-tree diff and text validation. [270]
 
+
+
 - The optional field (beside the later `currentness`, `families` and, since MIK-R05, `routeChain`) and the docstring boundary. [31]
+
 
 - The two payload versions and the family payload's sealed field set. [111]
 - The sealed payload, with the predecessor set inside the digest and the digest field excluded. [97]
@@ -624,9 +634,13 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 - The family record's routes use it. [24]
 - An invariant record carries no second-owner fields. [263]
 
+
 - The read response's page state and fields, re-read when MIK-R05 added `routeChain`. [33]
 
+
+
 - The optional `families` field on the read response, followed since MIK-R05 by `routeChain`. [45]
+
 
 - The invariant identity and revision aggregate, including the display-label-versus-identity separation. [96]
 - The family identity, the immutable revision aggregate and its self-consistency rules. [108]
@@ -641,6 +655,7 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 - `compact_tool_schema` returns a lossless, deep-copied MCP tool JSON Schema that strips only schema-level `title`, redundant `default: null`, and immediate top-level `$defs` model descriptions while preserving literal property names and all wire constraints. [343]
 
 - Shaped bounds, final rows, interim ownership and exceptions each participate in bound resolution. [298]
+- `models/verification/` declares frozen extra-forbidding manifest, receipt, closure-digest, and readiness/bootstrap/check result models. [354]
 - The public roster declares 44 tool names; SHAPED_TOOL_BOUNDS includes worktree_sync at 550 tokens, role_start at 600, and direct_execution_grant at 150. [315]
 
 - `core.py` declares the closed serving-way names, the four running-server role constants and the strict serving-way payload. [347]
@@ -651,3 +666,5 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 
 - `models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies (including `"unstructured_review_directives"`), profile configs importing kernel defaults (`max_context` required, `reuse_session=True`, `structured_output`, `effective_max_tokens`, `effective_max_items_per_batch`), `LLMCallRequest`/`LLMCallResult` with Pydantic stage response schemas (`stage_response_schema`), and run telemetry records. [352]
 - Rank-2 shared foundation contracts (`RepairDirective`, `WriteManifest`, `ValidationProblem`) live in `models/curation_pipeline/contracts.py` and are re-exported by `models/curation_pipeline/__init__.py`. [353]
+
+- `models/verification/graph.py` declares the 12-method FormalGraphView Protocol, immutable node views, 6 exact triggers, and FormalImpactReport.to_bundle_summary(), while `ReviewFact` persists optional `formalReplay`. [355]

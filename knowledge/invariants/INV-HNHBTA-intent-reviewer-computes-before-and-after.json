@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans review_tree_state.py, review_tree_knowledge.py, and models/knowledge/review_trees.py and is guarded by parity, exception-drift, and cold-open telemetry tests."
+  },
+  "applicability": "Intent Reviewer /api/review/trees leaf-wide responses in both complete and overview views.",
+  "conditions": [
+    "review_tree_state.side_formal_evidence computes before and after ReviewFormalEvidence (guarantees, UUID selector_map, has_formal_surface) through FormalEvidenceReader.from_git_tree on each readable comparison side with a zero-claim fast path.",
+    "review_tree_knowledge._Beside computes side_formal_evidence beside inventory and currentness and attaches formal_evidence onto ReviewTreesResult in both complete and overview views without altering INV-1VRJ6K cold-open stage telemetry."
+  ],
+  "exclusions": [
+    "Focused card, lane, and file views of /api/review/trees, which omit leaf-wide formal_evidence.",
+    "Client-side TypeScript status or impact derivation, which is prohibited."
+  ],
+  "id": "INV-HNHBTA",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py::test_byte_for_byte_parity_across_knowledge_read_and_review_trees; mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py::test_review_trees_before_after_exception_drift; mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py::test_review_cold_open_stage_telemetry_preserved"
+      ],
+      "path": "L5-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R05@v1 §2.3.1",
+    "leaf": "261222-FV3-L5",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Intent Reviewer computes before and after GuaranteeFormalEvidence on the server through FormalEvidenceReader and attaches it to ReviewTreesResult in both complete and overview views while preserving cold-open stage telemetry.",
+  "supersedes": [],
+  "title": "Intent Reviewer computes before/after formal evidence on server",
+  "writer": {
+    "at": "2026-12-23T01:52:13+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L5",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8005-261222000001",
+    "task": "261222-FV3"
+  }
+}

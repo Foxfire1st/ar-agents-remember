@@ -98,12 +98,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9e3e6783d7e5ecab9b659fb3428c64b31ca57085",
+            "blob": "8ea3152453dca50afae79afb68493354bde1c4ec",
             "content": "sha256:becf9317faea62c4dffe701c0602fdf2cfea5bc7a34398006352a4f600ea3a48",
             "locator": {
-              "end": 443,
+              "end": 486,
               "kind": "line_range",
-              "start": 443
+              "start": 486
             },
             "path": "mcp/tests/test_knowledge_file_formats.py"
           },

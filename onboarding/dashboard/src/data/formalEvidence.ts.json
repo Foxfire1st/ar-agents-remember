@@ -1,0 +1,98 @@
+{
+  "path": "dashboard/src/data/formalEvidence.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "44662527ccfb2e8a6ee4627ade589a99b5a50af3",
+        "content": "sha256:bb46acc47ced7fef4b4c31464b5cda0b4267d7c35c54552adf3367fbc571d93b",
+        "locator": {
+          "kind": "symbol",
+          "name": "formalEvidenceForSubject"
+        }
+      },
+      "id": "RLZ-0GN69F",
+      "invariant": "INV-3MGJT6",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.3.3",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Performs pure lookup of server-computed before and after GuaranteeFormalEvidence by selector UUID or canonical ID with zero client-side status recomputation.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Declares TypeScript wire mirrors for the six-state `GuaranteeFormalEvidence`, `ReviewSideFormalEvidence`, and `ReviewFormalEvidence` shapes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "44662527ccfb2e8a6ee4627ade589a99b5a50af3",
+            "content": "sha256:439ad44f98422ff50e6761309568cb99eefd2222cd598fd12994e2ab1bcf267c",
+            "locator": {
+              "kind": "symbol",
+              "name": "GuaranteeFormalEvidence"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`formalEvidenceForSubject` performs pure lookup via `selector_map` or canonical ID without recomputing formal status or triggers in TypeScript.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "44662527ccfb2e8a6ee4627ade589a99b5a50af3",
+            "content": "sha256:bb46acc47ced7fef4b4c31464b5cda0b4267d7c35c54552adf3367fbc571d93b",
+            "locator": {
+              "kind": "symbol",
+              "name": "formalEvidenceForSubject"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "44662527ccfb2e8a6ee4627ade589a99b5a50af3",
+            "content": "sha256:b9ccdd070622fe6507e5b26f5c29e8dbd8aafc2ae68df39b8de524444631db20",
+            "locator": {
+              "end": 209,
+              "kind": "line_range",
+              "start": 187
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`isMemoryChangePath` detects `knowledge/` and `onboarding/` paths for memory-pane navigation in `ChangeSetViewer`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "44662527ccfb2e8a6ee4627ade589a99b5a50af3",
+            "content": "sha256:1cd6da1156ed1f52b8b2168b8bad1f048e82569d9b6919aa2eb00028a03219c7",
+            "locator": {
+              "kind": "symbol",
+              "name": "isMemoryChangePath"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "44662527ccfb2e8a6ee4627ade589a99b5a50af3",
+            "content": "sha256:f31071b8cffebe57d206aa7becaf5c27e7cb092f53be1ea47c4463950afac422",
+            "locator": {
+              "end": 213,
+              "kind": "line_range",
+              "start": 211
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

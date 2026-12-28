@@ -109,7 +109,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "09e43b7371f6f853df718d3d78db5f01e9122993",
+            "blob": "86ac05ed97a7b3f5f9cf7235f509b8688b547205",
             "content": "sha256:433f52fe3ec3e9814fe5e7587fd4e56e6fe8c4d0e68b5d400178c12727402c1a",
             "locator": {
               "kind": "symbol",
@@ -121,12 +121,12 @@
         },
         {
           "anchor": {
-            "blob": "09e43b7371f6f853df718d3d78db5f01e9122993",
+            "blob": "86ac05ed97a7b3f5f9cf7235f509b8688b547205",
             "content": "sha256:16984fc6691ba432707c6646a0470cca82bc2c04c5992b38b65342ffef99ce07",
             "locator": {
-              "end": 154,
+              "end": 155,
               "kind": "line_range",
-              "start": 149
+              "start": 150
             },
             "path": "mcp/src/agents_remember/cli/__main__.py"
           },

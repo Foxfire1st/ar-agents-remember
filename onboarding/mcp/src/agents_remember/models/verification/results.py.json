@@ -1,0 +1,126 @@
+{
+  "path": "mcp/src/agents_remember/models/verification/results.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "43008b8071004be2cb66ec50d79d1572bbe936f1",
+        "content": "sha256:efb2aa12b6bdd507ddccc9f3aa74953cee489a7bbed5e7db67b297f1ad9778a6",
+        "locator": {
+          "kind": "symbol",
+          "name": "ReadinessReport.to_compact_summary"
+        }
+      },
+      "id": "RLZ-WVCT85",
+      "invariant": "INV-NZYC8F",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.2-runtime-install-hook",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Projects ReadinessReport into the minimal three-key {ready, status, resolutionId} summary surfaced by runtime_install.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Declares NegativeControlOutcome for targeted false-control rejection reporting.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "43008b8071004be2cb66ec50d79d1572bbe936f1",
+            "content": "sha256:dcae782ac9e8bd9c058200366ad56510094cc419cf87a4b36851e9df5ccabbe8",
+            "locator": {
+              "kind": "symbol",
+              "name": "NegativeControlOutcome"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "43008b8071004be2cb66ec50d79d1572bbe936f1",
+            "content": "sha256:5ee70b368b8dad48b29d043d2ebde4db0f470a2329ed9f714f75960ac6a8d2f6",
+            "locator": {
+              "end": 52,
+              "kind": "line_range",
+              "start": 40
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Declares ReadinessReport and its three-key to_compact_summary projection for runtime_install.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "43008b8071004be2cb66ec50d79d1572bbe936f1",
+            "content": "sha256:7458e34c0f88e551227003ae26a68c3a0b0e3847d662e928914c2d917169bcc9",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReadinessReport"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "43008b8071004be2cb66ec50d79d1572bbe936f1",
+            "content": "sha256:37fb080a7f7cce3eb61d7f7fe862b3ae05091a5dd6da9ca4ed62f6b80f3de286",
+            "locator": {
+              "end": 82,
+              "kind": "line_range",
+              "start": 55
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Declares BootstrapReport for explicit toolchain bootstrap outcomes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "43008b8071004be2cb66ec50d79d1572bbe936f1",
+            "content": "sha256:94f7c83aefface07c23d0be3075264b52aa2590cea2d14c41fc9ff35a4e50e01",
+            "locator": {
+              "kind": "symbol",
+              "name": "BootstrapReport"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "43008b8071004be2cb66ec50d79d1572bbe936f1",
+            "content": "sha256:337409cf8e96a19ba72408be9db051d6eff464ddad8e1d8f1b4fb147720d855f",
+            "locator": {
+              "end": 103,
+              "kind": "line_range",
+              "start": 85
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Declares VerificationCheckResult carrying check status, digests, FormalRunEvidence, and negative-control outcome.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "43008b8071004be2cb66ec50d79d1572bbe936f1",
+            "content": "sha256:e6a06883300e36cddd5caecbb71c26887b6f1f7d2c351de43ea6637ffa6afc52",
+            "locator": {
+              "kind": "symbol",
+              "name": "VerificationCheckResult"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

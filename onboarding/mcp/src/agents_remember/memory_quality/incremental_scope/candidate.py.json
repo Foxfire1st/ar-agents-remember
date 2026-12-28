@@ -37,12 +37,12 @@
       ]
     },
     "3": {
-      "note": "Intent identity and topology fingerprint come from R02/R01 owners.\n\nAnchor: `task_intent_identity`",
+      "note": "Intent identity and topology fingerprint come from R02/R01 owners.",
       "targets": [
         {
           "anchor": {
-            "blob": "677ef0d057fea2af70dbd317e35f4f66b1539221",
-            "content": "sha256:9dd05c561299097e2391331336cbf06a3036cc935f4a44f59b73bcb3897ed15f",
+            "blob": "6891018420790fed1a5f3e110a0fb1e5e4ee45c4",
+            "content": "sha256:8434c1e8aafa731f9f4a480ae587d2ac436b6981d730e175540557dbe5b289da",
             "locator": {
               "kind": "file"
             },

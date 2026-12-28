@@ -1,0 +1,84 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed typed TaskDocument/ReviewRound producer handoff against HistoryFile PremiseAccount, side-channel files, and Markdown scraping, constraining all six leaves of the 261222-FV3 formal verification series."
+  },
+  "alternatives": [
+    {
+      "option": "Carry one shared typed ProducerAssumptionAccount (3-state gap: None / () / non-empty) as EVIDENCE on TaskDocument.workerAssumptions and code-only ReviewRound.assumptions (excluded from RouteReviewRecord.recordDigest), materialized deterministically into append-only digest-bound AssumptionRecord.",
+      "reason": "Keeps producer handoff inside canonical task/review records with one rank-2 durable-ref validator, zero verdict-Markdown regexes, zero HistoryFile schema bloat, and reviewer MCP wire schema staying at 18,554 <= 19,500 B.",
+      "status": "chosen"
+    },
+    {
+      "option": "Attach PremiseAccount to HistoryFile, write parallel ar-producer-account/v1 side-channel files, or scrape verdict Markdown prose with regexes.",
+      "reason": "Banned under FV3-D01 and FV3-D06 because parallel side-channel schemas, HistoryFile premise bloat, and verdict-Markdown regexes duplicate validation engines and break cleanly scoped task/review evidence ownership.",
+      "reconsider_when": "If typed producer assumption accounts on TaskDocument and ReviewRound exceed fixed MCP role wire-schema ceilings or require cross-task handoff shapes that TaskDocument and ReviewRound cannot carry.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "TaskDocument.workerAssumptions and code ReviewRound.assumptions classify as EVIDENCE and invalidate GateMemoKey on edits without changing RouteReviewRecord.recordDigest.",
+    "Stage 0 run_stage0 and hosted Curators share one deterministic materialize_leaf_assumptions helper writing append-only ASM-* records through knowledge_write.",
+    "HistoryFile carries no PremiseAccount and no ar-producer-account/v1 file schema or verdict-Markdown regex exists."
+  ],
+  "context": "FV3-R01@v1 (Developer-approved FV3-D01 and FV3-D06 / M1710) needed a durable, non-LLM, zero-regex channel to carry Worker and Reviewer reliance assumptions into paired Git memory (ASM-*) without duplicating validators or introducing side-channel files.",
+  "decider": "Developer (FV3-D01 & FV3-D06, Council-ratified v3.1, 2026-12-22)",
+  "id": "DEC-SX9ZCB",
+  "links": [
+    {
+      "relation": "explains",
+      "target": "FAM-JGJEJY"
+    },
+    {
+      "relation": "explains",
+      "target": "INV-A2P54N"
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-64SF86"
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-H5V43V"
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "f6525c0b287447bc7148adfdeed4b5eafc5edaff",
+        "content": "sha256:4329b9eee7a4715c6ccf8fc2248c85af3b6256945bcd51f8f0a126f9a84b97f1",
+        "locator": {
+          "kind": "symbol",
+          "name": "ProducerAssumptionAccount"
+        },
+        "path": "mcp/src/agents_remember/models/knowledge_files/assumptions.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261222-FV3-L1-curator-handoff.json"
+    },
+    "handoffEntry": "dec-fv3-option-b-handoff",
+    "leaf": "261222-FV3-L1",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-22T16:49:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8001-261222000001",
+    "task": "261222-FV3"
+  }
+}

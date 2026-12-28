@@ -30,7 +30,7 @@ re-exports the public surface.
   `curatorActionableCount` (`application/memory_quality/controller.py`); the closeout validator refuses
   (`worktrees/integration/closeout/curator_coherence.py`); the closeout and direct-landing memory commits close the
   leaf's history file and validate their exact tree; record, master and checkpoint landing refuse through the port.
-- Re-exports: `KnowledgeGate`; `GATE_CHECK`, `GateFinding`, `GateResult`, `GateTrees`, `evaluate_leaf_gate`, `judge`,
+- Re-exports: `KnowledgeGate`; `GATE_CHECK`, `GateFinding`, `GateResult`, `GateTrees`, `evaluate_leaf_gate`, `evaluate_pre_review_leaf_gate`, `judge`,
   `recompute_for_gate`; `GATE_PREDICATES`, `GateContext`, `item_open_reason`, `register_gate_predicate`. Importing
   the package imports `predicates`, which registers every kind's predicate.
 
@@ -68,7 +68,7 @@ No configured live documentation source was available for this pass.
 ### Repo-Internal References
 
 - The package docstring: the rule, the six modules and where each route calls the gate. [1]
-- The public surface. [2]
+- The public surface re-exports KnowledgeGate, GateResult, GateTrees, evaluate_leaf_gate, evaluate_pre_review_leaf_gate, judge, recompute_for_gate, and gate predicates. [2]
 
 ### Cross-Repo References
 

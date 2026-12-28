@@ -157,12 +157,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
+            "blob": "d89f7c40279098254a3b1e121b1bb3c0b9ce71f2",
             "content": "sha256:e98f6de07e2975c7b05f649d81e09989262982f8c547f0eafdc4af96a9a94ba5",
             "locator": {
-              "end": 842,
+              "end": 846,
               "kind": "line_range",
-              "start": 742
+              "start": 746
             },
             "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
           },
@@ -170,12 +170,12 @@
         },
         {
           "anchor": {
-            "blob": "f0ab3d2831160068dadbab00deff2c3f274b0c2c",
+            "blob": "d89f7c40279098254a3b1e121b1bb3c0b9ce71f2",
             "content": "sha256:d547c0f520cf3db4023bfddb97497a9dece1cec42281e45a8ed86e6f0e9aefb4",
             "locator": {
-              "end": 1021,
+              "end": 1025,
               "kind": "line_range",
-              "start": 905
+              "start": 909
             },
             "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
           },

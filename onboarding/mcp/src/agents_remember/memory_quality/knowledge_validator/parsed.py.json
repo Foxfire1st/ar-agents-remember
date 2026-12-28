@@ -1,14 +1,33 @@
 {
   "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/parsed.py",
   "proves": [],
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "d04244a805cf5a701c8a60c180269774349a2796",
+        "content": "sha256:041ae760ef2e37c25d4bee74e6d49b47c25297552eb3d1507f2e9e730818cabe",
+        "locator": {
+          "kind": "symbol",
+          "name": "_Parser.parse"
+        }
+      },
+      "id": "RLZ-1AT4S3",
+      "invariant": "INV-YZKXAH",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.3",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Skips parsing knowledge/formal-sources/** files alongside census files so raw proof bytes remain in KnowledgeTree.files without parse errors.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
       "note": "The problem categories and the rule each maps to.",
       "targets": [
         {
           "anchor": {
-            "blob": "e383714262cb000aae9e21cb9b8a72933f42f2fe",
+            "blob": "d04244a805cf5a701c8a60c180269774349a2796",
             "content": "sha256:4a7a7d11e7cab00f4d9f6b564d7f13cf2772b5030946a9419f8925ca85e8be08",
             "locator": {
               "kind": "symbol",
@@ -19,7 +38,7 @@
         },
         {
           "anchor": {
-            "blob": "e383714262cb000aae9e21cb9b8a72933f42f2fe",
+            "blob": "d04244a805cf5a701c8a60c180269774349a2796",
             "content": "sha256:1746543131c9eb8b60e7ee6d7eee70dd3f2b7f1f3eb11d2167041628095f83a5",
             "locator": {
               "kind": "symbol",
@@ -35,7 +54,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e383714262cb000aae9e21cb9b8a72933f42f2fe",
+            "blob": "d04244a805cf5a701c8a60c180269774349a2796",
             "content": "sha256:89a48b97f907592bc7d95b77871e69c5db8838cd23a8235ebb89ade529fe0c45",
             "locator": {
               "kind": "symbol",
@@ -47,16 +66,15 @@
       ]
     },
     "3": {
-      "note": "Location dispatch, canonical check, relation attribution and sidecar placement.",
+      "note": "Location dispatch (including skipping `knowledge/census/` and opaque `knowledge/formal-sources/`), canonical check, relation attribution, and sidecar placement.",
       "targets": [
         {
           "anchor": {
-            "blob": "e383714262cb000aae9e21cb9b8a72933f42f2fe",
-            "content": "sha256:38d34b3986556a1b3af4c6c1469fe76cca6e6bf5a3e69b3fa973b493f4ef3f3d",
+            "blob": "d04244a805cf5a701c8a60c180269774349a2796",
+            "content": "sha256:5a55b25f9ce2e48444fc39e5eee4ab673f4309642a61a149b1386ca7536e6acb",
             "locator": {
-              "end": 335,
-              "kind": "line_range",
-              "start": 129
+              "kind": "symbol",
+              "name": "_Parser"
             }
           },
           "kind": "code"
@@ -68,7 +86,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e383714262cb000aae9e21cb9b8a72933f42f2fe",
+            "blob": "d04244a805cf5a701c8a60c180269774349a2796",
             "content": "sha256:d3b907cd86bf044e0d961d13a04260c8d38fde764520800447318101553da948",
             "locator": {
               "kind": "symbol",
@@ -79,7 +97,7 @@
         },
         {
           "anchor": {
-            "blob": "e383714262cb000aae9e21cb9b8a72933f42f2fe",
+            "blob": "d04244a805cf5a701c8a60c180269774349a2796",
             "content": "sha256:8de6ce3cb99ee664368c9d94dfeca7aa01b510ebff7ffe53519dbc5c906d1463",
             "locator": {
               "kind": "symbol",

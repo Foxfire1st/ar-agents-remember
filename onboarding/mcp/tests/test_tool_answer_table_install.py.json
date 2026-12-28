@@ -17,6 +17,23 @@
         "handoffEntry": "BUG-R38@v1 rule 3 shared preview",
         "leaf": "261112-BUG-L38"
       }
+    },
+    {
+      "anchor": {
+        "blob": "73de600ee8a091007157f8a1f411e6bb1ec4bcdd",
+        "content": "sha256:8f97b8736e3077d6cd3d58273f0394e32b8ed81d887a90feccddeb3ea517680f",
+        "locator": {
+          "kind": "symbol",
+          "name": "L112FinalRowProductionTests.test_row_fields_match_the_production_projection"
+        }
+      },
+      "facet": "Verifies RUNTIME_INSTALL_ANSWER_FIELDS and the authored runtime_install answer row agree including verificationReady under the 600-token bound.",
+      "id": "PRF-TX6PD3",
+      "invariant": "INV-NZYC8F",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.2-runtime-install-hook",
+        "leaf": "261222-FV3-L3"
+      }
     }
   ],
   "realizes": [],

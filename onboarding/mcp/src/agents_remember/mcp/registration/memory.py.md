@@ -55,7 +55,7 @@ The memory-quality description names findings, counts, and checklist location (n
 
 - The application entry points use `DEFAULT_CITATION_OPERATION_SCOPE` by default; a scope with no document selector covers the whole card population. The mounted `citation_fix` registrar constructs the scope from the caller’s `document` or `documents` selector. [13]
 
-- The drift description states the anchor measurement, the non-blocking stale rule, and the no-repair boundary. [14]
+- The `context_packet` description states the reference-anchor measurement, the non-blocking stale rule, and the no-repair boundary; the compacted wording keeps all three claims. [14]
 
 - MQC docstring names findings/counts/checklist, mode sync/start/poll, full-log knowledgeWorklist and knowledgeGate, and separate validated curator_coherence. [21]
 

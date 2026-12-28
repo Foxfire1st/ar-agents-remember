@@ -22,7 +22,7 @@ the worktree layer through `memory_commit_refusal`, the one route entry point ev
 
 ### Logic
 
-- **`landing_verdict`** and **`landing_refusal`**: `landing_verdict(request)` collects `_evaluate_verdict` into a typed `LandingGateVerdict` carrying structured `findings`, `stale_entries` (from `_net_stale_entries_detailed`), `stale_documents` (from `_documents_debt`), and `inherited_open_history` (from `_master_history_ownership_check`); a `SubprocessError` anywhere produces one `knowledge-worklist-incomplete [git]` finding ("the landing is blocked until the trees can be read"). `landing_refusal(request)` delegates to `landing_verdict` and formats non-empty findings through `landing_debt.format.format_landing_refusal` (grouped by rule code, structural blockers before bulk `knowledge-stale-at-landing`, with explicit log pointers and the `knowledgeMaintenanceScope: true` remedy when stale/unverifiable entries are present). Constants `STALE_AT_LANDING`, `UNVERIFIABLE_AT_LANDING`, and `DEPENDENTS_STALE` alias the shared codes in `worktrees/services.py`. For `UNVERIFIABLE_AT_LANDING` on master-end dependents, `_evaluate_verdict` directs callers to `knowledge_read view=dependent, compact=false` so full per-link `unverifiable` reasons are returned.
+- **`landing_verdict`** and **`landing_refusal`**: `landing_verdict(request)` collects `_evaluate_verdict` into a typed `LandingGateVerdict` carrying structured `findings`, `stale_entries` (from `_net_stale_entries_detailed`), `stale_documents` (from `_documents_debt`), and `inherited_open_history` (from `_master_history_ownership_check`); `_evaluate_verdict` also appends `formal_landing_gate_findings(request)` (`knowledge_gate/formal.py`), whose dedicated `formal-*` codes stay strictly outside `POST_LANDING_DEBT_CODES` so formal verification failures are never staged into `.ar-sidecars/post-landing-debt.json`; a `SubprocessError` anywhere produces one `knowledge-worklist-incomplete [git]` finding ("the landing is blocked until the trees can be read"). `landing_refusal(request)` delegates to `landing_verdict` and formats non-empty findings through `landing_debt.format.format_landing_refusal` (grouped by rule code, structural blockers before bulk `knowledge-stale-at-landing`, with explicit log pointers and the `knowledgeMaintenanceScope: true` remedy when stale/unverifiable entries are present). Constants `STALE_AT_LANDING`, `UNVERIFIABLE_AT_LANDING`, and `DEPENDENTS_STALE` alias the shared codes in `worktrees/services.py`. For `UNVERIFIABLE_AT_LANDING` on master-end dependents, `_evaluate_verdict` directs callers to `knowledge_read view=dependent, compact=false` so full per-link `unverifiable` reasons are returned.
 - **`_history_closed`** (a request with `leaf_owner`): reads `knowledge/history/<leaf>.json` at the landed commit. A
   listed blob that cannot be read is an unreadable input, never "absent"; an absent or open file is
   `knowledge-history-not-closed` ("this commit is not a closed-out leaf's").
@@ -115,7 +115,7 @@ rule 8).
 
 - The landing selects dependents by changed source paths or linked record identities. [10]
 
-- `landing.py` re-exports `DocumentStaleness`, `document_staleness`, and `_changed_paths` from `document_staleness.py` and delegates master-end dependent refusal wording in `_evaluate_verdict` to `staleness.refusal_message()`. [11]
+- `landing.py` re-exports `DocumentStaleness`, `document_staleness`, and `_changed_paths` from `document_staleness.py`, appends strict `formal_landing_gate_findings(request)` outside `POST_LANDING_DEBT_CODES` in `_evaluate_verdict`, and delegates master-end dependent refusal wording to `staleness.refusal_message()`. [11]
 
 ### Docs References
 
@@ -131,7 +131,9 @@ No configured live documentation source was available for this pass.
 
 - The finding codes. [2]
 
-- The refusal and the named remedy. Anchor: `landing_refusal` `_evaluate_verdict` [3]
+
+- The refusal and the named remedy. [3]
+
 
 - The closed history file in the landed commit. [4]
 

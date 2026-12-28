@@ -1,0 +1,95 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_reader/_formal_evidence_builders.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`ScopeFormalEvidence` projects bounded `formalClaims` and `formalAssumptions` lists for `knowledge_read(view=\"impact\")`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ea48003ffc30bc60d45c55bf404ab059e5d77db2",
+            "content": "sha256:250a5b42d1abea2852e04fecdae7863e238cc84e0367abb32b8749f30c25c3fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "ScopeFormalEvidence"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`aggregate_status` and `aggregate_scope_state` define the single six-state precedence and four-state scope classification across all formal evidence surfaces.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ea48003ffc30bc60d45c55bf404ab059e5d77db2",
+            "content": "sha256:15ab4db61e17c29a3aa64e28c40a606bd56e9ce2757da16bf32182766aac659e",
+            "locator": {
+              "kind": "symbol",
+              "name": "aggregate_status"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ea48003ffc30bc60d45c55bf404ab059e5d77db2",
+            "content": "sha256:eff3f55bdcf7ef7255f7119e5f246f39a3518f76437ac18436b5dab965582f52",
+            "locator": {
+              "end": 259,
+              "kind": "line_range",
+              "start": 232
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`aggregate_guarantee_evidence` assembles `GuaranteeFormalEvidence` from evaluated claims, packages, assumptions, triggers, reasons, chains, and incomplete diagnostics.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ea48003ffc30bc60d45c55bf404ab059e5d77db2",
+            "content": "sha256:63b79629cbbc70847a93a3679158bc415fb2cbaf3a696ca9c251cf80bea1be5d",
+            "locator": {
+              "kind": "symbol",
+              "name": "aggregate_guarantee_evidence"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ea48003ffc30bc60d45c55bf404ab059e5d77db2",
+            "content": "sha256:4bca83051f727e71ac63072b8816c1b70c161dcf1ee0c0f08feb5946bcf0ae46",
+            "locator": {
+              "end": 352,
+              "kind": "line_range",
+              "start": 306
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`build_claimless_package_evidence` evaluates a proof package with zero bound claims against source digests, `latestRun`, and toolchain manifest identity.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ea48003ffc30bc60d45c55bf404ab059e5d77db2",
+            "content": "sha256:5a46b70b4c9b929fff23f9237769db74d84e4be8fa80366bae5227731641bffa",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_claimless_package_evidence"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

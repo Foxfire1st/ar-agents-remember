@@ -1,0 +1,88 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_gate/formal.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9566d73265b45548ad46f6fa429496ccd3926718",
+        "content": "sha256:6281b8c7a2cbf148542f7a2b06577c31f3c003e8bd519c450fa2b292077b5966",
+        "locator": {
+          "kind": "symbol",
+          "name": "formal_leaf_gate_findings"
+        }
+      },
+      "id": "RLZ-HACVSB",
+      "invariant": "INV-XQEJBJ",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.1",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Enforces the zero-SQLite formal verification gate for leaf closeout, pre-review MQC, and direct landing.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9566d73265b45548ad46f6fa429496ccd3926718",
+        "content": "sha256:2e271919d7caa94e8a5677d1d4e8c78010a56af4711aa8cbe658822cf5cc3831",
+        "locator": {
+          "kind": "symbol",
+          "name": "formal_landing_gate_findings"
+        }
+      },
+      "id": "RLZ-JAT5AP",
+      "invariant": "INV-XQEJBJ",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.1",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Enforces the equal zero-SQLite formal verification gate at master, checkpoint, and recorded landing directly from paired Git memory.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Enforces zero-SQLite leaf closeout, pre-review MQC, and direct landing formal gates via TreeFormalGraphView and formal_policy.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9566d73265b45548ad46f6fa429496ccd3926718",
+            "content": "sha256:6281b8c7a2cbf148542f7a2b06577c31f3c003e8bd519c450fa2b292077b5966",
+            "locator": {
+              "kind": "symbol",
+              "name": "formal_leaf_gate_findings"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9566d73265b45548ad46f6fa429496ccd3926718",
+            "content": "sha256:b2ebab4244eb5827a72844dab7f9951804de2d875857dcac2baf3660afa2bad3",
+            "locator": {
+              "end": 305,
+              "kind": "line_range",
+              "start": 213
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Enforces strict master, checkpoint, and recorded landing formal gates directly from paired Git memory without deleted leaf workspaces.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9566d73265b45548ad46f6fa429496ccd3926718",
+            "content": "sha256:2e271919d7caa94e8a5677d1d4e8c78010a56af4711aa8cbe658822cf5cc3831",
+            "locator": {
+              "kind": "symbol",
+              "name": "formal_landing_gate_findings"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

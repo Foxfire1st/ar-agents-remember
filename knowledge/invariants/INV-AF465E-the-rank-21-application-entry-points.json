@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans rank-21 application/verification.py, rank-23 cli/verification.py, and cli/__main__.py, and is guarded by CLI round-trip and architectural layering tests."
+  },
+  "applicability": "The umbrella agents-remember verification CLI subparser and its rank-21 application boundary.",
+  "conditions": [
+    "cli/__main__.py::_register_knowledge_commands wires verification to cli/verification.py, which delegates readiness, manifest, bootstrap, and check to application/verification.py.",
+    "All verification layers respect package ranks with zero layers.toml exceptions."
+  ],
+  "exclusions": [
+    "MCP tool registration: verification operations remain CLI and install-readiness surfaces rather than new MCP tools."
+  ],
+  "id": "INV-AF465E",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest mcp/tests/test_fv3_r03_verification_bootstrap_and_cli.py mcp/tests/test_layering.py mcp/tests/test_cli_discovery.py on clean-copy tree 3f4013543046f58fb520e4297108335486566483"
+      ],
+      "path": "261222-fv3-l3-curator-handoff"
+    },
+    "handoffEntry": "FV3-R03@v1 §2.3.1-cli-and-application",
+    "leaf": "261222-FV3-L3",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The rank-21 application entry points and rank-23 CLI adapter expose agents-remember verification readiness, manifest, bootstrap, and check without introducing any layers.toml exceptions.",
+  "supersedes": [],
+  "title": "Rank-21 application and rank-23 CLI expose verification subcommands",
+  "writer": {
+    "at": "2026-12-22T20:58:47+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8003-261222000001",
+    "task": "261222-FV3"
+  }
+}

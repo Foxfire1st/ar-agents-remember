@@ -39,6 +39,8 @@ MCP tool dispatch and finite CLI handlers establish the operation boundary; the 
 
 `memory_quality/dependent_flags.py` appends four non-blocking `dependent_flags` entries (`pre_base_stale_confirmation`, `deferral_lifted`, `deferral_orphaned`, `deferral_due_warning`) to `reportOnlyFindings` during converted task checks without changing `ok`, `findingCount`, or staleness computation.
 
+`memory_quality/verification/` owns the offline packaged Bend2 `v2.0.41` + Lean `v4.34.0` `linux-x64` toolchain manifest loader (`importlib.resources`), single cache-root resolution (`~/.cache/agents-remember/verification/` or `AR_VERIFICATION_CACHE`) and read-only `install-receipt.json` tamper checks (`manifest.py`), explicit `fcntl.flock`-locked bootstrap with local `bendtt.lean` compilation and positive/false-control smoke verification (`bootstrap.py`), read-only `0o444`/`0o555` staging and allowlisted `os.killpg` bounded subprocess execution (`staging.py`), isolated 2-subprocess fail-closed runner with targeted `--negative-control` classification (`runner.py`), and single-regex emitted `.bendtt` header scanner with injective `bendtt_name`/`decode_bendtt_name` and zero custom AST parsers (`headers.py`).
+
 ## Construction And Ownership
 
 A detached quality computation starts its own request memo and definition scopes. The run registry keeps its existing result ownership and repeatable poll behavior. A retained result has a separate lifetime from the computation that produced it.
@@ -61,7 +63,7 @@ Report-producing drift calls can write Markdown and a best-effort observer snaps
 
 `memory_census.py` and `memory_census_scope.py` own exact governed-memory comparison. Scope names the canonical pair, code mode, candidate tree, baseline, working/committed/memory changes and the actual memory comparison tree, including a converted baseline where appropriate. `_memory_tree` and `_code_tree` in `memory_census_scope.py` capture candidate trees via `worktree_candidate_tree` using system `TemporaryDirectory` indexes (writing nothing into the enclosure reports directory). `converted_cards.py` derives card kind/source from location and a matching-schema sidecar's declared path, using the legacy metadata vocabulary as an internal census shape. Mechanical anchor blob/line/content refreshes are distinguished from counted card edits through onboarding-trace comparison. Census identity proves Git inputs, not acceptance. `future_code_candidate.py` and `memory_candidate_pair.py` now belong to `worktrees/modules/`; the historical moves into this route do not make them current local owners. The prepared-certification application adapter was removed; it supplies no current caller of this census.
 
-`knowledge_validator/` reads directory or Git memory trees and paired code paths, parses authored files, applies one registry and emits sorted violations. Its memory readers include dot-directory paths under `knowledge/` and `onboarding/` and exclude generated route-index caches through the shared path predicate. Its imported rule modules cover structure, references, family routes, census, admission, decisions, reconsideration, history and overview order. The commit API applies whenever the candidate or any comparison base is converted, including merge parents. Standalone conversion is an explicit mode with specific exemptions, not a general commit-rule bypass.
+`knowledge_validator/` reads directory or Git memory trees and paired code paths, parses authored files (skipping `knowledge/census/` and opaque `knowledge/formal-sources/**` raw bytes while keeping them in `KnowledgeTree.files`), applies one registry and emits sorted violations. Its memory readers include dot-directory paths under `knowledge/` and `onboarding/` and exclude generated route-index caches through the shared path predicate. Its imported rule modules cover structure, references, family routes, census, admission, decisions, formal proof packages and claims (`rules_formal.py`, `FV2.1`–`FV2.5`), reconsideration, history and overview order. The commit API applies whenever the candidate or any comparison base is converted, including merge parents. Standalone conversion is an explicit mode with specific exemptions, not a general commit-rule bypass.
 
 `knowledge_census/` owns byte-oriented migration-census parsing, integrity checks, measures and reports. Its Git inventory and writer belong to `memory/knowledge_census/`; the shared pure `onboarding_routes` selector and `ROUTE_CARD` marker instead belong to this route’s lower `knowledge_census/files.py` reader. The validator registry imports that owner directly, with the same route population and completion test. Baseline/inventory are pinned; claim identity, text, location, kind and applicability remain stable; linked records and routes must resolve. Status and assessment histories grow by prefix against one base and by subsequence against merge parents. The assessable cohort preserves `N = T + F + U + P`; non-claims and historical non-applicable claims remain counted outside it. Measures stay separate, include their counts, and treat zero denominators as not applicable. Realization/relevant truth coverage remains not applicable without a reference inventory. The latest status across censuses governs each route, without mechanically deciding assessment truth.
 
@@ -181,7 +183,9 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 
 - Retained reference account (no fresh execution or acceptance inferred): The registering import. [68]
 - Retained reference account (no fresh execution or acceptance inferred): The leaf-publication route of the adapter. [69]
+
 - The rendered worklist section itself counts nothing; the mandatory knowledge gate converts each open non-advisory item into a refusing repair finding while diverting open advisory items (such as weaknesses) to report-only output (`GateResult.reports`). [70]
+
 - Retained reference account (no fresh execution or acceptance inferred): A converted card's kind and source. [71]
 - Retained reference account (no fresh execution or acceptance inferred): What the task edited on a converted tree. [72]
 
@@ -197,7 +201,7 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 
 - Mechanical refresh skips sidecars refused by citation authoring before refresh/write. [79]
 
-- One registry includes the working-tree overview rules; applicable commit calls refuse failing reports without a subset parameter. [82]
+- One registry includes the working-tree overview and formal validation rules; applicable commit calls refuse failing reports without a subset parameter. [82]
 
 - Purpose heading, leaf/date heading and trailing citation rules refuse at leaf publication, with standalone-conversion exemptions. Their implementation is tracked in the frozen code tree. [83]
 
@@ -245,6 +249,7 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 
 
 - Finite command handlers enter definition_scope; parser registration leaves the dashboard handler unwrapped. [102]
+- `memory_quality/verification/` loads the packaged manifest via `importlib.resources`, runs explicit flock-locked bootstrap, and executes the isolated 2-subprocess Bend2 + BendTT runner with single-regex header scanning. [105]
 
 - The background quality worker starts in a fresh context and opens its own request memo and definition scopes for the computation. [103]
 

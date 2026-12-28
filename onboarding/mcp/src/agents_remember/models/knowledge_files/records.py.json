@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+        "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
         "content": "sha256:5cd2080047a44536e4d5ce6d980404ecc045113e6eecc0c272913b7d5267b2a3",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,25 @@
     },
     {
       "anchor": {
-        "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+        "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
+        "content": "sha256:94cb641bcf61e012eae796464e48fd53a7b9bf25d7dddb1fa75ed391cd32f56e",
+        "locator": {
+          "kind": "symbol",
+          "name": "FormalClaimRecord"
+        }
+      },
+      "id": "RLZ-6XYSS7",
+      "invariant": "INV-S37XHR",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.1",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Declares ar-formal-claim/v1 with RecordStatus | None, GuaranteeRef covers, distinct assumptions/codeScope/dependsOnClaims, and self-dependency refusal.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
         "content": "sha256:8519d657496c95ffbf3f69c61a5c305082c63a50b04c9a2dd5b1b2a08156be8c",
         "locator": {
           "kind": "symbol",
@@ -40,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+        "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
         "content": "sha256:72c8044bbd6d847939473491fecf1597fa56baf6b22d69083ab47b7a95e14266",
         "locator": {
           "kind": "symbol",
@@ -58,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+        "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
         "content": "sha256:3061f777d474b582e76bcef08c4a66ef1a47d87356999cadcf5b14f294bf08a3",
         "locator": {
           "kind": "symbol",
@@ -76,12 +94,12 @@
     },
     {
       "anchor": {
-        "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+        "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
         "content": "sha256:3f9f2c4eeceb3fd3c007c730f1728b7972dda3480a77fcf245149e7b04954748",
         "locator": {
-          "end": 109,
+          "end": 127,
           "kind": "line_range",
-          "start": 101
+          "start": 119
         }
       },
       "id": "RLZ-BKAFAF",
@@ -95,7 +113,43 @@
     },
     {
       "anchor": {
-        "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+        "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
+        "content": "sha256:91a421867ded366ac088610834bf5f1914a8d86ba3129a2acbdb10f203603e1c",
+        "locator": {
+          "kind": "symbol",
+          "name": "ProofPackageRecord"
+        }
+      },
+      "id": "RLZ-FEXJ9W",
+      "invariant": "INV-S37XHR",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.1",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Declares ar-proof-package/v1 with RecordStatus | None, FormalSourcePath entrypoint, distinct sourceFiles, and optional FormalRunEvidence.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
+        "content": "sha256:2b34d32189eefb3bc97c1f28a32c088eefa8e4ef47f27ce9736c8acdca6d13a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "AssumptionRecord"
+        }
+      },
+      "id": "RLZ-JMA079",
+      "invariant": "INV-64SF86",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1a",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Extends ar-assumption/v1 with append-only attributions and assessments tuples while omitting empty tuples on serialization to keep legacy records byte-identical.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
         "content": "sha256:646e7c86964f954b5cf0b4f19ea474c0ab599ecbd7644fff9c0152c62e18d066",
         "locator": {
           "kind": "symbol",
@@ -113,7 +167,7 @@
     },
     {
       "anchor": {
-        "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+        "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
         "content": "sha256:efbc8e3e0ffc23c65dc4b951d64c09036a3b2ce0d86e8e8c16f605d39b029901",
         "locator": {
           "kind": "symbol",
@@ -131,7 +185,7 @@
     },
     {
       "anchor": {
-        "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+        "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
         "content": "sha256:e23ac6aec086ca5b7008ec4fbf988e42db37172ea00ab63553288f322e097512",
         "locator": {
           "kind": "symbol",
@@ -149,12 +203,12 @@
     },
     {
       "anchor": {
-        "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+        "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
         "content": "sha256:c5f6431c90de4b58eaff8cf2848555265509f85f0a3ed332db12ca47c626c92f",
         "locator": {
-          "end": 570,
+          "end": 653,
           "kind": "line_range",
-          "start": 556
+          "start": 639
         }
       },
       "id": "RLZ-WJ99AJ",
@@ -168,7 +222,7 @@
     },
     {
       "anchor": {
-        "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+        "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
         "content": "sha256:646e7c86964f954b5cf0b4f19ea474c0ab599ecbd7644fff9c0152c62e18d066",
         "locator": {
           "kind": "symbol",
@@ -191,22 +245,54 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
-            "content": "sha256:07f5c8b787fdff65b3fba9967c05a07727bde68039063217217f3f85ee7471f9",
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
+            "content": "sha256:bbc687b508e568a0c8dbc7e064a0aa315c984944f4ae6dd7ee0b3d0c8740fd2d",
             "locator": {
-              "end": 92,
-              "kind": "line_range",
-              "start": 79
+              "kind": "symbol",
+              "name": "RELATIONS_BY_KIND"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "`AssumptionRecord` extends `ar-assumption/v1` with append-only `attributions` and `assessments` tuples while omitting empty tuples on serialization to keep legacy records byte-identical.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
+            "content": "sha256:2b34d32189eefb3bc97c1f28a32c088eefa8e4ef47f27ce9736c8acdca6d13a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "AssumptionRecord"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "`ProofPackageRecord` and `FormalClaimRecord` declare flat `ar-proof-package/v1` and `ar-formal-claim/v1` schemas with unique `sourceFiles`/collections and self-dependency refusal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
+            "content": "sha256:91a421867ded366ac088610834bf5f1914a8d86ba3129a2acbdb10f203603e1c",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProofPackageRecord"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
-            "content": "sha256:4e71f2fee92c52c668893e95bb9077cb4d8efba2e327252d6e19802e69ae6146",
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
+            "content": "sha256:94cb641bcf61e012eae796464e48fd53a7b9bf25d7dddb1fa75ed391cd32f56e",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "FormalClaimRecord"
             }
           },
           "kind": "code"
@@ -218,12 +304,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
             "content": "sha256:f90046a746b6885fb4a8cd36036e2dffce53358a35d26cf72ac7f212c50a7693",
             "locator": {
-              "end": 122,
+              "end": 140,
               "kind": "line_range",
-              "start": 101
+              "start": 119
             }
           },
           "kind": "code"
@@ -235,12 +321,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
             "content": "sha256:f6f94a59498f9c9e3ce495648c856e28b41900546034ec20c6b75a19fd0fdb25",
             "locator": {
-              "end": 139,
+              "end": 157,
               "kind": "line_range",
-              "start": 129
+              "start": 147
             }
           },
           "kind": "code"
@@ -252,36 +338,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
             "content": "sha256:a563a91d6da2485e53c35c99e6c30e8d79574f580a2b9bd8dcf40efdf18a07ed",
             "locator": {
-              "end": 188,
+              "end": 206,
               "kind": "line_range",
-              "start": 169
+              "start": 187
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
             "content": "sha256:314d27c3b180d5b12b266a4638c420f9d948c3aaef7ab6dccf9e787e7f06c0b2",
             "locator": {
-              "end": 67,
+              "end": 83,
               "kind": "line_range",
-              "start": 67
+              "start": 83
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
             "content": "sha256:efd799ab5acc74501035383a431dbf1636073e15bfcb93fb7fab31e8af1bd1b8",
             "locator": {
-              "end": 62,
+              "end": 78,
               "kind": "line_range",
-              "start": 62
+              "start": 78
             }
           },
           "kind": "code"
@@ -349,12 +435,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
             "content": "sha256:8519d657496c95ffbf3f69c61a5c305082c63a50b04c9a2dd5b1b2a08156be8c",
             "locator": {
-              "end": 166,
+              "end": 184,
               "kind": "line_range",
-              "start": 142
+              "start": 160
             }
           },
           "kind": "code"
@@ -366,7 +452,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
             "content": "sha256:11ebdb9d1da9ffc8e779a0461ed16786920c2c1c83a83905b7d42c3a97838ecf",
             "locator": {
               "kind": "symbol",
@@ -382,22 +468,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
-            "content": "sha256:252f543ea4ffa1f120e1a718e8c5e9bfdf8b1e287611fb97bc16e0bd6f091aea",
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
+            "content": "sha256:332be10a8abbb84ff7fbdd36ff3c994e47a3cd1f5fa7148aec5a50d9743a024a",
             "locator": {
-              "end": 586,
-              "kind": "line_range",
-              "start": 573
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
-            "content": "sha256:4e71f2fee92c52c668893e95bb9077cb4d8efba2e327252d6e19802e69ae6146",
-            "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "RECORD_MODELS"
             }
           },
           "kind": "code"
@@ -405,93 +480,24 @@
       ]
     },
     "9": {
-      "note": "Text facet records declare their own fields, with current kind parsing and malformed-field checks.",
+      "note": "Text facet records declare their own fields, with current kind parsing and malformed-field checks.\n\nAnchor: `AssumptionRecord`; `LimitationRecord`; `FailureModeRecord`; `ScenarioRecord`; `DiagnosticRecord`; `TermRecord`; `test_every_record_kind_parses_round_trips_and_refuses_a_foreign_prefix`; `test_records_refuse_second_owners_and_malformed_record_fields`",
       "targets": [
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
-            "content": "sha256:da6c7bcb6ed994c4fa14ff47680d68521b4472c82ea1335c080da6553f4eb2f4",
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
+            "content": "sha256:a4b0eb2d938a9e77b454442b5f7e98afae9d82a0202ef566b33af2303837ffa4",
             "locator": {
-              "kind": "symbol",
-              "name": "AssumptionRecord"
+              "kind": "file"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
-            "content": "sha256:b9f227e2f4d7a4d53d019088b912edc7e9fc134b175fe24513183d6a51114531",
+            "blob": "8ea3152453dca50afae79afb68493354bde1c4ec",
+            "content": "sha256:3313919b885137c0e3ffe95adc67ad981b9526325fd53c1084f1167cf55acc5d",
             "locator": {
-              "kind": "symbol",
-              "name": "LimitationRecord"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
-            "content": "sha256:42738d783a12321715ddb2f9bfc7b3e86c4f7277e3a21c2fed326e122fc684cf",
-            "locator": {
-              "kind": "symbol",
-              "name": "FailureModeRecord"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
-            "content": "sha256:d9fb7043f9042cce039907bebc0a019b0adbf6032ef65cb12118def0831155c2",
-            "locator": {
-              "kind": "symbol",
-              "name": "ScenarioRecord"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
-            "content": "sha256:ad599edb38f37370164d80494f76523f04aabac37c8e0727a5ca80553f99c6c8",
-            "locator": {
-              "kind": "symbol",
-              "name": "DiagnosticRecord"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
-            "content": "sha256:080c331dee719b9827d4cc64dae2e1af4a979f61db276393bfeee4a0804bb272",
-            "locator": {
-              "kind": "symbol",
-              "name": "TermRecord"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9e3e6783d7e5ecab9b659fb3428c64b31ca57085",
-            "content": "sha256:0ab5773b79ede7b51b8996691c2527befe0bf4c7668a80b1e02cddedc31cd88c",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_every_record_kind_parses_round_trips_and_refuses_a_foreign_prefix"
-            },
-            "path": "mcp/tests/test_knowledge_file_formats.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "9e3e6783d7e5ecab9b659fb3428c64b31ca57085",
-            "content": "sha256:29083ed2e21e9385f7abc772c5b15b1a4d299107f27779b7054593f2eb01ce4b",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_records_refuse_second_owners_and_malformed_record_fields"
+              "kind": "file"
             },
             "path": "mcp/tests/test_knowledge_file_formats.py"
           },

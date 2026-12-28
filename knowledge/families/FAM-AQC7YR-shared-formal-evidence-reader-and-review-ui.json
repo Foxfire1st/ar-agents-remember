@@ -1,0 +1,50 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "End-to-end semantic parity between the single server evidence builder, all four bounded knowledge_read query views, and the Intent Reviewer UI holds only when all six member invariants operate together."
+  },
+  "guarantee": "One server-side FormalEvidenceReader over SqliteFormalGraphView and at most one OpenedCodeTree per call computes the six-state GuaranteeFormalEvidence truth (verified, stale, failed, unverified, exception, incomplete; never folding incomplete inputs or developer exceptions into verified or unverified, and strictly separate from PRF-* test proofs) and exposes it identically across knowledge_read (record, records, impact, search within their token and reviewer-schema ceilings) and Intent Reviewer (ReviewTreesResult.formal_evidence and GuaranteeEvidence mounted in FamilyGuarantees, SubjectReview, and ReviewWorkspace obeying outside-disclosure, single-identifiers-disclosure, fit-layout, durable proof-source navigation, and cold-open telemetry invariants).",
+  "id": "FAM-AQC7YR",
+  "members": [
+    "INV-MA6NGA",
+    "INV-4154WN",
+    "INV-SB7DMZ",
+    "INV-1ZWACF",
+    "INV-HNHBTA",
+    "INV-3MGJT6"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "L5-curator-handoff.json"
+    },
+    "handoffEntry": "fam-shared-formal-evidence",
+    "leaf": "261222-FV3-L5",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "routes": [
+    "dashboard/src/data",
+    "dashboard/src/panels/review",
+    "mcp/src/agents_remember/application",
+    "mcp/src/agents_remember/mcp/registration",
+    "mcp/src/agents_remember/mcp/tools/knowledge_views",
+    "mcp/src/agents_remember/models/knowledge",
+    "mcp/src/agents_remember/models/tools",
+    "mcp/src/agents_remember/models/verification"
+  ],
+  "schema": "ar-family/v1",
+  "title": "Shared server formal evidence across knowledge_read and Intent Reviewer",
+  "writer": {
+    "at": "2026-12-23T01:52:13+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L5",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8005-261222000001",
+    "task": "261222-FV3"
+  }
+}

@@ -1,0 +1,3135 @@
+{
+  "closed": true,
+  "leaf": "261222-FV3-L2",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-22T19:29:51+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261222-FV3-L2",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26122201-f300-4300-8002-261222000001",
+      "task": "261222-FV3"
+    },
+    "reviewer": {
+      "at": "2026-12-22T19:29:51+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261222-FV3-L2",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26122201-f300-4200-8002-261222000001",
+      "task": "261222-FV3"
+    },
+    "round": 2,
+    "tree": "a76616fe0ed74b2b4912af3d19e31d33fd01079b",
+    "verdictRef": "notes/reports/reviewer/26122201-f300-4200-8002-261222000001/261222-FV3-L2-memory-review-round2-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0B2NHK",
+      "items": [
+        "sha256:e7c32c65a8a2c3a43299b6b39364fdd9b286a1a4d3c703cdb29cd904bb77aade"
+      ],
+      "reason": "Imports Annotated and pydantic.Field in models/knowledge_files/ids.py for typed record-ID aliases.",
+      "subject": "hunk:sha256:e7c32c65a8a2c3a43299b6b39364fdd9b286a1a4d3c703cdb29cd904bb77aade"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0MRFVB",
+      "items": [
+        "sha256:107a2ef302ac4eb7eefb72d810514898eccda9de1947f7789000cca323626c2b"
+      ],
+      "reason": "Updated records_batch.py card documenting _DOC_FIELD_EXTRACTORS dispatch for _proof_package_fields and _formal_claim_fields with citation evidence.",
+      "sources": [
+        {
+          "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-61S4SA",
+          "revision": 1
+        },
+        {
+          "id": "INV-64SF86",
+          "revision": 1
+        },
+        {
+          "id": "INV-A2P54N",
+          "revision": 1
+        },
+        {
+          "id": "INV-H5V43V",
+          "revision": 1
+        },
+        {
+          "id": "INV-N9A19X",
+          "revision": 1
+        },
+        {
+          "id": "INV-XNMKM3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-0TMHPF",
+      "items": [
+        "sha256:a8d41a346fe4ea6c78b2ae575ab213464b88f90e0354c76efb0670aa1411bc22"
+      ],
+      "reason": "Examined all 6 members; touched INV-A2P54N, INV-N9A19X, and INV-XNMKM3 had no impact from memory-only formalReplay and _formal_claim_paths extraction, so attributable assumption handoff guarantees remain unchanged.",
+      "revision": 1,
+      "subject": "FAM-JGJEJY"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0WQ3RT",
+      "items": [
+        "sha256:d5250309022e7fc914230ab4f8c7e5c65d0db61f9bafa6e707f778a3f9c374e4"
+      ],
+      "reason": "Imports Callable in records_batch.py to type _DOC_FIELD_EXTRACTORS.",
+      "subject": "hunk:sha256:d5250309022e7fc914230ab4f8c7e5c65d0db61f9bafa6e707f778a3f9c374e4"
+    },
+    {
+      "deferralIds": [
+        "DFR-2KBTZ1"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-14RQZ9",
+      "items": [],
+      "reason": "Added new deferral on docs/concepts.md (preserving existing DFR-XEE2X5) because lines 384-387 exhaustively enumerate the 12 pre-FV3-R02 record kinds and omit proof_package (PPK-), formal_claim (FCL-), and opaque knowledge/formal-sources/**.",
+      "revision": 45,
+      "subject": "DPD-71WYH4"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-18FJP0",
+      "items": [],
+      "reason": "Refreshed reconsider_on anchor links 4 (memory/knowledge_index/build.py) and 5 (memory_quality/knowledge_validator/parsed.py) at candidate code tree acb3c10145e4 via still_rejected evaluation on reconsider:DEC-H24NXK#1.",
+      "revision": 15,
+      "subject": "DEC-H24NXK"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1DM1NV",
+      "items": [
+        "sha256:04d99ae32ee554b220704e4140924d1f1ebcaaa54b161c7df00c209f9801d92c"
+      ],
+      "reason": "Updates TOUCHED_RECORD_PREFIXES docstring in touched_records.py to explain WKN/PPK/FCL exclusion.",
+      "subject": "hunk:sha256:04d99ae32ee554b220704e4140924d1f1ebcaaa54b161c7df00c209f9801d92c"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-1JJ8AT",
+      "items": [
+        "sha256:c295a1f7d34dcf76a227818e3b8ce7e724c9ba26d2d48be502f1770278898ca3"
+      ],
+      "reason": "Reviewed MCP package overview; high-level CLI formatter and pipeline descriptions remain accurate while opaque formal-sources carving lives on cli/knowledge_format.py.md.",
+      "sources": [
+        {
+          "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
+          "path": "mcp/src/agents_remember/cli/knowledge_format.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1KF2XV",
+      "items": [
+        "sha256:468c69fe9b274f77f7f6be4c2f7926412544d0816f510bbf0a81c5a814be3e6c"
+      ],
+      "reason": "Updated ids.py card documenting fourteen RECORD_PREFIXES (including PPK and FCL) and typed AssumptionId/ProofPackageId/FormalClaimId aliases and re-anchored [1].",
+      "sources": [
+        {
+          "blob": "6dd7ebd8f51c659e603b4a1ad3c28431fbd3ab84",
+          "path": "mcp/src/agents_remember/models/knowledge_files/ids.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/knowledge_files/ids.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1PNWES",
+      "items": [
+        "sha256:9fd5aea7676e2cb10aa2109c04227d6a9ca53d51a23d2ceae54b1ad159c0f99a"
+      ],
+      "reason": "Created new file card and sidecar citations documenting FV3-R02@v1 4-site opaque formal-sources carve-out, SQLite v9 index/FTS, touched_records/directives/draft, and read-only formalReplay tests.",
+      "sources": [
+        {
+          "blob": "8314902ffcad7b8cef36eb514a149293425c32e7",
+          "path": "mcp/tests/test_fv3_r02_formal_opaque_and_index.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_fv3_r02_formal_opaque_and_index.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-201VX5",
+      "items": [
+        "sha256:9a40445d6336dbd50ffa88f898a762ec395d67dae724b1d177b610bba74268df"
+      ],
+      "reason": "Updated fts.py card documenting 14 live search kinds, _proof_package_fields/_formal_claim_fields, and retired formal exclusion in _excluded_from_live_fts and re-anchored [4] and [5].",
+      "sources": [
+        {
+          "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/fts.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/fts.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-20V3CV",
+      "items": [
+        "sha256:5d993e738f9667e068432f210b1798d37da18a226b07256ed7028a0204fd1b24"
+      ],
+      "reason": "Updated build.py card documenting FORMAL_SOURCES_PREFIX skip in parse_tree and write_formal_rows in build_index and re-anchored [1], [6], and [16].",
+      "sources": [
+        {
+          "blob": "3103239cfa70e3c9ad2ff3ab9b2b2b7322a36aa4",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/build.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ac74d80e795abf565fb18412b4cb04b5ee5d6f1",
+            "content": "sha256:6fc848b34834682a980d442a750cff55eba8b1d27bc3fe878228632119e6b7d1",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewRound"
+            },
+            "path": "mcp/src/agents_remember/tasks/route_review.py"
+          },
+          "before": {
+            "blob": "79e63d9d670535c0e517887f71d9b12cf1452bcf",
+            "content": "sha256:4b45ded6c33e54f399fa22f91923037d3da5cfb45642abc7bd486d21d563b94f",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewRound"
+            },
+            "path": "mcp/src/agents_remember/tasks/route_review.py"
+          },
+          "id": "RLZ-2YYPV3"
+        },
+        {
+          "after": {
+            "blob": "4848edabebbce3798d114ddda17fc43a47d7b5b4",
+            "content": "sha256:fb08684d60415588b3920c9ff71aefcdc076c0bc796dd0a59e0555ea4bd2c170",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_publication_fields"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:7582aa38328602e335e0a1c403e58de21879243723bf4592252008a534f5b3a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_publication_fields"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-33HQR4"
+        },
+        {
+          "after": {
+            "blob": "25b32877ad6d7949645ff994edb462457ea76aa0",
+            "content": "sha256:e60d30788173e8fc3b879c22642ac527bd6cfdd48adef0804f3f6ac588eb2b27",
+            "locator": {
+              "kind": "symbol",
+              "name": "_route_payload"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "before": {
+            "blob": "fa9daecaf7716ac6248dcccd4b8e23fcd29e7e98",
+            "content": "sha256:447c99c75299e6dd5b1cad9a12b62fd98a72dda32f0beca293cfede49f985e80",
+            "locator": {
+              "kind": "symbol",
+              "name": "_route_payload"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "id": "RLZ-VW7Q5X"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-24W8KX",
+      "items": [
+        "sha256:568ff411629fb2de46f74ad5539a542403ee8d620defd2a874180124999442b4"
+      ],
+      "reason": "Added memory-only ReviewRound.formalReplay alongside code-only ReviewRound.assumptions (both excluded from _route_payload and validated in _validate_lane_attestations); 3-state ProducerAssumptionAccount semantics are unchanged.",
+      "revision": 1,
+      "subject": "INV-A2P54N"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2V1B8A",
+      "items": [
+        "sha256:08c9f6ed5af360ea360dc7f42c850fc088c167eed0b3cd29abdc3153df004a86"
+      ],
+      "reason": "Updated directives.py card documenting PPK and FCL inclusion in _RECS for update_record directive validation.",
+      "sources": [
+        {
+          "blob": "c0f886b0b85e0a7b8e120f6ee2b44a2d712d507e",
+          "path": "mcp/src/agents_remember/worktrees/review/directives.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/review/directives.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "25b32877ad6d7949645ff994edb462457ea76aa0",
+            "content": "sha256:bd3dd4eae3b753b796a553d59d0ec8e1534f99bc54610095ca1e40c9491819a5",
+            "locator": {
+              "end": 473,
+              "kind": "line_range",
+              "start": 445
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "before": {
+            "blob": "fa9daecaf7716ac6248dcccd4b8e23fcd29e7e98",
+            "content": "sha256:9a2443e9f2007893f17118b014cc77852d73b022ada85cbce20c96ba3ae71607",
+            "locator": {
+              "end": 473,
+              "kind": "line_range",
+              "start": 445
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "id": "RLZ-4GBF8D"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-2ZHXZH",
+      "items": [
+        "sha256:6668d2efdbb3ee2f72073a15f501ff6a84bb631e9ab1664a0adc61272c01993a"
+      ],
+      "reason": "Forwarded memory-only formalReplay in task_doc_route_review.py::_state_payload; failed final-check repair and sanctioned finding addition semantics are unchanged.",
+      "revision": 1,
+      "subject": "INV-WEF33P"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-31F63Y",
+      "items": [
+        "sha256:33c67523e1cceac73df4ad990e74e911d700be97b796ade8ad773eceb598d174"
+      ],
+      "reason": "Updated knowledge_format.py card documenting _is_opaque_formal_source_path and _prune_subdirectories exclusion of opaque knowledge/formal-sources/** and re-anchored [2].",
+      "sources": [
+        {
+          "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
+          "path": "mcp/src/agents_remember/cli/knowledge_format.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/knowledge_format.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3AMJTP",
+      "items": [
+        "sha256:eb7d51d8c76b67c924232440865b5169b3f0550a957b6303f89b20f603d7f72e"
+      ],
+      "reason": "Updated validator.py card documenting rules_formal registration import and re-anchored [7] and [11].",
+      "sources": [
+        {
+          "blob": "fa6b4eb7d579e65664f7fcc212e3161958fb3e2a",
+          "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/validator.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/knowledge_validator/validator.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3FP3WG",
+      "items": [
+        "sha256:256e86226150db93e375e1fc9a8efeabf8ade533068b3ba4c974574066a458fb"
+      ],
+      "reason": "Updated crossing.py card documenting is_formal_source_path exclusion in _align_cards and deterministic raw-byte conflict handling via _merge_opaque_file in merge_trees.",
+      "sources": [
+        {
+          "blob": "b59b2075bdb5083a328dbe110fdf20a5b8ed3770",
+          "path": "mcp/src/agents_remember/memory/conversion/crossing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/conversion/crossing.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-3YHJ28",
+      "items": [
+        "sha256:249385b3d8b0293ca598fa8053a27119f3d3215ef0c20527e90674cc639c1dd2",
+        "sha256:b862d7711bb582ff4f00bdc2b0fb310d8408047bdf5df7361920e341cc57eed1"
+      ],
+      "reason": "Reviewed test_knowledge_copy_cleanup.py card; adding ix_formal_* tables to the legacy-copy fixture drop list leaves the card's cleanup-owner description accurate.",
+      "sources": [
+        {
+          "blob": "49af7f4dff8bd6e2ed1d9251bceaf5b3a69166fa",
+          "path": "mcp/tests/test_knowledge_copy_cleanup.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_copy_cleanup.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4G8Z3V",
+      "items": [
+        "sha256:823c01b061369995e4217405ed4cb75640e64e1d334f82be6f26e442d460afb6"
+      ],
+      "reason": "Imports formal model types from models/knowledge_files/formal.py into models/knowledge_files/records.py.",
+      "subject": "hunk:sha256:823c01b061369995e4217405ed4cb75640e64e1d334f82be6f26e442d460afb6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4J93A1",
+      "items": [
+        "sha256:23a2e2fe24c6c76c623d6503317b05d2bfecd986a8028c9ebcc34bbade609c85"
+      ],
+      "reason": "Imports ContentHash in models/knowledge_files/records.py for FormalClaimRecord.declarationDigest.",
+      "subject": "hunk:sha256:23a2e2fe24c6c76c623d6503317b05d2bfecd986a8028c9ebcc34bbade609c85"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+            "content": "sha256:3a3e0f3eca3fdeaa6d0c10e4585b83b637890627cf8d0ac8dfd34fc000dcb435",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "before": {
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
+            "content": "sha256:8b9a6c3cac57342fb2bb5902558887a993e4f907b1bfc82cf942550dd8976824",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "id": "RLZ-9NQ3DF"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-4WMERT",
+      "items": [
+        "sha256:422479389430153b1bf9bcf7d263bea8c4071c88ba3dbb38c829ff832680a630"
+      ],
+      "reason": "Added TaskDocReviewInput.formalReplay field and validator in mcp/registration/tasks.py without altering any of the 44 PUBLIC_TOOLS descriptions or 500-character raw ceilings.",
+      "revision": 1,
+      "subject": "INV-06MGX9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-506X2T",
+      "items": [
+        "sha256:31b7af5e2b736a5b811bcbeb6333589eb1b27c5407674584259e0b0191a9ed7f"
+      ],
+      "reason": "Adds proof_package and formal_claim to memory/knowledge_index/fts.py::ALLOWED_SEARCH_KINDS (supporting FV3-R02@v1 §2.4.4).",
+      "subject": "hunk:sha256:31b7af5e2b736a5b811bcbeb6333589eb1b27c5407674584259e0b0191a9ed7f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-55F6MA",
+      "items": [
+        "sha256:9226949376e80b7f939dfd94e19709c2aa38aff9d05adbef7cd730162c4d2a74"
+      ],
+      "reason": "Passes formalReplay=facts.formal_replay when creating a new ReviewRound in worktrees/review_history.py::_with_recorded_round (supporting FV3-R02@v1 §2.2).",
+      "subject": "hunk:sha256:9226949376e80b7f939dfd94e19709c2aa38aff9d05adbef7cd730162c4d2a74"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5A8FP4",
+      "items": [
+        "sha256:8c8124c4ff04f93d55472e9db2921b82b52ebf6cef11f137b1e324744c2f7d93"
+      ],
+      "reason": "Imports FORMAL_SOURCES_PREFIX in memory/knowledge_index/build.py for parse_tree carve-out.",
+      "subject": "hunk:sha256:8c8124c4ff04f93d55472e9db2921b82b52ebf6cef11f137b1e324744c2f7d93"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3103239cfa70e3c9ad2ff3ab9b2b2b7322a36aa4",
+            "content": "sha256:330a20b1c5431c167a3d9be5d05847119a9e04747dbe54ed2124f0bf92c74571",
+            "locator": {
+              "kind": "symbol",
+              "name": "parse_tree"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "before": {
+            "blob": "73036d37584d244182a23a08747e2419e1291851",
+            "content": "sha256:654446c5f04f5b9c4fdb12d248cbea646b93217f1b1885bd9a56e6c39a99c87e",
+            "locator": {
+              "kind": "symbol",
+              "name": "parse_tree"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "id": "RLZ-Z91CQF"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5BWH6W",
+      "items": [
+        "sha256:08b9d52c40df035a82e4bd4d2e0bded0796468cd1262072cb7d60d9b1becc25f"
+      ],
+      "reason": "Skipped opaque knowledge/formal-sources/ paths alongside .md companions in memory/knowledge_index/build.py::parse_tree; bounded persistent parse-store lookup and validation are unchanged.",
+      "revision": 1,
+      "subject": "INV-AVVZAK"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
+            "content": "sha256:568acaf27dcb85159feb7905ed136b1e231a056e076f1028705140dbde0ac742",
+            "locator": {
+              "kind": "symbol",
+              "name": "RECORD_DIRECTORIES"
+            },
+            "path": "mcp/src/agents_remember/models/knowledge_files/documents.py"
+          },
+          "before": {
+            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
+            "content": "sha256:564f0a9d625ef44820754c5eeac44d914a8e422d75459daf1e97acc12c03f5dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "RECORD_DIRECTORIES"
+            },
+            "path": "mcp/src/agents_remember/models/knowledge_files/documents.py"
+          },
+          "id": "RLZ-020VWY"
+        },
+        {
+          "after": {
+            "blob": "6dd7ebd8f51c659e603b4a1ad3c28431fbd3ab84",
+            "content": "sha256:e684e596137f0c05866dd6f9620a78cdd60fe704700172dcdcc4b25c2b7f5c16",
+            "locator": {
+              "kind": "symbol",
+              "name": "RECORD_PREFIXES"
+            },
+            "path": "mcp/src/agents_remember/models/knowledge_files/ids.py"
+          },
+          "before": {
+            "blob": "667f7cc7d10faf620694ff5fbe5279e0b3998350",
+            "content": "sha256:a0cc47b29df7642f270c1b4592821af8e19d9d44569a7fd6f7faa03c3a301783",
+            "locator": {
+              "kind": "symbol",
+              "name": "RECORD_PREFIXES"
+            },
+            "path": "mcp/src/agents_remember/models/knowledge_files/ids.py"
+          },
+          "id": "RLZ-1PMQ72"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5EE5YE",
+      "items": [
+        "sha256:4cf43ac5ff8e9033dec3ae21572946c444c2cbdf88a5d58202a346034e9cc728"
+      ],
+      "reason": "Registered proof_package (PPK) and formal_claim (FCL) alongside weakness and dependent in ids.py::RECORD_PREFIXES and documents.py::RECORD_DIRECTORIES; WeaknessRecord and DependentRecord schemas and deferral semantics are unchanged.",
+      "revision": 2,
+      "subject": "INV-ZEV1G9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
+            "content": "sha256:ee8574fcc1b537cb1341e2a55a62035d7679f24ad963e82925bffb8eb991698c",
+            "locator": {
+              "kind": "symbol",
+              "name": "INDEX_FORMAT"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/schema.py"
+          },
+          "before": {
+            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+            "content": "sha256:26a6f86e96d0c678f7b14b970f10d1346f37339aad5954e0c8db73d298c992a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "INDEX_FORMAT"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/schema.py"
+          },
+          "id": "RLZ-TC9V3H"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5Z85ZC",
+      "items": [
+        "sha256:3a30518b062248cd6a3a121a1cb9fabdb48cb3784e835e81a9c63fc3714986be"
+      ],
+      "reason": "Bumped INDEX_FORMAT to ar-knowledge-index/v9 in memory/knowledge_index/schema.py for strict ix_formal_* tables; writers view grouping and consolidation-outcome counting are unchanged.",
+      "revision": 2,
+      "subject": "INV-5GEDEX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-653XDR",
+      "items": [
+        "sha256:2206079cf10b9b8f2f2e6b5fb1497f5de1f30c0329cb762e987ea789470d3ab3"
+      ],
+      "reason": "Updated memory_quality overview documenting rules_formal (FV2.1-FV2.5) and opaque knowledge/formal-sources/** skipping in parsed.py and re-anchored [82].",
+      "sources": [
+        {
+          "blob": "d04244a805cf5a701c8a60c180269774349a2796",
+          "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/parsed.py"
+        },
+        {
+          "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+          "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_formal.py"
+        },
+        {
+          "blob": "fa6b4eb7d579e65664f7fcc212e3161958fb3e2a",
+          "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/validator.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6VR275",
+      "items": [
+        "sha256:5e8181d9b0a82445b70102194e662c26c68af6dec5fcf00a3659dc821f58201f"
+      ],
+      "reason": "Updated review_history.py card documenting memory-only formalReplay validation in _validate_lane_attestations and persistence in _with_recorded_round and re-anchored [2], [4], [8], [10], [16], [17], and [20].",
+      "sources": [
+        {
+          "blob": "4848edabebbce3798d114ddda17fc43a47d7b5b4",
+          "path": "mcp/src/agents_remember/worktrees/review_history.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/review_history.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-6VV0Q7",
+      "items": [
+        "sha256:098705f48ae322d777aa560d3b7381bf1ab319200cca2fbb68c243f8400100a5"
+      ],
+      "reason": "Reviewed worktrees overview and refreshed stale file anchors on [124]; high-level directive and review-history ownership remains accurate while PPK/FCL and formalReplay details live on their file cards.",
+      "sources": [
+        {
+          "blob": "c0f886b0b85e0a7b8e120f6ee2b44a2d712d507e",
+          "path": "mcp/src/agents_remember/worktrees/review/directives.py"
+        },
+        {
+          "blob": "4848edabebbce3798d114ddda17fc43a47d7b5b4",
+          "path": "mcp/src/agents_remember/worktrees/review_history.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3103239cfa70e3c9ad2ff3ab9b2b2b7322a36aa4",
+            "content": "sha256:2f32ad81096e8b8756fe02a50d540676a2f8daa0768ee78a58ced4079cd98771",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_index"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "before": {
+            "blob": "73036d37584d244182a23a08747e2419e1291851",
+            "content": "sha256:973cc41cdd3bf476b34bb8129fe4e78601a46cbcb2791d6fa7ca55a515c2351a",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_index"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "id": "RLZ-PHXKH4"
+        },
+        {
+          "after": {
+            "blob": "3103239cfa70e3c9ad2ff3ab9b2b2b7322a36aa4",
+            "content": "sha256:330a20b1c5431c167a3d9be5d05847119a9e04747dbe54ed2124f0bf92c74571",
+            "locator": {
+              "kind": "symbol",
+              "name": "parse_tree"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "before": {
+            "blob": "73036d37584d244182a23a08747e2419e1291851",
+            "content": "sha256:654446c5f04f5b9c4fdb12d248cbea646b93217f1b1885bd9a56e6c39a99c87e",
+            "locator": {
+              "kind": "symbol",
+              "name": "parse_tree"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "id": "RLZ-WHMW2T"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-743PT8",
+      "items": [
+        "sha256:a92b3d9cacc761c9caa0abaaa63f10f776b3ec498833bbb4eb20ed7c53a5f355"
+      ],
+      "reason": "Retired invariant touched by FORMAL_SOURCES_PREFIX skip in parse_tree and write_formal_rows in build_index; retired status and parse-store reuse semantics are unchanged.",
+      "revision": 1,
+      "subject": "INV-1ZTJ8B"
+    },
+    {
+      "deferralIds": [
+        "DFR-1S0TKW"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-7DZ820",
+      "items": [],
+      "reason": "Deferred docs/reference/knowledge-system.md without confirming unedited code-repo doc: lines 12-24 omit proof-packages/formal-claims directories and knowledge/formal-sources/**, line 599 omits knowledge-format carve-out, and lines 611-614 omit opaque raw-byte crossing merges.",
+      "revision": 39,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "25b32877ad6d7949645ff994edb462457ea76aa0",
+            "content": "sha256:ba3693706b2aaa91a8867e723bc27fd4868ee7da9a24399dc91ab1a94466694a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_state_payload"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "before": {
+            "blob": "fa9daecaf7716ac6248dcccd4b8e23fcd29e7e98",
+            "content": "sha256:525ed477bd38a75eebc0444d397de5b8b0ee8f7889b79b01cd2d901b6be68138",
+            "locator": {
+              "kind": "symbol",
+              "name": "_state_payload"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "id": "RLZ-9DNBPN"
+        },
+        {
+          "after": {
+            "blob": "4848edabebbce3798d114ddda17fc43a47d7b5b4",
+            "content": "sha256:5aa7ed61c64962add16cc13387ab80b5743c9af30e5850bb222332c6153a3da5",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:9330804c30c91bb22dd5412013f1464ed7ea8bdecb24288c60f62f509c9601f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-AM1W4N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-7P2F02",
+      "items": [
+        "sha256:1ca2391a8b784c6ab3b704b8a654182481b5b422e32e1c9fb0ce510203fbae58"
+      ],
+      "reason": "Forwarded memory-only formalReplay in task_doc_route_review.py::_state_payload and worktrees/review_history.py::record_task_review; authority-resolved same-round record-only candidate identity checks are unchanged.",
+      "revision": 2,
+      "subject": "INV-EA9XDB"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-7Q79WM",
+      "items": [],
+      "reason": "Confirmed docs/guides/review-page-and-explainer.md against candidate tree acb3c10145e4 after 261222-FV3-L2: additive formal record models leave dashboard review-page and explainer documentation accurate.",
+      "revision": 41,
+      "subject": "DPD-PMZ21Z"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bd2771928b65cdc0bdc7c7b1078631655954f4d2",
+            "content": "sha256:5d3c1069e4dd0a9c856f3b61fe87823a141d7c075484a7d3d5764c7326cbe743",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
+            "content": "sha256:2a7b0392b65461eb7374f07a217a1c2d78f530bb359f2754acad5771203e4995",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "1c380f6e7880475aa8159c3d154137d70308b2fd",
+            "content": "sha256:157a02f47f7341653ba084a83b32ba537bfa743302f4b7e5c3fc66b59cc7c193",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "b6a92489ca78d4769de9a5c37629f7fcb204216a",
+            "content": "sha256:2d674632e262175b319a55948cbaa957717caad5435d2e11ae2ab95f22404776",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-81S96H",
+      "items": [
+        "sha256:b40de086b2b884b443a6257733837152e5aec1491aa6e1c7c7f92b9e4e9bf36e"
+      ],
+      "reason": "Registered the two new FV3-R02 test modules in test-evidence-lanes.toml and evidence-lifecycle.toml; silent role-agent turn-end notification and wake policy are unchanged.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4848edabebbce3798d114ddda17fc43a47d7b5b4",
+            "content": "sha256:5aa7ed61c64962add16cc13387ab80b5743c9af30e5850bb222332c6153a3da5",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:9330804c30c91bb22dd5412013f1464ed7ea8bdecb24288c60f62f509c9601f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-F6A17D"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-83HVHK",
+      "items": [
+        "sha256:2e01022b6bec8f9b7f764886f2eae8af60f228bbbc4e22f4c7420638df0a28e9"
+      ],
+      "reason": "Added optional memory-only formalReplay onto _RoundFacts inside worktrees/review_history.py::record_task_review; effective settings-budget plus extra-round accounting is unchanged.",
+      "revision": 2,
+      "subject": "INV-7HBKZR"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8BR0XC",
+      "items": [
+        "sha256:c8e9e5c14ee9e7401ed48886c97bbbdc9c05b8a3b93b0bbaca4b88df28435752"
+      ],
+      "reason": "Refactors records_batch.py::_kind_fields to dispatch via _DOC_FIELD_EXTRACTORS (covered by FV3-R02@v1 §2.4.1-§2.4.2).",
+      "subject": "hunk:sha256:c8e9e5c14ee9e7401ed48886c97bbbdc9c05b8a3b93b0bbaca4b88df28435752"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1c380f6e7880475aa8159c3d154137d70308b2fd",
+            "content": "sha256:157a02f47f7341653ba084a83b32ba537bfa743302f4b7e5c3fc66b59cc7c193",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "b6a92489ca78d4769de9a5c37629f7fcb204216a",
+            "content": "sha256:2d674632e262175b319a55948cbaa957717caad5435d2e11ae2ab95f22404776",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "bd2771928b65cdc0bdc7c7b1078631655954f4d2",
+            "content": "sha256:5d3c1069e4dd0a9c856f3b61fe87823a141d7c075484a7d3d5764c7326cbe743",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
+            "content": "sha256:2a7b0392b65461eb7374f07a217a1c2d78f530bb359f2754acad5771203e4995",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-8CQMSN",
+      "items": [
+        "sha256:03475e8ee2cae329bd55354712723ec4949a9fba7bf492543496bc56f33e9312"
+      ],
+      "reason": "Registered the two new test_fv3_r02_*.py modules in evidence-lifecycle.toml and test-evidence-lanes.toml with zero duplicate identity (evidence_lifecycle PASS 134).",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8QQHJE",
+      "items": [
+        "sha256:9e5804d89736d7931958f794224b01e974f20d68a2f58d86637046877fb97b98"
+      ],
+      "reason": "Adds empty relation sets for proof_package and formal_claim in models/knowledge_files/records.py::RELATIONS_BY_KIND.",
+      "subject": "hunk:sha256:9e5804d89736d7931958f794224b01e974f20d68a2f58d86637046877fb97b98"
+    },
+    {
+      "because": [
+        "DEC-AQXNCF"
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "0507a1cc13216c09a9e376ae5a7143e61f9c9856",
+            "content": "sha256:2abcf0a420877df54c75b010e4df4b2fff348cf1670f174a10a87b114804666a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_ix_fts_is_deterministic_and_excludes_retired_closed_and_history"
+            },
+            "path": "mcp/tests/test_kno_r07_knowledge_queries.py"
+          },
+          "before": {
+            "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
+            "content": "sha256:9df0e08ef01ac405f07525e78034058944b5847a8246060ef1410f3ca52ec7fe",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_ix_fts_is_deterministic_and_excludes_retired_closed_and_history"
+            },
+            "path": "mcp/tests/test_kno_r07_knowledge_queries.py"
+          },
+          "id": "PRF-JYVXD8"
+        },
+        {
+          "after": {
+            "blob": "3103239cfa70e3c9ad2ff3ab9b2b2b7322a36aa4",
+            "content": "sha256:2f32ad81096e8b8756fe02a50d540676a2f8daa0768ee78a58ced4079cd98771",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_index"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "before": {
+            "blob": "73036d37584d244182a23a08747e2419e1291851",
+            "content": "sha256:973cc41cdd3bf476b34bb8129fe4e78601a46cbcb2791d6fa7ca55a515c2351a",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_index"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "id": "RLZ-2CGMKD"
+        },
+        {
+          "after": {
+            "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
+            "content": "sha256:cc7469edd61aeba04b262c232205e320c6f8d4405a54c00c048bdfe89e02652c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/schema.py"
+          },
+          "before": {
+            "blob": "98e9867a25e5419681fd5ca30096792d8406f789",
+            "content": "sha256:f61ff90ad55a72997f889194460750d2b84ef6c6457f7cb95c6d3e37bb45439f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/schema.py"
+          },
+          "id": "RLZ-R6HM2T"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-8W6WNT",
+      "items": [
+        "sha256:08083d43c67c0698ccdac4be882f08d1c5a013a2430f2fdb7fceb2ef21a30f50"
+      ],
+      "reason": "Bumped INDEX_FORMAT to ar-knowledge-index/v9 and extended live ix_fts indexing to FormalClaimRecord (title, clauseSummary, uncoveredClauses, declarationName, targetId, codeScope) and ProofPackageRecord metadata while excluding retired formal claims and proof packages.",
+      "revision": 3,
+      "subject": "INV-TT65V5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8Z5P01",
+      "items": [
+        "sha256:f3a612093a9c795a11bc5e7d6032fb494ba49c7d96a57fae91cf613926cbba6d"
+      ],
+      "reason": "Refreshed all stale evidence-lifecycle.toml and test-evidence-lanes.toml reference anchors on mcp/tests/overview.md after adding the two FV3-R02 test modules.",
+      "sources": [
+        {
+          "blob": "1c380f6e7880475aa8159c3d154137d70308b2fd",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "bd2771928b65cdc0bdc7c7b1078631655954f4d2",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "8314902ffcad7b8cef36eb514a149293425c32e7",
+          "path": "mcp/tests/test_fv3_r02_formal_opaque_and_index.py"
+        },
+        {
+          "blob": "a5b2ab8b955f199454527caeef9e48dd2444baf0",
+          "path": "mcp/tests/test_fv3_r02_formal_records_and_validator.py"
+        },
+        {
+          "blob": "0507a1cc13216c09a9e376ae5a7143e61f9c9856",
+          "path": "mcp/tests/test_kno_r07_knowledge_queries.py"
+        },
+        {
+          "blob": "3a72d618da4979f807ffccd8f914da776bcf29fd",
+          "path": "mcp/tests/test_knowledge_copies_completed_tasks.py"
+        },
+        {
+          "blob": "49af7f4dff8bd6e2ed1d9251bceaf5b3a69166fa",
+          "path": "mcp/tests/test_knowledge_copy_cleanup.py"
+        },
+        {
+          "blob": "8ea3152453dca50afae79afb68493354bde1c4ec",
+          "path": "mcp/tests/test_knowledge_file_formats.py"
+        },
+        {
+          "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
+          "path": "mcp/tests/test_knowledge_store.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-922CFE",
+      "items": [
+        "sha256:50acf04999ce75fd6b86a20959667ca97877058f82967dcbcb700d9551d4d9a6"
+      ],
+      "reason": "Imports FormalReplayAttestation and FormalReplayRun into tasks/document_field_effects.py for TASK_DOCUMENT_FIELD_EFFECTS.",
+      "subject": "hunk:sha256:50acf04999ce75fd6b86a20959667ca97877058f82967dcbcb700d9551d4d9a6"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9575JX",
+      "items": [
+        "sha256:1e10030254ebd3467767f99925b5d0f17fc2d0b36c37f1040b13ec83fc75266c"
+      ],
+      "reason": "Updated models overview documenting fourteen record kinds including flat 1-level proof_package (PPK-) and formal_claim (FCL-) supported by models/knowledge_files/formal.py.",
+      "sources": [
+        {
+          "blob": "f9b4f79ef10d1a23f4d814d30138374ac86ace46",
+          "path": "mcp/src/agents_remember/models/knowledge_files/__init__.py"
+        },
+        {
+          "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
+          "path": "mcp/src/agents_remember/models/knowledge_files/documents.py"
+        },
+        {
+          "blob": "8ac489aff8dcf0fe69dda5ac7f4dc8e4727cceaf",
+          "path": "mcp/src/agents_remember/models/knowledge_files/formal.py"
+        },
+        {
+          "blob": "6dd7ebd8f51c659e603b4a1ad3c28431fbd3ab84",
+          "path": "mcp/src/agents_remember/models/knowledge_files/ids.py"
+        },
+        {
+          "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
+          "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-96CXBN",
+      "items": [
+        "sha256:abeb72a283bec8b60628b93a8be0bc68304e9dc7e7ba3d4bd382572abe528273"
+      ],
+      "reason": "Updated tasks overview documenting memory-only ReviewRound.formalReplay and EVIDENCE classification of FormalReplayAttestation/FormalReplayRun and re-anchored [55], [61], and [63].",
+      "sources": [
+        {
+          "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+          "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+        },
+        {
+          "blob": "1ac74d80e795abf565fb18412b4cb04b5ee5d6f1",
+          "path": "mcp/src/agents_remember/tasks/route_review.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9AQD97",
+      "items": [
+        "sha256:f75eceb52f777cee3407560975bf3d17adf7e792b8f0df79773cdd04cbe3e5bb"
+      ],
+      "reason": "Adds ProofPackageRecord and FormalClaimRecord to models/knowledge_files/records.py::KnowledgeRecord union.",
+      "subject": "hunk:sha256:f75eceb52f777cee3407560975bf3d17adf7e792b8f0df79773cdd04cbe3e5bb"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9N92VN",
+      "items": [
+        "sha256:d68579387f90e940c67c20432aea2cc664323dfa4d79d8f4e091bdc6272651c6"
+      ],
+      "reason": "Extends memory/knowledge_index/fts.py::_excluded_from_live_fts to omit retired formal_claim and proof_package records (covered by INV-TT65V5 and FV3-R02@v1 §2.4.4).",
+      "subject": "hunk:sha256:d68579387f90e940c67c20432aea2cc664323dfa4d79d8f4e091bdc6272651c6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-A0RQV5",
+      "items": [
+        "sha256:fbe7a0079654443cbadde560a1522109eaab8149f20f362651cf6e6a636898a6"
+      ],
+      "reason": "Imports write_formal_rows in memory/knowledge_index/build.py for v9 formal table population.",
+      "subject": "hunk:sha256:fbe7a0079654443cbadde560a1522109eaab8149f20f362651cf6e6a636898a6"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A1BMFN",
+      "items": [
+        "sha256:4b3108a2229f428eca786efb7926114819633e3d40fc102f556d65aeeaae888a"
+      ],
+      "reason": "Updated records.py card documenting fourteen global record kinds, ProofPackageRecord, FormalClaimRecord, and empty formal relations and re-anchored [1], [8], [9], plus new formal citation.",
+      "sources": [
+        {
+          "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
+          "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/knowledge_files/records.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AD5T93",
+      "items": [
+        "sha256:6dbfef5bf344ace84ebf0e142987e26b134c7ba197efc7b21832832f98bf05c7"
+      ],
+      "reason": "Skips direct file operands under opaque knowledge/formal-sources/** in cli/knowledge_format.py::iter_json_files (supporting FV3-R02@v1 §2.3).",
+      "subject": "hunk:sha256:6dbfef5bf344ace84ebf0e142987e26b134c7ba197efc7b21832832f98bf05c7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AHZ8SA",
+      "items": [
+        "sha256:75ac94ba80223f8f605d23d83749b402e8171c1c71bc3577e303ed14a6de6597"
+      ],
+      "reason": "Imports FORMAL_SOURCES_PREFIX and is_formal_source_path in cli/knowledge_format.py.",
+      "subject": "hunk:sha256:75ac94ba80223f8f605d23d83749b402e8171c1c71bc3577e303ed14a6de6597"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B6YC2A",
+      "items": [
+        "sha256:cabbcbe1d203ce5a7f6e03fb8067d5abd4d0d86b7dce751367230f02d829c538"
+      ],
+      "reason": "Updated knowledge_search.py card documenting _assumption_paths, _formal_claim_paths, and _primary_statement formal handling and re-anchored [4].",
+      "sources": [
+        {
+          "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+          "path": "mcp/src/agents_remember/application/knowledge_search.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_search.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B726KP",
+      "items": [
+        "sha256:46315cfa5b628ce31a0766f4f8568a06ec6b4a2f787fbad35b691caf9425682b"
+      ],
+      "reason": "Imports is_formal_source_path in memory/conversion/crossing.py.",
+      "subject": "hunk:sha256:46315cfa5b628ce31a0766f4f8568a06ec6b4a2f787fbad35b691caf9425682b"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BE22C6",
+      "items": [
+        "sha256:42db5ac48769dfee2034199cd2164ccd584211917c51a78c360603cbdbe0abf1"
+      ],
+      "reason": "Created new file card and sidecar citations documenting write_formal_rows for derived SQLite v9 tables ix_formal_package, ix_formal_claim, and ix_formal_edge.",
+      "sources": [
+        {
+          "blob": "47a131adbda46359f8b6d784805e3618c3797d03",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/formal.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/formal.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BKXDGM",
+      "items": [
+        "sha256:17be76c0034a4bda20c712f488e13db6ad5fe835b92e1420c82bc5a76533fec9",
+        "sha256:f10782c4109acbb37f20f4933439a9f10030601c91d902055a5610800ae61ccb"
+      ],
+      "reason": "Updated test_knowledge_file_formats.py card correcting parametrized record-kind coverage from twelve to fourteen kinds (including proof_package and formal_claim).",
+      "sources": [
+        {
+          "blob": "8ea3152453dca50afae79afb68493354bde1c4ec",
+          "path": "mcp/tests/test_knowledge_file_formats.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_file_formats.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C90AP4",
+      "items": [
+        "sha256:cc9ce499065ef3f25b0ee089927ce383800848afbeafc08303fc44ae4f60af01"
+      ],
+      "reason": "Imports FormalReplayAttestation into worktrees/review_history.py for memory-lane validation.",
+      "subject": "hunk:sha256:cc9ce499065ef3f25b0ee089927ce383800848afbeafc08303fc44ae4f60af01"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C9C2RQ",
+      "items": [
+        "sha256:8683317730d7e96d659d7e300f7c69f11449fac43c5a653e8fef85c21f2bba88"
+      ],
+      "reason": "Updated draft.py card documenting RECORD_SUBDIR_BY_PREFIX derivation from RECORD_PREFIXES and RECORD_DIRECTORIES (including PPK and FCL).",
+      "sources": [
+        {
+          "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/draft.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/draft.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+            "content": "sha256:019432ed0a4f1a1186740bd56bae3c5e02a60354555a3f21e0d1921bcafeefaf",
+            "locator": {
+              "kind": "symbol",
+              "name": "TASK_DOCUMENT_FIELD_EFFECTS"
+            },
+            "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+          },
+          "before": {
+            "blob": "b3eb5e636dbef19c4dede76c4c8350fb9079a868",
+            "content": "sha256:f715b5563f997484ca2a0838dbccae23e71a064899feefb5192ec52af30f2dd4",
+            "locator": {
+              "kind": "symbol",
+              "name": "TASK_DOCUMENT_FIELD_EFFECTS"
+            },
+            "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+          },
+          "id": "RLZ-5W1DER"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CXAFSF",
+      "items": [
+        "sha256:d2a7817ee23c12b2061b857092669ce6976d4d72dfe486756e768d075cd6f6b3"
+      ],
+      "reason": "Classified ReviewRound.formalReplay, FormalReplayAttestation, and FormalReplayRun fields as EVIDENCE in tasks/document_field_effects.py; canonical intentReview normative classification and ready-set exclusion are unchanged.",
+      "revision": 1,
+      "subject": "INV-C5R8JZ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D2C1Y9",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Refreshed stale whole-file anchors on test-evidence-lanes.toml.md after adding the two FV3-R02 unit-regression test modules.",
+      "sources": [
+        {
+          "blob": "bd2771928b65cdc0bdc7c7b1078631655954f4d2",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D2N5AC",
+      "items": [
+        "sha256:71b8fa4b40d525d6cb35cbe7478d285279f2f9574497874a5d50c61f73f2aef9"
+      ],
+      "reason": "Updated memory overview for ar-knowledge-index/v9 strict formal tables, live formal FTS indexing, opaque knowledge/formal-sources/** exclusion in tree/build/crossing, and re-anchored stale references.",
+      "sources": [
+        {
+          "blob": "b59b2075bdb5083a328dbe110fdf20a5b8ed3770",
+          "path": "mcp/src/agents_remember/memory/conversion/crossing.py"
+        },
+        {
+          "blob": "3103239cfa70e3c9ad2ff3ab9b2b2b7322a36aa4",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+        },
+        {
+          "blob": "47a131adbda46359f8b6d784805e3618c3797d03",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/formal.py"
+        },
+        {
+          "blob": "2d6211b40c269f7f9af1e0d79ab0159180c555f6",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/fts.py"
+        },
+        {
+          "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/schema.py"
+        },
+        {
+          "blob": "6420de74ce9a5e9723af361a6fdc2cd025aff098",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/tree.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D8BNG0",
+      "items": [
+        "sha256:7be8a1bda0e1e4f82268ad86ed84a316f20b01be0982c6aabccf1391083415d9"
+      ],
+      "reason": "Updated task_doc_route_review.py card documenting formalReplay forwarding in _state_payload and exclusion from _route_payload and re-anchored [10], [15], and [20].",
+      "sources": [
+        {
+          "blob": "25b32877ad6d7949645ff994edb462457ea76aa0",
+          "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DDSJFP",
+      "items": [
+        "sha256:b4d8a3bcdab3911cb1ad0e6e1b07ea451b8cc8750929b9660ec778e7dc68d5e0"
+      ],
+      "reason": "Imports FormalReplayAttestation into tasks/route_review.py for ReviewRound.formalReplay.",
+      "subject": "hunk:sha256:b4d8a3bcdab3911cb1ad0e6e1b07ea451b8cc8750929b9660ec778e7dc68d5e0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DRJ1K9",
+      "items": [
+        "sha256:f42a6aaef452ef3e9e1444fa8ebce35e20f00bfd576326e67874537e4be76fac"
+      ],
+      "reason": "Imports RECORD_DIRECTORIES and RECORD_PREFIXES in draft.py to derive RECORD_SUBDIR_BY_PREFIX (covered by FV3-R02@v1 §2.4.1-§2.4.2).",
+      "subject": "hunk:sha256:f42a6aaef452ef3e9e1444fa8ebce35e20f00bfd576326e67874537e4be76fac"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DZZ3YQ",
+      "items": [
+        "sha256:8f40193090330700e4666a6e54990598d34ef8f94dbd88a8b26d8b00a688872d"
+      ],
+      "reason": "Created new file card and sidecar citations documenting rank-2 formal verification models, FormalSourcePath confinement, FormalRunEvidence.outcome, GuaranteeRef, FormalException, and FormalReplayAttestation.",
+      "sources": [
+        {
+          "blob": "8ac489aff8dcf0fe69dda5ac7f4dc8e4727cceaf",
+          "path": "mcp/src/agents_remember/models/knowledge_files/formal.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/knowledge_files/formal.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-EPBC9S",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md against candidate tree acb3c10145e4 after 261222-FV3-L2: adding two FV3-R02 unit-regression test modules leaves all documented lanes, budgets, and commands accurate.",
+      "revision": 74,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FGQWXB",
+      "items": [
+        "sha256:c82f2b4f060c6b61dcb3842a1242d69141dd9ec8323f6fae168fb52a2a5b5925"
+      ],
+      "reason": "Updated route_review.py card documenting memory-only ReviewRound.formalReplay and _require_lane_specific_attestations and re-anchored [2], [4], [7], [12], and [15].",
+      "sources": [
+        {
+          "blob": "1ac74d80e795abf565fb18412b4cb04b5ee5d6f1",
+          "path": "mcp/src/agents_remember/tasks/route_review.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/route_review.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GGVD6E",
+      "items": [
+        "sha256:0b92c8454555fb9fae143fd0bcde8a3b9e9883099722e03d5c0de87cb408a482"
+      ],
+      "reason": "Updated tasks.py card documenting eight-field TaskDocReviewInput with _validate_formal_replay, current reviewer schema bytes (18,643 <= 19,500 B), updated inline line refs, and re-anchored [5], [6], [7], and [10].",
+      "sources": [
+        {
+          "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+          "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/tasks.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GN3GKG",
+      "items": [
+        "sha256:904cc81b9aad6c20bca4e8827bc4ab82983de68547759cf917c5475edf5897d2"
+      ],
+      "reason": "Declares AssumptionId, ProofPackageId, and FormalClaimId Annotated pattern aliases in models/knowledge_files/ids.py (supporting FV3-R02@v1 §2.1).",
+      "subject": "hunk:sha256:904cc81b9aad6c20bca4e8827bc4ab82983de68547759cf917c5475edf5897d2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3103239cfa70e3c9ad2ff3ab9b2b2b7322a36aa4",
+            "content": "sha256:0fd0e9931bacdf7bd5c4e4a0d2f4af2a41622a9c50fa8cde87f19422d507caca",
+            "locator": {
+              "end": 310,
+              "kind": "line_range",
+              "start": 241
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "before": {
+            "blob": "73036d37584d244182a23a08747e2419e1291851",
+            "content": "sha256:b5283c8b6d43dea0da4af93b85c0e876deb11607bc0b3d1f74b13e70dd1b6eb1",
+            "locator": {
+              "end": 310,
+              "kind": "line_range",
+              "start": 241
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "id": "RLZ-6S51VT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-GVZT43",
+      "items": [
+        "sha256:4ec8800962daf67f1cafee5e5bd39cde305452774efaf87787369256c13282a5"
+      ],
+      "reason": "Added write_formal_rows(connection, parsed) in memory/knowledge_index/build.py::build_index without changing revision standing derivation or exact-content review proof checks.",
+      "revision": 2,
+      "subject": "INV-X8FRT8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H2W372",
+      "items": [
+        "sha256:92da144190efc4d23cc0ac2c64f6af22e653f15bd07d85ba44d61e847e007a6a"
+      ],
+      "reason": "Registers _proof_package_fields and _formal_claim_fields in memory/knowledge_index/fts.py::_KIND_EXTRACTORS (supporting FV3-R02@v1 §2.4.4).",
+      "subject": "hunk:sha256:92da144190efc4d23cc0ac2c64f6af22e653f15bd07d85ba44d61e847e007a6a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-J4Y429",
+      "items": [
+        "sha256:33de91cca01e1d363fc1d1863b3193da9b39342dec6981a857cba08f5292cb8a"
+      ],
+      "reason": "Imports FORMAL_SOURCES_PREFIX in memory/knowledge_index/tree.py for is_indexed_path carve-out.",
+      "subject": "hunk:sha256:33de91cca01e1d363fc1d1863b3193da9b39342dec6981a857cba08f5292cb8a"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JAH71E",
+      "items": [
+        "sha256:ae502574fcb946074d4ccd293a5651afcdaca4b3907eab8238329e90122e33f9"
+      ],
+      "reason": "Updated touched_records.py card documenting _EXCLUDED_TOUCHED_PREFIXES excluding WKN, PPK, and FCL from TOUCHED_RECORD_PREFIXES.",
+      "sources": [
+        {
+          "blob": "52373ef67be199db7bd52bd203de66dd35935bf3",
+          "path": "mcp/src/agents_remember/application/knowledge_worklist/touched_records.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_worklist/touched_records.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-K670TR",
+      "items": [
+        "sha256:05ea0382cd2c298d64827eda2da96ad875a6158cb355d5be49e9a9b481f841b1",
+        "sha256:1ed92e33061dd3a5f96fcc96132dd306530c139f9d29a9500408e5d83376df6d",
+        "sha256:2e4d0547a7c3745de520407846c7319233ad3d124e0fe0c917be05d61d2ebe10",
+        "sha256:34eeac667e7ebcef9f22d474a32698b701ddc48dfc59f9012b6c964cc9734a84",
+        "sha256:823ecc01fcf14e80ebc85ebf835cbb3e9f8e41b0263a77dc6264154ca462ab8e",
+        "sha256:858fc1c3dc8d95d76c7b14c0ec5fdce3b57f14187739dfc8eed80cda84310a23",
+        "sha256:8c67425a3d35a317106ae5a804f04a8a01f4f92d213252ece4660d6367a8ce9e",
+        "sha256:ad215268573319c41d41fb327fb4c867d7791a16f45d1cf8c3d958bf289bed0d",
+        "sha256:e1f17184d24bea636389a46a82e0352fccef60d10512ff7ae0ce1a49b5e8c2a1"
+      ],
+      "reason": "Updated __init__.py card documenting fourteen record kinds, formal submodule exports, and current active production runtime consumers (replacing stale formatter-only claims in Purpose and Repo-Internal References and revising sidecar reference [4] note via citation_note_revision), and re-anchored [3] and [4].",
+      "sources": [
+        {
+          "blob": "f9b4f79ef10d1a23f4d814d30138374ac86ace46",
+          "path": "mcp/src/agents_remember/models/knowledge_files/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/knowledge_files/__init__.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0J9FS1",
+          "revision": 2
+        },
+        {
+          "id": "INV-ADT7XM",
+          "revision": 1
+        },
+        {
+          "id": "INV-B644A4",
+          "revision": 1
+        },
+        {
+          "id": "INV-CRWXXC",
+          "revision": 1
+        },
+        {
+          "id": "INV-F8QQYN",
+          "revision": 1
+        },
+        {
+          "id": "INV-FRG5GT",
+          "revision": 1
+        },
+        {
+          "id": "INV-MXFA2F",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q0NS0N",
+          "revision": 1
+        },
+        {
+          "id": "INV-W6QBYB",
+          "revision": 1
+        },
+        {
+          "id": "INV-XHSR3S",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-KNSZX5",
+      "items": [
+        "sha256:fdb36bfc8a053ec3b015ac3b8f2c528bed606611485c21d7005dcf0e6016e163"
+      ],
+      "reason": "Examined all 10 members; touched INV-F8QQYN preserved structural merge determinism while adding deterministic raw-byte conflict handling for opaque knowledge/formal-sources/**, so card reference-alignment guarantees remain unchanged.",
+      "revision": 1,
+      "subject": "FAM-Q0MQAE"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4848edabebbce3798d114ddda17fc43a47d7b5b4",
+            "content": "sha256:5aa7ed61c64962add16cc13387ab80b5743c9af30e5850bb222332c6153a3da5",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:9330804c30c91bb22dd5412013f1464ed7ea8bdecb24288c60f62f509c9601f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-2JZHTF"
+        },
+        {
+          "after": {
+            "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+            "content": "sha256:7d3165c026b2b8bdc8412ecdc78ace9b286d34293038f7e2a184a397fe209469",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "before": {
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
+            "content": "sha256:9aeed0c8ddacfd892d78c4ebcfb1d37e73389562d1cd997e931a1f66db5d664b",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "id": "RLZ-4CGNR7"
+        },
+        {
+          "after": {
+            "blob": "1ac74d80e795abf565fb18412b4cb04b5ee5d6f1",
+            "content": "sha256:6fc848b34834682a980d442a750cff55eba8b1d27bc3fe878228632119e6b7d1",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewRound"
+            },
+            "path": "mcp/src/agents_remember/tasks/route_review.py"
+          },
+          "before": {
+            "blob": "79e63d9d670535c0e517887f71d9b12cf1452bcf",
+            "content": "sha256:4b45ded6c33e54f399fa22f91923037d3da5cfb45642abc7bd486d21d563b94f",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewRound"
+            },
+            "path": "mcp/src/agents_remember/tasks/route_review.py"
+          },
+          "id": "RLZ-AQ80BK"
+        },
+        {
+          "after": {
+            "blob": "4848edabebbce3798d114ddda17fc43a47d7b5b4",
+            "content": "sha256:fb08684d60415588b3920c9ff71aefcdc076c0bc796dd0a59e0555ea4bd2c170",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_publication_fields"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:7582aa38328602e335e0a1c403e58de21879243723bf4592252008a534f5b3a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validate_publication_fields"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-YT7SM5"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KSDYHS",
+      "items": [
+        "sha256:21d20cd371ed97593405283192e9fa96313117288a9403eb79a69b22d659ee08"
+      ],
+      "reason": "Added write-time validated memory-only formalReplay alongside RepairDirective validation in tasks.py, route_review.py, and review_history.py (plus PPK/FCL recognition in directives.py::_RECS); fail-closed blocking memory directive validation and strict scalar admission are preserved.",
+      "revision": 1,
+      "subject": "INV-FDAR22"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
+            "content": "sha256:6c842b18571449fa9ba89caf5a7d5ca5ed04632d0a36c8d67a1404d88529eb4e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_directory_json_files"
+            },
+            "path": "mcp/src/agents_remember/cli/knowledge_format.py"
+          },
+          "before": {
+            "blob": "e09b3eacede7c4b7bba1049696e3e1042aa0c9bf",
+            "content": "sha256:f2ca79362c322b5140484a1be3ead378e583235896169f6fcb4d5b6d1c57c2cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_directory_json_files"
+            },
+            "path": "mcp/src/agents_remember/cli/knowledge_format.py"
+          },
+          "id": "RLZ-MQ76S2"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KWXC5C",
+      "items": [
+        "sha256:a2c55cc032ef6742dbf55a36b60565f1e90315226f9d18c9e3f23922b16c4053"
+      ],
+      "reason": "Added opaque knowledge/formal-sources/** exclusion in cli/knowledge_format.py while preserving dot-directory formatting under converted knowledge/ and onboarding/ subtrees.",
+      "revision": 1,
+      "subject": "INV-FSWRVN"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bd2771928b65cdc0bdc7c7b1078631655954f4d2",
+            "content": "sha256:5d3c1069e4dd0a9c856f3b61fe87823a141d7c075484a7d3d5764c7326cbe743",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
+            "content": "sha256:2a7b0392b65461eb7374f07a217a1c2d78f530bb359f2754acad5771203e4995",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "1c380f6e7880475aa8159c3d154137d70308b2fd",
+            "content": "sha256:157a02f47f7341653ba084a83b32ba537bfa743302f4b7e5c3fc66b59cc7c193",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "b6a92489ca78d4769de9a5c37629f7fcb204216a",
+            "content": "sha256:2d674632e262175b319a55948cbaa957717caad5435d2e11ae2ab95f22404776",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KXCKNW",
+      "items": [
+        "sha256:2aa68ca03318f0a4b30f3e9553b74c0b4cd89cf5904ad49f0d1d10e135669b15"
+      ],
+      "reason": "Registered the two new test_fv3_r02_*.py modules in evidence catalogs; private /var/tmp/agents-remember scratch-root derivation is unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3103239cfa70e3c9ad2ff3ab9b2b2b7322a36aa4",
+            "content": "sha256:2f32ad81096e8b8756fe02a50d540676a2f8daa0768ee78a58ced4079cd98771",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_index"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "before": {
+            "blob": "73036d37584d244182a23a08747e2419e1291851",
+            "content": "sha256:973cc41cdd3bf476b34bb8129fe4e78601a46cbcb2791d6fa7ca55a515c2351a",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_index"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "id": "RLZ-X9T9BW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-M0QJY7",
+      "items": [
+        "sha256:a2bbacb8ca24c3b453223421678f3481caa97276c435f576c1efe6f159080185"
+      ],
+      "reason": "Added write_formal_rows(connection, parsed) in memory/knowledge_index/build.py::build_index; parse-cache row equality and hit/miss/byte reporting are unchanged.",
+      "revision": 1,
+      "subject": "INV-9PJKKB"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-M0ZF0B",
+      "items": [
+        "sha256:67427675fcf25b39efe89797ac2e9347bb03bc1ecf7480f4099d7e6d77e08d7d"
+      ],
+      "reason": "Defines _merge_opaque_file helper called by merge_trees (covered by FV3-R02@v1 §2.3) for deterministic raw-byte conflict reporting on opaque formal sources.",
+      "subject": "hunk:sha256:67427675fcf25b39efe89797ac2e9347bb03bc1ecf7480f4099d7e6d77e08d7d"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-MDGENH",
+      "items": [],
+      "reason": "Confirmed docs/design/python-pytest-bootstrap.md against candidate tree acb3c10145e4 after 261222-FV3-L2: adding two FV3-R02 unit-regression modules leaves all bootstrap and case-budget contracts accurate.",
+      "revision": 76,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bd2771928b65cdc0bdc7c7b1078631655954f4d2",
+            "content": "sha256:5d3c1069e4dd0a9c856f3b61fe87823a141d7c075484a7d3d5764c7326cbe743",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "4570f7d1af01489e04d3dfc8b7743c631b2f0512",
+            "content": "sha256:2a7b0392b65461eb7374f07a217a1c2d78f530bb359f2754acad5771203e4995",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MFDVM8",
+      "items": [
+        "sha256:cc0397e489ebd38930233c9e9e3d701917d360c2d4a6ad6a0e756592891604b0"
+      ],
+      "reason": "Added two existing test_fv3_r02_*.py modules to unit-regression in mcp/tests/test-evidence-lanes.toml; all listed test modules exist on the candidate tree.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MRVK3C",
+      "items": [
+        "sha256:ddcc85d5b35e718e1cefe1a4fea30686db863180240ee8710b9bd56174c6cbfd"
+      ],
+      "reason": "Registers proof_package and formal_claim in models/knowledge_files/records.py::RECORD_MODELS (supporting FV3-R02@v1 §2.1).",
+      "subject": "hunk:sha256:ddcc85d5b35e718e1cefe1a4fea30686db863180240ee8710b9bd56174c6cbfd"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N9W9WN",
+      "items": [
+        "sha256:88da92c96c02ab671a61793b34bd8a325a2a10f7bc0c1c96501bbc3bd9a3a5ec"
+      ],
+      "reason": "Skips opaque formal-source paths in memory/conversion/crossing.py::_align_cards so raw JSON fixtures never enter card alignment (supporting FV3-R02@v1 §2.3).",
+      "subject": "hunk:sha256:88da92c96c02ab671a61793b34bd8a325a2a10f7bc0c1c96501bbc3bd9a3a5ec"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+            "content": "sha256:f9991a79f975ceb6872e99bf971a39adc7a58eb44fac76d950f8a24ffe5ad174",
+            "locator": {
+              "kind": "symbol",
+              "name": "_single_record_paths"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_search.py"
+          },
+          "before": {
+            "blob": "d58c652925fff6fb6fb68049996157dd8eb47041",
+            "content": "sha256:a7d4b37ba96ca162c91283a7a8b7a6977a95fecc589bfad85ea6ef7b001246f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_single_record_paths"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_search.py"
+          },
+          "id": "RLZ-S8TKQ2"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-NN3HCW",
+      "items": [
+        "sha256:5befa7db0f1ce27d5ae06f50623b73161d3f438a5f3574df60871d1b57098fc7"
+      ],
+      "reason": "Extracted _assumption_paths and added _formal_claim_paths in application/knowledge_search.py::_single_record_paths while keeping RECORD_MODEL_REVISION=2 and live ASM-* FTS indexing unchanged.",
+      "revision": 1,
+      "subject": "INV-XNMKM3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NR33GT",
+      "items": [
+        "sha256:4cc18e997b345d34322062a4adf8ceee6867f5e2f58ae8838a2b20d37f7eb89d"
+      ],
+      "reason": "Defines _FORMAL_SOURCES_REL path constant derived from FORMAL_SOURCES_PREFIX in cli/knowledge_format.py.",
+      "subject": "hunk:sha256:4cc18e997b345d34322062a4adf8ceee6867f5e2f58ae8838a2b20d37f7eb89d"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NR3BGZ",
+      "items": [
+        "sha256:5d9ebf6e02fadbbe1c25e3dae2fc99a112b53e3951fe38c70b4d4b47e2c9bcd4",
+        "sha256:94f96ce1fffcf1e827dbdbb9f74bc6435d04e0c69e251b634fcdf67c8dc215a6"
+      ],
+      "reason": "Updated test_knowledge_store.py card adding ix_formal_package, ix_formal_claim, and ix_formal_edge to the expected derived table set and re-anchored [1], [14], and [34].",
+      "sources": [
+        {
+          "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
+          "path": "mcp/tests/test_knowledge_store.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_store.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PAQT2R",
+      "items": [
+        "sha256:85e71524d64fe0c3efba5cbace5ece3d39cbc54c54c14bfdc406d57ab27c80e6"
+      ],
+      "reason": "Extracts _is_opaque_formal_source_path and _prune_subdirectories helpers invoked by _directory_json_files (covered by FV3-R02@v1 §2.3) and iter_json_files.",
+      "subject": "hunk:sha256:85e71524d64fe0c3efba5cbace5ece3d39cbc54c54c14bfdc406d57ab27c80e6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PDHYM6",
+      "items": [
+        "sha256:06567f0ce82d730536b9aa7b6ba5bd1a7ef339490015afb9556df2cdeafbc257"
+      ],
+      "reason": "Declares _EXCLUDED_TOUCHED_PREFIXES (WKN, PPK, FCL) used by TOUCHED_RECORD_PREFIXES (covered by FV3-R02@v1 §2.4.1-§2.4.2).",
+      "subject": "hunk:sha256:06567f0ce82d730536b9aa7b6ba5bd1a7ef339490015afb9556df2cdeafbc257"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PGJVKJ",
+      "items": [
+        "sha256:83bbd2bcb1eb9ff2b4630fe388782ba1233c22120f0993a1aec916f221667728"
+      ],
+      "reason": "Created new file card and sidecar citations documenting the single authoritative rules_formal.py offline validator (FV2.1-FV2.5).",
+      "sources": [
+        {
+          "blob": "829102d06dfaea81d7a6d61ffe653c5073512c1f",
+          "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_formal.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/knowledge_validator/rules_formal.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PJPXNV",
+      "items": [
+        "sha256:a269a8e1f0ea39f0fece7d380a2e32756d9f3eb344748b93c37f5394a54eecca"
+      ],
+      "reason": "Reviewed task_docs overview; route-review isolation and review dispatch principles remain accurate while memory-only formalReplay forwarding lives on task_doc_route_review.py.md.",
+      "sources": [
+        {
+          "blob": "25b32877ad6d7949645ff994edb462457ea76aa0",
+          "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/task_docs/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0F6N9Y",
+          "revision": 2
+        },
+        {
+          "id": "INV-0GBWN7",
+          "revision": 5
+        },
+        {
+          "id": "INV-2DTB4P",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E37XZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-3F222J",
+          "revision": 1
+        },
+        {
+          "id": "INV-3MWC9J",
+          "revision": 1
+        },
+        {
+          "id": "INV-4C4TPB",
+          "revision": 6
+        },
+        {
+          "id": "INV-7SXCCJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-8KCFR6",
+          "revision": 1
+        },
+        {
+          "id": "INV-AJHPRF",
+          "revision": 6
+        },
+        {
+          "id": "INV-B7AVHC",
+          "revision": 1
+        },
+        {
+          "id": "INV-CBAE78",
+          "revision": 2
+        },
+        {
+          "id": "INV-GW6Y2E",
+          "revision": 2
+        },
+        {
+          "id": "INV-HB9Z0S",
+          "revision": 1
+        },
+        {
+          "id": "INV-J22HKR",
+          "revision": 2
+        },
+        {
+          "id": "INV-JFZFKH",
+          "revision": 4
+        },
+        {
+          "id": "INV-K478W9",
+          "revision": 3
+        },
+        {
+          "id": "INV-K84ZWM",
+          "revision": 2
+        },
+        {
+          "id": "INV-PY8BDJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q6NNJ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-SXH9ZM",
+          "revision": 4
+        },
+        {
+          "id": "INV-T15CA9",
+          "revision": 5
+        },
+        {
+          "id": "INV-TKVHEJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8ZTCV",
+          "revision": 1
+        },
+        {
+          "id": "INV-XQVGGW",
+          "revision": 5
+        },
+        {
+          "id": "INV-XTE4NE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y5KK6A",
+          "revision": 1
+        },
+        {
+          "id": "INV-YAWCR1",
+          "revision": 5
+        }
+      ],
+      "id": "ROW-PPVNB7",
+      "items": [
+        "sha256:3e3a566656c946ec603a45a0fb878dd1bc17333c08a9d9e1092b1ac4a53428e3"
+      ],
+      "reason": "Examined all 28 members; touched INV-XTE4NE had no impact from memory-only formalReplay propagation, so guided-curation pipeline guarantees remain unchanged.",
+      "revision": 11,
+      "subject": "FAM-Q20PAQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PQ9KGW",
+      "items": [
+        "sha256:187698ded4d5e66ea704942fc051acfffc74a496c3f5f45f1ef8e1d282fe83be"
+      ],
+      "reason": "Updated test_kno_r07_knowledge_queries.py card from ar-knowledge-index/v8 to ar-knowledge-index/v9 and re-anchored [1], [2], and [5].",
+      "sources": [
+        {
+          "blob": "0507a1cc13216c09a9e376ae5a7143e61f9c9856",
+          "path": "mcp/tests/test_kno_r07_knowledge_queries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_kno_r07_knowledge_queries.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fa6b4eb7d579e65664f7fcc212e3161958fb3e2a",
+            "content": "sha256:69927cab09bb20d654d14d36e9de526130c86bccd5e8aca6106d451c965dd853",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/validator.py"
+          },
+          "before": {
+            "blob": "9738a25996792f9cd89c8e3227d919e0cfc62a69",
+            "content": "sha256:03500e48aae8f795ea78bb72b34753cea4612fd45c2d5472cc1faf495bfb265d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/validator.py"
+          },
+          "id": "RLZ-BSVNG1"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PQK3WD",
+      "items": [
+        "sha256:7a582d1f7d3aedf407bb844d89ff71689767550792c9d0ea732b9fc20aadc378"
+      ],
+      "reason": "Registered rules_formal import in memory_quality/knowledge_validator/validator.py; reference-anchor refusal and sync/authoring repair-debt semantics are unchanged.",
+      "revision": 1,
+      "subject": "INV-033XSD"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PR3ME3",
+      "items": [
+        "sha256:e9c63ade3de9a486f1f891351195e4ab3198a0a4281f664d08657c0724e3e7e3"
+      ],
+      "reason": "Reviewed application overview and refreshed stale file anchors [544] and [552]; route-level application boundaries remain accurate while formal-record details live on the updated file cards.",
+      "sources": [
+        {
+          "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/draft.py"
+        },
+        {
+          "blob": "93873568733c0c47671aa50dfcf84c9d412bc6ea",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/records.py"
+        },
+        {
+          "blob": "dc6d197c567331e5fe6ec70c3a454cdbebaab871",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/records_batch.py"
+        },
+        {
+          "blob": "c7ec8f9217c6540b877a8b825e697f285216514f",
+          "path": "mcp/src/agents_remember/application/knowledge_search.py"
+        },
+        {
+          "blob": "52373ef67be199db7bd52bd203de66dd35935bf3",
+          "path": "mcp/src/agents_remember/application/knowledge_worklist/touched_records.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PTJKVY",
+      "items": [
+        "sha256:9c21473d4b3fa208404fbde6593b38edeb73a747bcd054e4b3c4fcda682d7c21"
+      ],
+      "reason": "Updated tree.py card documenting opaque knowledge/formal-sources/ exclusion in is_indexed_path and re-anchored [3], [5], [6], and [9].",
+      "sources": [
+        {
+          "blob": "6420de74ce9a5e9723af361a6fdc2cd025aff098",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/tree.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/tree.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+            "content": "sha256:7d3165c026b2b8bdc8412ecdc78ace9b286d34293038f7e2a184a397fe209469",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "before": {
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
+            "content": "sha256:9aeed0c8ddacfd892d78c4ebcfb1d37e73389562d1cd997e931a1f66db5d664b",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "id": "RLZ-QK6EW4"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PX81Y2",
+      "items": [
+        "sha256:a54ce71bbcfaf07f212deaf1ea34f8bd83c710d7b881989258fbbf4a31d28b5a"
+      ],
+      "reason": "Added FormalReplayAttestation MCP validation reusing DurableRef on FormalReplayRun.evidenceRef in mcp/registration/tasks.py; single shared durable-ref refusal semantics are preserved.",
+      "revision": 1,
+      "subject": "INV-N9A19X"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q0W5N5",
+      "items": [
+        "sha256:91365fe84a4669b7308a613bf32ca6ddabb0f62822412b23d90ffba0fa0e39d0"
+      ],
+      "reason": "Adds proof_package and formal_claim literals to models/knowledge_files/ids.py::RecordKind paired with RECORD_PREFIXES (covered by FV3-R02@v1 §2.1).",
+      "subject": "hunk:sha256:91365fe84a4669b7308a613bf32ca6ddabb0f62822412b23d90ffba0fa0e39d0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q3Q82H",
+      "items": [
+        "sha256:784363bb7caf33dcf79529d31ca5697f007e5be6566ce9d939792302c3eb642a"
+      ],
+      "reason": "Imports AssumptionId, FormalClaimId, and ProofPackageId in models/knowledge_files/records.py.",
+      "subject": "hunk:sha256:784363bb7caf33dcf79529d31ca5697f007e5be6566ce9d939792302c3eb642a"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4YJZE0",
+          "revision": 1
+        },
+        {
+          "id": "INV-66TSGF",
+          "revision": 1
+        },
+        {
+          "id": "INV-EYSSS1",
+          "revision": 1
+        },
+        {
+          "id": "INV-FSWRVN",
+          "revision": 1
+        },
+        {
+          "id": "INV-M0Q4XS",
+          "revision": 1
+        },
+        {
+          "id": "INV-S4WA6F",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-QE4CCV",
+      "items": [
+        "sha256:97e8504311a5bec29d26524473ad4e7f92a7e5ba5741b0d493279119b264ccdc"
+      ],
+      "reason": "Examined all 6 members; touched INV-EYSSS1 and INV-FSWRVN preserved dot-directory visibility while excluding opaque knowledge/formal-sources/**, so converted dot-path visibility guarantees remain unchanged.",
+      "revision": 1,
+      "subject": "FAM-EHW6V4"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-QNXENB",
+      "items": [],
+      "reason": "Confirmed docs/design/python-evidence-system.md against candidate tree acb3c10145e4 after 261222-FV3-L2: registering the two FV3-R02 test modules in test-evidence-lanes.toml and evidence-lifecycle.toml preserves all documented evidence rules.",
+      "revision": 65,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-R3Q940",
+      "items": [
+        "sha256:1c11f24f6325f027d5bd3091456a3c83e5d8bc3f1fdfa5dd8e25bd437770d870"
+      ],
+      "reason": "Created new file card and sidecar citations documenting FV3-R02@v1 schema, path-confinement, validator (FV2.1-FV2.5), and atomic knowledge_write contract tests.",
+      "sources": [
+        {
+          "blob": "a5b2ab8b955f199454527caeef9e48dd2444baf0",
+          "path": "mcp/tests/test_fv3_r02_formal_records_and_validator.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_fv3_r02_formal_records_and_validator.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "examined": [
+        {
+          "id": "INV-32YB23",
+          "revision": 1
+        },
+        {
+          "id": "INV-7VSV2E",
+          "revision": 1
+        },
+        {
+          "id": "INV-FM7P08",
+          "revision": 2
+        },
+        {
+          "id": "INV-KTGZFV",
+          "revision": 5
+        },
+        {
+          "id": "INV-TT65V5",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-R918CA",
+      "items": [
+        "sha256:b7b688dfa546a924ee9ab8cdfd5824fd0345d30114212a14bbb43aa48087e9d1"
+      ],
+      "reason": "Examined all 5 members (including strengthened INV-TT65V5 r3 for ar-knowledge-index/v9 live formal FTS indexing and retired formal exclusion) and updated the guarantee text from derived v8 SQLite index to derived v9 SQLite index.",
+      "revision": 4,
+      "subject": "FAM-ZPQR9K"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-S0W0T5",
+      "items": [
+        "sha256:47e2514eb4f1f98570da6c7e2aef7b58c61143d2b09bfd5d07ee5372984347ee"
+      ],
+      "reason": "Extracts _assumption_paths and adds _formal_claim_paths helper called by _single_record_paths (covered by FV3-R02@v1 §2.4.1-§2.4.2).",
+      "subject": "hunk:sha256:47e2514eb4f1f98570da6c7e2aef7b58c61143d2b09bfd5d07ee5372984347ee"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4848edabebbce3798d114ddda17fc43a47d7b5b4",
+            "content": "sha256:a05bb93896486fb1d84f37c7fe6bd7fe6049f87392832d7ffc1ba40d107dcbec",
+            "locator": {
+              "end": 314,
+              "kind": "line_range",
+              "start": 227
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:4518c0671334bfee11d69cac51f9d767375aba89987391399c449cf25a5693e2",
+            "locator": {
+              "end": 314,
+              "kind": "line_range",
+              "start": 227
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-36GKY0"
+        },
+        {
+          "after": {
+            "blob": "4848edabebbce3798d114ddda17fc43a47d7b5b4",
+            "content": "sha256:5aa7ed61c64962add16cc13387ab80b5743c9af30e5850bb222332c6153a3da5",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:9330804c30c91bb22dd5412013f1464ed7ea8bdecb24288c60f62f509c9601f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-FD4AK7"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-S32WEQ",
+      "items": [
+        "sha256:01e065a375fd7f511763424a485e08f659af4460e4b9c247e1fa68b9ed10d42e"
+      ],
+      "reason": "Added optional memory-only formalReplay onto _RoundFacts and _with_recorded_round in worktrees/review_history.py; memory review round stamping and strict closeout review-fact propagation are unchanged.",
+      "revision": 2,
+      "subject": "INV-AV04NY"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S64ACW",
+      "items": [
+        "sha256:7b7ca7f372ed44c62ee8205129bea68022a31ebe2d195f8dc61aca1881dc2630"
+      ],
+      "reason": "Updated documents.py card documenting all fourteen RECORD_DIRECTORIES including proof-packages and formal-claims and re-anchored [2].",
+      "sources": [
+        {
+          "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
+          "path": "mcp/src/agents_remember/models/knowledge_files/documents.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/knowledge_files/documents.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SKMAY7",
+      "items": [
+        "sha256:713a484d95530a3c75c0c3e2248d10f73cabb5f1ca451c846acf64b97c8fcdfd"
+      ],
+      "reason": "Formats formal_claim (covers.clauseSummary) and proof_package (entrypoint/title) snippets in application/knowledge_search.py::_primary_statement.",
+      "subject": "hunk:sha256:713a484d95530a3c75c0c3e2248d10f73cabb5f1ca451c846acf64b97c8fcdfd"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0R04WY",
+          "revision": 1
+        },
+        {
+          "id": "INV-1QE8YM",
+          "revision": 1
+        },
+        {
+          "id": "INV-5GEDEX",
+          "revision": 2
+        },
+        {
+          "id": "INV-69M737",
+          "revision": 1
+        },
+        {
+          "id": "INV-793X8F",
+          "revision": 2
+        },
+        {
+          "id": "INV-AV04NY",
+          "revision": 2
+        },
+        {
+          "id": "INV-B79B38",
+          "revision": 1
+        },
+        {
+          "id": "INV-BNDKC8",
+          "revision": 1
+        },
+        {
+          "id": "INV-CZXJCP",
+          "revision": 1
+        },
+        {
+          "id": "INV-DJSJFP",
+          "revision": 1
+        },
+        {
+          "id": "INV-G8AX2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-JAFF6J",
+          "revision": 1
+        },
+        {
+          "id": "INV-KPK1WT",
+          "revision": 2
+        },
+        {
+          "id": "INV-PD5ZD5",
+          "revision": 1
+        },
+        {
+          "id": "INV-TRMMZA",
+          "revision": 1
+        },
+        {
+          "id": "INV-X8FRT8",
+          "revision": 2
+        },
+        {
+          "id": "INV-Z0FRT0",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-SRV66E",
+      "items": [
+        "sha256:2b2b1cdd0ad2db15238eb0a9efaf499202d17931f6d2d2049b5599e614a315d5"
+      ],
+      "reason": "Examined all 17 members; touched INV-5GEDEX, INV-AV04NY, and INV-X8FRT8 had no impact from index v9 formal tables and optional memory-only formalReplay, so review-credit and writer-attribution guarantees remain unchanged.",
+      "revision": 5,
+      "subject": "FAM-7NBVYB"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V4N7PS",
+      "items": [
+        "sha256:c7e327c4488249375bfadb8b110f21996b29a04ae4685cbc6e72234fb4b19a3d"
+      ],
+      "reason": "Updated records.py card documenting proof_package and formal_claim in _TITLE_FIELDS and re-anchored references [2], [7], and [11].",
+      "sources": [
+        {
+          "blob": "93873568733c0c47671aa50dfcf84c9d412bc6ea",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/records.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_reader/records.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WE9NFC",
+      "items": [
+        "sha256:4086534c4f822a9d0020d5011b300840c27d808976702ebaa9bf522f91e82858"
+      ],
+      "reason": "Updated mcp/registration overview correcting TaskDocReviewInput from seven to eight explicit fields including write-time validated formalReplay and re-anchored [33], [38], and [43].",
+      "sources": [
+        {
+          "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+          "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WPF0NR",
+      "items": [
+        "sha256:6e45221131b15eac18c69b624a4629da33e583e9989d2bb762b12ffd6841ce7a"
+      ],
+      "reason": "Updated document_field_effects.py card documenting EVIDENCE classification of ReviewRound.formalReplay, FormalReplayAttestation, and FormalReplayRun and re-anchored [1], [12], and [20].",
+      "sources": [
+        {
+          "blob": "3e263e016bad4204c4af9b23c8084a37b3eaa44c",
+          "path": "mcp/src/agents_remember/tasks/document_field_effects.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/tasks/document_field_effects.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-X27DHK",
+      "items": [
+        "sha256:5cb54c64ed4a053a31f53d587b1fdf50f0f3688ca855dacd5c6267db3eb5529e",
+        "sha256:74c5778af82c7d6e7abf00a94652063fd479f6a644147c8cccb25ee926fea1fa",
+        "sha256:c6f533b83023a65e979ba327b4c60c6ed5850ae2c69e67fe7e5e9cbdb254bd84",
+        "sha256:eceb02aab66eaee3f0da9173d3325518e5aad7d85d6014c2fbb80e685797969c"
+      ],
+      "reason": "Updated parsed.py card documenting FORMAL_SOURCES_DIRECTORY skip alongside CENSUS_DIRECTORY and re-anchored [3].",
+      "sources": [
+        {
+          "blob": "d04244a805cf5a701c8a60c180269774349a2796",
+          "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/parsed.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/knowledge_validator/parsed.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6420de74ce9a5e9723af361a6fdc2cd025aff098",
+            "content": "sha256:a740913c076b3c827186a31d0ec0c8d867d0c4f9891f3099111a78fede692997",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_indexed_path"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/tree.py"
+          },
+          "before": {
+            "blob": "656c906c446f9f2cfe8c1fb7b9d7c7ed8121966d",
+            "content": "sha256:d71611ad0d963ab92c2b1745793d6b17d0538ab0cfd339a35a1dfe0a4413f3f9",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_indexed_path"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/tree.py"
+          },
+          "id": "RLZ-DDFMSB"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-XEZNA5",
+      "items": [
+        "sha256:129b1cba45cba1b7034001c605ab993a232dc83bc5e7f47b90e318439feca957"
+      ],
+      "reason": "Excluded opaque knowledge/formal-sources/ alongside knowledge/census/ in memory/knowledge_index/tree.py::is_indexed_path; dot-directory visibility and .index.json cache exclusion are preserved.",
+      "revision": 1,
+      "subject": "INV-EYSSS1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b59b2075bdb5083a328dbe110fdf20a5b8ed3770",
+            "content": "sha256:647f459b52059ce714058e67f6a863f6df9ea3b7ff96f56359528cea0cf75a4d",
+            "locator": {
+              "end": 1060,
+              "kind": "line_range",
+              "start": 1032
+            },
+            "path": "mcp/src/agents_remember/memory/conversion/crossing.py"
+          },
+          "before": {
+            "blob": "ea6b58ce8bda712ebe1ab73d240b6c1102350129",
+            "content": "sha256:892f3dc03da5a8a6a2c3bfbdd03bdcaeca2294da1c0f2401056b8b2130aacdd2",
+            "locator": {
+              "end": 1060,
+              "kind": "line_range",
+              "start": 1032
+            },
+            "path": "mcp/src/agents_remember/memory/conversion/crossing.py"
+          },
+          "id": "RLZ-DYDDH5"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-Y1DEJS",
+      "items": [
+        "sha256:26e9b7a1c941aa5145e1902a5b8c0e14b7af4830db13f9d016a7d411ebbc3014"
+      ],
+      "reason": "Added deterministic _merge_opaque_file branch for knowledge/formal-sources/** in memory/conversion/crossing.py::merge_trees; three-tree structural merge determinism is preserved.",
+      "revision": 1,
+      "subject": "INV-F8QQYN"
+    },
+    {
+      "disposition": "realized_elsewhere",
+      "id": "ROW-Y5Y4KY",
+      "items": [
+        "sha256:c0a8010e9aac526541ffb2fb60244210118647068377561d3417b2db3ea61f71"
+      ],
+      "reason": "Delivered by the six new FV3-R02@v1 invariants (INV-S37XHR, INV-9JBXHG, INV-YZKXAH, INV-1P7PPF, INV-TH8207, INV-9TTR0S), family FAM-VGJ2ZV (Flat formal proof records, opaque sources, and derived index v9), and decision DEC-AQXNCF.",
+      "ref": {
+        "invariant": "INV-S37XHR"
+      },
+      "subject": "planned:new:flat-formal-records-and-index-v9#introduce"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y8DFQA",
+      "items": [
+        "sha256:b1d3f1594d7c3af0d118a69d39e76a8c85d3c08307eaa709ce974483a9054b92"
+      ],
+      "reason": "Updated schema.py card documenting INDEX_FORMAT ar-knowledge-index/v9, strict ix_formal_package/ix_formal_claim/ix_formal_edge tables, and ix_formal_edge_target reverse index and re-anchored [5] and [6].",
+      "sources": [
+        {
+          "blob": "be69d923dc6b7dbacfacccbf994c82f2174f881c",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/schema.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/schema.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YA03H7",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Refreshed all stale line-range and whole-file anchors on evidence-lifecycle.toml.md after registering the two new FV3-R02 test modules.",
+      "sources": [
+        {
+          "blob": "1c380f6e7880475aa8159c3d154137d70308b2fd",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4848edabebbce3798d114ddda17fc43a47d7b5b4",
+            "content": "sha256:5aa7ed61c64962add16cc13387ab80b5743c9af30e5850bb222332c6153a3da5",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "before": {
+            "blob": "713d021a99332ef2725919c802368d56a3c31870",
+            "content": "sha256:9330804c30c91bb22dd5412013f1464ed7ea8bdecb24288c60f62f509c9601f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_task_review"
+            },
+            "path": "mcp/src/agents_remember/worktrees/review_history.py"
+          },
+          "id": "RLZ-5PQ0AQ"
+        },
+        {
+          "after": {
+            "blob": "25b32877ad6d7949645ff994edb462457ea76aa0",
+            "content": "sha256:ba3693706b2aaa91a8867e723bc27fd4868ee7da9a24399dc91ab1a94466694a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_state_payload"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "before": {
+            "blob": "fa9daecaf7716ac6248dcccd4b8e23fcd29e7e98",
+            "content": "sha256:525ed477bd38a75eebc0444d397de5b8b0ee8f7889b79b01cd2d901b6be68138",
+            "locator": {
+              "kind": "symbol",
+              "name": "_state_payload"
+            },
+            "path": "mcp/src/agents_remember/application/task_docs/task_doc_route_review.py"
+          },
+          "id": "RLZ-N2Q5AK"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-YVGXRY",
+      "items": [
+        "sha256:ddeb31f70f3f9194c398f486f861655fcd3ccf8383551cb80840b35d06189eac"
+      ],
+      "reason": "Forwarded memory-only formalReplay in task_doc_route_review.py::_state_payload and worktrees/review_history.py::record_task_review; canonical code-PASS intake and UNSTRUCTURED_REVIEW_DIRECTIVES repair gates are unchanged.",
+      "revision": 1,
+      "subject": "INV-XTE4NE"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Z9BW2P",
+      "items": [
+        "sha256:1356a04a67aecb35c509de1adedcfae081af34e3464e420d664019eb94504e0f",
+        "sha256:26639482cba7cee803523bf6fe488c7fdb38235808206a1e30752084a133cc5e"
+      ],
+      "reason": "Updated test_knowledge_copies_completed_tasks.py card noting ix_formal_* table cleanup in legacy-copy fixtures and re-anchored [1] and [2].",
+      "sources": [
+        {
+          "blob": "3a72d618da4979f807ffccd8f914da776bcf29fd",
+          "path": "mcp/tests/test_knowledge_copies_completed_tasks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_copies_completed_tasks.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7HBKZR",
+          "revision": 2
+        },
+        {
+          "id": "INV-AF2DN3",
+          "revision": 1
+        },
+        {
+          "id": "INV-AW14ZP",
+          "revision": 1
+        },
+        {
+          "id": "INV-CV3MW4",
+          "revision": 3
+        },
+        {
+          "id": "INV-K76Z77",
+          "revision": 1
+        },
+        {
+          "id": "INV-S9H78W",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-ZCH7BT",
+      "items": [
+        "sha256:7e486a7272e1909a7ac0c0abe6ef1a92cbb8ea7362e292c4d9b99987734f83b5"
+      ],
+      "reason": "Examined all 6 members; touched INV-7HBKZR had no impact from memory-only formalReplay on _RoundFacts, so settings-owned review-budget accounting guarantees remain unchanged.",
+      "revision": 3,
+      "subject": "FAM-K65H24"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5BPF6M",
+          "revision": 1
+        },
+        {
+          "id": "INV-8SBKWP",
+          "revision": 1
+        },
+        {
+          "id": "INV-KVQ91Z",
+          "revision": 1
+        },
+        {
+          "id": "INV-WEF33P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-ZEQ6RP",
+      "items": [
+        "sha256:c13b54ee7c700fdaaac1eb72af7532d8b1171043ff610428b71b854aa98ca456"
+      ],
+      "reason": "Examined all 4 members; touched INV-WEF33P had no impact from forwarding optional formalReplay in _state_payload, so final-validation binding guarantees remain unchanged.",
+      "revision": 1,
+      "subject": "FAM-CZZ8N4"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-ZG2MTM",
+      "items": [
+        "sha256:b6e646c7fd1727f4e457411a0e551c091adc3a93a8436f7df01def2f64088a10"
+      ],
+      "reason": "261222-FV3-L2 only added the 1-line FORMAL_SOURCES_PREFIX skip in build.py::parse_tree, write_formal_rows(connection, parsed) in build.py::build_index, and the 1-line FORMAL_SOURCES_DIRECTORY skip in parsed.py::_Parser.parse. None of these changes alter shared parse caches, first-view composition/memo, or the R59/R85 performance/memory bounds required to reconsider rejecting the wider shared-cache design.",
+      "subject": "reconsider:DEC-H24NXK#1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZN8C6K",
+      "items": [
+        "sha256:da09dad65f0185a898a0d419e9896ba695436f560e1241d1584e3b56e7924e58"
+      ],
+      "reason": "Maps proof_package and formal_claim to ('title',) in application/knowledge_reader/records.py::_TITLE_FIELDS for summary display formatting.",
+      "subject": "hunk:sha256:da09dad65f0185a898a0d419e9896ba695436f560e1241d1584e3b56e7924e58"
+    },
+    {
+      "because": [
+        "DEC-AQXNCF"
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "4372c6a5d484f2bda0803ae0e8529a7de70a7ac9",
+            "content": "sha256:7d3165c026b2b8bdc8412ecdc78ace9b286d34293038f7e2a184a397fe209469",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "before": {
+            "blob": "24be22258e347eb7a4e6735b7ca9b622e8bd49f3",
+            "content": "sha256:9aeed0c8ddacfd892d78c4ebcfb1d37e73389562d1cd997e931a1f66db5d664b",
+            "locator": {
+              "kind": "symbol",
+              "name": "TaskDocReviewInput"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
+          },
+          "id": "RLZ-0KXHRA"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ZYHRQV",
+      "items": [
+        "sha256:bcdc61dcbb728b462516eaa833685ae3cde42c5fc07b74c31f024e30527d7959"
+      ],
+      "reason": "Updated measured MCP wire schema byte sizes after adding write-time validated TaskDocReviewInput.formalReplay (reviewer 18,643 <= 19,500 B, investigator 13,560 <= 14,500 B, worker 10,967 <= 11,000 B, unbound 48,592 <= 55,000 B).",
+      "revision": 3,
+      "subject": "INV-SXGZQN"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:af194a94ed570cb239f9611928176655e34cd5ff99643de63a3768394d20fc27",
+      "record": "DEC-AQXNCF",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:b3d18468ecc0b842d03988f63f97410f0750727a9b0d4a6c3a6fb0bb7c3e79fd",
+      "record": "DEC-H24NXK",
+      "revision": 15,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:ab236a78280a4f2b381fab35f58cec39a10161f3db1b6d36bb6109681d9f67c1",
+      "record": "DPD-71WYH4",
+      "revision": 45,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:7c9b6259f97bbc7b3a1f7b26aff1bb4fd78491fbe80380ef6b182ae7221114c2",
+      "record": "DPD-78737N",
+      "revision": 74,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:7d0787a12229e75e049cb4e25df8a64cebb2639221e9746c91f358c22a3a4bf9",
+      "record": "DPD-PMZ21Z",
+      "revision": 41,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:6599d73b559528e58c9c97befb509c3496e1e9b47f0d26714fe2c9f67e437bb2",
+      "record": "DPD-TXRND9",
+      "revision": 39,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:99319c8baa8400d6f0629bdd70a4407169c92c5e1c0d4cb92362f6a90bf57aa6",
+      "record": "DPD-ZMQ523",
+      "revision": 65,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:ea9fc0ec21b8612f8bc5debcc76cc66d623342f619b85bcf6f7493b262f160b7",
+      "record": "DPD-ZT8YY7",
+      "revision": 76,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:068119919dfaf26d7a4205ff3b7d22ed931ab4f70955dce2b7e81d1ff6d597c7",
+      "record": "FAM-VGJ2ZV",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:1b574b89250d67894e5caa43817a9e664d13cf9dd396cbacd446708e0fb6f20f",
+      "record": "FAM-ZPQR9K",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:f6d921baec0b01192a8c6d50dd34d18b3bdcddf565b0d3ac4685ae2db6c637a3",
+      "record": "INV-1P7PPF",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:c25a097d6983e01c6db261f8edc6bd3d202b2359fb06ee9fb8af7ec1482b5ec9",
+      "record": "INV-9JBXHG",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:129b6ee82ed05aaf0580b85a504c1bdc97456acf01cf18803247d420fea27026",
+      "record": "INV-9TTR0S",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:9ac7ef77acee4422e85af2c9250dc09522f19f816f3565d6d5dc3cc75aecb74f",
+      "record": "INV-S37XHR",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:9743db23ec6c0372576c9edb42f7083db239a8453b6ab4a1430cd7aaa7f11ecb",
+      "record": "INV-SXGZQN",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:24200d44a6be5199fd66bbdbd9dc75e8842bcbb5d2045312cdea6d0db93dda17",
+      "record": "INV-TH8207",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:c063151d8bd9f1363ee6b641b9578314ed9406064c3500802e386cab26756938",
+      "record": "INV-TT65V5",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    },
+    {
+      "contentDigest": "sha256:42209976956860dd675c98b6bf6efa943dfbd8d31b99314511473502a3896591",
+      "record": "INV-YZKXAH",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-22T18:33:43+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261222-FV3-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122201-f300-4300-8002-261222000001",
+        "task": "261222-FV3"
+      }
+    }
+  ]
+}

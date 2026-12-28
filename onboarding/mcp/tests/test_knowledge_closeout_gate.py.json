@@ -96,12 +96,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
+            "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
             "content": "sha256:2fa53d75d1a4d6ef8e4c45600fb5f9678bb7206ba3b69dd24ee8963593f7ebfd",
             "locator": {
-              "end": 261,
+              "end": 273,
               "kind": "line_range",
-              "start": 261
+              "start": 273
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -164,12 +164,12 @@
         },
         {
           "anchor": {
-            "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
-            "content": "sha256:fc5b1857eb705a0c5740e4b7026f0e94f8be12b9cf0a3839a72ffffdd852c11d",
+            "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
+            "content": "sha256:ad656400cc0cc27e37e8bd50a43aac56f746fda369e15c6245867f84819a7d86",
             "locator": {
-              "end": 165,
+              "end": 174,
               "kind": "line_range",
-              "start": 122
+              "start": 126
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/memo.py"
           },

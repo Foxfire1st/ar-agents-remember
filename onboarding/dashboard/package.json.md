@@ -10,7 +10,7 @@ The dashboard’s npm manifest declares its dependency ranges, development tools
 
 ## Code Commentary
 
-- The private manifest names its licence as `SEE LICENSE IN ../LICENSE`, which points npm readers at the repository's root `LICENSE`.
+- The private manifest names its licence as `MIT`, matching the repository's root `LICENSE`.
 - `@playwright/test` declares the range `^1.65.1`. The lockfile resolves it to 1.65.1, and the browser unit test compares resolved Playwright and test-runner versions with the product fetch pin.
 - `react-resizable-panels` declares the v4 line `^4.27.0`; `dashboard/package-lock.json` resolves the installed 4.27.0 build.
 - `dependencies` contains dashboard runtime libraries (CodeMirror core `@codemirror/merge`, `@codemirror/state`, `@codemirror/view` — with all hardcoded `@codemirror/lang-*`, `@codemirror/language`, and `@lezer/highlight` packages removed in favor of server-computed tree-sitter highlights) as well as testing packages; `devDependencies` declares development tools. Scripts define development, build, checking, formatting and test commands. A published Python installation does not run a dashboard npm dependency installation; the explainer browser fetch has its own product-owned path.
@@ -42,7 +42,7 @@ No external documentation is used for this bounded card. Its claims rest on the 
 - All Panda code-generation scripts pass `--clean`; `prepare` uses `--log-level silent`. [5]
 - The manifest declares the test runner on the `^5.1.2` line beside the coverage provider. [6]
 
-- The private manifest names its licence as `SEE LICENSE IN ../LICENSE`. [8]
+- The private manifest names its licence as `MIT`. [8]
 
 ### Cross-Repo References
 

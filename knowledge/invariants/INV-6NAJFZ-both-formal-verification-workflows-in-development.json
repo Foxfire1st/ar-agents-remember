@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans formal-verification.md, composition-manifest.json, and three role manuals, is guarded by unique-detail-pointer tests, and forms the role-guidance leg of the FV3-R06 operational loop family."
+  },
+  "applicability": "Role capsule manuals and Tier-2 reference guidance for formal verification workflows across Worker, Curator, and Reviewer.",
+  "conditions": [
+    "Workflow A (in-development proof) and Workflow B (later proof from saved memory reusing route_review not-required-no-code-change) live in skills/l-01-agent-lifecycles/reference/knowledge/formal-verification.md.",
+    "composition-manifest.json registers knowledge/formal-verification as a non-injected step_detail reference and roles/{worker,curator,reviewer}.md link it within all compiled capsule, wire-token, and tool-scope ceilings.",
+    "package_data/runtime/skills copies match authored skills/ bytes via scripts/renew-instructions.py."
+  ],
+  "exclusions": [
+    "skills/l-01-agent-lifecycles/core/every-role.md remains untouched.",
+    "No new TaskDocument.proofSelection state machine or fake unchanged-code code-PASS forgery is introduced."
+  ],
+  "id": "INV-6NAJFZ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "scripts/renew-instructions.py --check PASS; 18 instruction/budget/wording/tool-scope suites 249 passed, 1008 subtests passed; git diff skills/l-01-agent-lifecycles/core/every-role.md empty"
+      ],
+      "path": "261222-FV3-L6-curation-handoff.json"
+    },
+    "handoffEntry": "FV3-R06@v1 §2.1",
+    "leaf": "261222-FV3-L6",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Both formal verification workflows (in-development Workflow A and later saved-memory Workflow B via existing not-required-no-code-change) live in a dedicated Tier-2 detail guide linked from worker, curator, and reviewer role files without modifying core/every-role.md, with regenerated package_data/runtime/skills copies and passing wire-token, capsule-budget, and tool-scope guards.",
+  "supersedes": [],
+  "title": "Formal verification workflows live in Tier-2 detail without every-role bloat",
+  "writer": {
+    "at": "2026-12-28T11:39:17+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L6",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
+  }
+}

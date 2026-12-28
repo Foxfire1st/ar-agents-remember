@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "318e5bd940b12222077444777a8bf2a4f0274de8",
-    "commit": "d87e39104c26b153c496527e3d9a7d76076b3572",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "Verified docs/guides/review-page-and-explainer.md remains accurate after cli/role_launch_routes.py and cli/paseo_catalog.py updated internal cli/pipeline/ imports without changing review-page or explainer behavior.",
-    "task": "261112-BUG-L110",
+    "statement": "Confirmed docs/guides/review-page-and-explainer.md Formal proofs reading-column bullet (lines 277-282) matching knowledge_read statuses and clickable knowledge/formal-sources/ links, resolving DFR-AFADT3.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 39,
+  "revision": 44,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -126,7 +126,7 @@
       "path": "mcp/src/agents_remember/mcp/tools/explainer_control.py"
     },
     {
-      "blob": "2d6a03291a0180acbf5af12f07a9f509d0238911",
+      "blob": "cef55f695297a18dd4f949901b46f5b59b9e1cef",
       "kind": "file",
       "path": "mcp/src/agents_remember/tasks/document.py"
     },
@@ -156,7 +156,7 @@
       "path": "dashboard/src/panels/review/SubjectJudgment.tsx"
     },
     {
-      "blob": "37ab580eba70b23a3dc4f9db4357667028194c78",
+      "blob": "a14d1906ba29805c8812ef8e550cb8ad3cc8a458",
       "kind": "file",
       "path": "dashboard/src/panels/review/FamilyReviewCenter.tsx"
     },
@@ -211,7 +211,7 @@
       "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
     },
     {
-      "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+      "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
     },
@@ -350,14 +350,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-21T02:19:48+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L110",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122101-0001-4000-8000-261112000110",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
   }
 }

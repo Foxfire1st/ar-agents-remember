@@ -165,12 +165,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:371ec0ef9a6a2f583c75e555e888036d181197ea1642abfe4e787952577b8d93",
             "locator": {
-              "end": 378,
+              "end": 395,
               "kind": "line_range",
-              "start": 377
+              "start": 394
             },
             "path": "pyproject.toml"
           },
@@ -223,14 +223,14 @@
       ]
     },
     "19": {
-      "note": "The dated raise block states the headroom, measured scenario costs, preserved refusal directions and the 2026-12-01 unit raise to 10500.",
+      "note": "The dated raise block states the headroom, measured scenario costs, preserved refusal directions and the 2026-12-28 unit raise to 11000.",
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-            "content": "sha256:0bd0f3d6a71fdd8b4ce74486bd0c22733bef639726d70570a07d6ccb9ed041b0",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:a9bc6b2d7bd68110825955bb0ca9831e980ad741bc61a42617ae49b916268bf2",
             "locator": {
-              "end": 378,
+              "end": 395,
               "kind": "line_range",
               "start": 363
             },
@@ -307,16 +307,16 @@
       ]
     },
     "3": {
-      "note": "The root declares 10500 unit and 2000 integration selected cases. The current pair preserves marker classification and both over-budget refusal directions.",
+      "note": "The root declares 11000 unit and 2000 integration selected cases. The current pair preserves marker classification and both over-budget refusal directions.",
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
-            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
+            "content": "sha256:371ec0ef9a6a2f583c75e555e888036d181197ea1642abfe4e787952577b8d93",
             "locator": {
-              "end": 378,
+              "end": 395,
               "kind": "line_range",
-              "start": 377
+              "start": 394
             },
             "path": "pyproject.toml"
           },
@@ -329,7 +329,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
             "content": "sha256:c3566bb76d04bb29fb5df72925d693a3e7a0aaa01f9c4f0c1603935ac690ea1c",
             "locator": {
               "end": 78,
@@ -342,7 +342,7 @@
         },
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:2c974185c97c32e3a03ecb066ade1806a9f10f0ec48a1a395edc602a9457ea6f",
             "locator": {
               "end": 20,
@@ -368,8 +368,8 @@
         },
         {
           "anchor": {
-            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
-            "content": "sha256:20bcf2d2d7f2bd0bae949abb3e0977f4d294566eaa7a6493a0cd4a6113651a1a",
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+            "content": "sha256:e1927a9138f93f3d4a3ae910a1e03b101d5ace2f8bfed0cb6cee910baaf42ca9",
             "locator": {
               "kind": "file"
             },
@@ -396,12 +396,12 @@
         },
         {
           "anchor": {
-            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "blob": "181789e2831b88f63ca6907b28870a56248e7153",
             "content": "sha256:cdb54e0ac5059b2ef23570765fb083db3535872b1f04eae495834182b6a9be36",
             "locator": {
-              "end": 266,
+              "end": 267,
               "kind": "line_range",
-              "start": 252
+              "start": 253
             },
             "path": "mcp/tests/conftest.py"
           },
@@ -471,7 +471,7 @@
         },
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:9376dfd235128dc9791a1ccd9417154075b19f80db3f61553041f7e2677349b0",
             "locator": {
               "end": 131,

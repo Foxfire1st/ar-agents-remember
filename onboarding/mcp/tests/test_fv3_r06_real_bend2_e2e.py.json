@@ -1,0 +1,109 @@
+{
+  "path": "mcp/tests/test_fv3_r06_real_bend2_e2e.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "107a37c206fc33807d1c0ba9a93493ba9f49f3ab",
+        "content": "sha256:3f99a3a3d07940aabd1cdae88a5e0ab81cf3d7bec922a969911666a44d34474f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_real_bend2_workflow_a_in_development_proof"
+        }
+      },
+      "facet": "Proves Workflow A end-to-end against real installed Bend2 v2.0.41 + Lean v4.34.0 bendtt.",
+      "id": "PRF-041787",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "107a37c206fc33807d1c0ba9a93493ba9f49f3ab",
+        "content": "sha256:e2a7a45dbcccd72fea2331408d489bf96522cfd2cb61db9a2badd028cf87aaeb",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_real_bend2_shared_guarantee_evidence_parity_across_reader_and_review"
+        }
+      },
+      "facet": "Proves identical GuaranteeFormalEvidence across knowledge_read and Intent Reviewer on real Bend2-produced formal records.",
+      "id": "PRF-3Z8CAY",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "107a37c206fc33807d1c0ba9a93493ba9f49f3ab",
+        "content": "sha256:43423a2fbc5de6353250e6c0f2855b0911682f10c2c62a4b8899c3e6259eeb0d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_real_bend2_workflow_b_later_proof_after_workspace_disposal"
+        }
+      },
+      "facet": "Proves Workflow B after workspace disposal against real installed Bend2 v2.0.41 + Lean v4.34.0 bendtt.",
+      "id": "PRF-4C8PRX",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "107a37c206fc33807d1c0ba9a93493ba9f49f3ab",
+        "content": "sha256:a8a624088e372ad6ce7e67608213b600269dbfbc210650eec807a2c85d62acb3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_real_bend2_premise_change_reopens_claim_while_bend_still_checks"
+        }
+      },
+      "facet": "Proves premise dispute reopens FCL-* to stale while real Bend2 + Lean bendtt still passes .bend.",
+      "id": "PRF-5KEMFY",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "107a37c206fc33807d1c0ba9a93493ba9f49f3ab",
+        "content": "sha256:d27cb0b2fd74f785f206c550b22ea0e621689973a23b11af7120a0b6a21d9ee5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_real_bend2_blocking_gate_and_developer_authorized_formal_exception"
+        }
+      },
+      "facet": "Proves real Bend2 false-proof failure blocking, unauthorized exception refusal, Developer-authorized FormalException, and drift invalidation.",
+      "id": "PRF-ZSQ89T",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Executes all five formal-verification scenarios against real Bend2 v2.0.41 + Lean v4.34.0 `bendtt` with clean non-`linux-x64`/offline skipping and hard failure on integrity or compile regressions.\n\nAnchor: `real_bend2_runner`; `test_real_bend2_workflow_a_in_development_proof`; `test_real_bend2_workflow_b_later_proof_after_workspace_disposal`; `test_real_bend2_premise_change_reopens_claim_while_bend_still_checks`; `test_real_bend2_blocking_gate_and_developer_authorized_formal_exception`; `test_real_bend2_shared_guarantee_evidence_parity_across_reader_and_review`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "107a37c206fc33807d1c0ba9a93493ba9f49f3ab",
+            "content": "sha256:3832200cdc8b06ab42de4f4f60ad5362584ec06caff79bb379312a9e90ebb0ac",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

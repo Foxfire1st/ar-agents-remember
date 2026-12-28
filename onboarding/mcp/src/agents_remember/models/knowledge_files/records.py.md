@@ -6,9 +6,9 @@
 
 ## Purpose
 
-**The twelve global record kinds, one JSON file per truth under `knowledge/<kind-dir>/` (MIK-R21 rule
+**The fourteen global record kinds, one JSON file per truth under `knowledge/<kind-dir>/` (MIK-R21 rule
 4).** Each record declares `schema: ar-<kind>/v1`, its stable `id`, its `origin` and a `revision` (≥1,
-increments only when meaning changes). The current revision can carry a product-owned `writer` stamp. Invariants, families and facets use `status: retired` when retired. Decisions carry their own status and weaknesses carry `state` (`open` or `closed`). The module also fixes
+increments only when meaning changes). The current revision can carry a product-owned `writer` stamp. Invariants, families, facets, proof packages, and formal claims use `status: retired` when retired. Decisions carry their own status and weaknesses carry `state` (`open` or `closed`). The module also fixes
 **relationship ownership** (Doc14 §2): a relationship is written once, on its owner's side, and the
 models refuse the fields that would give it a second owner.
 
@@ -26,7 +26,7 @@ models refuse the fields that would give it a second owner.
   `active` | `under_reconsideration` — `superseded` is derived from a later record's `supersedes`,
   never stored.
 - `_FacetRecord` carries a revision and an optional stored lifecycle word. The parser also accepts old `proposed` and `accepted` words so older trees can be read. The lifecycle helper treats those old words as empty, and standing is derived from the selected tree. Facets carry no `admission`.
-- IncidentRecord requires recovery and corrective_actions unless applicability is unresolved. The other six facet record classes declare their text-file meanings directly. The canonical-database facet payload models and the old cross-model field-set comparison were retired by MIK-R26; these records remain the text format's own declarations.
+- IncidentRecord requires recovery and corrective_actions unless applicability is unresolved. The other six facet record classes declare their text-file meanings directly. `AssumptionRecord` (`ar-assumption/v1`) additionally carries append-only `attributions: tuple[AssumptionAttribution, ...] = ()` and `assessments: tuple[AssumptionAssessment, ...] = ()` (defined in `models/knowledge_files/assumptions.py`), with wrap serializer `_omit_empty_attribution_history` omitting empty tuples so legacy records stay byte-identical. The canonical-database facet payload models and the old cross-model field-set comparison were retired by MIK-R26; these records remain the text format's own declarations.
 - `WeaknessRecord` (`ar-weakness/v1`, MIK-R118) records a weakness of the code where it occurs:
   `kind` (one of `context`, `compute`, `storage`, `time`, `fault`, `debt`), a one-sentence
   `statement`, an `anchor` that must name its file, `seen` (`{task, role}`), `state` (`open` |
@@ -48,6 +48,8 @@ models refuse the fields that would give it a second owner.
   that repeat the same kind and value — a `heading` does not tell them apart — an empty
   `stands_on`, duplicate deferral IDs, an empty `deferrals` list, an anchor link with no path, and extra fields. It stores neither the document's text
   nor whether the document is stale; that is derived.
+- `ProofPackageRecord` (`ar-proof-package/v1`) declares a flat formal proof package (`PPK-*`, `status: RecordStatus | None`, `title`, `engine: Literal["bend2"]`, `toolchainResolutionId`, `entrypoint: FormalSourcePath`, non-empty unique `sourceFiles`, and optional `latestRun: FormalRunEvidence` using `outcome`, never `status`).
+- `FormalClaimRecord` (`ar-formal-claim/v1`) declares one checked formal claim (`FCL-*`, `status: RecordStatus | None`, `title`, `packageId`, `declarationName`, `declarationDigest`, `covers: GuaranteeRef`, unique `assumptions`, `codeScope`, `dependsOnClaims` with self-dependency refusal, and optional `exception: FormalException`).
 - `RECORD_MODELS` maps kind → model; `schema_name(kind)` spells `ar-<kind>/v1` with `-` for `_`;
   `record_status(record)` returns a weakness's own state or a kind's stored lifecycle word. It returns empty for legacy standing words and for a dependent, whose currency is computed when read.
 
@@ -56,7 +58,7 @@ models refuse the fields that would give it a second owner.
 - The relation vocabulary is closed per kind: decision {explains, constrains, motivated_change_to,
   reconsider_on}; incident {violated, exposed_gap_in, occurred_at, led_to}; failure_mode {threatens,
   occurs_at}; assumption {conditions, underlies}; limitation {bounds}; scenario {exercises};
-  diagnostic {diagnoses}; term {defines_term_in}; weakness {burdens}; dependent none; invariant and
+  diagnostic {diagnoses}; term {defines_term_in}; weakness {burdens}; dependent, proof_package, formal_claim, invariant and
   family have none.
 
 ### Invariants And Boundaries
@@ -109,6 +111,7 @@ The facet payload models this mirrors live in the shipped knowledge vocabulary.
 - Text facet records declare their own fields, with current kind parsing and malformed-field checks. [9]
 
 
+
 ### Cross-Repo References
 
 No meaningful cross-repo references found: the module reads and writes only files of the memory
@@ -122,5 +125,8 @@ No cross-repo boundary is crossed by this file.
 - The invariant model permits an optional display title and refuses relationship fields owned elsewhere. [6]
 
 - The per-kind relation vocabulary. [1]
-
 - The kind → model table. [8]
+- `ProofPackageRecord` and `FormalClaimRecord` declare flat `ar-proof-package/v1` and `ar-formal-claim/v1` schemas with unique `sourceFiles`/collections and self-dependency refusal. [11]
+
+
+- `AssumptionRecord` extends `ar-assumption/v1` with append-only `attributions` and `assessments` tuples while omitting empty tuples on serialization to keep legacy records byte-identical. [10]

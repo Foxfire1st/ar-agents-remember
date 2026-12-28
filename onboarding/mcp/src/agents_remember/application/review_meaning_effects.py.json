@@ -142,7 +142,7 @@
         },
         {
           "anchor": {
-            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
+            "blob": "acf2fce2378c47a5776119930e74bb700d202195",
             "content": "sha256:1dc1ee781774b33c39205f0cc309a6cf1e702204c1c17be18a63236c2179b7f4",
             "locator": {
               "end": 334,
@@ -155,12 +155,12 @@
         },
         {
           "anchor": {
-            "blob": "8784cc42f27276b0825dec79a23d984f4e0afd80",
+            "blob": "232130c87f2cd232c1eb5017a21b23188a72eac8",
             "content": "sha256:a6fcf22f2f60f6d0f9cf2b21b8be819e0ca04fc0352f7a6c946b0dd91853597f",
             "locator": {
-              "end": 209,
+              "end": 211,
               "kind": "line_range",
-              "start": 200
+              "start": 202
             },
             "path": "mcp/src/agents_remember/models/knowledge_files/documents.py"
           },

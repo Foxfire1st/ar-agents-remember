@@ -148,7 +148,7 @@
         },
         {
           "anchor": {
-            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
             "content": "sha256:cf64f642ff6e81c14f50c0af40a635ef68eba13f5a5435dbea9cee112233aa9e",
             "locator": {
               "end": 108,
@@ -166,7 +166,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
             "content": "sha256:6aa9581369be83431efb8a064530ac17f4d3d865b2ef278c449c0691e5bc93e6",
             "locator": {
               "kind": "symbol",
@@ -183,12 +183,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:f2b7b92d5c7180b892f55df7729709b02ac154a1a580eb8d113ac18395eabeed",
             "locator": {
-              "end": 93,
+              "end": 94,
               "kind": "line_range",
-              "start": 76
+              "start": 77
             },
             "path": "mcp/src/agents_remember/install/runtime.py"
           },

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
-        "content": "sha256:20bcf2d2d7f2bd0bae949abb3e0977f4d294566eaa7a6493a0cd4a6113651a1a",
+        "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+        "content": "sha256:e1927a9138f93f3d4a3ae910a1e03b101d5ace2f8bfed0cb6cee910baaf42ca9",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
-        "content": "sha256:999488a01529ffe522c06e25742d666165ffbbdcf97a28763f504bf21091dbc6",
+        "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+        "content": "sha256:32eb16de7b5ec6f21915048dbca2a863875a7e29acc899603a6c63b20ced35b0",
         "locator": {
           "end": 7,
           "kind": "line_range",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+        "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
         "content": "sha256:4055e548864a1eca42d449e14501334c2765fa3c518cbae5d5c577156985290c",
         "locator": {
           "end": 62,
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
-        "content": "sha256:20bcf2d2d7f2bd0bae949abb3e0977f4d294566eaa7a6493a0cd4a6113651a1a",
+        "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+        "content": "sha256:e1927a9138f93f3d4a3ae910a1e03b101d5ace2f8bfed0cb6cee910baaf42ca9",
         "locator": {
           "kind": "file"
         }
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+        "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
         "content": "sha256:98f6f4d19596b08a18e51648dea3529e4fb6d2593ce78287a757fad3d15d3c25",
         "locator": {
           "end": 48,
@@ -94,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+        "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
         "content": "sha256:b4a57e61211f82e5dd53a6361714bfe993f4ae5323150b88505ee4e67f49a9c4",
         "locator": {
           "end": 18,
@@ -113,7 +113,7 @@
     },
     {
       "anchor": {
-        "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+        "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
         "content": "sha256:b6a5a41ee2069fb9a09ea3411ab44ddd4ef17e08275624610d5c0b91af0187fb",
         "locator": {
           "end": 35,
@@ -132,8 +132,8 @@
     },
     {
       "anchor": {
-        "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
-        "content": "sha256:f0f86837c5b0e93e1d29357ac762bdf74094855f79e75f1eb3aa9f0a3cd3f3cb",
+        "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+        "content": "sha256:e2be0b4fa7a5cec202bc42bcbe6894f65052ad7eae334d77a0716ed6aff63c2c",
         "locator": {
           "end": 11,
           "kind": "line_range",
@@ -146,7 +146,7 @@
         "handoffEntry": "FEA-R10@v1 §2.2",
         "leaf": "261130-FEA-L10"
       },
-      "rationale": "Declares PEP 639 license = 'LicenseRef-MITNC-1.0' and license-files = ['LICENSE'] for agents-remember-mcp wheel and sdist metadata.",
+      "rationale": "Declares PEP 639 license = 'MIT' and license-files = ['LICENSE'] for agents-remember-mcp wheel and sdist metadata.",
       "role": "primary-authority"
     }
   ],
@@ -173,8 +173,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
-            "content": "sha256:20bcf2d2d7f2bd0bae949abb3e0977f4d294566eaa7a6493a0cd4a6113651a1a",
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+            "content": "sha256:e1927a9138f93f3d4a3ae910a1e03b101d5ace2f8bfed0cb6cee910baaf42ca9",
             "locator": {
               "kind": "file"
             }
@@ -188,12 +188,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c01194f1c4cbfc0c0e5f3acea482065f91bd4430",
+            "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
             "content": "sha256:517c8a6bf9dd9c30609d30101aa553af6e8a792f28a9d1c0a22c4f46ad748b69",
             "locator": {
-              "end": 718,
+              "end": 725,
               "kind": "line_range",
-              "start": 718
+              "start": 725
             },
             "path": "mcp/src/agents_remember/install/runtime.py"
           },
@@ -382,7 +382,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:66849923cf1e429dc9be66b5ca9be29d75ada44505e180a10a193079e3826c7a",
             "locator": {
               "end": 4,
@@ -400,7 +400,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
             "content": "sha256:095335f60fd1743aab12bdcc60086559bee662894a61e2378b318fdcf6cf5409",
             "locator": {
               "end": 21,
@@ -417,7 +417,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
             "content": "sha256:56d5658353a8b7c8d238f402dd65aa85f57d171c9bbc54740712e71650b8f7ab",
             "locator": {
               "end": 97,
@@ -456,12 +456,12 @@
       ]
     },
     "19": {
-      "note": "The editable locked distribution records version 3.7.0.",
+      "note": "The editable locked distribution records version 3.8.0.",
       "targets": [
         {
           "anchor": {
-            "blob": "c041bef2baac47b7848cc68c6d8642f63ab5d46c",
-            "content": "sha256:d19fc7389082b9459258f9faac1a8253b530ddc29a75ecbd99651ba6b50087b4",
+            "blob": "150b8a63ba6415ac74d23c23960a5b2984c01a80",
+            "content": "sha256:28bbb4a033a7172089893048a66362d4bb5f19e8928c13e99fa73f9d8ae1134e",
             "locator": {
               "end": 8,
               "kind": "line_range",
@@ -478,7 +478,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:3ba6c4ba535ae9033fbe06949ca6eca5c5c4f4375e101f3172ee3fcaf52092c4",
             "locator": {
               "end": 207,
@@ -491,7 +491,7 @@
         },
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:70525e47cbd9f3178774a1352cbbf683c00a3ee8c8398143faa2d145d5881347",
             "locator": {
               "end": 229,
@@ -504,12 +504,12 @@
         },
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:a2c93a423b219d580128cb62d3ea549600b72ae4da1a3a3f6785aed3eb3193fd",
             "locator": {
-              "end": 388,
+              "end": 405,
               "kind": "line_range",
-              "start": 388
+              "start": 405
             },
             "path": "pyproject.toml"
           },
@@ -518,12 +518,12 @@
       ]
     },
     "20": {
-      "note": "The package metadata declares version 3.7.0.",
+      "note": "The package metadata declares version 3.8.0.",
       "targets": [
         {
           "anchor": {
-            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
-            "content": "sha256:999488a01529ffe522c06e25742d666165ffbbdcf97a28763f504bf21091dbc6",
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+            "content": "sha256:32eb16de7b5ec6f21915048dbca2a863875a7e29acc899603a6c63b20ced35b0",
             "locator": {
               "end": 7,
               "kind": "line_range",
@@ -535,12 +535,12 @@
       ]
     },
     "21": {
-      "note": "The runtime reads package metadata and uses version 3.7.0 in an uninstalled checkout.",
+      "note": "The runtime reads package metadata and uses version 3.8.0 in an uninstalled checkout.",
       "targets": [
         {
           "anchor": {
-            "blob": "2b0f5551b5bbf6a1411d4d836c6d03ca017515d8",
-            "content": "sha256:fb4d4d376431fac3d4bfc0bf03d2f8c10d37ac1cf6243b3df9407236ec57a47d",
+            "blob": "07b702d286029bb0f50bcbb8d44c778cf6bf87b5",
+            "content": "sha256:780b4be23c4575d94fe3cddf12e3120021383fbea20268ec8c426c3f1fb67f0d",
             "locator": {
               "end": 20,
               "kind": "line_range",
@@ -557,7 +557,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
             "content": "sha256:b6a5a41ee2069fb9a09ea3411ab44ddd4ef17e08275624610d5c0b91af0187fb",
             "locator": {
               "end": 35,
@@ -574,7 +574,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
             "content": "sha256:9c9589a45bad47c5165fded8e14b1a07072add3b2cdf372ee146351d6024b763",
             "locator": {
               "end": 34,
@@ -587,12 +587,12 @@
       ]
     },
     "24": {
-      "note": "The package metadata declares `license = \"LicenseRef-MITNC-1.0\"` and `license-files = [\"LICENSE\"]`, and its classifiers name no licence.",
+      "note": "The package metadata declares `license = \"MIT\"` and `license-files = [\"LICENSE\"]`, and its classifiers name no licence.",
       "targets": [
         {
           "anchor": {
-            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
-            "content": "sha256:f0f86837c5b0e93e1d29357ac762bdf74094855f79e75f1eb3aa9f0a3cd3f3cb",
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+            "content": "sha256:e2be0b4fa7a5cec202bc42bcbe6894f65052ad7eae334d77a0716ed6aff63c2c",
             "locator": {
               "end": 11,
               "kind": "line_range",
@@ -603,7 +603,7 @@
         },
         {
           "anchor": {
-            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
             "content": "sha256:83c3b93adb069c2a572655ced91a3540122ab509675a02b295cf336dc86972b4",
             "locator": {
               "end": 21,
@@ -616,15 +616,14 @@
       ]
     },
     "25": {
-      "note": "The clean-checkout public-docs case requires the root and package licence copies to be byte-identical and the package licence keys to hold, and refuses an OSI licence classifier.",
+      "note": "The clean-checkout public-docs case requires the root and package licence copies to be byte-identical and the package licence keys to hold, and refuses an OSI licence classifier.\n\nAnchor: `_assert_project_license_sync`",
       "targets": [
         {
           "anchor": {
-            "blob": "b0d187e49ad99acd58600c45a4166cb824e4f2fe",
-            "content": "sha256:ccdb3d5a9854a6dfb06185e49fa405fe9ec693311d731e4c2afa6b75c1099144",
+            "blob": "7d5c94c35e60414dffc30080b2178555554f2f12",
+            "content": "sha256:70b7d8d9f1faf6768fbc2739c86cb65c42098ab4a3810ba13cdf9225b7c40bc2",
             "locator": {
-              "kind": "symbol",
-              "name": "_assert_project_license_sync"
+              "kind": "file"
             },
             "path": "mcp/tests/test_public_docs_check.py"
           },
@@ -637,7 +636,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
             "content": "sha256:9c5ba653b34073b7260267abaceaece0ed46baa9e23deed1dff116c6916189c2",
             "locator": {
               "end": 37,
@@ -654,7 +653,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0acb1314870ef55fdcc4a7c49dacfd48600b2aa6",
+            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
             "content": "sha256:bf6928fc16876af88fa7073ad12d44131eb1e6059be0c670fed419dcd45ee862",
             "locator": {
               "end": 29,
@@ -671,7 +670,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c041bef2baac47b7848cc68c6d8642f63ab5d46c",
+            "blob": "150b8a63ba6415ac74d23c23960a5b2984c01a80",
             "content": "sha256:43f844776cf6e57701b309311532887152646d4bfa3d82bd27b1daee66d01488",
             "locator": {
               "end": 39,
@@ -684,7 +683,7 @@
         },
         {
           "anchor": {
-            "blob": "c041bef2baac47b7848cc68c6d8642f63ab5d46c",
+            "blob": "150b8a63ba6415ac74d23c23960a5b2984c01a80",
             "content": "sha256:b3e2c7380327e0126f7337c1e64e80e9c1fa1ed8d33ba7a18d8abbf9f4b99004",
             "locator": {
               "end": 127,
@@ -737,8 +736,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2b0f5551b5bbf6a1411d4d836c6d03ca017515d8",
-            "content": "sha256:238410489fa9c84422c1d2f8f96813be59551f2ca5f3572e072b597ea88fea21",
+            "blob": "07b702d286029bb0f50bcbb8d44c778cf6bf87b5",
+            "content": "sha256:618cef2c25195ae88ec790a08a6e9245ab085c38f287d46391a0d546ef1d3f84",
             "locator": {
               "end": 23,
               "kind": "line_range",

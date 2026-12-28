@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Guarded by read-only cache, unsupported-platform, and offline PPK-/FCL- readability tests and required for the pinned verification family's read-only and cross-platform guarantee."
+  },
+  "applicability": "Verification cache-root resolution, read-only readiness/manifest/check calls, and non-linux-x64 hosts reading stored formal records.",
+  "conditions": [
+    "Cache root resolves from explicit override, AR_VERIFICATION_CACHE, or XDG_CACHE_HOME/~/.cache/agents-remember/verification without creating directories.",
+    "Read-only readiness/check never download archives or mutate the cache and return typed unsupported_platform off linux-x64 while stored PPK- and FCL- records stay readable offline."
+  ],
+  "exclusions": [
+    "Explicit agents-remember verification bootstrap on linux-x64, which creates and populates the cache under flock."
+  ],
+  "id": "INV-TFNN71",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest mcp/tests/test_fv3_r03_verification_runner.py mcp/tests/test_fv3_r03_verification_bootstrap_and_cli.py on clean-copy tree 3f4013543046f58fb520e4297108335486566483"
+      ],
+      "path": "261222-fv3-l3-curator-handoff"
+    },
+    "handoffEntry": "FV3-R03@v1 §2.1-cache-platform",
+    "leaf": "261222-FV3-L3",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Formal verification resolves a single cache root (~/.cache/agents-remember/verification/ with AR_VERIFICATION_CACHE override), performs zero downloads or writes during read-only inspection, and returns typed unsupported_platform on non-linux-x64 hosts while stored PPK- and FCL- records stay readable offline.",
+  "supersedes": [],
+  "title": "Single read-only verification cache and typed unsupported_platform",
+  "writer": {
+    "at": "2026-12-22T20:58:47+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8003-261222000001",
+    "task": "261222-FV3"
+  }
+}

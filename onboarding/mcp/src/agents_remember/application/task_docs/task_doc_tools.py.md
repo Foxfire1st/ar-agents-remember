@@ -57,7 +57,9 @@ An explicit `waitsFor` field on `create`/`replace`/`set_field`, or a changed nor
 - Leaf operations call `plan_master_sync` (`:481` within `:469-554`), include it in previews, and write changed leaf/master docs together. [8]
 - The planner owns same-root master discovery, row derivation, manual-scope preservation, and derived master status. [9]
 - The strict `TaskDocument` schema this author validates, including optional slots and integration-branch normalization. [10]
+
 - The renderer accepts supplied graph titles, direct-grant evidence, and master Order without deriving Order or reading files. [11]
+
 - The JSON/Markdown store this entry point drives. [12]
 - `WorktreeContract` supplies task-root, contract, and lifecycle coordinates used by resolution. [14]
 - The public dispatcher enters the task-root lock before its private body prepares and validates the edit, then delegates preview/apply to the central boundary. [32]
@@ -66,10 +68,23 @@ An explicit `waitsFor` field on `create`/`replace`/`set_field`, or a changed nor
 - Generic task-document edits preserve complete retired rows. [27]
 - A special operation's answer reads its identity from the archive path when the called master has moved. [28]
 - The live operation list incorporates sprint-linkage operations from `task_sprint_linkage`; removed `get`/`read_steps` are not listed. [29]
-- The shared settable allowlist belongs to `task_doc_phrases`, including `knowledgeMaintenanceScope` (`LIFECYCLE`) and `expectedKnowledgeEffects` (`NORMATIVE`). [22] [23] [24] [25]
+- The field's `LIFECYCLE` classification and `expectedKnowledgeEffects` test coverage. [23] [25]
+
+
+- The shared settable allowlist belongs to `task_doc_phrases`, including `knowledgeMaintenanceScope`; the extracted applier consumes it. [22]
+
+
+
+- The shared settable allowlist belongs to `task_doc_phrases`, including `expectedKnowledgeEffects`; model validation remains the declaration-shape backstop. [24]
+
+
 - Removed `get`/`read_steps` are refused; rendered/projected grant display is separate from canonical task JSON. [30]
 - Ordinary and remove operations prepare per-root document pairs for the same source-CAS transaction. [34]
+
+
 - Completed typed rounds supply worker and curator counts; record-only correction revises its existing round. [35]
+
+
 - Reason admission, threshold, and differing-harness/model inheritance boundary. [36]
 - Record-only memory identity comes from memory authority, never the sibling code root. [37]
 - File-local implementation of the stated review-lane contract. [38] [39]

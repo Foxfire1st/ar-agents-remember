@@ -25,7 +25,10 @@ This account is bound to the candidate source, not a claim of a running serving 
 
 
 
+
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [4]
+
+
 
 
 

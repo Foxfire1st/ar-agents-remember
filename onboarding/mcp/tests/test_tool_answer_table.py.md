@@ -62,7 +62,7 @@ table is caught.
 - The delivery observer patches record_tool_completed and compares delivered tokens with returned and logged counts. [6]
 
 
-- Ordinary and largest install fixtures pin copiedFiles=2 and createdDirs=10/9 as projection-equality fixtures under the existing answer bounds. [7]
+- Ordinary and largest install fixtures pin copiedFiles=2, createdDirs=10/9, and compact verificationReady as projection-equality fixtures under the existing answer bounds. [7]
 
 
 - The mounted file-reader artifact check retains twenty rows, the response bound and exact pinned bytes. [12]

@@ -17,7 +17,7 @@ The write response includes bounded notes, problems, violations, written paths, 
 
 KnowledgeReadResponse retains view/page/snapshot/completeness and opaque continuation, but its delivered rows are text ID, kind, computed state and memory-file/heading or line locations. `memoryCommit` and `memoryDirty` bind location provenance; worktree reads join relative files to the absolute memoryTree.memoryRoot, while no-worktree reads use absolute files with commit. The application still computes rich family-complete selection, proofs and currentness internally; projected names and compact derived status cross the mounted boundary for the ordinary naming projections, not record bodies or proof facets; the requirement-authorized marks rows carry the weakness's own statement and optional measurement, and no record body. `report` is an admitted optional field, not evidence that a retired queue/worklist view is callable. Since MIK-R118 and MIK-R124 the `weakness` and `dependent` views answer through three more optional fields: `rows` (that kind's rows), `counts` (their counts) and `readOn` (how to read the rest when rows remain). They carry rows of the named kind, not a second payload contract.
 
-`KnowledgeReadResponse` also admits the `consolidation_proposal` view payload (candidate families/rules scoped to an optional `masterId`) and the expanded `writers` rows carrying the five `consolidation*` outcome counts.
+`KnowledgeReadResponse` also admits the `consolidation_proposal` view payload (candidate families/rules scoped to an optional `masterId`), the expanded `writers` rows carrying the five `consolidation*` outcome counts, and optional `formalEvidence` and `formalStatus` fields carrying server-computed `GuaranteeFormalEvidence` and live claim status on record views.
 
 KnowledgeWriteResponse declares `reportPath` and `reportError` as a pair: where the whole write report was written, and why it was not when it could not be (MIK-R108 rule 3). A run whose report could not be written keeps its own outcome and says that nothing about the report is claimed.
 
@@ -199,24 +199,59 @@ No meaningful cross-repo references found.
 - The integrity model carries validator inputs, report and optional leaf worklist fields. [8]
 - The integrity handler reports text-tree validation. [9]
 
+
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [1]
+
+
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [2]
+
+
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [3]
+
+
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [4]
+
+
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [5]
+
+
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [6]
+
+
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [10]
+
+
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [11]
+
+
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [13]
+
+
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [14]
+
+
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [17]
+
+
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [34]
+
+
 - The optional `proofs` field on the read response sits beside `currentness`, `page`, `threshold`, `families`, and `routeChain`. [44]
+
+
 - The optional `currentness` field on the read response sits after `proofs` beside `page`, `threshold`, `families`, and `routeChain`. [45]
+
+
 - The `page` state and optional `page` and `threshold` fields on `KnowledgeReadResponse`. [46]
+
+
 - The read model declares view, snapshot, memory tree and index completeness fields; the mounted projection names record locations. [47]
+
+
 - The read model declares completeness and continuation beside its memory-tree and index fields. [48]
+
 - Current candidate source supports the operative account; historical sections grant no current tool or execution acceptance. [54]
 - `KnowledgeWriteResponse` declares bounded problems, violations, notes, written, and removed lists alongside total counts (`violationCount`, `writtenCount`, `removedCount`), truncation flags, and the full report location. [55]
+
 
 - The read builder returns the reader-owned payload and read extras. [28]

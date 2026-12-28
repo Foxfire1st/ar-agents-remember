@@ -1,0 +1,51 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "The six FV3-R02@v1 invariants jointly guarantee end-to-end durable formal proof storage, 4-site opaque raw-byte safety, offline validation, read-only Reviewer replay attestation, and derived SQLite v9 indexing across nine repository routes."
+  },
+  "guarantee": "Formal proof packages (PPK-) and formal claims (FCL-) live as strictly two flat 1-level 3-segment record kinds under knowledge/proof-packages/ and knowledge/formal-claims/ (using FormalRunEvidence.outcome, never status), paired with raw opaque proof bytes retained in KnowledgeTree.files under knowledge/formal-sources/** via the exact 4-site carve-out (parsed.py, tree.py/build.py, cli/knowledge_format.py, memory/conversion/crossing.py), validated offline by ONE authoritative rules_formal.py module (FV2.1-FV2.5), excluded from touched_record while recognized by RepairDirectives, draft.py, and knowledge_read, attested read-only by Reviewer via memory-only EVIDENCE ReviewRound.formalReplay within role MCP schema ceilings, and indexed into derived SQLite ar-knowledge-index/v9 strict tables (ix_formal_package, ix_formal_claim, ix_formal_edge with reverse index) and live ix_fts (excluding retired formal records) with zero uncalled SQL query methods.",
+  "id": "FAM-VGJ2ZV",
+  "members": [
+    "INV-S37XHR",
+    "INV-9JBXHG",
+    "INV-YZKXAH",
+    "INV-1P7PPF",
+    "INV-TH8207",
+    "INV-9TTR0S"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261222-FV3-L2-curator-handoff.json"
+    },
+    "handoffEntry": "fam-fv3-r02",
+    "leaf": "261222-FV3-L2",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "routes": [
+    "mcp/src/agents_remember/application",
+    "mcp/src/agents_remember/cli",
+    "mcp/src/agents_remember/mcp/registration",
+    "mcp/src/agents_remember/memory/conversion",
+    "mcp/src/agents_remember/memory/knowledge_index",
+    "mcp/src/agents_remember/memory_quality/knowledge_validator",
+    "mcp/src/agents_remember/models/knowledge_files",
+    "mcp/src/agents_remember/tasks",
+    "mcp/src/agents_remember/worktrees"
+  ],
+  "schema": "ar-family/v1",
+  "title": "Flat formal proof records, opaque sources, and derived index v9",
+  "writer": {
+    "at": "2026-12-22T18:33:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8002-261222000001",
+    "task": "261222-FV3"
+  }
+}

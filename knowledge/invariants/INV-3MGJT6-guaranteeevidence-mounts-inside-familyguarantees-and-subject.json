@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans five dashboard modules (formalEvidence.ts, GuaranteeEvidence.tsx, FamilyGuarantees.tsx, SubjectReview.tsx, ReviewWorkspace.tsx) and is guarded by Vitest/Testing Library suites for all five Review UI invariants."
+  },
+  "applicability": "Intent Reviewer GuaranteeEvidence panel mounted in FamilyGuarantees, SubjectReview, and ReviewWorkspace.",
+  "conditions": [
+    "formalEvidenceForSubject performs pure O(1) lookup by UUID selector_map or canonical ID with zero client-side status or trigger recomputation.",
+    "GuaranteeEvidence renders Formal proofs distinctly from PRF-* test checks and styles developer exceptions distinctly from verified proofs, keeping non-verified status, partial/unknown scope, uncovered clauses, and disputed assumptions outside disclosures with data-review-content (INV-P4Z520).",
+    "Technical hashes, digests, run IDs, and record IDs live in at most one grouped <details data-disclosure='identifiers'> per subject (INV-S545PW), layout uses fit sizing with zero nested scroll boxes (INV-811GC5), and durable proof sources open in the memory pane via onOpenFromCenter (INV-DYDMDD)."
+  ],
+  "exclusions": [
+    "Test proof rendering in SubjectJudgment (PRF-*), which remains separate.",
+    "Unconverted or unavailable leafTrees responses without formal_evidence."
+  ],
+  "id": "INV-3MGJT6",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "dashboard/src/panels/review/GuaranteeEvidence.test.tsx (11/11 passed)"
+      ],
+      "path": "L5-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R05@v1 §2.3.3",
+    "leaf": "261222-FV3-L5",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "GuaranteeEvidence mounts inside FamilyGuarantees and SubjectReview to render server-computed formal proofs distinctly from test checks, keeping non-verified status, partial or unknown scope, uncovered clauses, and disputed assumptions outside disclosures, grouping hashes and IDs into at most one identifiers disclosure, using fit layout with zero nested scroll boxes, and opening durable proof sources via onOpenFromCenter.",
+  "supersedes": [],
+  "title": "GuaranteeEvidence renders formal proofs obeying Review UI invariants",
+  "writer": {
+    "at": "2026-12-23T01:52:13+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L5",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8005-261222000001",
+    "task": "261222-FV3"
+  }
+}

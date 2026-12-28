@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "afe9714e9579da8aa3207ff01a87d453446e8687",
-        "content": "sha256:ee097f41ce0a9a077a328141b956c0a5e78c2afb3357401225c7330efef74c57",
+        "blob": "ec0010a63be630573d8141fab054806796b1b55d",
+        "content": "sha256:fa5817d9caa3eb8b8d3cc7a6604108798827166bbb6aa8f05d5f4c655cc8b9d7",
         "locator": {
           "kind": "symbol",
           "name": "UNDOCUMENTED_COMMANDS"
@@ -21,12 +21,31 @@
     },
     {
       "anchor": {
-        "blob": "afe9714e9579da8aa3207ff01a87d453446e8687",
+        "blob": "ec0010a63be630573d8141fab054806796b1b55d",
+        "content": "sha256:fa5817d9caa3eb8b8d3cc7a6604108798827166bbb6aa8f05d5f4c655cc8b9d7",
+        "locator": {
+          "end": 125,
+          "kind": "line_range",
+          "start": 100
+        }
+      },
+      "id": "RLZ-A408KA",
+      "invariant": "INV-NSE31F",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.3-commands-and-docs",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Registers operator-only verification, verification readiness, verification manifest, and verification bootstrap subcommands in UNDOCUMENTED_COMMANDS under INV-SJ6T7P.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ec0010a63be630573d8141fab054806796b1b55d",
         "content": "sha256:1daf22836cae45bb9b0b55af64cdfcceb54bcca51955a76c8dffa6e4aff8944d",
         "locator": {
-          "end": 347,
+          "end": 353,
           "kind": "line_range",
-          "start": 319
+          "start": 325
         }
       },
       "id": "RLZ-ESCY24",
@@ -40,7 +59,7 @@
     },
     {
       "anchor": {
-        "blob": "afe9714e9579da8aa3207ff01a87d453446e8687",
+        "blob": "ec0010a63be630573d8141fab054806796b1b55d",
         "content": "sha256:5c0f8ecbb0cdbde47fcbbe6ed8dc1c9cec0d36502d9d70c94982fdb70c41f9a5",
         "locator": {
           "kind": "symbol",
@@ -58,8 +77,8 @@
     },
     {
       "anchor": {
-        "blob": "afe9714e9579da8aa3207ff01a87d453446e8687",
-        "content": "sha256:ee097f41ce0a9a077a328141b956c0a5e78c2afb3357401225c7330efef74c57",
+        "blob": "ec0010a63be630573d8141fab054806796b1b55d",
+        "content": "sha256:fa5817d9caa3eb8b8d3cc7a6604108798827166bbb6aa8f05d5f4c655cc8b9d7",
         "locator": {
           "kind": "symbol",
           "name": "UNDOCUMENTED_COMMANDS"
@@ -81,7 +100,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "afe9714e9579da8aa3207ff01a87d453446e8687",
+            "blob": "ec0010a63be630573d8141fab054806796b1b55d",
             "content": "sha256:e046d534e9f1709fac7ef81090b65cc4385a7a6c081f1fb5144089b37b337ca3",
             "locator": {
               "kind": "symbol",
@@ -97,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "afe9714e9579da8aa3207ff01a87d453446e8687",
+            "blob": "ec0010a63be630573d8141fab054806796b1b55d",
             "content": "sha256:6e1830355fc54f0df130590f5a1304e608a6512837b2965d379422a0a7cd01fa",
             "locator": {
               "kind": "symbol",
@@ -113,7 +132,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "afe9714e9579da8aa3207ff01a87d453446e8687",
+            "blob": "ec0010a63be630573d8141fab054806796b1b55d",
             "content": "sha256:4d8f3a325d2d05b071eef123c2cd6149996ca1d6eb05325b2667e9a5a2dc9342",
             "locator": {
               "kind": "symbol",
@@ -125,12 +144,12 @@
       ]
     },
     "4": {
-      "note": "The full check applies command-table coverage and reserves entries in UNDOCUMENTED_COMMANDS outside the table.\n\nAnchor: `UNDOCUMENTED_COMMANDS` / `assert_public_command_reference`",
+      "note": "The full check applies command-table coverage and reserves all seventeen entries in UNDOCUMENTED_COMMANDS (including operator-only verification subcommands) outside the role command table.",
       "targets": [
         {
           "anchor": {
-            "blob": "afe9714e9579da8aa3207ff01a87d453446e8687",
-            "content": "sha256:ee097f41ce0a9a077a328141b956c0a5e78c2afb3357401225c7330efef74c57",
+            "blob": "ec0010a63be630573d8141fab054806796b1b55d",
+            "content": "sha256:fa5817d9caa3eb8b8d3cc7a6604108798827166bbb6aa8f05d5f4c655cc8b9d7",
             "locator": {
               "kind": "symbol",
               "name": "UNDOCUMENTED_COMMANDS"
@@ -140,11 +159,23 @@
         },
         {
           "anchor": {
-            "blob": "afe9714e9579da8aa3207ff01a87d453446e8687",
+            "blob": "ec0010a63be630573d8141fab054806796b1b55d",
             "content": "sha256:5c0f8ecbb0cdbde47fcbbe6ed8dc1c9cec0d36502d9d70c94982fdb70c41f9a5",
             "locator": {
               "kind": "symbol",
               "name": "assert_public_command_reference"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ec0010a63be630573d8141fab054806796b1b55d",
+            "content": "sha256:40121bcaa7c60bf6f47988023b087c61d1bdde57d7d4ca92169949d0ca94b99d",
+            "locator": {
+              "end": 455,
+              "kind": "line_range",
+              "start": 390
             }
           },
           "kind": "code"

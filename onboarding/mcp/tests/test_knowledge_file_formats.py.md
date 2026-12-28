@@ -23,7 +23,7 @@ checks the layout paths.
   `test_doc14_verbatim_illustrative_shapes_are_refused` keeps Doc14's verbatim `supersedes: null` and
   `{code:{symbol}}` and proves they are refused, so the adaptation is deliberate.
 - Kinds: `test_every_record_kind_parses_round_trips_and_refuses_a_foreign_prefix` is parametrized
-  over all twelve kinds and checks foreign prefixes and undeclared fields. For kinds whose fixture
+  over all fourteen kinds (including `proof_package` and `formal_claim`) and checks foreign prefixes and undeclared fields. For kinds whose fixture
   has `links`, it also refuses every relation outside that kind's vocabulary. `_KIND_FIELDS` supplies
   the per-kind payload and link shapes.
 - Refusals: `test_records_refuse_second_owners_and_malformed_record_fields`,

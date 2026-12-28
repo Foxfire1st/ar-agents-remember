@@ -1,0 +1,109 @@
+{
+  "path": "mcp/tests/test_fv3_r06_formal_e2e_offline.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "cdbc1f4bd5f161320b3b3a91977d929ed154364c",
+        "content": "sha256:3673cd6482f5613a2ff591c923526e1a10dd7f5db162beff3bfc102fbf3a8b5c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_offline_workflow_b_later_proof_after_workspace_disposal"
+        }
+      },
+      "facet": "Proves Workflow B proves a saved guarantee after workspace disposal with zero code changes via not-required-no-code-change offline.",
+      "id": "PRF-56JSM0",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cdbc1f4bd5f161320b3b3a91977d929ed154364c",
+        "content": "sha256:db1ec7579fd59df2fabb6719fccf51eb087deb4c2a053bb47a4fb3112631fb06",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_offline_workflow_a_in_development_proof"
+        }
+      },
+      "facet": "Proves Workflow A end-to-end (assumptions, materialization, check, pre-review pending_reviewer_replay, strict replay enforcement, landing, verified read) offline.",
+      "id": "PRF-5XBG8T",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cdbc1f4bd5f161320b3b3a91977d929ed154364c",
+        "content": "sha256:c38ac7f7e2be754d1c1cc3296238126dbafd3a4bb8c416094fd91409b72cd0c1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_offline_blocking_gate_and_developer_authorized_formal_exception"
+        }
+      },
+      "facet": "Proves failed proof blocking, refusal of self-authored exceptions, Developer-authorized FormalException as exception, and code-drift invalidation offline.",
+      "id": "PRF-8FXR4F",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cdbc1f4bd5f161320b3b3a91977d929ed154364c",
+        "content": "sha256:15d473eb3e6879adddb77378e34cefec539c493493eb88e95b4f550b441ecc36",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_offline_shared_guarantee_evidence_parity_across_reader_and_review"
+        }
+      },
+      "facet": "Proves identical GuaranteeFormalEvidence across knowledge_read and Intent Reviewer read_review_trees for verified, stale, and exception offline.",
+      "id": "PRF-HQ47YV",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cdbc1f4bd5f161320b3b3a91977d929ed154364c",
+        "content": "sha256:2120fb314315eef32d68a23ebf24f37c648e971dd58a60f8e9078371c3c94d02",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_offline_premise_change_reopens_claim_while_bend_still_checks"
+        }
+      },
+      "facet": "Proves disputing a relied-on assumption reopens its claim to stale at gate and reader while .bend still passes offline.",
+      "id": "PRF-NTFX1J",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Executes all five formal-verification E2E scenarios deterministically offline in the `unit-regression` lane.\n\nAnchor: `test_offline_workflow_a_in_development_proof`; `test_offline_workflow_b_later_proof_after_workspace_disposal`; `test_offline_premise_change_reopens_claim_while_bend_still_checks`; `test_offline_blocking_gate_and_developer_authorized_formal_exception`; `test_offline_shared_guarantee_evidence_parity_across_reader_and_review`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cdbc1f4bd5f161320b3b3a91977d929ed154364c",
+            "content": "sha256:f2014d25e61b3697441b34e52f4597e4ffe7e35f909f35f2f82f252ddd271179",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

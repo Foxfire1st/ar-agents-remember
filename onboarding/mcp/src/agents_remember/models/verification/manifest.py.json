@@ -1,0 +1,134 @@
+{
+  "path": "mcp/src/agents_remember/models/verification/manifest.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "dc7083e92cdfe3348fdf2a279e29d03f09e1e401",
+        "content": "sha256:0a548e46e690a5e83773fd7b5c1c808f52e16d1bfc016ebadd97c690156a70cf",
+        "locator": {
+          "kind": "symbol",
+          "name": "InstallReceipt"
+        }
+      },
+      "id": "RLZ-EZXFCF",
+      "invariant": "INV-RWDM6W",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.1-manifest",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Defines the local install-receipt.json schema recording the locally compiled bendtt kernelBinarySha256 and smoke-verification attestation.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "dc7083e92cdfe3348fdf2a279e29d03f09e1e401",
+        "content": "sha256:a087377d8c2e2a40c49cddb029429a3949bdde9a311df125e14b0f29022b5402",
+        "locator": {
+          "kind": "symbol",
+          "name": "formal_source_closure_sha256"
+        }
+      },
+      "id": "RLZ-JXX8Q3",
+      "invariant": "INV-4KH8C5",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.2-staging-isolation",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Computes the canonical sha256 digest binding entrypoint and sorted source file digests.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "dc7083e92cdfe3348fdf2a279e29d03f09e1e401",
+        "content": "sha256:0a3cadcc8521de8c4b6be6f97d3524a86a70aeca0fbc32560f0416b815b0a200",
+        "locator": {
+          "kind": "symbol",
+          "name": "ToolchainManifest"
+        }
+      },
+      "id": "RLZ-ZHM2DV",
+      "invariant": "INV-RWDM6W",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.1-manifest",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Defines the extra-forbidding Pydantic schema for the packaged toolchain manifest so hardcoded kernel binary hashes or malformed artifact pins fail validation.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Computes canonical sourceClosureSha256 over entrypoint and sorted (path, digest) rows.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dc7083e92cdfe3348fdf2a279e29d03f09e1e401",
+            "content": "sha256:a087377d8c2e2a40c49cddb029429a3949bdde9a311df125e14b0f29022b5402",
+            "locator": {
+              "kind": "symbol",
+              "name": "formal_source_closure_sha256"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Enforces frozen extra-forbidding schema for the offline packaged Bend2 + Lean linux-x64 manifest with no kernel binary SHA field.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dc7083e92cdfe3348fdf2a279e29d03f09e1e401",
+            "content": "sha256:0a3cadcc8521de8c4b6be6f97d3524a86a70aeca0fbc32560f0416b815b0a200",
+            "locator": {
+              "kind": "symbol",
+              "name": "ToolchainManifest"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dc7083e92cdfe3348fdf2a279e29d03f09e1e401",
+            "content": "sha256:babc92f62a8e88f44e452392e5eabb2b8b98ea350cdbd4b38e2a46e058f28d9c",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 93
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Defines the frozen extra-forbidding install-receipt.json schema recording local kernelBinarySha256 and smoke verification flags.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dc7083e92cdfe3348fdf2a279e29d03f09e1e401",
+            "content": "sha256:0a548e46e690a5e83773fd7b5c1c808f52e16d1bfc016ebadd97c690156a70cf",
+            "locator": {
+              "kind": "symbol",
+              "name": "InstallReceipt"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dc7083e92cdfe3348fdf2a279e29d03f09e1e401",
+            "content": "sha256:4b7a21e699a4c1a6f40be6e7179788db2a77bafa7b9b94605903bc858794c4c9",
+            "locator": {
+              "end": 141,
+              "kind": "line_range",
+              "start": 115
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

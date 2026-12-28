@@ -1,25 +1,24 @@
 {
   "confirmed": {
-    "codeTree": "35cc5d6d6319b0f386e2a6fa3e6334921013a50d",
-    "commit": "abe8c9b51eb795869de5009cd06919ecfdc8fea8",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "Resolved crossing-2 for docs/architecture.md against merged code abe8c9b51eb7 (tree 35cc5d6d6319): preserves 261210-GCP-L3 agents-remember curate documentation (cli/curate.py) alongside 261112-BUG-L91 opening_first_message_id/adopted_execution helpers in cli/paseo_launch.py without altering tool-server, seat-server, or host architecture; pre-base deferral DFR-Z7JF6F remains open.",
-    "task": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
-    "uncommitted": false
+    "statement": "Confirmed docs/architecture.md formal preflight and formal record-directory updates (lines 82-88, 205-209) and re-deferred unchanged pre-base DFR-Z7JF6F.",
+    "task": "261222-FV3-L6",
+    "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
-        "file": "docs/architecture.md",
-        "note": "Reconcile lines 171-172 and line 291 against Consolidator enclosure and ROLE_TOOL_ALLOWLISTS."
+        "file": "docs/architecture.md"
       },
-      "createdAt": "2026-12-12T09:40:28.698017Z",
-      "createdByLeaf": "261210-GCP-L3",
-      "fileBlob": "615df5791156aec5ed4a7eaae4573053f5345b84",
-      "id": "DFR-Z7JF6F",
+      "createdAt": "2026-12-28T10:39:19.811566Z",
+      "createdByLeaf": "261222-FV3-L6",
+      "fileBlob": "828cb04c97950110b4463b9d3efc72db42bf0cd1",
+      "id": "DFR-1KW3EG",
       "owner": "261210-GCP-L1",
-      "passage": "docs/architecture.md lines 171-172 (shifted from 164-165; enclosure-creating leaf roles omit Consolidator) and line 291 (shifted from 284; 'Only the Curator writes memory' contradicts ROLE_TOOL_ALLOWLISTS granting knowledge_write to consolidator and manager).",
-      "reason": "261210-GCP-L3 edited only lines 80-86 to document agents-remember curate and left the pre-base deferred passages (now lines 171-172 and 291) untouched; re-deferring DFR-1T3CF3 onto the candidate blob with owner 261210-GCP-L1 and condition unchanged."
+      "passage": "docs/architecture.md lines 171-172 (enclosure-creating leaf roles omit Consolidator) and line 292 (shifted from 291; 'Only the Curator writes memory' contradicts ROLE_TOOL_ALLOWLISTS granting knowledge_write to consolidator and manager).",
+      "reason": "261222-FV3-L6 added read-only formal preflight refusal on agents-remember curate (lines 82-88) and proof-packages/formal-claims/formal-sources enumeration (lines 205-209) while leaving the pre-base deferred passages at lines 171-172 and 292 untouched; re-deferred onto the L6 candidate blob with owner 261210-GCP-L1 unchanged."
     }
   ],
   "document": "docs/architecture.md",
@@ -32,11 +31,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 44,
+  "revision": 45,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
+      "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -46,17 +45,17 @@
       "path": "mcp/src/agents_remember/mcp/server.py"
     },
     {
-      "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+      "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
     {
-      "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+      "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
     {
-      "blob": "81d0835e29e069f9ba1dc94ec0249b30ecee232a",
+      "blob": "5cd1862f2eb1c22c8d27f406a1b6911e7d3ee7b5",
       "kind": "file",
       "path": "mcp/src/agents_remember/install/runtime.py"
     },
@@ -96,7 +95,7 @@
       "path": "mcp/src/agents_remember/kernel/memory_cache.py"
     },
     {
-      "blob": "0789f3ccacb2b41e5dd90b05efda788cbd713c23",
+      "blob": "7561a22168aa55196dbf16cc07bef9ddfac74131",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/memory_init.py"
     },
@@ -106,7 +105,7 @@
       "path": "mcp/src/agents_remember/kernel/git_command.py"
     },
     {
-      "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
+      "blob": "0f02b02918f4c943f6739e13fd581633afe6c6d3",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
     },
@@ -161,7 +160,7 @@
     },
     {
       "anchor": {
-        "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+        "blob": "86ac05ed97a7b3f5f9cf7235f509b8688b547205",
         "content": "sha256:433f52fe3ec3e9814fe5e7587fd4e56e6fe8c4d0e68b5d400178c12727402c1a",
         "locator": {
           "kind": "symbol",
@@ -173,7 +172,7 @@
     },
     {
       "anchor": {
-        "blob": "9e766668c51fb96f984ad1cbda1dda9abacdd4da",
+        "blob": "86ac05ed97a7b3f5f9cf7235f509b8688b547205",
         "content": "sha256:84a887e1f19233f80852c6b5d9c76b54475d5156b7caa84e25b9eb108138c9a9",
         "locator": {
           "kind": "symbol",
@@ -269,8 +268,8 @@
     },
     {
       "anchor": {
-        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
-        "content": "sha256:c1521271aa21513e2c1a9e289011b93889531edabfa0e934609709d967b827d9",
+        "blob": "253ca9fade9786e3b9d292f59a4b5180ae5f2ce8",
+        "content": "sha256:626085c5241f42645e93e4b653df7f55bb5d261562530c8c2d58c289c69bf867",
         "locator": {
           "kind": "symbol",
           "name": "serving_collaborators"
@@ -281,7 +280,7 @@
     },
     {
       "anchor": {
-        "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
+        "blob": "2958e9fc66111b3d3ba161f0cf1a57afad9023f6",
         "content": "sha256:466fcdf3b1be46edc0165f6cb9d4255ed26c0063898990258bb3d4c55eecd856",
         "locator": {
           "kind": "symbol",
@@ -293,7 +292,7 @@
     },
     {
       "anchor": {
-        "blob": "181aa50525655219a506be03191d7c72a2a5354d",
+        "blob": "ad8944164e2cbe619c458b43028f79b3579801d6",
         "content": "sha256:ee06b2b03bd796be16575ee98ce0da0a8a7db2ce5796b7bc5fa109638311c65c",
         "locator": {
           "kind": "symbol",
@@ -310,7 +309,7 @@
     },
     {
       "anchor": {
-        "blob": "454b33e4d12d98ff352f6453eb8400f022d9a235",
+        "blob": "08a78dec231ca7bbdd90c489f38e1b01f6144cc3",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -388,7 +387,7 @@
     },
     {
       "anchor": {
-        "blob": "a01c49038fe77794ce76039679a2e1e2a5ff1291",
+        "blob": "8d1fbfb896898c250ecd5e6f2b9b639eca0b6b04",
         "content": "sha256:21f0800be2a7997db8296707a004b040b28dba444cb781207687a04bf3ee2259",
         "locator": {
           "kind": "symbol",
@@ -400,21 +399,21 @@
       "kind": "anchor"
     },
     {
-      "blob": "db505edbcd58e3f1fbb4958b326c86296bf92082",
+      "blob": "37115f766d02d24a205de346377ef5b28479ac64",
       "heading": "The tool server",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/curate.py"
     }
   ],
   "writer": {
-    "at": "2026-12-13T17:07:39+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
-    "crossing": "261210_GUIDED-CURATION-PIPELINE-crossing-2",
     "effort": "high",
     "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121315-0002-4000-8000-261210000001",
-    "task": "261210-GCP"
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
   }
 }

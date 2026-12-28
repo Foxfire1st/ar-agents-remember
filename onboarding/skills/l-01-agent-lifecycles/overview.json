@@ -442,7 +442,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
             "content": "sha256:fbae3823da23858c1751c1554ce86aca4a4defced607a24619c683acd891ea98",
             "locator": {
               "end": 15,
@@ -546,7 +546,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
             "content": "sha256:9adbb105dd6a47b3bb0efe840d157a61f5c58f9b0a1362ea59cc32a17742f1ac",
             "locator": {
               "end": 15,
@@ -759,8 +759,8 @@
         },
         {
           "anchor": {
-            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
-            "content": "sha256:4088aa6d33367bad1f229eda28fac1484359ad0e92c1c0abaa70eefe5e5c41ae",
+            "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
+            "content": "sha256:142efaa88234701de80728cdf9caae3d8861d72b305621da06e9d61b9273109e",
             "locator": {
               "end": 27,
               "kind": "line_range",
@@ -911,7 +911,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
             "content": "sha256:bb98570680b91e26cb4258212a8ba36a0fd194a2b813d06e6ceea3a40362cc31",
             "locator": {
               "end": 8,
@@ -960,7 +960,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "blob": "45fd2ab5a5cd20012f2e7842224b3bc2cd31e62b",
             "content": "sha256:ca32055cbb659de71147100743b5fce688c710d3a4af9db0cd6814a3a9929a23",
             "locator": {
               "end": 8,
@@ -1085,12 +1085,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
             "content": "sha256:6bcc491caca91393e62a6f223f5327b0b29aae151c0a60b61321f0a637fdae8c",
             "locator": {
-              "end": 926,
+              "end": 932,
               "kind": "line_range",
-              "start": 917
+              "start": 923
             },
             "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
           },
@@ -1116,7 +1116,7 @@
         },
         {
           "anchor": {
-            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
             "content": "sha256:c82e98e9cfeae1902a999099eeb170f03388b644a262a78a8e35eb695abc832a",
             "locator": {
               "end": 21,
@@ -1477,7 +1477,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "83b59a0992a703c9e8aa3fdc15b0d95e92cb2fb9",
+            "blob": "0a7d5694bca5c49dc8e8dc4c787538be3080bc05",
             "content": "sha256:0c161eccbe0bd6e26018eb3d037bf32dc5e85f85f1361db82da57796944e207e",
             "locator": {
               "end": 1197,
@@ -1632,7 +1632,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
             "content": "sha256:7fd3e552cf9dcabe7aded4f81bd331687592a74889aea248f713a9a18455c7e1",
             "locator": {
               "end": 132,
@@ -1668,12 +1668,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
             "content": "sha256:02f2decc2ec787749c56ef5e97b4362db3ac0a72388f2647cb03d64c2f8bc236",
             "locator": {
-              "end": 906,
+              "end": 912,
               "kind": "line_range",
-              "start": 901
+              "start": 907
             },
             "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
           },
@@ -1686,7 +1686,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
             "content": "sha256:52d4838f16d0fb55b773eeb76b36080275f27719c941cbd940b0fa753a171f4b",
             "locator": {
               "end": 30,
@@ -1748,7 +1748,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "blob": "45fd2ab5a5cd20012f2e7842224b3bc2cd31e62b",
             "content": "sha256:f57771366fba8a8f9685e3d8265724997b712cadaa808a00689a5bb192843fc4",
             "locator": {
               "end": 15,
@@ -1779,7 +1779,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
+            "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -1828,7 +1828,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -1900,8 +1900,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
-            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
+            "blob": "ede6f2c4ec868c98ea13762fa48f84ee490b79ac",
+            "content": "sha256:f730c256849160348b47da3627af336213bf340156cd91aa07f2e79d3902eacd",
             "locator": {
               "kind": "file"
             },
@@ -2048,7 +2048,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
             "content": "sha256:6972732a323a1716d214c70492f757c0525de69e4b0452aa56e968ae4625ea42",
             "locator": {
               "end": 173,

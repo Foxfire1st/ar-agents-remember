@@ -1,0 +1,309 @@
+{
+  "path": "mcp/tests/test_fv3_r03_verification_runner.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:d17d79316c837d4ae6abc528c6b3ea43784a8ad67d43ce804d2456e551316a69",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_runner_supports_ppk_record_and_rejects_tampered_source"
+        }
+      },
+      "facet": "Verifies PPK-*.json closure loading computes canonical sourceClosureSha256 and rejects tampered source files.",
+      "id": "PRF-0XGN7E",
+      "invariant": "INV-4KH8C5",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.2-staging-isolation",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:49a27a08457a0f46e798ada9de5c223b3dea674f679f801ee090ced944615bfc",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_readonly_stage_enforces_modes_and_cleans_up_across_sizes"
+        }
+      },
+      "facet": "Verifies 0o444 file modes, 0o555 directory modes, and complete temporary directory cleanup across package sizes.",
+      "id": "PRF-365HM5",
+      "invariant": "INV-4KH8C5",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.2-staging-isolation",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:c0c81df8300ae562647bb2838482a01e96b0bea2ea3f2ca7e5139c1cf4ef850e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_cache_root_override_and_default_are_read_only"
+        }
+      },
+      "facet": "Verifies cache-root precedence (override, AR_VERIFICATION_CACHE, XDG_CACHE_HOME, default) and that check_readiness creates no directory.",
+      "id": "PRF-4XH414",
+      "invariant": "INV-TFNN71",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.1-cache-platform",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:cd1c6b4edc6fa612c87d43a6a834d495c14ca2d69ab8aeb1a16830a6b582f23c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_runner_fails_closed_on_todo_safe_emit_opaque_and_missing_all_proofs_check"
+        }
+      },
+      "facet": "Verifies bend TODO/safe_emit warnings, opaque stubs, and missing ALL PROOFS CHECK all fail closed.",
+      "id": "PRF-CCWBKR",
+      "invariant": "INV-VKVXRA",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.3-runner-and-negative-control",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:790b78ec7cb32596c633e95a6ab32cec0af38336ff3da02da062e0d53892717c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_bendtt_name_round_trips_injectively"
+        }
+      },
+      "facet": "Verifies bendtt_name and decode_bendtt_name round-trip injectively across punctuation, underscores, and Unicode identifiers.",
+      "id": "PRF-G7AE66",
+      "invariant": "INV-FJFPQ2",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.4-header-scan",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:6c00ee23b5ef447790bcc41ee01a45ebf0409761e865c3ba6d625a1445cac3b1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_negative_control_requires_targeted_proof_rejection"
+        }
+      },
+      "facet": "Verifies --negative-control accepts only targeted proof/typecheck rejection and rejects I/O, missing-binary, TODO, out-of-scope, usage, launch, and timeout failures.",
+      "id": "PRF-H2D6J5",
+      "invariant": "INV-VKVXRA",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.3-runner-and-negative-control",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:093e453878c84345b91ade054f430941737957f123bdf4c330a43ae1a800dd45",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_runner_strips_ambient_secrets_and_enforces_readonly_staging"
+        }
+      },
+      "facet": "Verifies subprocesses receive allowlisted env without ambient secrets and cannot write inside staged read-only source directories.",
+      "id": "PRF-NMGDY4",
+      "invariant": "INV-4KH8C5",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.2-staging-isolation",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:cb3ae258a1dc876293d9370c9d7bfeb7bca87231dd407866fed560918a87d4f3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_packaged_manifest_pins_bend2_and_lean_without_hardcoded_kernel_sha"
+        }
+      },
+      "facet": "Verifies packaged manifest loads via importlib.resources with Bend2 v2.0.41 and Lean v4.34.0 pins and rejects hardcoded expectedKernelBinarySha256.",
+      "id": "PRF-PK91T0",
+      "invariant": "INV-RWDM6W",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.1-manifest",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:5d9fa17779f63f40822d098acaf434666e4f27617d2ea6b3090bbe579c0cbad4",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_readiness_detects_all_tampered_cache_artifacts"
+        }
+      },
+      "facet": "Verifies read-only tamper detection fails closed on modified receipt, resolutionId, smoke flags, bend, base.bend, bendtt.lean, effs, and local bendtt kernel.",
+      "id": "PRF-VTV13D",
+      "invariant": "INV-RWDM6W",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.1-manifest",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:221e4c12035d6a201be5c594dbb9a9fa236f3212e03bb5bbbb29d589909d0f1d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_header_scan_strict_newline_digest_stability_and_rejections"
+        }
+      },
+      "facet": "Verifies strict LF splitting (preserving U+2028), stable declarationDigest across proof-body edits vs changed signature, and fail-closed opaque/duplicate/malformed/empty refusals.",
+      "id": "PRF-X04ECB",
+      "invariant": "INV-FJFPQ2",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.4-header-scan",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:b82d09f7c4689295d14dbdae53f7abc1db19ad518c3a5b8d8b73a6aaec703690",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_readiness_returns_unsupported_platform_without_touching_disk"
+        }
+      },
+      "facet": "Verifies non-linux-x64 hosts return typed unsupported_platform without creating cache directories.",
+      "id": "PRF-XAPZH8",
+      "invariant": "INV-TFNN71",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.1-cache-platform",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:a1253bc9ef17da7a6c5069bd4154971ff9fedcd5bda2ead83c2034333a2b0185",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_timeout_kills_spawned_grandchild_via_process_group"
+        }
+      },
+      "facet": "Verifies timeout terminates spawned grandchild processes via os.killpg process-group teardown.",
+      "id": "PRF-Z6F19Y",
+      "invariant": "INV-4KH8C5",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.2-staging-isolation",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+        "content": "sha256:8be264466e52f8c19e98944561a54a8047fc340a2d9d3ce8593e4d348c7a5914",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_load_package_spec_directory_and_missing_negative_control"
+        }
+      },
+      "facet": "Verifies directory entrypoint resolution and fail-closed invalid_package handling when negative control path is missing.",
+      "id": "PRF-ZP4Z6R",
+      "invariant": "INV-VKVXRA",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.3-runner-and-negative-control",
+        "leaf": "261222-FV3-L3"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Verifies packaged manifest pins and confirms ToolchainManifest rejects hardcoded expectedKernelBinarySha256.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+            "content": "sha256:cb3ae258a1dc876293d9370c9d7bfeb7bca87231dd407866fed560918a87d4f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_packaged_manifest_pins_bend2_and_lean_without_hardcoded_kernel_sha"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Verifies read-only tamper detection across receipt, resolutionId, smoke flags, bend, base.bend, bendtt.lean, effs, and local kernel binary.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+            "content": "sha256:5d9fa17779f63f40822d098acaf434666e4f27617d2ea6b3090bbe579c0cbad4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_readiness_detects_all_tampered_cache_artifacts"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Verifies strict LF splitting, digest stability across proof-body edits, and refusal of opaque/duplicate/malformed/empty headers.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+            "content": "sha256:221e4c12035d6a201be5c594dbb9a9fa236f3212e03bb5bbbb29d589909d0f1d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_header_scan_strict_newline_digest_stability_and_rejections"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Verifies 2-subprocess fail-closed rejection of TODO/safe_emit warnings, opaque stubs, and missing ALL PROOFS CHECK.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+            "content": "sha256:cd1c6b4edc6fa612c87d43a6a834d495c14ca2d69ab8aeb1a16830a6b582f23c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_runner_fails_closed_on_todo_safe_emit_opaque_and_missing_all_proofs_check"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "Verifies targeted negative-control acceptance vs refusal of I/O, missing-binary, TODO, out-of-scope, usage, and timeout exits.\n\nAnchor: `test_negative_control_requires_targeted_proof_rejection`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "eeb377d0eb819192799b0f4659e443b4350f4c7c",
+            "content": "sha256:8e23079ceb3c280e93d452e396cd9234ccae9df1b315e3dba040a1d0187319f7",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

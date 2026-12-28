@@ -29,7 +29,10 @@ The role_message description distinguishes host acceptance from AR acceptance: a
 ## Evidence
 
 
+
 - Workers read failed tries from typed code rounds and Curators from typed memory rounds. A record-only correction revises the existing round without counting as another try. Incomplete typed history leaves the count unknown. [4]
+
+
 
 
 

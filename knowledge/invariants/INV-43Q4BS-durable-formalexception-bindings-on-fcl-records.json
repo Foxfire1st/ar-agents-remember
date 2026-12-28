@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans _exceptions.py, formal_policy.py, reader_status.py, knowledge_impact.py, records_batch.py, and truth.py, and is guarded by drift auto-revert and non-self-authorization tests."
+  },
+  "applicability": "FormalException bindings on FCL-*.json evaluated by verification_impact, leaf closeout, master landing, and knowledge_read.",
+  "conditions": [
+    "At leaf closeout, FormalException requires explicit Developer approval recorded on the leaf TaskDocument, preventing Curator self-authorization.",
+    "Master landing and knowledge_read (record, records, impact) read FCL-.exception directly from paired memory, expose valid exemptions as status 'exception' (never 'verified'), and automatically revert to 'stale' on codeScope blob, assumption revision, or targetRevision drift."
+  ],
+  "exclusions": [
+    "Claims without a FormalException, which follow normal verification and replay status."
+  ],
+  "id": "INV-43Q4BS",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r04_formal_impact_views.py::test_formal_exception_binding_and_auto_revert_on_drift_both_views; mcp/tests/test_fv3_r04_formal_gates_and_bundle.py::test_formal_exception_non_self_authorization_master_landing_and_reader_status"
+      ],
+      "path": "261222-fv3-l4-curator-handoff"
+    },
+    "handoffEntry": "FV3-R04@v1 §2.2.4",
+    "leaf": "261222-FV3-L4",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Durable FormalException bindings on FCL-* records require explicit Developer approval at leaf closeout, are read directly from paired Git memory by master landing and knowledge_read with status 'exception' (never 'verified'), and automatically revert to 'stale' on codeScope, assumption, or targetRevision drift.",
+  "supersedes": [],
+  "title": "Durable FormalException requires Developer approval and reverts on drift",
+  "writer": {
+    "at": "2026-12-22T23:09:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
+  }
+}

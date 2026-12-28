@@ -22,7 +22,7 @@ selected_path)`) into `build_route_review`, so the stamped review binds the cano
 
 ### Settings and record-only seams
 
-`review_settings_limit` loads `orchestration.loops.defaults.maxRounds` afresh and translates a settings refusal to `review-settings-unreadable`. `_begin_task_review_bound` passes the selected number to the transition. `candidate_root_for_review` selects the contract memory worktree or configured memory root for memory reviews; code/default still prefers an existing leaf code worktree and otherwise uses the configured repository root; unresolved identity cannot admit a same-round result. Generic and route recorders pass both the settings limit and authority-resolved identity. `_state_payload` takes `candidateTree` from the route builder (not from caller route evidence) and forwards code-only `producerChecksConfirmed` into generic `reviewState`, while `_route_payload` excludes `producerChecksConfirmed` from `RouteReviewRecord` validation.
+`review_settings_limit` loads `orchestration.loops.defaults.maxRounds` afresh and translates a settings refusal to `review-settings-unreadable`. `_begin_task_review_bound` passes the selected number to the transition. `candidate_root_for_review` selects the contract memory worktree or configured memory root for memory reviews; code/default still prefers an existing leaf code worktree and otherwise uses the configured repository root; unresolved identity cannot admit a same-round result. Generic and route recorders pass both the settings limit and authority-resolved identity. `_state_payload` takes `candidateTree` from the route builder (not from caller route evidence) and forwards code-only `producerChecksConfirmed` and `assumptions` plus memory-only `formalReplay` into generic `reviewState`/`memoryReviewState`, while `_route_payload` excludes `producerChecksConfirmed`, `assumptions`, and `formalReplay` from `RouteReviewRecord` validation so `RouteReviewRecord.recordDigest` is unaffected.
 
 
 ### Logic
@@ -98,6 +98,7 @@ This account is bound to the candidate source, not a claim of a running serving 
 
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [15]
 
+
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [16]
 
 ### Docs References
@@ -142,6 +143,7 @@ semantics. Part of the landed L25 candidate `99dc249b`.
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [10]
 
 
+
 - The binding form that records a review over the resolved candidate document and re-validates. [2]
 - The route-review authority rule (create/replace cannot author or change evidence). [5]
 
@@ -152,3 +154,5 @@ semantics. Part of the landed L25 candidate `99dc249b`.
 - The `task_doc` facade dispatches ordinary and routed review recording through its candidate-preparation function. [8]
 
 - `apply_review_operation` dispatches review operations and forwards the bound `memory_root` into `record_task_review` for fail-closed directive validation. [19]
+
+- `_state_payload` forwards code-only `assumptions`/`producerChecksConfirmed` and memory-only `formalReplay` into review state, while `_route_payload` excludes all three so `RouteReviewRecord.recordDigest` stays unchanged. [20]

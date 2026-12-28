@@ -20,7 +20,7 @@ and 3).** Every other reader module builds its rows from these four shapes:
 
 ### Logic
 
-- **Titles.** `summary_of` reads the title from the kind's field (`_TITLE_FIELDS`: a family's `title`, an
+- **Titles.** `summary_of` reads the title from the kind's field (`_TITLE_FIELDS`: a family's, proof package's, or formal claim's `title`, an
   invariant's `statement`, a decision's `context`, a facet's leading field) and shortens it with L05's
   `derived_title`, except for a family, whose title is kept whole.
 - **Decisions, read once per view.** `Decisions` parses every decision of the tree into `DecisionRecord`
@@ -33,7 +33,7 @@ and 3).** Every other reader module builds its rows from these four shapes:
   governs (`governs_links`). A decision that cannot be read answers `unreadable` with the reason. Nothing is
   re-derived here: every one of these comes from `models/knowledge_files/decisions`.
 - **Link ends.** `record_link_target` turns a record's link target into a record ID, a route
-  (`route:` prefix), a code anchor or a requirement. `link_document` renders one indexed relationship,
+  (`route:` prefix), a code anchor or a requirement; `_code_target_state` and `_route_target_state` reuse `selection.opened_code_tree()` when a selection is supplied so link checks share one `OpenedCodeTree` per read. `link_document` renders one indexed relationship,
   summarising the record at either end (file, route and history-row sources carry no summary).
 - **References.** `reference_items` lists a sidecar's references in number order, each with every target:
   code and test anchors carry their path (defaulting to the card's own) so they open at their locator;
@@ -80,7 +80,7 @@ No configured live documentation source was available for this pass.
 
 - The module's own statement that a decision is shown whole wherever it appears. [1]
 
-- The title field per kind. [2]
+- The title field per kind (including `proof_package` and `formal_claim` mapped to `title`). [2]
 
 - A record's summary, or `missing`. [3]
 - Every decision of the tree read once; the superseding map. [4]

@@ -61,7 +61,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4500261a93b7d10284bd541bf35c015953cff7e3",
+            "blob": "403414e24dd4144a8d2a3527cf464102aa113cc8",
             "content": "sha256:70af368c577d7976553c7af0697fc514b5f8853c37291dcff61d2a58753d2404",
             "locator": {
               "end": 845,
@@ -79,7 +79,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4500261a93b7d10284bd541bf35c015953cff7e3",
+            "blob": "403414e24dd4144a8d2a3527cf464102aa113cc8",
             "content": "sha256:36323663182c66cb1e3074996c321d8321335046b6e58e1ac1c83103bfba3115",
             "locator": {
               "end": 386,
@@ -97,7 +97,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4500261a93b7d10284bd541bf35c015953cff7e3",
+            "blob": "403414e24dd4144a8d2a3527cf464102aa113cc8",
             "content": "sha256:5e4566def69e546285d9e98e30f9635a75c142a6f8fb8bf0397b1395f719f863",
             "locator": {
               "end": 1038,

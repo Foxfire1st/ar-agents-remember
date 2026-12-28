@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6addfb87db7c5eccd83dfbb235bde354124fa034",
-        "content": "sha256:f544dd1b2159b8004b1542a252002916456f2b327575de21d00b1ecb6a989123",
+        "blob": "a6219e78af7880471e4174ef5ee17cd0650a2f83",
+        "content": "sha256:446dab7b891af682ed7e6710051e17c08bb978ffe22bd68de5ce10a3801f838e",
         "locator": {
           "kind": "file"
         }
@@ -15,7 +15,7 @@
         "handoffEntry": "FEA-R10@v1 §2.1",
         "leaf": "261130-FEA-L10"
       },
-      "rationale": "Holds the byte-identical MITNC-1.0 copy inside mcp/ so setuptools PEP 639 license-files=['LICENSE'] bundles the full license into wheels and sdists without parent-directory glob errors.",
+      "rationale": "Holds the byte-identical standard MIT License copy inside mcp/ so setuptools PEP 639 license-files=['LICENSE'] bundles the full license into wheels and sdists without parent-directory glob errors.",
       "role": "propagation-persistence"
     }
   ],

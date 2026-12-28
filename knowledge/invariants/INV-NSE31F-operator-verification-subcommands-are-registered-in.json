@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans instruction_consistency.py, commands.md, docs/reference/runtime-layout.md, and docs/dependency-policy.md, and is guarded by instruction-consistency, capsule-budget, and public-docs checks."
+  },
+  "applicability": "Public verification CLI command documentation across UNDOCUMENTED_COMMANDS, commands.md (and its generated package copy), docs/reference/runtime-layout.md, and docs/dependency-policy.md.",
+  "conditions": [
+    "UNDOCUMENTED_COMMANDS registers verification, verification readiness, verification manifest, and verification bootstrap while docs/reference/runtime-layout.md documents them and ~/.cache/agents-remember/verification/.",
+    "commands.md adds only verification check and stays at or below 2,750 words (2,717 words) with synchronized package_data/runtime/skills/ copies and docs/dependency-policy.md documenting the toolchain manifest pin."
+  ],
+  "exclusions": [
+    "Other unedited reference docs (such as docs/tool-details.md), whose verificationReady omission is tracked via dependent deferrals."
+  ],
+  "id": "INV-NSE31F",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest mcp/tests/test_instruction_consistency.py mcp/tests/test_curator_instruction_wording_delivery.py mcp/tests/test_role_capsule_budgets.py mcp/tests/test_public_docs_check.py + scripts/renew-instructions.py --check on clean-copy tree 3f4013543046f58fb520e4297108335486566483"
+      ],
+      "path": "261222-fv3-l3-curator-handoff"
+    },
+    "handoffEntry": "FV3-R03@v1 §2.3.3-commands-and-docs",
+    "leaf": "261222-FV3-L3",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Operator verification subcommands are registered in UNDOCUMENTED_COMMANDS and documented in docs/reference/runtime-layout.md while skills/l-01-agent-lifecycles/reference/knowledge/commands.md adds only verification check under the 2750-word budget (2717 words) with regenerated package_data/runtime/skills copies and dependency-policy documentation.",
+  "supersedes": [],
+  "title": "Operator verification commands stay undocumented; commands.md fits budget",
+  "writer": {
+    "at": "2026-12-22T20:58:47+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8003-261222000001",
+    "task": "261222-FV3"
+  }
+}

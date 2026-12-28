@@ -127,9 +127,13 @@ The closeout door first allows the recorded candidate tree itself. For a differe
 - Both coherence assessment projections delegate supplied per-record measurements to the binding owner. [10]
 
 
+
 - The closeout validator's gate over the authority's exact candidate. [1]
 
+
+
 - Coherence observes exact candidates, validates current identities and dependencies, and shares per-record measurement projection. [3]
+
 
 - Publication derives its input statement from the declared publication members, names caller-supplied delivery identities, and accepts judgments and review assessments inline or from one judgments file whose SHA-256 the publish answer carries. [4]
 

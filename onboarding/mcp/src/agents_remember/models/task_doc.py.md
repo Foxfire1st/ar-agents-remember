@@ -175,7 +175,10 @@ Source: mcp/src/agents_remember/models/task_doc.py
 
 - The strict response accepts optional warning text. [14]
 
+
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [8]
+
+
 
 - The application entry point builds the optional `masterSync` payload for real and dry-run leaf writes. [4]
 

@@ -21,4 +21,5 @@ A weakness record or a document's staleness is never a finding: an out-of-scope 
 - Weakness records and document staleness are recorded knowledge, not findings, except in-scope unrepaired weaknesses and unconfirmed dependents. [3]
 
 - An empty first-pass list terminates the baseline; focused tests follow the review-stage rule, with full-suite authority and listed post-pass checks governed by the role. [4]
+
 - The Reviewer role links this detail from its Reference index. [5]

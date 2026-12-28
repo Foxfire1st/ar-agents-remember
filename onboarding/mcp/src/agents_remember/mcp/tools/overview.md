@@ -11,7 +11,7 @@
 
 ## Hot Path Summary
 
-The reader adapters preserve their individual result shapes. `core.context_packet_payload` keeps the full builder as an internal/CLI/dashboard route and finalizes its slim version-3 projection; do not describe the slim answer as all resolver settings or assume this adapter logs omitted full context. `read_ar_files_payload` preserves canonical reader/task scope and refuses removed/object inputs before delegating to card-location naming and the bounded source file brief fitter, which can deliver fuller rule text or compact pointers with saved freshness. `knowledge_read_payload` resolves optional `memoryRoot` and worktree-relative locations via `application/knowledge_read_defaults.py` before refusals or checkout-epoch checks, delegates marks row assembly to [`knowledge_views/marks_rows.py`](knowledge_views/marks_rows.py.md) and mounted `record(compact=True)` bounding/projection to [`knowledge_views/record_compact.py`](knowledge_views/record_compact.py.md), and reuses its exact selected epoch for ID/kind/state/location projection and projected page sizing; a moved checkout refuses instead of mixing snapshots. `knowledge_diff_payload` keeps the full comparison in a caller-readable report and returns trees/counts/bounded changed-record names/report location. These adapters acquire no semantic verdict authority.
+The reader adapters preserve their individual result shapes. `core.context_packet_payload` keeps the full builder as an internal/CLI/dashboard route and finalizes its slim version-3 projection; do not describe the slim answer as all resolver settings or assume this adapter logs omitted full context. `read_ar_files_payload` preserves canonical reader/task scope and refuses removed/object inputs before delegating to card-location naming and the bounded source file brief fitter, which can deliver fuller rule text or compact pointers with saved freshness. `knowledge_read_payload` resolves optional `memoryRoot` and worktree-relative locations via `application/knowledge_read_defaults.py` before refusals or checkout-epoch checks, delegates marks row assembly to [`knowledge_views/marks_rows.py`](knowledge_views/marks_rows.py.md) and mounted `record` list/formal-evidence/compact bounding to [`knowledge_views/record_compact.py`](knowledge_views/record_compact.py.md) (compacting `formalEvidence` on `INV-*`/`FAM-*`/`ASM-*` by default while preserving full `FCL-*`/`PPK-*` details), and reuses its exact selected epoch for ID/kind/state/location projection and projected page sizing; a moved checkout refuses instead of mixing snapshots. `knowledge_diff_payload` keeps the full comparison in a caller-readable report and returns trees/counts/bounded changed-record names/report location. These adapters acquire no semantic verdict authority.
 
 The composed model-owned ordinary roster has 44 names, including `user_settings_init`, `citation_note_revision` and `explainer_control`; the pre-sync R11142-name account is historical. The payload facade still delegates typed requests and whole-result completion rather than becoming policy authority. role_start_payload and role_message_payload keep the addressed target-role context through _tool_payload completion and reset it in finally, with held projections supplied explicitly. This fixes message observer context without changing id resolution, target-role arguments, sender receipt custody or registration ownership.
 
@@ -89,6 +89,8 @@ TRH/PHA's exact adapter snapshots, correlated delivery receipts, durable inbox/g
 KS-L41/L44's caller-owned database/namespace pair, exact detection-run selection and scope isolation describe the retired database-facing route; MIK-L01/L02/L03/L08/L28 preserve family-complete selection, bounded walks, explicit currentness, persisted worklists and evidence-without-test-verdict intent, while their database branch and whole-view project builder are retired. CAPS-L4's corpus override was a test seam of removed payload builders, not a present capability. Original numbered references retain custody with the parent, including stale or inaccessible targets; historical witnesses were not recovered or executed here.
 
 This proposal is source-only at the stated checkout head. The complete supplied card was read in three bounded chunks and its byte hash matched the supplied input hash. No tests, product entrypoint imports, network calls, product tools, syncs, mutations or publication were performed. There is no fresh native-host, build, delivery, landing, memory-quality or acceptance verdict, and no inference of whole-call-path absence from an adapter's missing local guard.
+
+The current source delta on this route is docstring-only: `mcp/src/agents_remember/mcp/registration/core.py` compresses the `server_info`, `context_packet` and `read_ar_files` descriptions without changing the registered builders, their arguments, or the response path. No behavior change is claimed from that wording, and the retained route account above still describes the registered `server_info` call.
 
 ## Retained Route And Coverage Metadata
 
@@ -254,18 +256,24 @@ Anchor: `role_start_set_payload`, `role_start_payload`, `role_message_payload`, 
 - Server info adds the answering process's way of serving and reads currentness under the process's running-server role. [70]
 - The inline server-info answer keeps every non-null field other than the envelope fields and replaces only `runningServers` with the compact summary of count, stale count, roles and the newest five. [71]
 - In each of the three ways of serving, the answer names its way and process and counts its own server under that way's role, and the call's log lists it. [72]
-- Own servers and fallbacks serve through `run_server`, the seat server through `run_seat_server`; both build the server with `create_server`, whose registered `server_info` calls `server_info_payload`. [73]
+- Own servers and fallbacks serve through `run_server`, the seat server through `run_seat_server`; both build the server with `create_server`, whose registered `server_info` calls `server_info_payload`. The registration docstrings in `registration/core.py` were reworded (shorter `server_info`, `context_packet` and `read_ar_files` descriptions) without changing the registered call or its arguments. [73]
 
 - Current ordinary model roster has 44 names, including citation_note_revision, nine ordered registrars include explainer control, and the facade exports its DTO/builder; a valid explainer binding adds four tools to the ordinary registration. [63]
+
 
 
 - The named refusal of a root with no code tree. [1]
 
 
+
+
 - Converted-tree refusals state the threshold. [5]
 
 
+
+
 - Three delegates serve read, Git diff and tree validation. [10]
+
 
 - **Retained historical source account — superseded by the current route account:** Knowledge selection and paging replace database-facing requests. [53]
 

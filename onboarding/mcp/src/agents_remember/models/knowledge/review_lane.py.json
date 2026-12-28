@@ -65,12 +65,12 @@
         },
         {
           "anchor": {
-            "blob": "214430d732f18ec7eee37028d988408c84ec78b6",
+            "blob": "b74fd5c8bd22dfb146dff92439e8a4f4e1ea0d5c",
             "content": "sha256:3c2facd67caf9a2854420dfe1f1ffc9443ebad19a2c6f619f03abbeaee794709",
             "locator": {
-              "end": 340,
+              "end": 341,
               "kind": "line_range",
-              "start": 338
+              "start": 339
             },
             "path": "mcp/src/agents_remember/models/knowledge/review_trees.py"
           },
@@ -78,12 +78,12 @@
         },
         {
           "anchor": {
-            "blob": "214430d732f18ec7eee37028d988408c84ec78b6",
+            "blob": "b74fd5c8bd22dfb146dff92439e8a4f4e1ea0d5c",
             "content": "sha256:1502bba5be539e44ce370f5799a3fd14c09a36099fc5ef5e2b3cd1c109833f52",
             "locator": {
-              "end": 349,
+              "end": 350,
               "kind": "line_range",
-              "start": 347
+              "start": 348
             },
             "path": "mcp/src/agents_remember/models/knowledge/review_trees.py"
           },
@@ -91,12 +91,12 @@
         },
         {
           "anchor": {
-            "blob": "214430d732f18ec7eee37028d988408c84ec78b6",
+            "blob": "b74fd5c8bd22dfb146dff92439e8a4f4e1ea0d5c",
             "content": "sha256:0e0f1cc272fad1beaae61f56a5d574fb6516142d7c9ef11c644de3368f0ead1d",
             "locator": {
-              "end": 279,
+              "end": 280,
               "kind": "line_range",
-              "start": 277
+              "start": 278
             },
             "path": "mcp/src/agents_remember/models/knowledge/review_trees.py"
           },

@@ -1,0 +1,154 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_writer/assumption_materialization.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "87fc08b409bd94d1930e1375bcdaaafd183400b8",
+        "content": "sha256:59926675d0cf5ec716045fe8f90392388003d4def0ab3406237bc2708f0c7dfb",
+        "locator": {
+          "kind": "symbol",
+          "name": "materialize_leaf_assumptions"
+        }
+      },
+      "id": "RLZ-083CQJ",
+      "invariant": "INV-H5V43V",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.4",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Executes deterministic assumption handoff materialization through leaf_write_report while reporting explicit worker and reviewer gap states.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "87fc08b409bd94d1930e1375bcdaaafd183400b8",
+        "content": "sha256:e3c85fdaebb2b08fa8d7a30a5b067a7327d4c9765054a2a5eadd1c34932d7752",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_assumption_handoff"
+        }
+      },
+      "id": "RLZ-7R8JKC",
+      "invariant": "INV-H5V43V",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.4",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Deterministically translates TaskDocument.workerAssumptions, code ReviewRound.assumptions, and optional Curator reconstructions into a knowledge_write handoff with zero LLM calls.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "87fc08b409bd94d1930e1375bcdaaafd183400b8",
+        "content": "sha256:098b95bbc07f8544062cea22e19707fd3c8beea49142a1c2fca8dc9ea2523715",
+        "locator": {
+          "kind": "symbol",
+          "name": "_resolve_assessed_digest"
+        }
+      },
+      "id": "RLZ-HYXWV8",
+      "invariant": "INV-H5V43V",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.4",
+        "leaf": "261222-FV3-L1"
+      },
+      "rationale": "Binds assessments to their explicit assessedDigest, the stored ASM-* record digest via assertion_targets_from_links, or the entry's own digest rather than a later Worker edit.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_stored_record_digest` and `_resolve_assessed_digest` bind assessments to explicit digests, stored `ASM-*` digests computed via `assertion_targets_from_links`, or the entry's own digest without inheriting revised Worker digests.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "87fc08b409bd94d1930e1375bcdaaafd183400b8",
+            "content": "sha256:30ee0627a3d4d497a16655ae0c4f52a9f5fff01f7896e53aec9fb65b9d726507",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stored_record_digest"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "87fc08b409bd94d1930e1375bcdaaafd183400b8",
+            "content": "sha256:098b95bbc07f8544062cea22e19707fd3c8beea49142a1c2fca8dc9ea2523715",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_assessed_digest"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_apply_worker_entries`, `_apply_reviewer_rounds`, and `_apply_curator_entries` preserve distinct role attributions and digest-bound assessments without fabricating attributions on stored `ASM-*` stances.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "87fc08b409bd94d1930e1375bcdaaafd183400b8",
+            "content": "sha256:7a15e1cfc629f100f1ff9f312e8fd64a7ad7507784d149b03d7c04a365dc490a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_worker_entries"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "87fc08b409bd94d1930e1375bcdaaafd183400b8",
+            "content": "sha256:8a485d8a6ab708153d3f15bb238c36b7ee799474be318d496921381d819cff5f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_reviewer_rounds"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "87fc08b409bd94d1930e1375bcdaaafd183400b8",
+            "content": "sha256:2e5027411aeefe67d72ce7079a29a9096add529dfaafb64394bea71a6ecc967d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_curator_entries"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`build_assumption_handoff` and `materialize_leaf_assumptions` deterministically construct and write `ASM-*` handoffs through `leaf_write_report` while reporting exact `worker_gap` and `reviewer_gap` states.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "87fc08b409bd94d1930e1375bcdaaafd183400b8",
+            "content": "sha256:e3c85fdaebb2b08fa8d7a30a5b067a7327d4c9765054a2a5eadd1c34932d7752",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_assumption_handoff"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "87fc08b409bd94d1930e1375bcdaaafd183400b8",
+            "content": "sha256:59926675d0cf5ec716045fe8f90392388003d4def0ab3406237bc2708f0c7dfb",
+            "locator": {
+              "kind": "symbol",
+              "name": "materialize_leaf_assumptions"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

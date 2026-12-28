@@ -1,0 +1,134 @@
+{
+  "path": "mcp/src/agents_remember/memory_quality/verification/headers.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "7fc11d265ccbe13a4209d82547353167e253d4fd",
+        "content": "sha256:a986b776a3a5dd6c25317add4ddb88bce6418128ef9b9dae6f313acb1d83dda3",
+        "locator": {
+          "kind": "symbol",
+          "name": "bendtt_name"
+        }
+      },
+      "id": "RLZ-K4WA1Q",
+      "invariant": "INV-FJFPQ2",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.4-header-scan",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Implements Bend2's injective declaration name to BendTT identifier encoding matching upstream safe.ts::name_tt.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "7fc11d265ccbe13a4209d82547353167e253d4fd",
+        "content": "sha256:eacea0271960a58ffd7a30f7535d8eba5a3d956d337bdd1af01784109d008e4f",
+        "locator": {
+          "kind": "symbol",
+          "name": "decode_bendtt_name"
+        }
+      },
+      "id": "RLZ-KEPCAM",
+      "invariant": "INV-FJFPQ2",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.4-header-scan",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Inverts bendtt_name back to the Bend2 declaration name for CheckedDeclaration.name.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "7fc11d265ccbe13a4209d82547353167e253d4fd",
+        "content": "sha256:0678b0cdeff958a0d006ee5195002244723cb5c69c7e2b8ae9f5a6cf0b9bb074",
+        "locator": {
+          "kind": "symbol",
+          "name": "scan_emitted_headers"
+        }
+      },
+      "id": "RLZ-QPA01Z",
+      "invariant": "INV-FJFPQ2",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.4-header-scan",
+        "leaf": "261222-FV3-L3"
+      },
+      "rationale": "Scans unindented non-comment emitted .bendtt headers using the single permitted line-header regex and strict LF split while refusing opaque stubs, duplicate names, malformed headers, and empty output.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Encodes Bend2 declaration names injectively into BendTT emitted identifiers matching safe.ts::name_tt.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fc11d265ccbe13a4209d82547353167e253d4fd",
+            "content": "sha256:a986b776a3a5dd6c25317add4ddb88bce6418128ef9b9dae6f313acb1d83dda3",
+            "locator": {
+              "kind": "symbol",
+              "name": "bendtt_name"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Inverts bendtt_name encodings back to Bend2 declaration names.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fc11d265ccbe13a4209d82547353167e253d4fd",
+            "content": "sha256:eacea0271960a58ffd7a30f7535d8eba5a3d956d337bdd1af01784109d008e4f",
+            "locator": {
+              "kind": "symbol",
+              "name": "decode_bendtt_name"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7fc11d265ccbe13a4209d82547353167e253d4fd",
+            "content": "sha256:55452c84322fea1a390df792ebca178aecbae9cb69b688b33c416f43d2343cf2",
+            "locator": {
+              "end": 66,
+              "kind": "line_range",
+              "start": 42
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Scans emitted .bendtt headers with one regex and strict LF split, refusing opaque stubs, duplicate names, malformed headers, and empty output while computing declarationDigest.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fc11d265ccbe13a4209d82547353167e253d4fd",
+            "content": "sha256:0678b0cdeff958a0d006ee5195002244723cb5c69c7e2b8ae9f5a6cf0b9bb074",
+            "locator": {
+              "kind": "symbol",
+              "name": "scan_emitted_headers"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7fc11d265ccbe13a4209d82547353167e253d4fd",
+            "content": "sha256:b8eb6ac2a0b4fbd22dd234d6bdfdf56709cfc0d1633d5fcb700fa9971a3a8ce4",
+            "locator": {
+              "end": 121,
+              "kind": "line_range",
+              "start": 69
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

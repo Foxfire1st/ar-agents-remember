@@ -1,0 +1,113 @@
+{
+  "path": "mcp/tests/fv3_r06_e2e_support.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "3e0d1301f566b70bbde996e0e9947f8c6f204a53",
+        "content": "sha256:22b1d215398221f09656c2b57589fa31ac9eaf3b0a26d91de77505d210c97f3a",
+        "locator": {
+          "kind": "symbol",
+          "name": "assert_workflow_a_in_development"
+        }
+      },
+      "id": "RLZ-2GT7Y2",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Verifies Workflow A end-to-end from Worker assumptions and Reviewer endorsement through ASM materialization, Bend2 checking, Reviewer replay, closeout, landing, and verified reader output.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "3e0d1301f566b70bbde996e0e9947f8c6f204a53",
+        "content": "sha256:99231f02300f89a31b9ddfc82fb137820ba53db8d9a360ec43d0101216b641ab",
+        "locator": {
+          "kind": "symbol",
+          "name": "assert_blocking_gate_and_developer_exception"
+        }
+      },
+      "id": "RLZ-AW8JFJ",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Verifies failed proofs block landing, unauthorized exceptions are refused, Developer-authorized scoped exceptions unblock as status exception (never verified), and code edits stale the exception.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "3e0d1301f566b70bbde996e0e9947f8c6f204a53",
+        "content": "sha256:02c565a1a9d742cf88f4e01b5161c61082d008c9be1e4153b738a86e998fdbe7",
+        "locator": {
+          "kind": "symbol",
+          "name": "assert_workflow_b_later_proof_after_disposal"
+        }
+      },
+      "id": "RLZ-DDHQ5V",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Verifies Workflow B after original workspace disposal with zero code changes using require_current_route_review not-required-no-code-change.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "3e0d1301f566b70bbde996e0e9947f8c6f204a53",
+        "content": "sha256:c8abf2efb6ef4334d9812023cdcf8e98c15d754c873026773125a0af286cce5a",
+        "locator": {
+          "kind": "symbol",
+          "name": "assert_shared_guarantee_evidence_parity"
+        }
+      },
+      "id": "RLZ-P1CF4F",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Verifies identical GuaranteeFormalEvidence output across knowledge_read and Intent Reviewer tree comparisons for verified, stale, and exception statuses.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "3e0d1301f566b70bbde996e0e9947f8c6f204a53",
+        "content": "sha256:f2315511f3e2b360457d336e8cc7302ebff18a47b7a96965aa808c2c0a56a942",
+        "locator": {
+          "kind": "symbol",
+          "name": "assert_premise_change_reopens_while_bend_passes"
+        }
+      },
+      "id": "RLZ-XPJH2J",
+      "invariant": "INV-AV1JR1",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.3(1)",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Verifies disputing an assumption reopens its formal claim to stale at gate and reader even while the .bend proof still passes verification.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Implements the five parameterized E2E scenario assertions shared identically across offline and real-Bend2 suites.\n\nAnchor: `assert_workflow_a_in_development`; `assert_workflow_b_later_proof_after_disposal`; `assert_premise_change_reopens_while_bend_passes`; `assert_blocking_gate_and_developer_exception`; `assert_shared_guarantee_evidence_parity`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3e0d1301f566b70bbde996e0e9947f8c6f204a53",
+            "content": "sha256:5d28734d03c1507b28bb6cac567b0e6677204d5428a706997e11eadecf5fdca3",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

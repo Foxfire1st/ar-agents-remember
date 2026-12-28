@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans models, tasks, worktrees, application/task_docs, and cli/pipeline and is proved by two acceptance tests preserving 3-state gap honesty and RouteReviewRecord digest isolation."
+  },
+  "applicability": "SubTask TaskDocument.workerAssumptions, code ReviewRound.assumptions, task_doc_field_effects, routed review publication, and canonical guided-pipeline code-PASS intake.",
+  "conditions": [
+    "None represents absent, empty entries=() represents none-declared, and non-empty entries represent present; master documents forbid workerAssumptions and memory review rounds forbid assumptions.",
+    "Both fields and nested models classify as EVIDENCE (not NORMATIVE), _route_payload excludes assumptions so RouteReviewRecord.recordDigest is unchanged, and verify_code_pass_evidence reads them independently of producer_list_checked."
+  ],
+  "exclusions": [
+    "Master documents and memory-lane review rounds, which forbid producer assumption accounts."
+  ],
+  "id": "INV-A2P54N",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r01_task_doc_handoff.py::test_task_doc_field_effects_gate_memo_and_route_digest_isolation and mcp/tests/test_fv3_r01_task_doc_handoff.py::test_mcp_task_doc_write_time_guard_and_canonical_intake"
+      ],
+      "path": "261222-FV3-L1-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R01@v1 §2.3",
+    "leaf": "261222-FV3-L1",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Typed ProducerAssumptionAccount carries exact three-state gap semantics (absent, none-declared, present) on TaskDocument.workerAssumptions and code-only ReviewRound.assumptions as EVIDENCE without altering RouteReviewRecord digests.",
+  "supersedes": [],
+  "title": "Typed producer assumptions use 3-state EVIDENCE handoff on task and review",
+  "writer": {
+    "at": "2026-12-22T16:49:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8001-261222000001",
+    "task": "261222-FV3"
+  }
+}

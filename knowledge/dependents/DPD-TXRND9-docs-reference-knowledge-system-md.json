@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a7d59e05c4ba822bbac0687232c632307f4bd494",
-    "commit": "e68a9918213dc6f19c479967f8b694f74101a08c",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "Verified docs/reference/knowledge-system.md remains accurate at L111 candidate tree a7d59e05c4ba after report.py added carried_history_subjects/questions_staged, handoff.py validated non-list covers, and writer.py excluded symlinks via has_regular_file without altering public knowledge-system schemas or contracts.",
-    "task": "261112-BUG-L111",
+    "statement": "Confirmed docs/reference/knowledge-system.md formal record directories, opaque knowledge/formal-sources/** preservation rule, optional formalGate/formalImpact, knowledge_read formal fields, and verification CLI entries (lines 16, 23-34, 381, 467-468, 504-506, 616), resolving DFR-1S0TKW and DFR-5CS7FC.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 37,
+  "revision": 41,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+      "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
     },
@@ -112,7 +112,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
     },
     {
-      "blob": "af50b84c3bb022f65ab1395c0a83873939794448",
+      "blob": "f417f335a0fb65395face4c62cb701fa56efac15",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
     },
@@ -128,7 +128,7 @@
     },
     {
       "anchor": {
-        "blob": "4dfee5759c941babada0802c43e18614e706f32a",
+        "blob": "d89f7c40279098254a3b1e121b1bb3c0b9ce71f2",
         "content": "sha256:2ec8f3f4402f70629ceaa69f1c75b3d6d19beac1cb187289d850ab77a39851e3",
         "locator": {
           "kind": "symbol",
@@ -431,7 +431,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "502f9067a9252150c9160e03c6cf52789a109423",
+      "blob": "80faaf67bbfec0bc03821e2366c5c394585050cb",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
     },
@@ -441,12 +441,12 @@
       "path": "mcp/src/agents_remember/cli/knowledge_worklist.py"
     },
     {
-      "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+      "blob": "b418e9858a026643d6ea991d5f2bbb194d0a088b",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
     },
     {
-      "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+      "blob": "032378ff7af90ce26d55360d13d5334e1cf6dea1",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
     },
@@ -456,7 +456,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_writer/stands_on_patch.py"
     },
     {
-      "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+      "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/record_keep.py"
     },
@@ -492,14 +492,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T02:02:15+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L111",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122200-0001-4000-8000-261112000111",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
   }
 }

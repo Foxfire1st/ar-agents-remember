@@ -1,0 +1,126 @@
+{
+  "path": "dashboard/src/panels/review/GuaranteeEvidence.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "604b97a52102839155529b2fa1ec62ce13912726",
+        "content": "sha256:bf65fe09bad02b5f7b850a49ba26c2c82574cc3f4dc9b1e5f73b310fe1200149",
+        "locator": {
+          "kind": "symbol",
+          "name": "GuaranteeEvidence"
+        }
+      },
+      "id": "RLZ-0CZ7RH",
+      "invariant": "INV-3MGJT6",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.3.3",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Renders six-state formal proof evidence with data-review-content outside disclosures, at most one grouped identifiers disclosure, fit layout without nested scrolling, and clickable proof-source links.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Styles all six `FormalEvidenceStatus` badges with distinct Panda tokens (`mint` for `verified`, `cyan` for `exception`, `amber` for `stale`, `alarm` for `failed`/`incomplete`).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "604b97a52102839155529b2fa1ec62ce13912726",
+            "content": "sha256:9b3af6cb48495e290b8373c7c62a013eb609801c2b9841ec5e86789171d0cfd3",
+            "locator": {
+              "kind": "symbol",
+              "name": "statusBadgeStyles"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "604b97a52102839155529b2fa1ec62ce13912726",
+            "content": "sha256:b7dd437fbf10daf0e1eb3f7505a1e74d377347fa914e0c8fb13b272ad49f80a6",
+            "locator": {
+              "end": 79,
+              "kind": "line_range",
+              "start": 72
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Renders triggers, reasons, uncovered clauses, disputed assumptions, exceptions, claim chains, incomplete diagnostics, and proof-source links outside disclosures.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "604b97a52102839155529b2fa1ec62ce13912726",
+            "content": "sha256:f415cc2086e9ddb8ed051495dbf0e8262f3438952ccd7140f08e78a1030a602e",
+            "locator": {
+              "kind": "symbol",
+              "name": "ActiveEvidenceDetails"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "604b97a52102839155529b2fa1ec62ce13912726",
+            "content": "sha256:11ac2d8cca974255fbc3465f7f0a5de0a7231d4b21b685386fedfedd1683165e",
+            "locator": {
+              "end": 443,
+              "kind": "line_range",
+              "start": 419
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Groups all claim, package, run, declaration, and hash identifiers inside at most one `<details data-disclosure=\"identifiers\">` per subject.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "604b97a52102839155529b2fa1ec62ce13912726",
+            "content": "sha256:601cc0c773eb673767293d34c12c71ae0b328e8b4236438165edd5608c19e2f7",
+            "locator": {
+              "kind": "symbol",
+              "name": "IdentifiersDisclosure"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "604b97a52102839155529b2fa1ec62ce13912726",
+            "content": "sha256:8c6e7985e280b0e4ba744afd75e4edd265dcf19272113d53b23e8607ff1facde",
+            "locator": {
+              "end": 482,
+              "kind": "line_range",
+              "start": 467
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`GuaranteeEvidence` mounts `<section data-review-content=\"formal-evidence\">` with fit layout and zero nested scroll boxes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "604b97a52102839155529b2fa1ec62ce13912726",
+            "content": "sha256:bf65fe09bad02b5f7b850a49ba26c2c82574cc3f4dc9b1e5f73b310fe1200149",
+            "locator": {
+              "kind": "symbol",
+              "name": "GuaranteeEvidence"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

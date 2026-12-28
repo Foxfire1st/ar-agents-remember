@@ -83,6 +83,10 @@ No additional source change is performed by this documentation pass.
 
 Adds `DirectiveValidationError` (for fail-closed memory review directive refusals) and `CardAuthoringError` (for structured card authoring refusals) under `AgentsRememberError`.
 
+### Formal Verification Domain Error
+
+`VerificationError` subclasses `AgentsRememberError` for fail-closed formal verification manifest, readiness, bootstrap, staging, header-scan, or execution refusals, storing `code`, `detail`, and optional `remedy` and formatting `"{code}: {detail}"` (with `" ({remedy})"` when provided).
+
 ## Evidence
 
 ### Docs References
@@ -171,3 +175,5 @@ No cross-repository evidence is required for these file-local claims.
 - `CurationBackendError` is the typed configuration/construction refusal for curated-pipeline backends, distinct from per-call `LLMCallResult` failures. [26]
 
 - `DirectiveValidationError` and `CardAuthoringError` provide typed domain error subclasses under `AgentsRememberError`. [28]
+
+- `VerificationError` carries fail-closed `code`, `detail`, and optional `remedy` for formal verification manifest, readiness, bootstrap, and execution errors. [29]

@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans knowledge_search.py and mcp/registration/knowledge.py and is guarded by live-search/retired-exclusion and role-schema budget tests."
+  },
+  "applicability": "Mounted knowledge_read view='search' queries and knowledge_read MCP tool registration.",
+  "conditions": [
+    "search_view attaches formalStatus and bounded compact formalEvidence across live invariant, family, assumption, formal_claim, and proof_package hits (with proof_package path scoping) while excluding retired records via ix_fts.",
+    "mcp/registration/knowledge.py advertises ASM-/PPK-/FCL- IDs concisely with zero added parameters so the reviewer MCP tool schema stays at or below 19,500 bytes."
+  ],
+  "exclusions": [
+    "Retired ASM-*, FCL-*, and PPK-* records, which remain excluded from live search results.",
+    "Compact search lines (compact=True), which omit structured formalEvidence blocks."
+  ],
+  "id": "INV-1ZWACF",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py::test_search_surfaces_live_formal_records_and_excludes_retired; mcp/tests/test_role_tool_scope.py"
+      ],
+      "path": "L5-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R05@v1 §2.2.3",
+    "leaf": "261222-FV3-L5",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "knowledge_read search surfaces live ASM-*, FCL-*, and PPK-* records with bounded formalStatus and formalEvidence while excluding retired records and keeping the reviewer tool schema at or below 19,500 bytes.",
+  "supersedes": [],
+  "title": "knowledge_read search surfaces live formal records within schema cap",
+  "writer": {
+    "at": "2026-12-23T01:52:13+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L5",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8005-261222000001",
+    "task": "261222-FV3"
+  }
+}

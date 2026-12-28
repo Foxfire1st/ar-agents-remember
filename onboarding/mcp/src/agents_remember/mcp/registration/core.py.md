@@ -5,10 +5,13 @@
 Identity/orientation/install declarations use the light sentinel and lazily resolve payload builders and operation request constructors; task_context remains typed on both readers and explicitly supplied refresh remains refused.
 
 - The registered tools are `server_info`, `context_packet`, `read_ar_files` and `runtime_install`.
-- context_packet takes `repo_id`, `include_drift`, `include_freshness` and `task_context`; it has no `include_providers` parameter. It delivers slim roots, task ID/master, action lines and optional build/pair commits. The process serving-build commit is forwarded into this projection. Its drift description measures reference anchors of onboarding cards and tree validity (never blocking by itself), distinguishes invariant currentness via knowledge_read/knowledge_integrity_check, states MIK-R30 (update card or note why not; citation_fix repairs moved anchors and a curator re-authors stale ones), and repairs nothing; omitting include_drift measures nothing.
-- `read_ar_files` takes up to 20 path strings, names cards, states and overview locations in its full form. A fuller eligible `brief` can carry recorded rule text and a file pointer. A compact row retains its path and can give applicable existence, card status and a brief pointer with saved freshness. A refusal row preserves its path and refusal code. The next write covering the file or its folder renews a missing or older saved brief when the writer can refresh it. If refresh cannot proceed, the writer reports `briefsProblem` and leaves the saved brief as it was. Source and card bodies stay in their files. The reply carries no session served state or continuation. The full row reports the counts `openWeaknesses` and `dependentDocuments` when nonzero; a count that cannot be taken is said once in `statesProblem` and refuses nothing. `refresh` is annotated with Pydantic's `SkipJsonSchema[Any] = _REMOVED_ARGUMENT`, so it stays omitted from the advertised `inputSchema` while remaining receivable for a typed `argument-removed` refusal; object entries are refused.
+- context_packet takes `repo_id`, `include_drift`, `include_freshness` and `task_context`; it has no `include_providers` parameter. It delivers slim roots, task ID/master, action lines and optional build/pair commits. The process serving-build commit is forwarded into this projection. Its drift description measures reference anchors of onboarding cards and tree validity (never blocking by itself), distinguishes invariant currentness via knowledge_read/knowledge_integrity_check, states MIK-R30 (citation_fix repairs moved anchors and a curator re-authors stale ones), and repairs nothing; omitting include_drift measures nothing. The registered description is now compacted (`Orient repo/leaf (task_context)`), which shortens the wording without changing what the argument admits or measures.
+- `read_ar_files` takes up to 20 path strings, names cards, states and overview locations in its full form. A fuller eligible `brief` can carry recorded rule text and a file pointer. A compact row retains its path and can give applicable existence, card status and a brief pointer with saved freshness. A refusal row preserves its path and refusal code. The next write covering the file or its folder renews a missing or older saved brief when the writer can refresh it. If refresh cannot proceed, the writer reports `briefsProblem` and leaves the saved brief as it was. Source and card bodies stay in their files. The reply carries no session served state or continuation. The full row reports the counts `openWeaknesses` and `dependentDocuments` when nonzero; a count that cannot be taken is said once in `statesProblem` and refuses nothing. `refresh` is annotated with Pydantic's `SkipJsonSchema[Any] = _REMOVED_ARGUMENT`, so it stays omitted from the advertised `inputSchema` while remaining receivable for a typed `argument-removed` refusal; object entries are refused. Its registered description is compacted to the same facts (bounded paths, compact/fuller rows, briefs, `briefsProblem`, and leaf `task_context` naming `(task_document_ref, contract_path)`); no argument, refusal or reply shape changed.
+- `server_info`'s compacted description names unused settings rather than unused settings keys; the payload, its role binding and the shared serving-build correlation are unchanged.
 - `resolve_context` is not registered or forwarded; orientation is `context_packet`. Read-only marks are enforced at registration time by `AgentsRememberMCP.add_tool` from `mcp/read_only.py` (replacing registration-site hints such as `server_info`'s extra hints); `context_packet` is marked false because its opt-in freshness capability fetches remotes.
-- `runtime_install` describes reporting leftover removed stores without deleting them (not provider builds, watcher stops, or restarts); unused settings keys are described by `server_info`.
+- `runtime_install` describes reporting leftover removed stores without deleting them (not provider builds, watcher stops, or restarts); unused settings are described by `server_info`.
+
+These are description-only edits: the advertised `inputSchema`, argument admission, refusal vocabulary and delegated payload owners are unchanged.
 
 ## Current source contract evidence
 
@@ -45,7 +48,7 @@ server_info describes optional toolServer and agentBinding of a launched server.
 ## Evidence
 
 
-- The identity tool retains its explicit read-only/non-destructive/idempotent/closed-world annotations without restoring ping. [9]
+- The identity tool retains its explicit read-only/non-destructive/idempotent/closed-world annotations without restoring ping, and its compacted description reports unused settings. [9]
 
 
 
@@ -56,7 +59,7 @@ server_info describes optional toolServer and agentBinding of a launched server.
 
 
 
-- Frozen implementation of `_register_identity_tools` supporting the stated file behavior. [5]
+- Frozen implementation of `_register_identity_tools` supporting the stated file behavior; its compacted description names build, roots, repos, unused settings and role binding. [5]
 
 
 
@@ -65,8 +68,8 @@ server_info describes optional toolServer and agentBinding of a launched server.
 
 
 
-- The packet description states what `include_drift` measures and that omitting it measures nothing. [8]
-- `_register_orientation_tools` declares `context_packet` and `read_ar_files` (naming `TaskScopedReaderContext` input fields `(task_document_ref, contract_path)`) and omits the obsolete `refresh` argument from the advertised schema via `SkipJsonSchema[Any]`. [6]
+- The packet description states what `include_drift` measures, that omitting it measures nothing, and that no repair is performed there; the compacted wording keeps all three claims. [8]
+- `_register_orientation_tools` declares `context_packet` and `read_ar_files` (naming `TaskScopedReaderContext` input fields `(task_document_ref, contract_path)`) with compacted descriptions, and omits the obsolete `refresh` argument from the advertised schema via `SkipJsonSchema[Any]`. [6]
 
 ## The install description and the skill corpus
 

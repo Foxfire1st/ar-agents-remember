@@ -1,0 +1,174 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_gate/formal_policy.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "00cd0d14f8b5543679cf0b5dd77a4b5de6392dcb",
+        "content": "sha256:9555acacb50337fe77fd00b93452dff5bbe9b4e7a1632ff115d7b3acc7bec6f2",
+        "locator": {
+          "kind": "symbol",
+          "name": "proof_required_findings"
+        }
+      },
+      "id": "RLZ-89AEVE",
+      "invariant": "INV-PEFG6K",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.2",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Blocks closeout and landing when any declared proofRequiredTargets entry lacks a live covering formal claim and lacks an explicit Developer DEC-* or TaskDocument exemption.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "00cd0d14f8b5543679cf0b5dd77a4b5de6392dcb",
+        "content": "sha256:c3c8fcaaade53f68f22c02d2210aea86a343454e1b5b02971710ac5be09c3af6",
+        "locator": {
+          "kind": "symbol",
+          "name": "evaluate_replay_attestations"
+        }
+      },
+      "id": "RLZ-CXBCH7",
+      "invariant": "INV-T461WT",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.3",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Matches Reviewer formalReplay against candidate packageRevision, sourceClosureSha256, emittedBendttSha256, resolutionId, outcome, negativeControlPassed, and correspondenceReviewed, emitting pending_reviewer_replay only in pre-review mode.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "00cd0d14f8b5543679cf0b5dd77a4b5de6392dcb",
+        "content": "sha256:2288213bf2178ecf5c64a16999d1b331e4466ba65dd37da1a5ae4f693248a19c",
+        "locator": {
+          "kind": "symbol",
+          "name": "claim_findings"
+        }
+      },
+      "id": "RLZ-T033TR",
+      "invariant": "INV-43Q4BS",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.4",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Refuses FormalException records lacking explicit Developer approval on the leaf TaskDocument at leaf closeout and refuses stale/drifted exceptions at both leaf and master gates.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Declares dedicated formal-* non-debt finding codes and non-blocking pending_reviewer_replay.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "00cd0d14f8b5543679cf0b5dd77a4b5de6392dcb",
+            "content": "sha256:52982e8a3a5c55ec50b8cbeba9320b84e7ce217bc074832ba512a4506921fbcf",
+            "locator": {
+              "kind": "symbol",
+              "name": "FORMAL_CLAIM_STALE"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "00cd0d14f8b5543679cf0b5dd77a4b5de6392dcb",
+            "content": "sha256:55a117d4fcbbabac4029885d1ba45f9dfb1373c28ab3863af9c9d20e5f79fbfe",
+            "locator": {
+              "end": 47,
+              "kind": "line_range",
+              "start": 39
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Verifies exact 7-field Reviewer formalReplay attestation with phase-aware pending_reviewer_replay in pre-review mode.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "00cd0d14f8b5543679cf0b5dd77a4b5de6392dcb",
+            "content": "sha256:c3c8fcaaade53f68f22c02d2210aea86a343454e1b5b02971710ac5be09c3af6",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_replay_attestations"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "00cd0d14f8b5543679cf0b5dd77a4b5de6392dcb",
+            "content": "sha256:674fee7190e2638ca2e7636200330293114f9f70066a2f9d3f6a92beeff467ad",
+            "locator": {
+              "end": 398,
+              "kind": "line_range",
+              "start": 340
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Enforces non-self-authorizable Developer approval on FormalException and blocks stale, failed, and incomplete claims.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "00cd0d14f8b5543679cf0b5dd77a4b5de6392dcb",
+            "content": "sha256:2288213bf2178ecf5c64a16999d1b331e4466ba65dd37da1a5ae4f693248a19c",
+            "locator": {
+              "kind": "symbol",
+              "name": "claim_findings"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "00cd0d14f8b5543679cf0b5dd77a4b5de6392dcb",
+            "content": "sha256:0e3a48a5e21220ef4e97365a4c18beb9d872aa2aaf19aec6f78b7d6a991e40c8",
+            "locator": {
+              "end": 465,
+              "kind": "line_range",
+              "start": 401
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Enforces proofRequiredTargets coverage unless exempted by an explicit Developer DEC-* or TaskDocument decision.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "00cd0d14f8b5543679cf0b5dd77a4b5de6392dcb",
+            "content": "sha256:9555acacb50337fe77fd00b93452dff5bbe9b4e7a1632ff115d7b3acc7bec6f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "proof_required_findings"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "00cd0d14f8b5543679cf0b5dd77a4b5de6392dcb",
+            "content": "sha256:f96d50b4e735dbad052424e0f512de2431480fdacf6d13bb2f482062a847f882",
+            "locator": {
+              "end": 493,
+              "kind": "line_range",
+              "start": 468
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

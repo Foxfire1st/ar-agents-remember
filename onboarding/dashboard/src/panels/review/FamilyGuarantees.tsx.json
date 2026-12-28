@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8cb2d947f4bb7b2a2452fec1b9da932372e55403",
+        "blob": "0ec1b173e3510bc96d5c47d0ff91d7c582146754",
         "content": "sha256:c22a107c42b96e1ac97bc1dd2c054b52f36e955fb72d6d5ca6d36eeaeb9338e3",
         "locator": {
           "kind": "symbol",
@@ -21,12 +21,12 @@
     },
     {
       "anchor": {
-        "blob": "8cb2d947f4bb7b2a2452fec1b9da932372e55403",
+        "blob": "0ec1b173e3510bc96d5c47d0ff91d7c582146754",
         "content": "sha256:789d928cdcac930f4345f10c91600f1454da0c5c652af0efd67bca7be9323b4c",
         "locator": {
-          "end": 46,
+          "end": 48,
           "kind": "line_range",
-          "start": 9
+          "start": 11
         }
       },
       "id": "RLZ-R7589S",
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "8cb2d947f4bb7b2a2452fec1b9da932372e55403",
-        "content": "sha256:6b139b2632b10805ebe73e82cbee7e55d9cd4064e84085a8970c9d3d35e7d79a",
+        "blob": "0ec1b173e3510bc96d5c47d0ff91d7c582146754",
+        "content": "sha256:4c46742ae98ca460a44d02e17b9b83177596e3fa975b15aaa3eb9b2979e74a15",
         "locator": {
           "end": 118,
           "kind": "line_range",
@@ -56,20 +56,38 @@
       },
       "rationale": "The rendered branches present both available states even when guarantee wording is drawn once.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "0ec1b173e3510bc96d5c47d0ff91d7c582146754",
+        "content": "sha256:b99f8252e1444487257c7be90337f7d5f9fb5198e5fa26386d8c456d217a2149",
+        "locator": {
+          "kind": "symbol",
+          "name": "GuaranteeComparisonBlock"
+        }
+      },
+      "id": "RLZ-YFTBFR",
+      "invariant": "INV-3MGJT6",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.3.3",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Mounts GuaranteeEvidence beside family guarantee comparisons and wires onOpenFromCenter for durable proof sources.",
+      "role": "presentation"
     }
   ],
   "references": {
     "4": {
-      "note": "FamilyGuarantees.tsx current behavior at this source owner.\n\nAnchor: \"export function GuaranteeComparisonBlock({\"",
+      "note": "FamilyGuarantees.tsx current behavior at this source owner.",
       "targets": [
         {
           "anchor": {
-            "blob": "8cb2d947f4bb7b2a2452fec1b9da932372e55403",
-            "content": "sha256:6f28beab90f1b8c782ab247acd34b1872b85398eccfbeccda3e3a50b6c1a116e",
+            "blob": "0ec1b173e3510bc96d5c47d0ff91d7c582146754",
+            "content": "sha256:5f02703d364ae3124c34ba9dca7a84d8cd7c0d11615d521a0a5a782e59de5366",
             "locator": {
-              "end": 63,
+              "end": 65,
               "kind": "line_range",
-              "start": 48
+              "start": 50
             }
           },
           "kind": "code"
@@ -77,12 +95,12 @@
       ]
     },
     "5": {
-      "note": "The comparison renders the available side, a shared guarantee or the changed guarantee.",
+      "note": "`GuaranteeComparisonBlock` renders the guarantee comparison (`GuaranteeComparisonBody`) beside server-computed `GuaranteeEvidence`.",
       "targets": [
         {
           "anchor": {
-            "blob": "8cb2d947f4bb7b2a2452fec1b9da932372e55403",
-            "content": "sha256:51f070665a486c563d30b5452d1652436ed6523c94641fc3951c98d142942313",
+            "blob": "0ec1b173e3510bc96d5c47d0ff91d7c582146754",
+            "content": "sha256:b99f8252e1444487257c7be90337f7d5f9fb5198e5fa26386d8c456d217a2149",
             "locator": {
               "kind": "symbol",
               "name": "GuaranteeComparisonBlock"
@@ -97,7 +115,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8cb2d947f4bb7b2a2452fec1b9da932372e55403",
+            "blob": "0ec1b173e3510bc96d5c47d0ff91d7c582146754",
             "content": "sha256:24085934f1efb7eda6189acc414d09e214fed1bb2dfbcd01edef7ad15a40106c",
             "locator": {
               "kind": "symbol",

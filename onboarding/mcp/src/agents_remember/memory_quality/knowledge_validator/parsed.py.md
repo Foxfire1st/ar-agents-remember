@@ -6,7 +6,7 @@
 
 ## Purpose
 
-**Reads every file of a knowledge tree once, through the MIK-R21 and MIK-R07 models, and sorts every problem to the rule that owns it.** `parse_tree` places each path by location (layout marker, `knowledge/history/`, `knowledge/census/`, a record directory, onboarding Markdown or onboarding JSON), checks canonical formatting, validates with the model its location and `schema` name, and returns a `ParsedTree` of records, sidecars, histories, Markdown texts and `ParseProblem`s.
+**Reads every file of a knowledge tree once, through the MIK-R21 and MIK-R07 models, and sorts every problem to the rule that owns it.** `parse_tree` places each path by location (layout marker, `knowledge/history/`, `knowledge/census/`, `knowledge/formal-sources/`, a record directory, onboarding Markdown or onboarding JSON), checks canonical formatting, validates with the model its location and `schema` name, and returns a `ParsedTree` of records, sidecars, histories, Markdown texts and `ParseProblem`s.
 
 ## Code Commentary
 
@@ -18,7 +18,7 @@
 - `disallowed_relations` checks each raw link against `RELATIONS_BY_KIND` before the model runs, and records the field `links.<i>.relation`. `drop_unnamed_relation_error` then removes the model's own duplicate error, which names no field (review R1 finding 3).
 - `history` requires `knowledge/history/<owner-id>.json` and parses with `parse_history_document` (shape only).
 - `sidecar` requires a file or route sidecar at exactly `file_sidecar_path`/`route_sidecar_path` of its own `path`.
-- `knowledge/census/` is skipped here (`CENSUS_DIRECTORY`): since MIK-R20 (leaf 260928-MIK-L20) census files are read by `rules_census` through `memory_quality/knowledge_census`, not by this parser, so the validator is not forked and census problems are owned by the `R20.*` rules.
+- `knowledge/census/` (`CENSUS_DIRECTORY`) and `knowledge/formal-sources/` (`FORMAL_SOURCES_DIRECTORY`) are skipped here: census files are read by `rules_census` through `memory_quality/knowledge_census`, and opaque formal proof sources remain raw bytes in `KnowledgeTree.files` verified by `rules_formal.py` without triggering JSON record parse errors.
 - `parse_sidecars_leniently` reads only the sidecars of a *base* tree that parse, ignoring everything else; the registry uses it to find carried anchors.
 
 ### Conventions
@@ -70,4 +70,4 @@ No meaningful cross-repo references found: the validator reads one memory tree a
 
 No cross-repo boundary is crossed by this file.
 
-- Location dispatch, canonical check, relation attribution and sidecar placement. [3]
+- Location dispatch (including skipping `knowledge/census/` and opaque `knowledge/formal-sources/`), canonical check, relation attribution, and sidecar placement. [3]

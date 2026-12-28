@@ -22,7 +22,7 @@ Only keepable trees answers enter that store. `unavailable-history` on a knowled
 - `ReviewTreesResult` has the state `trees`, `not-converted` or `refused`, with the comparison
   (`ReviewTreeComparison`: four tree sides, the pinning refs, an optional converted base), the knowledge
   sides with their index state, the code sides of a reopened comparison,
-  the currentness of each side, the worklist view, the entries of named
+  the currentness of each side, optional server-computed before/after `formal_evidence?: ReviewFormalEvidence` (imported from `./formalEvidence`), the worklist view, the entries of named
   invariants, or the refusal.
   It has no `knowledge_diff` field; changed memory files are read through the comparison change-set viewer.
 - `ReviewWorklistView` has the source `computed`, `persisted` or `absent`, the `bound` flag, the items, the
@@ -119,7 +119,9 @@ nothing and grants no acceptance of that pair.
 - The declared item verdict and implementation-fact shapes preserve answered/open/undecided and facts/unavailable without a favourable missing-data default. [27]
 
 - Shown-set cards use sorted distinct chunks, stable answer retention and retryable per-mount failures. [19]
+
 - Entry symbols and supplied memory values retain their optional and unavailable states. [28]
+
 
 - The answer carries the highest recorded number, separate from the comparison it resolved. 
 - The delivered notice value names the pair and its trees without becoming a review. [30]

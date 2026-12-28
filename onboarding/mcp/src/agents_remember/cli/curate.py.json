@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "92c79b2b5dfe4bbc5f3296eac79fb0e623ba2d61",
+        "blob": "37115f766d02d24a205de346377ef5b28479ac64",
         "content": "sha256:5c40bea8c13a0823cb58a183b1dc4c7e50c5dd71af89b3982816dc5640421e99",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "92c79b2b5dfe4bbc5f3296eac79fb0e623ba2d61",
-        "content": "sha256:7ca4c72b95135b597c3f4143506b852366284799f617360ea3756af5451b5b60",
+        "blob": "37115f766d02d24a205de346377ef5b28479ac64",
+        "content": "sha256:67d00b4bebc4535f3818ae306332dc97aec41aa85e75c7843dfc7f98f7e9a282",
         "locator": {
           "kind": "symbol",
           "name": "run"
@@ -36,6 +36,24 @@
       },
       "rationale": "Thin finite-command CLI adapter wiring contract worktrees, user-layer profiles, and run_curation_pipeline.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "37115f766d02d24a205de346377ef5b28479ac64",
+        "content": "sha256:67d00b4bebc4535f3818ae306332dc97aec41aa85e75c7843dfc7f98f7e9a282",
+        "locator": {
+          "kind": "symbol",
+          "name": "run"
+        }
+      },
+      "id": "RLZ-CZSK35",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Refuses direct CLI agents-remember curate invocations with exit code 2 before backend construction or writer-lease acquisition when formal preflight triggers.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -44,8 +62,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92c79b2b5dfe4bbc5f3296eac79fb0e623ba2d61",
-            "content": "sha256:ec696533561a35b5a771f0180ac428b9faf860d3b6908c1d9b5ffca48ed5c48e",
+            "blob": "37115f766d02d24a205de346377ef5b28479ac64",
+            "content": "sha256:9bf97db4e46706f642995ff593f4f0922352aec09785d2c53b6120d25e374f3c",
             "locator": {
               "kind": "file"
             }

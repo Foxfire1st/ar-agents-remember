@@ -16,7 +16,7 @@ itself marks `report_only` (its merge-report and migration-debt policies, kept b
 with no written weakness at all can still report such items. No route refuses for any of them, and there is no waiver
 (rule 5).
 
-Under `BUG-R52` deferral gating, `GateTrees` carries optional `coordination_root` and `repo_name`, and `judge` shares one preloaded `GateContext` across `_item_findings` and `deferral_gate_findings` (`knowledge_gate/deferrals.py`), appending blocking due-by-task/due-by-leaf-diff/post-sync-unedited-confirmation findings and non-blocking orphan/pre-base warnings without blocking `worktree_sync`.
+Under `BUG-R52` deferral gating, `GateTrees` carries optional `coordination_root` and `repo_name`, and `judge` shares one preloaded `GateContext` across `_item_findings` and `deferral_gate_findings` (`knowledge_gate/deferrals.py`), appending blocking due-by-task/due-by-leaf-diff/post-sync-unedited-confirmation findings and non-blocking orphan/pre-base warnings without blocking `worktree_sync`. Under `FV3-R04@v1`, `GateTrees` also carries optional `task_root` and `require_reviewer_replay: bool = True`, `GateResult` carries optional `formal_summary` (forwarded into `brief()["formalGate"]`) and excludes `formal-impact-incomplete` from `memoisable`, `judge` invokes zero-SQLite `formal_leaf_gate_findings` (`knowledge_gate/formal.py`), and `evaluate_pre_review_leaf_gate` runs the leaf gate with `require_reviewer_replay=False` for pre-review Curator MQC and coherence while `evaluate_leaf_gate` remains strict.
 
 ## Code Commentary
 
@@ -163,16 +163,17 @@ No configured live documentation source was available for this pass.
 
 
 
+
 - The leaf gate reuses a compatible observed verdict or computes the worklist and validator result from the exact inputs. The persisted worklist is output. [1]
+
 
 
 - The finding codes and the repair row. [2]
 
-- The exact candidate the gate judges. [3]
-
-
-- The verdict: memoisable, brief and refusal. [4]
+- GateTrees binds the candidate code/memory trees, bases, coordination/task roots, and require_reviewer_replay phase flag. [3]
+- GateResult tracks findings, reports, optional formal_summary (surfaced in brief() as formalGate), and excludes formal-impact-incomplete from memoisable. [4]
 - The recompute that never raises. [5]
+
 
 
 
@@ -190,7 +191,10 @@ No configured live documentation source was available for this pass.
 
 
 
+
+
 - Evaluation supplies the judged memory commit or leaf HEAD when recomputing the worklist before the gate judges that result. [7]
+
 
 
 
@@ -225,7 +229,7 @@ No configured live documentation source was available for this pass.
 
 
 
-- The gate reads the leaf's memory HEAD beside the parent tip, and keys its memo on both. Anchor: `evaluate_leaf_gate` [15]
+- evaluate_leaf_gate (strict) and evaluate_pre_review_leaf_gate (require_reviewer_replay=False) share _run_leaf_gate for applicability, tip/HEAD resolution, phase-keyed memo reuse, and exact-candidate evaluation. [15]
 
 
 
@@ -241,7 +245,9 @@ No configured live documentation source was available for this pass.
 
 
 
+
 - Cold evaluation replays its collected reads before memo admission; memo-hit worklist persistence remains optional. [20]
+
 
 - Applicability delegates to leaf_gate_applies and retains failed layout probes or recorded-base checks for the named incomplete result. [21]
 

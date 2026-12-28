@@ -12,7 +12,7 @@
     "INV-47NR7E read_ar_files brief freshness guidance remains preserved."
   ],
   "exclusions": [
-    "Pre-existing out-of-scope doc deferrals (4,000 vs 5,000 token ceiling mentions, six-word untitled fallback, memory-briefs CLI, and Option C ### Held wording) remain tracked under their existing dependent deferrals."
+    "Pre-existing out-of-scope doc deferrals (4,000 vs 5,000 token ceiling mentions, six-word untitled fallback, and memory-briefs CLI) remain tracked under their existing dependent deferrals."
   ],
   "id": "INV-A3XH71",
   "origin": {
@@ -26,20 +26,20 @@
     "leaf": "261112-KNO-L14",
     "task": "261112-KNO"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
   "statement": "The seven public documentation files (docs/reference/mcp-tools.md, docs/reference/knowledge-system.md, docs/features.md, docs/concepts.md, docs/FAQ.md, docs/llms.txt, and docs/architecture.md) document all twelve knowledge_read views (including curation_bundle) and text-bearing records/impact/search responses with zero remaining pre-change 11-view, returns-no-text, or names-and-locations-only contradictions.",
   "supersedes": [],
   "title": "Public docs describe all twelve knowledge_read views and text-bearing replies",
   "writer": {
-    "at": "2026-12-02T17:46:23+01:00",
+    "at": "2026-12-28T20:33:37+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L4",
+    "leaf": "261222-FV3-L8",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
-    "task": "261130-FEA"
+    "seat": "26122201-f300-4300-8008-261222000001",
+    "task": "261222-FV3"
   }
 }

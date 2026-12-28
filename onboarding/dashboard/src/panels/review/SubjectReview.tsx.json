@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
+        "blob": "097729174bf30704c55bf9723ab35af2f2456210",
         "content": "sha256:91c499995e5329b4d1c254b1f0cf706211a7f51bc6cc0325c40bd8cb30f9741e",
         "locator": {
-          "end": 151,
+          "end": 153,
           "kind": "line_range",
-          "start": 146
+          "start": 148
         }
       },
       "id": "RLZ-1Y624V",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
-        "content": "sha256:38918e14ac52f996ea75a7e5f0e4ec30be23035d2e7b6c6c635a8dfe99eb2177",
+        "blob": "097729174bf30704c55bf9723ab35af2f2456210",
+        "content": "sha256:e2d0794e4965591a403ee99f2db13763cab8112fcfed51c8048c4fed6a023ffd",
         "locator": {
           "kind": "symbol",
           "name": "SelectedStatement"
@@ -39,12 +39,12 @@
     },
     {
       "anchor": {
-        "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
+        "blob": "097729174bf30704c55bf9723ab35af2f2456210",
         "content": "sha256:4ac656886ae885cbf6a9639d15772125434c854d682cb21a9aa379856bd5b6a5",
         "locator": {
-          "end": 64,
+          "end": 66,
           "kind": "line_range",
-          "start": 63
+          "start": 65
         }
       },
       "id": "RLZ-4QS97T",
@@ -58,7 +58,25 @@
     },
     {
       "anchor": {
-        "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
+        "blob": "097729174bf30704c55bf9723ab35af2f2456210",
+        "content": "sha256:e2d0794e4965591a403ee99f2db13763cab8112fcfed51c8048c4fed6a023ffd",
+        "locator": {
+          "kind": "symbol",
+          "name": "SelectedStatement"
+        }
+      },
+      "id": "RLZ-BQK4RB",
+      "invariant": "INV-3MGJT6",
+      "origin": {
+        "handoffEntry": "FV3-R05@v1 §2.3.3",
+        "leaf": "261222-FV3-L5"
+      },
+      "rationale": "Mounts GuaranteeEvidence for selected invariants distinctly from SubjectJudgment test proofs.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "097729174bf30704c55bf9723ab35af2f2456210",
         "content": "sha256:9734e49753862f0d4cfc8e8b3bf0682e8fb313f9c84811215a0c36d8af2783a9",
         "locator": {
           "kind": "symbol",
@@ -76,12 +94,12 @@
     },
     {
       "anchor": {
-        "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
+        "blob": "097729174bf30704c55bf9723ab35af2f2456210",
         "content": "sha256:26da62ea2d75e1f7221e888f3fa4144b8229c9612d9b0a6d00b2749d31d90d0e",
         "locator": {
-          "end": 143,
+          "end": 145,
           "kind": "line_range",
-          "start": 141
+          "start": 143
         }
       },
       "id": "RLZ-JMCHD1",
@@ -95,12 +113,12 @@
     },
     {
       "anchor": {
-        "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
+        "blob": "097729174bf30704c55bf9723ab35af2f2456210",
         "content": "sha256:a96bd5fb27bfe861fdb43300ac459bec7940b1786d3bc5c0b760a881da26baea",
         "locator": {
-          "end": 61,
+          "end": 63,
           "kind": "line_range",
-          "start": 61
+          "start": 63
         }
       },
       "id": "RLZ-QQ049X",
@@ -114,7 +132,7 @@
     },
     {
       "anchor": {
-        "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
+        "blob": "097729174bf30704c55bf9723ab35af2f2456210",
         "content": "sha256:1e3904cb3b382d2b47f7b93939c3c2514a4c0882d9d404552a441c65378a5fb0",
         "locator": {
           "kind": "symbol",
@@ -132,12 +150,12 @@
     },
     {
       "anchor": {
-        "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
+        "blob": "097729174bf30704c55bf9723ab35af2f2456210",
         "content": "sha256:7a2e3a7a5ce812b5faa7ae75db27313e712fa47a13de4b83e14206b6f2f38567",
         "locator": {
-          "end": 56,
+          "end": 58,
           "kind": "line_range",
-          "start": 56
+          "start": 58
         }
       },
       "id": "RLZ-Z52XW2",
@@ -156,12 +174,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
+            "blob": "097729174bf30704c55bf9723ab35af2f2456210",
             "content": "sha256:2d9477def81f4e00c097d072bd05cf198b65262849c73d51cf3700e559d22a5e",
             "locator": {
-              "end": 102,
+              "end": 104,
               "kind": "line_range",
-              "start": 87
+              "start": 89
             }
           },
           "kind": "code"
@@ -169,16 +187,16 @@
       ]
     },
     "21": {
-      "note": "SubjectReview.tsx current behavior at this source owner.\n\nAnchor: \"export function SelectedStatement({\"",
+      "note": "SubjectReview.tsx current behavior at this source owner.",
       "targets": [
         {
           "anchor": {
-            "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
-            "content": "sha256:9d0f6b367513f1faca4467b0222f6ed63037b52f2fadbe44a5ad5efbbc5d65f1",
+            "blob": "097729174bf30704c55bf9723ab35af2f2456210",
+            "content": "sha256:c517f1612b2de95e3ee65fd4030c924a7bc0906f1f3c871acb790165cd2985ed",
             "locator": {
-              "end": 175,
+              "end": 185,
               "kind": "line_range",
-              "start": 160
+              "start": 162
             }
           },
           "kind": "code"
@@ -186,14 +204,14 @@
       ]
     },
     "22": {
-      "note": "SubjectReview.tsx current behavior at this source owner.\n\nAnchor: \"import type { ReviewSubject } from './ReviewNavigation';\"",
+      "note": "SubjectReview.tsx current behavior at this source owner.",
       "targets": [
         {
           "anchor": {
-            "blob": "65da80233c61fee36508e14b7c87ed65437a34a7",
-            "content": "sha256:b9c5a10b14f877688caa72fb3a2ee6248b43005dc3fcd20eac47e4496bc67037",
+            "blob": "097729174bf30704c55bf9723ab35af2f2456210",
+            "content": "sha256:69bb34c0e756bb044536114e5126c970fd63df5ddff6ea6fe9a385d21d627d64",
             "locator": {
-              "end": 224,
+              "end": 237,
               "kind": "line_range",
               "start": 1
             }

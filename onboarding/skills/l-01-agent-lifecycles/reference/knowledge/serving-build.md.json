@@ -164,12 +164,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
             "content": "sha256:a44b94f93696fa9bac29973d0c7b7f7d2f2513daccfc2c0f6942ea6c4a34f8fb",
             "locator": {
-              "end": 924,
+              "end": 930,
               "kind": "line_range",
-              "start": 919
+              "start": 925
             },
             "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
           },
@@ -177,12 +177,12 @@
         },
         {
           "anchor": {
-            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
+            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
             "content": "sha256:be4d14457155f0e1528f0b8e1dabde0da9c37e0b6dd49f3f8e39effa3ca23db0",
             "locator": {
-              "end": 1342,
+              "end": 1356,
               "kind": "line_range",
-              "start": 1337
+              "start": 1351
             },
             "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
           },
@@ -246,8 +246,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c983d3569e147069887a54e739a9058511f3ca3a",
-            "content": "sha256:150701e95748efe3a46e906dd02dcea6cadbc48a6b65046d24e1f85b0212525a",
+            "blob": "5176a7fbfc2db89b0d15cc4e82066a7a2a1462cb",
+            "content": "sha256:1b15196f95d135c5ab1fed28f3a4416668c2a219d9fb2f982ee5a9b54162ed67",
             "locator": {
               "end": 27,
               "kind": "line_range",

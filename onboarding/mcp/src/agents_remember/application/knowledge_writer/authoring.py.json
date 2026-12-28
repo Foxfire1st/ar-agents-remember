@@ -887,12 +887,12 @@
         },
         {
           "anchor": {
-            "blob": "37824e3330d77bd7f62eeec1dc92e8f4f63c0b78",
+            "blob": "d4a58e292e1ae311ec5fa590e73371d167c93894",
             "content": "sha256:5cd2080047a44536e4d5ce6d980404ecc045113e6eecc0c272913b7d5267b2a3",
             "locator": {
-              "end": 361,
+              "end": 391,
               "kind": "line_range",
-              "start": 347
+              "start": 377
             },
             "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
           },
@@ -963,12 +963,12 @@
         },
         {
           "anchor": {
-            "blob": "3374e4f56b63fa25592cd7c0dc4000d2ed21ca3c",
+            "blob": "d66ecc6474eef470568ab4c092fe616bc8190eb1",
             "content": "sha256:adab7837b45ce175f28d150ebf8aede347b90f3d5dc940b7d4b23e7785a25902",
             "locator": {
-              "end": 469,
+              "end": 587,
               "kind": "line_range",
-              "start": 439
+              "start": 557
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/record_keep.py"
           },

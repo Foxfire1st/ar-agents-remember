@@ -1,0 +1,191 @@
+{
+  "path": "mcp/tests/test_fv3_r03_verification_bootstrap_and_cli.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "baafa5402fa07a66c2aa9d32a2e4d5035c9943f6",
+        "content": "sha256:909e2e1fab323779e6158bfbe59eefeb9435ac267986838bc4b3b845c4f6ec34",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_bootstrap_verifies_compiles_smokes_locks_and_is_idempotent"
+        }
+      },
+      "facet": "Verifies flock locking, archive/payload digest checks, Lean compilation, smoke/false-control checks, atomic receipt publication, and already_ready idempotence.",
+      "id": "PRF-5N3Q0Z",
+      "invariant": "INV-E989ZH",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.1-bootstrap",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "baafa5402fa07a66c2aa9d32a2e4d5035c9943f6",
+        "content": "sha256:fe15c858080b7a307a6cfe070444b6140dc8434ecfcc1e5a25968a3a1224b19e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_bootstrap_fails_closed_without_publishing_receipt"
+        }
+      },
+      "facet": "Verifies bad archive SHA, bad smoke emitted SHA, and accepted false-control smoke proofs fail closed without writing install-receipt.json.",
+      "id": "PRF-6T6DGB",
+      "invariant": "INV-E989ZH",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.1-bootstrap",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "baafa5402fa07a66c2aa9d32a2e4d5035c9943f6",
+        "content": "sha256:a3a0330168dad1ffce23115d4e618a8856c59cb121a7e51927fab913002cfbf1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_bootstrap_refuses_unsupported_platform_without_downloads"
+        }
+      },
+      "facet": "Verifies bootstrap refuses non-linux-x64 hosts before invoking any archive download.",
+      "id": "PRF-7XK0EK",
+      "invariant": "INV-E989ZH",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.2.1-bootstrap",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "baafa5402fa07a66c2aa9d32a2e4d5035c9943f6",
+        "content": "sha256:8316efd9b7cd929ff9e0140aa4a80af9ae5ef3de9d2a7815c8b7d44cb49468a2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_cli_verification_manifest_readiness_and_check_round_trip"
+        }
+      },
+      "facet": "Verifies agents-remember verification manifest, readiness, and check subcommands, --json output, negative control, and exit codes.",
+      "id": "PRF-JHNG4J",
+      "invariant": "INV-AF465E",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.1-cli-and-application",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "baafa5402fa07a66c2aa9d32a2e4d5035c9943f6",
+        "content": "sha256:0a70ac52a707e9b24e3910ece9656880b4ec11c4024223b863e0dec4e6e4a59f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_runtime_install_surfaces_compact_verification_ready_readonly"
+        }
+      },
+      "facet": "Verifies runtime_install returns compact three-key verificationReady read-only without creating cache directories.",
+      "id": "PRF-V3EPYF",
+      "invariant": "INV-NZYC8F",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.2-runtime-install-hook",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "baafa5402fa07a66c2aa9d32a2e4d5035c9943f6",
+        "content": "sha256:46489cbf4847f66ed62065d6470db1bec03ce7fbda43d86a9c6042020a2b2ddf",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_non_linux_host_keeps_stored_ppk_and_fcl_records_readable_offline"
+        }
+      },
+      "facet": "Verifies stored PPK- and FCL- records remain readable and valid offline when host platform is not linux-x64.",
+      "id": "PRF-YE4G0B",
+      "invariant": "INV-TFNN71",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.1-cache-platform",
+        "leaf": "261222-FV3-L3"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Verifies flock-locked bootstrap digest checks, Lean compile, smoke verification, receipt write, and idempotent already_ready short-circuit.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "baafa5402fa07a66c2aa9d32a2e4d5035c9943f6",
+            "content": "sha256:909e2e1fab323779e6158bfbe59eefeb9435ac267986838bc4b3b845c4f6ec34",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_bootstrap_verifies_compiles_smokes_locks_and_is_idempotent"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Verifies bootstrap failures publish no install-receipt.json.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "baafa5402fa07a66c2aa9d32a2e4d5035c9943f6",
+            "content": "sha256:fe15c858080b7a307a6cfe070444b6140dc8434ecfcc1e5a25968a3a1224b19e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_bootstrap_fails_closed_without_publishing_receipt"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Verifies agents-remember verification manifest, readiness, and check CLI subcommands and exit codes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "baafa5402fa07a66c2aa9d32a2e4d5035c9943f6",
+            "content": "sha256:8316efd9b7cd929ff9e0140aa4a80af9ae5ef3de9d2a7815c8b7d44cb49468a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_cli_verification_manifest_readiness_and_check_round_trip"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Verifies runtime_install surfaces compact read-only verificationReady without downloads or cache writes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "baafa5402fa07a66c2aa9d32a2e4d5035c9943f6",
+            "content": "sha256:0a70ac52a707e9b24e3910ece9656880b4ec11c4024223b863e0dec4e6e4a59f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_runtime_install_surfaces_compact_verification_ready_readonly"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "Verifies stored PPK- and FCL- records stay readable and valid offline on non-linux-x64 hosts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "baafa5402fa07a66c2aa9d32a2e4d5035c9943f6",
+            "content": "sha256:46489cbf4847f66ed62065d6470db1bec03ce7fbda43d86a9c6042020a2b2ddf",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_non_linux_host_keeps_stored_ppk_and_fcl_records_readable_offline"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

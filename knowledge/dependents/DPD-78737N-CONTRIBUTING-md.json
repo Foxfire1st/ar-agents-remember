@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c3d4db859ec49b65405bfbbee8bcf2a6b3100f9a",
-    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
+    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
+    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
     "role": "curator",
-    "statement": "CONTRIBUTING.md matches current certification-profile usage after L112 refreshed mcp/certification-profile-v1.json digests for v3.7.0; no prose change is needed.",
-    "task": "261112-BUG-L112",
+    "statement": "Confirmed CONTRIBUTING.md updated unit_case_budget = 11000 and integration_case_budget = 2000 (line 251) matching pyproject.toml:394-395 and updated test/profile/package links.",
+    "task": "261222-FV3-L6",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 72,
+  "revision": 78,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+      "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
       "kind": "file",
       "path": "pyproject.toml"
     },
@@ -51,12 +51,12 @@
       "path": ".githooks/_gate.sh"
     },
     {
-      "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+      "blob": "181789e2831b88f63ca6907b28870a56248e7153",
       "kind": "file",
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
+      "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "b6dd03ef86b1833e61082cee3512f4b944f734f2",
+      "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -116,7 +116,7 @@
       "path": "scripts/test-under-load.sh"
     },
     {
-      "blob": "8fc222bca495e0ce9214e56c88b20f6230d6dbac",
+      "blob": "4fe1e3be6077ba12062f40a296b206676f9a541e",
       "kind": "file",
       "path": "dashboard/package.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T13:34:41+01:00",
+    "at": "2026-12-28T11:39:17+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L112",
+    "leaf": "261222-FV3-L6",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122212-0001-4000-8000-261112000112",
-    "task": "261112-BUG"
+    "seat": "26122201-f300-4300-8006-261222000001",
+    "task": "261222-FV3"
   }
 }

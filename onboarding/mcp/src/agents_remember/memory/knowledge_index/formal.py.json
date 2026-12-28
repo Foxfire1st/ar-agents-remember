@@ -1,0 +1,97 @@
+{
+  "path": "mcp/src/agents_remember/memory/knowledge_index/formal.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "47a131adbda46359f8b6d784805e3618c3797d03",
+        "content": "sha256:3ee27ce5c1b0d623e3998ccf4d3ed2dc0d077ec1a561512b633a335b969723f5",
+        "locator": {
+          "kind": "symbol",
+          "name": "write_formal_rows"
+        }
+      },
+      "id": "RLZ-QK094S",
+      "invariant": "INV-9TTR0S",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.4",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Populates ix_formal_package, ix_formal_claim, and all five ix_formal_edge relations deterministically during index build without adding uncalled query methods.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_formal_edges` projects `covers`, `package`, `assumption`, `code_scope`, and `depends_on_claim` edges from each `FormalClaimRecord`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "47a131adbda46359f8b6d784805e3618c3797d03",
+            "content": "sha256:d368f57bad764511fd57a3dc1b9fb6f01610031afd6367a067fdb6c0a63d81bb",
+            "locator": {
+              "kind": "symbol",
+              "name": "_formal_edges"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "47a131adbda46359f8b6d784805e3618c3797d03",
+            "content": "sha256:05cd56f9fed4834cb376e99ff9e6a5185c6e9c6c933a12c7e5f6e45e84e2d7bf",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 27
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_package_row` and `_claim_row` map parsed `ProofPackageRecord` and `FormalClaimRecord` models into strict SQLite row tuples with compact sorted JSON documents.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "47a131adbda46359f8b6d784805e3618c3797d03",
+            "content": "sha256:e8a8f695323a88656c7c8746f8b750623401f064070d75800aae60dcf8b48e23",
+            "locator": {
+              "kind": "symbol",
+              "name": "_package_row"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "47a131adbda46359f8b6d784805e3618c3797d03",
+            "content": "sha256:6bded6002815a478c325718e9a889afe8acecdf2612f0f18f7fc86f8c01b1bc9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_claim_row"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`write_formal_rows` deterministically populates `ix_formal_package`, `ix_formal_claim`, and `ix_formal_edge` in sorted record ID order.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "47a131adbda46359f8b6d784805e3618c3797d03",
+            "content": "sha256:3ee27ce5c1b0d623e3998ccf4d3ed2dc0d077ec1a561512b633a335b969723f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "write_formal_rows"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

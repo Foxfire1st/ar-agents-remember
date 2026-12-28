@@ -365,12 +365,24 @@
       ]
     },
     "7": {
-      "note": "The formatter uses the shared cache predicate and includes dot directories under converted knowledge and onboarding roots.",
+      "note": "The formatter uses the shared cache predicate, includes dot directories under converted knowledge and onboarding roots, and skips opaque `knowledge/formal-sources/**` files.",
       "targets": [
         {
           "anchor": {
-            "blob": "e09b3eacede7c4b7bba1049696e3e1042aa0c9bf",
-            "content": "sha256:f2ca79362c322b5140484a1be3ead378e583235896169f6fcb4d5b6d1c57c2cc",
+            "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
+            "content": "sha256:f70dec38c80609266e6cd6250369e53fe76b500a213ad00eb364e3632d4080c5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_prune_subdirectories"
+            },
+            "path": "mcp/src/agents_remember/cli/knowledge_format.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
+            "content": "sha256:6c842b18571449fa9ba89caf5a7d5ca5ed04632d0a36c8d67a1404d88529eb4e",
             "locator": {
               "kind": "symbol",
               "name": "_directory_json_files"

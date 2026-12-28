@@ -71,7 +71,9 @@ helpers.
 
 - Code candidate tree comes from the memory-quality future-code capture. 
 
+
 - Intent identity and topology fingerprint come from R02/R01 owners. [3]
+
 
 
 

@@ -1,0 +1,138 @@
+{
+  "path": "mcp/src/agents_remember/application/verification_impact/_triggers.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "0898d973c707440ca36aed62e26d9a83110c23df",
+        "content": "sha256:c7ae50b45c1e6694bf3873e3671eb8f82a6252c7e02fba3142a81b39ba31132e",
+        "locator": {
+          "kind": "symbol",
+          "name": "eval_code_and_anchors"
+        }
+      },
+      "id": "RLZ-7HDRBM",
+      "invariant": "INV-5B6V6G",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.1.2",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Detects codeScope and realization/proof anchor changes as well as removed codeScope or anchor edges between base and candidate.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "0898d973c707440ca36aed62e26d9a83110c23df",
+        "content": "sha256:dca9367b07793bcb95113a146c2684262bd12d9f2f94d9946af918208165b9e3",
+        "locator": {
+          "kind": "symbol",
+          "name": "eval_package_sources_and_toolchain"
+        }
+      },
+      "id": "RLZ-ACVVJE",
+      "invariant": "INV-5B6V6G",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.1.2",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Verifies formal source closure digests, declaration digests, latestRun outcome and negative control, and packaged toolchain manifest resolutionId.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "0898d973c707440ca36aed62e26d9a83110c23df",
+        "content": "sha256:c0c693ad66129aa6a0a88a0d907072af56724b065f444c6cbfa1461deacb4916",
+        "locator": {
+          "kind": "symbol",
+          "name": "eval_assumptions"
+        }
+      },
+      "id": "RLZ-KV4NBQ",
+      "invariant": "INV-5B6V6G",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.1.2",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Detects revised, disputed, withdrawn, retired, removed, or linked-code/record-changed assumptions even when the underlying Bend2 source still checks.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Evaluates changed codeScope/anchor files and removed base-to-candidate code or anchor edges.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0898d973c707440ca36aed62e26d9a83110c23df",
+            "content": "sha256:c7ae50b45c1e6694bf3873e3671eb8f82a6252c7e02fba3142a81b39ba31132e",
+            "locator": {
+              "kind": "symbol",
+              "name": "eval_code_and_anchors"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Evaluates missing, retired, revision-mismatched, or revised covered guarantees.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0898d973c707440ca36aed62e26d9a83110c23df",
+            "content": "sha256:0e80c0a68f9a0e9c1fd37f54127e39858afa9eb48f903f3f5c6789d95bbda7ef",
+            "locator": {
+              "kind": "symbol",
+              "name": "eval_guarantee"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Evaluates assumption status, current stance, revision deltas, removals, and linked code/record changes even when .bend still checks.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0898d973c707440ca36aed62e26d9a83110c23df",
+            "content": "sha256:c0c693ad66129aa6a0a88a0d907072af56724b065f444c6cbfa1461deacb4916",
+            "locator": {
+              "kind": "symbol",
+              "name": "eval_assumptions"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "0898d973c707440ca36aed62e26d9a83110c23df",
+            "content": "sha256:b29a1829891508e6a4053a919e43cca4f085be118dc7e95ac2dee819e7e97e89",
+            "locator": {
+              "end": 365,
+              "kind": "line_range",
+              "start": 338
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Verifies formal source bytes, sourceClosureSha256, latestRun outcome/negativeControlPassed, declarationDigest, and toolchain resolutionId.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0898d973c707440ca36aed62e26d9a83110c23df",
+            "content": "sha256:dca9367b07793bcb95113a146c2684262bd12d9f2f94d9946af918208165b9e3",
+            "locator": {
+              "kind": "symbol",
+              "name": "eval_package_sources_and_toolchain"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

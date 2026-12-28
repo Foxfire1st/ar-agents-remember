@@ -302,12 +302,12 @@
         },
         {
           "anchor": {
-            "blob": "b9d685899110493177ae5483ae4b24095dc6256a",
+            "blob": "4155177b7031f34032c955d7b793114c65a12484",
             "content": "sha256:3931efd74b39a7336bb56c4a4b94c7935fa6b037d8216f5316844855c8411c5e",
             "locator": {
-              "end": 571,
+              "end": 580,
               "kind": "line_range",
-              "start": 552
+              "start": 561
             },
             "path": "mcp/src/agents_remember/application/review_tree_knowledge.py"
           },

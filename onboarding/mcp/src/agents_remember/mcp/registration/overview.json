@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
+            "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
             "content": "sha256:de5df3329e36596ea337b524294bf7c688692d7f345903ba3be15e1ecf15e733",
             "locator": {
               "kind": "symbol",
@@ -54,7 +54,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:3cf29d3ca7682b6651c5944ff70aa77ec90c7f2e16d6df26e1244a14174dd8c4",
             "locator": {
               "end": 38,
@@ -104,7 +104,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "blob": "d05b6999a2de6b935c76b2c095dbf8c83bdbc579",
             "content": "sha256:3cf29d3ca7682b6651c5944ff70aa77ec90c7f2e16d6df26e1244a14174dd8c4",
             "locator": {
               "end": 38,
@@ -118,16 +118,15 @@
       ]
     },
     "17": {
-      "note": "Worktree `worktree_sync` and `worktree_pause` tool registrations (`worktrees.py:149-178`).",
+      "note": "Worktree `worktree_sync` and `worktree_pause` tool registrations (`worktrees.py:149-178`), whose compacted descriptions name the `synced`/`sync-resolution-required` states and keep the memory-merge-only-here warning.",
       "targets": [
         {
           "anchor": {
-            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
-            "content": "sha256:10dc77413b2fa5ae709f44aab786efb0b49ad8cb39cc34746d805dcdac045aa8",
+            "blob": "1175ae0ce22c8cf3621f0b95120c45f018a4bbef",
+            "content": "sha256:9b1b99a8fe5da452432fce0daf6b0d55f29d11fb403d5811daf913606187d06a",
             "locator": {
-              "end": 178,
-              "kind": "line_range",
-              "start": 149
+              "kind": "symbol",
+              "name": "worktree_sync"
             },
             "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
           },
@@ -136,16 +135,15 @@
       ]
     },
     "2": {
-      "note": "Compact `knowledge_read` docstring (`knowledge.py:83`) listing the 12 public views, auto-pairing, `INV-/FAM-/WKN-/DPD-` IDs, CLI write commands, and docs reference; detailed reader behavior lives in application delegates.",
+      "note": "Compact `knowledge_read` docstring (`knowledge.py:83`) listing the 12 public views, auto-pairing, `INV-/FAM-/WKN-/DPD-/ASM-/PPK-/FCL-` IDs, CLI write commands, and docs reference; detailed reader behavior lives in application delegates.",
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
-            "content": "sha256:faf05f4794452964fd92050cfab5268ac26b5c44d9f58507be8fa78c3b211600",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:92c09b4d5164f3a1dba9861418fe53891d22ddd50533cce22e989804fde7243b",
             "locator": {
-              "end": 83,
-              "kind": "line_range",
-              "start": 83
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
             },
             "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
           },
@@ -158,8 +156,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
-            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:4c81bd188269b6f26ba2d4a6de2975646773255c07f6897ea6e1d63a859f1cd4",
             "locator": {
               "kind": "file"
             },
@@ -204,12 +202,12 @@
       ]
     },
     "26": {
-      "note": "Core tool registrar (`core.py`: `server_info`, `context_packet`, `read_ar_files`, `runtime_install`).",
+      "note": "Core tool registrar (`core.py`: `server_info`, `context_packet`, `read_ar_files`, `runtime_install`) with compacted descriptions over unchanged signatures.\n\nAnchor: 'n/a'",
       "targets": [
         {
           "anchor": {
-            "blob": "8986669d1235ffb25d913f93be6c5b11a5b1e7f1",
-            "content": "sha256:49ed0a379edcb9c7a813959994e12c0f2c047eff164959a502e36dcabbe37a70",
+            "blob": "4970c206f9fca90f4024e52bba813a077a16b79a",
+            "content": "sha256:6d5e7f60b41f398749a67a3b4f869d9b6f39ef12b752ea0f35ef0c036f027ed5",
             "locator": {
               "kind": "file"
             },
@@ -240,8 +238,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
-            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:4c81bd188269b6f26ba2d4a6de2975646773255c07f6897ea6e1d63a859f1cd4",
             "locator": {
               "kind": "file"
             },
@@ -322,12 +320,12 @@
       ]
     },
     "33": {
-      "note": "The task registrar composes closeout queue, curator coherence, task reopen, and finalizer tools with `task_doc` registration; the shared `task_doc` description names edits, reviews, execution graphs, `archive_sprint`, `alignmentSweep`, and `directives`.\n\nAnchor: `_register_closeout_queue_tools`; `register_task_tools`; `_TASK_DOC_TOOL_DESCRIPTION`",
+      "note": "The task registrar composes closeout queue, curator coherence, task reopen, and finalizer tools with `task_doc` registration; the shared `task_doc` description names its operation vocabulary (`create`, `set_field`, `set_step`, `linkage_report`, `retire_master`, `archive_sprint`, `reviews`, `graphs`), `alignmentSweep` on packet writes, and `directives` on memory blocks.\n\nAnchor: `_TASK_DOC_TOOL_DESCRIPTION`",
       "targets": [
         {
           "anchor": {
-            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
-            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
+            "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
+            "content": "sha256:6d2ed486aa1a96aa9ef4a4b42d53f9c5d26b41df57f3c6d794b7a3e9b48973f0",
             "locator": {
               "kind": "file"
             },
@@ -338,72 +336,28 @@
       ]
     },
     "38": {
-      "note": "The current composed ordinary source has 44 public names, including the mounted `user_settings_init`, `explainer_control`, and `citation_note_revision`.",
+      "note": "The current composed ordinary source has 44 public names, including the mounted `user_settings_init`, `explainer_control`, and `citation_note_revision`; the composed registration modules (including `tasks.py` and `worktrees.py`) keep their declared argument shapes while their descriptions are compacted.\n\nAnchor: 'n/a'",
       "targets": [
         {
           "anchor": {
-            "blob": "7cf6d64eaf52fa8b97a4f8cc7740ea26a21d6983",
-            "content": "sha256:cf571a899a1f3fa4376575e9e3b2c204955ac457431e2e2e50c9df1fa8d57012",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/mcp/registration/closeout.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d0b0ddd9f150e32116b430ecc74907fcf68fee97",
-            "content": "sha256:fdef15e2ca9d39f66c8570a7147cb894dda16f47c7d3558bb4454e5b4714875f",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/models/tools/public_roster.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
-            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
+            "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
+            "content": "sha256:6d2ed486aa1a96aa9ef4a4b42d53f9c5d26b41df57f3c6d794b7a3e9b48973f0",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/mcp/registration/tasks.py"
           },
           "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
-            "content": "sha256:ed9ae118c73a53d68141bead405be75b6694ff2d7603811bc6cebac761c33d07",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "2506a232faf22f2207a722098d902d837fb11e5e",
-            "content": "sha256:9d9c60c4af7be5c5f47eabb3b9fadafbfe61b8f801736c07330db9b45dccec1a",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/mcp/registration/worktrees.py"
-          },
-          "kind": "code"
         }
       ]
     },
     "4": {
-      "note": "`knowledge_read` accepts nullable `compact: bool \\| None = None` alongside its pairing and query selectors.",
+      "note": "`knowledge_read` accepts nullable `compact: bool \\\\| None = None` alongside its pairing and query selectors.",
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
-            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:4c81bd188269b6f26ba2d4a6de2975646773255c07f6897ea6e1d63a859f1cd4",
             "locator": {
               "kind": "file"
             },
@@ -478,12 +432,12 @@
       ]
     },
     "43": {
-      "note": "`mcp/registration/tasks.py` publishes `TaskDocReviewInput` on the public `task_doc` schema.\n\nAnchor: `TaskDocReviewInput`",
+      "note": "`mcp/registration/tasks.py` publishes `TaskDocReviewInput` (including write-time validated `assumptions` and `formalReplay`) on the public `task_doc` schema.\n\nAnchor: `TaskDocReviewInput`",
       "targets": [
         {
           "anchor": {
-            "blob": "62ef834d3d80dce66ff5a505aab40d3495c96be4",
-            "content": "sha256:9d65d115fb723302d4953e31f5ac3ef209428d0a7ea3d4ae52389eedc66e1b17",
+            "blob": "48d96d9e2825317ada2f80ea611941ed0652e90b",
+            "content": "sha256:6d2ed486aa1a96aa9ef4a4b42d53f9c5d26b41df57f3c6d794b7a3e9b48973f0",
             "locator": {
               "kind": "file"
             },
@@ -494,14 +448,15 @@
       ]
     },
     "5": {
-      "note": "`knowledge_read`'s docstring (`knowledge.py:83`) advertises all twelve views (including `curation_bundle`), optional `memoryRoot`, `INV-/FAM-/WKN-/DPD-` IDs, and both CLI writer commands inside the 500-character raw description ceiling.",
+      "note": "`knowledge_read`'s docstring (`knowledge.py:83`) advertises all twelve views (including `curation_bundle`), optional `memoryRoot`, `INV-/FAM-/WKN-/DPD-/ASM-/PPK-/FCL-` IDs, and both CLI writer commands inside the 500-character raw description ceiling.",
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
-            "content": "sha256:a9f9094d86e02c0edf4591b7469f74f4e2bb712c997a247be5edc59010d52e85",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
+            "content": "sha256:92c09b4d5164f3a1dba9861418fe53891d22ddd50533cce22e989804fde7243b",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
             },
             "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
           },
@@ -514,7 +469,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
             "content": "sha256:6c47c5717f2fcc701d0fe68aa7a23acc893ed3ac03b981a876834095c845b59d",
             "locator": {
               "kind": "symbol",
@@ -531,7 +486,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968489cde4105258657906317093bc3b382ae2a5",
+            "blob": "7fbe82f26e15508461c2cde25c79360e7863c5f0",
             "content": "sha256:f11e58ea821e6720184e3bb473453cd052de565f5578e75c717551dc7820a53a",
             "locator": {
               "kind": "symbol",

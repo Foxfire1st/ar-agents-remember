@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
+        "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
         "content": "sha256:ad04419ef9439b7fa3e28b949be2f26ad8cb9f2cef8bccceedeef7d05756c49b",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
+        "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
         "content": "sha256:a4b8c3d8f66fe43c7e3fc954b66e599bc720b6e9248ca90b7cdb72c8a7ba807d",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
-        "content": "sha256:a9db3af14d40cf1a85efc3f3908a6614b7718f3859750e77a623a46588420b77",
+        "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
+        "content": "sha256:e4eba3587bdbfcd441f5834c8c0751f8dd8a34efb76e060c11e1f1cf5eeb87ce",
         "locator": {
           "kind": "symbol",
           "name": "memo_key"
@@ -57,12 +57,30 @@
     },
     {
       "anchor": {
-        "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
+        "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
+        "content": "sha256:55e8118632eeb00633fad4d2ba63999f575a8dedff17bae9e0f53dcb9666f2a2",
+        "locator": {
+          "kind": "symbol",
+          "name": "GateMemoKey"
+        }
+      },
+      "id": "RLZ-JM5B2V",
+      "invariant": "INV-87JXWC",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.5",
+        "leaf": "261222-FV3-L4"
+      },
+      "rationale": "Includes require_reviewer_replay and manifest_digest in the immutable gate memo cache key.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
         "content": "sha256:3243d16e1d6b99ef7ce3be195b45469c3ed36910fd2d881d39fd0ec7855eed02",
         "locator": {
-          "end": 99,
+          "end": 103,
           "kind": "line_range",
-          "start": 97
+          "start": 101
         }
       },
       "id": "RLZ-MB3HJ1",
@@ -76,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
+        "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
         "content": "sha256:ad04419ef9439b7fa3e28b949be2f26ad8cb9f2cef8bccceedeef7d05756c49b",
         "locator": {
           "kind": "symbol",
@@ -94,12 +112,12 @@
     },
     {
       "anchor": {
-        "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
+        "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
         "content": "sha256:760243145b8ae039ccb5aca5f4651856344013c9dad1205a8a77cd9bcda81626",
         "locator": {
-          "end": 68,
+          "end": 70,
           "kind": "line_range",
-          "start": 68
+          "start": 70
         }
       },
       "id": "RLZ-NBFYM1",
@@ -113,8 +131,8 @@
     },
     {
       "anchor": {
-        "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
-        "content": "sha256:a9db3af14d40cf1a85efc3f3908a6614b7718f3859750e77a623a46588420b77",
+        "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
+        "content": "sha256:e4eba3587bdbfcd441f5834c8c0751f8dd8a34efb76e060c11e1f1cf5eeb87ce",
         "locator": {
           "kind": "symbol",
           "name": "memo_key"
@@ -131,7 +149,7 @@
     },
     {
       "anchor": {
-        "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
+        "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
         "content": "sha256:ab8c43d7462271b00d28215b0e6389d0cdc911c320e0f8965db1a09a52f004d8",
         "locator": {
           "kind": "symbol",
@@ -149,7 +167,7 @@
     },
     {
       "anchor": {
-        "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
+        "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
         "content": "sha256:e400485720addf668d9714aae3e9dcec952731a90ef9e533ed61f8b4314a6b58",
         "locator": {
           "kind": "symbol",
@@ -168,16 +186,15 @@
   ],
   "references": {
     "12": {
-      "note": "The gate key includes the recorded memory base commit and the judged memory commit or leaf HEAD.",
+      "note": "GateMemoKey includes the recorded memory base commit, judged memory commit or leaf HEAD, require_reviewer_replay phase, and packaged toolchain manifest_digest.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
-            "content": "sha256:d4b42cb2dd49b5cf1ed57e93a6fe8eda83f2a972f1eb01e2074d896fe4c0cf53",
+            "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
+            "content": "sha256:55e8118632eeb00633fad4d2ba63999f575a8dedff17bae9e0f53dcb9666f2a2",
             "locator": {
-              "end": 84,
-              "kind": "line_range",
-              "start": 72
+              "kind": "symbol",
+              "name": "GateMemoKey"
             }
           },
           "kind": "code"
@@ -185,16 +202,15 @@
       ]
     },
     "14": {
-      "note": "The memo key binds exact contract and task bytes, the build stamp, and the recorded and judged or observed memory commits.",
+      "note": "The memo key binds exact contract and task bytes, the build stamp, memory commits, require_reviewer_replay phase, and importlib.resources toolchain_manifest_digest (refusing memo on VerificationError).",
       "targets": [
         {
           "anchor": {
-            "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
-            "content": "sha256:fdbba4ef5af93e7ef0224542987e1c18fae687ea00683cff0ad97bb15ff80370",
+            "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
+            "content": "sha256:e4eba3587bdbfcd441f5834c8c0751f8dd8a34efb76e060c11e1f1cf5eeb87ce",
             "locator": {
-              "end": 150,
-              "kind": "line_range",
-              "start": 122
+              "kind": "symbol",
+              "name": "memo_key"
             }
           },
           "kind": "code"
@@ -206,12 +222,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
+            "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
             "content": "sha256:ab8c43d7462271b00d28215b0e6389d0cdc911c320e0f8965db1a09a52f004d8",
             "locator": {
-              "end": 164,
+              "end": 173,
               "kind": "line_range",
-              "start": 154
+              "start": 163
             }
           },
           "kind": "code"
@@ -219,15 +235,15 @@
       ]
     },
     "17": {
-      "note": "The gate asks the memo, records its reads and offers the verdict. Anchor: `evaluate_leaf_gate`",
+      "note": "The leaf gate asks the memo with phase and manifest digest, records its reads, and offers memoisable results.",
       "targets": [
         {
           "anchor": {
-            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
-            "content": "sha256:4e21c23e6b7765bbf824e872f1e6d1f6ecb7b72ba0c01a80ae0e749d1ab1aef4",
+            "blob": "66d7886027b0cdf0d0e3d4d8ab7148c8332fe446",
+            "content": "sha256:839ed5f6a3c4ada6dee249fc608aa2f2d22e282f19311eb3584b6103bb6afad0",
             "locator": {
               "kind": "symbol",
-              "name": "evaluate_leaf_gate"
+              "name": "_run_leaf_gate"
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
           },
@@ -326,12 +342,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3931c2960d8f48b8245345f39ea66fa314071e37",
+            "blob": "05d983ff518bc92fcf8f7aa26254f65353bf1225",
             "content": "sha256:c0f9f92b5354e3fece40cef0b8a7ba1b77998cdb24310a6150cd2dccbf30dedb",
             "locator": {
-              "end": 44,
+              "end": 47,
               "kind": "line_range",
-              "start": 29
+              "start": 32
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/adapter.py"
           },
@@ -344,12 +360,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cf9990ebcac4a8f761b77ec30a3a0e9c01c7e40",
-            "content": "sha256:040bcc0aeed2b3068d8683fccd3273c63842f4286c857f1c4ffc622dc5173e75",
+            "blob": "4869ad8c98f5ade141b685a922075081afd4f901",
+            "content": "sha256:3756b6581c8dfe8bd0d7337794939f550037472dd49f7cdd57a16e7fe7dd8c24",
             "locator": {
-              "end": 150,
+              "end": 157,
               "kind": "line_range",
-              "start": 103
+              "start": 107
             }
           },
           "kind": "code"

@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans verification_impact/engine.py and _triggers.py across all six triggers and iterative BFS propagation, and is guarded by Tree-vs-SQLite parity tests including removed edges and helper-body cascade."
+  },
+  "applicability": "Base-vs-candidate and path-seeded formal dependency-impact evaluations across all six staleness triggers.",
+  "conditions": [
+    "analyze_formal_impact evaluates code_or_anchor_changed, guarantee_revised, assumption_changed (firing even while .bend still checks), formal_source_changed, iterative upstream_claim_changed BFS (with conservative emittedBendttSha256/sourceClosureSha256 cascade), and toolchain_changed over base and candidate views including removed edges.",
+    "TreeFormalGraphView and SqliteFormalGraphView produce identical FormalImpactReport outputs on the same repository state."
+  ],
+  "exclusions": [
+    "Semantic comparison of requirement prose, which remains with Reviewer and Developer."
+  ],
+  "id": "INV-5B6V6G",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r04_formal_impact_views.py::test_tree_and_sqlite_views_identical_across_code_guarantee_and_assumption_triggers; mcp/tests/test_fv3_r04_formal_impact_views.py::test_tree_and_sqlite_views_identical_across_source_upstream_bfs_and_toolchain_triggers; mcp/tests/test_fv3_r04_formal_impact_views.py::test_removed_edges_between_base_and_candidate_are_detected_identically"
+      ],
+      "path": "261222-fv3-l4-curator-handoff"
+    },
+    "handoffEntry": "FV3-R04@v1 §2.1.2",
+    "leaf": "261222-FV3-L4",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The shared impact engine evaluates base and candidate FormalGraphView snapshots across all six triggers (code_or_anchor_changed, guarantee_revised, assumption_changed, formal_source_changed, upstream_claim_changed via iterative BFS with conservative emittedBendttSha256/sourceClosureSha256 cascade, and toolchain_changed), including removed edges, producing identical results on Tree and SQLite views.",
+  "supersedes": [],
+  "title": "Shared 6-trigger formal impact engine preserves Tree and SQLite parity",
+  "writer": {
+    "at": "2026-12-22T23:09:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
+  }
+}

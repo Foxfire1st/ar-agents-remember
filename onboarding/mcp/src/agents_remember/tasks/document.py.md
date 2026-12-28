@@ -231,6 +231,10 @@ The governing workflow opens an independent memory review after CODE PASS on the
 
 This account is bound to the candidate source, not a claim of a running serving build or a fresh execution/acceptance verdict.
 
+`TaskDocument` also declares optional `workerAssumptions: ProducerAssumptionAccount | None = None` on `subTask` documents (forbidden on `master` documents by `_check_master_fields`, classified `EVIDENCE` in `document_field_effects.py`, and settable through `_MUTABLE_FIELDS`) carrying exact 3-state Worker reliance assumptions (`None` absent, empty `entries` none-declared, or non-empty entries).
+
+`TaskDocument` also declares optional `proofRequiredTargets: tuple[InvariantId | FamilyId, ...] = ()` (validated unique via `require_unique`, omitted when empty by `_preserve_unreadable_review` so legacy documents stay byte-identical, classified `NORMATIVE` in `document_field_effects.py`, projected into `task-intent/v1` when non-empty, and settable through `_MUTABLE_FIELDS`), declaring guarantees that independently require live formal proof coverage regardless of `FCL-*` existence.
+
 The document API re-exports the review-addition request and amended-round types from the review model.
 
 ## Evidence
@@ -241,8 +245,13 @@ The document API re-exports the review-addition request and amended-round types 
 - Child start enters the review-tolerance scope after root validation. Context variables do not cross exec. [26]
 
 - Record-only memory identity comes from memory authority, never the sibling code root. [27]
+
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [28]
+
+
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [29]
+
+
 
 
 - Expected effect requirement references must name a listed stableId/version when typed packet references are present; no packet is resolved by this schema check. [22]
@@ -329,10 +338,16 @@ Current finalization does not append that exact decision; it stamps own `complet
 - IntentReview admits only pending/review-first/go; agreedRevision rides go and carries nonblank revisionId, sha256 and unique packetVersions. Agreement resolver searches retained decimal revision directories and refuses symlink parents/entries. digest_verified accepts either the retained manifest byte SHA-256 or its declared artifactDigest/artifact_digest matching the recorded digest; otherwise it is false. This does not authenticate every manifest byte in declared-artifact mode. [30]
 
 
+
 - Completed typed rounds supply the worker and curator counts. Incomplete history is reported, and a record-only correction revises its existing round. [23]
+
+
 
 
 - The route-review record validates its typed dependency declaration and self-digest. [13]
 
 
 - Launch scope opts in to review-only tolerance and forwards the same request reason. [25]
+
+- `TaskDocument` adds optional subTask-only `workerAssumptions: ProducerAssumptionAccount | None = None` and forbids it on master documents in `_check_master_fields`. [31]
+- `TaskDocument` declares optional unique `proofRequiredTargets: tuple[InvariantId | FamilyId, ...] = ()` and omits it when empty during serialization. [32]

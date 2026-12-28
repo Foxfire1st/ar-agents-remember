@@ -10,7 +10,7 @@ Primary hermetic unit-regression suite proving user-layer `curator-pipeline` set
 
 ## Code Commentary
 
-Defines `CuratorPipelineRoutingTests` with seven subtest-packed test methods (`test_settings_authority_and_override_isolation`, `test_curate_check_and_unified_writer_lease`, `test_process_liveness_sigterm_deferral_and_spawn_abort`, `test_intake_code_pass_verification_and_premature_wake_refusal`, `test_terminal_occupancy_replay_and_cloud_debt_archival`, `test_reviewer_delivery_and_canonical_memory_pass`, and `test_dashboard_options_api_paseo_down_and_detached_report`), delegating additional branch, identity/observed-choice/registry-lifecycle, and durability matrices to its four support modules to remain well within the 10,500 unit-regression case budget. Registered in `mcp/tests/test-evidence-lanes.toml` (`unit-regression`) and `mcp/tests/evidence-lifecycle.toml`.
+Defines `CuratorPipelineRoutingTests` with seven subtest-packed test methods (`test_settings_authority_and_override_isolation`, `test_curate_check_and_unified_writer_lease`, `test_process_liveness_sigterm_deferral_and_spawn_abort`, `test_intake_code_pass_verification_and_premature_wake_refusal`, `test_terminal_occupancy_replay_and_cloud_debt_archival`, `test_reviewer_delivery_and_canonical_memory_pass`, and `test_dashboard_options_api_paseo_down_and_detached_report`), delegating additional branch, identity/observed-choice/registry-lifecycle, and durability matrices to its four support modules to remain well within the 11,000 unit-regression case budget. Registered in `mcp/tests/test-evidence-lanes.toml` (`unit-regression`) and `mcp/tests/evidence-lifecycle.toml`.
 
 ## Relationships
 

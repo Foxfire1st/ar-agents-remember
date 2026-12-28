@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fee659a7873ec2265d2600db9c2f6ed2c2b6c86d",
+        "blob": "52373ef67be199db7bd52bd203de66dd35935bf3",
         "content": "sha256:c44c15cc4e04c1631a40d31c8d9321f37f76e3f6a2e58b6dce3342565b55c0ce",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "fee659a7873ec2265d2600db9c2f6ed2c2b6c86d",
+        "blob": "52373ef67be199db7bd52bd203de66dd35935bf3",
+        "content": "sha256:856ef3d9f735df0f3445382acacce35f82baf22475c32d3660034c297ccca71d",
+        "locator": {
+          "kind": "symbol",
+          "name": "TOUCHED_RECORD_PREFIXES"
+        }
+      },
+      "id": "RLZ-BGJSEH",
+      "invariant": "INV-1P7PPF",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.1-§2.4.2",
+        "leaf": "261222-FV3-L2"
+      },
+      "rationale": "Excludes PPK and FCL prefixes from touched_record obligations and scoped touched-record history checks.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "52373ef67be199db7bd52bd203de66dd35935bf3",
         "content": "sha256:ae2129502e628eb1ee57f9b85c1720576cbf8f4e4462a00551086ca2ccf78382",
         "locator": {
           "kind": "symbol",
@@ -44,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fee659a7873ec2265d2600db9c2f6ed2c2b6c86d",
+            "blob": "52373ef67be199db7bd52bd203de66dd35935bf3",
             "content": "sha256:2d528873db708db3ddfb0d3ed6e221bcef037e5afcddfeba0598dbbecaac4735",
             "locator": {
               "kind": "symbol",
@@ -60,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fee659a7873ec2265d2600db9c2f6ed2c2b6c86d",
+            "blob": "52373ef67be199db7bd52bd203de66dd35935bf3",
             "content": "sha256:096d9cb7186a85d5370af72424bd5d596522c32c5b6afa396a6f0e4be254c967",
             "locator": {
               "kind": "symbol",
@@ -76,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fee659a7873ec2265d2600db9c2f6ed2c2b6c86d",
+            "blob": "52373ef67be199db7bd52bd203de66dd35935bf3",
             "content": "sha256:7782868644b47a9c062c105ea6db500ff2989711e4e39dfb79c762f0f61d55a9",
             "locator": {
               "kind": "symbol",
@@ -92,7 +110,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fee659a7873ec2265d2600db9c2f6ed2c2b6c86d",
+            "blob": "52373ef67be199db7bd52bd203de66dd35935bf3",
             "content": "sha256:ae2129502e628eb1ee57f9b85c1720576cbf8f4e4462a00551086ca2ccf78382",
             "locator": {
               "kind": "symbol",

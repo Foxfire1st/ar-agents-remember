@@ -89,6 +89,23 @@
     {
       "anchor": {
         "blob": "e11849e74e6e0054bc9cf868807009c49904a6c2",
+        "content": "sha256:7ebc8f32780cbff9f1bc2c49b15a4a52b435d33acc025092ea328458ad3b4e9f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_complete_instruction_documentation_and_registered_descriptions"
+        }
+      },
+      "facet": "Verifies operator verification subcommands stay excluded from commands.md via UNDOCUMENTED_COMMANDS while verification check has its complete row.",
+      "id": "PRF-PY2M9B",
+      "invariant": "INV-NSE31F",
+      "origin": {
+        "handoffEntry": "FV3-R03@v1 §2.3.3-commands-and-docs",
+        "leaf": "261222-FV3-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "e11849e74e6e0054bc9cf868807009c49904a6c2",
         "content": "sha256:5b4ff6a994aeb60379876664c318c51cd483d7794df8271de220cf411c221a68",
         "locator": {
           "kind": "symbol",

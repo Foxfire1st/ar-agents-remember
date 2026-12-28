@@ -4,12 +4,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Three separately recorded single-revision records stay independently addressable with their exact statements.\n\nAnchor: `test_three_separately_recorded_revisions_stay_independently_addressable`",
+      "note": "Three separately recorded single-revision records stay independently addressable with their exact statements.",
       "targets": [
         {
           "anchor": {
-            "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
-            "content": "sha256:b011095906e7f80e098e08f13a6ffb67463eede2f74771ec347f416cf4a0f351",
+            "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
+            "content": "sha256:018795ae27535279ea4289346b223037f151d06731134a999c039470c6d2089f",
             "locator": {
               "kind": "file"
             }
@@ -49,7 +49,7 @@
         },
         {
           "anchor": {
-            "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
+            "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
             "content": "sha256:4de47cca5bc0e56f1b6380695d0f67d93f04d563412cff9710b20efcafdbdcbb",
             "locator": {
               "end": 131,
@@ -62,12 +62,12 @@
       ]
     },
     "14": {
-      "note": "The current separate-record revision read: three single-revision records stay independently addressable, and the former divergent-successor population is not this fixture's executable coverage.\n\nAnchor: `test_three_separately_recorded_revisions_stay_independently_addressable`",
+      "note": "The current separate-record revision read: three single-revision records stay independently addressable, and the former divergent-successor population is not this fixture's executable coverage.",
       "targets": [
         {
           "anchor": {
-            "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
-            "content": "sha256:b011095906e7f80e098e08f13a6ffb67463eede2f74771ec347f416cf4a0f351",
+            "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
+            "content": "sha256:018795ae27535279ea4289346b223037f151d06731134a999c039470c6d2089f",
             "locator": {
               "kind": "file"
             }
@@ -81,7 +81,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
+            "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
             "content": "sha256:3d5e94bf9cbb221275517bce7459e1e5684be054e3021c82931cf27980d7de4d",
             "locator": {
               "end": 163,
@@ -98,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
+            "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
             "content": "sha256:33705288b73e234ae9b184b303010c01d394ab99a4cab40401e81c5643bed8e7",
             "locator": {
               "end": 197,
@@ -115,7 +115,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
+            "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
             "content": "sha256:1c162353d3f25d8f5abeb326b08d895a8b08a5afe8bf5f6990aabc56a12e2d2e",
             "locator": {
               "kind": "symbol",
@@ -160,12 +160,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "02088e5b908d073380d072661edbf58c1f56c12a",
+            "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
             "content": "sha256:ab4c000ebb434e9339018678bac61a62e5a6bd96d610521ef2e3883e622b137f",
             "locator": {
-              "end": 335,
+              "end": 347,
               "kind": "line_range",
-              "start": 335
+              "start": 347
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -178,7 +178,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
+            "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
             "content": "sha256:f7607407412bbcd86fe1f0ad7b70b3b9f74e495ab0cb3e0efae6e55b47d480c3",
             "locator": {
               "end": 109,
@@ -195,12 +195,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3198026520227375192f099d3002c511bc23f66b",
+            "blob": "1c876103b23b8ca7fa3fa6269626cb950c09b53e",
             "content": "sha256:e0f5339047af053e5cde5eb28cacba43cad9bec73f23b3611e781d3c3b5086b0",
             "locator": {
-              "end": 4113,
+              "end": 4196,
               "kind": "line_range",
-              "start": 4096
+              "start": 4179
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -208,12 +208,12 @@
         },
         {
           "anchor": {
-            "blob": "3198026520227375192f099d3002c511bc23f66b",
+            "blob": "1c876103b23b8ca7fa3fa6269626cb950c09b53e",
             "content": "sha256:dd29b9575318035917550d8cd687bff9d97bc8f7656afd6847e27186bf2bdcd1",
             "locator": {
-              "end": 5956,
+              "end": 6043,
               "kind": "line_range",
-              "start": 5953
+              "start": 6040
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -226,12 +226,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
+            "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
             "content": "sha256:1d0ee5ec589326b4ca5ba1cbec6ee8cbaa9bff6f6cabe06fc094346722a8e6e7",
             "locator": {
-              "end": 279,
+              "end": 282,
               "kind": "line_range",
-              "start": 252
+              "start": 255
             }
           },
           "kind": "test"
@@ -239,14 +239,14 @@
       ]
     },
     "34": {
-      "note": "The declared derived table set includes `ix_revision`, `ix_fts`, and the FTS5 shadow tables.",
+      "note": "The declared derived table set includes `ix_revision`, `ix_formal_package`, `ix_formal_claim`, `ix_formal_edge`, `ix_fts`, and the FTS5 shadow tables.",
       "targets": [
         {
           "anchor": {
-            "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
-            "content": "sha256:da2ad4b9c0c39e193ba6b691ea675e6284d205b71cbeb569bec76ad68664dc1e",
+            "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
+            "content": "sha256:9bbf9b5b671790d4541796f16fcbb2ea7fb3afb0300d5db9bab289b5d47cade4",
             "locator": {
-              "end": 245,
+              "end": 248,
               "kind": "line_range",
               "start": 224
             }
@@ -260,7 +260,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
+            "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
             "content": "sha256:3d5e94bf9cbb221275517bce7459e1e5684be054e3021c82931cf27980d7de4d",
             "locator": {
               "end": 163,
@@ -277,7 +277,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
+            "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
             "content": "sha256:33705288b73e234ae9b184b303010c01d394ab99a4cab40401e81c5643bed8e7",
             "locator": {
               "end": 197,
@@ -294,24 +294,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
+            "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
             "content": "sha256:3b7dabe008c3c2889b3ae44dcc9f4ab59fe9e9c6bbfd87170dff9b606109fc53",
             "locator": {
-              "end": 277,
+              "end": 280,
               "kind": "line_range",
-              "start": 250
+              "start": 253
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
+            "blob": "f8bc277795f97f6ae738c7f336d4c2dde9075a47",
             "content": "sha256:088eff4954eee64d47d4561ad33bc2a798ad670b4667ed169d24775be7824987",
             "locator": {
-              "end": 316,
+              "end": 319,
               "kind": "line_range",
-              "start": 280
+              "start": 283
             }
           },
           "kind": "test"

@@ -67,7 +67,7 @@ Leaf-to-parent status projection mirrors the task document's native stage verbat
 
 `task_intent.py` hashes a validated, allowlisted normative projection using canonical JSON. Exact requirement strings remain normative and cannot be blank. Approved packet references supplement exact text; references without exact text refuse with an explicit v2-cutover requirement. Packet locators must be task-relative Markdown paths confined after resolution, before reading; recorded root/locator resolutions and locator-keyed byte identity expose retargeting even when target bytes are identical. Structured packet identifiers and version must match; repeated structured metadata fields refuse. Typed acceptance-obligation questions affect intent; ordinary questions and audit/progress notes do not. Master intent uses its own normative projection, combined with child identities by the review-scope owner.
 
-`knowledgeMaintenanceScope` is optional lifecycle context, outside normative intent; its true header signals the inherited policy of classifying every memory-base entry. `expectedKnowledgeEffects` is leaf-only normative intent, shaped as subject/effect/requirement reference. Malformed, empty, or duplicate subject/effect declarations refuse, and absent declarations omit the optional digest slot. Task validation checks shape rather than reading knowledge existence. The inherited worklist policy distinguishes planned/unplanned effects and reports undelivered declarations as `planned_untouched`; task-field authorship is procedural rather than a per-field role gate, and the reviewer compares declarations against the packet.
+`knowledgeMaintenanceScope` is optional lifecycle context, outside normative intent; its true header signals the inherited policy of classifying every memory-base entry. `expectedKnowledgeEffects` is leaf-only normative intent, shaped as subject/effect/requirement reference. `proofRequiredTargets` (`tuple[InvariantId | FamilyId, ...] = ()`, validated unique, omitted when empty, rendered as `**Proof-required targets:**` when non-empty) is likewise `NORMATIVE` intent in `document_field_effects.py` and `task_intent.py`, declaring guarantees that require live formal proof coverage independently of `FCL-*` existence. Malformed, empty, or duplicate subject/effect declarations refuse, and absent/empty optional declarations omit their digest slots. Task validation checks shape rather than reading knowledge existence. The inherited worklist policy distinguishes planned/unplanned effects and reports undelivered declarations as `planned_untouched`; task-field authorship is procedural rather than a per-field role gate, and the reviewer compares declarations against the packet.
 
 `leaf_decisions.py` supplies strict task-owner answers. It scans the task folder's JSON population, rejects ambiguous claims and unreadable documents still naming the leaf, and resolves a cited decision timestamp only when exactly one decision matches. No document, no decision, and duplicate timestamps are distinct refusals. Inherited consumers must treat unresolved lookup as incomplete, not as an absent declaration or default scope.
 
@@ -94,7 +94,7 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 
 ### Typed Finding Directives and Producer Checks
 
-[route_review.py](route_review.py.md) adds optional `directives` to `ReviewFinding`/`AddedFinding` and optional `producerChecksConfirmed` to `ReviewRound`; submitted `AddedFinding` converts to `ReviewFinding` at `worktrees/review_history.py:574-584`, and [document_field_effects.py](document_field_effects.py.md) (`:234-249, 273-283`) classifies `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, and `ReviewRound.producerChecksConfirmed` as `EVIDENCE`.
+[route_review.py](route_review.py.md) adds optional `directives` to `ReviewFinding`/`AddedFinding`, optional `producerChecksConfirmed` and code-only `assumptions` to `ReviewRound`, and optional memory-only `formalReplay` (`FormalReplayAttestation`) to `ReviewRound`; submitted `AddedFinding` converts to `ReviewFinding` in `worktrees/review_history.py::_record_added_findings`, and [document_field_effects.py](document_field_effects.py.md) classifies `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, `ReviewRound.producerChecksConfirmed`, `ReviewRound.assumptions`, `ReviewRound.formalReplay`, `ProducerAssumptionAccount`, `ProducerAssumptionEntry`, `FormalReplayAttestation`, `FormalReplayRun`, and `DurableRef` as `EVIDENCE`.
 
 ## Evidence
 
@@ -102,7 +102,9 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 
 - Task intent-review models, rendering, order and normative allowlists share the canonical answer; open review is visible but absent from ready_ids, and the strict agreed revision rides go.
 
+
 - The master Order table labels a task whose intent review is open in its state cell. [58]
+
 
 - The persisted route-review record declares the optional base stamp. [56]
 - Retained reference account (no fresh execution or acceptance inferred): Canonical task intent is hashed from the validated normative projection. [1]
@@ -111,7 +113,10 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 - Retained reference account (no fresh execution or acceptance inferred): Mutation classification consumes the accepted/candidate field delta. [4]
 - Retained reference account (no fresh execution or acceptance inferred): Leaf writes keep same-root master rows synchronized through the dedicated planner. [6]
 
+
 - Retained reference account (no fresh execution or acceptance inferred): The task-document renderer regenerates markdown from the validated TaskDocument. [7]
+
+
 
 - Retained reference account (no fresh execution or acceptance inferred): The persisted worktree contract is the analogous model-to-text precedent. [8]
 
@@ -135,7 +140,9 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 
 - Retained reference account (no fresh execution or acceptance inferred): Its normative classification. [20]
 
+
 - Retained reference account (no fresh execution or acceptance inferred): The optional intent slot, absent when undeclared. [21]
+
 
 
 - Retained reference account (no fresh execution or acceptance inferred): The header block. [22]
@@ -150,7 +157,9 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 
 - Retained reference account (no fresh execution or acceptance inferred): The strict lookup replays the leaf's own document and every row that is not a plain byte identity when it established the claimant; with no claimant it replays every row it opened, each sibling read in full and the exact direct JSON listing included. [27]
 
+
 - Retained reference account (no fresh execution or acceptance inferred): The packet owner: recorded resolutions, confinement before the read, bytes recorded under the caller's locator. [28]
+
 - Retained reference account (no fresh execution or acceptance inferred): A retirement proof requires an abandoned row without a live master reference; a legacy seat file may remain. [31]
 - Retained reference account (no fresh execution or acceptance inferred): The missing-master message names the sprint, the master, the archive location and the retire operation. [32]
 - Retained reference account (no fresh execution or acceptance inferred): The retirement probe refuses a model that cannot parse a retired row. [33]
@@ -165,15 +174,23 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 - Master-to-sprint mirroring uses the native commanding census and exact typed/legacy row correlation with named ambiguity/unreadability refusals. [54]
 
 
+
 - Kind separation and leaf-only expected effects are explicit in the TaskDocument after-validator, which also checks sprint rows and seats. [40]
+
+
 
 
 - Registration can replace a mismatched enclosure, while missing derived links are separately filled [41]
 - Canonical placement guards derived write targets [42]
 
+
 - Maintenance scope is lifecycle; declarations are normative; invalidation classes are limited [43]
 
+
+
+
 - Exact requirements remain mandatory beside packets; resolution and confinement precede packet bytes [44]
+
 - Partial review content addressing refuses and record canonical digest is checked [45]
 
 - Current preflight checks model fields rather than distribution versions [46]
@@ -190,7 +207,8 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 - A document that begins to claim the leaf is not hidden by a kept view. [30]
 
 
-- The persisted round distinguishes code and memory evidence and carries optional reviewed-tree and writer facts. [61]
+- The persisted round distinguishes code and memory evidence and carries optional reviewed-tree, writer, and lane-specific attestation facts (`assumptions` on code rounds, `formalReplay` on memory rounds). [61]
+
 
 - Closeout records a memory review fact only when the memory review lane has no open findings and its last recorded round passes, carries a usable verdict reference, and names the exact pre-write memory tree. A later block leaves an earlier pass ineligible. An open finding withholds the fact even when the earlier passing round remains recorded. [62]
 
@@ -199,7 +217,10 @@ A subTask may hold the canonical `intentReview` answer: `pending`, `review-first
 - The exhaustive field taxonomy classifies the stamp as evidence. [57]
 
 
+
 - Code `reviewState` and the candidate’s pre-closeout `memoryReviewState` are independent persisted evidence lanes. Recorded rounds retain their kind and findings-remain facts for step-up counts; record-only checks add no try, and a memory result cannot reset passed code. Ordinary reads remain strict. The private launch-only fallback preserves malformed raw review evidence without making it a counted or accepted round; in-flight pre-rollout memory checks are not migrated. [55]
 
+- Task review models add optional `directives` on `ReviewFinding`/`AddedFinding`, `producerChecksConfirmed` and code-only `assumptions` on `ReviewRound`, and memory-only `formalReplay` on `ReviewRound`, with all fields classified as `EVIDENCE` in `document_field_effects.py`. [63]
 
-- Task review models add optional `directives` on `ReviewFinding`/`AddedFinding` and `producerChecksConfirmed` on `ReviewRound`, with persisted `RepairDirective`, `ReviewFinding.directives`, `AddedFindingRef`, and `ReviewRound.producerChecksConfirmed` classified as `EVIDENCE` in `document_field_effects.py`. [63]
+
+- `TaskDocument.proofRequiredTargets` is declared unique and omitted when empty, classified `NORMATIVE` in `TASK_DOCUMENT_FIELD_EFFECTS`, projected in `task_intent.py`, and rendered in `render.py`. [64]

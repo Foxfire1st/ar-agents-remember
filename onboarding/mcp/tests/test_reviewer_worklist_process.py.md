@@ -102,6 +102,11 @@ comparison pin is idempotent. The module is in the `integration` lane.
   fails because another reader created the same pin, `_pin` succeeds and the ref is kept; a ref that names
   another tree is refused and not moved; a held ref lock is released only after the actual `update-ref` lock refusal is observed, and the retry succeeds.
 
+- `test_each_published_diff_command_is_the_argument_list_its_measurement_executes`: the published rename and
+  raw-diff command texts equal the argument lists the measurement actually executes. The interception stub
+  accepts the runner options the call now carries and records only the arguments, so the assertion is about
+  the published command text and not about the stub's signature.
+
 ## Evidence
 
 
@@ -137,5 +142,5 @@ comparison pin is idempotent. The module is in the `integration` lane.
 - The bound counts computations, not requests. [21]
 - Owner-local time proves the remaining child deadline without an elapsed-speed assertion. [23]
 - Parity bodies carry no knowledge diff under hostile gitconfig  Anchor: `knowledge_diff` [24]
-- Published rename and raw-diff command texts equal the intercepted executed arguments; the raw/numstat commands carry the parsed-diff options. [25]
+- Published rename and raw-diff command texts equal the intercepted executed arguments; the raw/numstat commands carry the parsed-diff options [25]
 - Published rename and raw-diff command texts equal the intercepted executed arguments; the raw/numstat commands carry the parsed-diff options. [26]

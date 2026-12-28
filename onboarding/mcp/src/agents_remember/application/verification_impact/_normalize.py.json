@@ -1,0 +1,39 @@
+{
+  "path": "mcp/src/agents_remember/application/verification_impact/_normalize.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Normalizes paths and matches file and route: targets identically across Tree and SQLite adapters.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "75fa7b5c680d2a7442cc0365c85daf1fe5998af9",
+            "content": "sha256:8c731097272948fd4e5bcfab7d13cff8cc13ee5d8182f600949a261e5ac3dbce",
+            "locator": {
+              "kind": "symbol",
+              "name": "path_matches_target"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Converts parsed PPK-*, FCL-*, INV-*/FAM-*, and ASM-* records into normalized rank-2 FormalGraphView nodes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "75fa7b5c680d2a7442cc0365c85daf1fe5998af9",
+            "content": "sha256:3a577e0699be30b33276e558c5d92642b3a5ff7d2818c0df633f017fdc1c84b8",
+            "locator": {
+              "kind": "symbol",
+              "name": "assumption_node"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

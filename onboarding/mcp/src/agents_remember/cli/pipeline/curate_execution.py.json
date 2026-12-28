@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
         "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
         "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
         "content": "sha256:2f9adc60f18500ff77df0e172555f373a9c15e644f8599f583a66f4fff8757af",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
-        "content": "sha256:6bef2a51519a8d672ac6ac537d726b00e631eff093d87cb77e60c3125b4852a1",
+        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+        "content": "sha256:747ca25afb933ba352423f345b17b385bb24699b5a235bf42b1f6021fd4cd9f9",
         "locator": {
           "kind": "symbol",
           "name": "_verify_checked_code_lane"
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
         "content": "sha256:60dc167f5a287bc5ea788a4d963171b0543040b0bb1cfde04ba8e99c3bf587f5",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
         "content": "sha256:cb288e037d477011b1cd01767cb2c82cb7362c8e05535aff0aaf63ba0bbb3061",
         "locator": {
           "kind": "symbol",
@@ -111,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
-        "content": "sha256:7ed660398bd6f330886e2dd33375e9e1d59735c771d47996927dd9c63be64e6c",
+        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+        "content": "sha256:a45a0f684db97e2f52821a2edb85e97bf5a1d69b7a0a0452636cdbcf243e596f",
         "locator": {
           "kind": "symbol",
           "name": "_run_bound_pipeline"
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
         "content": "sha256:3ad59734428d0486e6de15792fa69fbc55775b7aa4fc1ff15a1e812d479ed3c9",
         "locator": {
           "kind": "symbol",
@@ -147,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
         "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
         "locator": {
           "kind": "symbol",
@@ -165,7 +165,7 @@
     },
     {
       "anchor": {
-        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
         "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
         "locator": {
           "kind": "symbol",
@@ -183,7 +183,25 @@
     },
     {
       "anchor": {
-        "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+        "content": "sha256:a45a0f684db97e2f52821a2edb85e97bf5a1d69b7a0a0452636cdbcf243e596f",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_bound_pipeline"
+        }
+      },
+      "id": "RLZ-W1S656",
+      "invariant": "INV-DNVBHD",
+      "origin": {
+        "handoffEntry": "FV3-R06@v1 §2.2",
+        "leaf": "261222-FV3-L6"
+      },
+      "rationale": "Enforces formal preflight (including repair_verdict.json directives) inside detached execution before build_backend or memory mutation.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
         "content": "sha256:21d3f7da216d9dfbd3233ce50635b63f976b3a5f03adebcce2f7ca082604bea3",
         "locator": {
           "kind": "symbol",
@@ -206,7 +224,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+            "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
             "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
             "locator": {
               "kind": "symbol",
@@ -218,12 +236,12 @@
       ]
     },
     "2": {
-      "note": "`_verify_checked_code_lane` revalidates live canonical code-PASS approval via `validate_canonical_code_pass_state` before Stage 0.",
+      "note": "`_verify_checked_code_lane` revalidates live canonical code-PASS approval and `workerAssumptions` via `validate_canonical_code_pass_state` before Stage 0.",
       "targets": [
         {
           "anchor": {
-            "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
-            "content": "sha256:6bef2a51519a8d672ac6ac537d726b00e631eff093d87cb77e60c3125b4852a1",
+            "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+            "content": "sha256:747ca25afb933ba352423f345b17b385bb24699b5a235bf42b1f6021fd4cd9f9",
             "locator": {
               "kind": "symbol",
               "name": "_verify_checked_code_lane"
@@ -238,7 +256,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1d7ba5975d9f26e0e233fe7c6f77a848f81c42da",
+            "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
             "content": "sha256:21d3f7da216d9dfbd3233ce50635b63f976b3a5f03adebcce2f7ca082604bea3",
             "locator": {
               "kind": "symbol",

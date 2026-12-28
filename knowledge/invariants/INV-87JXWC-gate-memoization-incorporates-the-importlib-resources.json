@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans verification/manifest.py, knowledge_gate/memo.py, and knowledge_gate/gate.py, and is guarded by warm gate-memoization invalidation tests."
+  },
+  "applicability": "In-process GATE_MEMO keying and admission in application/knowledge_gate/{memo,gate}.py and manifest digesting in memory_quality/verification/manifest.py.",
+  "conditions": [
+    "toolchain_manifest_digest hashes the packaged manifest loaded via importlib.resources with zero hardcoded source paths.",
+    "GateMemoKey binds require_reviewer_replay, manifest_digest, and leaf task-document bytes (covering formalReplay and proofRequiredTargets), and GateResult.memoisable excludes formal-impact-incomplete."
+  ],
+  "exclusions": [
+    "Runs where manifest loading raises VerificationError or inputs are unreadable, which bypass GATE_MEMO cleanly."
+  ],
+  "id": "INV-87JXWC",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r04_formal_gates_and_bundle.py::test_warm_gate_memoization_invalidation_on_phase_manifest_replay_and_targets"
+      ],
+      "path": "261222-fv3-l4-curator-handoff"
+    },
+    "handoffEntry": "FV3-R04@v1 §2.2.5",
+    "leaf": "261222-FV3-L4",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Gate memoization incorporates the importlib.resources packaged toolchain manifest digest, gate phase (require_reviewer_replay), and leaf task-document formal state so warm GATE_MEMO entries invalidate cleanly across AR and external repositories.",
+  "supersedes": [],
+  "title": "Gate memoization keys phase and importlib.resources manifest digest",
+  "writer": {
+    "at": "2026-12-22T23:09:26+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8004-261222000001",
+    "task": "261222-FV3"
+  }
+}

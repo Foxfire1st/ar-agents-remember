@@ -1,0 +1,125 @@
+{
+  "path": "mcp/tests/test_fv3_r01_assumption_materialization.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "41673937afde1bf132f12ec217092de510445dde",
+        "content": "sha256:a8ec84c6c7371b223de023bbdfb4cad70f73c7deb15e745a0fe42cbca4d30e62",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_deterministic_materialization_succeeds_on_multi_item_invariant_worklist_leaf"
+        }
+      },
+      "facet": "Proves Stage 0 deterministic ASM-* materialization succeeds on a multi-item leaf with a touched invariant and family/onboarding worklist items.",
+      "id": "PRF-9VHGYT",
+      "invariant": "INV-H5V43V",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.4",
+        "leaf": "261222-FV3-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41673937afde1bf132f12ec217092de510445dde",
+        "content": "sha256:35eafd8294a0f85c2865026279dc3de2cfbc517d2a7591d8e24a4777edea7d75",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_deterministic_materialization_lifecycle_and_zero_worklist_stage0"
+        }
+      },
+      "facet": "Proves deterministic lifecycle materialization (new, retry dedup, disputed, revised, superseded, withdrawn, absent, none-declared, Curator attribution) and zero-invariant-worklist Stage 0 execution.",
+      "id": "PRF-NSFXN7",
+      "invariant": "INV-H5V43V",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.4",
+        "leaf": "261222-FV3-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41673937afde1bf132f12ec217092de510445dde",
+        "content": "sha256:448bccd352bc1a5f3d8c0ef1160f36993c0465d6917e2cbc83d4da42691e7763",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_assessment_without_digest_never_inherits_revised_worker_or_mismatches_stored_base"
+        }
+      },
+      "facet": "Proves Reviewer and Curator assessments omitting assessedDigest bind to the exact judged or stored ASM-* digest rather than a revised Worker assertion.",
+      "id": "PRF-W7KQY1",
+      "invariant": "INV-64SF86",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.1a",
+        "leaf": "261222-FV3-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41673937afde1bf132f12ec217092de510445dde",
+        "content": "sha256:448bccd352bc1a5f3d8c0ef1160f36993c0465d6917e2cbc83d4da42691e7763",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_assessment_without_digest_never_inherits_revised_worker_or_mismatches_stored_base"
+        }
+      },
+      "facet": "Proves _resolve_assessed_digest binds omitted-digest assessments to stored ASM-* digests via assertion_targets_from_links or entry digests, never a revised Worker digest.",
+      "id": "PRF-XX3YG5",
+      "invariant": "INV-H5V43V",
+      "origin": {
+        "handoffEntry": "FV3-R01@v1 §2.4",
+        "leaf": "261222-FV3-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Tests deterministic `ASM-*` lifecycle materialization, gap visibility, and zero-invariant-worklist Stage 0 execution.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "41673937afde1bf132f12ec217092de510445dde",
+            "content": "sha256:35eafd8294a0f85c2865026279dc3de2cfbc517d2a7591d8e24a4777edea7d75",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_deterministic_materialization_lifecycle_and_zero_worklist_stage0"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Tests assessment digest resolution without optional `assessedDigest` against revised Worker assertions and stored base `ASM-*` records.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "41673937afde1bf132f12ec217092de510445dde",
+            "content": "sha256:448bccd352bc1a5f3d8c0ef1160f36993c0465d6917e2cbc83d4da42691e7763",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_assessment_without_digest_never_inherits_revised_worker_or_mismatches_stored_base"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Tests Stage 0 deterministic `ASM-*` materialization on a multi-item invariant-worklist leaf with `MemoryTransaction` and `validate_tree` checks.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "41673937afde1bf132f12ec217092de510445dde",
+            "content": "sha256:a8ec84c6c7371b223de023bbdfb4cad70f73c7deb15e745a0fe42cbca4d30e62",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_deterministic_materialization_succeeds_on_multi_item_invariant_worklist_leaf"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

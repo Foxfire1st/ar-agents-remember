@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans rank-2 formal_source_closure_sha256 and rank-11 staging/subprocess isolation and is guarded by mode, ambient-secret, PPK tamper, and grandchild killpg timeout tests."
+  },
+  "applicability": "Every proof-package closure load and subprocess execution inside formal verification checking and bootstrap compilation.",
+  "conditions": [
+    "Package closures validate PPK-*.json sourceFiles SHA-256 digests and reject symlinks or path traversal before computing canonical sourceClosureSha256.",
+    "Staged files use mode 0o444 and staged directories use mode 0o555 with guaranteed cleanup; subprocesses run in a new process session with allowlisted env (BEND_NO_TELEMETRY=1, LEAN_STACK_SIZE_KB=4194304) and os.killpg SIGTERM/SIGKILL teardown on timeout."
+  ],
+  "exclusions": [
+    "Read-only manifest and readiness inspection, which spawn no subprocesses and stage no files."
+  ],
+  "id": "INV-4KH8C5",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest mcp/tests/test_fv3_r03_verification_runner.py on clean-copy tree 3f4013543046f58fb520e4297108335486566483"
+      ],
+      "path": "261222-fv3-l3-curator-handoff"
+    },
+    "handoffEntry": "FV3-R03@v1 §2.2.2-staging-isolation",
+    "leaf": "261222-FV3-L3",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Isolated verification stages package source files read-only (0o444 files and 0o555 directories), computes deterministic sourceClosureSha256, runs subprocesses with an allowlisted environment (BEND_NO_TELEMETRY=1, LEAN_STACK_SIZE_KB=4194304), enforces bounded timeouts with os.killpg process-group teardown, and removes temporary staging directories on exit.",
+  "supersedes": [],
+  "title": "Isolated read-only staging, allowlisted env, and killpg timeout teardown",
+  "writer": {
+    "at": "2026-12-22T20:58:47+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8003-261222000001",
+    "task": "261222-FV3"
+  }
+}

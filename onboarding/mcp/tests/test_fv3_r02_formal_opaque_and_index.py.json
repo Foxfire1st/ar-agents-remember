@@ -1,0 +1,181 @@
+{
+  "path": "mcp/tests/test_fv3_r02_formal_opaque_and_index.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "8314902ffcad7b8cef36eb514a149293425c32e7",
+        "content": "sha256:dc6aa2cf77913aa23baef9ddf0dd18867ffcaa1928f13dffd1e2d1048222a3b1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_sqlite_index_v9_formal_tables_and_reverse_index"
+        }
+      },
+      "facet": "Proves INDEX_FORMAT v9 creates the three strict ix_formal_* tables and reverse index ix_formal_edge_target covering all five edge relations.",
+      "id": "PRF-11G16J",
+      "invariant": "INV-9TTR0S",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.4",
+        "leaf": "261222-FV3-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8314902ffcad7b8cef36eb514a149293425c32e7",
+        "content": "sha256:36d4aeb982b2bbe38ffcc4c0eebfcac53c4e26a43537e1c9a59be45d3ccb5941",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_touched_records_excludes_formal_kinds_and_directives_and_draft_recognize_them"
+        }
+      },
+      "facet": "Proves touched_records.py excludes PPK-/FCL- while directives.py and draft.py recognize them cleanly.",
+      "id": "PRF-224B5C",
+      "invariant": "INV-1P7PPF",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.1-§2.4.2",
+        "leaf": "261222-FV3-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8314902ffcad7b8cef36eb514a149293425c32e7",
+        "content": "sha256:3e4ad507a54d1dd0afb08ca28549dcd98f3d69e318555d231da203c67247ad11",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_sqlite_index_v9_live_fts_and_knowledge_read"
+        }
+      },
+      "facet": "Proves live FCL-*/PPK-* records are searchable in ix_fts while retired formal records are excluded.",
+      "id": "PRF-31QK6R",
+      "invariant": "INV-9TTR0S",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.4",
+        "leaf": "261222-FV3-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8314902ffcad7b8cef36eb514a149293425c32e7",
+        "content": "sha256:3e4ad507a54d1dd0afb08ca28549dcd98f3d69e318555d231da203c67247ad11",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_sqlite_index_v9_live_fts_and_knowledge_read"
+        }
+      },
+      "facet": "Proves knowledge_read record, records, and codeScope-filtered search views project PPK-* and FCL-* records.",
+      "id": "PRF-T1VRW7",
+      "invariant": "INV-1P7PPF",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.4.1-§2.4.2",
+        "leaf": "261222-FV3-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8314902ffcad7b8cef36eb514a149293425c32e7",
+        "content": "sha256:650e858cdec5b053ffd75e6907ec0587699b32e634612afaa45a872e0ed7aed4",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_formal_replay_round_trips_memory_only_and_keeps_reviewer_read_only"
+        }
+      },
+      "facet": "Proves memory-only formalReplay round-trips via task_doc(record_review), refuses code-lane submission, preserves RouteReviewRecord digests, and leaves candidate memory read-only.",
+      "id": "PRF-Y6ZD2D",
+      "invariant": "INV-9JBXHG",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.2",
+        "leaf": "261222-FV3-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8314902ffcad7b8cef36eb514a149293425c32e7",
+        "content": "sha256:0721e665e533f8641b173c8c0248b806fbf164453ac57e4c998347be58c37ddb",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_four_site_opaque_formal_sources_carve_out"
+        }
+      },
+      "facet": "Proves raw .bend, .md, and invalid .json files under knowledge/formal-sources/** remain in KnowledgeTree.files while bypassing record parsing, indexing, formatting, and JSON-merge crossing cleanly.",
+      "id": "PRF-ZSAWET",
+      "invariant": "INV-YZKXAH",
+      "origin": {
+        "handoffEntry": "FV3-R02@v1 §2.3",
+        "leaf": "261222-FV3-L2"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Tests the exact 4-site opaque `knowledge/formal-sources/**` carve-out including raw invalid `.json` fixtures across `KnowledgeTree`, `parsed.py`, `tree.py`/`build.py`, `knowledge_format.py`, and `crossing.py`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8314902ffcad7b8cef36eb514a149293425c32e7",
+            "content": "sha256:0721e665e533f8641b173c8c0248b806fbf164453ac57e4c998347be58c37ddb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_four_site_opaque_formal_sources_carve_out"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Tests SQLite `ar-knowledge-index/v9` strict formal tables (`ix_formal_package`, `ix_formal_claim`, `ix_formal_edge`), reverse index `ix_formal_edge_target`, live `ix_fts` indexing with retired exclusion, and `knowledge_read` views.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8314902ffcad7b8cef36eb514a149293425c32e7",
+            "content": "sha256:dc6aa2cf77913aa23baef9ddf0dd18867ffcaa1928f13dffd1e2d1048222a3b1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_sqlite_index_v9_formal_tables_and_reverse_index"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "8314902ffcad7b8cef36eb514a149293425c32e7",
+            "content": "sha256:3e4ad507a54d1dd0afb08ca28549dcd98f3d69e318555d231da203c67247ad11",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_sqlite_index_v9_live_fts_and_knowledge_read"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Tests `touched_records.py` exclusion of `PPK`/`FCL`, `directives.py` and `draft.py` recognition, and read-only memory-only `ReviewRound.formalReplay` round-trip via `task_doc(record_review)`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8314902ffcad7b8cef36eb514a149293425c32e7",
+            "content": "sha256:36d4aeb982b2bbe38ffcc4c0eebfcac53c4e26a43537e1c9a59be45d3ccb5941",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_touched_records_excludes_formal_kinds_and_directives_and_draft_recognize_them"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "8314902ffcad7b8cef36eb514a149293425c32e7",
+            "content": "sha256:650e858cdec5b053ffd75e6907ec0587699b32e634612afaa45a872e0ed7aed4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_formal_replay_round_trips_memory_only_and_keeps_reviewer_read_only"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -40,8 +40,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "b9d685899110493177ae5483ae4b24095dc6256a",
-        "content": "sha256:6f24f3d71116bbcd22cd1ac981d076691ada91062212e9b170978ff1596a4ada",
+        "blob": "4155177b7031f34032c955d7b793114c65a12484",
+        "content": "sha256:ae300f2b114076238af68c27dd5724978729454ba54096b3795e4bd7f8e919fe",
         "locator": {
           "kind": "file"
         },
@@ -64,8 +64,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "73036d37584d244182a23a08747e2419e1291851",
-        "content": "sha256:7f7827aaf58147671fb8c6380e391c15d8ebda37a4002e836fcdd340d5883ed6",
+        "blob": "3103239cfa70e3c9ad2ff3ab9b2b2b7322a36aa4",
+        "content": "sha256:072b5dab5281f01ac50faf80ca6176ccbc1c1be874b8414bab4533ca1eb729fe",
         "locator": {
           "kind": "file"
         },
@@ -76,8 +76,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "e383714262cb000aae9e21cb9b8a72933f42f2fe",
-        "content": "sha256:9ebbdec95c7b0ae3809b0e7e685a9b9caa2ee91734ccf9893b53fea853d9e512",
+        "blob": "d04244a805cf5a701c8a60c180269774349a2796",
+        "content": "sha256:c3f7384ff4cc8e0b5bed6f857772213487ee7c1acd16821395d5254b02c483da",
         "locator": {
           "kind": "file"
         },
@@ -123,19 +123,19 @@
     "leaf": "260928-MIK-L59",
     "task": "260928-MIK"
   },
-  "revision": 14,
+  "revision": 16,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-23T01:52:13+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261222-FV3-L5",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
-    "task": "261204-CUR"
+    "seat": "26122201-f300-4300-8005-261222000001",
+    "task": "261222-FV3"
   }
 }

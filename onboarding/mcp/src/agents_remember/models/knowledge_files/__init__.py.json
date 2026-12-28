@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a8ac4dd703c29a4c4d267adce8f4f66840cef8cb",
+            "blob": "f9b4f79ef10d1a23f4d814d30138374ac86ace46",
             "content": "sha256:e4724bbaae20da6be98ea1a83d9553ca422572db823db154cdbed919eea468f2",
             "locator": {
               "end": 25,
@@ -25,7 +25,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a8ac4dd703c29a4c4d267adce8f4f66840cef8cb",
+            "blob": "f9b4f79ef10d1a23f4d814d30138374ac86ace46",
             "content": "sha256:67cc891e70aa4f74e8d458757a3d9c2b7ead0bd51d341fb918c6eee697d1d27f",
             "locator": {
               "end": 23,
@@ -38,12 +38,12 @@
       ]
     },
     "3": {
-      "note": "The public surface.",
+      "note": "The public surface re-exports the fourteen record models, formal verification models and helpers, sidecars, history, and canonical helpers.",
       "targets": [
         {
           "anchor": {
-            "blob": "a8ac4dd703c29a4c4d267adce8f4f66840cef8cb",
-            "content": "sha256:c2a1f3b1f30f91621b90a2b42f393c471059a7f261e77c6c2042f7ea04d60241",
+            "blob": "f9b4f79ef10d1a23f4d814d30138374ac86ace46",
+            "content": "sha256:c76c2df36339fdb9293e4d7a5845e75e705c0641707388723e33ff2cc5c872ed",
             "locator": {
               "kind": "symbol",
               "name": "__all__"
@@ -54,11 +54,11 @@
       ]
     },
     "4": {
-      "note": "The formatter command is the package's only production consumer.\n\nAnchor: `format_bytes`",
+      "note": "The formatter command imports canonical formatting helpers (`format_bytes`, `CanonicalFormatError`) from the package alongside the other production consumers.\n\nAnchor: `format_bytes`",
       "targets": [
         {
           "anchor": {
-            "blob": "e09b3eacede7c4b7bba1049696e3e1042aa0c9bf",
+            "blob": "d51380287c9ddac8567344f987f184e8de7c0b6f",
             "content": "sha256:dd654275bc76988b6924f9ea65de9fefd9648edbefd7f97740dc9565547e8573",
             "locator": {
               "end": 25,

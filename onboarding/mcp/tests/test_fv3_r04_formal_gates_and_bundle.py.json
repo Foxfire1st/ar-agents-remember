@@ -1,0 +1,176 @@
+{
+  "path": "mcp/tests/test_fv3_r04_formal_gates_and_bundle.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "f8854319658091fb3bde7360887494f052565922",
+        "content": "sha256:a0b49325d821860adc07f0e80e065b76fc3c5501cc60d2ac91a5069e3e09b232",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_phase_aware_mqc_vs_closeout_and_direct_landing"
+        }
+      },
+      "facet": "Pre-review MQC returns non-blocking pending_reviewer_replay while strict closeout and direct landing refuse missing or mismatched Reviewer formalReplay.",
+      "id": "PRF-3T8WBM",
+      "invariant": "INV-T461WT",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.3",
+        "leaf": "261222-FV3-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f8854319658091fb3bde7360887494f052565922",
+        "content": "sha256:8a1ff67c3b55db6f181230ec5eecac9a12283ce764b2fa9b3c1aee5340154931",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_proof_required_targets_schema_normative_intent_and_set_field"
+        }
+      },
+      "facet": "Verifies uniqueness, omission when empty, NORMATIVE field-effect classification, task-intent digest inclusion, Markdown rendering, and set_field mutability.",
+      "id": "PRF-5ZP1V6",
+      "invariant": "INV-PEFG6K",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.2",
+        "leaf": "261222-FV3-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f8854319658091fb3bde7360887494f052565922",
+        "content": "sha256:08f0d8ba154d6790d148c0bbc88bbe01e45bf7a04fb8da05a68c20552c770894",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_warm_gate_memoization_invalidation_on_phase_manifest_replay_and_targets"
+        }
+      },
+      "facet": "Warm GATE_MEMO invalidates on gate phase, packaged manifest digest, Reviewer formalReplay, and TaskDocument.proofRequiredTargets changes.",
+      "id": "PRF-GNZ61B",
+      "invariant": "INV-87JXWC",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.5",
+        "leaf": "261222-FV3-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f8854319658091fb3bde7360887494f052565922",
+        "content": "sha256:59cc61376229a08a24e493e45a28bcc6bd6113efa390ed1efa91d431ac448f43",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_curation_bundle_includes_zero_sqlite_formal_impact_and_keeps_worklist_kinds"
+        }
+      },
+      "facet": "Proves curation_bundle emits formalImpact, formalImpactSummary, and ## Formal impact with apsw.Connection disabled while keeping SUPPORTED_ITEM_KINDS and verify_registry_kinds() unchanged.",
+      "id": "PRF-K8VEYP",
+      "invariant": "INV-T576YX",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.3",
+        "leaf": "261222-FV3-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f8854319658091fb3bde7360887494f052565922",
+        "content": "sha256:ac0657d45c8ac116648266083036ee639fb62dcdf51481fb9b40e7761edebbfd",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_proof_required_targets_blocks_deleted_or_omitted_claim_until_developer_decision"
+        }
+      },
+      "facet": "Proves deleted or omitted FCL-* claims for proofRequiredTargets block closeout and landing until an explicit Developer DEC-* decision names target and scope.",
+      "id": "PRF-X957A0",
+      "invariant": "INV-PEFG6K",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.2",
+        "leaf": "261222-FV3-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f8854319658091fb3bde7360887494f052565922",
+        "content": "sha256:82f8550201747e2ad558b58a37c94fe5693df03224352a1aac73b4dc6d347b06",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_formal_exception_non_self_authorization_master_landing_and_reader_status"
+        }
+      },
+      "facet": "Refuses self-authored FormalException at leaf closeout, unblocks with Developer approval through closeout, master landing, and knowledge_read as 'exception', and reverts to 'stale' after codeScope edits.",
+      "id": "PRF-XTPAVA",
+      "invariant": "INV-43Q4BS",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.4",
+        "leaf": "261222-FV3-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f8854319658091fb3bde7360887494f052565922",
+        "content": "sha256:e74a327ebb0aeb2f986a24ea38cf36a1572e8fa50d7221a807691bf3565250dc",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_master_landing_enforces_formal_replay_from_review_fact_and_never_stages_debt"
+        }
+      },
+      "facet": "Master landing verifies ReviewFact.formalReplay directly from paired Git memory and keeps all formal-* codes outside post-landing-debt staging.",
+      "id": "PRF-YXYHQM",
+      "invariant": "INV-XQEJBJ",
+      "origin": {
+        "handoffEntry": "FV3-R04@v1 §2.2.1",
+        "leaf": "261222-FV3-L4"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Proves proofRequiredTargets NORMATIVE intent classification, omission when empty, and missing-claim blocking until Developer decision.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f8854319658091fb3bde7360887494f052565922",
+            "content": "sha256:ac0657d45c8ac116648266083036ee639fb62dcdf51481fb9b40e7761edebbfd",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_proof_required_targets_blocks_deleted_or_omitted_claim_until_developer_decision"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Proves phase-aware pre-review MQC pending_reviewer_replay vs strict closeout, direct landing, and non-debt master landing replay checks.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f8854319658091fb3bde7360887494f052565922",
+            "content": "sha256:e74a327ebb0aeb2f986a24ea38cf36a1572e8fa50d7221a807691bf3565250dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_master_landing_enforces_formal_replay_from_review_fact_and_never_stages_debt"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Proves warm GATE_MEMO invalidation and zero-SQLite curation_bundle formalImpact preserving worklist registry kinds.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f8854319658091fb3bde7360887494f052565922",
+            "content": "sha256:59cc61376229a08a24e493e45a28bcc6bd6113efa390ed1efa91d431ac448f43",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_curation_bundle_includes_zero_sqlite_formal_impact_and_keeps_worklist_kinds"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans four modules (truth.py, record_compact.py, records_batch.py, knowledge_responses.py) and is guarded by compact-vs-direct and batch budget/parity tests."
+  },
+  "applicability": "Mounted knowledge_read view='record' and view='records' responses across INV-*, FAM-*, ASM-*, FCL-*, and PPK-* records.",
+  "conditions": [
+    "Direct FCL-* and PPK-* record reads preserve full formalEvidence including latestRun and checkedDeclarations while default/compact INV-*, FAM-*, and ASM-* reads bound formalEvidence to to_compact_dict() within the 5,000-token ceiling.",
+    "Batch records_view shares one FormalEvidenceReader per call and attaches compact formalEvidence (plus latestRun on FCL-* without duplicating PPK-* fields) inside the 4,650-token page budget.",
+    "KnowledgeReadResponse declares strict optional formalEvidence and formalStatus fields with no bespoke record_compact continuation pager."
+  ],
+  "exclusions": [
+    "Explicit compact=False record reads on guarantees, which preserve full formalEvidence.",
+    "Non-formal record kinds outside INV-*, FAM-*, ASM-*, FCL-*, and PPK-*."
+  ],
+  "id": "INV-4154WN",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py::test_compact_vs_direct_record_budgets; mcp/tests/test_fv3_r05_shared_evidence_reader_and_review.py::test_records_batch_budget_and_parity"
+      ],
+      "path": "L5-curator-handoff.json"
+    },
+    "handoffEntry": "FV3-R05@v1 §2.2.1",
+    "leaf": "261222-FV3-L5",
+    "task": "261222-FV3"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "knowledge_read record and records views resolve PPK-* and FCL-* with full run and checkedDeclarations evidence while attaching bounded compact formalEvidence summaries to INV-*, FAM-*, and ASM-* within the 5,000- and 4,650-token budgets.",
+  "supersedes": [],
+  "title": "knowledge_read record/records bound formalEvidence inside token caps",
+  "writer": {
+    "at": "2026-12-23T01:52:13+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261222-FV3-L5",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122201-f300-4300-8005-261222000001",
+    "task": "261222-FV3"
+  }
+}
