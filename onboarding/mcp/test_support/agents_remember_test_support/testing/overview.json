@@ -695,12 +695,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e0ef4d433643c84a5cfbad547cea557efb0b1836",
+            "blob": "c96154e170eb51fe71e284f7e9bed086f8a271c3",
             "content": "sha256:5b094ea565106d8229f98d8e51f01b8d813b5c16017f187614b02ca9d553518c",
             "locator": {
-              "end": 29,
+              "end": 33,
               "kind": "line_range",
-              "start": 26
+              "start": 30
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
           },
@@ -708,12 +708,12 @@
         },
         {
           "anchor": {
-            "blob": "e0ef4d433643c84a5cfbad547cea557efb0b1836",
+            "blob": "c96154e170eb51fe71e284f7e9bed086f8a271c3",
             "content": "sha256:ef9010ec9672ae891665cc54da501fa9e4466038ebd6ae46534fc9be067ea7a4",
             "locator": {
-              "end": 194,
+              "end": 198,
               "kind": "line_range",
-              "start": 179
+              "start": 183
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
           },
@@ -721,12 +721,12 @@
         },
         {
           "anchor": {
-            "blob": "e0ef4d433643c84a5cfbad547cea557efb0b1836",
+            "blob": "c96154e170eb51fe71e284f7e9bed086f8a271c3",
             "content": "sha256:d0ee722516dd4270c6f0b5a859b568a148b04f140c4fd3f9e1635aedce3fcc2f",
             "locator": {
-              "end": 228,
+              "end": 232,
               "kind": "line_range",
-              "start": 217
+              "start": 221
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
           },
@@ -734,12 +734,12 @@
         },
         {
           "anchor": {
-            "blob": "e0ef4d433643c84a5cfbad547cea557efb0b1836",
+            "blob": "c96154e170eb51fe71e284f7e9bed086f8a271c3",
             "content": "sha256:2627cdaad19c4fe09396d3b87c43c1af789ff5aba3c27ede4454256f586ed98e",
             "locator": {
-              "end": 419,
+              "end": 423,
               "kind": "line_range",
-              "start": 414
+              "start": 418
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
           },
@@ -747,12 +747,12 @@
         },
         {
           "anchor": {
-            "blob": "e0ef4d433643c84a5cfbad547cea557efb0b1836",
+            "blob": "c96154e170eb51fe71e284f7e9bed086f8a271c3",
             "content": "sha256:37ab10dcd269257247ec0281f281bc1ec08dd922a91f0fa379403eed330ee112",
             "locator": {
-              "end": 469,
+              "end": 473,
               "kind": "line_range",
-              "start": 465
+              "start": 469
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
           },

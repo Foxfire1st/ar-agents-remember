@@ -115,7 +115,7 @@ Current review retains curator-owned assessments/evidence and their authority av
 
 ### Structured Card Citation Authoring
 
-[conversion/card_authoring.py](conversion/card_authoring.py.md) exposes `author_structured_references` for typed structured citations: empty `citations=[]` short-circuits to an empty `WriteManifest` only when no prior sidecar exists (with an existing sidecar, it still prunes uncited references unless `dry_run=True`), `_scan_markers` uses a monotone forward line cursor without reverse line scans (while `_prose_spans` in `markers.py` still scans inline-code pairs quadratically), `_write_card_pair_atomically` provides per-card pair rollback distinct from interactive `author_card_references`'s consecutive writes, and all three authoring entry points emit `WriteManifest`.
+[conversion/card_authoring.py](conversion/card_authoring.py.md) exposes `author_structured_references` and `protected_note_refs` for typed structured citations: empty `citations=[]` short-circuits to an empty `WriteManifest` only when no prior sidecar exists (with an existing sidecar, it still prunes uncited references unless `dry_run=True` or the reference number is shielded by `protected_note_refs`, which also prevents re-authoring or number reuse collisions), `_scan_markers` uses a monotone forward line cursor without reverse line scans (while `_prose_spans` in `markers.py` still scans inline-code pairs quadratically), `_write_card_pair_atomically` provides per-card pair rollback distinct from interactive `author_card_references`'s consecutive writes, and all three authoring entry points emit `WriteManifest`.
 
 ## Evidence
 

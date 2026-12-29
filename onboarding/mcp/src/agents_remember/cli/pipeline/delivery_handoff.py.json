@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
-        "content": "sha256:49c193c7a7e8082719be68b5d548bb539bc7ffe8c8625811c7b1b32a89a19c0c",
+        "blob": "46db7dcd4211a97f9535893d21edd9caa1f7be89",
+        "content": "sha256:81ca45a7be12553ec0bedfc910c420073b35ae1de95f85bac837fb4a59b33722",
         "locator": {
           "kind": "symbol",
           "name": "compose_failure_notice"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
+        "blob": "46db7dcd4211a97f9535893d21edd9caa1f7be89",
         "content": "sha256:9856781ba34dfcd8a2af39012cb48e8f69db12eefd0cd4f82d90ee28045e9912",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
-        "content": "sha256:49c193c7a7e8082719be68b5d548bb539bc7ffe8c8625811c7b1b32a89a19c0c",
+        "blob": "46db7dcd4211a97f9535893d21edd9caa1f7be89",
+        "content": "sha256:81ca45a7be12553ec0bedfc910c420073b35ae1de95f85bac837fb4a59b33722",
         "locator": {
           "kind": "symbol",
           "name": "compose_failure_notice"
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
+        "blob": "46db7dcd4211a97f9535893d21edd9caa1f7be89",
         "content": "sha256:96d1e5041eeea77bcd92ca8ec7ac687a4fa104f5ce7fa8aaedb20b6ed9833fcc",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
+        "blob": "46db7dcd4211a97f9535893d21edd9caa1f7be89",
         "content": "sha256:8d60379a269dfa8086292dcae3e0ae28b9908a8b684aded19bcb67eb59bc6f92",
         "locator": {
           "kind": "symbol",
@@ -98,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
+            "blob": "46db7dcd4211a97f9535893d21edd9caa1f7be89",
             "content": "sha256:96d1e5041eeea77bcd92ca8ec7ac687a4fa104f5ce7fa8aaedb20b6ed9833fcc",
             "locator": {
               "kind": "symbol",
@@ -110,12 +110,12 @@
       ]
     },
     "2": {
-      "note": "`compose_failure_notice` formats terminal failure notices including `unstructured_review_directives` recovery guidance.\n\nAnchor: `compose_failure_notice`",
+      "note": "`compose_failure_notice` formats terminal failure notices with concrete stage, MCP detail, `reviewRound`, `survivingWork`, and `unstructured_review_directives` / `formal_verification_required` recovery guidance.",
       "targets": [
         {
           "anchor": {
-            "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
-            "content": "sha256:f7b757a16ad82a62f8ed8805f21ea56b82dc6774696c748baf38bc46b327dcc8",
+            "blob": "46db7dcd4211a97f9535893d21edd9caa1f7be89",
+            "content": "sha256:c3d5c7ca0a96973570617b3744a34d6bb724cc5d26f07b35695cb8d54ab9ca28",
             "locator": {
               "kind": "file"
             }
@@ -129,7 +129,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8a10bcdaa86eb4ac80bafc76448468db727c5dee",
+            "blob": "46db7dcd4211a97f9535893d21edd9caa1f7be89",
             "content": "sha256:8d60379a269dfa8086292dcae3e0ae28b9908a8b684aded19bcb67eb59bc6f92",
             "locator": {
               "kind": "symbol",

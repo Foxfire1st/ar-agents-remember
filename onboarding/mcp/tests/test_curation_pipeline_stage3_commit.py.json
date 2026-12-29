@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "a0cc7a8f3d0a54d88425f0702d6d1e53407e54ea",
+        "blob": "49b6e6151689b07ce41408a51955e960b97e5e0e",
         "content": "sha256:a71c18ed78de9481c235a4883eae1ace9bcced19f960c5bbdd686f2e97ff5cdc",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "a0cc7a8f3d0a54d88425f0702d6d1e53407e54ea",
+        "blob": "49b6e6151689b07ce41408a51955e960b97e5e0e",
         "content": "sha256:0650f29a7a4afa9c8c7f359afb2532506f0586c0c713a61ba7ca6d7219abd4f8",
         "locator": {
           "kind": "symbol",
@@ -43,8 +43,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a0cc7a8f3d0a54d88425f0702d6d1e53407e54ea",
-            "content": "sha256:7421f07162bddcb6d503c783586908fc3b848b57219af863de0464cc213b1b3b",
+            "blob": "49b6e6151689b07ce41408a51955e960b97e5e0e",
+            "content": "sha256:f923f10b22bf116e8e37514e9d8c6d863d9777c6b4792efde9c541f65455e336",
             "locator": {
               "kind": "file"
             }

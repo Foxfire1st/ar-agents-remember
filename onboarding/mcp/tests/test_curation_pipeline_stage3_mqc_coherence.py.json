@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "bdd606c56306f05cf0ed533d69b1c85625b45261",
+        "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
         "content": "sha256:375ecc86991f5d43aeb1c98705172b005c6497ca1c9bd5c009dbf744aba5efc6",
         "locator": {
           "kind": "symbol",
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "bdd606c56306f05cf0ed533d69b1c85625b45261",
-        "content": "sha256:de7f6305ebbadf4d4ca00f21ff1639a45fab8ffc579102588d854dcc99bbd34d",
+        "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
+        "content": "sha256:7c5463ac7c9ec2aa2336635e4efae53b12b7dce4b93edadc6eb7374ec1b8f61a",
         "locator": {
           "kind": "symbol",
           "name": "test_transactional_mqc_commit_and_hunk_no_invariant_guard"
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "bdd606c56306f05cf0ed533d69b1c85625b45261",
+        "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
         "content": "sha256:375ecc86991f5d43aeb1c98705172b005c6497ca1c9bd5c009dbf744aba5efc6",
         "locator": {
           "kind": "symbol",
@@ -60,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bdd606c56306f05cf0ed533d69b1c85625b45261",
+            "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
             "content": "sha256:ee156d9ad3c45da4247f0ec1d8feb16918cc548fdb728bc3e66b799396a4d7a1",
             "locator": {
               "kind": "symbol",
@@ -71,8 +71,8 @@
         },
         {
           "anchor": {
-            "blob": "bdd606c56306f05cf0ed533d69b1c85625b45261",
-            "content": "sha256:de7f6305ebbadf4d4ca00f21ff1639a45fab8ffc579102588d854dcc99bbd34d",
+            "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
+            "content": "sha256:7c5463ac7c9ec2aa2336635e4efae53b12b7dce4b93edadc6eb7374ec1b8f61a",
             "locator": {
               "kind": "symbol",
               "name": "test_transactional_mqc_commit_and_hunk_no_invariant_guard"
@@ -82,7 +82,7 @@
         },
         {
           "anchor": {
-            "blob": "bdd606c56306f05cf0ed533d69b1c85625b45261",
+            "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
             "content": "sha256:6d5470636c039011c4c84e289cf8a94e65567b6f39b660d855243224d26c2255",
             "locator": {
               "kind": "symbol",
@@ -93,8 +93,8 @@
         },
         {
           "anchor": {
-            "blob": "bdd606c56306f05cf0ed533d69b1c85625b45261",
-            "content": "sha256:4dcbd192e993fc3a642dca82b84780a19dd5dc1d3ad0c76d7311fa09ab3db38d",
+            "blob": "4e4c85b7527c97ad5e62e262a2ed95fbb336b6a7",
+            "content": "sha256:f4bf12bab46aec9218cd8d8c7a27db148a2100404921d9197806afb6743e969e",
             "locator": {
               "kind": "symbol",
               "name": "Stage3CoherenceAndMqcHalvingTests"

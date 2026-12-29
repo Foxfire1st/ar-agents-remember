@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "52bdc21d071c0902470af5927b69c3561e363eb8",
-        "content": "sha256:f84bf553c3de4cf2782916498b344c1c4e2b5ca3466cd14532787940f78a4613",
+        "blob": "c0cb429282d3906774752d6cfa9f6357acfe918b",
+        "content": "sha256:3857e6ab5f69f22784b4bbac5d0d0c549bc35581af831d47b2785801a6e258ba",
         "locator": {
           "kind": "file"
         }
@@ -21,12 +21,12 @@
   ],
   "references": {
     "1": {
-      "note": "Defines formal record kinds (`ASM-`, `PPK-`, `FCL-`, opaque `knowledge/formal-sources/`), Workflow A (in-development proving), Workflow B (later proof via `not-required-no-code-change`), premise reopening, and guided-pipeline preflight refusal.",
+      "note": "Defines formal record kinds (`ASM-`, `PPK-`, `FCL-`, opaque `knowledge/formal-sources/`), Architect `proofRequiredTargets`/`FormalException` duties, Workflow A (in-development proving), Workflow B (later proof via `not-required-no-code-change`), premise reopening, and guided-pipeline preflight refusal.",
       "targets": [
         {
           "anchor": {
-            "blob": "52bdc21d071c0902470af5927b69c3561e363eb8",
-            "content": "sha256:f84bf553c3de4cf2782916498b344c1c4e2b5ca3466cd14532787940f78a4613",
+            "blob": "c0cb429282d3906774752d6cfa9f6357acfe918b",
+            "content": "sha256:3857e6ab5f69f22784b4bbac5d0d0c549bc35581af831d47b2785801a6e258ba",
             "locator": {
               "kind": "file"
             }
@@ -36,12 +36,12 @@
       ]
     },
     "2": {
-      "note": "Registered as a non-injected `step_detail` reference for Worker, Curator, and Reviewer in the composition manifest.\n\nAnchor: `knowledge/formal-verification`",
+      "note": "Registered as a non-injected `step_detail` reference for Architect, Worker, Curator, and Reviewer in the composition manifest.",
       "targets": [
         {
           "anchor": {
-            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
-            "content": "sha256:63097a972fd6092993792381847592cbec376fb4092c8a9c2c1e5fd6ad0039c1",
+            "blob": "a70fe91d57902a26b8cb2dd480a7b466f26db04c",
+            "content": "sha256:e7b17e692e1ae8bc69d2bd98ec5789c513f9e6d336d748a9e91ae560f6f3c9f6",
             "locator": {
               "kind": "file"
             },

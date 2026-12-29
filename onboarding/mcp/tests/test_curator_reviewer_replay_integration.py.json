@@ -1,0 +1,209 @@
+{
+  "path": "mcp/tests/test_curator_reviewer_replay_integration.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "8b6dd7829e660cf38bb2972c072d1fca6fc3a28f",
+        "content": "sha256:29800ae60212928dba2bbef8bbd371f42f4e220956bfbf3206853d4dceb83f99",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_replay_mixed_directive_multi_round_to_pass"
+        }
+      },
+      "facet": "Proves mixed edit_card and revise_note updates keep pending note-revised reference numbers protected during author_structured_references and non-note fields byte-identical on disk.",
+      "id": "PRF-2KYEN8",
+      "invariant": "INV-ES3FPQ",
+      "origin": {
+        "handoffEntry": "L113-INV-ES3FPQ",
+        "leaf": "261112-BUG-L113"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8b6dd7829e660cf38bb2972c072d1fca6fc3a28f",
+        "content": "sha256:c2f18658352bea54a737264749a3da51ccb3811fa52a0f2d1ca8aeb55e5d4db3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_replay_noop_directive_and_pure_note_only_immutability"
+        }
+      },
+      "facet": "Proves an already-satisfied no-op directive succeeds without REPAIR_NO_PROGRESS abort while card_authoring.revise_reference_note protects non-note fields on disk.",
+      "id": "PRF-7JEZJZ",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "L113-INV-AJHPRF",
+        "leaf": "261112-BUG-L113"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8b6dd7829e660cf38bb2972c072d1fca6fc3a28f",
+        "content": "sha256:29800ae60212928dba2bbef8bbd371f42f4e220956bfbf3206853d4dceb83f99",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_replay_mixed_directive_multi_round_to_pass"
+        }
+      },
+      "facet": "Proves Round-2 scoped repair restores shared_prefix, executes mixed edit_card+revise_note, pure note-only, sibling card, and ROW-* directives inside MemoryTransaction, passes MQC/coherence/KIC gates, and reaches Round-2 PASS.",
+      "id": "PRF-G489QT",
+      "invariant": "INV-AJHPRF",
+      "origin": {
+        "handoffEntry": "L113-INV-AJHPRF",
+        "leaf": "261112-BUG-L113"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8b6dd7829e660cf38bb2972c072d1fca6fc3a28f",
+        "content": "sha256:29800ae60212928dba2bbef8bbd371f42f4e220956bfbf3206853d4dceb83f99",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_replay_mixed_directive_multi_round_to_pass"
+        }
+      },
+      "facet": "Proves Round-2 scoped repair restores shared_prefix from checkpoint_refs.json and executes Stage 1 repair calls with sharedPrefixUsed=true.",
+      "id": "PRF-J8RAQ5",
+      "invariant": "INV-K478W9",
+      "origin": {
+        "handoffEntry": "L113-INV-K478W9",
+        "leaf": "261112-BUG-L113"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8b6dd7829e660cf38bb2972c072d1fca6fc3a28f",
+        "content": "sha256:29800ae60212928dba2bbef8bbd371f42f4e220956bfbf3206853d4dceb83f99",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_replay_mixed_directive_multi_round_to_pass"
+        }
+      },
+      "facet": "Proves scoped ROW-* update_history repair and Stage 3 MQC/coherence/KIC gates complete end-to-end without flip-ban vetoes or synthetic exhaustion loops.",
+      "id": "PRF-KBWPAX",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "L113-INV-0GBWN7",
+        "leaf": "261112-BUG-L113"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8b6dd7829e660cf38bb2972c072d1fca6fc3a28f",
+        "content": "sha256:77f0fc219ac35e60f2ef80c416813fc76471bc36e1ca588d94ae1455114dfa38",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_replay_last_configured_round_block_not_refused_by_pipeline"
+        }
+      },
+      "facet": "Proves cli/pipeline/repair.py::verify_memory_block_trigger admits a canonical Reviewer BLOCK on the last configured loop round (round == limit) without review-budget-exhausted while review_history.py retains round-budget authority.",
+      "id": "PRF-X9MH65",
+      "invariant": "INV-JFZFKH",
+      "origin": {
+        "handoffEntry": "L113-INV-JFZFKH",
+        "leaf": "261112-BUG-L113"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8b6dd7829e660cf38bb2972c072d1fca6fc3a28f",
+        "content": "sha256:daec9bb891387160441e9c03a431c94281765a50c7c6b79d4f0d3f5d6be45233",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_replay_single_card_failure_preserves_siblings_and_honest_handoff"
+        }
+      },
+      "facet": "Proves single-card authoring refusal or malformed reply runs at most one non-duplicate mechanical re-ask, preserves healthy sibling cards, and surfaces concrete MCP/stage diagnostics without synthetic exhaustion prose.",
+      "id": "PRF-Z7Q2BN",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "L113-INV-YAWCR1",
+        "leaf": "261112-BUG-L113"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8b6dd7829e660cf38bb2972c072d1fca6fc3a28f",
+        "content": "sha256:c2f18658352bea54a737264749a3da51ccb3811fa52a0f2d1ca8aeb55e5d4db3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_replay_noop_directive_and_pure_note_only_immutability"
+        }
+      },
+      "facet": "Proves card_authoring.revise_reference_note enforces pure note-only non-note immutability on disk while already-satisfied no-op directives complete without synthetic abort.",
+      "id": "PRF-ZM4EPQ",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "L113-INV-YAWCR1",
+        "leaf": "261112-BUG-L113"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Replays mixed `edit_card` + `revise_note` (including high-numbered ref 27), pure note-only revision, sibling card edit, `ROW-*` history update, Round-2 `shared_prefix` restoration, and Round-2 `PASS` acknowledgement on real Git worktrees and live MCP gates.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8b6dd7829e660cf38bb2972c072d1fca6fc3a28f",
+            "content": "sha256:29800ae60212928dba2bbef8bbd371f42f4e220956bfbf3206853d4dceb83f99",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_replay_mixed_directive_multi_round_to_pass"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Proves `cli/pipeline/repair.py` admits a canonical Reviewer `BLOCK` on the last configured loop round without `review-budget-exhausted` while `review_history.py` retains round-budget authority.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8b6dd7829e660cf38bb2972c072d1fca6fc3a28f",
+            "content": "sha256:77f0fc219ac35e60f2ef80c416813fc76471bc36e1ca588d94ae1455114dfa38",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_replay_last_configured_round_block_not_refused_by_pipeline"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Proves single-card `card_authoring` refusal / malformed reply triggers at most one non-duplicate mechanical re-ask, preserves healthy sibling cards, and emits honest Manager/Reviewer failure notices with concrete stage, MCP detail, `survivingWork`, and `reviewRound`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8b6dd7829e660cf38bb2972c072d1fca6fc3a28f",
+            "content": "sha256:daec9bb891387160441e9c03a431c94281765a50c7c6b79d4f0d3f5d6be45233",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_replay_single_card_failure_preserves_siblings_and_honest_handoff"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Proves already-satisfied no-op directives complete without `REPAIR_NO_PROGRESS` abort and `card_authoring.revise_reference_note` enforces pure note-only non-note immutability on disk.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8b6dd7829e660cf38bb2972c072d1fca6fc3a28f",
+            "content": "sha256:c2f18658352bea54a737264749a3da51ccb3811fa52a0f2d1ca8aeb55e5d4db3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_replay_noop_directive_and_pure_note_only_immutability"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

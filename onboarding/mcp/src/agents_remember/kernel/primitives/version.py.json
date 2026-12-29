@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "07b702d286029bb0f50bcbb8d44c778cf6bf87b5",
-        "content": "sha256:780b4be23c4575d94fe3cddf12e3120021383fbea20268ec8c426c3f1fb67f0d",
+        "blob": "3362d20ff54607127bbdd5ac1a9e846f42f3a2e2",
+        "content": "sha256:532029e5aaab9651de600df9c7e0fda5ec2166e2031e20b122eb9482fe17c2e3",
         "locator": {
           "kind": "symbol",
           "name": "_resolve_server_version"
@@ -22,12 +22,12 @@
   ],
   "references": {
     "1": {
-      "note": "Package metadata and source-checkout fallback are selected through the explicit resolver.\n\nAnchor: `_resolve_server_version`",
+      "note": "Package metadata and source-checkout fallback are selected through the explicit resolver.",
       "targets": [
         {
           "anchor": {
-            "blob": "07b702d286029bb0f50bcbb8d44c778cf6bf87b5",
-            "content": "sha256:beca84c4220f860bbaf0dd8a447ecdc633755fc044571dbcfc4ddd1119a25947",
+            "blob": "3362d20ff54607127bbdd5ac1a9e846f42f3a2e2",
+            "content": "sha256:072f28e4d40049f912668022b211f41098834df6bf304f82e84ee28b1ecaea48",
             "locator": {
               "kind": "file"
             }
@@ -37,12 +37,12 @@
       ]
     },
     "2": {
-      "note": "Installed metadata is authoritative; only missing package metadata selects the explicit source-checkout release identity.\n\nAnchor: `_resolve_server_version`",
+      "note": "Installed metadata is authoritative; only missing package metadata selects the explicit source-checkout release identity.",
       "targets": [
         {
           "anchor": {
-            "blob": "07b702d286029bb0f50bcbb8d44c778cf6bf87b5",
-            "content": "sha256:beca84c4220f860bbaf0dd8a447ecdc633755fc044571dbcfc4ddd1119a25947",
+            "blob": "3362d20ff54607127bbdd5ac1a9e846f42f3a2e2",
+            "content": "sha256:072f28e4d40049f912668022b211f41098834df6bf304f82e84ee28b1ecaea48",
             "locator": {
               "kind": "file"
             }

@@ -20,4 +20,5 @@ Shared foundation module imported by `stage3/publish.py`, `stage3/mqc.py`, `stag
 
 - `Stage3Result`, `Stage3Inputs`, `run_packed_batches`, `_refresh_route_index`, and `commit_draft_with_align` define Stage 3 shared state, `logged_ids` filtering of successful and prior-round call IDs, packed batch halving, fail-closed route-index refresh, and moved-alignment commits. [1]
 - `_parse_legacy_where`, `_prob_dedup_keys`, and `_extract_reply_problems` filter `reportOnly` findings and collect and deduplicate typed `validationProblems` alongside `problems` and `violations`. [2]
+
 - `_MAX_REJUDGMENTS`, `build_scoped_rejudgment_diffs`, `collect_structured_scoped_linkage`, `compact_scoped_diffs`, `apply_non_destructive_withdrawal`, `_call_rejudge_validated`, `_merge_rejudge_covers`, `_rejudge_one_invariant`, and `_execute_rejudgments` select diffs via structured linkage (including `DecisionRecord.links[].target`) and chunk and ground fresh single-invariant Stage 3 rejudgments, sibling-preserving withdrawals, and provenance flips. [3]

@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+        "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
+        "content": "sha256:51f1a899b2e4402f4fe0b72ed59a73492d94f23f1726abf6d95413e7c4a5f95c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_architect_capsule_references_formal_verification_and_proof_required_targets"
+        }
+      },
+      "facet": "Verifies compiled architect orientation and planning capsules reference formal-verification.md, proofRequiredTargets, and FormalException and deliver formal-verification.md documenting Architect Workflow A and Workflow B planning duties.",
+      "id": "PRF-1V88MF",
+      "invariant": "INV-6NAJFZ",
+      "origin": {
+        "handoffEntry": "L113-INV-6NAJFZ",
+        "leaf": "261112-BUG-L113"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
         "content": "sha256:b8162e7ca97775171d871363fac0c54ed7811df399db6796cfae6f282d278062",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+        "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
         "content": "sha256:1c4143ac99099cc2fbd9946f6fdfcce1165adc3834289084624ff9e0c1cd1311",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+        "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
         "content": "sha256:b8162e7ca97775171d871363fac0c54ed7811df399db6796cfae6f282d278062",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+        "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
         "content": "sha256:1c4143ac99099cc2fbd9946f6fdfcce1165adc3834289084624ff9e0c1cd1311",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+        "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
         "content": "sha256:b8162e7ca97775171d871363fac0c54ed7811df399db6796cfae6f282d278062",
         "locator": {
           "kind": "symbol",
@@ -88,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+        "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
         "content": "sha256:1c4143ac99099cc2fbd9946f6fdfcce1165adc3834289084624ff9e0c1cd1311",
         "locator": {
           "kind": "symbol",
@@ -107,8 +124,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
-        "content": "sha256:569c4bb85e1836239b1edc7e73f04577edff2225640fae7cee3f926f040a7d8b",
+        "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
+        "content": "sha256:f44104e40ec8c017edae31c9219ad67a805fff3fe1eae9bb4746c8a6e99a6b61",
         "locator": {
           "kind": "file"
         }
@@ -124,12 +141,12 @@
     },
     {
       "anchor": {
-        "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+        "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
         "content": "sha256:39b9218d0d119c24ac05377972a7cd63178d14e9f689b5cdc7cbdd070adfdb4b",
         "locator": {
-          "end": 369,
+          "end": 376,
           "kind": "line_range",
-          "start": 361
+          "start": 368
         }
       },
       "id": "RLZ-ZAS7ZK",
@@ -144,12 +161,12 @@
   ],
   "references": {
     "1": {
-      "note": "The complete per-role detail population is listed.\n\nAnchor: `ROLE_DETAILS`",
+      "note": "The complete per-role detail population is listed.",
       "targets": [
         {
           "anchor": {
-            "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
-            "content": "sha256:569c4bb85e1836239b1edc7e73f04577edff2225640fae7cee3f926f040a7d8b",
+            "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
+            "content": "sha256:f44104e40ec8c017edae31c9219ad67a805fff3fe1eae9bb4746c8a6e99a6b61",
             "locator": {
               "kind": "file"
             }
@@ -285,7 +302,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+            "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
             "content": "sha256:571a2668d02e4ac079b2ff39e1d765471e99487bab04e686530235f3f4dc33f1",
             "locator": {
               "kind": "symbol",
@@ -301,7 +318,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+            "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
             "content": "sha256:7aca35d11214105853962873230e993bcaef28ecdb0285dac0baee80d6fea4d3",
             "locator": {
               "kind": "symbol",
@@ -317,12 +334,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+            "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
             "content": "sha256:1c4143ac99099cc2fbd9946f6fdfcce1165adc3834289084624ff9e0c1cd1311",
             "locator": {
-              "end": 806,
+              "end": 813,
               "kind": "line_range",
-              "start": 754
+              "start": 761
             }
           },
           "kind": "test"
@@ -334,12 +351,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4e64d721fd07e37a0aa27537bbcf9c0aa76ab5f9",
+            "blob": "96592d8555ad7db9f7fb52bb89b70ebad3644fec",
             "content": "sha256:08804c9b368d287bd076184cb89659e492ae9cbd3c8bd15f2e36dd09ec4733e6",
             "locator": {
-              "end": 864,
+              "end": 871,
               "kind": "line_range",
-              "start": 777
+              "start": 784
             }
           },
           "kind": "test"

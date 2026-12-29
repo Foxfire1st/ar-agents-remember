@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
-        "content": "sha256:ca201ee3d8823ca53266427f6a535e8d8f5eed6bf89bde7eecd6481923d74e0d",
+        "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
+        "content": "sha256:3b984ba519a914989ec34fb3ea8810e076a56b4d3938d5b648590c40a78f47b8",
         "locator": {
           "kind": "symbol",
           "name": "_apply_patch_core"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
+        "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
         "content": "sha256:4afac36c99020230de2ed380a8b9162b4c165318533e0592ee6df3785149a68c",
         "locator": {
           "kind": "symbol",
@@ -39,11 +39,11 @@
     },
     {
       "anchor": {
-        "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
-        "content": "sha256:6a8838786499cff4c9bf21a47b9e51d39d70991b25ab6008c099d8ebd9dabcd5",
+        "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
+        "content": "sha256:0180c44ae4f543899a3841db916a1954fa81b22b315b656cc513ad71938c3356",
         "locator": {
           "kind": "symbol",
-          "name": "apply_repair_patch_guarded"
+          "name": "apply_repair_patch"
         }
       },
       "id": "RLZ-YDBSDH",
@@ -58,11 +58,11 @@
   ],
   "references": {
     "1": {
-      "note": "`HandoffDraft` strips `_FORBIDDEN_META`, maintains O(1) indices with mutation resync, and blocks unauthorized disposition flips in `upsert_history` while supporting strength-ranked `merge_same_pass` merges.",
+      "note": "`HandoffDraft` strips `_FORBIDDEN_META`, maintains O(1) indices with mutation resync, and supports strength-ranked `merge_same_pass` history merges without semantic disposition flip-ban vetoes.",
       "targets": [
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
             "content": "sha256:1711674700d4e0bbe61bdb9fc04149c87bc479b04ed3f0b943e9b34907cd75dc",
             "locator": {
               "kind": "symbol",
@@ -73,8 +73,8 @@
         },
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
-            "content": "sha256:045a6a7d53c53f2a6f2f4d74c41c70a7e06258c4d14e8814ca73482e73719c60",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
+            "content": "sha256:689dc178a066afdc6689a06dc1b75ba3703810874a746acbab82054675e2f94c",
             "locator": {
               "kind": "symbol",
               "name": "HandoffDraft"
@@ -89,7 +89,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
             "content": "sha256:512cc40306e8bcaa06137a1146219db7fed1a4dea84d0f7ba542c1b92dfe832e",
             "locator": {
               "kind": "symbol",
@@ -100,7 +100,7 @@
         },
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
             "content": "sha256:e19d54e63db9f979720c9a7ba0ef08e5324346447e581cd397aba37cbb04aaa8",
             "locator": {
               "kind": "symbol",
@@ -111,7 +111,7 @@
         },
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
             "content": "sha256:5b2d333f7d1b603bd53cf9370adbfb1d4295ec9eb040c142bdf21fd2d6916bb5",
             "locator": {
               "kind": "symbol",
@@ -123,12 +123,12 @@
       ]
     },
     "3": {
-      "note": "`apply_scoped_repair_patch` enforces `PatchScope` on the scoped path and `apply_repair_patch_guarded` forbids entry/record removals; both enforce handle owner-conflict checks (`_draft_owner_conflicts`) and baseline-anchored flip/removal bans atomically via `_apply_patch_core`.",
+      "note": "`apply_scoped_repair_patch` enforces `PatchScope` (with non-`INV-*` default and explicit `allowed_remove_history_subjects`) and `apply_repair_patch` restricts unscoped removals; both enforce handle owner-conflict checks (`_draft_owner_conflicts`) and record disposition changes as provenance telemetry atomically via `_apply_patch_core`.",
       "targets": [
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
-            "content": "sha256:f42a9e1f2ae0df4b381cd25353817dedbaf2ece089fe19e887d90eb50e624b83",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
+            "content": "sha256:416053bf81aed87548c749d2a5efa36e4ec40b101ad6a8a553f4880aafbdaaf0",
             "locator": {
               "kind": "symbol",
               "name": "PatchScope"
@@ -138,7 +138,7 @@
         },
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
             "content": "sha256:9d8b54c2162f13723007035eeff2b26888c5df2e939cdca71316693ef80ef03f",
             "locator": {
               "kind": "symbol",
@@ -149,7 +149,7 @@
         },
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
             "content": "sha256:6dfa335a03d4c16e5f9e8beec32603db950d41bebc518b106d65e5a183ffdbcd",
             "locator": {
               "kind": "symbol",
@@ -160,8 +160,8 @@
         },
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
-            "content": "sha256:ca201ee3d8823ca53266427f6a535e8d8f5eed6bf89bde7eecd6481923d74e0d",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
+            "content": "sha256:3b984ba519a914989ec34fb3ea8810e076a56b4d3938d5b648590c40a78f47b8",
             "locator": {
               "kind": "symbol",
               "name": "_apply_patch_core"
@@ -171,8 +171,8 @@
         },
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
-            "content": "sha256:9229bd1d43f1b56da2037c741afff4e40b3d1c60ccfc40dbad5dfe8837a45317",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
+            "content": "sha256:b1777880b584ee58347d6655e2f5b36cf029b4826ebb5efeb25879f37254a0c1",
             "locator": {
               "kind": "symbol",
               "name": "apply_scoped_repair_patch"
@@ -182,19 +182,19 @@
         },
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
-            "content": "sha256:6a8838786499cff4c9bf21a47b9e51d39d70991b25ab6008c099d8ebd9dabcd5",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
+            "content": "sha256:0180c44ae4f543899a3841db916a1954fa81b22b315b656cc513ad71938c3356",
             "locator": {
               "kind": "symbol",
-              "name": "apply_repair_patch_guarded"
+              "name": "apply_repair_patch"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
-            "content": "sha256:0914b57b823c7e185a5f7c77a182892cfcc02728e31f1cc9badc14ee3dc99c5e",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
+            "content": "sha256:5ea0fade3613eb4da480376e7920ae6b66d64e8e07ac86b3eb03e3ab75c69862",
             "locator": {
               "end": 408,
               "kind": "line_range",
@@ -210,7 +210,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
             "content": "sha256:df7e76bb1d9e1939220c4fcab3d4f0bcfa9a737bfc8b00c81db97169617aec6e",
             "locator": {
               "kind": "symbol",
@@ -221,7 +221,7 @@
         },
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
             "content": "sha256:a28f0142a26a5fd7e2ed96c71a43832c65108765706572bb7c619d52d5cca700",
             "locator": {
               "kind": "symbol",
@@ -232,7 +232,7 @@
         },
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
             "content": "sha256:23d5acb3f13e3a5649eb9c64d4792692d262b8388e737d868bf1b0906142c071",
             "locator": {
               "kind": "symbol",
@@ -243,7 +243,7 @@
         },
         {
           "anchor": {
-            "blob": "a4082b2ce6a5014a24bc118a835163f58984f738",
+            "blob": "1c3e85b26e1920b8dae0ab7f4290fdeaae5969f0",
             "content": "sha256:6cad754901660992f4354d91f12e9175066ad0de187dfea317cc6b983d969d59",
             "locator": {
               "kind": "symbol",

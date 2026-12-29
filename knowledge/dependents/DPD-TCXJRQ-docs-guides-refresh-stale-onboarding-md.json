@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a7d59e05c4ba822bbac0687232c632307f4bd494",
-    "commit": "e68a9918213dc6f19c479967f8b694f74101a08c",
+    "codeTree": "4126f5fc94ed339d14fbefe8041240aca08a5d7d",
+    "commit": "4472e2aa2405f20f6ba601fb0d360575c8a29c7e",
     "role": "curator",
-    "statement": "Verified docs/guides/refresh-stale-onboarding.md remains accurate at L111 candidate tree a7d59e05c4ba after card_authoring.py refused new file sidecars for missing/symlink sources and memory_tools.py added brief refresh to citation_note_revision_tool without altering stale onboarding refresh workflows.",
-    "task": "261112-BUG-L111",
+    "statement": "docs/guides/refresh-stale-onboarding.md citation_fix user workflow remains accurate after adding internal protected_note_refs in card_authoring.py.",
+    "task": "261112-BUG-L113",
     "uncommitted": true
   },
   "document": "docs/guides/refresh-stale-onboarding.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 14,
+  "revision": 15,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,7 +41,7 @@
       "path": "mcp/src/agents_remember/mcp/registration/memory.py"
     },
     {
-      "blob": "05d1dfe3bf8e38cb12eeb5f636f96af6e7cd9eeb",
+      "blob": "dddc7390fe343456602e52cee44b87fcd566ccb4",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory/conversion/card_authoring.py"
     },
@@ -62,14 +62,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-22T02:02:15+01:00",
+    "at": "2026-12-29T02:30:57+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L111",
+    "leaf": "261112-BUG-L113",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122200-0001-4000-8000-261112000111",
+    "seat": "26122901-0002-4000-8000-261112000113",
     "task": "261112-BUG"
   }
 }

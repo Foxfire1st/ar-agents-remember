@@ -37,7 +37,7 @@
       ]
     },
     "3": {
-      "note": "The Architect reaches this template via `reference/tasks/document-authoring.md` before authoring a master.\n\nAnchor: `master-task.md`",
+      "note": "The Architect reaches this template via `reference/tasks/document-authoring.md` before authoring a master.",
       "targets": [
         {
           "anchor": {
@@ -54,8 +54,8 @@
         },
         {
           "anchor": {
-            "blob": "505cc68c8b2746b0647bad55ca885922972572fb",
-            "content": "sha256:f10b30eff787a545632a6c8e902f7050f5b5148e09304af62b21770643f34193",
+            "blob": "9fc8f394c864f00670b452ffb5962f89a99fbf6f",
+            "content": "sha256:b31f74c9552ec5df95c4d4c2bfefd307360a1c9173949a0b957d64c2ab444ffc",
             "locator": {
               "end": 36,
               "kind": "line_range",

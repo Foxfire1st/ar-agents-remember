@@ -28,7 +28,7 @@ The native Architect owns the developer conversation, semantic requirements and 
 
 For a task on its line the Architect may grant a round beyond the settings limit when the sealed list has shrunk and the open repair is concrete. A repeated failure with an unchanged repair, or a requirement-meaning dispute, instead receives a ruling and no further round. Developer approval remains an alternative recorded authority.
 
-Ask only for missing outcome/registered repository and recover current task decisions, approvals, exact requirements and reports before acting on existing work. New requirements are canonical stable-ID/version packets approved before task topology, with one primary revision per leaf.
+Ask only for missing outcome/registered repository and recover current task decisions, approvals, exact requirements and reports before acting on existing work. New requirements are canonical stable-ID/version packets approved before task topology, with one primary revision per leaf. Pre-build, declare packet invariant/family effects in `expectedKnowledgeEffects` and consequential Bend2 formal proof obligations in `proofRequiredTargets` (recording Developer-authorized scoped `FormalException`s when waiving a proof gate), with the Reference index linking `reference/knowledge/formal-verification.md`.
 
 Multiple Architect chats are valid, each with its own agent ID; while several are live, a message addressed to "architect" must name one by agent ID. When no master-to-Architect record names this Architect for a master, it claims that master with `explainer_control` (`action="claim"`).
 

@@ -10,7 +10,7 @@ Owns the pure typed `DeliveryLedger` state machine for durable pipeline delivery
 
 ## Code Commentary
 
-- **Typed ledger transitions (`DeliveryLedger`):** Reads, reduces, and writes `pipelineDeliveries` (`:159-165` and attachment helpers) on the live `PipelineSeatStore` path, pinning `recipientAgentId` on claim, preserving uncertain `deliveryId` and recipient across transient lookup failures, and suppressing obsolete pending deliveries on replacement (`suppress_pending_deliveries_for_replacement`). Unchanged missing-recipient journal-write suppression lives in `cli/pipeline/delivery_intents.py:131,295`.
+- **Typed ledger transitions (`DeliveryLedger`):** Reads, reduces, and writes `pipelineDeliveries` (`:159-165` and attachment helpers) on the live `PipelineSeatStore` path, pinning `recipientAgentId` on claim, persisting optional `reviewRound` and `survivingWork` metadata from `FailureIntentSpec` onto terminal failure intents, preserving uncertain `deliveryId` and recipient across transient lookup failures, and suppressing obsolete pending deliveries on replacement (`suppress_pending_deliveries_for_replacement`). Unchanged missing-recipient journal-write suppression lives in `cli/pipeline/delivery_intents.py:131,295`.
 - **Deterministic IDs & recipient scope (`deterministic_delivery_id`, `is_standalone_pipeline_receipt`, `reviewer_is_waiting_on_curator`, `has_master_enclosure`):** Binds deterministic UUIDv5 delivery IDs before transport, marks standalone-dashboard and masterless seats `not-applicable`, and scopes failure notices strictly to live waiting Reviewers without opening held Reviewers.
 
 ## Relationships
@@ -21,5 +21,6 @@ Owns the pure typed `DeliveryLedger` state machine for durable pipeline delivery
 ## Evidence
 
 - `DeliveryLedger` owns typed delivery intent claims, outcome updates, uncertainty preservation, and replacement suppression. [1]
+
 - `deterministic_delivery_id`, `attach_terminal_failure_intents`, and `attach_candidate_handoff_intent` bind deterministic UUIDv5 IDs and atomic per-recipient intent entries. [2]
 - `sync_receipt_delivery_summary` derives visible receipt delivery summary fields from the ledger. [3]

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+        "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
         "content": "sha256:08c4c93b1709bbbc7ca402ca368faa2210238f62dd304739b46243afe3a0bfd6",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
-        "content": "sha256:b3439da6cf26f0254c1462c51ca129a6d3b2da5cb46f7621b4da975da2f97d3d",
+        "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
+        "content": "sha256:0b41a712e1d9ab95de498f9c26e9e6c42a2ae40cefa70871bcdf847944569ea2",
         "locator": {
           "kind": "symbol",
           "name": "MemoryTransaction.validate_confinement"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
-        "content": "sha256:9e9cbe36e3585667565aa70aa171d875309d01d726179a6ec3646cc1a76637bd",
+        "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
+        "content": "sha256:772d4427c9f3e4709848869eacf795976ff82ad46883a1290ebfc4fb2e8bb39b",
         "locator": {
           "kind": "symbol",
           "name": "MemoryTransaction"
@@ -57,25 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
-        "content": "sha256:cdcc9f20d5d47ce3252416ab0db6ce7802b68fb7d0e7be2cabd90e0159afea16",
-        "locator": {
-          "kind": "symbol",
-          "name": "check_sidecar_note_confinement"
-        }
-      },
-      "id": "RLZ-BYA8H1",
-      "invariant": "INV-AJHPRF",
-      "origin": {
-        "handoffEntry": "BUG-R109-upd-AJHPRF",
-        "leaf": "261112-BUG-L109"
-      },
-      "rationale": "Enforces per-reference sidecar JSON note confinement (plus non-references/realizes/proves sidecar metadata invariance under allow_broad_edit=False) for note-only and overlapping edit_card+revise_note scopes inside MemoryTransaction (inspects JSON only, not card Markdown).",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+        "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
         "content": "sha256:0af3f8ace6c899c6fedea1358302ec9a5bd358b5dedbe5fd2523fddcb0096a53",
         "locator": {
           "kind": "symbol",
@@ -98,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
             "content": "sha256:e44039bbf755a837029ed8b05470fc04b0d4ae40decb7011b4650da6603515b6",
             "locator": {
               "kind": "symbol",
@@ -109,7 +91,7 @@
         },
         {
           "anchor": {
-            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
             "content": "sha256:e36129400d889fe99afbc4f74b413dfc3bb5b8192309a7a26c142f64f480d4f3",
             "locator": {
               "kind": "symbol",
@@ -120,7 +102,7 @@
         },
         {
           "anchor": {
-            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
             "content": "sha256:a2f79bc544e2a91244c90798b48f95d8185cede4f7b263dd2c8dc17ced690357",
             "locator": {
               "kind": "symbol",
@@ -131,7 +113,7 @@
         },
         {
           "anchor": {
-            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
             "content": "sha256:3955571b902e26878da9128c238a5d14a3aa30bf0567cdd1f5f8375d5f415691",
             "locator": {
               "kind": "symbol",
@@ -143,11 +125,11 @@
       ]
     },
     "2": {
-      "note": "`prune_dead_pid_scratches`, `capture_memory_tree`, `diff_tree_delta`, `check_sidecar_note_confinement`, and `_check_shared_json_rows` prune orphaned scratch trees, capture exact dirty+untracked Git trees without mutating the index, compute file deltas, and enforce sub-file history and per-reference sidecar note confinement.",
+      "note": "`prune_dead_pid_scratches`, `capture_memory_tree`, `diff_tree_delta`, and `_check_shared_json_rows` prune orphaned scratch trees, capture exact dirty+untracked Git trees without mutating the index, compute file deltas, and enforce sub-file history and shared-JSON confinement.",
       "targets": [
         {
           "anchor": {
-            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
             "content": "sha256:f952f981985bc026d38d549ad8889b50e30047406ad735d3a95c90fd7c8001ff",
             "locator": {
               "kind": "symbol",
@@ -158,7 +140,7 @@
         },
         {
           "anchor": {
-            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
             "content": "sha256:e474a65d3d38540e2beb776832da7c0fb21ee80baa18f27dc765d2ac2aa2019b",
             "locator": {
               "kind": "symbol",
@@ -169,7 +151,7 @@
         },
         {
           "anchor": {
-            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
             "content": "sha256:a42a577e154e22a5733c11ddba98aa78c071c069a14ae35f595120369ca0044b",
             "locator": {
               "kind": "symbol",
@@ -180,19 +162,8 @@
         },
         {
           "anchor": {
-            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
-            "content": "sha256:cdcc9f20d5d47ce3252416ab0db6ce7802b68fb7d0e7be2cabd90e0159afea16",
-            "locator": {
-              "kind": "symbol",
-              "name": "check_sidecar_note_confinement"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
-            "content": "sha256:71533b379d784f7a29d125e586ba459a79983f7d05cfa57a602b15796ab2fdda",
+            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
+            "content": "sha256:f818a7bd3e42497aa07014340a2547fa610ec1d113d10f4b05a6354c64738d7a",
             "locator": {
               "kind": "symbol",
               "name": "_check_shared_json_rows"
@@ -207,8 +178,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
-            "content": "sha256:9e9cbe36e3585667565aa70aa171d875309d01d726179a6ec3646cc1a76637bd",
+            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
+            "content": "sha256:772d4427c9f3e4709848869eacf795976ff82ad46883a1290ebfc4fb2e8bb39b",
             "locator": {
               "kind": "symbol",
               "name": "MemoryTransaction"
@@ -218,7 +189,7 @@
         },
         {
           "anchor": {
-            "blob": "6507081484523facbd1a5c8a4c325fbcadddf7a3",
+            "blob": "105da6aab6b63e31f67acc3ac35eef88d0a4e551",
             "content": "sha256:0af3f8ace6c899c6fedea1358302ec9a5bd358b5dedbe5fd2523fddcb0096a53",
             "locator": {
               "kind": "symbol",
