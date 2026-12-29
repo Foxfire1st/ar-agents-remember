@@ -1,0 +1,40 @@
+{
+  "attributions": [
+    {
+      "assertionDigest": "sha256:535cadde04ffc3d993305c216086747244300207577140087b758b9448bd6c7e",
+      "role": "curator",
+      "summary": "Identified six-predicate boolean abstraction and Python helper correspondence premise while formalizing INV-FTW901 from saved memory (Workflow B).",
+      "task": "261229-FVB-L3"
+    }
+  ],
+  "basis": "_reachability_refusal verifies code target reachability via is_ancestor against _landing_targets and external-memory target reachability against _memory_landing_targets before _evaluate_knowledge_gate; _evaluate_knowledge_gate routes contract.kind == 'leaf' to _leaf_pair_recorded_refusal (never entering master post-landing debt); _master_recorded_evaluation checks LandingGateOutcome.hard_refusal (independent validator hard veto) and non-debt/mixed/unverifiable LandingGateVerdict findings before calling _master_chain_or_conversion_refusal (landed_chain_refusal); record_landing_result runs _record_preconditions before branching on args.dry_run.",
+  "id": "ASM-0F8F4W",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-FTW901"
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L3-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "asm-landing-debt-gate-predicate-correspondence",
+    "leaf": "261229-FVB-L3",
+    "task": "261229-FVB"
+  },
+  "proposition": "The Python helpers _reachability_refusal, _evaluate_knowledge_gate, _master_recorded_evaluation, _master_chain_or_conversion_refusal, _record_preconditions, and record_landing_result in record_landing.py, together with landing_gate_verdict (knowledge_gate.py), LandingGateVerdict.is_debt_only (services.py), and landed_chain_refusal (series_closeout.py), accurately evaluate the six abstract LandingGateInput predicates (isDebtOnly, validatorPassed, codeReachable, memoryReachable, chainProofPassed, isDryRun) and contract scope (MasterFinal vs ConvertedLeaf) over live Git ancestry checks, converted-memory layout probes, and typed LandingGateOutcome verdicts.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-29T06:56:17+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229030101",
+    "task": "261229-FVB"
+  }
+}
