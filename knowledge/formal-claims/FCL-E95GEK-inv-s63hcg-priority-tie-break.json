@@ -1,0 +1,49 @@
+{
+  "assumptions": [
+    "ASM-XYQNCW",
+    "ASM-CJ77YH"
+  ],
+  "codeScope": [
+    "dashboard/src/panels/review/changeSetOrder.ts",
+    "dashboard/src/panels/review/changeSetRanks.ts"
+  ],
+  "covers": {
+    "clauseSummary": "Proves that whenever two subjects share equal shown currentness (even with differing read-4 states), Memory currentness sorting falls directly through to Priority ordering with no extra read-4 tie-breaker stage (with checked helpers tie_break_no_read4_stage_counterexample and strict_currentness_dominates_priority).",
+    "targetId": "INV-S63HCG",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "Runtime TypeScript execution, React/DOM rendering, and HTTP read-4/read-5 payload transport.",
+      "Internal Priority comparator structure (effectRank, changeRank, changed count, changed span, and id tie-break), abstracted as an arbitrary Cmp outcome.",
+      "Family group ordering (groupKey) and scoped per-area read mode (scoped=true)."
+    ]
+  },
+  "declarationDigest": "sha256:8b32cddf25e67d32950c517e0edd11fdaa0168b75e0ac0e17f867c5d7d0cfc2c",
+  "declarationName": "inv_s63hcg_priority_tie_break",
+  "dependsOnClaims": [
+    "FCL-SFG4JF"
+  ],
+  "id": "FCL-E95GEK",
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L1-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "fcl-priority-tie-break",
+    "leaf": "261229-FVB-L1",
+    "task": "261229-FVB"
+  },
+  "packageId": "PPK-GY3PHW",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-S63HCG equal shown-state ties fall directly through to Priority",
+  "writer": {
+    "at": "2026-12-29T05:46:28+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229010101",
+    "task": "261229-FVB"
+  }
+}

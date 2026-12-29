@@ -1,0 +1,182 @@
+{
+  "closed": true,
+  "leaf": "261229-FVB-L1",
+  "review": {
+    "formalReplay": {
+      "confirmed": true,
+      "runs": [
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:bf2432ba0b219abd5c14a6f339f78e2849a205476771fcd3980a85f70c6fcd67",
+          "evidenceRef": {
+            "kind": "report",
+            "path": "role-reports/reviewer/26122901-f7b0-4000-8000-261229010201/reviewer-verification-check.json"
+          },
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-GY3PHW",
+          "packageRevision": 1,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:f2ee9af860ceead8cdf21ba4c70532d2d74e08d1fab0f23890013c0197331ef5"
+        }
+      ]
+    },
+    "handedOverBy": {
+      "at": "2026-12-29T06:00:53+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261229-FVB-L1",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26122901-f7b0-4000-8000-261229010101",
+      "task": "261229-FVB"
+    },
+    "reviewer": {
+      "at": "2026-12-29T06:00:53+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261229-FVB-L1",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26122901-f7b0-4000-8000-261229010201",
+      "task": "261229-FVB"
+    },
+    "round": 1,
+    "tree": "43499e0c2605f5bfda5ca5dd4a73d40c2b20d72c",
+    "verdictRef": "notes/reports/reviewer/26122901-f7b0-4000-8000-261229010201/memory-verdict.md"
+  },
+  "rows": [],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:7d9c8cf2f2dc2ffcf8f3962274e624e4b4f615dea40e903e79eca6dd2c2aaa82",
+      "record": "ASM-CJ77YH",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T05:46:28+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-FVB-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122901-f7b0-4000-8000-261229010101",
+        "task": "261229-FVB"
+      }
+    },
+    {
+      "contentDigest": "sha256:7b17ec90095db1bedd1b5ef69b1d15eff011a580ef5ba63d3e0139171183339d",
+      "record": "ASM-XYQNCW",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T05:46:28+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-FVB-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122901-f7b0-4000-8000-261229010101",
+        "task": "261229-FVB"
+      }
+    },
+    {
+      "contentDigest": "sha256:24581d46214575bacff1be1ac3ca7ac0f12771a5203394e7c3a1ad3509d838a3",
+      "record": "FCL-2KFH5G",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T05:46:28+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-FVB-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122901-f7b0-4000-8000-261229010101",
+        "task": "261229-FVB"
+      }
+    },
+    {
+      "contentDigest": "sha256:0ab692078f99e7beb8b345683f596f00124f3c244abf757a60d4f0343f6df22e",
+      "record": "FCL-588VW4",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T05:46:28+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-FVB-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122901-f7b0-4000-8000-261229010101",
+        "task": "261229-FVB"
+      }
+    },
+    {
+      "contentDigest": "sha256:cad23b2ef1dc3fa67eff1aa644d4c87e340b162df2fc09fd2305e0032c13c335",
+      "record": "FCL-E95GEK",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T05:46:28+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-FVB-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122901-f7b0-4000-8000-261229010101",
+        "task": "261229-FVB"
+      }
+    },
+    {
+      "contentDigest": "sha256:98bedcbfd1d86c8eb1ecce424dd1028e23276d48a4c68c63ae11e80c3aa59b50",
+      "record": "FCL-KQ5AKA",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T05:46:28+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-FVB-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122901-f7b0-4000-8000-261229010101",
+        "task": "261229-FVB"
+      }
+    },
+    {
+      "contentDigest": "sha256:02cee2072a4b79e9adc0b34e9f73124587a9634f7b9039ab5fbe4cf4ce641c66",
+      "record": "FCL-SFG4JF",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T05:46:28+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-FVB-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122901-f7b0-4000-8000-261229010101",
+        "task": "261229-FVB"
+      }
+    },
+    {
+      "contentDigest": "sha256:1097fdc1a4f62a000f6a738c7a9163b7642f7594e227e1fb7e287744cb556d59",
+      "record": "PPK-GY3PHW",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T05:46:28+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-FVB-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122901-f7b0-4000-8000-261229010101",
+        "task": "261229-FVB"
+      }
+    }
+  ]
+}

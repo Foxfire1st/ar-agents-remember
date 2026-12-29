@@ -1,0 +1,47 @@
+{
+  "assumptions": [
+    "ASM-XYQNCW"
+  ],
+  "codeScope": [
+    "dashboard/src/panels/review/changeSetOrder.ts",
+    "dashboard/src/panels/review/changeSetRanks.ts"
+  ],
+  "covers": {
+    "clauseSummary": "Proves entryCurrentness ignores unrecorded/absent sides (returning NotMeasured when neither side is recorded and preserving the recorded side when only one is recorded) and takes the exact least-current minimum rank across recorded before and after sides.",
+    "targetId": "INV-S63HCG",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "Runtime TypeScript execution, React/DOM rendering, and HTTP read-4/read-5 payload transport.",
+      "Server-side computation of per-side ReviewTreeEntrySide.recorded and currentness fields."
+    ]
+  },
+  "declarationDigest": "sha256:26a46042a63d5a09b198ed294ec71d47fdd2b7442c9d3f86291b3e888ca7b455",
+  "declarationName": "inv_s63hcg_entry_currentness",
+  "dependsOnClaims": [
+    "FCL-2KFH5G"
+  ],
+  "id": "FCL-588VW4",
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L1-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "fcl-entry-currentness",
+    "leaf": "261229-FVB-L1",
+    "task": "261229-FVB"
+  },
+  "packageId": "PPK-GY3PHW",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-S63HCG entryCurrentness ignores unrecorded sides and keeps least current side",
+  "writer": {
+    "at": "2026-12-29T05:46:28+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229010101",
+    "task": "261229-FVB"
+  }
+}

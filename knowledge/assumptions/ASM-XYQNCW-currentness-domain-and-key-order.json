@@ -1,0 +1,40 @@
+{
+  "attributions": [
+    {
+      "assertionDigest": "sha256:05f474f6d7ff497692760ea0c263b25a28738d5c4252b13c48c952736434e418",
+      "role": "curator",
+      "summary": "Identified runtime 5-state domain and Object.keys insertion-order premise while formalizing INV-S63HCG from saved memory (Workflow B).",
+      "task": "261229-FVB-L1"
+    }
+  ],
+  "basis": "TypeScript unions SubjectCurrentness and EntryCurrentness restrict static callers to the five literals, CURRENTNESS_RANK defines the five non-integer string keys in 0..4 insertion order (preserved by ES2015+ Object.keys), and subjectCurrentness indexes Object.keys(CURRENTNESS_RANK)[fromEntries] without runtime validation.",
+  "id": "ASM-XYQNCW",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-S63HCG"
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L1-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "asm-currentness-domain-and-key-order",
+    "leaf": "261229-FVB-L1",
+    "task": "261229-FVB"
+  },
+  "proposition": "Runtime currentness inputs carry only the five SubjectCurrentness values ('stale', 'unverifiable', 'unrealized', 'current', 'not measured'), and Object.keys(CURRENTNESS_RANK) enumerates those five keys in exact rank order 0..4.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-29T05:46:28+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229010101",
+    "task": "261229-FVB"
+  }
+}
