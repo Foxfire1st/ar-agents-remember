@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
-    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
+    "codeTree": "75d89a14e608e316de17bd5c6f17eda375c19523",
+    "commit": "858e21889707a77f726ba273fb0b8ef467eec72b",
     "role": "curator",
-    "statement": "Confirmed docs/reference/knowledge-system.md formal record directories, opaque knowledge/formal-sources/** preservation rule, optional formalGate/formalImpact, knowledge_read formal fields, and verification CLI entries (lines 16, 23-34, 381, 467-468, 504-506, 616), resolving DFR-1S0TKW and DFR-5CS7FC.",
-    "task": "261222-FV3-L6",
+    "statement": "Confirmed docs/reference/knowledge-system.md lines 389-397 and 483-496 remain accurate after landing_report.py switched Git worktrees to Git-visible .gitignore-respecting candidate inventory; landing-added-file still describes files a task adds outside onboarding/, knowledge/, and system/ and briefs/ remains documented as Git-ignored.",
+    "task": "261112-BUG-L114",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 41,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -117,7 +117,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
     },
     {
-      "blob": "8d6b1ee561c5e43e75c716d3761df322e279052a",
+      "blob": "fbc4f663a65b4dea140431d002705fcd6efdca64",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/landing_report.py"
     },
@@ -492,14 +492,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2026-12-29T08:26:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "261112-BUG-L114",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
-    "task": "261222-FV3"
+    "seat": "26122907-0001-4000-8000-261112000114",
+    "task": "261112-BUG"
   }
 }

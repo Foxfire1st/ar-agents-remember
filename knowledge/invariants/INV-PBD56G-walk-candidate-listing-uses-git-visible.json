@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Prevents non-Git directories nested inside an enclosing Git repository from inheriting parent ignore rules while keeping linked worktrees on the Git-visible inventory path."
+  },
+  "applicability": "Working-tree candidate file inventory in landing_report.walk_candidate_listing for both Git worktrees and non-Git directories.",
+  "conditions": [
+    "Git-visible listing runs only when (memory_root / '.git').exists(), handling both regular .git directories and linked-worktree .git pointer files.",
+    "Non-Git directories use _walk_raw_candidate_listing without walking up to an enclosing parent Git repository."
+  ],
+  "exclusions": [
+    "Git-ref tree comparisons through git_candidate_listing and landing_report_from_git."
+  ],
+  "id": "INV-PBD56G",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_landing_report.py::test_linked_worktree_gitignore_and_non_git_inside_enclosing_repo"
+      ],
+      "path": "261112-BUG-L114-curation"
+    },
+    "handoffEntry": "BUG-R114@v1 §2.1.1",
+    "leaf": "261112-BUG-L114",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "walk_candidate_listing uses Git-visible candidate listing only when (memory_root / '.git').exists() and retains raw no-follow os.walk solely for non-Git directories, preventing walk-up into enclosing Git repositories.",
+  "supersedes": [],
+  "title": "walk_candidate_listing guards Git listing on local .git root existence",
+  "writer": {
+    "at": "2026-12-29T08:26:38+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L114",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122907-0001-4000-8000-261112000114",
+    "task": "261112-BUG"
+  }
+}

@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "86576184014dd54b6717ad786b7b3466bc284f7c",
+        "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
         "content": "sha256:76679a18da29319ec9470db0666ba42f4c9af86a729d0cccfb199a0d5e14a123",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,24 @@
     },
     {
       "anchor": {
-        "blob": "86576184014dd54b6717ad786b7b3466bc284f7c",
+        "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
+        "content": "sha256:eb466d95ddbad4862a38d7b8ddb4c859febf7859a004a0805123adc4d1cb84ae",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_workflow_b_review_start_preserves_coherence_and_real_addition_stales"
+        }
+      },
+      "facet": "Exercises Curator full MQC, coherence publish/validate, Workflow B review-start brief creation plus begin_review and read_ar_files, Reviewer full MQC coherence preservation, and real non-ignored addition invalidation.",
+      "id": "PRF-C3QH14",
+      "invariant": "INV-3F4Y58",
+      "origin": {
+        "handoffEntry": "BUG-R114@v1 §2.2-2.3.2",
+        "leaf": "261112-BUG-L114"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
         "content": "sha256:669566e891cd89912daa2d416c91c9a949616ee2771639d7ee6e30e155711623",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "86576184014dd54b6717ad786b7b3466bc284f7c",
+        "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
         "content": "sha256:333242f2ca27b944c163b0322428a92160b791d7e70a7db97e4beb7f4f86b73a",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "86576184014dd54b6717ad786b7b3466bc284f7c",
+        "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
         "content": "sha256:9db53921835c07073dc99be42c425b9c85cf15140fe3f96cdeaefd010fed853f",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "86576184014dd54b6717ad786b7b3466bc284f7c",
+        "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
         "content": "sha256:43ebf63b3281dc8895bf41988b02d1b428587a9c05971efd49a4631cf25374f8",
         "locator": {
           "kind": "symbol",
@@ -87,14 +104,33 @@
       }
     }
   ],
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
+        "content": "sha256:eb466d95ddbad4862a38d7b8ddb4c859febf7859a004a0805123adc4d1cb84ae",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_workflow_b_review_start_preserves_coherence_and_real_addition_stales"
+        }
+      },
+      "id": "RLZ-SCQM22",
+      "invariant": "INV-3F4Y58",
+      "origin": {
+        "handoffEntry": "BUG-R114@v1 §2.2-2.3.2",
+        "leaf": "261112-BUG-L114"
+      },
+      "rationale": "Exercises the end-to-end Workflow B Curator-to-Reviewer sequence with compose_start_message, begin_review, read_ar_files, and full memory_quality_check plus the non-ignored-file negative control.",
+      "role": "support"
+    }
+  ],
   "references": {
     "1": {
       "note": "Publication remains current after the next unchanged quality check.",
       "targets": [
         {
           "anchor": {
-            "blob": "86576184014dd54b6717ad786b7b3466bc284f7c",
+            "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
             "content": "sha256:9db53921835c07073dc99be42c425b9c85cf15140fe3f96cdeaefd010fed853f",
             "locator": {
               "kind": "symbol",
@@ -110,7 +146,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "86576184014dd54b6717ad786b7b3466bc284f7c",
+            "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
             "content": "sha256:e79af03f7db9b10834e2dd10b8cab10dcf927aab7571ffb4f68534981ce03adc",
             "locator": {
               "kind": "symbol",
@@ -126,11 +162,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "86576184014dd54b6717ad786b7b3466bc284f7c",
+            "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
             "content": "sha256:cebec2729d3316d34fead1516ccd4572f2cedd130464ff750343ce1093fb200b",
             "locator": {
               "kind": "symbol",
               "name": "test_stored_attestation_retains_full_byte_integrity"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Workflow B Reviewer start writing Git-ignored `briefs/_task/review-start.md` preserves measured quality hashes and current coherence across Reviewer full `memory_quality_check`, while a real non-ignored addition reports in `addedFiles` and stales coherence.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
+            "content": "sha256:eb466d95ddbad4862a38d7b8ddb4c859febf7859a004a0805123adc4d1cb84ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_workflow_b_review_start_preserves_coherence_and_real_addition_stales"
             }
           },
           "kind": "test"

@@ -30,7 +30,14 @@ for the Reviewer, emitted through the launch composer.
 - **Additions.** `test_added_file_reported_with_size_and_sum` reports each path's size and the total while the
   knowledge roots stay excluded; `test_symlinks_reported_without_following_targets` reports dangling and live
   links at their own `lstat` size; `test_linked_worktree_pointer_is_not_an_addition` keeps a clean linked
-  worktree's pointer out.
+  worktree's pointer out. `test_git_ignored_artifacts_excluded_while_unignored_and_force_added_stay` verifies
+  `.gitignore`, `.git/info/exclude`, and `core.excludesFile` exclude ignored derived artifacts while keeping
+  non-ignored and force-added files (with no hardcoded `briefs/` ban); `test_deleted_tracked_files_and_non_file_git_entries_are_excluded`
+  excludes deleted tracked files, symlink-parent children, gitlinks, FIFOs, and `.git` paths while deduplicating
+  unmerged stages; `test_linked_worktree_gitignore_and_non_git_inside_enclosing_repo` checks linked-worktree
+  ignore handling and non-Git raw fallback inside an enclosing repository; and
+  `test_git_ls_files_failure_reports_named_gap_without_raw_walk` checks fail-honest `KnowledgeTreeReadError`
+  and report-only `landing-candidate-inventory-unreadable` reporting with no silent raw-walk fallback.
 - **Surfaces.** `test_checklist_renders_landing_rows_without_refusing` and
   `test_converted_check_carries_landing_counts` put the counts on the checklist and the converted check;
   `test_answer_carries_two_counts_first_rows_within_bound` keeps whole counts with slim first rows in a
@@ -73,3 +80,8 @@ function alone.
 - Real knowledge-gate evaluation is complete and non-refusing with the populations aboard in the disposable fixture. [7]
 
 - The closeout-quality fixture reports landed and clean counts with unchanged zero refusing findings. [8]
+
+- Git ignore rules (`.gitignore`, `.git/info/exclude`, `core.excludesFile`) exclude derived artifacts while non-ignored and force-added files remain reported with no hardcoded `briefs/` ban. [11]
+- Deleted tracked files, children behind replaced symlink parents, submodule gitlinks, FIFOs, and `.git` entries are excluded while unmerged stage entries deduplicate and CR filenames survive. [12]
+- Linked worktrees respect `.gitignore`, while non-Git directories inside an enclosing Git repository retain raw no-follow traversal without walking up to the parent ignore rules. [13]
+- Git listing failures inside a `.git` worktree raise `KnowledgeTreeReadError` and emit a report-only `landing-candidate-inventory-unreadable` gap row without silently falling back to raw `os.walk`. [14]

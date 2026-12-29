@@ -5796,12 +5796,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:39f7e52b11d7b0eaef270b43982130b45629206776a2f7bbb80b2b67f3d6c9d6",
             "locator": {
-              "end": 546,
+              "end": 551,
               "kind": "line_range",
-              "start": 513
+              "start": 518
             },
             "path": "mcp/tests/test_landing_report.py"
           },
@@ -5866,12 +5866,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:d497beacab443cb3bdf0f8bd125ca95d220c4793d8c6be3d6442131022a02878",
             "locator": {
-              "end": 287,
+              "end": 292,
               "kind": "line_range",
-              "start": 269
+              "start": 274
             },
             "path": "mcp/tests/test_landing_report.py"
           },
@@ -5879,12 +5879,12 @@
         },
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:5a263fd7b8e2c45a2d1bb19eded0f10f49bebe757ee1ed7d83f42879f8fc356c",
             "locator": {
-              "end": 319,
+              "end": 324,
               "kind": "line_range",
-              "start": 290
+              "start": 295
             },
             "path": "mcp/tests/test_landing_report.py"
           },
@@ -5892,12 +5892,12 @@
         },
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:4eb33fe56ce92a2f4221a05eb0c08b5fe850c6eef0ca1303c830d78b131d61bc",
             "locator": {
-              "end": 358,
+              "end": 363,
               "kind": "line_range",
-              "start": 322
+              "start": 327
             },
             "path": "mcp/tests/test_landing_report.py"
           },
@@ -5999,12 +5999,12 @@
         },
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:ec99bbb340f8214e65384536c476772b44d1f34ce64902559a244b8387b48cb8",
             "locator": {
-              "end": 773,
+              "end": 778,
               "kind": "line_range",
-              "start": 721
+              "start": 726
             },
             "path": "mcp/tests/test_landing_report.py"
           },
@@ -6069,12 +6069,12 @@
         },
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:1d751c761437b55e734b48e14ccc62b67eb0565524ad56fc0d07d5d94cec0323",
             "locator": {
-              "end": 438,
+              "end": 443,
               "kind": "line_range",
-              "start": 388
+              "start": 393
             },
             "path": "mcp/tests/test_landing_report.py"
           },
@@ -7158,7 +7158,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:68db0a574d8b94f0ee1f2c4560f6de0ead121885253498da9d7efad64666d833",
             "locator": {
               "kind": "symbol",
@@ -8468,8 +8468,8 @@
         },
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
-            "content": "sha256:8ae8a77149d86e212c23d4c52ba3924e615328930861ac1b0c4d3a8c3c3cbd33",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+            "content": "sha256:19548871e6cbfdc4c67f9146be0a597c4bcac00ecd924dd5cb54ace4190b2b2c",
             "locator": {
               "kind": "file"
             },
@@ -8510,8 +8510,8 @@
         },
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
-            "content": "sha256:8ae8a77149d86e212c23d4c52ba3924e615328930861ac1b0c4d3a8c3c3cbd33",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+            "content": "sha256:19548871e6cbfdc4c67f9146be0a597c4bcac00ecd924dd5cb54ace4190b2b2c",
             "locator": {
               "kind": "file"
             },
@@ -8539,12 +8539,12 @@
         },
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:dd0d4c5b78ed289a5fb0037292c7047363bc97432be49facd32bdb1da7211fe1",
             "locator": {
-              "end": 773,
+              "end": 778,
               "kind": "line_range",
-              "start": 81
+              "start": 86
             },
             "path": "mcp/tests/test_landing_report.py"
           },
@@ -8628,12 +8628,12 @@
       ]
     },
     "1821": {
-      "note": "Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence.",
+      "note": "Source cases separate named renames, copies, Git metadata, Git-visible ignore/gap handling, full-removal threshold and proven/unproven absence.",
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
-            "content": "sha256:8ae8a77149d86e212c23d4c52ba3924e615328930861ac1b0c4d3a8c3c3cbd33",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+            "content": "sha256:19548871e6cbfdc4c67f9146be0a597c4bcac00ecd924dd5cb54ace4190b2b2c",
             "locator": {
               "kind": "file"
             },
@@ -8644,12 +8644,12 @@
       ]
     },
     "1822": {
-      "note": "Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence.",
+      "note": "Source cases separate named renames, copies, Git metadata, Git-visible ignore/gap handling, full-removal threshold and proven/unproven absence.",
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
-            "content": "sha256:8ae8a77149d86e212c23d4c52ba3924e615328930861ac1b0c4d3a8c3c3cbd33",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+            "content": "sha256:19548871e6cbfdc4c67f9146be0a597c4bcac00ecd924dd5cb54ace4190b2b2c",
             "locator": {
               "kind": "file"
             },
@@ -8724,7 +8724,7 @@
       ]
     },
     "1828": {
-      "note": "Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 11,000 unit and 2,000 integration cases. The current configuration declares the same pair. Target: mcp/tests/test_landing_report.py.",
+      "note": "Source cases separate named renames, copies, Git metadata, Git-visible ignore/gap handling, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 11,000 unit and 2,000 integration cases. The current configuration declares the same pair. Target: mcp/tests/test_landing_report.py.",
       "targets": [
         {
           "anchor": {
@@ -8765,8 +8765,8 @@
         },
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
-            "content": "sha256:8ae8a77149d86e212c23d4c52ba3924e615328930861ac1b0c4d3a8c3c3cbd33",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+            "content": "sha256:19548871e6cbfdc4c67f9146be0a597c4bcac00ecd924dd5cb54ace4190b2b2c",
             "locator": {
               "kind": "file"
             },
@@ -8781,12 +8781,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:5b545b53e18c0d8c6258919cdf027f42f34c55703e0b3446dff66b2d203e5df5",
             "locator": {
-              "end": 225,
+              "end": 230,
               "kind": "line_range",
-              "start": 139
+              "start": 144
             },
             "path": "mcp/tests/test_landing_report.py"
           },
@@ -8794,12 +8794,12 @@
         },
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:0e0e724d782f67deda242c250143a549adcf294ccba7f4f8545c76db59ff2f9d",
             "locator": {
-              "end": 748,
+              "end": 753,
               "kind": "line_range",
-              "start": 513
+              "start": 518
             },
             "path": "mcp/tests/test_landing_report.py"
           },
@@ -8875,12 +8875,12 @@
         },
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:5b545b53e18c0d8c6258919cdf027f42f34c55703e0b3446dff66b2d203e5df5",
             "locator": {
-              "end": 225,
+              "end": 230,
               "kind": "line_range",
-              "start": 139
+              "start": 144
             },
             "path": "mcp/tests/test_landing_report.py"
           },
@@ -8888,12 +8888,12 @@
         },
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:0e0e724d782f67deda242c250143a549adcf294ccba7f4f8545c76db59ff2f9d",
             "locator": {
-              "end": 748,
+              "end": 753,
               "kind": "line_range",
-              "start": 513
+              "start": 518
             },
             "path": "mcp/tests/test_landing_report.py"
           },
@@ -8930,12 +8930,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:5b545b53e18c0d8c6258919cdf027f42f34c55703e0b3446dff66b2d203e5df5",
             "locator": {
-              "end": 225,
+              "end": 230,
               "kind": "line_range",
-              "start": 139
+              "start": 144
             },
             "path": "mcp/tests/test_landing_report.py"
           },
@@ -8943,12 +8943,12 @@
         },
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:0e0e724d782f67deda242c250143a549adcf294ccba7f4f8545c76db59ff2f9d",
             "locator": {
-              "end": 748,
+              "end": 753,
               "kind": "line_range",
-              "start": 513
+              "start": 518
             },
             "path": "mcp/tests/test_landing_report.py"
           },
@@ -9377,12 +9377,12 @@
       ]
     },
     "1840": {
-      "note": "test_curator_coherence_measured_quality.py declares focused checks for unchanged quality after publication, measured-binding invalidation and historical record readability; this is source-described coverage, not a new test execution.",
+      "note": "test_curator_coherence_measured_quality.py declares focused checks for unchanged quality after publication, measured-binding invalidation, historical record readability, and Workflow B review-start coherence survival versus real non-ignored addition invalidation; this is source-described coverage, not a new test execution.",
       "targets": [
         {
           "anchor": {
-            "blob": "86576184014dd54b6717ad786b7b3466bc284f7c",
-            "content": "sha256:12cc00d1d051281e7521c3e3a69cd40aee370bd0588469780477bf74c1607963",
+            "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
+            "content": "sha256:c1190d81ac1e40caf9fa19ecc54d8fb95a94393ca4ed4086b98d027bcb0d99cd",
             "locator": {
               "kind": "file"
             },
@@ -10240,12 +10240,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:ce8aa2e3c3ae67f7f8a0c6e3d1c615e35cb5bb2b64afa25b3a389fb346755050",
             "locator": {
-              "end": 182,
+              "end": 187,
               "kind": "line_range",
-              "start": 81
+              "start": 86
             },
             "path": "mcp/tests/test_landing_report.py"
           },
