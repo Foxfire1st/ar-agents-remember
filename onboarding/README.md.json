@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b4766043aa8e6e8e3e0b1cedda10a366744887f0",
-        "content": "sha256:6175dd3d5fa8a7a6290d9bc4cd41ad1fa5f5b337358fcf87b43dca5311de7d67",
+        "blob": "1139c69a7e7f0f7aeba29620052b0d5341cd5c55",
+        "content": "sha256:56cab5109df94d939b451047c6f422b82f9d37d94fdce09bdef0588d96c54de2",
         "locator": {
           "end": 187,
           "kind": "line_range",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "b4766043aa8e6e8e3e0b1cedda10a366744887f0",
+        "blob": "1139c69a7e7f0f7aeba29620052b0d5341cd5c55",
         "content": "sha256:226d02b3d031571f94b09a6964a2676ac182503c129f10ab290223a4a55e7460",
         "locator": {
           "end": 8,
@@ -41,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "b4766043aa8e6e8e3e0b1cedda10a366744887f0",
+        "blob": "1139c69a7e7f0f7aeba29620052b0d5341cd5c55",
         "content": "sha256:cb5a076ccc4308c1328614bb297991b78acd7b2a82d55f06564bb354bbe9dfad",
         "locator": {
           "end": 214,
@@ -65,7 +65,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4766043aa8e6e8e3e0b1cedda10a366744887f0",
+            "blob": "1139c69a7e7f0f7aeba29620052b0d5341cd5c55",
             "content": "sha256:b12b7a0d62b351726c4377249d0b5bf0b95cd984581059e373f6e52de355d867",
             "locator": {
               "end": 36,
@@ -82,7 +82,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4766043aa8e6e8e3e0b1cedda10a366744887f0",
+            "blob": "1139c69a7e7f0f7aeba29620052b0d5341cd5c55",
             "content": "sha256:a7dd2f1db2a5663f0d50ab1d69dc32bbd97bf4ba40e533fe36bf190216a02752",
             "locator": {
               "end": 112,
@@ -99,8 +99,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4766043aa8e6e8e3e0b1cedda10a366744887f0",
-            "content": "sha256:3f4c7473dbac1e4035f2f2b09291a21b3b4381d78903e06fd37f68bdd8825121",
+            "blob": "1139c69a7e7f0f7aeba29620052b0d5341cd5c55",
+            "content": "sha256:8ac40e6ed5f91da54db0ffa214331571fd333fe35ac51d5c4461269b2ebc9cc9",
             "locator": {
               "kind": "file"
             }
@@ -110,12 +110,12 @@
       ]
     },
     "4": {
-      "note": "The Status section gives package version 3.8.1 and Python 3.14, then directs readers to the release notes before installation.",
+      "note": "The Status section gives package version 3.8.2 and Python 3.14, then directs readers to the release notes before installation.",
       "targets": [
         {
           "anchor": {
-            "blob": "b4766043aa8e6e8e3e0b1cedda10a366744887f0",
-            "content": "sha256:3878411c650f4cc77b8f03e4168a71fdd6c8707c2259bd7543f949ecd44cf537",
+            "blob": "1139c69a7e7f0f7aeba29620052b0d5341cd5c55",
+            "content": "sha256:96d7a20f19e5bef6fcfcd6a92585b9ba57b3f3f3c1bf56de1d3997d98d6583ce",
             "locator": {
               "end": 193,
               "kind": "line_range",
@@ -164,7 +164,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4766043aa8e6e8e3e0b1cedda10a366744887f0",
+            "blob": "1139c69a7e7f0f7aeba29620052b0d5341cd5c55",
             "content": "sha256:226d02b3d031571f94b09a6964a2676ac182503c129f10ab290223a4a55e7460",
             "locator": {
               "end": 8,
@@ -176,7 +176,7 @@
         },
         {
           "anchor": {
-            "blob": "b4766043aa8e6e8e3e0b1cedda10a366744887f0",
+            "blob": "1139c69a7e7f0f7aeba29620052b0d5341cd5c55",
             "content": "sha256:cb5a076ccc4308c1328614bb297991b78acd7b2a82d55f06564bb354bbe9dfad",
             "locator": {
               "end": 214,

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "4126f5fc94ed339d14fbefe8041240aca08a5d7d",
-    "commit": "4472e2aa2405f20f6ba601fb0d360575c8a29c7e",
+    "codeTree": "af125894f1a5f6b2ecdd383a0de832c2df7e2f12",
+    "commit": "8ac60481b905326c618512a82dd8c5055fee8c0c",
     "role": "curator",
-    "statement": "README.md line 187 bumped cleanly to 3.8.1 matching mcp/pyproject.toml and kernel/primitives/version.py with MIT license untouched; pre-base lines 80-82 role-host passage remains untouched and DFR-8T04FF is re-deferred onto the L113 candidate blob.",
-    "task": "261112-BUG-L113",
+    "statement": "README.md line 187 bumped cleanly to 3.8.2 matching mcp/pyproject.toml, mcp/uv.lock, and kernel/primitives/version.py with MIT license untouched; pre-base lines 80-82 role-host passage remains untouched and DFR-ET87W6 is re-deferred onto the L114 v2 candidate blob.",
+    "task": "261112-BUG-L114",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "README.md"
       },
-      "createdAt": "2026-12-29T01:30:59.900629Z",
-      "createdByLeaf": "261112-BUG-L113",
-      "fileBlob": "b4766043aa8e6e8e3e0b1cedda10a366744887f0",
-      "id": "DFR-ET87W6",
+      "createdAt": "2026-12-29T19:20:10.943562Z",
+      "createdByLeaf": "261112-BUG-L114",
+      "fileBlob": "1139c69a7e7f0f7aeba29620052b0d5341cd5c55",
+      "id": "DFR-BH5AVE",
       "owner": "261112-BUG",
       "passage": "README.md lines 80-82 ('Each role is filled by a role agent that the host, Paseo, runs in a harness such as Claude Code or Codex'): pre-base unqualified Paseo-only role-host claim omits detached native guided-pipeline seats.",
-      "reason": "261112-BUG-L113 updated README.md only at line 187 (3.8.0 -> 3.8.1), leaving the pre-base lines 80-82 role-host passage untouched; re-deferred onto the L113 candidate blob with owner 261112-BUG unchanged."
+      "reason": "261112-BUG-L114 (BUG-R114@v2) updated README.md only at line 187 (3.8.1 -> 3.8.2), leaving the pre-base lines 80-82 role-host passage untouched; re-deferred onto the L114 v2 candidate blob with owner 261112-BUG unchanged."
     }
   ],
   "document": "README.md",
@@ -31,11 +31,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 41,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "54bb4d6411bcc43f7db05f1f0a0b15df3d03ce42",
+      "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -106,14 +106,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-29T02:30:57+01:00",
+    "at": "2026-12-29T20:20:06+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L113",
+    "leaf": "261112-BUG-L114",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122901-0002-4000-8000-261112000113",
+    "seat": "26122919-0002-4000-8000-261112000114",
     "task": "261112-BUG"
   }
 }
