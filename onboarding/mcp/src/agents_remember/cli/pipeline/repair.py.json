@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+        "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
         "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+        "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
         "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
-        "content": "sha256:68b218969dc616790a304e1c95390bc30f16878e6170e09595efd6cc14fd3c23",
+        "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
+        "content": "sha256:d4c2df515c261e62f7e935ef7abbdebce505bb1d9d21cd2c90e4cf91bca75584",
         "locator": {
           "kind": "symbol",
           "name": "verify_memory_block_trigger"
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+        "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
         "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
+        "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
         "content": "sha256:5542c1ed4f44ad7709c91b07d3028c85747bb7be6ed409f9cfae4d8467808f9b",
         "locator": {
           "kind": "symbol",
@@ -98,8 +98,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
-            "content": "sha256:68b218969dc616790a304e1c95390bc30f16878e6170e09595efd6cc14fd3c23",
+            "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
+            "content": "sha256:d4c2df515c261e62f7e935ef7abbdebce505bb1d9d21cd2c90e4cf91bca75584",
             "locator": {
               "kind": "symbol",
               "name": "verify_memory_block_trigger"
@@ -110,12 +110,12 @@
       ]
     },
     "2": {
-      "note": "`handle_pipeline_block_message` re-confirms the observer outside the receipt lock, admits the repair trigger under `PipelineSeatStore`, and launches via `spawn_pipeline_worker`.\n\nAnchor: `handle_pipeline_block_message`",
+      "note": "`handle_pipeline_block_message` re-confirms the observer outside the receipt lock, admits the repair trigger under `PipelineSeatStore`, and launches via `spawn_pipeline_worker`.",
       "targets": [
         {
           "anchor": {
-            "blob": "c25355d2274afab5f7f85742605ca949fcdd4ab2",
-            "content": "sha256:20a8af3419fc813c96942f8ae35b6ae278974142d95a847d9c0bdbf8fe4bacae",
+            "blob": "f63a1f812d1f25e6e77b1b4be99d1193304ae75a",
+            "content": "sha256:251b1e8b5d9f798e58e49750dadc7505d613def3e69c94c5cdec7f5dedc95039",
             "locator": {
               "kind": "file"
             }

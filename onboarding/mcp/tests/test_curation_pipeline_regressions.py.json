@@ -3,11 +3,11 @@
   "proves": [
     {
       "anchor": {
-        "blob": "4bd61cea52e89343b686f808ff576b957bb0942e",
-        "content": "sha256:1cb1815f2328bcd4f00521686fc6b15b3500ed6da07f349dd40b78916e69e5f4",
+        "blob": "0d3c75d00e39d08023cd720c738c7ec28e85d8e5",
+        "content": "sha256:30e29da16425458d52f24b0a93d66c33e314b33400a14e5eafe25d3ecce8a784",
         "locator": {
           "kind": "symbol",
-          "name": "test_flip_ban_baseline_precedence_and_post_alignment"
+          "name": "test_prewrite_alignments_promote_covers_and_family_routes"
         }
       },
       "facet": "Proves multi-round baseline_dispositions precedence and post-patch alignment flip-ban enforcement (preventing silent disposition flips under enforce_flip_ban=True).",
@@ -22,12 +22,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Cross-stage regression tests prove flip-ban baseline precedence, `unassigned_invariant` partitioning, unexplained `no_invariant`/nested-patch/re-ask sanitization guards, and isolated provenance/host-seat telemetry flushing.",
+      "note": "Cross-stage regression tests prove pre-write alignment promotion, `unassigned_invariant` partitioning, unexplained `no_invariant`/nested-patch/re-ask sanitization guards, and isolated provenance/host-seat telemetry flushing.",
       "targets": [
         {
           "anchor": {
-            "blob": "4bd61cea52e89343b686f808ff576b957bb0942e",
-            "content": "sha256:8d2e68497df49302c11c8c1c2ed786359fa9cde3d010e0a6e1157a2fe1473c8f",
+            "blob": "0d3c75d00e39d08023cd720c738c7ec28e85d8e5",
+            "content": "sha256:d1775fa4bf73e161630cf8b55621f7c2093d8df20bb7faf22edac26330d9a0a9",
             "locator": {
               "kind": "file"
             }

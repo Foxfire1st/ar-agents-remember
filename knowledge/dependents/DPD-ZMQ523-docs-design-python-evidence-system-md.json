@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
-    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
+    "codeTree": "4126f5fc94ed339d14fbefe8041240aca08a5d7d",
+    "commit": "4472e2aa2405f20f6ba601fb0d360575c8a29c7e",
     "role": "curator",
-    "statement": "Verified docs/design/python-evidence-system.md pins no catalog byte or count and remains accurate after FV3-R06 lane and lifecycle catalog additions.",
-    "task": "261222-FV3-L6",
+    "statement": "docs/design/python-evidence-system.md pins no catalog byte/count and remains accurate after registering test_curator_reviewer_replay_integration.py.",
+    "task": "261112-BUG-L113",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 69,
+  "revision": 70,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
+      "blob": "7dccf6554e13032b48de6b9155caeae87db3deef",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "1c876103b23b8ca7fa3fa6269626cb950c09b53e",
+      "blob": "d365ccf04116ebc86bb9f0d8f6b0c0881f8ff1da",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2026-12-29T02:30:57+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "261112-BUG-L113",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
-    "task": "261222-FV3"
+    "seat": "26122901-0002-4000-8000-261112000113",
+    "task": "261112-BUG"
   }
 }

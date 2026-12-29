@@ -3,12 +3,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`_finalize_and_deliver`, `_record_terminal_failure`, and `_commit_and_deliver` commit terminal state and delivery intents atomically through `PipelineSeatStore` (deferring `authority_mismatch` to supervisor reconciliation without child notices or drain), emit `run_terminal`, write reports non-fatally, and drain other intents outside locks.\n\nAnchor: `_finalize_and_deliver`",
+      "note": "`_finalize_and_deliver`, `_record_terminal_failure`, and `_commit_and_deliver` commit terminal state and delivery intents atomically through `PipelineSeatStore` (deferring `authority_mismatch` to supervisor reconciliation without child notices or drain), emit `run_terminal`, write reports non-fatally, and drain other intents outside locks.",
       "targets": [
         {
           "anchor": {
-            "blob": "5f9f01f2822561568d5ba6a194840769d732c1cd",
-            "content": "sha256:53734a1b29c149ba7f213d1c91b1e77084503213b921dc72c45ef933248440e3",
+            "blob": "cc5bc4eefa1991737aff5f44d2655e65e1de194b",
+            "content": "sha256:4f5d0d9a26cfd44e51833eaa19cd60d54152c82384b0019febed82af17ac716f",
             "locator": {
               "kind": "file"
             }

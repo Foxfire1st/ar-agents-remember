@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+        "blob": "06c8ad8d51560a11ffb640dfa047a470c89093af",
         "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+        "blob": "06c8ad8d51560a11ffb640dfa047a470c89093af",
         "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
         "locator": {
           "kind": "symbol",
@@ -39,43 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
-        "content": "sha256:2f9adc60f18500ff77df0e172555f373a9c15e644f8599f583a66f4fff8757af",
-        "locator": {
-          "kind": "symbol",
-          "name": "_verify_profile_identity"
-        }
-      },
-      "id": "RLZ-6H64BV",
-      "invariant": "INV-W8ZTCV",
-      "origin": {
-        "handoffEntry": "BUG-R98@v3 §4B",
-        "leaf": "261112-BUG-L98"
-      },
-      "rationale": "Revalidates profileEffort alongside profileKind, profileTarget, and profileModel so profile effort drift between launch and resume fails closed.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
-        "content": "sha256:747ca25afb933ba352423f345b17b385bb24699b5a235bf42b1f6021fd4cd9f9",
-        "locator": {
-          "kind": "symbol",
-          "name": "_verify_checked_code_lane"
-        }
-      },
-      "id": "RLZ-6Z0SG7",
-      "invariant": "INV-XTE4NE",
-      "origin": {
-        "handoffEntry": "BUG-R110@v1 §2.1-canonical-intake-routed-pass-and-repair",
-        "leaf": "261112-BUG-L110"
-      },
-      "rationale": "Revalidates current canonical code-lane approval via validate_canonical_code_pass_state and live candidateIdentity before Stage 0.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+        "blob": "06c8ad8d51560a11ffb640dfa047a470c89093af",
         "content": "sha256:60dc167f5a287bc5ea788a4d963171b0543040b0bb1cfde04ba8e99c3bf587f5",
         "locator": {
           "kind": "symbol",
@@ -93,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+        "blob": "06c8ad8d51560a11ffb640dfa047a470c89093af",
         "content": "sha256:cb288e037d477011b1cd01767cb2c82cb7362c8e05535aff0aaf63ba0bbb3061",
         "locator": {
           "kind": "symbol",
@@ -111,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
-        "content": "sha256:a45a0f684db97e2f52821a2edb85e97bf5a1d69b7a0a0452636cdbcf243e596f",
+        "blob": "06c8ad8d51560a11ffb640dfa047a470c89093af",
+        "content": "sha256:3dd418b217de974d8c7f4014f5930e022ec7ec2cd186367b0e86edf362a563a9",
         "locator": {
           "kind": "symbol",
           "name": "_run_bound_pipeline"
@@ -129,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+        "blob": "06c8ad8d51560a11ffb640dfa047a470c89093af",
         "content": "sha256:3ad59734428d0486e6de15792fa69fbc55775b7aa4fc1ff15a1e812d479ed3c9",
         "locator": {
           "kind": "symbol",
@@ -147,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+        "blob": "06c8ad8d51560a11ffb640dfa047a470c89093af",
         "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
         "locator": {
           "kind": "symbol",
@@ -165,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+        "blob": "06c8ad8d51560a11ffb640dfa047a470c89093af",
         "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
         "locator": {
           "kind": "symbol",
@@ -183,8 +147,8 @@
     },
     {
       "anchor": {
-        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
-        "content": "sha256:a45a0f684db97e2f52821a2edb85e97bf5a1d69b7a0a0452636cdbcf243e596f",
+        "blob": "06c8ad8d51560a11ffb640dfa047a470c89093af",
+        "content": "sha256:3dd418b217de974d8c7f4014f5930e022ec7ec2cd186367b0e86edf362a563a9",
         "locator": {
           "kind": "symbol",
           "name": "_run_bound_pipeline"
@@ -201,7 +165,7 @@
     },
     {
       "anchor": {
-        "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+        "blob": "06c8ad8d51560a11ffb640dfa047a470c89093af",
         "content": "sha256:21d3f7da216d9dfbd3233ce50635b63f976b3a5f03adebcce2f7ca082604bea3",
         "locator": {
           "kind": "symbol",
@@ -224,7 +188,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+            "blob": "06c8ad8d51560a11ffb640dfa047a470c89093af",
             "content": "sha256:5128eefc0ba277738cf52fb926edde24eee9a47122dd70f29e85eb41f1175f9f",
             "locator": {
               "kind": "symbol",
@@ -236,15 +200,15 @@
       ]
     },
     "2": {
-      "note": "`_verify_checked_code_lane` revalidates live canonical code-PASS approval and `workerAssumptions` via `validate_canonical_code_pass_state` before Stage 0.",
+      "note": "`_verify_execution_authority` verifies detached receipt/contract/worktreeGroup/repoId/leafId authority before Stage 0 without duplicating canonical code-PASS or `profileEffort` drift re-policing.",
       "targets": [
         {
           "anchor": {
-            "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
-            "content": "sha256:747ca25afb933ba352423f345b17b385bb24699b5a235bf42b1f6021fd4cd9f9",
+            "blob": "06c8ad8d51560a11ffb640dfa047a470c89093af",
+            "content": "sha256:4cdbb07fa32cdd24c4d157dbea39274e42299f0a3a5d792b3b5963bdfb08f2bd",
             "locator": {
               "kind": "symbol",
-              "name": "_verify_checked_code_lane"
+              "name": "_verify_execution_authority"
             }
           },
           "kind": "code"
@@ -256,7 +220,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b3863f78bff11b8af8ba5881e550bf4c88bf10c8",
+            "blob": "06c8ad8d51560a11ffb640dfa047a470c89093af",
             "content": "sha256:21d3f7da216d9dfbd3233ce50635b63f976b3a5f03adebcce2f7ca082604bea3",
             "locator": {
               "kind": "symbol",

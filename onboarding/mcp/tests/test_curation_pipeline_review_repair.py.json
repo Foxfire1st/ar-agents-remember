@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
         "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
         "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
         "content": "sha256:b7d3d4d5fac334e600d34de0df515db8e5b8e47a9d462b0b3dae259ef7b6cdf5",
         "locator": {
           "kind": "symbol",
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
         "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
         "locator": {
           "kind": "symbol",
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
         "content": "sha256:df054f2197a9ba4035cd11e7df2871b6cdd98847df60216a42a0156e500a96b1",
         "locator": {
           "kind": "symbol",
@@ -156,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
+        "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
         "content": "sha256:bf99f14b1d672101ca313221d7291355966fdda000718a97a7d88a13bec76a8d",
         "locator": {
           "kind": "symbol",
@@ -175,12 +175,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`CurationPipelineReviewRepairTests` proves post-MQC checkpoint drift guards, canonical BLOCK authentication and round-budget enforcement, canonical `reviewState`/`memoryReviewState` handling including same-round corrections (without Markdown-verdict authority parsing), observer provider/journal/detached-exclusion unit invariants, real-authority scoped-repair rollback (including late-gate evidence drift) and deferred-SIGTERM publication preservation, and isolated Paseo 0.17.4 impact reads.",
+      "note": "`CurationPipelineReviewRepairTests` proves post-MQC checkpoint drift guards, canonical BLOCK authentication (leaving round-budget policy to `review_history.py`), canonical `reviewState`/`memoryReviewState` handling including same-round corrections (without Markdown-verdict authority parsing), observer provider/journal/detached-exclusion unit invariants, real-authority scoped-repair rollback (including late-gate evidence drift) and deferred-SIGTERM publication preservation, and isolated Paseo 0.17.4 impact reads.",
       "targets": [
         {
           "anchor": {
-            "blob": "141aa77a06aad75fe9467a86bf978abca1e2882a",
-            "content": "sha256:3139506de70b96b167cfe9a4cfd8011ee48d4ab496fcdc2a3ba0abaa0c2cee6e",
+            "blob": "e3e430ba637b8bbf1478c09bacd26d6fcab81575",
+            "content": "sha256:76cefedcff978c12f3fd2bec6403b482ba361ac79cff31de0e661e5635ba78fa",
             "locator": {
               "kind": "file"
             }

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
-    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
+    "codeTree": "4126f5fc94ed339d14fbefe8041240aca08a5d7d",
+    "commit": "4472e2aa2405f20f6ba601fb0d360575c8a29c7e",
     "role": "curator",
-    "statement": "Verified docs/reference/repository-certification-profile.md pins no concrete profileDigest or lockDigest values and remains accurate after v3.8.0 digest renewal.",
-    "task": "261222-FV3-L6",
+    "statement": "docs/reference/repository-certification-profile.md schema and digest documentation remains accurate after refreshing v3.8.1 lockDigest/profileDigest values.",
+    "task": "261112-BUG-L113",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 36,
+  "revision": 37,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
+      "blob": "b917eace140ccd9b6efeb7af8eda1c24de5789a8",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+      "blob": "54bb4d6411bcc43f7db05f1f0a0b15df3d03ce42",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2026-12-29T02:30:57+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "261112-BUG-L113",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
-    "task": "261222-FV3"
+    "seat": "26122901-0002-4000-8000-261112000113",
+    "task": "261112-BUG"
   }
 }

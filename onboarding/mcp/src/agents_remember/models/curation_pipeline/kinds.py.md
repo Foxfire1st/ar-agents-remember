@@ -10,7 +10,7 @@ Declares the closed `Literal` vocabularies `BackendKind` and `StopReason` for th
 
 ## Code Commentary
 
-`BackendKind` admits exactly `"host_seat"` and `"openai_compatible"`. `StopReason` admits `"completed"`, `"slice_overflow"`, `"anchor_retry_exhausted"`, `"llm_schema_invalid"`, `"backend_error"`, `"permission_refused"`, `"stall_limit"`, `"gate_failed"`, and `"unstructured_review_directives"`.
+`BackendKind` admits exactly `"host_seat"` and `"openai_compatible"`. `StopReason` admits `"completed"`, `"slice_overflow"`, `"llm_schema_invalid"`, `"backend_error"`, `"permission_refused"`, `"stall_limit"`, `"gate_failed"`, and `"unstructured_review_directives"`.
 
 ## Relationships
 

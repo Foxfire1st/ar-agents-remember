@@ -456,7 +456,7 @@
       ]
     },
     "6": {
-      "note": "The floor case checks `mcp>=2.3.0,<3` in `mcp/pyproject.toml`, installed `mcp` compliance, `MCPServer.remove_tool`, and unbound and worker-bound `list_tools()`.\n\nAnchor: `test_installed_mcp_meets_declared_floor_and_server_lists_tools`",
+      "note": "The floor case checks `mcp>=2.3.0,<3` in `mcp/pyproject.toml`, installed `mcp` compliance, `MCPServer.remove_tool`, and unbound and worker-bound `list_tools()`.",
       "targets": [
         {
           "anchor": {
@@ -470,8 +470,8 @@
         },
         {
           "anchor": {
-            "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
-            "content": "sha256:e1927a9138f93f3d4a3ae910a1e03b101d5ace2f8bfed0cb6cee910baaf42ca9",
+            "blob": "54bb4d6411bcc43f7db05f1f0a0b15df3d03ce42",
+            "content": "sha256:baaf8ba4a9b0e839bb39bdfb93800440525acff44a18946c196c19451c3eb762",
             "locator": {
               "kind": "file"
             },

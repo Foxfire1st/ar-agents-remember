@@ -164,7 +164,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
+            "blob": "a70fe91d57902a26b8cb2dd480a7b466f26db04c",
             "content": "sha256:a44b94f93696fa9bac29973d0c7b7f7d2f2513daccfc2c0f6942ea6c4a34f8fb",
             "locator": {
               "end": 930,
@@ -177,12 +177,12 @@
         },
         {
           "anchor": {
-            "blob": "fb6c2ced9f42bf5e98cdbd8e3fdad83f48a2e219",
+            "blob": "a70fe91d57902a26b8cb2dd480a7b466f26db04c",
             "content": "sha256:be4d14457155f0e1528f0b8e1dabde0da9c37e0b6dd49f3f8e39effa3ca23db0",
             "locator": {
-              "end": 1356,
+              "end": 1357,
               "kind": "line_range",
-              "start": 1351
+              "start": 1352
             },
             "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
           },

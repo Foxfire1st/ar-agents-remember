@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e4752127518d4f8e1bdd6cdf7dbe1165d19efe19",
-        "content": "sha256:d269d65d484c7a846a9fdab1f0ddba84d0215ffb520a7eabb27bf6b94df57e52",
+        "blob": "d30ea0083f6d3021c828d1ef84d27c9c9e17dfbf",
+        "content": "sha256:df2f5eb3b1b6817b28351a02264bd1f7badf7a7e5c28c1198b421b249e3cbab0",
         "locator": {
           "kind": "symbol",
           "name": "StopReason"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "e4752127518d4f8e1bdd6cdf7dbe1165d19efe19",
+        "blob": "d30ea0083f6d3021c828d1ef84d27c9c9e17dfbf",
         "content": "sha256:36aeeb517c3102f2089ce162146307e418019147b10fd84d2ec65857a3f1a471",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "e4752127518d4f8e1bdd6cdf7dbe1165d19efe19",
-        "content": "sha256:d269d65d484c7a846a9fdab1f0ddba84d0215ffb520a7eabb27bf6b94df57e52",
+        "blob": "d30ea0083f6d3021c828d1ef84d27c9c9e17dfbf",
+        "content": "sha256:df2f5eb3b1b6817b28351a02264bd1f7badf7a7e5c28c1198b421b249e3cbab0",
         "locator": {
           "kind": "symbol",
           "name": "StopReason"
@@ -58,12 +58,12 @@
   ],
   "references": {
     "1": {
-      "note": "`PipelineConfig` requires absolute caller-supplied paths, non-blank `authorization_ref`, and optional `event_sink`/`writer_lease_held` (with `allow_developer_raise` retired); `PipelineEventSink`/`emit_pipeline_event` provide best-effort live telemetry; `StopReason`, `MODEL_STOP_WORDS`, and `HarnessAbort` (with `overflow_kind`) fix the end-word vocabulary; `merge_strip_roots` deduplicates strip roots.\n\nAnchor: `StopReason`; `MODEL_STOP_WORDS`; `HarnessAbort`; `PipelineEventSink`; `emit_pipeline_event`; `PipelineConfig`; `merge_strip_roots`",
+      "note": "`PipelineConfig` requires absolute caller-supplied paths, non-blank `authorization_ref`, and optional `event_sink`/`writer_lease_held` (with `allow_developer_raise` retired); `PipelineEventSink`/`emit_pipeline_event` provide best-effort live telemetry; `StopReason`, `MODEL_STOP_WORDS`, and `HarnessAbort` (with `overflow_kind`) fix the end-word vocabulary; `merge_strip_roots` deduplicates strip roots.",
       "targets": [
         {
           "anchor": {
-            "blob": "e4752127518d4f8e1bdd6cdf7dbe1165d19efe19",
-            "content": "sha256:64ed39f4431bb1f09c410b483c80d1081b94562d0c9e088d93f4950b5bbdf107",
+            "blob": "d30ea0083f6d3021c828d1ef84d27c9c9e17dfbf",
+            "content": "sha256:9689ebe767df8210b124bd2ea371a78c0a0c44e19d32667955f3ae098da07a18",
             "locator": {
               "kind": "file"
             }
@@ -77,7 +77,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e4752127518d4f8e1bdd6cdf7dbe1165d19efe19",
+            "blob": "d30ea0083f6d3021c828d1ef84d27c9c9e17dfbf",
             "content": "sha256:3deb3e5341f5acb5d7b4d5b2c72c6fb27cb461b1882f2e29b7ddaed29988dfe7",
             "locator": {
               "kind": "symbol",

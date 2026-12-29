@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
-    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
+    "codeTree": "4126f5fc94ed339d14fbefe8041240aca08a5d7d",
+    "commit": "4472e2aa2405f20f6ba601fb0d360575c8a29c7e",
     "role": "curator",
-    "statement": "Confirmed docs/design/python-pytest-bootstrap.md updated unit_case_budget = 11000 and integration_case_budget = 2000 (line 19) and re-anchored test-evidence-lanes.toml:951-953.",
-    "task": "261222-FV3-L6",
+    "statement": "docs/design/python-pytest-bootstrap.md case budgets and lane selection rules remain accurate after adding test_curator_reviewer_replay_integration.py to integration.",
+    "task": "261112-BUG-L113",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 80,
+  "revision": 81,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
+      "blob": "7dccf6554e13032b48de6b9155caeae87db3deef",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,8 +103,8 @@
     },
     {
       "anchor": {
-        "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
-        "content": "sha256:55f2cfb1a72b3eecc29ff6e1cd1956543e91b4292d6f2bad768137e6f26a4061",
+        "blob": "7dccf6554e13032b48de6b9155caeae87db3deef",
+        "content": "sha256:33b6022c4f9a770ee4e7ca5d64def9ac71d341acc1b3e4f1d0e337b77ddc0472",
         "locator": {
           "end": 953,
           "kind": "line_range",
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2026-12-29T02:30:57+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "261112-BUG-L113",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
-    "task": "261222-FV3"
+    "seat": "26122901-0002-4000-8000-261112000113",
+    "task": "261112-BUG"
   }
 }

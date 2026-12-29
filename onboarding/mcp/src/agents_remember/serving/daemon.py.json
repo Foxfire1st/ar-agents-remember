@@ -202,12 +202,12 @@
       ]
     },
     "4": {
-      "note": "The version comparator uses installed package metadata with the source-checkout release fallback.\n\nAnchor: `_resolve_server_version`",
+      "note": "The version comparator uses installed package metadata with the source-checkout release fallback.",
       "targets": [
         {
           "anchor": {
-            "blob": "07b702d286029bb0f50bcbb8d44c778cf6bf87b5",
-            "content": "sha256:beca84c4220f860bbaf0dd8a447ecdc633755fc044571dbcfc4ddd1119a25947",
+            "blob": "3362d20ff54607127bbdd5ac1a9e846f42f3a2e2",
+            "content": "sha256:072f28e4d40049f912668022b211f41098834df6bf304f82e84ee28b1ecaea48",
             "locator": {
               "kind": "file"
             },

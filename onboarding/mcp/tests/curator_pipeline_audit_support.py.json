@@ -3,12 +3,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Groups durability, canonical code-lane verdict/intake, drift, SIGTERM, lease/build-identity, starting/closeout fence, close-boundary inner-seat, Cloud debt, and delivery regressions under one `subTest` entrypoint.\n\nAnchor: `_check_group1_verdicts_and_intake`; `_check_group5_lease_and_build_id`; `_check_group6_cloud_debt`; `_check_group7_settings_and_options`; `_check_close_boundary_inner_seats`; `run_pipeline_durability_regressions`",
+      "note": "Groups durability, canonical code-lane verdict/intake, drift, SIGTERM, lease/build-identity, starting/closeout fence, close-boundary inner-seat, Cloud debt, and delivery regressions under one `subTest` entrypoint.",
       "targets": [
         {
           "anchor": {
-            "blob": "273e68ca8ec43aaaeb04400949683b65cf6970d2",
-            "content": "sha256:e27b3c0f24cc3aa855fcac1ca760577286ee53cc253671f61630314a40ba4f04",
+            "blob": "ca1f4d8f1888346d3c65961d3968e5b6c27143ff",
+            "content": "sha256:7bc51c5eb300d5cf0d7cc75ed6d84d7ac01bf6a265fd35665ce53197afee7a61",
             "locator": {
               "kind": "file"
             }

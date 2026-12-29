@@ -3,12 +3,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Dispatches detached Curator spawn/runner `AgentBinding` isolation, observed choice and `profileEffort` drift checks, and pre-first-message `role-agents.json` publish/unpublish regressions behind one entrypoint.\n\nAnchor: `run_pipeline_identity_regressions`",
+      "note": "Dispatches detached Curator spawn/runner `AgentBinding` isolation, observed choice publication checks, and pre-first-message `role-agents.json` publish/unpublish regressions behind one entrypoint.",
       "targets": [
         {
           "anchor": {
-            "blob": "b087f88e130b70b808c3ea979c69535e1d0ced0d",
-            "content": "sha256:8dc611b0158099f39be74b8fa23b6edafcbdf87862aa716770f49386ab30a9bd",
+            "blob": "9477416b151f15d2b23a55f160fe9ec44abd3631",
+            "content": "sha256:9fb9d669753de94ad97e78a4df3c872f0b48cc424c173b269f7e0313bd1da195",
             "locator": {
               "kind": "file"
             }

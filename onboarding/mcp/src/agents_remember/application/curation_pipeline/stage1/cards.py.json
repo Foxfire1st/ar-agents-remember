@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
-        "content": "sha256:d3d2c28999cf51ac56d376d5a01849e88c29bdc488d209209f2607d6f847f846",
+        "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+        "content": "sha256:ee35f230df6bcff292d91cc73b0753414c797ac851a7f20c17fa23c4a91b18a6",
+        "locator": {
+          "kind": "symbol",
+          "name": "_apply_scoped_deletes"
+        }
+      },
+      "id": "RLZ-0CRK7Q",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "L113-INV-YAWCR1",
+        "leaf": "261112-BUG-L113"
+      },
+      "rationale": "Records failed scoped delete_card operations into per-card card_failures and card_failure_kinds instead of triggering a synthetic exhaustion abort.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+        "content": "sha256:63e7a8d09f394d61a8f8beaa9977997cd67282b0e84d354cfbbed2e883b619a1",
         "locator": {
           "kind": "symbol",
           "name": "_apply_and_record"
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
-        "content": "sha256:86794b0261ffd90202fe15cae6911a4eee5bd7134c79be0251cfc0d0c1170465",
+        "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+        "content": "sha256:bc3bfde4bea9be6492910e9a45a010b1eaf398ca5f625179dcfab7221d95df7f",
         "locator": {
           "kind": "symbol",
           "name": "_process_large_card"
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
-        "content": "sha256:339cdb379db6f30ac020a1b269cab19c695178f373f87f93be71ce927ab1cfca",
+        "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+        "content": "sha256:969bd4a686f7e38eec60434272938ae56b5980dc11ba1fd40d480a9b48c582e7",
         "locator": {
           "kind": "symbol",
           "name": "_verify_pass2_citations"
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
-        "content": "sha256:f2fcb081bde78ea7c2118b9034a5feecd923849958a35d202ed591e2bf603e51",
+        "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+        "content": "sha256:639f14ed9f583eac3715867080738ffb7ac1adc1d25c17c3c99db35a0f681786",
         "locator": {
           "kind": "symbol",
           "name": "_fit_card_diffs"
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
+        "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
         "content": "sha256:d7f62b0f9c4151cb00086d9b6b8b49fd7af0ac5f1e183f3509d6acbfdfc55382",
         "locator": {
           "kind": "symbol",
@@ -98,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
+            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
             "content": "sha256:875d7300f19413b79e53185977aa1f8523829bcafabf6035d4eebeca0691988a",
             "locator": {
               "kind": "symbol",
@@ -109,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
+            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
             "content": "sha256:4190923633a50abf0786ae4fcc7922dc42ac0b9f91d55bf7907fe9cc2bb91c7d",
             "locator": {
               "kind": "symbol",
@@ -120,8 +138,8 @@
         },
         {
           "anchor": {
-            "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
-            "content": "sha256:f2fcb081bde78ea7c2118b9034a5feecd923849958a35d202ed591e2bf603e51",
+            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "content": "sha256:639f14ed9f583eac3715867080738ffb7ac1adc1d25c17c3c99db35a0f681786",
             "locator": {
               "kind": "symbol",
               "name": "_fit_card_diffs"
@@ -131,8 +149,8 @@
         },
         {
           "anchor": {
-            "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
-            "content": "sha256:2b4d840bbf3ccaeedb0f2b2764076b111883d431b88eae20614432d9c1eb224b",
+            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "content": "sha256:f3644675771572b6648c60d53966aea45bed60d23c821d8aaeeb66dafd82a2df",
             "locator": {
               "kind": "symbol",
               "name": "run_stage1"
@@ -143,12 +161,12 @@
       ]
     },
     "2": {
-      "note": "`_needs_chunked`, `_process_small_cards`, `_process_large_card`, `_parse_and_plan`, and `_execute_work` route large or high-stale-ref cards to output-bounded stale-ref or heading-range chunks ahead of small-card dual-bound batches rendered via `plan_card_decision` and applied via `apply_card_plan`.",
+      "note": "`_needs_chunked`, `_process_small_cards`, `_process_large_card`, `_parse_and_plan`, and `_execute_work` route large or high-stale-ref cards to output-bounded stale-ref or heading-range chunks ahead of small-card dual-bound batches rendered via `plan_card_decision` (separating `required_note_refs` from `required_stale_refs`) and applied via `apply_card_plan` with max-1 non-duplicate mechanical re-ask preserving healthy sibling cards.",
       "targets": [
         {
           "anchor": {
-            "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
-            "content": "sha256:ab68defbfc11d212c6e79ec25c2c42e997f7549b531f56b88e30efa359c40e36",
+            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "content": "sha256:5531534803c7c2d5dae1c88b58398bd19fd34265b940b7c58b355a3a19200ad0",
             "locator": {
               "kind": "symbol",
               "name": "_parse_and_plan"
@@ -158,8 +176,8 @@
         },
         {
           "anchor": {
-            "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
-            "content": "sha256:8a575b087968812102cbe0998267ed8ee1e0c24800cbce7da4522142ae45c763",
+            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "content": "sha256:78c803d9fcbcf13f6948a80112603c1d76c370a7df354dc4909f8b162a0f5256",
             "locator": {
               "kind": "symbol",
               "name": "_execute_work"
@@ -169,8 +187,8 @@
         },
         {
           "anchor": {
-            "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
-            "content": "sha256:0360db94330e1fbe556984637c5cfeaa9a6a69da698ea0341add623ee543332c",
+            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "content": "sha256:c37e0e60b6847bbb1a900890cb953c618af43654b40f9c0f10199ca3871bd1a2",
             "locator": {
               "kind": "symbol",
               "name": "_process_small_cards"
@@ -180,8 +198,8 @@
         },
         {
           "anchor": {
-            "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
-            "content": "sha256:86794b0261ffd90202fe15cae6911a4eee5bd7134c79be0251cfc0d0c1170465",
+            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "content": "sha256:bc3bfde4bea9be6492910e9a45a010b1eaf398ca5f625179dcfab7221d95df7f",
             "locator": {
               "kind": "symbol",
               "name": "_process_large_card"
@@ -191,7 +209,7 @@
         },
         {
           "anchor": {
-            "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
+            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
             "content": "sha256:d7f62b0f9c4151cb00086d9b6b8b49fd7af0ac5f1e183f3509d6acbfdfc55382",
             "locator": {
               "kind": "symbol",
@@ -203,11 +221,11 @@
       ]
     },
     "3": {
-      "note": "`citation_fix_clean`, `_emit_onboarding_traces`, `_verify_pass2_citations`, and `run_scoped_card_directives` enforce bounded Pass-2 `citation_fix` verification, onboarding trace emission with uncounted-edit downgrade, and confined scoped review-repair card directives.",
+      "note": "`citation_fix_clean`, `_emit_onboarding_traces`, `_verify_pass2_citations`, and `run_scoped_card_directives` enforce single-pass Pass-2 `citation_fix` verification (`GATE_FAILED` if unclean), onboarding trace emission with uncounted-edit downgrade (`apply.is_counted_card_change`), unconditional `_load_sidecar_refs` on mixed/note-only cards, per-card `_apply_scoped_deletes`, and confined scoped review-repair card directives.",
       "targets": [
         {
           "anchor": {
-            "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
+            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
             "content": "sha256:7e5350511b1f6c58cfabd30cc3cc27891a370880f913513e4591b31357384f3c",
             "locator": {
               "kind": "symbol",
@@ -218,8 +236,8 @@
         },
         {
           "anchor": {
-            "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
-            "content": "sha256:ae0211691411447758341cb205710c79c2425060e3440d575daf804f751af653",
+            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "content": "sha256:72a0ecfbaf182372bfbf546f17f637d7a68f08fc0813fcab0548977824a44682",
             "locator": {
               "kind": "symbol",
               "name": "_emit_onboarding_traces"
@@ -229,8 +247,8 @@
         },
         {
           "anchor": {
-            "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
-            "content": "sha256:339cdb379db6f30ac020a1b269cab19c695178f373f87f93be71ce927ab1cfca",
+            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "content": "sha256:969bd4a686f7e38eec60434272938ae56b5980dc11ba1fd40d480a9b48c582e7",
             "locator": {
               "kind": "symbol",
               "name": "_verify_pass2_citations"
@@ -240,8 +258,8 @@
         },
         {
           "anchor": {
-            "blob": "dff92230e4dbaf134325a310ad22fa6f1ef2f5b8",
-            "content": "sha256:8ba6820ba89a212d932b9dcae8c3f1edfb44ee3ab5007a3816f64f1be431d948",
+            "blob": "83bcb6adf7d0d82395a76f721eac25cfac717b31",
+            "content": "sha256:4a03207bfc3e4f124eb9a038e71616bfbc407cfd48075506baad727d0b9cfa63",
             "locator": {
               "kind": "symbol",
               "name": "run_scoped_card_directives"

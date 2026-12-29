@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "035e2386173c66efc419c25600f4e928df42c17d",
-    "commit": "577058fc8ddaf6078e971c8cc13d9fa8c49a1161",
+    "codeTree": "4126f5fc94ed339d14fbefe8041240aca08a5d7d",
+    "commit": "4472e2aa2405f20f6ba601fb0d360575c8a29c7e",
     "role": "curator",
-    "statement": "Confirmed docs/concepts.md against 261222-FV3-L7 registration/worktrees.py docstring compaction and 261222-FV3-L8 ### Held deferred-start correction (resolving DFR-596GYE).",
-    "task": "261222-FV3-L8",
+    "statement": "docs/concepts.md role, knowledge record, and role-capsule concepts remain accurate after adding Architect formal-verification.md guidance.",
+    "task": "261112-BUG-L113",
     "uncommitted": true
   },
   "document": "docs/concepts.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 47,
+  "revision": 48,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "aae2bf7f6ee77f53674e847c7d528df701838489",
+      "blob": "54bb4d6411bcc43f7db05f1f0a0b15df3d03ce42",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -341,7 +341,7 @@
       "path": "skills/l-01-agent-lifecycles/operations/review.md"
     },
     {
-      "blob": "505cc68c8b2746b0647bad55ca885922972572fb",
+      "blob": "9fc8f394c864f00670b452ffb5962f89a99fbf6f",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/roles/architect.md"
     },
@@ -650,14 +650,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T20:33:37+01:00",
+    "at": "2026-12-29T02:30:57+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L8",
+    "leaf": "261112-BUG-L113",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8008-261222000001",
-    "task": "261222-FV3"
+    "seat": "26122901-0002-4000-8000-261112000113",
+    "task": "261112-BUG"
   }
 }

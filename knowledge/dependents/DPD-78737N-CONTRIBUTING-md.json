@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
-    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
+    "codeTree": "4126f5fc94ed339d14fbefe8041240aca08a5d7d",
+    "commit": "4472e2aa2405f20f6ba601fb0d360575c8a29c7e",
     "role": "curator",
-    "statement": "Confirmed CONTRIBUTING.md updated unit_case_budget = 11000 and integration_case_budget = 2000 (line 251) matching pyproject.toml:394-395 and updated test/profile/package links.",
-    "task": "261222-FV3-L6",
+    "statement": "CONTRIBUTING.md lane/catalog/case-budget/certification-profile guidance still matches code after adding test_curator_reviewer_replay_integration.py and refreshing v3.8.1 lock digests.",
+    "task": "261112-BUG-L113",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 78,
+  "revision": 79,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "776c72f9a2deaa59c42cea161dc753618c048bb2",
+      "blob": "7dccf6554e13032b48de6b9155caeae87db3deef",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "c804f7d35aaf863d4d49102a384a966fc0a495d5",
+      "blob": "b917eace140ccd9b6efeb7af8eda1c24de5789a8",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2026-12-29T02:30:57+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "261112-BUG-L113",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
-    "task": "261222-FV3"
+    "seat": "26122901-0002-4000-8000-261112000113",
+    "task": "261112-BUG"
   }
 }

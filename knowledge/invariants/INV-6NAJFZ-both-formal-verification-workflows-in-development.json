@@ -7,10 +7,10 @@
     ],
     "justification": "Spans formal-verification.md, composition-manifest.json, and three role manuals, is guarded by unique-detail-pointer tests, and forms the role-guidance leg of the FV3-R06 operational loop family."
   },
-  "applicability": "Role capsule manuals and Tier-2 reference guidance for formal verification workflows across Worker, Curator, and Reviewer.",
+  "applicability": "Formal verification role guidance in skills/l-01-agent-lifecycles/roles/{architect,worker,curator,reviewer}.md, reference/knowledge/formal-verification.md, composition-manifest.json, and packaged runtime skill copies.",
   "conditions": [
-    "Workflow A (in-development proof) and Workflow B (later proof from saved memory reusing route_review not-required-no-code-change) live in skills/l-01-agent-lifecycles/reference/knowledge/formal-verification.md.",
-    "composition-manifest.json registers knowledge/formal-verification as a non-injected step_detail reference and roles/{worker,curator,reviewer}.md link it within all compiled capsule, wire-token, and tool-scope ceilings.",
+    "Workflow A (in-development proof), Workflow B (later proof from saved memory reusing route_review not-required-no-code-change), and the Architect's normative proofRequiredTargets / scoped FormalException planning duty live in skills/l-01-agent-lifecycles/reference/knowledge/formal-verification.md.",
+    "composition-manifest.json registers knowledge/formal-verification as a non-injected step_detail reference and roles/{architect,worker,curator,reviewer}.md link it within all compiled capsule, wire-token, and tool-scope ceilings.",
     "package_data/runtime/skills copies match authored skills/ bytes via scripts/renew-instructions.py."
   ],
   "exclusions": [
@@ -29,20 +29,20 @@
     "leaf": "261222-FV3-L6",
     "task": "261222-FV3"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Both formal verification workflows (in-development Workflow A and later saved-memory Workflow B via existing not-required-no-code-change) live in a dedicated Tier-2 detail guide linked from worker, curator, and reviewer role files without modifying core/every-role.md, with regenerated package_data/runtime/skills copies and passing wire-token, capsule-budget, and tool-scope guards.",
+  "statement": "Both formal verification workflows (in-development Workflow A and later saved-memory Workflow B via existing not-required-no-code-change) and the Architect's normative proofRequiredTargets / Developer-authorized scoped FormalException planning duty live in a dedicated Tier-2 detail guide linked from architect, worker, curator, and reviewer role files without modifying core/every-role.md, with regenerated package_data/runtime/skills copies and passing wire-token, capsule-budget, and tool-scope guards.",
   "supersedes": [],
   "title": "Formal verification workflows live in Tier-2 detail without every-role bloat",
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2026-12-29T02:30:57+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "261112-BUG-L113",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
-    "task": "261222-FV3"
+    "seat": "26122901-0002-4000-8000-261112000113",
+    "task": "261112-BUG"
   }
 }

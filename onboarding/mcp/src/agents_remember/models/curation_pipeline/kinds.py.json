@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e3e78d96e19272a39bf25130a85827e965262bc9",
-        "content": "sha256:cfcac5970eb7f0ad1ccee1efab9b59ab45526e766dfb1b2d6a48a9e3dc00d677",
+        "blob": "9358840d9b7ac21f9eb6d68c04598672166f2734",
+        "content": "sha256:8918810cb32b17ce896c3911dfb690c3607cd5e58d33007a44f03c1cf68151f6",
         "locator": {
           "kind": "file"
         }
@@ -21,14 +21,14 @@
   ],
   "references": {
     "1": {
-      "note": "`BackendKind` and `StopReason` declare the closed backend and run-termination vocabularies, including `\"unstructured_review_directives\"`.\n\nAnchor: `BackendKind`; `StopReason`",
+      "note": "`BackendKind` and `StopReason` declare the closed backend and run-termination vocabularies, including `\"unstructured_review_directives\"`.",
       "targets": [
         {
           "anchor": {
-            "blob": "e3e78d96e19272a39bf25130a85827e965262bc9",
-            "content": "sha256:2ac3aab8a5d7f8249a02f19ad14061da413c56556b187f7e2fad9d835183c8d5",
+            "blob": "9358840d9b7ac21f9eb6d68c04598672166f2734",
+            "content": "sha256:7238251d5032291bae47a5ccf3ff98545fc1bc157cc8beba9a2265e98814e4a1",
             "locator": {
-              "end": 27,
+              "end": 26,
               "kind": "line_range",
               "start": 12
             }

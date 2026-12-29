@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "blob": "10a87f00aafb8e3debe72211a22ae51ba4608a7a",
         "content": "sha256:716703f2eadad8a14edc1d7559629df6ea4e7f0c667d8da757a95ddc45b8e3b5",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "blob": "10a87f00aafb8e3debe72211a22ae51ba4608a7a",
         "content": "sha256:3c9ea363b5adbb60121252f986d25a52444db349f1df830340f348217bffd548",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "blob": "10a87f00aafb8e3debe72211a22ae51ba4608a7a",
         "content": "sha256:3c9ea363b5adbb60121252f986d25a52444db349f1df830340f348217bffd548",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "blob": "10a87f00aafb8e3debe72211a22ae51ba4608a7a",
         "content": "sha256:bc9f4e4ea6a5fd4e9de629dc8a9661005173be6dadadc30a64d7a0c88122fba4",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "blob": "10a87f00aafb8e3debe72211a22ae51ba4608a7a",
         "content": "sha256:716703f2eadad8a14edc1d7559629df6ea4e7f0c667d8da757a95ddc45b8e3b5",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "blob": "10a87f00aafb8e3debe72211a22ae51ba4608a7a",
         "content": "sha256:716703f2eadad8a14edc1d7559629df6ea4e7f0c667d8da757a95ddc45b8e3b5",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "6f24081441164f40b49a46284699bf165f647a4a",
+        "blob": "10a87f00aafb8e3debe72211a22ae51ba4608a7a",
         "content": "sha256:716703f2eadad8a14edc1d7559629df6ea4e7f0c667d8da757a95ddc45b8e3b5",
         "locator": {
           "kind": "symbol",
@@ -124,12 +124,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Declares `CuratorPipelineR100IntegrationTests` with Part 1 durable terminal failure notification, spawn-failure, dead-PID lifespan recovery, and candidate-handoff crash-proof deduplication integration tests.\n\nAnchor: `CuratorPipelineR100IntegrationTests`; `test_part1_terminal_failure_notifications_and_delivery_semantics`; `test_part1_spawn_failures_dead_pid_lifespan_recovery_and_handoff_idempotency`",
+      "note": "Declares `CuratorPipelineR100IntegrationTests` with Part 1 durable terminal failure notification, spawn-failure, dead-PID lifespan recovery, and candidate-handoff crash-proof deduplication integration tests.",
       "targets": [
         {
           "anchor": {
-            "blob": "6f24081441164f40b49a46284699bf165f647a4a",
-            "content": "sha256:22d6314fa17798e3a44a81575e1cefb5531a1c8e0f74db5727710d9535a93f59",
+            "blob": "10a87f00aafb8e3debe72211a22ae51ba4608a7a",
+            "content": "sha256:71a86c1bc77f0d1b85457c8de9de490d9df6b9eac1b404b7c8be3bd5c4626484",
             "locator": {
               "kind": "file"
             }
@@ -139,12 +139,12 @@
       ]
     },
     "2": {
-      "note": "Declares Part 2 integration tests covering 4-seam Curator `step_up` routing, `INV-BNB5P1`/`INV-N7G6M8` precedence, omitted `stepUp.harness` fallback, writer-lease/inner-seat replacement checks, and decoupled detached-predecessor binding.\n\nAnchor: `test_part2_row832_step_up_routing_across_all_four_seams_and_predecessor_binding`",
+      "note": "Declares Part 2 integration tests covering 4-seam Curator `step_up` routing, `INV-BNB5P1`/`INV-N7G6M8` precedence, omitted `stepUp.harness` fallback, writer-lease/inner-seat replacement checks, and decoupled detached-predecessor binding.",
       "targets": [
         {
           "anchor": {
-            "blob": "6f24081441164f40b49a46284699bf165f647a4a",
-            "content": "sha256:22d6314fa17798e3a44a81575e1cefb5531a1c8e0f74db5727710d9535a93f59",
+            "blob": "10a87f00aafb8e3debe72211a22ae51ba4608a7a",
+            "content": "sha256:71a86c1bc77f0d1b85457c8de9de490d9df6b9eac1b404b7c8be3bd5c4626484",
             "locator": {
               "kind": "file"
             }

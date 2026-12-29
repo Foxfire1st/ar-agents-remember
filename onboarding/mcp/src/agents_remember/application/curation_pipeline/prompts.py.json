@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2fafd678e4e5a6fdeeecb827e412657d79cde284",
-        "content": "sha256:4f30bef2d76561ea5aab80c321a7f53e54d4353802318eb7a7160fd4f8b613e6",
+        "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+        "content": "sha256:b9d87a0b65a054f7d92ab5421d0a33e6bd8ba372143a401c25aac6d9f7e7fdd5",
         "locator": {
           "kind": "symbol",
           "name": "build_stage3_repair_prompt"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "2fafd678e4e5a6fdeeecb827e412657d79cde284",
-        "content": "sha256:4f30bef2d76561ea5aab80c321a7f53e54d4353802318eb7a7160fd4f8b613e6",
+        "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+        "content": "sha256:b9d87a0b65a054f7d92ab5421d0a33e6bd8ba372143a401c25aac6d9f7e7fdd5",
         "locator": {
           "kind": "symbol",
           "name": "build_stage3_repair_prompt"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "2fafd678e4e5a6fdeeecb827e412657d79cde284",
+        "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
         "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
         "locator": {
           "kind": "symbol",
@@ -62,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2fafd678e4e5a6fdeeecb827e412657d79cde284",
+            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
             "content": "sha256:fe01dbb78175774f7bfb00df20d273dc35171de0d80609187a1bdfdf87916929",
             "locator": {
               "kind": "symbol",
@@ -73,7 +73,7 @@
         },
         {
           "anchor": {
-            "blob": "2fafd678e4e5a6fdeeecb827e412657d79cde284",
+            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
             "content": "sha256:faabe0f14784cd2a913d791bc772efcfc83b49164560da3bdc8779be301ed96b",
             "locator": {
               "kind": "symbol",
@@ -84,8 +84,8 @@
         },
         {
           "anchor": {
-            "blob": "2fafd678e4e5a6fdeeecb827e412657d79cde284",
-            "content": "sha256:7705f6989d374a04299d011324bdb352864b394fab5ebf3f9fa029cb88538de7",
+            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+            "content": "sha256:42ab33d9f13207635cfeb0c6494deb8753836e71ea2abaa6929696666bb193bb",
             "locator": {
               "kind": "symbol",
               "name": "build_system_contract"
@@ -95,7 +95,7 @@
         },
         {
           "anchor": {
-            "blob": "2fafd678e4e5a6fdeeecb827e412657d79cde284",
+            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
             "content": "sha256:7104737432ef1e6f178d1a7f3357c1933a351f816d0017512abdb606fa97877f",
             "locator": {
               "kind": "symbol",
@@ -111,8 +111,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2fafd678e4e5a6fdeeecb827e412657d79cde284",
-            "content": "sha256:4f30bef2d76561ea5aab80c321a7f53e54d4353802318eb7a7160fd4f8b613e6",
+            "blob": "7db72b357a9c08f88cdda8f46075003013a6805b",
+            "content": "sha256:b9d87a0b65a054f7d92ab5421d0a33e6bd8ba372143a401c25aac6d9f7e7fdd5",
             "locator": {
               "kind": "symbol",
               "name": "build_stage3_repair_prompt"
