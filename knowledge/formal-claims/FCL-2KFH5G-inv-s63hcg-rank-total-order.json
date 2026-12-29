@@ -1,0 +1,46 @@
+{
+  "assumptions": [
+    "ASM-XYQNCW"
+  ],
+  "codeScope": [
+    "dashboard/src/panels/review/changeSetOrder.ts",
+    "dashboard/src/panels/review/changeSetRanks.ts"
+  ],
+  "covers": {
+    "clauseSummary": "Proves the exact 5-state strict rank total order stale(0) < unverifiable(1) < unrealized(2) < current(3) < not_measured(4), rank boundedness (<= 4), and round-trip currentness_from_rank(currentness_rank(s)) == s (with checked helper rank_injective).",
+    "targetId": "INV-S63HCG",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "Runtime TypeScript execution, React/DOM rendering, and HTTP read-4/read-5 payload transport.",
+      "Scoped per-area read mode (sortKey with scoped=true uses read-4 invariantState alone without read-5 entries).",
+      "Other deterministic sorts (Priority internals, Authored, numeric memory sorts, and judgment sorts)."
+    ]
+  },
+  "declarationDigest": "sha256:395c943695f95f51e521e1245af748fd8384d4df25a221c56b930a6f0fa54b09",
+  "declarationName": "inv_s63hcg_rank_total_order",
+  "dependsOnClaims": [],
+  "id": "FCL-2KFH5G",
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L1-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "fcl-rank-total-order",
+    "leaf": "261229-FVB-L1",
+    "task": "261229-FVB"
+  },
+  "packageId": "PPK-GY3PHW",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-S63HCG 5-state currentness strict rank total order and bijection",
+  "writer": {
+    "at": "2026-12-29T05:46:28+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229010101",
+    "task": "261229-FVB"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "assumptions": [
+    "ASM-XYQNCW",
+    "ASM-CJ77YH"
+  ],
+  "codeScope": [
+    "dashboard/src/panels/review/changeSetOrder.ts",
+    "dashboard/src/panels/review/changeSetRanks.ts"
+  ],
+  "covers": {
+    "clauseSummary": "Proves subjectCurrentness rank equals min(rank(read4), least_entries_rank(xs)) for all read-4 states and finite entry lists, never produces a more current state than read-4 or entries, is monotone when adding entries, preserves read-4 when entries are empty, and keeps an unrealized zero-entry subject unrealized strictly ahead of current and not-measured subjects.",
+    "targetId": "INV-S63HCG",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "Runtime TypeScript execution, React/DOM rendering, and HTTP read-4/read-5 payload transport.",
+      "Equivalence between server-supplied ReviewSubjectSummary.entry_currentness and entrySummary over loaded entries (captured in ASM assumption).",
+      "Scoped per-area read mode (sortKey with scoped=true uses read-4 invariantState alone)."
+    ]
+  },
+  "declarationDigest": "sha256:4db643d7f913a5e9611db8c27537c43e8d8e8115a37df89237871537d31677db",
+  "declarationName": "inv_s63hcg_least_current_aggregation",
+  "dependsOnClaims": [
+    "FCL-2KFH5G"
+  ],
+  "id": "FCL-SFG4JF",
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L1-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "fcl-least-current-aggregation",
+    "leaf": "261229-FVB-L1",
+    "task": "261229-FVB"
+  },
+  "packageId": "PPK-GY3PHW",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-S63HCG least-current aggregation soundness, monotonicity, and no-entry unrealized preservation",
+  "writer": {
+    "at": "2026-12-29T05:46:28+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229010101",
+    "task": "261229-FVB"
+  }
+}

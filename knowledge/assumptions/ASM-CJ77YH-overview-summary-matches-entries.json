@@ -1,0 +1,40 @@
+{
+  "attributions": [
+    {
+      "assertionDigest": "sha256:8fe1b0353091a16775659ae2eeb130ba297f1922a4285ee7242fd332e5682dbc",
+      "role": "curator",
+      "summary": "Identified overview-summary equivalence and non-scoped mode premise while formalizing INV-S63HCG from saved memory (Workflow B).",
+      "task": "261229-FVB-L1"
+    }
+  ],
+  "basis": "In dashboard/src/panels/review/changeSetOrder.ts, leastCurrent short-circuits to CURRENTNESS_RANK[facts.summary.entry_currentness] whenever facts.summary is populated from inputs.overview, and sortKey falls back to read-4 invariantState alone when scoped is true (per-area read without complete inventory or overview).",
+  "id": "ASM-CJ77YH",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-S63HCG"
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L1-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "asm-overview-summary-matches-entries",
+    "leaf": "261229-FVB-L1",
+    "task": "261229-FVB"
+  },
+  "proposition": "When facts.summary is present in leastCurrent, facts.summary.entry_currentness equals the least-current reduction of facts.entries, and complete-comparison mode (scoped=false) applies when combining read-4 and read-5 currentness in sortKey.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-29T05:46:28+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229010101",
+    "task": "261229-FVB"
+  }
+}

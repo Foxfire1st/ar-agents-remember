@@ -1,0 +1,45 @@
+{
+  "assumptions": [
+    "ASM-0F8F4W"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves that for every combination of (isDebtOnly, validatorPassed, codeReachable, memoryReachable, chainProofPassed) and every ContractScope (MasterFinal, ConvertedLeaf), dry-run (isDryRun == True) and apply (isDryRun == False) produce identical RefusalStage precedence and identical LandingDebtOutcome (PermitDebtRecord vs HardRefusal).",
+    "targetId": "INV-FTW901",
+    "targetRevision": 2,
+    "uncoveredClauses": [
+      "Apply-only developer approval guard (if not args.approved and not args.dry_run: raise RuntimeError) at the entry of record_landing_result.",
+      "Apply-only side effects after preconditions succeed (_publish_recorded_landing: stage_post_landing_debt, clear_post_landing_debt, record_partial_landing, record_landed_integration, refresh_recorded_landing_memory_briefs) and dry-run vs apply JSON payload state labels ('would-record' vs 'recorded').",
+      "Git subprocess behavior, sidecar filesystem I/O, and CLI/MCP answer formatting."
+    ]
+  },
+  "declarationDigest": "sha256:59778b1d0ae83b04b51bf6d89f8f091a583d5c8df4fd2f59b0eb3c033df28e9f",
+  "declarationName": "inv_ftw901_dry_run_apply_parity",
+  "dependsOnClaims": [],
+  "id": "FCL-HXFWRA",
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L3-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "fcl-dry-run-apply-parity",
+    "leaf": "261229-FVB-L3",
+    "task": "261229-FVB"
+  },
+  "packageId": "PPK-6CSPMT",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-FTW901 Dry-run and apply refusal precedence parity",
+  "writer": {
+    "at": "2026-12-29T06:56:17+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229030101",
+    "task": "261229-FVB"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "closed": true,
+  "leaf": "261229-FVB-L3",
+  "review": {
+    "formalReplay": {
+      "confirmed": true,
+      "runs": [
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:1171b1609c8d365ec304145dd84f941b00ca218c327b48ed744ccba344246fe0",
+          "evidenceRef": {
+            "kind": "report",
+            "path": "role-reports/reviewer/26122901-f7b0-4000-8000-261229030201/reviewer-verification-check.json"
+          },
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-6CSPMT",
+          "packageRevision": 1,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:3e0f11064f96eb0ba5cc92aa8bda1a8559e64ea1b7cb545d3751d3b1ebd926cb"
+        }
+      ]
+    },
+    "handedOverBy": {
+      "at": "2026-12-29T07:13:51+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261229-FVB-L3",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26122901-f7b0-4000-8000-261229030101",
+      "task": "261229-FVB"
+    },
+    "reviewer": {
+      "at": "2026-12-29T07:13:51+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261229-FVB-L3",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26122901-f7b0-4000-8000-261229030201",
+      "task": "261229-FVB"
+    },
+    "round": 1,
+    "tree": "8933f94a7d7f50c1ea3ffbafc08fb9a58fb9a1c7",
+    "verdictRef": "notes/reports/reviewer/26122901-f7b0-4000-8000-261229030201/memory-verdict.md"
+  },
+  "rows": [],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:b1cfb2a1c4339574805146476acde30feb79dc8cfcba1cfa3719cbc828175a9d",
+      "record": "ASM-0F8F4W",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T06:56:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-FVB-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122901-f7b0-4000-8000-261229030101",
+        "task": "261229-FVB"
+      }
+    },
+    {
+      "contentDigest": "sha256:c7a8c922873f178b56bfbba76bd746a7547a6feeef29758900a2ba26d1b67873",
+      "record": "FCL-942XYR",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T06:56:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-FVB-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122901-f7b0-4000-8000-261229030101",
+        "task": "261229-FVB"
+      }
+    },
+    {
+      "contentDigest": "sha256:eeb447de51d1fc5be5f5283f33f3fde2cd031680963f5db83693f5b602c4778b",
+      "record": "FCL-HXFWRA",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T06:56:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-FVB-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122901-f7b0-4000-8000-261229030101",
+        "task": "261229-FVB"
+      }
+    },
+    {
+      "contentDigest": "sha256:20f2a730b90f353e6cf69109ac4c52c6110bb3c8b96df1ffeba01e0619ddb935",
+      "record": "FCL-Y84077",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T06:56:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-FVB-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122901-f7b0-4000-8000-261229030101",
+        "task": "261229-FVB"
+      }
+    },
+    {
+      "contentDigest": "sha256:97b72b131fa851922dc2b0a414922bcc251151a45d3177a703dc74895af42ae9",
+      "record": "PPK-6CSPMT",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T06:56:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-FVB-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122901-f7b0-4000-8000-261229030101",
+        "task": "261229-FVB"
+      }
+    }
+  ]
+}

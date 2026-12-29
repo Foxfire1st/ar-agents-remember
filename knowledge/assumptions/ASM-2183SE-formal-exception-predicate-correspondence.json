@@ -1,0 +1,40 @@
+{
+  "attributions": [
+    {
+      "assertionDigest": "sha256:10a9c5fda7935b9780a582742bf65ca559246bc02e6514b0e0fd1ec64cbfd72e",
+      "role": "curator",
+      "summary": "Identified six-predicate boolean abstraction and Pydantic/normalization correspondence premise while formalizing INV-43Q4BS from saved memory (Workflow B).",
+      "task": "261229-FVB-L2"
+    }
+  ],
+  "basis": "FormalException enforces authorizer: Literal['developer'] and valid RepositoryPath keys via Pydantic; _exceptions.py normalizes boundCodeScopeBlobs paths with normalize_path and appends FormalIncompleteDiagnostic on missing assumptions, absent code trees, or CodeBlobLookupError; formal_policy.py requires authorizer == 'developer' plus explicit Developer review or decision approval naming claim.id or target_id at leaf closeout.",
+  "id": "ASM-2183SE",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-43Q4BS"
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L2-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "asm-exception-predicate-correspondence",
+    "leaf": "261229-FVB-L2",
+    "task": "261229-FVB"
+  },
+  "proposition": "The Python helpers _task_doc_approves_exception, _check_exception_target, _check_exception_assumptions, and _check_exception_code_blobs accurately evaluate the six abstract FormalException binding predicates (developerApproved, targetLive, targetRevMatch, assumptionKeysAndRevsMatch, codeScopeBlobsMatch, inputsComplete) over normalized repository paths, Pydantic-validated FormalException records (authorizer == 'developer'), and live Git/SQLite graph views.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-29T06:21:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229020101",
+    "task": "261229-FVB"
+  }
+}

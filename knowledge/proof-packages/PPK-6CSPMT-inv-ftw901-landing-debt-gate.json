@@ -1,0 +1,361 @@
+{
+  "engine": "bend2",
+  "entrypoint": "knowledge/formal-sources/inv_ftw901_landing_debt_gate/PROOF.bend",
+  "id": "PPK-6CSPMT",
+  "latestRun": {
+    "checkedDeclarations": [
+      {
+        "declarationDigest": "sha256:d8612a6d394c3474609e2c608cb3a0f0597dda3fa5bd4b18c2cfca24dab986ca",
+        "emittedName": "LandingGateInput.arms",
+        "name": "LandingGateInput.arms"
+      },
+      {
+        "declarationDigest": "sha256:cea209b519a96435768384b63339c22d7bae7af659a9e104fe03a2d655eba223",
+        "emittedName": "LandingGateInput",
+        "name": "LandingGateInput"
+      },
+      {
+        "declarationDigest": "sha256:0d276c8b24bf60fce5f8e55dedd8c279c338fe591b41dfd40f118df5457e66e5",
+        "emittedName": "LandingDebtOutcome.arms",
+        "name": "LandingDebtOutcome.arms"
+      },
+      {
+        "declarationDigest": "sha256:17bf0a2079b5201a8d7a765dd71177bb92fad04ee4f658ec5b01bd9b5ac2f5ed",
+        "emittedName": "LandingDebtOutcome",
+        "name": "LandingDebtOutcome"
+      },
+      {
+        "declarationDigest": "sha256:da658930ce9726b5fb768905461bec5bce7e84c21a1d92d8469165991305ca75",
+        "emittedName": "RefusalStage.arms",
+        "name": "RefusalStage.arms"
+      },
+      {
+        "declarationDigest": "sha256:08ec33934d8b61e76619c02762fea22a158bfc2091381d00b859de66af837980",
+        "emittedName": "RefusalStage",
+        "name": "RefusalStage"
+      },
+      {
+        "declarationDigest": "sha256:007d7ef0dd8c40c58adbfbd800941a5472e1595d01237f1d306e14cb4f4e2f7f",
+        "emittedName": "ContractScope.arms",
+        "name": "ContractScope.arms"
+      },
+      {
+        "declarationDigest": "sha256:c0fc31ec7ac77735b2a5f6b31e5b699be931e3d6f7f039c55ac50907d3f684ec",
+        "emittedName": "ContractScope",
+        "name": "ContractScope"
+      },
+      {
+        "declarationDigest": "sha256:b7b22da1820cbd7671ec6c2361728b9f24a305868fd324230b2453d4af5296c1",
+        "emittedName": "NonCleanVerdictKind.arms",
+        "name": "NonCleanVerdictKind.arms"
+      },
+      {
+        "declarationDigest": "sha256:468e71c695d0c820a6ad1e2b4c120259fb9efc97bdc7c9b2c54344034e68090e",
+        "emittedName": "NonCleanVerdictKind",
+        "name": "NonCleanVerdictKind"
+      },
+      {
+        "declarationDigest": "sha256:cd054a61959f139563202ac71d65e2194ea24e1862b6b2f6cceb92a2a9054626",
+        "emittedName": "bool__and",
+        "name": "bool_and"
+      },
+      {
+        "declarationDigest": "sha256:0f9d1c4dd1aeec5ec125a12c014b603da125e2ca68d0d6d084299540a9174bc1",
+        "emittedName": "verdict__is__debt__only",
+        "name": "verdict_is_debt_only"
+      },
+      {
+        "declarationDigest": "sha256:eaca6494d6916240fe646ca87ae9cbff00e39187c73638022f0f3701d11c386a",
+        "emittedName": "debt__conjunction",
+        "name": "debt_conjunction"
+      },
+      {
+        "declarationDigest": "sha256:5219fe6384034923f0444ef49bd9b321e16e7944793e3f6f67fb00b64a6ae8d6",
+        "emittedName": "eval__preconditions__stage",
+        "name": "eval_preconditions_stage"
+      },
+      {
+        "declarationDigest": "sha256:3bff53f07cbd6a8a5e3b2e3e8899b39ab73f1b7bd79ca8e23fefee1bb1c74bcb",
+        "emittedName": "eval__refusal__stage",
+        "name": "eval_refusal_stage"
+      },
+      {
+        "declarationDigest": "sha256:84d5eb2a7ffbde047ad51be50ef80e6ccb9b4e66e014adfc543be415b0ab4363",
+        "emittedName": "outcome__from__stage",
+        "name": "outcome_from_stage"
+      },
+      {
+        "declarationDigest": "sha256:598082516dc2a2ffc1831ed2a51ceedfb734262027aaf873271ee63ce3e7af68",
+        "emittedName": "eval__landing__debt__gate",
+        "name": "eval_landing_debt_gate"
+      },
+      {
+        "declarationDigest": "sha256:bb2d1a5265214c4daf26b9db7a9bfe4969e1ad90ae6f521cae3f916870f69e38",
+        "emittedName": "eval__scoped__landing__debt",
+        "name": "eval_scoped_landing_debt"
+      },
+      {
+        "declarationDigest": "sha256:d614f5a42ae210dfa364ddf40f21a30231b9e5d55071096a553cd1955c95c207",
+        "emittedName": "Unit.arms",
+        "name": "Unit.arms"
+      },
+      {
+        "declarationDigest": "sha256:8ff2b8873d5d2a5c31a9aa0972757b73d7f5d6b7161f8088b76c13095a137641",
+        "emittedName": "Unit",
+        "name": "Unit"
+      },
+      {
+        "declarationDigest": "sha256:6866dc09c681b4601932afba6d9009ff637fb69146586b8cc2270a1173dab5f2",
+        "emittedName": "Empty.arms",
+        "name": "Empty.arms"
+      },
+      {
+        "declarationDigest": "sha256:8a2a779bfc4ce7ed9de84e6cd749c688dd6df0b3783d5b21faf04f8d7b99982a",
+        "emittedName": "Empty",
+        "name": "Empty"
+      },
+      {
+        "declarationDigest": "sha256:4765e3022e661e8a07323272aa20b2c598d89c09126243067322ea44a95af3ab",
+        "emittedName": "Empty.efq",
+        "name": "Empty.efq"
+      },
+      {
+        "declarationDigest": "sha256:86944874de159ab01f08e2e2217a40b4e9ea7326f238fd3e8e47e66e4869a82f",
+        "emittedName": "is__permit__type",
+        "name": "is_permit_type"
+      },
+      {
+        "declarationDigest": "sha256:1fc2dae16bbd2f34b06cf095d80327eda4b9418db31dde257fe302ddad1e7f13",
+        "emittedName": "is__true__type",
+        "name": "is_true_type"
+      },
+      {
+        "declarationDigest": "sha256:62507ef1a116cfa853f24ce3e9623edb681a995d60f99e8f7b26f8ceb3e369d0",
+        "emittedName": "absurd",
+        "name": "absurd"
+      },
+      {
+        "declarationDigest": "sha256:d4b3585bae7c54dce3041fedb7c60babb23c009b56af30f437f1d0159b7c541d",
+        "emittedName": "permit__ne__refusal",
+        "name": "permit_ne_refusal"
+      },
+      {
+        "declarationDigest": "sha256:b51a5008e51a25aed44f051b2ffb3d332a5aea766773653b99747fadd13d4d70",
+        "emittedName": "Equal.sym",
+        "name": "Equal.sym"
+      },
+      {
+        "declarationDigest": "sha256:ca351f6da0e5abac3447ba708d04ae9f7bfd6a656cad6106e488d71837b0ee85",
+        "emittedName": "refusal__ne__permit",
+        "name": "refusal_ne_permit"
+      },
+      {
+        "declarationDigest": "sha256:06ebd6d00ba7f5ae70f8c345110598576545ee4b272e335f32b94af81ec111e2",
+        "emittedName": "true__ne__false",
+        "name": "true_ne_false"
+      },
+      {
+        "declarationDigest": "sha256:5db16fcc1a0acb9559264357ff5fd2d831f9c01b51113643e46c10a39f9a644c",
+        "emittedName": "false__ne__true",
+        "name": "false_ne_true"
+      },
+      {
+        "declarationDigest": "sha256:0a20d1129032aff848e0285bc6041b1be29d3959c4d3a77ecb1476f0cc48b29e",
+        "emittedName": "conjunction__implies__permit__aux",
+        "name": "conjunction_implies_permit_aux"
+      },
+      {
+        "declarationDigest": "sha256:97f6aa039a61fd5f5c0527e8c8a1f63edb64bc8107a6d3c77b0615ded32b5ddd",
+        "emittedName": "conjunction__implies__permit",
+        "name": "conjunction_implies_permit"
+      },
+      {
+        "declarationDigest": "sha256:e89610766e33aa9fba36a62086b20453b3e155b9b1dc6925ba327f9badafe1e2",
+        "emittedName": "permit__implies__conjunction__ordered",
+        "name": "permit_implies_conjunction_ordered"
+      },
+      {
+        "declarationDigest": "sha256:efae13dd9123b6cf9c3a2ec3642fe0e4e1106186d83b645551cb3389dcbf428a",
+        "emittedName": "permit__implies__conjunction",
+        "name": "permit_implies_conjunction"
+      },
+      {
+        "declarationDigest": "sha256:a1a0eb7e6315eb813e496d31538a87f37832ec7e36d0586dda144495ca0936ee",
+        "emittedName": "not__conjunction__implies__refusal__ordered",
+        "name": "not_conjunction_implies_refusal_ordered"
+      },
+      {
+        "declarationDigest": "sha256:74165cf3f139ec7a1edebbc4d2146e5c652edff1c244583b04b2303e7fe49052",
+        "emittedName": "not__conjunction__implies__refusal",
+        "name": "not_conjunction_implies_refusal"
+      },
+      {
+        "declarationDigest": "sha256:426fbd0d470a3bb5720b39c2c5326cb04849802a9daa6ffed64dfb2ecde62385",
+        "emittedName": "refusal__implies__not__conjunction__aux",
+        "name": "refusal_implies_not_conjunction_aux"
+      },
+      {
+        "declarationDigest": "sha256:a917648287120c61e02d36cb0fe22220b16e045d2f5735ec1f8111570de4e775",
+        "emittedName": "refusal__implies__not__conjunction",
+        "name": "refusal_implies_not_conjunction"
+      },
+      {
+        "declarationDigest": "sha256:bf9fe8631246b4efc4d08f9244fb7a2c064e7179ff9aa7667b45d7573af8d4c4",
+        "emittedName": "Sigma.arms",
+        "name": "Sigma.arms"
+      },
+      {
+        "declarationDigest": "sha256:3a68d64b81f5c8a25b71c85795790c1ba5a1026ed9db29f95da1ef8e693ee9cf",
+        "emittedName": "Sigma",
+        "name": "Sigma"
+      },
+      {
+        "declarationDigest": "sha256:5d22439ea3abcafcd1aa7fad7e5fe7b6238b9366df82ae956c2ebbbd4804f724",
+        "emittedName": "Pair",
+        "name": "Pair"
+      },
+      {
+        "declarationDigest": "sha256:aa7d4ba8af5c482ec300aeaf860be062b0898aa5caa37a7c8ca9265ecc9ac50a",
+        "emittedName": "permit__extracts__all__five__clauses__ordered",
+        "name": "permit_extracts_all_five_clauses_ordered"
+      },
+      {
+        "declarationDigest": "sha256:6cca738bb16733f7da011e5927df5dafd1026ea39bfa3c3ac23a0b4b5e825a9f",
+        "emittedName": "permit__extracts__all__five__clauses",
+        "name": "permit_extracts_all_five_clauses"
+      },
+      {
+        "declarationDigest": "sha256:d4d24068a8181e27c46c1618a30dbd5c91ffeb077ffa77c07c6427427078ecc7",
+        "emittedName": "inv__ftw901__conjunction__iff",
+        "name": "inv_ftw901_conjunction_iff"
+      },
+      {
+        "declarationDigest": "sha256:f55b1c34cdf797779f384e904f8f416aac22ec39c960f01148418c118b4c9f11",
+        "emittedName": "validator__veto__overrides__debt",
+        "name": "validator_veto_overrides_debt"
+      },
+      {
+        "declarationDigest": "sha256:6877971f5f19fad35ddfa5fc2c9c5304969650b1e534b7549a9b3db06017d122",
+        "emittedName": "validator__veto__stage__when__reachable",
+        "name": "validator_veto_stage_when_reachable"
+      },
+      {
+        "declarationDigest": "sha256:a375457b85908598237733b0831d28bef00610f9d7eec213dbf98f4b9677cfba",
+        "emittedName": "code__reachability__veto__overrides__debt",
+        "name": "code_reachability_veto_overrides_debt"
+      },
+      {
+        "declarationDigest": "sha256:7f4df38fb70b7ba8a3a10e0b5339857b87a0d00cf3227d49512b21bd96c6c14d",
+        "emittedName": "memory__reachability__veto__overrides__debt",
+        "name": "memory_reachability_veto_overrides_debt"
+      },
+      {
+        "declarationDigest": "sha256:b49773c6e797f573d602a75672774f9879d1b8e1726e273f47161926022e7627",
+        "emittedName": "memory__reachability__stage__when__code__reachable",
+        "name": "memory_reachability_stage_when_code_reachable"
+      },
+      {
+        "declarationDigest": "sha256:3b5cb38ce7b1035b7863707c26651eb90ecd743d7a308cef26c5252b6c241d3b",
+        "emittedName": "chain__proof__veto__overrides__debt",
+        "name": "chain_proof_veto_overrides_debt"
+      },
+      {
+        "declarationDigest": "sha256:5e8ff3f7b3925066d31817670fb865ef9972b100ee98257574f71727e6a27f4b",
+        "emittedName": "chain__proof__stage__when__prior__checks__pass",
+        "name": "chain_proof_stage_when_prior_checks_pass"
+      },
+      {
+        "declarationDigest": "sha256:5759f12ff6a0d6eaed80c955720bae912eb7099690ff50df36aa410c2d8990b4",
+        "emittedName": "non__debt__verdict__always__refuses",
+        "name": "non_debt_verdict_always_refuses"
+      },
+      {
+        "declarationDigest": "sha256:68da80864da5b38facc723328fc9caac5f9f1a24a641e593f02353c27d236271",
+        "emittedName": "excluded__verdict__kinds__refuse",
+        "name": "excluded_verdict_kinds_refuse"
+      },
+      {
+        "declarationDigest": "sha256:4e70d89cbb503103718b730d29bbc5359f402f0e8950376f39dfd7fb98842f14",
+        "emittedName": "converted__leaf__always__refuses__debt",
+        "name": "converted_leaf_always_refuses_debt"
+      },
+      {
+        "declarationDigest": "sha256:232ef2dbce518236e597bb4ba97da5ce0e6719202f48c5eba597ad374b71963a",
+        "emittedName": "inv__ftw901__independent__veto__precedence",
+        "name": "inv_ftw901_independent_veto_precedence"
+      },
+      {
+        "declarationDigest": "sha256:dca64338164e1fa38907d9c36a280782629cea2f0264bb4f6e8a6b23e3f70377",
+        "emittedName": "outcome__from__stage__mode__invariant",
+        "name": "outcome_from_stage_mode_invariant"
+      },
+      {
+        "declarationDigest": "sha256:9a01537303e7740ae2730b6c0bd69db5dae4f2b7ed561d0c5c99e9a9ab7c6163",
+        "emittedName": "dry__run__apply__stage__parity",
+        "name": "dry_run_apply_stage_parity"
+      },
+      {
+        "declarationDigest": "sha256:28f25084218ff62c61bc050f199be01147025abc6e0e263975c74ba70aeb049f",
+        "emittedName": "dry__run__apply__outcome__parity",
+        "name": "dry_run_apply_outcome_parity"
+      },
+      {
+        "declarationDigest": "sha256:09a5a238d479cc6b9bcb8e57abbbe78f412ac92036485d74fa25def3673c0dcf",
+        "emittedName": "dry__run__apply__scoped__parity",
+        "name": "dry_run_apply_scoped_parity"
+      },
+      {
+        "declarationDigest": "sha256:59778b1d0ae83b04b51bf6d89f8f091a583d5c8df4fd2f59b0eb3c033df28e9f",
+        "emittedName": "inv__ftw901__dry__run__apply__parity",
+        "name": "inv_ftw901_dry_run_apply_parity"
+      },
+      {
+        "declarationDigest": "sha256:6f5901446c458af9b0625a2b8cc7b9fa02464793f1d81a2ff17483619877819a",
+        "emittedName": "Bool.arms",
+        "name": "Bool.arms"
+      },
+      {
+        "declarationDigest": "sha256:fa6aa932e277e7132c6e571cab695a0b29655b55fbae89a734b0965e11d7a164",
+        "emittedName": "Bool",
+        "name": "Bool"
+      }
+    ],
+    "emittedBendttSha256": "sha256:1171b1609c8d365ec304145dd84f941b00ca218c327b48ed744ccba344246fe0",
+    "executedAt": "2026-12-29T05:54:33.309817+00:00",
+    "kernelBinarySha256": "sha256:da51d56caf013a84caa49188b1f73027a176e1c5939b3176761c040fbf98e0fe",
+    "negativeControlPassed": true,
+    "outcome": "passed",
+    "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+    "runnerRole": "curator",
+    "sourceClosureSha256": "sha256:3e0f11064f96eb0ba5cc92aa8bda1a8559e64ea1b7cb545d3751d3b1ebd926cb"
+  },
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L3-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "ppk-inv-ftw901-landing-debt-gate",
+    "leaf": "261229-FVB-L3",
+    "task": "261229-FVB"
+  },
+  "revision": 1,
+  "schema": "ar-proof-package/v1",
+  "sourceFiles": [
+    {
+      "path": "knowledge/formal-sources/inv_ftw901_landing_debt_gate/PROOF.bend",
+      "sha256": "sha256:c8f47ff2989b8e87cbf6084472027e7c25cbe401b0d088e33d2622e4d43f445e"
+    }
+  ],
+  "title": "INV-FTW901 Post-merge landing debt gate conjunction, veto & dry-run parity",
+  "toolchainResolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+  "writer": {
+    "at": "2026-12-29T06:56:17+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229030101",
+    "task": "261229-FVB"
+  }
+}
