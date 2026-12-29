@@ -1,0 +1,45 @@
+{
+  "assumptions": [
+    "ASM-0F8F4W"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves PermitDebtRecord != HardRefusal constructor disjointness and exact bi-implication (necessity and sufficiency) over all 64 LandingGateInput boolean states: eval_landing_debt_gate(inp) == PermitDebtRecord holds if and only if isDebtOnly && validatorPassed && codeReachable && memoryReachable && chainProofPassed is True, and PermitDebtRecord extracts True for every one of the five clauses.",
+    "targetId": "INV-FTW901",
+    "targetRevision": 2,
+    "uncoveredClauses": [
+      "Git ancestry subprocess calls (is_ancestor, require_ancestor, rev-list), converted-memory layout probes (converted_memory), and external landing_gate_verdict / landed_chain_refusal implementations outside record_landing.py.",
+      "Clean zero-finding final master landings (where verdict.findings is empty and record_landing_result clears stale post-landing-debt.json rather than refusing or staging debt) and checkpoint=True partial-landing acknowledgements (which skip post-landing-debt.json staging via the not-checkpoint guard in _record_preconditions).",
+      "Sidecar file persistence (stage_post_landing_debt, clear_post_landing_debt, record_landed_integration), pre-PR attestation verification, briefs refresh, and CLI/MCP payload formatting."
+    ]
+  },
+  "declarationDigest": "sha256:d4d24068a8181e27c46c1618a30dbd5c91ffeb077ffa77c07c6427427078ecc7",
+  "declarationName": "inv_ftw901_conjunction_iff",
+  "dependsOnClaims": [],
+  "id": "FCL-Y84077",
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L3-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "fcl-conjunction-iff",
+    "leaf": "261229-FVB-L3",
+    "task": "261229-FVB"
+  },
+  "packageId": "PPK-6CSPMT",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-FTW901 Exact conjunction necessity and sufficiency for debt admission",
+  "writer": {
+    "at": "2026-12-29T06:56:17+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229030101",
+    "task": "261229-FVB"
+  }
+}

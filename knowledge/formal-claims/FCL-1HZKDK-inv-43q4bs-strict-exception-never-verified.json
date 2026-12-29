@@ -1,0 +1,46 @@
+{
+  "assumptions": [
+    "ASM-2183SE"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/application/knowledge_gate/formal_policy.py",
+    "mcp/src/agents_remember/application/verification_impact/_exceptions.py",
+    "mcp/src/agents_remember/application/verification_impact/reader_status.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves strict Exception != Verified constructor disjointness and that for every ExceptionBindingState, underlying claimFailed/claimHardStale flags, GatePhase, sibling claim list, and extra-incomplete flag, a claim relying on FormalException never produces Verified in eval_claim_status, gate_verdict_evidence, or guarantee-level aggregate_guarantee_status.",
+    "targetId": "INV-43Q4BS",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "Runtime Python execution, JSON serialization, and presentation-layer passthrough in knowledge_impact.py, records_batch.py, and truth.py.",
+      "Multi-claim gate-level formal_policy.py::formal_summary status when one leaf mixes an authorized exception claim with a separate non-exception verified claim (formal_summary returns exception only when all live claims are in authorized_exceptions, whereas FormalEvidenceReader.aggregate_status always ranks Exception ahead of Verified)."
+    ]
+  },
+  "declarationDigest": "sha256:248086c214027a739bfdbc028626d24c6c2167ee497a86e57aa171a07c121d9f",
+  "declarationName": "inv_43q4bs_strict_exception_never_verified",
+  "dependsOnClaims": [],
+  "id": "FCL-1HZKDK",
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L2-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "fcl-strict-exception-never-verified",
+    "leaf": "261229-FVB-L2",
+    "task": "261229-FVB"
+  },
+  "packageId": "PPK-K88MBQ",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-43Q4BS Strict exception != verified separation across all states",
+  "writer": {
+    "at": "2026-12-29T06:21:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229020101",
+    "task": "261229-FVB"
+  }
+}

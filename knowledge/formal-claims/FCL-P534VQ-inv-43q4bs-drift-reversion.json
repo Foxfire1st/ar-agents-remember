@@ -1,0 +1,47 @@
+{
+  "assumptions": [
+    "ASM-2183SE"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/application/knowledge_gate/formal_policy.py",
+    "mcp/src/agents_remember/application/verification_impact/_exceptions.py",
+    "mcp/src/agents_remember/application/verification_impact/reader_status.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves that any single binding drift (!targetLive, !targetRevMatch, !assumptionKeysAndRevsMatch, or !codeScopeBlobsMatch) under complete inputs yields BindingDrifted, reverts read status to Stale, and blocks MasterLanding as GateBlockStale (and prevents GateAllowException across every GatePhase); proves that !inputsComplete fails closed to BindingIncomplete/Incomplete/GateBlockIncomplete; and proves that valid durable bindings surface as Exception and pass MasterLanding independently of leaf TaskDocument presence.",
+    "targetId": "INV-43Q4BS",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "Runtime Python execution, Git blob I/O (open_code_tree / git ls-tree), JSON deserialization, and TreeFormalGraphView / SqliteFormalGraphView adapter wiring and dual-view parity.",
+      "Path normalization inside _normalize.py::normalize_path and set-equality comparison of boundAssumptionRevisions and boundCodeScopeBlobs keys.",
+      "Short-circuit diagnostic message ordering across _check_exception_target, _check_exception_assumptions, and _check_exception_code_blobs in _exceptions.py."
+    ]
+  },
+  "declarationDigest": "sha256:538531fc264b36d0a2de643150c738b550bbf08d2f2d922450c41985d43032ad",
+  "declarationName": "inv_43q4bs_drift_reversion",
+  "dependsOnClaims": [],
+  "id": "FCL-P534VQ",
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L2-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "fcl-drift-reversion",
+    "leaf": "261229-FVB-L2",
+    "task": "261229-FVB"
+  },
+  "packageId": "PPK-K88MBQ",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-43Q4BS Automatic drift reversion to stale and incomplete fail-closed",
+  "writer": {
+    "at": "2026-12-29T06:21:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229020101",
+    "task": "261229-FVB"
+  }
+}

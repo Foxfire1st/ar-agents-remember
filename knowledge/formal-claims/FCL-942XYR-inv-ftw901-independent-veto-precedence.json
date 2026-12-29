@@ -1,0 +1,45 @@
+{
+  "assumptions": [
+    "ASM-0F8F4W"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves that failure of any single independent check (validatorPassed == False, codeReachable == False, memoryReachable == False, or chainProofPassed == False) always yields HardRefusal (and never PermitDebtRecord) even when isDebtOnly == True in both dry-run and apply, establishes ordered refusal stage precedence (ReachabilityCodeRefusal -> ReachabilityMemoryRefusal -> ValidatorHardVeto -> ChainProofRefusal), and proves that non-debt verdict kinds (MixedFindings, UnverifiableDebt, UncomputableDebt) and ConvertedLeaf scope always yield HardRefusal.",
+    "targetId": "INV-FTW901",
+    "targetRevision": 2,
+    "uncoveredClauses": [
+      "Git ancestry subprocess calls, layout marker probes, and external implementations of LandingGateVerdict.is_debt_only (services.py), memory_commit_refusal (knowledge_gate.py), and landed_chain_refusal (series_closeout.py).",
+      "Pre-merge worktree_integrate hard refusal behavior (implemented outside record_landing.py in integrate.py and integration_gate.py) and early contract-state short-circuits (disabled, abandoned, or already-recorded contracts in _early_record_state).",
+      "Refusal payload formatting, rule-total aggregation, and sidecar file persistence."
+    ]
+  },
+  "declarationDigest": "sha256:232ef2dbce518236e597bb4ba97da5ce0e6719202f48c5eba597ad374b71963a",
+  "declarationName": "inv_ftw901_independent_veto_precedence",
+  "dependsOnClaims": [],
+  "id": "FCL-942XYR",
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L3-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "fcl-independent-veto-precedence",
+    "leaf": "261229-FVB-L3",
+    "task": "261229-FVB"
+  },
+  "packageId": "PPK-6CSPMT",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-FTW901 Independent veto precedence and non-debt/leaf exclusions",
+  "writer": {
+    "at": "2026-12-29T06:56:17+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229030101",
+    "task": "261229-FVB"
+  }
+}

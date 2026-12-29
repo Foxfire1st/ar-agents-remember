@@ -1,0 +1,47 @@
+{
+  "assumptions": [
+    "ASM-2183SE"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/application/knowledge_gate/formal_policy.py",
+    "mcp/src/agents_remember/application/verification_impact/_exceptions.py",
+    "mcp/src/agents_remember/application/verification_impact/reader_status.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves that at LeafCloseout, whenever developerApproved is False, eval_exception_gate returns GateBlockUnauthorized (when inputsComplete is True) or GateBlockIncomplete (when inputsComplete is False) and never GateAllowException, and eval_leaf_closeout_evidence never returns Exception; conversely, explicit Developer approval with complete matching bindings yields GateAllowException and Exception.",
+    "targetId": "INV-43Q4BS",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "Runtime Python execution, TaskDocument JSON deserialization, and Git/SQLite graph adapter wiring.",
+      "Natural-language token matching inside formal_policy.py::_task_doc_approves_exception (_APPROVAL_TOKENS, substring matching of claim.id/target_id, and case-folded developer checks).",
+      "Proof-target exemption paths (_decision_record_exempts_target and _task_docs_exempt_target) for claims omitted entirely rather than carrying FormalException."
+    ]
+  },
+  "declarationDigest": "sha256:ae98b8edb05658e2317f5c7d188ba4c9894c64070f27199e3f996cef7ba670e1",
+  "declarationName": "inv_43q4bs_non_self_authorization",
+  "dependsOnClaims": [],
+  "id": "FCL-W3XHQ4",
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L2-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "fcl-non-self-authorization",
+    "leaf": "261229-FVB-L2",
+    "task": "261229-FVB"
+  },
+  "packageId": "PPK-K88MBQ",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-43Q4BS Leaf closeout Developer-approval gate (non-self-authorization)",
+  "writer": {
+    "at": "2026-12-29T06:21:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229020101",
+    "task": "261229-FVB"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "assumptions": [
+    "ASM-XYQNCW",
+    "ASM-CJ77YH"
+  ],
+  "codeScope": [
+    "dashboard/src/panels/review/changeSetOrder.ts",
+    "dashboard/src/panels/review/changeSetRanks.ts"
+  ],
+  "covers": {
+    "clauseSummary": "Proves that subjectCurrentness yields NotMeasured only when both the read-4 invariant state is NotMeasured and no read-5 entry supplies a measured state (least_entries_rank(xs) == 4).",
+    "targetId": "INV-S63HCG",
+    "targetRevision": 1,
+    "uncoveredClauses": [
+      "Runtime TypeScript execution, React/DOM rendering, and HTTP read-4/read-5 payload transport.",
+      "Equivalence between server-supplied ReviewSubjectSummary.entry_currentness and entrySummary over loaded entries (captured in ASM assumption)."
+    ]
+  },
+  "declarationDigest": "sha256:07f20eb512c0e078bf94756b13e403571bccf510ed443a8a185d2fec6f5ab618",
+  "declarationName": "inv_s63hcg_not_measured_exclusivity",
+  "dependsOnClaims": [
+    "FCL-SFG4JF"
+  ],
+  "id": "FCL-KQ5AKA",
+  "origin": {
+    "handoff": {
+      "path": "261229-FVB-L1-formal-proof-bootstrap.json"
+    },
+    "handoffEntry": "fcl-not-measured-exclusivity",
+    "leaf": "261229-FVB-L1",
+    "task": "261229-FVB"
+  },
+  "packageId": "PPK-GY3PHW",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-S63HCG not-measured exclusivity when neither read-4 nor entries supply a state",
+  "writer": {
+    "at": "2026-12-29T05:46:28+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-FVB-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122901-f7b0-4000-8000-261229010101",
+    "task": "261229-FVB"
+  }
+}
