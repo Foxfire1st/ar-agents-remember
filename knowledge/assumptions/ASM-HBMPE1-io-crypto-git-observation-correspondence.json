@@ -1,0 +1,83 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:1606cf126acec8cfb1d6d33dc1de0ee90741630d853117c42f5e6d6d7aaf1b06",
+      "reason": "Confirmed: strict require_readable_commit/require_ancestor errors become commits_readable=False -> REFUSE, path confinement uses resolved canonical paths plus lstat-regular reads, and identity/digest failures raise or yield tampered observations; no silent coercion into clean observations found.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumptions Assessment",
+        "path": "role-reports/reviewer/1cf16ab7-baec-4cd5-b98e-9d6f2c9746c5/261229-RPN-L1-code-review-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 1,
+      "stance": "accepted",
+      "task": "261229-RPN-L1"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:1606cf126acec8cfb1d6d33dc1de0ee90741630d853117c42f5e6d6d7aaf1b06",
+      "candidateRef": "code-tree:6d90f7f8f44d972badacbf1281108aaab0ffb00c",
+      "ref": {
+        "kind": "code",
+        "locator": "expand_landed_leaf_generations",
+        "path": "mcp/src/agents_remember/worktrees/series_chain/leaf_generations.py"
+      },
+      "role": "worker",
+      "summary": "The I/O, SHA-256, Pydantic, confinement, and strict Git adapters faithfully populate LiveLeafObservation and HopObservation booleans without silently coercing unreadable commits, symlink escapes, or identity mismatches into clean observations.",
+      "task": "261229-RPN-L1"
+    }
+  ],
+  "basis": "leaf_generations.py, archive_verification.py, and lifecycle_operation_binding.py compute SHA-256 digests, Pydantic validation, path confinement, and strict Git require_readable_commit/require_ancestor checks before populating LiveLeafObservation and HopObservation for policy.py.",
+  "id": "ASM-HBMPE1",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-M3N2Y5"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "206ed2512f1e4b1632d8ed9700adf62b64ee39e0",
+        "content": "sha256:876f19d7b2bc5449b7e07c448e47a9040d395c1c11a9bdf40f2e365ec92198c3",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/series_chain/leaf_generations.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
+        "content": "sha256:bf34f63ef494ea2c4e334a5fac09989b61d9ea55182c9df739aa747b625f187a",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_binding.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261229-RPN-L1-curator-handoff.json"
+    },
+    "handoffEntry": "assumption:io-crypto-git-observation-correspondence",
+    "leaf": "261229-RPN-L1",
+    "task": "261229-RPN"
+  },
+  "proposition": "The I/O, SHA-256, Pydantic, confinement, and strict Git adapters faithfully populate LiveLeafObservation and HopObservation booleans without silently coercing unreadable commits, symlink escapes, or identity mismatches into clean observations.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-30T00:01:12+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-RPN-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+    "task": "261229-RPN"
+  }
+}

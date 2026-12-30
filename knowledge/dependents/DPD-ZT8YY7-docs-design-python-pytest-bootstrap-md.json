@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "4126f5fc94ed339d14fbefe8041240aca08a5d7d",
-    "commit": "4472e2aa2405f20f6ba601fb0d360575c8a29c7e",
+    "codeTree": "6d90f7f8f44d972badacbf1281108aaab0ffb00c",
+    "commit": "858e21889707a77f726ba273fb0b8ef467eec72b",
     "role": "curator",
-    "statement": "docs/design/python-pytest-bootstrap.md case budgets and lane selection rules remain accurate after adding test_curator_reviewer_replay_integration.py to integration.",
-    "task": "261112-BUG-L113",
+    "statement": "Verified python-pytest-bootstrap.md remains accurate after registering the new unit-regression test modules in test-evidence-lanes.toml.",
+    "task": "261229-RPN-L1",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 81,
+  "revision": 82,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "7dccf6554e13032b48de6b9155caeae87db3deef",
+      "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,8 +103,8 @@
     },
     {
       "anchor": {
-        "blob": "7dccf6554e13032b48de6b9155caeae87db3deef",
-        "content": "sha256:33b6022c4f9a770ee4e7ca5d64def9ac71d341acc1b3e4f1d0e337b77ddc0472",
+        "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+        "content": "sha256:5f56b7be7653586ff5135cbd0a3b4aada2a9f5efe7c376bd00c0d2e21ef8f64d",
         "locator": {
           "end": 953,
           "kind": "line_range",
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-29T02:30:57+01:00",
+    "at": "2026-12-30T00:01:12+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L113",
+    "leaf": "261229-RPN-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122901-0002-4000-8000-261112000113",
-    "task": "261112-BUG"
+    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+    "task": "261229-RPN"
   }
 }

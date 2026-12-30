@@ -5,11 +5,12 @@
     ],
     "justification": "Admission by shape lives in the merge-admission module and the publication-admission reader, so one statement keeps every pull-request merge from being refused by ancestry alone."
   },
-  "applicability": "The finished-master closeout's chain check over the master line's merge commits.",
+  "applicability": "The finished-master closeout's chain check over the master line's merge commits and pull-request integration authority resolution across live and archived leaf generations.",
   "conditions": [
     "The merge has exactly two parents.",
-    "The second parent is a landed leaf commit in the exact leaf landing chain.",
-    "The merge tree equals that leaf commit's tree."
+    "The second parent is a landed leaf generation commit in the exact leaf landing chain.",
+    "The merge tree equals that leaf generation commit's tree.",
+    "For any non-live archived `LandedLeafGeneration` (`not gen.is_live`), pull-request integration authority `(B, H)` is selected under `AuthoritySource.ARCHIVE_ONLY` via `policy.select_authority_source` and read exclusively from that generation's own verified archive without consulting live operation stores or live locators; missing `integrate-operation.json` yields `None` so the independent shape check continues, while corrupt archive authority linkage raises `CorruptArchiveAuthorityError` or `CloseoutQueueError` before `publication_ranges`' catch-all."
   ],
   "exclusions": [
     "A merge that fails any shape clause, which the chain check still refuses.",
@@ -27,27 +28,20 @@
     "leaf": "260928-MIK-L60",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The finished-master closeout's chain check admits a pull-request merge by its shape alone: exactly two parents, the first the line's previous first-parent commit, the second a landed leaf commit H in the exact leaf landing chain, and the merge's tree equal to H's tree; the leaf is found from the merge's own second parent, and the series reads its landing workflow from its memory work branch.",
+  "statement": "The finished-master closeout's chain check admits a pull-request merge by its shape alone: exactly two parents, the first the line's previous first-parent commit, the second a landed leaf generation commit H in the exact leaf landing chain, and the merge's tree equal to H's tree; the generation is found from the merge's own second parent, the series reads its landing workflow from its memory work branch, and pull-request integration authority (B, H) for non-live archived generations is read exclusively from that generation's own verified archive under ArchiveOnly isolation (yielding None when absent so the independent shape rule remains intact, and failing closed on corrupt archive linkage before the catch-all).",
   "supersedes": [],
+  "title": "Pull-request merge shape rule and ArchiveOnly generation authority",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L60",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-30T00:01:12+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-RPN-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+    "task": "261229-RPN"
   }
 }

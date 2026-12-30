@@ -34,12 +34,14 @@ archive bytes: what these cases pin is the reopen and the start, while closeout,
 have their own modules. That is a source-account limit, not a claim that a closeout ran here.
 
 Two further cases pin the two reopen-path refusals ruling 7dc3b6d2 found in the D515 sandbox:
-`test_a_master_whose_leaf_landed_again_proves_its_chain_without_a_task_file_edit` (:592) re-lands a leaf
+`test_a_master_whose_leaf_landed_again_proves_its_chain_without_a_task_file_edit` re-lands a leaf
 that had already landed, reopens and lands it again, and proves the master's closeout chain accepts the
 later position on its own line instead of demanding a contract-cell edit;
-`test_a_completed_master_with_cleanup_pending_passes_the_cleanup_gate` (:632) completes a master whose
-cleanup was never run and proves the reopen collects it rather than refusing. Both drive the same public
-entry points as the cases above.
+`test_a_completed_master_with_cleanup_pending_passes_the_cleanup_gate` completes a master whose
+cleanup was never run and proves the reopen collects it rather than refusing. `MasterReopenTests` also
+completes a second real-commit generation on a reopened child leaf under a reopened master and proves
+both `landed_chain_refusal(..., require_all=True, checkpoint=False)` and `_exact_atomic_landing_chain`
+pass end to end. Both drive the same public entry points as the cases above.
 
 ### Invariants And Boundaries
 

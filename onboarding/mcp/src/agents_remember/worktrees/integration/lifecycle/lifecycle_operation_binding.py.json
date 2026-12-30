@@ -4,7 +4,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+        "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
+        "content": "sha256:a0e335d083e82a60247fb54d024f13d31ba32c683f9edb2cebddf7a0b5417a55",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_live_locator_binding"
+        }
+      },
+      "id": "RLZ-0PDB2G",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      },
+      "rationale": "Verifies addressable live locator identity and recomputed bindingFingerprint against the leaf contract without growing lifecycle_operation_location.py.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
         "content": "sha256:ddcbb2033aa392eea562440dc552f1f75ab3c1d0329c42f578db593701f03fe6",
         "locator": {
           "kind": "symbol",
@@ -19,6 +37,24 @@
       },
       "rationale": "The serializer whose exclusion set now names both optional fields.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
+        "content": "sha256:836fbde638d86befccaf318699683044907b2918abce9dc7ab60857136ac38ce",
+        "locator": {
+          "kind": "symbol",
+          "name": "verify_manifest_locator_binding"
+        }
+      },
+      "id": "RLZ-MW5QZN",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      },
+      "rationale": "Recomputes bindingFingerprint and publicationRequestId from embedded enclosure-manifest.json bytes and asserts full manifest-to-locator agreement.",
+      "role": "support"
     }
   ],
   "references": {
@@ -27,7 +63,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
             "content": "sha256:ff16a32629103479bc49695d797b25ab603d5646e59faf5eaa856c9f06d3ec60",
             "locator": {
               "kind": "symbol",
@@ -38,7 +74,7 @@
         },
         {
           "anchor": {
-            "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
             "content": "sha256:4aadb11f7efc4ff00d1b29f7aa6800dc7e8dc36c33f2a5dae70506881fa916ec",
             "locator": {
               "kind": "symbol",
@@ -54,48 +90,48 @@
       "targets": [
         {
           "anchor": {
-            "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
             "content": "sha256:1af3875eaabf5515397000923f0ebaa5dc7569bb850b7032e18e0072729b4403",
             "locator": {
-              "end": 132,
+              "end": 135,
               "kind": "line_range",
-              "start": 130
+              "start": 133
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
             "content": "sha256:ddcbb2033aa392eea562440dc552f1f75ab3c1d0329c42f578db593701f03fe6",
             "locator": {
-              "end": 145,
+              "end": 148,
               "kind": "line_range",
-              "start": 135
+              "start": 138
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
             "content": "sha256:30ded36bf353e0607f7329252356d33e66852229e20ac76eb112adb62483b762",
             "locator": {
-              "end": 158,
+              "end": 161,
               "kind": "line_range",
-              "start": 148
+              "start": 151
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
             "content": "sha256:0aa9a41c09eaf6b6cb2960d9a5c8f1578d67b87be26382161a4e9d3f320e5572",
             "locator": {
-              "end": 171,
+              "end": 174,
               "kind": "line_range",
-              "start": 161
+              "start": 164
             }
           },
           "kind": "code"
@@ -138,24 +174,24 @@
         },
         {
           "anchor": {
-            "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
             "content": "sha256:729b9dacb5d8e95152d7e7885bbca1f0eb3818cf5ebc3de3717891340cb0fb8f",
             "locator": {
-              "end": 25,
+              "end": 28,
               "kind": "line_range",
-              "start": 25
+              "start": 28
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
             "content": "sha256:4aadb11f7efc4ff00d1b29f7aa6800dc7e8dc36c33f2a5dae70506881fa916ec",
             "locator": {
-              "end": 115,
+              "end": 118,
               "kind": "line_range",
-              "start": 95
+              "start": 98
             }
           },
           "kind": "code"

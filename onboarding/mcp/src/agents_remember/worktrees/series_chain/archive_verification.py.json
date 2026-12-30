@@ -1,0 +1,41 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/series_chain/archive_verification.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "43426514819e83b33aed8b1329f1ac9237fa0f28",
+        "content": "sha256:e1b31933e25d8c53f1dac355fc16e51693b76780835173f9370bc925f198c5f9",
+        "locator": {
+          "kind": "symbol",
+          "name": "load_and_verify_predecessor_hop"
+        }
+      },
+      "id": "RLZ-HHRA20",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      },
+      "rationale": "Verifies external confinement, regular-file presence, archive SHA-256 digest, receipt and source-locator identity, embedded manifest binding, and archived leaf contract identity on every predecessor hop.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Per-hop confinement, SHA-256 digest, receipt/manifest binding, leaf identity, and archive-only authority extraction enforce fail-closed archive verification.\n\nAnchor: `load_and_verify_predecessor_hop`; `verify_archive_manifest_entry`; `verify_archived_leaf_identity`; `extract_archive_authority_ranges`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "43426514819e83b33aed8b1329f1ac9237fa0f28",
+            "content": "sha256:f40dde0afad20e9bd0a990b31466fd201de4232ba828b6f2e3a0703accb2638d",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

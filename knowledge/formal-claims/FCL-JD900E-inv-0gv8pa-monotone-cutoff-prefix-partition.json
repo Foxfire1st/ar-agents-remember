@@ -1,0 +1,46 @@
+{
+  "assumptions": [
+    "ASM-F66RM8"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/worktrees/series_chain/policy.py",
+    "mcp/src/agents_remember/worktrees/series_merge_admission.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves for arbitrary finite ordered generation chains (including k >= 3 and interleaved siblings) that whenever partition_cutoff_prefix_indices returns Some(historical, pending), concatenation preserves exact index order and membership, any covered generation appearing after a pending generation returns None (failing closed to full historical proof), and every monotone h-covered / p-pending prefix partitions exactly into [0..h) and [h..h+p).",
+    "targetId": "INV-0GV8PA",
+    "targetRevision": 3,
+    "uncoveredClauses": [
+      "Git ancestry subprocesses, official-ref tracking config resolution (_resolve_official_cutoff_ref), and per-generation cutoff coverage probes (_leaf_covered_by_cutoff) in series_merge_admission.py.",
+      "Total ordering of nonempty generations (_ordered_atomic_landing_chain) and per-side incoming spine verification (_require_cutoff_entry_boundary, _require_cutoff_spine_side) in series_closeout.py.",
+      "Predecessor archive chain trust boundary (tamper-evident under tool-written authority rather than asymmetrically signed) and sibling I/O callers."
+    ]
+  },
+  "declarationDigest": "sha256:2839ce5103a81f6ceec241abbb34b54330e935d9ddc2bd043954223e9c26bbc3",
+  "declarationName": "inv_0gv8pa_monotone_cutoff_prefix_partition",
+  "dependsOnClaims": [],
+  "id": "FCL-JD900E",
+  "origin": {
+    "handoff": {
+      "path": "261229-RPN-L1-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-inv-0gv8pa-monotone-cutoff-prefix",
+    "leaf": "261229-RPN-L1",
+    "task": "261229-RPN"
+  },
+  "packageId": "PPK-3Q6AC4",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-0GV8PA Arbitrary k-generation monotone cutoff B prefix partitioning",
+  "writer": {
+    "at": "2026-12-30T00:01:12+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-RPN-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+    "task": "261229-RPN"
+  }
+}

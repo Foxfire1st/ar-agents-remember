@@ -17,9 +17,7 @@ exists; `locator_binding` deliberately excludes mutable publication state and pr
 comparing immutable address bindings. The SHA-256 helpers and `model_text` define the deterministic bytes used by both publication and readback verification, and `model_text` omits each of `predecessorTerminal` and `outsideScratch` that is null, so a manifest published before the root record existed keeps its exact bytes. Conflict constructors report only bounded
 model dumps or byte digests and sizes.
 
-This module performs no reads, writes, locking, path confinement, or state transitions. Those remain
-in `lifecycle_operation_location.py`, which supplies already-confined paths and calls these pure
-functions while reserving, proving, validating, terminalizing, or resuming an enclosure.
+This module performs no writes, locking, or state transitions. Alongside the pure binding-digest and conflict helpers, it owns the extracted read-only path-confinement and canonical manifest/locator binding verification helpers (`confined_contract_path`, `require_confined_worktree_group`, `derived_manifest_digests`, `verify_live_locator_binding`, `verify_manifest_locator_binding`) shared with `worktrees/series_chain/` without growing `lifecycle_operation_location.py` or introducing a `terminal <-> location` import cycle. Full locator-to-manifest reservation, proof, terminalization, and resumption state transitions remain in `lifecycle_operation_location.py`.
 
 ## Invariants And Boundaries
 

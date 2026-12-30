@@ -1,0 +1,87 @@
+{
+  "assessments": [
+    {
+      "assessedAssertionDigest": "sha256:d6e7f36ce4495313345a889806fc70bf5cab11ec386cdca95814bee0f225c06f",
+      "reason": "Confirmed: leaf_generations.py calls classify_archived_hop/decide_live_leaf_entry; publication_admission.py:201 calls select_authority_source; _partition_cutoff_prefix calls partition_cutoff_prefix_indices. Non-blocking note: evaluate_leaf_expansion/admitted_generation_items are exercised by tests/Bend2 model while production composes the same primitives directly.",
+      "ref": {
+        "kind": "report",
+        "locator": "Worker Assumptions Assessment",
+        "path": "role-reports/reviewer/1cf16ab7-baec-4cd5-b98e-9d6f2c9746c5/261229-RPN-L1-code-review-verdict.md"
+      },
+      "role": "reviewer",
+      "round": 1,
+      "stance": "accepted",
+      "task": "261229-RPN-L1"
+    }
+  ],
+  "attributions": [
+    {
+      "assertionDigest": "sha256:d6e7f36ce4495313345a889806fc70bf5cab11ec386cdca95814bee0f225c06f",
+      "candidateRef": "code-tree:6d90f7f8f44d972badacbf1281108aaab0ffb00c",
+      "ref": {
+        "kind": "code",
+        "locator": "evaluate_leaf_expansion",
+        "path": "mcp/src/agents_remember/worktrees/series_chain/policy.py"
+      },
+      "role": "worker",
+      "summary": "Production leaf-generation expansion, ArchiveOnly pull-request authority selection, and checkpoint cutoff prefix partitioning execute the exact pure policy functions in worktrees/series_chain/policy.py rather than a duplicated implementation.",
+      "task": "261229-RPN-L1"
+    }
+  ],
+  "basis": "leaf_generations.py calls classify_archived_hop and decide_live_leaf_entry directly, publication_admission.py calls select_authority_source directly, and series_merge_admission.py::_partition_cutoff_prefix calls partition_cutoff_prefix_indices directly after ordering generations under _ordered_atomic_landing_chain.",
+  "id": "ASM-F66RM8",
+  "links": [
+    {
+      "relation": "conditions",
+      "target": "INV-M3N2Y5"
+    },
+    {
+      "relation": "conditions",
+      "target": "INV-0GV8PA"
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "31376b26cfdc306e79dbd5375e6ca10cd62b3425",
+        "content": "sha256:1bf7d4505ab198b67a9fa3a5d44825a03a2ca6b12130657930800503afa82088",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/series_chain/policy.py"
+      }
+    },
+    {
+      "relation": "underlies",
+      "target": {
+        "blob": "47902135fb19a7b50684be57ebf70957f56429e7",
+        "content": "sha256:4e03a8fa7f0e538c602f6e1b7b27c7628a6070b20b5d90ce57109cc3aa77d44e",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261229-RPN-L1-curator-handoff.json"
+    },
+    "handoffEntry": "assumption:pure-policy-and-cutoff-partition-correspondence",
+    "leaf": "261229-RPN-L1",
+    "task": "261229-RPN"
+  },
+  "proposition": "Production leaf-generation expansion, ArchiveOnly pull-request authority selection, and checkpoint cutoff prefix partitioning execute the exact pure policy functions in worktrees/series_chain/policy.py rather than a duplicated implementation.",
+  "revision": 1,
+  "schema": "ar-assumption/v1",
+  "writer": {
+    "at": "2026-12-30T00:01:12+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-RPN-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+    "task": "261229-RPN"
+  }
+}

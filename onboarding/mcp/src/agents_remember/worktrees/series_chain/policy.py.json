@@ -1,0 +1,95 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/series_chain/policy.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "31376b26cfdc306e79dbd5375e6ca10cd62b3425",
+        "content": "sha256:5d9ec2b9682d3a394ab8bb0c3c54a317fada6acdfb7999e955852832fc9835c4",
+        "locator": {
+          "kind": "symbol",
+          "name": "admitted_generation_items"
+        }
+      },
+      "id": "RLZ-AW224N",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      },
+      "rationale": "Defines the pure authority non-widening projection ensuring excluded and abandoned hops contribute zero admission items, backing Bend2 Claim 4.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "31376b26cfdc306e79dbd5375e6ca10cd62b3425",
+        "content": "sha256:17c52bcc320f2bf4d385368ba0a0b003f7f32b150d4024df5415064b3eac22ae",
+        "locator": {
+          "kind": "symbol",
+          "name": "evaluate_leaf_expansion"
+        }
+      },
+      "id": "RLZ-BFNPJC",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      },
+      "rationale": "Owns the pure zero-IO decision core for strict live-gate enforcement, State A/B/C/missing locator rules, fail-closed per-hop judgment, and atomic no-prefix refusal directly backing Bend2 Claims 1-4.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "31376b26cfdc306e79dbd5375e6ca10cd62b3425",
+        "content": "sha256:21a1ed5c3b9a3a3839541a48f576a259d254a780dd84dccdc256366a116c31a7",
+        "locator": {
+          "kind": "symbol",
+          "name": "partition_cutoff_prefix_indices"
+        }
+      },
+      "id": "RLZ-GQTSV5",
+      "invariant": "INV-0GV8PA",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.3.1-cutoff",
+        "leaf": "261229-RPN-L1"
+      },
+      "rationale": "Owns the pure monotone cutoff prefix partitioning predicate called directly by series_merge_admission._partition_cutoff_prefix and formally verified by Bend2 Claim 5.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "31376b26cfdc306e79dbd5375e6ca10cd62b3425",
+        "content": "sha256:e1e239c30a9d7e00c73c5236ecfe97216b29faf663670faa4f6b211cd38639d7",
+        "locator": {
+          "kind": "symbol",
+          "name": "select_authority_source"
+        }
+      },
+      "id": "RLZ-XGA7T7",
+      "invariant": "INV-QDVJK4",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.3.2",
+        "leaf": "261229-RPN-L1"
+      },
+      "rationale": "Owns the pure ArchiveOnly versus LiveOrArchive authority source routing predicate shared with Bend2 Claim 3.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Pure zero-IO policy core governs hop classification, live entry, atomic chain expansion, ArchiveOnly authority selection, cutoff prefix partitioning, and authority non-widening.\n\nAnchor: `classify_archived_hop`; `decide_live_leaf_entry`; `evaluate_leaf_expansion`; `select_authority_source`; `partition_cutoff_prefix_indices`; `admitted_generation_items`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "31376b26cfdc306e79dbd5375e6ca10cd62b3425",
+            "content": "sha256:1bf7d4505ab198b67a9fa3a5d44825a03a2ca6b12130657930800503afa82088",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
