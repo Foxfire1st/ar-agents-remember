@@ -1,0 +1,2503 @@
+{
+  "closed": true,
+  "leaf": "261229-RPN-L1",
+  "review": {
+    "formalReplay": {
+      "confirmed": true,
+      "runs": [
+        {
+          "correspondenceReviewed": true,
+          "emittedBendttSha256": "sha256:019e6cd7fe8b8b45f7d672a0955c25b73229d71e7caa0267a1ed477c939267ae",
+          "negativeControlPassed": true,
+          "outcome": "passed",
+          "packageId": "PPK-3Q6AC4",
+          "packageRevision": 1,
+          "resolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
+          "sourceClosureSha256": "sha256:fbb8eaacd8bf93a00bd8a6dfb8f6d8620152a99cd07924503bba6552305e613e"
+        }
+      ]
+    },
+    "handedOverBy": {
+      "at": "2026-12-30T01:15:08+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261229-RPN-L1",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+      "task": "261229-RPN"
+    },
+    "reviewer": {
+      "at": "2026-12-30T01:15:08+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261229-RPN-L1",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "1cf16ab7-baec-4cd5-b98e-9d6f2c9746c5",
+      "task": "261229-RPN"
+    },
+    "round": 3,
+    "tree": "140409e51d5cc78e4ab22fb009bc9543220c7b9b",
+    "verdictRef": "notes/reports/reviewer/1cf16ab7-baec-4cd5-b98e-9d6f2c9746c5/261229-RPN-L1-memory-review-r3-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0JANQH",
+      "items": [
+        "sha256:7420a2d20678f21843867ae18eb45e29486ab360549ef7351ff3cc70351ea8d3"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_merge_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:7420a2d20678f21843867ae18eb45e29486ab360549ef7351ff3cc70351ea8d3"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "content": "sha256:4d59b9a0cbe418953356c06c63b2b617782d557eeee1f08dc3a2335fcd9d38d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7dccf6554e13032b48de6b9155caeae87db3deef",
+            "content": "sha256:b2ac35c6b3c94c79081d60fd97895b8cbfb5e8cbf00fb6b5fa77d373beb81ab4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+            "content": "sha256:44d4d7830b75d0ba6aa98740f204bc183734b938f292f49528e1fe63af28a786",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "d365ccf04116ebc86bb9f0d8f6b0c0881f8ff1da",
+            "content": "sha256:a246fee5f5d599d6c5fbacbc198380c753f9f7947bd7999e56ee0ac0c56eba77",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-245EPP",
+      "items": [
+        "sha256:3245ab5054e2715af9cd8b293a3c7282559f597d56e3061341fa73ce1915d87f"
+      ],
+      "reason": "Re-anchored whole-file catalog anchors on test-evidence-lanes.toml and evidence-lifecycle.toml against successor code tree 79d916e6fb10a9cc4e87e03d4405910b881c016a after removing 3 certification-profile consumer lines for 261229-RPN-L1-FC-01; outside-scratch root isolation is unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+            "content": "sha256:44d4d7830b75d0ba6aa98740f204bc183734b938f292f49528e1fe63af28a786",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "d365ccf04116ebc86bb9f0d8f6b0c0881f8ff1da",
+            "content": "sha256:a246fee5f5d599d6c5fbacbc198380c753f9f7947bd7999e56ee0ac0c56eba77",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "content": "sha256:4d59b9a0cbe418953356c06c63b2b617782d557eeee1f08dc3a2335fcd9d38d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7dccf6554e13032b48de6b9155caeae87db3deef",
+            "content": "sha256:b2ac35c6b3c94c79081d60fd97895b8cbfb5e8cbf00fb6b5fa77d373beb81ab4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-2MAMW8",
+      "items": [
+        "sha256:e56140fc2d450abb8dadea8d636aa20e8467ccf6b6b72e1fb8d7d538be203400"
+      ],
+      "reason": "Re-anchored whole-file catalog anchors on evidence-lifecycle.toml and test-evidence-lanes.toml against successor code tree 79d916e6fb10a9cc4e87e03d4405910b881c016a after removing 3 unused certification-profile consumer lines for 261229-RPN-L1-FC-01; catalog invariants remain unchanged.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2T1W5H",
+      "items": [
+        "sha256:997bd72e304b7c89a5367ecc85290e6c2f6878abd41a0366cb410fe1516aad44"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:997bd72e304b7c89a5367ecc85290e6c2f6878abd41a0366cb410fe1516aad44"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-37QFR0",
+      "items": [
+        "sha256:f7a7298072ff0ddd2aea9ec8480925078355baf859bcb05de5f2bcd14007172e"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_merge_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:f7a7298072ff0ddd2aea9ec8480925078355baf859bcb05de5f2bcd14007172e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-398C3N",
+      "items": [
+        "sha256:41ed51eab30cd47a2bf1c7472c4bf7eb2538236e75ca9e287db22f5cc001a113"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/publication_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:41ed51eab30cd47a2bf1c7472c4bf7eb2538236e75ca9e287db22f5cc001a113"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3SXNZD",
+      "items": [
+        "sha256:780ebdcd467a0bb20cfbf12e0d302d9ce1a63941fb859afd05a39bc1c2689557"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:780ebdcd467a0bb20cfbf12e0d302d9ce1a63941fb859afd05a39bc1c2689557"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3V1YF7",
+      "items": [
+        "sha256:d2e415f13a6a4b38ce2ac9693321805aa1939cb23b96cb0b67152af1fbd721b9"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:d2e415f13a6a4b38ce2ac9693321805aa1939cb23b96cb0b67152af1fbd721b9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-46EJ7P",
+      "items": [
+        "sha256:d5ef029bf480bdb8b4bf7b691964d713af4b0e830d4b5eb207b78c7c40282c1f"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_merge_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:d5ef029bf480bdb8b4bf7b691964d713af4b0e830d4b5eb207b78c7c40282c1f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5AQ0BF",
+      "items": [
+        "sha256:878312b6715977d53fdfbce95a4e92714524f7bbea89a5b2a3441ee7e25b03ed"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/application/knowledge_gate/document_staleness.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:878312b6715977d53fdfbce95a4e92714524f7bbea89a5b2a3441ee7e25b03ed"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5EMR5V",
+      "items": [
+        "sha256:fb6fb99e9b2154711c79370c1ce6976d54ea0ff42b6c17b68e4851df3c4cd725"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:fb6fb99e9b2154711c79370c1ce6976d54ea0ff42b6c17b68e4851df3c4cd725"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-5JEQ0P",
+      "items": [],
+      "reason": "Verified workflows.md task reopen, closeout, and pull-request workflow guidance remains accurate after adding verified multi-generation archive reconstruction and ArchiveOnly isolation.",
+      "revision": 30,
+      "subject": "DPD-XAARS1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5JFPTH",
+      "items": [
+        "sha256:6f4e581bd89ec5695d4d365329bb5955deacfb82acacc79e24a98032f32187a8"
+      ],
+      "reason": "Updated card commentary for extracted read-only confinement and manifest/locator binding verification helpers shared with worktrees/series_chain/.",
+      "sources": [
+        {
+          "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
+          "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_binding.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_binding.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5NA1TW",
+      "items": [
+        "sha256:3c2c23200fd579a25bb7f1da7dffb6ce2948487a054eaec9022594b88d015599"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:3c2c23200fd579a25bb7f1da7dffb6ce2948487a054eaec9022594b88d015599"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5PD3KF",
+      "items": [
+        "sha256:d2c40db40b65c9c22a36715221ed7883dbd8e14ada97f88a80e46f5f52dee4b8"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:d2c40db40b65c9c22a36715221ed7883dbd8e14ada97f88a80e46f5f52dee4b8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "content": "sha256:4d59b9a0cbe418953356c06c63b2b617782d557eeee1f08dc3a2335fcd9d38d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7dccf6554e13032b48de6b9155caeae87db3deef",
+            "content": "sha256:b2ac35c6b3c94c79081d60fd97895b8cbfb5e8cbf00fb6b5fa77d373beb81ab4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+            "content": "sha256:44d4d7830b75d0ba6aa98740f204bc183734b938f292f49528e1fe63af28a786",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "d365ccf04116ebc86bb9f0d8f6b0c0881f8ff1da",
+            "content": "sha256:a246fee5f5d599d6c5fbacbc198380c753f9f7947bd7999e56ee0ac0c56eba77",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-6BRSY4",
+      "items": [
+        "sha256:30a891d3dba893cb391bfc4982db856a958deaeff47d5f71379b3c3c610ddc20"
+      ],
+      "reason": "Re-anchored whole-file catalog anchors on test-evidence-lanes.toml and evidence-lifecycle.toml against successor code tree 79d916e6fb10a9cc4e87e03d4405910b881c016a after removing 3 certification-profile consumer lines for 261229-RPN-L1-FC-01; silent turn-end wake policy is unchanged.",
+      "revision": 13,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6G5FQ4",
+      "items": [
+        "sha256:bd25a6b85ab4e76a83bde31954dea95135c8b9c16067f1439bc1af828a88b8ce"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/publication_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:bd25a6b85ab4e76a83bde31954dea95135c8b9c16067f1439bc1af828a88b8ce"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-6JD3Q6",
+      "items": [],
+      "reason": "Verified CONTRIBUTING.md test lane catalog documentation remains accurate after registering the new series_chain test modules in test-evidence-lanes.toml.",
+      "revision": 80,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6TQ0GR",
+      "items": [
+        "sha256:3130fc324091c2e1850366241a22910e433b21d1e6a1af387334fbb0e3ebaa21"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/application/knowledge_gate/landing.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:3130fc324091c2e1850366241a22910e433b21d1e6a1af387334fbb0e3ebaa21"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7036HF",
+      "items": [
+        "sha256:723582dc2291438148ec95710d97d9d34a774e80c1c27c0013a69c70cf5bcd97"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/publication_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:723582dc2291438148ec95710d97d9d34a774e80c1c27c0013a69c70cf5bcd97"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-75QST6",
+      "items": [
+        "sha256:2d96dff6f7bf3d27bad28076ee7567f62790d65bff23d2cfca6161b23e62b7ec"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:2d96dff6f7bf3d27bad28076ee7567f62790d65bff23d2cfca6161b23e62b7ec"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7G02VA",
+      "items": [
+        "sha256:485531b31f8ec7f5b51473863644158a62ffed8c8bd090c96270bd0fa265a8ed"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:485531b31f8ec7f5b51473863644158a62ffed8c8bd090c96270bd0fa265a8ed"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7H05AK",
+      "items": [
+        "sha256:81cbf0febe79788d8253221e70b15a76ecd3f90f78648a03f01a0761f29432d4"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:81cbf0febe79788d8253221e70b15a76ecd3f90f78648a03f01a0761f29432d4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8170C9",
+      "items": [
+        "sha256:65517eda3fed8332deade6be17962a7f4beac8706f607234d38725791676df4c"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/publication_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:65517eda3fed8332deade6be17962a7f4beac8706f607234d38725791676df4c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-83FPZW",
+      "items": [
+        "sha256:3950568956ee1d37261e7b64061075da4f3872579fbd84c02a0b20e23c71545c"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:3950568956ee1d37261e7b64061075da4f3872579fbd84c02a0b20e23c71545c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8D9E9D",
+      "items": [
+        "sha256:c51a24a635204667867ea23d7d5bd869ad58d489439d155e8778fb528ce68e11"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/application/knowledge_gate/landing.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:c51a24a635204667867ea23d7d5bd869ad58d489439d155e8778fb528ce68e11"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+            "content": "sha256:b12e43348e51887924c9e010984258eab00a781bf58827f2ac8660309149dffe",
+            "locator": {
+              "kind": "symbol",
+              "name": "MultiGenerationLeafChainTests.test_single_leaf_reopen_checkpoint_true_and_straddling_memory_cutoff"
+            },
+            "path": "mcp/tests/test_series_leaf_generations.py"
+          },
+          "before": "absent",
+          "id": "PRF-R56026"
+        },
+        {
+          "after": {
+            "blob": "29b342013d72f6def0f98627f3181971496bbc22",
+            "content": "sha256:8d478b59884d112ec83976df742f278a8e1e7e29ed332b6f5594034f552404b8",
+            "locator": {
+              "kind": "symbol",
+              "name": "PolicyCompletenessIsolationAndNonWideningTests.test_cutoff_prefix_monotonicity_for_k_generations_and_interleaved_refusal"
+            },
+            "path": "mcp/tests/test_series_chain_policy.py"
+          },
+          "before": "absent",
+          "id": "PRF-Y839CT"
+        },
+        {
+          "after": {
+            "blob": "47902135fb19a7b50684be57ebf70957f56429e7",
+            "content": "sha256:792580a2635578ee5fdf4adabb86f9e94abe1fd7cebf4e5dae24208e9fcd99be",
+            "locator": {
+              "kind": "symbol",
+              "name": "_landing_source_positions"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
+          },
+          "before": {
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+            "content": "sha256:c45d08541822829df3854e488e60e9655f5080211e4ce86a0100bec539341221",
+            "locator": {
+              "kind": "symbol",
+              "name": "_landing_source_positions"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
+          },
+          "id": "RLZ-2975H4"
+        },
+        {
+          "after": {
+            "blob": "47902135fb19a7b50684be57ebf70957f56429e7",
+            "content": "sha256:9d3f0b23ec27518ddda4b587bb7dbc1471a4e413467a5e77d045911c73ac65fc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_partition_cutoff_prefix"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
+          },
+          "before": {
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+            "content": "sha256:466d2e5b0dce539731fd60d8075a42ee3c60960166743195679f07f79a4b778d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_partition_cutoff_prefix"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
+          },
+          "id": "RLZ-FY23ZP"
+        },
+        {
+          "after": {
+            "blob": "31376b26cfdc306e79dbd5375e6ca10cd62b3425",
+            "content": "sha256:21a1ed5c3b9a3a3839541a48f576a259d254a780dd84dccdc256366a116c31a7",
+            "locator": {
+              "kind": "symbol",
+              "name": "partition_cutoff_prefix_indices"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_chain/policy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-GQTSV5"
+        },
+        {
+          "after": {
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
+            "content": "sha256:9d2698f043aaa287b91aee5b336f233c422822ad3dc8ef3cd3b91ded6a51efe8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_chain_joint_positions"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "before": {
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "content": "sha256:49c602e01283961e6f7755e92a616c4d2d56e8b60987929ddf49050892694f4b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_chain_joint_positions"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "id": "RLZ-QYE1GS"
+        },
+        {
+          "after": {
+            "blob": "47902135fb19a7b50684be57ebf70957f56429e7",
+            "content": "sha256:eec3ae2fd8d544f322437fb322ac07e0c916dc43edf9565cbb880844c2d5a227",
+            "locator": {
+              "kind": "symbol",
+              "name": "_merge_admission"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
+          },
+          "before": {
+            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+            "content": "sha256:9a0b1a9fa8612189de89d09d70b847b029794f24970580f843f523bc999b4252",
+            "locator": {
+              "kind": "symbol",
+              "name": "_merge_admission"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
+          },
+          "id": "RLZ-RZQPHV"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8DX301",
+      "items": [
+        "sha256:76a5e09219f0f26a7d934582b77ef3c981e674c72dff6ec9e47d0e16d3abf1d8"
+      ],
+      "reason": "Clarified INV-0GV8PA under RPN-R01@v1 so official sync positions, merge admission, and checkpoint=True cutoff B prefix partitioning operate over ordered verified landed leaf generations via the shared pure policy.partition_cutoff_prefix_indices predicate; formally verified in Bend2 (Claim 5). Evidence (RPN-R01@v1 §2.3.1-cutoff): Clean-copy tree 6d90f7f8f44d972badacbf1281108aaab0ffb00c: policy monotonicity tests, single-leaf checkpoint=True straddling cutoff test, frozen 261112-BUG checkpoint=True run, and Bend2 Claim 5 (inv_0gv8pa_monotone_cutoff_prefix_partition) passed.",
+      "revision": 3,
+      "subject": "INV-0GV8PA"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8TXZ2S",
+      "items": [
+        "sha256:4467ccc16af45f4ae8b67ebfbc6437eab08731706094afec8132b910f44231bb"
+      ],
+      "reason": "Updated worktrees overview for worktrees/series_chain/ multi-generation archived leaf reconstruction, ArchiveOnly isolation, and pure cutoff prefix partitioning.",
+      "sources": [
+        {
+          "blob": "72edcb79080af9a19fe3dd3b40d1d559ca6f4930",
+          "path": "mcp/src/agents_remember/worktrees/publication_admission.py"
+        },
+        {
+          "blob": "33b164900bb47277ab687e9ea1481144b143423d",
+          "path": "mcp/src/agents_remember/worktrees/series_chain/__init__.py"
+        },
+        {
+          "blob": "43426514819e83b33aed8b1329f1ac9237fa0f28",
+          "path": "mcp/src/agents_remember/worktrees/series_chain/archive_verification.py"
+        },
+        {
+          "blob": "206ed2512f1e4b1632d8ed9700adf62b64ee39e0",
+          "path": "mcp/src/agents_remember/worktrees/series_chain/leaf_generations.py"
+        },
+        {
+          "blob": "31376b26cfdc306e79dbd5375e6ca10cd62b3425",
+          "path": "mcp/src/agents_remember/worktrees/series_chain/policy.py"
+        },
+        {
+          "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
+          "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+        },
+        {
+          "blob": "47902135fb19a7b50684be57ebf70957f56429e7",
+          "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+            "content": "sha256:b64b082fd85e1452365a80d36b733378e275afac63a9296737d3a016a51159d4",
+            "locator": {
+              "kind": "symbol",
+              "name": "MultiGenerationLeafChainTests.test_pull_request_archive_only_isolation_and_corrupt_archive_refusal"
+            },
+            "path": "mcp/tests/test_series_leaf_generations.py"
+          },
+          "before": "absent",
+          "id": "PRF-H1QZ9Z"
+        },
+        {
+          "after": {
+            "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+            "content": "sha256:4fcae9a193dc32e8555280ee5706d303b01c59221197b1e1fc8a45b868fa2b6f",
+            "locator": {
+              "kind": "symbol",
+              "name": "MultiGenerationLeafChainTests.test_pull_request_corrupt_archive_journal_refuses"
+            },
+            "path": "mcp/tests/test_series_leaf_generations.py"
+          },
+          "before": "absent",
+          "id": "PRF-W0WQ0W"
+        },
+        {
+          "after": {
+            "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+            "content": "sha256:9be92956b2443a3a58ce93dc2830167ba1014b11df701677f1128f0342e0b2df",
+            "locator": {
+              "kind": "symbol",
+              "name": "MultiGenerationLeafChainTests.test_pull_request_missing_archive_journal_yields_none"
+            },
+            "path": "mcp/tests/test_series_leaf_generations.py"
+          },
+          "before": "absent",
+          "id": "PRF-XCDD79"
+        },
+        {
+          "after": {
+            "blob": "72edcb79080af9a19fe3dd3b40d1d559ca6f4930",
+            "content": "sha256:cbde983db3cb8d9d40bd0344ab550a723ea968dd16640a9f27270c96bd2308f9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_generation_authority_range"
+            },
+            "path": "mcp/src/agents_remember/worktrees/publication_admission.py"
+          },
+          "before": "absent",
+          "id": "RLZ-JDRZ0C"
+        },
+        {
+          "after": {
+            "blob": "72edcb79080af9a19fe3dd3b40d1d559ca6f4930",
+            "content": "sha256:184469605e43cf16e27a09ebdd868be1d395ef0c283ea385467cf3b675204c21",
+            "locator": {
+              "kind": "symbol",
+              "name": "publication_ranges"
+            },
+            "path": "mcp/src/agents_remember/worktrees/publication_admission.py"
+          },
+          "before": "absent",
+          "id": "RLZ-S7BT00"
+        },
+        {
+          "after": {
+            "blob": "31376b26cfdc306e79dbd5375e6ca10cd62b3425",
+            "content": "sha256:e1e239c30a9d7e00c73c5236ecfe97216b29faf663670faa4f6b211cd38639d7",
+            "locator": {
+              "kind": "symbol",
+              "name": "select_authority_source"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_chain/policy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-XGA7T7"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-959Y2Q",
+      "items": [],
+      "reason": "Clarified INV-QDVJK4 under RPN-R01@v1 to capture ArchiveOnly pull-request authority isolation for non-live archived leaf generations (missing archive journal yielding None to preserve the independent exact-shape rule; corrupt archive linkage failing closed before publication_ranges' catch-all). Evidence (RPN-R01@v1 §2.3.2): Clean-copy tree 6d90f7f8f44d972badacbf1281108aaab0ffb00c: ArchiveOnly pull-request isolation, missing archive journal, and corrupt archive journal tests passed.",
+      "revision": 2,
+      "subject": "INV-QDVJK4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9K31ZB",
+      "items": [
+        "sha256:05e8f89d84187297a0e702f97b0d87d82aa7c1e48b8ffef358a229da8aac5e91"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:05e8f89d84187297a0e702f97b0d87d82aa7c1e48b8ffef358a229da8aac5e91"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ACFFPT",
+      "items": [
+        "sha256:a06ce1931fd1c7d1521dc3320922c3b32c9ff0c5d18893a27816a0e9253653a5"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/publication_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:a06ce1931fd1c7d1521dc3320922c3b32c9ff0c5d18893a27816a0e9253653a5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AM7HN8",
+      "items": [
+        "sha256:30df25bcf96d2d8976cd68d6270e23677e93241aa5b19f0f7821223c513e4195"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:30df25bcf96d2d8976cd68d6270e23677e93241aa5b19f0f7821223c513e4195"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-APK9W7",
+      "items": [
+        "sha256:9c04688a5c05df6bca302b0046a204a31c2da79b271bc3cd102320bab0b991b6"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_merge_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:9c04688a5c05df6bca302b0046a204a31c2da79b271bc3cd102320bab0b991b6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AS8VRB",
+      "items": [
+        "sha256:edac09e8fdf3c25383c25532f4c8a5b18eefc7c6569e5044f64d8f64ddcaebd7"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:edac09e8fdf3c25383c25532f4c8a5b18eefc7c6569e5044f64d8f64ddcaebd7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B0938Q",
+      "items": [
+        "sha256:d693a020d24e994f4e1f4af41450934b1df4d6b620b00f2474152b07da69eec1"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:d693a020d24e994f4e1f4af41450934b1df4d6b620b00f2474152b07da69eec1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BKA3A5",
+      "items": [
+        "sha256:507522ae5c8e3d87baaa74c006dca7de283437abb5e558ddf07f4ff4a70b2edd"
+      ],
+      "reason": "Created onboarding card documenting fail-closed archive/receipt/manifest/locator tamper tests.",
+      "sources": [
+        {
+          "blob": "68512fff009c913f66c70bcc081d90f4716ab3ef",
+          "path": "mcp/tests/test_series_leaf_generations_tamper.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_series_leaf_generations_tamper.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BMQ0HH",
+      "items": [
+        "sha256:0329776d60305263e2779161db5cd57100d8a8d914c078489bfe08393d7f3a4b"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:0329776d60305263e2779161db5cd57100d8a8d914c078489bfe08393d7f3a4b"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BZ4XXM",
+      "items": [
+        "sha256:3295c3ef208c2afa9b0e7c8b494776b2bd34f642e6d243ea5529560927581de6"
+      ],
+      "reason": "Updated card commentary for ArchiveOnly pull-request authority isolation on non-live generations and CorruptArchiveAuthorityError fail-closed handling.",
+      "sources": [
+        {
+          "blob": "72edcb79080af9a19fe3dd3b40d1d559ca6f4930",
+          "path": "mcp/src/agents_remember/worktrees/publication_admission.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/publication_admission.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C2KGZ6",
+      "items": [
+        "sha256:6db2d89205cc4bb983d528c172b732b03feb6be27b625289a60f5ae50454f228"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:6db2d89205cc4bb983d528c172b732b03feb6be27b625289a60f5ae50454f228"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CTFWKC",
+      "items": [
+        "sha256:2147f08cfe6f077ed73438bfab823063e4f60a9efeebaf8087d964737df23e67",
+        "sha256:966a4bbc5b6fe4eb01c79d7f200fe47d288d00ffa61d8f66053556e35b1bcd16"
+      ],
+      "reason": "Updated card commentary and re-bound onboarding trace against successor code tree 79d916e6fb10a9cc4e87e03d4405910b881c016a after replacing test-repo setup with self-contained _init_repo helper.",
+      "sources": [
+        {
+          "blob": "54348f52dbb97878594593053f40cb928b5072d5",
+          "path": "mcp/tests/series_leaf_generations_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/series_leaf_generations_test_support.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D3V19K",
+      "items": [
+        "sha256:cf48e226426a39baa549c25285d62caeab267d40f02e50039fefe3168143bae5"
+      ],
+      "reason": "Created onboarding card documenting pure policy unit tests.",
+      "sources": [
+        {
+          "blob": "29b342013d72f6def0f98627f3181971496bbc22",
+          "path": "mcp/tests/test_series_chain_policy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_series_chain_policy.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DDCG2Y",
+      "items": [
+        "sha256:f02913b90437aa197f1fdacd2a6398b3b895c022abd22f4147d0da6e785ce619"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_binding.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:f02913b90437aa197f1fdacd2a6398b3b895c022abd22f4147d0da6e785ce619"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DGTJ47",
+      "items": [
+        "sha256:75c8bd028f00c221770ab880c8d1df39eb9c202979f5414fc453af7746149d39"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:75c8bd028f00c221770ab880c8d1df39eb9c202979f5414fc453af7746149d39"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E1VGR5",
+      "items": [
+        "sha256:33530b403e3e39dec479022fc60d8dab17a18dbc7ef2b70ee2b6eaac56682800"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:33530b403e3e39dec479022fc60d8dab17a18dbc7ef2b70ee2b6eaac56682800"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E31JND",
+      "items": [
+        "sha256:e860cff9a2a8cb80de2b5145a781ff522877dab4d34fd1580ea60ce610f27e16"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/application/knowledge_gate/document_staleness.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:e860cff9a2a8cb80de2b5145a781ff522877dab4d34fd1580ea60ce610f27e16"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E7A8VG",
+      "items": [
+        "sha256:3e049f45af0d81e965d7427c9ba1c60acc0d688f41df9c5ad2dc3bd83d652942"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:3e049f45af0d81e965d7427c9ba1c60acc0d688f41df9c5ad2dc3bd83d652942"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EJSQHM",
+      "items": [
+        "sha256:9ffa60c3cc82b39a954821e6660e56148c1916e49373b9a8885ced8565b78de0"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:9ffa60c3cc82b39a954821e6660e56148c1916e49373b9a8885ced8565b78de0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+            "content": "sha256:4d59b9a0cbe418953356c06c63b2b617782d557eeee1f08dc3a2335fcd9d38d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7dccf6554e13032b48de6b9155caeae87db3deef",
+            "content": "sha256:b2ac35c6b3c94c79081d60fd97895b8cbfb5e8cbf00fb6b5fa77d373beb81ab4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-F2C3PG",
+      "items": [
+        "sha256:7c7b22af64a7a7f497a2f31fc30d3887395c8ca19892d260de229027259d38e3"
+      ],
+      "reason": "test-evidence-lanes.toml registered four new existing unit-regression test modules; surviving-operations test and certification alignment is unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-F687NM",
+      "items": [
+        "sha256:f581c116e1474bede64386dcbce7faea1999dfefdef33af699551f9d795f0163"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:f581c116e1474bede64386dcbce7faea1999dfefdef33af699551f9d795f0163"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FDX76Z",
+      "items": [
+        "sha256:82a03abf09f1a5f3a73d07814b2931e61c347d1a0fa21b2b9065e16eb2a276aa"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:82a03abf09f1a5f3a73d07814b2931e61c347d1a0fa21b2b9065e16eb2a276aa"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FK76V0",
+      "items": [
+        "sha256:e17bddd70954559b069c832ecec83af1cd7efbb8cdc8173eb4b9be94c2059075"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:e17bddd70954559b069c832ecec83af1cd7efbb8cdc8173eb4b9be94c2059075"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FMZ35E",
+      "items": [
+        "sha256:bffa680f8c62eb96a4c72ba73cf32d6ecd55bdfe8d9021af07480d753f8c760c"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/application/knowledge_gate/landing.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:bffa680f8c62eb96a4c72ba73cf32d6ecd55bdfe8d9021af07480d753f8c760c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-G6TNKY",
+      "items": [
+        "sha256:da87220da570614e81081576a57536dbd5452f0d2bb364d079ae492ac8669a9f"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:da87220da570614e81081576a57536dbd5452f0d2bb364d079ae492ac8669a9f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GS429C",
+      "items": [
+        "sha256:ccc5b2d49021494c21fca0d4ad7bafaf8c566f18b41f8bd0d7b00d13584e11d2"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_binding.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:ccc5b2d49021494c21fca0d4ad7bafaf8c566f18b41f8bd0d7b00d13584e11d2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GSTZN9",
+      "items": [
+        "sha256:3dae0f27aae87464fdb987e8f635a5670eaa16f14c98cc1dfc5ebd6ba1f2a435"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:3dae0f27aae87464fdb987e8f635a5670eaa16f14c98cc1dfc5ebd6ba1f2a435"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H3P490",
+      "items": [
+        "sha256:8523c0aea24959c33a5adc8e3121cc56903f581c9bb36d492010a35a7b752cf4"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/application/knowledge_gate/document_staleness.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:8523c0aea24959c33a5adc8e3121cc56903f581c9bb36d492010a35a7b752cf4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H6TFM3",
+      "items": [
+        "sha256:ce6fde5647ccb34168d9a88f4ba8040228b0f6baa9955979a76988dfcafc1ae8"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/publication_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:ce6fde5647ccb34168d9a88f4ba8040228b0f6baa9955979a76988dfcafc1ae8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H82VJ7",
+      "items": [
+        "sha256:596b19ff9f3c0a8af337bc53b0c42ab3ac46718a7cbc7c054c223d22a5b5a67c"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:596b19ff9f3c0a8af337bc53b0c42ab3ac46718a7cbc7c054c223d22a5b5a67c"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+            "content": "sha256:d7440585b490c1dbcde2ba404eeb6d53e4f1bad6d23bedaca9d9dec154dced96",
+            "locator": {
+              "kind": "symbol",
+              "name": "MultiGenerationLeafChainTests.test_landed_abandoned_landed_traversal_and_non_widening_vs_abandoned_row"
+            },
+            "path": "mcp/tests/test_series_leaf_generations.py"
+          },
+          "before": "absent",
+          "id": "PRF-0VV3ZD"
+        },
+        {
+          "after": {
+            "blob": "29b342013d72f6def0f98627f3181971496bbc22",
+            "content": "sha256:3472a0efa39e0140b24c353caa58adcc1f765e201125456e0e4da8a0bc3fefa5",
+            "locator": {
+              "kind": "symbol",
+              "name": "PolicyLiveGateAndStateAClaimTests.test_require_all_refuses_when_live_not_landed_regardless_of_valid_predecessors"
+            },
+            "path": "mcp/tests/test_series_chain_policy.py"
+          },
+          "before": "absent",
+          "id": "PRF-1MAN90"
+        },
+        {
+          "after": {
+            "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+            "content": "sha256:c5dfdf7ee289f89b593be4905ffd3223093ac0418e47db4c39f241949277d490",
+            "locator": {
+              "kind": "symbol",
+              "name": "MultiGenerationLeafChainTests.test_off_tip_rewound_split_brain_missing_oid_and_deleted_branch_tips"
+            },
+            "path": "mcp/tests/test_series_leaf_generations.py"
+          },
+          "before": "absent",
+          "id": "PRF-2AQTHK"
+        },
+        {
+          "after": {
+            "blob": "29b342013d72f6def0f98627f3181971496bbc22",
+            "content": "sha256:250908154a15a01a1f79d25914002baa0fa8cbe3483b7a65d0c62c0dec0aa88b",
+            "locator": {
+              "kind": "symbol",
+              "name": "PolicyFailClosedClaimTests.test_split_brain_and_unreadable_oid_refuse_with_no_prefix_emitted"
+            },
+            "path": "mcp/tests/test_series_chain_policy.py"
+          },
+          "before": "absent",
+          "id": "PRF-479HF6"
+        },
+        {
+          "after": {
+            "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+            "content": "sha256:d385d6bc4ae1dc36a48d0118d7128783a101826fe943750a371acd197cd9f51a",
+            "locator": {
+              "kind": "symbol",
+              "name": "MultiGenerationLeafChainTests.test_two_leaf_reopen_checkpoint_false_and_foreign_negative_control"
+            },
+            "path": "mcp/tests/test_series_leaf_generations.py"
+          },
+          "before": "absent",
+          "id": "PRF-7QMK00"
+        },
+        {
+          "after": {
+            "blob": "29b342013d72f6def0f98627f3181971496bbc22",
+            "content": "sha256:50fcd39f5b77de636cfe9871de09c09d71902a366792504d27522101ab94ac81",
+            "locator": {
+              "kind": "symbol",
+              "name": "PolicyCompletenessIsolationAndNonWideningTests.test_authority_non_widening_excludes_non_admitted_generations"
+            },
+            "path": "mcp/tests/test_series_chain_policy.py"
+          },
+          "before": "absent",
+          "id": "PRF-8Z6AD0"
+        },
+        {
+          "after": {
+            "blob": "68512fff009c913f66c70bcc081d90f4716ab3ef",
+            "content": "sha256:d04ff3b2a81b5bd6706ac94b1c47da674076696a38857d9dbb59f359210ab900",
+            "locator": {
+              "kind": "symbol",
+              "name": "ArchiveChainTamperTests.test_archive_digest_missing_unreadable_and_symlink_escape_refuse"
+            },
+            "path": "mcp/tests/test_series_leaf_generations_tamper.py"
+          },
+          "before": "absent",
+          "id": "PRF-9J3AWK"
+        },
+        {
+          "after": {
+            "blob": "68512fff009c913f66c70bcc081d90f4716ab3ef",
+            "content": "sha256:44c7da8920b60f65b3da3b8f542b9b38c1f433ffaba0366f43c911342b917b60",
+            "locator": {
+              "kind": "symbol",
+              "name": "ArchiveChainTamperTests.test_receipt_confinement_cycle_and_live_locator_tamper_refuse"
+            },
+            "path": "mcp/tests/test_series_leaf_generations_tamper.py"
+          },
+          "before": "absent",
+          "id": "PRF-HHA3S2"
+        },
+        {
+          "after": {
+            "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+            "content": "sha256:ee0eedc7de52b1045c39d52f449cb0cabd8b33473ab0729ffdcb00af69ac4452",
+            "locator": {
+              "kind": "symbol",
+              "name": "MultiGenerationLeafChainTests.test_interleaved_same_code_memory_only_paired_empties_and_over_64_hops"
+            },
+            "path": "mcp/tests/test_series_leaf_generations.py"
+          },
+          "before": "absent",
+          "id": "PRF-JM0WBR"
+        },
+        {
+          "after": {
+            "blob": "29b342013d72f6def0f98627f3181971496bbc22",
+            "content": "sha256:59bc01c187cc19bc315a6fc552bc2060ea56e08d1eed2979466f4455852773e0",
+            "locator": {
+              "kind": "symbol",
+              "name": "PolicyFailClosedClaimTests.test_tamper_and_cycle_evaluated_before_clean_hop_skip"
+            },
+            "path": "mcp/tests/test_series_chain_policy.py"
+          },
+          "before": "absent",
+          "id": "PRF-M80JGJ"
+        },
+        {
+          "after": {
+            "blob": "cddd69121a93e0cc2c70500830f9b058cee4ccce",
+            "content": "sha256:188bd799ef0d0bf69fe2c286184f7c70263d5db7a8d9387f0a91e5bcc72e1986",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_completed_master_reopens_from_the_sprint_line_and_its_leaf_follows"
+            },
+            "path": "mcp/tests/test_task_reopen_cycle.py"
+          },
+          "before": {
+            "blob": "2acefd791e926eed089a18d6b1a38bdcbf6638b0",
+            "content": "sha256:f986e745326ac7868aa6fe7e37ba87ef2bfa8e40074fce15ebab8bbf1d7a4e01",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_completed_master_reopens_from_the_sprint_line_and_its_leaf_follows"
+            },
+            "path": "mcp/tests/test_task_reopen_cycle.py"
+          },
+          "id": "PRF-XP5SF5"
+        },
+        {
+          "after": {
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
+            "content": "sha256:a0e335d083e82a60247fb54d024f13d31ba32c683f9edb2cebddf7a0b5417a55",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_live_locator_binding"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_binding.py"
+          },
+          "before": "absent",
+          "id": "RLZ-0PDB2G"
+        },
+        {
+          "after": {
+            "blob": "206ed2512f1e4b1632d8ed9700adf62b64ee39e0",
+            "content": "sha256:3f4195e66a537e6c1aac4eaf77d2d05d2061cab69c2534e691f1887abbda99bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "expand_landed_leaf_generations"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_chain/leaf_generations.py"
+          },
+          "before": "absent",
+          "id": "RLZ-1PAPM0"
+        },
+        {
+          "after": {
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
+            "content": "sha256:2275990937dfa92410255670037a0b06bef7d50e493d6a803e4593388abff099",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_chain_origin_on_line"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "before": {
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "content": "sha256:2275990937dfa92410255670037a0b06bef7d50e493d6a803e4593388abff099",
+            "locator": {
+              "end": 729,
+              "kind": "line_range",
+              "start": 705
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "id": "RLZ-885QVF"
+        },
+        {
+          "after": {
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
+            "content": "sha256:adf28bbf6c6de746701c50dfd001742006f0de13d28fe61fe1c494732db10537",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_chain_origin"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "before": {
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "content": "sha256:d0cbf7274f9d4e2a164e01fd15618aa503584460c9008245ee883105b2165109",
+            "locator": {
+              "end": 702,
+              "kind": "line_range",
+              "start": 647
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "id": "RLZ-AF4GAN"
+        },
+        {
+          "after": {
+            "blob": "31376b26cfdc306e79dbd5375e6ca10cd62b3425",
+            "content": "sha256:5d9ec2b9682d3a394ab8bb0c3c54a317fada6acdfb7999e955852832fc9835c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "admitted_generation_items"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_chain/policy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-AW224N"
+        },
+        {
+          "after": {
+            "blob": "31376b26cfdc306e79dbd5375e6ca10cd62b3425",
+            "content": "sha256:17c52bcc320f2bf4d385368ba0a0b003f7f32b150d4024df5415064b3eac22ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "evaluate_leaf_expansion"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_chain/policy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-BFNPJC"
+        },
+        {
+          "after": {
+            "blob": "43426514819e83b33aed8b1329f1ac9237fa0f28",
+            "content": "sha256:e1b31933e25d8c53f1dac355fc16e51693b76780835173f9370bc925f198c5f9",
+            "locator": {
+              "kind": "symbol",
+              "name": "load_and_verify_predecessor_hop"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_chain/archive_verification.py"
+          },
+          "before": "absent",
+          "id": "RLZ-HHRA20"
+        },
+        {
+          "after": {
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
+            "content": "sha256:836fbde638d86befccaf318699683044907b2918abce9dc7ab60857136ac38ce",
+            "locator": {
+              "kind": "symbol",
+              "name": "verify_manifest_locator_binding"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_binding.py"
+          },
+          "before": "absent",
+          "id": "RLZ-MW5QZN"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-HDA4PC",
+      "items": [
+        "sha256:71045cbcbaa56e8a8db06614be62435a112594078e933a5c134242dd17ba3c68"
+      ],
+      "reason": "Strengthened INV-M3N2Y5 under RPN-R01@v1 to require iterative, hop-uncapped reconstruction of verified prior completed leaf landing generations from the SHA-256-chained LifecycleEnclosureLocator -> TerminalEnclosureArchive predecessor graph with strict live require_all gating, fail-closed tamper/cycle/split-brain/missing-OID enforcement, and authority non-widening; formally verified in Bend2 (Claims 1-4). Evidence (RPN-R01@v1 §2.1-2.2): Clean-copy tree 6d90f7f8f44d972badacbf1281108aaab0ffb00c: focused pytest 159 passed, 34 subtests passed; read-only frozen 261112-BUG (checkpoint=True) and 261130-FEA (checkpoint=False) passed landed_chain_refusal cleanly; Bend2 proof package reopen_leaf_generations verified (149 declarations, negative control rejected).",
+      "revision": 2,
+      "subject": "INV-M3N2Y5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HH9WXE",
+      "items": [
+        "sha256:92c3c1be6c5781691a7d222927ddd8a9d3bfe502cad820ccd747a5a8df6243b8"
+      ],
+      "reason": "Created onboarding card documenting the pure zero-IO decision core backing chain expansion, ArchiveOnly isolation, and cutoff prefix partitioning.",
+      "sources": [
+        {
+          "blob": "31376b26cfdc306e79dbd5375e6ca10cd62b3425",
+          "path": "mcp/src/agents_remember/worktrees/series_chain/policy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/series_chain/policy.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HPMHWY",
+      "items": [
+        "sha256:90a8f094f76cd7b32e79933fb076576caf8ab991d3fb7928dfaca96d07ce34f6"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:90a8f094f76cd7b32e79933fb076576caf8ab991d3fb7928dfaca96d07ce34f6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HSZ0JS",
+      "items": [
+        "sha256:32324c54130fd1976ca6ed92f3c63a64d605539a81d972c48866f55cdd7a362a"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/application/knowledge_gate/document_staleness.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:32324c54130fd1976ca6ed92f3c63a64d605539a81d972c48866f55cdd7a362a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HVS8VZ",
+      "items": [
+        "sha256:2e0244392787029d391b3dc2ae188c8d8c6526be53724a3e87aa541354751cf9"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_merge_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:2e0244392787029d391b3dc2ae188c8d8c6526be53724a3e87aa541354751cf9"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-J18QJ5",
+      "items": [
+        "sha256:560a851fa85c6c2346e16ccb07574b334e45fb4657b39818f3081fbdb8d8d4d3"
+      ],
+      "reason": "Re-confirmed docs/design/python-evidence-system.md (DPD-ZMQ523) against successor code tree 79d916e6fb10a9cc4e87e03d4405910b881c016a after removing 3 certification-profile consumer lines from mcp/tests/evidence-lifecycle.toml (blob 9440a6b6 -> 440ab212); document remains accurate.",
+      "revision": 71,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JHJB22",
+      "items": [
+        "sha256:c6f3bfe9517b4abf3908f841a4a04add95d91f2f88e027c50dd043215074b997"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_merge_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:c6f3bfe9517b4abf3908f841a4a04add95d91f2f88e027c50dd043215074b997"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JMKRD0",
+      "items": [
+        "sha256:81d6246a38ec318d2fe224e5c7eb33d7c50d99e60fa11231793265e7e2d1885b"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:81d6246a38ec318d2fe224e5c7eb33d7c50d99e60fa11231793265e7e2d1885b"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JVB5BJ",
+      "items": [
+        "sha256:d545bd4edb011e4c7505c5bb2fecf89e481593618245f6243c675fa165f5bb4a"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:d545bd4edb011e4c7505c5bb2fecf89e481593618245f6243c675fa165f5bb4a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JZ4RC2",
+      "items": [
+        "sha256:be77c9314020c673b5f98855d8c2136d9b2e159268a99eed7d232c0b612ca3a1"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:be77c9314020c673b5f98855d8c2136d9b2e159268a99eed7d232c0b612ca3a1"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-K69EXD",
+      "items": [],
+      "reason": "Verified worktrees-c09.md closeout chain proof, checkpoint cutoff B, and staleness reference remains accurate after extending series_closeout.py, series_merge_admission.py, landing.py, and document_staleness.py across verified archived leaf generations.",
+      "revision": 31,
+      "subject": "DPD-9K25G8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-K83RP4",
+      "items": [
+        "sha256:41c81914bcb5a5c25f2498b90f0d65f2dfd5e2755a787ac2d7dcc5363d3ab0af"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_merge_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:41c81914bcb5a5c25f2498b90f0d65f2dfd5e2755a787ac2d7dcc5363d3ab0af"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KAQ19F",
+      "items": [
+        "sha256:57e2eb460c3276286307bb0a958533a375aa9944878b2e09472983d59639603d",
+        "sha256:6243cf1b4c9054b85ac2b524223c14e3b38c1ceab3d067cbc29efefb311edb14",
+        "sha256:fe7b15c4b7722f7bccdc898a756f55bd1c400d74603e091c7d2f24f544b338f2"
+      ],
+      "reason": "Updated card commentary for the added second-generation real-commit chain proof assertion in MasterReopenTests.",
+      "sources": [
+        {
+          "blob": "cddd69121a93e0cc2c70500830f9b058cee4ccce",
+          "path": "mcp/tests/test_task_reopen_cycle.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_task_reopen_cycle.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KM402B",
+      "items": [
+        "sha256:15e4859096aef83cb1cb74c9472b14b4216cb18ab899014d0deffa9b36cee34d"
+      ],
+      "reason": "Updated card commentary and re-anchored [3] for strict live require_all gating, multi-generation reconstruction via worktrees/series_chain/, and live-only empty_landing_leaf_ids.",
+      "sources": [
+        {
+          "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
+          "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/series_closeout.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KY70E3",
+      "items": [
+        "sha256:9392d2cebfee2414439af1c649e3d4816349afc178944f4eb0c0964907b5cae1"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_merge_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:9392d2cebfee2414439af1c649e3d4816349afc178944f4eb0c0964907b5cae1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-M72KWC",
+      "items": [
+        "sha256:b3e6134b524b8226c1a48a1b81839fcc7f541ec3ae5f72f047f428a0992cbb42"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/publication_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:b3e6134b524b8226c1a48a1b81839fcc7f541ec3ae5f72f047f428a0992cbb42"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NN8BJ0",
+      "items": [
+        "sha256:e5becb916f698a21944407bab59f40689d467504c9a3bb29c96ac733d6f7e5e5"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:e5becb916f698a21944407bab59f40689d467504c9a3bb29c96ac733d6f7e5e5"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-NNEZGE",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Card prose remains accurate against successor code tree 79d916e6fb10a9cc4e87e03d4405910b881c016a after removing 3 certification-profile consumer lines for 261229-RPN-L1-FC-01; re-bound sidecar anchors and onboarding trace.",
+      "sources": [
+        {
+          "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NPHJWD",
+      "items": [
+        "sha256:30b316b26141ace9ea0924b71b8b3f1a4b871af1821b847eb00c5f2b55d9eddc"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/application/knowledge_gate/landing.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:30b316b26141ace9ea0924b71b8b3f1a4b871af1821b847eb00c5f2b55d9eddc"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P378WP",
+      "items": [
+        "sha256:4499c085a3d48c0d7e15b42eaf6eb9f2e1a6ca59ca3e68bf49bcf6ae9430e58c"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/application/knowledge_gate/document_staleness.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:4499c085a3d48c0d7e15b42eaf6eb9f2e1a6ca59ca3e68bf49bcf6ae9430e58c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P4PARX",
+      "items": [
+        "sha256:7ea7b62d3a6c30e773f7567ce6b9dcd8db199579616c0888d84579ec39744c1a"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/application/knowledge_gate/document_staleness.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:7ea7b62d3a6c30e773f7567ce6b9dcd8db199579616c0888d84579ec39744c1a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PCNZTC",
+      "items": [
+        "sha256:ac1feba53f0894772e6658f09f405c01388b72e363a487ff31a3ae51a5478536"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/application/knowledge_gate/landing.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:ac1feba53f0894772e6658f09f405c01388b72e363a487ff31a3ae51a5478536"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PVN2VA",
+      "items": [
+        "sha256:beccc14a031d37b3dced09956db6ff8db33006aad8d1623cc9960fdb36bcefac"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:beccc14a031d37b3dced09956db6ff8db33006aad8d1623cc9960fdb36bcefac"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PYC7MJ",
+      "items": [
+        "sha256:90217100b3d8c939a9b2ab58f289be028ba2b996e391448d14c539f145fbe940"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:90217100b3d8c939a9b2ab58f289be028ba2b996e391448d14c539f145fbe940"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QC0QYH",
+      "items": [
+        "sha256:30293e622da34386cbe0d59d8f0c2b7c1bdf4a04e6973b7c9c441f01ff2e0fc6"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:30293e622da34386cbe0d59d8f0c2b7c1bdf4a04e6973b7c9c441f01ff2e0fc6"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-QKTKY7",
+      "items": [],
+      "reason": "Verified python-pytest-bootstrap.md remains accurate after registering the new unit-regression test modules in test-evidence-lanes.toml.",
+      "revision": 82,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-R5TJ76",
+      "items": [
+        "sha256:02391aaa85d255b405919992fae46b9d15da921909aab3c04a479e1a91e3f4d7"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/publication_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:02391aaa85d255b405919992fae46b9d15da921909aab3c04a479e1a91e3f4d7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-R9PSWH",
+      "items": [
+        "sha256:c7ca24db83a00ef2cb487aab006f25ec7786b77f0acd0ffa110f2bd018adc89f"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_merge_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:c7ca24db83a00ef2cb487aab006f25ec7786b77f0acd0ffa110f2bd018adc89f"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-RAZ1BJ",
+      "items": [],
+      "reason": "Verified knowledge-system.md landing history-ownership and staleness reference remains accurate after extending landing.py and document_staleness.py across verified on-tip archived leaf generations.",
+      "revision": 42,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RSG4CN",
+      "items": [
+        "sha256:7ade690f045e5aa554ee10b1f9b4f4f6ded52b483d1047ada36c802133beb640"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/publication_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:7ade690f045e5aa554ee10b1f9b4f4f6ded52b483d1047ada36c802133beb640"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S4NFST",
+      "items": [
+        "sha256:42b509cf205eb0cf2704715aca9730351c1be6060c65ea4216ca44ebb477fcfc"
+      ],
+      "reason": "Created onboarding card documenting multi-generation history ownership and master-end staleness regression tests.",
+      "sources": [
+        {
+          "blob": "17bc2eab59c39acd5f21fca7b0808da3a6efb170",
+          "path": "mcp/tests/test_series_leaf_generations_siblings.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_series_leaf_generations_siblings.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-S7KBPR",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Card prose remains accurate; four new existing test modules were appended to the unit-regression lane.",
+      "sources": [
+        {
+          "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S7ZGQ1",
+      "items": [
+        "sha256:829fbdf6318da786ba08f04542a2323eca23a0744b25bd65ae3b74d0135f9d36"
+      ],
+      "reason": "Created onboarding card documenting end-to-end multi-generation leaf chain and ArchiveOnly regression tests.",
+      "sources": [
+        {
+          "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+          "path": "mcp/tests/test_series_leaf_generations.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_series_leaf_generations.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2Q8RPR",
+          "revision": 5
+        },
+        {
+          "id": "INV-3BGCAT",
+          "revision": 5
+        },
+        {
+          "id": "INV-3FA4VG",
+          "revision": 2
+        },
+        {
+          "id": "INV-42JKF9",
+          "revision": 1
+        },
+        {
+          "id": "INV-5JEN5D",
+          "revision": 1
+        },
+        {
+          "id": "INV-6DFQ9P",
+          "revision": 3
+        },
+        {
+          "id": "INV-78GNBA",
+          "revision": 2
+        },
+        {
+          "id": "INV-9CSYZS",
+          "revision": 1
+        },
+        {
+          "id": "INV-HAQRFD",
+          "revision": 1
+        },
+        {
+          "id": "INV-KSJZS0",
+          "revision": 1
+        },
+        {
+          "id": "INV-M0J963",
+          "revision": 1
+        },
+        {
+          "id": "INV-WJWSZ9",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-SFDSPH",
+      "items": [
+        "sha256:0302865780afc4e473591cfe617a56549c2ea772e2680b0cef0ff5ddac93baae"
+      ],
+      "reason": "Examined all 12 members after clarifying INV-3BGCAT and reviewing INV-3FA4VG; the joint landing-pair admission guarantee and existing routes remain accurate without changes.",
+      "revision": 5,
+      "subject": "FAM-NQQP2T"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SZBXSN",
+      "items": [
+        "sha256:348d172f92f583479e5920b0fb8cb16b96f1185bde33dbc9ea444441131573e1"
+      ],
+      "reason": "Updated card commentary for multi-generation verified on-tip archived leaf expansion, canonical leaf-ID deduplication, and fail-closed split-brain/archive error propagation.",
+      "sources": [
+        {
+          "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/document_staleness.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/document_staleness.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TAM93G",
+      "items": [
+        "sha256:ed38831e7f0cddaea97ceee5ce4f01bd009aba5092fb0163f0c99d24f0d98ac2"
+      ],
+      "reason": "Updated card commentary for _ChainItem generation items and _partition_cutoff_prefix delegating to series_chain/policy.py::partition_cutoff_prefix_indices.",
+      "sources": [
+        {
+          "blob": "47902135fb19a7b50684be57ebf70957f56429e7",
+          "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/series_merge_admission.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TKM6PA",
+      "items": [
+        "sha256:884c323a8877a0ca6fd96f917e6162cd6523fdb1f1e01de75b2c11fb482a8a32"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/application/knowledge_gate/landing.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:884c323a8877a0ca6fd96f917e6162cd6523fdb1f1e01de75b2c11fb482a8a32"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TXMDPN",
+      "items": [
+        "sha256:1e29ca8d6004c73e51acfdb194d707138dda1b8cc795c318d6dcf5896b00f61c"
+      ],
+      "reason": "Created onboarding card documenting per-hop confinement, SHA-256 digest, receipt/manifest binding, leaf identity, and archive-only authority extraction.",
+      "sources": [
+        {
+          "blob": "43426514819e83b33aed8b1329f1ac9237fa0f28",
+          "path": "mcp/src/agents_remember/worktrees/series_chain/archive_verification.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/series_chain/archive_verification.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TY8HET",
+      "items": [
+        "sha256:c099cf84805b860dcf4a64d461ecce2c261503d29a523f7f24d547b586e0a17a",
+        "sha256:c4b056217c97ce140cefd02eef09921a59d8d23879612317da470d6307318aaf"
+      ],
+      "reason": "Created onboarding card documenting the public worktrees/series_chain package facade.",
+      "sources": [
+        {
+          "blob": "33b164900bb47277ab687e9ea1481144b143423d",
+          "path": "mcp/src/agents_remember/worktrees/series_chain/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/series_chain/__init__.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TZ33EM",
+      "items": [
+        "sha256:caf74363d5c6dcbd4e0626de6163cab104e9ce968906f346ad17a5f47cc4a69f"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:caf74363d5c6dcbd4e0626de6163cab104e9ce968906f346ad17a5f47cc4a69f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-V0HEBW",
+      "items": [
+        "sha256:7ae34814869313b00d408c88293fa9fff064e78751c306167b52694421c55256"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/application/knowledge_gate/landing.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:7ae34814869313b00d408c88293fa9fff064e78751c306167b52694421c55256"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-V3MYF8",
+      "items": [
+        "sha256:a04b2f5cb0023a4489e4cc4e97b2f6c55c0fc1b012743898b6a71a6e1224999a"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:a04b2f5cb0023a4489e4cc4e97b2f6c55c0fc1b012743898b6a71a6e1224999a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VA012D",
+      "items": [
+        "sha256:dec943f35543fbf87665d4a2b686215691b567d15abffd33531e44bfde66eff6"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:dec943f35543fbf87665d4a2b686215691b567d15abffd33531e44bfde66eff6"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-VBG1YF",
+      "items": [
+        "sha256:48e577dcaa86ce856beff45ead95f563eb39fffba8a568e91f7ffe7987cb4348"
+      ],
+      "reason": "Tests overview prose remains accurate against successor code tree 79d916e6fb10a9cc4e87e03d4405910b881c016a; re-bound sidecar anchors and onboarding trace.",
+      "sources": [
+        {
+          "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "54348f52dbb97878594593053f40cb928b5072d5",
+          "path": "mcp/tests/series_leaf_generations_test_support.py"
+        },
+        {
+          "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "29b342013d72f6def0f98627f3181971496bbc22",
+          "path": "mcp/tests/test_series_chain_policy.py"
+        },
+        {
+          "blob": "44c0dda6be8205bdf3766f50c4d39a578d025e52",
+          "path": "mcp/tests/test_series_leaf_generations.py"
+        },
+        {
+          "blob": "17bc2eab59c39acd5f21fca7b0808da3a6efb170",
+          "path": "mcp/tests/test_series_leaf_generations_siblings.py"
+        },
+        {
+          "blob": "68512fff009c913f66c70bcc081d90f4716ab3ef",
+          "path": "mcp/tests/test_series_leaf_generations_tamper.py"
+        },
+        {
+          "blob": "cddd69121a93e0cc2c70500830f9b058cee4ccce",
+          "path": "mcp/tests/test_task_reopen_cycle.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VK4D04",
+      "items": [
+        "sha256:1780383c0fb02d8e3692f5a0cdd0bf915311d7ccf4de18ed4fefec812a6845a1"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:1780383c0fb02d8e3692f5a0cdd0bf915311d7ccf4de18ed4fefec812a6845a1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W6HF7T",
+      "items": [
+        "sha256:4a7a1eb948a2e38de9030adbbd033901534c07159e1a949dc44d0de206725d9a"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:4a7a1eb948a2e38de9030adbbd033901534c07159e1a949dc44d0de206725d9a"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "17bc2eab59c39acd5f21fca7b0808da3a6efb170",
+            "content": "sha256:362338609a739970b7cd0fd957df22603d870e0330bc7393e941f7aaae924bde",
+            "locator": {
+              "kind": "symbol",
+              "name": "LandingHistoryOwnershipMultiGenTests.test_multi_gen_and_state_a_history_owners_plus_gen1_crossing_head"
+            },
+            "path": "mcp/tests/test_series_leaf_generations_siblings.py"
+          },
+          "before": "absent",
+          "id": "PRF-3X6WBE"
+        },
+        {
+          "after": {
+            "blob": "17bc2eab59c39acd5f21fca7b0808da3a6efb170",
+            "content": "sha256:dce0e216bf3d51f64a42bb66376a2cac715a8410d4dc3f51b7957429964dbd2f",
+            "locator": {
+              "kind": "symbol",
+              "name": "LandingHistoryOwnershipMultiGenTests.test_off_tip_excluded_gen1_contributes_no_history_owner_or_crossing_head"
+            },
+            "path": "mcp/tests/test_series_leaf_generations_siblings.py"
+          },
+          "before": "absent",
+          "id": "PRF-994YEH"
+        },
+        {
+          "after": {
+            "blob": "17bc2eab59c39acd5f21fca7b0808da3a6efb170",
+            "content": "sha256:b7c637ca51e1fbe60b55f61ab8b7119c9918d3ae36be1847182934f94074f8b7",
+            "locator": {
+              "kind": "symbol",
+              "name": "DocumentStalenessMultiGenTests.test_gen1_attribution_dedup_pre_stale_named_only_and_confirmation_clearing"
+            },
+            "path": "mcp/tests/test_series_leaf_generations_siblings.py"
+          },
+          "before": "absent",
+          "id": "PRF-NXYJM2"
+        },
+        {
+          "after": {
+            "blob": "17bc2eab59c39acd5f21fca7b0808da3a6efb170",
+            "content": "sha256:6d53885dfab5ef2f5751e29aaec21bc630be5a1a30e2ea713d4532c67ec95772",
+            "locator": {
+              "kind": "symbol",
+              "name": "DocumentStalenessMultiGenTests.test_split_brain_archived_gen1_fails_closed_as_uncomputable"
+            },
+            "path": "mcp/tests/test_series_leaf_generations_siblings.py"
+          },
+          "before": "absent",
+          "id": "PRF-X1A061"
+        },
+        {
+          "after": {
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
+            "content": "sha256:8b7d0bc5d38af8d32d08f4666f5792d47805a07bf208d6bd4a2561652e879ed4",
+            "locator": {
+              "kind": "symbol",
+              "name": "landed_chain_refusal"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "before": {
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "content": "sha256:529a12770ab3e8f1cace9868dd73aab0f568c9e9883c0459e4e9b31d78e124f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "landed_chain_refusal"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "id": "RLZ-971YA2"
+        },
+        {
+          "after": {
+            "blob": "1103fd6877abb310498e8dac4c289b9553f292a6",
+            "content": "sha256:fd3b9a68b02305547884878dc5754bf7f798e0a40c91c927ebd9a6fb10aea8fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_collect_leaf_history_sources"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
+          },
+          "before": "absent",
+          "id": "RLZ-9RMH4V"
+        },
+        {
+          "after": {
+            "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
+            "content": "sha256:73799e438a95289c4be371b1389a203bef0430edbc75f5dc2908a24387dabba1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_master_integrated_leaves"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/document_staleness.py"
+          },
+          "before": "absent",
+          "id": "RLZ-G2CJ35"
+        },
+        {
+          "after": {
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
+            "content": "sha256:f3f99c823af313131afb81f77f8b8788234dc100fe9fdcab0b1a1e5326b170ee",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_cutoff_spine_side"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "before": {
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "content": "sha256:1b8b72e6c5c766945ffe617c64f8592047f34401ffa94dd2a27f86ee34bdef94",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_cutoff_spine_side"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "id": "RLZ-J21A2A"
+        },
+        {
+          "after": {
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
+            "content": "sha256:ad7b76e2d190aa9a44eb5ec6f0a7558d96ed8acfb7016d617b52af216f726600",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_cutoff_entry_boundary"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "before": {
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "content": "sha256:aa6bbe1ae50b6d6814fbcff660f41e3a9c14441cf3674c8dac0319f9092234b9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_cutoff_entry_boundary"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "id": "RLZ-KCBY2Z"
+        },
+        {
+          "after": {
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
+            "content": "sha256:7eef3094feb54e062dad4a343c1d40eb2ac5a3118fdad0360cc0c0b4c9994d26",
+            "locator": {
+              "kind": "symbol",
+              "name": "_prove_landed_chain"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "before": {
+            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "content": "sha256:6fe4a430c58e0a895fc13755a0f5218983ac8951b1dfdde240ddea07083dff19",
+            "locator": {
+              "kind": "symbol",
+              "name": "_prove_landed_chain"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "id": "RLZ-RE0GH0"
+        },
+        {
+          "after": {
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
+            "content": "sha256:0e3e2da28760d0f8f7630c0b6fc8522fa919f08f99aafb14c7e31da5f0c06d35",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_exact_atomic_landing_chain"
+            },
+            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
+          },
+          "before": "absent",
+          "id": "RLZ-RQ4NYE"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-W71383",
+      "items": [
+        "sha256:49270d5bae4b9b1ae3080f65799a796ceea11ba4f067d189195eea00d9913c58"
+      ],
+      "reason": "Clarified INV-3BGCAT under RPN-R01@v1 to document strict live require_all gating before predecessor expansion, multi-generation chain/cutoff verification, live-only empty_landing_leaf_ids, and coherent multi-generation updates to landing.py history ownership and document_staleness.py master-end attribution. Evidence (RPN-R01@v1 §2.3.1-3-4): Clean-copy tree 6d90f7f8f44d972badacbf1281108aaab0ffb00c: sibling history-ownership and master-end staleness tests, multi-generation chain tests, and frozen 261112-BUG / 261130-FEA checks passed.",
+      "revision": 5,
+      "subject": "INV-3BGCAT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1103fd6877abb310498e8dac4c289b9553f292a6",
+            "content": "sha256:d64ea763bc812ad6f9e6c650961e0b01b9b982b03a44c51480fc08af95b7922d",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_history_owners"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
+          },
+          "before": {
+            "blob": "f417f335a0fb65395face4c62cb701fa56efac15",
+            "content": "sha256:f469fd1a4d2de7b0de084ccd3515375140bb98f2af0df91f64bff2de1e4395c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_history_owners"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
+          },
+          "id": "RLZ-E6NG05"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-W78M2R",
+      "items": [
+        "sha256:74a615d72e7a321fc519581378462dfa256d107c2988e8f3b766793566bf6716"
+      ],
+      "reason": "landing.py now collects per-leaf memory publications and crossing heads across verified on-tip archived leaf generations alongside live enclosures; newly-closed history ownership and inheritedOpenHistory semantics remain unchanged.",
+      "revision": 2,
+      "subject": "INV-3FA4VG"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WC7YH4",
+      "items": [
+        "sha256:7567c29e3b49e9b758515a523b5653338e296b90959883316dea40a6af28a6e2"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:7567c29e3b49e9b758515a523b5653338e296b90959883316dea40a6af28a6e2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WY4JNG",
+      "items": [
+        "sha256:2eb1ac32fd81c99ebfc1b3379320cb647932e404efde85d7430283c6517a16ce"
+      ],
+      "reason": "Created onboarding card documenting iterative cycle-checked predecessor expansion and strict Git tip-ancestry classification.",
+      "sources": [
+        {
+          "blob": "206ed2512f1e4b1632d8ed9700adf62b64ee39e0",
+          "path": "mcp/src/agents_remember/worktrees/series_chain/leaf_generations.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/series_chain/leaf_generations.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-X3Z2RB",
+      "items": [
+        "sha256:a3771986e6e017a6d65a5fd6557e66d81930a4aa05d238fd82e215269907b159"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:a3771986e6e017a6d65a5fd6557e66d81930a4aa05d238fd82e215269907b159"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-X5Q7FH",
+      "items": [
+        "sha256:59410d274df46bfc6bcbb4633b4f4168c7a073a25220e91344ff4e1b9f690e30"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:59410d274df46bfc6bcbb4633b4f4168c7a073a25220e91344ff4e1b9f690e30"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-X9YQ31",
+      "items": [
+        "sha256:291080d4fbf555576b115516092c4ea335d9b5df6e6b3828526086473d5bab50"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:291080d4fbf555576b115516092c4ea335d9b5df6e6b3828526086473d5bab50"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XJBFCN",
+      "items": [
+        "sha256:7136cf6c8a8f68d4ffeb954a105746682db06e6c18855170fb889ce8ebba5ac6"
+      ],
+      "reason": "Updated card commentary for multi-generation leaf_commits ownership, archived crossing sync heads, and RUN_INCOMPLETE archive-walker error translation.",
+      "sources": [
+        {
+          "blob": "1103fd6877abb310498e8dac4c289b9553f292a6",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/landing.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XKS8H7",
+      "items": [
+        "sha256:fb6645dcffcf304c9fc9495ff08600cd0004b46331292f4281dbf7bd72f191ae"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/publication_admission.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:fb6645dcffcf304c9fc9495ff08600cd0004b46331292f4281dbf7bd72f191ae"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XPKPPW",
+      "items": [
+        "sha256:6e30d0975a87d5d152456cf9456092714a5ef7709c9202f3ff18527e72fe3a9d"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:6e30d0975a87d5d152456cf9456092714a5ef7709c9202f3ff18527e72fe3a9d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XWJN6V",
+      "items": [
+        "sha256:5e393ff857d46c853d55194a4f4ff60f232c4f82444ccc6ed87868ab755f9168"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:5e393ff857d46c853d55194a4f4ff60f232c4f82444ccc6ed87868ab755f9168"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YHX6RS",
+      "items": [
+        "sha256:7ce3efaeccd871f83f603a8c3df250860a1b52357f455a1e5211b4cad8cf79e8"
+      ],
+      "reason": "Updated application overview for multi-generation history ownership and master-end dependent-document staleness attribution.",
+      "sources": [
+        {
+          "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/document_staleness.py"
+        },
+        {
+          "blob": "1103fd6877abb310498e8dac4c289b9553f292a6",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-YTFPGJ",
+      "items": [
+        "sha256:ecc0dde0ef7bb7689742aebb276bf81e6f982b936adb47e074e0419e8c1f30be"
+      ],
+      "reason": "Lifecycle integration overview remains accurate; additive read-only binding helpers in lifecycle_operation_binding.py do not alter locator-to-enclosure state-machine ownership.",
+      "sources": [
+        {
+          "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
+          "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_binding.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/lifecycle/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YZBSSA",
+      "items": [
+        "sha256:9c99b5b27562f9f4981027c2f0742471b01c209dc45104fc6e50490e8fc3728b"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:9c99b5b27562f9f4981027c2f0742471b01c209dc45104fc6e50490e8fc3728b"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZWBTTE",
+      "items": [
+        "sha256:7a8c98426fe6b5907a4665a41c0535b26f3f8a0ef41aa1fdc8371faaa45899d3"
+      ],
+      "reason": "Supporting imports, type aliases, display-label plumbing, or refactored helper code in mcp/src/agents_remember/worktrees/series_closeout.py for RPN-R01@v1 multi-generation leaf chain reconstruction; the governing guarantees are carried by INV-M3N2Y5, INV-0GV8PA, INV-3BGCAT, and INV-QDVJK4.",
+      "subject": "hunk:sha256:7a8c98426fe6b5907a4665a41c0535b26f3f8a0ef41aa1fdc8371faaa45899d3"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:bb67ed1274df197fce43a771cbcb3642de36b66a34d2f50b30fb3f7f66fab055",
+      "record": "ASM-90KMNM",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:b74b2076a57ec3a961538e2485d60eeb967e4be47574d988de5f67841a76e225",
+      "record": "ASM-F66RM8",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:04596a50d4c968ebc71011812daedc00e2f02692355a85f0aec68d0942ef197e",
+      "record": "ASM-HBMPE1",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:b4da33f7877648942c024ca537939ff6d69cb43d0c228ee084ab09eecdd2e1b3",
+      "record": "DPD-78737N",
+      "revision": 80,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:055a7faa15d8c91477fbbd7b4b15b8cc2f03d8fcb0b0267601e5dff43b3cb106",
+      "record": "DPD-9K25G8",
+      "revision": 31,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:b0a53f87db45097e0572ba996f06e5ecdfebc54b8164f4b6ac99a184c8579e69",
+      "record": "DPD-TXRND9",
+      "revision": 42,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:26f15707da8350977724a94cae328d01a21b253ed7f192573c621cbd757b792f",
+      "record": "DPD-XAARS1",
+      "revision": 30,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:b610c3dfcdc8c3d17b8384f556324bc2fe7ea6977133b0f753ccb964683a1584",
+      "record": "DPD-ZMQ523",
+      "revision": 71,
+      "writer": {
+        "at": "2026-12-30T01:11:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:664cbec2e42916a18dbd4b5340f836d7c100fdeb349c9f6e687afdecbb419db1",
+      "record": "DPD-ZT8YY7",
+      "revision": 82,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:d0a89227a2bc40d56b6ef024497f101746c263b2fea1ab2d6fa6681a96a25ffb",
+      "record": "FCL-4E1X9Z",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:67152a55ffc3631ed7f35544c9e62d8a7893e5cf308ab4e3bd9d0b9459b491f8",
+      "record": "FCL-JD900E",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:eeb95564b1b8e18af60b8fd146e011af0a9062e11f2dc511293694959ecc0810",
+      "record": "FCL-PPSC3T",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:08bed0afeff3ccafc9bf9282441bc1e0faed24d9b3b06a8cbbd1830d549fe9b4",
+      "record": "FCL-VHHQGP",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:a103b933ae62eafe2257b6e20cd16f12ef820c1c4dde175c8a86f978ab35f608",
+      "record": "FCL-YW45EE",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:3529fc5f5b9bd5f8cca105382d982053a6a0c2fc03e90f115fb6d19ee5c34000",
+      "record": "INV-0GV8PA",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:a13bc7912c9ce1f68f59917aee802236960326f41ba6d98285d52a3b193f2f98",
+      "record": "INV-3BGCAT",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:67c685d28e19e0eed43cd3ff3ad55a172fea1fa35a9419cac6ae2af1d634369e",
+      "record": "INV-M3N2Y5",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:a89f265aea45bdf89a04a2cd67b8a8273810511f49bc5a96f09ba7d08cd87424",
+      "record": "INV-QDVJK4",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    },
+    {
+      "contentDigest": "sha256:d671e47fdd2701dcedd78fc5d7493d2928dfc05cc3c78018504e3361ab7e6bc8",
+      "record": "PPK-3Q6AC4",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-30T00:01:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261229-RPN-L1",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+        "task": "261229-RPN"
+      }
+    }
+  ]
+}

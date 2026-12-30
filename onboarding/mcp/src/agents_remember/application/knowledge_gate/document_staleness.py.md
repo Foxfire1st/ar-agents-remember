@@ -21,7 +21,7 @@ Compute dependent-document staleness for incremental landings (`full=False`) and
 
 ### Fail-Closed Boundaries
 
-- `_master_integrated_leaves` loads `exact_atomic_leaf_contracts(series, require_all=False)` and inspects only `integration_status == "completed"` leaves (ignoring open and abandoned leaves). `_validated_leaf_pairs` requires all four commit hashes (`code_base_commit`, `memory_base_commit`, `integrated_code_commit`, `integrated_memory_content_commit`) to be present and readable commits (`_require_commit`), and raises `ValueError` if only one side of a leaf is an ancestor of the judged tip.
+- `_master_integrated_leaves` loads `exact_atomic_leaf_contracts(series, require_all=False)`, validates live `integration_status == "completed"` enclosures via `_append_if_on_tip`, and expands verified on-tip archived leaf generations via `expand_landed_leaf_generations(series, contracts, tips=ExpansionTips(...), require_all=False)` (ignoring open, off-tip, and abandoned hops while translating walker errors to `ValueError` -> `DocumentStaleness(uncomputable=...)`). `_validated_leaf_pairs` requires all four commit hashes (`code_base_commit`, `memory_base_commit`, `integrated_code_commit`, `integrated_memory_content_commit`) to be present and readable commits (`_require_commit`), raises `ValueError` if only one side of a generation is an ancestor of the judged tip, and deduplicates reported canonical `leaf_id`s across generations.
 - `_confirmed_after_leaf` returns `False` on an empty `confirmed.commit` and raises `ValueError` through `_strict_is_ancestor` when Git cannot read `confirmed.commit`.
 - `document_staleness` catches `KnowledgeSideUnreadable`, `GitPreparationError`, `CloseoutQueueError`, `ContractError`, `TaskDocumentRefError`, `ValueError`, `OSError`, and `subprocess.SubprocessError` and returns `DocumentStaleness(uncomputable=...)` so a master's end fails closed rather than passing.
 - On a master's end, `_classify_master_end` filters `unverifiable` links to tip-only entries (`doc not in observed.base_unverifiable`), so a document unreadable only at the standing base does not refuse.
@@ -43,5 +43,7 @@ Compute dependent-document staleness for incremental landings (`full=False`) and
 - `DocumentStaleness` holds split master-end ownership and repair fields and formats `answer()` with separate `refusedSinceBase`, `refusedByOwnLeaf`, `repairedOnParent`, and `namedOnly` sections and `refusal_message()`. [1]
 - `document_staleness` dispatches incremental vs master-end evaluation and folds unreadable contract, leaf, and Git errors into `DocumentStaleness(uncomputable=...)`. [2]
 - `_classify_master_end` separates since-base staleness, own-leaf debt, post-landing parent repairs, named-only debt, and tip-only unverifiable links. [3]
+
 - `_master_integrated_leaves`, `_validated_leaf_pairs`, `_documents_made_stale_by_leaves`, and `_confirmed_after_leaf` attribute own-leaf staleness with fail-closed commit/ancestry validation and non-strict confirmation clearing. [4]
+
 - `_repaired_on_parent` exempts documents current on the parent line only after both judged commits are ancestors of the resolved parent source branches, failing closed on any ref-resolution or read error. [5]

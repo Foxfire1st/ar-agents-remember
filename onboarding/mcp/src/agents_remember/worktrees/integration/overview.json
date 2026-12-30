@@ -344,12 +344,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
             "content": "sha256:3ff9bea0e28f74c006cebecdeb7b3209b9ca2c462d8b8109f8d33b995f304eba",
             "locator": {
-              "end": 248,
+              "end": 258,
               "kind": "line_range",
-              "start": 217
+              "start": 227
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -357,12 +357,12 @@
         },
         {
           "anchor": {
-            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
             "content": "sha256:d20baf102c103562275f1f962c9d56908d2ac73c7dd825b2278c0def63765742",
             "locator": {
-              "end": 144,
+              "end": 165,
               "kind": "line_range",
-              "start": 127
+              "start": 148
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -370,12 +370,12 @@
         },
         {
           "anchor": {
-            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
             "content": "sha256:07229aa77c8ab114fdaec02b9727db24f57bbf6a46a10e29499164424e162043",
             "locator": {
-              "end": 265,
+              "end": 275,
               "kind": "line_range",
-              "start": 251
+              "start": 261
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -383,7 +383,7 @@
         },
         {
           "anchor": {
-            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
             "content": "sha256:3ff9bea0e28f74c006cebecdeb7b3209b9ca2c462d8b8109f8d33b995f304eba",
             "locator": {
               "kind": "symbol",
@@ -395,12 +395,12 @@
         },
         {
           "anchor": {
-            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
             "content": "sha256:7035edc8e6d7e094ede23abea8d651f3bd60e3a32126466b70f33aaf0f081dd8",
             "locator": {
-              "end": 129,
+              "end": 150,
               "kind": "line_range",
-              "start": 112
+              "start": 133
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -925,7 +925,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
             "content": "sha256:ff16a32629103479bc49695d797b25ab603d5646e59faf5eaa856c9f06d3ec60",
             "locator": {
               "kind": "symbol",
@@ -937,7 +937,7 @@
         },
         {
           "anchor": {
-            "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
             "content": "sha256:4aadb11f7efc4ff00d1b29f7aa6800dc7e8dc36c33f2a5dae70506881fa916ec",
             "locator": {
               "kind": "symbol",
@@ -949,7 +949,7 @@
         },
         {
           "anchor": {
-            "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
             "content": "sha256:1af3875eaabf5515397000923f0ebaa5dc7569bb850b7032e18e0072729b4403",
             "locator": {
               "kind": "symbol",
@@ -961,7 +961,7 @@
         },
         {
           "anchor": {
-            "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
             "content": "sha256:30ded36bf353e0607f7329252356d33e66852229e20ac76eb112adb62483b762",
             "locator": {
               "kind": "symbol",
@@ -973,7 +973,7 @@
         },
         {
           "anchor": {
-            "blob": "16bccaa6d9a7472d210b29dd83c7ddaf56d91ea7",
+            "blob": "9da2ad76553e6e3a0da91680f3fdc2688816bafe",
             "content": "sha256:0aa9a41c09eaf6b6cb2960d9a5c8f1578d67b87be26382161a4e9d3f320e5572",
             "locator": {
               "kind": "symbol",

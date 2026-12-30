@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/series_chain/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Package facade exports the pure policy, archive verification, and leaf-generation reconstruction APIs.\n\nAnchor: `__all__`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "33b164900bb47277ab687e9ea1481144b143423d",
+            "content": "sha256:27bdc3914f1215e3f0257ef3c51b58b89a5ab1d135cfd025df9291440ac13ad9",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

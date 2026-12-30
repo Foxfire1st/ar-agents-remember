@@ -1,0 +1,50 @@
+{
+  "assumptions": [
+    "ASM-90KMNM",
+    "ASM-HBMPE1",
+    "ASM-F66RM8"
+  ],
+  "codeScope": [
+    "mcp/src/agents_remember/worktrees/series_chain/policy.py",
+    "mcp/src/agents_remember/worktrees/series_chain/leaf_generations.py",
+    "mcp/src/agents_remember/worktrees/publication_admission.py"
+  ],
+  "covers": {
+    "clauseSummary": "Proves positive completeness over arbitrary finite clean hop chains for both Addressable and TerminalArchived live locators, proves traversal skips verified worktree_abandon and both-false off-tip hops while continuing evaluation of earlier predecessors and rejecting malformed completed cleanup hops, and proves strict ArchiveOnly pull-request authority isolation for every non-live generation (select_authority_source(False) == ArchiveOnly and archivedAuthoritySource == ArchiveOnly on every expansion result).",
+    "targetId": "INV-M3N2Y5",
+    "targetRevision": 2,
+    "uncoveredClauses": [
+      "Predecessor archive chains under coordination controlplane/ are SHA-256 hash-chained and tamper-evident under tool-written authority rather than cryptographically authenticated with asymmetric signatures against an adversary holding write access to controlplane/.",
+      "Filesystem I/O, symlink-refusing path confinement, SHA-256 digest computation, Pydantic TerminalEnclosureArchive/TerminalEnclosureReceipt/LifecycleEnclosureManifest parsing, and Git subprocess invocations (require_readable_commit, require_ancestor) in archive_verification.py, leaf_generations.py, and lifecycle_operation_binding.py.",
+      "Git pair-ancestry chain ordering (_ordered_atomic_landing_chain) and spine commit/merge traversal in series_closeout.py and series_merge_admission.py.",
+      "Sibling I/O callers and error translation in application/knowledge_gate/landing.py (resolve_history_owners) and application/knowledge_gate/document_staleness.py (_master_integrated_leaves)."
+    ]
+  },
+  "declarationDigest": "sha256:8ac510489891e939ed1b577a3cf309f784ac244b76645aba31ed3791d613b5a3",
+  "declarationName": "inv_m3n2y5_completeness_traversal_and_archive_only",
+  "dependsOnClaims": [],
+  "id": "FCL-YW45EE",
+  "origin": {
+    "handoff": {
+      "path": "261229-RPN-L1-curator-handoff.json"
+    },
+    "handoffEntry": "fcl-inv-m3n2y5-completeness-archive-only",
+    "leaf": "261229-RPN-L1",
+    "task": "261229-RPN"
+  },
+  "packageId": "PPK-3Q6AC4",
+  "revision": 1,
+  "schema": "ar-formal-claim/v1",
+  "title": "INV-M3N2Y5 Positive completeness, skip traversal & ArchiveOnly PR isolation",
+  "writer": {
+    "at": "2026-12-30T00:01:12+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261229-RPN-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+    "task": "261229-RPN"
+  }
+}

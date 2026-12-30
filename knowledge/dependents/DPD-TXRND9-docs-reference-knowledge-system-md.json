@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "67636f38a483915e211ffa946b6f572b0eedeab2",
-    "commit": "3a040317168bfb0ac1ee598a7da0c800ea9dc761",
+    "codeTree": "6d90f7f8f44d972badacbf1281108aaab0ffb00c",
+    "commit": "858e21889707a77f726ba273fb0b8ef467eec72b",
     "role": "curator",
-    "statement": "Confirmed docs/reference/knowledge-system.md formal record directories, opaque knowledge/formal-sources/** preservation rule, optional formalGate/formalImpact, knowledge_read formal fields, and verification CLI entries (lines 16, 23-34, 381, 467-468, 504-506, 616), resolving DFR-1S0TKW and DFR-5CS7FC.",
-    "task": "261222-FV3-L6",
+    "statement": "Verified knowledge-system.md landing history-ownership and staleness reference remains accurate after extending landing.py and document_staleness.py across verified on-tip archived leaf generations.",
+    "task": "261229-RPN-L1",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 41,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -112,7 +112,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
     },
     {
-      "blob": "f417f335a0fb65395face4c62cb701fa56efac15",
+      "blob": "1103fd6877abb310498e8dac4c289b9553f292a6",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
     },
@@ -385,7 +385,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "b9165f63b94d23af5a195f81341c98d80df776a1",
+      "blob": "94f27a60a056ed348fd43145336022c55d6d1f2e",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/document_staleness.py"
     },
@@ -492,14 +492,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-28T11:39:17+01:00",
+    "at": "2026-12-30T00:01:12+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261222-FV3-L6",
+    "leaf": "261229-RPN-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122201-f300-4300-8006-261222000001",
-    "task": "261222-FV3"
+    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+    "task": "261229-RPN"
   }
 }

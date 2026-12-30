@@ -1,0 +1,22 @@
+{
+  "path": "mcp/tests/series_leaf_generations_test_support.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Shared test-support module builds real Git and terminal-archive multi-generation leaf worlds.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "54348f52dbb97878594593053f40cb928b5072d5",
+            "content": "sha256:ea004bc314caaeaf6d320925d73f47cf2aa7a86d785758397545b190920626b4",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

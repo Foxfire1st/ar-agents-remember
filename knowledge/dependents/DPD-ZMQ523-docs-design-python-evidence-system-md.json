@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "4126f5fc94ed339d14fbefe8041240aca08a5d7d",
-    "commit": "4472e2aa2405f20f6ba601fb0d360575c8a29c7e",
+    "codeTree": "79d916e6fb10a9cc4e87e03d4405910b881c016a",
+    "commit": "858e21889707a77f726ba273fb0b8ef467eec72b",
     "role": "curator",
-    "statement": "docs/design/python-evidence-system.md pins no catalog byte/count and remains accurate after registering test_curator_reviewer_replay_integration.py.",
-    "task": "261112-BUG-L113",
+    "statement": "Re-confirmed docs/design/python-evidence-system.md remains accurate against final code tree 79d916e6fb10a9cc4e87e03d4405910b881c016a after removing 3 unused certification-profile consumer lines from mcp/tests/evidence-lifecycle.toml (blob 440ab2121ffaee5f990c801fd70352d8de458019).",
+    "task": "261229-RPN-L1",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 70,
+  "revision": 71,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "7dccf6554e13032b48de6b9155caeae87db3deef",
+      "blob": "1dd84127d6ce5bd793bda2398026aa91869deac8",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "d365ccf04116ebc86bb9f0d8f6b0c0881f8ff1da",
+      "blob": "440ab2121ffaee5f990c801fd70352d8de458019",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-29T02:30:57+01:00",
+    "at": "2026-12-30T01:11:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L113",
+    "leaf": "261229-RPN-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122901-0002-4000-8000-261112000113",
-    "task": "261112-BUG"
+    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
+    "task": "261229-RPN"
   }
 }

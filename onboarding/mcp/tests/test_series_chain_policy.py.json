@@ -1,0 +1,109 @@
+{
+  "path": "mcp/tests/test_series_chain_policy.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "29b342013d72f6def0f98627f3181971496bbc22",
+        "content": "sha256:3472a0efa39e0140b24c353caa58adcc1f765e201125456e0e4da8a0bc3fefa5",
+        "locator": {
+          "kind": "symbol",
+          "name": "PolicyLiveGateAndStateAClaimTests.test_require_all_refuses_when_live_not_landed_regardless_of_valid_predecessors"
+        }
+      },
+      "facet": "Strict require_all=True live gate refuses unlanded live contracts even when valid archived predecessors exist.",
+      "id": "PRF-1MAN90",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "29b342013d72f6def0f98627f3181971496bbc22",
+        "content": "sha256:250908154a15a01a1f79d25914002baa0fa8cbe3483b7a65d0c62c0dec0aa88b",
+        "locator": {
+          "kind": "symbol",
+          "name": "PolicyFailClosedClaimTests.test_split_brain_and_unreadable_oid_refuse_with_no_prefix_emitted"
+        }
+      },
+      "facet": "Split-brain ancestry and unreadable commit OIDs refuse the entire expansion with zero partial prefix emitted.",
+      "id": "PRF-479HF6",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "29b342013d72f6def0f98627f3181971496bbc22",
+        "content": "sha256:50fcd39f5b77de636cfe9871de09c09d71902a366792504d27522101ab94ac81",
+        "locator": {
+          "kind": "symbol",
+          "name": "PolicyCompletenessIsolationAndNonWideningTests.test_authority_non_widening_excludes_non_admitted_generations"
+        }
+      },
+      "facet": "Excluded and abandoned hops contribute zero admission items to series authority.",
+      "id": "PRF-8Z6AD0",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "29b342013d72f6def0f98627f3181971496bbc22",
+        "content": "sha256:59bc01c187cc19bc315a6fc552bc2060ea56e08d1eed2979466f4455852773e0",
+        "locator": {
+          "kind": "symbol",
+          "name": "PolicyFailClosedClaimTests.test_tamper_and_cycle_evaluated_before_clean_hop_skip"
+        }
+      },
+      "facet": "Cycle and tamper checks fire strictly before abandoned, unlanded, or off-tip skip paths.",
+      "id": "PRF-M80JGJ",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.1-2.2",
+        "leaf": "261229-RPN-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "29b342013d72f6def0f98627f3181971496bbc22",
+        "content": "sha256:8d478b59884d112ec83976df742f278a8e1e7e29ed332b6f5594034f552404b8",
+        "locator": {
+          "kind": "symbol",
+          "name": "PolicyCompletenessIsolationAndNonWideningTests.test_cutoff_prefix_monotonicity_for_k_generations_and_interleaved_refusal"
+        }
+      },
+      "facet": "Monotone cutoff prefix partitioning preserves exact order and returns None when any covered generation follows a pending generation.",
+      "id": "PRF-Y839CT",
+      "invariant": "INV-0GV8PA",
+      "origin": {
+        "handoffEntry": "RPN-R01@v1 §2.3.1-cutoff",
+        "leaf": "261229-RPN-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Pure policy unit tests cover fail-closed ordering, live gate, State A, completeness, ArchiveOnly isolation, non-widening, and cutoff partitioning.\n\nAnchor: `PolicyFailClosedClaimTests`; `PolicyLiveGateAndStateAClaimTests`; `PolicyCompletenessIsolationAndNonWideningTests`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "29b342013d72f6def0f98627f3181971496bbc22",
+            "content": "sha256:71e230c94cf0a0a6d41532fee7097500a915ff11e7ca7f7770b63c3b8fa8b56e",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

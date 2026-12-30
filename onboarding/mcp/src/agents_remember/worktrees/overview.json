@@ -931,7 +931,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
             "content": "sha256:d20baf102c103562275f1f962c9d56908d2ac73c7dd825b2278c0def63765742",
             "locator": {
               "kind": "symbol",
@@ -1106,15 +1106,14 @@
       ]
     },
     "35": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): Each landing is an ancestor of the ref, and each step is proved by enumeration against the positions the chain's own contracts record. Source caption: `_require_landing_spine_side` `_require_admitted_step` `_landing_source_positions`",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): Each landing is an ancestor of the ref, and each step is proved by enumeration against the positions the chain's own contracts record. Source caption: `_require_landing_spine_side` `_require_admitted_step` `_landing_source_positions`\n\nAnchor: `_require_admitted_step`; `_landing_source_positions`; `_require_landing_spine_side`",
       "targets": [
         {
           "anchor": {
-            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
-            "content": "sha256:c594bbfaf8e1bf47119844ca9d5e4b68fa8eeb98e2196aa4a271db97ef28e4db",
+            "blob": "47902135fb19a7b50684be57ebf70957f56429e7",
+            "content": "sha256:4e03a8fa7f0e538c602f6e1b7b27c7628a6070b20b5d90ce57109cc3aa77d44e",
             "locator": {
-              "kind": "symbol",
-              "name": "_require_admitted_step"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
           },
@@ -1122,24 +1121,10 @@
         },
         {
           "anchor": {
-            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
-            "content": "sha256:c45d08541822829df3854e488e60e9655f5080211e4ce86a0100bec539341221",
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
+            "content": "sha256:4069bac1fd90f174e101c8a50bd7cfb6a1c5c4e25a29450af6b83ab4812d8d36",
             "locator": {
-              "kind": "symbol",
-              "name": "_landing_source_positions"
-            },
-            "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
-            "content": "sha256:a7819073bdd4a44d9d573fcb998aa980753410dbfc254b1d356bfc7d04073afd",
-            "locator": {
-              "end": 869,
-              "kind": "line_range",
-              "start": 793
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -1152,12 +1137,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+            "blob": "47902135fb19a7b50684be57ebf70957f56429e7",
             "content": "sha256:e516bed8e0b65642c58a5d3ca8a7cdda409f338e13d4f8e71763d070a0b04785",
             "locator": {
-              "end": 527,
+              "end": 543,
               "kind": "line_range",
-              "start": 469
+              "start": 485
             },
             "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
           },
@@ -1195,29 +1180,14 @@
       ]
     },
     "38": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The order the spine walk consumes: non-empty leaves are proved landed before ordering by the pair predicate, refusing unless exactly one minimum exists; empty landings are excluded from that ordering and separately proved at a joint chain position. Source caption: `_require_exact_atomic_landing_chain` `_ordered_atomic_landing_chain`",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): The order the spine walk consumes: non-empty leaves are proved landed before ordering by the pair predicate, refusing unless exactly one minimum exists; empty landings are excluded from that ordering and separately proved at a joint chain position. Source caption: `_require_exact_atomic_landing_chain` `_ordered_atomic_landing_chain`\n\nAnchor: `_require_exact_atomic_landing_chain`; `_ordered_atomic_landing_chain`",
       "targets": [
         {
           "anchor": {
-            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
-            "content": "sha256:28b5396779b9c7482b3532072707987d36124ac09bb8113a99ac1c2833cc859d",
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
+            "content": "sha256:4069bac1fd90f174e101c8a50bd7cfb6a1c5c4e25a29450af6b83ab4812d8d36",
             "locator": {
-              "end": 418,
-              "kind": "line_range",
-              "start": 396
-            },
-            "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
-            "content": "sha256:02e5731f2841807f21685490a02dc9c44e108c44bc2b3298c8233da78f6ad8c6",
-            "locator": {
-              "end": 584,
-              "kind": "line_range",
-              "start": 499
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -2045,7 +2015,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
             "content": "sha256:6d5715eb1e130695cd587653b7ce684c1e13e0ef342229b15e9286ed2d860094",
             "locator": {
               "kind": "symbol",
@@ -2318,12 +2288,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
             "content": "sha256:24b3a17fad4bbcc5fffbcc5328cb9072ba423220282887f9f65fec19f3fca882",
             "locator": {
-              "end": 144,
+              "end": 165,
               "kind": "line_range",
-              "start": 116
+              "start": 137
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -2331,12 +2301,12 @@
         },
         {
           "anchor": {
-            "blob": "9b769796c02bec03a7aceef4ea326e9965bb10e2",
+            "blob": "13dc80085769ff8981d063b43e9367bca121fc05",
             "content": "sha256:d9a7b9863ac518d6e6de0365d91ecaaa703e93a790f129b4dad54c294a6c2555",
             "locator": {
-              "end": 265,
+              "end": 275,
               "kind": "line_range",
-              "start": 217
+              "start": 227
             },
             "path": "mcp/src/agents_remember/worktrees/series_closeout.py"
           },
@@ -2367,12 +2337,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9f64fed8b627a5a81e26a49410a899037ea8608",
+            "blob": "47902135fb19a7b50684be57ebf70957f56429e7",
             "content": "sha256:1b7a4b1b1b222b1be4c80250e0a1e2eb49c2b233eb02d9ededd087e8389c714b",
             "locator": {
-              "end": 527,
+              "end": 543,
               "kind": "line_range",
-              "start": 398
+              "start": 414
             },
             "path": "mcp/src/agents_remember/worktrees/series_merge_admission.py"
           },

@@ -1219,7 +1219,11 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
 - The lifecycle catalog declares `test_landing_report.py` among the consumers of `_user_settings_guard.py`, `curator_coherence_test_support.py` and the Node package-lock fixture; this named subset is not its whole declared artifact population. These are declarations and source assertions, not a fresh run. `ENVELOPE_LOSING_RAISERS` is empty; the sweep compares its observed error-arm population with that pin, no executable `STATE_DEPENDENT_RAISERS` or ambient lifecycle-state matrix remains in the sweep support, entry-point world or sweep module, and `lifecycle_finalize_task` has an ordinary contract-addressed dry-run request in the main benign table. [1908]
+
+
 
 
 
@@ -1243,7 +1247,13 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
 - mcp/tests/test_family_row_writer_gate_alignment.py exercises BUG-R57@v1 writer-gate family-row alignment (empty-family examined admission and departed-member base-revision fallback) and is registered in unit-regression and the lifecycle catalog's four consumer rows. [1901]
+
+
+
+
 
 
 
@@ -1265,7 +1275,15 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1903]
+
+
+
+
 
 
 
@@ -1287,7 +1305,15 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1905]
+
+
+
+
 
 
 
@@ -1309,7 +1335,15 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1907]
+
+
+
+
 
 
 
@@ -1331,7 +1365,15 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
+
 - The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. [1910]
+
+
+
+
 
 
 
@@ -1353,7 +1395,15 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
+
 - mcp/tests/test_master_end_document_staleness.py exercises BUG-R56@v1 master-end document staleness across real repositories and is registered in unit-regression and the lifecycle catalog's settings-guard and Node-lockfile consumer rows. [1912]
+
+
+
+
 
 
 
@@ -1374,7 +1424,15 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
+
+
+
 - `mcp/tests/test_provider_limit_suppression.py` exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in `unit-regression` and the lifecycle catalog's three consumer rows. [1922]
+
+
+
+
 
 
 
