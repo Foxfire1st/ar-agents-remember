@@ -90,7 +90,9 @@ A result added to an operation projection uses the shared envelope binder so the
 
 - The public tool table describes absent, matching and stale generation cases and the replacement calls. [6]
 - The operation journal guide describes inline closeout, the historical audit record and generation-bound controls. [7]
+
 - The integration guide describes the inline call and its lack of an operation journal record. [8]
+
 - An absent or matching historical record receives the replacement tool, with record details when present. [9]
 - A matching record is checked for retirement before reconciliation. [10]
 - The generation check distinguishes absent historical records from a mismatch and binds the mismatch answer to both generations. [11]

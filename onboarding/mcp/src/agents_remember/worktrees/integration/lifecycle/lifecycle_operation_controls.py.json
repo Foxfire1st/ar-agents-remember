@@ -210,7 +210,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b81db45f79712f5d9d7bc308b50a7a2d43e5a5a8",
+            "blob": "5555ea262b8e9f101fddf69d8c64c6abb6f0d422",
             "content": "sha256:6dc6e89de0e5ee012a5cebda60e2969371faf838c9aff2c5046ccc23293ea33b",
             "locator": {
               "end": 214,
@@ -228,12 +228,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b81db45f79712f5d9d7bc308b50a7a2d43e5a5a8",
-            "content": "sha256:84a87cac0d636b18c72b7efe8aad5b4d83abd5c4b1bc9a9fb565890119a3037e",
+            "blob": "5555ea262b8e9f101fddf69d8c64c6abb6f0d422",
+            "content": "sha256:36a9948dd10362bf91529a360df590257b69d98bba4f21aee7f999a4e64966c3",
             "locator": {
-              "end": 279,
+              "end": 291,
               "kind": "line_range",
-              "start": 270
+              "start": 275
             },
             "path": "docs/reference/worktrees-c09.md"
           },
