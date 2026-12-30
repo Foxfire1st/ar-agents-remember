@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+        "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
         "content": "sha256:a60cee1c7a2be4543145cdaca444644b595c592cecf7207cafed47172ca25aa9",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+        "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
         "content": "sha256:05942a455f87f4050112be5d1a277b2f0ba8fa1e869fdff815678bc1e7ab8a61",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+        "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
         "content": "sha256:69aabd488b8998fd3eae39ebb0700717e60197ffe0cf832f162e9cf40441dc64",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+        "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
         "content": "sha256:e4d69c6be0a519b378f96670abfcc225e32a917a5567ca8914e21a9e7ce66681",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+        "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
         "content": "sha256:ae2a8d1913eccf76245566e146a9c0ed2d53f09daf9760427dc48b98a0c9f749",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,25 @@
     },
     {
       "anchor": {
-        "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+        "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
+        "content": "sha256:8de1084130c3ebf456b90fa5b6495d593861e80b0f579450dba07a305a6722e5",
+        "locator": {
+          "kind": "symbol",
+          "name": "dirty_series_worktrees"
+        }
+      },
+      "id": "RLZ-NY6Y7G",
+      "invariant": "INV-B10MZH",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C4b",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Passes --untracked-files=all when auditing linked series worktrees for uncommitted changes while keeping the memory.md exclusion.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
         "content": "sha256:759d2987ac5a8131d98032b74d8bbf8e3aeb23baa985858a06f5634eb8a43f03",
         "locator": {
           "kind": "symbol",
@@ -116,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+            "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
             "content": "sha256:05942a455f87f4050112be5d1a277b2f0ba8fa1e869fdff815678bc1e7ab8a61",
             "locator": {
               "kind": "symbol",
@@ -132,7 +150,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+            "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
             "content": "sha256:a60cee1c7a2be4543145cdaca444644b595c592cecf7207cafed47172ca25aa9",
             "locator": {
               "kind": "symbol",
@@ -148,7 +166,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+            "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
             "content": "sha256:69aabd488b8998fd3eae39ebb0700717e60197ffe0cf832f162e9cf40441dc64",
             "locator": {
               "kind": "symbol",
@@ -164,7 +182,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+            "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
             "content": "sha256:759d2987ac5a8131d98032b74d8bbf8e3aeb23baa985858a06f5634eb8a43f03",
             "locator": {
               "kind": "symbol",
@@ -180,7 +198,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+            "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
             "content": "sha256:e4d69c6be0a519b378f96670abfcc225e32a917a5567ca8914e21a9e7ce66681",
             "locator": {
               "kind": "symbol",
@@ -196,11 +214,39 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+            "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
             "content": "sha256:ae2a8d1913eccf76245566e146a9c0ed2d53f09daf9760427dc48b98a0c9f749",
             "locator": {
               "kind": "symbol",
               "name": "_run_master_mik_r09"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "`dirty_series_worktrees` passes `--untracked-files=all` to `git status --porcelain` while keeping the `memory.md` cache exclusion so `status.showUntrackedFiles=no` cannot hide dirty untracked files.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
+            "content": "sha256:8de1084130c3ebf456b90fa5b6495d593861e80b0f579450dba07a305a6722e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "dirty_series_worktrees"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
+            "content": "sha256:924fc063e9dc1161ed83c4b6eb9a309bb83b86f9d7240773aa43e4ec22645e12",
+            "locator": {
+              "end": 210,
+              "kind": "line_range",
+              "start": 182
             }
           },
           "kind": "code"

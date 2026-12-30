@@ -296,7 +296,10 @@ Membership selects evidence without proving invocation.
 
 
 
+
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [925]
+
+
 
 
 
@@ -332,7 +335,11 @@ Membership selects evidence without proving invocation.
 
 
 
+
+
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [927]
+
+
 
 
 
@@ -368,7 +375,11 @@ Membership selects evidence without proving invocation.
 
 
 
+
+
 - The four DEP-R07 type-checker defect regression modules are declared once each in unit-regression in canonical order; membership selects evidence and certifies no invocation. [933]
+
+
 
 
 
@@ -397,4 +408,7 @@ Membership selects evidence without proving invocation.
 
 
 
+
 - `mcp/tests/test_curation_pipeline_core.py` is registered once in `unit-regression` in canonical order; membership selects evidence and certifies no invocation. [945]
+
+- The `integration` lane declares `mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py` once in canonical order; membership selects evidence and establishes no execution or pass. [946]

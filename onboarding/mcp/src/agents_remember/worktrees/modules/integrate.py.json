@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
-        "content": "sha256:72a5d352622a67db33849bebedfe7484518be7becf23d9e463549ab86e8ac299",
+        "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+        "content": "sha256:2cc86bb1a0b2bf2c2263e68b4f002a0001a5df8d463c09cbfb4f541ad7d349aa",
         "locator": {
           "kind": "symbol",
           "name": "_publish_integration_edge"
@@ -22,7 +22,25 @@
     },
     {
       "anchor": {
-        "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+        "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+        "content": "sha256:2cc86bb1a0b2bf2c2263e68b4f002a0001a5df8d463c09cbfb4f541ad7d349aa",
+        "locator": {
+          "kind": "symbol",
+          "name": "_publish_integration_edge"
+        }
+      },
+      "id": "RLZ-515FHY",
+      "invariant": "INV-0T84PZ",
+      "origin": {
+        "handoffEntry": "GIT-R03-C3-ref-cas",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Delegates IntegrationRefRace responses to race.command_payload so worktree_integrate and worktree_checkpoint_landing return structured recovery and refusal facts.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
         "content": "sha256:836eb0494cdc81877f5c94bf185e7d1b76ad80fd0667d14147f18fe35af73bdb",
         "locator": {
           "kind": "symbol",
@@ -40,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+        "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
         "content": "sha256:e0da0eaa4aaa70451eae1f19d885b4503171acd196eb16ede43b0737f4fd5fa1",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+        "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
         "content": "sha256:ce5d7541d1d7642d63c659a401a348d7f988301b4ca2082dcf0040facb7df22e",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+        "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
         "content": "sha256:836eb0494cdc81877f5c94bf185e7d1b76ad80fd0667d14147f18fe35af73bdb",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+        "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
         "content": "sha256:836eb0494cdc81877f5c94bf185e7d1b76ad80fd0667d14147f18fe35af73bdb",
         "locator": {
           "kind": "symbol",
@@ -111,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+        "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
         "content": "sha256:034c233ba9c58c6110920fe4aecc2eaf5eaae45417daeef3cf260c285f47ad36",
         "locator": {
           "kind": "symbol",
@@ -134,7 +152,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
             "content": "sha256:31f5e901eca0520386a24db34ba81f51a9345d8ddc09f9e66c941e86e159b918",
             "locator": {
               "kind": "symbol",
@@ -145,7 +163,7 @@
         },
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
             "content": "sha256:e0da0eaa4aaa70451eae1f19d885b4503171acd196eb16ede43b0737f4fd5fa1",
             "locator": {
               "kind": "symbol",
@@ -157,12 +175,12 @@
       ]
     },
     "10": {
-      "note": "Integration preserves invariant judgment and ref-publication order. Handover-gate blockers and incomplete closeout preconditions are answered in both dry and real calls; checkpoint on a non-series contract returns contract-not-a-series, and recognized CloseoutQueueError retains its code/sentence. Checkpoints keep a still-open master open. No arbitrary RuntimeError is silently converted and no bounded next-step presentation grants publication.",
+      "note": "Integration preserves invariant judgment, ref-publication order, and `race.command_payload` CAS failure payloads. Handover-gate blockers and incomplete closeout preconditions are answered in both dry and real calls; checkpoint on a non-series contract returns contract-not-a-series, and recognized CloseoutQueueError retains its code/sentence. Checkpoints keep a still-open master open. No arbitrary RuntimeError is silently converted and no bounded next-step presentation grants publication.",
       "targets": [
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
-            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:e27bad595fc3b03ba0701ee0ff659cd78536fb8a9526f9097ef22cbda801be1e",
             "locator": {
               "kind": "file"
             }
@@ -176,8 +194,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
-            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:e27bad595fc3b03ba0701ee0ff659cd78536fb8a9526f9097ef22cbda801be1e",
             "locator": {
               "kind": "file"
             }
@@ -191,7 +209,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
             "content": "sha256:ba8d15728ad805325046bba8dbfb2e6f04b9e1f3ba38b203b76b40df7ffe430e",
             "locator": {
               "kind": "symbol",
@@ -202,7 +220,7 @@
         },
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
             "content": "sha256:9b16ed0609bb09552b46fa424a8557d10c08a8f5e320f1d100caa84a43c4f46b",
             "locator": {
               "kind": "symbol",
@@ -213,7 +231,7 @@
         },
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
             "content": "sha256:47754fdb95861dea341d23297fd57445beee653b575170bd4376bea910d68073",
             "locator": {
               "kind": "symbol",
@@ -229,7 +247,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
             "content": "sha256:5761c18fb223f962b503b55cb8bb23666243c89768cbe9f7c956b0dfd0054647",
             "locator": {
               "kind": "symbol",
@@ -240,7 +258,7 @@
         },
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
             "content": "sha256:ad0e3d948673b77b4ee136f173b00afa9a1162f8284792d851b103b953469efc",
             "locator": {
               "kind": "symbol",
@@ -256,7 +274,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
             "content": "sha256:f3343d44b826e5c66cf979cd752fd0cdc9fd7e8f97bc0a13739b9720401a268f",
             "locator": {
               "kind": "symbol",
@@ -267,7 +285,7 @@
         },
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
             "content": "sha256:c00e5cc5e5d1de950c1394faee01b8143af72e07d4b8a47c853583442e6f5cdf",
             "locator": {
               "kind": "symbol",
@@ -294,8 +312,8 @@
         },
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
-            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:e27bad595fc3b03ba0701ee0ff659cd78536fb8a9526f9097ef22cbda801be1e",
             "locator": {
               "kind": "file"
             }
@@ -309,8 +327,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
-            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:e27bad595fc3b03ba0701ee0ff659cd78536fb8a9526f9097ef22cbda801be1e",
             "locator": {
               "kind": "file"
             }

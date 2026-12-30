@@ -262,7 +262,9 @@ The current source seams include `remove_registered_worktree`. Branch deletion (
 
 - The current module exposes `remove_registered_worktree` at this ownership boundary; branch deletion is exposed by `terminal_branch_retirement.py`. [16]
 
+
 - The current module exposes `remove_registered_worktree` at this ownership boundary; branch deletion is exposed by `terminal_branch_retirement.py`. [18]
+
 
 ## 260821-CLIVE Archive-Before-Cleanup
 

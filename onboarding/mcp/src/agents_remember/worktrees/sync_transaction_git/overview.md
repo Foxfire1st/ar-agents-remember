@@ -39,12 +39,16 @@ A structural content-conflict park on a master opens crossing history before rec
 
 ## Evidence
 
+
 - Successful absence from both Git holders selects mirroring; native `run_git_bytes` binary patches preserve staged and unstaged state byte-for-byte before rollback. [6]
 
 
 
 
+
+
 - Complete `--no-renames` stash inventory is distinct from its display sample. [2]
+
 - Native expected reapply has one configured merge owner. [3]
 - Saved unproved state is written before destructive cancellation. [4]
 

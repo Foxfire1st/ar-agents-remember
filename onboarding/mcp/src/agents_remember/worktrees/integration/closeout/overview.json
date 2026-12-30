@@ -370,12 +370,12 @@
         },
         {
           "anchor": {
-            "blob": "a9ddfcf4d2710d11362f8d847d2588846923ab80",
-            "content": "sha256:0c11fcff6195044f5e7a0daa9b55ddc584f959f77a33b19da0485d00d159931b",
+            "blob": "408c114a00515aeabd2c7c25bed3b3f9513830ca",
+            "content": "sha256:612e40d8d767ece203dba6186263a4d839bb136407e0055239d35dfc648faca7",
             "locator": {
-              "end": 112,
+              "end": 115,
               "kind": "line_range",
-              "start": 13
+              "start": 14
             },
             "path": "mcp/src/agents_remember/worktrees/integration/closeout/integration_reopen.py"
           },

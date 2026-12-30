@@ -23,7 +23,7 @@ is what makes the task edge finalization actually reachable.
 optional parent/master task document path plus subtask number, and `dry_run`. `finalize_result` loads the contract and evaluates `_readiness(contract)`:
 
 - For a pull-request-landed standalone master (`is_pr_landed_standalone_candidate(contract)` true and `standalone_master_status(contract)` non-`None`, proving `kind == "series"`, `sprint_ref is None`, `integration_strategy == "pr"`, `integration_status == "completed"`, and `closeout_status != "completed"`), `_readiness` delegates to `pr_landed_standalone_blockers(contract, master_status=master_status)` in `worktrees/integration/standalone_pr_landing.py`. That path does not require `closeout_status == "completed"` or `code_commit`; it refuses `master-abandoned` (when the master document or `contract.cleanup` reads `abandoned`), `landed-commit-missing` (when `integrated_code_commit` is missing or, for external memory, `integrated_memory_content_commit` is missing or unreachable from `memory_source_branch`), `not-landed-on-target-branch` (when `integrated_code_commit` is not an ancestor of `code_source_branch`), and `memory-carryover-incomplete` (from `guidance.carryover_done`).
-- For every other contract (sprint-commanded masters, checkpoints, leaves, and closed-out series), `_readiness` keeps the existing checks: `closeout_status == "completed"`, non-empty `code_commit`, `integration_status == "completed"`, ancestry of the landed commit (`integrated_code_commit` when present, otherwise `code_commit`) on local `code_source_branch`, and `guidance.carryover_done`.
+- For every other contract (sprint-commanded masters, checkpoints, leaves, and closed-out series), `_readiness` keeps the existing checks: `closeout_status == "completed"`, non-empty `code_commit`, `integration_status == "completed"`, qualified target-branch ancestry via `_landed_code_target` (`matched_landing_target_branch` with `allow_default_fallback=(contract.integration_strategy == PR_STRATEGY)`, supporting bypass-to-default sprint PR landings while keeping non-PR local integrations strictly on `code_source_branch`), and `guidance.carryover_done`. `_finalized_result` reports the truthful matched target branch (`_landed_code_target(contract, landed) or contract.code_source_branch`) in `targetBranch`.
 
 Both readiness branches check Git ancestry on the local recorded source branch rather than inferring squash-merge equivalence; squash recovery remains a manual/emergency path because it breaks commit-lineage based memory lookup.
 
@@ -107,7 +107,7 @@ No external Domain Documentation source is configured for this memory repo.
 
 ### Repo-Internal References
 
-- Final result releases exact terminal selection before root task archival, reports retryable release failure, and carries the review-artifact archive hook's report on an archived (or would-archive) root task (MIK-R25). [1]
+- Final result releases exact terminal selection before root task archival, reports retryable release failure, reports the truthful matched landing `targetBranch`, and carries the review-artifact archive hook's report on an archived (or would-archive) root task (MIK-R25). [1]
 
 - The archive hook is carried for an archived task only; unbound is `not-bound`, and an exception is a `failed` report, never raised. [2]
 - Exact terminal release is independent of queue/task scheduling state. [3]
@@ -241,4 +241,4 @@ tree.
 
 - Cleanup behavior and branch/worktree removal are delegated here. [4]
 
-- `_readiness` routes PR-landed standalone masters (`is_pr_landed_standalone_candidate` and non-`None` `standalone_master_status`) through `pr_landed_standalone_blockers` while keeping closeout readiness checks for all other contracts. [21]
+- `_readiness` routes PR-landed standalone masters (`is_pr_landed_standalone_candidate` and non-`None` `standalone_master_status`) through `pr_landed_standalone_blockers` while keeping closeout readiness checks (using qualified `_landed_code_target` with PR repository-default fallback) for all other contracts. [21]

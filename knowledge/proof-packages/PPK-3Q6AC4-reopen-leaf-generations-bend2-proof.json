@@ -751,7 +751,7 @@
       }
     ],
     "emittedBendttSha256": "sha256:019e6cd7fe8b8b45f7d672a0955c25b73229d71e7caa0267a1ed477c939267ae",
-    "executedAt": "2026-12-30T05:46:53.253088+00:00",
+    "executedAt": "2026-12-30T11:17:21.630144+00:00",
     "kernelBinarySha256": "sha256:da51d56caf013a84caa49188b1f73027a176e1c5939b3176761c040fbf98e0fe",
     "negativeControlPassed": true,
     "outcome": "passed",
@@ -767,7 +767,7 @@
     "leaf": "261229-RPN-L1",
     "task": "261229-RPN"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-proof-package/v1",
   "sourceFiles": [
     {
@@ -778,14 +778,14 @@
   "title": "Multi-generation archived leaf chain proof & monotone cutoff prefix partition (INV-M3N2Y5, INV-0GV8PA)",
   "toolchainResolutionId": "bend2-v2.0.41-lean-v4.34.0-linux-x64",
   "writer": {
-    "at": "2026-12-30T07:06:38+01:00",
+    "at": "2026-12-30T12:19:31+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L1",
+    "leaf": "261230-GIT-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123001-f7b0-4000-8003-261230000001",
+    "seat": "26123003-f7b0-4000-8003-261230000003",
     "task": "261230-GIT"
   }
 }

@@ -32,7 +32,7 @@ straight to the protected default bypasses super entirely — which is what happ
 therefore returns the recorded `code_source_branch` plus `main` when it exists locally, keeping only
 targets that are actually present.
 
-The anti-fabrication check verifies reachability against target branches on **both** code (`_landing_targets`) and external-memory (`_memory_landing_targets`, via `_reachability_refusal`): a commit pair that landed on only one side or nowhere cannot set the cell. A `dry_run` reports `would-record` and writes nothing. The real path records `strategy=PR_STRATEGY` through `_publish_recorded_landing` and `record_landed_integration`. With `checkpoint=True` (valid only on a series contract; leaves refuse with `contract-not-a-series`), the route acknowledges a standing master's partial landing by staging `.ar-sidecars/partial-landings.json` via `record_partial_landing` **before** calling `record_landed_integration(..., checkpoint=True)`, returning `state="checkpointed"` without closing the ongoing master or staging final debt. With `checkpoint=False`, a final completed master stages fsynced `.ar-sidecars/post-landing-debt.json` (when debt is present) or clears any stale sidecar (`clear_post_landing_debt`, legacy-first, when clean) **before** calling `record_landed_integration(..., checkpoint=False)`.
+The anti-fabrication check verifies reachability against qualified `refs/heads/` target branches (`local_branch_ref`) on **both** code (`_landing_targets`) and external-memory (`_memory_landing_targets`, via `_reachability_refusal`) so colliding tags cannot spoof landing reachability: a commit pair that landed on only one side or nowhere cannot set the cell. A `dry_run` reports `would-record` and writes nothing. The real path records `strategy=PR_STRATEGY` through `_publish_recorded_landing` and `record_landed_integration`. With `checkpoint=True` (valid only on a series contract; leaves refuse with `contract-not-a-series`), the route acknowledges a standing master's partial landing by staging `.ar-sidecars/partial-landings.json` via `record_partial_landing` **before** calling `record_landed_integration(..., checkpoint=True)`, returning `state="checkpointed"` without closing the ongoing master or staging final debt. With `checkpoint=False`, a final completed master stages fsynced `.ar-sidecars/post-landing-debt.json` (when debt is present) or clears any stale sidecar (`clear_post_landing_debt`, legacy-first, when clean) **before** calling `record_landed_integration(..., checkpoint=False)`.
 
 The result payload is built by `_identity_payload` cit:([`_identity_payload`], mcp/src/agents_remember/worktrees/modules/record_landing.py:525-531)
 rather than by `status_payload`. That is deliberate: this operation has no worktree or provider state
@@ -116,15 +116,20 @@ No configured external source applies.
 
 The following current source boundaries establish the ledger-retirement behavior.
 
-- The handler resolves canonical hex OIDs, consults transition and landing preconditions before dry/apply publication, and retains the actual code and memory facts. [5]
+- The handler resolves canonical hex OIDs, consults transition and landing preconditions (including `local_branch_ref`-qualified reachability in `_reachability_refusal`) before dry/apply publication, and retains the actual code and memory facts. [5]
+
 - `_early_record_state` delegates `already-recorded`, open-master `master-not-completed` (A3d/A3e), and `checkpoint-not-monotonic` (A3b) decisions to `evaluate_record_landing_transition` and `landing_policy.evaluate_checkpoint_record_transition`. [8]
+
 - `_recorded_success_result` reads canonical integrated commit OIDs from the updated contract and preserves checkpointed still-open summaries. [9]
+
 - `_resolve_landed_commits` refuses disabled and abandoned contracts with `CONTRACT_ABANDONED_CODE` (`contract-abandoned`) before OID canonicalization and `already-recorded` checks without overwriting `cleanup: abandoned`. [20]
+
 - `_landing_request` delegates judged code selection to `_judged_master_code` (`select_judged_master_code`), sets `master_end=True` and `document_base=master_document_base(...)` for final series recordings, and sets `master_end=False` / `document_base=None` for leaves or checkpoints. [19]
 
 - Conversion guidance follows the central case value, with exact sync arguments or separately carried first-conversion argv; unknown supplies no step. [18]
 
 - The shared writer this route calls, and the cell it publishes. [6]
+
 - The local route that already recorded its own landing. [7]
 
 - Cleanup refuses until the cell this route sets reads completed. (`integration_status`) [10]

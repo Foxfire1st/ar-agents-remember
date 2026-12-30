@@ -250,7 +250,9 @@ The host contract pins `@getpaseo/cli` `0.17.4` (`extraArgsProviders: ["claude"]
 - Command capture, snapshot removal and observer paths are shared primitive operations. [13]
 
 
+
 - Remaining opt-in memory-cap planning, report retention/redaction and package/source version resolution keep their primitive owners; removed inbox backoff and deleted `provider_degradation_settings.py` supply no current scheduler or parser. [14]
+
 
 [15] mcp/src/agents_remember/kernel/primitives/paseo_host_contract.py — lines 1-12; mcp/src/agents_remember/kernel/primitives/paseo_node_paths.py — lines 1-71; mcp/src/agents_remember/kernel/primitives/user_settings_location.py — lines 1-46
 

@@ -578,12 +578,12 @@
         },
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:7e625df731f57d98f2f21af26ce84c82a1622f1e46e28db0c90f326010b525db",
             "locator": {
-              "end": 382,
+              "end": 437,
               "kind": "line_range",
-              "start": 331
+              "start": 386
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -591,12 +591,12 @@
         },
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:0d7867e76db6328493405fc204b46ea00f96470e5cba83190711d9d6add4b536",
             "locator": {
-              "end": 469,
+              "end": 524,
               "kind": "line_range",
-              "start": 427
+              "start": 482
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -609,7 +609,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f1f9017c8f1ade2e768ade12e934f8f5fd18bdd",
+            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
             "content": "sha256:59e0e1653d5a589fe09a0646e0ece6d41f34bb59394ec582e7af93d79916c9f6",
             "locator": {
               "end": 769,
@@ -791,12 +791,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:c8d5b3f1af5cfecddc5f379e3b0a88962b9e5b4cc585010519455d97b599c56b",
             "locator": {
-              "end": 485,
+              "end": 540,
               "kind": "line_range",
-              "start": 427
+              "start": 482
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -805,12 +805,12 @@
       ]
     },
     "45": {
-      "note": "The checkpoint worktree_status recommendation also carries repo_id; this arm is not reached by the workflow module.\n\nAnchor: `_post_integration_phase`",
+      "note": "The checkpoint worktree_status recommendation also carries repo_id; this arm is not reached by the workflow module.",
       "targets": [
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
-            "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:491ff14d1dacd3d81172a2d4555e13cfedeea62e6e65cff8c1ebc5e74f13b8a8",
             "locator": {
               "kind": "file"
             },
@@ -825,12 +825,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:0d7867e76db6328493405fc204b46ea00f96470e5cba83190711d9d6add4b536",
             "locator": {
-              "end": 469,
+              "end": 524,
               "kind": "line_range",
-              "start": 427
+              "start": 482
             },
             "path": "mcp/src/agents_remember/worktrees/modules/guidance.py"
           },
@@ -851,12 +851,12 @@
       ]
     },
     "47": {
-      "note": "The declaration `A5c` shows is not asserted (`carryover-pending`).  Anchor: `required_args`\n\nAnchor: `_post_integration_phase`",
+      "note": "The declaration `A5c` shows is not asserted (`carryover-pending`).  Anchor: `required_args`",
       "targets": [
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
-            "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:491ff14d1dacd3d81172a2d4555e13cfedeea62e6e65cff8c1ebc5e74f13b8a8",
             "locator": {
               "kind": "file"
             },

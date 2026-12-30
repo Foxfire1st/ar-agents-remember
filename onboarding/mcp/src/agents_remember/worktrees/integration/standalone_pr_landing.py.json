@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+        "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
         "content": "sha256:179e517292e3b8d8bd04df85c88fb0a4b38231b3f9b4c934cd986270afe22e2b",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+        "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
         "content": "sha256:5798a9d4ca4a59fd1ba6abae953766e25e330f27ccabd0221695c827d16bc819",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+        "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
         "content": "sha256:da5e8204c929403132b05ce03e55522f1b01fbdbb3aa1b4c683117aba43b5e44",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,26 @@
     },
     {
       "anchor": {
-        "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
-        "content": "sha256:808af339ef2537727e431891f3658f361e9b861d6f72ce788f130a447eb08edf",
+        "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
+        "content": "sha256:474ca1a89338d1360c21c761f763eeafd2b9cc1ada2b861ec88e091e2f243d8d",
+        "locator": {
+          "kind": "symbol",
+          "name": "pr_landed_standalone_blockers"
+        }
+      },
+      "id": "RLZ-NM6ATK",
+      "invariant": "INV-DBS980",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C2.1-C2.2",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Qualifies code_source_branch via local_branch_ref when checking standalone PR landing reachability.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
+        "content": "sha256:541a7e9d0b25bf5f7125a82cf3911c2e017c33c0d8730800e3ef54b461f3faec",
         "locator": {
           "kind": "symbol",
           "name": "_external_memory_landed"
@@ -75,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
-        "content": "sha256:51aec3ccf5d578ba6cb61eb96fd62f5813fa316de031840716994448e17ae694",
+        "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
+        "content": "sha256:474ca1a89338d1360c21c761f763eeafd2b9cc1ada2b861ec88e091e2f243d8d",
         "locator": {
           "kind": "symbol",
           "name": "pr_landed_standalone_blockers"
@@ -90,6 +108,24 @@
       },
       "rationale": "Computes the exact readiness blocker list for PR-landed standalone masters: master-abandoned, landed-commit-missing, not-landed-on-target-branch, and memory-carryover-incomplete.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
+        "content": "sha256:541a7e9d0b25bf5f7125a82cf3911c2e017c33c0d8730800e3ef54b461f3faec",
+        "locator": {
+          "kind": "symbol",
+          "name": "_external_memory_landed"
+        }
+      },
+      "id": "RLZ-Y9WD64",
+      "invariant": "INV-DBS980",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C2.1-C2.2",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Qualifies memory_source_branch via local_branch_ref when verifying external memory PR landing reachability.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -98,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+            "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
             "content": "sha256:fce23418a68d9439d3f6c74813420fd871c05a822eb6e034e6cc9b2e1ff20a9b",
             "locator": {
               "kind": "symbol",
@@ -109,7 +145,7 @@
         },
         {
           "anchor": {
-            "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+            "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
             "content": "sha256:54aa00689d2e71a9f7aca0ced13c68a96a9196653865a97ebcfb38cdeadd197b",
             "locator": {
               "kind": "symbol",
@@ -125,7 +161,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+            "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
             "content": "sha256:da5e8204c929403132b05ce03e55522f1b01fbdbb3aa1b4c683117aba43b5e44",
             "locator": {
               "kind": "symbol",
@@ -137,12 +173,12 @@
       ]
     },
     "3": {
-      "note": "`pr_landed_standalone_blockers` and `_external_memory_landed` compute `master-abandoned`, `landed-commit-missing`, `not-landed-on-target-branch`, and `memory-carryover-incomplete` without requiring `closeout_status == \"completed\"` or `code_commit`.",
+      "note": "`pr_landed_standalone_blockers` and `_external_memory_landed` compute `master-abandoned`, `landed-commit-missing`, `not-landed-on-target-branch`, and `memory-carryover-incomplete` using `local_branch_ref`-qualified source branches without requiring `closeout_status == \"completed\"` or `code_commit`.",
       "targets": [
         {
           "anchor": {
-            "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
-            "content": "sha256:51aec3ccf5d578ba6cb61eb96fd62f5813fa316de031840716994448e17ae694",
+            "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
+            "content": "sha256:474ca1a89338d1360c21c761f763eeafd2b9cc1ada2b861ec88e091e2f243d8d",
             "locator": {
               "kind": "symbol",
               "name": "pr_landed_standalone_blockers"
@@ -152,8 +188,8 @@
         },
         {
           "anchor": {
-            "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
-            "content": "sha256:808af339ef2537727e431891f3658f361e9b861d6f72ce788f130a447eb08edf",
+            "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
+            "content": "sha256:541a7e9d0b25bf5f7125a82cf3911c2e017c33c0d8730800e3ef54b461f3faec",
             "locator": {
               "kind": "symbol",
               "name": "_external_memory_landed"
@@ -168,7 +204,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+            "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
             "content": "sha256:179e517292e3b8d8bd04df85c88fb0a4b38231b3f9b4c934cd986270afe22e2b",
             "locator": {
               "kind": "symbol",
@@ -179,7 +215,7 @@
         },
         {
           "anchor": {
-            "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+            "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
             "content": "sha256:8efbb0ff8216c627f534a5aefae5a598d7ad05781e73009275ad89bf5c903da5",
             "locator": {
               "kind": "symbol",
@@ -190,7 +226,7 @@
         },
         {
           "anchor": {
-            "blob": "6068a7f16f03f9832d81b0c8862dd4a85ac25aa5",
+            "blob": "7575b640de7a3b3afbbce031afa93c0442532a9a",
             "content": "sha256:c8c1d75ec42f191c30dd982a153658c9e10f968285b6902c79f9b8bb9b030ae1",
             "locator": {
               "kind": "symbol",

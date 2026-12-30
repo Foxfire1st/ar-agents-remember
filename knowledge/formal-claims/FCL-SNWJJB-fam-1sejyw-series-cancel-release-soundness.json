@@ -15,7 +15,8 @@
     "targetRevision": 4,
     "uncoveredClauses": [
       "Live Git/store safety-fact observation in atomic_series_activation_transaction.py::_series_cancel_safety_facts and fail-closed permanent-leaf checkout checks in sync_transaction_parking.py::_orphaned_park_stashes (covered by ASM b2 and real-Git tests).",
-      "Physical Git rollback, stash restoration, executable mode bits, raw binary CRLF/bare-CR save-first patch I/O, and ref/partial-pin recovery outside the finite policy core (covered by ASM b3 and real-Git tests)."
+      "Physical Git rollback, stash restoration, executable mode bits, raw binary CRLF/bare-CR save-first patch I/O, and ref/partial-pin recovery outside the finite policy core (covered by ASM b3 and real-Git tests).",
+      "L3 fail-closed Git probe hardening (sync_transaction_authority.py) and --untracked-files=all cleanliness enforcement (sync_transaction_git/_read.py) reinforce the I/O adapter boundary outside the pure finite sync_activation_policy.py core without altering policy decision transitions (verified by test_reopen_spine_ref_qualification_cas_checkout_integration.py)."
     ]
   },
   "declarationDigest": "sha256:e6edf10abf10773d1414d56b5524cd007637367b1f288d8bab3866022ab59028",
@@ -31,18 +32,18 @@
     "task": "261230-GIT"
   },
   "packageId": "PPK-GF0BK4",
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-formal-claim/v1",
   "title": "FAM-1SEJYW Atomic-series reconciling -> vacant cancel release soundness (B2)",
   "writer": {
-    "at": "2026-12-30T09:57:18+01:00",
+    "at": "2026-12-30T12:19:31+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L2",
+    "leaf": "261230-GIT-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123002-f7b0-4000-8003-261230000002",
+    "seat": "26123003-f7b0-4000-8003-261230000003",
     "task": "261230-GIT"
   }
 }

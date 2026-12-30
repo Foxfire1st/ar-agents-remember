@@ -78,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
             "content": "sha256:5da92fb48d671caaa4fe5c767a4069b245373302dc1ba7710c5ce6e55df46734",
             "locator": {
               "kind": "symbol",
@@ -126,8 +126,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c5a4f6724a27cfe8f2b16e5ec40a773c65700b52",
-            "content": "sha256:058a75554c4f0d28f4d123526c92b93fa91c421259af00273b4c4840f00f7e6f",
+            "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
+            "content": "sha256:e27bad595fc3b03ba0701ee0ff659cd78536fb8a9526f9097ef22cbda801be1e",
             "locator": {
               "kind": "file"
             },
@@ -138,12 +138,12 @@
       ]
     },
     "5": {
-      "note": "The projection that names the finalization move.\n\nAnchor: `_post_integration_phase`",
+      "note": "The projection that names the finalization move.",
       "targets": [
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
-            "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:491ff14d1dacd3d81172a2d4555e13cfedeea62e6e65cff8c1ebc5e74f13b8a8",
             "locator": {
               "kind": "file"
             },

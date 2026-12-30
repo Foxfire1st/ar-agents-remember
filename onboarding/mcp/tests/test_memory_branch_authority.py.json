@@ -60,8 +60,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dff719af46f81e8d6c866e301615a06883df7d90",
-            "content": "sha256:3c39132c4dd5431a58bfe3c8ee9f44cee937a8e04817b5104d6b5061a05b542c",
+            "blob": "a803f8ffa9bf42e64df3c9029bc5eda4fb9960e4",
+            "content": "sha256:15f9a084d0dabad8b92cfd4aaffee50f3f9975f36fd549d0b32a158dda1e9988",
             "locator": {
               "kind": "symbol",
               "name": "memory_repository_default_branch"
@@ -111,7 +111,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f1f9017c8f1ade2e768ade12e934f8f5fd18bdd",
+            "blob": "cfef99b2e9903ed794f161d1f536b23b5b0860ce",
             "content": "sha256:b20b064c91520d94fcdf7dc82d5b2995f278685264e074f07a9a11eef4d4addf",
             "locator": {
               "end": 412,

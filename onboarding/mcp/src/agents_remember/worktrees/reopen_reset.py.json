@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4597b46e719ba29063680a0959fc3c6634d54b68",
+        "blob": "941e1b6721e863eb487ea89a195171a8a42ea8b7",
         "content": "sha256:6bc625cbf97af30edbd0fefabed9db458b48f4faeee79d016d5b646bc25f5fe9",
         "locator": {
           "kind": "symbol",
@@ -18,16 +18,52 @@
       },
       "rationale": "Resets stale_entries=() when building a reopened contract so prior-generation debt cannot leak forward (A4).",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "941e1b6721e863eb487ea89a195171a8a42ea8b7",
+        "content": "sha256:ecc5b586d1edb487a17d216fbf85b6625cb6c78cbee7205677f28a9149dae947",
+        "locator": {
+          "kind": "symbol",
+          "name": "_is_sanctioned_reopen_reset"
+        }
+      },
+      "id": "RLZ-J327PG",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "GIT-R03-C1-C4e-reopen",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Preserves exact equality for leaf and non-advancing resets while verifying advanced series re-cut tombstones structurally and by immutable archived-landing-to-new-base commit ancestry.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "941e1b6721e863eb487ea89a195171a8a42ea8b7",
+        "content": "sha256:6f4dc59ee065fce0d58b67a1e58155387481ba78378c1edd20637ee803aa3cd1",
+        "locator": {
+          "kind": "symbol",
+          "name": "_series_recut_reopened_contract"
+        }
+      },
+      "id": "RLZ-SZGCZG",
+      "invariant": "INV-M3N2Y5",
+      "origin": {
+        "handoffEntry": "GIT-R03-C1-C4e-reopen",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Derives the deterministic reopened series tombstone with advanced code/memory base commits and an exact reopen-recut sync_log transition for re-cut legs only.",
+      "role": "primary-authority"
     }
   ],
   "references": {
     "1": {
-      "note": "The file realizes its current contract at the corrected candidate, resetting `stale_entries=()` in `_reopened_contract`.",
+      "note": "The file realizes its current contract at the corrected candidate, resetting `stale_entries=()` in `_reopened_contract`, building deterministic re-cut base/`sync_log` tombstones in `_series_recut_reopened_contract`, and verifying sanctioned reopen resets in `_is_sanctioned_reopen_reset`.",
       "targets": [
         {
           "anchor": {
-            "blob": "4597b46e719ba29063680a0959fc3c6634d54b68",
-            "content": "sha256:d13fe3dd984cdef24d7b4fce6847d328dce593d7ce4cb6d43bf2becbda8d48da",
+            "blob": "941e1b6721e863eb487ea89a195171a8a42ea8b7",
+            "content": "sha256:a7afdc101718da01227689d8b01ef941256aa8350ee408a4db7f3d251a373d8e",
             "locator": {
               "kind": "file"
             }

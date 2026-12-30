@@ -230,12 +230,12 @@
       ]
     },
     "2": {
-      "note": "Ref reconstruction and contract/base constraints come from the sync authority module.\n\nAnchor: `side_record`, `require_record_contract`",
+      "note": "Ref reconstruction and contract/base constraints come from the sync authority module.",
       "targets": [
         {
           "anchor": {
-            "blob": "16e70cbf23e8fda427d5f67b21ff4381084e5fbe",
-            "content": "sha256:d028a8fe2bfab6fd2a9097ac6cfd8f5d7dafa4043a48a071b7c2b2d22ed3da61",
+            "blob": "a77a52a761ca8876adb9cb820da831840a0337aa",
+            "content": "sha256:50df1723b80fb4c3ef2eef19547104ddac3b8e858f871d12f55c09fbf9510438",
             "locator": {
               "kind": "symbol",
               "name": "side_record"
@@ -246,7 +246,7 @@
         },
         {
           "anchor": {
-            "blob": "16e70cbf23e8fda427d5f67b21ff4381084e5fbe",
+            "blob": "a77a52a761ca8876adb9cb820da831840a0337aa",
             "content": "sha256:541ad345ff83c9dacb613b072e0526e18a9d5839a532b0d2b147ee833f4d0eea",
             "locator": {
               "kind": "symbol",
@@ -292,12 +292,12 @@
         },
         {
           "anchor": {
-            "blob": "16e70cbf23e8fda427d5f67b21ff4381084e5fbe",
+            "blob": "a77a52a761ca8876adb9cb820da831840a0337aa",
             "content": "sha256:606f33b5558e4d0d873beea4fe998a3cb0c73c6d13d9bbd301b1eeebf754f308",
             "locator": {
-              "end": 753,
+              "end": 774,
               "kind": "line_range",
-              "start": 746
+              "start": 767
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
           },

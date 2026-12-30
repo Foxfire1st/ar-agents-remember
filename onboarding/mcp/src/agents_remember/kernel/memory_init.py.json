@@ -361,24 +361,11 @@
         },
         {
           "anchor": {
-            "blob": "dff719af46f81e8d6c866e301615a06883df7d90",
-            "content": "sha256:3c39132c4dd5431a58bfe3c8ee9f44cee937a8e04817b5104d6b5061a05b542c",
+            "blob": "a803f8ffa9bf42e64df3c9029bc5eda4fb9960e4",
+            "content": "sha256:15f9a084d0dabad8b92cfd4aaffee50f3f9975f36fd549d0b32a158dda1e9988",
             "locator": {
               "kind": "symbol",
               "name": "memory_repository_default_branch"
-            },
-            "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_repository.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "dff719af46f81e8d6c866e301615a06883df7d90",
-            "content": "sha256:8f81441ee34f08815ab0cb6e6fb9a15fa3e8dfcd990509707e32136391bfa820",
-            "locator": {
-              "end": 87,
-              "kind": "line_range",
-              "start": 51
             },
             "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_repository.py"
           },

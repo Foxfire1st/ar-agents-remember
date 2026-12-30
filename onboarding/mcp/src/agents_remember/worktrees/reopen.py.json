@@ -105,12 +105,12 @@
       ]
     },
     "23": {
-      "note": "Contract reset preserves identity while clearing two-output provenance.\n\nAnchor: `_reopened_contract`",
+      "note": "Contract reset preserves identity while clearing two-output provenance.",
       "targets": [
         {
           "anchor": {
-            "blob": "4597b46e719ba29063680a0959fc3c6634d54b68",
-            "content": "sha256:d13fe3dd984cdef24d7b4fce6847d328dce593d7ce4cb6d43bf2becbda8d48da",
+            "blob": "941e1b6721e863eb487ea89a195171a8a42ea8b7",
+            "content": "sha256:a7afdc101718da01227689d8b01ef941256aa8350ee408a4db7f3d251a373d8e",
             "locator": {
               "kind": "file"
             },
@@ -125,7 +125,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4597b46e719ba29063680a0959fc3c6634d54b68",
+            "blob": "941e1b6721e863eb487ea89a195171a8a42ea8b7",
             "content": "sha256:18849a22f6422d15585b60237d37d467380867bb90ee039271f48892ebeafadf",
             "locator": {
               "kind": "symbol",
@@ -225,7 +225,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f6db0172d77040d4f64dd6de1fd9019ce42daedb",
+            "blob": "00aee787f24919047d0f12b7c7e0e480d6dd9693",
             "content": "sha256:45dab99e820c6a87591861c5360d7ecfe244bb50f60b23a1618c05b93df0fb1a",
             "locator": {
               "kind": "symbol",

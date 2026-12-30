@@ -31,7 +31,11 @@ closed.
 
 Existing atomic-series recognition resolves the canonical owner beneath
 `tasks/<repository>/<owner-relative-path>`, so a task-owned series is recognized without dropping
-the repository segment while foreign owners and missing contracts remain refused.
+the repository segment while foreign owners and missing contracts remain refused. `_publication_scope`
+requires an existing `memory_repository` path to resolve a valid Git repository identity via
+`_repository_identity` (failing closed on corrupt/unreadable memory repos rather than dropping them
+from scope), and `_require_atomic_surface_available` checks branch collision with fail-closed
+`require_branch_exists` so unreadable repositories fail closed instead of looking available.
 
 Since 260815-DAG-L13 every nature decision reads the **effective** execution nature
 (`scheduling_mode.effective_execution_nature`): commanded masters resolve through
@@ -113,7 +117,7 @@ still starts.
 
 - The end-to-end playthrough that proves a leaf commanded after a checkpoint landing still starts. [7]
 
-- The terminal-task guard admits PR-landed standalone masters (`sprint_ref is None` with empty `pr_landed_standalone_blockers`) on the `worktree_cleanup` branch before `Completed`, and unconditionally refuses `worktree_abandon` on any `completed`/`checkpointed` series or `completed` leaf via `landing_policy.abandon_guard_action_for`. [8]
+- The terminal-task guard admits PR-landed standalone masters (`sprint_ref is None` with empty `pr_landed_standalone_blockers`) on the `worktree_cleanup` branch before `Completed`, unconditionally refuses `worktree_abandon` on any `completed`/`checkpointed` series or `completed` leaf via `landing_policy.abandon_guard_action_for`, and `_publication_scope` / `_require_atomic_surface_available` fail closed on unreadable repositories. [8]
 - `standalone_master_status` proves via `_master_authority` that no sprint commands a series contract and returns the standalone master's document status. [12]
 
 ### Docs References

@@ -181,7 +181,9 @@ No external domain claim is required.
 - The public tools the master-level beats drive. [6]
 
 
+
 - The one eligibility decision the checkpoint preview and apply both read, and the `checkpointed` cell this module asserts after the landing. [7]
+
 
 
 
@@ -204,6 +206,7 @@ No meaningful cross-repo references found.
 
 - The `integration` lane selects `mcp/tests/test_lifecycle_playthrough_end_to_end.py` (`mcp/tests/test-evidence-lanes.toml:849`). [10] [13]
 
+
 - The deleted child-admission seal this module is the regression proof for: its module and call sites are gone, and masters are no longer locked by their own landing. The stop the module plays is `pause_result`, whose already-stopped branch answers an unselected master. \[5] [19]
 
 
@@ -213,6 +216,6 @@ No meaningful cross-repo references found.
 
 
 
+
+
 - The lifecycle catalog lists mcp/tests/test_lifecycle_playthrough_end_to_end.py as an exact consumer of _user_settings_guard.py, checkpoint_landing_test_support.py, curator_coherence_test_support.py, fixtures/repository_profiles/node/package-lock.json, and writer_worklist_test_support.py. [20]
-
-

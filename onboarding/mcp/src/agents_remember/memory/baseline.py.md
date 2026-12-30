@@ -158,7 +158,9 @@ the current working-candidate behavior; historical entries below retain their or
 - The existing baseline case checks unborn readiness, one attributed commit, and unavailable-history refusal. [5]
 - The shared memory-content policy the content commit excludes, and the reason the exclusion belongs on the staging call. [8]
 
+
 - The recorded memory default-branch authority this file follows rather than a fixed branch name. [11]
+
 
 - The actionable-drift refusal names the `l-01-agent-lifecycles` Curator procedure and `--accept-drift`. [22]
 

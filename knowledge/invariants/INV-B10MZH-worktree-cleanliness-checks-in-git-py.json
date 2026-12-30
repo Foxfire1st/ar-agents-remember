@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans modules/git.py, sync_transaction_git/_read.py, and modules/quality/master_full_check.py, is guarded by a real-Git status.showUntrackedFiles=no test, and prevents user Git configuration from hiding untracked files during cleanliness, sync, and pre-PR checks."
+  },
+  "applicability": "Worktree cleanliness and dirty-path status queries in modules/git.py, sync_transaction_git/_read.py, and modules/quality/master_full_check.py.",
+  "conditions": [
+    "Porcelain git status invocations pass explicit --untracked-files=all (or -uall) so repository or user Git config status.showUntrackedFiles=no cannot hide dirty untracked files.",
+    "Existing external-memory root memory.md cache exclusions remain preserved alongside --untracked-files=all."
+  ],
+  "exclusions": [
+    "Ignored files governed by .gitignore and explicitly excluded derived memory.md cache paths."
+  ],
+  "id": "INV-B10MZH",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_reopen_spine_ref_qualification_cas_checkout_integration.py::test_c4b_show_untracked_files_no_still_detects_untracked_and_preserves_memory_exclusion"
+      ],
+      "path": "261230-GIT-L3-curator-handoff.json"
+    },
+    "handoffEntry": "GIT-R03@v1 C4b",
+    "leaf": "261230-GIT-L3",
+    "task": "261230-GIT"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Worktree cleanliness checks in git.py, sync_transaction_git/_read.py, and quality/master_full_check.py pass --untracked-files=all to git status --porcelain while preserving memory.md cache exclusions so status.showUntrackedFiles=no cannot hide untracked files.",
+  "supersedes": [],
+  "title": "Porcelain worktree cleanliness checks enforce --untracked-files=all",
+  "writer": {
+    "at": "2026-12-30T12:11:08+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261230-GIT-L3",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
+  }
+}

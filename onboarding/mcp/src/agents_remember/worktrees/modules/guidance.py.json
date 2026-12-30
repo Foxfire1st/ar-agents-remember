@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+        "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+        "content": "sha256:7c6de8c01f7598501043f2f8e4458baaf147789c66ca01911822a5926494c949",
+        "locator": {
+          "kind": "symbol",
+          "name": "matched_landing_target_branch"
+        }
+      },
+      "id": "RLZ-DDBH9E",
+      "invariant": "INV-XTCNNG",
+      "origin": {
+        "handoffEntry": "GIT-R03-C4cd-unrecorded-carryover",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Resolves qualified local refs/heads/<source_branch> first and repository-default fallback only for closed pull-request landings across carryover_done and finalize.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
         "content": "sha256:8834d8190f8387e3a93d102a792e423b5d54f766c7bfcde0a010f60cd0a829db",
         "locator": {
           "kind": "symbol",
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
-        "content": "sha256:7e419d35aa7f979e539b9fb1f3d1a7bb92874c14905ed175be52bdbcbc7caae7",
+        "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+        "content": "sha256:f1651685608373d02cdc14f9103646df67be499b7a3fe0a0d37fdf929d3d0fc1",
         "locator": {
           "kind": "symbol",
           "name": "carryover_done"
@@ -44,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:b1b396e2b5e0ef1177161a72ae252734249af9fa9137689b9c5e01d926ac7625",
             "locator": {
               "kind": "symbol",
@@ -55,7 +73,7 @@
         },
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:f2d81d7f90dd19a4123e31afd6ac3ee1329a8a29a705df77de5161fef7f8d8cd",
             "locator": {
               "kind": "symbol",
@@ -66,24 +84,24 @@
         },
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:2125bd6ce2fd347d0cc23e126d0385544b99126bbd4385eb50fe5687d3e65e14",
             "locator": {
-              "end": 75,
+              "end": 80,
               "kind": "line_range",
-              "start": 64
+              "start": 69
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:38e61e36785dda5b4244f8b464d08cd556bdd4bd3af198f19dcd5d2119fef86d",
             "locator": {
-              "end": 178,
+              "end": 183,
               "kind": "line_range",
-              "start": 155
+              "start": 160
             }
           },
           "kind": "code"
@@ -91,15 +109,26 @@
       ]
     },
     "2": {
-      "note": "Carryover completion is a real two-repository ancestry proof that delegates post-checkpoint commit-pair selection to `select_carryover_commit_source`.",
+      "note": "Carryover completion is a real two-repository ancestry proof that delegates post-checkpoint commit-pair selection to `select_carryover_commit_source` and resolves qualified local landing targets (with PR-strategy repository-default fallback) via `matched_landing_target_branch`.",
       "targets": [
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
-            "content": "sha256:7e419d35aa7f979e539b9fb1f3d1a7bb92874c14905ed175be52bdbcbc7caae7",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:f1651685608373d02cdc14f9103646df67be499b7a3fe0a0d37fdf929d3d0fc1",
             "locator": {
               "kind": "symbol",
               "name": "carryover_done"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:7c6de8c01f7598501043f2f8e4458baaf147789c66ca01911822a5926494c949",
+            "locator": {
+              "kind": "symbol",
+              "name": "matched_landing_target_branch"
             }
           },
           "kind": "code"
@@ -111,7 +140,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:656888b6f80fc1973338abb55a25f4b33bd3eba3d5b4a221a5bfafaf5ce12860",
             "locator": {
               "kind": "symbol",
@@ -122,12 +151,12 @@
         },
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
             "content": "sha256:1a47259c93d114ae5f9f094ac5cd3537012434d42944e406beb755899538e76f",
             "locator": {
-              "end": 286,
+              "end": 341,
               "kind": "line_range",
-              "start": 276
+              "start": 331
             }
           },
           "kind": "code"
@@ -139,8 +168,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
-            "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:491ff14d1dacd3d81172a2d4555e13cfedeea62e6e65cff8c1ebc5e74f13b8a8",
             "locator": {
               "kind": "file"
             }
@@ -236,8 +265,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
-            "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:491ff14d1dacd3d81172a2d4555e13cfedeea62e6e65cff8c1ebc5e74f13b8a8",
             "locator": {
               "kind": "file"
             }

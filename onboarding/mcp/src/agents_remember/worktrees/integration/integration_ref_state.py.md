@@ -20,7 +20,7 @@ Read exact protected-ref observations and classify them against accepted and int
 
 `classify_integration_authority_refs` reads code and optional external-memory source refs from their recorded repositories. Before-state comes from accepted source commits; intended state comes from `codeCommit` and `memoryContentCommit`. Exact before-state is `unchanged`. A combination in which every observed ref is either its accepted old value or its intended new value is `intended`, including a torn pair. An unexpected object or unreadable/missing ref is `conflict`.
 
-The public payload distinguishes mechanically recoverable publication interruption from a developer decision. `_read_ref` preserves repository-unreadable, ref-missing, and ref-unreadable categories. Observation itself performs no mutation.
+The public payload distinguishes mechanically recoverable publication interruption from a developer decision. `_read_ref` preserves repository-unreadable, ref-missing (only on rc 1 with empty stderr), and ref-unreadable categories. `classify_integration_cas_failure` (taking `IntegrationCasFailureContext` and returning `IntegrationCasRecoveryFacts`) re-reads live protected refs after a CAS failure to distinguish `failure_kind="ref-moved"` (emitting `state="integration-ref-race"`) from `failure_kind="git-refusal"` (emitting `state="integration-ref-update-refused"` with verbatim Git stderr and without claiming the branch moved), and exposes structured `codeRefLanded`, `codeCheckoutRefreshed`, `failureKind`, and `gitError` recovery facts through `command_payload`. Observation itself performs no mutation.
 
 ### Conventions
 
@@ -50,7 +50,7 @@ These current source spans identify the implementation owners and the specific a
 - Observed objects and public conflict/interruption payloads. [1]
 - Exact accepted/intended state classification uses the actual memory output. [2]
 - The total live classifier reads the actual memory output to decide accepted versus intended state. [3]
-- Canonical ref reading preserves stable failure categories. [4]
+- Canonical ref reading preserves stable failure categories (treating rc 1 only with empty stderr as `ref-missing`), and `classify_integration_cas_failure` / `IntegrationCasRecoveryFacts` distinguish `ref-moved` from `git-refusal` with verbatim Git stderr and `codeRefLanded`/`codeCheckoutRefreshed` recovery payloads. [4]
 
 ### Cross-Repo References
 

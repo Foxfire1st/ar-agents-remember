@@ -11,11 +11,12 @@
   "covers": {
     "clauseSummary": "Proves constructor disjointness (RefuseNonMonotonic != Proceed, WorkBranchTip != LandedCommit), per-leg code and external-memory monotonicity refusals on both checkpoint repeats and final promotions whenever a prior integrated leg is not an ancestor of the incoming commit, monotonic advance admission, write-side tip selection (WorkBranchTip iff workTipIsAncOfLanded), and read-side partial_landing_row_acknowledges_tips rejection of uncontained code or external-memory tips.",
     "targetId": "INV-XTCNNG",
-    "targetRevision": 3,
+    "targetRevision": 4,
     "uncoveredClauses": [
       "Git ancestry checks (is_ancestor, branch_commit) in unrecorded.py::evaluate_record_landing_transition, contained_work_tip, and sidecar.py::_row_tip_contained.",
       "Atomic fsynced partial-landings.json persistence, ancestor pruning, MAX_PARTIAL_LANDING_ACKS=32 capping, and os.lstat ENOENT-only legacy seeding in sidecar.py::record_partial_landing.",
-      "Strict 7-64 hex OID canonicalization and ref-collision checks in standalone_pr_landing.py::canonicalize_commit_oid."
+      "Strict 7-64 hex OID canonicalization and ref-collision checks in standalone_pr_landing.py::canonicalize_commit_oid.",
+      "L3 I/O probe and detached-HEAD hardening (fail-closed Git probes via _git_probe/resolve_ref/is_ancestor, refs/heads/ branch qualification, and branchless detached-HEAD currentness/carryover observation in unrecorded.py, record_landing.py, guidance.py, integration_branch_authority.py, standalone_pr_landing.py, finalize.py, and integrate.py) operates outside the pure landing_policy.py core and is verified by test_reopen_spine_ref_qualification_cas_checkout_integration.py."
     ]
   },
   "declarationDigest": "sha256:e7663199d674f4fb6f3aecdbd647336081ce06872e44954d5751c871421c2b83",
@@ -31,18 +32,18 @@
     "task": "261230-GIT"
   },
   "packageId": "PPK-AYBCNV",
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-formal-claim/v1",
   "title": "INV-XTCNNG Per-leg checkpoint monotonicity and partial-landing tip containment (A3b, A3c)",
   "writer": {
-    "at": "2026-12-30T07:06:38+01:00",
+    "at": "2026-12-30T12:19:31+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L1",
+    "leaf": "261230-GIT-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123001-f7b0-4000-8003-261230000001",
+    "seat": "26123003-f7b0-4000-8003-261230000003",
     "task": "261230-GIT"
   }
 }

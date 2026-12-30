@@ -20,12 +20,12 @@
         },
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:0e79ba415fc69c4911c449a0d32333a3dd33e0aa68e711b17568dba622df25cb",
             "locator": {
-              "end": 988,
+              "end": 1111,
               "kind": "line_range",
-              "start": 975
+              "start": 1098
             },
             "path": "mcp/src/agents_remember/worktrees/modules/git.py"
           },
@@ -33,12 +33,12 @@
         },
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:1195728b19af21f629571abbfeb4fded7ff821b5d4e5eaa5b03576e2bdf0cb6d",
             "locator": {
-              "end": 946,
+              "end": 1069,
               "kind": "line_range",
-              "start": 931
+              "start": 1054
             },
             "path": "mcp/src/agents_remember/worktrees/modules/git.py"
           },
@@ -46,12 +46,12 @@
         },
         {
           "anchor": {
-            "blob": "9cfaea0658dd0c7c7e4ab655d0031da3b206961d",
+            "blob": "ffc6d18988efcd8b0095965662b331f5ca399c1e",
             "content": "sha256:09041fbb1dc62ffbb3e5d7e1edc8feb428539e8c960cd11661e8c32767ef56b7",
             "locator": {
-              "end": 963,
+              "end": 1086,
               "kind": "line_range",
-              "start": 949
+              "start": 1072
             },
             "path": "mcp/src/agents_remember/worktrees/modules/git.py"
           },

@@ -77,12 +77,12 @@
   ],
   "references": {
     "1": {
-      "note": "`status_payload` calls `landing_refs` and emits its result as the `landing` block.\n\nAnchor: `status_payload`; `_status_payload_with_landing`",
+      "note": "`status_payload` calls `landing_refs` and emits its result as the `landing` block.",
       "targets": [
         {
           "anchor": {
-            "blob": "d7a4650b40a39b9583658fabecca296c7ba963e8",
-            "content": "sha256:66e076929efdbb020fbf5e64a17376886c3fd8858c13811c66a70390f9ad13a1",
+            "blob": "feb461650a8f45d93f77479164eaa45cd9ba7a9a",
+            "content": "sha256:491ff14d1dacd3d81172a2d4555e13cfedeea62e6e65cff8c1ebc5e74f13b8a8",
             "locator": {
               "kind": "file"
             },

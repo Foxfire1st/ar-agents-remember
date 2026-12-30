@@ -97,7 +97,9 @@ No external Domain Documentation entries are configured. Source and test asserti
 
 - Only terminal transactions retire their exact restored stashes. [10]
 
+
 - Ref reconstruction and contract/base constraints come from the sync authority module. [2]
+
 
 
 - Rollback proof is centralized in the Git module. [3]

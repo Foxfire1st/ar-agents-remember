@@ -3,7 +3,97 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
+        "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+        "content": "sha256:bd5d1437f0f5cf9090bb538b920161fd4daaa31e974eef9ce887388f72f3b1f3",
+        "locator": {
+          "kind": "symbol",
+          "name": "require_integrated_memory_ancestry"
+        }
+      },
+      "id": "RLZ-2GEQD6",
+      "invariant": "INV-TEBBRT",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C4a",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Uses fail-closed require_ancestor when verifying integrated memory commits descend from the memory source.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+        "content": "sha256:0b3586a288a2b2c50af17d551ee6cca51f4fcc4c8af73ef15eb59ea9f5946321",
+        "locator": {
+          "kind": "symbol",
+          "name": "_try_refresh_code_checkout"
+        }
+      },
+      "id": "RLZ-2GXEGV",
+      "invariant": "INV-0T84PZ",
+      "origin": {
+        "handoffEntry": "GIT-R03-C3-ref-cas",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Refreshes the owned code checkout immediately after code CAS, deferring only unrelated-change or untracked-file errors and re-raising unexpected failures before memory moves.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+        "content": "sha256:1eaecde881be226903a84acb8896f7535c06d4647442496308df23ca1e19f4ff",
+        "locator": {
+          "kind": "symbol",
+          "name": "_compare_and_swap_ref"
+        }
+      },
+      "id": "RLZ-8GV45Q",
+      "invariant": "INV-0T84PZ",
+      "origin": {
+        "handoffEntry": "GIT-R03-C3-ref-cas",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Raises _RefUpdateFailure carrying exit status and transport-safe Git stderr on failed update-ref so refusals are never misclassified as silent false.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+        "content": "sha256:d3c036449f8aa6b0d0204388eef12222dcca95e7e6b72fdde578d8ae2d088ab9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_execute_cas"
+        }
+      },
+      "id": "RLZ-ANBGEW",
+      "invariant": "INV-0T84PZ",
+      "origin": {
+        "handoffEntry": "GIT-R03-C3-ref-cas",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Executes expected-old compare-and-swap and captures verbatim Git refusal stderr from _RefUpdateFailure for failure classification.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+        "content": "sha256:ac369fe43848bc49729d4f34548fa8335f0ea50d1cf6548fab1cd0c46eb9d68a",
+        "locator": {
+          "kind": "symbol",
+          "name": "IntegrationRefRace"
+        }
+      },
+      "id": "RLZ-C9T53X",
+      "invariant": "INV-0T84PZ",
+      "origin": {
+        "handoffEntry": "GIT-R03-C3-ref-cas",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Carries code_ref_landed and structured IntegrationCasRecoveryFacts and emits command_payload distinguishing integration-ref-race from integration-ref-update-refused.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
         "content": "sha256:389501c5b165205d5bd30831d8aab2ddad4d373649e8673dc7d036bce9380fd2",
         "locator": {
           "kind": "symbol",
@@ -21,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
-        "content": "sha256:24e12699bc99b02f9647b58f906a950093f8553c98e8668a8898b0f1b855b0bd",
+        "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+        "content": "sha256:74113cd6975395f3c8112a63a373a9c65ca1a7ee76ff95e9a90e349bfd2c6692",
         "locator": {
           "kind": "symbol",
           "name": "prepare_integration_ref_move"
@@ -39,7 +129,25 @@
     },
     {
       "anchor": {
-        "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
+        "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+        "content": "sha256:ecff0663466239a7f6b01858dfc92932e3c3412e10a0fe404275ee938c04f98d",
+        "locator": {
+          "kind": "symbol",
+          "name": "refresh_owned_checkout"
+        }
+      },
+      "id": "RLZ-Q0MZT5",
+      "invariant": "INV-0T84PZ",
+      "origin": {
+        "handoffEntry": "GIT-R03-C3-ref-cas",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Fails closed on untracked-file and diff errors while updating owned branch checkouts without discarding unrelated edits.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
         "content": "sha256:820de394bec97e960efba6ade61fac285beccf0512903cc5a861d374ca079792",
         "locator": {
           "kind": "symbol",
@@ -54,6 +162,42 @@
       },
       "rationale": "Dirty protected checkout refusal is retained and augmented with the actual active direct leaf.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+        "content": "sha256:1bf078a37269643c0a517cf9b878a9193c9313f4e62aaeb7414a128a4f30623a",
+        "locator": {
+          "kind": "symbol",
+          "name": "merge_integrated_commits"
+        }
+      },
+      "id": "RLZ-WGFA6N",
+      "invariant": "INV-0T84PZ",
+      "origin": {
+        "handoffEntry": "GIT-R03-C3-ref-cas",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Refreshes the owned code checkout immediately after code CAS succeeds before attempting memory CAS, retains the published code ref on memory failure with no reverse-CAS, and attaches IntegrationCasRecoveryFacts to IntegrationRefRace.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+        "content": "sha256:ef6a1eb2f7182b91e4fe03a641f72db7ba843f3cab876f8ce5224375d851e627",
+        "locator": {
+          "kind": "symbol",
+          "name": "_diff_quiet_matches"
+        }
+      },
+      "id": "RLZ-ZNCQ7J",
+      "invariant": "INV-0T84PZ",
+      "origin": {
+        "handoffEntry": "GIT-R03-C3-ref-cas",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Fails closed on git diff --quiet errors other than clean rc 1 with empty stderr during owned checkout refresh.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -62,7 +206,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
             "content": "sha256:1f9d9c2cc7b1d5dcaf46f62a5e3083fc69886f9fe7935064467e8af535d84ba8",
             "locator": {
               "kind": "symbol",
@@ -73,7 +217,7 @@
         },
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
             "content": "sha256:3d54c847ac533427708312616fc8fa0c71b63616a5dc1eebeca83892f95f985d",
             "locator": {
               "kind": "symbol",
@@ -85,12 +229,12 @@
       ]
     },
     "2": {
-      "note": "Preparation validates accepted output and source/checkout state. Anchor: `prepare_integration_ref_move`",
+      "note": "Preparation validates accepted output and source/checkout state with fail-closed `require_ancestor`.\n\nAnchor: `prepare_integration_ref_move`",
       "targets": [
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
-            "content": "sha256:ce05f5fc145f185024d1aaa326734f49e026a14f2940a5bf83b6393b04abe7e9",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:f13d21923e5c2bb9903eba5a77ef6aef688c57f4bf13571c594cb76a1f779a91",
             "locator": {
               "kind": "file"
             }
@@ -100,12 +244,12 @@
       ]
     },
     "3": {
-      "note": "Ordered expected-old CAS retains a torn pair on a memory race.",
+      "note": "Ordered expected-old CAS refreshes owned code checkout right after code CAS before attempting memory CAS, retains the published code ref on memory failure with no reverse-CAS, and attaches structured `IntegrationCasRecoveryFacts` to `IntegrationRefRace`.",
       "targets": [
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
-            "content": "sha256:5a6cedc45ba08d5522b39500a5837e87c92f1c7250b8f818ec9b958f682c0b7a",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:1bf078a37269643c0a517cf9b878a9193c9313f4e62aaeb7414a128a4f30623a",
             "locator": {
               "kind": "symbol",
               "name": "merge_integrated_commits"
@@ -116,12 +260,12 @@
       ]
     },
     "4": {
-      "note": "Owned checkout refresh excludes only memory cache state.",
+      "note": "Owned checkout refresh excludes only memory cache state and fails closed on `ls-files` and `diff --quiet` errors via `_diff_quiet_matches`.",
       "targets": [
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
-            "content": "sha256:a6c3dd910fe11d284665e1e91e3a63dc5d3015540fc5d1d3f0f76a8ff2bff708",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:ecff0663466239a7f6b01858dfc92932e3c3412e10a0fe404275ee938c04f98d",
             "locator": {
               "kind": "symbol",
               "name": "refresh_owned_checkout"
@@ -166,12 +310,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d46e4349e78760575ad3176a73a7606cd7d95f6",
-            "content": "sha256:8d76a99de912734f83a1e91e6efb0a60a15bbf6cb1b1d7c8c3805793f8175c42",
+            "blob": "82a32568ee285d33d060e9c260d94f71bcb64e56",
+            "content": "sha256:820de394bec97e960efba6ade61fac285beccf0512903cc5a861d374ca079792",
             "locator": {
-              "end": 383,
-              "kind": "line_range",
-              "start": 361
+              "kind": "symbol",
+              "name": "_require_clean_branch_checkout"
             }
           },
           "kind": "code"

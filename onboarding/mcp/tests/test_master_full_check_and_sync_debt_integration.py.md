@@ -30,4 +30,5 @@ Registered in `mcp/tests/test-evidence-lanes.toml` (`integration`) and `mcp/test
 - `test_r5_unpushed_default_branch_sync_guard_real_git` proves real-Git code-only ahead, memory-only ahead, and 1-ahead/1-behind diverged default branches refuse sync before mutation while no-upstream repos stay allowed. [4]
 
 
+
 - A reconciling repository-default sync refusal carrying a dict `code` projects through the landing answer and the full MCP boundary without `TypeError`, keeps retry `nextArgs` and repair debt, and the second pass activates the atomic series with no lost debt. [5]

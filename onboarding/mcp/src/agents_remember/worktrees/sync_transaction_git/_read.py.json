@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
+        "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
+        "content": "sha256:b820a17d29ab2f3292e750e55dc97a6267ab843a6949866c1ccefda87f4a8ca7",
+        "locator": {
+          "kind": "symbol",
+          "name": "git_status"
+        }
+      },
+      "id": "RLZ-E7Y81F",
+      "invariant": "INV-B10MZH",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C4b",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Passes --untracked-files=all when inspecting sync worktree status while continuing to exclude memory.md on the memory side.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
         "content": "sha256:53c8825ec52b6721136ea620732cb9a7bc3de365dd59dbd6771bb02db4a80842",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
+        "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
         "content": "sha256:43f1a116cf25aad481546ff072deec8e02b38fef1e0242f6b9fc2497a4f3efdc",
         "locator": {
           "kind": "symbol",
@@ -36,6 +54,24 @@
       },
       "rationale": "The proved population: the full stash-derived set (tracked plus untracked third-parent entries), iterated directly with no sample fallback; an unreadable inventory raises instead of passing.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
+        "content": "sha256:183091579d44188881ee4ebe46380b2c102c3584ea5d4b5749fe72e263be8375",
+        "locator": {
+          "kind": "symbol",
+          "name": "_dirty_names"
+        }
+      },
+      "id": "RLZ-ZCHD87",
+      "invariant": "INV-B10MZH",
+      "origin": {
+        "handoffEntry": "GIT-R03@v1 C4b",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Passes --untracked-files=all so dirty-path enumeration during sync cannot miss untracked files under status.showUntrackedFiles=no.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -44,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
+            "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
             "content": "sha256:84580a01bb3869b8ec141c3c2d55a44b42eecd9a55c9637f2c2e766d93762cbf",
             "locator": {
               "kind": "symbol",
@@ -60,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
+            "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
             "content": "sha256:6b9626d58796145bd7249a358484606d3bc91ce5943d679da63783eb87ef11ba",
             "locator": {
               "kind": "symbol",
@@ -76,7 +112,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
+            "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
             "content": "sha256:47aa641bccfabe5cc8004ec3565d23276201b12c6f9ff3afd39fa63e70ad5a2a",
             "locator": {
               "kind": "symbol",
@@ -88,12 +124,12 @@
       ]
     },
     "4": {
-      "note": "`stashed_parked_paths` enumerates tracked stash paths with `--no-renames` alongside untracked third-parent paths so renamed sources remain accounted for.\n\nAnchor: `stashed_parked_paths`",
+      "note": "`stashed_parked_paths` enumerates tracked stash paths with `--no-renames` alongside untracked third-parent paths so renamed sources remain accounted for, while `git_status` and `_dirty_names` pass `--untracked-files=all` / `-uall`.\n\nAnchor: `stashed_parked_paths`",
       "targets": [
         {
           "anchor": {
-            "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
-            "content": "sha256:e3a38505e6d1c21334b1271443558a36cc75dc829dea8010f30896d4a50c9a08",
+            "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
+            "content": "sha256:bbbbb39b879f22dc867a831e6685ce5a606dd5eadafc72b7925874ca2aed3b82",
             "locator": {
               "kind": "file"
             }
@@ -107,7 +143,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
+            "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
             "content": "sha256:2a868ca5233829f363e391f61877ec9094874bbedc913a090687c665cc8daa23",
             "locator": {
               "kind": "symbol",
@@ -123,7 +159,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
+            "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
             "content": "sha256:d0e919e61f4a34e07977bffbbc8eb4328162dfc08aabfa6a16d4ddf20db33763",
             "locator": {
               "kind": "symbol",
@@ -139,7 +175,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
+            "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
             "content": "sha256:53c8825ec52b6721136ea620732cb9a7bc3de365dd59dbd6771bb02db4a80842",
             "locator": {
               "kind": "symbol",

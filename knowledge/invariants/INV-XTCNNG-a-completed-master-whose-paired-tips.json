@@ -10,13 +10,14 @@
   },
   "applicability": "Every worktree_sync (pre-fetch and post-fetch), worktree_start, worktree_integrate (series and child leaf), worktree_record_landing (checkpoint=True and checkpoint=False), worktree_abandon, and lifecycle guidance/carryover evaluation under a series or leaf contract, governed by pure landing_policy.py.",
   "conditions": [
-    "A final completed master (task status Completed or every canonical non-abandoned subtask Completed, with zero open non-abandoned leaves) whose paired work tips are ahead of base and already ancestors of origin/<default> without integration_status='completed' refuses worktree_sync, worktree_start, and worktree_integrate with code landing-unrecorded.",
+    "A final completed master (task status Completed or every canonical non-abandoned subtask Completed, with zero open non-abandoned leaves) whose paired work tips are ahead of base and already ancestors of either refs/remotes/origin/<source_branch> or refs/remotes/origin/<default> per leg without integration_status='completed' refuses worktree_sync, worktree_start, and worktree_integrate with code landing-unrecorded (failing closed on unreadable Git objects).",
     "A standing master with remaining non-abandoned incomplete leaves allows worktree_sync, accepts repeatable monotonic worktree_record_landing(checkpoint=True) acknowledgements staged in bounded ancestor-pruned <contract_dir>/.ar-sidecars/partial-landings.json (stamping live work-branch tips only when contained in landed_commit, rejecting poisoned uncontained rows on read, seeding legacy only on ENOENT), and refuses unacknowledged worktree_start or worktree_integrate with landing-unrecorded.",
     "worktree_record_landing validates both landed commit arguments against strict 7-64 hex OID syntax before Git resolution (rejecting mutable refs, revision syntax, hex-named ref collisions, ambiguous prefixes, and non-commit objects with code invalid-commit-oid), enforces per-leg ancestry monotonicity from prior checkpoints (checkpoint-not-monotonic) without mutating partial-landings.json on refusal, refuses non-empty checkpoint=False on open or contradictory series masters from not-started, blocked, or checkpointed states with code master-not-completed (keeping empty-commit queries idempotent), and allows same-pair promotion from checkpointed to completed once final-completed.",
     "select_judged_master_code always judges checkpoint=True against canonical incoming landed code, never substitutes a prior checkpoint integrated_code_commit on checkpoint=False, and enforces closeout_current (strictly past any prior integrated_code_commit) unconditionally across every integration_status including blocked and checkpointed; clean repeat checkpoints and clean final landings clear contract.stale_entries to () via evaluate_stale_entries_action, and checkpoint responses surface staleEntries without reading final post-landing-debt.json.",
     "A checkpointed series retains integration_status='checkpointed' through final closeout while evaluate_checkpoint_guidance routes a completed closeout advancing past the checkpoint pair to integration-pending and select_carryover_commit_source checks the current closeout commits.",
     "worktree_abandon delegates to evaluate_abandon_guard and unconditionally refuses (even with force=True or task.json status Completed) on any completed or checkpointed series master (abandon-landed-master) and any completed leaf (abandon-landed-leaf) before branch deletion or task-document mutation.",
-    "Imported source sync positions (work tip == base), single-leg merges, sync_log-covered pairs, active sync continue/cancel resumes, and valid empty/all-abandoned/standalone PR-landed final masters are preserved without false refusal."
+    "Imported source sync positions (work tip == base), single-leg merges, sync_log-covered pairs, active sync continue/cancel resumes, and valid empty/all-abandoned/standalone PR-landed final masters are preserved without false refusal.",
+    "For closed pull-request-strategy landings (including sprint masters that bypassed a sprint integration branch straight onto the repository default), carryover_done and finalize._readiness share matched_landing_target_branch (resolving qualified local refs/heads/<source_branch> first and repository default fallback only for PR strategy) and finalize reports the truthful matched targetBranch while keeping non-PR local integrations strictly bound to source_branch."
   ],
   "exclusions": [
     "Already completed, abandoned, cleaned-up, or reopened series contracts are exempt from landing-unrecorded.",
@@ -35,20 +36,20 @@
     "leaf": "261112-BUG-L93",
     "task": "261112-BUG"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
   "statement": "A completed master whose paired tips already landed upstream without integration_status='completed' refuses worktree_sync (both pre-fetch and post-fetch), worktree_start, and worktree_integrate (including leaf integration) with code landing-unrecorded; standing masters with remaining open leaves allow worktree_sync, accept repeatable monotonic checkpoint=True partial-landing acknowledgements staged with contained work-branch tips in <contract_dir>/.ar-sidecars/partial-landings.json before contract publication, retain integration_status='checkpointed' through final closeout while routing advancing completed closeouts to integration-pending and checking current closeout commits in carryover_done, always judge checkpoints against canonical incoming landed code (never substituting a prior checkpoint or stale closeout under any status), enforce strict 7-64 hex OID canonicalization and open-master checkpoint=False refusals (master-not-completed), clear stale_entries on clean landings, and unconditionally refuse worktree_abandon on landed series (completed/checkpointed) and completed leaves.",
   "supersedes": [],
   "title": "Final unrecorded landings refuse work while standing masters ack partials",
   "writer": {
-    "at": "2026-12-30T07:06:38+01:00",
+    "at": "2026-12-30T12:11:08+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L1",
+    "leaf": "261230-GIT-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123001-f7b0-4000-8003-261230000001",
+    "seat": "26123003-f7b0-4000-8003-261230000003",
     "task": "261230-GIT"
   }
 }

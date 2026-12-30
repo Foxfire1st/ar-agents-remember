@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "597bca990a3cc373fbed97e7ae26e3f8c7da5d52",
-        "content": "sha256:6683f97489ba414cd4386011d5eb5e60c20d9c68fedbd4138885ade6718ef7f1",
+        "blob": "d062a0f62362c44210edd7a7c0093d77179f2a7d",
+        "content": "sha256:5868231a8c962c11146ea1621160e5ae86ee514feb46058b9f5986d21094c480",
         "locator": {
           "kind": "symbol",
           "name": "terminal_cleanup_contract_authority"
@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "597bca990a3cc373fbed97e7ae26e3f8c7da5d52",
+            "blob": "d062a0f62362c44210edd7a7c0093d77179f2a7d",
             "content": "sha256:30e698d9a604e8fc073ed89bf9f9306dfcf454a010bb2f8f19d91472cb863c4c",
             "locator": {
               "kind": "symbol",
@@ -42,11 +42,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "597bca990a3cc373fbed97e7ae26e3f8c7da5d52",
+            "blob": "d062a0f62362c44210edd7a7c0093d77179f2a7d",
             "content": "sha256:e6fce4570b4155efda56a8974acaed655315be704cbbbb4ee3afffd57b197c4e",
             "locator": {
               "kind": "symbol",
               "name": "require_successor_generation"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`terminal_cleanup_contract_authority` classifies a completed archive's sanctioned reopen reset via `_is_sanctioned_reopen_reset` (accepting exact resets and verified series re-cut base/`sync_log` tombstones while refusing tampered contracts).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d062a0f62362c44210edd7a7c0093d77179f2a7d",
+            "content": "sha256:5868231a8c962c11146ea1621160e5ae86ee514feb46058b9f5986d21094c480",
+            "locator": {
+              "kind": "symbol",
+              "name": "terminal_cleanup_contract_authority"
             }
           },
           "kind": "code"

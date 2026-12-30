@@ -107,13 +107,21 @@ The following current source boundaries establish the ledger-retirement behavior
 - The cell, code/memory commit pair, and strategy this function writes are declared here. (`integration_strategy`; `integrated_code_commit`; `integrated_memory_content_commit`) [3]
 - The landed facts this writer now takes as one frozen record. (`LandedIntegration`) [4]
 
+
 - The local final route calls this writer instead of amending the contract inline. [5]
+
+
 - The local checkpoint route calls the same writer with `checkpoint=True`. [6]
+
+
 - The pull-request route calls the same writer. [7]
+
 
 > Retained earlier citation wording: - Cleanup refuses until this cell reads completed — which is what keeps a checkpoint from being reclaimed. (`integration_status`) [8]
 
+
 - The series abandon guard reads the same cell before retiring a master's branch and unconditionally refuses on `checkpointed` as well as `completed`. [9]
+
 
 ### Cross-Repo References
 

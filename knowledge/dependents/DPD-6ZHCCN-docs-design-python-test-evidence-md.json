@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "b8c5617882702a96b1418cfbe849ef166eabdbb5",
-    "commit": "e4932be216f6c1a2bafc787c91e01f12371cf9ab",
+    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
+    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
     "role": "curator",
-    "statement": "docs/design/python-test-evidence.md accurately describes CertifyingTestEvidence minting in clean_executor.py and the closeout/lifecycle evidence consumer boundary, including both product callers of run_strict_code_quality_gate (uncalled gate_staged_code and master_full_check._run_isolated_dagger_full_check via cli/master_full_check.py, verified read-only by cli/verify_master_push.py, and integrate.py local_series_master_full_check_gate on non-dry-run closed series integrations) while routine leaf closeouts and leaf landings consume no test evidence.",
-    "task": "261112-BUG-L112",
+    "statement": "docs/design/python-test-evidence.md remains accurate after L3 added --untracked-files=all in master_full_check.py::dirty_series_worktrees and C3 CAS refusal payload wiring in integrate.py without changing certifying evidence authority or run_strict_code_quality_gate callers.",
+    "task": "261230-GIT-L3",
     "uncommitted": true
   },
   "document": "docs/design/python-test-evidence.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 7,
+  "revision": 8,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": "mcp/test_support/agents_remember_test_support/testing/consumer_inventory.py"
     },
     {
-      "blob": "ab3c2b4ff5d4ebb800218a06be491654933d5a7c",
+      "blob": "dd1abe0878409f4b552136bf2320818f0527f339",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/master_full_check.py"
     },
@@ -91,20 +91,20 @@
       "path": "mcp/src/agents_remember/cli/verify_master_push.py"
     },
     {
-      "blob": "3f5e3495f3559df2b9107c582236bb16424e4611",
+      "blob": "18460d6ea0a2851b559b1ffb56fe2d5c63700f74",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/integrate.py"
     }
   ],
   "writer": {
-    "at": "2026-12-22T14:24:57+01:00",
+    "at": "2026-12-30T12:11:08+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L112",
+    "leaf": "261230-GIT-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122212-0001-4000-8000-261112000112",
-    "task": "261112-BUG"
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
   }
 }

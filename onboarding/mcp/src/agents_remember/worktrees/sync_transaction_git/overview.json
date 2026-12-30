@@ -63,12 +63,12 @@
       ]
     },
     "2": {
-      "note": "Complete `--no-renames` stash inventory is distinct from its display sample.\n\nAnchor: `stashed_parked_paths`",
+      "note": "Complete `--no-renames` stash inventory is distinct from its display sample.",
       "targets": [
         {
           "anchor": {
-            "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
-            "content": "sha256:e3a38505e6d1c21334b1271443558a36cc75dc829dea8010f30896d4a50c9a08",
+            "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
+            "content": "sha256:bbbbb39b879f22dc867a831e6685ce5a606dd5eadafc72b7925874ca2aed3b82",
             "locator": {
               "kind": "file"
             },
@@ -130,12 +130,12 @@
       ]
     },
     "6": {
-      "note": "Successful absence from both Git holders selects mirroring; native `run_git_bytes` binary patches preserve staged and unstaged state byte-for-byte before rollback.\n\nAnchor: `_is_untracked`; `_save_unproven_side`",
+      "note": "Successful absence from both Git holders selects mirroring; native `run_git_bytes` binary patches preserve staged and unstaged state byte-for-byte before rollback.",
       "targets": [
         {
           "anchor": {
-            "blob": "573a43d8d4aa22273ca9858326cab31b4545a1f7",
-            "content": "sha256:e3a38505e6d1c21334b1271443558a36cc75dc829dea8010f30896d4a50c9a08",
+            "blob": "a8da31e78c52663f2aa3c2bb9ca3657f1573e164",
+            "content": "sha256:bbbbb39b879f22dc867a831e6685ce5a606dd5eadafc72b7925874ca2aed3b82",
             "locator": {
               "kind": "file"
             },

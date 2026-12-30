@@ -49,7 +49,9 @@ No external documentation source was configured for this source-owned gate.
 
 
 
+
 - Preflight and lock-time publication paths consume the gate. [2]
+
 
 
 

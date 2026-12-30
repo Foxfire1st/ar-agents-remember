@@ -78,7 +78,9 @@ This owner acts only inside the contract-resolved code worktree.
 
 
 
+
 - The helper first copies/normalizes the real index, clears trust flags, adds all and writes the tree; on _IndexCopyUnusable it instead seeds an empty private index from HEAD. Both scratch indices are cleaned on exit. [6]
+
 
 
 ## 260928-MIK-L177 The Proof Keeps The Capture's Own Census

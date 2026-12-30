@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "4126f5fc94ed339d14fbefe8041240aca08a5d7d",
-    "commit": "4472e2aa2405f20f6ba601fb0d360575c8a29c7e",
+    "codeTree": "d733be789c4ed14b5ec3ff121439f9f2935a396e",
+    "commit": "9b84431855600e38a835d460e9325c7035b52fd1",
     "role": "curator",
-    "statement": "docs/concepts.md role, knowledge record, and role-capsule concepts remain accurate after adding Architect formal-verification.md guidance.",
-    "task": "261112-BUG-L113",
+    "statement": "docs/concepts.md remains accurate after L3 bumped mcp/pyproject.toml to 3.8.3, added sanctioned series re-cut reopen-reset verification in lifecycle_enclosure_terminal.py, and made branch existence checks fail-closed in integration_branch_authority.py.",
+    "task": "261230-GIT-L3",
     "uncommitted": true
   },
   "document": "docs/concepts.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 48,
+  "revision": 49,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "54bb4d6411bcc43f7db05f1f0a0b15df3d03ce42",
+      "blob": "70321bac75ce9ac2030130ca3b11f5fbd24f9724",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -291,7 +291,7 @@
       "path": "mcp/src/agents_remember/models/lifecycles/operation_kinds.py"
     },
     {
-      "blob": "597bca990a3cc373fbed97e7ae26e3f8c7da5d52",
+      "blob": "d062a0f62362c44210edd7a7c0093d77179f2a7d",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_enclosure_terminal.py"
     },
@@ -401,7 +401,7 @@
       "path": "mcp/src/agents_remember/certification/repository_profiles/models.py"
     },
     {
-      "blob": "939302c5f4b7452c9f0031ceb1b2f8d6fee44274",
+      "blob": "031b3a23a84dbf6970408a36383d2f5d270dfdf4",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/integration_branch_authority.py"
     },
@@ -650,14 +650,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-29T02:30:57+01:00",
+    "at": "2026-12-30T12:11:08+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L113",
+    "leaf": "261230-GIT-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26122901-0002-4000-8000-261112000113",
-    "task": "261112-BUG"
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
   }
 }

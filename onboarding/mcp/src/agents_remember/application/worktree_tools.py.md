@@ -489,7 +489,9 @@ field is additive: a caller that does not read it sees the sync result it always
 
 - Lifecycle finalization behavior is delegated to the worktree finalizer module.  Anchor: `finalize_result` [13]
 
+
 - The finalizer behind `lifecycle_finalize_task`: it refuses a disabled contract, answers the contract's readiness blockers, verifies cleanup, then reconciles the task documents and returns the finalized result.  Anchor: `finalize_result` [21]
+
 
 - Worktree response models define the public tool envelopes and context summary, including activation/admission fields and the checkpoint-landing envelope.  Anchor: `WorktreeSummary` `WorktreeCheckpointLandingResponse` [8]
 

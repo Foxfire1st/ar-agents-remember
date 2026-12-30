@@ -12,7 +12,7 @@ Own the side plans, pinned refs, contract identity, base transitions, and parked
 
 ### Logic
 
-`side_record` binds a code or memory side to its repository, source/work branches, pre-sync head, recorded base, deterministic base/pre-sync/source backup refs, and merge or fast-forward plan. Series sync uses temporary enclosure worktrees; leaves use their ordinary worktrees. Source tips are resolved outside this file, by `resolve_sync_sources` (and its own-line form `source_pair`) in `sync_transaction_sources`, without consulting a ledger file or requiring a code-to-memory row. A repository-default sync passes its resolved default branch to `side_record`, which records it as the side's source branch.
+`side_record` binds a code or memory side to its repository, source/work branches, pre-sync head, recorded base, deterministic base/pre-sync/source backup refs, and merge or fast-forward plan. Both `side_record` and `complete_side_from_refs` prove ancestry via `_require_sync_ancestor` (wrapping `require_ancestor` into `SyncGitProofError`) so unreadable commits or corrupt repositories fail closed instead of misclassifying sync history as diverged. Series sync uses temporary enclosure worktrees; leaves use their ordinary worktrees. Source tips are resolved outside this file, by `resolve_sync_sources` (and its own-line form `source_pair`) in `sync_transaction_sources`, without consulting a ledger file or requiring a code-to-memory row. A repository-default sync passes its resolved default branch to `side_record`, which records it as the side's source branch.
 
 Pinned refs are created, checked, reconstructed, and deleted by exact object identity. A repository-default sync pins one more ref per side, a `default-source` ref whose name carries the resolved branch; `complete_side_from_refs` rebuilds the side's source branch from that name, refuses inconsistent default-source refs, and infers the proven `plan` (`already-current`, `fast-forward`, or `merge`) from pinned `preSyncHead` and `sourceCommit` ancestry rather than hardcoding `merge`. Journal-to-contract validation binds paths, task identity, kind, repositories, branches, and allowed base transitions; for a repository-default journal the recorded default stays the source, and the contract's own source line must be the one the sync was admitted beside. Finalization permits only the recorded old or admitted new bases (a repository-default sync keeps the pair, so both are the old base); cancellation retains the original-base requirement.
 
@@ -44,7 +44,7 @@ No external Domain Documentation entries are configured. Source and test asserti
 
 ### Repo-Internal References
 
-- Side planning and exact source-pair reads. [1]
+- Side planning (`side_record` using fail-closed `_require_sync_ancestor`) and exact source-pair reads. [1]
 
 - Pinned ref authority and reconstruction require exact identities. [2]
 

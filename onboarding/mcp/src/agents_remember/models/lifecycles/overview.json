@@ -319,12 +319,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
-            "content": "sha256:adb6a73a5c29cea2c41da8b8e765ac71fe71e154b6e37b41eb3a5ff6d2720935",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
+            "content": "sha256:98be536d8ae960554b66235e969cd2267ca2f9a4f877609bc218c62a7340ef6e",
             "locator": {
-              "end": 207,
+              "end": 211,
               "kind": "line_range",
-              "start": 192
+              "start": 196
             },
             "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
           },
@@ -332,12 +332,12 @@
         },
         {
           "anchor": {
-            "blob": "0e7d45cabcd48665950a5e2042d63cc0fa682e56",
+            "blob": "1b784e53fbf4540772f3b8a5431e7c537540f6c9",
             "content": "sha256:d48fab6a38c37bf3502307e25fdbf6024b76617b0ce6536b417570e97a6184d6",
             "locator": {
-              "end": 382,
+              "end": 396,
               "kind": "line_range",
-              "start": 358
+              "start": 372
             },
             "path": "mcp/src/agents_remember/worktrees/modules/finalize.py"
           },

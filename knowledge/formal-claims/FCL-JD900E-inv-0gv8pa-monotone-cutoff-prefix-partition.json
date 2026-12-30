@@ -13,7 +13,8 @@
     "uncoveredClauses": [
       "Git ancestry subprocesses, official-ref tracking config resolution (_resolve_official_cutoff_ref), and per-generation cutoff coverage probes (_leaf_covered_by_cutoff) in series_merge_admission.py.",
       "Total ordering of nonempty generations (_ordered_atomic_landing_chain) and per-side incoming spine verification (_require_cutoff_entry_boundary, _require_cutoff_spine_side) in series_closeout.py.",
-      "Predecessor archive chain trust boundary (tamper-evident under tool-written authority rather than asymmetrically signed) and sibling I/O callers."
+      "Predecessor archive chain trust boundary (tamper-evident under tool-written authority rather than asymmetrically signed) and sibling I/O callers.",
+      "L3 reopen-spine verification in reopen_series.py::_verify_reopen_spine consumes expanded generations outside the pure cutoff partition and leaves worktrees/series_chain/policy.py::partition_cutoff_prefix_indices unchanged (verified by test_reopen_spine_ref_qualification_cas_checkout_integration.py)."
     ]
   },
   "declarationDigest": "sha256:2839ce5103a81f6ceec241abbb34b54330e935d9ddc2bd043954223e9c26bbc3",
@@ -29,18 +30,18 @@
     "task": "261229-RPN"
   },
   "packageId": "PPK-3Q6AC4",
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-formal-claim/v1",
   "title": "INV-0GV8PA Arbitrary k-generation monotone cutoff B prefix partitioning",
   "writer": {
-    "at": "2026-12-30T00:01:12+01:00",
+    "at": "2026-12-30T12:19:31+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261229-RPN-L1",
+    "leaf": "261230-GIT-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
-    "task": "261229-RPN"
+    "seat": "26123003-f7b0-4000-8003-261230000003",
+    "task": "261230-GIT"
   }
 }

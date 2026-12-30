@@ -66,7 +66,9 @@ No relevant documentation found after checking live sources.
 - Group4 checks the manifest bootstrap altitude is nonblank and not sprint/master/leaf while task roles keep their own altitude; no supplied-document resolution coverage remains. [7]
 - The branch authority the first group drives. [8]
 - The adoption seam whose hard-coded `main` the first group replaced. [9]
+
 - The recorded-name validation the first group holds, and its malformed-name refusal. [10]
+
 - The exclusion policy the third group pins. [12]
 
 

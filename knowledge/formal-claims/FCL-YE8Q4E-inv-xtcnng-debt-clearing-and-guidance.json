@@ -12,11 +12,12 @@
   "covers": {
     "clauseSummary": "Proves constructor disjointness, clean-landing stale_entries clearing (evaluate_stale_entries_action), that sidecar_matches_contract_landing and retirement_allows_contract_stale_entries_fallback always return False when integrated_code_commit is empty or integration_status != Completed, and exact bi-implication alignment between evaluate_checkpoint_guidance == IntegrationPending and select_carryover_commit_source == CloseoutPair.",
     "targetId": "INV-XTCNNG",
-    "targetRevision": 3,
+    "targetRevision": 4,
     "uncoveredClauses": [
       "POSIX filesystem archival, legacy-first unlinking, fsync, and rollback restoration in sidecar.py (archive_and_clear_reopen_sidecars, restore_reopen_sidecars), reopen_series.py, reopen_reset.py, and integrate.py.",
       "Git ancestry measurement in guidance.py::_checkpoint_closeout_advances_past_integrated and carryover_done.",
-      "Contract serialization in landing_record.py::record_landed_integration and checkpoint staleEntries payload formatting in record_landing.py and format.py."
+      "Contract serialization in landing_record.py::record_landed_integration and checkpoint staleEntries payload formatting in record_landing.py and format.py.",
+      "L3 I/O probe and detached-HEAD hardening (fail-closed Git probes via _git_probe/resolve_ref/is_ancestor, refs/heads/ branch qualification, and branchless detached-HEAD currentness/carryover observation in unrecorded.py, record_landing.py, guidance.py, integration_branch_authority.py, standalone_pr_landing.py, finalize.py, and integrate.py) operates outside the pure landing_policy.py core and is verified by test_reopen_spine_ref_qualification_cas_checkout_integration.py."
     ]
   },
   "declarationDigest": "sha256:114fc6e0649d49bba46f86295b65924317b7af1a1d7e76bdef9348742d310d65",
@@ -32,18 +33,18 @@
     "task": "261230-GIT"
   },
   "packageId": "PPK-AYBCNV",
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-formal-claim/v1",
   "title": "INV-XTCNNG Clean-landing debt clearing, sidecar identity, and guidance alignment (A2, A4)",
   "writer": {
-    "at": "2026-12-30T07:06:38+01:00",
+    "at": "2026-12-30T12:19:31+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261230-GIT-L1",
+    "leaf": "261230-GIT-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26123001-f7b0-4000-8003-261230000001",
+    "seat": "26123003-f7b0-4000-8003-261230000003",
     "task": "261230-GIT"
   }
 }

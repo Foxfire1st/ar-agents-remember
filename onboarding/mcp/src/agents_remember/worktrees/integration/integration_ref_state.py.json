@@ -1,13 +1,32 @@
 {
   "path": "mcp/src/agents_remember/worktrees/integration/integration_ref_state.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "caa1df09aa160f97d9372876f24341d3f5120012",
+        "content": "sha256:0c7aafa7e24e1f9a548e2afd6c0cfe7f3f04a605bdd456fec0e23263f4556e69",
+        "locator": {
+          "kind": "symbol",
+          "name": "classify_integration_cas_failure"
+        }
+      },
+      "id": "RLZ-M69SBB",
+      "invariant": "INV-0T84PZ",
+      "origin": {
+        "handoffEntry": "GIT-R03-C3-ref-cas",
+        "leaf": "261230-GIT-L3"
+      },
+      "rationale": "Re-reads live protected refs after a CAS failure to classify failureKind as ref-moved versus git-refusal and retain verbatim Git stderr alongside codeRefLanded and codeCheckoutRefreshed recovery facts.",
+      "role": "primary-authority"
+    }
+  ],
   "references": {
     "1": {
       "note": "Observed objects and public conflict/interruption payloads.",
       "targets": [
         {
           "anchor": {
-            "blob": "cbf752bb0ee4a0ecb964397aa064ec9746c1121e",
+            "blob": "caa1df09aa160f97d9372876f24341d3f5120012",
             "content": "sha256:d345c84a750a073cc42dd9828ce1b0877b29941df561db83d1adb3d75866dbd0",
             "locator": {
               "kind": "symbol",
@@ -18,7 +37,7 @@
         },
         {
           "anchor": {
-            "blob": "cbf752bb0ee4a0ecb964397aa064ec9746c1121e",
+            "blob": "caa1df09aa160f97d9372876f24341d3f5120012",
             "content": "sha256:09faddf575ed49884134c855ff66a1afd2b21fc08b9ed444a026e92a5d511887",
             "locator": {
               "kind": "symbol",
@@ -34,7 +53,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cbf752bb0ee4a0ecb964397aa064ec9746c1121e",
+            "blob": "caa1df09aa160f97d9372876f24341d3f5120012",
             "content": "sha256:29eb37fa226aea3ca5154bac78791f1835860306c862cc6c0272e39f0063b2f5",
             "locator": {
               "kind": "symbol",
@@ -45,7 +64,7 @@
         },
         {
           "anchor": {
-            "blob": "cbf752bb0ee4a0ecb964397aa064ec9746c1121e",
+            "blob": "caa1df09aa160f97d9372876f24341d3f5120012",
             "content": "sha256:aaa7de996c6593c7a8d97a9695cc5810d00b5f9c4cf5c0a97af95e2fed433a4a",
             "locator": {
               "kind": "symbol",
@@ -61,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cbf752bb0ee4a0ecb964397aa064ec9746c1121e",
+            "blob": "caa1df09aa160f97d9372876f24341d3f5120012",
             "content": "sha256:29eb37fa226aea3ca5154bac78791f1835860306c862cc6c0272e39f0063b2f5",
             "locator": {
               "kind": "symbol",
@@ -72,7 +91,7 @@
         },
         {
           "anchor": {
-            "blob": "cbf752bb0ee4a0ecb964397aa064ec9746c1121e",
+            "blob": "caa1df09aa160f97d9372876f24341d3f5120012",
             "content": "sha256:aaa7de996c6593c7a8d97a9695cc5810d00b5f9c4cf5c0a97af95e2fed433a4a",
             "locator": {
               "kind": "symbol",
@@ -84,15 +103,37 @@
       ]
     },
     "4": {
-      "note": "Canonical ref reading preserves stable failure categories.",
+      "note": "Canonical ref reading preserves stable failure categories (treating rc 1 only with empty stderr as `ref-missing`), and `classify_integration_cas_failure` / `IntegrationCasRecoveryFacts` distinguish `ref-moved` from `git-refusal` with verbatim Git stderr and `codeRefLanded`/`codeCheckoutRefreshed` recovery payloads.",
       "targets": [
         {
           "anchor": {
-            "blob": "cbf752bb0ee4a0ecb964397aa064ec9746c1121e",
-            "content": "sha256:5f063208b86aaa1ed8b37481f1100c92b926b8233d5edb4458bc4370cd184c07",
+            "blob": "caa1df09aa160f97d9372876f24341d3f5120012",
+            "content": "sha256:80e205e50ea548dc1213d70edf156b9099ab29f4b3d12a4964d597dabc7f0e15",
             "locator": {
               "kind": "symbol",
               "name": "_read_ref"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "caa1df09aa160f97d9372876f24341d3f5120012",
+            "content": "sha256:0c7aafa7e24e1f9a548e2afd6c0cfe7f3f04a605bdd456fec0e23263f4556e69",
+            "locator": {
+              "kind": "symbol",
+              "name": "classify_integration_cas_failure"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "caa1df09aa160f97d9372876f24341d3f5120012",
+            "content": "sha256:5413c30a77ef694b29b18b2f121ebf0cd26b912b35d5e4b9068301c620d6ac6c",
+            "locator": {
+              "kind": "symbol",
+              "name": "IntegrationCasRecoveryFacts"
             }
           },
           "kind": "code"
