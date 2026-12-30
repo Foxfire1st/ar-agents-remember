@@ -1,11 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "6d90f7f8f44d972badacbf1281108aaab0ffb00c",
-    "commit": "858e21889707a77f726ba273fb0b8ef467eec72b",
-    "role": "curator",
-    "statement": "Verified knowledge-system.md landing history-ownership and staleness reference remains accurate after extending landing.py and document_staleness.py across verified on-tip archived leaf generations.",
-    "task": "261229-RPN-L1",
-    "uncommitted": true
+    "codeTree": "5f430c8e63247a9d65f1813f839cc3a772068259",
+    "commit": "1c81352377beacde951e250d6041406b3e32ca5b",
+    "role": "architect",
+    "statement": "Confirmed docs/reference/knowledge-system.md remains accurate after merging 261229-RPN-L1 (multi-generation archived leaf chain in landing.py and document_staleness.py) and 261112-BUG-L114 (Git-visible .gitignore-respecting inventory in landing_report.py).",
+    "task": "261112-BUG-L114"
   },
   "document": "docs/reference/knowledge-system.md",
   "id": "DPD-TXRND9",
@@ -117,7 +116,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
     },
     {
-      "blob": "8d6b1ee561c5e43e75c716d3761df322e279052a",
+      "blob": "fbc4f663a65b4dea140431d002705fcd6efdca64",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/landing_report.py"
     },
@@ -490,16 +489,5 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/application/task_docs/task_master_retirement.py"
     }
-  ],
-  "writer": {
-    "at": "2026-12-30T00:01:12+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261229-RPN-L1",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
-    "task": "261229-RPN"
-  }
+  ]
 }

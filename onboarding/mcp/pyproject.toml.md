@@ -202,9 +202,9 @@ later reader does not have to reconstruct it from a report.
 - Package data declares the general package-data tree and the canvas Markdown and JavaScript resources. Tests pin the general and Markdown patterns and check the generated capability copy against the source. [18]
 
 
-- The editable locked distribution records version 3.8.1. [19]
-- The package metadata declares version 3.8.1. [20]
-- The runtime reads package metadata and uses version 3.8.1 in an uninstalled checkout. [21]
+- The editable locked distribution records version 3.8.2. [19]
+- The package metadata declares version 3.8.2. [20]
+- The runtime reads package metadata and uses version 3.8.2 in an uninstalled checkout. [21]
 
 - The package metadata declares `license = "MIT"` and `license-files = ["LICENSE"]`, and its classifiers name no licence. [24]
 - The clean-checkout public-docs case requires the root and package licence copies to be byte-identical and the package licence keys to hold, and refuses an OSI licence classifier. [25]

@@ -1,11 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "6d90f7f8f44d972badacbf1281108aaab0ffb00c",
-    "commit": "858e21889707a77f726ba273fb0b8ef467eec72b",
-    "role": "curator",
-    "statement": "Verified CONTRIBUTING.md test lane catalog documentation remains accurate after registering the new series_chain test modules in test-evidence-lanes.toml.",
-    "task": "261229-RPN-L1",
-    "uncommitted": true
+    "codeTree": "5f430c8e63247a9d65f1813f839cc3a772068259",
+    "commit": "1c81352377beacde951e250d6041406b3e32ca5b",
+    "role": "architect",
+    "statement": "Confirmed CONTRIBUTING.md remains accurate after merging 261229-RPN-L1 (series_chain test-evidence-lanes.toml entries) and 261112-BUG-L114 (v3.8.2 mcp/certification-profile-v1.json digests).",
+    "task": "261112-BUG-L114"
   },
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
@@ -76,7 +75,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "b917eace140ccd9b6efeb7af8eda1c24de5789a8",
+      "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -210,16 +209,5 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/execution/sandbox.py"
     }
-  ],
-  "writer": {
-    "at": "2026-12-30T00:01:12+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261229-RPN-L1",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "b53452a3-8277-4720-b2e1-fb7bc458fc49",
-    "task": "261229-RPN"
-  }
+  ]
 }

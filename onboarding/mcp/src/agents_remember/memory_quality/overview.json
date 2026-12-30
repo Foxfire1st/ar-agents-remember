@@ -1432,12 +1432,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8d6b1ee561c5e43e75c716d3761df322e279052a",
+            "blob": "fbc4f663a65b4dea140431d002705fcd6efdca64",
             "content": "sha256:2b673dbb1e353edd22ee5953c7732b6aa49cb7396075b14f9819e3c4f2ea6f8c",
             "locator": {
-              "end": 401,
+              "end": 403,
               "kind": "line_range",
-              "start": 353
+              "start": 355
             },
             "path": "mcp/src/agents_remember/memory_quality/landing_report.py"
           },

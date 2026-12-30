@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Prevents Git-ignored derived briefs and administrative artifacts from polluting addedFiles and invalidating curator coherence while blocking symlink-parent traversal and non-file Git entries."
+  },
+  "applicability": "Candidate working-tree enumeration inside any Git worktree where (memory_root / '.git').exists().",
+  "conditions": [
+    "git ls-files --cached --others --exclude-standard -z runs through byte-safe run_git_bytes with lossless NUL-delimited decoding and stage deduplication.",
+    "Every returned path passes relative, no-parent-traversal, and no-.git-part validation, cached lstat S_ISDIR checks on intermediate parent directories, and no-follow lstat filtering to S_ISREG or S_ISLNK.",
+    "Exclusion relies strictly on Git ignore rules rather than a hardcoded briefs/ path ban; tracked or force-added files remain visible."
+  ],
+  "exclusions": [
+    "Clean-filtered or Git LFS blob-size parity (reported sizes are working-tree lstat().st_size).",
+    "Non-Git directories that dispatch to _walk_raw_candidate_listing."
+  ],
+  "id": "INV-74Y11D",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_landing_report.py::test_git_ignored_artifacts_excluded_while_unignored_and_force_added_stay; mcp/tests/test_landing_report.py::test_deleted_tracked_files_and_non_file_git_entries_are_excluded; mcp/tests/test_landing_report.py::test_symlinks_reported_without_following_targets"
+      ],
+      "path": "261112-BUG-L114-curation"
+    },
+    "handoffEntry": "BUG-R114@v1 §2.1.2",
+    "leaf": "261112-BUG-L114",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Inside a Git worktree, candidate working-tree inventory runs byte-safe git ls-files --cached --others --exclude-standard -z intersected with no-follow lstat and symlink-safe parent directory checks so Git-ignored untracked artifacts, deleted tracked files, directories, gitlinks, FIFOs, and symlink-parent children are excluded while tracked or force-added files, non-ignored additions, and live or dangling symlinks are retained at working-tree lstat size.",
+  "supersedes": [],
+  "title": "Git worktree candidate inventory intersects git ls-files with no-follow lstat",
+  "writer": {
+    "at": "2026-12-29T08:26:38+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L114",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122907-0001-4000-8000-261112000114",
+    "task": "261112-BUG"
+  }
+}

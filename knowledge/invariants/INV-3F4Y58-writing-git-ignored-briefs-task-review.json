@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Prevents regression of the Workflow B O-1 coherence-staling bug while preserving INV-8XJF7R invalidation on real non-ignored memory additions."
+  },
+  "applicability": "End-to-end Workflow B handoff between Curator coherence publication and Reviewer full memory_quality_check on Git-backed memory worktrees.",
+  "conditions": [
+    "Writing Git-ignored briefs/_task/review-start.md via compose_start_message alongside begin_review and read_ar_files leaves measuredReportSha256, measuredAttestationSha256, coherenceStatus='current', and closeoutReady=True unchanged.",
+    "Adding a non-ignored file outside onboarding/, knowledge/, and system/ still reports in addedFiles, alters measuredReportSha256, and marks coherence curator-coherence-stale under INV-8XJF7R."
+  ],
+  "exclusions": [
+    "Modifying INV-8XJF7R, curator_coherence_binding.py, quality_identity.py, or the ## knowledgeReview measured-report exclusion."
+  ],
+  "id": "INV-3F4Y58",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curator_coherence_measured_quality.py::test_workflow_b_review_start_preserves_coherence_and_real_addition_stales"
+      ],
+      "path": "261112-BUG-L114-curation"
+    },
+    "handoffEntry": "BUG-R114@v1 §2.2-2.3.2",
+    "leaf": "261112-BUG-L114",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Writing Git-ignored briefs/_task/review-start.md during Workflow B Reviewer start preserves measuredReportSha256, measuredAttestationSha256, coherenceStatus='current', and closeoutReady=True across Reviewer full memory_quality_check without republishing, while adding a real non-ignored file still reports in addedFiles and stales curator coherence under INV-8XJF7R.",
+  "supersedes": [],
+  "title": "Workflow B review-start preserves coherence while real additions stale it",
+  "writer": {
+    "at": "2026-12-29T08:26:38+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L114",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26122907-0001-4000-8000-261112000114",
+    "task": "261112-BUG"
+  }
+}

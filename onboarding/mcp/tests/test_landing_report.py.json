@@ -3,7 +3,41 @@
   "proves": [
     {
       "anchor": {
-        "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+        "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+        "content": "sha256:979925471662b2501c9fddd20f5aa30aab9240e212c69d04dd6f4c4d8ea70113",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_git_ls_files_failure_reports_named_gap_without_raw_walk"
+        }
+      },
+      "facet": "Proves broken .git pointers, non-zero exit status, and git timeouts raise KnowledgeTreeReadError and emit the report-only landing-candidate-inventory-unreadable row with ok=True and zero actionable count.",
+      "id": "PRF-6V9NB7",
+      "invariant": "INV-J4Y73F",
+      "origin": {
+        "handoffEntry": "BUG-R114@v1 §2.1.3",
+        "leaf": "261112-BUG-L114"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+        "content": "sha256:3f8d12f5673701afbcbf957d13a07ae87d0c0bd7cc41427df4bbde1ffb9e2f40",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_linked_worktree_gitignore_and_non_git_inside_enclosing_repo"
+        }
+      },
+      "facet": "Verifies linked worktrees with a .git pointer file honor .gitignore while a non-Git subdirectory inside an enclosing Git repository keeps raw no-follow traversal.",
+      "id": "PRF-8A82CR",
+      "invariant": "INV-PBD56G",
+      "origin": {
+        "handoffEntry": "BUG-R114@v1 §2.1.1",
+        "leaf": "261112-BUG-L114"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
         "content": "sha256:7c74a031f8a96e7e44ab92a0cb871465b16711fb48e734e26ea1efb23ef5f3bb",
         "locator": {
           "kind": "symbol",
@@ -20,7 +54,41 @@
     },
     {
       "anchor": {
-        "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+        "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+        "content": "sha256:78aa597133b25f57d3e78ca911d22bea784e94a3ea0831b657a22e38a9f75903",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_git_ignored_artifacts_excluded_while_unignored_and_force_added_stay"
+        }
+      },
+      "facet": "Proves .gitignore, .git/info/exclude, and core.excludesFile exclude derived artifacts while keeping non-ignored and force-added files with no hardcoded briefs/ ban.",
+      "id": "PRF-D2JE0R",
+      "invariant": "INV-74Y11D",
+      "origin": {
+        "handoffEntry": "BUG-R114@v1 §2.1.2",
+        "leaf": "261112-BUG-L114"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+        "content": "sha256:3b664ac03ad2183dd50addf280a9819f95e36e763aa0ca2ff35624e1bae44113",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_deleted_tracked_files_and_non_file_git_entries_are_excluded"
+        }
+      },
+      "facet": "Proves deleted tracked files, symlink-parent children, gitlinks, FIFOs, and .git entries are excluded while unmerged stage duplicates collapse and CR filenames survive.",
+      "id": "PRF-GE4VP4",
+      "invariant": "INV-74Y11D",
+      "origin": {
+        "handoffEntry": "BUG-R114@v1 §2.1.2",
+        "leaf": "261112-BUG-L114"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
         "content": "sha256:0e8f19085550b441a086814504036835e236d81faa46c40ccf5a86752b1f2b2f",
         "locator": {
           "kind": "symbol",
@@ -37,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+        "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
         "content": "sha256:4eb33fe56ce92a2f4221a05eb0c08b5fe850c6eef0ca1303c830d78b131d61bc",
         "locator": {
           "kind": "symbol",
@@ -51,6 +119,23 @@
         "handoffEntry": "MIK-R120@v1",
         "leaf": "260928-MIK-L120"
       }
+    },
+    {
+      "anchor": {
+        "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+        "content": "sha256:8299c86fc864e77da8c1a97220e70d1547bcbd1ea5cb2288ffd9e204d7adc84c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_symlinks_reported_without_following_targets"
+        }
+      },
+      "facet": "Proves live and dangling symlinks are reported at their own lstat size without following targets.",
+      "id": "PRF-V6T1EE",
+      "invariant": "INV-74Y11D",
+      "origin": {
+        "handoffEntry": "BUG-R114@v1 §2.1.2",
+        "leaf": "261112-BUG-L114"
+      }
     }
   ],
   "realizes": [],
@@ -60,7 +145,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:0e8f19085550b441a086814504036835e236d81faa46c40ccf5a86752b1f2b2f",
             "locator": {
               "kind": "symbol",
@@ -76,11 +161,75 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:f65f71296d37deda5aa541771bdb480ef700d51ab7cad0462f03378e5c7750d9",
             "locator": {
               "kind": "symbol",
               "name": "test_role_texts_hold_landing_sentences_everywhere"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "11": {
+      "note": "Git ignore rules (`.gitignore`, `.git/info/exclude`, `core.excludesFile`) exclude derived artifacts while non-ignored and force-added files remain reported with no hardcoded `briefs/` ban.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+            "content": "sha256:78aa597133b25f57d3e78ca911d22bea784e94a3ea0831b657a22e38a9f75903",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_git_ignored_artifacts_excluded_while_unignored_and_force_added_stay"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "12": {
+      "note": "Deleted tracked files, children behind replaced symlink parents, submodule gitlinks, FIFOs, and `.git` entries are excluded while unmerged stage entries deduplicate and CR filenames survive.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+            "content": "sha256:3b664ac03ad2183dd50addf280a9819f95e36e763aa0ca2ff35624e1bae44113",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_deleted_tracked_files_and_non_file_git_entries_are_excluded"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "13": {
+      "note": "Linked worktrees respect `.gitignore`, while non-Git directories inside an enclosing Git repository retain raw no-follow traversal without walking up to the parent ignore rules.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+            "content": "sha256:3f8d12f5673701afbcbf957d13a07ae87d0c0bd7cc41427df4bbde1ffb9e2f40",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_linked_worktree_gitignore_and_non_git_inside_enclosing_repo"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "14": {
+      "note": "Git listing failures inside a `.git` worktree raise `KnowledgeTreeReadError` and emit a report-only `landing-candidate-inventory-unreadable` gap row without silently falling back to raw `os.walk`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+            "content": "sha256:979925471662b2501c9fddd20f5aa30aab9240e212c69d04dd6f4c4d8ea70113",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_git_ls_files_failure_reports_named_gap_without_raw_walk"
             }
           },
           "kind": "test"
@@ -92,7 +241,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:bf3e1d57f3de03738b974243b96e6025fb0a77d6c58cdfec1488d3bdd66ee2da",
             "locator": {
               "kind": "symbol",
@@ -108,7 +257,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:7c74a031f8a96e7e44ab92a0cb871465b16711fb48e734e26ea1efb23ef5f3bb",
             "locator": {
               "kind": "symbol",
@@ -124,7 +273,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:4eb33fe56ce92a2f4221a05eb0c08b5fe850c6eef0ca1303c830d78b131d61bc",
             "locator": {
               "kind": "symbol",
@@ -140,7 +289,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:68db0a574d8b94f0ee1f2c4560f6de0ead121885253498da9d7efad64666d833",
             "locator": {
               "kind": "symbol",
@@ -156,7 +305,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:a7ade1c9e2a0a3456ece9227da3aacd5dfce9701b7490c02ba9f49ba7f02ae66",
             "locator": {
               "kind": "symbol",
@@ -206,7 +355,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
+            "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
             "content": "sha256:777274d78a5b22e0722fe012723b952c46c63f187f3dfac9511d563d31a1e3a2",
             "locator": {
               "kind": "symbol",

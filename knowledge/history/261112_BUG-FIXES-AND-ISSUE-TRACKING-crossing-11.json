@@ -1,0 +1,16 @@
+{
+  "closed": true,
+  "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-11",
+  "rows": [],
+  "schema": "ar-history/v1",
+  "sharedRevisions": [
+    {
+      "record": "DPD-78737N",
+      "revision": 80
+    },
+    {
+      "record": "DPD-TXRND9",
+      "revision": 42
+    }
+  ]
+}

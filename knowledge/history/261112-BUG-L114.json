@@ -1,0 +1,267 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L114",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-29T08:42:25+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L114",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26122907-0001-4000-8000-261112000114",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-29T08:42:25+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261112-BUG-L114",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26122906-0002-4000-8000-261112000114",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "0939d695d2755a34acfc96e718cdc2af9b9b002c",
+    "verdictRef": "notes/reports/reviewer/26122906-0002-4000-8000-261112000114/role-launch/261112-BUG-L114-reviewer-memory-26122906-0002-4000-8000-261112000114.md"
+  },
+  "rows": [
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-6GN9XB",
+      "items": [
+        "sha256:cb4b29bdc3ec48d8c071f084377d57bb733594d6087ca8cffd6323a14b40f1bd"
+      ],
+      "reason": "Standalone landing-report Git-failure gap reporting contract; neither INV-NRXFWN nor INV-8XJF7R belongs to a family and no existing family covers memory_quality landing-report enumeration.",
+      "revision": 1,
+      "subject": "membership:INV-J4Y73F"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FTXJA3",
+      "items": [
+        "sha256:0e2c8f109381070411a3ca110ec89c538759786ff5984327d12c41142ce4c030"
+      ],
+      "reason": "Updated memory_quality/overview.md landing observations prose and refreshed its moved landing_report.py citation anchor to reflect Git-visible .gitignore-respecting candidate inventory and fail-honest gap reporting.",
+      "sources": [
+        {
+          "blob": "fbc4f663a65b4dea140431d002705fcd6efdca64",
+          "path": "mcp/src/agents_remember/memory_quality/landing_report.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-H6EX79",
+      "items": [
+        "sha256:20dd6ef49591ee4db4a709ec1e909c35a0746d2304d77cf97561474ca19df9e7",
+        "sha256:2f3557125bb9c40ee8615a409b5c003fc977bc0d6ad6b4dcf11d1b772aff62d6",
+        "sha256:5abff16a5466fa17282f0bd0fa0efffcf6d2914fe9e311e45dd4ecf88049f9f6",
+        "sha256:7a0586408fddb692a69bfaee458060841d8652e49a474d0a444ec2e0a9f55640",
+        "sha256:7b1c310ab7ce324037a93c404893e38c4231e8bb71b17c36cca9b5cdf7a76164",
+        "sha256:9faf1dde8ccac715e2982844a034b96d7b29c60fe46d75ae65fc6c32eccc1200"
+      ],
+      "reason": "Updated test_landing_report.py card commentary and added four new evidence citations (plus refreshed eight existing anchors) covering Git ignore exclusion, deleted/non-file Git entries, linked-worktree/non-Git guard, and fail-honest Git failure gap reporting.",
+      "sources": [
+        {
+          "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+          "path": "mcp/tests/test_landing_report.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_landing_report.py"
+    },
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-J8P4MS",
+      "items": [
+        "sha256:86e84f54b5dae2cdab4ecfd7ccceb374fd7d219cbf007b228f52560eacd8cdf8"
+      ],
+      "reason": "Standalone landing-report Git-visible candidate listing contract; neither INV-NRXFWN nor INV-8XJF7R belongs to a family and no existing family covers memory_quality landing-report enumeration.",
+      "revision": 1,
+      "subject": "membership:INV-74Y11D"
+    },
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-J8R5H0",
+      "items": [
+        "sha256:fd0bb8e964aadc13b1b88c962d24ac3bd0bada0e1ac28c41627d78aa9de8999d"
+      ],
+      "reason": "Standalone landing-report candidate inventory guard; neither INV-NRXFWN nor INV-8XJF7R belongs to a family and no existing family covers memory_quality landing-report enumeration.",
+      "revision": 1,
+      "subject": "membership:INV-PBD56G"
+    },
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-KV9BGF",
+      "items": [
+        "sha256:6e30e9a53976e590b4d874e501f597a11f8c8ed19bf06ea5ed725dba511aee04"
+      ],
+      "reason": "Standalone Workflow B review-start coherence survival contract; neither INV-NRXFWN nor INV-8XJF7R belongs to a family and no existing family covers this cross-seam regression.",
+      "revision": 1,
+      "subject": "membership:INV-3F4Y58"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-M9B8DT",
+      "items": [
+        "sha256:56513006a7157183019659f9d56a3fa7c58d67f7c105c057c785664cff727dd7",
+        "sha256:723c22c8f94cf713e3dfaa933e27c478c05e1457225046cc9d78a258155c2093",
+        "sha256:76bdf38567eecbb8c762febba5d875357865a2c2e15c9f0befd912d57c413dd3",
+        "sha256:876eaefd8db1e729277492b268699a8f57bde1f57c7bdbec7fce8c59a0132db4",
+        "sha256:91c8a725724f10754c5635f19aea50702d695a3d0896d01275e1dc2305aa728f",
+        "sha256:9cba637042fc8457b60f1365f24f8978f8a1ca89f6092d5df3cf7a1cd8204129",
+        "sha256:a0d3dc4fdba51fdf547c64eb4bb5ba5c88d33911bb02ca74ecfa97ef3500758a",
+        "sha256:a677c08543040f83ed1958f24f3035ba6a7e4af854c2a9304ed5beda3fe197ea",
+        "sha256:ac6cbcdfd7d3f36dc9df7928910f1f835620312a469def76c7de7d1533c6b94a",
+        "sha256:b188e68c62930fbb1998042e966d2286ce08853adb36a8dfca6b7a18c2189cad",
+        "sha256:b672602840c470d6491ea956857a7330f77d494cac08f61c5727ddd75f43cf7a",
+        "sha256:dc888f2e25c96dc39b856903746a88c6f47b1a9aab3e256cc19e43c829def2a1"
+      ],
+      "reason": "Updated landing_report.py card prose and re-authored references [3], [5], and [6] (with mechanical blob refresh on [1], [2], [4], [7]) to reflect Git-visible candidate inventory, .git root guard, symlink-safe parent checks, and report-only landing-candidate-inventory-unreadable gap handling.",
+      "sources": [
+        {
+          "blob": "fbc4f663a65b4dea140431d002705fcd6efdca64",
+          "path": "mcp/src/agents_remember/memory_quality/landing_report.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/landing_report.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Q2XCBB",
+      "items": [
+        "sha256:161f04e9a20318634c2bbb47232a65cd4bdfa2acff245de02c5e36b7d27fd8cc",
+        "sha256:522726d119558a1f2046c56a0ca6cd1d85c407ea16a8b8ca6f7845d781689ecf",
+        "sha256:9718c1cf2ce6b2b9e20a8d3a0cfed356ba62034dd8aaa626fbd70ccf0c45b81a",
+        "sha256:dfa77d5cc32370e71c777aa5cce0596ee5603f18b8d4c31d407752a85174a649"
+      ],
+      "reason": "Updated test_curator_coherence_measured_quality.py card commentary and added a new evidence citation (plus refreshed three existing anchors) covering Workflow B review-start coherence survival and real-addition invalidation.",
+      "sources": [
+        {
+          "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
+          "path": "mcp/tests/test_curator_coherence_measured_quality.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curator_coherence_measured_quality.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VZPVQK",
+      "items": [
+        "sha256:54fccd1b8e60214656430fdd4ec16c1bf1c3babdc54b340ae75f4f8add1a3dfb"
+      ],
+      "reason": "Updated mcp/tests/overview.md test-coverage prose and re-authored references [1814], [1815], [1821], [1822], [1828], and [1840] (plus refreshed fifteen moved anchors) to reflect the new landing_report and Workflow B coherence-survival tests.",
+      "sources": [
+        {
+          "blob": "e047549e66a61230dcfd37907502c29c9410e1e0",
+          "path": "mcp/tests/test_curator_coherence_measured_quality.py"
+        },
+        {
+          "blob": "48200084b0f0050a05247364d1ec9bb52a0e639d",
+          "path": "mcp/tests/test_landing_report.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-WF841X",
+      "items": [],
+      "reason": "Confirmed docs/reference/knowledge-system.md against 261112-BUG-L114 candidate tree after landing_report.py Git-visible candidate inventory update; all standing passages remain accurate.",
+      "revision": 42,
+      "subject": "DPD-TXRND9"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:36732699198bc9966799c1fef3f2c5e010289f19ba2ce9f26abaeb3e896e311d",
+      "record": "DPD-TXRND9",
+      "revision": 42,
+      "writer": {
+        "at": "2026-12-29T08:26:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L114",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122907-0001-4000-8000-261112000114",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:9cdaee9a61dcb7a4027ce12a5cbfc9eca4da9d28ba6a7ddd2cc4dac52046b592",
+      "record": "INV-3F4Y58",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T08:26:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L114",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122907-0001-4000-8000-261112000114",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e8113dbff27ff4d66aaf59bca3ce8a38a28555972d80cd89b23772072d28949f",
+      "record": "INV-74Y11D",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T08:26:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L114",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122907-0001-4000-8000-261112000114",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:3d1f3bf006f7c78b2aa0e3e52c26ac5e1b2c1a42d7826e75a05c040070b30851",
+      "record": "INV-J4Y73F",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T08:26:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L114",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122907-0001-4000-8000-261112000114",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:8a2af886f11b66c5e2154aa83280956ebc7341aa98593221bcec06265acf7717",
+      "record": "INV-PBD56G",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-29T08:26:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L114",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122907-0001-4000-8000-261112000114",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

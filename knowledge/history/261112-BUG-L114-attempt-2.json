@@ -1,0 +1,709 @@
+{
+  "attempt": 2,
+  "closed": true,
+  "leaf": "261112-BUG-L114",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-29T20:36:53+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L114",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "26122919-0002-4000-8000-261112000114",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-29T20:36:53+01:00",
+      "by": "agent",
+      "effort": "max",
+      "harness": "hermes",
+      "leaf": "261112-BUG-L114",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "26122919-0001-4000-8000-261112000114",
+      "task": "261112-BUG"
+    },
+    "round": 2,
+    "tree": "0b6e8c2475cc41b67b82c07117e86421325c9ed9",
+    "verdictRef": "notes/reports/reviewer/26122919-0001-4000-8000-261112000114/role-launch/261112-BUG-L114-reviewer-memory-26122919-0001-4000-8000-261112000114.md"
+  },
+  "rows": [
+    {
+      "deferralIds": [
+        "DFR-BH5AVE"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-0D993Q",
+      "items": [
+        "sha256:a53ed063a7a48357c2f1cb240d8a7e43795306fd6302e4998fb4c78c89239bb4"
+      ],
+      "reason": "Confirmed README.md at 261112-BUG-L114 (BUG-R114@v2) candidate tree (version bumped 3.8.1 -> 3.8.2 at line 187) and re-deferred unchanged pre-base deferral DFR-ET87W6 onto the new README.md blob.",
+      "revision": 42,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:9c9f256bd5f27667f97a03293d626119a0fb04a506d45e1ffb68bee31913b081",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b917eace140ccd9b6efeb7af8eda1c24de5789a8",
+            "content": "sha256:23df0440060b18ed6e90cf3644e443e016a54e41af3006463146b3a693d48f66",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DJZTEV"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-63SEPD",
+      "items": [
+        "sha256:1604cf44b92ce6c9a2031a5d1416619ec4a1a11f69f6306be1f137880db454a0"
+      ],
+      "reason": "mcp/certification-profile-v1.json refreshed lockDigest and profileDigest for the v3.8.2 mcp/uv.lock change (not a consumer registration); curator ingestion doctrine and consumer registration remain unchanged.",
+      "revision": 1,
+      "subject": "INV-CNQYHW"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-6GTPM0",
+      "items": [
+        "sha256:e2fd6554c7848563004e6e367823881ffa129bca98bcb1f793cd69c1fbbfd7a1"
+      ],
+      "reason": "Reviewed onboarding/mcp/src/agents_remember/kernel/primitives/overview.md against 261112-BUG-L114 (BUG-R114@v2) diff; prose remains accurate (stale anchor [14] refreshed via citation_fix).",
+      "sources": [
+        {
+          "blob": "bf1d659ecffa42e381a775ef85f115c490a03efa",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-81KN2N",
+      "items": [
+        "sha256:f1c613c2e1202635f9257a4ded9d9f6390f2b0d6271ce2edf9788fe73a8a2dad"
+      ],
+      "reason": "Reviewed onboarding/mcp/overview.md against 261112-BUG-L114 (BUG-R114@v2) diff; prose remains accurate (stale anchors refreshed via citation_fix).",
+      "sources": [
+        {
+          "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
+            "content": "sha256:c7c021909f16d1d8b564b392f399d71cf4d323f25ec5c146f62dc49971523420",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "03234d93be9ac0e9fc9353b7f491e787fd8352d7",
+            "content": "sha256:bfcbba442b99eeae678a0130e61e428d998eae3b8099aedd59a629a00f0046cb",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-7M3P2R"
+        },
+        {
+          "after": {
+            "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
+            "content": "sha256:884d8bab6b8981b5693f8ce2d95e04110e633c1720496354f13e0c1e6f1923cf",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "54bb4d6411bcc43f7db05f1f0a0b15df3d03ce42",
+            "content": "sha256:96abc679a2174c51878805f1cc1f009646a1c9d04d588874890fd674d9437f02",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-A4TZZ0"
+        },
+        {
+          "after": {
+            "blob": "bf1d659ecffa42e381a775ef85f115c490a03efa",
+            "content": "sha256:2c4e7e14507e15f7e3533cbaba4d26eb498dcd7de1376242c0a8df01ac4a6119",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "before": {
+            "blob": "3362d20ff54607127bbdd5ac1a9e846f42f3a2e2",
+            "content": "sha256:532029e5aaab9651de600df9c7e0fda5ec2166e2031e20b122eb9482fe17c2e3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "id": "RLZ-YGKGJR"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-9RA7N0",
+      "items": [
+        "sha256:437c2d37fc996da278793f8202fc54e8e0b85accd8d6109485233ab82fc25eaa"
+      ],
+      "reason": "Package version bumped consistently 3.8.1 -> 3.8.2 across mcp/pyproject.toml, mcp/uv.lock, and kernel/primitives/version.py; single-source release alignment holds.",
+      "revision": 4,
+      "subject": "INV-BQFZCR"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:9c9f256bd5f27667f97a03293d626119a0fb04a506d45e1ffb68bee31913b081",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b917eace140ccd9b6efeb7af8eda1c24de5789a8",
+            "content": "sha256:23df0440060b18ed6e90cf3644e443e016a54e41af3006463146b3a693d48f66",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-KGQVY0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-BDEPYT",
+      "items": [
+        "sha256:c655d2016b8a6875991ad7b8ee7333a44502790e3be266ae0a0717ed7ba65183"
+      ],
+      "reason": "mcp/certification-profile-v1.json refreshed lockDigest and profileDigest for v3.8.2 mcp/uv.lock; Dagger Playwright image tag and dashboard lock coupling remain unchanged.",
+      "revision": 1,
+      "subject": "INV-EKZD14"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:9c9f256bd5f27667f97a03293d626119a0fb04a506d45e1ffb68bee31913b081",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b917eace140ccd9b6efeb7af8eda1c24de5789a8",
+            "content": "sha256:23df0440060b18ed6e90cf3644e443e016a54e41af3006463146b3a693d48f66",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CQVC8K",
+      "items": [
+        "sha256:355f75e617f1fcd71f4aeaa8b65e8a50ef1f6af61446f826e89d5229828bc5b0"
+      ],
+      "reason": "mcp/certification-profile-v1.json refreshed 28 rail lockDigest values and canonical profileDigest for v3.8.2 uv.lock; surviving rails and operations remain unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1139c69a7e7f0f7aeba29620052b0d5341cd5c55",
+            "content": "sha256:56cab5109df94d939b451047c6f422b82f9d37d94fdce09bdef0588d96c54de2",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "before": {
+            "blob": "b4766043aa8e6e8e3e0b1cedda10a366744887f0",
+            "content": "sha256:6175dd3d5fa8a7a6290d9bc4cd41ad1fa5f5b337358fcf87b43dca5311de7d67",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "id": "RLZ-5R1WWT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-F4R3E4",
+      "items": [
+        "sha256:52e8bce114661a2524ac992284dbcadfb76533466126e3537fc01d6e6d65740f"
+      ],
+      "reason": "README.md Status line 187 bumped cleanly 3.8.1 -> 3.8.2 matching mcp/pyproject.toml; no public page claims a release candidate or unreleased state.",
+      "revision": 4,
+      "subject": "INV-MG3HK1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KDMWEA",
+      "items": [
+        "sha256:780545b5bb02aac68a6c511d1b9812c1a58de3839de19322485c30fa464ef198"
+      ],
+      "reason": "Updated onboarding/mcp/src/agents_remember/kernel/primitives/version.py.md commentary from 3.8.1 to 3.8.2 and refreshed citations [1]-[2] via citation_fix.",
+      "sources": [
+        {
+          "blob": "bf1d659ecffa42e381a775ef85f115c490a03efa",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/version.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:1e6b14a490b70fd8e4145559072ade322d8b602b11b93e4201399444720734a5",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b917eace140ccd9b6efeb7af8eda1c24de5789a8",
+            "content": "sha256:5a2d89f3b8f70517e3f843bed6453d1e18aa52bad4bf60a34a5d7c61de3284ae",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:dd064d12ffd24fbd7216964efa034d30e0c604e8aa6dcdda7fe333ceb766b301",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b917eace140ccd9b6efeb7af8eda1c24de5789a8",
+            "content": "sha256:1075c5e72c57f10b30d40b621ed41216b2d09f083f64f9bfad2a7d183684fbd2",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MGAJAB",
+      "items": [
+        "sha256:facf7d7e9aa262ee58b3b21cc8a33286ec80fd30f1c2f83b2cd193a6a30a102e"
+      ],
+      "reason": "All 28 certification rail runtimeInputs.lockDigest values and canonical profileDigest were regenerated via product models to match dashboard/package-lock.json and the v3.8.2 mcp/uv.lock.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-NRJKG0",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md against 261112-BUG-L114 (BUG-R114@v2) candidate tree; all stands_on links remain valid and document prose stays accurate.",
+      "revision": 80,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:9c9f256bd5f27667f97a03293d626119a0fb04a506d45e1ffb68bee31913b081",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b917eace140ccd9b6efeb7af8eda1c24de5789a8",
+            "content": "sha256:23df0440060b18ed6e90cf3644e443e016a54e41af3006463146b3a693d48f66",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PMEG5S",
+      "items": [
+        "sha256:98c6c2c0c44bc59d53b0aba0dfcee7515599b9aff66e627e4b848aa869521874"
+      ],
+      "reason": "mcp/certification-profile-v1.json refreshed lockDigest and profileDigest for v3.8.2 uv.lock; Python 3.14 and uv runtime contract remains unchanged.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-RD73BF",
+      "items": [],
+      "reason": "Confirmed docs/reference/repository-certification-profile.md against 261112-BUG-L114 (BUG-R114@v2) candidate tree; all stands_on links remain valid and document prose stays accurate.",
+      "revision": 38,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
+            "content": "sha256:a23e5fc5d7c305553cdbe4bd7aa2a7012add4d1c3986c6b8d40925b955034f11",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "03234d93be9ac0e9fc9353b7f491e787fd8352d7",
+            "content": "sha256:8a20d00e3351485f0418901e955be0e9e6541e6b87b1e8f4616701037f60f580",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
+            "content": "sha256:396ea2fa456fc961c6d17c384710552345137c0dd8b439fa92ee9f0527d4b532",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "54bb4d6411bcc43f7db05f1f0a0b15df3d03ce42",
+            "content": "sha256:baaf8ba4a9b0e839bb39bdfb93800440525acff44a18946c196c19451c3eb762",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-SAYFEG",
+      "items": [
+        "sha256:c3a07344eab4861dc14d46f59f4031fe110d7f22292107d9343a0bddaef7e837"
+      ],
+      "reason": "mcp/pyproject.toml and mcp/uv.lock bumped only package version 3.8.1 -> 3.8.2; all declared dependency range constraints remain unchanged.",
+      "revision": 2,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:1e6b14a490b70fd8e4145559072ade322d8b602b11b93e4201399444720734a5",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b917eace140ccd9b6efeb7af8eda1c24de5789a8",
+            "content": "sha256:5a2d89f3b8f70517e3f843bed6453d1e18aa52bad4bf60a34a5d7c61de3284ae",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-T36171",
+      "items": [
+        "sha256:6186c4623c9a0f56a102420dacf3e87356c1e78bf9fdcab9025002ad4a3899ad"
+      ],
+      "reason": "mcp/certification-profile-v1.json recomputed canonical profileDigest for the v3.8.2 lockDigest update; declared test consumers and selectors[0].configurationDigest remain unchanged.",
+      "revision": 5,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VSMMKG",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "Updated onboarding/mcp/pyproject.toml.md evidence lines [19]-[21] from 3.8.1 to 3.8.2 and refreshed stale citations via citation_fix.",
+      "sources": [
+        {
+          "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ee37877b95d57f504dc5f94b3f0212757eff2e98",
+            "content": "sha256:396ea2fa456fc961c6d17c384710552345137c0dd8b439fa92ee9f0527d4b532",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "54bb4d6411bcc43f7db05f1f0a0b15df3d03ce42",
+            "content": "sha256:baaf8ba4a9b0e839bb39bdfb93800440525acff44a18946c196c19451c3eb762",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
+            "content": "sha256:a23e5fc5d7c305553cdbe4bd7aa2a7012add4d1c3986c6b8d40925b955034f11",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "03234d93be9ac0e9fc9353b7f491e787fd8352d7",
+            "content": "sha256:8a20d00e3351485f0418901e955be0e9e6541e6b87b1e8f4616701037f60f580",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "3f74b7dd09ffe79ba6e5efd152d542e57b9f5ded",
+            "content": "sha256:a23e5fc5d7c305553cdbe4bd7aa2a7012add4d1c3986c6b8d40925b955034f11",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "03234d93be9ac0e9fc9353b7f491e787fd8352d7",
+            "content": "sha256:8a20d00e3351485f0418901e955be0e9e6541e6b87b1e8f4616701037f60f580",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-WMM9PM",
+      "items": [
+        "sha256:0dd84e123700b0217594e496e6485738acd5ab9f2180b2c9cce0399739094b5d"
+      ],
+      "reason": "mcp>=2.3.0,<3 constraint in mcp/pyproject.toml and resolved mcp 2.x lock graph are untouched; only agents-remember-mcp package version bumped 3.8.1 -> 3.8.2.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-X78G4E",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "Reviewed onboarding/mcp/certification-profile-v1.json.md against 261112-BUG-L114 (BUG-R114@v2) diff; prose remains accurate (stale anchors refreshed via citation_fix).",
+      "sources": [
+        {
+          "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-Z93AWQ",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Examined all members at candidate revisions; Python 3.14 and uv runtime contract remain unchanged.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "28bacc4c9013a83aabe20112678b7cb7e876a680",
+            "content": "sha256:9c9f256bd5f27667f97a03293d626119a0fb04a506d45e1ffb68bee31913b081",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b917eace140ccd9b6efeb7af8eda1c24de5789a8",
+            "content": "sha256:23df0440060b18ed6e90cf3644e443e016a54e41af3006463146b3a693d48f66",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-Z98E4Q",
+      "items": [
+        "sha256:245b26c1ff2ef9440e04aa3f118d3be4f62af7a067fd6db05b921a534bf3c65e"
+      ],
+      "reason": "mcp/certification-profile-v1.json refreshed lockDigest and profileDigest for v3.8.2 uv.lock only; Pyrefly hook, wrapper, and python-typecheck rail remain unchanged.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:d4b81b6efde47472918b6c2453696c4bd9c2091f3974bbd868eec98764f83fbf",
+      "record": "DPD-78737N",
+      "revision": 80,
+      "writer": {
+        "at": "2026-12-29T20:20:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L114",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122919-0002-4000-8000-261112000114",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:48309657808bbf1edf7ac447b48de8ef27f4335b52112c29247605556d0bfc43",
+      "record": "DPD-CZBR1Q",
+      "revision": 42,
+      "writer": {
+        "at": "2026-12-29T20:20:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L114",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122919-0002-4000-8000-261112000114",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:07e44d2a689022bacc368d27cf158571ba1709b038b13d269530d10c17c14065",
+      "record": "DPD-FR0VZP",
+      "revision": 38,
+      "writer": {
+        "at": "2026-12-29T20:20:06+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L114",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "26122919-0002-4000-8000-261112000114",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}
